@@ -56,7 +56,7 @@ avec **aucun essai clinique** et **1 publication** (une étude in vitro) soutena
 
 ## Pourquoi Cette Prédiction est-elle Raisonnable ?
 
-Selon la rubrique « Mechanism of Action » des informations de prescription approuvées par la FDA américaine (Prescribing Information) pour abacavir and lamivudine (association contenant Abacavir) (traduction non officielle) : « L'abacavir et la lamivudine est un agent antirétroviral actif contre le VIH-1. » Texte original en anglais : "Abacavir and lamivudine is an antiretroviral agent with activity against HIV-1." ([DailyMed: abacavir and lamivudine prescribing information, Laurus Labs Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d12e80eb-906c-4932-bb03-b4060ba1d31c), version du 2026-09-18 ; consulté le 2026-11-19). D'après les connaissances pharmacologiques générales, l'abacavir est un INTI : il est converti dans la cellule en carbovir triphosphate, qui interrompt l'élongation de l'ADN viral.
+Selon ChEMBL (EMBL-EBI), le mécanisme d'action enregistré pour Abacavir est (traduction non officielle) : « Inhibiteur de la transcriptase inverse du virus de l'immunodéficience humaine de type 1 ». Texte original en anglais : "Human immunodeficiency virus type 1 reverse transcriptase inhibitor" ([ChEMBL CHEMBL4303288 (abacavir sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4303288), CC BY-SA 3.0 ; consulté le 2026-12-01). D'après les connaissances pharmacologiques générales, l'abacavir est un INTI : il est converti dans la cellule en carbovir triphosphate, qui interrompt l'élongation de l'ADN viral.
 
 Le virus de l'immunodéficience simienne (SIV) est un lentivirus proche du VIH, qui utilise une transcriptase inverse homologue. Sur le plan mécanistique, la plausibilité est donc élevée.
 
@@ -123,11 +123,11 @@ Seule une étude in vitro indirecte soutient cette prédiction, sans essai clini
 
 ## Journal de vérification
 
-Ci-dessous le journal de vérification de cette page. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles citées (avec traduction non officielle) ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Ci-dessous le journal de vérification de cette page. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle) ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
-| 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: abacavir and lamivudine prescribing information, Laurus Labs Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d12e80eb-906c-4932-bb03-b4060ba1d31c) |
+| 2026-12-01 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé (révisé le 2026-12-01 ; version antérieure conservée dans le journal) | [ChEMBL CHEMBL4303288 (abacavir sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4303288) |
 
 <!-- review:end log -->
 

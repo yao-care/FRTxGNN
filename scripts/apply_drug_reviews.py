@@ -61,8 +61,8 @@ DISCLAIMER_RE = re.compile(r"^## (?:" + T["disclaimer_re"] + r")", re.M)
 
 # 作用機轉紀錄（mechanism，2026-11-19）的查核紀錄表字樣
 MOA_ACTION = "Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé"
-MOA_INTRO_ONLY = "Ci-dessous le journal de vérification de cette page. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles citées (avec traduction non officielle) ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits."
-MOA_INTRO_ADD = " La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles citées (avec traduction non officielle)."
+MOA_INTRO_ONLY = "Ci-dessous le journal de vérification de cette page. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle) ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits."
+MOA_INTRO_ADD = " La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle)."
 ACTION_EN = dict(ACTION_EN, mechanism=MOA_ACTION)
 
 
