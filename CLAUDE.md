@@ -141,3 +141,10 @@ gate（licenses.py 的 page_problems 第 5 項）擋「公開頁快照有程式�
 - 部分收錄頁（證據包只存部分許可證、checker 不檢查的頁）：沒有保留語的全稱或寫死張數的狀態句一律改寫（用戶 2026-12-01 決定），新紀錄 `fr-lic-20261201p-*` 20 筆；「至少 N」這類保留句不動。
 - 驗證：同一支模擬重掃 0 句；checker 全量 0、row-status 0；gate 通過；本機排程 exit 0（另註明者除外）；full_check.sh 通過。
 - 之後新寫或重產的報告若又出現這類句子，重跑模擬即可找出。
+
+## 已知用途頁「Statut commercial en France」列改由程式同步（2026-12-01）
+
+用戶 2026-12-01 決定（照 ThTxGNN 第六輪 sync_known_row）：已知用途頁第二張概覽表另有一列「Statut commercial en France」，跟程式維護的「Statut de Marché en France」列同一句，但每週排程的 sync_market_rows 只認後者，這列一直停在舊張數。
+- `scripts/sync_license_tables.py` 加 `sync_known_row`：照同頁「Statut de Marché en France」列的值同步；寫「voir « Statut de Marché en France » ci-dessus」（指向上列，diltiazem、rabeprazole）的不動。resync() 每次都跑（不看證據包），所以每週排程 sync_tables、build_license_snapshot.py 結尾都會同步。
+- gate（`src/frtxgnn/regulatory/licenses.py` page_problems）加 `known_row_problems`：兩列不一致就擋。
+- 2026-12-01 量測：有這列的頁 23 頁，不一致 5 頁（teriflunomide 13→14、betaxolol 1→7、tiagabine 1→3、sumatriptan 3→10、pilocarpine 1→2，全部有效），由程式同步、last_modified_at 改 2026-12-01；5 頁正文沒有寫死舊張數的句子，沒有新查核紀錄。

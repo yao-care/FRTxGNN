@@ -314,6 +314,39 @@ def _protect():
     return out
 
 
+STATUS_ROW, KNOWN_ROW = "Statut de Marché en France", "Statut commercial en France"
+_KROW = re.compile(r"^\| (Statut de Marché en France|Statut commercial en France) \|(.*)\|\s*$")
+KNOWN_POINTER = "voir « Statut de Marché en France » ci-dessus"
+
+
+def sync_known_row(text):
+    """已知用途頁第二張概覽表另有一列「Statut commercial en France」（跟「Statut de Marché en France」列同一句）；
+    每週排程的 sync_market_rows 只認後者，這列一直停在舊數字（2026-12-01 發現 5 頁）。照同頁狀態列的值同步；
+    寫「voir « Statut de Marché en France » ci-dessus」（指向上列）的不動。用戶 2026-12-01 決定，照 ThTxGNN 第六輪。"""
+    lines = text.split("\n")
+    src = next((m.group(2) for m in map(_KROW.match, lines) if m and m.group(1) == STATUS_ROW), None)
+    if src is None:
+        return text
+    for i, l in enumerate(lines):
+        m = _KROW.match(l)
+        if m and m.group(1) == KNOWN_ROW and m.group(2) != src and m.group(2).strip() != KNOWN_POINTER:
+            lines[i] = f"| {KNOWN_ROW} |{src}|"
+    return "\n".join(lines)
+
+
+def known_row_problems(text):
+    """gate：同頁兩列的值要一樣（指向上列的寫法除外）"""
+    vals = {}
+    for l in text.split("\n"):
+        m = _KROW.match(l)
+        if m and m.group(1) not in vals:
+            vals[m.group(1)] = m.group(2)
+    k, s = vals.get(KNOWN_ROW), vals.get(STATUS_ROW)
+    if k is not None and s is not None and k != s and k.strip() != KNOWN_POINTER:
+        return [f"「{KNOWN_ROW}」列（{k.strip()}）跟「{STATUS_ROW}」列（{s.strip()}）不一致（跑 python3 scripts/sync_license_tables.py）"]
+    return []
+
+
 def resync(stems=None, dry=False, migrate=False):
     """回傳 ([(頁, 欄位, 前值, 後值)], {頁: 拿掉的文字})"""
     changed, removed = [], {}
@@ -339,6 +372,18 @@ def resync(stems=None, dry=False, migrate=False):
             removed[page.stem] = gone
         if not dry:
             page.write_bytes((new.replace("\n", "\r\n") if crlf else new).encode("utf-8"))
+    # 已知用途頁的「Statut commercial en France」列照同頁狀態列同步（不看證據包，每次都跑）
+    for page in sorted((ROOT / "docs/_drugs").glob("*.md")):
+        if stems is not None and page.stem not in stems:
+            continue
+        raw = page.read_bytes().decode("utf-8")
+        crlf = "\r\n" in raw[:500]
+        t0 = raw.replace("\r\n", "\n")
+        t1 = sync_known_row(t0)
+        if t1 != t0:
+            changed.append((page.stem, KNOWN_ROW, "", "sync"))
+            if not dry:
+                page.write_bytes((t1.replace("\n", "\r\n") if crlf else t1).encode("utf-8"))
     return changed, removed
 
 

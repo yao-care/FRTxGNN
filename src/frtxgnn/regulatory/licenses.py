@@ -150,6 +150,7 @@ def page_problems(stem: str, text: str) -> list[str]:
     # 2026-11-24 第三輪：公開頁快照有程式表列、整頁卻沒有市場段落 → 擋（sync_license_tables.add_section 補段落）
     if e.get("rows") and SLT()._section(lines)[0] is None and SLT().is_public(text):
         errs.append("公開頁有證據包 AMM 紀錄卻沒有市場段落（跑 python3 scripts/sync_license_tables.py）")
+    errs += SLT().known_row_problems(body)  # 2026-12-01：已知用途頁「Statut commercial en France」列＝狀態列
     for a, b in _sections(lines):
         errs += program_block_problems(lines[a:b], e)
         for t in _tables(lines[a:b]):
