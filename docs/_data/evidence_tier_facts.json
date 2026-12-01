@@ -216,7 +216,7 @@
     "i": "Accident vasculaire cérébral",
     "lt": 0,
     "lv": 20,
-    "r": 3,
+    "r": 4,
     "rs": "prémisse « 20 AMM valides » retirée",
     "x": 0
    },
@@ -271,7 +271,7 @@
     "i": "Leucémie myéloïde",
     "lt": 0,
     "lv": 18,
-    "r": 3,
+    "r": 4,
     "rs": "« commercialisé, 20 AMM valides » retiré",
     "x": 0
    },
@@ -425,7 +425,7 @@
     "i": "Dermatite séborrhéique",
     "lt": 0,
     "lv": 20,
-    "r": 5,
+    "r": 6,
     "rs": "« 20 AMM valides » → renvoi au tableau",
     "x": 0
    },
@@ -436,7 +436,7 @@
     "i": "Migraine",
     "lt": 0,
     "lv": 16,
-    "r": 2,
+    "r": 3,
     "rs": "« commercialisé, 17 AMM valides » retiré",
     "x": 0
    },
@@ -1338,8 +1338,8 @@
     "i": "Infection par le virus de l'immunodéficience simienne",
     "lt": 0,
     "lv": 20,
-    "r": 2,
-    "rs": "Supprimé : « Les 20 AMM recensées sont annulées »",
+    "r": 3,
+    "rs": "« raisons de l'annulation des AMM » → renvoi à l'Aperçu rapide",
     "x": 0
    },
    {
@@ -1628,8 +1628,8 @@
     "i": "Syndrome d'hyperviscosité polyclonale",
     "lt": 0,
     "lv": 20,
-    "r": 2,
-    "rs": "Supprimé : « Les 20 AMM recensées sont annulées »",
+    "r": 3,
+    "rs": "« raisons de l'annulation des AMM » → renvoi à l'Aperçu rapide",
     "x": 0
    },
    {
@@ -1716,7 +1716,7 @@
     "i": "Infection par le VIH",
     "lt": 0,
     "lv": 20,
-    "r": 3,
+    "r": 4,
     "rs": "« commercialisé, 20 AMM valides » retiré",
     "x": 0
    },
@@ -1881,8 +1881,8 @@
     "i": "Encéphalite subaiguë de Rasmussen",
     "lt": 0,
     "lv": 20,
-    "r": 2,
-    "rs": "« clarifier la situation réglementaire (AMM annulées » → « clarifier la situation réglementaire »",
+    "r": 3,
+    "rs": "« absence d'AMM valide en France » retiré de la justification (décision inchangée)",
     "x": 0
    },
    {
@@ -1947,8 +1947,8 @@
     "i": "Syndrome myofascial douloureux",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« commercialisé sous forme de comprimés LP (MOSCONTIN) » → plusieurs formes, dont MOSCONTIN",
     "x": 0
    },
    {
@@ -2068,7 +2068,7 @@
     "i": "Malformation respiratoire",
     "lt": 0,
     "lv": 20,
-    "r": 2,
+    "r": 4,
     "rs": "« toutes valides » → renvoi au tableau",
     "x": 0
    },
@@ -2101,8 +2101,8 @@
     "i": "Hypotrichose simple du cuir chevelu",
     "lt": 0,
     "lv": 20,
-    "r": 2,
-    "rs": "Supprimé : « et les AMM françaises sont toutes annulées »",
+    "r": 3,
+    "rs": "« raison de l'annulation des AMM » → renvoi à l'Aperçu rapide",
     "x": 0
    },
    {
@@ -2156,7 +2156,7 @@
     "i": "nephrogenic syndrome of inappropriate antidiuresis",
     "lt": 0,
     "lv": 19,
-    "r": 3,
+    "r": 4,
     "rs": "« 20 AMM valides » retiré",
     "x": 0
    },
@@ -2255,8 +2255,8 @@
     "i": "pulmonary hypertension owing to lung disease and/or hypoxia",
     "lt": 0,
     "lv": 19,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« raisons de l'annulation des AMM » retiré",
     "x": 0
    },
    {
@@ -2453,7 +2453,7 @@
     "i": "Myopathie viscérale familiale",
     "lt": 0,
     "lv": 19,
-    "r": 2,
+    "r": 3,
     "rs": "prémisse « 19 AMM valides » retirée",
     "x": 0
    },
@@ -2486,8 +2486,8 @@
     "i": "visceral calciphylaxis",
     "lt": 0,
     "lv": 19,
-    "r": 2,
-    "rs": "Les 15 autres AMM ne sont pas toutes annulées : 14 actives, 1 abrogée",
+    "r": 3,
+    "rs": "« annulation des AMM » → renvoi à l'Aperçu rapide",
     "x": 0
    },
    {
@@ -2718,7 +2718,7 @@
     "lt": 0,
     "lv": 18,
     "r": 3,
-    "rs": "Mention du nombre d'AMM affichées dans l'ancien tableau retirée",
+    "rs": "Supprimé : « (toutes les AMM annulees) »",
     "x": 0
    },
    {
@@ -2893,8 +2893,8 @@
     "i": "Maladie rénale hypertensive maligne",
     "lt": 0,
     "lv": 16,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« le tableau présente cinq AMM » supprimé",
     "x": 0
    },
    {
@@ -3091,7 +3091,7 @@
     "i": "sclerosing cholangitis",
     "lt": 0,
     "lv": 14,
-    "r": 3,
+    "r": 4,
     "rs": "« commercialisé, 20 AMM valides » retiré",
     "x": 0
    },

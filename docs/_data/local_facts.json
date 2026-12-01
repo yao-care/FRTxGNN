@@ -21,11 +21,11 @@
   "items_current": 3484
  },
  "reviews": {
-  "records": 1825,
-  "pages": 777,
-  "public_pages_with_records": 775,
+  "records": 1845,
+  "pages": 779,
+  "public_pages_with_records": 777,
   "by_action": {
-   "correct": 1165,
+   "correct": 1185,
    "mechanism": 660
   }
  },
@@ -175,6 +175,15 @@
    "i": "Sarcome d'Ewing"
   },
   {
+   "t": "Tacrolimus",
+   "u": "/drugs/tacrolimus/",
+   "l": "L2",
+   "lt": 0,
+   "lv": 20,
+   "r": 6,
+   "i": "Dermatite séborrhéique"
+  },
+  {
    "t": "Diosmin",
    "u": "/drugs/diosmin/",
    "l": "L5",
@@ -209,15 +218,6 @@
    "lv": 18,
    "r": 5,
    "i": "primary release disorder of platelets"
-  },
-  {
-   "t": "Finasteride",
-   "u": "/drugs/finasteride/",
-   "l": "L5",
-   "lt": 0,
-   "lv": 20,
-   "r": 5,
-   "i": "Hypertrichose universelle congénitale de type Ambras"
   }
  ],
  "example": {

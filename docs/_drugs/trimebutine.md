@@ -149,9 +149,15 @@ Veuillez consulter la notice pour les informations de sécurité. Les mises en g
 - Récupérer et analyser la notice ANSM (mises en garde, contre-indications), lacune bloquante
 - Obtenir les données sur le mécanisme d'action (par ex. via DrugBank)
 - Lire en détail l'essai de 2006 (critères de jugement, effectif, résultats) et rechercher des études de confirmation
-- Clarifier la raison de l'annulation des AMM et la disponibilité réelle du produit en France
+- Clarifier la situation réglementaire des AMM (statut à jour : voir l'Aperçu rapide) et la disponibilité réelle du produit en France
 - Définir l'hypothèse à tester : trimébutine en adjuvant d'un triptan, plutôt qu'en traitement antimigraineux autonome
 - La prédiction pour la « migraine avec aura du tronc cérébral » (niveau L5, sans aucune étude) n'est soutenue que par le modèle et reste en attente
+
+<!-- review:begin fr-lic-20261201p-trimebutine-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « Clarifier la raison de l'annulation des AMM et la disponibilité réelle » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201p-trimebutine-1 -->
 
 <!-- review:begin log -->
 
@@ -163,6 +169,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « Les 20 AMM recensées sont toutes au statut « abrogé/annulé » » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-12-01 | « commercialisé, 17 AMM valides » retiré | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-01 | « raison de l'annulation des AMM » → situation réglementaire | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 
 <!-- review:end log -->
 

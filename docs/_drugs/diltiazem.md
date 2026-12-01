@@ -47,7 +47,13 @@ Le modèle d'apprentissage profond TxGNN (score ≥ 0,99) a produit des candidat
 | Statut de Marché en France | Commercialisé (autorisations valides : au moins 20) |
 | Nombre d'AMM | au moins 20 |
 | Usages connus parmi les candidats du modèle | 1 |
-| Statut commercial en France | Commercialisé (autorisations valides : 5 sur 5) |
+| Statut commercial en France | voir « Statut de Marché en France » ci-dessus |
+
+<!-- review:begin fr-lic-20261201p-diltiazem-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « Commercialisé (autorisations valides : 5 sur 5) » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201p-diltiazem-1 -->
 
 ## Usages connus parmi les candidats du modèle
 
@@ -107,6 +113,18 @@ Les mises en garde et contre-indications issues de la notice ne sont pas disponi
 
 - **Contre-indications issues du graphe de connaissances** (à titre indicatif, ne provenant pas du texte de la notice) : bloc auriculo-ventriculaire, maladie du sinus (dysfonction sinusale), syndrome de Wolff-Parkinson-White et syndrome de Lown-Ganong-Levine, sténose aortique, cardiomyopathie hypertrophique, états hypotensifs, tachycardie ventriculaire, insuffisance rénale ou hépatique, maladie de la vésicule biliaire, angio-œdèmes (y compris héréditaire), neutropénie et agranulocytose, ainsi que certaines maladies du tissu conjonctif, osseuses et cartilagineuses.
 - **Interactions médicamenteuses** : 100 interactions recensées. Parmi celles listées, une est de niveau **majeur** : le **lopéramide**. Les autres sont de niveau modéré, notamment les corticoïdes (hydrocortisone, dexaméthasone, bétaméthasone, triamcinolone, budésonide), la pioglitazone, le bupropion, l'aprépitant, la morphine, l'acide acétylsalicylique, la canagliflozine et plusieurs sels de calcium.
+
+<!-- review:begin log -->
+
+## Journal de vérification
+
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+
+| Date de vérification | Élément | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | « Commercialisé (5 sur 5) » → renvoi à la ligne du programme | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+
+<!-- review:end log -->
 
 ## Avertissement
 

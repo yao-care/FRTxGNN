@@ -127,8 +127,14 @@ Les mises en garde et contre-indications officielles de la notice ne sont pas di
 - Récupérer et analyser la notice de l'ANSM (mises en garde et contre-indications), indispensable avant tout examen de sécurité
 - Obtenir les données détaillées sur le mécanisme d'action (par exemple via DrugBank)
 - Réaliser une revue de la littérature ciblée sur la clarithromycine et les syndromes d'hyperviscosité ou les troubles plasmocytaires
-- Clarifier la situation réglementaire (raisons de l'annulation des AMM, disponibilité réelle en France)
+- Clarifier la situation réglementaire (statut à jour des AMM : voir l'Aperçu rapide ; disponibilité réelle en France)
 - Si une piste alternative est explorée, vérifier le texte intégral de la publication PMID 38472959 pour la kératoconjonctivite épithéliale ponctuée (niveau L4, à traiter comme question de recherche)
+
+<!-- review:begin fr-lic-20261201p-clarithromycin-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « (raisons de l'annulation des AMM, disponibilité réelle en France) » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201p-clarithromycin-1 -->
 
 <!-- review:begin log -->
 
@@ -140,6 +146,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « Les 20 AMM recensées sont annulées » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: clarithromycin prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ba216276-b0bd-420a-9e0d-090bdfcc2460) |
+| 2026-12-01 | « raisons de l'annulation des AMM » → renvoi à l'Aperçu rapide | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 
 <!-- review:end log -->
 

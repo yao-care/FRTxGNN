@@ -172,9 +172,15 @@ Les mises en garde et contre-indications officielles de la notice n'ont pas pu �
 **Pour avancer, les éléments suivants sont nécessaires :**
 - Récupérer et analyser la notice officielle (ANSM) : mises en garde et contre-indications.
 - Compléter les données sur le mécanisme d'action (DrugBank).
-- Clarifier la raison de l'annulation des AMM et la disponibilité actuelle du produit en France.
+- Clarifier la situation réglementaire des AMM (statut à jour : voir l'Aperçu rapide) et la disponibilité actuelle du produit en France.
 - Examiner les résultats détaillés des essais de phase 2/3 en LAM (en particulier NCT01358734, NCT01301820, NCT01522976) et rechercher des essais randomisés.
 - Définir un plan de surveillance hématologique (neutropénie, thrombopénie) et de prévention des thromboembolies, ainsi que la gestion des interactions avec les statines.
+
+<!-- review:begin fr-lic-20261201p-lenalidomide-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « Clarifier la raison de l'annulation des AMM et la disponibilité actuelle » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201p-lenalidomide-1 -->
 
 <!-- review:begin log -->
 
@@ -187,6 +193,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Revlimid (lenalidomide) prescribing information, Celgene Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5fa97bf5-28a2-48f1-8955-f56012d296be) |
 | 2026-11-24 | Mention du nombre d'AMM affichées dans l'ancien tableau retirée | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 | 2026-12-01 | « commercialisé, 20 AMM valides » retiré | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-01 | « raison de l'annulation des AMM » → situation réglementaire | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 
 <!-- review:end log -->
 

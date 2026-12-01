@@ -158,8 +158,14 @@ Les mises en garde et contre-indications de la notice ne sont pas disponibles : 
 - Obtenir les données sur le mécanisme d'action via DrugBank.
 - Vérifier sur ClinicalTrials.gov la population, le critère principal et le motif d'arrêt de NCT00678587.
 - Rechercher des essais et publications spécifiques à la thrombopénie associée au VIH, et préciser si l'indication visée est la complication hématologique plutôt que l'infection.
-- Clarifier les raisons de l'annulation des AMM et la situation réglementaire actuelle de l'eltrombopag en France.
+- Clarifier la situation réglementaire actuelle (statut à jour des AMM : voir l'Aperçu rapide) de l'eltrombopag en France.
 - Évaluer, pour une population VIH, les contre-indications issues du graphe (notamment atteinte hépatique et thromboses) et les interactions avec les traitements antirétroviraux.
+
+<!-- review:begin fr-lic-20261201p-eltrombopag-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « Clarifier les raisons de l'annulation des AMM et la situation réglementaire actuelle » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201p-eltrombopag-1 -->
 
 <!-- review:begin log -->
 
@@ -172,6 +178,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Eltrombopag Olamine (eltrombopag) prescribing information, AvKARE](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4af8f855-f710-e96f-e063-6294a90abb46) |
 | 2026-12-01 | « 20 AMM valides » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 | 2026-12-01 | « commercialisé, 20 AMM valides » retiré | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-01 | « raisons de l'annulation des AMM » retiré | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 
 <!-- review:end log -->
 

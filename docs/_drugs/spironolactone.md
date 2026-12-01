@@ -132,7 +132,13 @@ Les mises en garde et contre-indications issues de la notice officielle n'ont pa
 - Obtenir les données détaillées sur le mécanisme d'action
 - Réaliser une revue de la littérature et des registres d'essais pour l'hypotrichose simple et l'hypotrichose congénitale avec milia
 - Évaluer la compatibilité des voies d'administration (seules des formes orales sont connues) et la pertinence d'une formulation adaptée
-- Clarifier la situation réglementaire (raison de l'annulation des AMM) avant toute démarche
+- Clarifier la situation réglementaire (statut à jour des AMM : voir l'Aperçu rapide) avant toute démarche
+
+<!-- review:begin fr-lic-20261201p-spironolactone-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « (raison de l'annulation des AMM) » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201p-spironolactone-1 -->
 
 <!-- review:begin log -->
 
@@ -144,6 +150,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « et les AMM françaises sont toutes annulées » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Aldactone (spironolactone) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0fed2822-3a03-4b64-9857-c682fcd462bc) |
+| 2026-12-01 | « raison de l'annulation des AMM » → renvoi à l'Aperçu rapide | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 
 <!-- review:end log -->
 

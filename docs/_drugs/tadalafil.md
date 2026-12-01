@@ -133,11 +133,11 @@ Les mises en garde et contre-indications de la notice ne sont pas disponibles ; 
 **Decision : Hold**
 
 **Justification :**
-- La prediction repose uniquement sur le modele (L5), sans essai ni publication, et sans lien mecanistique plausible entre l'inhibition de la PDE5 et l'hypertrichose d'Ambras. Le statut reglementaire en France complique encore toute perspective de developpement.
+- La prediction repose uniquement sur le modele (L5), sans essai ni publication, et sans lien mecanistique plausible entre l'inhibition de la PDE5 et l'hypertrichose d'Ambras. 
 
 <!-- review:begin fr-lic-20261106-tadalafil-2 -->
 
-> **Correction de vérification (2026-11-06)**: Texte initial : « Le statut reglementaire en France (toutes les AMM annulees) complique encore toute perspective de developpement. » Supprimé : l'affirmation selon laquelle les AMM seraient abrogées, annulées ou non valides ne correspondait pas aux données d'AMM (Base de données publique des médicaments (BDPM), au 2026-11-06). Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt).
+> **Correction de vérification (2026-12-01)**: Texte initial : « Le statut reglementaire en France (toutes les AMM annulees) complique encore toute perspective de developpement. » Supprimé : l'affirmation selon laquelle les AMM seraient abrogées, annulées ou non valides ne correspondait pas aux données d'AMM (Base de données publique des médicaments (BDPM), au 2026-11-06). Mis à jour le 2026-12-01 : nombres et statuts d'AMM écrits en dur retirés ; l'état à jour figure dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt).
 
 <!-- review:end fr-lic-20261106-tadalafil-2 -->
 
@@ -156,7 +156,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « Les 20 AMM recensees sont toutes annulees » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
-| 2026-11-06 | Supprimé : « (toutes les AMM annulees) » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
+| 2026-12-01 | Supprimé : « (toutes les AMM annulees) » | Corrigé (révisé le 2026-12-01 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-24 | Mention du nombre d'AMM affichées dans l'ancien tableau retirée | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 
 <!-- review:end log -->

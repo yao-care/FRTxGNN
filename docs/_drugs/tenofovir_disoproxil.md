@@ -154,8 +154,14 @@ Les mises en garde et contre-indications de la notice ainsi que les interactions
 **Pour avancer, les éléments suivants sont nécessaires :**
 - Données sur le mécanisme d'action (interrogation de DrugBank)
 - Mises en garde et contre-indications de la notice ANSM (bloquant pour l'évaluation de sécurité)
-- Clarification du statut réglementaire en France (raisons de l'annulation des AMM)
+- Clarification du statut réglementaire en France (statut à jour des AMM : voir l'Aperçu rapide)
 - Reformulation de la question de recherche vers une indication humaine pertinente, le SIV servant de modèle préclinique plutôt que de cible thérapeutique
+
+<!-- review:begin fr-lic-20261201p-tenofovir_disoproxil-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « (raisons de l'annulation des AMM) » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201p-tenofovir_disoproxil-1 -->
 
 <!-- review:begin log -->
 
@@ -167,6 +173,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « Les 20 AMM recensées sont annulées » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Viread (tenofovir disoproxil fumarate) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=33fd6418-fbdc-42ca-a50d-ce2a476a5418) |
+| 2026-12-01 | « raisons de l'annulation des AMM » → renvoi à l'Aperçu rapide | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 
 <!-- review:end log -->
 

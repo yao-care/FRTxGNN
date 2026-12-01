@@ -9177,10 +9177,10 @@
    "file": "finasteride.md",
    "action": "correct",
    "claim": "solution pour pulvérisation cutanée), également annulée.",
-   "replacement": "solution pour pulvérisation cutanée), dont l'AMM est active.",
+   "replacement": "solution pour pulvérisation cutanée), dont le statut à jour figure dans le tableau ci-dessus.",
    "summary": "FINCREZO : AMM active, non annulée",
-   "note": "D'après la BDPM (données du 2026-11-09), l'AMM de FINCREZO 2,275 mg/mL (61798869) est active.",
-   "finding": "11-06 刪掉「全部註銷」後留下「FINCREZO 也已註銷」的殘句；證據包 BDPM 61798869：Autorisation active",
+   "note": "D'après la BDPM (données du 2026-11-09), l'AMM de FINCREZO 2,275 mg/mL (61798869) est active. Mis à jour le 2026-12-01 : nombres et statuts d'AMM écrits en dur retirés ; l'état à jour figure dans l'Aperçu rapide et dans le tableau des informations de marché.",
+   "finding": "11-06 刪掉「全部註銷」後留下「FINCREZO 也已註銷」的殘句；證據包 BDPM 61798869：Autorisation active；2026-12-01 寫死狀態句改寫：statut figé d'une AMM précise (« AMM active »)",
    "sources": [
     {
      "title": "Base de données publique des médicaments (BDPM) – CIS_bdpm",
@@ -9188,8 +9188,32 @@
      "accessed": "2026-11-09"
     }
    ],
-   "checked": "2026-11-12",
-   "method": "2026-11-12 人工查核（正文張數對事實層與證據包）"
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
+   "history": [
+    {
+     "id": "fr-lic-20261112-finasteride-1",
+     "drug": "finasteride",
+     "file": "finasteride.md",
+     "action": "correct",
+     "claim": "solution pour pulvérisation cutanée), également annulée.",
+     "replacement": "solution pour pulvérisation cutanée), dont l'AMM est active.",
+     "summary": "FINCREZO : AMM active, non annulée",
+     "note": "D'après la BDPM (données du 2026-11-09), l'AMM de FINCREZO 2,275 mg/mL (61798869) est active.",
+     "finding": "11-06 刪掉「全部註銷」後留下「FINCREZO 也已註銷」的殘句；證據包 BDPM 61798869：Autorisation active",
+     "sources": [
+      {
+       "title": "Base de données publique des médicaments (BDPM) – CIS_bdpm",
+       "url": "https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt",
+       "accessed": "2026-11-09"
+      }
+     ],
+     "checked": "2026-11-12",
+     "method": "2026-11-12 人工查核（正文張數對事實層與證據包）",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
+    }
+   ]
   },
   {
    "id": "fr-lic-20261106-flavoxate-1",
@@ -29101,9 +29125,9 @@
    "file": "tadalafil.md",
    "action": "correct",
    "claim": "Le statut reglementaire en France (toutes les AMM annulees) complique encore toute perspective de developpement.",
-   "replacement": "Le statut reglementaire en France complique encore toute perspective de developpement.",
-   "note": "Supprimé : l'affirmation selon laquelle les AMM seraient abrogées, annulées ou non valides ne correspondait pas aux données d'AMM (Base de données publique des médicaments (BDPM), au 2026-11-06).",
-   "finding": "依成分重建許可證後，正文跟新事實矛盾的子句由刪句工具刪除（分類：cancel）",
+   "replacement": "",
+   "note": "Supprimé : l'affirmation selon laquelle les AMM seraient abrogées, annulées ou non valides ne correspondait pas aux données d'AMM (Base de données publique des médicaments (BDPM), au 2026-11-06). Mis à jour le 2026-12-01 : nombres et statuts d'AMM écrits en dur retirés ; l'état à jour figure dans l'Aperçu rapide et dans le tableau des informations de marché.",
+   "finding": "依成分重建許可證後，正文跟新事實矛盾的子句由刪句工具刪除（分類：cancel）；2026-12-01 寫死狀態句改寫：prémisse résiduelle d'un statut défavorable (ancienne affirmation « AMM annulées ») ; les AMM compilées sont pour la plupart actives",
    "sources": [
     {
      "title": "Base de données publique des médicaments (BDPM) – CIS_bdpm",
@@ -29111,9 +29135,34 @@
      "accessed": "2026-11-06"
     }
    ],
-   "checked": "2026-11-06",
+   "checked": "2026-12-01",
    "summary": "Supprimé : « (toutes les AMM annulees) »",
-   "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：a38eef41（2026-11-06）"
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
+   "history": [
+    {
+     "id": "fr-lic-20261106-tadalafil-2",
+     "drug": "tadalafil",
+     "file": "tadalafil.md",
+     "action": "correct",
+     "claim": "Le statut reglementaire en France (toutes les AMM annulees) complique encore toute perspective de developpement.",
+     "replacement": "Le statut reglementaire en France complique encore toute perspective de developpement.",
+     "note": "Supprimé : l'affirmation selon laquelle les AMM seraient abrogées, annulées ou non valides ne correspondait pas aux données d'AMM (Base de données publique des médicaments (BDPM), au 2026-11-06).",
+     "finding": "依成分重建許可證後，正文跟新事實矛盾的子句由刪句工具刪除（分類：cancel）",
+     "sources": [
+      {
+       "title": "Base de données publique des médicaments (BDPM) – CIS_bdpm",
+       "url": "https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt",
+       "accessed": "2026-11-06"
+      }
+     ],
+     "checked": "2026-11-06",
+     "summary": "Supprimé : « (toutes les AMM annulees) »",
+     "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：a38eef41（2026-11-06）",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
+    }
+   ],
+   "anchor": "et l'hypertrichose d'Ambras."
   },
   {
    "id": "fr-lic-20261106-tamoxifen-1",
@@ -34895,10 +34944,10 @@
    "file": "ezetimibe.md",
    "action": "correct",
    "claim": "recensent au moins 20 AMM, toutes valides,",
-   "replacement": "recensent des AMM pour la plupart valides (69062997 est archivée),",
+   "replacement": "recensent des AMM (statut à jour : voir l'Aperçu rapide et le tableau ci-dessous),",
    "summary": "AMM compilées : 19 valides et 1 archivée, pas toutes valides",
-   "note": "D'après la BDPM (données du 2026-11-09), parmi les 20 AMM compilées pour ce rapport, 19 sont actives et 1 est archivée (69062997). Les nombres d'AMM écrits en dur dans le texte corrigé sont retirés : le nombre et le statut à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché, générés à partir des données BDPM.",
-   "finding": "正文寫至少 20 張全有效；證據包 BDPM 收的 20 張：active 19、archivée 1（total_matches 118，其餘未收進證據包，這裡只講收進來的 20 張）",
+   "note": "D'après la BDPM (données du 2026-11-09), parmi les 20 AMM compilées pour ce rapport, 19 sont actives et 1 est archivée (69062997). Les nombres d'AMM écrits en dur dans le texte corrigé sont retirés : le nombre et le statut à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché, générés à partir des données BDPM. Mis à jour le 2026-12-01 : nombres et statuts d'AMM écrits en dur retirés ; l'état à jour figure dans l'Aperçu rapide et dans le tableau des informations de marché.",
+   "finding": "正文寫至少 20 張全有效；證據包 BDPM 收的 20 張：active 19、archivée 1（total_matches 118，其餘未收進證據包，這裡只講收進來的 20 張）；2026-12-01 寫死狀態句改寫：statut figé d'une AMM précise (69062997 archivée)",
    "sources": [
     {
      "title": "Base de données publique des médicaments (BDPM) – CIS_bdpm",
@@ -34906,8 +34955,8 @@
      "accessed": "2026-11-09"
     }
    ],
-   "checked": "2026-11-12",
-   "method": "2026-11-12 人工查核（正文張數對事實層與證據包）",
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
    "history": [
     {
      "id": "fr-lic-20261112-ezetimibe-1",
@@ -34930,6 +34979,28 @@
      "method": "2026-11-12 人工查核（正文張數對事實層與證據包）",
      "retired": "2026-11-24",
      "reason": "程式許可證表／正文張數改由程式維護，2026-11-24 用戶決定"
+    },
+    {
+     "id": "fr-lic-20261112-ezetimibe-1",
+     "drug": "ezetimibe",
+     "file": "ezetimibe.md",
+     "action": "correct",
+     "claim": "recensent au moins 20 AMM, toutes valides,",
+     "replacement": "recensent des AMM pour la plupart valides (69062997 est archivée),",
+     "summary": "AMM compilées : 19 valides et 1 archivée, pas toutes valides",
+     "note": "D'après la BDPM (données du 2026-11-09), parmi les 20 AMM compilées pour ce rapport, 19 sont actives et 1 est archivée (69062997). Les nombres d'AMM écrits en dur dans le texte corrigé sont retirés : le nombre et le statut à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché, générés à partir des données BDPM.",
+     "finding": "正文寫至少 20 張全有效；證據包 BDPM 收的 20 張：active 19、archivée 1（total_matches 118，其餘未收進證據包，這裡只講收進來的 20 張）",
+     "sources": [
+      {
+       "title": "Base de données publique des médicaments (BDPM) – CIS_bdpm",
+       "url": "https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt",
+       "accessed": "2026-11-09"
+      }
+     ],
+     "checked": "2026-11-12",
+     "method": "2026-11-12 人工查核（正文張數對事實層與證據包）",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
     }
    ]
   },
@@ -35301,10 +35372,10 @@
    "file": "entecavir.md",
    "action": "correct",
    "claim": "Une présentation en solution buvable (BARACLUDE 0,05 mg/ml) figure également parmi les AMM annulées.",
-   "replacement": "Une présentation en solution buvable (BARACLUDE 0,05 mg/ml) est également autorisée (AMM active dans la BDPM).",
+   "replacement": "Une présentation en solution buvable (BARACLUDE 0,05 mg/ml) figure également parmi les AMM recensées (statut à jour : voir le tableau ci-dessus).",
    "summary": "« Une présentation en solution buvable (BARACLUDE 0, » → « Une présentation en solution buvable (BARACLUDE 0, »",
-   "note": "D’après la BDPM complète (CIS_bdpm et CIS_COMPO_bdpm, 2026-11-15), les spécialités contenant ENTÉCAVIR MONOHYDRATÉ, ENTÉCAVIR comptent 26 AMM, dont 24 actives et 2 abrogées ou archivées.",
-   "finding": "2026-11-15 以 BDPM 全量（證據包與事實層只收前 20 張，partial）依成分代碼重算：26 張，有效 24、廢止／歸檔 2。原句是 AI 依舊證據包（狀態全標註銷）寫的「(AMM annulées)」，讀起來像本藥 AMM 已註銷；改成大多數有效、部分廢止或歸檔",
+   "note": "D’après la BDPM complète (CIS_bdpm et CIS_COMPO_bdpm, 2026-11-15), les spécialités contenant ENTÉCAVIR MONOHYDRATÉ, ENTÉCAVIR comptent 26 AMM, dont 24 actives et 2 abrogées ou archivées. Mis à jour le 2026-12-01 : nombres et statuts d'AMM écrits en dur retirés ; l'état à jour figure dans l'Aperçu rapide et dans le tableau des informations de marché.",
+   "finding": "2026-11-15 以 BDPM 全量（證據包與事實層只收前 20 張，partial）依成分代碼重算：26 張，有效 24、廢止／歸檔 2。原句是 AI 依舊證據包（狀態全標註銷）寫的「(AMM annulées)」，讀起來像本藥 AMM 已註銷；改成大多數有效、部分廢止或歸檔；2026-12-01 寫死狀態句改寫：statut figé d'une AMM précise (« AMM active »)",
    "sources": [
     {
      "title": "Base de données publique des médicaments (BDPM) – CIS_bdpm",
@@ -35317,8 +35388,37 @@
      "accessed": "2026-11-15"
     }
    ],
-   "checked": "2026-11-15",
-   "method": "2026-11-15 人工查核（BDPM 全量依成分代碼）"
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
+   "history": [
+    {
+     "id": "fr-lic-20261115-entecavir-1",
+     "drug": "entecavir",
+     "file": "entecavir.md",
+     "action": "correct",
+     "claim": "Une présentation en solution buvable (BARACLUDE 0,05 mg/ml) figure également parmi les AMM annulées.",
+     "replacement": "Une présentation en solution buvable (BARACLUDE 0,05 mg/ml) est également autorisée (AMM active dans la BDPM).",
+     "summary": "« Une présentation en solution buvable (BARACLUDE 0, » → « Une présentation en solution buvable (BARACLUDE 0, »",
+     "note": "D’après la BDPM complète (CIS_bdpm et CIS_COMPO_bdpm, 2026-11-15), les spécialités contenant ENTÉCAVIR MONOHYDRATÉ, ENTÉCAVIR comptent 26 AMM, dont 24 actives et 2 abrogées ou archivées.",
+     "finding": "2026-11-15 以 BDPM 全量（證據包與事實層只收前 20 張，partial）依成分代碼重算：26 張，有效 24、廢止／歸檔 2。原句是 AI 依舊證據包（狀態全標註銷）寫的「(AMM annulées)」，讀起來像本藥 AMM 已註銷；改成大多數有效、部分廢止或歸檔",
+     "sources": [
+      {
+       "title": "Base de données publique des médicaments (BDPM) – CIS_bdpm",
+       "url": "https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_bdpm.txt",
+       "accessed": "2026-11-15"
+      },
+      {
+       "title": "Base de données publique des médicaments (BDPM) – CIS_COMPO_bdpm",
+       "url": "https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_COMPO_bdpm.txt",
+       "accessed": "2026-11-15"
+      }
+     ],
+     "checked": "2026-11-15",
+     "method": "2026-11-15 人工查核（BDPM 全量依成分代碼）",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
+    }
+   ]
   },
   {
    "id": "fr-lic-20261115-fluconazole-1",
@@ -62663,6 +62763,408 @@
    "summary": "« toutes valides » retiré",
    "note": "Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché.",
    "finding": "« toutes valides » non corrigé par le programme",
+   "sources": [
+    {
+     "title": "Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/telechargement",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fr-lic-20261201p-aprepitant-1",
+   "drug": "aprepitant",
+   "file": "aprepitant.md",
+   "action": "correct",
+   "claim": "situation réglementaire (annulation des AMM).",
+   "replacement": "situation réglementaire (statut à jour des AMM : voir l'Aperçu rapide).",
+   "summary": "« annulation des AMM » → renvoi à l'Aperçu rapide",
+   "note": "Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché.",
+   "finding": "prémisse « annulation des AMM » dans une étape, alors que les AMM compilées sont pour la plupart actives",
+   "sources": [
+    {
+     "title": "Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/telechargement",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fr-lic-20261201p-clarithromycin-1",
+   "drug": "clarithromycin",
+   "file": "clarithromycin.md",
+   "action": "correct",
+   "claim": "(raisons de l'annulation des AMM, disponibilité réelle en France)",
+   "replacement": "(statut à jour des AMM : voir l'Aperçu rapide ; disponibilité réelle en France)",
+   "summary": "« raisons de l'annulation des AMM » → renvoi à l'Aperçu rapide",
+   "note": "Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché.",
+   "finding": "prémisse « annulation des AMM » dans une étape, alors que les AMM compilées sont pour la plupart actives",
+   "sources": [
+    {
+     "title": "Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/telechargement",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fr-lic-20261201p-dabigatran_etexilate-1",
+   "drug": "dabigatran_etexilate",
+   "file": "dabigatran_etexilate.md",
+   "action": "correct",
+   "claim": "et clarifier la raison de l'annulation des AMM.",
+   "replacement": "et clarifier la situation réglementaire des AMM (statut à jour : voir l'Aperçu rapide).",
+   "summary": "« raison de l'annulation des AMM » → situation réglementaire",
+   "note": "Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché.",
+   "finding": "prémisse « annulation des AMM » dans une étape, alors que les AMM compilées sont pour la plupart actives (certaines seulement sont abrogées ou archivées)",
+   "sources": [
+    {
+     "title": "Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/telechargement",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fr-lic-20261201p-eltrombopag-1",
+   "drug": "eltrombopag",
+   "file": "eltrombopag.md",
+   "action": "correct",
+   "claim": "- Clarifier les raisons de l'annulation des AMM et la situation réglementaire actuelle",
+   "replacement": "- Clarifier la situation réglementaire actuelle (statut à jour des AMM : voir l'Aperçu rapide)",
+   "summary": "« raisons de l'annulation des AMM » retiré",
+   "note": "Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché.",
+   "finding": "prémisse « annulation des AMM » dans une étape, alors que les AMM compilées sont pour la plupart actives",
+   "sources": [
+    {
+     "title": "Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/telechargement",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fr-lic-20261201p-eplerenone-1",
+   "drug": "eplerenone",
+   "file": "eplerenone.md",
+   "action": "correct",
+   "claim": "- Clarifier les raisons de l'annulation des AMM et le statut commercial actuel en France.",
+   "replacement": "- Clarifier le statut commercial actuel en France (statut à jour des AMM : voir l'Aperçu rapide).",
+   "summary": "« raisons de l'annulation des AMM » retiré",
+   "note": "Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché.",
+   "finding": "prémisse « annulation des AMM » dans une étape, alors que les AMM compilées sont pour la plupart actives",
+   "sources": [
+    {
+     "title": "Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/telechargement",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fr-lic-20261201p-lenalidomide-1",
+   "drug": "lenalidomide",
+   "file": "lenalidomide.md",
+   "action": "correct",
+   "claim": "- Clarifier la raison de l'annulation des AMM et la disponibilité actuelle",
+   "replacement": "- Clarifier la situation réglementaire des AMM (statut à jour : voir l'Aperçu rapide) et la disponibilité actuelle",
+   "summary": "« raison de l'annulation des AMM » → situation réglementaire",
+   "note": "Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché.",
+   "finding": "prémisse « annulation des AMM » dans une étape, alors que les AMM compilées sont pour la plupart actives (certaines seulement sont abrogées ou archivées)",
+   "sources": [
+    {
+     "title": "Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/telechargement",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fr-lic-20261201p-spironolactone-1",
+   "drug": "spironolactone",
+   "file": "spironolactone.md",
+   "action": "correct",
+   "claim": "(raison de l'annulation des AMM)",
+   "replacement": "(statut à jour des AMM : voir l'Aperçu rapide)",
+   "summary": "« raison de l'annulation des AMM » → renvoi à l'Aperçu rapide",
+   "note": "Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché.",
+   "finding": "prémisse « annulation des AMM » dans une étape, alors que les AMM compilées sont pour la plupart actives",
+   "sources": [
+    {
+     "title": "Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/telechargement",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fr-lic-20261201p-tenofovir_disoproxil-1",
+   "drug": "tenofovir_disoproxil",
+   "file": "tenofovir_disoproxil.md",
+   "action": "correct",
+   "claim": "(raisons de l'annulation des AMM)",
+   "replacement": "(statut à jour des AMM : voir l'Aperçu rapide)",
+   "summary": "« raisons de l'annulation des AMM » → renvoi à l'Aperçu rapide",
+   "note": "Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché.",
+   "finding": "prémisse « annulation des AMM » dans une étape, alors que les AMM compilées sont pour la plupart actives",
+   "sources": [
+    {
+     "title": "Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/telechargement",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fr-lic-20261201p-travoprost-1",
+   "drug": "travoprost",
+   "file": "travoprost.md",
+   "action": "correct",
+   "claim": "en France (annulation des AMM)",
+   "replacement": "en France (statut à jour des AMM : voir l'Aperçu rapide)",
+   "summary": "« annulation des AMM » → renvoi à l'Aperçu rapide",
+   "note": "Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché.",
+   "finding": "prémisse « annulation des AMM » dans une étape, alors que les AMM compilées sont pour la plupart actives",
+   "sources": [
+    {
+     "title": "Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/telechargement",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fr-lic-20261201p-trimebutine-1",
+   "drug": "trimebutine",
+   "file": "trimebutine.md",
+   "action": "correct",
+   "claim": "- Clarifier la raison de l'annulation des AMM et la disponibilité réelle",
+   "replacement": "- Clarifier la situation réglementaire des AMM (statut à jour : voir l'Aperçu rapide) et la disponibilité réelle",
+   "summary": "« raison de l'annulation des AMM » → situation réglementaire",
+   "note": "Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché.",
+   "finding": "prémisse « annulation des AMM » dans une étape, alors que les AMM compilées sont pour la plupart actives (certaines seulement sont abrogées ou archivées)",
+   "sources": [
+    {
+     "title": "Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/telechargement",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fr-lic-20261201p-flecainide-1",
+   "drug": "flecainide",
+   "file": "flecainide.md",
+   "action": "correct",
+   "claim": "215 interactions) et l'absence d'AMM valide en France justifient d'attendre",
+   "replacement": "215 interactions) justifie d'attendre",
+   "summary": "« absence d'AMM valide en France » retiré de la justification (décision inchangée)",
+   "note": "Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché.",
+   "finding": "prémisse « pas d'AMM valide en France » dans la justification, alors que les AMM compilées sont actives",
+   "sources": [
+    {
+     "title": "Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/telechargement",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fr-lic-20261201p-levodopa-1",
+   "drug": "levodopa",
+   "file": "levodopa.md",
+   "action": "correct",
+   "claim": "Le signal de sécurité lié à l'épilepsie et l'absence d'AMM valide en France renforcent cette position.",
+   "replacement": "Le signal de sécurité lié à l'épilepsie renforce cette position.",
+   "summary": "« absence d'AMM valide en France » retiré de la justification (décision inchangée)",
+   "note": "Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché.",
+   "finding": "prémisse « pas d'AMM valide en France » dans la justification, alors que les AMM compilées sont actives",
+   "sources": [
+    {
+     "title": "Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/telechargement",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fr-lic-20261201p-serine-1",
+   "drug": "serine",
+   "file": "serine.md",
+   "action": "correct",
+   "claim": "sans lien mécanistique plausible, et sans AMM valide en France.",
+   "replacement": "et sans lien mécanistique plausible.",
+   "summary": "« sans AMM valide en France » retiré de la justification (décision inchangée)",
+   "note": "Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché.",
+   "finding": "prémisse « pas d'AMM valide en France » dans la justification, alors que les AMM compilées sont actives",
+   "sources": [
+    {
+     "title": "Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/telechargement",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fr-lic-20261201p-tacrolimus-1",
+   "drug": "tacrolimus",
+   "file": "tacrolimus.md",
+   "action": "correct",
+   "claim": "Parmi les 20 AMM figurent également",
+   "replacement": "Parmi les AMM recensées figurent également",
+   "summary": "« les 20 AMM » → « les AMM recensées »",
+   "note": "Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché.",
+   "finding": "nombre d'AMM figé (« les 20 AMM ») sur une page à liste partielle",
+   "sources": [
+    {
+     "title": "Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/telechargement",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fr-lic-20261201p-candesartan_cilexetil-1",
+   "drug": "candesartan_cilexetil",
+   "file": "candesartan_cilexetil.md",
+   "action": "correct",
+   "claim": "La liste ci-dessus est partielle : elle présente cinq des AMM recensées dans les données locales.",
+   "replacement": "",
+   "anchor": "<!-- licenses:end -->",
+   "summary": "« le tableau présente cinq AMM » supprimé",
+   "note": "Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché.",
+   "finding": "décrit l'ancien tableau (cinq AMM) ; le tableau du programme en liste davantage et indique déjà que la liste est partielle",
+   "sources": [
+    {
+     "title": "Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/telechargement",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fr-lic-20261201p-salmeterol-1",
+   "drug": "salmeterol",
+   "file": "salmeterol.md",
+   "action": "correct",
+   "claim": " Les AMM du salmétérol seul sont les suivantes.",
+   "replacement": "",
+   "anchor": "Aucun texte d'indication n'est enregistré dans les données locales.",
+   "summary": "« les AMM du salmétérol seul sont les suivantes » supprimé",
+   "note": "Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché.",
+   "finding": "décrit l'ancien tableau : le tableau du programme liste aussi les associations fluticasone/salmétérol",
+   "sources": [
+    {
+     "title": "Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/telechargement",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fr-lic-20261201p-salmeterol-2",
+   "drug": "salmeterol",
+   "file": "salmeterol.md",
+   "action": "correct",
+   "claim": "Les autres AMM concernent des associations fluticasone/salmétérol. Elles ne décrivent pas le statut du salmétérol seul et ne sont pas détaillées ici.",
+   "replacement": "Le tableau comprend aussi des associations fluticasone/salmétérol ; leurs AMM ne décrivent pas l'usage du salmétérol seul.",
+   "summary": "« associations non détaillées ici » → le tableau les comprend",
+   "note": "Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché.",
+   "finding": "décrit l'ancien tableau (associations « non détaillées ici ») ; le tableau du programme les liste",
+   "sources": [
+    {
+     "title": "Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/telechargement",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fr-lic-20261201p-morphine-1",
+   "drug": "morphine",
+   "file": "morphine.md",
+   "action": "correct",
+   "claim": "commercialisé en France sous forme de comprimés enrobés à libération prolongée (MOSCONTIN).",
+   "replacement": "dont les AMM recensées en France comprennent plusieurs formes, notamment des comprimés enrobés à libération prolongée (MOSCONTIN).",
+   "summary": "« commercialisé sous forme de comprimés LP (MOSCONTIN) » → plusieurs formes, dont MOSCONTIN",
+   "note": "Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché.",
+   "finding": "forme unique figée ; les AMM recensées comprennent aussi gélules, comprimés orodispersibles, solutions injectable et buvable",
+   "sources": [
+    {
+     "title": "Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/telechargement",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fr-lic-20261201p-diltiazem-1",
+   "drug": "diltiazem",
+   "file": "diltiazem.md",
+   "action": "correct",
+   "claim": "Commercialisé (autorisations valides : 5 sur 5)",
+   "replacement": "voir « Statut de Marché en France » ci-dessus",
+   "summary": "« Commercialisé (5 sur 5) » → renvoi à la ligne du programme",
+   "note": "Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché.",
+   "finding": "ligne d'aperçu non maintenue par le programme, nombre figé (5 sur 5) alors que la liste compilée en compte au moins 20",
+   "sources": [
+    {
+     "title": "Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/telechargement",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fr-lic-20261201p-rabeprazole-1",
+   "drug": "rabeprazole",
+   "file": "rabeprazole.md",
+   "action": "correct",
+   "claim": "Commercialisé (autorisations valides : au moins 19)",
+   "replacement": "voir « Statut de Marché en France » ci-dessus",
+   "summary": "« au moins 19 valides » → renvoi à la ligne du programme",
+   "note": "Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché.",
+   "finding": "ligne d'aperçu non maintenue par le programme ; « au moins 19 » dépasse les 18 AMM valides compilées",
    "sources": [
     {
      "title": "Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt",

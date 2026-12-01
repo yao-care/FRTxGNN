@@ -157,8 +157,14 @@ Les neuf autres prédictions du classement (hypertrichose, hypertension pulmonai
 - Récupérer les mises en garde et contre-indications de la notice auprès de l'ANSM (point bloquant pour le criblage de sécurité).
 - Obtenir les données détaillées sur le mécanisme d'action (DrugBank).
 - Réaliser une revue de littérature préclinique ciblée sur NK1, vasopressine et AVPR2.
-- Clarifier l'indication d'origine et la situation réglementaire (annulation des AMM).
+- Clarifier l'indication d'origine et la situation réglementaire (statut à jour des AMM : voir l'Aperçu rapide).
 - Réévaluer d'autres indications plus plausibles (par exemple l'hémorragie sous-arachnoïdienne) avant tout investissement.
+
+<!-- review:begin fr-lic-20261201p-aprepitant-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « situation réglementaire (annulation des AMM). » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201p-aprepitant-1 -->
 
 <!-- review:begin log -->
 
@@ -171,6 +177,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « Les 20 AMM recensées sont annulées » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Cinvanti (aprepitant) prescribing information, Heron Therapeutics, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4c218d3a-a508-4abc-9ed8-a6e8e191d1b4) |
 | 2026-12-01 | « 20 AMM valides » retiré | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-01 | « annulation des AMM » → renvoi à l'Aperçu rapide | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 
 <!-- review:end log -->
 

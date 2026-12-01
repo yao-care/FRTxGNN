@@ -135,9 +135,15 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 **Pour avancer, les éléments suivants sont nécessaires :**
 - Récupérer et analyser la notice ANSM (mises en garde, contre-indications) afin de lever le blocage de sécurité.
 - Compléter les données sur le mécanisme d'action (via DrugBank).
-- Clarifier les raisons de l'annulation des AMM et le statut commercial actuel en France.
+- Clarifier le statut commercial actuel en France (statut à jour des AMM : voir l'Aperçu rapide).
 - Obtenir des preuves cliniques directes : essai pilote de phase 2 chez des patients atteints d'hypertension pulmonaire du groupe 3, avec surveillance de la kaliémie et de la fonction rénale.
 - Définir un plan de gestion du risque d'hyperkaliémie et des interactions majeures (suppléments potassiques, inhibiteurs puissants du CYP3A4).
+
+<!-- review:begin fr-lic-20261201p-eplerenone-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « Clarifier les raisons de l'annulation des AMM et le statut commercial actuel en France. » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201p-eplerenone-1 -->
 
 **Remarque sur les autres prédictions :** les quatre autres indications prédites (hypertension pulmonaire d'origine multifactorielle non claire, hypertension rénovasculaire maligne, atteinte rénale hypertensive maligne, syndrome de Braddock) n'ont ni essai ni publication associés (niveau L5, Hold).
 
@@ -145,11 +151,12 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 ## Journal de vérification
 
-Ci-dessous le journal de vérification de cette page. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles citées (avec traduction non officielle) ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Inspra (eplerenone) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1a52bedc-8e2c-4116-a296-a87770676b4a) |
+| 2026-12-01 | « raisons de l'annulation des AMM » retiré | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 
 <!-- review:end log -->
 

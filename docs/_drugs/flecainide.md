@@ -150,7 +150,13 @@ Les mises en garde et contre-indications officielles de la notice n'ont pas pu �
 **Décision : Hold**
 
 **Justification :**
-- Le lien avec l'AVC est indirect : le seul essai de Phase 3 porte sur l'arythmie après fermeture de FOP, sans résultats disponibles, et aucune preuve ne montre que la flécaïnide prévient l'AVC. Le profil de risque (cardiopathie structurelle fréquente chez les patients à risque d'AVC, 215 interactions) et l'absence d'AMM valide en France justifient d'attendre avant d'aller plus loin.
+- Le lien avec l'AVC est indirect : le seul essai de Phase 3 porte sur l'arythmie après fermeture de FOP, sans résultats disponibles, et aucune preuve ne montre que la flécaïnide prévient l'AVC. Le profil de risque (cardiopathie structurelle fréquente chez les patients à risque d'AVC, 215 interactions) justifie d'attendre avant d'aller plus loin.
+
+<!-- review:begin fr-lic-20261201p-flecainide-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « 215 interactions) et l'absence d'AMM valide en France justifient d'attendre » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201p-flecainide-1 -->
 
 **Pour avancer, les éléments suivants sont nécessaires :**
 - Les résultats de l'essai NCT05213104 (fin prévue en septembre 2026) et, idéalement, un essai avec un critère principal d'AVC ou d'événement cérébrovasculaire.
@@ -176,6 +182,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: flecainide acetate prescribing information, Amneal Pharmaceuticals of New York LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ee9595d5-08a1-4529-9215-ddc3c7f929c4) |
 | 2026-12-01 | « 20 AMM valides » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 | 2026-12-01 | prémisse « 20 AMM valides » retirée | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-01 | « absence d'AMM valide en France » retiré de la justification (décision inchangée) | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 
 <!-- review:end log -->
 
