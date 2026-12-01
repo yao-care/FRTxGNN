@@ -54,7 +54,7 @@ La phéniramine est un antihistaminique H1 de première génération, initialeme
 
 ## Pourquoi Cette Prédiction est-elle Raisonnable ?
 
-Actuellement, les données détaillées sur le mécanisme d'action ne sont pas disponibles. Sur la base des informations connues, la phéniramine appartient à la classe des antihistaminiques H1 de première génération. Son action repose sur le blocage des récepteurs H1 de l'histamine, avec des effets anticholinergiques et sédatifs habituels dans cette classe.
+Selon ChEMBL (EMBL-EBI), le mécanisme d'action enregistré pour Pheniramine est (traduction non officielle) : « Antagoniste des récepteurs H1 de l'histamine ». Texte original en anglais : "Histamine H1 receptor antagonist" ([ChEMBL CHEMBL1653 (pheniramine maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1653), CC BY-SA 3.0 ; consulté le 2026-12-01). Sur la base des informations connues, la phéniramine appartient à la classe des antihistaminiques H1 de première génération. Son action repose sur le blocage des récepteurs H1 de l'histamine, avec des effets anticholinergiques et sédatifs habituels dans cette classe.
 
 L'urticaire et l'angioedème figurent déjà parmi les indications d'origine du médicament. L'urticaire allergique est donc mécanistiquement cohérente avec le blocage H1 connu. Le score TxGNN élevé reflète surtout ce chevauchement avec des indications existantes, et non un véritable signal de repositionnement.
 
@@ -134,12 +134,13 @@ Veuillez consulter la notice pour les mises en garde et contre-indications offic
 
 ## Journal de vérification
 
-Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « et toutes sont annulées » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « Clarifier les raisons de l'annulation des AMM et vérifier la disponibilité de formes (notamment injectables ou orales en monothérapie) compa » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
+| 2026-12-01 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [ChEMBL CHEMBL1653 (pheniramine maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1653) |
 
 <!-- review:end log -->
 

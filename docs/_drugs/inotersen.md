@@ -61,7 +61,7 @@ Le modèle TxGNN prédit qu'il pourrait être efficace pour la **Porphyrie Aigu�
 
 ## Pourquoi Cette Prédiction est-elle Raisonnable ?
 
-Actuellement, les données détaillées sur le mécanisme d'action ne sont pas disponibles dans les données compilées. D'après les connaissances générales, inotersen est un oligonucléotide antisens qui cible l'ARNm de la TTR afin de réduire la production de la protéine, ce qui est la logique appliquée dans l'amylose héréditaire à transthyrétine (hATTR) avec polyneuropathie.
+Selon ChEMBL (EMBL-EBI), le mécanisme d'action enregistré pour Inotersen est (traduction non officielle) : « Inhibiteur antisens de l'ARNm de la transthyrétine ». Texte original en anglais : "Transthyretin mRNA antisense inhibitor" ([ChEMBL CHEMBL4297537 (inotersen sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4297537), CC BY-SA 3.0 ; consulté le 2026-12-01). D'après les connaissances générales, inotersen est un oligonucléotide antisens qui cible l'ARNm de la TTR afin de réduire la production de la protéine, ce qui est la logique appliquée dans l'amylose héréditaire à transthyrétine (hATTR) avec polyneuropathie.
 
 La porphyrie aiguë intermittente est un trouble hépatique de la biosynthèse de l'hème (déficit en HMBS) avec des manifestations neuropathiques. Le seul lien identifié est une revue générale sur les maladies neuromusculaires génétiques et les thérapies à base d'oligonucléotides, qui traite à la fois des neuropathies héréditaires et des traitements ciblant l'ARN.
 
@@ -133,13 +133,14 @@ Veuillez consulter la notice pour les mises en garde et contre-indications offic
 
 ## Journal de vérification
 
-Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « et la spécialité (TEGSEDI) n'y figure plus qu'à l'état d'AMM annulée » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « 'AMM française est annulée et l » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « Clarifier le statut réglementaire de l'AMM annulée » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
+| 2026-12-01 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [ChEMBL CHEMBL4297537 (inotersen sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4297537) |
 
 <!-- review:end log -->
 

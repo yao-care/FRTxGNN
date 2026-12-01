@@ -62,7 +62,7 @@ avec **16 essais cliniques** et **20 publications** recensés actuellement, dont
 
 ## Pourquoi Cette Prédiction est-elle Raisonnable ?
 
-Actuellement, les données détaillées sur le mécanisme d'action ne sont pas disponibles dans les informations compilées pour ce rapport. Sur la base des connaissances établies, le panobinostat est un inhibiteur pan-HDAC (de large spectre), dont l'efficacité dans le myélome multiple a été démontrée, et qui pourrait mécanistiquement s'appliquer à la leucémie myéloïde.
+Selon ChEMBL (EMBL-EBI), le mécanisme d'action enregistré pour Panobinostat est (traduction non officielle) : « Inhibiteur des histone désacétylases ». Texte original en anglais : "Histone deacetylase inhibitor" ([ChEMBL CHEMBL3545368 (panobinostat lactate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3545368), CC BY-SA 3.0 ; consulté le 2026-12-01). Sur la base des connaissances établies, le panobinostat est un inhibiteur pan-HDAC (de large spectre), dont l'efficacité dans le myélome multiple a été démontrée, et qui pourrait mécanistiquement s'appliquer à la leucémie myéloïde.
 
 Dans la leucémie myéloïde aiguë (LAM), les anomalies de la régulation épigénétique, dont la désacétylation des histones, contribuent au blocage de la différenciation et à l'extinction de gènes suppresseurs de tumeur. L'inhibition des HDAC peut restaurer l'acétylation des histones, induire la différenciation et l'apoptose, et agir en synergie avec les agents hypométhylants (par ex. l'azacitidine) et la chimiothérapie cytotoxique.
 
@@ -162,12 +162,13 @@ Veuillez consulter la notice pour les autres informations de sécurité (mises e
 
 ## Journal de vérification
 
-Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « Par ailleurs, les trois AMM françaises sont annulées et les données de sécurité de la notice sont absentes, ce qui bloque le criblage de séc » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-12 | Supprimé : « (AMM annulées) » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
+| 2026-12-01 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [ChEMBL CHEMBL3545368 (panobinostat lactate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3545368) |
 
 <!-- review:end log -->
 

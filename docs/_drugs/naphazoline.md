@@ -59,7 +59,7 @@ Le modèle TxGNN prédit qu'il pourrait être efficace pour l'**hypotrichose sim
 
 ## Pourquoi Cette Prédiction est-elle Raisonnable ?
 
-Actuellement, les données détaillées sur le mécanisme d'action ne sont pas disponibles. Sur la base des informations connues, la naphazoline agit sur les récepteurs alpha-adrénergiques (α1A, α2A, α2C) et provoque une vasoconstriction qui réduit la rougeur des yeux en resserrant les vaisseaux dilatés.
+Selon ChEMBL (EMBL-EBI), le mécanisme d'action enregistré pour Naphazoline est (traduction non officielle) : « Agoniste des récepteurs adrénergiques alpha ». Texte original en anglais : "Adrenergic receptor alpha agonist" ([ChEMBL CHEMBL1706 (naphazoline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1706), CC BY-SA 3.0 ; consulté le 2026-12-01). Sur la base des informations connues, la naphazoline agit sur les récepteurs alpha-adrénergiques (α1A, α2A, α2C) et provoque une vasoconstriction qui réduit la rougeur des yeux en resserrant les vaisseaux dilatés.
 
 Le score de la prédiction provient du modèle TxGNN (apprentissage profond) et peut refléter des similarités apprises par le modèle entre maladies apparentées, et non une preuve biologique. L'hypotrichose simple est une maladie génétique du développement du follicule pileux (variants de CDSN, APCDD1, RPL21, par exemple). Une vasoconstriction topique ne devrait pas corriger ce type de défaut, et aucune activité favorisant la croissance du follicule n'est documentée.
 
@@ -129,11 +129,12 @@ Veuillez consulter la notice pour les mises en garde et contre-indications offic
 
 ## Journal de vérification
 
-Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | « 3 AMM sur 3 valides » retiré | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-01 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [ChEMBL CHEMBL1706 (naphazoline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1706) |
 
 <!-- review:end log -->
 

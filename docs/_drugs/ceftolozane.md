@@ -56,7 +56,7 @@ mais **aucun essai clinique** et **aucune publication** ne soutiennent actuellem
 
 ## Pourquoi Cette Prédiction est-elle Raisonnable ?
 
-Actuellement, les données détaillées sur le mécanisme d'action ne sont pas disponibles dans la base utilisée. D'après les connaissances générales, le ceftolozane est une céphalosporine : elle bloque les protéines de liaison aux pénicillines (PLP) et empêche ainsi la construction de la paroi bactérienne. Son activité est optimisée contre *Pseudomonas aeruginosa* et les entérobactéries.
+Selon ChEMBL (EMBL-EBI), le mécanisme d'action enregistré pour Ceftolozane est (traduction non officielle) : « Inhibiteur des protéines bactériennes de liaison aux pénicillines ». Texte original en anglais : "Bacterial penicillin-binding protein inhibitor" ([ChEMBL CHEMBL1213250 (ceftolozane sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1213250), CC BY-SA 3.0 ; consulté le 2026-12-01). D'après les connaissances générales, le ceftolozane est une céphalosporine : elle bloque les protéines de liaison aux pénicillines (PLP) et empêche ainsi la construction de la paroi bactérienne. Son activité est optimisée contre *Pseudomonas aeruginosa* et les entérobactéries.
 
 Sur le plan biologique, cette prédiction est peu plausible. Les *Ureaplasma* n'ont pas de paroi cellulaire, ce qui rend les bêta-lactamines naturellement inefficaces. Le score élevé s'explique très probablement par la proximité, dans le modèle, entre les infections urinaires et les infections de l'urètre, plutôt que par une logique pharmacologique.
 
@@ -116,11 +116,12 @@ La prédiction repose uniquement sur le modèle, sans aucune étude clinique ni 
 
 ## Journal de vérification
 
-Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | « une AMM valide, commercialisé » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-01 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [ChEMBL CHEMBL1213250 (ceftolozane sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1213250) |
 
 <!-- review:end log -->
 

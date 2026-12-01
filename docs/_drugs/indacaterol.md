@@ -61,7 +61,7 @@ Remarque : le classement a été fait sur l'indication prédite la mieux étayé
 
 ## Pourquoi Cette Prédiction est-elle Raisonnable ?
 
-Actuellement, les données détaillées sur le mécanisme d'action ne sont pas disponibles dans les données compilées. D'après les connaissances pharmacologiques établies, l'indacaterol est un bêta-2-agoniste à action ultra-longue : il active les récepteurs bêta-2 adrénergiques, augmente l'AMPc et relâche le muscle lisse bronchique, ce qui permet une bronchodilatation sur 24 heures avec une prise quotidienne.
+Selon ChEMBL (EMBL-EBI), le mécanisme d'action enregistré pour Indacaterol est (traduction non officielle) : « Agoniste des récepteurs adrénergiques bêta-2 ». Texte original en anglais : "Beta-2 adrenergic receptor agonist" ([ChEMBL CHEMBL1789842 (indacaterol maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1789842), CC BY-SA 3.0 ; consulté le 2026-12-01). D'après les connaissances pharmacologiques établies, l'indacaterol est un bêta-2-agoniste à action ultra-longue : il active les récepteurs bêta-2 adrénergiques, augmente l'AMPc et relâche le muscle lisse bronchique, ce qui permet une bronchodilatation sur 24 heures avec une prise quotidienne.
 
 La maladie bronchique est directement liée à ce mécanisme. Cependant, l'indacaterol appartient déjà à ce domaine thérapeutique (asthme, BPCO) : la prédiction reflète donc très probablement une annotation incomplète des indications d'origine (le champ « indication originale » est vide) plutôt qu'une nouvelle piste thérapeutique. Il convient de réconcilier le statut réglementaire et l'historique de l'étiquetage avant toute recommandation.
 
@@ -166,12 +166,13 @@ Les mises en garde et contre-indications officielles de la notice ne sont pas di
 
 ## Journal de vérification
 
-Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « Les sept MM recensées sont toutes annulées ; a » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « (AMM annulées) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
+| 2026-12-01 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [ChEMBL CHEMBL1789842 (indacaterol maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1789842) |
 
 <!-- review:end log -->
 

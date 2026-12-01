@@ -60,7 +60,7 @@ Cette prédiction repose uniquement sur le calcul du modèle (niveau de preuve L
 
 ## Pourquoi Cette Prédiction est-elle Raisonnable ?
 
-Actuellement, les données détaillées sur le mécanisme d'action ne sont pas disponibles. Sur la base des informations connues, la dihydrocodéine est un opioïde à visée antalgique et antitussive. Les indications d'origine (rhinite, nasopharyngite, rhume) concernent des affections des voies respiratoires supérieures, et la maladie de la cavité nasale appartient à la même région anatomique.
+Selon ChEMBL (EMBL-EBI), le mécanisme d'action enregistré pour Dihydrocodeine est (traduction non officielle) : « Agoniste du récepteur opioïde mu ». Texte original en anglais : "Mu opioid receptor agonist" ([ChEMBL CHEMBL2062266 (dihydrocodeine bitartrate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2062266), CC BY-SA 3.0 ; consulté le 2026-12-01). Sur la base des informations connues, la dihydrocodéine est un opioïde à visée antalgique et antitussive. Les indications d'origine (rhinite, nasopharyngite, rhume) concernent des affections des voies respiratoires supérieures, et la maladie de la cavité nasale appartient à la même région anatomique.
 
 Le lien est toutefois **faible et indirect**. Aucune donnée mécanistique ne permet d'expliquer en quoi un opioïde agirait sur une pathologie nasale. Le score élevé du modèle (0,9999) correspond vraisemblablement à la proximité avec les indications existantes, plutôt qu'à un véritable signal de repositionnement.
 
@@ -137,11 +137,12 @@ Les données issues de la notice (mises en garde, contre-indications) ne sont pa
 
 ## Journal de vérification
 
-Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « De plus, la seule AMM française est annulée et les données de sécurité de la notice sont absentes, ce qui bloque l'étape de criblage de sécu » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
+| 2026-12-01 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [ChEMBL CHEMBL2062266 (dihydrocodeine bitartrate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2062266) |
 
 <!-- review:end log -->
 

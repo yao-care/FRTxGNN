@@ -56,7 +56,7 @@ mais **aucun essai clinique** et **aucune publication** ne soutiennent actuellem
 
 ## Pourquoi Cette Prédiction est-elle Raisonnable ?
 
-Actuellement, les données détaillées sur le mécanisme d'action ne sont pas disponibles dans les données compilées pour ce rapport. D'après les connaissances générales, l'avibactam est un inhibiteur de bêta-lactamases non bêta-lactamine (de type diazabicyclooctane), commercialisé en association avec un antibiotique bêta-lactamine. Seul, il n'a pas d'activité antibactérienne notable.
+Selon ChEMBL (EMBL-EBI), le mécanisme d'action enregistré pour Avibactam est (traduction non officielle) : « Inhibiteur de la bêta-lactamase bactérienne TEM ». Texte original en anglais : "Bacterial beta-lactamase TEM inhibitor" ([ChEMBL CHEMBL2107817 (avibactam sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107817), CC BY-SA 3.0 ; consulté le 2026-12-01). D'après les connaissances générales, l'avibactam est un inhibiteur de bêta-lactamases non bêta-lactamine (de type diazabicyclooctane), commercialisé en association avec un antibiotique bêta-lactamine. Seul, il n'a pas d'activité antibactérienne notable.
 
 Le lien avec la tuberculose est plausible mais indirect : *Mycobacterium tuberculosis* produit une bêta-lactamase de classe A (BlaC), que l'avibactam inhibe in vitro, et l'association avec des bêta-lactamines a montré une activité in vitro contre ce germe. La localisation urinaire est en outre proche de l'usage connu (pyélonéphrite).
 
@@ -103,6 +103,19 @@ Veuillez consulter la notice pour les informations de sécurité. Aucune interac
 - Évaluer la place d'une telle association par rapport aux schémas antituberculeux standards
 
 *Note : les autres prédictions (schistosomiase urinaire, syndrome d'hyperviscosité polyclonale, hyperamylasémie) n'ont aucun lien mécanistique plausible ni aucune preuve clinique, et sont également classées L5 / Hold.*
+
+<!-- review:begin log -->
+
+## Journal de vérification
+
+Ci-dessous le journal de vérification de cette page. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle) ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+
+| Date de vérification | Élément | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [ChEMBL CHEMBL2107817 (avibactam sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107817) |
+
+<!-- review:end log -->
+
 ## Avertissement
 
 Ce contenu est uniquement destiné à la recherche et ne constitue pas un avis médical.

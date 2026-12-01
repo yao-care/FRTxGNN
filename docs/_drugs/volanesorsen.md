@@ -60,7 +60,7 @@ Le modèle TxGNN prédit qu'il pourrait être efficace pour l'**anémie mégalob
 
 ## Pourquoi Cette Prédiction est-elle Raisonnable ?
 
-Actuellement, les données détaillées sur le mécanisme d'action ne sont pas disponibles dans les données compilées. D'après les informations connues, volanesorsen est un oligonucléotide antisens dirigé contre l'ARNm de l'APOC3, dont l'effet attendu est la baisse des triglycérides. Son indication d'origine n'a pas pu être extraite de l'AMM française.
+Selon ChEMBL (EMBL-EBI), le mécanisme d'action enregistré pour Volanesorsen est (traduction non officielle) : « Inhibiteur antisens de la région 3'UTR de l'ARNm de l'apolipoprotéine C-III ». Texte original en anglais : "Apolipoprotein C-III mRNA 3'UTR antisense inhibitor" ([ChEMBL CHEMBL3544989 (volanesorsen sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3544989), CC BY-SA 3.0 ; consulté le 2026-12-01). D'après les informations connues, volanesorsen est un oligonucléotide antisens dirigé contre l'ARNm de l'APOC3, dont l'effet attendu est la baisse des triglycérides. Son indication d'origine n'a pas pu être extraite de l'AMM française.
 
 Aucun lien mécanistique plausible n'a été identifié avec l'anémie mégaloblastique, qui est un trouble lié à une carence en vitamine B12 ou en folates. Le score élevé de TxGNN (1,0000) est une prédiction du modèle seule : elle n'est étayée ni par des essais ni par de la littérature.
 
@@ -128,12 +128,13 @@ Veuillez consulter la notice pour les autres informations de sécurité. Aucune 
 
 ## Journal de vérification
 
-Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « 'AMM française est de plus annulée, et l » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-12 | Tableau : l’AMM 65766872 (WAYLIVRA 285 mg) est active, non annulée | Remplacé par le tableau d'AMM généré par programme (auparavant : Corrigé) | [Base de données publique des médicaments (BDPM)](https://base-donnees-publique.medicaments.gouv.fr/) |
+| 2026-12-01 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [ChEMBL CHEMBL3544989 (volanesorsen sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3544989) |
 
 <!-- review:end log -->
 

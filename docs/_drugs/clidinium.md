@@ -56,7 +56,7 @@ La prédiction la mieux étayée est l'**ulcère peptique** (rang 4), avec **6 p
 
 ## Pourquoi Cette Prédiction est-elle Raisonnable ?
 
-Actuellement, les données détaillées sur le mécanisme d'action ne sont pas disponibles dans les données compilées pour ce rapport. Sur la base des informations connues, le clidinium est un antagoniste muscarinique quaternaire, agissant surtout sur le muscle lisse digestif, avec une faible pénétration dans le système nerveux central. Son efficacité dans les spasmes digestifs est établie, et il pourrait mécanistiquement s'appliquer à d'autres pathologies où la motilité ou la sécrétion sont en cause.
+Selon ChEMBL (EMBL-EBI), le mécanisme d'action enregistré pour Clidinium est (traduction non officielle) : « Antagoniste du récepteur muscarinique de l'acétylcholine M3 ; antagoniste du récepteur muscarinique de l'acétylcholine M1 ». Texte original en anglais : "Muscarinic acetylcholine receptor M3 antagonist; Muscarinic acetylcholine receptor M1 antagonist" ([ChEMBL CHEMBL1200950 (clidinium bromide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200950), CC BY-SA 3.0 ; consulté le 2026-12-01). Sur la base des informations connues, le clidinium est un antagoniste muscarinique quaternaire, agissant surtout sur le muscle lisse digestif, avec une faible pénétration dans le système nerveux central. Son efficacité dans les spasmes digestifs est établie, et il pourrait mécanistiquement s'appliquer à d'autres pathologies où la motilité ou la sécrétion sont en cause.
 
 **Syndrome de la queue de cheval (rang 1)** : le lien est uniquement symptomatique (modulation de la dysfonction vésicale ou intestinale secondaire à la compression). Il ne traite pas la cause, qui nécessite une décompression chirurgicale. Le score est élevé, mais aucune donnée clinique ne le soutient.
 
@@ -142,12 +142,13 @@ L'usage chez le nouveau-né (myasthénie néonatale) et chez les patients attein
 
 ## Journal de vérification
 
-Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « et les AMM françaises sont toutes annulées » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « les deux AMM étant annulées » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
+| 2026-12-01 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [ChEMBL CHEMBL1200950 (clidinium bromide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200950) |
 
 <!-- review:end log -->
 

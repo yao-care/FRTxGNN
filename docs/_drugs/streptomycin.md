@@ -55,7 +55,7 @@ Le modèle TxGNN prédit qu'elle pourrait être efficace pour la **conjonctivite
 
 ## Pourquoi Cette Prédiction est-elle Raisonnable ?
 
-Actuellement, les données détaillées sur le mécanisme d'action ne sont pas disponibles dans les données compilées pour ce rapport. D'après les connaissances pharmacologiques générales, la streptomycine est un aminoglycoside qui inhibe la synthèse protéique bactérienne en se fixant à la sous-unité ribosomique 30S. Son efficacité a été établie dans plusieurs infections bactériennes systémiques.
+Selon ChEMBL (EMBL-EBI), le mécanisme d'action enregistré pour Streptomycin est (traduction non officielle) : « Inhibiteur du ribosome bactérien 70S ». Texte original en anglais : "Bacterial 70S ribosome inhibitor" ([ChEMBL CHEMBL3184791 (streptomycin sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3184791), CC BY-SA 3.0 ; consulté le 2026-12-01). D'après les connaissances pharmacologiques générales, la streptomycine est un aminoglycoside qui inhibe la synthèse protéique bactérienne en se fixant à la sous-unité ribosomique 30S. Son efficacité a été établie dans plusieurs infections bactériennes systémiques.
 
 Le lien avec la conjonctivite est **indirect et spécifique à certains pathogènes**. Certaines indications d'origine, comme la tularémie et la brucellose, peuvent provoquer des atteintes oculaires (syndrome oculoglandulaire de Parinaud, kératoconjonctivite à Brucella). La littérature rapporte aussi une conjonctivite tuberculeuse traitée par streptomycine, mais il s'agit de cas anciens. Il ne s'agit donc pas d'une indication générale de conjonctivite bactérienne.
 
@@ -136,11 +136,12 @@ Les mises en garde et contre-indications officielles issues de la notice ne sont
 
 ## Journal de vérification
 
-Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « et l'AMM disponible est annulée et homéopathique » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
+| 2026-12-01 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [ChEMBL CHEMBL3184791 (streptomycin sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3184791) |
 
 <!-- review:end log -->
 

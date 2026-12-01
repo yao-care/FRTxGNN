@@ -55,7 +55,7 @@ Le modèle TxGNN prédit qu'elle pourrait être efficace pour la **goutte**, mai
 
 ## Pourquoi Cette Prédiction est-elle Raisonnable ?
 
-Actuellement, les données détaillées sur le mécanisme d'action ne sont pas disponibles dans les données compilées. D'après les connaissances générales, l'articaïne est un anesthésique local de type amide qui bloque les canaux sodiques et est utilisé pour l'anesthésie dentaire et par infiltration.
+Selon ChEMBL (EMBL-EBI), le mécanisme d'action enregistré pour Articaine est (traduction non officielle) : « Bloqueur de la sous-unité alpha du canal sodique ». Texte original en anglais : "Sodium channel alpha subunit blocker" ([ChEMBL CHEMBL1200819 (articaine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200819), CC BY-SA 3.0 ; consulté le 2026-12-01). D'après les connaissances générales, l'articaïne est un anesthésique local de type amide qui bloque les canaux sodiques et est utilisé pour l'anesthésie dentaire et par infiltration.
 
 Aucun lien mécanistique établi n'existe avec la goutte. L'articaïne n'a pas d'effet connu sur le métabolisme de l'acide urique, sur la xanthine oxydase ni sur l'inflammation liée aux cristaux d'urate (voie NLRP3). Le score élevé (0,9958) reflète une prédiction du modèle TxGNN (apprentissage profond), sans support clinique ni bibliographique. Au mieux, un rationnel se limiterait à l'analgésie locale lors de crises aiguës, ce qui serait purement symptomatique et non modificateur de la maladie.
 
@@ -124,11 +124,12 @@ Les mises en garde et contre-indications de la notice ANSM n'ont pas pu être ob
 
 ## Journal de vérification
 
-Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | phrase « commercialisé, 2 AMM valides sur 2 » supprimée | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-01 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [ChEMBL CHEMBL1200819 (articaine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200819) |
 
 <!-- review:end log -->
 

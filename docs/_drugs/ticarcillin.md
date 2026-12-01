@@ -61,7 +61,7 @@ Le modèle TxGNN la prédit comme potentiellement efficace pour la **maladie du 
 
 ## Pourquoi Cette Prédiction est-elle Raisonnable ?
 
-Actuellement, les données détaillées sur le mécanisme d'action ne sont pas disponibles dans les données compilées pour ce rapport. Sur la base des informations connues, la ticarcilline est une pénicilline à large spectre (carboxypénicilline), généralement associée à l'acide clavulanique (inhibiteur de bêta-lactamases). Les bêta-lactamines inhibent la synthèse de la paroi bactérienne. Son efficacité dans les infections à bactéries à Gram négatif, dont *E. coli*, est établie.
+Selon ChEMBL (EMBL-EBI), le mécanisme d'action enregistré pour Ticarcillin est (traduction non officielle) : « Inhibiteur des protéines bactériennes de liaison aux pénicillines ». Texte original en anglais : "Bacterial penicillin-binding protein inhibitor" ([ChEMBL CHEMBL1200855 (ticarcillin disodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200855), CC BY-SA 3.0 ; consulté le 2026-12-01). Sur la base des informations connues, la ticarcilline est une pénicilline à large spectre (carboxypénicilline), généralement associée à l'acide clavulanique (inhibiteur de bêta-lactamases). Les bêta-lactamines inhibent la synthèse de la paroi bactérienne. Son efficacité dans les infections à bactéries à Gram négatif, dont *E. coli*, est établie.
 
 La relation avec la nouvelle indication est de nature **infectieuse** et non pas un véritable changement de mécanisme. Les péritonites et les infections intra-abdominales sont causées principalement par des entérobactéries (*E. coli*) et des anaérobies (*Bacteroides*), que l'association ticarcilline/clavulanate couvre. La prédiction reflète donc probablement la proximité de cette indication avec des infections déjà connues (infections pelviennes, salpingite, etc.) plutôt qu'un signal nouveau.
 
@@ -170,7 +170,7 @@ Les mises en garde et contre-indications issues de la notice n'ont pas pu être 
 
 ## Journal de vérification
 
-Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
@@ -178,6 +178,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « Les deux AMM sont annulées » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « e produit n'est plus commercialisé en France (AMM annulées) et l » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « Vérifier la pertinence d'un développement pour un produit dont l'AMM est annulée, y compris la disponibilité d'une formulation » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
+| 2026-12-01 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [ChEMBL CHEMBL1200855 (ticarcillin disodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200855) |
 
 <!-- review:end log -->
 

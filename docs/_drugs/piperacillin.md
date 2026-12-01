@@ -54,7 +54,7 @@ La pipéracilline est une pénicilline à large spectre (acyluréido-pénicillin
 
 ## Pourquoi Cette Prédiction est-elle Raisonnable ?
 
-Actuellement, les données détaillées sur le mécanisme d'action ne sont pas disponibles dans les données compilées. D'après les connaissances générales, la pipéracilline est une bêta-lactamine qui inhibe la synthèse de la paroi cellulaire bactérienne. Elle est utilisée seule ou associée au tazobactam (inhibiteur de bêta-lactamases) dans les infections bactériennes.
+Selon ChEMBL (EMBL-EBI), le mécanisme d'action enregistré pour Piperacillin est (traduction non officielle) : « Inhibiteur des protéines bactériennes de liaison aux pénicillines ». Texte original en anglais : "Bacterial penicillin-binding protein inhibitor" ([ChEMBL CHEMBL1200820 (piperacillin sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200820), CC BY-SA 3.0 ; consulté le 2026-12-01). D'après les connaissances générales, la pipéracilline est une bêta-lactamine qui inhibe la synthèse de la paroi cellulaire bactérienne. Elle est utilisée seule ou associée au tazobactam (inhibiteur de bêta-lactamases) dans les infections bactériennes.
 
 **Il n'existe pas de lien mécanistique crédible avec la polyarthrite rhumatoïde.** La pipéracilline n'a pas d'activité anti-inflammatoire ou immunomodulatrice connue pertinente pour cette maladie auto-immune. Le score élevé du modèle (0,9994) provient d'une prédiction du modèle TxGNN (apprentissage profond), sans donnée clinique à l'appui. Les publications retrouvées décrivent des patients atteints de polyarthrite rhumatoïde ayant développé des infections ou des toxicités (par ex. pancytopénie liée au méthotrexate, infection de prothèse articulaire) : cela reflète une co-occurrence, non un bénéfice thérapeutique.
 
@@ -152,12 +152,13 @@ Veuillez consulter la notice pour les mises en garde et contre-indications déta
 
 ## Journal de vérification
 
-Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-15 | « Clarification du statut réglementaire (AMM annulée » → « Clarification du statut réglementaire (la plupart  » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_bdpm.txt); [Base de données publique des médicaments (BDPM) – CIS_COMPO_bdpm](https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_COMPO_bdpm.txt) |
 | 2026-12-01 | « commercialisé, 20 AMM valides » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-01 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [ChEMBL CHEMBL1200820 (piperacillin sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200820) |
 
 <!-- review:end log -->
 

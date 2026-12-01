@@ -56,7 +56,7 @@ Il s'agit d'une prédiction du modèle seule, sans validation réelle.
 
 ## Pourquoi Cette Prédiction est-elle Raisonnable ?
 
-Actuellement, les données détaillées sur le mécanisme d'action ne sont pas disponibles. D'après les connaissances générales, la diéthylcarbamazine est un microfilaricide : elle agit sur le système neuromusculaire des parasites et favorise la cytotoxicité à médiation immunitaire de l'hôte (voie de l'acide arachidonique notamment).
+Selon ChEMBL (EMBL-EBI), le mécanisme d'action enregistré pour Diethylcarbamazine est (traduction non officielle) : « Modulateur positif du récepteur GABA-A des nématodes ». Texte original en anglais : "Nematode GABA-A receptor positive modulator" ([ChEMBL CHEMBL937 (diethylcarbamazine citrate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL937), CC BY-SA 3.0 ; consulté le 2026-12-01). D'après les connaissances générales, la diéthylcarbamazine est un microfilaricide : elle agit sur le système neuromusculaire des parasites et favorise la cytotoxicité à médiation immunitaire de l'hôte (voie de l'acide arachidonique notamment).
 
 Le score élevé provient du modèle TxGNN (apprentissage profond) et peut refléter des similarités apprises par le modèle entre maladies apparentées, comme le lymphœdème syndromique et les lymphœdèmes filariens, qui font déjà partie des indications d'origine. Il ne constitue pas une preuve biologique d'un effet validé sur les lymphœdèmes d'origine génétique.
 
@@ -124,12 +124,13 @@ Aucune interaction médicamenteuse n'a été retrouvée dans les données compil
 
 ## Journal de vérification
 
-Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « et l'AMM française est annulée » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « l'AMM étant annulée et sans indication renseignée » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
+| 2026-12-01 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [ChEMBL CHEMBL937 (diethylcarbamazine citrate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL937) |
 
 <!-- review:end log -->
 

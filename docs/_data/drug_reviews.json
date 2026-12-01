@@ -63654,6 +63654,474 @@
    ],
    "checked": "2026-12-01",
    "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "fr-moa-20261201-alfentanil-1",
+   "drug": "alfentanil",
+   "file": "alfentanil.md",
+   "action": "mechanism",
+   "claim": "Actuellement, les données détaillées sur le mécanisme d'action ne sont pas disponibles dans les données compilées.",
+   "replacement": "Selon ChEMBL (EMBL-EBI), le mécanisme d'action enregistré pour Alfentanil est (traduction non officielle) : « Agoniste du récepteur opioïde mu ». Texte original en anglais : \"Mu opioid receptor agonist\" ([ChEMBL CHEMBL1200531 (alfentanil hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200531), CC BY-SA 3.0 ; consulté le 2026-12-01).",
+   "summary": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1200531 (alfentanil hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200531",
+     "accessed": "2026-12-01",
+     "excerpt": "Mu opioid receptor agonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1200531",
+     "note": "ChEMBL records this mechanism under the salt form (alfentanil hydrochloride) of the same active substance",
+     "translation": "Agoniste du récepteur opioïde mu",
+     "translation_lang": "fr",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "fr-moa-20261201-articaine-1",
+   "drug": "articaine",
+   "file": "articaine.md",
+   "action": "mechanism",
+   "claim": "Actuellement, les données détaillées sur le mécanisme d'action ne sont pas disponibles dans les données compilées.",
+   "replacement": "Selon ChEMBL (EMBL-EBI), le mécanisme d'action enregistré pour Articaine est (traduction non officielle) : « Bloqueur de la sous-unité alpha du canal sodique ». Texte original en anglais : \"Sodium channel alpha subunit blocker\" ([ChEMBL CHEMBL1200819 (articaine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200819), CC BY-SA 3.0 ; consulté le 2026-12-01).",
+   "summary": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1200819 (articaine hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200819",
+     "accessed": "2026-12-01",
+     "excerpt": "Sodium channel alpha subunit blocker",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1200819",
+     "note": "ChEMBL records this mechanism under the salt form (articaine hydrochloride) of the same active substance",
+     "translation": "Bloqueur de la sous-unité alpha du canal sodique",
+     "translation_lang": "fr",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "fr-moa-20261201-avibactam-1",
+   "drug": "avibactam",
+   "file": "avibactam.md",
+   "action": "mechanism",
+   "claim": "Actuellement, les données détaillées sur le mécanisme d'action ne sont pas disponibles dans les données compilées pour ce rapport.",
+   "replacement": "Selon ChEMBL (EMBL-EBI), le mécanisme d'action enregistré pour Avibactam est (traduction non officielle) : « Inhibiteur de la bêta-lactamase bactérienne TEM ». Texte original en anglais : \"Bacterial beta-lactamase TEM inhibitor\" ([ChEMBL CHEMBL2107817 (avibactam sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107817), CC BY-SA 3.0 ; consulté le 2026-12-01).",
+   "summary": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL2107817 (avibactam sodium): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107817",
+     "accessed": "2026-12-01",
+     "excerpt": "Bacterial beta-lactamase TEM inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL2107817",
+     "note": "ChEMBL records this mechanism under the salt form (avibactam sodium) of the same active substance",
+     "translation": "Inhibiteur de la bêta-lactamase bactérienne TEM",
+     "translation_lang": "fr",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "fr-moa-20261201-ceftolozane-1",
+   "drug": "ceftolozane",
+   "file": "ceftolozane.md",
+   "action": "mechanism",
+   "claim": "Actuellement, les données détaillées sur le mécanisme d'action ne sont pas disponibles dans la base utilisée.",
+   "replacement": "Selon ChEMBL (EMBL-EBI), le mécanisme d'action enregistré pour Ceftolozane est (traduction non officielle) : « Inhibiteur des protéines bactériennes de liaison aux pénicillines ». Texte original en anglais : \"Bacterial penicillin-binding protein inhibitor\" ([ChEMBL CHEMBL1213250 (ceftolozane sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1213250), CC BY-SA 3.0 ; consulté le 2026-12-01).",
+   "summary": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1213250 (ceftolozane sulfate): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1213250",
+     "accessed": "2026-12-01",
+     "excerpt": "Bacterial penicillin-binding protein inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1213250",
+     "note": "ChEMBL records this mechanism under the salt form (ceftolozane sulfate) of the same active substance",
+     "translation": "Inhibiteur des protéines bactériennes de liaison aux pénicillines",
+     "translation_lang": "fr",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "fr-moa-20261201-clidinium-1",
+   "drug": "clidinium",
+   "file": "clidinium.md",
+   "action": "mechanism",
+   "claim": "Actuellement, les données détaillées sur le mécanisme d'action ne sont pas disponibles dans les données compilées pour ce rapport.",
+   "replacement": "Selon ChEMBL (EMBL-EBI), le mécanisme d'action enregistré pour Clidinium est (traduction non officielle) : « Antagoniste du récepteur muscarinique de l'acétylcholine M3 ; antagoniste du récepteur muscarinique de l'acétylcholine M1 ». Texte original en anglais : \"Muscarinic acetylcholine receptor M3 antagonist; Muscarinic acetylcholine receptor M1 antagonist\" ([ChEMBL CHEMBL1200950 (clidinium bromide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200950), CC BY-SA 3.0 ; consulté le 2026-12-01).",
+   "summary": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1200950 (clidinium bromide): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200950",
+     "accessed": "2026-12-01",
+     "excerpt": "Muscarinic acetylcholine receptor M3 antagonist; Muscarinic acetylcholine receptor M1 antagonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1200950",
+     "note": "ChEMBL records this mechanism under the salt form (clidinium bromide) of the same active substance",
+     "translation": "Antagoniste du récepteur muscarinique de l'acétylcholine M3 ; antagoniste du récepteur muscarinique de l'acétylcholine M1",
+     "translation_lang": "fr",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "fr-moa-20261201-diethylcarbamazine-1",
+   "drug": "diethylcarbamazine",
+   "file": "diethylcarbamazine.md",
+   "action": "mechanism",
+   "claim": "Actuellement, les données détaillées sur le mécanisme d'action ne sont pas disponibles.",
+   "replacement": "Selon ChEMBL (EMBL-EBI), le mécanisme d'action enregistré pour Diethylcarbamazine est (traduction non officielle) : « Modulateur positif du récepteur GABA-A des nématodes ». Texte original en anglais : \"Nematode GABA-A receptor positive modulator\" ([ChEMBL CHEMBL937 (diethylcarbamazine citrate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL937), CC BY-SA 3.0 ; consulté le 2026-12-01).",
+   "summary": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL937 (diethylcarbamazine citrate): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL937",
+     "accessed": "2026-12-01",
+     "excerpt": "Nematode GABA-A receptor positive modulator",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL937",
+     "note": "ChEMBL records this mechanism under the salt form (diethylcarbamazine citrate) of the same active substance",
+     "translation": "Modulateur positif du récepteur GABA-A des nématodes",
+     "translation_lang": "fr",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "fr-moa-20261201-dihydrocodeine-1",
+   "drug": "dihydrocodeine",
+   "file": "dihydrocodeine.md",
+   "action": "mechanism",
+   "claim": "Actuellement, les données détaillées sur le mécanisme d'action ne sont pas disponibles.",
+   "replacement": "Selon ChEMBL (EMBL-EBI), le mécanisme d'action enregistré pour Dihydrocodeine est (traduction non officielle) : « Agoniste du récepteur opioïde mu ». Texte original en anglais : \"Mu opioid receptor agonist\" ([ChEMBL CHEMBL2062266 (dihydrocodeine bitartrate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2062266), CC BY-SA 3.0 ; consulté le 2026-12-01).",
+   "summary": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL2062266 (dihydrocodeine bitartrate): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2062266",
+     "accessed": "2026-12-01",
+     "excerpt": "Mu opioid receptor agonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL2062266",
+     "note": "ChEMBL records this mechanism under the salt form (dihydrocodeine bitartrate) of the same active substance",
+     "translation": "Agoniste du récepteur opioïde mu",
+     "translation_lang": "fr",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "fr-moa-20261201-indacaterol-1",
+   "drug": "indacaterol",
+   "file": "indacaterol.md",
+   "action": "mechanism",
+   "claim": "Actuellement, les données détaillées sur le mécanisme d'action ne sont pas disponibles dans les données compilées.",
+   "replacement": "Selon ChEMBL (EMBL-EBI), le mécanisme d'action enregistré pour Indacaterol est (traduction non officielle) : « Agoniste des récepteurs adrénergiques bêta-2 ». Texte original en anglais : \"Beta-2 adrenergic receptor agonist\" ([ChEMBL CHEMBL1789842 (indacaterol maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1789842), CC BY-SA 3.0 ; consulté le 2026-12-01).",
+   "summary": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1789842 (indacaterol maleate): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1789842",
+     "accessed": "2026-12-01",
+     "excerpt": "Beta-2 adrenergic receptor agonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1789842",
+     "note": "ChEMBL records this mechanism under the salt form (indacaterol maleate) of the same active substance",
+     "translation": "Agoniste des récepteurs adrénergiques bêta-2",
+     "translation_lang": "fr",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "fr-moa-20261201-inotersen-1",
+   "drug": "inotersen",
+   "file": "inotersen.md",
+   "action": "mechanism",
+   "claim": "Actuellement, les données détaillées sur le mécanisme d'action ne sont pas disponibles dans les données compilées.",
+   "replacement": "Selon ChEMBL (EMBL-EBI), le mécanisme d'action enregistré pour Inotersen est (traduction non officielle) : « Inhibiteur antisens de l'ARNm de la transthyrétine ». Texte original en anglais : \"Transthyretin mRNA antisense inhibitor\" ([ChEMBL CHEMBL4297537 (inotersen sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4297537), CC BY-SA 3.0 ; consulté le 2026-12-01).",
+   "summary": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL4297537 (inotersen sodium): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4297537",
+     "accessed": "2026-12-01",
+     "excerpt": "Transthyretin mRNA antisense inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL4297537",
+     "note": "ChEMBL records this mechanism under the salt form (inotersen sodium) of the same active substance",
+     "translation": "Inhibiteur antisens de l'ARNm de la transthyrétine",
+     "translation_lang": "fr",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "fr-moa-20261201-naphazoline-1",
+   "drug": "naphazoline",
+   "file": "naphazoline.md",
+   "action": "mechanism",
+   "claim": "Actuellement, les données détaillées sur le mécanisme d'action ne sont pas disponibles.",
+   "replacement": "Selon ChEMBL (EMBL-EBI), le mécanisme d'action enregistré pour Naphazoline est (traduction non officielle) : « Agoniste des récepteurs adrénergiques alpha ». Texte original en anglais : \"Adrenergic receptor alpha agonist\" ([ChEMBL CHEMBL1706 (naphazoline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1706), CC BY-SA 3.0 ; consulté le 2026-12-01).",
+   "summary": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1706 (naphazoline hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1706",
+     "accessed": "2026-12-01",
+     "excerpt": "Adrenergic receptor alpha agonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1706",
+     "note": "ChEMBL records this mechanism under the salt form (naphazoline hydrochloride) of the same active substance",
+     "translation": "Agoniste des récepteurs adrénergiques alpha",
+     "translation_lang": "fr",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "fr-moa-20261201-panobinostat-1",
+   "drug": "panobinostat",
+   "file": "panobinostat.md",
+   "action": "mechanism",
+   "claim": "Actuellement, les données détaillées sur le mécanisme d'action ne sont pas disponibles dans les informations compilées pour ce rapport.",
+   "replacement": "Selon ChEMBL (EMBL-EBI), le mécanisme d'action enregistré pour Panobinostat est (traduction non officielle) : « Inhibiteur des histone désacétylases ». Texte original en anglais : \"Histone deacetylase inhibitor\" ([ChEMBL CHEMBL3545368 (panobinostat lactate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3545368), CC BY-SA 3.0 ; consulté le 2026-12-01).",
+   "summary": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL3545368 (panobinostat lactate): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3545368",
+     "accessed": "2026-12-01",
+     "excerpt": "Histone deacetylase inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL3545368",
+     "note": "ChEMBL records this mechanism under the salt form (panobinostat lactate) of the same active substance",
+     "translation": "Inhibiteur des histone désacétylases",
+     "translation_lang": "fr",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "fr-moa-20261201-pheniramine-1",
+   "drug": "pheniramine",
+   "file": "pheniramine.md",
+   "action": "mechanism",
+   "claim": "Actuellement, les données détaillées sur le mécanisme d'action ne sont pas disponibles.",
+   "replacement": "Selon ChEMBL (EMBL-EBI), le mécanisme d'action enregistré pour Pheniramine est (traduction non officielle) : « Antagoniste des récepteurs H1 de l'histamine ». Texte original en anglais : \"Histamine H1 receptor antagonist\" ([ChEMBL CHEMBL1653 (pheniramine maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1653), CC BY-SA 3.0 ; consulté le 2026-12-01).",
+   "summary": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1653 (pheniramine maleate): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1653",
+     "accessed": "2026-12-01",
+     "excerpt": "Histamine H1 receptor antagonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1653",
+     "note": "ChEMBL records this mechanism under the salt form (pheniramine maleate) of the same active substance",
+     "translation": "Antagoniste des récepteurs H1 de l'histamine",
+     "translation_lang": "fr",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "fr-moa-20261201-piperacillin-1",
+   "drug": "piperacillin",
+   "file": "piperacillin.md",
+   "action": "mechanism",
+   "claim": "Actuellement, les données détaillées sur le mécanisme d'action ne sont pas disponibles dans les données compilées.",
+   "replacement": "Selon ChEMBL (EMBL-EBI), le mécanisme d'action enregistré pour Piperacillin est (traduction non officielle) : « Inhibiteur des protéines bactériennes de liaison aux pénicillines ». Texte original en anglais : \"Bacterial penicillin-binding protein inhibitor\" ([ChEMBL CHEMBL1200820 (piperacillin sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200820), CC BY-SA 3.0 ; consulté le 2026-12-01).",
+   "summary": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1200820 (piperacillin sodium): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200820",
+     "accessed": "2026-12-01",
+     "excerpt": "Bacterial penicillin-binding protein inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1200820",
+     "note": "ChEMBL records this mechanism under the salt form (piperacillin sodium) of the same active substance",
+     "translation": "Inhibiteur des protéines bactériennes de liaison aux pénicillines",
+     "translation_lang": "fr",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "fr-moa-20261201-pseudoephedrine-1",
+   "drug": "pseudoephedrine",
+   "file": "pseudoephedrine.md",
+   "action": "mechanism",
+   "claim": "Actuellement, les données détaillées sur le mécanisme d'action ne sont pas disponibles dans les données compilées pour ce rapport.",
+   "replacement": "Selon ChEMBL (EMBL-EBI), le mécanisme d'action enregistré pour Pseudoephedrine est (traduction non officielle) : « Agent libérateur via le transporteur de la noradrénaline ». Texte original en anglais : \"Norepinephrine transporter releasing agent\" ([ChEMBL CHEMBL1201483 (pseudoephedrine polistirex): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201483), CC BY-SA 3.0 ; consulté le 2026-12-01).",
+   "summary": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1201483 (pseudoephedrine polistirex): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201483",
+     "accessed": "2026-12-01",
+     "excerpt": "Norepinephrine transporter releasing agent",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1201483",
+     "note": "ChEMBL records this mechanism under the salt form (pseudoephedrine polistirex) of the same active substance",
+     "translation": "Agent libérateur via le transporteur de la noradrénaline",
+     "translation_lang": "fr",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "fr-moa-20261201-streptomycin-1",
+   "drug": "streptomycin",
+   "file": "streptomycin.md",
+   "action": "mechanism",
+   "claim": "Actuellement, les données détaillées sur le mécanisme d'action ne sont pas disponibles dans les données compilées pour ce rapport.",
+   "replacement": "Selon ChEMBL (EMBL-EBI), le mécanisme d'action enregistré pour Streptomycin est (traduction non officielle) : « Inhibiteur du ribosome bactérien 70S ». Texte original en anglais : \"Bacterial 70S ribosome inhibitor\" ([ChEMBL CHEMBL3184791 (streptomycin sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3184791), CC BY-SA 3.0 ; consulté le 2026-12-01).",
+   "summary": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL3184791 (streptomycin sulfate): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3184791",
+     "accessed": "2026-12-01",
+     "excerpt": "Bacterial 70S ribosome inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL3184791",
+     "note": "ChEMBL records this mechanism under the salt form (streptomycin sulfate) of the same active substance",
+     "translation": "Inhibiteur du ribosome bactérien 70S",
+     "translation_lang": "fr",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "fr-moa-20261201-thiopental-1",
+   "drug": "thiopental",
+   "file": "thiopental.md",
+   "action": "mechanism",
+   "claim": "Actuellement, les données détaillées sur le mécanisme d'action ne sont pas disponibles dans les données compilées pour ce rapport.",
+   "replacement": "Selon ChEMBL (EMBL-EBI), le mécanisme d'action enregistré pour Thiopental est (traduction non officielle) : « Récepteur GABA-A ; modulateur allostérique positif de canal anionique ». Texte original en anglais : \"GABA-A receptor; anion channel positive allosteric modulator\" ([ChEMBL CHEMBL738 (thiopental sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL738), CC BY-SA 3.0 ; consulté le 2026-12-01).",
+   "summary": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL738 (thiopental sodium): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL738",
+     "accessed": "2026-12-01",
+     "excerpt": "GABA-A receptor; anion channel positive allosteric modulator",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL738",
+     "note": "ChEMBL records this mechanism under the salt form (thiopental sodium) of the same active substance",
+     "translation": "Récepteur GABA-A ; modulateur allostérique positif de canal anionique",
+     "translation_lang": "fr",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "fr-moa-20261201-ticarcillin-1",
+   "drug": "ticarcillin",
+   "file": "ticarcillin.md",
+   "action": "mechanism",
+   "claim": "Actuellement, les données détaillées sur le mécanisme d'action ne sont pas disponibles dans les données compilées pour ce rapport.",
+   "replacement": "Selon ChEMBL (EMBL-EBI), le mécanisme d'action enregistré pour Ticarcillin est (traduction non officielle) : « Inhibiteur des protéines bactériennes de liaison aux pénicillines ». Texte original en anglais : \"Bacterial penicillin-binding protein inhibitor\" ([ChEMBL CHEMBL1200855 (ticarcillin disodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200855), CC BY-SA 3.0 ; consulté le 2026-12-01).",
+   "summary": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1200855 (ticarcillin disodium): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200855",
+     "accessed": "2026-12-01",
+     "excerpt": "Bacterial penicillin-binding protein inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1200855",
+     "note": "ChEMBL records this mechanism under the salt form (ticarcillin disodium) of the same active substance",
+     "translation": "Inhibiteur des protéines bactériennes de liaison aux pénicillines",
+     "translation_lang": "fr",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "fr-moa-20261201-volanesorsen-1",
+   "drug": "volanesorsen",
+   "file": "volanesorsen.md",
+   "action": "mechanism",
+   "claim": "Actuellement, les données détaillées sur le mécanisme d'action ne sont pas disponibles dans les données compilées.",
+   "replacement": "Selon ChEMBL (EMBL-EBI), le mécanisme d'action enregistré pour Volanesorsen est (traduction non officielle) : « Inhibiteur antisens de la région 3'UTR de l'ARNm de l'apolipoprotéine C-III ». Texte original en anglais : \"Apolipoprotein C-III mRNA 3'UTR antisense inhibitor\" ([ChEMBL CHEMBL3544989 (volanesorsen sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3544989), CC BY-SA 3.0 ; consulté le 2026-12-01).",
+   "summary": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL3544989 (volanesorsen sodium): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3544989",
+     "accessed": "2026-12-01",
+     "excerpt": "Apolipoprotein C-III mRNA 3'UTR antisense inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL3544989",
+     "note": "ChEMBL records this mechanism under the salt form (volanesorsen sodium) of the same active substance",
+     "translation": "Inhibiteur antisens de la région 3'UTR de l'ARNm de l'apolipoprotéine C-III",
+     "translation_lang": "fr",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
   }
  ]
 }
