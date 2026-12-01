@@ -148,3 +148,10 @@ gate（licenses.py 的 page_problems 第 5 項）擋「公開頁快照有程式�
 - `scripts/sync_license_tables.py` 加 `sync_known_row`：照同頁「Statut de Marché en France」列的值同步；寫「voir « Statut de Marché en France » ci-dessus」（指向上列，diltiazem、rabeprazole）的不動。resync() 每次都跑（不看證據包），所以每週排程 sync_tables、build_license_snapshot.py 結尾都會同步。
 - gate（`src/frtxgnn/regulatory/licenses.py` page_problems）加 `known_row_problems`：兩列不一致就擋。
 - 2026-12-01 量測：有這列的頁 23 頁，不一致 5 頁（teriflunomide 13→14、betaxolol 1→7、tiagabine 1→3、sumatriptan 3→10、pilocarpine 1→2，全部有效），由程式同步、last_modified_at 改 2026-12-01；5 頁正文沒有寫死舊張數的句子，沒有新查核紀錄。
+
+## 搜尋索引的原適應症改讀頁面（2026-12-01）
+
+用戶 2026-12-01 決定「全部改讀頁面」（照 TwTxGNN 第七輪、JpTxGNN 51bc129）：搜尋索引 `docs/data/search-index.json` 的 drugs[].original 以前取自證據包（知識圖譜的英文已知適應症，或收錯品項的適應症），跟頁面對不上，SMART App 與站內搜尋顯示的是這個值。
+- `scripts/sync_search_index_originals.py`：值＝頁面快速總覽「原適應症」列（列名照母目錄 drug_meta_description.py 的 ORIG_LABEL；原文照抄，只拿掉只有連結的「…PDF」與 markdown）；沒有這列用 front matter description 的「<原適應症標籤>：…」；都沒有＝空字串（SMART 顯示「—」）。截 50 字。母目錄 rebuild_search_index.py 會沿用既有 original，同步後重產不會被改回。
+- `scripts/apply_drug_reviews.py`（非 --check）結尾每次跑；`scripts/check_seo_docs.py` 擋索引跟頁面不一致。
+- 2026-12-01 套用：813 個藥中 810 個改變（頁面寫「本地資料未記載」的照抄那句；空字串 24 個）。頁面沒有改。
