@@ -38,8 +38,14 @@ Niveau de preuve: **L4** | Indications prédites: **9**
 
 ## Résumé en Une Phrase
 
-Aminophylline est un dérivé de la théophylline (méthylxanthine), commercialisé en France sous forme de solution pour perfusion ; le texte de l'indication d'origine n'est pas renseigné dans les données compilées pour ce rapport.
+Aminophylline est un dérivé de la théophylline (méthylxanthine), qui figure dans la BDPM sous forme de solution pour perfusion ; le texte de l'indication d'origine n'est pas renseigné dans les données compilées pour ce rapport.
 Le modèle TxGNN prédit qu'il pourrait être efficace pour la **migraine** (*migraine disorder*), mais **aucun essai clinique** n'est enregistré et seules **4 publications** indirectes (une revue, deux rapports de cas, une note clinique historique) soutiennent cette piste.
+
+<!-- review:begin fr-lic-20261201s-aminophylline-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « Aminophylline est un dérivé de la théophylline (méthylxanthine), commercialisé en France sous forme de solution pour perfusion ; » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-aminophylline-1 -->
 
 ---
 
@@ -153,6 +159,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « et la seule AMM française est annulée » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: aminophylline prescribing information, Medical Purchasing Solutions, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=52bbc6cd-4baf-7859-e063-6394a90ac87d) |
+| 2026-12-01 | « commercialisé en France » → figure dans la BDPM | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 
 <!-- review:end log -->
 

@@ -143,7 +143,13 @@ Les mises en garde et contre-indications issues de la notice ANSM ne sont pas di
 **Décision : Hold**
 
 **Justification :**
-- La prédiction pour la dystrophie rétinienne repose uniquement sur le modèle (niveau L5), sans essai clinique, sans publication ni lien mécanistique plausible. Le profil de sécurité de la quétiapine (effets métaboliques, allongement du QT, nombreuses interactions) n'est pas justifié par un bénéfice attendu. Le médicament est commercialisé en France, avec 20 AMM valides.
+- La prédiction pour la dystrophie rétinienne repose uniquement sur le modèle (niveau L5), sans essai clinique, sans publication ni lien mécanistique plausible. Le profil de sécurité de la quétiapine (effets métaboliques, allongement du QT, nombreuses interactions) n'est pas justifié par un bénéfice attendu.
+
+<!-- review:begin fr-lic-20261201s-quetiapine-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « Le médicament est commercialisé en France, avec 20 AMM valides. » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-quetiapine-1 -->
 
 **Pour avancer, les éléments suivants sont nécessaires :**
 - Des données sur le mécanisme d'action (DrugBank) et un lien biologique plausible avec les dystrophies rétiniennes
@@ -169,6 +175,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « Les 20 AMM recensées sont annulées » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « (annulation de toutes les AMM) » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Quetiapine Extended Release (quetiapine) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6953175c-78ec-442c-b91d-97dfb57db933) |
+| 2026-12-01 | phrase « 20 AMM valides » supprimée | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 
 <!-- review:end log -->
 

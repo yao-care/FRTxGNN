@@ -94,7 +94,13 @@ Ces publications mentionnent le métronidazole dans d'autres contextes ; aucune 
 
 ## Informations de Marche en France
 
-Le médicament est commercialisé en France, avec 20 AMM valides ; le texte d'indication approuvée n'est pas renseigné dans les données compilées.
+Le statut à jour des AMM figure dans l'Aperçu rapide et dans le tableau ci-dessous ; le texte d'indication approuvée n'est pas renseigné dans les données compilées.
+
+<!-- review:begin fr-lic-20261201s-metronidazole-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « Le médicament est commercialisé en France, avec 20 AMM valides ; le texte » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-metronidazole-1 -->
 
 <!-- licenses:begin -->
 
@@ -151,7 +157,13 @@ Les mises en garde et contre-indications issues de la notice française n'ont pa
 
 **Justification :**
 - La prédiction repose uniquement sur le modèle (L5) : aucun essai clinique, pas de lien mécanistique plausible (*Pneumocystis* est un champignon sans voie d'activation du métronidazole), et une littérature sans démonstration d'effet. Un traitement de référence efficace existe déjà.
-- Le médicament est commercialisé en France, avec 20 AMM valides, mais les données de sécurité issues de la notice manquent (lacune bloquante).
+- Les données de sécurité issues de la notice manquent (lacune bloquante).
+
+<!-- review:begin fr-lic-20261201s-metronidazole-2 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « Le médicament est commercialisé en France, avec 20 AMM valides, mais les données » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-metronidazole-2 -->
 
 **Pour avancer, les éléments suivants sont nécessaires :**
 - Récupérer et analyser la notice officielle (ANSM) pour les mises en garde et contre-indications
@@ -170,6 +182,8 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « toutes annulées » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: metronidazole prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=49360d6f-c8b3-420e-af75-154cf7b05255) |
+| 2026-12-01 | « commercialisé, 20 AMM valides » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-01 | « commercialisé, 20 AMM valides » retiré | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 
 <!-- review:end log -->
 

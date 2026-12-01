@@ -96,7 +96,13 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
-La dihydralazine est commercialisée en France : l'unique AMM recensée est valide.
+La dihydralazine est présente dans la BDPM (NEPRESSOL) ; le statut à jour des AMM figure dans l'Aperçu rapide et dans le tableau ci-dessus.
+
+<!-- review:begin fr-lic-20261201s-dihydralazine-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « La dihydralazine est commercialisée en France : l'unique AMM recensée est valide. » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-dihydralazine-1 -->
 
 ## Considérations de sécurité
 
@@ -117,6 +123,18 @@ Les études cliniques disponibles sont anciennes, de petite taille et non random
 - Récupérer les mises en garde et contre-indications de la notice de l'ANSM
 - Définir précisément la sous-population cardiaque visée (insuffisance cardiaque, cardiopathie hypertensive) et réaliser des essais contrôlés modernes
 - Établir un plan de surveillance de la fonction hépatique
+
+<!-- review:begin log -->
+
+## Journal de vérification
+
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+
+| Date de vérification | Élément | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | « commercialisée, unique AMM valide » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+
+<!-- review:end log -->
 
 ## Avertissement
 

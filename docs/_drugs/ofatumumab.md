@@ -113,7 +113,13 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
-L'ofatumumab est commercialisé en France sous la forme d'un stylo prérempli injectable. Les données compilées ne permettent pas de confirmer la disponibilité d'une présentation adaptée au traitement des lymphomes, alors que les essais cités reposent sur des perfusions.
+L'ofatumumab figure dans la BDPM sous la forme d'un stylo prérempli injectable (KESIMPTA). Les données compilées ne permettent pas de confirmer la disponibilité d'une présentation adaptée au traitement des lymphomes, alors que les essais cités reposent sur des perfusions.
+
+<!-- review:begin fr-lic-20261201s-ofatumumab-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « L'ofatumumab est commercialisé en France sous la forme d'un stylo prérempli injectable. » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-ofatumumab-1 -->
 
 ---
 
@@ -146,8 +152,14 @@ Les mises en garde et contre-indications de la notice ne sont pas disponibles. V
 
 **Justification :**
 - Plusieurs essais de phase 2 achevés, dont des essais randomisés, étudient directement l'ofatumumab dans le lymphome folliculaire. Il n'existe pas de phase 3 achevée dans les données, d'où un niveau de preuve L2.
-- Le mécanisme anti-CD20 est cohérent avec la maladie. Les données de sécurité de la notice et le mécanisme d'action détaillé manquent, et la présentation commercialisée en France n'est pas confirmée comme adaptée à cet usage.
+- Le mécanisme anti-CD20 est cohérent avec la maladie. Les données de sécurité de la notice et le mécanisme d'action détaillé manquent, et la présentation recensée en France (stylo prérempli) n'est pas confirmée comme adaptée à cet usage.
 - Les autres prédictions du modèle (néoplasme métastatique, spiradénome malin, histiocytose à cellules de Langerhans) reposent sur des preuves nettement plus faibles.
+
+<!-- review:begin fr-lic-20261201s-ofatumumab-2 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « et la présentation commercialisée en France n'est pas confirmée comme adaptée à cet usage. » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-ofatumumab-2 -->
 
 **Pour avancer, les éléments suivants sont nécessaires :**
 - Récupérer la notice ANSM (mises en garde, contre-indications) pour permettre le criblage de sécurité.
@@ -160,11 +172,13 @@ Les mises en garde et contre-indications de la notice ne sont pas disponibles. V
 
 ## Journal de vérification
 
-Ci-dessous le journal de vérification de cette page. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles citées (avec traduction non officielle) ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Kesimpta (ofatumumab) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6a8a3f53-2062-48ff-9dbe-b939df133ca3) |
+| 2026-12-01 | « commercialisé en stylo prérempli » → figure dans la BDPM | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-01 | « présentation commercialisée » → présentation recensée | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 
 <!-- review:end log -->
 

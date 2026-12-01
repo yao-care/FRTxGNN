@@ -144,8 +144,14 @@ Les éléments suivants, issus de l'analyse des preuves, appellent une vigilance
 **Décision : Proceed with Guardrails**
 
 **Justification :**
-- Des méta-analyses d'essais randomisés soutiennent un effet hypotenseur d'un apport accru en potassium, avec un mécanisme physiologique plausible. En revanche, les essais directement centrés sur le potassium sont rares et de petite taille, et la plupart des essais d'hypertension recensés concernent des sels potassiques d'autres médicaments. Les 19 AMM françaises sont toutes valides (19 sur 19) et le médicament est commercialisé.
+- Des méta-analyses d'essais randomisés soutiennent un effet hypotenseur d'un apport accru en potassium, avec un mécanisme physiologique plausible. En revanche, les essais directement centrés sur le potassium sont rares et de petite taille, et la plupart des essais d'hypertension recensés concernent des sels potassiques d'autres médicaments.
 - Les autres indications prédites (hypertension pulmonaire, maladie rénale hypertensive maligne, hypertension rénovasculaire maligne) ne reposent que sur le score du modèle ou sur une littérature indirecte. Elles relèvent d'un statut **Hold**. La prudence est particulièrement de mise en cas d'atteinte rénale sévère, du fait du risque d'hyperkaliémie.
+
+<!-- review:begin fr-lic-20261201s-potassium-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « Les 19 AMM françaises sont toutes valides (19 sur 19) et le médicament est commercialisé. » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-potassium-1 -->
 
 **Pour avancer, les éléments suivants sont nécessaires :**
 - Récupérer les mises en garde et contre-indications dans les notices de l'ANSM (donnée bloquante pour le criblage de sécurité).
@@ -164,6 +170,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « Les 19 AMM recensées sont annulées » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
+| 2026-12-01 | phrase « 19 AMM toutes valides » supprimée | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 
 <!-- review:end log -->
 

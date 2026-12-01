@@ -111,11 +111,11 @@ Les mises en garde et contre-indications issues de la notice de l'ANSM n'ont pas
 **Décision : Hold**
 
 **Justification :**
-- La prédiction pour la myiase est de niveau L5 : aucun essai clinique, aucune publication, aucun mécanisme plausible, et un score vraisemblablement hérité de l'ontologie. De plus, la primaquine, qui dispose d'une AMM active en France (62907143), présente un profil de sécurité exigeant (hémolyse, G6PD).
+- La prédiction pour la myiase est de niveau L5 : aucun essai clinique, aucune publication, aucun mécanisme plausible, et un score vraisemblablement hérité de l'ontologie. De plus, la primaquine (AMM 62907143 ; statut des AMM en France : voir l'Aperçu rapide), présente un profil de sécurité exigeant (hémolyse, G6PD).
 
 <!-- review:begin fr-lic-20261112-primaquine-1 -->
 
-> **Correction de vérification (2026-11-12)**: Texte initial : « la primaquine n'a actuellement plus d'AMM valide en France et présente » D'après la BDPM (données du 2026-11-09), la primaquine dispose d'une AMM active (62907143, phosphate de primaquine). Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt).
+> **Correction de vérification (2026-12-01)**: Texte initial : « la primaquine n'a actuellement plus d'AMM valide en France et présente » D'après la BDPM (données du 2026-11-09), la primaquine dispose d'une AMM active (62907143, phosphate de primaquine). Mis à jour le 2026-12-01 : nombres et statuts d'AMM écrits en dur retirés ; l'état à jour figure dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt).
 
 <!-- review:end fr-lic-20261112-primaquine-1 -->
 
@@ -146,7 +146,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « l'AMM étant abrogée » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
-| 2026-11-12 | La primaquine a une AMM active en France | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
+| 2026-12-01 | La primaquine a une AMM active en France | Corrigé (révisé le 2026-12-01 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: primaquine phosphate prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1bfbf4ae-81b8-4160-a00d-6322aadd4b59) |
 
 <!-- review:end log -->

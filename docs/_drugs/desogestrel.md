@@ -142,7 +142,13 @@ Veuillez consulter la notice pour les mises en garde et contre-indications offic
 **Décision : Hold**
 
 **Justification :**
-- Le niveau de preuve est L3 : l'unique essai de phase 3 n'est pas démontré comme concernant le désogestrel, et la littérature se limite à des revues et à des études observationnelles ou indirectes. Le désogestrel est surtout un agent substitutif et régulateur du cycle, et l'aménorrhée est souvent un effet secondaire des pilules microprogestatives. De plus, 17 AMM françaises sont valides et le médicament est commercialisé.
+- Le niveau de preuve est L3 : l'unique essai de phase 3 n'est pas démontré comme concernant le désogestrel, et la littérature se limite à des revues et à des études observationnelles ou indirectes. Le désogestrel est surtout un agent substitutif et régulateur du cycle, et l'aménorrhée est souvent un effet secondaire des pilules microprogestatives.
+
+<!-- review:begin fr-lic-20261201s-desogestrel-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « De plus, 17 AMM françaises sont valides et le médicament est commercialisé. » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-desogestrel-1 -->
 
 **Pour avancer, les éléments suivants sont nécessaires :**
 - Les mises en garde et contre-indications officielles issues des notices de l'ANSM (données bloquantes pour le criblage de sécurité)
@@ -167,6 +173,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-15 | « Une clarification de la situation réglementaire (A » → « Une clarification de la situation réglementaire (l » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_bdpm.txt); [Base de données publique des médicaments (BDPM) – CIS_COMPO_bdpm](https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_COMPO_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé (révisé le 2026-11-20 ; version antérieure conservée dans le journal) | [ChEMBL CHEMBL1533 (desogestrel): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1533) |
+| 2026-12-01 | phrase « 17 AMM valides » supprimée | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 
 <!-- review:end log -->
 

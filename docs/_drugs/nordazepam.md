@@ -72,7 +72,13 @@ Aucune littérature associée disponible actuellement.
 
 ## Informations de Marché en France
 
-Le nordazépam dispose de 2 autorisations de mise sur le marché (AMM) dans les données locales, toutes deux annulées. Aucune n'est valide actuellement.
+Les autorisations de mise sur le marché (AMM) du nordazépam recensées dans les données locales et leur statut à jour figurent dans l'Aperçu rapide et dans le tableau ci-dessous.
+
+<!-- review:begin fr-lic-20261201s-nordazepam-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « Le nordazépam dispose de 2 autorisations de mise sur le marché (AMM) dans les données locales, toutes deux annulées. Aucune n'est valide actuellement. » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-nordazepam-1 -->
 
 <!-- licenses:begin -->
 
@@ -94,12 +100,31 @@ Veuillez consulter la notice pour les informations de sécurité. Aucune mise en
 **Décision : Hold**
 
 **Justification :**
-La prédiction repose uniquement sur le modèle (niveau L5), sans essai clinique ni publication portant sur le nordazépam dans l'insomnie. De plus, toutes les autorisations françaises sont annulées, donc aucune formulation n'est actuellement commercialisée.
+La prédiction repose uniquement sur le modèle (niveau L5), sans essai clinique ni publication portant sur le nordazépam dans l'insomnie. De plus, le statut des AMM en France figure dans l'Aperçu rapide.
+
+<!-- review:begin fr-lic-20261201s-nordazepam-2 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « De plus, toutes les autorisations françaises sont annulées, donc aucune formulation n'est actuellement commercialisée. » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-nordazepam-2 -->
 
 **Pour avancer, les éléments suivants sont nécessaires :**
 - Récupérer le texte de la notice (mises en garde, contre-indications) auprès de l'ANSM pour un examen de sécurité, ce point étant bloquant
 - Obtenir les données détaillées sur le mécanisme d'action
 - Identifier ou conduire des études cliniques portant directement sur le nordazépam dans l'insomnie
+
+<!-- review:begin log -->
+
+## Journal de vérification
+
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+
+| Date de vérification | Élément | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | « 2 AMM toutes deux annulées » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-01 | « toutes annulées, aucune formulation commercialisée » → renvoi à l'Aperçu rapide | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+
+<!-- review:end log -->
 
 ## Avertissement
 

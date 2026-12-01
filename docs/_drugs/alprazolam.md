@@ -11,6 +11,12 @@ monitor_inn: "ALPRAZOLAM"
 predicted_indications: ["insomnia (disease)", "benign paroxysmal torticollis of infancy"]
 ---
 
+<!-- review:begin fr-lic-20261201s-alprazolam-2 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « , et le médicament est commercialisé en France avec 20 AMM valides. » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-alprazolam-2 -->
+
 # Alprazolam
 {: .fs-9 }
 
@@ -122,7 +128,13 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 <!-- licenses:end -->
 
-Au total, 20 AMM valides sont recensées.
+Le statut à jour des AMM recensées figure dans l'Aperçu rapide et dans le tableau ci-dessus.
+
+<!-- review:begin fr-lic-20261201s-alprazolam-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « Au total, 20 AMM valides sont recensées. » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-alprazolam-1 -->
 
 ---
 
@@ -144,7 +156,7 @@ Les mises en garde et contre-indications de la notice ne sont pas disponibles ; 
 **Décision : Hold**
 
 **Justification :**
-- La prédiction repose uniquement sur le modèle et sur la pharmacologie de classe : aucun essai clinique n'est enregistré et la littérature est indirecte. Les risques connus des benzodiazépines pèsent contre cette indication, et le médicament est commercialisé en France avec 20 AMM valides.
+- La prédiction repose uniquement sur le modèle et sur la pharmacologie de classe : aucun essai clinique n'est enregistré et la littérature est indirecte. Les risques connus des benzodiazépines pèsent contre cette indication.
 
 **Pour avancer, les éléments suivants sont nécessaires :**
 - Les données sur le mécanisme d'action (DrugBank).
@@ -171,6 +183,8 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-15 | « de la situation réglementaire des produits (AMM an » → « de la situation réglementaire des produits (la plu » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_bdpm.txt); [Base de données publique des médicaments (BDPM) – CIS_COMPO_bdpm](https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_COMPO_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Alprazolam Xr (alprazolam) prescribing information, Mylan Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1338d1c9-7c75-42ed-95f3-9eb1b6fc51d3) |
+| 2026-12-01 | « 20 AMM valides » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-01 | « commercialisé, 20 AMM valides » retiré | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 
 <!-- review:end log -->
 

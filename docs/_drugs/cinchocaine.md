@@ -84,7 +84,13 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
-Les deux AMM sont valides (fabricant : KARO PHARMA, Suède) ; le médicament est commercialisé.
+Les AMM du tableau ci-dessus sont détenues par KARO PHARMA (Suède) ; leur statut à jour figure dans l'Aperçu rapide et dans ce tableau.
+
+<!-- review:begin fr-lic-20261201s-cinchocaine-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « Les deux AMM sont valides (fabricant : KARO PHARMA, Suède) ; le médicament est commercialisé. » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-cinchocaine-1 -->
 
 ## Considérations de Sécurité
 
@@ -104,7 +110,13 @@ Aucune interaction médicamenteuse n'a été retrouvée dans les données compil
 **Décision : Hold**
 
 **Justification :**
-- La prédiction repose uniquement sur le modèle (niveau L5) : aucun essai clinique ni publication, mécanisme d'action non documenté, alors que le médicament est commercialisé en France (2 AMM valides sur 2). Les préoccupations de sécurité en cas d'usage inhalé ou systémique, ainsi que les données de sécurité manquantes (blocage au stade de dépistage), empêchent d'aller plus loin.
+- La prédiction repose uniquement sur le modèle (niveau L5) : aucun essai clinique ni publication, mécanisme d'action non documenté. Les préoccupations de sécurité en cas d'usage inhalé ou systémique, ainsi que les données de sécurité manquantes (blocage au stade de dépistage), empêchent d'aller plus loin.
+
+<!-- review:begin fr-lic-20261201s-cinchocaine-2 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « La prédiction repose uniquement sur le modèle (niveau L5) : aucun essai clinique ni publication, mécanisme d'action non documenté, alors que le médicament est commercialisé en France (2 AMM valides sur 2). » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-cinchocaine-2 -->
 
 **Pour avancer, les éléments suivants sont nécessaires :**
 - Récupération et analyse de la notice de l'ANSM (mises en garde et contre-indications)
@@ -128,6 +140,8 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « (AMM annulées) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
+| 2026-12-01 | « les deux AMM valides » → titulaire conservé, renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-01 | « alors que commercialisé, 2 AMM valides sur 2 » retiré | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 
 <!-- review:end log -->
 

@@ -145,8 +145,14 @@ Les mises en garde et contre-indications issues de la notice ne sont pas disponi
 - Les mises en garde et contre-indications de la notice (blocage pour le criblage de sécurité), à obtenir sur le site de l'ANSM.
 - Les données sur le mécanisme d'action, à obtenir via DrugBank.
 - Une revue de la littérature et des données précliniques sur l'entacapone dans les phénotypes dystonie-parkinsonisme de la PLAN.
-- Une clarification du statut réglementaire en France, le médicament étant commercialisé avec 20 AMM valides.
+- Une clarification du statut réglementaire en France.
 - À titre de comparaison, une priorisation éventuelle de la démence à corps de Lewy (niveau L4, soutien préclinique indirect) comme question de recherche.
+
+<!-- review:begin fr-lic-20261201s-entacapone-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « Une clarification du statut réglementaire en France, le médicament étant commercialisé avec 20 AMM valides. » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-entacapone-1 -->
 
 <!-- review:begin log -->
 
@@ -158,6 +164,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « et les AMM françaises sont toutes annulées » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: entacapone prescribing information, Rising Pharma Holdings, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ee02a04a-4b42-4cfa-8d9d-b1459c0ee9fd) |
+| 2026-12-01 | prémisse « 20 AMM valides » retirée | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 
 <!-- review:end log -->
 

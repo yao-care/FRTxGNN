@@ -126,7 +126,13 @@ Les mises en garde et contre-indications issues des notices ANSM ne sont pas dis
 **Décision : Hold**
 
 **Justification :**
-- Le niveau de preuve est L4 : un seul essai de petite taille, sans résultats, et des données surtout in vitro ou indirectes. De plus, le médicament est commercialisé en France avec 20 AMM valides, mais les données de sécurité de la notice sont absentes, ce qui empêche l'étape de dépistage de sécurité.
+- Le niveau de preuve est L4 : un seul essai de petite taille, sans résultats, et des données surtout in vitro ou indirectes. De plus, les données de sécurité de la notice sont absentes, ce qui empêche l'étape de dépistage de sécurité.
+
+<!-- review:begin fr-lic-20261201s-ketoconazole-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « De plus, le médicament est commercialisé en France avec 20 AMM valides, mais les données » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-ketoconazole-1 -->
 
 **Pour avancer, les éléments suivants sont nécessaires :**
 - Résultats de l'essai NCT07237763 (efficacité et tolérance de la crème 2 % versus adapalène)
@@ -150,6 +156,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-15 | « commercialisée en France, compte tenu des AMM annu » → « commercialisée en France » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_bdpm.txt); [Base de données publique des médicaments (BDPM) – CIS_COMPO_bdpm](https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_COMPO_bdpm.txt) |
+| 2026-12-01 | « commercialisé, 20 AMM valides » retiré | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 
 <!-- review:end log -->
 

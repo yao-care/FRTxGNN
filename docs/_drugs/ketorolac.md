@@ -60,7 +60,13 @@ Selon la rubrique « Clinical Pharmacology » des informations de prescription a
 
 Dans l'indication d'origine (conjonctivites allergiques), cette inhibition limite l'inflammation de la surface oculaire. Dans la migraine et les céphalées de tension, les prostaglandines participent à la sensibilisation périphérique et centrale, à l'inflammation neurogène et à la transmission de la douleur. Le même mécanisme anti-prostaglandine peut donc expliquer un effet analgésique dans les céphalées aiguës.
 
-Il faut noter que les données cliniques portent sur les formes systémiques (intraveineuse, intramusculaire, nasale), et non sur le collyre commercialisé à l'origine. La voie d'administration est donc un point d'attention majeur.
+Il faut noter que les données cliniques portent sur les formes systémiques (intraveineuse, intramusculaire, nasale), et non sur le collyre recensé dans la BDPM (ACULAR). La voie d'administration est donc un point d'attention majeur.
+
+<!-- review:begin fr-lic-20261201s-ketorolac-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « et non sur le collyre commercialisé à l'origine. » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-ketorolac-1 -->
 
 ## Preuves d'Essais Cliniques
 
@@ -147,6 +153,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « alors que la seule AMM française recensée est un collyre annulé » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Toronova Ii Suik (ketorolac tromethamine) prescribing information, Advanced Rx of Tennessee, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=49dd153c-10e8-505b-e063-6394a90a595f) |
+| 2026-12-01 | « collyre commercialisé » → collyre recensé dans la BDPM | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 
 <!-- review:end log -->
 

@@ -82,7 +82,6 @@ Aucun essai clinique associé enregistré actuellement.
 
 ## Informations de Marché en France
 
-
 ## Considérations de Sécurité
 
 Aucune donnée de sécurité exploitable n'est disponible : les mises en garde et contre-indications de la notice ANSM n'ont pas pu être récupérées, et aucune interaction médicamenteuse n'a été retrouvée. Veuillez consulter la notice pour les informations de sécurité.
@@ -101,7 +100,26 @@ Aucune donnée de sécurité exploitable n'est disponible : les mises en garde e
 - Obtenir les données détaillées sur le mécanisme d'action (DrugBank)
 - Vérifier le design et le texte intégral des études (notamment PMID 1525104 et 1751434) pour confirmer le niveau de preuve
 - Clarifier si une indication d'aménorrhée pathologique a un fondement biologique réel, ou écarter cette prédiction comme artefact
-- Pour l'hypertension pulmonaire : travaux précliniques substantiels préalables, compte tenu de la forme pessaire vaginale, de l'absence de commercialisation et des traitements prostanoïdes déjà disponibles
+- Pour l'hypertension pulmonaire : travaux précliniques substantiels préalables, compte tenu de la forme pessaire vaginale, et des traitements prostanoïdes déjà disponibles
+
+<!-- review:begin fr-lic-20261201s-gemeprost-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « , de l'absence de commercialisation et des traitements prostanoïdes déjà disponibles » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-gemeprost-1 -->
+
+<!-- review:begin log -->
+
+## Journal de vérification
+
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+
+| Date de vérification | Élément | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | prémisse « absence de commercialisation » retirée | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+
+<!-- review:end log -->
+
 ## Avertissement
 
 Ce contenu est uniquement destiné à la recherche et ne constitue pas un avis médical.

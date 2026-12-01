@@ -116,9 +116,15 @@ La prédiction pour la mastocytose systémique indolente repose uniquement sur l
 - Données de sécurité issues de la notice (mises en garde et contre-indications), actuellement manquantes
 - Données sur le mécanisme d'action (à compléter via DrugBank)
 - Revue de la littérature ciblée sur la mastocytose systémique et les antagonistes H2
-- Vérification du statut réglementaire et de la disponibilité d'une formulation commercialisée en France
+- Vérification du statut réglementaire et de la disponibilité d'une formulation en France
 - Comparaison avec les alternatives actuelles (autres anti-H2, IPP, anti-H1, stabilisateurs mastocytaires)
 - Pour l'acné (hypothèse secondaire) : évaluation préclinique ou exploratoire de l'effet antiandrogénique
+
+<!-- review:begin fr-lic-20261201s-cimetidine-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « Vérification du statut réglementaire et de la disponibilité d'une formulation commercialisée en France » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-cimetidine-1 -->
 
 <!-- review:begin log -->
 
@@ -130,6 +136,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « De plus, la cimétidine n'a plus qu'une AMM annulée en France » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: cimetidine prescribing information, Mylan Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=06c0a509-026f-44e0-9975-a94a8de51d43) |
+| 2026-12-01 | « formulation commercialisée » → formulation | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 
 <!-- review:end log -->
 

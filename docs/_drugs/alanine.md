@@ -148,7 +148,13 @@ Veuillez consulter la notice pour les mises en garde et contre-indications offic
 **Decision : Hold**
 
 **Justification :**
-- La seule base est un score TxGNN élevé (niveau L5) : aucun essai clinique, aucune littérature directe et aucun lien mécanistique démontré. Le score de 0.9937 pour la gastroparésie provient du modèle TxGNN (deep learning) et peut refléter des similarités apprises par le modèle entre maladies voisines, non une preuve biologique. 19 AMM françaises sont valides (médicament commercialisé), mais les données de sécurité officielles manquent.
+- La seule base est un score TxGNN élevé (niveau L5) : aucun essai clinique, aucune littérature directe et aucun lien mécanistique démontré. Le score de 0.9937 pour la gastroparésie provient du modèle TxGNN (deep learning) et peut refléter des similarités apprises par le modèle entre maladies voisines, non une preuve biologique. Les données de sécurité officielles manquent.
+
+<!-- review:begin fr-lic-20261201s-alanine-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « 19 AMM françaises sont valides (médicament commercialisé), mais les données de sécurité officielles manquent. » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-alanine-1 -->
 
 **Pour avancer, les elements suivants sont necessaires :**
 - Récupérer les mises en garde et contre-indications officielles (notices ANSM), étape bloquante pour l'examen de sécurité
@@ -168,6 +174,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « (aujourd'hui tous annulés) » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « Les 20 AMM sont annulées » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
+| 2026-12-01 | « 19 AMM valides, commercialisé » retiré | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 
 <!-- review:end log -->
 

@@ -11,6 +11,12 @@ predicted_indications: ["liposarcoma", "ovarian myxoid liposarcoma", "dermatofib
 description: "Everolimus : nouvelle indication prédite, Liposarcome (liposarcoma) (niveau de preuve L2). En France, AMM dans la BDPM : au moins 20"
 ---
 
+<!-- review:begin fr-lic-20261201s-everolimus-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « , et le médicament est commercialisé en France, avec 20 AMM valides. » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-everolimus-1 -->
+
 # Everolimus
 {: .fs-9 }
 
@@ -136,7 +142,7 @@ Les mises en garde et contre-indications officielles de la notice ne sont pas di
 
 **Justification :**
 - Le seul soutien clinique est un essai de phase II à bras unique associant l'évérolimus au ribociclib, sans résultats d'efficacité confirmés, et la contribution de l'évérolimus ne peut être isolée.
-- Les données de sécurité officielles sont manquantes (bloquant pour le criblage de sécurité), et le médicament est commercialisé en France, avec 20 AMM valides.
+- Les données de sécurité officielles sont manquantes (bloquant pour le criblage de sécurité).
 
 **Pour avancer, les éléments suivants sont nécessaires :**
 - Résultats publiés d'efficacité de l'essai NCT03114527 (taux de réponse, survie sans progression), idéalement avec une comparaison permettant d'isoler l'effet de l'évérolimus
@@ -162,6 +168,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « Clarification de la disponibilité commerciale en France, compte tenu de l'annulation de toutes les AMM » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Zortress (everolimus) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e082a024-7850-400b-a5c2-2a140612562a) |
+| 2026-12-01 | « commercialisé, 20 AMM valides » retiré | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 
 <!-- review:end log -->
 

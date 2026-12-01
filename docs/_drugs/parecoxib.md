@@ -38,8 +38,14 @@ Niveau de preuve: **L3** | Indications prédites: **3**
 
 ## Résumé en Une Phrase
 
-Le parécoxib est un inhibiteur sélectif de la COX-2 (prodrogue du valdécoxib), commercialisé sous forme injectable (DYNASTAT 40 mg). Son indication d'origine n'est pas renseignée dans les données compilées pour ce rapport.
+Le parécoxib est un inhibiteur sélectif de la COX-2 (prodrogue du valdécoxib), qui figure dans la BDPM sous forme injectable (DYNASTAT 40 mg). Son indication d'origine n'est pas renseignée dans les données compilées pour ce rapport.
 Le modèle TxGNN prédit qu'il pourrait être efficace pour la **migraine** (*migraine disorder*), avec **0 essai clinique** et **1 publication clinique** (une étude pilote comparative avec des triptans) soutenant actuellement cette direction.
+
+<!-- review:begin fr-lic-20261201s-parecoxib-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « commercialisé sous forme injectable (DYNASTAT 40 mg). » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-parecoxib-1 -->
 
 ---
 
@@ -151,6 +157,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « et l'AMM annulée avec une forme uniquement injectable limite la faisabilité pratique » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « et la raison de l'annulation de l'AMM » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé (révisé le 2026-11-20 ; version antérieure conservée dans le journal) | [ChEMBL CHEMBL1206690 (parecoxib): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1206690) |
+| 2026-12-01 | « commercialisé (DYNASTAT) » → figure dans la BDPM | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 
 <!-- review:end log -->
 

@@ -92,7 +92,13 @@ Il faut toutefois rester prudent : la flécaïnide n'a pas démontré qu'elle pr
 
 ## Informations de Marché en France
 
-20 AMM valides sont recensées ; aucun texte d'indication approuvée n'est disponible.
+Le statut à jour des AMM figure dans l'Aperçu rapide et dans le tableau ci-dessous ; aucun texte d'indication approuvée n'est disponible.
+
+<!-- review:begin fr-lic-20261201s-flecainide-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « 20 AMM valides sont recensées ; aucun texte d'indication approuvée n'est disponible. » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-flecainide-1 -->
 
 <!-- licenses:begin -->
 
@@ -150,18 +156,26 @@ Les mises en garde et contre-indications officielles de la notice n'ont pas pu �
 - Les résultats de l'essai NCT05213104 (fin prévue en septembre 2026) et, idéalement, un essai avec un critère principal d'AVC ou d'événement cérébrovasculaire.
 - Les mises en garde et contre-indications officielles de la notice (ANSM).
 - Les données sur le mécanisme d'action (DrugBank).
-- La clarification du statut réglementaire en France (médicament commercialisé, 20 AMM valides).
+- La clarification du statut réglementaire en France.
 - Un plan de surveillance de la sécurité cardiaque et un dépistage des cardiopathies structurelles avant toute utilisation.
+
+<!-- review:begin fr-lic-20261201s-flecainide-2 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « La clarification du statut réglementaire en France (médicament commercialisé, 20 AMM valides). » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-flecainide-2 -->
 
 <!-- review:begin log -->
 
 ## Journal de vérification
 
-Ci-dessous le journal de vérification de cette page. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles citées (avec traduction non officielle) ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: flecainide acetate prescribing information, Amneal Pharmaceuticals of New York LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ee9595d5-08a1-4529-9215-ddc3c7f929c4) |
+| 2026-12-01 | « 20 AMM valides » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-01 | prémisse « 20 AMM valides » retirée | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 
 <!-- review:end log -->
 

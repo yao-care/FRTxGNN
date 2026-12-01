@@ -95,13 +95,19 @@ Aucune littérature associée disponible actuellement.
 
 ## Informations de Marché en France
 
-Les 8 autorisations, toutes détenues par Swedish Orphan Biovitrum International (Suède), sont **valides**. Le texte des indications approuvées n'est pas renseigné.
+Les autorisations du tableau ci-dessous sont détenues par Swedish Orphan Biovitrum International (Suède) ; leur statut à jour figure dans l'Aperçu rapide et dans ce tableau. Le texte des indications approuvées n'est pas renseigné.
 
 <!-- review:begin fr-lic-20261106-efmoroctocog_alfa-1 -->
 
 > **Correction de vérification (2026-11-06)**: Texte initial : « *Trois autres AMM (500, 3000 et 4000 UI) sont également annulées.* » Supprimé : l'affirmation selon laquelle les AMM seraient abrogées, annulées ou non valides ne correspondait pas aux données d'AMM (Base de données publique des médicaments (BDPM), au 2026-11-06). Les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt).
 
 <!-- review:end fr-lic-20261106-efmoroctocog_alfa-1 -->
+
+<!-- review:begin fr-lic-20261201s-efmoroctocog_alfa-2 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « Les 8 autorisations, toutes détenues par Swedish Orphan Biovitrum International (Suède), sont **valides**. » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-efmoroctocog_alfa-2 -->
 
 <!-- licenses:begin -->
 
@@ -136,7 +142,12 @@ Aucune interaction médicamenteuse n'a été retrouvée dans les données compil
 
 **Justification :**
 - La prédiction pour la pseudo-maladie de von Willebrand repose uniquement sur le modèle (niveau L5), sans essai ni publication, et le mécanisme du facteur VIII ne répond pas au défaut plaquettaire en cause.
-- Les 8 AMM françaises sont valides et le médicament est commercialisé.
+
+<!-- review:begin fr-lic-20261201s-efmoroctocog_alfa-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « Les 8 AMM françaises sont valides et le médicament est commercialisé. » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-efmoroctocog_alfa-1 -->
 
 **Pour avancer, les éléments suivants sont nécessaires :**
 - Les mises en garde et contre-indications de la notice ANSM (lacune bloquante pour le dépistage de sécurité)
@@ -158,9 +169,11 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
-| 2026-11-06 | Supprimé : « *Trois autres AMM (500, 3000 et 4000 UI) sont également annulées.* » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
+| 2026-11-06 | Supprimé : « *Trois autres AMM (500, 3000 et 4000 UI) sont également annulées.* » | Corrigé (révisé le 2026-12-01 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « (raisons de l'annulation des AMM, disponibilité éventuelle du produit) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé (révisé le 2026-11-20 ; version antérieure conservée dans le journal) | [ChEMBL CHEMBL4297945 (efmoroctocog alfa): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4297945) |
+| 2026-12-01 | puce « 8 AMM valides, commercialisé » supprimée | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-01 | « 8 autorisations valides » → titulaire conservé, renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 
 <!-- review:end log -->
 

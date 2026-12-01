@@ -104,7 +104,13 @@ Parmi les 20 publications recensées, aucune n'est un essai contrôlé randomis�
 
 ## Informations de Marché en France
 
-Aucune AMM n'est enregistrée en France pour la phentolamine (0 autorisation).
+La situation des AMM de la phentolamine en France dans les données compilées (BDPM) figure dans l'Aperçu rapide.
+
+<!-- review:begin fr-lic-20261201s-phentolamine-2 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « Aucune AMM n'est enregistrée en France pour la phentolamine (0 autorisation). » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-phentolamine-2 -->
 
 ---
 
@@ -132,17 +138,25 @@ Les informations issues de la notice ANSM (mises en garde et contre-indications)
 - Obtenir les données sur le mécanisme d'action via DrugBank
 - Définir une indication vasculaire plus étroite et réellement nouvelle (par exemple en s'appuyant sur l'essai NCT06286059 sur l'insuffisance rénale aiguë induite par produit de contraste)
 - Suivre les résultats de l'essai NCT06286059 (statut actuellement inconnu) et rechercher des études contrôlées
-- Évaluer la compatibilité des voies d'administration et la similarité avec les indications d'origine (actuellement non évaluées), ainsi que le statut réglementaire en France (médicament non commercialisé)
+- Évaluer la compatibilité des voies d'administration et la similarité avec les indications d'origine (actuellement non évaluées), ainsi que le statut réglementaire en France
+
+<!-- review:begin fr-lic-20261201s-phentolamine-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « , ainsi que le statut réglementaire en France (médicament non commercialisé) » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-phentolamine-1 -->
 
 <!-- review:begin log -->
 
 ## Journal de vérification
 
-Ci-dessous le journal de vérification de cette page. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles citées (avec traduction non officielle) ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: phentolamine mesylate prescribing information, Precision Dose Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e146c7ee-d2fa-433c-8768-0945e4ff0990) |
+| 2026-12-01 | prémisse « non commercialisé » retirée | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-01 | « aucune AMM (0 autorisation) » → renvoi à l'Aperçu rapide | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 
 <!-- review:end log -->
 

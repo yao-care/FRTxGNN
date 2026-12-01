@@ -118,7 +118,13 @@ Le risque hémorragique inhérent à un anticoagulant, ainsi que ces contre-indi
 **Décision : Hold**
 
 **Justification :**
-- Le score TxGNN est très élevé et une plausibilité biologique existe, mais la prédiction repose uniquement sur le modèle (niveau L5), sans essai clinique ni publication. De plus, le médicament est commercialisé en France (20 AMM valides) mais les données de sécurité de la notice sont absentes, ce qui empêche l'étape de criblage de sécurité.
+- Le score TxGNN est très élevé et une plausibilité biologique existe, mais la prédiction repose uniquement sur le modèle (niveau L5), sans essai clinique ni publication. De plus, les données de sécurité de la notice sont absentes, ce qui empêche l'étape de criblage de sécurité.
+
+<!-- review:begin fr-lic-20261201s-enoxaparin-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « De plus, le médicament est commercialisé en France (20 AMM valides) mais les données » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-enoxaparin-1 -->
 
 **Pour avancer, les éléments suivants sont nécessaires :**
 - Récupérer et analyser la notice de l'ANSM (mises en garde et contre-indications), point bloquant.
@@ -143,6 +149,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « Vérifier la situation réglementaire : l'annulation des 20 AMM et l'éventuelle disponibilité de l'énoxaparine sous d'autres autorisations » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Lovenox (enoxaparin sodium) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5017a927-2a24-4f27-89f9-27c805bf7d59) |
+| 2026-12-01 | « commercialisé, 20 AMM valides » retiré | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 
 <!-- review:end log -->
 

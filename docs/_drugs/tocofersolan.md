@@ -38,9 +38,15 @@ Niveau de preuve: **L5** | Indications prédites: **2**
 
 ## Résumé en Une Phrase
 
-Tocofersolan est un dérivé hydrosoluble de la vitamine E (TPGS), commercialisé en France sous la forme d'une solution buvable (VEDROP), dont l'indication d'origine n'est pas renseignée dans les données compilées pour ce rapport.
+Tocofersolan est un dérivé hydrosoluble de la vitamine E (TPGS), qui figure dans la BDPM sous la forme d'une solution buvable (VEDROP) ; son indication d'origine n'est pas renseignée dans les données compilées pour ce rapport.
 Le modèle TxGNN prédit qu'il pourrait être efficace pour l'**Aménorrhée** (une seconde prédiction concerne l'**acné**).
 Aucun essai clinique ni aucune publication ne soutient actuellement cette direction : il s'agit d'une **prédiction purement computationnelle**.
+
+<!-- review:begin fr-lic-20261201s-tocofersolan-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « commercialisé en France sous la forme d'une solution buvable (VEDROP), dont l'indication d'origine n'est pas renseignée » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-tocofersolan-1 -->
 
 ## Aperçu Rapide
 
@@ -123,6 +129,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « L'AMM unique est annulée, l'indication d'origine et le mécanisme d'action sont inconnus, et les informations de sécurité de la notice sont m » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « et les raisons de l'annulation de l'AMM » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé (révisé le 2026-11-20 ; version antérieure conservée dans le journal) | [ChEMBL CHEMBL2108106 (tocofersolan): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2108106) |
+| 2026-12-01 | « commercialisé (VEDROP) » → figure dans la BDPM | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 
 <!-- review:end log -->
 

@@ -111,13 +111,32 @@ Veuillez consulter la notice pour les mises en garde et contre-indications offic
 
 **Justification :**
 - La prédiction repose uniquement sur le modèle (L5), sans essai ni publication. Le mécanisme vasoconstricteur n'a pas de lien plausible avec les troubles du développement du follicule pileux, et il est même opposé à celui des traitements établis de l'alopécie.
-- Les 3 AMM françaises sur 3 sont valides, et les données de sécurité officielles sont absentes.
+- Les données de sécurité officielles sont absentes.
+
+<!-- review:begin fr-lic-20261201s-naphazoline-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « Les 3 AMM françaises sur 3 sont valides, et les données de sécurité officielles sont absentes. » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-naphazoline-1 -->
 
 **Pour avancer, les éléments suivants sont nécessaires :**
 - Les mises en garde et contre-indications officielles issues des notices de l'ANSM (point bloquant)
 - Les données détaillées sur le mécanisme d'action
 - Des études précliniques sur la croissance du follicule pileux, pour justifier tout travail ultérieur
 - Une évaluation de la compatibilité des voies d'administration (topique cutanée contre formes ophtalmique et nasale existantes)
+
+<!-- review:begin log -->
+
+## Journal de vérification
+
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+
+| Date de vérification | Élément | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | « 3 AMM sur 3 valides » retiré | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+
+<!-- review:end log -->
+
 ## Avertissement
 
 Ce contenu est uniquement destiné à la recherche et ne constitue pas un avis médical.

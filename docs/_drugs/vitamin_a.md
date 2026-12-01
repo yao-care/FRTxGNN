@@ -79,7 +79,13 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
-Ce médicament est commercialisé en France : 1 AMM valide sur 1.
+Le statut à jour des AMM figure dans l'Aperçu rapide et dans le tableau ci-dessus.
+
+<!-- review:begin fr-lic-20261201s-vitamin_a-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « Ce médicament est commercialisé en France : 1 AMM valide sur 1. » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-vitamin_a-1 -->
 
 ## Considérations de Sécurité
 
@@ -99,7 +105,12 @@ Veuillez consulter la notice pour les mises en garde officielles.
 
 **Justification :**
 - La prédiction repose uniquement sur le modèle (L5), sans essai ni publication, et le mécanisme biologique invoqué est incompatible avec la physiopathologie du déficit en prothrombine.
-- Le médicament ne dispose plus d'AMM valide en France.
+
+<!-- review:begin fr-lic-20261201s-vitamin_a-2 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « Le médicament ne dispose plus d'AMM valide en France. » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-vitamin_a-2 -->
 
 **Pour avancer, les éléments suivants sont nécessaires :**
 - Une justification mécanistique plausible, avec des données sur le mécanisme d'action de la vitamine A.
@@ -123,6 +134,8 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « puisque l'AMM est annulée » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
+| 2026-12-01 | « commercialisé, 1 AMM valide sur 1 » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-01 | puce « plus d'AMM valide » supprimée | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 
 <!-- review:end log -->
 

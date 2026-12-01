@@ -38,8 +38,14 @@ Niveau de preuve: **L5** | Indications prédites: **1**
 
 ## Résumé en Une Phrase
 
-La norelgestromine est le principal métabolite actif du norgestimate, un progestatif commercialisé en France sous forme de dispositif transdermique (EVRA), associé à l'éthinylestradiol. Le texte de son indication d'origine n'est pas renseigné dans les données compilées pour ce rapport.
+La norelgestromine est le principal métabolite actif du norgestimate ; elle figure dans la BDPM sous forme de dispositif transdermique (EVRA), associée à l'éthinylestradiol. Le texte de son indication d'origine n'est pas renseigné dans les données compilées pour ce rapport.
 Le modèle TxGNN prédit qu'elle pourrait être efficace pour l'**aménorrhée**, mais **aucun essai clinique** ni **aucune publication** ne soutient actuellement cette direction.
+
+<!-- review:begin fr-lic-20261201s-norelgestromin-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « La norelgestromine est le principal métabolite actif du norgestimate, un progestatif commercialisé en France sous forme de dispositif transdermique (EVRA), associé à l'éthinylestradiol. » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-norelgestromin-1 -->
 
 ---
 
@@ -63,7 +69,13 @@ Selon la rubrique « Mechanism of Action » des informations de prescription app
 
 Les progestatifs sont utilisés pour provoquer un saignement de privation dans l'aménorrhée secondaire. L'effet progestatif sur l'endomètre constitue donc un lien mécanistique plausible avec cette indication.
 
-Cette plausibilité reste théorique. Le score de 0,9951 est une prédiction purement computationnelle. De plus, la forme commercialisée est un patch transdermique associant l'éthinylestradiol, à visée contraceptive, qui modifie lui-même le profil des saignements menstruels. Un usage réel dans l'aménorrhée serait donc difficile à interpréter.
+Cette plausibilité reste théorique. Le score de 0,9951 est une prédiction purement computationnelle. De plus, la forme recensée dans la BDPM est un patch transdermique associant l'éthinylestradiol, à visée contraceptive, qui modifie lui-même le profil des saignements menstruels. Un usage réel dans l'aménorrhée serait donc difficile à interpréter.
+
+<!-- review:begin fr-lic-20261201s-norelgestromin-2 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « De plus, la forme commercialisée est un patch transdermique associant l'éthinylestradiol, » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-norelgestromin-2 -->
 
 ---
 
@@ -138,6 +150,8 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « 'AMM française est annulée, et l » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: norelgestromin and ethinyl estradiol prescribing information, Zydus Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10fa1458-c8ed-4197-922a-1ba7271d2b02) |
+| 2026-12-01 | « commercialisé sous forme de dispositif (EVRA) » → figure dans la BDPM | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-01 | « forme commercialisée » → forme recensée dans la BDPM | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 
 <!-- review:end log -->
 

@@ -38,9 +38,15 @@ Niveau de preuve: **L5** | Indications prédites: **10**
 
 ## Résumé en Une Phrase
 
-Le grazoprevir est un inhibiteur de la protéase NS3/4A du virus de l'hépatite C, commercialisé en association fixe avec l'élbasvir (Zepatier).
+Le grazoprevir est un inhibiteur de la protéase NS3/4A du virus de l'hépatite C, qui figure dans la BDPM en association fixe avec l'élbasvir (Zepatier).
 Le modèle TxGNN prédit qu'il pourrait être utile pour l'**infection par le VIH (HIV infectious disease)**, mais les données compilées concernent le traitement de l'hépatite C chez des patients co-infectés VIH/VHC, et non le traitement du VIH lui-même.
 Le niveau de preuve pour cette prédiction est **L5** (prédiction du modèle uniquement).
+
+<!-- review:begin fr-lic-20261201s-grazoprevir-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « commercialisé en association fixe avec l'élbasvir (Zepatier). » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-grazoprevir-1 -->
 
 ---
 
@@ -106,7 +112,19 @@ Ces publications traitent de l'hépatite C (y compris chez des personnes vivant 
 
 ## Informations de Marché en France
 
-Le grazoprevir est commercialisé en France. Une AMM valide est enregistrée.
+Le grazoprevir est présent dans la BDPM (ZEPATIER). Le statut à jour des AMM figure dans l'Aperçu rapide et dans le tableau ci-dessous.
+
+<!-- review:begin fr-lic-20261201s-grazoprevir-2 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « Le grazoprevir est commercialisé en France. » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-grazoprevir-2 -->
+
+<!-- review:begin fr-lic-20261201s-grazoprevir-3 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « Une AMM valide est enregistrée. » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-grazoprevir-3 -->
 
 <!-- licenses:begin -->
 
@@ -143,6 +161,20 @@ Veuillez consulter la notice pour les mises en garde et contre-indications.
 - Données détaillées sur le mécanisme d'action
 - Texte complet de la notice (mises en garde et contre-indications)
 - En cas d'activité démontrée, un essai évaluant un critère propre au VIH (charge virale VIH), et non l'hépatite C
+
+<!-- review:begin log -->
+
+## Journal de vérification
+
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+
+| Date de vérification | Élément | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | « commercialisé en association (Zepatier) » → figure dans la BDPM | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-01 | « commercialisé en France » → présent dans la BDPM | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-01 | « une AMM valide » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+
+<!-- review:end log -->
 
 ## Avertissement
 

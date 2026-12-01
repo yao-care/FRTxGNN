@@ -38,8 +38,14 @@ Niveau de preuve: **L5** | Indications prédites: **9**
 
 ## Résumé en Une Phrase
 
-Anakinra est un antagoniste recombinant du récepteur de l'interleukine-1, commercialisé en France sous le nom Kineret.
+Anakinra est un antagoniste recombinant du récepteur de l'interleukine-1, qui figure dans la BDPM sous le nom Kineret.
 Le modèle TxGNN le prédit comme potentiellement efficace pour le **mastocytome extracutané (extracutaneous mastocytoma)**, mais **aucun essai clinique et aucune publication** ne soutiennent actuellement cette direction : il s'agit d'une prédiction purement computationnelle.
+
+<!-- review:begin fr-lic-20261201s-anakinra-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « Anakinra est un antagoniste recombinant du récepteur de l'interleukine-1, commercialisé en France sous le nom Kineret. » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-anakinra-1 -->
 
 ## Aperçu Rapide
 
@@ -79,7 +85,13 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
-Une seule AMM figure dans les données locales. Elle est valide, et le titulaire est SWEDISH ORPHAN BIOVITRUM INTERNATIONAL (Suède).
+Le titulaire figurant dans les données locales est SWEDISH ORPHAN BIOVITRUM INTERNATIONAL (Suède) ; le statut à jour des AMM figure dans l'Aperçu rapide et dans le tableau ci-dessus.
+
+<!-- review:begin fr-lic-20261201s-anakinra-2 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « Une seule AMM figure dans les données locales. Elle est valide, et le titulaire est SWEDISH ORPHAN BIOVITRUM INTERNATIONAL (Suède). » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-anakinra-2 -->
 
 ## Considérations de Sécurité
 
@@ -107,11 +119,13 @@ La prédiction repose uniquement sur le score du modèle, sans essai ni publicat
 
 ## Journal de vérification
 
-Ci-dessous le journal de vérification de cette page. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles citées (avec traduction non officielle) ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Kineret (anakinra) prescribing information, Swedish Orphan Biovitrum AB (publ)](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d9d74915-6606-4570-9c52-c4001d3177de) |
+| 2026-12-01 | « commercialisé sous le nom Kineret » → figure dans la BDPM | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-01 | « une seule AMM, valide » → titulaire conservé, renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 
 <!-- review:end log -->
 

@@ -11,6 +11,12 @@ monitor_inn: "HISTIDINE"
 predicted_indications: ["gastroparesis (disease)", "sclerosing cholangitis"]
 ---
 
+<!-- review:begin fr-lic-20261201s-histidine-2 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « , et le médicament est commercialisé en France avec 19 AMM valides. » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-histidine-2 -->
+
 # Histidine
 {: .fs-9 }
 
@@ -88,7 +94,13 @@ Aucun essai clinique associé enregistré actuellement.
 
 ## Informations de Marché en France
 
-Le médicament est commercialisé en France, avec 19 AMM valides. Les textes d'indication approuvée ne sont pas renseignés dans les données compilées.
+Le statut à jour des AMM figure dans l'Aperçu rapide et dans le tableau ci-dessous. Les textes d'indication approuvée ne sont pas renseignés dans les données compilées.
+
+<!-- review:begin fr-lic-20261201s-histidine-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « Le médicament est commercialisé en France, avec 19 AMM valides. » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-histidine-1 -->
 
 <!-- licenses:begin -->
 
@@ -135,7 +147,7 @@ Aucune donnée d'interaction médicamenteuse n'a été trouvée. Pour les mises 
 **Décision : Hold**
 
 **Justification :**
-- La prédiction repose uniquement sur le score du modèle (niveau L5), sans essai clinique ni mécanisme plausible. Les données de sécurité officielles manquent, et le médicament est commercialisé en France avec 19 AMM valides.
+- La prédiction repose uniquement sur le score du modèle (niveau L5), sans essai clinique ni mécanisme plausible. Les données de sécurité officielles manquent.
 
 **Pour avancer, les éléments suivants sont nécessaires :**
 - Récupérer les mises en garde et contre-indications de la notice ANSM (lacune bloquante pour le criblage de sécurité)
@@ -160,6 +172,8 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « L'histidine est un acide aminé présent dans de nombreuses solutions de nutrition parentérale et de conservation d'organes, dont les autorisa » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
+| 2026-12-01 | « 19 AMM valides » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-01 | « commercialisé, 19 AMM valides » retiré | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 
 <!-- review:end log -->
 

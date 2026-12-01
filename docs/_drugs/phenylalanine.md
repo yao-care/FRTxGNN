@@ -11,6 +11,12 @@ monitor_inn: "phenylalanine"
 predicted_indications: ["sclerosing cholangitis", "congenital prothrombin deficiency"]
 ---
 
+<!-- review:begin fr-lic-20261201s-phenylalanine-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « ; le médicament est commercialisé en France avec 19 AMM valides. » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-phenylalanine-1 -->
+
 # Phenylalanine
 {: .fs-9 }
 
@@ -125,14 +131,20 @@ Veuillez consulter la notice pour les informations de securité complémentaires
 **Décision : Hold**
 
 **Justification :**
-- La prédiction repose uniquement sur le modèle (niveau L4 au mieux) : aucun essai clinique, littérature seulement indirecte, mécanisme inconnu ; le médicament est commercialisé en France avec 19 AMM valides.
+- La prédiction repose uniquement sur le modèle (niveau L4 au mieux) : aucun essai clinique, littérature seulement indirecte, mécanisme inconnu .
 - La seconde indication prédite, le déficit congénital en prothrombine (score 0,9926, niveau L5), ne dispose d'aucune preuve ni de mécanisme plausible et n'est pas non plus recommandée.
 
 **Pour avancer, les éléments suivants sont nécessaires :**
 - Données sur le mécanisme d'action (via DrugBank) pour évaluer un lien mécanistique réel
 - Notice ANSM (mises en garde et contre-indications) pour permettre l'évaluation de sécurité
 - Études précliniques ou observationnelles ciblées montrant un effet de la phénylalanine sur la cholangite sclérosante
-- Clarification du statut réglementaire : le médicament est commercialisé, avec 19 AMM valides
+- Clarification du statut réglementaire
+
+<!-- review:begin fr-lic-20261201s-phenylalanine-2 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « Clarification du statut réglementaire : le médicament est commercialisé, avec 19 AMM valides » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-phenylalanine-2 -->
 
 <!-- review:begin log -->
 
@@ -143,6 +155,8 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « toutes annulées » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
+| 2026-12-01 | « commercialisé, 19 AMM valides » retiré | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-01 | prémisse « 19 AMM valides » retirée | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 
 <!-- review:end log -->
 

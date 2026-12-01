@@ -73,8 +73,8 @@
     "i": "Pneumocystose",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Supprimé : « Le statut réglementaire français est défavorable : la seule AMM identifiée est annulée »",
+    "r": 3,
+    "rs": "« spécialité commercialisée » → spécialité",
     "x": 0
    },
    {
@@ -106,8 +106,8 @@
     "i": "headache disorder",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Supprimé : « alors que la seule AMM française recensée est un collyre annulé »",
+    "r": 3,
+    "rs": "« collyre commercialisé » → collyre recensé dans la BDPM",
     "x": 0
    },
    {
@@ -117,8 +117,8 @@
     "i": "hypertensive disorder",
     "lt": 19,
     "lv": 19,
-    "r": 1,
-    "rs": "Supprimé : « Les 19 AMM recensées sont annulées »",
+    "r": 2,
+    "rs": "phrase « 19 AMM toutes valides » supprimée",
     "x": 0
    },
    {
@@ -150,8 +150,8 @@
     "i": "Trouble affectif bipolaire de type maniaque",
     "lt": 18,
     "lv": 18,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« 18 AMM toutes valides » → sans nombre ni statut",
     "x": 0
    },
    {
@@ -172,8 +172,8 @@
     "i": "Insomnie",
     "lt": 10,
     "lv": 10,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« 10 AMM valides » → renvoi au tableau",
     "x": 0
    },
    {
@@ -205,8 +205,8 @@
     "i": "Liposarcome",
     "lt": 0,
     "lv": 20,
-    "r": 2,
-    "rs": "Supprimé : « Clarification de la disponibilité commerciale en France, compte tenu de l'annulation de toutes…",
+    "r": 3,
+    "rs": "« commercialisé, 20 AMM valides » retiré",
     "x": 0
    },
    {
@@ -216,8 +216,8 @@
     "i": "Accident vasculaire cérébral",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 3,
+    "rs": "prémisse « 20 AMM valides » retirée",
     "x": 0
    },
    {
@@ -271,8 +271,8 @@
     "i": "Leucémie myéloïde",
     "lt": 0,
     "lv": 18,
-    "r": 2,
-    "rs": "Mention du nombre d'AMM affichées dans l'ancien tableau retirée",
+    "r": 3,
+    "rs": "« commercialisé, 20 AMM valides » retiré",
     "x": 0
    },
    {
@@ -282,8 +282,8 @@
     "i": "Acné",
     "lt": 0,
     "lv": 19,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« 19 valides, 1 annulée » → renvoi au tableau",
     "x": 0
    },
    {
@@ -326,8 +326,8 @@
     "i": "follicular lymphoma",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 3,
+    "rs": "« présentation commercialisée » → présentation recensée",
     "x": 0
    },
    {
@@ -381,8 +381,8 @@
     "i": "Liposarcome",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« commercialisé, 1 AMM valide » → renvoi au tableau",
     "x": 0
    },
    {
@@ -392,8 +392,8 @@
     "i": "Infection chronique par le virus de l'hépatite B",
     "lt": 0,
     "lv": 0,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« aucune AMM, non commercialisé » → renvoi à l'Aperçu rapide",
     "x": 0
    },
    {
@@ -403,8 +403,8 @@
     "i": "Dermatite",
     "lt": 5,
     "lv": 5,
-    "r": 2,
-    "rs": "Supprimé : « Obtenir les mises en garde et contre-indications de la notice ANSM (donnée bloquante) et…",
+    "r": 3,
+    "rs": "« 5 AMM valides » → titulaire conservé, renvoi au tableau",
     "x": 0
    },
    {
@@ -414,8 +414,8 @@
     "i": "Liposarcome",
     "lt": 0,
     "lv": 20,
-    "r": 3,
-    "rs": "Supprimé : « Vérifier la disponibilité réelle du sunitinib en France, compte tenu de l'annulation de toutes…",
+    "r": 4,
+    "rs": "« 20 AMM valides » → renvoi au tableau",
     "x": 0
    },
    {
@@ -425,8 +425,8 @@
     "i": "Dermatite séborrhéique",
     "lt": 0,
     "lv": 20,
-    "r": 4,
-    "rs": "Mention du nombre d'AMM affichées dans l'ancien tableau retirée",
+    "r": 5,
+    "rs": "« 20 AMM valides » → renvoi au tableau",
     "x": 0
    },
    {
@@ -436,8 +436,8 @@
     "i": "Migraine",
     "lt": 0,
     "lv": 16,
-    "r": 1,
-    "rs": "Supprimé : « Les 20 AMM recensées sont toutes au statut « abrogé/annulé » »",
+    "r": 2,
+    "rs": "« commercialisé, 17 AMM valides » retiré",
     "x": 0
    },
    {
@@ -482,7 +482,7 @@
   "with_current": 87,
   "none_current": 1,
   "without_data": 16,
-  "with_reviews": 85,
+  "with_reviews": 86,
   "rows": [
    {
     "t": "Abatacept",
@@ -513,8 +513,8 @@
     "i": "Bronchite",
     "lt": 1,
     "lv": 0,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 3,
+    "rs": "prémisse « aucune AMM valide » retirée",
     "x": 1
    },
    {
@@ -579,8 +579,8 @@
     "i": "Maladie cardiaque",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "« commercialisée, unique AMM valide » → renvoi au tableau",
     "x": 0
    },
    {
@@ -623,8 +623,8 @@
     "i": "attention deficit-hyperactivity disorder",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "prémisse « 2 AMM sur 2 valides » retirée",
     "x": 0
    },
    {
@@ -645,8 +645,8 @@
     "i": "Leucémie myéloïde",
     "lt": 3,
     "lv": 2,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« une AMM valide (Aspen) » → renvoi au tableau",
     "x": 0
    },
    {
@@ -678,8 +678,8 @@
     "i": "Bronchite",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« 20 AMM valides » → renvoi au tableau",
     "x": 0
    },
    {
@@ -700,8 +700,8 @@
     "i": "Migraine",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Supprimé : « et la raison de l'annulation de l'AMM »",
+    "r": 4,
+    "rs": "« commercialisé (DYNASTAT) » → figure dans la BDPM",
     "x": 0
    },
    {
@@ -733,8 +733,8 @@
     "i": "Alopécie areata",
     "lt": 17,
     "lv": 17,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« 17 autorisations valides » → renvoi au tableau",
     "x": 0
    },
    {
@@ -766,8 +766,8 @@
     "i": "hepatitis B virus infection",
     "lt": 7,
     "lv": 7,
-    "r": 4,
-    "rs": "Mention du nombre d'AMM affichées dans l'ancien tableau retirée",
+    "r": 5,
+    "rs": "puce « 7 AMM valides » supprimée",
     "x": 0
    },
    {
@@ -777,8 +777,8 @@
     "i": "Reflux duodéno-gastrique",
     "lt": 4,
     "lv": 4,
-    "r": 2,
-    "rs": "Supprimé : « (AMM annulées) »",
+    "r": 3,
+    "rs": "« 4 AMM valides, commercialisé » retiré",
     "x": 0
    },
    {
@@ -821,8 +821,8 @@
     "i": "Carcinome à cellules rénales",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« les deux AMM valides » → renvoi au tableau",
     "x": 0
    },
    {
@@ -832,8 +832,8 @@
     "i": "insomnia (disease)",
     "lt": 0,
     "lv": 20,
-    "r": 2,
-    "rs": "« de la situation réglementaire des produits (AMM an » → « de la situation réglementaire des produits (la plu…",
+    "r": 4,
+    "rs": "« commercialisé, 20 AMM valides » retiré",
     "x": 0
    },
    {
@@ -843,8 +843,8 @@
     "i": "Migraine",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Supprimé : « et la seule AMM française est annulée »",
+    "r": 3,
+    "rs": "« commercialisé en France » → figure dans la BDPM",
     "x": 0
    },
    {
@@ -931,8 +931,8 @@
     "i": "Infection par le VIH",
     "lt": 0,
     "lv": 20,
-    "r": 3,
-    "rs": "Supprimé : « (AMM toutes abrogées) »",
+    "r": 4,
+    "rs": "« commercialisé, 20 AMM valides » retiré",
     "x": 0
    },
    {
@@ -997,8 +997,8 @@
     "i": "Infection par le virus de l'immunodéficience simienne",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« les deux AMM valides » → renvoi au tableau",
     "x": 0
    },
    {
@@ -1008,8 +1008,8 @@
     "i": "chronic hepatitis C virus infection",
     "lt": 0,
     "lv": 20,
-    "r": 3,
-    "rs": "« Une présentation en solution buvable (BARACLUDE 0, » → « Une présentation en solution buvable (BARACLUDE 0…",
+    "r": 4,
+    "rs": "prémisse « 20 AMM valides » retirée",
     "x": 0
    },
    {
@@ -1019,8 +1019,8 @@
     "i": "Hypouricémie rénale",
     "lt": 0,
     "lv": 20,
-    "r": 2,
-    "rs": "Supprimé : « Les 20 MM sont annulées et a »",
+    "r": 3,
+    "rs": "phrase « 20 AMM valides » supprimée",
     "x": 0
    },
    {
@@ -1052,8 +1052,8 @@
     "i": "Acné",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "« commercialisée en France, compte tenu des AMM annu » → « commercialisée en France »",
+    "r": 2,
+    "rs": "« commercialisé, 20 AMM valides » retiré",
     "x": 0
    },
    {
@@ -1063,8 +1063,8 @@
     "i": "Lymphosarcome",
     "lt": 2,
     "lv": 1,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« une valide, une annulée » → renvoi au tableau",
     "x": 0
    },
    {
@@ -1096,8 +1096,8 @@
     "i": "acné",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« les deux autorisations valides » → renvoi au tableau",
     "x": 0
    },
    {
@@ -1130,7 +1130,7 @@
     "lt": 7,
     "lv": 7,
     "r": 3,
-    "rs": "Supprimé : « (AMM annulées) »",
+    "rs": "Supprimé : « toutes annulées »",
     "x": 0
    },
    {
@@ -1173,8 +1173,8 @@
     "i": "sclerosing cholangitis",
     "lt": 0,
     "lv": 19,
-    "r": 1,
-    "rs": "Supprimé : « toutes annulées »",
+    "r": 3,
+    "rs": "prémisse « 19 AMM valides » retirée",
     "x": 0
    },
    {
@@ -1195,8 +1195,8 @@
     "i": "Bronchite",
     "lt": 9,
     "lv": 9,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« les 9 AMM sont radiées » → renvoi au tableau",
     "x": 0
    },
    {
@@ -1272,8 +1272,8 @@
     "i": "Conjonctivite",
     "lt": 6,
     "lv": 6,
-    "r": 2,
-    "rs": "Supprimé : « Une sixième AMM annulée (RIFATER, comprimé enrobé, n° 64208131) figure également dans les…",
+    "r": 4,
+    "rs": "phrase « 6 AMM valides » supprimée",
     "x": 0
    },
    {
@@ -1349,8 +1349,8 @@
     "i": "Kératite d'exposition",
     "lt": 12,
     "lv": 12,
-    "r": 2,
-    "rs": "Supprimé : « Les 7 autres AMM annulées concernent des formes injectables (NEBCINE) et inhalées (TOBI, TOBI…",
+    "r": 3,
+    "rs": "« 12 AMM valides sur 12 » → renvoi au tableau",
     "x": 0
    },
    {
@@ -1382,8 +1382,8 @@
     "i": "sclerosing cholangitis",
     "lt": 0,
     "lv": 19,
-    "r": 1,
-    "rs": "Supprimé : « et le produit n'a plus d'AMM valide en France »",
+    "r": 2,
+    "rs": "« 19 AMM valides » → renvoi au tableau",
     "x": 0
    },
    {
@@ -1426,8 +1426,8 @@
     "i": "Infection par le virus de l'hépatite B",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Supprimé : « La seule AMM française est annulée, ce qui limite aussi la faisabilité d'un repositionnement en…",
+    "r": 3,
+    "rs": "« commercialisé en association (VOSEVI) » → figure dans la BDPM",
     "x": 0
    },
    {
@@ -1437,8 +1437,8 @@
     "i": "Migraine",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Supprimé : « et l'autorisation est aujourd'hui annulée »",
+    "r": 2,
+    "rs": "« absence d'AMM valide » retirée",
     "x": 0
    },
    {
@@ -1476,7 +1476,7 @@
   "with_current": 646,
   "none_current": 5,
   "without_data": 113,
-  "with_reviews": 629,
+  "with_reviews": 647,
   "rows": [
    {
     "t": "Salbutamol",
@@ -1529,8 +1529,8 @@
     "i": "Néphropathie hypertensive maligne",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« toutes valides » retiré",
     "x": 0
    },
    {
@@ -1573,8 +1573,8 @@
     "i": "Syndrome d'hyperviscosité polyclonale",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« toutes valides » retiré",
     "x": 0
    },
    {
@@ -1639,8 +1639,8 @@
     "i": "Arthrose",
     "lt": 0,
     "lv": 20,
-    "r": 2,
-    "rs": "Supprimé : « es 20 AMM recensées sont toutes annulées ; l »",
+    "r": 3,
+    "rs": "prémisse « 20 AMM valides » retirée",
     "x": 0
    },
    {
@@ -1672,8 +1672,8 @@
     "i": "Déficit congénital en prothrombine",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« toutes ces AMM sont valides » → renvoi au tableau",
     "x": 0
    },
    {
@@ -1705,8 +1705,8 @@
     "i": "Ambras type hypertrichosis universalis congenita",
     "lt": 0,
     "lv": 20,
-    "r": 3,
-    "rs": "« de la disponibilité du produit en France (AMM annu » → « de la disponibilité du produit en France (la plupa…",
+    "r": 4,
+    "rs": "phrase « 20 AMM valides » supprimée",
     "x": 0
    },
    {
@@ -1716,8 +1716,8 @@
     "i": "Infection par le VIH",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 3,
+    "rs": "« commercialisé, 20 AMM valides » retiré",
     "x": 0
    },
    {
@@ -1738,8 +1738,8 @@
     "i": "thrombophilia due to protein C deficiency, autosomal recessive",
     "lt": 0,
     "lv": 20,
-    "r": 2,
-    "rs": "Supprimé : « Vérifier la situation réglementaire : l'annulation des 20 AMM et l'éventuelle disponibilité de…",
+    "r": 3,
+    "rs": "« commercialisé, 20 AMM valides » retiré",
     "x": 0
    },
    {
@@ -1749,8 +1749,8 @@
     "i": "Neurodégénérescence associée à PLA2G6",
     "lt": 0,
     "lv": 20,
-    "r": 2,
-    "rs": "Supprimé : « et les AMM françaises sont toutes annulées »",
+    "r": 3,
+    "rs": "prémisse « 20 AMM valides » retirée",
     "x": 0
    },
    {
@@ -1760,8 +1760,8 @@
     "i": "Maladie pulmonaire obstructive",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "prémisse « 20 AMM valides » retirée",
     "x": 0
    },
    {
@@ -1793,8 +1793,8 @@
     "i": "Syndrome néphrogénique d'antidiurèse inappropriée",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "phrase « 20 AMM valides » supprimée",
     "x": 0
    },
    {
@@ -1804,8 +1804,8 @@
     "i": "Hypertrichose universelle congénitale de type Ambras",
     "lt": 0,
     "lv": 20,
-    "r": 3,
-    "rs": "FINCREZO : AMM active, non annulée",
+    "r": 5,
+    "rs": "prémisse « 20 AMM valides » retirée",
     "x": 0
    },
    {
@@ -1815,8 +1815,8 @@
     "i": "Kératoconjonctivite épithéliale ponctuée",
     "lt": 0,
     "lv": 20,
-    "r": 3,
-    "rs": "« Les autres formes concernées par des AMM annulées » → « Les autres formes concernées par des AMM abrogées »",
+    "r": 4,
+    "rs": "prémisse « 20 AMM valides » retirée",
     "x": 0
    },
    {
@@ -1826,8 +1826,8 @@
     "i": "Migraine",
     "lt": 0,
     "lv": 20,
-    "r": 3,
-    "rs": "« Clarification du statut réglementaire actuel (AMM » → « Clarification du statut réglementaire actuel (la p »",
+    "r": 4,
+    "rs": "« commercialisé, 20 AMM valides » retiré",
     "x": 0
    },
    {
@@ -1837,8 +1837,8 @@
     "i": "Malformation respiratoire",
     "lt": 0,
     "lv": 20,
-    "r": 2,
-    "rs": "Supprimé : « au vu du statut uniquement annulé »",
+    "r": 3,
+    "rs": "« 20 AMM valides » → renvoi au tableau",
     "x": 0
    },
    {
@@ -1859,8 +1859,8 @@
     "i": "acromesomelic dysplasia, Hunter-Thompson type",
     "lt": 0,
     "lv": 20,
-    "r": 4,
-    "rs": "« solution pour perfusion et gel topique (AMM annulé » → « solution pour perfusion et gel topique. »",
+    "r": 5,
+    "rs": "prémisse « 20 AMM valides » retirée",
     "x": 0
    },
    {
@@ -1925,8 +1925,8 @@
     "i": "Pneumocystose",
     "lt": 0,
     "lv": 20,
-    "r": 2,
-    "rs": "Supprimé : « toutes annulées »",
+    "r": 4,
+    "rs": "« commercialisé, 20 AMM valides » retiré",
     "x": 0
    },
    {
@@ -1991,8 +1991,8 @@
     "i": "rheumatoid arthritis",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "« Clarification du statut réglementaire (AMM annulée » → « Clarification du statut réglementaire (la plupart »",
+    "r": 2,
+    "rs": "« commercialisé, 20 AMM valides » → renvoi au tableau",
     "x": 0
    },
    {
@@ -2013,8 +2013,8 @@
     "i": "retinal dystrophy with or without extraocular anomalies",
     "lt": 0,
     "lv": 20,
-    "r": 3,
-    "rs": "Supprimé : « (annulation de toutes les AMM) »",
+    "r": 4,
+    "rs": "phrase « 20 AMM valides » supprimée",
     "x": 0
    },
    {
@@ -2035,8 +2035,8 @@
     "i": "Syndrome de paralysie du regard horizontal familial avec scoliose progressive",
     "lt": 0,
     "lv": 20,
-    "r": 2,
-    "rs": "Mention du nombre d'AMM affichées dans l'ancien tableau retirée",
+    "r": 3,
+    "rs": "« 20 AMM valides » retiré",
     "x": 0
    },
    {
@@ -2046,8 +2046,8 @@
     "i": "rheumatoid arthritis",
     "lt": 0,
     "lv": 20,
-    "r": 3,
-    "rs": "Supprimé : « et le médicament n'a plus d'AMM valide en France »",
+    "r": 4,
+    "rs": "prémisse « 20 AMM valides » retirée",
     "x": 0
    },
    {
@@ -2068,8 +2068,8 @@
     "i": "Malformation respiratoire",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« toutes valides » → renvoi au tableau",
     "x": 0
    },
    {
@@ -2145,8 +2145,8 @@
     "i": "gastroparesis (disease)",
     "lt": 0,
     "lv": 19,
-    "r": 2,
-    "rs": "Supprimé : « Les 20 AMM sont annulées »",
+    "r": 3,
+    "rs": "« 19 AMM valides, commercialisé » retiré",
     "x": 0
    },
    {
@@ -2156,8 +2156,8 @@
     "i": "nephrogenic syndrome of inappropriate antidiuresis",
     "lt": 0,
     "lv": 19,
-    "r": 2,
-    "rs": "Supprimé : « Les 20 AMM recensées sont annulées »",
+    "r": 3,
+    "rs": "« 20 AMM valides » retiré",
     "x": 0
    },
    {
@@ -2167,8 +2167,8 @@
     "i": "Gastroparésie",
     "lt": 0,
     "lv": 19,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "« 19 valides, 1 annulée » → renvoi au tableau",
     "x": 0
    },
    {
@@ -2200,8 +2200,8 @@
     "i": "gastric adenocarcinoma and proximal polyposis of the stomach",
     "lt": 19,
     "lv": 19,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« toutes valides » retiré",
     "x": 0
    },
    {
@@ -2211,8 +2211,8 @@
     "i": "Maladie de la cavité nasale",
     "lt": 0,
     "lv": 19,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 3,
+    "rs": "phrase « 19 AMM valides » supprimée",
     "x": 0
    },
    {
@@ -2222,8 +2222,8 @@
     "i": "Alopécie mucineuse",
     "lt": 0,
     "lv": 19,
-    "r": 2,
-    "rs": "Mention du nombre d'AMM affichées dans l'ancien tableau retirée",
+    "r": 3,
+    "rs": "« 19 valides, 1 annulée » → renvoi au tableau",
     "x": 0
    },
    {
@@ -2244,8 +2244,8 @@
     "i": "Infection ectothrix",
     "lt": 0,
     "lv": 19,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« 19 valides, 1 annulée » retiré",
     "x": 0
    },
    {
@@ -2266,8 +2266,8 @@
     "i": "Élévation du zinc plasmatique",
     "lt": 0,
     "lv": 19,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "« commercialisé, 20 AMM valides » retiré",
     "x": 0
    },
    {
@@ -2288,8 +2288,8 @@
     "i": "uterine inflammatory disease",
     "lt": 0,
     "lv": 19,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« 19 AMM valides » → renvoi au tableau",
     "x": 0
    },
    {
@@ -2299,8 +2299,8 @@
     "i": "nasal cavity disease",
     "lt": 0,
     "lv": 19,
-    "r": 1,
-    "rs": "Supprimé : « Les 20 AMM recensées sont toutes annulées »",
+    "r": 2,
+    "rs": "« commercialisé, 19 AMM valides » retiré",
     "x": 0
    },
    {
@@ -2310,8 +2310,8 @@
     "i": "gastroparesis (disease)",
     "lt": 0,
     "lv": 19,
-    "r": 1,
-    "rs": "Supprimé : « L'histidine est un acide aminé présent dans de nombreuses solutions de nutrition parentérale et…",
+    "r": 3,
+    "rs": "« commercialisé, 19 AMM valides » retiré",
     "x": 0
    },
    {
@@ -2321,8 +2321,8 @@
     "i": "Dysplasie acromésomélique de type Hunter-Thompson",
     "lt": 0,
     "lv": 19,
-    "r": 3,
-    "rs": "« Éclaircissement du statut réglementaire (AMM annul » → « Éclaircissement du statut réglementaire (la plupar…",
+    "r": 4,
+    "rs": "« commercialisé, 20 AMM valides » retiré",
     "x": 0
    },
    {
@@ -2354,8 +2354,8 @@
     "i": "gastroparesis (disease)",
     "lt": 0,
     "lv": 19,
-    "r": 1,
-    "rs": "Supprimé : « Les 20 AMM recensées sont annulées »",
+    "r": 2,
+    "rs": "« commercialisé, 19 AMM valides » retiré",
     "x": 0
    },
    {
@@ -2453,8 +2453,8 @@
     "i": "Myopathie viscérale familiale",
     "lt": 0,
     "lv": 19,
-    "r": 1,
-    "rs": "Supprimé : « Les 20 AMM recensées sont toutes annulées »",
+    "r": 2,
+    "rs": "prémisse « 19 AMM valides » retirée",
     "x": 0
    },
    {
@@ -2464,8 +2464,8 @@
     "i": "gastroparesis (disease)",
     "lt": 0,
     "lv": 19,
-    "r": 1,
-    "rs": "Supprimé : « Les 20 AMM recensées sont annulées »",
+    "r": 2,
+    "rs": "phrase « 19 AMM valides » supprimée",
     "x": 0
    },
    {
@@ -2497,8 +2497,8 @@
     "i": "cauda equina syndrome",
     "lt": 0,
     "lv": 19,
-    "r": 1,
-    "rs": "Supprimé : « aujourd'hui toutes annulées en France »",
+    "r": 3,
+    "rs": "phrase « 19 AMM valides » supprimée",
     "x": 0
    },
    {
@@ -2541,8 +2541,8 @@
     "i": "gout",
     "lt": 0,
     "lv": 18,
-    "r": 2,
-    "rs": "Supprimé : « et la pertinence d'une réintroduction, étant donné le statut annulé des AMM »",
+    "r": 3,
+    "rs": "phrase « 18 AMM valides » supprimée",
     "x": 0
    },
    {
@@ -2563,8 +2563,8 @@
     "i": "osteoarthritis",
     "lt": 18,
     "lv": 18,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« 18 AMM valides » → sans nombre ni statut",
     "x": 0
    },
    {
@@ -2662,8 +2662,8 @@
     "i": "Arthrite bactérienne",
     "lt": 18,
     "lv": 18,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« toutes valides » retiré",
     "x": 0
    },
    {
@@ -2684,8 +2684,8 @@
     "i": "Kératose inverse folliculaire vulvaire",
     "lt": 18,
     "lv": 18,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« 18 AMM sur 18 valides, commercialisé » retiré",
     "x": 0
    },
    {
@@ -2750,8 +2750,8 @@
     "i": "Aménorrhée",
     "lt": 0,
     "lv": 17,
-    "r": 2,
-    "rs": "« Une clarification de la situation réglementaire (A » → « Une clarification de la situation réglementaire (l…",
+    "r": 3,
+    "rs": "phrase « 17 AMM valides » supprimée",
     "x": 0
    },
    {
@@ -3091,8 +3091,8 @@
     "i": "sclerosing cholangitis",
     "lt": 0,
     "lv": 14,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 3,
+    "rs": "« commercialisé, 20 AMM valides » retiré",
     "x": 0
    },
    {
@@ -3124,8 +3124,8 @@
     "i": "Maladie rénale hypertensive maligne",
     "lt": 14,
     "lv": 14,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« 14 AMM valides » → sans nombre ni statut",
     "x": 0
    },
    {
@@ -3212,8 +3212,8 @@
     "i": "erectile dysfunction (disease)",
     "lt": 13,
     "lv": 13,
-    "r": 1,
-    "rs": "Supprimé : « Clarification du statut réglementaire après l'annulation des AMM »",
+    "r": 2,
+    "rs": "« 13 AMM valides sur 13 » → renvoi au tableau",
     "x": 0
    },
    {
@@ -3443,8 +3443,8 @@
     "i": "thrombophilia due to protein C deficiency, autosomal recessive",
     "lt": 11,
     "lv": 11,
-    "r": 2,
-    "rs": "Supprimé : « les AMM étant toutes annulées »",
+    "r": 3,
+    "rs": "« 11 AMM valides » retiré",
     "x": 0
    },
    {
@@ -3520,8 +3520,8 @@
     "i": "Tumeur du nerf trijumeau",
     "lt": 11,
     "lv": 11,
-    "r": 3,
-    "rs": "Supprimé : « (AMM annulées) »",
+    "r": 4,
+    "rs": "« 11 AMM valides sur 11 » → renvoi au tableau",
     "x": 0
    },
    {
@@ -3553,8 +3553,8 @@
     "i": "Torticolis paroxystique bénin du nourrisson",
     "lt": 11,
     "lv": 11,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« toutes valides » retiré",
     "x": 0
    },
    {
@@ -3564,8 +3564,8 @@
     "i": "craniofacial conodysplasia",
     "lt": 10,
     "lv": 10,
-    "r": 2,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 3,
+    "rs": "« 10 AMM valides » → sans nombre ni statut",
     "x": 0
    },
    {
@@ -3597,8 +3597,8 @@
     "i": "Sclérodermie diffuse",
     "lt": 10,
     "lv": 10,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« dix autorisations toutes valides » → sans nombre ni statut",
     "x": 0
    },
    {
@@ -3740,8 +3740,8 @@
     "i": "Sclérodermie diffuse",
     "lt": 9,
     "lv": 9,
-    "r": 2,
-    "rs": "Supprimé : « (AMM annulées) »",
+    "r": 4,
+    "rs": "« toutes valides » retiré",
     "x": 0
    },
    {
@@ -3751,8 +3751,8 @@
     "i": "Syndrome néphrogénique d'antidiurèse inappropriée",
     "lt": 9,
     "lv": 9,
-    "r": 2,
-    "rs": "Supprimé : « toutes annulées »",
+    "r": 3,
+    "rs": "« 9 AMM valides, commercialisé » retiré",
     "x": 0
    },
    {
@@ -3894,8 +3894,8 @@
     "i": "pseudo-von Willebrand disease",
     "lt": 8,
     "lv": 8,
-    "r": 3,
-    "rs": "Supprimé : « (raisons de l'annulation des AMM, disponibilité éventuelle du produit) »",
+    "r": 5,
+    "rs": "« 8 autorisations valides » → titulaire conservé, renvoi au tableau",
     "x": 0
    },
    {
@@ -3982,8 +3982,8 @@
     "i": "Ulcère duodénal",
     "lt": 8,
     "lv": 8,
-    "r": 2,
-    "rs": "Supprimé : « Les 8 AMM recensées sont toutes annulées »",
+    "r": 3,
+    "rs": "puce « 8 AMM toutes valides » supprimée",
     "x": 0
    },
    {
@@ -4070,8 +4070,8 @@
     "i": "Dysplasie acromésomélique de type Campailla-Martinelli",
     "lt": 7,
     "lv": 7,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« 7 AMM valides, aucune annulée » → renvoi au tableau",
     "x": 0
    },
    {
@@ -4202,8 +4202,8 @@
     "i": "Zinc plasmatique élevé",
     "lt": 7,
     "lv": 7,
-    "r": 3,
-    "rs": "Supprimé : « Deux autres autorisations, également annulées, ne sont pas détaillées ici : TRIAFEMI CONTINU…",
+    "r": 4,
+    "rs": "prémisse « aucune autorisation en vigueur » retirée",
     "x": 0
    },
    {
@@ -4334,8 +4334,8 @@
     "i": "acné",
     "lt": 6,
     "lv": 6,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« 6 AMM valides » → renvoi au tableau",
     "x": 0
    },
    {
@@ -4488,8 +4488,8 @@
     "i": "Conjonctivite aiguë contagieuse",
     "lt": 6,
     "lv": 6,
-    "r": 2,
-    "rs": "Supprimé : « Clarifier la pertinence d'une évaluation, compte tenu de l'indication déjà existante et du…",
+    "r": 3,
+    "rs": "« commercialisé, 6 AMM valides sur 6 » retiré",
     "x": 0
    },
    {
@@ -4532,8 +4532,8 @@
     "i": "thrombotic disease",
     "lt": 6,
     "lv": 6,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« six AMM valides » → titulaire conservé, renvoi au tableau",
     "x": 0
    },
    {
@@ -4598,8 +4598,8 @@
     "i": "Kératoconjonctivite épithéliale ponctuée",
     "lt": 6,
     "lv": 5,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« seule forme commercialisée injectable » → formes du tableau",
     "x": 0
    },
    {
@@ -4730,8 +4730,8 @@
     "i": "localized pagetoid reticulosis",
     "lt": 5,
     "lv": 5,
-    "r": 2,
-    "rs": "Supprimé : « La clarification des indications autorisées pour les AMM annulées et de l'existence d'une…",
+    "r": 3,
+    "rs": "« commercialisé, 5 AMM valides sur 5 » retiré",
     "x": 0
    },
    {
@@ -4763,8 +4763,8 @@
     "i": "Maladie de la région orbitaire",
     "lt": 5,
     "lv": 5,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« cinq AMM valides » → renvoi au tableau",
     "x": 0
    },
    {
@@ -4862,8 +4862,8 @@
     "i": "nasal cavity disease",
     "lt": 4,
     "lv": 4,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "« quatre AMM valides » → sans nombre ni statut",
     "x": 0
    },
    {
@@ -4972,8 +4972,8 @@
     "i": "Angor de Prinzmetal",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 3,
+    "rs": "« quatre AMM valides » → titulaire conservé, renvoi au tableau",
     "x": 0
    },
    {
@@ -4994,8 +4994,8 @@
     "i": "Tourette syndrome",
     "lt": 4,
     "lv": 4,
-    "r": 4,
-    "rs": "Supprimé : « les AMM étant toutes annulées »",
+    "r": 5,
+    "rs": "« 4 AMM sur 4 valides » → renvoi au tableau",
     "x": 0
    },
    {
@@ -5071,8 +5071,8 @@
     "i": "osteoarthritis",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« 4 AMM valides » → renvoi au tableau",
     "x": 0
    },
    {
@@ -5115,8 +5115,8 @@
     "i": "Carcinome pseudopapillaire solide du pancréas",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« toutes valides » retiré",
     "x": 0
    },
    {
@@ -5170,8 +5170,8 @@
     "i": "Liposarcome",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« les quatre AMM valides » → renvoi au tableau",
     "x": 0
    },
    {
@@ -5225,8 +5225,8 @@
     "i": "Trouble névrotique",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« 4 AMM valides » → sans nombre ni statut",
     "x": 0
    },
    {
@@ -5236,8 +5236,8 @@
     "i": "Cénurose",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« commercialisé, 3 AMM valides » → renvoi au tableau",
     "x": 0
    },
    {
@@ -5390,8 +5390,8 @@
     "i": "Déficience en protéine de transfert des esters de cholestérol",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« trois AMM valides » → sans nombre ni statut",
     "x": 0
    },
    {
@@ -5489,8 +5489,8 @@
     "i": "Maladie de la cavité nasale",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« trois AMM valides » → renvoi au tableau",
     "x": 0
    },
    {
@@ -5533,8 +5533,8 @@
     "i": "thiamine-responsive dysfunction syndrome",
     "lt": 3,
     "lv": 3,
-    "r": 2,
-    "rs": "Supprimé : « Clarifier les raisons de l'annulation des AMM et la disponibilité réelle du produit en France »",
+    "r": 3,
+    "rs": "« les trois AMM » → les AMM du tableau",
     "x": 0
    },
    {
@@ -5544,8 +5544,8 @@
     "i": "Arthrose",
     "lt": 4,
     "lv": 3,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« quatre AMM valides » → renvoi au tableau",
     "x": 0
    },
    {
@@ -5610,8 +5610,8 @@
     "i": "Lentiginose généralisée familiale",
     "lt": 3,
     "lv": 3,
-    "r": 2,
-    "rs": "Supprimé : « (AMM annulées) »",
+    "r": 3,
+    "rs": "« 3 AMM sur 3 valides, commercialisé » retiré",
     "x": 0
    },
    {
@@ -5621,8 +5621,8 @@
     "i": "amenorrhea (disease)",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« 3 AMM sur 3 valides, commercialisé » retiré",
     "x": 0
    },
    {
@@ -5632,8 +5632,8 @@
     "i": "hypotrichosis simplex of the scalp",
     "lt": 3,
     "lv": 3,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "« 3 AMM sur 3 valides » retiré",
     "x": 0
    },
    {
@@ -5698,8 +5698,8 @@
     "i": "multiple endocrine neoplasia",
     "lt": 3,
     "lv": 3,
-    "r": 3,
-    "rs": "Supprimé : « et les raisons de l'annulation des AMM »",
+    "r": 5,
+    "rs": "« les trois AMM » → les AMM du tableau",
     "x": 0
    },
    {
@@ -5775,8 +5775,8 @@
     "i": "exercise-induced malignant hyperthermia",
     "lt": 3,
     "lv": 3,
-    "r": 0,
-    "rs": "",
+    "r": 2,
+    "rs": "« 3 AMM valides » retiré",
     "x": 0
    },
    {
@@ -5797,8 +5797,8 @@
     "i": "severe nonproliferative diabetic retinopathy",
     "lt": 3,
     "lv": 3,
-    "r": 2,
-    "rs": "Supprimé : « (AMM annulées) »",
+    "r": 3,
+    "rs": "« trois AMM valides » → titulaire conservé, renvoi au tableau",
     "x": 0
    },
    {
@@ -5841,8 +5841,8 @@
     "i": "vertebral anomalies and variable endocrine and T-cell dysfunction",
     "lt": 3,
     "lv": 3,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "« 3 AMM valides » → sans nombre ni statut",
     "x": 0
    },
    {
@@ -5951,8 +5951,8 @@
     "i": "gout",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "phrase « commercialisé, 2 AMM valides sur 2 » supprimée",
     "x": 0
    },
    {
@@ -6017,8 +6017,8 @@
     "i": "Lymphome cutané primitif à cellules B",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« les deux AMM valides » → renvoi au tableau",
     "x": 0
    },
    {
@@ -6127,8 +6127,8 @@
     "i": "Bronchite",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Supprimé : « (AMM annulées) »",
+    "r": 3,
+    "rs": "« alors que commercialisé, 2 AMM valides sur 2 » retiré",
     "x": 0
    },
    {
@@ -6182,8 +6182,8 @@
     "i": "Syndrome d'immunodéficience acquise féline",
     "lt": 2,
     "lv": 2,
-    "r": 3,
-    "rs": "Supprimé : « et ses AMM françaises sont toutes annulées »",
+    "r": 4,
+    "rs": "« les deux AMM » → les AMM du tableau",
     "x": 0
    },
    {
@@ -6226,8 +6226,8 @@
     "i": "Fibromatose gingivale",
     "lt": 2,
     "lv": 2,
-    "r": 2,
-    "rs": "Supprimé : « (AMM annulées) »",
+    "r": 3,
+    "rs": "« les deux AMM valides » → titulaire conservé, renvoi au tableau",
     "x": 0
    },
    {
@@ -6270,8 +6270,8 @@
     "i": "sick sinus syndrome 2, autosomal dominant",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« les deux AMM valides » → renvoi au tableau",
     "x": 0
    },
    {
@@ -6402,8 +6402,8 @@
     "i": "Infection par le VIH",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« deux AMM valides » → renvoi au tableau",
     "x": 0
    },
    {
@@ -6457,8 +6457,8 @@
     "i": "osteoarthritis",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« les deux AMM valides » → renvoi au tableau",
     "x": 0
    },
    {
@@ -6556,8 +6556,8 @@
     "i": "Délire de sevrage alcoolique",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "« les deux AMM valides » → renvoi au tableau",
     "x": 0
    },
    {
@@ -6644,8 +6644,8 @@
     "i": "Trouble migraineux",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "« les deux autorisations valides » → renvoi au tableau",
     "x": 0
    },
    {
@@ -6677,8 +6677,8 @@
     "i": "Hypervitaminose",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "phrase « commercialisé, 2 AMM valides sur 2 » supprimée",
     "x": 0
    },
    {
@@ -6710,8 +6710,8 @@
     "i": "benign neoplasm of tongue",
     "lt": 2,
     "lv": 2,
-    "r": 2,
-    "rs": "Supprimé : « De plus, les deux AMM françaises sont annulées et les informations de sécurité issues de la…",
+    "r": 3,
+    "rs": "« les deux AMM » → les AMM du tableau",
     "x": 0
    },
    {
@@ -6743,8 +6743,8 @@
     "i": "nasal cavity disease",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "« les deux AMM valides » → renvoi au tableau",
     "x": 0
    },
    {
@@ -6776,8 +6776,8 @@
     "i": "disease of retroperitoneum",
     "lt": 2,
     "lv": 2,
-    "r": 2,
-    "rs": "Supprimé : « puisque les AMM sont annulées »",
+    "r": 3,
+    "rs": "« les deux AMM » → les AMM du tableau",
     "x": 0
    },
    {
@@ -6787,8 +6787,8 @@
     "i": "Hypoalphalipoprotéinémie",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« 2 AMM valides sur 2 » → renvoi au tableau",
     "x": 0
    },
    {
@@ -6798,8 +6798,8 @@
     "i": "Otite moyenne infectieuse",
     "lt": 2,
     "lv": 2,
-    "r": 2,
-    "rs": "Supprimé : « e médicament n'a plus d'AMM valide en France (2 AMM annulées), et l »",
+    "r": 3,
+    "rs": "prémisse « commercialisé, 2 AMM valides sur 2 » retirée",
     "x": 0
    },
    {
@@ -6809,8 +6809,8 @@
     "i": "nephrogenic syndrome of inappropriate antidiuresis",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« les deux autorisations valides » → titulaire conservé, renvoi au tableau",
     "x": 0
    },
    {
@@ -6886,8 +6886,8 @@
     "i": "extracutaneous mastocytoma",
     "lt": 2,
     "lv": 2,
-    "r": 3,
-    "rs": "Supprimé : « (annulation des AMM) »",
+    "r": 4,
+    "rs": "« les deux AMM valides » → titulaire conservé, renvoi au tableau",
     "x": 0
    },
    {
@@ -6952,8 +6952,8 @@
     "i": "Vulvite",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« les deux AMM valides » → renvoi au tableau",
     "x": 0
    },
    {
@@ -6974,8 +6974,8 @@
     "i": "primary release disorder of platelets",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« 2 AMM toutes deux valides » retiré",
     "x": 0
    },
    {
@@ -7018,8 +7018,8 @@
     "i": "mastocytome extracutané",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 3,
+    "rs": "« une seule AMM, valide » → titulaire conservé, renvoi au tableau",
     "x": 0
    },
    {
@@ -7029,8 +7029,8 @@
     "i": "Angiœdème acquis",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« commercialisé sous le nom RIAMET » → figure dans la BDPM",
     "x": 0
    },
    {
@@ -7051,8 +7051,8 @@
     "i": "Kératoconjonctivite épithéliale ponctuée",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« la seule AMM locale » → forme recensée dans la BDPM",
     "x": 0
    },
    {
@@ -7062,8 +7062,8 @@
     "i": "Candidose vulvovaginale",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« commercialisé sous le nom SIRTURO » → figure dans la BDPM",
     "x": 0
    },
    {
@@ -7128,8 +7128,8 @@
     "i": "Urétrite à Ureaplasma",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "« une AMM valide, commercialisé » → renvoi au tableau",
     "x": 0
    },
    {
@@ -7139,8 +7139,8 @@
     "i": "Carcinome adénosquameux de la vésicule biliaire",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 2,
+    "rs": "« une AMM valide » → renvoi au tableau",
     "x": 0
    },
    {
@@ -7216,8 +7216,8 @@
     "i": "peptic ulcer perforation",
     "lt": 2,
     "lv": 1,
-    "r": 2,
-    "rs": "Supprimé : « De plus, la cimétidine n'a plus qu'une AMM annulée en France »",
+    "r": 3,
+    "rs": "« formulation commercialisée » → formulation",
     "x": 0
    },
    {
@@ -7238,8 +7238,8 @@
     "i": "46,XY disorder of sex development due to testicular steroidogenesis defect",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« commercialisé, une AMM valide » → renvoi au tableau",
     "x": 0
    },
    {
@@ -7260,8 +7260,8 @@
     "i": "Lymphome cutané primitif à cellules T",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 3,
+    "rs": "« forme commercialisée » → forme recensée dans la BDPM",
     "x": 0
    },
    {
@@ -7304,8 +7304,8 @@
     "i": "Aménorrhée",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« commercialisé, 1 AMM valide » → renvoi au tableau",
     "x": 0
    },
    {
@@ -7392,8 +7392,8 @@
     "i": "uterine ligament adenocarcinoma",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« commercialisé, 1 AMM valide » → renvoi au tableau",
     "x": 0
    },
    {
@@ -7414,8 +7414,8 @@
     "i": "Syndrome de Scheie",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« une AMM valide, commercialisé » → renvoi au tableau",
     "x": 0
    },
    {
@@ -7502,8 +7502,8 @@
     "i": "rheumatoid arthritis",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Supprimé : « l'AMM est annulée »",
+    "r": 3,
+    "rs": "« commercialisé sous le nom PREVISCAN » → figure dans la BDPM",
     "x": 1
    },
    {
@@ -7557,8 +7557,8 @@
     "i": "heparin cofactor 2 deficiency",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« la seule AMM française est valide » retiré",
     "x": 0
    },
    {
@@ -7579,8 +7579,8 @@
     "i": "Ostéoporose médicamenteuse",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Supprimé : « Le produit n'a plus d'AMM en vigueur et s »",
+    "r": 3,
+    "rs": "« commercialisé, 1 AMM valide sur 1 » → renvoi au tableau",
     "x": 0
    },
    {
@@ -7601,8 +7601,8 @@
     "i": "Syndrome de l'intestin irritable",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« commercialisé, AMM valide » → renvoi au tableau",
     "x": 0
    },
    {
@@ -7634,8 +7634,8 @@
     "i": "Infection par le VIH",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 3,
+    "rs": "« une AMM valide » → renvoi au tableau",
     "x": 0
    },
    {
@@ -7733,8 +7733,8 @@
     "i": "Syndrome de Sanfilippo",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« commercialisée, 1 AMM valide » → renvoi au tableau",
     "x": 0
    },
    {
@@ -7854,8 +7854,8 @@
     "i": "amenorrhea (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Supprimé : « 'AMM française est annulée, et l »",
+    "r": 4,
+    "rs": "« forme commercialisée » → forme recensée dans la BDPM",
     "x": 0
    },
    {
@@ -8129,8 +8129,8 @@
     "i": "multiple endocrine neoplasia",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Supprimé : « L'AMM française est de plus annulée »",
+    "r": 4,
+    "rs": "« commercialisé sous le nom VEKLURY » → figure dans la BDPM",
     "x": 0
    },
    {
@@ -8151,8 +8151,8 @@
     "i": "Infection par le VIH",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« commercialisée, une AMM valide » → renvoi au tableau",
     "x": 0
    },
    {
@@ -8206,8 +8206,8 @@
     "i": "Syndrome de Scheie",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« commercialisé, AMM valide » → renvoi au tableau",
     "x": 0
    },
    {
@@ -8228,8 +8228,8 @@
     "i": "drug-induced osteoporosis",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Supprimé : « (AMM annulée) »",
+    "r": 4,
+    "rs": "« commercialisé sous le nom NEXPOVIO » → figure dans la BDPM",
     "x": 0
    },
    {
@@ -8262,7 +8262,7 @@
     "lt": 1,
     "lv": 1,
     "r": 3,
-    "rs": "Supprimé : « L'AMM française est de plus annulée »",
+    "rs": "Supprimé : « et son autorisation de mise sur le marché (AMM) y est aujourd'hui annulée »",
     "x": 0
    },
    {
@@ -8294,8 +8294,8 @@
     "i": "Pneumocystose",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Supprimé : « L'unique AMM française est annulée, ce qui limite le développement pratique »",
+    "r": 4,
+    "rs": "« absence de produit commercialisé » → disponibilité du produit",
     "x": 0
    },
    {
@@ -8382,8 +8382,8 @@
     "i": "resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 3,
+    "rs": "« une seule AMM valide » → renvoi au tableau",
     "x": 0
    },
    {
@@ -8426,8 +8426,8 @@
     "i": "amenorrhea (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Supprimé : « et les raisons de l'annulation de l'AMM »",
+    "r": 4,
+    "rs": "« commercialisé (VEDROP) » → figure dans la BDPM",
     "x": 0
    },
    {
@@ -8493,7 +8493,7 @@
     "lt": 1,
     "lv": 1,
     "r": 3,
-    "rs": "Supprimé : « et les raisons de l'annulation de l'AMM »",
+    "rs": "Supprimé : « (autorisation aujourd'hui annulée) »",
     "x": 0
    },
    {
@@ -8514,8 +8514,8 @@
     "i": "Syndrome de Scheie",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« unique AMM valide » → renvoi au tableau",
     "x": 0
    },
    {
@@ -8547,8 +8547,8 @@
     "i": "Déficit congénital en prothrombine",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Supprimé : « puisque l'AMM est annulée »",
+    "r": 3,
+    "rs": "puce « plus d'AMM valide » supprimée",
     "x": 0
    },
    {
@@ -8591,8 +8591,8 @@
     "i": "chronic hepatitis C virus infection",
     "lt": 0,
     "lv": 0,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 3,
+    "rs": "prémisse « non commercialisé » retirée",
     "x": 0
    },
    {
@@ -8602,8 +8602,8 @@
     "i": "Cholestase intrahépatique récurrente bénigne",
     "lt": 3,
     "lv": 0,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 3,
+    "rs": "prémisse « toutes annulées » retirée",
     "x": 0
    },
    {
@@ -8613,8 +8613,8 @@
     "i": "benign prostatic hyperplasia (disease)",
     "lt": 0,
     "lv": 0,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 2,
+    "rs": "« aucune AMM, non commercialisé » → renvoi à l'Aperçu rapide",
     "x": 0
    },
    {
@@ -8635,8 +8635,8 @@
     "i": "rheumatoid factor-positive polyarticular juvenile idiopathic arthritis",
     "lt": 0,
     "lv": 0,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 3,
+    "rs": "prémisse « non commercialisé » retirée",
     "x": 0
    },
    {
@@ -8668,8 +8668,8 @@
     "i": "atypical coarctation of aorta",
     "lt": 0,
     "lv": 0,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "prémisse « absence de commercialisation » retirée",
     "x": 0
    },
    {
@@ -8679,8 +8679,8 @@
     "i": "Insomnie",
     "lt": 2,
     "lv": 0,
-    "r": 0,
-    "rs": "",
+    "r": 2,
+    "rs": "« toutes annulées, aucune formulation commercialisée » → renvoi à l'Aperçu rapide",
     "x": 6
    },
    {
@@ -8690,8 +8690,8 @@
     "i": "visceral calciphylaxis",
     "lt": 0,
     "lv": 0,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 3,
+    "rs": "« aucune AMM (0 autorisation) » → renvoi à l'Aperçu rapide",
     "x": 0
    },
    {
@@ -8712,8 +8712,8 @@
     "i": "thrombotic disease",
     "lt": 1,
     "lv": 0,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "r": 3,
+    "rs": "« aucune AMM valide » retiré ; niveau L4 inchangé",
     "x": 0
    },
    {
@@ -8723,8 +8723,8 @@
     "i": "lingual-facial-buccal dyskinesia",
     "lt": 0,
     "lv": 0,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "« non commercialisé » → renvoi à l'Aperçu rapide",
     "x": 8
    },
    {

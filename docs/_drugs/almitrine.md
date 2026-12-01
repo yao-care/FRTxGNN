@@ -92,7 +92,13 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
-L'unique autorisation enregistrée (laboratoires Servier) est annulée : aucun produit à base d'almitrine n'est actuellement valide dans les données locales.
+L'autorisation enregistrée (laboratoires Servier) et son statut à jour figurent dans l'Aperçu rapide et dans le tableau ci-dessus.
+
+<!-- review:begin fr-lic-20261201s-almitrine-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « L'unique autorisation enregistrée (laboratoires Servier) est annulée : aucun produit à base d'almitrine n'est actuellement valide dans les données locales. » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-almitrine-1 -->
 
 ## Considérations de Sécurité
 
@@ -105,7 +111,13 @@ Les études disponibles et l'analyse compilée mentionnent des préoccupations c
 **Décision : Hold**
 
 **Justification :**
-Le niveau de preuve est L3 : les publications disponibles sont de petites études physiologiques anciennes (1982-1992) montrant une amélioration des gaz du sang, sans critère clinique ni essai enregistré. Aucune autorisation valide n'existe en France et les données de sécurité de la notice sont absentes.
+Le niveau de preuve est L3 : les publications disponibles sont de petites études physiologiques anciennes (1982-1992) montrant une amélioration des gaz du sang, sans critère clinique ni essai enregistré. Les données de sécurité de la notice sont absentes (statut des AMM en France : voir l'Aperçu rapide).
+
+<!-- review:begin fr-lic-20261201s-almitrine-2 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « Aucune autorisation valide n'existe en France et les données de sécurité de la notice sont absentes. » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-almitrine-2 -->
 
 **Pour avancer, les éléments suivants sont nécessaires :**
 - Récupération et analyse de la notice (mises en garde et contre-indications) auprès de l'ANSM
@@ -117,11 +129,13 @@ Le niveau de preuve est L3 : les publications disponibles sont de petites étude
 
 ## Journal de vérification
 
-Ci-dessous le journal de vérification de cette page. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles citées (avec traduction non officielle) ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé (révisé le 2026-11-20 ; version antérieure conservée dans le journal) | [ChEMBL CHEMBL1183717 (almitrine): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1183717) |
+| 2026-12-01 | « unique AMM annulée » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-01 | prémisse « aucune AMM valide » retirée | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 
 <!-- review:end log -->
 

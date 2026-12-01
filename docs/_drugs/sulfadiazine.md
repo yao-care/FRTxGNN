@@ -150,7 +150,13 @@ Les mises en garde détaillées de la notice ne sont pas disponibles ; veuillez 
 - Les mises en garde et contre-indications issues de la notice ANSM (lacune bloquante pour le dépistage de sécurité)
 - Les données détaillées sur le mécanisme d'action (DrugBank)
 - Des données comparatives sulfadiazine versus triméthoprime-sulfaméthoxazole dans la pneumocystose, ou un essai clinique dédié
-- Une analyse de faisabilité tenant compte de l'absence de produit commercialisé en France
+- Une analyse de faisabilité tenant compte de la disponibilité du produit en France
+
+<!-- review:begin fr-lic-20261201s-sulfadiazine-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « Une analyse de faisabilité tenant compte de l'absence de produit commercialisé en France » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-sulfadiazine-1 -->
 
 <!-- review:begin log -->
 
@@ -163,6 +169,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « L'unique AMM française est annulée, ce qui limite le développement pratique » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-12 | Tableau : l’AMM 66265330 (ADIAZINE 500 mg) est active, non annulée | Remplacé par le tableau d'AMM généré par programme (auparavant : Corrigé) | [Base de données publique des médicaments (BDPM)](https://base-donnees-publique.medicaments.gouv.fr/) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: sulfadiazine prescribing information, Chartwell RX, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6032d6f7-cbce-4e5d-841c-a1e24b616f91) |
+| 2026-12-01 | « absence de produit commercialisé » → disponibilité du produit | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 
 <!-- review:end log -->
 

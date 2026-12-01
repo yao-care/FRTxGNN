@@ -84,7 +84,13 @@ Aucune littérature associée disponible actuellement pour l'hépatite C chroniq
 
 ## Informations de Marché en France
 
-Aucune AMM n'est enregistrée en France pour ce médicament dans les données compilées (statut : non commercialisé). La disponibilité réelle doit être vérifiée auprès de l'ANSM.
+La situation des AMM en France dans les données compilées (BDPM) figure dans l'Aperçu rapide. La disponibilité réelle doit être vérifiée auprès de l'ANSM.
+
+<!-- review:begin fr-lic-20261201s-adefovir_dipivoxil-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « Aucune AMM n'est enregistrée en France pour ce médicament dans les données compilées (statut : non commercialisé). » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-adefovir_dipivoxil-1 -->
 
 ---
 
@@ -117,17 +123,25 @@ Les mises en garde et contre-indications issues de la notice ne sont pas disponi
 - Obtenir les données détaillées sur le mécanisme d'action (DrugBank).
 - Démontrer une activité anti-VHC par des données précliniques (in vitro) avant toute étude clinique.
 - Si une piste de repositionnement doit être explorée, privilégier l'indication VIH (L2), en tenant compte de la néphrotoxicité et de la supériorité du ténofovir.
-- Vérifier la disponibilité réelle du médicament en France, son statut étant « non commercialisé ».
+- Vérifier la disponibilité réelle du médicament en France (statut des AMM en France : voir l'Aperçu rapide).
+
+<!-- review:begin fr-lic-20261201s-adefovir_dipivoxil-2 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « Vérifier la disponibilité réelle du médicament en France, son statut étant « non commercialisé ». » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-adefovir_dipivoxil-2 -->
 
 <!-- review:begin log -->
 
 ## Journal de vérification
 
-Ci-dessous le journal de vérification de cette page. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles citées (avec traduction non officielle) ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: adefovir dipivoxil prescribing information, Apotex Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=08e07fae-3191-b6a3-c894-d3a8cc53923f) |
+| 2026-12-01 | « aucune AMM, non commercialisé » → renvoi à l'Aperçu rapide | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-01 | prémisse « non commercialisé » retirée | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 
 <!-- review:end log -->
 

@@ -129,7 +129,13 @@ Les mises en garde et contre-indications issues de la notice ne sont pas disponi
 **Décision : Hold**
 
 **Justification :**
-- La prédiction est biologiquement plausible, car la maladie est une variante du lymphome cutané à cellules T déjà visé par le méthoxsalène. Elle repose toutefois uniquement sur le modèle (niveau L4), sans essai ni publication spécifique, alors que le médicament est commercialisé en France (5 AMM valides sur 5). Les autres prédictions (lymphomes B, MALT, de Burkitt, lésion bénigne vulvaire) ne sont pas soutenues mécanistiquement, notamment du fait de l'impossibilité d'activer le médicament par UVA dans les tissus profonds.
+- La prédiction est biologiquement plausible, car la maladie est une variante du lymphome cutané à cellules T déjà visé par le méthoxsalène. Elle repose toutefois uniquement sur le modèle (niveau L4), sans essai ni publication spécifique. Les autres prédictions (lymphomes B, MALT, de Burkitt, lésion bénigne vulvaire) ne sont pas soutenues mécanistiquement, notamment du fait de l'impossibilité d'activer le médicament par UVA dans les tissus profonds.
+
+<!-- review:begin fr-lic-20261201s-methoxsalen-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « Elle repose toutefois uniquement sur le modèle (niveau L4), sans essai ni publication spécifique, alors que le médicament est commercialisé en France (5 AMM valides sur 5). » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-methoxsalen-1 -->
 
 **Pour avancer, les éléments suivants sont nécessaires :**
 - Une recherche bibliographique ciblée sur la réticulose pagétoïde localisée et le PUVA (séries de cas, revues)
@@ -153,6 +159,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « La clarification des indications autorisées pour les AMM annulées et de l'existence d'une présentation disponible en France » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé (révisé le 2026-11-20 ; version antérieure conservée dans le journal) | [ChEMBL CHEMBL416 (methoxsalen): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL416) |
+| 2026-12-01 | « commercialisé, 5 AMM valides sur 5 » retiré | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 
 <!-- review:end log -->
 

@@ -144,7 +144,13 @@ Veuillez consulter la notice pour les mises en garde et contre-indications offic
 - Obtenir les données sur le mécanisme d'action via DrugBank.
 - Établir un lien mécanistique plausible entre la sérine et la physiopathologie de la myopathie viscérale familiale.
 - Rechercher des études précliniques ou cliniques ciblées, puis évaluer la compatibilité des voies d'administration et de la formulation.
-- Vérifier le statut réglementaire : le médicament est commercialisé, avec 19 AMM valides.
+- Vérifier le statut réglementaire.
+
+<!-- review:begin fr-lic-20261201s-serine-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « Vérifier le statut réglementaire : le médicament est commercialisé, avec 19 AMM valides. » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-serine-1 -->
 
 <!-- review:begin log -->
 
@@ -155,6 +161,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « Les 20 AMM recensées sont toutes annulées » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
+| 2026-12-01 | prémisse « 19 AMM valides » retirée | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 
 <!-- review:end log -->
 

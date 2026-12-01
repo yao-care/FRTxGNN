@@ -85,7 +85,13 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
-Les quatre AMM, détenues par TEOFARMA, sont valides ; le médicament est commercialisé.
+Les AMM du tableau ci-dessus sont détenues par TEOFARMA ; leur statut à jour figure dans l'Aperçu rapide et dans ce tableau.
+
+<!-- review:begin fr-lic-20261201s-digoxin-2 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « Les quatre AMM, détenues par TEOFARMA, sont valides ; le médicament est commercialisé. » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-digoxin-2 -->
 
 ## Considérations de Sécurité
 
@@ -99,7 +105,13 @@ Les mises en garde et contre-indications issues de la notice ANSM n'ont pas pu �
 **Décision : Hold**
 
 **Justification :**
-La prédiction repose uniquement sur le modèle TxGNN (niveau L5), sans essai ni publication, avec un lien mécanistique peu plausible et un risque potentiel de vasoconstriction. Les 4 AMM sont valides en France, mais les données de sécurité issues de la notice sont manquantes, ce qui empêche l'évaluation de sécurité.
+La prédiction repose uniquement sur le modèle TxGNN (niveau L5), sans essai ni publication, avec un lien mécanistique peu plausible et un risque potentiel de vasoconstriction. Les données de sécurité issues de la notice sont manquantes, ce qui empêche l'évaluation de sécurité.
+
+<!-- review:begin fr-lic-20261201s-digoxin-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « Les 4 AMM sont valides en France, mais les données de sécurité issues de la notice sont manquantes, ce qui empêche l'évaluation de sécurité. » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-digoxin-1 -->
 
 **Pour avancer, les éléments suivants sont nécessaires :**
 - Récupérer et analyser la notice ANSM (mises en garde et contre-indications)
@@ -112,11 +124,13 @@ La prédiction repose uniquement sur le modèle TxGNN (niveau L5), sans essai ni
 
 ## Journal de vérification
 
-Ci-dessous le journal de vérification de cette page. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles citées (avec traduction non officielle) ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Lanoxin (digoxin) prescribing information, Covis Pharma US, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9ec84cac-6ecc-43dc-8006-6ccc029e2707) |
+| 2026-12-01 | « 4 AMM valides » retiré | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-01 | « quatre AMM valides » → titulaire conservé, renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 
 <!-- review:end log -->
 

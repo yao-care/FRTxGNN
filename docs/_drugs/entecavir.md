@@ -161,7 +161,13 @@ Pour les mises en garde et contre-indications officielles, veuillez consulter la
 - Données détaillées sur le mécanisme d'action
 - Texte des mises en garde et contre-indications de la notice (source ANSM)
 - Données précliniques démontrant une éventuelle activité anti-VHC (aucune n'est actuellement disponible)
-- Vérification de la disponibilité du produit en France, 20 AMM valides, médicament commercialisé
+- Vérification de la disponibilité du produit en France
+
+<!-- review:begin fr-lic-20261201s-entecavir-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « Vérification de la disponibilité du produit en France, 20 AMM valides, médicament commercialisé » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-entecavir-1 -->
 
 **Remarque sur les autres indications prédites :** l'hépatite B (rang 2) est l'indication d'origine (niveau L1, Proceed with Guardrails ; surveillance de l'acidose lactique, de la thrombocytopénie, des poussées post-traitement, adaptation de la dose en cas d'insuffisance rénale). L'infection par le VIH (rang 3, L3) relève d'une question de recherche, l'entécavir ne devant pas être utilisé comme traitement du VIH en raison du risque de sélection de la mutation M184V. Les autres prédictions (hépatites A et E, modèles animaux, trouble neurodéveloppemental rare) sont de niveau L4-L5 et restent en Hold.
 
@@ -176,6 +182,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « Les 20 AMM recensées sont toutes au statut « annulée » » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-15 | « Une présentation en solution buvable (BARACLUDE 0, » → « Une présentation en solution buvable (BARACLUDE 0, » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_bdpm.txt); [Base de données publique des médicaments (BDPM) – CIS_COMPO_bdpm](https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_COMPO_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Baraclude (entecavir) prescribing information, E.R. Squibb & Sons, L.L.C.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=046e61c9-9298-4b2e-b76e-b26b81fecd20) |
+| 2026-12-01 | prémisse « 20 AMM valides » retirée | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 
 <!-- review:end log -->
 

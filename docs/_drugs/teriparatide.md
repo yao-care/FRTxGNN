@@ -111,7 +111,12 @@ Les mises en garde et contre-indications issues de la notice officielle ne sont 
 
 **Justification :**
 - La prédiction pour l'ulcère duodénal repose uniquement sur le modèle (niveau L5). Elle n'a ni essai clinique, ni publication, ni lien mécanistique plausible avec l'action osseuse du tériparatide.
-- Les 8 AMM françaises sont toutes valides (8 sur 8) et le médicament est commercialisé en France.
+
+<!-- review:begin fr-lic-20261201s-teriparatide-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « Les 8 AMM françaises sont toutes valides (8 sur 8) et le médicament est commercialisé en France. » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-teriparatide-1 -->
 
 **Pour avancer, les éléments suivants sont nécessaires :**
 - Un rationnel biologique crédible reliant l'agonisme PTH1R à la physiopathologie de l'ulcère duodénal, ainsi que des données précliniques.
@@ -129,6 +134,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « Les 8 AMM recensées sont toutes annulées » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Bonsity (teriparatide) prescribing information, Alvogen Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2d0c89a2-3849-adf6-007d-aeca21cf417c) |
+| 2026-12-01 | puce « 8 AMM toutes valides » supprimée | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 
 <!-- review:end log -->
 

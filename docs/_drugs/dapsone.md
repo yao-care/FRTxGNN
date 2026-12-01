@@ -128,9 +128,15 @@ Les mises en garde et contre-indications issues de la notice française n'ont pa
 **Pour avancer, les éléments suivants sont nécessaires :**
 - Récupérer la notice de l'ANSM (mises en garde et contre-indications officielles), ce qui bloque actuellement le criblage de sécurité.
 - Compléter les données sur le mécanisme d'action via DrugBank.
-- Vérifier le statut réglementaire actuel de la dapsone en France et la disponibilité d'une spécialité commercialisée.
+- Vérifier le statut réglementaire actuel de la dapsone en France et la disponibilité d'une spécialité.
 - Mettre en place un dépistage du déficit en G6PD avant traitement, ainsi qu'une surveillance de la méthémoglobinémie, de l'hémolyse (NFS) et de la fonction hépatique.
 - Évaluer la pertinence d'un dépistage HLA-B*1301 selon les résultats de l'essai NCT02550080.
+
+<!-- review:begin fr-lic-20261201s-dapsone-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « Vérifier le statut réglementaire actuel de la dapsone en France et la disponibilité d'une spécialité commercialisée. » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-dapsone-1 -->
 
 <!-- review:begin log -->
 
@@ -142,6 +148,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « Le statut réglementaire français est défavorable : la seule AMM identifiée est annulée » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: dapsone prescribing information, Proficient Rx LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=347c753b-8daa-40f8-9391-0339c9d6679c) |
+| 2026-12-01 | « spécialité commercialisée » → spécialité | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 
 <!-- review:end log -->
 

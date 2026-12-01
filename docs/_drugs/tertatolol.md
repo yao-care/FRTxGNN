@@ -109,7 +109,13 @@ Aucune donnée d'interaction médicamenteuse n'a été retrouvée pour ce médic
 
 **Justification :**
 - La prédiction repose uniquement sur le score du modèle (niveau L5) : aucun essai clinique, et une seule étude préclinique sans rapport direct avec la dyskinésie.
-- Statut de commercialisation : non commercialisé. Les données de sécurité réglementaires sont manquantes, ce qui bloque toute évaluation de sécurité.
+- Statut de commercialisation : voir l'Aperçu rapide. Les données de sécurité réglementaires sont manquantes, ce qui bloque toute évaluation de sécurité.
+
+<!-- review:begin fr-lic-20261201s-tertatolol-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « Statut de commercialisation : non commercialisé. » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-tertatolol-1 -->
 
 **Pour avancer, les éléments suivants sont nécessaires :**
 - Les mises en garde et contre-indications de la notice ANSM (ou d'une autorité équivalente), indispensables avant tout examen de sécurité
@@ -117,6 +123,19 @@ Aucune donnée d'interaction médicamenteuse n'a été retrouvée pour ce médic
 - Des preuves cliniques ou précliniques directement liées à la dyskinésie orofaciale ou aux autres indications prédites
 - La confirmation de l'indication d'origine et du statut réglementaire du médicament
 - Une évaluation de la faisabilité (voie d'administration, disponibilité du produit), compte tenu de l'absence d'AMM en France
+
+<!-- review:begin log -->
+
+## Journal de vérification
+
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+
+| Date de vérification | Élément | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | « non commercialisé » → renvoi à l'Aperçu rapide | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+
+<!-- review:end log -->
+
 ## Avertissement
 
 Ce contenu est uniquement destiné à la recherche et ne constitue pas un avis médical.

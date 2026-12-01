@@ -147,8 +147,14 @@ Veuillez consulter la notice pour les mises en garde et contre-indications offic
 - Récupérer la notice ANSM (mises en garde, contre-indications, indications) pour le dépistage de sécurité
 - Obtenir les données sur le mécanisme d'action depuis DrugBank
 - Mener des études précliniques ou observationnelles sur le lien entre génération de thrombine et activité de la polyarthrite
-- Clarifier le statut réglementaire en France, 20 AMM valides étant recensées et le médicament étant commercialisé
+- Clarifier le statut réglementaire en France
 - Évaluer le rapport bénéfice/risque hémorragique chez des patients souvent sous corticoïdes ou AINS
+
+<!-- review:begin fr-lic-20261201s-rivaroxaban-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « Clarifier le statut réglementaire en France, 20 AMM valides étant recensées et le médicament étant commercialisé » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-rivaroxaban-1 -->
 
 <!-- review:begin log -->
 
@@ -161,6 +167,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « Les 20 MM recensées sont toutes annulées ; a » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « et le médicament n'a plus d'AMM valide en France » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Xarelto (rivaroxaban) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10db92f9-2300-4a80-836b-673e1ae91610) |
+| 2026-12-01 | prémisse « 20 AMM valides » retirée | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 
 <!-- review:end log -->
 

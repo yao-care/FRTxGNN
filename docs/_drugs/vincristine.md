@@ -72,7 +72,13 @@ Aucune littérature associée disponible actuellement.
 
 ## Informations de Marché en France
 
-La vincristine est commercialisée en France. Les 3 AMM listées sont valides et concernent des spécialités à base de vincristine seule (aucune association).
+La vincristine est commercialisée en France. Les AMM listées concernent des spécialités à base de vincristine seule (aucune association) ; leur statut à jour figure dans l'Aperçu rapide et dans le tableau ci-dessous.
+
+<!-- review:begin fr-lic-20261201s-vincristine-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « Les 3 AMM listées sont valides et concernent des spécialités à base de vincristine seule (aucune association). » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-vincristine-1 -->
 
 <!-- licenses:begin -->
 
@@ -124,6 +130,19 @@ Les mises en garde et contre-indications officielles de la notice ne sont pas di
 - Données précliniques ou mécanistiques reliant l'inhibition des microtubules à la physiopathologie de ce syndrome.
 - Toute étude publiée portant directement sur cette maladie.
 - À titre de piste alternative, la prédiction classée deuxième (néoplasme rétropéritonéal) s'appuie sur de la littérature indirecte : séries et cas de tumeurs apparentées, où la vincristine fait partie de polychimiothérapies. Elle nécessiterait une évaluation distincte.
+
+<!-- review:begin log -->
+
+## Journal de vérification
+
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+
+| Date de vérification | Élément | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | « 3 AMM valides » → sans nombre ni statut | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+
+<!-- review:end log -->
+
 ## Avertissement
 
 Ce contenu est uniquement destiné à la recherche et ne constitue pas un avis médical.

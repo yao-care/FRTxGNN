@@ -92,7 +92,13 @@ Pour information, les publications les plus pertinentes retrouvées pour d'autre
 
 ## Informations de Marché en France
 
-19 AMM sont valides. Les textes d'indication ne sont pas renseignés.
+Le statut à jour des AMM figure dans l'Aperçu rapide et dans le tableau ci-dessous. Les textes d'indication ne sont pas renseignés.
+
+<!-- review:begin fr-lic-20261201s-tyrosine-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « 19 AMM sont valides. Les textes d'indication ne sont pas renseignés. » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-tyrosine-1 -->
 
 <!-- licenses:begin -->
 
@@ -133,7 +139,13 @@ Veuillez consulter la notice pour les informations de sécurité. Aucune donnée
 **Décision : Hold**
 
 **Justification :**
-- La prédiction principale (syndrome de la queue de cheval) repose uniquement sur le score du modèle TxGNN (apprentissage profond), sans essai ni publication, et sans lien mécanistique plausible. Les autres indications prédites n'ont pas de preuve convaincante. L'hyperthyroïdie bénéficie d'un lien biologique, mais l'apport de substrat ne devrait pas la traiter et pourrait même l'aggraver. Le médicament est commercialisé en France, avec 19 AMM valides.
+- La prédiction principale (syndrome de la queue de cheval) repose uniquement sur le score du modèle TxGNN (apprentissage profond), sans essai ni publication, et sans lien mécanistique plausible. Les autres indications prédites n'ont pas de preuve convaincante. L'hyperthyroïdie bénéficie d'un lien biologique, mais l'apport de substrat ne devrait pas la traiter et pourrait même l'aggraver.
+
+<!-- review:begin fr-lic-20261201s-tyrosine-2 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « Le médicament est commercialisé en France, avec 19 AMM valides. » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-tyrosine-2 -->
 
 **Pour avancer, les éléments suivants sont nécessaires :**
 - Les mises en garde et contre-indications issues des notices ANSM, actuellement manquantes et bloquantes pour le criblage de sécurité
@@ -151,6 +163,8 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « aujourd'hui toutes annulées en France » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
+| 2026-12-01 | « 19 AMM valides » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-01 | phrase « 19 AMM valides » supprimée | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 
 <!-- review:end log -->
 

@@ -105,7 +105,13 @@ Les mises en garde et contre-indications de la notice ANSM n'ont pas pu être ob
 **Décision : Hold**
 
 **Justification :**
-- La prédiction repose uniquement sur le score du modèle (niveau L5) : aucun essai, aucune publication pertinente et aucun lien mécanistique plausible avec la goutte. De plus, le médicament est commercialisé en France, avec 2 AMM valides sur 2.
+- La prédiction repose uniquement sur le score du modèle (niveau L5) : aucun essai, aucune publication pertinente et aucun lien mécanistique plausible avec la goutte.
+
+<!-- review:begin fr-lic-20261201s-articaine-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « De plus, le médicament est commercialisé en France, avec 2 AMM valides sur 2. » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-articaine-1 -->
 
 **Pour avancer, les éléments suivants sont nécessaires :**
 - Mécanisme d'action détaillé (interrogation de DrugBank)
@@ -113,6 +119,19 @@ Les mises en garde et contre-indications de la notice ANSM n'ont pas pu être ob
 - Hypothèse mécanistique crédible et données précliniques reliant l'articaïne à la goutte
 - Indication originale précise et vérification de la compatibilité de voie d'administration (actuellement injectable dentaire uniquement)
 - Revue de littérature ciblée, puis éventuellement des études exploratoires avant toute réévaluation
+
+<!-- review:begin log -->
+
+## Journal de vérification
+
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+
+| Date de vérification | Élément | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | phrase « commercialisé, 2 AMM valides sur 2 » supprimée | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+
+<!-- review:end log -->
+
 ## Avertissement
 
 Ce contenu est uniquement destiné à la recherche et ne constitue pas un avis médical.

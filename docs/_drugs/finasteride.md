@@ -152,14 +152,26 @@ Les mises en garde et contre-indications officielles de la notice ne sont pas di
 **Décision : Hold**
 
 **Justification :**
-- La prédiction repose uniquement sur le score du modèle (niveau L5) : aucun essai clinique, aucune publication, et un lien mécanistique spéculatif avec une maladie génétique non androgéno-dépendante. De plus, le médicament est commercialisé en France (20 AMM valides), et les données de sécurité de la notice sont manquantes (étape de criblage de sécurité bloquée).
+- La prédiction repose uniquement sur le score du modèle (niveau L5) : aucun essai clinique, aucune publication, et un lien mécanistique spéculatif avec une maladie génétique non androgéno-dépendante. De plus, les données de sécurité de la notice sont manquantes (étape de criblage de sécurité bloquée).
+
+<!-- review:begin fr-lic-20261201s-finasteride-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « De plus, le médicament est commercialisé en France (20 AMM valides), et les données » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-finasteride-1 -->
 
 **Pour avancer, les éléments suivants sont nécessaires :**
 - Récupérer et analyser la notice ANSM (mises en garde et contre-indications) — élément bloquant
 - Obtenir les données détaillées sur le mécanisme d'action (DrugBank)
 - Rechercher des données précliniques ou des rapports de cas sur la finastéride dans les hypertrichoses congénitales, et vérifier les résumés des revues indirectes
 - Évaluer la faisabilité de la voie d'administration et les risques développementaux (effets sur le fœtus masculin)
-- Clarifier le statut réglementaire (médicament commercialisé, 20 AMM valides)
+- Clarifier le statut réglementaire
+
+<!-- review:begin fr-lic-20261201s-finasteride-2 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « Clarifier le statut réglementaire (médicament commercialisé, 20 AMM valides) » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-finasteride-2 -->
 
 <!-- review:begin log -->
 
@@ -172,6 +184,8 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « Les 20 AMM recensées sont toutes **annulées** (voici les 5 premières) » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-12 | FINCREZO : AMM active, non annulée | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Proscar (finasteride) prescribing information, Organon LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6f988153-fc74-4ca4-b29a-111f750c4a4b) |
+| 2026-12-01 | « commercialisé, 20 AMM valides » retiré | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-01 | prémisse « 20 AMM valides » retirée | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 
 <!-- review:end log -->
 

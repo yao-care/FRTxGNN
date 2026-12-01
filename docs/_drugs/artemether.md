@@ -38,9 +38,15 @@ Niveau de preuve: **L5** | Indications prédites: **8**
 
 ## Résumé en Une Phrase
 
-L'artéméther est un dérivé de l'artémisinine, commercialisé en France sous le nom RIAMET (association fixe à dose de 20 mg/120 mg, comprimé).
+L'artéméther est un dérivé de l'artémisinine, qui figure dans la BDPM sous le nom RIAMET (association fixe à dose de 20 mg/120 mg, comprimé).
 Le modèle TxGNN prédit qu'il pourrait être utile dans l'**angiœdème acquis (acquired angioedema)**, avec un score de 0,9990.
 Aucun essai clinique ni aucune publication ne soutient actuellement cette direction : il s'agit d'une prédiction du modèle uniquement.
+
+<!-- review:begin fr-lic-20261201s-artemether-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « L'artéméther est un dérivé de l'artémisinine, commercialisé en France sous le nom RIAMET » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-artemether-1 -->
 
 ## Aperçu Rapide
 
@@ -110,11 +116,12 @@ La prédiction repose uniquement sur le score du modèle (0,9990), sans essai cl
 
 ## Journal de vérification
 
-Ci-dessous le journal de vérification de cette page. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles citées (avec traduction non officielle) ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé (révisé le 2026-11-20 ; version antérieure conservée dans le journal) | [ChEMBL CHEMBL566534 (artemether): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL566534) |
+| 2026-12-01 | « commercialisé sous le nom RIAMET » → figure dans la BDPM | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 
 <!-- review:end log -->
 

@@ -38,9 +38,15 @@ Niveau de preuve: **L5** | Indications prédites: **3**
 
 ## Résumé en Une Phrase
 
-La thiamine (vitamine B1) est commercialisée en France sous la forme du comprimé pelliculé PRINCI B, mais le texte d'indication de cette AMM n'est pas renseigné dans les données compilées pour ce rapport.
+La thiamine (vitamine B1) figure dans la BDPM sous la forme du comprimé pelliculé PRINCI B, mais le texte d'indication de cette AMM n'est pas renseigné dans les données compilées pour ce rapport.
 Le modèle TxGNN prédit qu'elle pourrait être efficace pour la **résistance aux hormones thyroïdiennes due à une mutation du récepteur bêta des hormones thyroïdiennes (THRB)**.
 Cette prédiction repose uniquement sur le modèle : **aucun essai clinique** et **aucune publication** ne la soutiennent actuellement.
+
+<!-- review:begin fr-lic-20261201s-thiamine-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « La thiamine (vitamine B1) est commercialisée en France sous la forme du comprimé pelliculé PRINCI B, » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-thiamine-1 -->
 
 ## Aperçu Rapide
 
@@ -74,7 +80,19 @@ Aucune littérature associée disponible actuellement.
 
 ## Informations de Marché en France
 
-La thiamine est commercialisée en France. Une seule AMM valide a été identifiée (médicament à substance unique).
+La thiamine est présente dans la BDPM (PRINCI B). Les AMM identifiées concernent un médicament à substance unique ; le statut à jour des AMM figure dans l'Aperçu rapide et dans le tableau ci-dessous.
+
+<!-- review:begin fr-lic-20261201s-thiamine-2 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « La thiamine est commercialisée en France. » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-thiamine-2 -->
+
+<!-- review:begin fr-lic-20261201s-thiamine-3 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « Une seule AMM valide a été identifiée (médicament à substance unique). » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-thiamine-3 -->
 
 <!-- licenses:begin -->
 
@@ -104,6 +122,21 @@ Veuillez consulter la notice pour les informations de sécurité. Aucune mise en
 - Mener une recherche bibliographique ciblée, notamment des études précliniques sur la thiamine et la signalisation du récepteur THRB.
 - Définir une hypothèse biologique testable avant d'envisager toute étude clinique.
 - Confirmer la compatibilité de la voie d'administration avec l'indication visée.
+
+<!-- review:begin log -->
+
+## Journal de vérification
+
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+
+| Date de vérification | Élément | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | « commercialisée (PRINCI B) » → figure dans la BDPM | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-01 | « commercialisée en France » → présente dans la BDPM | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-01 | « une seule AMM valide » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+
+<!-- review:end log -->
+
 ## Avertissement
 
 Ce contenu est uniquement destiné à la recherche et ne constitue pas un avis médical.

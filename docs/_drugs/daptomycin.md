@@ -165,7 +165,13 @@ Les mises en garde et contre-indications issues de la notice n'ont pas pu être 
 - Récupération de la notice (mises en garde et contre-indications) auprès de l'ANSM, ainsi que des indications approuvées, absentes des données compilées
 - Données détaillées sur le mécanisme d'action (MOA)
 - Pour la polyarthrite rhumatoïde : confirmation de l'effet anti-inflammatoire dans d'autres modèles précliniques, évaluation de la faisabilité (voie IV, durée de traitement) et de la sécurité musculaire
-- Clarification du statut commercial en France (médicament commercialisé, 20 AMM valides)
+- Clarification du statut commercial en France
+
+<!-- review:begin fr-lic-20261201s-daptomycin-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « Clarification du statut commercial en France (médicament commercialisé, 20 AMM valides) » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-daptomycin-1 -->
 
 <!-- review:begin log -->
 
@@ -177,6 +183,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « es 20 AMM recensées sont toutes **annulées** ; l » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Dapzura Rt (daptomycin) prescribing information, Baxter Healthcare Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cb1283e1-35b8-425c-b338-d9ac0c7161f8) |
+| 2026-12-01 | prémisse « 20 AMM valides » retirée | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 
 <!-- review:end log -->
 

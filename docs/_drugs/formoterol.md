@@ -81,7 +81,13 @@ Les neuf publications retrouvées concernent l'asthme, la BPCO, une atteinte des
 
 ## Informations de Marché en France
 
-Le formotérol est commercialisé en France. Les données compilées recensent 20 AMM valides ; la liste peut être partielle. Le texte d'indication n'est pas renseigné dans ces enregistrements.
+Le formotérol est commercialisé en France. Les données compilées recensent des AMM (liste possiblement partielle) ; leur statut à jour figure dans l'Aperçu rapide et dans le tableau ci-dessous. Le texte d'indication n'est pas renseigné dans ces enregistrements.
+
+<!-- review:begin fr-lic-20261201s-formoterol-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « Les données compilées recensent 20 AMM valides ; la liste peut être partielle. » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-formoterol-1 -->
 
 <!-- licenses:begin -->
 
@@ -142,6 +148,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-10-31 | Supprimé : « au vu du statut uniquement annulé » | N'apparaît plus après la régénération du rapport (2026-11-12 : le rapport a été régénéré en novembre 2026 et ne contient plus cette affirmation ; auparavant : Corrigé) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Formoterol Fumarate Inhalation Solution (formoterol fumarate dihydrate) prescribing information, Ritedose Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2d9bf685-8886-4865-834b-2748af124b79) |
+| 2026-12-01 | « 20 AMM valides » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 
 <!-- review:end log -->
 

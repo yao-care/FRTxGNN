@@ -82,7 +82,13 @@ Aucune littérature associée disponible actuellement.
 
 ## Informations de Marché en France
 
-Les données réglementaires locales recensent 3 AMM pour l'ataluren (spécialité TRANSLARNA, PTC Therapeutics International, Irlande), toutes annulées ; aucune n'est valide. Le médicament n'est donc actuellement pas couvert par une AMM valide en France.
+Les données réglementaires locales recensent des AMM pour l'ataluren (spécialité TRANSLARNA, PTC Therapeutics International, Irlande) ; leur statut à jour figure dans l'Aperçu rapide et dans le tableau ci-dessous.
+
+<!-- review:begin fr-lic-20261201s-ataluren-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « Les données réglementaires locales recensent 3 AMM pour l'ataluren (spécialité TRANSLARNA, PTC Therapeutics International, Irlande), toutes annulées ; aucune n'est valide. Le médicament n'est donc actuellement pas couvert par une AMM valide en France. » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-ataluren-1 -->
 
 <!-- licenses:begin -->
 
@@ -116,17 +122,25 @@ La prédiction repose uniquement sur le score du modèle (niveau de preuve L5) :
 - Informations de sécurité issues de la notice ANSM (mises en garde, contre-indications)
 - Identification de patients atteints de cholestase intrahépatique récurrente bénigne porteurs de variants non-sens (ATP8B1, ABCB11)
 - Données précliniques ou séries de cas appuyant la translecture dans cette maladie
-- Clarification du statut réglementaire, toutes les AMM françaises étant annulées
+- Clarification du statut réglementaire des AMM françaises (voir l'Aperçu rapide)
+
+<!-- review:begin fr-lic-20261201s-ataluren-2 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « Clarification du statut réglementaire, toutes les AMM françaises étant annulées » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-ataluren-2 -->
 
 <!-- review:begin log -->
 
 ## Journal de vérification
 
-Ci-dessous le journal de vérification de cette page. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles citées (avec traduction non officielle) ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé (révisé le 2026-11-20 ; version antérieure conservée dans le journal) | [ChEMBL CHEMBL256997 (ataluren): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL256997) |
+| 2026-12-01 | « 3 AMM toutes annulées » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-01 | prémisse « toutes annulées » retirée | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 
 <!-- review:end log -->
 

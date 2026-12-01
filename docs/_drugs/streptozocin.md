@@ -38,12 +38,12 @@ Niveau de preuve: **L5** | Indications prédites: **10**
 
 ## Résumé en Une Phrase
 
-La streptozocine est un agent alkylant de la famille des nitrosourées. Elle est commercialisée en France sous le nom ZANOSAR. Le texte de l'indication approuvée n'est pas disponible dans les données compilées pour ce rapport.
+La streptozocine est un agent alkylant de la famille des nitrosourées. Elle figure dans la BDPM sous le nom ZANOSAR. Le texte de l'indication approuvée n'est pas disponible dans les données compilées pour ce rapport.
 Le modèle TxGNN prédit qu'elle pourrait être efficace pour la **sclérose en plaques récurrente-rémittente**, mais **aucun essai clinique** et **aucune publication** ne soutiennent actuellement cette prédiction.
 
 <!-- review:begin fr-lic-20261106-streptozocin-1 -->
 
-> **Correction de vérification (2026-11-06)**: Texte initial : « Elle est commercialisée en France sous le nom ZANOSAR, et son autorisation de mise sur le marché (AMM) y est aujourd'hui annulée. » Supprimé : l'affirmation selon laquelle les AMM seraient abrogées, annulées ou non valides ne correspondait pas aux données d'AMM (Base de données publique des médicaments (BDPM), au 2026-11-06). Les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt).
+> **Correction de vérification (2026-12-01)**: Texte initial : « Elle est commercialisée en France sous le nom ZANOSAR, et son autorisation de mise sur le marché (AMM) y est aujourd'hui annulée. » Supprimé : l'affirmation selon laquelle les AMM seraient abrogées, annulées ou non valides ne correspondait pas aux données d'AMM (Base de données publique des médicaments (BDPM), au 2026-11-06). Les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Mis à jour le 2026-12-01 : nombres et statuts d'AMM écrits en dur retirés ; l'état à jour figure dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt).
 
 <!-- review:end fr-lic-20261106-streptozocin-1 -->
 
@@ -172,7 +172,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
-| 2026-11-06 | Supprimé : « et son autorisation de mise sur le marché (AMM) y est aujourd'hui annulée » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
+| 2026-12-01 | Supprimé : « et son autorisation de mise sur le marché (AMM) y est aujourd'hui annulée » | Corrigé (révisé le 2026-12-01 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « L'AMM française est de plus annulée » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé (révisé le 2026-11-20 ; version antérieure conservée dans le journal) | [ChEMBL CHEMBL1977579 (streptozocin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1977579) |
 

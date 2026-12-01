@@ -148,7 +148,13 @@ Les mises en garde et contre-indications issues de la notice n'ont pas pu être 
 - Recherche ciblée d'essais et de publications sur le kétoprofène dans la spondylarthrite (et l'arthrite juvénile) pouvant faire évoluer le niveau de preuve
 - Données détaillées sur le mécanisme d'action
 - Mises en garde et contre-indications issues de la notice (étape bloquante pour le criblage de sécurité)
-- Clarification du statut réglementaire, le médicament étant commercialisé avec 20 AMM valides, et de la voie d'administration requise
+- Clarification du statut réglementaire et de la voie d'administration requise
+
+<!-- review:begin fr-lic-20261201s-ketoprofen-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « Clarification du statut réglementaire, le médicament étant commercialisé avec 20 AMM valides, et de la voie » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-ketoprofen-1 -->
 
 <!-- review:begin log -->
 
@@ -162,6 +168,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « Les AMM françaises sont toutes annulées, ce qui limite la pertinence pratique » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-15 | « solution pour perfusion et gel topique (AMM annulé » → « solution pour perfusion et gel topique. » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_bdpm.txt); [Base de données publique des médicaments (BDPM) – CIS_COMPO_bdpm](https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_COMPO_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Orudis (ketoprofen) prescribing information, Allegis Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=47d0b808-7142-c7a9-e063-6394a90a6e0d) |
+| 2026-12-01 | prémisse « 20 AMM valides » retirée | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 
 <!-- review:end log -->
 

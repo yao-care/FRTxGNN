@@ -88,7 +88,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
-La cortisone est commercialisée en France sous forme de produit homéopathique (laboratoire BOIRON). L'autorisation est valide.
+La cortisone figure dans la BDPM sous forme de produit homéopathique (laboratoire BOIRON). Le statut à jour des AMM figure dans l'Aperçu rapide et dans le tableau ci-dessus.
+
+<!-- review:begin fr-lic-20261201s-cortisone-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « La cortisone est commercialisée en France sous forme de produit homéopathique (laboratoire BOIRON). » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-cortisone-1 -->
+
+<!-- review:begin fr-lic-20261201s-cortisone-2 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « L'autorisation est valide. » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-cortisone-2 -->
 
 ## Considérations de Sécurité
 
@@ -105,7 +117,27 @@ La prédiction repose sur un score élevé du modèle et sur des cas cliniques d
 - Données détaillées sur le mécanisme d'action
 - Informations de sécurité issues de la notice officielle (mises en garde, contre-indications)
 - Données cliniques modernes, comparant la cortisone ou un corticoïde actuel dans le lymphome cutané à cellules T
-- Analyse de la compatibilité entre la forme homéopathique commercialisée et la voie d'administration requise
+- Analyse de la compatibilité entre la forme homéopathique recensée dans la BDPM et la voie d'administration requise
+
+<!-- review:begin fr-lic-20261201s-cortisone-3 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « Analyse de la compatibilité entre la forme homéopathique commercialisée et la voie d'administration requise » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-cortisone-3 -->
+
+<!-- review:begin log -->
+
+## Journal de vérification
+
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+
+| Date de vérification | Élément | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | « commercialisée en France » → figure dans la BDPM | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-01 | « l'autorisation est valide » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-01 | « forme commercialisée » → forme recensée dans la BDPM | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+
+<!-- review:end log -->
 
 ## Avertissement
 

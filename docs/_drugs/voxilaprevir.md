@@ -38,8 +38,14 @@ Niveau de preuve: **L4** | Indications prédites: **10**
 
 ## Résumé en Une Phrase
 
-Voxilaprevir est un inhibiteur de la protéase NS3/4A du virus de l'hépatite C (VHC). Il est commercialisé en association avec le sofosbuvir et le velpatasvir (VOSEVI) et était initialement utilisé pour traiter l'infection chronique par le VHC.
+Voxilaprevir est un inhibiteur de la protéase NS3/4A du virus de l'hépatite C (VHC). Il figure dans la BDPM en association avec le sofosbuvir et le velpatasvir (VOSEVI) et était initialement utilisé pour traiter l'infection chronique par le VHC.
 Le modèle TxGNN prédit qu'il pourrait être efficace contre l'**infection par le virus de l'hépatite B**, mais **aucun essai clinique** n'est associé à cette indication. Les **9 publications** retrouvées portent toutes sur l'hépatite C (retraitement, résistance, prix, épidémiologie) et ne testent pas le voxilaprevir contre le VHB.
+
+<!-- review:begin fr-lic-20261201s-voxilaprevir-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « Il est commercialisé en association avec le sofosbuvir et le velpatasvir (VOSEVI) » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-voxilaprevir-1 -->
 
 ## Aperçu Rapide
 
@@ -133,6 +139,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « La seule AMM française est annulée, ce qui limite aussi la faisabilité d'un repositionnement en France » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé (révisé le 2026-11-20 ; version antérieure conservée dans le journal) | [ChEMBL CHEMBL3707372 (voxilaprevir): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3707372) |
+| 2026-12-01 | « commercialisé en association (VOSEVI) » → figure dans la BDPM | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 
 <!-- review:end log -->
 

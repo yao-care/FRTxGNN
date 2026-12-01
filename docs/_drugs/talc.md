@@ -39,8 +39,14 @@ Niveau de preuve: **L5** | Indications prédites: **10**
 
 ## Résumé en Une Phrase
 
-Le talc (TALC) figurait dans une pâte pour application locale (ALOPLASTINE), dont l'AMM est aujourd'hui annulée ; aucune indication originale n'est renseignée dans les données compilées pour ce rapport.
+Le talc (TALC) figure dans la BDPM dans une pâte pour application locale (ALOPLASTINE) (statut de l'AMM : voir l'Aperçu rapide) ; aucune indication originale n'est renseignée dans les données compilées pour ce rapport.
 Le modèle TxGNN le prédit comme potentiellement efficace pour la **maladie thrombotique**, mais aucun essai clinique n'est recensé et la littérature (**11 publications**, essentiellement des cas cliniques) décrit le talc comme une **cause** de thrombose, et non comme un traitement.
+
+<!-- review:begin fr-lic-20261201s-talc-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « Le talc (TALC) figurait dans une pâte pour application locale (ALOPLASTINE), dont l'AMM est aujourd'hui annulée ; » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-talc-1 -->
 
 ---
 
@@ -121,7 +127,13 @@ Points relevés dans la littérature compilée : le talc est associé à des év
 **Décision : Hold**
 
 **Justification :**
-- Le score du modèle est élevé, mais aucune étude clinique n'existe et la littérature indique que le talc provoque la thrombose plutôt qu'il ne la traite. Le niveau de preuve est L4, et aucune AMM n'est actuellement valide en France.
+- Le score du modèle est élevé, mais aucune étude clinique n'existe et la littérature indique que le talc provoque la thrombose plutôt qu'il ne la traite. Le niveau de preuve est L4 (statut des AMM en France : voir l'Aperçu rapide).
+
+<!-- review:begin fr-lic-20261201s-talc-2 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « Le niveau de preuve est L4, et aucune AMM n'est actuellement valide en France. » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-talc-2 -->
 
 **Pour avancer, les éléments suivants sont nécessaires :**
 - Récupérer la notice ANSM (mises en garde et contre-indications), actuellement manquante et bloquante pour l'évaluation de sécurité
@@ -133,11 +145,13 @@ Points relevés dans la littérature compilée : le talc est associé à des év
 
 ## Journal de vérification
 
-Ci-dessous le journal de vérification de cette page. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles citées (avec traduction non officielle) ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Steritalc 2G (talc) prescribing information, Novatech SA](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c94e51d9-beef-4b06-e053-2a95a90a754a) |
+| 2026-12-01 | « AMM aujourd'hui annulée » → renvoi à l'Aperçu rapide | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-01 | « aucune AMM valide » retiré ; niveau L4 inchangé | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 
 <!-- review:end log -->
 

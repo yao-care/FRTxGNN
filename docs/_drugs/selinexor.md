@@ -38,8 +38,14 @@ Niveau de preuve: **L5** | Indications prédites: **1**
 
 ## Résumé en Une Phrase
 
-Selinexor est un inhibiteur sélectif de l'export nucléaire (XPO1), commercialisé en France sous le nom NEXPOVIO (comprimé pelliculé). Les données compilées pour ce rapport ne précisent pas son indication d'origine.
+Selinexor est un inhibiteur sélectif de l'export nucléaire (XPO1), qui figure dans la BDPM sous le nom NEXPOVIO (comprimé pelliculé). Les données compilées pour ce rapport ne précisent pas son indication d'origine.
 Le modèle TxGNN prédit qu'il pourrait être efficace pour l'**ostéoporose médicamenteuse**, mais **aucun essai clinique** et **aucune publication** ne soutiennent actuellement cette prédiction.
+
+<!-- review:begin fr-lic-20261201s-selinexor-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « commercialisé en France sous le nom NEXPOVIO (comprimé pelliculé). » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-selinexor-1 -->
 
 ---
 
@@ -154,6 +160,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « et l'AMM française est annulée » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « (AMM annulée) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Xpovio (selinexor) prescribing information, Karyopharm Therapeutics Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f6dd2682-75a6-4863-90a8-a3197f6f78a8) |
+| 2026-12-01 | « commercialisé sous le nom NEXPOVIO » → figure dans la BDPM | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 
 <!-- review:end log -->
 

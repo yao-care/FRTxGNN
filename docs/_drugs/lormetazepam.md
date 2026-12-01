@@ -72,7 +72,13 @@ Aucune littérature associée disponible actuellement.
 
 ## Informations de Marché en France
 
-Le lormétazépam est commercialisé en France : les deux AMM recensées sont valides.
+Le statut à jour des AMM du lormétazépam figure dans l'Aperçu rapide et dans le tableau ci-dessous.
+
+<!-- review:begin fr-lic-20261201s-lormetazepam-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « Le lormétazépam est commercialisé en France : les deux AMM recensées sont valides. » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-lormetazepam-1 -->
 
 <!-- licenses:begin -->
 
@@ -102,6 +108,18 @@ Veuillez consulter la notice pour les informations de sécurité.
 - Les mises en garde et contre-indications issues de la notice officielle de l'ANSM, pour pouvoir lancer une évaluation de sécurité.
 - Des études cliniques ou observationnelles évaluant directement le lormétazépam dans le délire de sevrage alcoolique.
 - Une comparaison avec les benzodiazépines de référence utilisées dans cette situation.
+
+<!-- review:begin log -->
+
+## Journal de vérification
+
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+
+| Date de vérification | Élément | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | « les deux AMM valides » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+
+<!-- review:end log -->
 
 ## Avertissement
 

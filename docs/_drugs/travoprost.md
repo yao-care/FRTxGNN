@@ -105,11 +105,11 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 <!-- licenses:end -->
 
-Parmi les 15 autres AMM (génériques de travoprost seul ou associés au timolol), 14 sont actives et 1 est abrogée (66811249).
+Les autres AMM (génériques de travoprost seul ou associés au timolol) et leur statut à jour figurent dans l'Aperçu rapide et dans le tableau ci-dessus.
 
 <!-- review:begin fr-lic-20261112-travoprost-1 -->
 
-> **Correction de vérification (2026-11-12)**: Texte initial : « Les 15 autres AMM (génériques de travoprost seul ou associés au timolol) sont également annulées. » D'après la BDPM (données du 2026-11-09), parmi les 20 AMM compilées pour ce rapport, 19 sont actives et 1 est abrogée (66811249) ; les 15 AMM non détaillées dans le tableau comprennent 14 actives et 1 abrogée. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt).
+> **Correction de vérification (2026-12-01)**: Texte initial : « Les 15 autres AMM (génériques de travoprost seul ou associés au timolol) sont également annulées. » D'après la BDPM (données du 2026-11-09), parmi les 20 AMM compilées pour ce rapport, 19 sont actives et 1 est abrogée (66811249) ; les 15 AMM non détaillées dans le tableau comprennent 14 actives et 1 abrogée. Mis à jour le 2026-12-01 : nombres et statuts d'AMM écrits en dur retirés ; l'état à jour figure dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt).
 
 <!-- review:end fr-lic-20261112-travoprost-1 -->
 
@@ -144,7 +144,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
-| 2026-11-12 | Les 15 autres AMM ne sont pas toutes annulées : 14 actives, 1 abrogée | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
+| 2026-12-01 | Les 15 autres AMM ne sont pas toutes annulées : 14 actives, 1 abrogée | Corrigé (révisé le 2026-12-01 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Travoprost Ophthalmic Soluton (travoprost) prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=498a376e-a74e-48d8-a022-ad15a1ecadb5) |
 
 <!-- review:end log -->

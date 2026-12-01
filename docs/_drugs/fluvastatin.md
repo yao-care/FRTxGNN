@@ -82,11 +82,11 @@ Aucun essai clinique associé enregistré actuellement.
 
 ## Informations de Marché en France
 
-La fluvastatine est commercialisée en France. Les textes d'indication ne sont pas renseignés dans les données compilées pour ces AMM. Sur les 15 AMM, 12 sont valides et 3 ne le sont plus (2 abrogées, 1 archivée).
+La fluvastatine est commercialisée en France. Les textes d'indication ne sont pas renseignés dans les données compilées pour ces AMM. Sur les 15 AMM, le statut à jour de chacune figure dans l'Aperçu rapide et dans le tableau ci-dessous.
 
 <!-- review:begin fr-lic-20261112-fluvastatin-1 -->
 
-> **Correction de vérification (2026-11-12)**: Texte initial : « 14 sont valides et 1 est annulée » D'après la BDPM (données du 2026-11-09), sur les 15 AMM de fluvastatine, 12 sont actives, 2 abrogées (62912304, 60958826) et 1 archivée (60679068). Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt).
+> **Correction de vérification (2026-12-01)**: Texte initial : « 14 sont valides et 1 est annulée » D'après la BDPM (données du 2026-11-09), sur les 15 AMM de fluvastatine, 12 sont actives, 2 abrogées (62912304, 60958826) et 1 archivée (60679068). Mis à jour le 2026-12-01 : nombres et statuts d'AMM écrits en dur retirés ; l'état à jour figure dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt).
 
 <!-- review:end fr-lic-20261112-fluvastatin-1 -->
 
@@ -141,7 +141,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
-| 2026-11-12 | AMM valides : 14 → 12 (3 abrogées ou archivées) | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
+| 2026-12-01 | AMM valides : 14 → 12 (3 abrogées ou archivées) | Corrigé (révisé le 2026-12-01 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Fluvastatin Sodium Er (fluvastatin sodium) prescribing information, Sandoz Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5ab4296c-87c2-4c64-b218-d620eef51310) |
 
 <!-- review:end log -->

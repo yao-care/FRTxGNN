@@ -82,7 +82,13 @@ Aucune littérature associée disponible actuellement.
 
 ## Informations de Marché en France
 
-Le médicament est commercialisé en France : les 13 AMM compilées sont valides (13 sur 13). Le texte d'indication approuvée n'est pas renseigné dans les données.
+Le statut à jour des AMM figure dans l'Aperçu rapide et dans le tableau ci-dessous. Le texte d'indication approuvée n'est pas renseigné dans les données.
+
+<!-- review:begin fr-lic-20261201s-chlorobutanol-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « Le médicament est commercialisé en France : les 13 AMM compilées sont valides (13 sur 13). » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-chlorobutanol-1 -->
 
 <!-- licenses:begin -->
 
@@ -142,6 +148,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « Clarification du statut réglementaire après l'annulation des AMM » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
+| 2026-12-01 | « 13 AMM valides sur 13 » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 
 <!-- review:end log -->
 

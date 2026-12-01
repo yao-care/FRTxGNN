@@ -38,9 +38,15 @@ Niveau de preuve: **L5** | Indications prédites: **6**
 
 ## Résumé en Une Phrase
 
-Remdesivir est un antiviral analogue nucléotidique à large spectre, commercialisé sous le nom VEKLURY, dont l'indication originale n'est pas renseignée dans les données d'AMM compilées pour ce rapport.
+Remdesivir est un antiviral analogue nucléotidique à large spectre, qui figure dans la BDPM sous le nom VEKLURY ; son indication originale n'est pas renseignée dans les données d'AMM compilées pour ce rapport.
 Le modèle TxGNN prédit qu'il pourrait être efficace pour l'**infection par le VIH** (deuxième prédiction du classement), avec **1 essai clinique** et **20 publications** associés, mais aucune de ces sources ne démontre une efficacité anti-VIH.
 Le niveau de preuve reste faible : les essais et publications concernent surtout la COVID-19.
+
+<!-- review:begin fr-lic-20261201s-remdesivir-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « commercialisé sous le nom VEKLURY, dont l'indication originale n'est pas renseignée » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-remdesivir-1 -->
 
 > Remarque : la prédiction classée en première position (néoplasie endocrinienne multiple, score de 0,9950) ne dispose d'aucun essai ni d'aucune publication, et aucun lien mécanistique n'a été identifié. Ce rapport se concentre donc sur la prédiction de rang 2, la seule disposant d'éléments de preuve, même indirects.
 
@@ -156,6 +162,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « L'AMM française est de plus annulée » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-12 | Tableau : l’AMM 69284439 (VEKLURY 100 mg) est active, non annulée | Remplacé par le tableau d'AMM généré par programme (auparavant : Corrigé) | [Base de données publique des médicaments (BDPM)](https://base-donnees-publique.medicaments.gouv.fr/) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Veklury (remdesivir) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c0978fa8-53ff-4ca2-82a7-567fd3e958ca) |
+| 2026-12-01 | « commercialisé sous le nom VEKLURY » → figure dans la BDPM | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 
 <!-- review:end log -->
 

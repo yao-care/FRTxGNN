@@ -38,12 +38,12 @@ Niveau de preuve: **L4** | Indications prédites: **9**
 
 ## Résumé en Une Phrase
 
-La yohimbine est un antagoniste des récepteurs alpha-2 adrénergiques. Elle a été commercialisée en France sous le nom YOCORAL 5 mg, mais l'indication approuvée n'est pas renseignée dans les données compilées pour ce rapport.
+La yohimbine est un antagoniste des récepteurs alpha-2 adrénergiques. Elle figure dans la BDPM sous le nom YOCORAL 5 mg, mais l'indication approuvée n'est pas renseignée dans les données compilées pour ce rapport.
 Le modèle TxGNN la prédit comme potentiellement efficace pour la **migraine**, avec un score élevé, mais **aucun essai clinique** et **8 publications exclusivement précliniques ou générales** (sans étude clinique d'efficacité) soutiennent cette direction.
 
 <!-- review:begin fr-lic-20261106-yohimbine-1 -->
 
-> **Correction de vérification (2026-11-06)**: Texte initial : « Elle a été commercialisée en France sous le nom YOCORAL 5 mg, mais l'indication approuvée n'est pas renseignée dans les données compilées pour ce rapport, et l'autorisation est aujourd'hui annulée. » Supprimé : l'affirmation selon laquelle les AMM seraient abrogées, annulées ou non valides ne correspondait pas aux données d'AMM (Base de données publique des médicaments (BDPM), au 2026-11-06). Les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt).
+> **Correction de vérification (2026-12-01)**: Texte initial : « Elle a été commercialisée en France sous le nom YOCORAL 5 mg, mais l'indication approuvée n'est pas renseignée dans les données compilées pour ce rapport, et l'autorisation est aujourd'hui annulée. » Supprimé : l'affirmation selon laquelle les AMM seraient abrogées, annulées ou non valides ne correspondait pas aux données d'AMM (Base de données publique des médicaments (BDPM), au 2026-11-06). Les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Mis à jour le 2026-12-01 : nombres et statuts d'AMM écrits en dur retirés ; l'état à jour figure dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt).
 
 <!-- review:end fr-lic-20261106-yohimbine-1 -->
 
@@ -128,7 +128,13 @@ Les mises en garde et contre-indications de la notice officielle de l'ANSM n'ont
 
 **Justification :**
 - Le score TxGNN élevé n'est soutenu par aucun essai clinique ni aucune étude clinique d'efficacité. Les données sont précliniques et le sens de l'effet d'un antagoniste alpha-2 est incertain, voire défavorable.
-- Le profil de sécurité (hypertension, anxiété, contre-indications cardiovasculaires) et l'absence d'AMM valide en France compliquent davantage tout repositionnement.
+- Le profil de sécurité (hypertension, anxiété, contre-indications cardiovasculaires) complique davantage tout repositionnement.
+
+<!-- review:begin fr-lic-20261201s-yohimbine-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « Le profil de sécurité (hypertension, anxiété, contre-indications cardiovasculaires) et l'absence d'AMM valide en France compliquent davantage tout repositionnement. » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-yohimbine-1 -->
 
 **Pour avancer, les éléments suivants sont nécessaires :**
 - Récupérer la notice de l'ANSM (mises en garde, contre-indications, indication d'origine) pour permettre le criblage de sécurité.
@@ -144,7 +150,8 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
-| 2026-11-06 | Supprimé : « et l'autorisation est aujourd'hui annulée » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
+| 2026-12-01 | Supprimé : « et l'autorisation est aujourd'hui annulée » | Corrigé (révisé le 2026-12-01 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
+| 2026-12-01 | « absence d'AMM valide » retirée | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 
 <!-- review:end log -->
 

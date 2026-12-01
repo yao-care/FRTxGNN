@@ -121,7 +121,13 @@ Veuillez consulter la notice pour les autres informations de sécurité (mises e
 **Décision : Hold**
 
 **Justification :**
-- La seule preuve est un score de prédiction élevé (niveau L5), sans essai clinique, sans publication ni mécanisme documenté. De plus, le médicament est commercialisé en France, avec 19 AMM valides.
+- La seule preuve est un score de prédiction élevé (niveau L5), sans essai clinique, sans publication ni mécanisme documenté.
+
+<!-- review:begin fr-lic-20261201s-threonine-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « De plus, le médicament est commercialisé en France, avec 19 AMM valides. » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-threonine-1 -->
 
 **Pour avancer, les éléments suivants sont nécessaires :**
 - Récupérer et analyser la notice officielle (mises en garde, contre-indications), actuellement manquante et bloquante pour le criblage de sécurité
@@ -138,6 +144,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « Les 20 AMM recensées sont annulées » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
+| 2026-12-01 | phrase « 19 AMM valides » supprimée | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 
 <!-- review:end log -->
 

@@ -63,7 +63,13 @@ Actuellement, les données détaillées sur le mécanisme d'action ne sont pas d
 
 Des travaux précliniques évoquent une influence des ginsénosides sur le métabolisme osseux. Cette piste reste une hypothèse : les données compilées pour ce rapport ne contiennent aucune étude qui la confirme pour l'ostéoporose médicamenteuse. Le score de 0.9995 provient du modèle TxGNN (deep learning) et peut refléter des similarités que le modèle a apprises entre maladies voisines, et non une preuve biologique.
 
-Le produit commercialisé en France est une préparation homéopathique fortement diluée. La transposition de données obtenues avec des extraits de ginseng ou des ginsénosides à cette préparation est donc très incertaine.
+Le produit recensé dans la BDPM (GINSENG BOIRON) est une préparation homéopathique fortement diluée. La transposition de données obtenues avec des extraits de ginseng ou des ginsénosides à cette préparation est donc très incertaine.
+
+<!-- review:begin fr-lic-20261201s-ginseng-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « Le produit commercialisé en France est une préparation homéopathique fortement diluée. » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-ginseng-1 -->
 
 ---
 
@@ -91,7 +97,13 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
-Ce médicament est commercialisé en France : 1 AMM valide sur 1.
+Le statut à jour des AMM figure dans l'Aperçu rapide et dans le tableau ci-dessus.
+
+<!-- review:begin fr-lic-20261201s-ginseng-2 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « Ce médicament est commercialisé en France : 1 AMM valide sur 1. » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-ginseng-2 -->
 
 ---
 
@@ -139,6 +151,8 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « Le produit n'a plus d'AMM en vigueur et s » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
+| 2026-12-01 | « produit commercialisé » → produit recensé dans la BDPM | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-01 | « commercialisé, 1 AMM valide sur 1 » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 
 <!-- review:end log -->
 

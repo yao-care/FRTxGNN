@@ -84,7 +84,13 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
-Les trois AMM sont valides : 3 autorisations valides sur 3 sont actuellement recensées et le médicament est commercialisé.
+Le statut à jour des AMM figure dans l'Aperçu rapide et dans le tableau ci-dessus.
+
+<!-- review:begin fr-lic-20261201s-sorbitol-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « Les trois AMM sont valides : 3 autorisations valides sur 3 sont actuellement recensées et le médicament est commercialisé. » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-sorbitol-1 -->
 
 ## Considérations de Sécurité
 
@@ -100,7 +106,13 @@ Les mises en garde et contre-indications issues de la notice n'ont pas pu être 
 **Décision : Hold**
 
 **Justification :**
-- La prédiction repose uniquement sur le score du modèle (niveau L5), sans essai clinique, sans publication et sans lien mécanistique démontré. Par ailleurs, les 3 AMM françaises sont valides (3 sur 3), mais les données de sécurité issues de la notice font défaut.
+- La prédiction repose uniquement sur le score du modèle (niveau L5), sans essai clinique, sans publication et sans lien mécanistique démontré. Par ailleurs, les données de sécurité issues de la notice font défaut.
+
+<!-- review:begin fr-lic-20261201s-sorbitol-2 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « Par ailleurs, les 3 AMM françaises sont valides (3 sur 3), mais les données de sécurité issues de la notice font défaut. » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-sorbitol-2 -->
 
 **Pour avancer, les éléments suivants sont nécessaires :**
 - Récupérer et analyser la notice (mises en garde et contre-indications) auprès de l'ANSM, étape bloquante pour le criblage de sécurité
@@ -110,6 +122,20 @@ Les mises en garde et contre-indications issues de la notice n'ont pas pu être 
 - Mener une validation biologique indépendante de tout lien avec la régulation calcique musculaire
 - Évaluer la compatibilité des voies d'administration et la similarité avec l'indication d'origine (actuellement en attente)
 - Clarifier la pertinence de la contre-indication « ulcère gastroduodénal actif » et de l'interaction majeure avec le tolévamer
+
+<!-- review:begin log -->
+
+## Journal de vérification
+
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+
+| Date de vérification | Élément | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | « trois AMM valides » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-01 | « 3 AMM valides » retiré | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+
+<!-- review:end log -->
+
 ## Avertissement
 
 Ce contenu est uniquement destiné à la recherche et ne constitue pas un avis médical.

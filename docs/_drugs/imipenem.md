@@ -113,7 +113,13 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
-Au total, 9 AMM sont recensées, toutes valides (dont Recarbrio, association avec le relébactam). Le médicament est commercialisé.
+Les AMM recensées (dont Recarbrio, association avec le relébactam) et leur statut à jour figurent dans l'Aperçu rapide et dans le tableau ci-dessus. Le médicament est commercialisé.
+
+<!-- review:begin fr-lic-20261201s-imipenem-2 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « Au total, 9 AMM sont recensées, toutes valides (dont Recarbrio, association avec le relébactam). » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-imipenem-2 -->
 
 ## Considérations de Sécurité
 
@@ -129,7 +135,13 @@ Les mises en garde et contre-indications officielles de la notice n'ont pas pu �
 **Décision : Hold**
 
 **Justification :**
-- La prédiction principale (sclérodermie diffuse) repose uniquement sur le score du modèle TxGNN (apprentissage profond) (niveau L5), sans essai ni publication, et sans mécanisme plausible. Les 9 AMM françaises sont valides. Les pistes infectieuses (typhoïde, salmonellose, infection à *S. aureus* en association) sont plus crédibles mais restent au stade de questions de recherche (L3 à L4).
+- La prédiction principale (sclérodermie diffuse) repose uniquement sur le score du modèle TxGNN (apprentissage profond) (niveau L5), sans essai ni publication, et sans mécanisme plausible. Les pistes infectieuses (typhoïde, salmonellose, infection à *S. aureus* en association) sont plus crédibles mais restent au stade de questions de recherche (L3 à L4).
+
+<!-- review:begin fr-lic-20261201s-imipenem-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « Les 9 AMM françaises sont valides. » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-imipenem-1 -->
 
 **Pour avancer, les éléments suivants sont nécessaires :**
 - Données sur le mécanisme d'action et sur les mises en garde et contre-indications officielles de la notice (ANSM)
@@ -154,6 +166,8 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « (AMM annulées) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé (révisé le 2026-11-20 ; version antérieure conservée dans le journal) | [ChEMBL CHEMBL43708 (imipenem): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL43708) |
+| 2026-12-01 | phrase « 9 AMM valides » supprimée | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-01 | « toutes valides » retiré | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 
 <!-- review:end log -->
 

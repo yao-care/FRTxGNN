@@ -103,7 +103,13 @@ Les mises en garde et contre-indications issues de la notice ne sont pas disponi
 **Décision : Hold**
 
 **Justification :**
-- La conjonctivite figure déjà parmi les indications d'origine du médicament : il ne s'agit pas d'un vrai repositionnement. Les preuves se limitent à une étude de cohorte, sans essai clinique ; le médicament est commercialisé en France, avec 6 AMM valides sur 6. Les données de sécurité de la notice manquent, ce qui bloque l'étape de criblage de sécurité.
+- La conjonctivite figure déjà parmi les indications d'origine du médicament : il ne s'agit pas d'un vrai repositionnement. Les preuves se limitent à une étude de cohorte, sans essai clinique. Les données de sécurité de la notice manquent, ce qui bloque l'étape de criblage de sécurité.
+
+<!-- review:begin fr-lic-20261201s-sulfamethoxazole-1 -->
+
+> **Correction de vérification (2026-12-01)**: Texte initial : « Les preuves se limitent à une étude de cohorte, sans essai clinique ; le médicament est commercialisé en France, avec 6 AMM valides sur 6. » Corrigé : les nombres et statuts d'AMM écrits en dur ont été retirés (vérification du 2026-12-01), car ils changent avec les données hebdomadaires de la BDPM ; les nombres et statuts à jour des AMM figurent dans l'Aperçu rapide et dans le tableau des informations de marché. Source: [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement).
+
+<!-- review:end fr-lic-20261201s-sulfamethoxazole-1 -->
 
 **Pour avancer, les éléments suivants sont nécessaires :**
 - Récupérer et analyser la notice de l'ANSM (mises en garde et contre-indications)
@@ -126,6 +132,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « Clarifier la pertinence d'une évaluation, compte tenu de l'indication déjà existante et du statut annulé des AMM » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé (révisé le 2026-11-20 ; version antérieure conservée dans le journal) | [ChEMBL CHEMBL443 (sulfamethoxazole): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL443) |
+| 2026-12-01 | « commercialisé, 6 AMM valides sur 6 » retiré | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 
 <!-- review:end log -->
 
