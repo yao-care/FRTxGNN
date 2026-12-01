@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 557
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "olmesartan"
 predicted_indications: ["Prinzmetal angina", "hypotrichosis simplex of the scalp", "migraine disorder", "alopecia", "pulmonary hypertension", "congenital hypotrichosis milia", "diffuse alopecia areata", "migraine with brainstem aura", "kyphoscoliotic heart disease", "open-angle glaucoma"]
 description: "Olmesartan : nouvelle indication prédite, Angor de Prinzmetal (Prinzmetal angina) (niveau de preuve L5). En France, AMM dans la BDPM : 20 (valides : 20)"
@@ -58,7 +58,7 @@ L'olmésartan est un antagoniste des récepteurs de l'angiotensine II (type AT1)
 
 ## Pourquoi Cette Prédiction est-elle Raisonnable ?
 
-Actuellement, les données détaillées sur le mécanisme d'action ne sont pas disponibles. Sur la base des informations connues, l'olmésartan est un antagoniste des récepteurs AT1 de l'angiotensine II, classe utilisée dans le traitement de l'hypertension. Il pourrait être mécanistiquement applicable à des maladies où le tonus vasculaire joue un rôle.
+Selon la rubrique « Mechanism of Action » des informations de prescription approuvées par la FDA américaine (Prescribing Information) pour Olmesartan (traduction non officielle) : « L'angiotensine II est formée à partir de l'angiotensine I au cours d'une réaction catalysée par l'enzyme de conversion de l'angiotensine (ECA, kininase II). L'angiotensine II est le principal agent presseur du système rénine-angiotensine, ses effets comprenant une vasoconstriction, une stimulation de la synthèse et de la libération d'aldostérone, une stimulation cardiaque et une réabsorption rénale du sodium. […] L'olmésartan bloque les effets vasoconstricteurs de l'angiotensine II en bloquant sélectivement la liaison de l'angiotensine II au récepteur AT 1 du muscle lisse vasculaire. » Texte original en anglais : "Angiotensin II is formed from angiotensin I in a reaction catalyzed by angiotensin converting enzyme (ACE, kininase II). Angiotensin II is the principal pressor agent of the renin-angiotensin system, with effects that include vasoconstriction, stimulation of synthesis and release of aldosterone, cardiac stimulation and renal reabsorption of sodium. […] Olmesartan blocks the vasoconstrictor effects of angiotensin II by selectively blocking the binding of angiotensin II to the AT 1 receptor in vascular smooth muscle." ([DailyMed: Benicar (olmesartan medoxomil) prescribing information, Cosette Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dc3f1fd4-5578-4c5d-be7b-12e3f8f3e7df), version du 2025-09-23 ; consulté le 2026-12-01). Sur la base des informations connues, l'olmésartan est un antagoniste des récepteurs AT1 de l'angiotensine II, classe utilisée dans le traitement de l'hypertension. Il pourrait être mécanistiquement applicable à des maladies où le tonus vasculaire joue un rôle.
 
 Pour l'angor de Prinzmetal, l'angiotensine II contribue à la vasoconstriction et pourrait influencer le vasospasme coronarien. Ce raisonnement reste toutefois **spéculatif** : les inhibiteurs calciques et les dérivés nitrés restent la référence, et aucune donnée clinique n'a été fournie.
 
@@ -167,11 +167,12 @@ Pour les mises en garde et contre-indications, veuillez consulter la notice.
 
 ## Journal de vérification
 
-Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « (raisons de l'annulation des AMM et disponibilité éventuelle de génériques) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
+| 2026-12-01 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Benicar (olmesartan medoxomil) prescribing information, Cosette Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dc3f1fd4-5578-4c5d-be7b-12e3f8f3e7df) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 489
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Methylergometrine : nouvelle indication prédite, Hypertrichose (niveau de preuve L5). Indication d'origine : Non renseignée dans les données d'AMM compilées (usage utérotonique s…"
 monitor_inn: "methylergometrine"
 predicted_indications: ["hypertrichosis (disease)", "pulmonary hypertension", "migraine disorder", "Ambras type hypertrichosis universalis congenita", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "kyphoscoliotic heart disease", "migraine with brainstem aura", "nephrogenic syndrome of inappropriate antidiuresis"]
@@ -55,7 +55,7 @@ La méthylergométrine est un alcaloïde de l'ergot de seigle semi-synthétique,
 
 ## Pourquoi Cette Prédiction est-elle Raisonnable ?
 
-Actuellement, les données détaillées sur le mécanisme d'action ne sont pas disponibles dans les données compilées. D'après les connaissances pharmacologiques générales, la méthylergométrine est un alcaloïde de l'ergot agissant sur les récepteurs sérotoninergiques, dopaminergiques et alpha-adrénergiques, avec un effet utérotonique.
+Selon la rubrique « Mechanism of Action » des informations de prescription approuvées par la FDA américaine (Prescribing Information) pour Methylergometrine (traduction non officielle) : « Le maléate de méthylergométrine agit directement sur le muscle lisse de l'utérus et augmente le tonus, la fréquence et l'amplitude des contractions rythmiques. Il induit ainsi un effet utérotonique tétanique rapide et prolongé qui raccourcit la troisième phase du travail et réduit les pertes sanguines. » Texte original en anglais : "Methylergonovine maleate acts directly on the smooth muscle of the uterus and increases the tone, rate, and amplitude of rhythmic contractions. Thus, it induces a rapid and sustained tetanic uterotonic effect which shortens the third stage of labor and reduces blood loss." ([DailyMed: methylergonovine maleate prescribing information, Breckenridge Pharmaceutical, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bccff44-2a39-400a-b8a4-2eb5249fdbc8), version du 2026-10-23 ; consulté le 2026-12-01). D'après les connaissances pharmacologiques générales, la méthylergométrine est un alcaloïde de l'ergot agissant sur les récepteurs sérotoninergiques, dopaminergiques et alpha-adrénergiques, avec un effet utérotonique.
 
 **Pour l'hypertrichose, la prédiction n'est pas étayée.** Aucune voie biologique ne relie ce médicament à la croissance pilaire. Le score élevé semble résulter d'une proximité dans le réseau de connaissances et non d'un mécanisme identifié. Les autres prédictions du classement (formes génétiques d'hypertrichose, anomalies de la tige pilaire, syndromes malformatifs, syndrome néphrogénique d'antidiurèse inappropriée) sont dans la même situation : aucune justification mécanistique ni preuve clinique.
 
@@ -119,12 +119,13 @@ Les mises en garde et contre-indications issues de la notice ne sont pas disponi
 
 ## Journal de vérification
 
-Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « Le profil de sécurité vasculaire de la classe et la seule AMM française annulée renforcent la recommandation de ne pas poursuivre » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-12 | Tableau : l’AMM 66417119 (METHERGIN 0) est active, non annulée | Remplacé par le tableau d'AMM généré par programme (auparavant : Corrigé) | [Base de données publique des médicaments (BDPM)](https://base-donnees-publique.medicaments.gouv.fr/) |
+| 2026-12-01 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: methylergonovine maleate prescribing information, Breckenridge Pharmaceutical, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bccff44-2a39-400a-b8a4-2eb5249fdbc8) |
 
 <!-- review:end log -->
 

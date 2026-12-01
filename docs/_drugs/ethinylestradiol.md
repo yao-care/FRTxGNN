@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 304
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "ethinylestradiol"
 predicted_indications: ["zinc, elevated plasma"]
 description: "Ethinylestradiol : nouvelle indication prédite, Élévation du zinc plasmatique (zinc, elevated plasma) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20"
@@ -61,7 +61,7 @@ Le modèle TxGNN prédit qu'il pourrait être efficace pour **l'élévation du z
 
 ## Pourquoi Cette Prédiction est-elle Raisonnable ?
 
-Actuellement, les données détaillées sur le mécanisme d'action ne sont pas disponibles. Sur la base des informations connues, l'éthinylestradiol est un estrogène de synthèse très utilisé, seul ou associé à des progestatifs (contraception orale, traitement hormonal). Son efficacité dans ses indications d'origine relève de l'action estrogénique.
+Selon la rubrique « Mechanism of Action » des informations de prescription approuvées par la FDA américaine (Prescribing Information) pour norgestimate and ethinyl estradiol (association contenant Ethinylestradiol) (traduction non officielle) : « Bien que l'association d'éthinylestradiol et de norgestimate augmente la globuline liant les hormones sexuelles (SHBG) et diminue la testostérone libre, la relation entre ces modifications et une diminution de la sévérité de l'acné faciale chez des femmes par ailleurs en bonne santé présentant cette affection cutanée n'a pas été établie. » Texte original en anglais : "While the combination of ethinyl estradiol and norgestimate increases sex hormone-binding globulin (SHBG) and decreases free testosterone, the relationship between these changes and a decrease in the severity of facial acne in otherwise healthy women with this skin condition has not been established." ([DailyMed: Tri-Sprintec (norgestimate and ethinyl estradiol) prescribing information, Preferred Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1f8b9aad-f31f-4cda-861d-c08a977fc923), version du 2026-10-12 ; consulté le 2026-12-01). Sur la base des informations connues, l'éthinylestradiol est un estrogène de synthèse très utilisé, seul ou associé à des progestatifs (contraception orale, traitement hormonal). Son efficacité dans ses indications d'origine relève de l'action estrogénique.
 
 Une piste purement spéculative existe : les estrogènes modifient la synthèse hépatique de protéines de liaison (albumine, alpha-2-macroglobuline), ce qui peut déplacer les concentrations circulantes de zinc et de cuivre. Il s'agit d'un effet sur un paramètre de laboratoire, et non d'un mécanisme thérapeutique établi.
 
@@ -134,11 +134,12 @@ Les mises en garde et contre-indications issues des notices ne sont pas disponib
 
 ## Journal de vérification
 
-Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | « commercialisé, 20 AMM valides » retiré | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-01 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Tri-Sprintec (norgestimate and ethinyl estradiol) prescribing information, Preferred Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1f8b9aad-f31f-4cda-861d-c08a977fc923) |
 
 <!-- review:end log -->
 

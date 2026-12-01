@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 587
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "PENTAMIDINE"
 predicted_indications: ["punctate epithelial keratoconjunctivitis", "neurotrophic keratopathy", "exposure keratitis", "non-human animal disease", "congenital analbuminemia"]
 description: "Pentamidine : nouvelle indication prédite, Kératoconjonctivite ponctuée épithéliale (punctate epithelial keratoconjunctivitis) (niveau de preuve L5). Indication d'origine : Non renseignée dans les do…"
@@ -55,7 +55,7 @@ Le modèle TxGNN prédit qu'il pourrait être efficace pour la **kératoconjonct
 
 ## Pourquoi Cette Prédiction est-elle Raisonnable ?
 
-Actuellement, les données détaillées sur le mécanisme d'action ne sont pas disponibles. Sur la base des informations connues, la pentamidine est un agent antimicrobien dont l'efficacité a été établie dans la pneumocystose et les trypanosomiases. Sur le plan mécanistique, elle pourrait être applicable à une kératoconjonctivite d'origine infectieuse (par exemple adénovirale ou microsporidienne).
+Selon la rubrique « Clinical Pharmacology » des informations de prescription approuvées par la FDA américaine (Prescribing Information) pour Pentamidine (traduction non officielle) : « L'iséthionate de pentamidine, une diamidine aromatique, est connu pour son activité contre Pneumocystis carinii. Le mode d'action de la pentamidine n'est pas entièrement élucidé. » Texte original en anglais : "Pentamidine isethionate, an aromatic diamidine, is known to have activity against Pneumocystis carinii. The mode of action of pentamidine is not fully understood." ([DailyMed: Pentam 300 (pentamidine isethionate) prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cc2b635e-4840-4dc3-a177-5484371680e8), version du 2022-09-13 ; consulté le 2026-12-01). Sur la base des informations connues, la pentamidine est un agent antimicrobien dont l'efficacité a été établie dans la pneumocystose et les trypanosomiases. Sur le plan mécanistique, elle pourrait être applicable à une kératoconjonctivite d'origine infectieuse (par exemple adénovirale ou microsporidienne).
 
 Ce lien reste toutefois spéculatif. Aucune donnée compilée pour ce rapport ne le démontre, et le score élevé du modèle (0,9973) provient du modèle TxGNN (apprentissage profond) : il peut refléter des similarités apprises par le modèle entre maladies apparentées, et non une preuve biologique. La voie d'administration oculaire et la tolérance locale de la pentamidine ne sont pas établies, et la compatibilité des voies d'administration reste à évaluer (la seule forme connue est une poudre pour aérosol et usage parentéral).
 
@@ -118,11 +118,12 @@ Les mises en garde et contre-indications issues de la notice n'ont pas pu être 
 
 ## Journal de vérification
 
-Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « la seule AMM française est annulée » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
+| 2026-12-01 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Pentam 300 (pentamidine isethionate) prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cc2b635e-4840-4dc3-a177-5484371680e8) |
 
 <!-- review:end log -->
 

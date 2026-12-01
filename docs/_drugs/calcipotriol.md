@@ -7,7 +7,7 @@ evidence_level: L3
 indication_count: 10
 monitor_inn: "calcipotriol"
 predicted_indications: ["seborrheic keratosis", "vulvar inverted follicular keratosis", "vulvovaginitis", "vulvitis", "vulvar neoplasm", "ulceration of vulva", "vulvar squamous neoplasm", "postmenopausal atrophic vaginitis", "bone Paget disease", "breast fibrocystic disease"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Calcipotriol : nouvelle indication prédite, Kératose séborrhéique (seborrheic keratosis) (niveau de preuve L3). En France, AMM dans la BDPM : 9 (valides : 9)"
 ---
 
@@ -56,7 +56,7 @@ avec **0 essai clinique** et **4 publications** (études cliniques de petite tai
 
 ## Pourquoi Cette Prédiction est-elle Raisonnable ?
 
-Actuellement, les données détaillées sur le mécanisme d'action ne sont pas disponibles dans les données compilées pour ce rapport. Sur la base des connaissances pharmacologiques générales, le calcipotriol est un analogue de la vitamine D3 qui active le récepteur de la vitamine D des kératinocytes. Cette activation freine leur prolifération, favorise leur différenciation et peut induire leur apoptose.
+Selon la rubrique « Mechanism of Action » des informations de prescription approuvées par la FDA américaine (Prescribing Information) pour Calcipotriol (traduction non officielle) : « Le calcipotriol est un analogue synthétique de la vitamine D3 dont l'affinité de liaison aux récepteurs est similaire à celle de la vitamine D3 naturelle. Toutefois, le mécanisme d'action exact contribuant à l'efficacité clinique dans le traitement du psoriasis est inconnu. » Texte original en anglais : "Calcipotriene is a synthetic vitamin D3 analog that has a similar receptor binding affinity as natural vitamin D3. However, the exact mechanism of action contributing to the clinical efficacy in the treatment of psoriasis is unknown." ([DailyMed: Sorilux (calcipotriene) prescribing information, Mayne Pharma](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=51f208d0-7b3f-44cc-8bed-92fa3d2e7bbe), version du 2024-05-09 ; consulté le 2026-12-01). Sur la base des connaissances pharmacologiques générales, le calcipotriol est un analogue de la vitamine D3 qui active le récepteur de la vitamine D des kératinocytes. Cette activation freine leur prolifération, favorise leur différenciation et peut induire leur apoptose.
 
 La kératose séborrhéique est une tumeur épidermique bénigne, fréquente chez les personnes âgées, qui résulte d'une prolifération excessive de kératinocytes. Un médicament qui ralentit cette prolifération est donc plausible dans cette situation.
 
@@ -116,6 +116,19 @@ Les publications portent sur de petites séries et des rapports de cas, sans ess
 - Les mises en garde et contre-indications issues de la notice officielle
 - Des données détaillées sur le mécanisme d'action
 - Une évaluation de la tolérance cutanée et du risque d'absorption systémique (calcémie) pour une utilisation prolongée sur le visage
+
+<!-- review:begin log -->
+
+## Journal de vérification
+
+Ci-dessous le journal de vérification de cette page. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles citées (avec traduction non officielle) ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+
+| Date de vérification | Élément | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Sorilux (calcipotriene) prescribing information, Mayne Pharma](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=51f208d0-7b3f-44cc-8bed-92fa3d2e7bbe) |
+
+<!-- review:end log -->
+
 ## Avertissement
 
 Ce contenu est uniquement destiné à la recherche et ne constitue pas un avis médical.

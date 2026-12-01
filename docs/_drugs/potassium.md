@@ -5,7 +5,7 @@ parent: Preuves élevées (L1-L2)
 nav_order: 618
 evidence_level: L1
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Potassium : nouvelle indication prédite, Trouble hypertensif (hypertension artérielle) (niveau de preuve L1). Indication d'origine : Non renseignée dans les données d'AMM"
 monitor_inn: "POTASSIUM"
 predicted_indications: ["hypertensive disorder", "pulmonary hypertension with unclear multifactorial mechanism", "pulmonary hypertension owing to lung disease and/or hypoxia", "malignant hypertensive renal disease", "malignant renovascular hypertension"]
@@ -58,7 +58,7 @@ avec **23 essais cliniques** (dont seulement 2 testent directement le potassium 
 
 ## Pourquoi Cette Prédiction est-elle Raisonnable ?
 
-Actuellement, les données détaillées sur le mécanisme d'action ne sont pas disponibles dans les données compilées. Sur la base des connaissances physiologiques établies, le potassium est le principal cation intracellulaire. Il est indispensable au potentiel de membrane des cellules et à la fonction cardiaque, musculaire et rénale.
+Selon la rubrique « Mechanism of Action » des informations de prescription approuvées par la FDA américaine (Prescribing Information) pour Potassium (traduction non officielle) : « L'ion potassium (K + ) est le principal cation intracellulaire de la plupart des tissus de l'organisme. Les ions potassium participent à un certain nombre de processus physiologiques essentiels, notamment le maintien de la tonicité intracellulaire, la transmission de l'influx nerveux, la contraction des muscles cardiaque, squelettiques et lisses, et le maintien d'une fonction rénale normale. » Texte original en anglais : "The potassium ion (K + ) is the principal intracellular cation of most body tissues. Potassium ions participate in a number of essential physiological processes including the maintenance of intracellular tonicity; the transmission of nerve impulse; the contraction of cardiac, skeletal and smooth muscle; and the maintenance of normal renal function." ([DailyMed: Potassium Chloride Extended-Release (potassium chloride) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bae6f0f-58ca-490f-a725-8ec4bc6ba514), version du 2026-11-03 ; consulté le 2026-12-01). Sur la base des connaissances physiologiques établies, le potassium est le principal cation intracellulaire. Il est indispensable au potentiel de membrane des cellules et à la fonction cardiaque, musculaire et rénale.
 
 Un apport accru en potassium favorise l'élimination urinaire de sodium (natriurèse). Il induit une vasodilatation par hyperpolarisation endothéliale, via les canaux potassiques et la stimulation de la pompe Na⁺/K⁺-ATPase. Il réduit aussi le tonus sympathique et la sensibilité au sel. Ces mécanismes expliquent un effet hypotenseur. Des méta-analyses d'essais randomisés (dose-réponse, patients hypertendus) vont dans ce sens.
 
@@ -165,12 +165,13 @@ Les éléments suivants, issus de l'analyse des preuves, appellent une vigilance
 
 ## Journal de vérification
 
-Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « Les 19 AMM recensées sont annulées » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-12-01 | phrase « 19 AMM toutes valides » supprimée | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-01 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Potassium Chloride Extended-Release (potassium chloride) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bae6f0f-58ca-490f-a725-8ec4bc6ba514) |
 
 <!-- review:end log -->
 

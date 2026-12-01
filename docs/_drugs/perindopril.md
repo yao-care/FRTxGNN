@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 592
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "perindopril"
 predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension owing to lung disease and/or hypoxia", "pulmonary hypertension with unclear multifactorial mechanism", "Braddock syndrome"]
 description: "Perindopril : nouvelle indication prédite, Néphropathie hypertensive maligne (malignant hypertensive renal disease) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données local…"
@@ -55,7 +55,7 @@ Le modèle TxGNN prédit qu'il pourrait être efficace pour la **néphropathie h
 
 ## Pourquoi Cette Prédiction est-elle Raisonnable ?
 
-Actuellement, les données détaillées sur le mécanisme d'action ne sont pas disponibles. Sur la base des informations connues, le périndopril appartient à la classe des IEC. Son efficacité dans l'hypertension est établie. Il réduit la production d'angiotensine II, ce qui abaisse la pression artérielle.
+Selon la rubrique « Mechanism of Action » des informations de prescription approuvées par la FDA américaine (Prescribing Information) pour Perindopril (traduction non officielle) : « Le périndopril erbumine est une prodrogue du périndoprilate, qui inhibe l'ECA chez l'homme et chez l'animal. On considère que le mécanisme par lequel le périndoprilate abaisse la pression artérielle est principalement l'inhibition de l'activité de l'ECA. » Texte original en anglais : "Perindopril erbumine is a pro-drug for perindoprilat, which inhibits ACE in human subjects and animals. The mechanism through which perindoprilat lowers blood pressure is believed to be primarily inhibition of ACE activity." ([DailyMed: perindopril erbumine prescribing information, Aurobindo Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=87768fbf-7c63-47da-8925-0316f343d6ef), version du 2024-03-13 ; consulté le 2026-12-01). Sur la base des informations connues, le périndopril appartient à la classe des IEC. Son efficacité dans l'hypertension est établie. Il réduit la production d'angiotensine II, ce qui abaisse la pression artérielle.
 
 L'activation du système rénine-angiotensine-aldostérone (SRAA) joue un rôle dans l'hypertension maligne et dans l'atteinte rénale qui l'accompagne. Un rationnel mécanistique existe donc.
 
@@ -129,6 +129,19 @@ Les mises en garde et contre-indications officielles de la notice n'ont pas pu �
 - Les données sur le mécanisme d'action (DrugBank)
 - Une recherche ciblée dans la littérature clinique sur les IEC dans la néphropathie hypertensive maligne
 - Une évaluation du risque rénal (sténose de l'artère rénale, hyperkaliémie) propre à cette population
+
+<!-- review:begin log -->
+
+## Journal de vérification
+
+Ci-dessous le journal de vérification de cette page. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles citées (avec traduction non officielle) ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+
+| Date de vérification | Élément | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: perindopril erbumine prescribing information, Aurobindo Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=87768fbf-7c63-47da-8925-0316f343d6ef) |
+
+<!-- review:end log -->
+
 ## Avertissement
 
 Ce contenu est uniquement destiné à la recherche et ne constitue pas un avis médical.

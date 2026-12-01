@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "ARGININE"
 predicted_indications: ["gastroparesis (disease)"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Arginine : nouvelle indication prédite, Gastroparésie (gastroparesis (disease)) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20"
 ---
 
@@ -56,7 +56,7 @@ mais les données compilées pour ce rapport ne contiennent **aucun essai cliniq
 
 ## Pourquoi Cette Prédiction est-elle Raisonnable ?
 
-Les données détaillées sur le mécanisme d'action ne sont pas disponibles dans les données compilées. Sur la base des connaissances pharmacologiques générales, l'arginine est le substrat de la NO synthase neuronale (nNOS) des neurones inhibiteurs entériques. La signalisation nitrergique contrôle l'accommodation gastrique, la relaxation du pylore et la motricité antrale.
+Selon la rubrique « Clinical Pharmacology » des informations de prescription approuvées par la FDA américaine (Prescribing Information) pour Arginine (traduction non officielle) : « La perfusion intraveineuse de R-Gene ® 10 induit souvent une élévation prononcée du taux plasmatique d'hormone de croissance humaine (HGH) chez les sujets dont la fonction hypophysaire est intacte. Cette élévation est généralement diminuée ou absente chez les patients présentant une altération de cette fonction. » Texte original en anglais : "Intravenous infusion of R-Gene ® 10 often induces a pronounced rise in the plasma level of human growth hormone (HGH) in subjects with intact pituitary function. This rise is usually diminished or absent in patients with impairment of this function." ([DailyMed: R-Gene (arginine hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6accf33f-9841-4327-8923-93c42020ef12), version du 2024-04-02 ; consulté le 2026-12-01). Sur la base des connaissances pharmacologiques générales, l'arginine est le substrat de la NO synthase neuronale (nNOS) des neurones inhibiteurs entériques. La signalisation nitrergique contrôle l'accommodation gastrique, la relaxation du pylore et la motricité antrale.
 
 Une altération de la neurotransmission nitrergique et une perte de neurones myentériques exprimant nNOS sont décrites dans la gastroparésie diabétique et idiopathique. Une étude chez la souris (PMID 25057793) relie la gastroparésie induite par les glucocorticoïdes à une déplétion en L-arginine, ce qui rend plausible un mécanisme de remplacement du substrat.
 
@@ -145,11 +145,12 @@ Aucune étude citée n'évalue l'arginine chez des patients atteints de gastropa
 
 ## Journal de vérification
 
-Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | « 19 valides, 1 annulée » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-01 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: R-Gene (arginine hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6accf33f-9841-4327-8923-93c42020ef12) |
 
 <!-- review:end log -->
 
