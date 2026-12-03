@@ -1,0 +1,151 @@
+---
+layout: default
+title: "Actualités sur Acyclovir"
+parent: Actualités santé
+nav_exclude: true
+description: "Actualités santé concernant Acyclovir. 10 indications prédites."
+permalink: /news/acyclovir/
+last_modified_at: 2026-12-03
+---
+
+# Actualités sur Acyclovir
+
+[← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Quelles actualités concernent Acyclovir ?">
+<strong>Acyclovir</strong> compte actuellement <strong>6 articles d’actualité</strong> et 10 indications prédites.
+</p>
+
+<div class="key-takeaway">
+Cette page associe les indications prédites par l’IA pour Acyclovir aux dernières actualités santé. Les indications surlignées en orange ont fait l’objet d’une couverture médiatique récente.
+</div>
+
+<div class="drug-info-card">
+<strong>Informations sur le médicament</strong>
+<ul>
+<li><strong>Niveau de preuve</strong>: L5</li>
+<li><strong>Indications prédites (10)</strong>:<ul>
+<li>Kératoconjonctivite épithéliale ponctuée (punctate epithelial keratoconjunctivitis)</li>
+<li>common wart</li>
+<li>Névralgie post-infectieuse (post-infectious neuralgia)</li>
+<li>hepatitis C induced liver cirrhosis</li>
+<li>eosinophilic pustular folliculitis</li>
+<li>sequela of COVID-19</li>
+<li>candidose vulvovaginale (vulvovaginal candidiasis)</li>
+<li>papular urticaria</li>
+<li>disease of orbital region</li>
+<li>epidemic keratoconjunctivitis</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/acyclovir/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
+</div>
+
+## Actualités associées (6)
+
+### [Le Déj #12 : Covid long, troubles attribués à la vaccination, association AAVIC, guérison et pardon - Nexus – Magazine d’information indépendant](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WYlIwanlJTTJuN3Nfam13N2pZUFFkWXBHWENWOFJpVzhObTRxQWFHdWpQeXo2dHBnTmlkbDFVZ3J1aW5KREh5Wkl2aVBTWkRZR2pzZVN4Tl9Bdw?oc=5)
+
+2026-12-02 <span class="news-indication-tag">covid long</span>
+
+<span class="news-basis">Lien: “covid long” → indication prédite «&nbsp;sequela of COVID-19&nbsp;» (L5)</span>
+
+Source: [Nexus – Magazine d’information indépendant](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WYlIwanlJTTJuN3Nfam13N2pZUFFkWXBHWENWOFJpVzhObTRxQWFHdWpQeXo2dHBnTmlkbDFVZ3J1aW5KREh5Wkl2aVBTWkRZR2pzZVN4Tl9Bdw?oc=5)
+
+---
+
+### [Covid long : quand l'infection devient chronique](https://news.google.com/rss/articles/CBMigwFBVV95cUxQcGZsSy1uZUVsMEJ0ZkhWcFMtUHp1b194ZldoV21EcUx0bTI0b3NvUEl0UG1uYjFGYVB6d2JuWXh1REs4cmM4RGoyMmxMMVVQbVQzSDBEYWVid0pKcDZUaEV2cWI4bmxlR3dSSUNDRnhpdk1FSENVYnlUdmV1OVpGWDFyQQ?oc=5)
+
+2026-12-02 <span class="news-indication-tag">covid long</span>
+
+<span class="news-basis">Lien: “covid long” → indication prédite «&nbsp;sequela of COVID-19&nbsp;» (L5)</span>
+
+Source: [Politis.fr](https://news.google.com/rss/articles/CBMigwFBVV95cUxQcGZsSy1uZUVsMEJ0ZkhWcFMtUHp1b194ZldoV21EcUx0bTI0b3NvUEl0UG1uYjFGYVB6d2JuWXh1REs4cmM4RGoyMmxMMVVQbVQzSDBEYWVid0pKcDZUaEV2cWI4bmxlR3dSSUNDRnhpdk1FSENVYnlUdmV1OVpGWDFyQQ?oc=5)
+
+---
+
+### [Covid long : l'IRM révèle des pistes cérébrales au brouillard mental - Dosya Haber](https://news.google.com/rss/articles/CBMirgFBVV95cUxQR29OS3BVbnJWSnVjQkstZzA1TTdzc2ZFeFFMOHlpeTdtaXJxeFE2QW5iR1RSY0pjcmJxUVU1RjkwUmhXUTRyaE9zYlNReEh1aEpkNUJRQzVyZjZVdGpZM2piRUdEaWtjSDhLWl9yXzFCMmJDakFlWm90bG9JMzhZZHp5QTk0VEt0MVJyZWEtT3k0U1VvN3hyQ1pRWkR1ZmRZLVo2ZnBhS3BINmR6ZFE?oc=5)
+
+2026-12-02 <span class="news-indication-tag">covid long</span>
+
+<span class="news-basis">Lien: “covid long” → indication prédite «&nbsp;sequela of COVID-19&nbsp;» (L5)</span>
+
+Source: [Dosya Haber](https://news.google.com/rss/articles/CBMirgFBVV95cUxQR29OS3BVbnJWSnVjQkstZzA1TTdzc2ZFeFFMOHlpeTdtaXJxeFE2QW5iR1RSY0pjcmJxUVU1RjkwUmhXUTRyaE9zYlNReEh1aEpkNUJRQzVyZjZVdGpZM2piRUdEaWtjSDhLWl9yXzFCMmJDakFlWm90bG9JMzhZZHp5QTk0VEt0MVJyZWEtT3k0U1VvN3hyQ1pRWkR1ZmRZLVo2ZnBhS3BINmR6ZFE?oc=5)
+
+---
+
+### [Covid long : ce qui se passe vraiment dans le cerveau , selon une nouvelle étude - Santé Magazine](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaWZIcEt4MlNQZU5QcWFUdi05VTdfMVBZS2xHVnRTc0pCMTFFTzdSYzFRUUtJb3pudFg3M1F1ZXFmRFBmZ2laaGJwbHA2NDl2NEFkeVYzaXRuWXlKOUV5NG91YlRlMVRSZWptcmRNWWwwTjhfQ3B0eTNIYmcwaEN4QzlHdWFVaVhyVTRRbDdORDFZbnRUS3huamltQ0dLc3l1ekxLOFZiN3hMdFZkZXZWYjdyOGlHWkc3X1JrNGNTb1FqQWxxY284VXZKNE1MdzlqNVdNclZFMA?oc=5)
+
+2026-12-02 <span class="news-indication-tag">covid long</span>
+
+<span class="news-basis">Lien: “covid long” → indication prédite «&nbsp;sequela of COVID-19&nbsp;» (L5)</span>
+
+Source: [Santé Magazine](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaWZIcEt4MlNQZU5QcWFUdi05VTdfMVBZS2xHVnRTc0pCMTFFTzdSYzFRUUtJb3pudFg3M1F1ZXFmRFBmZ2laaGJwbHA2NDl2NEFkeVYzaXRuWXlKOUV5NG91YlRlMVRSZWptcmRNWWwwTjhfQ3B0eTNIYmcwaEN4QzlHdWFVaVhyVTRRbDdORDFZbnRUS3huamltQ0dLc3l1ekxLOFZiN3hMdFZkZXZWYjdyOGlHWkc3X1JrNGNTb1FqQWxxY284VXZKNE1MdzlqNVdNclZFMA?oc=5)
+
+---
+
+### [Quatre vies mises en pause par le covid long](https://news.google.com/rss/articles/CBMipgFBVV95cUxQdHprUnY1aDBpSU90N2pFWG9ycG5UcUtjLU1LT3ZpZWF6RWl3Zy05SGl0NWRoM3laa1FoQmJYekU1VGlrNDk1QWFHWlM5ODBzU0RsdC1wcTVZRnk4QnZUckZoQkFubVI1OHZraUdOQWthR280dmczdVhybW5yeTAwRkxWTUdSLUpWTVF4bzk0R2pCRm4zajkzdm1wYVJCdm1IS0VDOUdn?oc=5)
+
+2026-12-01 <span class="news-indication-tag">covid long</span>
+
+<span class="news-basis">Lien: “covid long” → indication prédite «&nbsp;sequela of COVID-19&nbsp;» (L5)</span>
+
+Source: [Politis.fr](https://news.google.com/rss/articles/CBMipgFBVV95cUxQdHprUnY1aDBpSU90N2pFWG9ycG5UcUtjLU1LT3ZpZWF6RWl3Zy05SGl0NWRoM3laa1FoQmJYekU1VGlrNDk1QWFHWlM5ODBzU0RsdC1wcTVZRnk4QnZUckZoQkFubVI1OHZraUdOQWthR280dmczdVhybW5yeTAwRkxWTUdSLUpWTVF4bzk0R2pCRm4zajkzdm1wYVJCdm1IS0VDOUdn?oc=5)
+
+---
+
+### [Covid long : patients et médecins dans le flou](https://news.google.com/rss/articles/CBMimAFBVV95cUxQYk5PMS1ETllKNHdBZlF3ay1GeVZHaG5PdXYyUmZncXByOHVBbDZuRlczekdnMWdScjBuQ0dwQlJlNDFGLXhrLWFudWZRaUhyUEdHa0I5S1lSNWprUlJyNDhxOW1BazVqWXhNOVRESFM3aUd6NEdZa29nckt1QzlGZE9mMkhfQWk4dkpMdlJYWHVfMGFFSXFESA?oc=5)
+
+2026-12-01 <span class="news-indication-tag">covid long</span>
+
+<span class="news-basis">Lien: “covid long” → indication prédite «&nbsp;sequela of COVID-19&nbsp;» (L5)</span>
+
+Source: [Politis.fr](https://news.google.com/rss/articles/CBMimAFBVV95cUxQYk5PMS1ETllKNHdBZlF3ay1GeVZHaG5PdXYyUmZncXByOHVBbDZuRlczekdnMWdScjBuQ0dwQlJlNDFGLXhrLWFudWZRaUhyUEdHa0I5S1lSNWprUlJyNDhxOW1BazVqWXhNOVRESFM3aUd6NEdZa29nckt1QzlGZE9mMkhfQWk4dkpMdlJYWHVfMGFFSXFESA?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Avertissement</strong>: Les actualités de cette page sont collectées automatiquement et servent uniquement de référence pour la recherche ; elles ne constituent pas un avis médical.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

@@ -1,0 +1,16 @@
+---
+layout: id_redirect
+permalink: /news/altretamine/
+sitemap: false
+search_exclude: true
+nav_exclude: true
+---
+<!DOCTYPE html>
+<html>
+<meta charset="utf-8">
+<title>Redirecting&hellip;</title>
+<link rel="canonical" href="{{ site.url }}/drugs/altretamine/">
+<meta http-equiv="refresh" content="0; url=/drugs/altretamine/">
+<script>location="/drugs/altretamine/"</script>
+<a href="/drugs/altretamine/">/drugs/altretamine/</a>
+</html>

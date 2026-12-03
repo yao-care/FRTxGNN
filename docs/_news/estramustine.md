@@ -1,0 +1,16 @@
+---
+layout: id_redirect
+permalink: /news/estramustine/
+sitemap: false
+search_exclude: true
+nav_exclude: true
+---
+<!DOCTYPE html>
+<html>
+<meta charset="utf-8">
+<title>Redirecting&hellip;</title>
+<link rel="canonical" href="{{ site.url }}/drugs/estramustine/">
+<meta http-equiv="refresh" content="0; url=/drugs/estramustine/">
+<script>location="/drugs/estramustine/"</script>
+<a href="/drugs/estramustine/">/drugs/estramustine/</a>
+</html>

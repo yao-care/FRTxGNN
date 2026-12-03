@@ -1,1 +1,928 @@
-{}
+{
+  "/drugs/acyclovir/": [
+    {
+      "url": "/news/acyclovir/",
+      "title": "Actualités sur Acyclovir",
+      "count": 6
+    },
+    {
+      "url": "/news/sequela-of-covid-19/",
+      "title": "Actualités sur covid long (sequela of covid-19)",
+      "count": 6
+    }
+  ],
+  "/drugs/atosiban/": [
+    {
+      "url": "/news/atosiban/",
+      "title": "Actualités sur Atosiban",
+      "count": 1
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "Actualités sur chute de cheveux (alopecia)",
+      "count": 1
+    }
+  ],
+  "/drugs/baclofen/": [
+    {
+      "url": "/news/baclofen/",
+      "title": "Actualités sur Baclofen",
+      "count": 1
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/bimatoprost/": [
+    {
+      "url": "/news/bimatoprost/",
+      "title": "Actualités sur Bimatoprost",
+      "count": 1
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "Actualités sur chute de cheveux (alopecia)",
+      "count": 1
+    }
+  ],
+  "/drugs/chlorobutanol/": [
+    {
+      "url": "/news/chlorobutanol/",
+      "title": "Actualités sur Chlorobutanol",
+      "count": 1
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/clobetasol/": [
+    {
+      "url": "/news/clobetasol/",
+      "title": "Actualités sur Clobetasol",
+      "count": 6
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Actualités sur cancer",
+      "count": 6
+    }
+  ],
+  "/drugs/clofarabine/": [
+    {
+      "url": "/news/clofarabine/",
+      "title": "Actualités sur Clofarabine",
+      "count": 6
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Actualités sur cancer",
+      "count": 6
+    }
+  ],
+  "/drugs/clomipramine/": [
+    {
+      "url": "/news/clomipramine/",
+      "title": "Actualités sur Clomipramine",
+      "count": 1
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/clozapine/": [
+    {
+      "url": "/news/clozapine/",
+      "title": "Actualités sur Clozapine",
+      "count": 1
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/cytarabine/": [
+    {
+      "url": "/news/cytarabine/",
+      "title": "Actualités sur Cytarabine",
+      "count": 6
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Actualités sur cancer",
+      "count": 6
+    }
+  ],
+  "/drugs/dexketoprofen/": [
+    {
+      "url": "/news/dexketoprofen/",
+      "title": "Actualités sur Dexketoprofen",
+      "count": 1
+    },
+    {
+      "url": "/news/headache-disorder/",
+      "title": "Actualités sur maux de tête (headache disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/diazepam/": [
+    {
+      "url": "/news/diazepam/",
+      "title": "Actualités sur Diazepam",
+      "count": 1
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/diazoxide/": [
+    {
+      "url": "/news/diazoxide/",
+      "title": "Actualités sur Diazoxide",
+      "count": 1
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "Actualités sur chute de cheveux (alopecia)",
+      "count": 1
+    }
+  ],
+  "/drugs/dihydrocodeine/": [
+    {
+      "url": "/news/dihydrocodeine/",
+      "title": "Actualités sur Dihydrocodeine",
+      "count": 1
+    },
+    {
+      "url": "/news/headache-disorder/",
+      "title": "Actualités sur maux de tête (headache disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/disopyramide/": [
+    {
+      "url": "/news/disopyramide/",
+      "title": "Actualités sur Disopyramide",
+      "count": 1
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/docetaxel/": [
+    {
+      "url": "/news/docetaxel/",
+      "title": "Actualités sur Docetaxel",
+      "count": 6
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Actualités sur cancer",
+      "count": 6
+    }
+  ],
+  "/drugs/doxorubicin/": [
+    {
+      "url": "/news/doxorubicin/",
+      "title": "Actualités sur Doxorubicin",
+      "count": 6
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Actualités sur cancer",
+      "count": 6
+    }
+  ],
+  "/drugs/droperidol/": [
+    {
+      "url": "/news/droperidol/",
+      "title": "Actualités sur Droperidol",
+      "count": 3
+    },
+    {
+      "url": "/news/common-cold/",
+      "title": "Actualités sur rhume (common cold)",
+      "count": 1
+    },
+    {
+      "url": "/news/headache-disorder/",
+      "title": "Actualités sur maux de tête (headache disorder)",
+      "count": 1
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/etoricoxib/": [
+    {
+      "url": "/news/etoricoxib/",
+      "title": "Actualités sur Etoricoxib",
+      "count": 1
+    },
+    {
+      "url": "/news/headache-disorder/",
+      "title": "Actualités sur maux de tête (headache disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/everolimus/": [
+    {
+      "url": "/news/everolimus/",
+      "title": "Actualités sur Everolimus",
+      "count": 6
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Actualités sur cancer",
+      "count": 6
+    }
+  ],
+  "/drugs/famciclovir/": [
+    {
+      "url": "/news/famciclovir/",
+      "title": "Actualités sur Famciclovir",
+      "count": 6
+    },
+    {
+      "url": "/news/sequela-of-covid-19/",
+      "title": "Actualités sur covid long (sequela of covid-19)",
+      "count": 6
+    }
+  ],
+  "/drugs/flavoxate/": [
+    {
+      "url": "/news/flavoxate/",
+      "title": "Actualités sur Flavoxate",
+      "count": 1
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/fludarabine/": [
+    {
+      "url": "/news/fludarabine/",
+      "title": "Actualités sur Fludarabine",
+      "count": 6
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Actualités sur cancer",
+      "count": 6
+    }
+  ],
+  "/drugs/glycerin/": [
+    {
+      "url": "/news/glycerin/",
+      "title": "Actualités sur Glycerin",
+      "count": 1
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "Actualités sur chute de cheveux (alopecia)",
+      "count": 1
+    }
+  ],
+  "/drugs/idelalisib/": [
+    {
+      "url": "/news/idelalisib/",
+      "title": "Actualités sur Idelalisib",
+      "count": 6
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Actualités sur cancer",
+      "count": 6
+    }
+  ],
+  "/drugs/imipramine/": [
+    {
+      "url": "/news/imipramine/",
+      "title": "Actualités sur Imipramine",
+      "count": 1
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/indacaterol/": [
+    {
+      "url": "/news/indacaterol/",
+      "title": "Actualités sur Indacaterol",
+      "count": 3
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "Actualités sur choc anaphylactique (anaphylaxis)",
+      "count": 2
+    },
+    {
+      "url": "/news/headache-disorder/",
+      "title": "Actualités sur maux de tête (headache disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/iopromide/": [
+    {
+      "url": "/news/iopromide/",
+      "title": "Actualités sur Iopromide",
+      "count": 1
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "Actualités sur chute de cheveux (alopecia)",
+      "count": 1
+    }
+  ],
+  "/drugs/ioversol/": [
+    {
+      "url": "/news/ioversol/",
+      "title": "Actualités sur Ioversol",
+      "count": 1
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "Actualités sur chute de cheveux (alopecia)",
+      "count": 1
+    }
+  ],
+  "/drugs/ipratropium/": [
+    {
+      "url": "/news/ipratropium/",
+      "title": "Actualités sur Ipratropium",
+      "count": 2
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "Actualités sur choc anaphylactique (anaphylaxis)",
+      "count": 2
+    }
+  ],
+  "/drugs/ketamine/": [
+    {
+      "url": "/news/ketamine/",
+      "title": "Actualités sur Ketamine",
+      "count": 1
+    },
+    {
+      "url": "/news/headache-disorder/",
+      "title": "Actualités sur maux de tête (headache disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/ketorolac/": [
+    {
+      "url": "/news/ketorolac/",
+      "title": "Actualités sur Ketorolac",
+      "count": 1
+    },
+    {
+      "url": "/news/headache-disorder/",
+      "title": "Actualités sur maux de tête (headache disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/lenalidomide/": [
+    {
+      "url": "/news/lenalidomide/",
+      "title": "Actualités sur Lenalidomide",
+      "count": 6
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Actualités sur cancer",
+      "count": 6
+    }
+  ],
+  "/drugs/lenvatinib/": [
+    {
+      "url": "/news/lenvatinib/",
+      "title": "Actualités sur Lenvatinib",
+      "count": 6
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Actualités sur cancer",
+      "count": 6
+    }
+  ],
+  "/drugs/lomustine/": [
+    {
+      "url": "/news/lomustine/",
+      "title": "Actualités sur Lomustine",
+      "count": 6
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Actualités sur cancer",
+      "count": 6
+    }
+  ],
+  "/drugs/meclizine/": [
+    {
+      "url": "/news/meclizine/",
+      "title": "Actualités sur Meclizine",
+      "count": 1
+    },
+    {
+      "url": "/news/common-cold/",
+      "title": "Actualités sur rhume (common cold)",
+      "count": 1
+    }
+  ],
+  "/drugs/mercaptopurine/": [
+    {
+      "url": "/news/mercaptopurine/",
+      "title": "Actualités sur Mercaptopurine",
+      "count": 6
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Actualités sur cancer",
+      "count": 6
+    }
+  ],
+  "/drugs/meropenem/": [
+    {
+      "url": "/news/meropenem/",
+      "title": "Actualités sur Meropenem",
+      "count": 1
+    },
+    {
+      "url": "/news/lyme-disease/",
+      "title": "Actualités sur maladie de Lyme (lyme disease)",
+      "count": 1
+    }
+  ],
+  "/drugs/methadone/": [
+    {
+      "url": "/news/methadone/",
+      "title": "Actualités sur Methadone",
+      "count": 2
+    },
+    {
+      "url": "/news/common-cold/",
+      "title": "Actualités sur rhume (common cold)",
+      "count": 1
+    },
+    {
+      "url": "/news/headache-disorder/",
+      "title": "Actualités sur maux de tête (headache disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/methocarbamol/": [
+    {
+      "url": "/news/methocarbamol/",
+      "title": "Actualités sur Methocarbamol",
+      "count": 2
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "Actualités sur choc anaphylactique (anaphylaxis)",
+      "count": 2
+    }
+  ],
+  "/drugs/milrinone/": [
+    {
+      "url": "/news/milrinone/",
+      "title": "Actualités sur Milrinone",
+      "count": 2
+    },
+    {
+      "url": "/news/headache-disorder/",
+      "title": "Actualités sur maux de tête (headache disorder)",
+      "count": 1
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "Actualités sur chute de cheveux (alopecia)",
+      "count": 1
+    }
+  ],
+  "/drugs/molsidomine/": [
+    {
+      "url": "/news/molsidomine/",
+      "title": "Actualités sur Molsidomine",
+      "count": 1
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "Actualités sur chute de cheveux (alopecia)",
+      "count": 1
+    }
+  ],
+  "/drugs/moxonidine/": [
+    {
+      "url": "/news/moxonidine/",
+      "title": "Actualités sur Moxonidine",
+      "count": 1
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "Actualités sur chute de cheveux (alopecia)",
+      "count": 1
+    }
+  ],
+  "/drugs/naphazoline/": [
+    {
+      "url": "/news/naphazoline/",
+      "title": "Actualités sur Naphazoline",
+      "count": 1
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "Actualités sur chute de cheveux (alopecia)",
+      "count": 1
+    }
+  ],
+  "/drugs/nicorandil/": [
+    {
+      "url": "/news/nicorandil/",
+      "title": "Actualités sur Nicorandil",
+      "count": 1
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "Actualités sur chute de cheveux (alopecia)",
+      "count": 1
+    }
+  ],
+  "/drugs/ofatumumab/": [
+    {
+      "url": "/news/ofatumumab/",
+      "title": "Actualités sur Ofatumumab",
+      "count": 6
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Actualités sur cancer",
+      "count": 6
+    }
+  ],
+  "/drugs/olmesartan/": [
+    {
+      "url": "/news/olmesartan/",
+      "title": "Actualités sur Olmesartan",
+      "count": 1
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "Actualités sur chute de cheveux (alopecia)",
+      "count": 1
+    }
+  ],
+  "/drugs/olsalazine/": [
+    {
+      "url": "/news/olsalazine/",
+      "title": "Actualités sur Olsalazine",
+      "count": 1
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "Actualités sur chute de cheveux (alopecia)",
+      "count": 1
+    }
+  ],
+  "/drugs/oxaliplatin/": [
+    {
+      "url": "/news/oxaliplatin/",
+      "title": "Actualités sur Oxaliplatin",
+      "count": 6
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Actualités sur cancer",
+      "count": 6
+    }
+  ],
+  "/drugs/panobinostat/": [
+    {
+      "url": "/news/panobinostat/",
+      "title": "Actualités sur Panobinostat",
+      "count": 6
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Actualités sur cancer",
+      "count": 6
+    }
+  ],
+  "/drugs/pazopanib/": [
+    {
+      "url": "/news/pazopanib/",
+      "title": "Actualités sur Pazopanib",
+      "count": 6
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Actualités sur cancer",
+      "count": 6
+    }
+  ],
+  "/drugs/pimozide/": [
+    {
+      "url": "/news/pimozide/",
+      "title": "Actualités sur Pimozide",
+      "count": 1
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/pramipexole/": [
+    {
+      "url": "/news/pramipexole/",
+      "title": "Actualités sur Pramipexole",
+      "count": 1
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/pyrazinamide/": [
+    {
+      "url": "/news/pyrazinamide/",
+      "title": "Actualités sur Pyrazinamide",
+      "count": 1
+    },
+    {
+      "url": "/news/lyme-disease/",
+      "title": "Actualités sur maladie de Lyme (lyme disease)",
+      "count": 1
+    }
+  ],
+  "/drugs/regadenoson/": [
+    {
+      "url": "/news/regadenoson/",
+      "title": "Actualités sur Regadenoson",
+      "count": 2
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "Actualités sur choc anaphylactique (anaphylaxis)",
+      "count": 2
+    }
+  ],
+  "/drugs/regorafenib/": [
+    {
+      "url": "/news/regorafenib/",
+      "title": "Actualités sur Regorafenib",
+      "count": 6
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Actualités sur cancer",
+      "count": 6
+    }
+  ],
+  "/drugs/ribociclib/": [
+    {
+      "url": "/news/ribociclib/",
+      "title": "Actualités sur Ribociclib",
+      "count": 6
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Actualités sur cancer",
+      "count": 6
+    }
+  ],
+  "/drugs/rocuronium/": [
+    {
+      "url": "/news/rocuronium/",
+      "title": "Actualités sur Rocuronium",
+      "count": 1
+    },
+    {
+      "url": "/news/headache-disorder/",
+      "title": "Actualités sur maux de tête (headache disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/ropinirole/": [
+    {
+      "url": "/news/ropinirole/",
+      "title": "Actualités sur Ropinirole",
+      "count": 1
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/rotigotine/": [
+    {
+      "url": "/news/rotigotine/",
+      "title": "Actualités sur Rotigotine",
+      "count": 1
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/salbutamol/": [
+    {
+      "url": "/news/salbutamol/",
+      "title": "Actualités sur Salbutamol",
+      "count": 3
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "Actualités sur choc anaphylactique (anaphylaxis)",
+      "count": 2
+    },
+    {
+      "url": "/news/common-cold/",
+      "title": "Actualités sur rhume (common cold)",
+      "count": 1
+    }
+  ],
+  "/drugs/sennosides/": [
+    {
+      "url": "/news/sennosides/",
+      "title": "Actualités sur Sennosides",
+      "count": 1
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "Actualités sur chute de cheveux (alopecia)",
+      "count": 1
+    }
+  ],
+  "/drugs/streptomycin/": [
+    {
+      "url": "/news/streptomycin/",
+      "title": "Actualités sur Streptomycin",
+      "count": 1
+    },
+    {
+      "url": "/news/lyme-disease/",
+      "title": "Actualités sur maladie de Lyme (lyme disease)",
+      "count": 1
+    }
+  ],
+  "/drugs/sunitinib/": [
+    {
+      "url": "/news/sunitinib/",
+      "title": "Actualités sur Sunitinib",
+      "count": 6
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Actualités sur cancer",
+      "count": 6
+    }
+  ],
+  "/drugs/tenoxicam/": [
+    {
+      "url": "/news/tenoxicam/",
+      "title": "Actualités sur Tenoxicam",
+      "count": 2
+    },
+    {
+      "url": "/news/headache-disorder/",
+      "title": "Actualités sur maux de tête (headache disorder)",
+      "count": 1
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "Actualités sur chute de cheveux (alopecia)",
+      "count": 1
+    }
+  ],
+  "/drugs/terazosin/": [
+    {
+      "url": "/news/terazosin/",
+      "title": "Actualités sur Terazosin",
+      "count": 1
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "Actualités sur chute de cheveux (alopecia)",
+      "count": 1
+    }
+  ],
+  "/drugs/terlipressin/": [
+    {
+      "url": "/news/terlipressin/",
+      "title": "Actualités sur Terlipressin",
+      "count": 1
+    },
+    {
+      "url": "/news/headache-disorder/",
+      "title": "Actualités sur maux de tête (headache disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/trihexyphenidyl/": [
+    {
+      "url": "/news/trihexyphenidyl/",
+      "title": "Actualités sur Trihexyphenidyl",
+      "count": 1
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/vandetanib/": [
+    {
+      "url": "/news/vandetanib/",
+      "title": "Actualités sur Vandetanib",
+      "count": 6
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Actualités sur cancer",
+      "count": 6
+    }
+  ],
+  "/drugs/varenicline/": [
+    {
+      "url": "/news/varenicline/",
+      "title": "Actualités sur Varenicline",
+      "count": 2
+    },
+    {
+      "url": "/news/headache-disorder/",
+      "title": "Actualités sur maux de tête (headache disorder)",
+      "count": 1
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "Actualités sur chute de cheveux (alopecia)",
+      "count": 1
+    }
+  ],
+  "/drugs/venetoclax/": [
+    {
+      "url": "/news/venetoclax/",
+      "title": "Actualités sur Venetoclax",
+      "count": 6
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Actualités sur cancer",
+      "count": 6
+    }
+  ],
+  "/drugs/vinorelbine/": [
+    {
+      "url": "/news/vinorelbine/",
+      "title": "Actualités sur Vinorelbine",
+      "count": 6
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Actualités sur cancer",
+      "count": 6
+    }
+  ],
+  "/drugs/yohimbine/": [
+    {
+      "url": "/news/yohimbine/",
+      "title": "Actualités sur Yohimbine",
+      "count": 3
+    },
+    {
+      "url": "/news/common-cold/",
+      "title": "Actualités sur rhume (common cold)",
+      "count": 1
+    },
+    {
+      "url": "/news/headache-disorder/",
+      "title": "Actualités sur maux de tête (headache disorder)",
+      "count": 1
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
+      "count": 1
+    }
+  ]
+}

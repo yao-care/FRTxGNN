@@ -1,0 +1,16 @@
+---
+layout: id_redirect
+permalink: /news/ticarcillin/
+sitemap: false
+search_exclude: true
+nav_exclude: true
+---
+<!DOCTYPE html>
+<html>
+<meta charset="utf-8">
+<title>Redirecting&hellip;</title>
+<link rel="canonical" href="{{ site.url }}/drugs/ticarcillin/">
+<meta http-equiv="refresh" content="0; url=/drugs/ticarcillin/">
+<script>location="/drugs/ticarcillin/"</script>
+<a href="/drugs/ticarcillin/">/drugs/ticarcillin/</a>
+</html>

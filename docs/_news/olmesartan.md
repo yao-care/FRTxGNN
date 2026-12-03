@@ -1,0 +1,101 @@
+---
+layout: default
+title: "Actualités sur Olmesartan"
+parent: Actualités santé
+nav_exclude: true
+description: "Actualités santé concernant Olmesartan. 10 indications prédites."
+permalink: /news/olmesartan/
+last_modified_at: 2026-12-03
+---
+
+# Actualités sur Olmesartan
+
+[← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Quelles actualités concernent Olmesartan ?">
+<strong>Olmesartan</strong> compte actuellement <strong>1 articles d’actualité</strong> et 10 indications prédites.
+</p>
+
+<div class="key-takeaway">
+Cette page associe les indications prédites par l’IA pour Olmesartan aux dernières actualités santé. Les indications surlignées en orange ont fait l’objet d’une couverture médiatique récente.
+</div>
+
+<div class="drug-info-card">
+<strong>Informations sur le médicament</strong>
+<ul>
+<li><strong>Niveau de preuve</strong>: L5</li>
+<li><strong>Indications prédites (10)</strong>:<ul>
+<li>Angor de Prinzmetal (Prinzmetal angina)</li>
+<li>Hypotrichose simple du cuir chevelu (hypotrichosis simplex of the scalp)</li>
+<li>migraine (migraine disorder)</li>
+<li>Alopécie (alopecia)</li>
+<li>Hypertension pulmonaire (pulmonary hypertension)</li>
+<li>congenital hypotrichosis milia</li>
+<li>diffuse alopecia areata</li>
+<li>migraine avec aura du tronc cérébral (migraine with brainstem aura)</li>
+<li>kyphoscoliotic heart disease</li>
+<li>open-angle glaucoma</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/olmesartan/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
+</div>
+
+## Actualités associées (1)
+
+### [« Vous me changez la vie » : au centre hospitalier de Cherbourg, ce casque limite la chute de cheveux chez les patients atteints du cancer](https://news.google.com/rss/articles/CBMinAJBVV95cUxNX09odWZqeGJSSFdkVHVJMEo3R2FheW54WmhPS0pOay1YYXRaOW5rMkE0Z21jYlVFek1mMU1LYTdDTVJmWVo5dmZzcnBIc2dMY1d1MHdDU3E2dkFmaFFQNUhBN0lrXzJnTFZnU29nZ29ZWkNGN1FOdXpzSUVSUmVZV2otYVlWVnBKUzhYNXQ4MzVURDZIZXpmenRXcHpjTDh3V2xvS1hQWUc2UjBkLTBDVUltU1JTRUh4d2w2Mzd6ZllTbFlyaTMtR3lJRFpwRUJlTjZIN0p2RUpjU0VQZk05SHdSWWoxLURCQW1TdzBNd0ZBRU9McnJtbFhqR1RMNjljTTZKV1dtaHdMYzlsX2FJRWJnazF1WHhwck50dw?oc=5)
+
+2026-11-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">chute de cheveux</span>
+
+<span class="news-basis">Lien: “chute de cheveux” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L3)</span>
+
+Source: [maville.com](https://news.google.com/rss/articles/CBMinAJBVV95cUxNX09odWZqeGJSSFdkVHVJMEo3R2FheW54WmhPS0pOay1YYXRaOW5rMkE0Z21jYlVFek1mMU1LYTdDTVJmWVo5dmZzcnBIc2dMY1d1MHdDU3E2dkFmaFFQNUhBN0lrXzJnTFZnU29nZ29ZWkNGN1FOdXpzSUVSUmVZV2otYVlWVnBKUzhYNXQ4MzVURDZIZXpmenRXcHpjTDh3V2xvS1hQWUc2UjBkLTBDVUltU1JTRUh4d2w2Mzd6ZllTbFlyaTMtR3lJRFpwRUJlTjZIN0p2RUpjU0VQZk05SHdSWWoxLURCQW1TdzBNd0ZBRU9McnJtbFhqR1RMNjljTTZKV1dtaHdMYzlsX2FJRWJnazF1WHhwck50dw?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Avertissement</strong>: Les actualités de cette page sont collectées automatiquement et servent uniquement de référence pour la recherche ; elles ne constituent pas un avis médical.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>
