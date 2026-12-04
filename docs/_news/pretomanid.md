@@ -1,16 +1,96 @@
 ---
-layout: id_redirect
-permalink: /news/pretomanid/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Actualités sur Pretomanid"
+parent: Actualités santé
 nav_exclude: true
+description: "Actualités santé concernant Pretomanid. 5 indications prédites."
+permalink: /news/pretomanid/
+last_modified_at: 2026-12-04
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/pretomanid/">
-<meta http-equiv="refresh" content="0; url=/drugs/pretomanid/">
-<script>location="/drugs/pretomanid/"</script>
-<a href="/drugs/pretomanid/">/drugs/pretomanid/</a>
-</html>
+
+# Actualités sur Pretomanid
+
+[← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Quelles actualités concernent Pretomanid ?">
+<strong>Pretomanid</strong> compte actuellement <strong>1 articles d’actualité</strong> et 5 indications prédites.
+</p>
+
+<div class="key-takeaway">
+Cette page associe les indications prédites par l’IA pour Pretomanid aux dernières actualités santé. Les indications surlignées en orange ont fait l’objet d’une couverture médiatique récente.
+</div>
+
+<div class="drug-info-card">
+<strong>Informations sur le médicament</strong>
+<ul>
+<li><strong>Niveau de preuve</strong>: L5</li>
+<li><strong>Indications prédites (5)</strong>:<ul>
+<li>Candidose (candidiasis)</li>
+<li>Lèpre (leprosy)</li>
+<li>Maladie coronarienne (coronary artery disease)</li>
+<li>myocardial ischemia</li>
+<li>anomalous left coronary artery from the pulmonary artery</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/pretomanid/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
+</div>
+
+## Actualités associées (1)
+
+### [La lèpre a été diagnostiquée deux ans après l'apparition de plaques rouges sur la peau.](https://news.google.com/rss/articles/CBMijAFBVV95cUxPaXFLVkx1dDdIcDVWTEJaOXkxTnRZSmN1SWR6S2FuNE91cHZnSHZ2SmhSMkVxQ0NzZ3pKZWtSYy1lSzBoTTE0NnA3NjZhV2dILU9fME4waXp6VkhZSzVEN2tlcGdKb2FYNFd3eGRBUlI0V2t1SjJkdnQ5R3ZObmhCcTR5RG5yamtXQ21sSQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">Lèpre</span>
+
+<span class="news-basis">Lien: “Lèpre” → indication prédite «&nbsp;Lèpre (leprosy)&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxPaXFLVkx1dDdIcDVWTEJaOXkxTnRZSmN1SWR6S2FuNE91cHZnSHZ2SmhSMkVxQ0NzZ3pKZWtSYy1lSzBoTTE0NnA3NjZhV2dILU9fME4waXp6VkhZSzVEN2tlcGdKb2FYNFd3eGRBUlI0V2t1SjJkdnQ5R3ZObmhCcTR5RG5yamtXQ21sSQ?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Avertissement</strong>: Les actualités de cette page sont collectées automatiquement et servent uniquement de référence pour la recherche ; elles ne constituent pas un avis médical.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

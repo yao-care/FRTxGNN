@@ -1,16 +1,101 @@
 ---
-layout: id_redirect
-permalink: /news/rifabutin/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Actualités sur Rifabutin"
+parent: Actualités santé
 nav_exclude: true
+description: "Actualités santé concernant Rifabutin. 10 indications prédites."
+permalink: /news/rifabutin/
+last_modified_at: 2026-12-04
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/rifabutin/">
-<meta http-equiv="refresh" content="0; url=/drugs/rifabutin/">
-<script>location="/drugs/rifabutin/"</script>
-<a href="/drugs/rifabutin/">/drugs/rifabutin/</a>
-</html>
+
+# Actualités sur Rifabutin
+
+[← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Quelles actualités concernent Rifabutin ?">
+<strong>Rifabutin</strong> compte actuellement <strong>1 articles d’actualité</strong> et 10 indications prédites.
+</p>
+
+<div class="key-takeaway">
+Cette page associe les indications prédites par l’IA pour Rifabutin aux dernières actualités santé. Les indications surlignées en orange ont fait l’objet d’une couverture médiatique récente.
+</div>
+
+<div class="drug-info-card">
+<strong>Informations sur le médicament</strong>
+<ul>
+<li><strong>Niveau de preuve</strong>: L5</li>
+<li><strong>Indications prédites (10)</strong>:<ul>
+<li>infection par le VIH (HIV infectious disease)</li>
+<li>Néoplasie endocrinienne multiple (multiple endocrine neoplasia)</li>
+<li>Cholangite sclérosante (sclerosing cholangitis)</li>
+<li>neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter</li>
+<li>Conjonctivite (conjunctivitis)</li>
+<li>Lèpre (leprosy)</li>
+<li>endocarditis</li>
+<li>Pneumocystose (pneumocystosis)</li>
+<li>syndrome d'immunodéficience acquise féline (feline acquired immunodeficiency syndrome)</li>
+<li>infection par le virus de l'immunodéficience simienne (simian immunodeficiency virus infection)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/rifabutin/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
+</div>
+
+## Actualités associées (1)
+
+### [La lèpre a été diagnostiquée deux ans après l'apparition de plaques rouges sur la peau.](https://news.google.com/rss/articles/CBMijAFBVV95cUxPaXFLVkx1dDdIcDVWTEJaOXkxTnRZSmN1SWR6S2FuNE91cHZnSHZ2SmhSMkVxQ0NzZ3pKZWtSYy1lSzBoTTE0NnA3NjZhV2dILU9fME4waXp6VkhZSzVEN2tlcGdKb2FYNFd3eGRBUlI0V2t1SjJkdnQ5R3ZObmhCcTR5RG5yamtXQ21sSQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">Lèpre</span>
+
+<span class="news-basis">Lien: “Lèpre” → indication prédite «&nbsp;Lèpre (leprosy)&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxPaXFLVkx1dDdIcDVWTEJaOXkxTnRZSmN1SWR6S2FuNE91cHZnSHZ2SmhSMkVxQ0NzZ3pKZWtSYy1lSzBoTTE0NnA3NjZhV2dILU9fME4waXp6VkhZSzVEN2tlcGdKb2FYNFd3eGRBUlI0V2t1SjJkdnQ5R3ZObmhCcTR5RG5yamtXQ21sSQ?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Avertissement</strong>: Les actualités de cette page sont collectées automatiquement et servent uniquement de référence pour la recherche ; elles ne constituent pas un avis médical.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

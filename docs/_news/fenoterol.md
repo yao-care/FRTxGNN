@@ -1,16 +1,189 @@
 ---
-layout: id_redirect
-permalink: /news/fenoterol/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Actualités sur Fenoterol"
+parent: Actualités santé
 nav_exclude: true
+description: "Actualités santé concernant Fenoterol. 8 indications prédites."
+permalink: /news/fenoterol/
+last_modified_at: 2026-12-04
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/fenoterol/">
-<meta http-equiv="refresh" content="0; url=/drugs/fenoterol/">
-<script>location="/drugs/fenoterol/"</script>
-<a href="/drugs/fenoterol/">/drugs/fenoterol/</a>
-</html>
+
+# Actualités sur Fenoterol
+
+[← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Quelles actualités concernent Fenoterol ?">
+<strong>Fenoterol</strong> compte actuellement <strong>10 articles d’actualité</strong> et 8 indications prédites.
+</p>
+
+<div class="key-takeaway">
+Cette page associe les indications prédites par l’IA pour Fenoterol aux dernières actualités santé. Les indications surlignées en orange ont fait l’objet d’une couverture médiatique récente.
+</div>
+
+<div class="drug-info-card">
+<strong>Informations sur le médicament</strong>
+<ul>
+<li><strong>Niveau de preuve</strong>: L5</li>
+<li><strong>Indications prédites (8)</strong>:<ul>
+<li>Atrophie multisystématisée (multiple system atrophy)</li>
+<li class="indication-matched">postural orthostatic tachycardia syndrome<span class="indication-tag">📰 POTS</span></li>
+<li>variably protease-sensitive prionopathy</li>
+<li>open-angle glaucoma</li>
+<li>Raynaud disease</li>
+<li>glaucome héréditaire primitif (primary hereditary glaucoma)</li>
+<li>sinoatrial block</li>
+<li>sinoatrial node disease</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/fenoterol/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
+</div>
+
+## Actualités associées (10)
+
+### ["Ce n’est pas aux maires de payer les pots cassés" : le président de l’Association des maires de l’Hérault réagit à la condamnation de Robert Ménard - Midi Libre](https://news.google.com/rss/articles/CBMimgJBVV95cUxOSHdGQzR2bXVzNjIwaXhSOTZmOEp0R2p1ZDNvUE5vdzAwNTB2NjA3U1pYWmt2YXhIZkFxVzFPcVZ1QmZXTjgtM0FVdEE2aFppbkxnUUdaeFgyTmdhcUxFaG5RN3VsS0xHUHZDTUFCOUdsUXNBYk0tMFJLLXk4akFpczhIQkFibjZTOWxyZ2xvcWtiMGZ4cjJMajB4dGxvaXhQa2Z5bFN4dnMxM2RBUUM0bzhiZ2tlVld5N3c3YlFMVnVrUmFLSFZHQVZRSEFrc3JDaGRudXY1Q1BPb051NVRDdTl5dnpRVEZ3UGIzcF9EdzFrZ2JUdS0wTnMzNmVfWWFEQVlzakFPVTNFQWJvY2twUGlTNjNTdmw1R3c?oc=5)
+
+2026-12-03 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
+
+Source: [Midi Libre](https://news.google.com/rss/articles/CBMimgJBVV95cUxOSHdGQzR2bXVzNjIwaXhSOTZmOEp0R2p1ZDNvUE5vdzAwNTB2NjA3U1pYWmt2YXhIZkFxVzFPcVZ1QmZXTjgtM0FVdEE2aFppbkxnUUdaeFgyTmdhcUxFaG5RN3VsS0xHUHZDTUFCOUdsUXNBYk0tMFJLLXk4akFpczhIQkFibjZTOWxyZ2xvcWtiMGZ4cjJMajB4dGxvaXhQa2Z5bFN4dnMxM2RBUUM0bzhiZ2tlVld5N3c3YlFMVnVrUmFLSFZHQVZRSEFrc3JDaGRudXY1Q1BPb051NVRDdTl5dnpRVEZ3UGIzcF9EdzFrZ2JUdS0wTnMzNmVfWWFEQVlzakFPVTNFQWJvY2twUGlTNjNTdmw1R3c?oc=5)
+
+---
+
+### [Des pots de sauce tomate dans une trentaine de commerces jurassiens pour changer le quotidien des enfants des rues au Sénégal - Le Quotidien Jurassien](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNNFI0LTZtVVhtZ2dCYUJ5NlhBMnp0YWN2TExjWk5ReFVfQkFQZlJCWmNBYy1DUDlkWjJyc3NadUVvdnJmNU43ckl1N04tRHBiTmlZLVdMMmtlMTVBeTJOcjI5TDl0QVRJcmQ1d21yeTlaMjZfWTBRdE1vSjNkSk56WFRUcmFLRWJhVFVIT2xpSzFrTDZMc2hmVzB0MGowYVhDbDVLTEdlRGUteEplZE9HNlNYVjRvNGFIZEJ6ckJBbEVLdmZHQTBVT09UVjhLYXhMUDE2VXJzRjNpd3I2NXFGY0tPSHZoc3AwazJKQUZiMnU0Zw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
+
+Source: [Le Quotidien Jurassien](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNNFI0LTZtVVhtZ2dCYUJ5NlhBMnp0YWN2TExjWk5ReFVfQkFQZlJCWmNBYy1DUDlkWjJyc3NadUVvdnJmNU43ckl1N04tRHBiTmlZLVdMMmtlMTVBeTJOcjI5TDl0QVRJcmQ1d21yeTlaMjZfWTBRdE1vSjNkSk56WFRUcmFLRWJhVFVIT2xpSzFrTDZMc2hmVzB0MGowYVhDbDVLTEdlRGUteEplZE9HNlNYVjRvNGFIZEJ6ckJBbEVLdmZHQTBVT09UVjhLYXhMUDE2VXJzRjNpd3I2NXFGY0tPSHZoc3AwazJKQUZiMnU0Zw?oc=5)
+
+---
+
+### [Les policiers de Saint-Omer saisissent 450 pots de tabac et près de 3 000 euros - Nord Littoral](https://news.google.com/rss/articles/CBMizgFBVV95cUxOZ0ZGaVdoMzFqc054cjZDdFpSQmNpN3ZyWUw0Y3FqdUpLNGszbElfblJ5RjRMNXNXaDRXcXV0VVNReS1EUmJIeUZqWERmdmNJUzhEaU8wbmhXalM2d0NOZ2RzTXhvZGlQZEJ5S1djVE5rQUxid3E4S0Fic19ISGtFQnpWZXRZVVVkTFhJamdYWEMxMDYxR0pYcDhocFRqMDJRRUt4SkJ4dk1IVmZjc1lqbmV0ZWhxaFBtaWRRS08zQTNVYklXRi1rOTYxMWw0UQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
+
+Source: [Nord Littoral](https://news.google.com/rss/articles/CBMizgFBVV95cUxOZ0ZGaVdoMzFqc054cjZDdFpSQmNpN3ZyWUw0Y3FqdUpLNGszbElfblJ5RjRMNXNXaDRXcXV0VVNReS1EUmJIeUZqWERmdmNJUzhEaU8wbmhXalM2d0NOZ2RzTXhvZGlQZEJ5S1djVE5rQUxid3E4S0Fic19ISGtFQnpWZXRZVVVkTFhJamdYWEMxMDYxR0pYcDhocFRqMDJRRUt4SkJ4dk1IVmZjc1lqbmV0ZWhxaFBtaWRRS08zQTNVYklXRi1rOTYxMWw0UQ?oc=5)
+
+---
+
+### [En décembre, ces 7 gestes rapides au jardin protègent vos plantes, vos pots et la petite faune… mais peu les font - Mon Jardin ma maison](https://news.google.com/rss/articles/CBMirwJBVV95cUxQeE5IbzNIclF5cFRFakkySmRhZ3ZYSjRjcV8wUWMtaWxSaGtMQkZmOEptaEh0RFJkUDA1blJvdDRBZXRaQmdlcjI2R3d6M1pvS1JrN09oZUktLWtycVhrSFBheVF2emJpYWNrY3l4TE5wZG5fSURGOUpoLW5yOU1CQUpMZkRQejh2WF93RTV5RXd2UU9OT3pmcnJrQ2xDWk5GeXV4elc1bm9lM212a3RhR2hpa3dsUXR5VnU3T3BvUDBjbnJMTkhWaVRjWkRDUC1YMmZPbTZaZGkzclhTZlVGMFdDcVhBR3YwVkczQlRYS1lYYUVFbzhiMkdLY1lFQ2tSUnlaWF82cWVIeU5zc1d5Yzltb20yYllCMHdYUjlsaHJpRlBnYWdVNldhYVcyRDA?oc=5)
+
+2026-12-03 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
+
+Source: [Mon Jardin ma maison](https://news.google.com/rss/articles/CBMirwJBVV95cUxQeE5IbzNIclF5cFRFakkySmRhZ3ZYSjRjcV8wUWMtaWxSaGtMQkZmOEptaEh0RFJkUDA1blJvdDRBZXRaQmdlcjI2R3d6M1pvS1JrN09oZUktLWtycVhrSFBheVF2emJpYWNrY3l4TE5wZG5fSURGOUpoLW5yOU1CQUpMZkRQejh2WF93RTV5RXd2UU9OT3pmcnJrQ2xDWk5GeXV4elc1bm9lM212a3RhR2hpa3dsUXR5VnU3T3BvUDBjbnJMTkhWaVRjWkRDUC1YMmZPbTZaZGkzclhTZlVGMFdDcVhBR3YwVkczQlRYS1lYYUVFbzhiMkdLY1lFQ2tSUnlaWF82cWVIeU5zc1d5Yzltb20yYllCMHdYUjlsaHJpRlBnYWdVNldhYVcyRDA?oc=5)
+
+---
+
+### [Un automobiliste contrôlé avec 480 pots de tabac dans son véhicule à Arques - La Voix du Nord](https://news.google.com/rss/articles/CBMixwFBVV95cUxPZGZiMTZxSkhZMmxOZUtLUElsejJWbWhNdlo4MUE5LTlBamRUQTdFdkJLbzRnRXFTX0MtcWZWQjlWb2M2TU9kcE9ONGlyVzFQNlJGX1NDOEhyUlpwaHRiemdMX2M0VkVJTDNLYjNSYU5UcDBZeVlPMmpsdWxEaFJBZDh6Y0NMZ2F3c2wzZXl5QklrNGJPM0JXUmlUemo4VEtmQWNyR1lRbE1zc2FiVkk3a1owbmdSbE9neVNyMTJid0xKVmVjV0lV?oc=5)
+
+2026-12-03 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
+
+Source: [La Voix du Nord](https://news.google.com/rss/articles/CBMixwFBVV95cUxPZGZiMTZxSkhZMmxOZUtLUElsejJWbWhNdlo4MUE5LTlBamRUQTdFdkJLbzRnRXFTX0MtcWZWQjlWb2M2TU9kcE9ONGlyVzFQNlJGX1NDOEhyUlpwaHRiemdMX2M0VkVJTDNLYjNSYU5UcDBZeVlPMmpsdWxEaFJBZDh6Y0NMZ2F3c2wzZXl5QklrNGJPM0JXUmlUemo4VEtmQWNyR1lRbE1zc2FiVkk3a1owbmdSbE9neVNyMTJid0xKVmVjV0lV?oc=5)
+
+---
+
+### [Corée du Sud : l’ex-première dame définitivement condamnée à cinq ans de prison pour des pots-de-vin luxueux - Le Figaro](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbVk4Z19YcTZNNHkyT29xMUtXcEFpQ1hrUlJ4LUFWSW1VaU44MnoxVDE5cXR3T29JQWZYNmhvNUU5OEZTQjB0Wl9Gd3hzWkJwR0JIUlVQOU41U05lM2J0SFZNMHhzZThVN2RpQUVCb3M2Y1ZjcGhPcWdkZmlqWDZuR2pMdVVPeXN6a1NSWlgzRzJWTTA1R2wwVTBhRXI4d096MDVVbXJyTkhYSWhiRkFkNmhrT3lkRHVTS09ISTk4NmtPbVB4N3o5YTRKZzFuWmNEX2dGQjVKMEcydmxi?oc=5)
+
+2026-12-03 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
+
+Source: [Le Figaro](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbVk4Z19YcTZNNHkyT29xMUtXcEFpQ1hrUlJ4LUFWSW1VaU44MnoxVDE5cXR3T29JQWZYNmhvNUU5OEZTQjB0Wl9Gd3hzWkJwR0JIUlVQOU41U05lM2J0SFZNMHhzZThVN2RpQUVCb3M2Y1ZjcGhPcWdkZmlqWDZuR2pMdVVPeXN6a1NSWlgzRzJWTTA1R2wwVTBhRXI4d096MDVVbXJyTkhYSWhiRkFkNmhrT3lkRHVTS09ISTk4NmtPbVB4N3o5YTRKZzFuWmNEX2dGQjVKMEcydmxi?oc=5)
+
+---
+
+### [Kim Keon-hee reconnue coupable de "sollicitation de nominations officielles" contre pots-de-vin : la Cour suprême confirme une peine de 5 ans de prison](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1oSDdMQm1lSDdTMk9nbXNpTXE0V253bl9TQzdGazRrU2NjUVFHcW1HWE1rZkc3b2hydU9oMFVoZGVjVWpiYTAzTWJaVDVCQ2RVNjg4dnM0eDZYWlJTcG5ScQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
+
+Source: [재경일보](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1oSDdMQm1lSDdTMk9nbXNpTXE0V253bl9TQzdGazRrU2NjUVFHcW1HWE1rZkc3b2hydU9oMFVoZGVjVWpiYTAzTWJaVDVCQ2RVNjg4dnM0eDZYWlJTcG5ScQ?oc=5)
+
+---
+
+### [Région de Saverne. Le duo qui a volé une quinzaine de pots catalytiques condamné](https://news.google.com/rss/articles/CBMingFBVV95cUxOdzZYcUNfdmROdzRnMFZ2UVFQcGY2QWtkRThNZmdBT25MaXhBSDRCZnNsOFBseHM0ZGNWSU9BdzVGUjhOR3FzVW1fTUhGcy0zWGxHdTRGQ3lFeWhCS2RCWkZuN0RyV3lLbHJQaE56eS1iTS0yZXlZZlYtT180c0tWOFEyVjBrZHhtc0xqOFdsejJ6LVJkRUZRbnhqMkVvUQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
+
+Source: [dna.fr](https://news.google.com/rss/articles/CBMingFBVV95cUxOdzZYcUNfdmROdzRnMFZ2UVFQcGY2QWtkRThNZmdBT25MaXhBSDRCZnNsOFBseHM0ZGNWSU9BdzVGUjhOR3FzVW1fTUhGcy0zWGxHdTRGQ3lFeWhCS2RCWkZuN0RyV3lLbHJQaE56eS1iTS0yZXlZZlYtT180c0tWOFEyVjBrZHhtc0xqOFdsejJ6LVJkRUZRbnhqMkVvUQ?oc=5)
+
+---
+
+### [À 84 ans, Philippe est passionné par la confiture, « j’en consomme deux pots par semaine », et y ajoute parfois du camembert](https://news.google.com/rss/articles/CBMiqAJBVV95cUxNREtjT0Z3Nmx4Z1BjbmNSa0RlMVBPeGFBdV9nbmV3ZjBHeFY2dkdRRjBOY1U2TGFub2ktLU9zS0pwb2VqWlQyOVlHbnA4dVd2b1dDUEg3MTZzblBxd1FNcnNTSW1sOVo0akkyN3c2cl9ZaWhOUG1NSFJtT0RiRm5GZ2J5VDBrb2VwQ25yOHNHLUZVai1paFNPd1pCdjZkTG93amU2TVF6Zjl2NjNWZ2k5a09wVE1TYWhnLU93YThuQWI3ZEQyd1RESnU4M0RLQnQ2UXhxZUtlUlhQR3hMbWFHRUpxZ2ZLR0ROUXVJSE5UbWh6SDUwV28xamxTV3cyaHcwazFfamp1YmFBanVMLWJhUEtCcG9EM1JWMEQyakxPZWphcTN2TEloYQ?oc=5)
+
+2026-12-02 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
+
+Source: [Ouest-France](https://news.google.com/rss/articles/CBMiqAJBVV95cUxNREtjT0Z3Nmx4Z1BjbmNSa0RlMVBPeGFBdV9nbmV3ZjBHeFY2dkdRRjBOY1U2TGFub2ktLU9zS0pwb2VqWlQyOVlHbnA4dVd2b1dDUEg3MTZzblBxd1FNcnNTSW1sOVo0akkyN3c2cl9ZaWhOUG1NSFJtT0RiRm5GZ2J5VDBrb2VwQ25yOHNHLUZVai1paFNPd1pCdjZkTG93amU2TVF6Zjl2NjNWZ2k5a09wVE1TYWhnLU93YThuQWI3ZEQyd1RESnU4M0RLQnQ2UXhxZUtlUlhQR3hMbWFHRUpxZ2ZLR0ROUXVJSE5UbWh6SDUwV28xamxTV3cyaHcwazFfamp1YmFBanVMLWJhUEtCcG9EM1JWMEQyakxPZWphcTN2TEloYQ?oc=5)
+
+---
+
+### [Les élèves de 5e primaire à l'école communale de Tihange lancent leur micro-entreprise autour du miel: "Nous avons déjà vendu 200 pots"](https://news.google.com/rss/articles/CBMivwJBVV95cUxORGxFR0NCdlpIRVFEZlkwdUZPUUhkeC1WeEdKZXhsNDc0cDl4U0ZHSDVpTDRKV09Cd0t3UmRhRDdzYUR3NHExQWpSVl9vVjNZanR1MHkwTTcxWkVwVXROMmFsYmJKRGJzOWQwWF9LanNuVVJuay14enp6RnBwZGZJX0w5TE1wUGcxWlNtWDJxYkFKRFpFdDRPMGZRblBhZ2pDTnRBZVNZM2tGUVN2YnYyNF9UTGNmdkFTekhLTHpGM3l1RjU2N1haZ2t4ZjZERERqa21CNWlkWDdHcjctMWtwNUhxbUM0X3k4UTVwSzZpOVRRZ1h1VUp4cGNLXzNjdGEwamFYZzUwaC1tWFN2QjB2TFlrTUMtbE14YWZJYlFEUzBvR1ZwakdHY21GdWgxY2xiT2JNbFhUcGtma0tieXJz?oc=5)
+
+2026-12-02 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
+
+Source: [L'Avenir](https://news.google.com/rss/articles/CBMivwJBVV95cUxORGxFR0NCdlpIRVFEZlkwdUZPUUhkeC1WeEdKZXhsNDc0cDl4U0ZHSDVpTDRKV09Cd0t3UmRhRDdzYUR3NHExQWpSVl9vVjNZanR1MHkwTTcxWkVwVXROMmFsYmJKRGJzOWQwWF9LanNuVVJuay14enp6RnBwZGZJX0w5TE1wUGcxWlNtWDJxYkFKRFpFdDRPMGZRblBhZ2pDTnRBZVNZM2tGUVN2YnYyNF9UTGNmdkFTekhLTHpGM3l1RjU2N1haZ2t4ZjZERERqa21CNWlkWDdHcjctMWtwNUhxbUM0X3k4UTVwSzZpOVRRZ1h1VUp4cGNLXzNjdGEwamFYZzUwaC1tWFN2QjB2TFlrTUMtbE14YWZJYlFEUzBvR1ZwakdHY21GdWgxY2xiT2JNbFhUcGtma0tieXJz?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Avertissement</strong>: Les actualités de cette page sont collectées automatiquement et servent uniquement de référence pour la recherche ; elles ne constituent pas un avis médical.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

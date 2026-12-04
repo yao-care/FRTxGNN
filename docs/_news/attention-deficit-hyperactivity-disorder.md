@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur TDAH (attention deficit-hyperactivity disorder)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur TDAH (attention deficit-hyperactivity disorder). 1 articles, 15 médicaments associés."
+description: "Actualités santé sur TDAH (attention deficit-hyperactivity disorder). 2 articles, 15 médicaments associés."
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Actualités sur TDAH (attention deficit-hyperactivity disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent TDAH (attention deficit-hyperactivity disorder) ?">
-<strong>TDAH (attention deficit-hyperactivity disorder)</strong> compte actuellement <strong>1 articles d’actualité</strong> et 15 médicaments associés.
+<strong>TDAH (attention deficit-hyperactivity disorder)</strong> compte actuellement <strong>2 articles d’actualité</strong> et 15 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -44,7 +44,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;TDAH&nbsp;» 
 </ul>
 </div>
 
-## Actualités associées (1)
+## Actualités associées (2)
+
+### [Prescrire met en liste noire 4 nouveaux médicaments du TDAH et d’Alzheimer](https://news.google.com/rss/articles/CBMixgFBVV95cUxNSkhVbVF4S0dBVmRmcUVMQmZtc1FjY3dVaTJJYUNXOFRNaHh1V3RPY282cTB4TDhMX0NqOFdXVEJ2SkNINmdubjJOMmgtdHRITm4tSG05eFlWcTZaeVY4S1BXV0dzTlkzdUpHcDJpWkltX2w2XzFKd19oaDdEVjFpOC1kODl0Z3pyejFHX1dDckVPWkY2WFY5cFpZeVRXQUFibHhyNUdDSjdXaWtLaVBZcUZMdmdrcEhwU0haU1VsS3lLczVJV3c?oc=5)
+
+2026-12-03
+
+Source: [Doctissimo](https://news.google.com/rss/articles/CBMixgFBVV95cUxNSkhVbVF4S0dBVmRmcUVMQmZtc1FjY3dVaTJJYUNXOFRNaHh1V3RPY282cTB4TDhMX0NqOFdXVEJ2SkNINmdubjJOMmgtdHRITm4tSG05eFlWcTZaeVY4S1BXV0dzTlkzdUpHcDJpWkltX2w2XzFKd19oaDdEVjFpOC1kODl0Z3pyejFHX1dDckVPWkY2WFY5cFpZeVRXQUFibHhyNUdDSjdXaWtLaVBZcUZMdmdrcEhwU0haU1VsS3lLczVJV3c?oc=5)
+
+---
 
 ### [L'usage des médicaments contre le TDAH s'est stabilisé chez les jeunes Québécois - Université de Montréal](https://news.google.com/rss/articles/CBMiygFBVV95cUxOTjFTQzMtV1FFNmNPaW9tczhBNU5hVDE5cjUxRjZ1VUZ3ZFFGRHZncHZkaDRZSXg2WmxrSHVCdi11a1ZpcVkzVW1rbXpRMjFtY21fblg3TWJiYTE2SzdzcThjR2NrcEMxRzJCMHJEU0s3ek1qSEdXZEVHa1l5OE1XeHZwazVVLVQ4bU9GMHdmeXc2Tk56LVoxSEtGaVFySTE2VGdvc0I5c0pPcHhvYmVodGRMMkVuYmJoSmloWE9iLVllYk9lOVhaYTNB?oc=5)
 

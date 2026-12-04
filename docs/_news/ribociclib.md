@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Ribociclib. 4 indications prédites."
 permalink: /news/ribociclib/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Actualités sur Ribociclib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Ribociclib ?">
-<strong>Ribociclib</strong> compte actuellement <strong>6 articles d’actualité</strong> et 4 indications prédites.
+<strong>Ribociclib</strong> compte actuellement <strong>13 articles d’actualité</strong> et 4 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,37 @@ Cette page associe les indications prédites par l’IA pour Ribociclib aux dern
 <p><a href="{{ '/drugs/ribociclib/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (6)
+## Actualités associées (13)
+
+### [Actualités santé : une analyse suggère que les médicaments amaigrissants à base de GLP-1 pourraient retarder la récidive du cancer du sein](https://news.google.com/rss/articles/CBMid0FVX3lxTE5CUi1rb3pBQUc3RDliMktrbmxOakZCR0xsMXdSVFFVSGJ4bklzYjFKaTdQT1RTT3YycTF6WTFLTWtvNWVZdTNrUDJ2SnQ2cVAzUnk2N3RFT1ptZG1mSFBPWnNaUzhEZy12RDN5cy02aUxMb2VTLWM0?oc=5)
+
+2026-12-03 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Leucémie myéloïde (myeloid leukemia)&nbsp;» (L4)</span>
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMid0FVX3lxTE5CUi1rb3pBQUc3RDliMktrbmxOakZCR0xsMXdSVFFVSGJ4bklzYjFKaTdQT1RTT3YycTF6WTFLTWtvNWVZdTNrUDJ2SnQ2cVAzUnk2N3RFT1ptZG1mSFBPWnNaUzhEZy12RDN5cy02aUxMb2VTLWM0?oc=5) · [Boursorama](https://news.google.com/rss/articles/CBMiugJBVV95cUxNemV2T2R5dHFTWFdLZkR0VXN6WDBJVE1WcGZIZXRQVXJKNWFBdk1NT3otNEp6b3hIN3NGX1NUUV9RZ04ybkNiR3M1Uk1RSy1vX0FDcFZwVERtUTlES0VuTmI2ZmtqX2hvTl9pWTNRaDhYY1J6eU5VTVp4ZTBFSEU0V0s4MGthdWFGNkRYZm5WU2w4Z0tfVnIyZlpvLWtOamNjXzBsb3k0TEV5TExkRXVmVUhaRjJZN3l1VnpobElubHNfRVgtTlRsN2J1WFdvRXZmWjAybU5rUkRjZEppTXV6QjNKZXh4U3YxZnBNR29pR3V3dUFKdE95T3ZweThhakNiaXFTai1xTHduNjhRc0UwbzVZMHp6bjlERk4tMVJEV0xJMlY4YllfeGNFOWwxMmRIUGMyRE5fdWVrUdIBvwJBVV95cUxPbUZCdDN3QzNwYUNDd2h5V1pxR3VGdkQtY3p5UTRpaFpuUVdnTkpjclBLWW4yWFVVMlNDRWF1dzZsWXN0d2JfVjJmTzRzcUpjbmQ3VGF6Mk5LOGpDTmRyZEZzOWNCR1lkNFVDc2RlcnNxN2NsaU9qZGRNaHZnR05yMU5EYTJaTE5tVV9lb2xYYkQyQTFRdGhvX0s3ZjBIanJ3SHVnT0Z3cV9vdlNpRGlibEhRcXdSbTZNOWxLb2JySEMtd2NXY2RlUFZVc08tb3I0LUtTN3FBQlNWbUR1UTRVdFJHb3VCeDlkVzRGc2pKOTVZRi03NTVlNEY3aV9KMHcySl9nX2NpSzdUU0ZXX0JGa01UdnhzcFFTX01QVDRtUFpLekN1dThMTzNWTm41MGhRd1ZmemRyMWJyNzU2ck84?oc=5)
+
+---
+
+### [Aifa autorise le daraxonrasib gratuit en Italie pour le cancer du pancréas métastatique](https://news.google.com/rss/articles/CBMivwFBVV95cUxPMWVUUHN4NHc2U1RualBIYUtIMm5tVUZueUN2VjFaa1otRFY5bVljVnBFQmJ6TVVmQVp5STVmOTRud0Q2WGlIbWJHYzJhalItdXJXczhrblo0Q3ZNbko0cWxiQ2RCblBYbFN3RUpxYjdLTW5DZ1dYMjJfMndqRm9Ga2U2Q0ZYNnhZaGFDOTJOZG1ocEttZGRKalRENkxqWDlWdEx0NXc5Qk02QWljLWNfZzA5c3ZGWjAtczNKVnN1dw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Leucémie myéloïde (myeloid leukemia)&nbsp;» (L4)</span>
+
+Source: [Euronews.com](https://news.google.com/rss/articles/CBMivwFBVV95cUxPMWVUUHN4NHc2U1RualBIYUtIMm5tVUZueUN2VjFaa1otRFY5bVljVnBFQmJ6TVVmQVp5STVmOTRud0Q2WGlIbWJHYzJhalItdXJXczhrblo0Q3ZNbko0cWxiQ2RCblBYbFN3RUpxYjdLTW5DZ1dYMjJfMndqRm9Ga2U2Q0ZYNnhZaGFDOTJOZG1ocEttZGRKalRENkxqWDlWdEx0NXc5Qk02QWljLWNfZzA5c3ZGWjAtczNKVnN1dw?oc=5)
+
+---
+
+### [Médicaments, AIFA : feu vert pour le daraxonrasib dans le traitement du cancer du pancréas, pris en charge par le SSN - LaPresse News](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOSnA0RFU2MFg3YUZ4WS1XenBrZHRRWjU1b1pjZWVPRVc1NHV0TzhoZFFEVURsSTZXNHVRLXlOX1JQREU1VHZKY1BPQmcxcGc0ZXdDbEV1aEIweURlUWE1MVdtVWxDQTE2aDU3Tmc3Q2J1SHcxclpZQ01PYWNzVWdYRUNtV2RVSURZdG4ycGpLS3hvN2RSMHdzZExZWjAzdFYzeGlRTVpGSXVsTDRFTjM1Rkk0bGdZZWYyWUFUOVhseDFaalM5cjBHNDBoYWpNaWZMa1hyQ0ozS0kwYS1tZjIzT283V1JpdzhzZ1R4SVhtSQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Leucémie myéloïde (myeloid leukemia)&nbsp;» (L4)</span>
+
+Source: [LaPresse News](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOSnA0RFU2MFg3YUZ4WS1XenBrZHRRWjU1b1pjZWVPRVc1NHV0TzhoZFFEVURsSTZXNHVRLXlOX1JQREU1VHZKY1BPQmcxcGc0ZXdDbEV1aEIweURlUWE1MVdtVWxDQTE2aDU3Tmc3Q2J1SHcxclpZQ01PYWNzVWdYRUNtV2RVSURZdG4ycGpLS3hvN2RSMHdzZExZWjAzdFYzeGlRTVpGSXVsTDRFTjM1Rkk0bGdZZWYyWUFUOVhseDFaalM5cjBHNDBoYWpNaWZMa1hyQ0ozS0kwYS1tZjIzT283V1JpdzhzZ1R4SVhtSQ?oc=5)
+
+---
 
 ### [Les médicaments GLP-1 présentent des avantages potentiels au-delà de la perte de poids pour les survivantes du cancer du sein - Ma Clinique](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNaFIxbmRPZmgydF83aVBOd2NhMXJKYURFRzZZTkJBWV9oX3RVNlZWWXdmRTdGNWRJZ05PaHdHXzVlVl9GSExpYjQ4RkhNM0JpLWZiSExubmRQd3dVUi01ejVQMVl0c3FJZmZXX0R3bmhYT1V6aTNTY0k5VnV1UUJKR0R5UVE2OFdweWdYcmttU0plUFF0Qmo1aG42X0J5ckxGUFFsT0pZTEFMTGJ1Xy01VUZHTmFaa3lBTEtOazhMM0pJbWdfX2hJMWY3SWFRV2R2b3lmTFpDeVBjOFN6RExuYU5R?oc=5)
 
@@ -75,6 +105,46 @@ Source: [Courrier international](https://news.google.com/rss/articles/CBMi0AFBVV
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Leucémie myéloïde (myeloid leukemia)&nbsp;» (L4)</span>
 
 Source: [ma-sante.news](https://news.google.com/rss/articles/CBMijgFBVV95cUxOUXlSejl1LXFzQm1VcGFxSk1jdi1ESFRfQV8zSU5RNVJxRTJ3RHY5bDZyVks4MU51UTFCQjZVOVgxbmRvMVpHYkxMd0FJZFMwZ1hqTldENjRiRE8wZmtJZXZVUW90T0Y1SUlxd0gwOUdBTjhCc2hmYkMtcnJtNXk5bGVZajJUVmtvRy1CZE1R?oc=5)
+
+---
+
+### [LD26270: Une fillette atteinte d'un cancer primitif, une mère célibataire à court d'argent soigne son enfant](https://news.google.com/rss/articles/CBMiywFBVV95cUxObEUzMG1BR2hGWWF0VjJ5SmdCUEJiNC1YTE13LW5SMUtMV05ETG4xZEhNYWJXTHJuTVpNTE9YWVBGc281eUwwem92NVNibTBfdnlHUEJxbDF3LXhhRm1wLXo4RFFURm1wRWNrWWlPNW1UQ01pX0hXSmlXRFBDMVM2ZGpweGtmaEE1ajlzeU41Qlp3Q3FUbmlfclBnUDcwRk00emtOZnkxQTRxTFBuQWxyRmhWUlByUWFXVlUwc1YzZTFmZEgyMFd1V1dtWQ?oc=5)
+
+2026-12-02 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Leucémie myéloïde (myeloid leukemia)&nbsp;» (L4)</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMiywFBVV95cUxObEUzMG1BR2hGWWF0VjJ5SmdCUEJiNC1YTE13LW5SMUtMV05ETG4xZEhNYWJXTHJuTVpNTE9YWVBGc281eUwwem92NVNibTBfdnlHUEJxbDF3LXhhRm1wLXo4RFFURm1wRWNrWWlPNW1UQ01pX0hXSmlXRFBDMVM2ZGpweGtmaEE1ajlzeU41Qlp3Q3FUbmlfclBnUDcwRk00emtOZnkxQTRxTFBuQWxyRmhWUlByUWFXVlUwc1YzZTFmZEgyMFd1V1dtWQ?oc=5)
+
+---
+
+### [Un nouveau test respiratoire pourrait détecter un cancer du poumon à un stade précoce avant les analyses de sang - Ma Clinique](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeGVjNEtjUENwV0hJYjFXc2xfXzJSYldMLXA5Qnl0bExDVGZxQzg2WnZMN1V5Vl9PSzlGakh5cEdUVVU2OHljb25LR0FpWlNLdHJobWZ0Z0tsTWk2bG0zb2tBQW1UUlNGbmlRczhyNjhKS0FYV3U3LUhyYWdGZ3VpWm1ZWEpPeFJESExGRmFkX3lEUEdwSnlUSFJpOU1Jd0EwRGRzY0duMmZZQmJJWnFYYjJ4ZmxfaE56b0lKM0YyMmN0VXFybkZRQzRDc2NoSFJW?oc=5)
+
+2026-12-01 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Leucémie myéloïde (myeloid leukemia)&nbsp;» (L4)</span>
+
+Source: [Ma Clinique](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeGVjNEtjUENwV0hJYjFXc2xfXzJSYldMLXA5Qnl0bExDVGZxQzg2WnZMN1V5Vl9PSzlGakh5cEdUVVU2OHljb25LR0FpWlNLdHJobWZ0Z0tsTWk2bG0zb2tBQW1UUlNGbmlRczhyNjhKS0FYV3U3LUhyYWdGZ3VpWm1ZWEpPeFJESExGRmFkX3lEUEdwSnlUSFJpOU1Jd0EwRGRzY0duMmZZQmJJWnFYYjJ4ZmxfaE56b0lKM0YyMmN0VXFybkZRQzRDc2NoSFJW?oc=5)
+
+---
+
+### [Le NCCN lance des fonctionnalités de chat IA pour les directives cliniques numérisées en oncologie - Ma Clinique](https://news.google.com/rss/articles/CBMivgFBVV95cUxQQi1OQTlCMVZ1YkFTX25ZWEtNN010SjJTbWpJRDBpWEpsMGxUb3JyN1o5a1I2bjE3bWEtN2hvNWdrMl9pUkltdE1CX3UxRG11OXkwUGFJbUxtekJNQ0pEZWpTV29RX1U1V1RFQUVFYjVDajBkekNsR2J3bnBjekVvczF2RWpnZHFzc21uNHRic1ozb21mQ18xOWJCWXhsZWlIaXB6Vlgyc211T0FLU1Jqall6aGhfMlRJX0RvOTF3?oc=5)
+
+2026-12-01 <span class="news-indication-tag">oncologie</span>
+
+<span class="news-basis">Lien: “oncologie” → indication prédite «&nbsp;Leucémie myéloïde (myeloid leukemia)&nbsp;» (L4)</span>
+
+Source: [Ma Clinique](https://news.google.com/rss/articles/CBMivgFBVV95cUxQQi1OQTlCMVZ1YkFTX25ZWEtNN010SjJTbWpJRDBpWEpsMGxUb3JyN1o5a1I2bjE3bWEtN2hvNWdrMl9pUkltdE1CX3UxRG11OXkwUGFJbUxtekJNQ0pEZWpTV29RX1U1V1RFQUVFYjVDajBkekNsR2J3bnBjekVvczF2RWpnZHFzc21uNHRic1ozb21mQ18xOWJCWXhsZWlIaXB6Vlgyc211T0FLU1Jqall6aGhfMlRJX0RvOTF3?oc=5)
+
+---
+
+### [Jusqu’à 70 % des enfants guéris du cancer gardent des séquelles en raison de la toxicité des traitements, alerte un oncologue](https://news.google.com/rss/articles/CBMi7gFBVV95cUxONUZtQUQ5TWJhcGtXcXBJZVY3cC1aMF9aVndyOUFLV1NubVowdHgwRHljNlExLUplT2dWazFQaHVPcWlJdUlyTGFCSXQ4TjVuTEJIZFZHVjg4MzZNSEJ1Q2NpYU1FVkg4Q1VSalRRUnUybWlZQTNaeVRUU3c1ZzN0ald3R1R4aG1NLTlVOU5fZmNzYnF6OF9aZS1JN05KdlRCb0tjQk1jcHYxZFZTeFN3UE9IaENPOXVPUFJTTkc0NkprSExFeXd2aWRScUtSODhfWjliemE3d0NnNDZwdFVwN1JzQTV2RUdxd3VvdmZn0gHzAUFVX3lxTE5aWkViQmdZaldGVldRa0V5TUhianZuOFhnTmtlZS1HUkdQckJ0UVpTOEtzOUVXeHBFS2VkNjJKTTE3cDhtX3o1VUZSU1FLWnViaEk4UGFBWnJZdWd1eUg3cUk1UndFblVEUGhmNUtxTTA3ZWNfRXU1NnpEMERaSDhva3YwWmdDYlI1LWFjWnEzclZEc1NhNWtoczA2eWhCbkNONFlTNnQtVDZDT2VBSzZJcFRRQVJXSjByUWk3QzE3ZUZfT1Rtek84TnB0MnF3c2NjRVpXWC1vWEN1MUNxZl9yYy13NlBPcFYxNFh4VEQwNi1Uaw?oc=5)
+
+2026-12-01 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Leucémie myéloïde (myeloid leukemia)&nbsp;» (L4)</span>
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMi7gFBVV95cUxONUZtQUQ5TWJhcGtXcXBJZVY3cC1aMF9aVndyOUFLV1NubVowdHgwRHljNlExLUplT2dWazFQaHVPcWlJdUlyTGFCSXQ4TjVuTEJIZFZHVjg4MzZNSEJ1Q2NpYU1FVkg4Q1VSalRRUnUybWlZQTNaeVRUU3c1ZzN0ald3R1R4aG1NLTlVOU5fZmNzYnF6OF9aZS1JN05KdlRCb0tjQk1jcHYxZFZTeFN3UE9IaENPOXVPUFJTTkc0NkprSExFeXd2aWRScUtSODhfWjliemE3d0NnNDZwdFVwN1JzQTV2RUdxd3VvdmZn0gHzAUFVX3lxTE5aWkViQmdZaldGVldRa0V5TUhianZuOFhnTmtlZS1HUkdQckJ0UVpTOEtzOUVXeHBFS2VkNjJKTTE3cDhtX3o1VUZSU1FLWnViaEk4UGFBWnJZdWd1eUg3cUk1UndFblVEUGhmNUtxTTA3ZWNfRXU1NnpEMERaSDhva3YwWmdDYlI1LWFjWnEzclZEc1NhNWtoczA2eWhCbkNONFlTNnQtVDZDT2VBSzZJcFRRQVJXSjByUWk3QzE3ZUZfT1Rtek84TnB0MnF3c2NjRVpXWC1vWEN1MUNxZl9yYy13NlBPcFYxNFh4VEQwNi1Uaw?oc=5)
 
 ---
 
