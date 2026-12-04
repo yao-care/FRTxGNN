@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Clofarabine ?">
-<strong>Clofarabine</strong> compte actuellement <strong>16 articles d’actualité</strong> et 8 indications prédites.
+<strong>Clofarabine</strong> compte actuellement <strong>17 articles d’actualité</strong> et 8 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Cette page associe les indications prédites par l’IA pour Clofarabine aux der
 <p><a href="{{ '/drugs/clofarabine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (16)
+## Actualités associées (17)
+
+### [Tumeur cérébrale et pilule : ce que révèle la nouvelle étude sur le Désogestrel et le méningiome](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVmFSeXVmUVFpc3QzclBucDNWYjZ2OEpJR0RtWEZJb1V5SDZZYm0tV0F1alN0QW91UWVtZzFBNVpjSFY3M0pPZHNjODctNlo3TU9xMml4RF8tekZnY2trVlJncHNWZDlqRmY5bWFvcWYxS0Z4QXRndlY4WEFBUnN3b1BlOXJjbnUyalR1SEtCQ1RMSUJ6V3UwdG45ekJiX25hVWh3bE1IcmlVc01jalhhTWRtUi11QVNnOWNndmR0TjFwQTU0UjhnZWF2LUticFZ4UGxMMzZhVjItaGRsckRoWEFn?oc=5)
+
+2026-12-04 <span class="news-indication-tag">tumeur</span>
+
+<span class="news-basis">Lien: “tumeur” → indication prédite «&nbsp;Neuroblastome (neuroblastoma)&nbsp;» (L4)</span>
+
+Source: [Doctissimo](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVmFSeXVmUVFpc3QzclBucDNWYjZ2OEpJR0RtWEZJb1V5SDZZYm0tV0F1alN0QW91UWVtZzFBNVpjSFY3M0pPZHNjODctNlo3TU9xMml4RF8tekZnY2trVlJncHNWZDlqRmY5bWFvcWYxS0Z4QXRndlY4WEFBUnN3b1BlOXJjbnUyalR1SEtCQ1RMSUJ6V3UwdG45ekJiX25hVWh3bE1IcmlVc01jalhhTWRtUi11QVNnOWNndmR0TjFwQTU0UjhnZWF2LUticFZ4UGxMMzZhVjItaGRsckRoWEFn?oc=5)
+
+---
 
 ### [Vers de nouvelles pistes thérapeutiques contre les cancers du sang - Fondation ARC pour la recherche sur le cancer](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPdTFJeUpfSmg2N1BoNC1BVjVPNXNpR1V2RUx5eUluUFFVazVXamZlTUtxdEZ3RTNJM1FfZWs5c0pKU2lTcXJIUmVrcE5tcUtzNXZGeGlxOXFjWTZpWXlyOGpMRU9YYmREUjRGRnEtZDFMNm9MSGdWQmxXMkE3Y0QxV2NLYUJVZzdrSUlnY2txalVtVEdRbzFsWDVfbTNWUldmLUVheGtWUUFPV0RyRFlXcGlBU2s4Rmc2YWxTUkRDcHZxRnFYQnhVbUJ3QzNZOU9TMXJnR19FQkstTGpTdXZaNzd5YWxSbzRaOWc?oc=5)
 

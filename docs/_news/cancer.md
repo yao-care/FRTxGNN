@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Actualités sur oncologie (cancer)"
+title: "Actualités sur tumeur (cancer)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur oncologie (cancer). 16 articles, 22 médicaments associés."
+description: "Actualités santé sur tumeur (cancer). 17 articles, 22 médicaments associés."
 permalink: /news/cancer/
 last_modified_at: 2026-12-04
 ---
 
-# Actualités sur oncologie (cancer)
+# Actualités sur tumeur (cancer)
 
 [← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Quelles actualités concernent oncologie (cancer) ?">
-<strong>oncologie (cancer)</strong> compte actuellement <strong>16 articles d’actualité</strong> et 22 médicaments associés.
+<p class="key-answer" data-question="Quelles actualités concernent tumeur (cancer) ?">
+<strong>tumeur (cancer)</strong> compte actuellement <strong>17 articles d’actualité</strong> et 22 médicaments associés.
 </p>
 
 <div class="key-takeaway">
-Cette page rassemble les dernières actualités santé sur «&nbsp;oncologie&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
+Cette page rassemble les dernières actualités santé sur «&nbsp;tumeur&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
 </div>
 
 <div class="related-drugs-card">
@@ -51,7 +51,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;oncologie&nbs
 </ul>
 </div>
 
-## Actualités associées (16)
+## Actualités associées (17)
+
+### [Tumeur cérébrale et pilule : ce que révèle la nouvelle étude sur le Désogestrel et le méningiome](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVmFSeXVmUVFpc3QzclBucDNWYjZ2OEpJR0RtWEZJb1V5SDZZYm0tV0F1alN0QW91UWVtZzFBNVpjSFY3M0pPZHNjODctNlo3TU9xMml4RF8tekZnY2trVlJncHNWZDlqRmY5bWFvcWYxS0Z4QXRndlY4WEFBUnN3b1BlOXJjbnUyalR1SEtCQ1RMSUJ6V3UwdG45ekJiX25hVWh3bE1IcmlVc01jalhhTWRtUi11QVNnOWNndmR0TjFwQTU0UjhnZWF2LUticFZ4UGxMMzZhVjItaGRsckRoWEFn?oc=5)
+
+2026-12-04
+
+Source: [Doctissimo](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVmFSeXVmUVFpc3QzclBucDNWYjZ2OEpJR0RtWEZJb1V5SDZZYm0tV0F1alN0QW91UWVtZzFBNVpjSFY3M0pPZHNjODctNlo3TU9xMml4RF8tekZnY2trVlJncHNWZDlqRmY5bWFvcWYxS0Z4QXRndlY4WEFBUnN3b1BlOXJjbnUyalR1SEtCQ1RMSUJ6V3UwdG45ekJiX25hVWh3bE1IcmlVc01jalhhTWRtUi11QVNnOWNndmR0TjFwQTU0UjhnZWF2LUticFZ4UGxMMzZhVjItaGRsckRoWEFn?oc=5)
+
+---
 
 ### [Vers de nouvelles pistes thérapeutiques contre les cancers du sang - Fondation ARC pour la recherche sur le cancer](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPdTFJeUpfSmg2N1BoNC1BVjVPNXNpR1V2RUx5eUluUFFVazVXamZlTUtxdEZ3RTNJM1FfZWs5c0pKU2lTcXJIUmVrcE5tcUtzNXZGeGlxOXFjWTZpWXlyOGpMRU9YYmREUjRGRnEtZDFMNm9MSGdWQmxXMkE3Y0QxV2NLYUJVZzdrSUlnY2txalVtVEdRbzFsWDVfbTNWUldmLUVheGtWUUFPV0RyRFlXcGlBU2s4Rmc2YWxTUkRDcHZxRnFYQnhVbUJ3QzNZOU9TMXJnR19FQkstTGpTdXZaNzd5YWxSbzRaOWc?oc=5)
 

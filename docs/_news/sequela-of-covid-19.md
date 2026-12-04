@@ -3,7 +3,7 @@ layout: default
 title: "Actualités sur covid long (sequela of covid-19)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur covid long (sequela of covid-19). 7 articles, 2 médicaments associés."
+description: "Actualités santé sur covid long (sequela of covid-19). 8 articles, 2 médicaments associés."
 permalink: /news/sequela-of-covid-19/
 last_modified_at: 2026-12-04
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent covid long (sequela of covid-19) ?">
-<strong>covid long (sequela of covid-19)</strong> compte actuellement <strong>7 articles d’actualité</strong> et 2 médicaments associés.
+<strong>covid long (sequela of covid-19)</strong> compte actuellement <strong>8 articles d’actualité</strong> et 2 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;covid long&nb
 </ul>
 </div>
 
-## Actualités associées (7)
+## Actualités associées (8)
+
+### [Covid long, dépression et anxiété : un volume de matière blanche plus élevé observé dans le cerveau](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQnluODJpNFVjUVNJWTN1a0RxRW5KQ1Y3eFFPY3ZtR1laa3hKcFBTaUJCNlRTVk5NeTZHU2xmMFdkUE03VDF3aE9LbVJaM0pZYUtpZTYzNGN0WmlKV2ItT1pZUkREOWN6N3RUaDg5bHZzc0J2RmVCLVlsNkZVSzVBY3RsZUVHNFZYWWNLZjVnbWRfYzFqem1zR0hLMnNGdHBWNWVBSWJVRTduSTNhUjIwaHItM2g5UWlhSm1UQ3dYdWFiWnZzZFRvVDRrNUlsMW02Q0kydUd4bWZ3eE1FaE9zZ2s0NlI?oc=5)
+
+2026-12-04
+
+Source: [Doctissimo](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQnluODJpNFVjUVNJWTN1a0RxRW5KQ1Y3eFFPY3ZtR1laa3hKcFBTaUJCNlRTVk5NeTZHU2xmMFdkUE03VDF3aE9LbVJaM0pZYUtpZTYzNGN0WmlKV2ItT1pZUkREOWN6N3RUaDg5bHZzc0J2RmVCLVlsNkZVSzVBY3RsZUVHNFZYWWNLZjVnbWRfYzFqem1zR0hLMnNGdHBWNWVBSWJVRTduSTNhUjIwaHItM2g5UWlhSm1UQ3dYdWFiWnZzZFRvVDRrNUlsMW02Q0kydUd4bWZ3eE1FaE9zZ2s0NlI?oc=5)
+
+---
 
 ### [Le Déj #12 : Covid long, troubles attribués à la vaccination, association AAVIC, guérison et pardon - Nexus – Magazine d’information indépendant](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WYlIwanlJTTJuN3Nfam13N2pZUFFkWXBHWENWOFJpVzhObTRxQWFHdWpQeXo2dHBnTmlkbDFVZ3J1aW5KREh5Wkl2aVBTWkRZR2pzZVN4Tl9Bdw?oc=5)
 

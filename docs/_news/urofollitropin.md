@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Urofollitropin ?">
-<strong>Urofollitropin</strong> compte actuellement <strong>11 articles d’actualité</strong> et 9 indications prédites.
+<strong>Urofollitropin</strong> compte actuellement <strong>12 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Cette page associe les indications prédites par l’IA pour Urofollitropin aux 
 <p><a href="{{ '/drugs/urofollitropin/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (11)
+## Actualités associées (12)
 
 ### ["Ce n’est pas aux maires de payer les pots cassés" : le président de l’Association des maires de l’Hérault réagit à la condamnation de Robert Ménard - Midi Libre](https://news.google.com/rss/articles/CBMimgJBVV95cUxOSHdGQzR2bXVzNjIwaXhSOTZmOEp0R2p1ZDNvUE5vdzAwNTB2NjA3U1pYWmt2YXhIZkFxVzFPcVZ1QmZXTjgtM0FVdEE2aFppbkxnUUdaeFgyTmdhcUxFaG5RN3VsS0xHUHZDTUFCOUdsUXNBYk0tMFJLLXk4akFpczhIQkFibjZTOWxyZ2xvcWtiMGZ4cjJMajB4dGxvaXhQa2Z5bFN4dnMxM2RBUUM0bzhiZ2tlVld5N3c3YlFMVnVrUmFLSFZHQVZRSEFrc3JDaGRudXY1Q1BPb051NVRDdTl5dnpRVEZ3UGIzcF9EdzFrZ2JUdS0wTnMzNmVfWWFEQVlzakFPVTNFQWJvY2twUGlTNjNTdmw1R3c?oc=5)
 
@@ -60,6 +60,16 @@ Source: [Midi Libre](https://news.google.com/rss/articles/CBMimgJBVV95cUxOSHdGQz
 <span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
 
 Source: [Le Quotidien Jurassien](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNNFI0LTZtVVhtZ2dCYUJ5NlhBMnp0YWN2TExjWk5ReFVfQkFQZlJCWmNBYy1DUDlkWjJyc3NadUVvdnJmNU43ckl1N04tRHBiTmlZLVdMMmtlMTVBeTJOcjI5TDl0QVRJcmQ1d21yeTlaMjZfWTBRdE1vSjNkSk56WFRUcmFLRWJhVFVIT2xpSzFrTDZMc2hmVzB0MGowYVhDbDVLTEdlRGUteEplZE9HNlNYVjRvNGFIZEJ6ckJBbEVLdmZHQTBVT09UVjhLYXhMUDE2VXJzRjNpd3I2NXFGY0tPSHZoc3AwazJKQUZiMnU0Zw?oc=5)
+
+---
+
+### [L’experte souligne le rôle essentiel des soins infirmiers dans la migraine, avec un soutien technique et émotionnel au patient](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNZzdGSEtqajRXanZkTktheFMzUGl0ckNfNmsyV2V2U0RLSlEwV3BCOEM5QllLa2hRXzFpUVhmZk1FRlp2dlNueklUV1FXUTB2SWtWWFhxUXp6LUtlM0ZSTDRnWktjcnZIRXJIRW41b25oWE1wc05MU0g1NHNVSnJTXzBIS2Zkb1JST24wa1FmaDBlOG5yUGpDUm0zZm9IRThpdUo2SVYzdE82T05kR21fWW5nWjhhREdvTVUwa0lFaWlWVVl1RmVrZ0Z6d05ENlZXZFRfdlZDRXA4UWJnLVJuSVRzT2NINVFKdG50UEF6YWZjWldYV2kw0gH3AUFVX3lxTE1nN0ZIS2pqNFdqdmROS2F4UzNQaXRyQ182azJXZXZTREtKUTBXcEI4QzlCWUtraFFfMWlRWGZmTUVGWnZ2U256SVRXUVdRMHZJa1ZYWHFRenotS2UzRlJMNGdaS2NydkhFckhFbjVvbmhYTXBzTkxTSDU0c1VKclNfMEhLZmRvUlJPbjBrUWZoMGU4bnJQakNSbTNmb0hFOGl1SjZJVjN0TzZPTmRHbV9ZbmdaOGFER29NVTBrSUVpaVZVWXVGZWtnRnp3TkQ2VldkVF92VkNFcDhRYmctUm5JVHNPY0g1UUp0bnRQQXphZmNaV1hXaTA?oc=5)
+
+2026-12-03 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNZzdGSEtqajRXanZkTktheFMzUGl0ckNfNmsyV2V2U0RLSlEwV3BCOEM5QllLa2hRXzFpUVhmZk1FRlp2dlNueklUV1FXUTB2SWtWWFhxUXp6LUtlM0ZSTDRnWktjcnZIRXJIRW41b25oWE1wc05MU0g1NHNVSnJTXzBIS2Zkb1JST24wa1FmaDBlOG5yUGpDUm0zZm9IRThpdUo2SVYzdE82T05kR21fWW5nWjhhREdvTVUwa0lFaWlWVVl1RmVrZ0Z6d05ENlZXZFRfdlZDRXA4UWJnLVJuSVRzT2NINVFKdG50UEF6YWZjWldYV2kw0gH3AUFVX3lxTE1nN0ZIS2pqNFdqdmROS2F4UzNQaXRyQ182azJXZXZTREtKUTBXcEI4QzlCWUtraFFfMWlRWGZmTUVGWnZ2U256SVRXUVdRMHZJa1ZYWHFRenotS2UzRlJMNGdaS2NydkhFckhFbjVvbmhYTXBzTkxTSDU0c1VKclNfMEhLZmRvUlJPbjBrUWZoMGU4bnJQakNSbTNmb0hFOGl1SjZJVjN0TzZPTmRHbV9ZbmdaOGFER29NVTBrSUVpaVZVWXVGZWtnRnp3TkQ2VldkVF92VkNFcDhRYmctUm5JVHNPY0g1UUp0bnRQQXphZmNaV1hXaTA?oc=5)
 
 ---
 

@@ -1,16 +1,101 @@
 ---
-layout: id_redirect
-permalink: /news/hymecromone/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Actualités sur Hymecromone"
+parent: Actualités santé
 nav_exclude: true
+description: "Actualités santé concernant Hymecromone. 10 indications prédites."
+permalink: /news/hymecromone/
+last_modified_at: 2026-12-04
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/hymecromone/">
-<meta http-equiv="refresh" content="0; url=/drugs/hymecromone/">
-<script>location="/drugs/hymecromone/"</script>
-<a href="/drugs/hymecromone/">/drugs/hymecromone/</a>
-</html>
+
+# Actualités sur Hymecromone
+
+[← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Quelles actualités concernent Hymecromone ?">
+<strong>Hymecromone</strong> compte actuellement <strong>1 articles d’actualité</strong> et 10 indications prédites.
+</p>
+
+<div class="key-takeaway">
+Cette page associe les indications prédites par l’IA pour Hymecromone aux dernières actualités santé. Les indications surlignées en orange ont fait l’objet d’une couverture médiatique récente.
+</div>
+
+<div class="drug-info-card">
+<strong>Informations sur le médicament</strong>
+<ul>
+<li><strong>Niveau de preuve</strong>: L5</li>
+<li><strong>Indications prédites (10)</strong>:<ul>
+<li>diabetic nephropathy</li>
+<li>brain small vessel disease 1 with or without ocular anomalies</li>
+<li>autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome</li>
+<li>allergic asthma</li>
+<li>intrinsic asthma</li>
+<li>Goutte (gout)</li>
+<li>Hémoglobinopathie (hemoglobinopathy)</li>
+<li class="indication-matched">type 1 diabetes mellitus<span class="indication-tag">📰 diabète de type 1</span></li>
+<li>bronchite (bronchitis)</li>
+<li>partial deletion of the short arm of chromosome 16</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/hymecromone/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
+</div>
+
+## Actualités associées (1)
+
+### [Espelette : une journée solidaire pour sensibiliser au diabète de type 1 - Sud Ouest](https://news.google.com/rss/articles/CBMi1AFBVV95cUxON1dZSU9lQ2JJT0xVaktGUkRnQkpCcWlyYWNfVm9oT2xXdTltN1JMNGpqMjJ6R2VrMVVBYnp3WjBqZkNxNlZiYzFNVDhEeHI0UHpJQnlqVUVUa2pQWjB3TUtZQjhYMFZHWm82dkxCYjR2WWlZN1ViMnBwdWpzUFE0NEpZekl2OVpBc1BvdVhOQ0NLc0pTVjBEM25RZVpBbkVMa2FubUtRaU5kc3piTzF4MWloQlRPSGJUZGlUdW5aMU9DeGtsUVhmd1MtZUZidk0zLTFFMQ?oc=5)
+
+2026-11-28 <span class="news-indication-tag">diabète de type 1</span>
+
+<span class="news-basis">Lien: “diabète de type 1” → indication prédite «&nbsp;type 1 diabetes mellitus&nbsp;» (L5)</span>
+
+Source: [Sud Ouest](https://news.google.com/rss/articles/CBMi1AFBVV95cUxON1dZSU9lQ2JJT0xVaktGUkRnQkpCcWlyYWNfVm9oT2xXdTltN1JMNGpqMjJ6R2VrMVVBYnp3WjBqZkNxNlZiYzFNVDhEeHI0UHpJQnlqVUVUa2pQWjB3TUtZQjhYMFZHWm82dkxCYjR2WWlZN1ViMnBwdWpzUFE0NEpZekl2OVpBc1BvdVhOQ0NLc0pTVjBEM25RZVpBbkVMa2FubUtRaU5kc3piTzF4MWloQlRPSGJUZGlUdW5aMU9DeGtsUVhmd1MtZUZidk0zLTFFMQ?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Avertissement</strong>: Les actualités de cette page sont collectées automatiquement et servent uniquement de référence pour la recherche ; elles ne constituent pas un avis médical.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>
