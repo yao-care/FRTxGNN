@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Dexketoprofen. 10 indications prédites."
 permalink: /news/dexketoprofen/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Actualités sur Dexketoprofen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Dexketoprofen ?">
-<strong>Dexketoprofen</strong> compte actuellement <strong>1 articles d’actualité</strong> et 10 indications prédites.
+<strong>Dexketoprofen</strong> compte actuellement <strong>2 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ Cette page associe les indications prédites par l’IA pour Dexketoprofen aux d
 <ul>
 <li><strong>Niveau de preuve</strong>: L5</li>
 <li><strong>Indications prédites (10)</strong>:<ul>
-<li>tendinitis</li>
+<li class="indication-matched">tendinitis<span class="indication-tag">📰 tendinite</span></li>
 <li>fibromyalgia</li>
 <li>myositis fibrosa</li>
 <li>idiopathic granulomatous myositis</li>
@@ -42,7 +42,7 @@ Cette page associe les indications prédites par l’IA pour Dexketoprofen aux d
 <p><a href="{{ '/drugs/dexketoprofen/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (1)
+## Actualités associées (2)
 
 ### [Maux de tête et irritations… 40 enfants et adolescents pris en charge après un dégagement de chlore dans une piscine de Montpellier](https://news.google.com/rss/articles/CBMizwJBVV95cUxQcjYwQnhWcVJhTWFXSnB4aFVsY1NSbS1sdlpHY1Jscnlhd1o1VHhaUmtBb052SGJSZWV4V09uMWhEQmNQaFFvd0oybVNMdnVrcGxPM01ZUTdDbHZFNlhsWkFZTURlYmd2MUh0dlBOZHJ4clJNcVc1ZW5pT3pGR2JRV19NdmY5Z0k2SVdlZWc0NXFHRmZJWHdUc2tTdlZwc3FfT1A1U1BjRFBHMkg4NUNaRTBFWDVmanBkelBnYzJQMGVEVlBVUDI5bzlRcGR6OTFXSDhLMzAyMXJpMjAzRkg3eFNjbVB0X1dxdDc0SmNpLTlXOFpTYkVVN2x2UG9VUzl1UTBsemRXMDhSWlVtcGFDcmUtMU9FQ05kb1pYeGxVNF9vdkVoenVpX2Q3YXVMVkFRZ1l1RU9uaUFGRi05ZzdIeU5iQU8xeFBSNkNxeHJhOA?oc=5)
 
@@ -51,6 +51,16 @@ Cette page associe les indications prédites par l’IA pour Dexketoprofen aux d
 <span class="news-basis">Lien: “maux de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L5)</span>
 
 Source: [Ouest-France](https://news.google.com/rss/articles/CBMizwJBVV95cUxQcjYwQnhWcVJhTWFXSnB4aFVsY1NSbS1sdlpHY1Jscnlhd1o1VHhaUmtBb052SGJSZWV4V09uMWhEQmNQaFFvd0oybVNMdnVrcGxPM01ZUTdDbHZFNlhsWkFZTURlYmd2MUh0dlBOZHJ4clJNcVc1ZW5pT3pGR2JRV19NdmY5Z0k2SVdlZWc0NXFHRmZJWHdUc2tTdlZwc3FfT1A1U1BjRFBHMkg4NUNaRTBFWDVmanBkelBnYzJQMGVEVlBVUDI5bzlRcGR6OTFXSDhLMzAyMXJpMjAzRkg3eFNjbVB0X1dxdDc0SmNpLTlXOFpTYkVVN2x2UG9VUzl1UTBsemRXMDhSWlVtcGFDcmUtMU9FQ05kb1pYeGxVNF9vdkVoenVpX2Q3YXVMVkFRZ1l1RU9uaUFGRi05ZzdIeU5iQU8xeFBSNkNxeHJhOA?oc=5)
+
+---
+
+### [Tendinite de l'épaule ou épicondylite d'un fonctionnaire : faire reconnaître la maladie professionnelle et contester un refus - Hassan KOHEN](https://news.google.com/rss/articles/CBMiugFBVV95cUxQRXpzRlh1VFhhZllYRThPNkRFTms0dHF6WktZX2psS25Pb2xPQ1N6TjlDVzZ2SmRBckwxY2E1Qk10MDY5M0NBVTNrNmc5RmFVZXBpOTB5bi10QjJ2X3ZKTU5jQnFHcE5YZmR1Yzh5Y2JTRTcxcTR5ZFF5QmpyTS1FME52RTZBejlIUlhqZW5NQlplbGxyWDc2YWhzd0lCRHNBNU1JU01rT1lZVkU4NDNITDh3eEF5c29reXc?oc=5)
+
+2026-11-29 <span class="news-indication-tag">tendinite</span>
+
+<span class="news-basis">Lien: “tendinite” → indication prédite «&nbsp;tendinitis&nbsp;» (L5)</span>
+
+Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMiugFBVV95cUxQRXpzRlh1VFhhZllYRThPNkRFTms0dHF6WktZX2psS25Pb2xPQ1N6TjlDVzZ2SmRBckwxY2E1Qk10MDY5M0NBVTNrNmc5RmFVZXBpOTB5bi10QjJ2X3ZKTU5jQnFHcE5YZmR1Yzh5Y2JTRTcxcTR5ZFF5QmpyTS1FME52RTZBejlIUlhqZW5NQlplbGxyWDc2YWhzd0lCRHNBNU1JU01rT1lZVkU4NDNITDh3eEF5c29reXc?oc=5)
 
 ---
 

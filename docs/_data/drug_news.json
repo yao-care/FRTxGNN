@@ -1,4 +1,16 @@
 {
+  "/drugs/acetylcysteine/": [
+    {
+      "url": "/news/acetylcysteine/",
+      "title": "Actualités sur Acetylcysteine",
+      "count": 1
+    },
+    {
+      "url": "/news/dry-eye-syndrome/",
+      "title": "Actualités sur sécheresse oculaire (dry eye syndrome)",
+      "count": 1
+    }
+  ],
   "/drugs/acitretin/": [
     {
       "url": "/news/acitretin/",
@@ -15,12 +27,12 @@
     {
       "url": "/news/acyclovir/",
       "title": "Actualités sur Acyclovir",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/sequela-of-covid-19/",
       "title": "Actualités sur covid long (sequela of covid-19)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/alitretinoin/": [
@@ -44,6 +56,18 @@
     {
       "url": "/news/anxiety/",
       "title": "Actualités sur anxiété (anxiety)",
+      "count": 1
+    }
+  ],
+  "/drugs/amifampridine/": [
+    {
+      "url": "/news/amifampridine/",
+      "title": "Actualités sur Amifampridine",
+      "count": 1
+    },
+    {
+      "url": "/news/glaucoma/",
+      "title": "Actualités sur Glaucome (glaucoma)",
       "count": 1
     }
   ],
@@ -99,7 +123,12 @@
     {
       "url": "/news/baclofen/",
       "title": "Actualités sur Baclofen",
-      "count": 2
+      "count": 7
+    },
+    {
+      "url": "/news/nicotine-dependence/",
+      "title": "Actualités sur tabagisme (nicotine dependence)",
+      "count": 5
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -128,6 +157,30 @@
     {
       "url": "/news/alopecia/",
       "title": "Actualités sur chute de cheveux (alopecia)",
+      "count": 1
+    }
+  ],
+  "/drugs/bromocriptine/": [
+    {
+      "url": "/news/bromocriptine/",
+      "title": "Actualités sur Bromocriptine",
+      "count": 1
+    },
+    {
+      "url": "/news/schizophrenia/",
+      "title": "Actualités sur schizophrénie (schizophrenia)",
+      "count": 1
+    }
+  ],
+  "/drugs/cabergoline/": [
+    {
+      "url": "/news/cabergoline/",
+      "title": "Actualités sur Cabergoline",
+      "count": 1
+    },
+    {
+      "url": "/news/glaucoma/",
+      "title": "Actualités sur Glaucome (glaucoma)",
       "count": 1
     }
   ],
@@ -171,24 +224,24 @@
     {
       "url": "/news/clobetasol/",
       "title": "Actualités sur Clobetasol",
-      "count": 13
+      "count": 16
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur oncologie (cancer)",
-      "count": 13
+      "count": 16
     }
   ],
   "/drugs/clofarabine/": [
     {
       "url": "/news/clofarabine/",
       "title": "Actualités sur Clofarabine",
-      "count": 13
+      "count": 16
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur oncologie (cancer)",
-      "count": 13
+      "count": 16
     }
   ],
   "/drugs/clomipramine/": [
@@ -201,6 +254,18 @@
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
       "count": 2
+    }
+  ],
+  "/drugs/clopidogrel/": [
+    {
+      "url": "/news/clopidogrel/",
+      "title": "Actualités sur Clopidogrel",
+      "count": 1
+    },
+    {
+      "url": "/news/tendinitis/",
+      "title": "Actualités sur tendinite (tendinitis)",
+      "count": 1
     }
   ],
   "/drugs/clotrimazole/": [
@@ -227,16 +292,28 @@
       "count": 2
     }
   ],
+  "/drugs/cysteine/": [
+    {
+      "url": "/news/cysteine/",
+      "title": "Actualités sur Cysteine",
+      "count": 1
+    },
+    {
+      "url": "/news/dry-eye-syndrome/",
+      "title": "Actualités sur sécheresse oculaire (dry eye syndrome)",
+      "count": 1
+    }
+  ],
   "/drugs/cytarabine/": [
     {
       "url": "/news/cytarabine/",
       "title": "Actualités sur Cytarabine",
-      "count": 13
+      "count": 16
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur oncologie (cancer)",
-      "count": 13
+      "count": 16
     }
   ],
   "/drugs/desogestrel/": [
@@ -255,6 +332,11 @@
     {
       "url": "/news/dexketoprofen/",
       "title": "Actualités sur Dexketoprofen",
+      "count": 2
+    },
+    {
+      "url": "/news/tendinitis/",
+      "title": "Actualités sur tendinite (tendinitis)",
       "count": 1
     },
     {
@@ -315,24 +397,24 @@
     {
       "url": "/news/docetaxel/",
       "title": "Actualités sur Docetaxel",
-      "count": 13
+      "count": 16
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur oncologie (cancer)",
-      "count": 13
+      "count": 16
     }
   ],
   "/drugs/doxorubicin/": [
     {
       "url": "/news/doxorubicin/",
       "title": "Actualités sur Doxorubicin",
-      "count": 13
+      "count": 16
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur oncologie (cancer)",
-      "count": 13
+      "count": 16
     }
   ],
   "/drugs/droperidol/": [
@@ -385,24 +467,24 @@
     {
       "url": "/news/everolimus/",
       "title": "Actualités sur Everolimus",
-      "count": 13
+      "count": 16
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur oncologie (cancer)",
-      "count": 13
+      "count": 16
     }
   ],
   "/drugs/famciclovir/": [
     {
       "url": "/news/famciclovir/",
       "title": "Actualités sur Famciclovir",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/sequela-of-covid-19/",
       "title": "Actualités sur covid long (sequela of covid-19)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/famotidine/": [
@@ -421,12 +503,12 @@
     {
       "url": "/news/fenoterol/",
       "title": "Actualités sur Fenoterol",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/postural-orthostatic-tachycardia-syndrome/",
       "title": "Actualités sur POTS (postural orthostatic tachycardia syndrome)",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/flavoxate/": [
@@ -445,12 +527,12 @@
     {
       "url": "/news/fludarabine/",
       "title": "Actualités sur Fludarabine",
-      "count": 14
+      "count": 17
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur oncologie (cancer)",
-      "count": 13
+      "count": 16
     },
     {
       "url": "/news/plasma-cell-myeloma/",
@@ -498,12 +580,12 @@
     {
       "url": "/news/idelalisib/",
       "title": "Actualités sur Idelalisib",
-      "count": 13
+      "count": 16
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur oncologie (cancer)",
-      "count": 13
+      "count": 16
     }
   ],
   "/drugs/imipramine/": [
@@ -539,12 +621,12 @@
     {
       "url": "/news/iobenguane/",
       "title": "Actualités sur Iobenguane",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/postural-orthostatic-tachycardia-syndrome/",
       "title": "Actualités sur POTS (postural orthostatic tachycardia syndrome)",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/iohexol/": [
@@ -635,24 +717,24 @@
     {
       "url": "/news/lenalidomide/",
       "title": "Actualités sur Lenalidomide",
-      "count": 13
+      "count": 16
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur oncologie (cancer)",
-      "count": 13
+      "count": 16
     }
   ],
   "/drugs/lenvatinib/": [
     {
       "url": "/news/lenvatinib/",
       "title": "Actualités sur Lenvatinib",
-      "count": 13
+      "count": 16
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur oncologie (cancer)",
-      "count": 13
+      "count": 16
     }
   ],
   "/drugs/levonorgestrel/": [
@@ -667,16 +749,28 @@
       "count": 1
     }
   ],
+  "/drugs/lomitapide/": [
+    {
+      "url": "/news/lomitapide/",
+      "title": "Actualités sur Lomitapide",
+      "count": 2
+    },
+    {
+      "url": "/news/thrombocytopenia/",
+      "title": "Actualités sur thrombopénie (thrombocytopenia)",
+      "count": 2
+    }
+  ],
   "/drugs/lomustine/": [
     {
       "url": "/news/lomustine/",
       "title": "Actualités sur Lomustine",
-      "count": 13
+      "count": 16
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur oncologie (cancer)",
-      "count": 13
+      "count": 16
     }
   ],
   "/drugs/lonafarnib/": [
@@ -743,12 +837,12 @@
     {
       "url": "/news/mercaptopurine/",
       "title": "Actualités sur Mercaptopurine",
-      "count": 13
+      "count": 16
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur oncologie (cancer)",
-      "count": 13
+      "count": 16
     }
   ],
   "/drugs/meropenem/": [
@@ -869,6 +963,18 @@
       "count": 1
     }
   ],
+  "/drugs/natalizumab/": [
+    {
+      "url": "/news/natalizumab/",
+      "title": "Actualités sur Natalizumab",
+      "count": 1
+    },
+    {
+      "url": "/news/psoriasis/",
+      "title": "Actualités sur psoriasis",
+      "count": 1
+    }
+  ],
   "/drugs/nicorandil/": [
     {
       "url": "/news/nicorandil/",
@@ -897,12 +1003,12 @@
     {
       "url": "/news/ofatumumab/",
       "title": "Actualités sur Ofatumumab",
-      "count": 14
+      "count": 17
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur oncologie (cancer)",
-      "count": 13
+      "count": 16
     },
     {
       "url": "/news/follicular-lymphoma/",
@@ -938,12 +1044,12 @@
     {
       "url": "/news/oxaliplatin/",
       "title": "Actualités sur Oxaliplatin",
-      "count": 13
+      "count": 16
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur oncologie (cancer)",
-      "count": 13
+      "count": 16
     }
   ],
   "/drugs/oxazepam/": [
@@ -962,24 +1068,24 @@
     {
       "url": "/news/panobinostat/",
       "title": "Actualités sur Panobinostat",
-      "count": 13
+      "count": 16
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur oncologie (cancer)",
-      "count": 13
+      "count": 16
     }
   ],
   "/drugs/pazopanib/": [
     {
       "url": "/news/pazopanib/",
       "title": "Actualités sur Pazopanib",
-      "count": 13
+      "count": 16
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur oncologie (cancer)",
-      "count": 13
+      "count": 16
     }
   ],
   "/drugs/pegaspargase/": [
@@ -991,6 +1097,18 @@
     {
       "url": "/news/follicular-lymphoma/",
       "title": "Actualités sur Lymphome folliculaire (follicular lymphoma)",
+      "count": 1
+    }
+  ],
+  "/drugs/phenol/": [
+    {
+      "url": "/news/phenol/",
+      "title": "Actualités sur Phenol",
+      "count": 1
+    },
+    {
+      "url": "/news/dry-eye-syndrome/",
+      "title": "Actualités sur sécheresse oculaire (dry eye syndrome)",
       "count": 1
     }
   ],
@@ -1010,12 +1128,17 @@
     {
       "url": "/news/pramipexole/",
       "title": "Actualités sur Pramipexole",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
       "count": 2
+    },
+    {
+      "url": "/news/schizophrenia/",
+      "title": "Actualités sur schizophrénie (schizophrenia)",
+      "count": 1
     }
   ],
   "/drugs/prasugrel/": [
@@ -1027,6 +1150,18 @@
     {
       "url": "/news/leprosy/",
       "title": "Actualités sur Lèpre (leprosy)",
+      "count": 1
+    }
+  ],
+  "/drugs/pregabalin/": [
+    {
+      "url": "/news/pregabalin/",
+      "title": "Actualités sur Pregabalin",
+      "count": 1
+    },
+    {
+      "url": "/news/tendinitis/",
+      "title": "Actualités sur tendinite (tendinitis)",
       "count": 1
     }
   ],
@@ -1070,24 +1205,29 @@
     {
       "url": "/news/regorafenib/",
       "title": "Actualités sur Regorafenib",
-      "count": 13
+      "count": 16
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur oncologie (cancer)",
-      "count": 13
+      "count": 16
     }
   ],
   "/drugs/ribociclib/": [
     {
       "url": "/news/ribociclib/",
       "title": "Actualités sur Ribociclib",
-      "count": 13
+      "count": 18
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur oncologie (cancer)",
-      "count": 13
+      "count": 16
+    },
+    {
+      "url": "/news/thrombocytopenia/",
+      "title": "Actualités sur thrombopénie (thrombocytopenia)",
+      "count": 2
     }
   ],
   "/drugs/rifabutin/": [
@@ -1126,6 +1266,18 @@
       "count": 1
     }
   ],
+  "/drugs/rivastigmine/": [
+    {
+      "url": "/news/rivastigmine/",
+      "title": "Actualités sur Rivastigmine",
+      "count": 1
+    },
+    {
+      "url": "/news/glaucoma/",
+      "title": "Actualités sur Glaucome (glaucoma)",
+      "count": 1
+    }
+  ],
   "/drugs/rocuronium/": [
     {
       "url": "/news/rocuronium/",
@@ -1142,24 +1294,46 @@
     {
       "url": "/news/ropinirole/",
       "title": "Actualités sur Ropinirole",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
       "count": 2
+    },
+    {
+      "url": "/news/schizophrenia/",
+      "title": "Actualités sur schizophrénie (schizophrenia)",
+      "count": 1
     }
   ],
   "/drugs/rotigotine/": [
     {
       "url": "/news/rotigotine/",
       "title": "Actualités sur Rotigotine",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
       "count": 2
+    },
+    {
+      "url": "/news/schizophrenia/",
+      "title": "Actualités sur schizophrénie (schizophrenia)",
+      "count": 1
+    }
+  ],
+  "/drugs/roxadustat/": [
+    {
+      "url": "/news/roxadustat/",
+      "title": "Actualités sur Roxadustat",
+      "count": 1
+    },
+    {
+      "url": "/news/dry-eye-syndrome/",
+      "title": "Actualités sur sécheresse oculaire (dry eye syndrome)",
+      "count": 1
     }
   ],
   "/drugs/roxithromycin/": [
@@ -1215,6 +1389,18 @@
       "count": 1
     }
   ],
+  "/drugs/sevoflurane/": [
+    {
+      "url": "/news/sevoflurane/",
+      "title": "Actualités sur Sevoflurane",
+      "count": 1
+    },
+    {
+      "url": "/news/tendinitis/",
+      "title": "Actualités sur tendinite (tendinitis)",
+      "count": 1
+    }
+  ],
   "/drugs/streptomycin/": [
     {
       "url": "/news/streptomycin/",
@@ -1231,12 +1417,12 @@
     {
       "url": "/news/sunitinib/",
       "title": "Actualités sur Sunitinib",
-      "count": 13
+      "count": 16
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur oncologie (cancer)",
-      "count": 13
+      "count": 16
     }
   ],
   "/drugs/tenoxicam/": [
@@ -1292,6 +1478,18 @@
       "count": 1
     }
   ],
+  "/drugs/thiopental/": [
+    {
+      "url": "/news/thiopental/",
+      "title": "Actualités sur Thiopental",
+      "count": 2
+    },
+    {
+      "url": "/news/substance-abusedependence/",
+      "title": "Actualités sur toxicomanie (substance abuse/dependence)",
+      "count": 2
+    }
+  ],
   "/drugs/tocofersolan/": [
     {
       "url": "/news/tocofersolan/",
@@ -1332,36 +1530,36 @@
     {
       "url": "/news/tyrosine/",
       "title": "Actualités sur Tyrosine",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/postural-orthostatic-tachycardia-syndrome/",
       "title": "Actualités sur POTS (postural orthostatic tachycardia syndrome)",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/urofollitropin/": [
     {
       "url": "/news/urofollitropin/",
       "title": "Actualités sur Urofollitropin",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/postural-orthostatic-tachycardia-syndrome/",
       "title": "Actualités sur POTS (postural orthostatic tachycardia syndrome)",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/vandetanib/": [
     {
       "url": "/news/vandetanib/",
       "title": "Actualités sur Vandetanib",
-      "count": 13
+      "count": 16
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur oncologie (cancer)",
-      "count": 13
+      "count": 16
     }
   ],
   "/drugs/varenicline/": [
@@ -1385,12 +1583,12 @@
     {
       "url": "/news/venetoclax/",
       "title": "Actualités sur Venetoclax",
-      "count": 14
+      "count": 17
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur oncologie (cancer)",
-      "count": 13
+      "count": 16
     },
     {
       "url": "/news/follicular-lymphoma/",
@@ -1402,12 +1600,24 @@
     {
       "url": "/news/vinorelbine/",
       "title": "Actualités sur Vinorelbine",
-      "count": 13
+      "count": 16
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur oncologie (cancer)",
-      "count": 13
+      "count": 16
+    }
+  ],
+  "/drugs/voxelotor/": [
+    {
+      "url": "/news/voxelotor/",
+      "title": "Actualités sur Voxelotor",
+      "count": 2
+    },
+    {
+      "url": "/news/thrombocytopenia/",
+      "title": "Actualités sur thrombopénie (thrombocytopenia)",
+      "count": 2
     }
   ],
   "/drugs/yohimbine/": [

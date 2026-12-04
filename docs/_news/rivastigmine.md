@@ -1,16 +1,92 @@
 ---
-layout: id_redirect
-permalink: /news/rivastigmine/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Actualités sur Rivastigmine"
+parent: Actualités santé
 nav_exclude: true
+description: "Actualités santé concernant Rivastigmine. 1 indications prédites."
+permalink: /news/rivastigmine/
+last_modified_at: 2026-12-04
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/rivastigmine/">
-<meta http-equiv="refresh" content="0; url=/drugs/rivastigmine/">
-<script>location="/drugs/rivastigmine/"</script>
-<a href="/drugs/rivastigmine/">/drugs/rivastigmine/</a>
-</html>
+
+# Actualités sur Rivastigmine
+
+[← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Quelles actualités concernent Rivastigmine ?">
+<strong>Rivastigmine</strong> compte actuellement <strong>1 articles d’actualité</strong> et 1 indications prédites.
+</p>
+
+<div class="key-takeaway">
+Cette page associe les indications prédites par l’IA pour Rivastigmine aux dernières actualités santé. Les indications surlignées en orange ont fait l’objet d’une couverture médiatique récente.
+</div>
+
+<div class="drug-info-card">
+<strong>Informations sur le médicament</strong>
+<ul>
+<li><strong>Niveau de preuve</strong>: L5</li>
+<li><strong>Indications prédites (1)</strong>:<ul>
+<li>Glaucome (glaucoma)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/rivastigmine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
+</div>
+
+## Actualités associées (1)
+
+### [Glaucome en Algérie : Une pathologie cécitante exclue de la liste des maladies chroniques - El Watan](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQW1fY2FYZ1ZfUlVwMWZJVjJ6bmI1VkthVDNQN2d1R1ZpcVFBY2t0MGxWcjRsOWdIVWhod3lZV2RuNmRETFB4MnBXakVzRFRzRlAwV3ZTR1ZjUTFEN3hOZ2F6Mk53VkE3QVlxOVlYZTFmRzd1bWJoSXVmUVVQZEt2YklHVU13czFGLXRBN3lqNnBRQkd0UzdfTUtfMUxKYmt2VXlyUjNQTWd5RkE?oc=5)
+
+2026-12-03 <span class="news-indication-tag">Glaucome</span>
+
+<span class="news-basis">Lien: “Glaucome” → indication prédite «&nbsp;Glaucome (glaucoma)&nbsp;» (L5)</span>
+
+Source: [El Watan](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQW1fY2FYZ1ZfUlVwMWZJVjJ6bmI1VkthVDNQN2d1R1ZpcVFBY2t0MGxWcjRsOWdIVWhod3lZV2RuNmRETFB4MnBXakVzRFRzRlAwV3ZTR1ZjUTFEN3hOZ2F6Mk53VkE3QVlxOVlYZTFmRzd1bWJoSXVmUVVQZEt2YklHVU13czFGLXRBN3lqNnBRQkd0UzdfTUtfMUxKYmt2VXlyUjNQTWd5RkE?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Avertissement</strong>: Les actualités de cette page sont collectées automatiquement et servent uniquement de référence pour la recherche ; elles ne constituent pas un avis médical.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

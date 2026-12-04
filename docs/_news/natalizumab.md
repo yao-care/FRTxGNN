@@ -1,16 +1,96 @@
 ---
-layout: id_redirect
-permalink: /news/natalizumab/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Actualités sur Natalizumab"
+parent: Actualités santé
 nav_exclude: true
+description: "Actualités santé concernant Natalizumab. 5 indications prédites."
+permalink: /news/natalizumab/
+last_modified_at: 2026-12-04
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/natalizumab/">
-<meta http-equiv="refresh" content="0; url=/drugs/natalizumab/">
-<script>location="/drugs/natalizumab/"</script>
-<a href="/drugs/natalizumab/">/drugs/natalizumab/</a>
-</html>
+
+# Actualités sur Natalizumab
+
+[← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Quelles actualités concernent Natalizumab ?">
+<strong>Natalizumab</strong> compte actuellement <strong>1 articles d’actualité</strong> et 5 indications prédites.
+</p>
+
+<div class="key-takeaway">
+Cette page associe les indications prédites par l’IA pour Natalizumab aux dernières actualités santé. Les indications surlignées en orange ont fait l’objet d’une couverture médiatique récente.
+</div>
+
+<div class="drug-info-card">
+<strong>Informations sur le médicament</strong>
+<ul>
+<li><strong>Niveau de preuve</strong>: L5</li>
+<li><strong>Indications prédites (5)</strong>:<ul>
+<li>bronchite (bronchitis)</li>
+<li>parapsoriasis</li>
+<li class="indication-matched">psoriasis<span class="indication-tag">📰 psoriasis</span></li>
+<li>Rétinopathie diabétique non proliférante sévère (severe nonproliferative diabetic retinopathy)</li>
+<li>acute lichenoid pityriasis</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/natalizumab/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
+</div>
+
+## Actualités associées (1)
+
+### [Psoriasis et tabac : un lien qui a la peau dure](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdFR4NUxOXzNFb0xhM3FodklTOTdjM3Z2TzlyeGotcmJ6WjgyZlU1MDFid042by1ueVNhTlJqeEZCZlNYOFRuZHQtRDAzU3A4SXZLRXZLSDR1clNYN0dTUkRjNjBMNjQtTXdORGlFRzEyeTBLdlo4MkJ2dFNTQk5ZMGxpMWV0UElL?oc=5)
+
+2026-12-02 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Lien: “psoriasis” → indication prédite «&nbsp;psoriasis&nbsp;» (L5)</span>
+
+Source: [JIM.fr](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdFR4NUxOXzNFb0xhM3FodklTOTdjM3Z2TzlyeGotcmJ6WjgyZlU1MDFid042by1ueVNhTlJqeEZCZlNYOFRuZHQtRDAzU3A4SXZLRXZLSDR1clNYN0dTUkRjNjBMNjQtTXdORGlFRzEyeTBLdlo4MkJ2dFNTQk5ZMGxpMWV0UElL?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Avertissement</strong>: Les actualités de cette page sont collectées automatiquement et servent uniquement de référence pour la recherche ; elles ne constituent pas un avis médical.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Rotigotine ?">
-<strong>Rotigotine</strong> compte actuellement <strong>2 articles d’actualité</strong> et 10 indications prédites.
+<strong>Rotigotine</strong> compte actuellement <strong>3 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ Cette page associe les indications prédites par l’IA pour Rotigotine aux dern
 <li><strong>Niveau de preuve</strong>: L5</li>
 <li><strong>Indications prédites (10)</strong>:<ul>
 <li>trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)</li>
-<li>schizophrenia</li>
+<li class="indication-matched">schizophrenia<span class="indication-tag">📰 schizophrénie</span></li>
 <li>polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis</li>
 <li>faciodigitogenital syndrome</li>
 <li>Anomalie congénitale de la glycosylation avec défaut de fucosylation (congenital disorder of glycosylation with defective fucosylation)</li>
@@ -42,7 +42,7 @@ Cette page associe les indications prédites par l’IA pour Rotigotine aux dern
 <p><a href="{{ '/drugs/rotigotine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (2)
+## Actualités associées (3)
 
 ### [Prescrire met en liste noire 4 nouveaux médicaments du TDAH et d’Alzheimer](https://news.google.com/rss/articles/CBMixgFBVV95cUxNSkhVbVF4S0dBVmRmcUVMQmZtc1FjY3dVaTJJYUNXOFRNaHh1V3RPY282cTB4TDhMX0NqOFdXVEJ2SkNINmdubjJOMmgtdHRITm4tSG05eFlWcTZaeVY4S1BXV0dzTlkzdUpHcDJpWkltX2w2XzFKd19oaDdEVjFpOC1kODl0Z3pyejFHX1dDckVPWkY2WFY5cFpZeVRXQUFibHhyNUdDSjdXaWtLaVBZcUZMdmdrcEhwU0haU1VsS3lLczVJV3c?oc=5)
 
@@ -61,6 +61,16 @@ Source: [Doctissimo](https://news.google.com/rss/articles/CBMixgFBVV95cUxNSkhVbV
 <span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
 
 Source: [Université de Montréal](https://news.google.com/rss/articles/CBMiygFBVV95cUxOTjFTQzMtV1FFNmNPaW9tczhBNU5hVDE5cjUxRjZ1VUZ3ZFFGRHZncHZkaDRZSXg2WmxrSHVCdi11a1ZpcVkzVW1rbXpRMjFtY21fblg3TWJiYTE2SzdzcThjR2NrcEMxRzJCMHJEU0s3ek1qSEdXZEVHa1l5OE1XeHZwazVVLVQ4bU9GMHdmeXc2Tk56LVoxSEtGaVFySTE2VGdvc0I5c0pPcHhvYmVodGRMMkVuYmJoSmloWE9iLVllYk9lOVhaYTNB?oc=5)
+
+---
+
+### [Chats et schizophrénie, ce que disent vraiment les études](https://news.google.com/rss/articles/CBMimAFBVV95cUxONXFxZzB0Y3pXREE3Z2I5Qm14N3dmYXBtZWtxTVppaXdONFNyWmlRWDlLOElOeC1fc3lqT3RpYklCbVFQekk1dXlUaTRTeFNyWnZlOWFzYjFzaXJxWWJoWnpacVVtMnRDVlc2blMyOC1VU0FxbVRWTHpwam9TNWllclBUdWN1N1BWdnRGY012MkNONHJOUTRocg?oc=5)
+
+2026-11-28 <span class="news-indication-tag">schizophrénie</span>
+
+<span class="news-basis">Lien: “schizophrénie” → indication prédite «&nbsp;schizophrenia&nbsp;» (L5)</span>
+
+Source: [Actusante.net](https://news.google.com/rss/articles/CBMimAFBVV95cUxONXFxZzB0Y3pXREE3Z2I5Qm14N3dmYXBtZWtxTVppaXdONFNyWmlRWDlLOElOeC1fc3lqT3RpYklCbVFQekk1dXlUaTRTeFNyWnZlOWFzYjFzaXJxWWJoWnpacVVtMnRDVlc2blMyOC1VU0FxbVRWTHpwam9TNWllclBUdWN1N1BWdnRGY012MkNONHJOUTRocg?oc=5)
 
 ---
 

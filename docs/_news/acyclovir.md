@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Acyclovir. 10 indications prédites."
 permalink: /news/acyclovir/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Actualités sur Acyclovir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Acyclovir ?">
-<strong>Acyclovir</strong> compte actuellement <strong>6 articles d’actualité</strong> et 10 indications prédites.
+<strong>Acyclovir</strong> compte actuellement <strong>7 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Cette page associe les indications prédites par l’IA pour Acyclovir aux derni
 <p><a href="{{ '/drugs/acyclovir/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (6)
+## Actualités associées (7)
 
 ### [Le Déj #12 : Covid long, troubles attribués à la vaccination, association AAVIC, guérison et pardon - Nexus – Magazine d’information indépendant](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WYlIwanlJTTJuN3Nfam13N2pZUFFkWXBHWENWOFJpVzhObTRxQWFHdWpQeXo2dHBnTmlkbDFVZ3J1aW5KREh5Wkl2aVBTWkRZR2pzZVN4Tl9Bdw?oc=5)
 
@@ -101,6 +101,16 @@ Source: [Politis.fr](https://news.google.com/rss/articles/CBMipgFBVV95cUxQdHprUn
 <span class="news-basis">Lien: “covid long” → indication prédite «&nbsp;sequela of COVID-19&nbsp;» (L5)</span>
 
 Source: [Politis.fr](https://news.google.com/rss/articles/CBMimAFBVV95cUxQYk5PMS1ETllKNHdBZlF3ay1GeVZHaG5PdXYyUmZncXByOHVBbDZuRlczekdnMWdScjBuQ0dwQlJlNDFGLXhrLWFudWZRaUhyUEdHa0I5S1lSNWprUlJyNDhxOW1BazVqWXhNOVRESFM3aUd6NEdZa29nckt1QzlGZE9mMkhfQWk4dkpMdlJYWHVfMGFFSXFESA?oc=5)
+
+---
+
+### [Covid long : quatre ans après l’infection, un adulte sur deux souffre encore de difficultés respiratoires](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdWhoN1dYYlNnYmZyck1GZ0Y1T0x0bERpMXdUcmFrUmlYSTJmUGFEN25iOEQteDhNQXE2NEpOQ2dia0pocHRXUGxrTTUzTF9ZSnlKT1JveWd0V2wxeGM0NGluZ1RoalNMVXYteEw1UktTVlZhcGVTeFZxZktjZXRlVnZJUGVzcHdOd05CLW8xNEcxdHk3dmkxMGZiNVdWUmFvLV9mVUpNYXFnVEVheDlybmFCSFNjeU5VOGNBaklzUWpEMzByTFp5X2Z1U2FyVjJqN293NXc2eE5SX2xUclZmWE1BZXQwQkY0bFdv?oc=5)
+
+2026-11-29 <span class="news-indication-tag">covid long</span>
+
+<span class="news-basis">Lien: “covid long” → indication prédite «&nbsp;sequela of COVID-19&nbsp;» (L5)</span>
+
+Source: [Doctissimo](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdWhoN1dYYlNnYmZyck1GZ0Y1T0x0bERpMXdUcmFrUmlYSTJmUGFEN25iOEQteDhNQXE2NEpOQ2dia0pocHRXUGxrTTUzTF9ZSnlKT1JveWd0V2wxeGM0NGluZ1RoalNMVXYteEw1UktTVlZhcGVTeFZxZktjZXRlVnZJUGVzcHdOd05CLW8xNEcxdHk3dmkxMGZiNVdWUmFvLV9mVUpNYXFnVEVheDlybmFCSFNjeU5VOGNBaklzUWpEMzByTFp5X2Z1U2FyVjJqN293NXc2eE5SX2xUclZmWE1BZXQwQkY0bFdv?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Baclofen ?">
-<strong>Baclofen</strong> compte actuellement <strong>2 articles d’actualité</strong> et 2 indications prédites.
+<strong>Baclofen</strong> compte actuellement <strong>7 articles d’actualité</strong> et 2 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -28,13 +28,23 @@ Cette page associe les indications prédites par l’IA pour Baclofen aux derni�
 <li><strong>Niveau de preuve</strong>: L5</li>
 <li><strong>Indications prédites (2)</strong>:<ul>
 <li>trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)</li>
-<li>nicotine dependence</li>
+<li class="indication-matched">nicotine dependence<span class="indication-tag">📰 tabagisme</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/baclofen/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (2)
+## Actualités associées (7)
+
+### [Côte d’Ivoire-AIP/ Tabagisme : 11 000 personnes meurent chaque année des conséquences du tabac (ministre) - AIP - Agence Ivoirienne de Presse](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM2I2MXg5YUctaVpTTy0tQXNqZUYtVnFMU0VydWdrNmV3UmxHTkpPZUE2ZWlVZVJEa1MwUkdUa2lveDU2WmI4eFpzREtLWUN6ZDN3a1hhNU1fZUYxM1V6TnNJNVQtSE54QXRRakhMS2tpRVBRQlUycTUwVVhLY2Ruc29jaDYxNzU1UW91dXVEUmlReTNkUDRWQjRYR3FiY2NQU21kRDFzcmY4Z21FWmwxY1dLd0t3Mk00QlMw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">tabagisme</span>
+
+<span class="news-basis">Lien: “tabagisme” → indication prédite «&nbsp;nicotine dependence&nbsp;» (L5)</span>
+
+Source: [AIP - Agence Ivoirienne de Presse](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM2I2MXg5YUctaVpTTy0tQXNqZUYtVnFMU0VydWdrNmV3UmxHTkpPZUE2ZWlVZVJEa1MwUkdUa2lveDU2WmI4eFpzREtLWUN6ZDN3a1hhNU1fZUYxM1V6TnNJNVQtSE54QXRRakhMS2tpRVBRQlUycTUwVVhLY2Ruc29jaDYxNzU1UW91dXVEUmlReTNkUDRWQjRYR3FiY2NQU21kRDFzcmY4Z21FWmwxY1dLd0t3Mk00QlMw?oc=5)
+
+---
 
 ### [Prescrire met en liste noire 4 nouveaux médicaments du TDAH et d’Alzheimer](https://news.google.com/rss/articles/CBMixgFBVV95cUxNSkhVbVF4S0dBVmRmcUVMQmZtc1FjY3dVaTJJYUNXOFRNaHh1V3RPY282cTB4TDhMX0NqOFdXVEJ2SkNINmdubjJOMmgtdHRITm4tSG05eFlWcTZaeVY4S1BXV0dzTlkzdUpHcDJpWkltX2w2XzFKd19oaDdEVjFpOC1kODl0Z3pyejFHX1dDckVPWkY2WFY5cFpZeVRXQUFibHhyNUdDSjdXaWtLaVBZcUZMdmdrcEhwU0haU1VsS3lLczVJV3c?oc=5)
 
@@ -46,6 +56,36 @@ Source: [Doctissimo](https://news.google.com/rss/articles/CBMixgFBVV95cUxNSkhVbV
 
 ---
 
+### [Tabagisme, santé mentale, paris sportifs : les campagnes de prévention freinées par les restrictions budgétaires - Radio France](https://news.google.com/rss/articles/CBMigwJBVV95cUxQQjZUVF9LNEtiR2FJa0d1cGtYNnJvYWh1UmlRY3ZpekdSNU43QWRwb1NsaTRfU3g0WmdDZFJnWTZjOHZjOUtNQ1R3blprbUFCYV8zSXRSSkRhRHpSeUlZRkFjbW9yLV9MLVZvRTZSNllCLWRWc0FhYzUzUm9KcTFfeGFkLWxYRkV5TjdLeTBKUlRrQmNaeFhNOGg4WGViazk0YW9TRVdTS25VNE1oNHJINHE3MTBCSVJxZUNuTHB0RXZrX0Vaam1FTHdiTTlnRHlZalZfcmEzMnIwVk5LWV9vNzlwUWtjekJPa01WY2pGdXFXbGRObV9zQVV6ZE5hTzQxbVVR?oc=5)
+
+2026-12-03 <span class="news-indication-tag">tabagisme</span>
+
+<span class="news-basis">Lien: “tabagisme” → indication prédite «&nbsp;nicotine dependence&nbsp;» (L5)</span>
+
+Source: [Radio France](https://news.google.com/rss/articles/CBMigwJBVV95cUxQQjZUVF9LNEtiR2FJa0d1cGtYNnJvYWh1UmlRY3ZpekdSNU43QWRwb1NsaTRfU3g0WmdDZFJnWTZjOHZjOUtNQ1R3blprbUFCYV8zSXRSSkRhRHpSeUlZRkFjbW9yLV9MLVZvRTZSNllCLWRWc0FhYzUzUm9KcTFfeGFkLWxYRkV5TjdLeTBKUlRrQmNaeFhNOGg4WGViazk0YW9TRVdTS25VNE1oNHJINHE3MTBCSVJxZUNuTHB0RXZrX0Vaam1FTHdiTTlnRHlZalZfcmEzMnIwVk5LWV9vNzlwUWtjekJPa01WY2pGdXFXbGRObV9zQVV6ZE5hTzQxbVVR?oc=5)
+
+---
+
+### [Égletons : la Maison de santé sensibilise au tabagisme avec des actions ciblées pour femmes et jeunes - La Montagne](https://news.google.com/rss/articles/CBMi8wFBVV95cUxObE1MYl9wVzB0SmtxbVFlaDk3Q1VRWVJ2R0huN01wRUhueVJHaTJxdkpMMTBHU2kwU0QyT3VRcDZaRldLeFpNSEpENk9wTm9Vb0ttMTY5bExsLVQ2aHJRbFpWTDNNSV82eWRIRG05c0NuRnp2ZlZwa3p5ZDBIMEZWcTZhQURUYmk4NERKUDVqOEE5OUlwc2tVU3BubDlZSW1Ya0ZLSUtVajFtUGdfX1l2bkloOWtVVGhxQWVKdzlYNW8xbHQtQ3MyLTBzTTR3OTgtalJNVS0zbTEzT0M2RUloaHM1ODFtdVh4TzJFV2VvbTJJNEE?oc=5)
+
+2026-12-03 <span class="news-indication-tag">tabagisme</span>
+
+<span class="news-basis">Lien: “tabagisme” → indication prédite «&nbsp;nicotine dependence&nbsp;» (L5)</span>
+
+Source: [La Montagne](https://news.google.com/rss/articles/CBMi8wFBVV95cUxObE1MYl9wVzB0SmtxbVFlaDk3Q1VRWVJ2R0huN01wRUhueVJHaTJxdkpMMTBHU2kwU0QyT3VRcDZaRldLeFpNSEpENk9wTm9Vb0ttMTY5bExsLVQ2aHJRbFpWTDNNSV82eWRIRG05c0NuRnp2ZlZwa3p5ZDBIMEZWcTZhQURUYmk4NERKUDVqOEE5OUlwc2tVU3BubDlZSW1Ya0ZLSUtVajFtUGdfX1l2bkloOWtVVGhxQWVKdzlYNW8xbHQtQ3MyLTBzTTR3OTgtalJNVS0zbTEzT0M2RUloaHM1ODFtdVh4TzJFV2VvbTJJNEE?oc=5)
+
+---
+
+### [Tabagisme: Près d’un quart des 11-19 ans fument en Algérie](https://news.google.com/rss/articles/CBMikwFBVV95cUxNbUp1ZTNyYzZlVHFKT3RXZE1QV3dWUW9Jc29ieW9MbGFyQzdGa3VZRVYtdjd4aGh5dWJJa05mVU5VTWdKS3Y5M0hRNUNSZEh2dFY0cFJWcFVEYnFTbFRTUWRKaTJZTkJEWW9xZC1NWUVIZ0FodEIzMjZBeEtrVDMtYkIyalZVdkgxb0V1SGpEb25qakk?oc=5)
+
+2026-12-02 <span class="news-indication-tag">tabagisme</span>
+
+<span class="news-basis">Lien: “tabagisme” → indication prédite «&nbsp;nicotine dependence&nbsp;» (L5)</span>
+
+Source: [www.horizons.dz](https://news.google.com/rss/articles/CBMikwFBVV95cUxNbUp1ZTNyYzZlVHFKT3RXZE1QV3dWUW9Jc29ieW9MbGFyQzdGa3VZRVYtdjd4aGh5dWJJa05mVU5VTWdKS3Y5M0hRNUNSZEh2dFY0cFJWcFVEYnFTbFRTUWRKaTJZTkJEWW9xZC1NWUVIZ0FodEIzMjZBeEtrVDMtYkIyalZVdkgxb0V1SGpEb25qakk?oc=5)
+
+---
+
 ### [L'usage des médicaments contre le TDAH s'est stabilisé chez les jeunes Québécois - Université de Montréal](https://news.google.com/rss/articles/CBMiygFBVV95cUxOTjFTQzMtV1FFNmNPaW9tczhBNU5hVDE5cjUxRjZ1VUZ3ZFFGRHZncHZkaDRZSXg2WmxrSHVCdi11a1ZpcVkzVW1rbXpRMjFtY21fblg3TWJiYTE2SzdzcThjR2NrcEMxRzJCMHJEU0s3ek1qSEdXZEVHa1l5OE1XeHZwazVVLVQ4bU9GMHdmeXc2Tk56LVoxSEtGaVFySTE2VGdvc0I5c0pPcHhvYmVodGRMMkVuYmJoSmloWE9iLVllYk9lOVhaYTNB?oc=5)
 
 2026-11-30 <span class="news-indication-tag">TDAH</span>
@@ -53,6 +93,16 @@ Source: [Doctissimo](https://news.google.com/rss/articles/CBMixgFBVV95cUxNSkhVbV
 <span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
 
 Source: [Université de Montréal](https://news.google.com/rss/articles/CBMiygFBVV95cUxOTjFTQzMtV1FFNmNPaW9tczhBNU5hVDE5cjUxRjZ1VUZ3ZFFGRHZncHZkaDRZSXg2WmxrSHVCdi11a1ZpcVkzVW1rbXpRMjFtY21fblg3TWJiYTE2SzdzcThjR2NrcEMxRzJCMHJEU0s3ek1qSEdXZEVHa1l5OE1XeHZwazVVLVQ4bU9GMHdmeXc2Tk56LVoxSEtGaVFySTE2VGdvc0I5c0pPcHhvYmVodGRMMkVuYmJoSmloWE9iLVllYk9lOVhaYTNB?oc=5)
+
+---
+
+### [Tabagisme : les yeux, victimes méconnues de la cigarette - Charente Libre](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOenJfRlFsRjBNNVVEVVhkb2RCVXN6a1I4OE9zQXJoNDlicWZDaXNhelZnTnNYdFdjbHFQSnJXVVJEZXlmaXc1ZUlyWHpwajR5UzJaczJvaW0tZ2pyb1ZsX3FkYjlzd0xXNWJfVm8ydE5BY1htTjM3MFdnd3dtOTZsaXZSZE45UE5icEZsREFKSUxIOWFYb2ZVSFVzNnRwX2dTRlJ6bnZ0VGVkZDQ?oc=5)
+
+2026-11-29 <span class="news-indication-tag">tabagisme</span>
+
+<span class="news-basis">Lien: “tabagisme” → indication prédite «&nbsp;nicotine dependence&nbsp;» (L5)</span>
+
+Source: [Charente Libre](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOenJfRlFsRjBNNVVEVVhkb2RCVXN6a1I4OE9zQXJoNDlicWZDaXNhelZnTnNYdFdjbHFQSnJXVVJEZXlmaXc1ZUlyWHpwajR5UzJaczJvaW0tZ2pyb1ZsX3FkYjlzd0xXNWJfVm8ydE5BY1htTjM3MFdnd3dtOTZsaXZSZE45UE5icEZsREFKSUxIOWFYb2ZVSFVzNnRwX2dTRlJ6bnZ0VGVkZDQ?oc=5)
 
 ---
 

@@ -1,16 +1,95 @@
 ---
-layout: id_redirect
-permalink: /news/roxadustat/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Actualités sur Roxadustat"
+parent: Actualités santé
 nav_exclude: true
+description: "Actualités santé concernant Roxadustat. 4 indications prédites."
+permalink: /news/roxadustat/
+last_modified_at: 2026-12-04
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/roxadustat/">
-<meta http-equiv="refresh" content="0; url=/drugs/roxadustat/">
-<script>location="/drugs/roxadustat/"</script>
-<a href="/drugs/roxadustat/">/drugs/roxadustat/</a>
-</html>
+
+# Actualités sur Roxadustat
+
+[← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Quelles actualités concernent Roxadustat ?">
+<strong>Roxadustat</strong> compte actuellement <strong>1 articles d’actualité</strong> et 4 indications prédites.
+</p>
+
+<div class="key-takeaway">
+Cette page associe les indications prédites par l’IA pour Roxadustat aux dernières actualités santé. Les indications surlignées en orange ont fait l’objet d’une couverture médiatique récente.
+</div>
+
+<div class="drug-info-card">
+<strong>Informations sur le médicament</strong>
+<ul>
+<li><strong>Niveau de preuve</strong>: L5</li>
+<li><strong>Indications prédites (4)</strong>:<ul>
+<li>Syndrome de l'œil sec (dry eye syndrome)</li>
+<li>Maladie osseuse de Paget (bone Paget disease)</li>
+<li>dentinogenesis imperfecta</li>
+<li>squamous cell carcinoma</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/roxadustat/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
+</div>
+
+## Actualités associées (1)
+
+### [Sécheresse oculaire sévère : cette membrane posée six jours sur l’œil pourrait soulager durablement les patients](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNdnRoOFUxZmZkUVdFOHZpVU13bXI3VVZvYUhYcVdVUTZCaE9LNFAxZUJvZ1kwdUt3Y3BmQ3VmcXpQYmhMMGZvS0pZTVR5R29PMllZMDN0LVFHY0duWTdWeTZNVldaOEhCOUhpMXNxZ0FyaTVXSm9jMWZROTlFeG9sZWFlRHVIR09rakpub1hFS2xEWDM3M0JNVWtPZWVoN0R2c0hvbWl5LTlkY2pOeFpwWjVRaGRuMHo3WFR5cGVHa2hpaFRiUlBTZnlmRTI1d2w3dFFTVXJZZXBDNWtXdV9OYUo0cnZWRGdBRy1BT3czOHZtR19tdmtV?oc=5)
+
+2026-11-30 <span class="news-indication-tag">sécheresse oculaire</span>
+
+<span class="news-basis">Lien: “sécheresse oculaire” → indication prédite «&nbsp;Syndrome de l'œil sec (dry eye syndrome)&nbsp;» (L5)</span>
+
+Source: [Doctissimo](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNdnRoOFUxZmZkUVdFOHZpVU13bXI3VVZvYUhYcVdVUTZCaE9LNFAxZUJvZ1kwdUt3Y3BmQ3VmcXpQYmhMMGZvS0pZTVR5R29PMllZMDN0LVFHY0duWTdWeTZNVldaOEhCOUhpMXNxZ0FyaTVXSm9jMWZROTlFeG9sZWFlRHVIR09rakpub1hFS2xEWDM3M0JNVWtPZWVoN0R2c0hvbWl5LTlkY2pOeFpwWjVRaGRuMHo3WFR5cGVHa2hpaFRiUlBTZnlmRTI1d2w3dFFTVXJZZXBDNWtXdV9OYUo0cnZWRGdBRy1BT3czOHZtR19tdmtV?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Avertissement</strong>: Les actualités de cette page sont collectées automatiquement et servent uniquement de référence pour la recherche ; elles ne constituent pas un avis médical.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

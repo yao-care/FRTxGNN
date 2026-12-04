@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Ribociclib ?">
-<strong>Ribociclib</strong> compte actuellement <strong>13 articles d’actualité</strong> et 4 indications prédites.
+<strong>Ribociclib</strong> compte actuellement <strong>18 articles d’actualité</strong> et 4 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ Cette page associe les indications prédites par l’IA pour Ribociclib aux dern
 <li><strong>Niveau de preuve</strong>: L4</li>
 <li><strong>Indications prédites (4)</strong>:<ul>
 <li>Leucémie myéloïde (myeloid leukemia)</li>
-<li>thrombocytopenia</li>
+<li class="indication-matched">thrombocytopenia<span class="indication-tag">📰 thrombopénie</span></li>
 <li>marcothrombocytopenia with mitral valve insufficiency</li>
 <li>hereditary thrombocytopenia with normal platelets</li>
 </ul></li>
@@ -36,7 +36,27 @@ Cette page associe les indications prédites par l’IA pour Ribociclib aux dern
 <p><a href="{{ '/drugs/ribociclib/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (13)
+## Actualités associées (18)
+
+### [Vers de nouvelles pistes thérapeutiques contre les cancers du sang - Fondation ARC pour la recherche sur le cancer](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPdTFJeUpfSmg2N1BoNC1BVjVPNXNpR1V2RUx5eUluUFFVazVXamZlTUtxdEZ3RTNJM1FfZWs5c0pKU2lTcXJIUmVrcE5tcUtzNXZGeGlxOXFjWTZpWXlyOGpMRU9YYmREUjRGRnEtZDFMNm9MSGdWQmxXMkE3Y0QxV2NLYUJVZzdrSUlnY2txalVtVEdRbzFsWDVfbTNWUldmLUVheGtWUUFPV0RyRFlXcGlBU2s4Rmc2YWxTUkRDcHZxRnFYQnhVbUJ3QzNZOU9TMXJnR19FQkstTGpTdXZaNzd5YWxSbzRaOWc?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Leucémie myéloïde (myeloid leukemia)&nbsp;» (L4)</span>
+
+Source: [Fondation ARC pour la recherche sur le cancer](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPdTFJeUpfSmg2N1BoNC1BVjVPNXNpR1V2RUx5eUluUFFVazVXamZlTUtxdEZ3RTNJM1FfZWs5c0pKU2lTcXJIUmVrcE5tcUtzNXZGeGlxOXFjWTZpWXlyOGpMRU9YYmREUjRGRnEtZDFMNm9MSGdWQmxXMkE3Y0QxV2NLYUJVZzdrSUlnY2txalVtVEdRbzFsWDVfbTNWUldmLUVheGtWUUFPV0RyRFlXcGlBU2s4Rmc2YWxTUkRDcHZxRnFYQnhVbUJ3QzNZOU9TMXJnR19FQkstTGpTdXZaNzd5YWxSbzRaOWc?oc=5)
+
+---
+
+### [Avertissement concernant le risque de cancer lié à l'exposition à la fumée secondaire.](https://news.google.com/rss/articles/CBMikAFBVV95cUxNd0k1VVpIUXdSVmN6STdNNzRJT0ZYSnJQQ1U2aEZnSTZwZWV6a2p3MTVfXzdCcUpqWEpHeFNUOTdvVnVGdjRhWlpzYzJGV2dNb3AwZGVXUy1QaEdja20tVE5qSVhBbUFVclNETmY2ZDZyWFczZHpNZ09zMHlBWHcwM08yMDNFM0dwVC1SMFRDLWE?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Leucémie myéloïde (myeloid leukemia)&nbsp;» (L4)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxNd0k1VVpIUXdSVmN6STdNNzRJT0ZYSnJQQ1U2aEZnSTZwZWV6a2p3MTVfXzdCcUpqWEpHeFNUOTdvVnVGdjRhWlpzYzJGV2dNb3AwZGVXUy1QaEdja20tVE5qSVhBbUFVclNETmY2ZDZyWFczZHpNZ09zMHlBWHcwM08yMDNFM0dwVC1SMFRDLWE?oc=5)
+
+---
 
 ### [Actualités santé : une analyse suggère que les médicaments amaigrissants à base de GLP-1 pourraient retarder la récidive du cancer du sein](https://news.google.com/rss/articles/CBMid0FVX3lxTE5CUi1rb3pBQUc3RDliMktrbmxOakZCR0xsMXdSVFFVSGJ4bklzYjFKaTdQT1RTT3YycTF6WTFLTWtvNWVZdTNrUDJ2SnQ2cVAzUnk2N3RFT1ptZG1mSFBPWnNaUzhEZy12RDN5cy02aUxMb2VTLWM0?oc=5)
 
@@ -45,6 +65,16 @@ Cette page associe les indications prédites par l’IA pour Ribociclib aux dern
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Leucémie myéloïde (myeloid leukemia)&nbsp;» (L4)</span>
 
 Source: [TradingView](https://news.google.com/rss/articles/CBMid0FVX3lxTE5CUi1rb3pBQUc3RDliMktrbmxOakZCR0xsMXdSVFFVSGJ4bklzYjFKaTdQT1RTT3YycTF6WTFLTWtvNWVZdTNrUDJ2SnQ2cVAzUnk2N3RFT1ptZG1mSFBPWnNaUzhEZy12RDN5cy02aUxMb2VTLWM0?oc=5) · [Boursorama](https://news.google.com/rss/articles/CBMiugJBVV95cUxNemV2T2R5dHFTWFdLZkR0VXN6WDBJVE1WcGZIZXRQVXJKNWFBdk1NT3otNEp6b3hIN3NGX1NUUV9RZ04ybkNiR3M1Uk1RSy1vX0FDcFZwVERtUTlES0VuTmI2ZmtqX2hvTl9pWTNRaDhYY1J6eU5VTVp4ZTBFSEU0V0s4MGthdWFGNkRYZm5WU2w4Z0tfVnIyZlpvLWtOamNjXzBsb3k0TEV5TExkRXVmVUhaRjJZN3l1VnpobElubHNfRVgtTlRsN2J1WFdvRXZmWjAybU5rUkRjZEppTXV6QjNKZXh4U3YxZnBNR29pR3V3dUFKdE95T3ZweThhakNiaXFTai1xTHduNjhRc0UwbzVZMHp6bjlERk4tMVJEV0xJMlY4YllfeGNFOWwxMmRIUGMyRE5fdWVrUdIBvwJBVV95cUxPbUZCdDN3QzNwYUNDd2h5V1pxR3VGdkQtY3p5UTRpaFpuUVdnTkpjclBLWW4yWFVVMlNDRWF1dzZsWXN0d2JfVjJmTzRzcUpjbmQ3VGF6Mk5LOGpDTmRyZEZzOWNCR1lkNFVDc2RlcnNxN2NsaU9qZGRNaHZnR05yMU5EYTJaTE5tVV9lb2xYYkQyQTFRdGhvX0s3ZjBIanJ3SHVnT0Z3cV9vdlNpRGlibEhRcXdSbTZNOWxLb2JySEMtd2NXY2RlUFZVc08tb3I0LUtTN3FBQlNWbUR1UTRVdFJHb3VCeDlkVzRGc2pKOTVZRi03NTVlNEY3aV9KMHcySl9nX2NpSzdUU0ZXX0JGa01UdnhzcFFTX01QVDRtUFpLekN1dThMTzNWTm41MGhRd1ZmemRyMWJyNzU2ck84?oc=5)
+
+---
+
+### [Aifa autorise le daraxonrasib gratuit en Italie pour le cancer du pancréas métastatique - Yahoo Actualités](https://news.google.com/rss/articles/CBMiigFBVV95cUxOYlVTQnRDVkRESVA4Q3lMeUF3M19vS1lmLUh0WWx4VEdUNVhEZEpoVmRYSmdnbmhUY1NES2RXRWZJYjBRYy1kejRTblhHelZpSHF1UmJ0LW55TktWMlZKdFJyb3VCcGgtNmVFd19SQWdfbmJWVzhXaVh1VkpuUXBXeFpmekx1SW5FZHc?oc=5)
+
+2026-12-03 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Leucémie myéloïde (myeloid leukemia)&nbsp;» (L4)</span>
+
+Source: [Yahoo Actualités](https://news.google.com/rss/articles/CBMiigFBVV95cUxOYlVTQnRDVkRESVA4Q3lMeUF3M19vS1lmLUh0WWx4VEdUNVhEZEpoVmRYSmdnbmhUY1NES2RXRWZJYjBRYy1kejRTblhHelZpSHF1UmJ0LW55TktWMlZKdFJyb3VCcGgtNmVFd19SQWdfbmJWVzhXaVh1VkpuUXBXeFpmekx1SW5FZHc?oc=5)
 
 ---
 
@@ -108,6 +138,16 @@ Source: [ma-sante.news](https://news.google.com/rss/articles/CBMijgFBVV95cUxOUXl
 
 ---
 
+### [Thrombopénie induite par la chimiothérapie : pertinence de rafutrombopag, un agoniste oral du récepteur de la thrombopoïétine. - Fréquence médicale](https://news.google.com/rss/articles/CBMikAJBVV95cUxNTTZtZUljM0h1ZVQ2ak5pNlJZTWFCcldVbjU5U19kQzVlNVZVMHRvTVp6OVZjWVdnbHl4YXdTOUszZFc2WEx3R01YanBWQld4eWM4S2hOSTZOS2l3RlN6eUVKT2g3NVdTRW1YOFowQW5UVXUzSUc1X245Vi1FZGVxeVdpOGJkVmNEZUJsMnk2NWRJV2pmWFdpbDVkQl9GeVI0MXA5Sm0xNlVMRmRyOUFFdVN6Rm5aWlZXSVZ1QURBR2cwMmJUTXNPWVJqd0Y5ci1kUktCQ2N1VXVwLXFiN2NPNXRSajI3OVRueXl4N19zRGZ2N3hwbDA0SlV1NlpfNGhPS0tTcFVUc3I5RnpfSVdOUg?oc=5)
+
+2026-12-02 <span class="news-indication-tag">thrombopénie</span>
+
+<span class="news-basis">Lien: “thrombopénie” → indication prédite «&nbsp;thrombocytopenia&nbsp;» (L5)</span>
+
+Source: [Fréquence médicale](https://news.google.com/rss/articles/CBMikAJBVV95cUxNTTZtZUljM0h1ZVQ2ak5pNlJZTWFCcldVbjU5U19kQzVlNVZVMHRvTVp6OVZjWVdnbHl4YXdTOUszZFc2WEx3R01YanBWQld4eWM4S2hOSTZOS2l3RlN6eUVKT2g3NVdTRW1YOFowQW5UVXUzSUc1X245Vi1FZGVxeVdpOGJkVmNEZUJsMnk2NWRJV2pmWFdpbDVkQl9GeVI0MXA5Sm0xNlVMRmRyOUFFdVN6Rm5aWlZXSVZ1QURBR2cwMmJUTXNPWVJqd0Y5ci1kUktCQ2N1VXVwLXFiN2NPNXRSajI3OVRueXl4N19zRGZ2N3hwbDA0SlV1NlpfNGhPS0tTcFVUc3I5RnpfSVdOUg?oc=5)
+
+---
+
 ### [LD26270: Une fillette atteinte d'un cancer primitif, une mère célibataire à court d'argent soigne son enfant](https://news.google.com/rss/articles/CBMiywFBVV95cUxObEUzMG1BR2hGWWF0VjJ5SmdCUEJiNC1YTE13LW5SMUtMV05ETG4xZEhNYWJXTHJuTVpNTE9YWVBGc281eUwwem92NVNibTBfdnlHUEJxbDF3LXhhRm1wLXo4RFFURm1wRWNrWWlPNW1UQ01pX0hXSmlXRFBDMVM2ZGpweGtmaEE1ajlzeU41Qlp3Q3FUbmlfclBnUDcwRk00emtOZnkxQTRxTFBuQWxyRmhWUlByUWFXVlUwc1YzZTFmZEgyMFd1V1dtWQ?oc=5)
 
 2026-12-02 <span class="news-indication-tag">cancer</span>
@@ -155,6 +195,16 @@ Source: [Demócrata](https://news.google.com/rss/articles/CBMi7gFBVV95cUxONUZtQU
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Leucémie myéloïde (myeloid leukemia)&nbsp;» (L4)</span>
 
 Source: [JeChange](https://news.google.com/rss/articles/CBMixgFBVV95cUxQS19TdlhOUkxKa3llTnBvYnE0bkVoeTNwMmVXNUxJNkFFRklEc09aeXV5U25ZZDVpSE14ZW5wWmR0VVZmRTRZQW5NSEdJbWFCQmtla3Z2alY1LWlCRDQwOUFDa0dUVF93OWFrY0l5RkdwRjg0U2xVRnppcEtjUzZESnU5MEVSMDZaSzBFOXFtNVpOaW9aZEdQZjZWUWtsMkJfU3NJcTNFb1gtbTVoX2ctRk5pMENoQmV0YkxaTmdzYUQ5VXk4bnc?oc=5)
+
+---
+
+### [Thrombopénie pendant la grossesse : causes, symptômes et risques pour la mère et le bébé - Yahoo Life France](https://news.google.com/rss/articles/CBMioAFBVV95cUxQNlVQSUNSaHZqZGVLTjNxQllaaG1MMGNFaTNNVVNVUHVsYTRnR2hzZEFtZzRxN2FWc0RMMlE4OFJjXzBBeGQxMjkzZlNzY2VnUUVBVVFOVERhelRMTzVZWWItY2VHNXpJQ2VCczBtX01uMnMtM29DaC1iSFNvOFJlWmRnR3VLNkVPanlLdUhtMjBpaV96Z1BFWjVvWEtQU0tI?oc=5)
+
+2026-11-30 <span class="news-indication-tag">thrombopénie</span>
+
+<span class="news-basis">Lien: “thrombopénie” → indication prédite «&nbsp;thrombocytopenia&nbsp;» (L5)</span>
+
+Source: [Yahoo Life France](https://news.google.com/rss/articles/CBMioAFBVV95cUxQNlVQSUNSaHZqZGVLTjNxQllaaG1MMGNFaTNNVVNVUHVsYTRnR2hzZEFtZzRxN2FWc0RMMlE4OFJjXzBBeGQxMjkzZlNzY2VnUUVBVVFOVERhelRMTzVZWWItY2VHNXpJQ2VCczBtX01uMnMtM29DaC1iSFNvOFJlWmRnR3VLNkVPanlLdUhtMjBpaV96Z1BFWjVvWEtQU0tI?oc=5)
 
 ---
 

@@ -1,16 +1,98 @@
 ---
-layout: id_redirect
-permalink: /news/cysteine/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Actualités sur Cysteine"
+parent: Actualités santé
 nav_exclude: true
+description: "Actualités santé concernant Cysteine. 7 indications prédites."
+permalink: /news/cysteine/
+last_modified_at: 2026-12-04
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/cysteine/">
-<meta http-equiv="refresh" content="0; url=/drugs/cysteine/">
-<script>location="/drugs/cysteine/"</script>
-<a href="/drugs/cysteine/">/drugs/cysteine/</a>
-</html>
+
+# Actualités sur Cysteine
+
+[← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Quelles actualités concernent Cysteine ?">
+<strong>Cysteine</strong> compte actuellement <strong>1 articles d’actualité</strong> et 7 indications prédites.
+</p>
+
+<div class="key-takeaway">
+Cette page associe les indications prédites par l’IA pour Cysteine aux dernières actualités santé. Les indications surlignées en orange ont fait l’objet d’une couverture médiatique récente.
+</div>
+
+<div class="drug-info-card">
+<strong>Informations sur le médicament</strong>
+<ul>
+<li><strong>Niveau de preuve</strong>: L4</li>
+<li><strong>Indications prédites (7)</strong>:<ul>
+<li>Syndrome de l'œil sec (dry eye syndrome)</li>
+<li>closed-angle glaucoma</li>
+<li>maladie de la cavité nasale (nasal cavity disease)</li>
+<li>acute laryngopharyngitis</li>
+<li>pharyngitis</li>
+<li>hyperthermie maligne d'effort (exercise-induced malignant hyperthermia)</li>
+<li>angle-closure glaucoma</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/cysteine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
+</div>
+
+## Actualités associées (1)
+
+### [Sécheresse oculaire sévère : cette membrane posée six jours sur l’œil pourrait soulager durablement les patients](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNdnRoOFUxZmZkUVdFOHZpVU13bXI3VVZvYUhYcVdVUTZCaE9LNFAxZUJvZ1kwdUt3Y3BmQ3VmcXpQYmhMMGZvS0pZTVR5R29PMllZMDN0LVFHY0duWTdWeTZNVldaOEhCOUhpMXNxZ0FyaTVXSm9jMWZROTlFeG9sZWFlRHVIR09rakpub1hFS2xEWDM3M0JNVWtPZWVoN0R2c0hvbWl5LTlkY2pOeFpwWjVRaGRuMHo3WFR5cGVHa2hpaFRiUlBTZnlmRTI1d2w3dFFTVXJZZXBDNWtXdV9OYUo0cnZWRGdBRy1BT3czOHZtR19tdmtV?oc=5)
+
+2026-11-30 <span class="news-indication-tag">sécheresse oculaire</span>
+
+<span class="news-basis">Lien: “sécheresse oculaire” → indication prédite «&nbsp;Syndrome de l'œil sec (dry eye syndrome)&nbsp;» (L4)</span>
+
+Source: [Doctissimo](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNdnRoOFUxZmZkUVdFOHZpVU13bXI3VVZvYUhYcVdVUTZCaE9LNFAxZUJvZ1kwdUt3Y3BmQ3VmcXpQYmhMMGZvS0pZTVR5R29PMllZMDN0LVFHY0duWTdWeTZNVldaOEhCOUhpMXNxZ0FyaTVXSm9jMWZROTlFeG9sZWFlRHVIR09rakpub1hFS2xEWDM3M0JNVWtPZWVoN0R2c0hvbWl5LTlkY2pOeFpwWjVRaGRuMHo3WFR5cGVHa2hpaFRiUlBTZnlmRTI1d2w3dFFTVXJZZXBDNWtXdV9OYUo0cnZWRGdBRy1BT3czOHZtR19tdmtV?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Avertissement</strong>: Les actualités de cette page sont collectées automatiquement et servent uniquement de référence pour la recherche ; elles ne constituent pas un avis médical.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

@@ -1,16 +1,108 @@
 ---
-layout: id_redirect
-permalink: /news/voxelotor/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Actualités sur Voxelotor"
+parent: Actualités santé
 nav_exclude: true
+description: "Actualités santé concernant Voxelotor. 7 indications prédites."
+permalink: /news/voxelotor/
+last_modified_at: 2026-12-04
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/voxelotor/">
-<meta http-equiv="refresh" content="0; url=/drugs/voxelotor/">
-<script>location="/drugs/voxelotor/"</script>
-<a href="/drugs/voxelotor/">/drugs/voxelotor/</a>
-</html>
+
+# Actualités sur Voxelotor
+
+[← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Quelles actualités concernent Voxelotor ?">
+<strong>Voxelotor</strong> compte actuellement <strong>2 articles d’actualité</strong> et 7 indications prédites.
+</p>
+
+<div class="key-takeaway">
+Cette page associe les indications prédites par l’IA pour Voxelotor aux dernières actualités santé. Les indications surlignées en orange ont fait l’objet d’une couverture médiatique récente.
+</div>
+
+<div class="drug-info-card">
+<strong>Informations sur le médicament</strong>
+<ul>
+<li><strong>Niveau de preuve</strong>: L5</li>
+<li><strong>Indications prédites (7)</strong>:<ul>
+<li>hereditary thrombocytopenia with normal platelets</li>
+<li>marcothrombocytopenia with mitral valve insufficiency</li>
+<li>dense granule disease</li>
+<li>transient neonatal thrombocytopenia</li>
+<li class="indication-matched">thrombocytopenia<span class="indication-tag">📰 thrombopénie</span></li>
+<li>acquired monoclonal Ig light chain-associated Fanconi syndrome</li>
+<li>Défaut primaire de sécrétion plaquettaire (primary release disorder of platelets)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/voxelotor/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
+</div>
+
+## Actualités associées (2)
+
+### [Thrombopénie induite par la chimiothérapie : pertinence de rafutrombopag, un agoniste oral du récepteur de la thrombopoïétine. - Fréquence médicale](https://news.google.com/rss/articles/CBMikAJBVV95cUxNTTZtZUljM0h1ZVQ2ak5pNlJZTWFCcldVbjU5U19kQzVlNVZVMHRvTVp6OVZjWVdnbHl4YXdTOUszZFc2WEx3R01YanBWQld4eWM4S2hOSTZOS2l3RlN6eUVKT2g3NVdTRW1YOFowQW5UVXUzSUc1X245Vi1FZGVxeVdpOGJkVmNEZUJsMnk2NWRJV2pmWFdpbDVkQl9GeVI0MXA5Sm0xNlVMRmRyOUFFdVN6Rm5aWlZXSVZ1QURBR2cwMmJUTXNPWVJqd0Y5ci1kUktCQ2N1VXVwLXFiN2NPNXRSajI3OVRueXl4N19zRGZ2N3hwbDA0SlV1NlpfNGhPS0tTcFVUc3I5RnpfSVdOUg?oc=5)
+
+2026-12-02 <span class="news-indication-tag">thrombopénie</span>
+
+<span class="news-basis">Lien: “thrombopénie” → indication prédite «&nbsp;thrombocytopenia&nbsp;» (L5)</span>
+
+Source: [Fréquence médicale](https://news.google.com/rss/articles/CBMikAJBVV95cUxNTTZtZUljM0h1ZVQ2ak5pNlJZTWFCcldVbjU5U19kQzVlNVZVMHRvTVp6OVZjWVdnbHl4YXdTOUszZFc2WEx3R01YanBWQld4eWM4S2hOSTZOS2l3RlN6eUVKT2g3NVdTRW1YOFowQW5UVXUzSUc1X245Vi1FZGVxeVdpOGJkVmNEZUJsMnk2NWRJV2pmWFdpbDVkQl9GeVI0MXA5Sm0xNlVMRmRyOUFFdVN6Rm5aWlZXSVZ1QURBR2cwMmJUTXNPWVJqd0Y5ci1kUktCQ2N1VXVwLXFiN2NPNXRSajI3OVRueXl4N19zRGZ2N3hwbDA0SlV1NlpfNGhPS0tTcFVUc3I5RnpfSVdOUg?oc=5)
+
+---
+
+### [Thrombopénie pendant la grossesse : causes, symptômes et risques pour la mère et le bébé - Yahoo Life France](https://news.google.com/rss/articles/CBMioAFBVV95cUxQNlVQSUNSaHZqZGVLTjNxQllaaG1MMGNFaTNNVVNVUHVsYTRnR2hzZEFtZzRxN2FWc0RMMlE4OFJjXzBBeGQxMjkzZlNzY2VnUUVBVVFOVERhelRMTzVZWWItY2VHNXpJQ2VCczBtX01uMnMtM29DaC1iSFNvOFJlWmRnR3VLNkVPanlLdUhtMjBpaV96Z1BFWjVvWEtQU0tI?oc=5)
+
+2026-11-30 <span class="news-indication-tag">thrombopénie</span>
+
+<span class="news-basis">Lien: “thrombopénie” → indication prédite «&nbsp;thrombocytopenia&nbsp;» (L5)</span>
+
+Source: [Yahoo Life France](https://news.google.com/rss/articles/CBMioAFBVV95cUxQNlVQSUNSaHZqZGVLTjNxQllaaG1MMGNFaTNNVVNVUHVsYTRnR2hzZEFtZzRxN2FWc0RMMlE4OFJjXzBBeGQxMjkzZlNzY2VnUUVBVVFOVERhelRMTzVZWWItY2VHNXpJQ2VCczBtX01uMnMtM29DaC1iSFNvOFJlWmRnR3VLNkVPanlLdUhtMjBpaV96Z1BFWjVvWEtQU0tI?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Avertissement</strong>: Les actualités de cette page sont collectées automatiquement et servent uniquement de référence pour la recherche ; elles ne constituent pas un avis médical.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

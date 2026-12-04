@@ -3,7 +3,7 @@ layout: default
 title: "Actualités sur POTS (postural orthostatic tachycardia syndrome)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur POTS (postural orthostatic tachycardia syndrome). 10 articles, 5 médicaments associés."
+description: "Actualités santé sur POTS (postural orthostatic tachycardia syndrome). 11 articles, 5 médicaments associés."
 permalink: /news/postural-orthostatic-tachycardia-syndrome/
 last_modified_at: 2026-12-04
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent POTS (postural orthostatic tachycardia syndrome) ?">
-<strong>POTS (postural orthostatic tachycardia syndrome)</strong> compte actuellement <strong>10 articles d’actualité</strong> et 5 médicaments associés.
+<strong>POTS (postural orthostatic tachycardia syndrome)</strong> compte actuellement <strong>11 articles d’actualité</strong> et 5 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;POTS&nbsp;» 
 </ul>
 </div>
 
-## Actualités associées (10)
+## Actualités associées (11)
 
 ### ["Ce n’est pas aux maires de payer les pots cassés" : le président de l’Association des maires de l’Hérault réagit à la condamnation de Robert Ménard - Midi Libre](https://news.google.com/rss/articles/CBMimgJBVV95cUxOSHdGQzR2bXVzNjIwaXhSOTZmOEp0R2p1ZDNvUE5vdzAwNTB2NjA3U1pYWmt2YXhIZkFxVzFPcVZ1QmZXTjgtM0FVdEE2aFppbkxnUUdaeFgyTmdhcUxFaG5RN3VsS0xHUHZDTUFCOUdsUXNBYk0tMFJLLXk4akFpczhIQkFibjZTOWxyZ2xvcWtiMGZ4cjJMajB4dGxvaXhQa2Z5bFN4dnMxM2RBUUM0bzhiZ2tlVld5N3c3YlFMVnVrUmFLSFZHQVZRSEFrc3JDaGRudXY1Q1BPb051NVRDdTl5dnpRVEZ3UGIzcF9EdzFrZ2JUdS0wTnMzNmVfWWFEQVlzakFPVTNFQWJvY2twUGlTNjNTdmw1R3c?oc=5)
 
@@ -112,6 +112,14 @@ Source: [Ouest-France](https://news.google.com/rss/articles/CBMiqAJBVV95cUxNREtj
 2026-12-02
 
 Source: [L'Avenir](https://news.google.com/rss/articles/CBMivwJBVV95cUxORGxFR0NCdlpIRVFEZlkwdUZPUUhkeC1WeEdKZXhsNDc0cDl4U0ZHSDVpTDRKV09Cd0t3UmRhRDdzYUR3NHExQWpSVl9vVjNZanR1MHkwTTcxWkVwVXROMmFsYmJKRGJzOWQwWF9LanNuVVJuay14enp6RnBwZGZJX0w5TE1wUGcxWlNtWDJxYkFKRFpFdDRPMGZRblBhZ2pDTnRBZVNZM2tGUVN2YnYyNF9UTGNmdkFTekhLTHpGM3l1RjU2N1haZ2t4ZjZERERqa21CNWlkWDdHcjctMWtwNUhxbUM0X3k4UTVwSzZpOVRRZ1h1VUp4cGNLXzNjdGEwamFYZzUwaC1tWFN2QjB2TFlrTUMtbE14YWZJYlFEUzBvR1ZwakdHY21GdWgxY2xiT2JNbFhUcGtma0tieXJz?oc=5)
+
+---
+
+### [Syndrome POTS : Bella Hadid témoigne de ce trouble invisible qui rend la station debout épuisante](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQNnZXclVrdm5OLUR0OXJIVU5fekNIbkQ2MDB0NmhRaktTQVNDNWFDOEhVWkh0TDBFaGsta1p2cVY4YmY1R2VnUS1SVDlRbW1NeXpBZU83a1pycjlIdTVUTTk0dDctVHhSNnI3emRETXAwUURVOUhCMFJwR05aWkREQ0s0X2cybTE4Mzk5NVpWRzlRdmJjX1dCX211QWcwcHYwcXFlVm5CWlpOWHRKU3ltWVpHN0pjZWFydk9fSkRwRHRrTFVrWDRJNk9zeHUtVzRTNU9GWUNvMHhLeF9FaFRZbFByRQ?oc=5)
+
+2026-11-30
+
+Source: [Doctissimo](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQNnZXclVrdm5OLUR0OXJIVU5fekNIbkQ2MDB0NmhRaktTQVNDNWFDOEhVWkh0TDBFaGsta1p2cVY4YmY1R2VnUS1SVDlRbW1NeXpBZU83a1pycjlIdTVUTTk0dDctVHhSNnI3emRETXAwUURVOUhCMFJwR05aWkREQ0s0X2cybTE4Mzk5NVpWRzlRdmJjX1dCX211QWcwcHYwcXFlVm5CWlpOWHRKU3ltWVpHN0pjZWFydk9fSkRwRHRrTFVrWDRJNk9zeHUtVzRTNU9GWUNvMHhLeF9FaFRZbFByRQ?oc=5)
 
 ---
 
