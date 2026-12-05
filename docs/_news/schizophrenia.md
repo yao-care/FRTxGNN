@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur schizophrénie (schizophrenia)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur schizophrénie (schizophrenia). 1 articles, 4 médicaments associés."
+description: "Actualités santé sur schizophrénie (schizophrenia). 4 articles, 4 médicaments associés."
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Actualités sur schizophrénie (schizophrenia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent schizophrénie (schizophrenia) ?">
-<strong>schizophrénie (schizophrenia)</strong> compte actuellement <strong>1 articles d’actualité</strong> et 4 médicaments associés.
+<strong>schizophrénie (schizophrenia)</strong> compte actuellement <strong>4 articles d’actualité</strong> et 4 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,31 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;schizophréni
 </ul>
 </div>
 
-## Actualités associées (1)
+## Actualités associées (4)
+
+### [Autisme, dépression et schizophrénie : des chercheurs auraient retrouvé un même motif cérébral dans ces trois troubles après avoir étudié 3 311 IRM - Science et vie](https://news.google.com/rss/articles/CBMitgJBVV95cUxOeE9sMVFmTktXX1NQdG4xLW5IZzZQcVMybTN6V1JNMlVBLVh4ZlZJZkMxeWhfanNRV3ZhZW8yTF92YnlxOUxDN2lMbllCb3p4NEJyaGN1QW9BdUdGMWFGYllxZ3Nxd2RGZUpaTkFtVXZZekZzSEhqQW5fZThGQXlQU0Myc3lkQ1lsV3lEZGNuSWlQZ3Q3Rk5MWmZISWg4SUsyT2Y1N05zUURjUmVBZC1USkplQTFKVC1pY0w1bEgxOXNxYXdLVTZuZzNQMnc3bmExRTVOWW9yNzlzTWhzeWtRd0dvSy1CcWhsRHY1dm5MX0hhZnV5LTZybFl1VWlYdEFiSEQ4Ql9xWm1sOGhKenhpREh2WEg1Smk1MkZjRjY0djg3ZloxVGxVa3VZS05QQjUwQjJRUGVn?oc=5)
+
+2026-12-04
+
+Source: [Science et vie](https://news.google.com/rss/articles/CBMitgJBVV95cUxOeE9sMVFmTktXX1NQdG4xLW5IZzZQcVMybTN6V1JNMlVBLVh4ZlZJZkMxeWhfanNRV3ZhZW8yTF92YnlxOUxDN2lMbllCb3p4NEJyaGN1QW9BdUdGMWFGYllxZ3Nxd2RGZUpaTkFtVXZZekZzSEhqQW5fZThGQXlQU0Myc3lkQ1lsV3lEZGNuSWlQZ3Q3Rk5MWmZISWg4SUsyT2Y1N05zUURjUmVBZC1USkplQTFKVC1pY0w1bEgxOXNxYXdLVTZuZzNQMnc3bmExRTVOWW9yNzlzTWhzeWtRd0dvSy1CcWhsRHY1dm5MX0hhZnV5LTZybFl1VWlYdEFiSEQ4Ql9xWm1sOGhKenhpREh2WEg1Smk1MkZjRjY0djg3ZloxVGxVa3VZS05QQjUwQjJRUGVn?oc=5)
+
+---
+
+### [L’illusion du visage creux face à la schizophrénie](https://news.google.com/rss/articles/CBMigwFBVV95cUxPWU1yc3RCQkhFeGpNQjZlMGphZHg5M2FDUU40NUVtUnlIYkRhQXBTSl9pczFtLXFXU1pFM0t5X0FtbF80N0djaU82aW12MU9nZXljcUQwVW9jQ0VjODVCd2FOZFZDRWxNNVI1dGw0Y3Z4QjdsNlVVamJudDlhN09CamVhOA?oc=5)
+
+2026-12-04
+
+Source: [NeoTeo](https://news.google.com/rss/articles/CBMigwFBVV95cUxPWU1yc3RCQkhFeGpNQjZlMGphZHg5M2FDUU40NUVtUnlIYkRhQXBTSl9pczFtLXFXU1pFM0t5X0FtbF80N0djaU82aW12MU9nZXljcUQwVW9jQ0VjODVCd2FOZFZDRWxNNVI1dGw0Y3Z4QjdsNlVVamJudDlhN09CamVhOA?oc=5)
+
+---
+
+### [Alsace. Schizophrénie : « La première crise de mon fils a été un tsunami » témoigne une maman - Les Dernières Nouvelles d'Alsace](https://news.google.com/rss/articles/CBMitgFBVV95cUxPUUZxWVNJeDF2TURidmpGd1dhU05xWnlHN3VxRHBmMHpvWUxtenFWQzhiZmNJV3ktVzRyUEYxVHZuaFJsZEpvV0hCdTNFYWFaamYxb0J4LVVzbG1wLXJzbWp3RG5TQjFkUnlPaExadFdGeEhTX2I5SU9PMThiV0JXZHc2dUYyQ084X3k3VjlPVlEtcWRfa28yVmRMQk8wRkFDNF92SkRkRjI1Sm1WT3dXbHBmVExyUQ?oc=5)
+
+2026-12-03
+
+Source: [Les Dernières Nouvelles d'Alsace](https://news.google.com/rss/articles/CBMitgFBVV95cUxPUUZxWVNJeDF2TURidmpGd1dhU05xWnlHN3VxRHBmMHpvWUxtenFWQzhiZmNJV3ktVzRyUEYxVHZuaFJsZEpvV0hCdTNFYWFaamYxb0J4LVVzbG1wLXJzbWp3RG5TQjFkUnlPaExadFdGeEhTX2I5SU9PMThiV0JXZHc2dUYyQ084X3k3VjlPVlEtcWRfa28yVmRMQk8wRkFDNF92SkRkRjI1Sm1WT3dXbHBmVExyUQ?oc=5)
+
+---
 
 ### [Chats et schizophrénie, ce que disent vraiment les études](https://news.google.com/rss/articles/CBMimAFBVV95cUxONXFxZzB0Y3pXREE3Z2I5Qm14N3dmYXBtZWtxTVppaXdONFNyWmlRWDlLOElOeC1fc3lqT3RpYklCbVFQekk1dXlUaTRTeFNyWnZlOWFzYjFzaXJxWWJoWnpacVVtMnRDVlc2blMyOC1VU0FxbVRWTHpwam9TNWllclBUdWN1N1BWdnRGY012MkNONHJOUTRocg?oc=5)
 

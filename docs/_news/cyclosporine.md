@@ -1,16 +1,108 @@
 ---
-layout: id_redirect
-permalink: /news/cyclosporine/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Actualités sur Cyclosporine"
+parent: Actualités santé
 nav_exclude: true
+description: "Actualités santé concernant Cyclosporine. 7 indications prédites."
+permalink: /news/cyclosporine/
+last_modified_at: 2026-12-05
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/cyclosporine/">
-<meta http-equiv="refresh" content="0; url=/drugs/cyclosporine/">
-<script>location="/drugs/cyclosporine/"</script>
-<a href="/drugs/cyclosporine/">/drugs/cyclosporine/</a>
-</html>
+
+# Actualités sur Cyclosporine
+
+[← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Quelles actualités concernent Cyclosporine ?">
+<strong>Cyclosporine</strong> compte actuellement <strong>2 articles d’actualité</strong> et 7 indications prédites.
+</p>
+
+<div class="key-takeaway">
+Cette page associe les indications prédites par l’IA pour Cyclosporine aux dernières actualités santé. Les indications surlignées en orange ont fait l’objet d’une couverture médiatique récente.
+</div>
+
+<div class="drug-info-card">
+<strong>Informations sur le médicament</strong>
+<ul>
+<li><strong>Niveau de preuve</strong>: L4</li>
+<li><strong>Indications prédites (7)</strong>:<ul>
+<li>Granulomatose septique chronique, autosomique récessive (granulomatous disease, chronic, autosomal recessive)</li>
+<li class="indication-matched">brain aneurysm<span class="indication-tag">📰 rupture d'anévrisme</span></li>
+<li>Syndrome de microphtalmie colobomateuse-dysplasie rhizomélique (colobomatous microphthalmia-rhizomelic dysplasia syndrome)</li>
+<li>Érythrodermie ichtyosiforme congénitale (congenital ichthyosiform erythroderma)</li>
+<li>fetal erythroblastosis</li>
+<li>brachydactyly-syndactyly syndrome</li>
+<li>prolapse of lacrimal gland</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/cyclosporine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
+</div>
+
+## Actualités associées (2)
+
+### [Miraculée, Cécile Giroud retrouve le "Grand Cactus" ce soir et se confie sur sa violente rupture d'anévrisme : "90 % des gens ne survivent pas à ça"](https://news.google.com/rss/articles/CBMivAJBVV95cUxPcEdjQmstRUNMeHdWMFpoZkpNLWZkeDNnMVJZRGFZQWhlcUw1eVk5bHdUUTJrS0c5cHkwYzQzMWt2Y0t5NUoxOE83bERVaEd1ZzRTRnlCeUxRdE4wa2NEUWFsN0lMUjhrWXZMMUF1djdrMU9xSHZod1NXTlhlb0hGNUdHTU9QZmtBMFVvVnpaQ0FlbkNMc2dTUlRrVmJvQWZrWFVyUHBEUDNUVlNsOGo4c2MxUHdsbFluUXlxb3dBeEUya2RPNGllSG4zel9zbnhqVjBwVTVuV3pLQVpjRXFYRFFFTURmNGYwVEg4Rnk5aS1oRFJKOHpvSmNQRkF5WVdwYWpaM0RVY05iSXhvbkQ3OTNnYjgtUXZYTUlLZVh2c2Q1dGtmLVlrS0ZaeTNkaUtTWi02YXlGZl9KYVVs?oc=5)
+
+2026-12-03 <span class="news-indication-tag">rupture d'anévrisme</span>
+
+<span class="news-basis">Lien: “rupture d'anévrisme” → indication prédite «&nbsp;brain aneurysm&nbsp;» (L5)</span>
+
+Source: [DHnet](https://news.google.com/rss/articles/CBMivAJBVV95cUxPcEdjQmstRUNMeHdWMFpoZkpNLWZkeDNnMVJZRGFZQWhlcUw1eVk5bHdUUTJrS0c5cHkwYzQzMWt2Y0t5NUoxOE83bERVaEd1ZzRTRnlCeUxRdE4wa2NEUWFsN0lMUjhrWXZMMUF1djdrMU9xSHZod1NXTlhlb0hGNUdHTU9QZmtBMFVvVnpaQ0FlbkNMc2dTUlRrVmJvQWZrWFVyUHBEUDNUVlNsOGo4c2MxUHdsbFluUXlxb3dBeEUya2RPNGllSG4zel9zbnhqVjBwVTVuV3pLQVpjRXFYRFFFTURmNGYwVEg4Rnk5aS1oRFJKOHpvSmNQRkF5WVdwYWpaM0RVY05iSXhvbkQ3OTNnYjgtUXZYTUlLZVh2c2Q1dGtmLVlrS0ZaeTNkaUtTWi02YXlGZl9KYVVs?oc=5)
+
+---
+
+### [En 2003, elle a été foudroyée par une rupture d'anévrisme à 27 ans seulement. Aujourd'hui, Christelle Morançais est la numéro deux d'Edouard Philippe et son parti Horizons](https://news.google.com/rss/articles/CBMirwJBVV95cUxOemhIRUZZblZUQ1R0a3BHSzlYN19RcjYzSG1vbnRfTnpGdmVvSjE4cDBRVXZ5aWNUOUJmVk04cW1DMFZEZUxaVzZrSUk2VmhUZ05famdHMmN1amdNWXh3YjA2RS10ajgwdU1HZ3VGdnRJVFlMdXJZTFgyRF9fT2RuOUlpVklqTUV4dHdQdmdVVlFva1Y2dHJZbGhLbTZoa0Y4OFFUSC1TYjdWRTRtSlEzWWN6bXFuVDFOY2dOdnBvV2hzOS1GbllUbjl5QjRVS1A2Tk9MTWxVOTRLTUxuTlhYNjB1Z1pvVzAtMFJaYzVaVUp3eDBab0lVVE83NWNxMlJDTWtDMUE1ZDhwR2V1M2wzeWU4NkYyQ0E2dFp4M013R25WeVNYWmVYaVktdU1SSWc?oc=5)
+
+2026-12-02 <span class="news-indication-tag">rupture d'anévrisme</span>
+
+<span class="news-basis">Lien: “rupture d'anévrisme” → indication prédite «&nbsp;brain aneurysm&nbsp;» (L5)</span>
+
+Source: [melty.fr](https://news.google.com/rss/articles/CBMirwJBVV95cUxOemhIRUZZblZUQ1R0a3BHSzlYN19RcjYzSG1vbnRfTnpGdmVvSjE4cDBRVXZ5aWNUOUJmVk04cW1DMFZEZUxaVzZrSUk2VmhUZ05famdHMmN1amdNWXh3YjA2RS10ajgwdU1HZ3VGdnRJVFlMdXJZTFgyRF9fT2RuOUlpVklqTUV4dHdQdmdVVlFva1Y2dHJZbGhLbTZoa0Y4OFFUSC1TYjdWRTRtSlEzWWN6bXFuVDFOY2dOdnBvV2hzOS1GbllUbjl5QjRVS1A2Tk9MTWxVOTRLTUxuTlhYNjB1Z1pvVzAtMFJaYzVaVUp3eDBab0lVVE83NWNxMlJDTWtDMUE1ZDhwR2V1M2wzeWU4NkYyQ0E2dFp4M013R25WeVNYWmVYaVktdU1SSWc?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Avertissement</strong>: Les actualités de cette page sont collectées automatiquement et servent uniquement de référence pour la recherche ; elles ne constituent pas un avis médical.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

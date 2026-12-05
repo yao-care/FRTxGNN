@@ -1,7 +1,67 @@
 {
-  "generated": "2026-12-05T13:16:22.970714+00:00",
-  "count": 94,
+  "generated": "2026-12-05T21:53:32.417709+00:00",
+  "count": 112,
   "news": [
+    {
+      "id": "afd34977c549",
+      "title": "Un nouveau médicament pourrait changer la façon dont l’hépatite B est traitée au Canada - Noovo Info",
+      "published": "2026-12-05T19:14:00+00:00",
+      "sources": [
+        {
+          "name": "Noovo Info",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOV0RsOE9BMk5DZmRNZ2RsWWwxaWFiZE1ZaW1SSUFDWkV4TVNYWDVWSTlmUm91aUZVTjl1ZGJMTUNsYzdXOXJvSmp4ZVJtSFZRM1JBTzFURFMtWFFTLWFxbVVWSDloLVZSSnVseVYwRnNIb3VzM2g3TWlNa1BhZWJUQUFYVmdlbzlIdmFsOHBFdlNBVlp5TVNFNWplOHpRZVdMcXNWYmdjM1pvZFdJNUdwVE9IUnFpSlRwTDJxWFd5T2xhNmc1T1oxbEJBQ3BhRHM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis b virus infection",
+          "keyword": "hépatite B",
+          "related_drugs": [
+            {
+              "slug": "elbasvir",
+              "name": "Elbasvir",
+              "url": "/drugs/elbasvir/"
+            },
+            {
+              "slug": "glecaprevir",
+              "name": "Glecaprevir",
+              "url": "/drugs/glecaprevir/"
+            },
+            {
+              "slug": "grazoprevir",
+              "name": "Grazoprevir",
+              "url": "/drugs/grazoprevir/"
+            },
+            {
+              "slug": "ledipasvir",
+              "name": "Ledipasvir",
+              "url": "/drugs/ledipasvir/"
+            },
+            {
+              "slug": "pibrentasvir",
+              "name": "Pibrentasvir",
+              "url": "/drugs/pibrentasvir/"
+            },
+            {
+              "slug": "sofosbuvir",
+              "name": "Sofosbuvir",
+              "url": "/drugs/sofosbuvir/"
+            },
+            {
+              "slug": "velpatasvir",
+              "name": "Velpatasvir",
+              "url": "/drugs/velpatasvir/"
+            },
+            {
+              "slug": "voxilaprevir",
+              "name": "Voxilaprevir",
+              "url": "/drugs/voxilaprevir/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "b3d9fc1429a8",
       "title": "Hypertension hormonale : un médicament pourrait éviter un traitement à vie",
@@ -22,20 +82,65 @@
       ]
     },
     {
-      "id": "63216506f979",
-      "title": "Bloquer un virus pour freiner une tumeur cérébrale : des scientifiques de Limoges reçoivent 20.000 € pour leurs recherches - Le Populaire du Centre",
-      "published": "2026-12-05T04:55:00+00:00",
+      "id": "92fbf80df172",
+      "title": "Distinguer la grippe saisonnière et le rhume par les signes courants",
+      "published": "2026-12-05T05:30:00+00:00",
       "sources": [
         {
-          "name": "Le Populaire du Centre",
-          "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOcEZ4Z0psbF80UE1Ka3dTS0xVMXVnZzdNb3ZmaU9CQ1R3bnRSd2pCZXEteEpfTjJNeDNEYjl0R0stTVk1ckoycDE5M2RvRnZpYUlFN0hscTRYWkxhNG9ibndrZlBVdDg5OE1HVHd2UUJ4cExnVkwyU3RRcmV4RGxteWYtSnJNU2l2czViU21sVS1PZldGMlJnTTVxbDRlcUJOVWVRa1JKNU82aFM4dnR4ZWY1dFYycERmMDZfRXY2cDdUYmhqeHlORHZlTm5BSmc3RVZoZUJ3MXFhYkV0YUg1VDRXMUdLeE90eENiVHRKZGJwcWduWDNoOGIxc2VYOEQ0WEM3c01JQVVGYkVn?oc=5"
+          "name": "Laodong.vn",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMlZ4dzhMVVFfRGNnQ1FnWm5waW9WcGVxbXhfT0w1Z3JaMXJjY3VNNTB1Szc3REtqQkZNLXBrWWo0REg0cmhhUE9NaGJpMk8zY05GMGsyVGpfX3FPRU5oZm5rYjR0RzlQc3FRX2Y4alV4eVRLWWdWVFlTeXBWMVRSeldPMzVKcGpENFpCdGFTYlpDaFRFdHlJWUlXWmZNel9m?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "rhume",
+          "related_drugs": [
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "meclizine",
+              "name": "Meclizine",
+              "url": "/drugs/meclizine/"
+            },
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            },
+            {
+              "slug": "yohimbine",
+              "name": "Yohimbine",
+              "url": "/drugs/yohimbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4e46cf466597",
+      "title": "Parkinson, sclérose en plaques, cancer: comment 12 patients ont vaincu le Mont Olympe, un défi à découvrir en film à Nassogne",
+      "published": "2026-12-05T05:00:00+00:00",
+      "sources": [
+        {
+          "name": "L'Avenir",
+          "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNRWduZkRORUhvQnEtczBQdzk5ZmxVOFJiNXVETExDZmtGU3l6cUV5Q1JFdjAyNkh0ZnFRYmItdDRJSVN5SldfY2E3ZF83NWM5T2NYdFBQeGY1djBMdnhMT1hqWVBsMmc3b2F6WjZqaVE4Z1lwMnUxQVBCcVZCWWtfY0ROOWtRdVJxVU5aZGc0N09hU2VRek9EczNrbUc2MmtvcnlCVElIN2pGdUVPR09Wak1kSnF6aE1xZDh5MGh5WmQ1Sk9pNTduekpNUXh3cWxlN2dxb0FKaXZodlFXRFViT0gtQTNrTi1TbjU2NFdiaTRQcy1ScXAzdVdwWVl4QUZWNlJDMnA3MHdOVGwtN0NHcm1ILTItTlZ6RmFzQTBnZ2lsNTZaMEtfU0JzQlZEMk83UFhWNmJyNA?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
           "name": "cancer",
-          "keyword": "tumeur",
+          "keyword": "cancer",
           "related_drugs": [
             {
               "slug": "clobetasol",
@@ -152,33 +257,56 @@
       ]
     },
     {
-      "id": "a831fd81f1b2",
-      "title": "Covid long, dépression et anxiété : un volume de matière blanche plus élevé observé dans le cerveau",
-      "published": "2026-12-04T12:26:21+00:00",
+      "id": "cb035be302d0",
+      "title": "Autisme, dépression et schizophrénie : des chercheurs auraient retrouvé un même motif cérébral dans ces trois troubles après avoir étudié 3 311 IRM - Science et vie",
+      "published": "2026-12-04T16:40:55+00:00",
       "sources": [
         {
-          "name": "Doctissimo",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQnluODJpNFVjUVNJWTN1a0RxRW5KQ1Y3eFFPY3ZtR1laa3hKcFBTaUJCNlRTVk5NeTZHU2xmMFdkUE03VDF3aE9LbVJaM0pZYUtpZTYzNGN0WmlKV2ItT1pZUkREOWN6N3RUaDg5bHZzc0J2RmVCLVlsNkZVSzVBY3RsZUVHNFZYWWNLZjVnbWRfYzFqem1zR0hLMnNGdHBWNWVBSWJVRTduSTNhUjIwaHItM2g5UWlhSm1UQ3dYdWFiWnZzZFRvVDRrNUlsMW02Q0kydUd4bWZ3eE1FaE9zZ2s0NlI?oc=5"
+          "name": "Science et vie",
+          "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOeE9sMVFmTktXX1NQdG4xLW5IZzZQcVMybTN6V1JNMlVBLVh4ZlZJZkMxeWhfanNRV3ZhZW8yTF92YnlxOUxDN2lMbllCb3p4NEJyaGN1QW9BdUdGMWFGYllxZ3Nxd2RGZUpaTkFtVXZZekZzSEhqQW5fZThGQXlQU0Myc3lkQ1lsV3lEZGNuSWlQZ3Q3Rk5MWmZISWg4SUsyT2Y1N05zUURjUmVBZC1USkplQTFKVC1pY0w1bEgxOXNxYXdLVTZuZzNQMnc3bmExRTVOWW9yNzlzTWhzeWtRd0dvSy1CcWhsRHY1dm5MX0hhZnV5LTZybFl1VWlYdEFiSEQ4Ql9xWm1sOGhKenhpREh2WEg1Smk1MkZjRjY0djg3ZloxVGxVa3VZS05QQjUwQjJRUGVn?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "sequela of covid-19",
-          "keyword": "covid long",
+          "name": "schizophrenia",
+          "keyword": "schizophrénie",
           "related_drugs": [
             {
-              "slug": "acyclovir",
-              "name": "Acyclovir",
-              "url": "/drugs/acyclovir/"
+              "slug": "bromocriptine",
+              "name": "Bromocriptine",
+              "url": "/drugs/bromocriptine/"
             },
             {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "fa6f080f0ba4",
+      "title": "Dépression, anxiété : ces psychiatres veulent que l'activité physique soit prescrite comme un traitement - Futura, le média qui explore le monde",
+      "published": "2026-12-04T12:29:00+00:00",
+      "sources": [
+        {
+          "name": "Futura, le média qui explore le monde",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPRFhJZ050LTBCZm8tY2dNUHFhSmtudWV6Y3ZROFljQ2tSSG11a2dRanVPVjlPUHA5bjQ1T21BSGJZX0tzbjlCQWR5OGhER1BRamphN2wyWFVYaHJ6RHhDczk0aXhuejRVejVqUEF3UkJYTkkzWkxyczZ6Q0RSemdhQm5hbUtfMnREVDBELWV3Nkg3a2lvaWR3TW52Z0lhcVRfUEo1NFh2aVlaZjBJNXlZVzR0a1hweVQyb2pDdFduNk1HVjZVM0lNeEZ4N1JjenhMenFRekdSYktpX1U4cFNXRDFyY0toYzdVSEx6dEc0OEZ1TzA?oc=5"
+        }
+      ],
+      "keywords": [
         {
           "type": "indication",
           "name": "anxiety",
@@ -204,105 +332,104 @@
       ]
     },
     {
-      "id": "2696375b1ce0",
-      "title": "Photo : La chute de cheveux touche de nombreuses personnes et suscite souvent de l'inquiétude lorsqu'elle s'installe au fil des années.",
-      "published": "2026-12-04T01:42:56+00:00",
+      "id": "b378bb8b82b2",
+      "title": "L’illusion du visage creux face à la schizophrénie",
+      "published": "2026-12-04T06:03:10+00:00",
       "sources": [
         {
-          "name": "Purepeople",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLVWZLa2wzSTNsS3hOcDJha3RONkUyNWhpdF9tMnhyQ3o4WU91RHMtcGpHaEpnUkFyYzlrc21TTXA3c3RMZHg1d3NsMVlkbWd2SUNEYmhjUDhSNFliaEZPemxUcWJKcklhMHdqcQ?oc=5"
+          "name": "NeoTeo",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWU1yc3RCQkhFeGpNQjZlMGphZHg5M2FDUU40NUVtUnlIYkRhQXBTSl9pczFtLXFXU1pFM0t5X0FtbF80N0djaU82aW12MU9nZXljcUQwVW9jQ0VjODVCd2FOZFZDRWxNNVI1dGw0Y3Z4QjdsNlVVamJudDlhN09CamVhOA?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "alopecia",
-          "keyword": "chute de cheveux",
+          "name": "schizophrenia",
+          "keyword": "schizophrénie",
           "related_drugs": [
             {
-              "slug": "atosiban",
-              "name": "Atosiban",
-              "url": "/drugs/atosiban/"
+              "slug": "bromocriptine",
+              "name": "Bromocriptine",
+              "url": "/drugs/bromocriptine/"
             },
             {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
             },
             {
-              "slug": "diazoxide",
-              "name": "Diazoxide",
-              "url": "/drugs/diazoxide/"
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
             },
             {
-              "slug": "glycerin",
-              "name": "Glycerin",
-              "url": "/drugs/glycerin/"
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fdd89aa935aa",
+      "title": "Asthme et allergies : voici la règle des 10 minutes pour assainir votre maison dès aujourd'hui - Top Santé",
+      "published": "2026-12-03T23:46:43+00:00",
+      "sources": [
+        {
+          "name": "Top Santé",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOQmotMkFKZFBaRm5CcWVjZTY3Y1Z4d3ZFNGFIRDlYVXV1dE5CdGJkSmduQnk5SHU4VkNvalY2eDZFNlNjYjE1X1pXbFF1S19sLUhraXF1cTZEUmV1cUxmeG5LZGhaMXIwQm0zcXl0dnZjbnZ0blFxNkllNEstTTdfU1Q2a0hKZTcyX1V2NG1fVnJBdkh6RUpfY3ZJdUJ2SUhiaVBpdWw1aXZocmpGNkwtQ1FVMjJzQ1pMdVVHVFpMRkpzZW1nb040NU1uZER2TUJmbGZ3Z1VSOWlwblFYWHk3djFXdGZ5TmUwSnNEbFd3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "asthma",
+          "keyword": "asthme",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "512f129ce5a0",
+      "title": "Grippe, rhume, angine… les aliments d’hiver qui soutiennent les défenses immunitaires - Top Santé",
+      "published": "2026-12-03T22:22:10+00:00",
+      "sources": [
+        {
+          "name": "Top Santé",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVnFDRDNScWVFcGZYbHc2RlFDXy1RZVJSUkk1WkIzUlNMdkZ2cW9VZVp6VjdWWmxqSkxvQWRYZmktRU5iMGFaMDVYdk9QcTM0R21YUmYySXRYSm9LNlpOSFdjTmZweWFob2hZSVFsdW12TU1VT09VRkJaRWdrQ0s5ai1Vb29HME80cGNnNTl5MXQzcURhaHpiMElCTzY?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "rhume",
+          "related_drugs": [
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
             },
             {
-              "slug": "iopromide",
-              "name": "Iopromide",
-              "url": "/drugs/iopromide/"
+              "slug": "meclizine",
+              "name": "Meclizine",
+              "url": "/drugs/meclizine/"
             },
             {
-              "slug": "ioversol",
-              "name": "Ioversol",
-              "url": "/drugs/ioversol/"
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
             },
             {
-              "slug": "milrinone",
-              "name": "Milrinone",
-              "url": "/drugs/milrinone/"
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
             },
             {
-              "slug": "molsidomine",
-              "name": "Molsidomine",
-              "url": "/drugs/molsidomine/"
-            },
-            {
-              "slug": "moxonidine",
-              "name": "Moxonidine",
-              "url": "/drugs/moxonidine/"
-            },
-            {
-              "slug": "naphazoline",
-              "name": "Naphazoline",
-              "url": "/drugs/naphazoline/"
-            },
-            {
-              "slug": "nicorandil",
-              "name": "Nicorandil",
-              "url": "/drugs/nicorandil/"
-            },
-            {
-              "slug": "olmesartan",
-              "name": "Olmesartan",
-              "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "olsalazine",
-              "name": "Olsalazine",
-              "url": "/drugs/olsalazine/"
-            },
-            {
-              "slug": "sennosides",
-              "name": "Sennosides",
-              "url": "/drugs/sennosides/"
-            },
-            {
-              "slug": "tenoxicam",
-              "name": "Tenoxicam",
-              "url": "/drugs/tenoxicam/"
-            },
-            {
-              "slug": "terazosin",
-              "name": "Terazosin",
-              "url": "/drugs/terazosin/"
-            },
-            {
-              "slug": "varenicline",
-              "name": "Varenicline",
-              "url": "/drugs/varenicline/"
+              "slug": "yohimbine",
+              "name": "Yohimbine",
+              "url": "/drugs/yohimbine/"
             }
           ]
         }
@@ -437,6 +564,71 @@
               "slug": "vinorelbine",
               "name": "Vinorelbine",
               "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0cd4e7ade7ca",
+      "title": "Alsace. Schizophrénie : « La première crise de mon fils a été un tsunami » témoigne une maman - Les Dernières Nouvelles d'Alsace",
+      "published": "2026-12-03T18:18:00+00:00",
+      "sources": [
+        {
+          "name": "Les Dernières Nouvelles d'Alsace",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUUZxWVNJeDF2TURidmpGd1dhU05xWnlHN3VxRHBmMHpvWUxtenFWQzhiZmNJV3ktVzRyUEYxVHZuaFJsZEpvV0hCdTNFYWFaamYxb0J4LVVzbG1wLXJzbWp3RG5TQjFkUnlPaExadFdGeEhTX2I5SU9PMThiV0JXZHc2dUYyQ084X3k3VjlPVlEtcWRfa28yVmRMQk8wRkFDNF92SkRkRjI1Sm1WT3dXbHBmVExyUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizophrénie",
+          "related_drugs": [
+            {
+              "slug": "bromocriptine",
+              "name": "Bromocriptine",
+              "url": "/drugs/bromocriptine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f6aca4711c39",
+      "title": "Miraculée, Cécile Giroud retrouve le \"Grand Cactus\" ce soir et se confie sur sa violente rupture d'anévrisme : \"90 % des gens ne survivent pas à ça\"",
+      "published": "2026-12-03T17:59:00+00:00",
+      "sources": [
+        {
+          "name": "DHnet",
+          "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPcEdjQmstRUNMeHdWMFpoZkpNLWZkeDNnMVJZRGFZQWhlcUw1eVk5bHdUUTJrS0c5cHkwYzQzMWt2Y0t5NUoxOE83bERVaEd1ZzRTRnlCeUxRdE4wa2NEUWFsN0lMUjhrWXZMMUF1djdrMU9xSHZod1NXTlhlb0hGNUdHTU9QZmtBMFVvVnpaQ0FlbkNMc2dTUlRrVmJvQWZrWFVyUHBEUDNUVlNsOGo4c2MxUHdsbFluUXlxb3dBeEUya2RPNGllSG4zel9zbnhqVjBwVTVuV3pLQVpjRXFYRFFFTURmNGYwVEg4Rnk5aS1oRFJKOHpvSmNQRkF5WVdwYWpaM0RVY05iSXhvbkQ3OTNnYjgtUXZYTUlLZVh2c2Q1dGtmLVlrS0ZaeTNkaUtTWi02YXlGZl9KYVVs?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "brain aneurysm",
+          "keyword": "rupture d'anévrisme",
+          "related_drugs": [
+            {
+              "slug": "cyclosporine",
+              "name": "Cyclosporine",
+              "url": "/drugs/cyclosporine/"
             }
           ]
         }
@@ -792,6 +984,779 @@
               "slug": "vinorelbine",
               "name": "Vinorelbine",
               "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8411b8c4b3fc",
+      "title": "Comment réduire la congestion nasale et les maux de tête en cas de sinusite aiguë",
+      "published": "2026-12-03T01:30:00+00:00",
+      "sources": [
+        {
+          "name": "Laodong.vn",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOREQ3bUxfZzF0aWlIZENfRE5GMXhESERyYi1aZkgxOVV6OHoyVUlUbS1UaTd3VFVuc25td2g3dXY4Z0RKLVlJOU5MQ0RfRERJb1UyS1BUYnNFcVdDUlVUalVpWWpVLTRmcWFQS0tCQllGN2pOZjNPT3AwY1JBS3FJQmtpYlJ0RGVGcGdGZDV0NkVycERpZVNaQXRfVUs?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sinusitis",
+          "keyword": "sinusite",
+          "related_drugs": [
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "headache disorder",
+          "keyword": "maux de tête",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "dihydrocodeine",
+              "name": "Dihydrocodeine",
+              "url": "/drugs/dihydrocodeine/"
+            },
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "ketamine",
+              "name": "Ketamine",
+              "url": "/drugs/ketamine/"
+            },
+            {
+              "slug": "ketorolac",
+              "name": "Ketorolac",
+              "url": "/drugs/ketorolac/"
+            },
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "rocuronium",
+              "name": "Rocuronium",
+              "url": "/drugs/rocuronium/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            },
+            {
+              "slug": "terlipressin",
+              "name": "Terlipressin",
+              "url": "/drugs/terlipressin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            },
+            {
+              "slug": "yohimbine",
+              "name": "Yohimbine",
+              "url": "/drugs/yohimbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e12e896d0702",
+      "title": "Rhume, reflux, douleurs : la revue Prescrire alerte sur des médicaments du quotidien à éviter en 2027 - Sud Ouest",
+      "published": "2026-12-02T13:35:00+00:00",
+      "sources": [
+        {
+          "name": "Sud Ouest",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNOGJpTEZ6SkZ3ejN5S1BSQ0RhbjQ4d0hBSk1zdi10MVFJcTdTRXgxZ21xSXE0ZmRtcEFPc2NRNmJ0UG9vWUhobDNsOFUxeXJOUkRRcE4zVjVwejJuNHIzUGNWMGpkSDBsWGMwYW5sMXlyckdrRWpiTTRaSFdvMFRkZUNpYm16X2s1V2xIZjhiZ0dhUU4tYTRybkxyRTl5a1FCWktLVC1IeEtVRG5JaXFyc0ZWM3pQNUs4ZGtvTnU4OU1Mb19kYm9MVTZwVnlMZWc4M2hJWl9ZSW5DcjRKQll3YVFnNnlCbjJpbG5PY19MNA?oc=5"
+        },
+        {
+          "name": "ladepeche.fr",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPeElJUUxncVhnWXpPV19MRDNHejB2RnVUdloydVZQcEFzODdyNl9PRVdtSjF6VEJnWlh2TV9JTVRDcVA4MmY2V0NVUVhqM2pzeWdDN1o4X2ppaS1OU1Zvckd1dEVaMlpCSTNuTnBITmFrYVJ1cUo3T2pLZHhxdWlQVjJZeUVsbXI2M2dPR1FtWmRTNWZkWHl3dzhwZnhIYTBzWVZmSzRMTElweS04VDVLOHVsLTBEYkxxUnJCVGIyaXNPcFdCeVd2S3BadXExV2dySlpJd1lPT19SRHZFNWVv?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "rhume",
+          "related_drugs": [
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "meclizine",
+              "name": "Meclizine",
+              "url": "/drugs/meclizine/"
+            },
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            },
+            {
+              "slug": "yohimbine",
+              "name": "Yohimbine",
+              "url": "/drugs/yohimbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2126a4cc6c25",
+      "title": "En 2003, elle a été foudroyée par une rupture d'anévrisme à 27 ans seulement. Aujourd'hui, Christelle Morançais est la numéro deux d'Edouard Philippe et son parti Horizons",
+      "published": "2026-12-02T13:00:31+00:00",
+      "sources": [
+        {
+          "name": "melty.fr",
+          "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOemhIRUZZblZUQ1R0a3BHSzlYN19RcjYzSG1vbnRfTnpGdmVvSjE4cDBRVXZ5aWNUOUJmVk04cW1DMFZEZUxaVzZrSUk2VmhUZ05famdHMmN1amdNWXh3YjA2RS10ajgwdU1HZ3VGdnRJVFlMdXJZTFgyRF9fT2RuOUlpVklqTUV4dHdQdmdVVlFva1Y2dHJZbGhLbTZoa0Y4OFFUSC1TYjdWRTRtSlEzWWN6bXFuVDFOY2dOdnBvV2hzOS1GbllUbjl5QjRVS1A2Tk9MTWxVOTRLTUxuTlhYNjB1Z1pvVzAtMFJaYzVaVUp3eDBab0lVVE83NWNxMlJDTWtDMUE1ZDhwR2V1M2wzeWU4NkYyQ0E2dFp4M013R25WeVNYWmVYaVktdU1SSWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "brain aneurysm",
+          "keyword": "rupture d'anévrisme",
+          "related_drugs": [
+            {
+              "slug": "cyclosporine",
+              "name": "Cyclosporine",
+              "url": "/drugs/cyclosporine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bf518020f323",
+      "title": "Santé publique : Nouveaux hôpitaux et lutte élargie contre le cancer - El Watan",
+      "published": "2026-12-02T09:05:01+00:00",
+      "sources": [
+        {
+          "name": "El Watan",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVG96SW1hUUFkcmdvT1RESmVnZV9MVWNGZk1VNUc0aVUzUG5haTJQeEJ4Y2RRNFpXaEt6YVVwbWhWQmNJWHNsWmpUb0Q4YUtnZGp2eXpUNS1DcGFvVU5MOS1WSHF1anV4NmlLXzkyTU93MDdQakJ0WmNPdjZOdUl2QkJvbDI5WnNaTnZJeno5QQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lomustine",
+              "name": "Lomustine",
+              "url": "/drugs/lomustine/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ea441facd6c0",
+      "title": "Rappel de steaks hachés Auchan pour salmonellose dans le Haut-Rhin - Passeport Santé",
+      "published": "2026-12-01T23:10:59+00:00",
+      "sources": [
+        {
+          "name": "Passeport Santé",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbU1jLVBEV19ETFctWmRqNllxOVJiMG9ubjB4aXhaQV8zYm13Tkc5QkdBRUhIa0ViUVZsaTliVUlOWFg5cU1vOWhWamIwa2hiTTNvUFFhR0J6UjhpSU5MdmRETXVRUVVULXQ2UE9md2lLRHZ4bEN4V3pmOTJmSkdpcUU2VlhER1QzNlVyaU4xYWc0c0dqSE5pMTlxSTU1amtneFJnclR2TEdlUVlBQ0gxdmVWV2Y?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonellose",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            },
+            {
+              "slug": "vancomycin",
+              "name": "Vancomycin",
+              "url": "/drugs/vancomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a92688792738",
+      "title": "Polyarthrite, spondyloarthrite : comment ce programme du CHU de Nice veut aider les patients à mieux vivre avec leur maladie?",
+      "published": "2026-11-30T16:00:02+00:00",
+      "sources": [
+        {
+          "name": "Nice-Matin",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPQUtYdy1haU8wMEsxVjNWZ0lnS0ZaUm5fSVhsNGFEa1djbklib3ZMRzB5Y1VjRHJ3WmVLdXZXNjdjSk93NUtIc0NjNzdONkZJQkR6NFduWFN3Y2JpRHVlQ041TXV6UlVXUUkxcl9pcUNGTlhsR3ZST2tJRU1tNlQ1SUhSSUFPelFWREFtazJYVGlmd0s5MGRYdDhSZUNKZ3JRSWRvdkxqYW1EQnBobVF6R29hdFZZS3VHbG94enp6M0JVeE5rZEZlWkxUUDRsVnphRGlIdEdjOUljVWZGN0pjZzQwcmc1X3hsVlJSdFJqbkdEdlJ6?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "inflammatory spondylopathy",
+          "keyword": "spondyloarthrite",
+          "related_drugs": [
+            {
+              "slug": "abatacept",
+              "name": "Abatacept",
+              "url": "/drugs/abatacept/"
+            },
+            {
+              "slug": "tocilizumab",
+              "name": "Tocilizumab",
+              "url": "/drugs/tocilizumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5a386fb53522",
+      "title": "Rappel : araignée de porc marinée contaminée à la salmonelle à Saint-Étienne-de-Tulmont - Passeport Santé",
+      "published": "2026-11-30T12:02:37+00:00",
+      "sources": [
+        {
+          "name": "Passeport Santé",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVXhDZE5uV0lZdVNoWnY5RXI4R3ZsTHVTSWZ2WHVnWE9jMl92N3BkdFllSVJiVXlxY0wzNUpRRzNwTGJzQVBQNDBzNS10RGFyY2dVYW11VXNiTkJZdFFYZmE1ZEttdEE2ZXh2YUdDbHBvZUI1dk51VDhOLVZ4cTBxVTAwVHJPODZWM2dsSVItNkVMaTlWQ1VXSzR5eS03ZGZ3elBLTFY5YThwRmt2cXd1cW5xMTMxVkRmSUdUZDE2S2N4cm82U2dxQUJQd2g4dGk0dVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonelle",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            },
+            {
+              "slug": "vancomycin",
+              "name": "Vancomycin",
+              "url": "/drugs/vancomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8154d4dd8b27",
+      "title": "Éclosion de salmonellose | Les défaillances d’importateurs de pistaches ont retardé l’enquête - La Presse",
+      "published": "2026-11-29T17:00:00+00:00",
+      "sources": [
+        {
+          "name": "La Presse",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVHdCQV9wdXEzQms3ZUhaQXdNdzdSRVF5X25Ja2liZHJVaVlzYVNOeHNBOWFQOVhMaXZyU0NsdmRFbFlYZjdWX1Z1TWFHNnp6cVljcGx5T3hmWmY5Y05TQUFyUEpCdEJiTmkxS2ZHdDdKRkdHcGEzTV9LOHJ4Y0xTT19pTElQRjdqQ05Fb0p6UDFBeUhRSGVvWjA1MXNsSXpHeWp0cmpWMkdSVlJud2RTTmZBMWt6dUFiYk4tOWlOU1BlRHd3dVVxRF9YMXhseV84ZHM0S2lYNm1OT3BJTVh4dQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonellose",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            },
+            {
+              "slug": "vancomycin",
+              "name": "Vancomycin",
+              "url": "/drugs/vancomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0a5149c5fa37",
+      "title": "Nez bouché par le spray : la rhinite médicamenteuse s'installe après 5 jours, et le sevrage prend des semaines",
+      "published": "2026-11-29T05:31:00+00:00",
+      "sources": [
+        {
+          "name": "JeChange",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWVR0M0dGdHNkZWpaN0lmMjRBbjZWazlvOWRYcFlldTQwVXhTZ3J2VE9tLXBkdFFfNWNzU2JiLXRzeDY4c0VFUjN4bXo0ZjNSdzUtMEF0a0w1SFNiMGxNNDNjOVVKMk5aUnptcU1sZXA1TjdLX0RiR1pFR0pIbUNISzM0Z015SnlCVFlac0VzeDdkVmFaM3J4TGMwTWJabDE0YlZMNGdJZmYwaEFoSkRCTXhCRFQ3TVpnakpz?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "rhinitis",
+          "keyword": "rhinite",
+          "related_drugs": [
+            {
+              "slug": "prilocaine",
+              "name": "Prilocaine",
+              "url": "/drugs/prilocaine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "63216506f979",
+      "title": "Bloquer un virus pour freiner une tumeur cérébrale : des scientifiques de Limoges reçoivent 20.000 € pour leurs recherches - Le Populaire du Centre",
+      "published": "2026-12-05T04:55:00+00:00",
+      "sources": [
+        {
+          "name": "Le Populaire du Centre",
+          "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOcEZ4Z0psbF80UE1Ka3dTS0xVMXVnZzdNb3ZmaU9CQ1R3bnRSd2pCZXEteEpfTjJNeDNEYjl0R0stTVk1ckoycDE5M2RvRnZpYUlFN0hscTRYWkxhNG9ibndrZlBVdDg5OE1HVHd2UUJ4cExnVkwyU3RRcmV4RGxteWYtSnJNU2l2czViU21sVS1PZldGMlJnTTVxbDRlcUJOVWVRa1JKNU82aFM4dnR4ZWY1dFYycERmMDZfRXY2cDdUYmhqeHlORHZlTm5BSmc3RVZoZUJ3MXFhYkV0YUg1VDRXMUdLeE90eENiVHRKZGJwcWduWDNoOGIxc2VYOEQ0WEM3c01JQVVGYkVn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumeur",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lomustine",
+              "name": "Lomustine",
+              "url": "/drugs/lomustine/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a831fd81f1b2",
+      "title": "Covid long, dépression et anxiété : un volume de matière blanche plus élevé observé dans le cerveau",
+      "published": "2026-12-04T12:26:21+00:00",
+      "sources": [
+        {
+          "name": "Doctissimo",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQnluODJpNFVjUVNJWTN1a0RxRW5KQ1Y3eFFPY3ZtR1laa3hKcFBTaUJCNlRTVk5NeTZHU2xmMFdkUE03VDF3aE9LbVJaM0pZYUtpZTYzNGN0WmlKV2ItT1pZUkREOWN6N3RUaDg5bHZzc0J2RmVCLVlsNkZVSzVBY3RsZUVHNFZYWWNLZjVnbWRfYzFqem1zR0hLMnNGdHBWNWVBSWJVRTduSTNhUjIwaHItM2g5UWlhSm1UQ3dYdWFiWnZzZFRvVDRrNUlsMW02Q0kydUd4bWZ3eE1FaE9zZ2s0NlI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "covid long",
+          "related_drugs": [
+            {
+              "slug": "acyclovir",
+              "name": "Acyclovir",
+              "url": "/drugs/acyclovir/"
+            },
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "anxiété",
+          "related_drugs": [
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            },
+            {
+              "slug": "serotonin",
+              "name": "Serotonin",
+              "url": "/drugs/serotonin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2696375b1ce0",
+      "title": "Photo : La chute de cheveux touche de nombreuses personnes et suscite souvent de l'inquiétude lorsqu'elle s'installe au fil des années.",
+      "published": "2026-12-04T01:42:56+00:00",
+      "sources": [
+        {
+          "name": "Purepeople",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLVWZLa2wzSTNsS3hOcDJha3RONkUyNWhpdF9tMnhyQ3o4WU91RHMtcGpHaEpnUkFyYzlrc21TTXA3c3RMZHg1d3NsMVlkbWd2SUNEYmhjUDhSNFliaEZPemxUcWJKcklhMHdqcQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "chute de cheveux",
+          "related_drugs": [
+            {
+              "slug": "atosiban",
+              "name": "Atosiban",
+              "url": "/drugs/atosiban/"
+            },
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "diazoxide",
+              "name": "Diazoxide",
+              "url": "/drugs/diazoxide/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "iopromide",
+              "name": "Iopromide",
+              "url": "/drugs/iopromide/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "molsidomine",
+              "name": "Molsidomine",
+              "url": "/drugs/molsidomine/"
+            },
+            {
+              "slug": "moxonidine",
+              "name": "Moxonidine",
+              "url": "/drugs/moxonidine/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "olsalazine",
+              "name": "Olsalazine",
+              "url": "/drugs/olsalazine/"
+            },
+            {
+              "slug": "sennosides",
+              "name": "Sennosides",
+              "url": "/drugs/sennosides/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
             }
           ]
         }
@@ -1189,55 +2154,6 @@
               "slug": "famciclovir",
               "name": "Famciclovir",
               "url": "/drugs/famciclovir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "e12e896d0702",
-      "title": "Rhume, reflux, douleurs : la revue Prescrire alerte sur des médicaments du quotidien à éviter en 2027 - Sud Ouest",
-      "published": "2026-12-02T13:35:00+00:00",
-      "sources": [
-        {
-          "name": "Sud Ouest",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNOGJpTEZ6SkZ3ejN5S1BSQ0RhbjQ4d0hBSk1zdi10MVFJcTdTRXgxZ21xSXE0ZmRtcEFPc2NRNmJ0UG9vWUhobDNsOFUxeXJOUkRRcE4zVjVwejJuNHIzUGNWMGpkSDBsWGMwYW5sMXlyckdrRWpiTTRaSFdvMFRkZUNpYm16X2s1V2xIZjhiZ0dhUU4tYTRybkxyRTl5a1FCWktLVC1IeEtVRG5JaXFyc0ZWM3pQNUs4ZGtvTnU4OU1Mb19kYm9MVTZwVnlMZWc4M2hJWl9ZSW5DcjRKQll3YVFnNnlCbjJpbG5PY19MNA?oc=5"
-        },
-        {
-          "name": "ladepeche.fr",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPeElJUUxncVhnWXpPV19MRDNHejB2RnVUdloydVZQcEFzODdyNl9PRVdtSjF6VEJnWlh2TV9JTVRDcVA4MmY2V0NVUVhqM2pzeWdDN1o4X2ppaS1OU1Zvckd1dEVaMlpCSTNuTnBITmFrYVJ1cUo3T2pLZHhxdWlQVjJZeUVsbXI2M2dPR1FtWmRTNWZkWHl3dzhwZnhIYTBzWVZmSzRMTElweS04VDVLOHVsLTBEYkxxUnJCVGIyaXNPcFdCeVd2S3BadXExV2dySlpJd1lPT19SRHZFNWVv?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "common cold",
-          "keyword": "rhume",
-          "related_drugs": [
-            {
-              "slug": "droperidol",
-              "name": "Droperidol",
-              "url": "/drugs/droperidol/"
-            },
-            {
-              "slug": "meclizine",
-              "name": "Meclizine",
-              "url": "/drugs/meclizine/"
-            },
-            {
-              "slug": "methadone",
-              "name": "Methadone",
-              "url": "/drugs/methadone/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
-            },
-            {
-              "slug": "yohimbine",
-              "name": "Yohimbine",
-              "url": "/drugs/yohimbine/"
             }
           ]
         }

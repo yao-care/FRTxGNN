@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur rhume (common cold)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur rhume (common cold). 1 articles, 6 médicaments associés."
+description: "Actualités santé sur rhume (common cold). 3 articles, 6 médicaments associés."
 permalink: /news/common-cold/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Actualités sur rhume (common cold)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent rhume (common cold) ?">
-<strong>rhume (common cold)</strong> compte actuellement <strong>1 articles d’actualité</strong> et 6 médicaments associés.
+<strong>rhume (common cold)</strong> compte actuellement <strong>3 articles d’actualité</strong> et 6 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,23 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;rhume&nbsp;»
 </ul>
 </div>
 
-## Actualités associées (1)
+## Actualités associées (3)
+
+### [Distinguer la grippe saisonnière et le rhume par les signes courants](https://news.google.com/rss/articles/CBMioAFBVV95cUxNMlZ4dzhMVVFfRGNnQ1FnWm5waW9WcGVxbXhfT0w1Z3JaMXJjY3VNNTB1Szc3REtqQkZNLXBrWWo0REg0cmhhUE9NaGJpMk8zY05GMGsyVGpfX3FPRU5oZm5rYjR0RzlQc3FRX2Y4alV4eVRLWWdWVFlTeXBWMVRSeldPMzVKcGpENFpCdGFTYlpDaFRFdHlJWUlXWmZNel9m?oc=5)
+
+2026-12-05
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxNMlZ4dzhMVVFfRGNnQ1FnWm5waW9WcGVxbXhfT0w1Z3JaMXJjY3VNNTB1Szc3REtqQkZNLXBrWWo0REg0cmhhUE9NaGJpMk8zY05GMGsyVGpfX3FPRU5oZm5rYjR0RzlQc3FRX2Y4alV4eVRLWWdWVFlTeXBWMVRSeldPMzVKcGpENFpCdGFTYlpDaFRFdHlJWUlXWmZNel9m?oc=5)
+
+---
+
+### [Grippe, rhume, angine… les aliments d’hiver qui soutiennent les défenses immunitaires - Top Santé](https://news.google.com/rss/articles/CBMinAFBVV95cUxOVnFDRDNScWVFcGZYbHc2RlFDXy1RZVJSUkk1WkIzUlNMdkZ2cW9VZVp6VjdWWmxqSkxvQWRYZmktRU5iMGFaMDVYdk9QcTM0R21YUmYySXRYSm9LNlpOSFdjTmZweWFob2hZSVFsdW12TU1VT09VRkJaRWdrQ0s5ai1Vb29HME80cGNnNTl5MXQzcURhaHpiMElCTzY?oc=5)
+
+2026-12-03
+
+Source: [Top Santé](https://news.google.com/rss/articles/CBMinAFBVV95cUxOVnFDRDNScWVFcGZYbHc2RlFDXy1RZVJSUkk1WkIzUlNMdkZ2cW9VZVp6VjdWWmxqSkxvQWRYZmktRU5iMGFaMDVYdk9QcTM0R21YUmYySXRYSm9LNlpOSFdjTmZweWFob2hZSVFsdW12TU1VT09VRkJaRWdrQ0s5ai1Vb29HME80cGNnNTl5MXQzcURhaHpiMElCTzY?oc=5)
+
+---
 
 ### [Rhume, reflux, douleurs : la revue Prescrire alerte sur des médicaments du quotidien à éviter en 2027 - Sud Ouest](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNOGJpTEZ6SkZ3ejN5S1BSQ0RhbjQ4d0hBSk1zdi10MVFJcTdTRXgxZ21xSXE0ZmRtcEFPc2NRNmJ0UG9vWUhobDNsOFUxeXJOUkRRcE4zVjVwejJuNHIzUGNWMGpkSDBsWGMwYW5sMXlyckdrRWpiTTRaSFdvMFRkZUNpYm16X2s1V2xIZjhiZ0dhUU4tYTRybkxyRTl5a1FCWktLVC1IeEtVRG5JaXFyc0ZWM3pQNUs4ZGtvTnU4OU1Mb19kYm9MVTZwVnlMZWc4M2hJWl9ZSW5DcjRKQll3YVFnNnlCbjJpbG5PY19MNA?oc=5)
 

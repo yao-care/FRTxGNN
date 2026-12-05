@@ -1,16 +1,101 @@
 ---
-layout: id_redirect
-permalink: /news/velpatasvir/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Actualités sur Velpatasvir"
+parent: Actualités santé
 nav_exclude: true
+description: "Actualités santé concernant Velpatasvir. 10 indications prédites."
+permalink: /news/velpatasvir/
+last_modified_at: 2026-12-05
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/velpatasvir/">
-<meta http-equiv="refresh" content="0; url=/drugs/velpatasvir/">
-<script>location="/drugs/velpatasvir/"</script>
-<a href="/drugs/velpatasvir/">/drugs/velpatasvir/</a>
-</html>
+
+# Actualités sur Velpatasvir
+
+[← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Quelles actualités concernent Velpatasvir ?">
+<strong>Velpatasvir</strong> compte actuellement <strong>1 articles d’actualité</strong> et 10 indications prédites.
+</p>
+
+<div class="key-takeaway">
+Cette page associe les indications prédites par l’IA pour Velpatasvir aux dernières actualités santé. Les indications surlignées en orange ont fait l’objet d’une couverture médiatique récente.
+</div>
+
+<div class="drug-info-card">
+<strong>Informations sur le médicament</strong>
+<ul>
+<li><strong>Niveau de preuve</strong>: L4</li>
+<li><strong>Indications prédites (10)</strong>:<ul>
+<li>Infection par le virus de l'hépatite B (hepatitis B virus infection)</li>
+<li>hepatitis E virus infection</li>
+<li>hepatitis A virus infection</li>
+<li>hepatitis, viral, animal</li>
+<li>Omsk hemorrhagic fever</li>
+<li>Kyasanur forest disease</li>
+<li>Infection par le VIH (HIV infectious disease)</li>
+<li>Infection par le virus de l'immunodéficience simienne (simian immunodeficiency virus infection)</li>
+<li>Syndrome d'immunodéficience acquise féline (feline acquired immunodeficiency syndrome)</li>
+<li>neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/velpatasvir/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
+</div>
+
+## Actualités associées (1)
+
+### [Un nouveau médicament pourrait changer la façon dont l’hépatite B est traitée au Canada - Noovo Info](https://news.google.com/rss/articles/CBMizwFBVV95cUxOV0RsOE9BMk5DZmRNZ2RsWWwxaWFiZE1ZaW1SSUFDWkV4TVNYWDVWSTlmUm91aUZVTjl1ZGJMTUNsYzdXOXJvSmp4ZVJtSFZRM1JBTzFURFMtWFFTLWFxbVVWSDloLVZSSnVseVYwRnNIb3VzM2g3TWlNa1BhZWJUQUFYVmdlbzlIdmFsOHBFdlNBVlp5TVNFNWplOHpRZVdMcXNWYmdjM1pvZFdJNUdwVE9IUnFpSlRwTDJxWFd5T2xhNmc1T1oxbEJBQ3BhRHM?oc=5)
+
+2026-12-05 <span class="news-indication-tag">hépatite B</span>
+
+<span class="news-basis">Lien: “hépatite B” → indication prédite «&nbsp;Infection par le virus de l'hépatite B (hepatitis B virus infection)&nbsp;» (L4)</span>
+
+Source: [Noovo Info](https://news.google.com/rss/articles/CBMizwFBVV95cUxOV0RsOE9BMk5DZmRNZ2RsWWwxaWFiZE1ZaW1SSUFDWkV4TVNYWDVWSTlmUm91aUZVTjl1ZGJMTUNsYzdXOXJvSmp4ZVJtSFZRM1JBTzFURFMtWFFTLWFxbVVWSDloLVZSSnVseVYwRnNIb3VzM2g3TWlNa1BhZWJUQUFYVmdlbzlIdmFsOHBFdlNBVlp5TVNFNWplOHpRZVdMcXNWYmdjM1pvZFdJNUdwVE9IUnFpSlRwTDJxWFd5T2xhNmc1T1oxbEJBQ3BhRHM?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Avertissement</strong>: Les actualités de cette page sont collectées automatiquement et servent uniquement de référence pour la recherche ; elles ne constituent pas un avis médical.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

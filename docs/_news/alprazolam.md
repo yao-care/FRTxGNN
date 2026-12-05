@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Alprazolam. 2 indications prédites."
 permalink: /news/alprazolam/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Actualités sur Alprazolam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Alprazolam ?">
-<strong>Alprazolam</strong> compte actuellement <strong>2 articles d’actualité</strong> et 2 indications prédites.
+<strong>Alprazolam</strong> compte actuellement <strong>3 articles d’actualité</strong> et 2 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Cette page associe les indications prédites par l’IA pour Alprazolam aux dern
 <p><a href="{{ '/drugs/alprazolam/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (2)
+## Actualités associées (3)
+
+### [Dépression, anxiété : ces psychiatres veulent que l'activité physique soit prescrite comme un traitement - Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPRFhJZ050LTBCZm8tY2dNUHFhSmtudWV6Y3ZROFljQ2tSSG11a2dRanVPVjlPUHA5bjQ1T21BSGJZX0tzbjlCQWR5OGhER1BRamphN2wyWFVYaHJ6RHhDczk0aXhuejRVejVqUEF3UkJYTkkzWkxyczZ6Q0RSemdhQm5hbUtfMnREVDBELWV3Nkg3a2lvaWR3TW52Z0lhcVRfUEo1NFh2aVlaZjBJNXlZVzR0a1hweVQyb2pDdFduNk1HVjZVM0lNeEZ4N1JjenhMenFRekdSYktpX1U4cFNXRDFyY0toYzdVSEx6dEc0OEZ1TzA?oc=5)
+
+2026-12-04 <span class="news-indication-tag">anxiété</span>
+
+<span class="news-basis">Lien: “anxiété” → indication d'origine</span>
+
+Source: [Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPRFhJZ050LTBCZm8tY2dNUHFhSmtudWV6Y3ZROFljQ2tSSG11a2dRanVPVjlPUHA5bjQ1T21BSGJZX0tzbjlCQWR5OGhER1BRamphN2wyWFVYaHJ6RHhDczk0aXhuejRVejVqUEF3UkJYTkkzWkxyczZ6Q0RSemdhQm5hbUtfMnREVDBELWV3Nkg3a2lvaWR3TW52Z0lhcVRfUEo1NFh2aVlaZjBJNXlZVzR0a1hweVQyb2pDdFduNk1HVjZVM0lNeEZ4N1JjenhMenFRekdSYktpX1U4cFNXRDFyY0toYzdVSEx6dEc0OEZ1TzA?oc=5)
+
+---
 
 ### [Covid long, dépression et anxiété : un volume de matière blanche plus élevé observé dans le cerveau](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQnluODJpNFVjUVNJWTN1a0RxRW5KQ1Y3eFFPY3ZtR1laa3hKcFBTaUJCNlRTVk5NeTZHU2xmMFdkUE03VDF3aE9LbVJaM0pZYUtpZTYzNGN0WmlKV2ItT1pZUkREOWN6N3RUaDg5bHZzc0J2RmVCLVlsNkZVSzVBY3RsZUVHNFZYWWNLZjVnbWRfYzFqem1zR0hLMnNGdHBWNWVBSWJVRTduSTNhUjIwaHItM2g5UWlhSm1UQ3dYdWFiWnZzZFRvVDRrNUlsMW02Q0kydUd4bWZ3eE1FaE9zZ2s0NlI?oc=5)
 

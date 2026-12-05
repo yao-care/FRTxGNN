@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Indacaterol. 10 indications prédites."
 permalink: /news/indacaterol/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # Actualités sur Indacaterol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Indacaterol ?">
-<strong>Indacaterol</strong> compte actuellement <strong>3 articles d’actualité</strong> et 10 indications prédites.
+<strong>Indacaterol</strong> compte actuellement <strong>4 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Cette page associe les indications prédites par l’IA pour Indacaterol aux der
 <p><a href="{{ '/drugs/indacaterol/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (3)
+## Actualités associées (4)
+
+### [Comment réduire la congestion nasale et les maux de tête en cas de sinusite aiguë](https://news.google.com/rss/articles/CBMinAFBVV95cUxOREQ3bUxfZzF0aWlIZENfRE5GMXhESERyYi1aZkgxOVV6OHoyVUlUbS1UaTd3VFVuc25td2g3dXY4Z0RKLVlJOU5MQ0RfRERJb1UyS1BUYnNFcVdDUlVUalVpWWpVLTRmcWFQS0tCQllGN2pOZjNPT3AwY1JBS3FJQmtpYlJ0RGVGcGdGZDV0NkVycERpZVNaQXRfVUs?oc=5)
+
+2026-12-03 <span class="news-indication-tag">sinusite</span> <span class="news-indication-tag">maux de tête</span>
+
+<span class="news-basis">Lien: “maux de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L5)</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxOREQ3bUxfZzF0aWlIZENfRE5GMXhESERyYi1aZkgxOVV6OHoyVUlUbS1UaTd3VFVuc25td2g3dXY4Z0RKLVlJOU5MQ0RfRERJb1UyS1BUYnNFcVdDUlVUalVpWWpVLTRmcWFQS0tCQllGN2pOZjNPT3AwY1JBS3FJQmtpYlJ0RGVGcGdGZDV0NkVycERpZVNaQXRfVUs?oc=5)
+
+---
 
 ### [Se sachant allergique, une adolescente de 14 ans se laisse tout de même tenter par une part de pizza et succombe à un choc anaphylactique](https://news.google.com/rss/articles/CBMixAJBVV95cUxOdjlvczZxZ1lCa3ZSeFV5VHJWdlZNWW1WSWJ2MndSekJ1SlN1ampuVUxCS1pZYm50UFllUFRHTDAyRXJsN1JYQ1Q0MTNsRUdIV1oxTVNZT2U5NEMwU0JqdTNxYVJmNTVfRWZTTDduUmlBYkFGc1owS0xLamk2ZEhwS0M5RURLQXNIYjl5bXRhdDBkVHR0SWhBSWRYaW5XOExPQjY2X0p6S3NSRnZrRXFlSVVkVnZjQUZSWkJEX0lVQXkxSjFaaW9BYlo3ci1uQldHNDA1ZmFWQnRtN2hvMUh0bXhCRUZnSHRyVng4U0h4RnZEbzBrRjMxUEtydmEwVmZHZk1fUm5nMXZhYnJBZl9wYk5ubnpzTlpFWllOWTBMWVhzN3BsUnBVc2Nsd1RvZ0R0d1FUb2lXbVJJbmN4c05pWEdGU0Y?oc=5)
 

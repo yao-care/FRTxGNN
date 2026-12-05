@@ -1,0 +1,54 @@
+---
+layout: default
+title: "Actualités sur rupture d'anévrisme (brain aneurysm)"
+parent: Actualités santé
+nav_exclude: true
+description: "Actualités santé sur rupture d'anévrisme (brain aneurysm). 2 articles, 1 médicaments associés."
+permalink: /news/brain-aneurysm/
+last_modified_at: 2026-12-05
+---
+
+# Actualités sur rupture d'anévrisme (brain aneurysm)
+
+[← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Quelles actualités concernent rupture d'anévrisme (brain aneurysm) ?">
+<strong>rupture d'anévrisme (brain aneurysm)</strong> compte actuellement <strong>2 articles d’actualité</strong> et 1 médicaments associés.
+</p>
+
+<div class="key-takeaway">
+Cette page rassemble les dernières actualités santé sur «&nbsp;rupture d'anévrisme&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
+</div>
+
+<div class="related-drugs-card">
+<strong>Médicaments ayant une indication prédite liée</strong>
+<p>Les indications prédites par l'IA des médicaments suivants incluent cette maladie. Les prédictions n'ont pas été validées cliniquement :</p>
+<ul>
+<li><a href="{{ '/drugs/cyclosporine/' | relative_url }}">Cyclosporine</a></li>
+</ul>
+</div>
+
+## Actualités associées (2)
+
+### [Miraculée, Cécile Giroud retrouve le "Grand Cactus" ce soir et se confie sur sa violente rupture d'anévrisme : "90 % des gens ne survivent pas à ça"](https://news.google.com/rss/articles/CBMivAJBVV95cUxPcEdjQmstRUNMeHdWMFpoZkpNLWZkeDNnMVJZRGFZQWhlcUw1eVk5bHdUUTJrS0c5cHkwYzQzMWt2Y0t5NUoxOE83bERVaEd1ZzRTRnlCeUxRdE4wa2NEUWFsN0lMUjhrWXZMMUF1djdrMU9xSHZod1NXTlhlb0hGNUdHTU9QZmtBMFVvVnpaQ0FlbkNMc2dTUlRrVmJvQWZrWFVyUHBEUDNUVlNsOGo4c2MxUHdsbFluUXlxb3dBeEUya2RPNGllSG4zel9zbnhqVjBwVTVuV3pLQVpjRXFYRFFFTURmNGYwVEg4Rnk5aS1oRFJKOHpvSmNQRkF5WVdwYWpaM0RVY05iSXhvbkQ3OTNnYjgtUXZYTUlLZVh2c2Q1dGtmLVlrS0ZaeTNkaUtTWi02YXlGZl9KYVVs?oc=5)
+
+2026-12-03
+
+Source: [DHnet](https://news.google.com/rss/articles/CBMivAJBVV95cUxPcEdjQmstRUNMeHdWMFpoZkpNLWZkeDNnMVJZRGFZQWhlcUw1eVk5bHdUUTJrS0c5cHkwYzQzMWt2Y0t5NUoxOE83bERVaEd1ZzRTRnlCeUxRdE4wa2NEUWFsN0lMUjhrWXZMMUF1djdrMU9xSHZod1NXTlhlb0hGNUdHTU9QZmtBMFVvVnpaQ0FlbkNMc2dTUlRrVmJvQWZrWFVyUHBEUDNUVlNsOGo4c2MxUHdsbFluUXlxb3dBeEUya2RPNGllSG4zel9zbnhqVjBwVTVuV3pLQVpjRXFYRFFFTURmNGYwVEg4Rnk5aS1oRFJKOHpvSmNQRkF5WVdwYWpaM0RVY05iSXhvbkQ3OTNnYjgtUXZYTUlLZVh2c2Q1dGtmLVlrS0ZaeTNkaUtTWi02YXlGZl9KYVVs?oc=5)
+
+---
+
+### [En 2003, elle a été foudroyée par une rupture d'anévrisme à 27 ans seulement. Aujourd'hui, Christelle Morançais est la numéro deux d'Edouard Philippe et son parti Horizons](https://news.google.com/rss/articles/CBMirwJBVV95cUxOemhIRUZZblZUQ1R0a3BHSzlYN19RcjYzSG1vbnRfTnpGdmVvSjE4cDBRVXZ5aWNUOUJmVk04cW1DMFZEZUxaVzZrSUk2VmhUZ05famdHMmN1amdNWXh3YjA2RS10ajgwdU1HZ3VGdnRJVFlMdXJZTFgyRF9fT2RuOUlpVklqTUV4dHdQdmdVVlFva1Y2dHJZbGhLbTZoa0Y4OFFUSC1TYjdWRTRtSlEzWWN6bXFuVDFOY2dOdnBvV2hzOS1GbllUbjl5QjRVS1A2Tk9MTWxVOTRLTUxuTlhYNjB1Z1pvVzAtMFJaYzVaVUp3eDBab0lVVE83NWNxMlJDTWtDMUE1ZDhwR2V1M2wzeWU4NkYyQ0E2dFp4M013R25WeVNYWmVYaVktdU1SSWc?oc=5)
+
+2026-12-02
+
+Source: [melty.fr](https://news.google.com/rss/articles/CBMirwJBVV95cUxOemhIRUZZblZUQ1R0a3BHSzlYN19RcjYzSG1vbnRfTnpGdmVvSjE4cDBRVXZ5aWNUOUJmVk04cW1DMFZEZUxaVzZrSUk2VmhUZ05famdHMmN1amdNWXh3YjA2RS10ajgwdU1HZ3VGdnRJVFlMdXJZTFgyRF9fT2RuOUlpVklqTUV4dHdQdmdVVlFva1Y2dHJZbGhLbTZoa0Y4OFFUSC1TYjdWRTRtSlEzWWN6bXFuVDFOY2dOdnBvV2hzOS1GbllUbjl5QjRVS1A2Tk9MTWxVOTRLTUxuTlhYNjB1Z1pvVzAtMFJaYzVaVUp3eDBab0lVVE83NWNxMlJDTWtDMUE1ZDhwR2V1M2wzeWU4NkYyQ0E2dFp4M013R25WeVNYWmVYaVktdU1SSWc?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Avertissement</strong>: Les actualités de cette page sont collectées automatiquement et servent uniquement de référence pour la recherche ; elles ne constituent pas un avis médical.
+</div>

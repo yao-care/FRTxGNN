@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Ribociclib ?">
-<strong>Ribociclib</strong> compte actuellement <strong>24 articles d’actualité</strong> et 4 indications prédites.
+<strong>Ribociclib</strong> compte actuellement <strong>26 articles d’actualité</strong> et 4 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ Cette page associe les indications prédites par l’IA pour Ribociclib aux dern
 <p><a href="{{ '/drugs/ribociclib/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (24)
+## Actualités associées (26)
+
+### [Parkinson, sclérose en plaques, cancer: comment 12 patients ont vaincu le Mont Olympe, un défi à découvrir en film à Nassogne](https://news.google.com/rss/articles/CBMitwJBVV95cUxNRWduZkRORUhvQnEtczBQdzk5ZmxVOFJiNXVETExDZmtGU3l6cUV5Q1JFdjAyNkh0ZnFRYmItdDRJSVN5SldfY2E3ZF83NWM5T2NYdFBQeGY1djBMdnhMT1hqWVBsMmc3b2F6WjZqaVE4Z1lwMnUxQVBCcVZCWWtfY0ROOWtRdVJxVU5aZGc0N09hU2VRek9EczNrbUc2MmtvcnlCVElIN2pGdUVPR09Wak1kSnF6aE1xZDh5MGh5WmQ1Sk9pNTduekpNUXh3cWxlN2dxb0FKaXZodlFXRFViT0gtQTNrTi1TbjU2NFdiaTRQcy1ScXAzdVdwWVl4QUZWNlJDMnA3MHdOVGwtN0NHcm1ILTItTlZ6RmFzQTBnZ2lsNTZaMEtfU0JzQlZEMk83UFhWNmJyNA?oc=5)
+
+2026-12-05 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Leucémie myéloïde (myeloid leukemia)&nbsp;» (L4)</span>
+
+Source: [L'Avenir](https://news.google.com/rss/articles/CBMitwJBVV95cUxNRWduZkRORUhvQnEtczBQdzk5ZmxVOFJiNXVETExDZmtGU3l6cUV5Q1JFdjAyNkh0ZnFRYmItdDRJSVN5SldfY2E3ZF83NWM5T2NYdFBQeGY1djBMdnhMT1hqWVBsMmc3b2F6WjZqaVE4Z1lwMnUxQVBCcVZCWWtfY0ROOWtRdVJxVU5aZGc0N09hU2VRek9EczNrbUc2MmtvcnlCVElIN2pGdUVPR09Wak1kSnF6aE1xZDh5MGh5WmQ1Sk9pNTduekpNUXh3cWxlN2dxb0FKaXZodlFXRFViT0gtQTNrTi1TbjU2NFdiaTRQcy1ScXAzdVdwWVl4QUZWNlJDMnA3MHdOVGwtN0NHcm1ILTItTlZ6RmFzQTBnZ2lsNTZaMEtfU0JzQlZEMk83UFhWNmJyNA?oc=5)
+
+---
 
 ### [Bloquer un virus pour freiner une tumeur cérébrale : des scientifiques de Limoges reçoivent 20.000 € pour leurs recherches - Le Populaire du Centre](https://news.google.com/rss/articles/CBMijAJBVV95cUxOcEZ4Z0psbF80UE1Ka3dTS0xVMXVnZzdNb3ZmaU9CQ1R3bnRSd2pCZXEteEpfTjJNeDNEYjl0R0stTVk1ckoycDE5M2RvRnZpYUlFN0hscTRYWkxhNG9ibndrZlBVdDg5OE1HVHd2UUJ4cExnVkwyU3RRcmV4RGxteWYtSnJNU2l2czViU21sVS1PZldGMlJnTTVxbDRlcUJOVWVRa1JKNU82aFM4dnR4ZWY1dFYycERmMDZfRXY2cDdUYmhqeHlORHZlTm5BSmc3RVZoZUJ3MXFhYkV0YUg1VDRXMUdLeE90eENiVHRKZGJwcWduWDNoOGIxc2VYOEQ0WEM3c01JQVVGYkVn?oc=5)
 
@@ -185,6 +195,16 @@ Source: [ma-sante.news](https://news.google.com/rss/articles/CBMijgFBVV95cUxOUXl
 <span class="news-basis">Lien: “thrombopénie” → indication prédite «&nbsp;thrombocytopenia&nbsp;» (L5)</span>
 
 Source: [Fréquence médicale](https://news.google.com/rss/articles/CBMikAJBVV95cUxNTTZtZUljM0h1ZVQ2ak5pNlJZTWFCcldVbjU5U19kQzVlNVZVMHRvTVp6OVZjWVdnbHl4YXdTOUszZFc2WEx3R01YanBWQld4eWM4S2hOSTZOS2l3RlN6eUVKT2g3NVdTRW1YOFowQW5UVXUzSUc1X245Vi1FZGVxeVdpOGJkVmNEZUJsMnk2NWRJV2pmWFdpbDVkQl9GeVI0MXA5Sm0xNlVMRmRyOUFFdVN6Rm5aWlZXSVZ1QURBR2cwMmJUTXNPWVJqd0Y5ci1kUktCQ2N1VXVwLXFiN2NPNXRSajI3OVRueXl4N19zRGZ2N3hwbDA0SlV1NlpfNGhPS0tTcFVUc3I5RnpfSVdOUg?oc=5)
+
+---
+
+### [Santé publique : Nouveaux hôpitaux et lutte élargie contre le cancer - El Watan](https://news.google.com/rss/articles/CBMijwFBVV95cUxNVG96SW1hUUFkcmdvT1RESmVnZV9MVWNGZk1VNUc0aVUzUG5haTJQeEJ4Y2RRNFpXaEt6YVVwbWhWQmNJWHNsWmpUb0Q4YUtnZGp2eXpUNS1DcGFvVU5MOS1WSHF1anV4NmlLXzkyTU93MDdQakJ0WmNPdjZOdUl2QkJvbDI5WnNaTnZJeno5QQ?oc=5)
+
+2026-12-02 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Leucémie myéloïde (myeloid leukemia)&nbsp;» (L4)</span>
+
+Source: [El Watan](https://news.google.com/rss/articles/CBMijwFBVV95cUxNVG96SW1hUUFkcmdvT1RESmVnZV9MVWNGZk1VNUc0aVUzUG5haTJQeEJ4Y2RRNFpXaEt6YVVwbWhWQmNJWHNsWmpUb0Q4YUtnZGp2eXpUNS1DcGFvVU5MOS1WSHF1anV4NmlLXzkyTU93MDdQakJ0WmNPdjZOdUl2QkJvbDI5WnNaTnZJeno5QQ?oc=5)
 
 ---
 

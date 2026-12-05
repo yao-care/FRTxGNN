@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur maux de tête (headache disorder)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur maux de tête (headache disorder). 1 articles, 14 médicaments associés."
+description: "Actualités santé sur maux de tête (headache disorder). 2 articles, 14 médicaments associés."
 permalink: /news/headache-disorder/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # Actualités sur maux de tête (headache disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent maux de tête (headache disorder) ?">
-<strong>maux de tête (headache disorder)</strong> compte actuellement <strong>1 articles d’actualité</strong> et 14 médicaments associés.
+<strong>maux de tête (headache disorder)</strong> compte actuellement <strong>2 articles d’actualité</strong> et 14 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;maux de tête
 </ul>
 </div>
 
-## Actualités associées (1)
+## Actualités associées (2)
+
+### [Comment réduire la congestion nasale et les maux de tête en cas de sinusite aiguë](https://news.google.com/rss/articles/CBMinAFBVV95cUxOREQ3bUxfZzF0aWlIZENfRE5GMXhESERyYi1aZkgxOVV6OHoyVUlUbS1UaTd3VFVuc25td2g3dXY4Z0RKLVlJOU5MQ0RfRERJb1UyS1BUYnNFcVdDUlVUalVpWWpVLTRmcWFQS0tCQllGN2pOZjNPT3AwY1JBS3FJQmtpYlJ0RGVGcGdGZDV0NkVycERpZVNaQXRfVUs?oc=5)
+
+2026-12-03
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxOREQ3bUxfZzF0aWlIZENfRE5GMXhESERyYi1aZkgxOVV6OHoyVUlUbS1UaTd3VFVuc25td2g3dXY4Z0RKLVlJOU5MQ0RfRERJb1UyS1BUYnNFcVdDUlVUalVpWWpVLTRmcWFQS0tCQllGN2pOZjNPT3AwY1JBS3FJQmtpYlJ0RGVGcGdGZDV0NkVycERpZVNaQXRfVUs?oc=5)
+
+---
 
 ### [Maux de tête et irritations… 40 enfants et adolescents pris en charge après un dégagement de chlore dans une piscine de Montpellier](https://news.google.com/rss/articles/CBMizwJBVV95cUxQcjYwQnhWcVJhTWFXSnB4aFVsY1NSbS1sdlpHY1Jscnlhd1o1VHhaUmtBb052SGJSZWV4V09uMWhEQmNQaFFvd0oybVNMdnVrcGxPM01ZUTdDbHZFNlhsWkFZTURlYmd2MUh0dlBOZHJ4clJNcVc1ZW5pT3pGR2JRV19NdmY5Z0k2SVdlZWc0NXFHRmZJWHdUc2tTdlZwc3FfT1A1U1BjRFBHMkg4NUNaRTBFWDVmanBkelBnYzJQMGVEVlBVUDI5bzlRcGR6OTFXSDhLMzAyMXJpMjAzRkg3eFNjbVB0X1dxdDc0SmNpLTlXOFpTYkVVN2x2UG9VUzl1UTBsemRXMDhSWlVtcGFDcmUtMU9FQ05kb1pYeGxVNF9vdkVoenVpX2Q3YXVMVkFRZ1l1RU9uaUFGRi05ZzdIeU5iQU8xeFBSNkNxeHJhOA?oc=5)
 

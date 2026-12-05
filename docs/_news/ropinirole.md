@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Ropinirole. 10 indications prédites."
 permalink: /news/ropinirole/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Actualités sur Ropinirole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Ropinirole ?">
-<strong>Ropinirole</strong> compte actuellement <strong>3 articles d’actualité</strong> et 10 indications prédites.
+<strong>Ropinirole</strong> compte actuellement <strong>6 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ Cette page associe les indications prédites par l’IA pour Ropinirole aux dern
 <p><a href="{{ '/drugs/ropinirole/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (3)
+## Actualités associées (6)
+
+### [Autisme, dépression et schizophrénie : des chercheurs auraient retrouvé un même motif cérébral dans ces trois troubles après avoir étudié 3 311 IRM - Science et vie](https://news.google.com/rss/articles/CBMitgJBVV95cUxOeE9sMVFmTktXX1NQdG4xLW5IZzZQcVMybTN6V1JNMlVBLVh4ZlZJZkMxeWhfanNRV3ZhZW8yTF92YnlxOUxDN2lMbllCb3p4NEJyaGN1QW9BdUdGMWFGYllxZ3Nxd2RGZUpaTkFtVXZZekZzSEhqQW5fZThGQXlQU0Myc3lkQ1lsV3lEZGNuSWlQZ3Q3Rk5MWmZISWg4SUsyT2Y1N05zUURjUmVBZC1USkplQTFKVC1pY0w1bEgxOXNxYXdLVTZuZzNQMnc3bmExRTVOWW9yNzlzTWhzeWtRd0dvSy1CcWhsRHY1dm5MX0hhZnV5LTZybFl1VWlYdEFiSEQ4Ql9xWm1sOGhKenhpREh2WEg1Smk1MkZjRjY0djg3ZloxVGxVa3VZS05QQjUwQjJRUGVn?oc=5)
+
+2026-12-04 <span class="news-indication-tag">schizophrénie</span>
+
+<span class="news-basis">Lien: “schizophrénie” → indication prédite «&nbsp;schizophrenia&nbsp;» (L5)</span>
+
+Source: [Science et vie](https://news.google.com/rss/articles/CBMitgJBVV95cUxOeE9sMVFmTktXX1NQdG4xLW5IZzZQcVMybTN6V1JNMlVBLVh4ZlZJZkMxeWhfanNRV3ZhZW8yTF92YnlxOUxDN2lMbllCb3p4NEJyaGN1QW9BdUdGMWFGYllxZ3Nxd2RGZUpaTkFtVXZZekZzSEhqQW5fZThGQXlQU0Myc3lkQ1lsV3lEZGNuSWlQZ3Q3Rk5MWmZISWg4SUsyT2Y1N05zUURjUmVBZC1USkplQTFKVC1pY0w1bEgxOXNxYXdLVTZuZzNQMnc3bmExRTVOWW9yNzlzTWhzeWtRd0dvSy1CcWhsRHY1dm5MX0hhZnV5LTZybFl1VWlYdEFiSEQ4Ql9xWm1sOGhKenhpREh2WEg1Smk1MkZjRjY0djg3ZloxVGxVa3VZS05QQjUwQjJRUGVn?oc=5)
+
+---
+
+### [L’illusion du visage creux face à la schizophrénie](https://news.google.com/rss/articles/CBMigwFBVV95cUxPWU1yc3RCQkhFeGpNQjZlMGphZHg5M2FDUU40NUVtUnlIYkRhQXBTSl9pczFtLXFXU1pFM0t5X0FtbF80N0djaU82aW12MU9nZXljcUQwVW9jQ0VjODVCd2FOZFZDRWxNNVI1dGw0Y3Z4QjdsNlVVamJudDlhN09CamVhOA?oc=5)
+
+2026-12-04 <span class="news-indication-tag">schizophrénie</span>
+
+<span class="news-basis">Lien: “schizophrénie” → indication prédite «&nbsp;schizophrenia&nbsp;» (L5)</span>
+
+Source: [NeoTeo](https://news.google.com/rss/articles/CBMigwFBVV95cUxPWU1yc3RCQkhFeGpNQjZlMGphZHg5M2FDUU40NUVtUnlIYkRhQXBTSl9pczFtLXFXU1pFM0t5X0FtbF80N0djaU82aW12MU9nZXljcUQwVW9jQ0VjODVCd2FOZFZDRWxNNVI1dGw0Y3Z4QjdsNlVVamJudDlhN09CamVhOA?oc=5)
+
+---
+
+### [Alsace. Schizophrénie : « La première crise de mon fils a été un tsunami » témoigne une maman - Les Dernières Nouvelles d'Alsace](https://news.google.com/rss/articles/CBMitgFBVV95cUxPUUZxWVNJeDF2TURidmpGd1dhU05xWnlHN3VxRHBmMHpvWUxtenFWQzhiZmNJV3ktVzRyUEYxVHZuaFJsZEpvV0hCdTNFYWFaamYxb0J4LVVzbG1wLXJzbWp3RG5TQjFkUnlPaExadFdGeEhTX2I5SU9PMThiV0JXZHc2dUYyQ084X3k3VjlPVlEtcWRfa28yVmRMQk8wRkFDNF92SkRkRjI1Sm1WT3dXbHBmVExyUQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">schizophrénie</span>
+
+<span class="news-basis">Lien: “schizophrénie” → indication prédite «&nbsp;schizophrenia&nbsp;» (L5)</span>
+
+Source: [Les Dernières Nouvelles d'Alsace](https://news.google.com/rss/articles/CBMitgFBVV95cUxPUUZxWVNJeDF2TURidmpGd1dhU05xWnlHN3VxRHBmMHpvWUxtenFWQzhiZmNJV3ktVzRyUEYxVHZuaFJsZEpvV0hCdTNFYWFaamYxb0J4LVVzbG1wLXJzbWp3RG5TQjFkUnlPaExadFdGeEhTX2I5SU9PMThiV0JXZHc2dUYyQ084X3k3VjlPVlEtcWRfa28yVmRMQk8wRkFDNF92SkRkRjI1Sm1WT3dXbHBmVExyUQ?oc=5)
+
+---
 
 ### [Prescrire met en liste noire 4 nouveaux médicaments du TDAH et d’Alzheimer](https://news.google.com/rss/articles/CBMixgFBVV95cUxNSkhVbVF4S0dBVmRmcUVMQmZtc1FjY3dVaTJJYUNXOFRNaHh1V3RPY282cTB4TDhMX0NqOFdXVEJ2SkNINmdubjJOMmgtdHRITm4tSG05eFlWcTZaeVY4S1BXV0dzTlkzdUpHcDJpWkltX2w2XzFKd19oaDdEVjFpOC1kODl0Z3pyejFHX1dDckVPWkY2WFY5cFpZeVRXQUFibHhyNUdDSjdXaWtLaVBZcUZMdmdrcEhwU0haU1VsS3lLczVJV3c?oc=5)
 

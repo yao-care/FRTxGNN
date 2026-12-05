@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Prilocaine. 10 indications prédites."
 permalink: /news/prilocaine/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Actualités sur Prilocaine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Prilocaine ?">
-<strong>Prilocaine</strong> compte actuellement <strong>1 articles d’actualité</strong> et 10 indications prédites.
+<strong>Prilocaine</strong> compte actuellement <strong>2 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,14 @@ Cette page associe les indications prédites par l’IA pour Prilocaine aux dern
 <li>migraine avec aura du tronc cérébral (migraine with brainstem aura)</li>
 <li>Eczéma atopique (atopic eczema)</li>
 <li>allergic asthma</li>
-<li>rhinitis</li>
+<li class="indication-matched">rhinitis<span class="indication-tag">📰 rhinite</span></li>
 <li>rosacea conjunctivitis</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/prilocaine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (1)
+## Actualités associées (2)
 
 ### [L’experte souligne le rôle essentiel des soins infirmiers dans la migraine, avec un soutien technique et émotionnel au patient](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNZzdGSEtqajRXanZkTktheFMzUGl0ckNfNmsyV2V2U0RLSlEwV3BCOEM5QllLa2hRXzFpUVhmZk1FRlp2dlNueklUV1FXUTB2SWtWWFhxUXp6LUtlM0ZSTDRnWktjcnZIRXJIRW41b25oWE1wc05MU0g1NHNVSnJTXzBIS2Zkb1JST24wa1FmaDBlOG5yUGpDUm0zZm9IRThpdUo2SVYzdE82T05kR21fWW5nWjhhREdvTVUwa0lFaWlWVVl1RmVrZ0Z6d05ENlZXZFRfdlZDRXA4UWJnLVJuSVRzT2NINVFKdG50UEF6YWZjWldYV2kw0gH3AUFVX3lxTE1nN0ZIS2pqNFdqdmROS2F4UzNQaXRyQ182azJXZXZTREtKUTBXcEI4QzlCWUtraFFfMWlRWGZmTUVGWnZ2U256SVRXUVdRMHZJa1ZYWHFRenotS2UzRlJMNGdaS2NydkhFckhFbjVvbmhYTXBzTkxTSDU0c1VKclNfMEhLZmRvUlJPbjBrUWZoMGU4bnJQakNSbTNmb0hFOGl1SjZJVjN0TzZPTmRHbV9ZbmdaOGFER29NVTBrSUVpaVZVWXVGZWtnRnp3TkQ2VldkVF92VkNFcDhRYmctUm5JVHNPY0g1UUp0bnRQQXphZmNaV1hXaTA?oc=5)
 
@@ -51,6 +51,16 @@ Cette page associe les indications prédites par l’IA pour Prilocaine aux dern
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [Demócrata](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNZzdGSEtqajRXanZkTktheFMzUGl0ckNfNmsyV2V2U0RLSlEwV3BCOEM5QllLa2hRXzFpUVhmZk1FRlp2dlNueklUV1FXUTB2SWtWWFhxUXp6LUtlM0ZSTDRnWktjcnZIRXJIRW41b25oWE1wc05MU0g1NHNVSnJTXzBIS2Zkb1JST24wa1FmaDBlOG5yUGpDUm0zZm9IRThpdUo2SVYzdE82T05kR21fWW5nWjhhREdvTVUwa0lFaWlWVVl1RmVrZ0Z6d05ENlZXZFRfdlZDRXA4UWJnLVJuSVRzT2NINVFKdG50UEF6YWZjWldYV2kw0gH3AUFVX3lxTE1nN0ZIS2pqNFdqdmROS2F4UzNQaXRyQ182azJXZXZTREtKUTBXcEI4QzlCWUtraFFfMWlRWGZmTUVGWnZ2U256SVRXUVdRMHZJa1ZYWHFRenotS2UzRlJMNGdaS2NydkhFckhFbjVvbmhYTXBzTkxTSDU0c1VKclNfMEhLZmRvUlJPbjBrUWZoMGU4bnJQakNSbTNmb0hFOGl1SjZJVjN0TzZPTmRHbV9ZbmdaOGFER29NVTBrSUVpaVZVWXVGZWtnRnp3TkQ2VldkVF92VkNFcDhRYmctUm5JVHNPY0g1UUp0bnRQQXphZmNaV1hXaTA?oc=5)
+
+---
+
+### [Nez bouché par le spray : la rhinite médicamenteuse s'installe après 5 jours, et le sevrage prend des semaines](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWVR0M0dGdHNkZWpaN0lmMjRBbjZWazlvOWRYcFlldTQwVXhTZ3J2VE9tLXBkdFFfNWNzU2JiLXRzeDY4c0VFUjN4bXo0ZjNSdzUtMEF0a0w1SFNiMGxNNDNjOVVKMk5aUnptcU1sZXA1TjdLX0RiR1pFR0pIbUNISzM0Z015SnlCVFlac0VzeDdkVmFaM3J4TGMwTWJabDE0YlZMNGdJZmYwaEFoSkRCTXhCRFQ3TVpnakpz?oc=5)
+
+2026-11-29 <span class="news-indication-tag">rhinite</span>
+
+<span class="news-basis">Lien: “rhinite” → indication prédite «&nbsp;rhinitis&nbsp;» (L5)</span>
+
+Source: [JeChange](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWVR0M0dGdHNkZWpaN0lmMjRBbjZWazlvOWRYcFlldTQwVXhTZ3J2VE9tLXBkdFFfNWNzU2JiLXRzeDY4c0VFUjN4bXo0ZjNSdzUtMEF0a0w1SFNiMGxNNDNjOVVKMk5aUnptcU1sZXA1TjdLX0RiR1pFR0pIbUNISzM0Z015SnlCVFlac0VzeDdkVmFaM3J4TGMwTWJabDE0YlZMNGdJZmYwaEFoSkRCTXhCRFQ3TVpnakpz?oc=5)
 
 ---
 

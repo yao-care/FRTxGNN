@@ -1,4 +1,16 @@
 {
+  "/drugs/abatacept/": [
+    {
+      "url": "/news/abatacept/",
+      "title": "Actualités sur Abatacept",
+      "count": 1
+    },
+    {
+      "url": "/news/inflammatory-spondylopathy/",
+      "title": "Actualités sur spondyloarthrite (inflammatory spondylopathy)",
+      "count": 1
+    }
+  ],
   "/drugs/acetazolamide/": [
     {
       "url": "/news/acetazolamide/",
@@ -80,12 +92,12 @@
     {
       "url": "/news/alprazolam/",
       "title": "Actualités sur Alprazolam",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/anxiety/",
       "title": "Actualités sur anxiété (anxiety)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/alverine/": [
@@ -110,6 +122,18 @@
       "url": "/news/glaucoma/",
       "title": "Actualités sur Glaucome (glaucoma)",
       "count": 1
+    }
+  ],
+  "/drugs/amikacin/": [
+    {
+      "url": "/news/amikacin/",
+      "title": "Actualités sur Amikacin",
+      "count": 3
+    },
+    {
+      "url": "/news/salmonellosis/",
+      "title": "Actualités sur salmonellose (salmonellosis)",
+      "count": 3
     }
   ],
   "/drugs/aminophylline/": [
@@ -253,12 +277,12 @@
     {
       "url": "/news/bromocriptine/",
       "title": "Actualités sur Bromocriptine",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Actualités sur schizophrénie (schizophrenia)",
-      "count": 1
+      "count": 4
     }
   ],
   "/drugs/cabergoline/": [
@@ -306,6 +330,16 @@
     {
       "url": "/news/cilastatin/",
       "title": "Actualités sur Cilastatin",
+      "count": 5
+    },
+    {
+      "url": "/news/salmonellosis/",
+      "title": "Actualités sur salmonellose (salmonellosis)",
+      "count": 3
+    },
+    {
+      "url": "/news/sinusitis/",
+      "title": "Actualités sur sinusite (sinusitis)",
       "count": 1
     },
     {
@@ -342,24 +376,24 @@
     {
       "url": "/news/clobetasol/",
       "title": "Actualités sur Clobetasol",
-      "count": 22
+      "count": 24
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 22
+      "count": 24
     }
   ],
   "/drugs/clofarabine/": [
     {
       "url": "/news/clofarabine/",
       "title": "Actualités sur Clofarabine",
-      "count": 22
+      "count": 24
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 22
+      "count": 24
     }
   ],
   "/drugs/clofazimine/": [
@@ -451,6 +485,18 @@
       "count": 2
     }
   ],
+  "/drugs/cyclosporine/": [
+    {
+      "url": "/news/cyclosporine/",
+      "title": "Actualités sur Cyclosporine",
+      "count": 2
+    },
+    {
+      "url": "/news/brain-aneurysm/",
+      "title": "Actualités sur rupture d'anévrisme (brain aneurysm)",
+      "count": 2
+    }
+  ],
   "/drugs/cysteine/": [
     {
       "url": "/news/cysteine/",
@@ -467,12 +513,12 @@
     {
       "url": "/news/cytarabine/",
       "title": "Actualités sur Cytarabine",
-      "count": 22
+      "count": 24
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 22
+      "count": 24
     }
   ],
   "/drugs/desogestrel/": [
@@ -491,16 +537,16 @@
     {
       "url": "/news/dexketoprofen/",
       "title": "Actualités sur Dexketoprofen",
-      "count": 3
-    },
-    {
-      "url": "/news/migraine-disorder/",
-      "title": "Actualités sur migraine (migraine disorder)",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Actualités sur maux de tête (headache disorder)",
+      "count": 2
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Actualités sur migraine (migraine disorder)",
       "count": 1
     },
     {
@@ -549,12 +595,12 @@
     {
       "url": "/news/dihydrocodeine/",
       "title": "Actualités sur Dihydrocodeine",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Actualités sur maux de tête (headache disorder)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/disopyramide/": [
@@ -573,12 +619,12 @@
     {
       "url": "/news/docetaxel/",
       "title": "Actualités sur Docetaxel",
-      "count": 22
+      "count": 24
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 22
+      "count": 24
     }
   ],
   "/drugs/doxazosin/": [
@@ -597,19 +643,24 @@
     {
       "url": "/news/doxorubicin/",
       "title": "Actualités sur Doxorubicin",
-      "count": 22
+      "count": 24
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 22
+      "count": 24
     }
   ],
   "/drugs/droperidol/": [
     {
       "url": "/news/droperidol/",
       "title": "Actualités sur Droperidol",
-      "count": 4
+      "count": 7
+    },
+    {
+      "url": "/news/common-cold/",
+      "title": "Actualités sur rhume (common cold)",
+      "count": 3
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -617,13 +668,32 @@
       "count": 2
     },
     {
-      "url": "/news/common-cold/",
-      "title": "Actualités sur rhume (common cold)",
+      "url": "/news/headache-disorder/",
+      "title": "Actualités sur maux de tête (headache disorder)",
+      "count": 2
+    }
+  ],
+  "/drugs/elbasvir/": [
+    {
+      "url": "/news/elbasvir/",
+      "title": "Actualités sur Elbasvir",
       "count": 1
     },
     {
-      "url": "/news/headache-disorder/",
-      "title": "Actualités sur maux de tête (headache disorder)",
+      "url": "/news/hepatitis-b-virus-infection/",
+      "title": "Actualités sur hépatite B (hepatitis b virus infection)",
+      "count": 1
+    }
+  ],
+  "/drugs/entecavir/": [
+    {
+      "url": "/news/entecavir/",
+      "title": "Actualités sur Entecavir",
+      "count": 1
+    },
+    {
+      "url": "/news/hepatitis-b-virus-infection/",
+      "title": "Actualités sur hépatite B (hepatitis b virus infection)",
       "count": 1
     }
   ],
@@ -655,16 +725,16 @@
     {
       "url": "/news/etoricoxib/",
       "title": "Actualités sur Etoricoxib",
+      "count": 3
+    },
+    {
+      "url": "/news/headache-disorder/",
+      "title": "Actualités sur maux de tête (headache disorder)",
       "count": 2
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Actualités sur migraine (migraine disorder)",
-      "count": 1
-    },
-    {
-      "url": "/news/headache-disorder/",
-      "title": "Actualités sur maux de tête (headache disorder)",
       "count": 1
     }
   ],
@@ -672,12 +742,12 @@
     {
       "url": "/news/everolimus/",
       "title": "Actualités sur Everolimus",
-      "count": 22
+      "count": 24
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 22
+      "count": 24
     }
   ],
   "/drugs/exemestane/": [
@@ -744,12 +814,12 @@
     {
       "url": "/news/fludarabine/",
       "title": "Actualités sur Fludarabine",
-      "count": 23
+      "count": 25
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 22
+      "count": 24
     },
     {
       "url": "/news/plasma-cell-myeloma/",
@@ -817,6 +887,18 @@
       "count": 1
     }
   ],
+  "/drugs/glecaprevir/": [
+    {
+      "url": "/news/glecaprevir/",
+      "title": "Actualités sur Glecaprevir",
+      "count": 1
+    },
+    {
+      "url": "/news/hepatitis-b-virus-infection/",
+      "title": "Actualités sur hépatite B (hepatitis b virus infection)",
+      "count": 1
+    }
+  ],
   "/drugs/glycerin/": [
     {
       "url": "/news/glycerin/",
@@ -831,6 +913,30 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "Actualités sur migraine (migraine disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/glycine/": [
+    {
+      "url": "/news/glycine/",
+      "title": "Actualités sur Glycine",
+      "count": 1
+    },
+    {
+      "url": "/news/rhinitis/",
+      "title": "Actualités sur rhinite (rhinitis)",
+      "count": 1
+    }
+  ],
+  "/drugs/grazoprevir/": [
+    {
+      "url": "/news/grazoprevir/",
+      "title": "Actualités sur Grazoprevir",
+      "count": 1
+    },
+    {
+      "url": "/news/hepatitis-b-virus-infection/",
+      "title": "Actualités sur hépatite B (hepatitis b virus infection)",
       "count": 1
     }
   ],
@@ -850,12 +956,29 @@
     {
       "url": "/news/idelalisib/",
       "title": "Actualités sur Idelalisib",
-      "count": 22
+      "count": 24
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 22
+      "count": 24
+    }
+  ],
+  "/drugs/imipenem/": [
+    {
+      "url": "/news/imipenem/",
+      "title": "Actualités sur Imipenem",
+      "count": 4
+    },
+    {
+      "url": "/news/salmonellosis/",
+      "title": "Actualités sur salmonellose (salmonellosis)",
+      "count": 3
+    },
+    {
+      "url": "/news/sinusitis/",
+      "title": "Actualités sur sinusite (sinusitis)",
+      "count": 1
     }
   ],
   "/drugs/imipramine/": [
@@ -874,17 +997,17 @@
     {
       "url": "/news/indacaterol/",
       "title": "Actualités sur Indacaterol",
-      "count": 3
+      "count": 4
+    },
+    {
+      "url": "/news/headache-disorder/",
+      "title": "Actualités sur maux de tête (headache disorder)",
+      "count": 2
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "Actualités sur choc anaphylactique (anaphylaxis)",
       "count": 2
-    },
-    {
-      "url": "/news/headache-disorder/",
-      "title": "Actualités sur maux de tête (headache disorder)",
-      "count": 1
     }
   ],
   "/drugs/iobenguane/": [
@@ -903,12 +1026,12 @@
     {
       "url": "/news/iohexol/",
       "title": "Actualités sur Iohexol",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/anxiety/",
       "title": "Actualités sur anxiété (anxiety)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/iopromide/": [
@@ -963,12 +1086,12 @@
     {
       "url": "/news/ketamine/",
       "title": "Actualités sur Ketamine",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Actualités sur maux de tête (headache disorder)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/ketoconazole/": [
@@ -987,12 +1110,12 @@
     {
       "url": "/news/ketorolac/",
       "title": "Actualités sur Ketorolac",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Actualités sur maux de tête (headache disorder)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/lacosamide/": [
@@ -1007,28 +1130,40 @@
       "count": 1
     }
   ],
+  "/drugs/ledipasvir/": [
+    {
+      "url": "/news/ledipasvir/",
+      "title": "Actualités sur Ledipasvir",
+      "count": 1
+    },
+    {
+      "url": "/news/hepatitis-b-virus-infection/",
+      "title": "Actualités sur hépatite B (hepatitis b virus infection)",
+      "count": 1
+    }
+  ],
   "/drugs/lenalidomide/": [
     {
       "url": "/news/lenalidomide/",
       "title": "Actualités sur Lenalidomide",
-      "count": 22
+      "count": 24
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 22
+      "count": 24
     }
   ],
   "/drugs/lenvatinib/": [
     {
       "url": "/news/lenvatinib/",
       "title": "Actualités sur Lenvatinib",
-      "count": 22
+      "count": 24
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 22
+      "count": 24
     }
   ],
   "/drugs/levonorgestrel/": [
@@ -1059,12 +1194,12 @@
     {
       "url": "/news/lomustine/",
       "title": "Actualités sur Lomustine",
-      "count": 22
+      "count": 24
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 22
+      "count": 24
     }
   ],
   "/drugs/lonafarnib/": [
@@ -1083,12 +1218,12 @@
     {
       "url": "/news/lormetazepam/",
       "title": "Actualités sur Lormetazepam",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/anxiety/",
       "title": "Actualités sur anxiété (anxiety)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/lumacaftor/": [
@@ -1131,24 +1266,24 @@
     {
       "url": "/news/meclizine/",
       "title": "Actualités sur Meclizine",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/common-cold/",
       "title": "Actualités sur rhume (common cold)",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/mercaptopurine/": [
     {
       "url": "/news/mercaptopurine/",
       "title": "Actualités sur Mercaptopurine",
-      "count": 22
+      "count": 24
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 22
+      "count": 24
     }
   ],
   "/drugs/meropenem/": [
@@ -1167,17 +1302,17 @@
     {
       "url": "/news/methadone/",
       "title": "Actualités sur Methadone",
-      "count": 2
+      "count": 5
     },
     {
       "url": "/news/common-cold/",
       "title": "Actualités sur rhume (common cold)",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Actualités sur maux de tête (headache disorder)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/methionine/": [
@@ -1232,7 +1367,12 @@
     {
       "url": "/news/milrinone/",
       "title": "Actualités sur Milrinone",
-      "count": 4
+      "count": 5
+    },
+    {
+      "url": "/news/headache-disorder/",
+      "title": "Actualités sur maux de tête (headache disorder)",
+      "count": 2
     },
     {
       "url": "/news/alopecia/",
@@ -1242,11 +1382,6 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "Actualités sur migraine (migraine disorder)",
-      "count": 1
-    },
-    {
-      "url": "/news/headache-disorder/",
-      "title": "Actualités sur maux de tête (headache disorder)",
       "count": 1
     }
   ],
@@ -1350,12 +1485,12 @@
     {
       "url": "/news/ofatumumab/",
       "title": "Actualités sur Ofatumumab",
-      "count": 23
+      "count": 25
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 22
+      "count": 24
     },
     {
       "url": "/news/follicular-lymphoma/",
@@ -1396,24 +1531,24 @@
     {
       "url": "/news/oxaliplatin/",
       "title": "Actualités sur Oxaliplatin",
-      "count": 22
+      "count": 24
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 22
+      "count": 24
     }
   ],
   "/drugs/oxazepam/": [
     {
       "url": "/news/oxazepam/",
       "title": "Actualités sur Oxazepam",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/anxiety/",
       "title": "Actualités sur anxiété (anxiety)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/palonosetron/": [
@@ -1432,12 +1567,12 @@
     {
       "url": "/news/panobinostat/",
       "title": "Actualités sur Panobinostat",
-      "count": 22
+      "count": 24
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 22
+      "count": 24
     }
   ],
   "/drugs/parecoxib/": [
@@ -1456,12 +1591,12 @@
     {
       "url": "/news/pazopanib/",
       "title": "Actualités sur Pazopanib",
-      "count": 22
+      "count": 24
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 22
+      "count": 24
     }
   ],
   "/drugs/pegaspargase/": [
@@ -1488,6 +1623,18 @@
       "count": 1
     }
   ],
+  "/drugs/pibrentasvir/": [
+    {
+      "url": "/news/pibrentasvir/",
+      "title": "Actualités sur Pibrentasvir",
+      "count": 1
+    },
+    {
+      "url": "/news/hepatitis-b-virus-infection/",
+      "title": "Actualités sur hépatite B (hepatitis b virus infection)",
+      "count": 1
+    }
+  ],
   "/drugs/pimozide/": [
     {
       "url": "/news/pimozide/",
@@ -1504,17 +1651,17 @@
     {
       "url": "/news/pramipexole/",
       "title": "Actualités sur Pramipexole",
-      "count": 3
+      "count": 6
+    },
+    {
+      "url": "/news/schizophrenia/",
+      "title": "Actualités sur schizophrénie (schizophrenia)",
+      "count": 4
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
       "count": 2
-    },
-    {
-      "url": "/news/schizophrenia/",
-      "title": "Actualités sur schizophrénie (schizophrenia)",
-      "count": 1
     }
   ],
   "/drugs/prasugrel/": [
@@ -1567,6 +1714,11 @@
     {
       "url": "/news/prilocaine/",
       "title": "Actualités sur Prilocaine",
+      "count": 2
+    },
+    {
+      "url": "/news/rhinitis/",
+      "title": "Actualités sur rhinite (rhinitis)",
       "count": 1
     },
     {
@@ -1639,24 +1791,24 @@
     {
       "url": "/news/regorafenib/",
       "title": "Actualités sur Regorafenib",
-      "count": 22
+      "count": 24
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 22
+      "count": 24
     }
   ],
   "/drugs/ribociclib/": [
     {
       "url": "/news/ribociclib/",
       "title": "Actualités sur Ribociclib",
-      "count": 24
+      "count": 26
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 22
+      "count": 24
     },
     {
       "url": "/news/thrombocytopenia/",
@@ -1716,16 +1868,16 @@
     {
       "url": "/news/rocuronium/",
       "title": "Actualités sur Rocuronium",
+      "count": 3
+    },
+    {
+      "url": "/news/headache-disorder/",
+      "title": "Actualités sur maux de tête (headache disorder)",
       "count": 2
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Actualités sur migraine (migraine disorder)",
-      "count": 1
-    },
-    {
-      "url": "/news/headache-disorder/",
-      "title": "Actualités sur maux de tête (headache disorder)",
       "count": 1
     }
   ],
@@ -1733,17 +1885,17 @@
     {
       "url": "/news/ropinirole/",
       "title": "Actualités sur Ropinirole",
-      "count": 3
+      "count": 6
+    },
+    {
+      "url": "/news/schizophrenia/",
+      "title": "Actualités sur schizophrénie (schizophrenia)",
+      "count": 4
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
       "count": 2
-    },
-    {
-      "url": "/news/schizophrenia/",
-      "title": "Actualités sur schizophrénie (schizophrenia)",
-      "count": 1
     }
   ],
   "/drugs/ropivacaine/": [
@@ -1762,17 +1914,17 @@
     {
       "url": "/news/rotigotine/",
       "title": "Actualités sur Rotigotine",
-      "count": 3
+      "count": 6
+    },
+    {
+      "url": "/news/schizophrenia/",
+      "title": "Actualités sur schizophrénie (schizophrenia)",
+      "count": 4
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
       "count": 2
-    },
-    {
-      "url": "/news/schizophrenia/",
-      "title": "Actualités sur schizophrénie (schizophrenia)",
-      "count": 1
     }
   ],
   "/drugs/roxadustat/": [
@@ -1803,17 +1955,17 @@
     {
       "url": "/news/salbutamol/",
       "title": "Actualités sur Salbutamol",
+      "count": 5
+    },
+    {
+      "url": "/news/common-cold/",
+      "title": "Actualités sur rhume (common cold)",
       "count": 3
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "Actualités sur choc anaphylactique (anaphylaxis)",
       "count": 2
-    },
-    {
-      "url": "/news/common-cold/",
-      "title": "Actualités sur rhume (common cold)",
-      "count": 1
     }
   ],
   "/drugs/selpercatinib/": [
@@ -1844,12 +1996,12 @@
     {
       "url": "/news/serotonin/",
       "title": "Actualités sur Serotonin",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/anxiety/",
       "title": "Actualités sur anxiété (anxiety)",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/migraine-disorder/",
@@ -1874,6 +2026,18 @@
       "count": 1
     }
   ],
+  "/drugs/sofosbuvir/": [
+    {
+      "url": "/news/sofosbuvir/",
+      "title": "Actualités sur Sofosbuvir",
+      "count": 1
+    },
+    {
+      "url": "/news/hepatitis-b-virus-infection/",
+      "title": "Actualités sur hépatite B (hepatitis b virus infection)",
+      "count": 1
+    }
+  ],
   "/drugs/streptomycin/": [
     {
       "url": "/news/streptomycin/",
@@ -1890,12 +2054,12 @@
     {
       "url": "/news/sunitinib/",
       "title": "Actualités sur Sunitinib",
-      "count": 22
+      "count": 24
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 22
+      "count": 24
     }
   ],
   "/drugs/temsirolimus/": [
@@ -1914,17 +2078,17 @@
     {
       "url": "/news/tenoxicam/",
       "title": "Actualités sur Tenoxicam",
-      "count": 3
+      "count": 4
+    },
+    {
+      "url": "/news/headache-disorder/",
+      "title": "Actualités sur maux de tête (headache disorder)",
+      "count": 2
     },
     {
       "url": "/news/alopecia/",
       "title": "Actualités sur chute de cheveux (alopecia)",
       "count": 2
-    },
-    {
-      "url": "/news/headache-disorder/",
-      "title": "Actualités sur maux de tête (headache disorder)",
-      "count": 1
     }
   ],
   "/drugs/terazosin/": [
@@ -1953,12 +2117,12 @@
     {
       "url": "/news/terlipressin/",
       "title": "Actualités sur Terlipressin",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Actualités sur maux de tête (headache disorder)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/tezacaftor/": [
@@ -1971,6 +2135,18 @@
       "url": "/news/leprosy/",
       "title": "Actualités sur Lèpre (leprosy)",
       "count": 3
+    }
+  ],
+  "/drugs/theophylline/": [
+    {
+      "url": "/news/theophylline/",
+      "title": "Actualités sur Theophylline",
+      "count": 1
+    },
+    {
+      "url": "/news/asthma/",
+      "title": "Actualités sur asthme (asthma)",
+      "count": 1
     }
   ],
   "/drugs/thiopental/": [
@@ -1999,6 +2175,18 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "Actualités sur migraine (migraine disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/tocilizumab/": [
+    {
+      "url": "/news/tocilizumab/",
+      "title": "Actualités sur Tocilizumab",
+      "count": 1
+    },
+    {
+      "url": "/news/inflammatory-spondylopathy/",
+      "title": "Actualités sur spondyloarthrite (inflammatory spondylopathy)",
       "count": 1
     }
   ],
@@ -2091,16 +2279,28 @@
       "count": 1
     }
   ],
+  "/drugs/vancomycin/": [
+    {
+      "url": "/news/vancomycin/",
+      "title": "Actualités sur Vancomycin",
+      "count": 3
+    },
+    {
+      "url": "/news/salmonellosis/",
+      "title": "Actualités sur salmonellose (salmonellosis)",
+      "count": 3
+    }
+  ],
   "/drugs/vandetanib/": [
     {
       "url": "/news/vandetanib/",
       "title": "Actualités sur Vandetanib",
-      "count": 22
+      "count": 24
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 22
+      "count": 24
     },
     {
       "url": "/news/renal-carcinoma/",
@@ -2112,7 +2312,12 @@
     {
       "url": "/news/varenicline/",
       "title": "Actualités sur Varenicline",
-      "count": 4
+      "count": 5
+    },
+    {
+      "url": "/news/headache-disorder/",
+      "title": "Actualités sur maux de tête (headache disorder)",
+      "count": 2
     },
     {
       "url": "/news/alopecia/",
@@ -2123,10 +2328,17 @@
       "url": "/news/migraine-disorder/",
       "title": "Actualités sur migraine (migraine disorder)",
       "count": 1
+    }
+  ],
+  "/drugs/velpatasvir/": [
+    {
+      "url": "/news/velpatasvir/",
+      "title": "Actualités sur Velpatasvir",
+      "count": 1
     },
     {
-      "url": "/news/headache-disorder/",
-      "title": "Actualités sur maux de tête (headache disorder)",
+      "url": "/news/hepatitis-b-virus-infection/",
+      "title": "Actualités sur hépatite B (hepatitis b virus infection)",
       "count": 1
     }
   ],
@@ -2134,12 +2346,12 @@
     {
       "url": "/news/venetoclax/",
       "title": "Actualités sur Venetoclax",
-      "count": 23
+      "count": 25
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 22
+      "count": 24
     },
     {
       "url": "/news/follicular-lymphoma/",
@@ -2151,12 +2363,12 @@
     {
       "url": "/news/vinorelbine/",
       "title": "Actualités sur Vinorelbine",
-      "count": 22
+      "count": 24
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 22
+      "count": 24
     }
   ],
   "/drugs/volanesorsen/": [
@@ -2183,11 +2395,28 @@
       "count": 2
     }
   ],
+  "/drugs/voxilaprevir/": [
+    {
+      "url": "/news/voxilaprevir/",
+      "title": "Actualités sur Voxilaprevir",
+      "count": 1
+    },
+    {
+      "url": "/news/hepatitis-b-virus-infection/",
+      "title": "Actualités sur hépatite B (hepatitis b virus infection)",
+      "count": 1
+    }
+  ],
   "/drugs/yohimbine/": [
     {
       "url": "/news/yohimbine/",
       "title": "Actualités sur Yohimbine",
-      "count": 5
+      "count": 8
+    },
+    {
+      "url": "/news/common-cold/",
+      "title": "Actualités sur rhume (common cold)",
+      "count": 3
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -2195,18 +2424,13 @@
       "count": 2
     },
     {
-      "url": "/news/common-cold/",
-      "title": "Actualités sur rhume (common cold)",
-      "count": 1
+      "url": "/news/headache-disorder/",
+      "title": "Actualités sur maux de tête (headache disorder)",
+      "count": 2
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Actualités sur migraine (migraine disorder)",
-      "count": 1
-    },
-    {
-      "url": "/news/headache-disorder/",
-      "title": "Actualités sur maux de tête (headache disorder)",
       "count": 1
     }
   ],
