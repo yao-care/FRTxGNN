@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Nicorandil. 6 indications prédites."
 permalink: /news/nicorandil/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # Actualités sur Nicorandil
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Nicorandil ?">
-<strong>Nicorandil</strong> compte actuellement <strong>1 articles d’actualité</strong> et 6 indications prédites.
+<strong>Nicorandil</strong> compte actuellement <strong>2 articles d’actualité</strong> et 6 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ Cette page associe les indications prédites par l’IA pour Nicorandil aux dern
 <p><a href="{{ '/drugs/nicorandil/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (1)
+## Actualités associées (2)
+
+### [Photo : La chute de cheveux touche de nombreuses personnes et suscite souvent de l'inquiétude lorsqu'elle s'installe au fil des années.](https://news.google.com/rss/articles/CBMibEFVX3lxTFBLVWZLa2wzSTNsS3hOcDJha3RONkUyNWhpdF9tMnhyQ3o4WU91RHMtcGpHaEpnUkFyYzlrc21TTXA3c3RMZHg1d3NsMVlkbWd2SUNEYmhjUDhSNFliaEZPemxUcWJKcklhMHdqcQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">chute de cheveux</span>
+
+<span class="news-basis">Lien: “chute de cheveux” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L5)</span>
+
+Source: [Purepeople](https://news.google.com/rss/articles/CBMibEFVX3lxTFBLVWZLa2wzSTNsS3hOcDJha3RONkUyNWhpdF9tMnhyQ3o4WU91RHMtcGpHaEpnUkFyYzlrc21TTXA3c3RMZHg1d3NsMVlkbWd2SUNEYmhjUDhSNFliaEZPemxUcWJKcklhMHdqcQ?oc=5)
+
+---
 
 ### [« Vous me changez la vie » : au centre hospitalier de Cherbourg, ce casque limite la chute de cheveux chez les patients atteints du cancer](https://news.google.com/rss/articles/CBMinAJBVV95cUxNX09odWZqeGJSSFdkVHVJMEo3R2FheW54WmhPS0pOay1YYXRaOW5rMkE0Z21jYlVFek1mMU1LYTdDTVJmWVo5dmZzcnBIc2dMY1d1MHdDU3E2dkFmaFFQNUhBN0lrXzJnTFZnU29nZ29ZWkNGN1FOdXpzSUVSUmVZV2otYVlWVnBKUzhYNXQ4MzVURDZIZXpmenRXcHpjTDh3V2xvS1hQWUc2UjBkLTBDVUltU1JTRUh4d2w2Mzd6ZllTbFlyaTMtR3lJRFpwRUJlTjZIN0p2RUpjU0VQZk05SHdSWWoxLURCQW1TdzBNd0ZBRU9McnJtbFhqR1RMNjljTTZKV1dtaHdMYzlsX2FJRWJnazF1WHhwck50dw?oc=5)
 

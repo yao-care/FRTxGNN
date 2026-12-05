@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Sunitinib ?">
-<strong>Sunitinib</strong> compte actuellement <strong>18 articles d’actualité</strong> et 5 indications prédites.
+<strong>Sunitinib</strong> compte actuellement <strong>22 articles d’actualité</strong> et 5 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Cette page associe les indications prédites par l’IA pour Sunitinib aux derni
 <p><a href="{{ '/drugs/sunitinib/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (18)
+## Actualités associées (22)
+
+### [Bloquer un virus pour freiner une tumeur cérébrale : des scientifiques de Limoges reçoivent 20.000 € pour leurs recherches - Le Populaire du Centre](https://news.google.com/rss/articles/CBMijAJBVV95cUxOcEZ4Z0psbF80UE1Ka3dTS0xVMXVnZzdNb3ZmaU9CQ1R3bnRSd2pCZXEteEpfTjJNeDNEYjl0R0stTVk1ckoycDE5M2RvRnZpYUlFN0hscTRYWkxhNG9ibndrZlBVdDg5OE1HVHd2UUJ4cExnVkwyU3RRcmV4RGxteWYtSnJNU2l2czViU21sVS1PZldGMlJnTTVxbDRlcUJOVWVRa1JKNU82aFM4dnR4ZWY1dFYycERmMDZfRXY2cDdUYmhqeHlORHZlTm5BSmc3RVZoZUJ3MXFhYkV0YUg1VDRXMUdLeE90eENiVHRKZGJwcWduWDNoOGIxc2VYOEQ0WEM3c01JQVVGYkVn?oc=5)
+
+2026-12-05 <span class="news-indication-tag">tumeur</span>
+
+<span class="news-basis">Lien: “tumeur” → indication prédite «&nbsp;Dermatofibrosarcome protubérant (dermatofibrosarcoma protuberans)&nbsp;» (L3)</span>
+
+Source: [Le Populaire du Centre](https://news.google.com/rss/articles/CBMijAJBVV95cUxOcEZ4Z0psbF80UE1Ka3dTS0xVMXVnZzdNb3ZmaU9CQ1R3bnRSd2pCZXEteEpfTjJNeDNEYjl0R0stTVk1ckoycDE5M2RvRnZpYUlFN0hscTRYWkxhNG9ibndrZlBVdDg5OE1HVHd2UUJ4cExnVkwyU3RRcmV4RGxteWYtSnJNU2l2czViU21sVS1PZldGMlJnTTVxbDRlcUJOVWVRa1JKNU82aFM4dnR4ZWY1dFYycERmMDZfRXY2cDdUYmhqeHlORHZlTm5BSmc3RVZoZUJ3MXFhYkV0YUg1VDRXMUdLeE90eENiVHRKZGJwcWduWDNoOGIxc2VYOEQ0WEM3c01JQVVGYkVn?oc=5)
+
+---
 
 ### [Tumeur cérébrale et pilule : ce que révèle la nouvelle étude sur le Désogestrel et le méningiome](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVmFSeXVmUVFpc3QzclBucDNWYjZ2OEpJR0RtWEZJb1V5SDZZYm0tV0F1alN0QW91UWVtZzFBNVpjSFY3M0pPZHNjODctNlo3TU9xMml4RF8tekZnY2trVlJncHNWZDlqRmY5bWFvcWYxS0Z4QXRndlY4WEFBUnN3b1BlOXJjbnUyalR1SEtCQ1RMSUJ6V3UwdG45ekJiX25hVWh3bE1IcmlVc01jalhhTWRtUi11QVNnOWNndmR0TjFwQTU0UjhnZWF2LUticFZ4UGxMMzZhVjItaGRsckRoWEFn?oc=5)
 
@@ -109,6 +119,26 @@ Source: [LaPresse News](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOSnA
 
 ---
 
+### [Cancer du rein : une immunothérapie administrée plus tôt dans la journée associée à une meilleure survie](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPeWgtM2t6TVBvbUswRmpsaDRtTGQyX3pTVkRZM2d4XzFlY1VFWWJLeGlJM2JHYW50NzE5MXB4R1pINUlKdlZ6U2hRSloxWGFBX0ctWndJOFVtU0JIR2xxMVdDQUNkUUZOTWZud2I2OG9UQU1lelJfVFhHMGtQWjFRRHp4SnZoUlRRNF9hXzFDdTVGb2VCa2dUajA5cC1hSkkzYTQxOG8xRkhONWxpNGNtd1RrUDZ3aDgxNS1kWkxRd2Y1Zm9oY3FURW1wakliUnBabEtOby1nN3Y0di1sclJESnF3?oc=5)
+
+2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">cancer du rein</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Dermatofibrosarcome protubérant (dermatofibrosarcoma protuberans)&nbsp;» (L3)</span>
+
+Source: [Medi-Sphere](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPeWgtM2t6TVBvbUswRmpsaDRtTGQyX3pTVkRZM2d4XzFlY1VFWWJLeGlJM2JHYW50NzE5MXB4R1pINUlKdlZ6U2hRSloxWGFBX0ctWndJOFVtU0JIR2xxMVdDQUNkUUZOTWZud2I2OG9UQU1lelJfVFhHMGtQWjFRRHp4SnZoUlRRNF9hXzFDdTVGb2VCa2dUajA5cC1hSkkzYTQxOG8xRkhONWxpNGNtd1RrUDZ3aDgxNS1kWkxRd2Y1Zm9oY3FURW1wakliUnBabEtOby1nN3Y0di1sclJESnF3?oc=5)
+
+---
+
+### [Cancer du sein : les députés votent pour sa reconnaissance comme maladie professionnelle](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPREhsOENjS0xlY1c2MFM1VzFkUVVrQy1WaFA3MVIzYkJOYWUtRU5mMDlxQ3QtZzJwWmVsTk5TSmJyVkRYTGx5SnJJaXVMOXVrZVdBbHNvN2Ria3ZLU1ZpUERwS3B1NDFHSkVYbDJLMThZV1dzTzgtdzQ3NnNkcGQ1akUtcUFDRWRJYl9B?oc=5)
+
+2026-12-03 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Dermatofibrosarcome protubérant (dermatofibrosarcoma protuberans)&nbsp;» (L3)</span>
+
+Source: [ma-sante.news](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPREhsOENjS0xlY1c2MFM1VzFkUVVrQy1WaFA3MVIzYkJOYWUtRU5mMDlxQ3QtZzJwWmVsTk5TSmJyVkRYTGx5SnJJaXVMOXVrZVdBbHNvN2Ria3ZLU1ZpUERwS3B1NDFHSkVYbDJLMThZV1dzTzgtdzQ3NnNkcGQ1akUtcUFDRWRJYl9B?oc=5)
+
+---
+
 ### [Les médicaments GLP-1 présentent des avantages potentiels au-delà de la perte de poids pour les survivantes du cancer du sein - Ma Clinique](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNaFIxbmRPZmgydF83aVBOd2NhMXJKYURFRzZZTkJBWV9oX3RVNlZWWXdmRTdGNWRJZ05PaHdHXzVlVl9GSExpYjQ4RkhNM0JpLWZiSExubmRQd3dVUi01ejVQMVl0c3FJZmZXX0R3bmhYT1V6aTNTY0k5VnV1UUJKR0R5UVE2OFdweWdYcmttU0plUFF0Qmo1aG42X0J5ckxGUFFsT0pZTEFMTGJ1Xy01VUZHTmFaa3lBTEtOazhMM0pJbWdfX2hJMWY3SWFRV2R2b3lmTFpDeVBjOFN6RExuYU5R?oc=5)
 
 2026-12-02 <span class="news-indication-tag">cancer</span>
@@ -156,6 +186,16 @@ Source: [ma-sante.news](https://news.google.com/rss/articles/CBMijgFBVV95cUxOUXl
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Dermatofibrosarcome protubérant (dermatofibrosarcoma protuberans)&nbsp;» (L3)</span>
 
 Source: [Laodong.vn](https://news.google.com/rss/articles/CBMiywFBVV95cUxObEUzMG1BR2hGWWF0VjJ5SmdCUEJiNC1YTE13LW5SMUtMV05ETG4xZEhNYWJXTHJuTVpNTE9YWVBGc281eUwwem92NVNibTBfdnlHUEJxbDF3LXhhRm1wLXo4RFFURm1wRWNrWWlPNW1UQ01pX0hXSmlXRFBDMVM2ZGpweGtmaEE1ajlzeU41Qlp3Q3FUbmlfclBnUDcwRk00emtOZnkxQTRxTFBuQWxyRmhWUlByUWFXVlUwc1YzZTFmZEgyMFd1V1dtWQ?oc=5)
+
+---
+
+### [Boire son café brûlant multiplie par 3 le risque de cancer de l’œsophage, selon une vaste étude - Marie Claire](https://news.google.com/rss/articles/CBMijgFBVV95cUxPcFE0OWRaRlQtS21EXzhxeGczU3NhZlpRWFdjNzZ1R3ZiaThTVzBRczFJYm82YzVTVWM3MG9ZOXQyNTJ4ZGxEWmhTMzVZS1JVNEtLejZZa2JOcTk3cW1YamdSZF9PUkdvaTBJbGFUTzdzMUR6djVHbWdsR3dyQkV0Ml9BXzVNbXRNRC1nMkhn?oc=5)
+
+2026-12-02 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Dermatofibrosarcome protubérant (dermatofibrosarcoma protuberans)&nbsp;» (L3)</span>
+
+Source: [Marie Claire](https://news.google.com/rss/articles/CBMijgFBVV95cUxPcFE0OWRaRlQtS21EXzhxeGczU3NhZlpRWFdjNzZ1R3ZiaThTVzBRczFJYm82YzVTVWM3MG9ZOXQyNTJ4ZGxEWmhTMzVZS1JVNEtLejZZa2JOcTk3cW1YamdSZF9PUkdvaTBJbGFUTzdzMUR6djVHbWdsR3dyQkV0Ml9BXzVNbXRNRC1nMkhn?oc=5)
 
 ---
 

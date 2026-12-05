@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Tenoxicam. 8 indications prédites."
 permalink: /news/tenoxicam/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # Actualités sur Tenoxicam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Tenoxicam ?">
-<strong>Tenoxicam</strong> compte actuellement <strong>2 articles d’actualité</strong> et 8 indications prédites.
+<strong>Tenoxicam</strong> compte actuellement <strong>3 articles d’actualité</strong> et 8 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Cette page associe les indications prédites par l’IA pour Tenoxicam aux derni
 <p><a href="{{ '/drugs/tenoxicam/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (2)
+## Actualités associées (3)
+
+### [Photo : La chute de cheveux touche de nombreuses personnes et suscite souvent de l'inquiétude lorsqu'elle s'installe au fil des années.](https://news.google.com/rss/articles/CBMibEFVX3lxTFBLVWZLa2wzSTNsS3hOcDJha3RONkUyNWhpdF9tMnhyQ3o4WU91RHMtcGpHaEpnUkFyYzlrc21TTXA3c3RMZHg1d3NsMVlkbWd2SUNEYmhjUDhSNFliaEZPemxUcWJKcklhMHdqcQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">chute de cheveux</span>
+
+<span class="news-basis">Lien: “chute de cheveux” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L5)</span>
+
+Source: [Purepeople](https://news.google.com/rss/articles/CBMibEFVX3lxTFBLVWZLa2wzSTNsS3hOcDJha3RONkUyNWhpdF9tMnhyQ3o4WU91RHMtcGpHaEpnUkFyYzlrc21TTXA3c3RMZHg1d3NsMVlkbWd2SUNEYmhjUDhSNFliaEZPemxUcWJKcklhMHdqcQ?oc=5)
+
+---
 
 ### [Maux de tête et irritations… 40 enfants et adolescents pris en charge après un dégagement de chlore dans une piscine de Montpellier](https://news.google.com/rss/articles/CBMizwJBVV95cUxQcjYwQnhWcVJhTWFXSnB4aFVsY1NSbS1sdlpHY1Jscnlhd1o1VHhaUmtBb052SGJSZWV4V09uMWhEQmNQaFFvd0oybVNMdnVrcGxPM01ZUTdDbHZFNlhsWkFZTURlYmd2MUh0dlBOZHJ4clJNcVc1ZW5pT3pGR2JRV19NdmY5Z0k2SVdlZWc0NXFHRmZJWHdUc2tTdlZwc3FfT1A1U1BjRFBHMkg4NUNaRTBFWDVmanBkelBnYzJQMGVEVlBVUDI5bzlRcGR6OTFXSDhLMzAyMXJpMjAzRkg3eFNjbVB0X1dxdDc0SmNpLTlXOFpTYkVVN2x2UG9VUzl1UTBsemRXMDhSWlVtcGFDcmUtMU9FQ05kb1pYeGxVNF9vdkVoenVpX2Q3YXVMVkFRZ1l1RU9uaUFGRi05ZzdIeU5iQU8xeFBSNkNxeHJhOA?oc=5)
 

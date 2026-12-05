@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur chute de cheveux (alopecia)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur chute de cheveux (alopecia). 1 articles, 17 médicaments associés."
+description: "Actualités santé sur chute de cheveux (alopecia). 2 articles, 17 médicaments associés."
 permalink: /news/alopecia/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # Actualités sur chute de cheveux (alopecia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent chute de cheveux (alopecia) ?">
-<strong>chute de cheveux (alopecia)</strong> compte actuellement <strong>1 articles d’actualité</strong> et 17 médicaments associés.
+<strong>chute de cheveux (alopecia)</strong> compte actuellement <strong>2 articles d’actualité</strong> et 17 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -46,7 +46,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;chute de chev
 </ul>
 </div>
 
-## Actualités associées (1)
+## Actualités associées (2)
+
+### [Photo : La chute de cheveux touche de nombreuses personnes et suscite souvent de l'inquiétude lorsqu'elle s'installe au fil des années.](https://news.google.com/rss/articles/CBMibEFVX3lxTFBLVWZLa2wzSTNsS3hOcDJha3RONkUyNWhpdF9tMnhyQ3o4WU91RHMtcGpHaEpnUkFyYzlrc21TTXA3c3RMZHg1d3NsMVlkbWd2SUNEYmhjUDhSNFliaEZPemxUcWJKcklhMHdqcQ?oc=5)
+
+2026-12-04
+
+Source: [Purepeople](https://news.google.com/rss/articles/CBMibEFVX3lxTFBLVWZLa2wzSTNsS3hOcDJha3RONkUyNWhpdF9tMnhyQ3o4WU91RHMtcGpHaEpnUkFyYzlrc21TTXA3c3RMZHg1d3NsMVlkbWd2SUNEYmhjUDhSNFliaEZPemxUcWJKcklhMHdqcQ?oc=5)
+
+---
 
 ### [« Vous me changez la vie » : au centre hospitalier de Cherbourg, ce casque limite la chute de cheveux chez les patients atteints du cancer](https://news.google.com/rss/articles/CBMinAJBVV95cUxNX09odWZqeGJSSFdkVHVJMEo3R2FheW54WmhPS0pOay1YYXRaOW5rMkE0Z21jYlVFek1mMU1LYTdDTVJmWVo5dmZzcnBIc2dMY1d1MHdDU3E2dkFmaFFQNUhBN0lrXzJnTFZnU29nZ29ZWkNGN1FOdXpzSUVSUmVZV2otYVlWVnBKUzhYNXQ4MzVURDZIZXpmenRXcHpjTDh3V2xvS1hQWUc2UjBkLTBDVUltU1JTRUh4d2w2Mzd6ZllTbFlyaTMtR3lJRFpwRUJlTjZIN0p2RUpjU0VQZk05SHdSWWoxLURCQW1TdzBNd0ZBRU9McnJtbFhqR1RMNjljTTZKV1dtaHdMYzlsX2FJRWJnazF1WHhwck50dw?oc=5)
 
