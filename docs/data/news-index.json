@@ -1,27 +1,52 @@
 {
-  "generated": "2026-12-04T21:59:18.381797+00:00",
-  "count": 74,
+  "generated": "2026-12-05T03:38:43.395146+00:00",
+  "count": 86,
   "news": [
     {
-      "id": "7b42825b5d1b",
-      "title": "Kinshasa : les élèves d’une école sensibilisés à la prévention de la drépanocytose - ACP | Agence Congolaise de Presse",
-      "published": "2026-12-04T16:39:46+00:00",
+      "id": "c145e52c77f3",
+      "title": "Le coût de la Stratégie de lutte contre VIH, tuberculose et paludisme sur 2027-2029,évaluée à environ 116 millions USD",
+      "published": "2026-12-04T18:38:00+00:00",
       "sources": [
         {
-          "name": "ACP | Agence Congolaise de Presse",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcUZ4MWpzY1VCRzdRRjFLdC1Gc3NhcjZGUlYxc0ctVXZxc0VoOG9YcjY5SWp3OTVpdDEtbWIzYnNUdnpXOWhnQm9ITHlQd2xNQm1VUUxwZUNLVTdJa3owTTFDMnBQQm4wT1JFdzVJZGdDakw5RnNma25hNGd5T2IxMXVOU0pKWk5rX1lNcjRCbThrODNrUm1lZ09NNkEwZzROR0xEVUdTRnM3ZlRmdVlGdzVqSEtZa3VtLXVoYjNHY3U?oc=5"
+          "name": "Geotribune",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNV1VJM0lzYnczb1YzY0xkV0JNQTN1LXdoaDNPWnRVUEpDR2M1VF9NbURobHNHQUVsSnc3dDA3NkxqUFFvWFQwNUt0Z3cxN0R2a1R0dWRFM0RETWZzNWRGWjdNOTVkbml5X0VyTWtsTDd3ZUlyWE8tSUNZRU1xZk5CQ1lpZ3ZLOGd3cnctUnM3RzN5LTBmQnl0MXBsM2ZTakcyaUVrX1ZnZVNvbHF2U0FiTFFVVjlSQmlyWDNvRFFPUzRaV1NUZTQxU2hLZkpMR3hlSFlzYUhuUGtJNlZNLVhzUXREWUU?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "sickle cell disease and related diseases",
-          "keyword": "drépanocytose",
+          "name": "malaria",
+          "keyword": "paludisme",
           "related_drugs": [
             {
-              "slug": "volanesorsen",
-              "name": "Volanesorsen",
-              "url": "/drugs/volanesorsen/"
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0e6f045bd45c",
+      "title": "IST : ce médicament contre le paludisme pourrait changer la donne - Pourquoi Docteur",
+      "published": "2026-12-04T16:25:00+00:00",
+      "sources": [
+        {
+          "name": "Pourquoi Docteur",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOVRCdzZRemxNSEZhcURZRlExdDZsejNMSEgzTzhMTFhuYlJVUXFCU01MdjR4WThfb3ZFRVRxSWEzWmIzMVBWRDlhU05SLXNkb0p1aE5WOE53cXQ4eGVlQnRyOVQtallzdGxoeTVkbWFhRDgwRjlGNDZsMllRb2pLbGlwNDNYR0Exd3E1b01FenI4bGJ3ai1HbkFsVmtxX3VTVTZtZmhmY28wTFoycVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malaria",
+          "keyword": "paludisme",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
             }
           ]
         }
@@ -158,182 +183,112 @@
       ]
     },
     {
-      "id": "a831fd81f1b2",
-      "title": "Covid long, dépression et anxiété : un volume de matière blanche plus élevé observé dans le cerveau",
-      "published": "2026-12-04T12:26:21+00:00",
+      "id": "300f5460cb80",
+      "title": "Côte d’Ivoire-AIP/ Lutte contre le paludisme : le ministre Dimba invite le secteur privé à aligner ses contributions sur les priorités de l’État - AIP - Agence Ivoirienne de Presse - AIP - Agence Ivoirienne de Presse",
+      "published": "2026-12-04T11:09:38+00:00",
       "sources": [
         {
-          "name": "Doctissimo",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQnluODJpNFVjUVNJWTN1a0RxRW5KQ1Y3eFFPY3ZtR1laa3hKcFBTaUJCNlRTVk5NeTZHU2xmMFdkUE03VDF3aE9LbVJaM0pZYUtpZTYzNGN0WmlKV2ItT1pZUkREOWN6N3RUaDg5bHZzc0J2RmVCLVlsNkZVSzVBY3RsZUVHNFZYWWNLZjVnbWRfYzFqem1zR0hLMnNGdHBWNWVBSWJVRTduSTNhUjIwaHItM2g5UWlhSm1UQ3dYdWFiWnZzZFRvVDRrNUlsMW02Q0kydUd4bWZ3eE1FaE9zZ2s0NlI?oc=5"
+          "name": "AIP - Agence Ivoirienne de Presse",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPdTBWYUJtRlUxMTZfYWlGbEFXMGQ4dmt6VVowR21icUdIWGpOR0dJeFQ2VTg4c2Y4YWtONUNKRDVCdWxRcGhWSS1SVDFBX2NDQXhLc0Z3QTV2Tk9mQVVPb2hKN0xtUGJUVUJxWmJfYWI2akNlWmM4LXpXZFVHcWpfVDRmV0FSSi1tNXp2Tm1ORmM1R3ZqaXFLZkJrcEFuTWpWVjZGeUJnR0VMNnR1WlBSU2VMYkpBR0FuZThLMXRJbUtPaW0wOFEtYjE0eU90b2N4dE0zc19xcTM4TG9YSnZVZ3hJaVg5Q2p2c0VoZWpranY?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "sequela of covid-19",
-          "keyword": "covid long",
+          "name": "malaria",
+          "keyword": "paludisme",
           "related_drugs": [
             {
-              "slug": "acyclovir",
-              "name": "Acyclovir",
-              "url": "/drugs/acyclovir/"
-            },
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "897b010ff002",
+      "title": "45 cas de paludisme ont été détectés de manière proactive.",
+      "published": "2026-12-04T07:16:29+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1XQmJfSnEtS3poZlJzdFlzUnZHSmZSYjl4bDdDbExkN1RGa2xvcm5YMU5ZVlFBb0JNemZQd2tOTU9GdW9pU1dJYU5NdGVLWW9GZWFTMXZHSEVrc2VaYV9FQjVwU05GUVgtZ2lrb2YzVUdweUgyNWltVGt3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malaria",
+          "keyword": "paludisme",
+          "related_drugs": [
             {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "175e63829f17",
+      "title": "Trois personnes ont contracté un paludisme grave après avoir développé une forte fièvre à leur retour de Tanzanie.",
+      "published": "2026-12-04T04:11:37+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSFp5b1RLb0dYOWNKQUsxcjdlbGZPcTFzcjFBZFVkVE5TSm1vS3gwem1HSXI2djlSb1lhS0dodFd6dmZ2UlpZZmc5dWpIZFplM2Viem9LOU5WaGVBWk9nTHlEU3Ezb1BCS2tYaEI4bm5EQlhMajl4LThQeUhXdG1FMEJ0S2EwWlhualJwZjMtS2o?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malaria",
+          "keyword": "paludisme",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
             }
           ]
         },
         {
           "type": "indication",
-          "name": "anxiety",
-          "keyword": "anxiété",
+          "name": "plasmodium falciparum malaria",
+          "keyword": "paludisme grave",
           "related_drugs": [
             {
-              "slug": "iohexol",
-              "name": "Iohexol",
-              "url": "/drugs/iohexol/"
-            },
-            {
-              "slug": "lormetazepam",
-              "name": "Lormetazepam",
-              "url": "/drugs/lormetazepam/"
-            },
-            {
-              "slug": "serotonin",
-              "name": "Serotonin",
-              "url": "/drugs/serotonin/"
+              "slug": "colchicine",
+              "name": "Colchicine",
+              "url": "/drugs/colchicine/"
             }
           ]
         }
       ]
     },
     {
-      "id": "add8331e0acd",
-      "title": "Ne vous laissez pas aller à la complaisance face à la lèpre, même si le nombre de nouveaux cas a fortement diminué.",
-      "published": "2026-12-04T07:14:27+00:00",
+      "id": "d5578a25e97f",
+      "title": "Une vieille arme contre le paludisme pourrait à nouveau fonctionner",
+      "published": "2026-12-04T02:44:01+00:00",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSFpBNzFTVFBOeTlGZ2p6QWZiNWRUQXE3dHE3bUY5NDJkWEY0R1hJbHJHc3pKNk1mNG9nUHpESlE3Q21GVUkwQmVZUXZYZDBabHIxX2g0c21zQUNUQTE3bFBpVy1yUmRsNkM1TGlJemh0TXNxU1MxZURpUVpLTzZPYWltb2J1UElHUVE?oc=5"
+          "name": "Issues.fr",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQd3pwVEt3NmFrM0QtTmFLNTNQdUI0cHZpeEIwbzNENEJHd01iUnFuTnA2bDcyTHpOOVp2TThNZWFKQndESnA3NVZDN2hRTUsyWk9GMDRnVGU3UnAxYlBXQWdyb0x5NWM5cDRjMW9EMFJocmhKeVd6b0lkR2hWQXZJT1A4SVlOMFlzbk51cHBpcw?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "leprosy",
-          "keyword": "Lèpre",
+          "name": "malaria",
+          "keyword": "paludisme",
           "related_drugs": [
             {
-              "slug": "aprepitant",
-              "name": "Aprepitant",
-              "url": "/drugs/aprepitant/"
-            },
-            {
-              "slug": "bicalutamide",
-              "name": "Bicalutamide",
-              "url": "/drugs/bicalutamide/"
-            },
-            {
-              "slug": "lonafarnib",
-              "name": "Lonafarnib",
-              "url": "/drugs/lonafarnib/"
-            },
-            {
-              "slug": "lumacaftor",
-              "name": "Lumacaftor",
-              "url": "/drugs/lumacaftor/"
-            },
-            {
-              "slug": "prasugrel",
-              "name": "Prasugrel",
-              "url": "/drugs/prasugrel/"
-            },
-            {
-              "slug": "pretomanid",
-              "name": "Pretomanid",
-              "url": "/drugs/pretomanid/"
-            },
-            {
-              "slug": "rifabutin",
-              "name": "Rifabutin",
-              "url": "/drugs/rifabutin/"
-            },
-            {
-              "slug": "roxithromycin",
-              "name": "Roxithromycin",
-              "url": "/drugs/roxithromycin/"
-            },
-            {
-              "slug": "tezacaftor",
-              "name": "Tezacaftor",
-              "url": "/drugs/tezacaftor/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ada17ce98085",
-      "title": "Un homme qui présentait une éruption cutanée depuis deux ans a été diagnostiqué comme atteint de la lèpre après avoir consulté de nombreux médecins.",
-      "published": "2026-12-04T05:43:29+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVGVjdi1vdVZVZG1hOFBTUjFhSGlTVzhYbmNjZDlJUUlhMDRvR0JwaGNpZjhOZk56eWFrNFp4VTRLVTBvZFVsQllaV1VlV3lacGp0d3JmQ2NKMHRPWWZyRFptUVlObDdMd3U1WG5jUEFJR2hZWExoSWt3dXRHa2JTaGdUMHVONmg1bDdwdkEwODl3X1FRRlBvNk5vZmhiQkQz?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "leprosy",
-          "keyword": "Lèpre",
-          "related_drugs": [
-            {
-              "slug": "aprepitant",
-              "name": "Aprepitant",
-              "url": "/drugs/aprepitant/"
-            },
-            {
-              "slug": "bicalutamide",
-              "name": "Bicalutamide",
-              "url": "/drugs/bicalutamide/"
-            },
-            {
-              "slug": "lonafarnib",
-              "name": "Lonafarnib",
-              "url": "/drugs/lonafarnib/"
-            },
-            {
-              "slug": "lumacaftor",
-              "name": "Lumacaftor",
-              "url": "/drugs/lumacaftor/"
-            },
-            {
-              "slug": "prasugrel",
-              "name": "Prasugrel",
-              "url": "/drugs/prasugrel/"
-            },
-            {
-              "slug": "pretomanid",
-              "name": "Pretomanid",
-              "url": "/drugs/pretomanid/"
-            },
-            {
-              "slug": "rifabutin",
-              "name": "Rifabutin",
-              "url": "/drugs/rifabutin/"
-            },
-            {
-              "slug": "roxithromycin",
-              "name": "Roxithromycin",
-              "url": "/drugs/roxithromycin/"
-            },
-            {
-              "slug": "tezacaftor",
-              "name": "Tezacaftor",
-              "url": "/drugs/tezacaftor/"
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
             }
           ]
         }
@@ -350,7 +305,7 @@
         },
         {
           "name": "Boursorama",
-          "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNemV2T2R5dHFTWFdLZkR0VXN6WDBJVE1WcGZIZXRQVXJKNWFBdk1NT3otNEp6b3hIN3NGX1NUUV9RZ04ybkNiR3M1Uk1RSy1vX0FDcFZwVERtUTlES0VuTmI2ZmtqX2hvTl9pWTNRaDhYY1J6eU5VTVp4ZTBFSEU0V0s4MGthdWFGNkRYZm5WU2w4Z0tfVnIyZlpvLWtOamNjXzBsb3k0TEV5TExkRXVmVUhaRjJZN3l1VnpobElubHNfRVgtTlRsN2J1WFdvRXZmWjAybU5rUkRjZEppTXV6QjNKZXh4U3YxZnBNR29pR3V3dUFKdE95T3ZweThhakNiaXFTai1xTHduNjhRc0UwbzVZMHp6bjlERk4tMVJEV0xJMlY4YllfeGNFOWwxMmRIUGMyRE5fdWVrUdIBvwJBVV95cUxPbUZCdDN3QzNwYUNDd2h5V1pxR3VGdkQtY3p5UTRpaFpuUVdnTkpjclBLWW4yWFVVMlNDRWF1dzZsWXN0d2JfVjJmTzRzcUpjbmQ3VGF6Mk5LOGpDTmRyZEZzOWNCR1lkNFVDc2RlcnNxN2NsaU9qZGRNaHZnR05yMU5EYTJaTE5tVV9lb2xYYkQyQTFRdGhvX0s3ZjBIanJ3SHVnT0Z3cV9vdlNpRGlibEhRcXdSbTZNOWxLb2JySEMtd2NXY2RlUFZVc08tb3I0LUtTN3FBQlNWbUR1UTRVdFJHb3VCeDlkVzRGc2pKOTVZRi03NTVlNEY3aV9KMHcySl9nX2NpSzdUU0ZXX0JGa01UdnhzcFFTX01QVDRtUFpLekN1dThMTzNWTm41MGhRd1ZmemRyMWJyNzU2ck84?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPbUZCdDN3QzNwYUNDd2h5V1pxR3VGdkQtY3p5UTRpaFpuUVdnTkpjclBLWW4yWFVVMlNDRWF1dzZsWXN0d2JfVjJmTzRzcUpjbmQ3VGF6Mk5LOGpDTmRyZEZzOWNCR1lkNFVDc2RlcnNxN2NsaU9qZGRNaHZnR05yMU5EYTJaTE5tVV9lb2xYYkQyQTFRdGhvX0s3ZjBIanJ3SHVnT0Z3cV9vdlNpRGlibEhRcXdSbTZNOWxLb2JySEMtd2NXY2RlUFZVc08tb3I0LUtTN3FBQlNWbUR1UTRVdFJHb3VCeDlkVzRGc2pKOTVZRi03NTVlNEY3aV9KMHcySl9nX2NpSzdUU0ZXX0JGa01UdnhzcFFTX01QVDRtUFpLekN1dThMTzNWTm41MGhRd1ZmemRyMWJyNzU2ck840gG_AkFVX3lxTE9tRkJ0M3dDM3BhQ0N3aHlXWnFHdUZ2RC1jenlRNGloWm5RV2dOSmNyUEtZbjJYVVUyU0NFYXV3NmxZc3R3Yl9WMmZPNHNxSmNuZDdUYXoyTks4akNOZHJkRnM5Y0JHWWQ0VUNzZGVyc3E3Y2xpT2pkZE1odmdHTnIxTkRhMlpMTm1VX2VvbFhiRDJBMVF0aG9fSzdmMEhqcndIdWdPRndxX292U2lEaWJsSFFxd1JtNk05bEtvYnJIQy13Y1djZGVQVlVzTy1vcjQtS1M3cUFCU1ZtRHVRNFV0UkdvdUJ4OWRXNEZzako5NVlGLTc1NWU0RjdpX0owdzJKX2dfY2lLN1RTRldfQkZrTVR2eHNwUVNfTVBUNG1QWkt6Q3V1OExPM1ZObjUwaFF3VmZ6ZHIxYnI3NTZyTzg?oc=5"
         }
       ],
       "keywords": [
@@ -468,31 +423,6 @@
               "slug": "vinorelbine",
               "name": "Vinorelbine",
               "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "1fa8708aebaa",
-      "title": "Côte d’Ivoire-AIP/ Drépanocytose : un député appelle à renforcer le dépistage précoce et l’accès aux soins - AIP - Agence Ivoirienne de Presse",
-      "published": "2026-12-03T20:24:46+00:00",
-      "sources": [
-        {
-          "name": "AIP - Agence Ivoirienne de Presse",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdzVLc3RNRmZud0NlLVVWVldvcDJmQ2QzeVRkYzNSQjFQczVKdnRHek5MVmpiVTJrNVd5Q2FnUXdrUlV2WmloNmdoY0ZzZ0tOVmpPak9MVDFlWXdmUkI1c2tZUnVGLTFXTkdyRHU0MUotTEszRHdxQWJQeHgxSjZScnRLbUtVZWh0Wl9fUEZTS2piVk5jbUZzeURlRU1MTy1Ebjh0bF9qOTlCd1RuSzNTVG5Tek1ON2FBYUdvQzBB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "sickle cell disease and related diseases",
-          "keyword": "drépanocytose",
-          "related_drugs": [
-            {
-              "slug": "volanesorsen",
-              "name": "Volanesorsen",
-              "url": "/drugs/volanesorsen/"
             }
           ]
         }
@@ -718,6 +648,678 @@
               "slug": "vinorelbine",
               "name": "Vinorelbine",
               "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f37d5c8fbd58",
+      "title": "Trois personnes de retour d'Afrique ont contracté le paludisme ; soyez vigilants car la maladie peut être rapidement mortelle.",
+      "published": "2026-12-03T12:12:50+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZXNHMzd6aE04NHk3X0VIOUZfYXV4NGU5R2NTLVZHa09Sc1JuYzBnckhkSnlhdzRiRWJIanN5NXA4Q3lGWjh2UE54R05VUjRQcDRGV0dLcmc2dTFjNVU4ZkZfbWlhMFNJcG1QcFBoRHpra0FPMFIwX0I5MXdIMmpQX1JPUWNocWpPc1F5NHFGLTZySzVzU0piN0dqVWJTdEtDU1pLY0tvNkgxUVBLbWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malaria",
+          "keyword": "paludisme",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2cadd7eaaa15",
+      "title": "Mise en garde concernant les cas de paludisme grave après un retour d'Afrique.",
+      "published": "2026-12-03T10:18:31+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZlAwRXdXYnNJS1FkSzlTakdRRlBsX2ZJUlZ3OEZQV0NVREhZRzNTMHFZYWtoUTcxakZwaGRuWVpVcEl4LVlmeVFaM0Q4d1dDUDZXSUhxRDhiaFpfRjg2QW92ZGJUZ0RlbGpxQnJFLWZqT08wXzB4QmQ3TEpVek5fX05yWnc1VjFuOXpkb05CakNNN0RMTEowZGhXWnFGRVd6Zm8w?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malaria",
+          "keyword": "paludisme",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "plasmodium falciparum malaria",
+          "keyword": "paludisme grave",
+          "related_drugs": [
+            {
+              "slug": "colchicine",
+              "name": "Colchicine",
+              "url": "/drugs/colchicine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e12e896d0702",
+      "title": "Rhume, reflux, douleurs : la revue Prescrire alerte sur des médicaments du quotidien à éviter en 2027 - Sud Ouest",
+      "published": "2026-12-02T13:35:00+00:00",
+      "sources": [
+        {
+          "name": "Sud Ouest",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNOGJpTEZ6SkZ3ejN5S1BSQ0RhbjQ4d0hBSk1zdi10MVFJcTdTRXgxZ21xSXE0ZmRtcEFPc2NRNmJ0UG9vWUhobDNsOFUxeXJOUkRRcE4zVjVwejJuNHIzUGNWMGpkSDBsWGMwYW5sMXlyckdrRWpiTTRaSFdvMFRkZUNpYm16X2s1V2xIZjhiZ0dhUU4tYTRybkxyRTl5a1FCWktLVC1IeEtVRG5JaXFyc0ZWM3pQNUs4ZGtvTnU4OU1Mb19kYm9MVTZwVnlMZWc4M2hJWl9ZSW5DcjRKQll3YVFnNnlCbjJpbG5PY19MNA?oc=5"
+        },
+        {
+          "name": "ladepeche.fr",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPeElJUUxncVhnWXpPV19MRDNHejB2RnVUdloydVZQcEFzODdyNl9PRVdtSjF6VEJnWlh2TV9JTVRDcVA4MmY2V0NVUVhqM2pzeWdDN1o4X2ppaS1OU1Zvckd1dEVaMlpCSTNuTnBITmFrYVJ1cUo3T2pLZHhxdWlQVjJZeUVsbXI2M2dPR1FtWmRTNWZkWHl3dzhwZnhIYTBzWVZmSzRMTElweS04VDVLOHVsLTBEYkxxUnJCVGIyaXNPcFdCeVd2S3BadXExV2dySlpJd1lPT19SRHZFNWVv?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "rhume",
+          "related_drugs": [
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "meclizine",
+              "name": "Meclizine",
+              "url": "/drugs/meclizine/"
+            },
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            },
+            {
+              "slug": "yohimbine",
+              "name": "Yohimbine",
+              "url": "/drugs/yohimbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "204b571972e0",
+      "title": "Hypertension pendant la grossesse : 2 fois plus d'accidents cardiovasculaires dans les 10 ans, sur 3,7 millions de mères",
+      "published": "2026-12-02T10:41:00+00:00",
+      "sources": [
+        {
+          "name": "JeChange",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYVBlLVN4STc3QWRJVlhtalFHMGpaa3NBdC1MdVBtU1NZRVByMTJDM2ZGdXBWYXZoQm1ZMU1ZOFc2RzNfaHc1elJvU3lhZ1JpUzA3c01WRHdSajBHSmpMenJVWkl3Q0U5SUFtUU5qVUxOejBibkJFbHBzVjlXSGVKVUZpWXVoLUNCdGU3YjRpUUM5elEyQWhlUHJUQ2RlWlBZZDgzU19LdTI0RFhMU0Y3RE1EbUpNRjRYNWJFdlgzdWFyYWZ0LVhOd0xUM3hvdW5GeHFkVmpOZ3N3Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "00cebed2f7f0",
+      "title": "Cancer du sein : ces célèbres médicaments pour maigrir pourraient limiter les récidives",
+      "published": "2026-12-02T10:25:48+00:00",
+      "sources": [
+        {
+          "name": "ma-sante.news",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUXlSejl1LXFzQm1VcGFxSk1jdi1ESFRfQV8zSU5RNVJxRTJ3RHY5bDZyVks4MU51UTFCQjZVOVgxbmRvMVpHYkxMd0FJZFMwZ1hqTldENjRiRE8wZmtJZXZVUW90T0Y1SUlxd0gwOUdBTjhCc2hmYkMtcnJtNXk5bGVZajJUVmtvRy1CZE1R?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lomustine",
+              "name": "Lomustine",
+              "url": "/drugs/lomustine/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0ad0501b1af2",
+      "title": "Mali : le paludisme peut atteindre les reins, surtout chez les enfants de 0 à 5 ans - Mali Actu",
+      "published": "2026-12-02T02:09:52+00:00",
+      "sources": [
+        {
+          "name": "Mali Actu",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVDVkZVNuYUZYQVVHQWY4SG1pMWFPM2RIOWFXTGlHbDk2Yy1jNGpqLVNfSHk4bXgyQVo4UUg2bVdHQXMzeUgzWVJleTkydExwTnJ5dFlwVEV4N1FUOE1GbG1odEx0MnJram9rczc3NTIxcGd2dzNnWXNUU2FSb05kdVpMczQ5dFXSAY8BQVVfeXFMT0tqeTlYNmo0WGhkWWZrY2NtbzZKLU9YSWw5YWllX2FZVjQ1OVV3aFB3Z1BPX0VXd3JBNTVrVHp5bVpmZjRmc0RwR3pHcTB5WG9YbTZjVE5mQU1vNFM3RDFZNks0S0RDVGxhbkFEckNtSHpUSVYzNFFncnVVTHYySDIybGJFOUNYOUg5cnFKSGs?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malaria",
+          "keyword": "paludisme",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acdc91dc3d02",
+      "title": "Cancer colorectal : ce test qui pourrait tout changer dans le dépistage précoce de la maladie",
+      "published": "2026-11-29T18:20:19+00:00",
+      "sources": [
+        {
+          "name": "Cosmopolitan.fr",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOajZCSUlpRVN4OHFUUEZkMTZmbUc2OTY3b3d5aHBGXzdUczMxcWtlbFppY0lkLTRwTktlSTZPbDRiWUU5X2FMcVZpZjRhQ1Y5Z0lFWGh1cmlBU1htem5Tb3pMWnlnQm9RYVEyMm9oOEs0WUQ2REpKbUprSFJyVktLLUdqZ0F0OVA3cWdfcS0zYWVEQzd2QmNSaDQzdm9YVTRiT29qcG9yX3diOF9QdHdJSjVyUjBIZ1JXd3N5cnpGQ29Mb1BqNFB3QjRhZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lomustine",
+              "name": "Lomustine",
+              "url": "/drugs/lomustine/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a0b88ee1e886",
+      "title": "«Il y a des rôles qui nous traversent le corps» : Monia Chokri incarne une femme sous l’emprise d’un pervers narcissique dans «Si tu penses bien» - Le Journal de Montréal",
+      "published": "2026-11-29T05:00:00+00:00",
+      "sources": [
+        {
+          "name": "Le Journal de Montréal",
+          "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQMVg4bkVsZWUxdEpsMVBhNVF1MU5LMWlxSFZ0NU13WnllM0Y2SHBlWXJNUmU4LV9jNHRnUF9yWjNqNGxTTVRDOS1vdU1wUXVGcXFwcTdkN2l0Y0xvbE5ISHBBMS11dzBKV2JxSVNnU2JzdTRZX1FlSlljdERkNXJPeGs2cWhTekl6ZnpMcEY3R3hJbTQ4aXY0dl8xT09Xei1MZlp3aV9XeDJQVjlkSDlkaXNLc3hOV0hzSU05ZEhKZEcxcmtieDdXcG94YWlYUHVJbUhvVFpGWGpPY3pWOHd0eDdSeDlYZ2p0VTZYSml4czBFejRoVzJTMDZiUlAtcjdxRHo2emc1UmdvRW1fYmFQRQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "narcissistic personality disorder",
+          "keyword": "pervers narcissique",
+          "related_drugs": [
+            {
+              "slug": "fluvoxamine",
+              "name": "Fluvoxamine",
+              "url": "/drugs/fluvoxamine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7b42825b5d1b",
+      "title": "Kinshasa : les élèves d’une école sensibilisés à la prévention de la drépanocytose - ACP | Agence Congolaise de Presse",
+      "published": "2026-12-04T16:39:46+00:00",
+      "sources": [
+        {
+          "name": "ACP | Agence Congolaise de Presse",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcUZ4MWpzY1VCRzdRRjFLdC1Gc3NhcjZGUlYxc0ctVXZxc0VoOG9YcjY5SWp3OTVpdDEtbWIzYnNUdnpXOWhnQm9ITHlQd2xNQm1VUUxwZUNLVTdJa3owTTFDMnBQQm4wT1JFdzVJZGdDakw5RnNma25hNGd5T2IxMXVOU0pKWk5rX1lNcjRCbThrODNrUm1lZ09NNkEwZzROR0xEVUdTRnM3ZlRmdVlGdzVqSEtZa3VtLXVoYjNHY3U?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sickle cell disease and related diseases",
+          "keyword": "drépanocytose",
+          "related_drugs": [
+            {
+              "slug": "volanesorsen",
+              "name": "Volanesorsen",
+              "url": "/drugs/volanesorsen/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a831fd81f1b2",
+      "title": "Covid long, dépression et anxiété : un volume de matière blanche plus élevé observé dans le cerveau",
+      "published": "2026-12-04T12:26:21+00:00",
+      "sources": [
+        {
+          "name": "Doctissimo",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQnluODJpNFVjUVNJWTN1a0RxRW5KQ1Y3eFFPY3ZtR1laa3hKcFBTaUJCNlRTVk5NeTZHU2xmMFdkUE03VDF3aE9LbVJaM0pZYUtpZTYzNGN0WmlKV2ItT1pZUkREOWN6N3RUaDg5bHZzc0J2RmVCLVlsNkZVSzVBY3RsZUVHNFZYWWNLZjVnbWRfYzFqem1zR0hLMnNGdHBWNWVBSWJVRTduSTNhUjIwaHItM2g5UWlhSm1UQ3dYdWFiWnZzZFRvVDRrNUlsMW02Q0kydUd4bWZ3eE1FaE9zZ2s0NlI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "covid long",
+          "related_drugs": [
+            {
+              "slug": "acyclovir",
+              "name": "Acyclovir",
+              "url": "/drugs/acyclovir/"
+            },
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "anxiété",
+          "related_drugs": [
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            },
+            {
+              "slug": "serotonin",
+              "name": "Serotonin",
+              "url": "/drugs/serotonin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "add8331e0acd",
+      "title": "Ne vous laissez pas aller à la complaisance face à la lèpre, même si le nombre de nouveaux cas a fortement diminué.",
+      "published": "2026-12-04T07:14:27+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSFpBNzFTVFBOeTlGZ2p6QWZiNWRUQXE3dHE3bUY5NDJkWEY0R1hJbHJHc3pKNk1mNG9nUHpESlE3Q21GVUkwQmVZUXZYZDBabHIxX2g0c21zQUNUQTE3bFBpVy1yUmRsNkM1TGlJemh0TXNxU1MxZURpUVpLTzZPYWltb2J1UElHUVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "Lèpre",
+          "related_drugs": [
+            {
+              "slug": "aprepitant",
+              "name": "Aprepitant",
+              "url": "/drugs/aprepitant/"
+            },
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "lonafarnib",
+              "name": "Lonafarnib",
+              "url": "/drugs/lonafarnib/"
+            },
+            {
+              "slug": "lumacaftor",
+              "name": "Lumacaftor",
+              "url": "/drugs/lumacaftor/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "pretomanid",
+              "name": "Pretomanid",
+              "url": "/drugs/pretomanid/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "roxithromycin",
+              "name": "Roxithromycin",
+              "url": "/drugs/roxithromycin/"
+            },
+            {
+              "slug": "tezacaftor",
+              "name": "Tezacaftor",
+              "url": "/drugs/tezacaftor/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ada17ce98085",
+      "title": "Un homme qui présentait une éruption cutanée depuis deux ans a été diagnostiqué comme atteint de la lèpre après avoir consulté de nombreux médecins.",
+      "published": "2026-12-04T05:43:29+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVGVjdi1vdVZVZG1hOFBTUjFhSGlTVzhYbmNjZDlJUUlhMDRvR0JwaGNpZjhOZk56eWFrNFp4VTRLVTBvZFVsQllaV1VlV3lacGp0d3JmQ2NKMHRPWWZyRFptUVlObDdMd3U1WG5jUEFJR2hZWExoSWt3dXRHa2JTaGdUMHVONmg1bDdwdkEwODl3X1FRRlBvNk5vZmhiQkQz?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "Lèpre",
+          "related_drugs": [
+            {
+              "slug": "aprepitant",
+              "name": "Aprepitant",
+              "url": "/drugs/aprepitant/"
+            },
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "lonafarnib",
+              "name": "Lonafarnib",
+              "url": "/drugs/lonafarnib/"
+            },
+            {
+              "slug": "lumacaftor",
+              "name": "Lumacaftor",
+              "url": "/drugs/lumacaftor/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "pretomanid",
+              "name": "Pretomanid",
+              "url": "/drugs/pretomanid/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "roxithromycin",
+              "name": "Roxithromycin",
+              "url": "/drugs/roxithromycin/"
+            },
+            {
+              "slug": "tezacaftor",
+              "name": "Tezacaftor",
+              "url": "/drugs/tezacaftor/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1fa8708aebaa",
+      "title": "Côte d’Ivoire-AIP/ Drépanocytose : un député appelle à renforcer le dépistage précoce et l’accès aux soins - AIP - Agence Ivoirienne de Presse",
+      "published": "2026-12-03T20:24:46+00:00",
+      "sources": [
+        {
+          "name": "AIP - Agence Ivoirienne de Presse",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdzVLc3RNRmZud0NlLVVWVldvcDJmQ2QzeVRkYzNSQjFQczVKdnRHek5MVmpiVTJrNVd5Q2FnUXdrUlV2WmloNmdoY0ZzZ0tOVmpPak9MVDFlWXdmUkI1c2tZUnVGLTFXTkdyRHU0MUotTEszRHdxQWJQeHgxSjZScnRLbUtVZWh0Wl9fUEZTS2piVk5jbUZzeURlRU1MTy1Ebjh0bF9qOTlCd1RuSzNTVG5Tek1ON2FBYUdvQzBB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sickle cell disease and related diseases",
+          "keyword": "drépanocytose",
+          "related_drugs": [
+            {
+              "slug": "volanesorsen",
+              "name": "Volanesorsen",
+              "url": "/drugs/volanesorsen/"
             }
           ]
         }
@@ -1103,185 +1705,6 @@
               "slug": "famciclovir",
               "name": "Famciclovir",
               "url": "/drugs/famciclovir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "e12e896d0702",
-      "title": "Rhume, reflux, douleurs : la revue Prescrire alerte sur des médicaments du quotidien à éviter en 2027 - Sud Ouest",
-      "published": "2026-12-02T13:35:00+00:00",
-      "sources": [
-        {
-          "name": "Sud Ouest",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNOGJpTEZ6SkZ3ejN5S1BSQ0RhbjQ4d0hBSk1zdi10MVFJcTdTRXgxZ21xSXE0ZmRtcEFPc2NRNmJ0UG9vWUhobDNsOFUxeXJOUkRRcE4zVjVwejJuNHIzUGNWMGpkSDBsWGMwYW5sMXlyckdrRWpiTTRaSFdvMFRkZUNpYm16X2s1V2xIZjhiZ0dhUU4tYTRybkxyRTl5a1FCWktLVC1IeEtVRG5JaXFyc0ZWM3pQNUs4ZGtvTnU4OU1Mb19kYm9MVTZwVnlMZWc4M2hJWl9ZSW5DcjRKQll3YVFnNnlCbjJpbG5PY19MNA?oc=5"
-        },
-        {
-          "name": "ladepeche.fr",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPeElJUUxncVhnWXpPV19MRDNHejB2RnVUdloydVZQcEFzODdyNl9PRVdtSjF6VEJnWlh2TV9JTVRDcVA4MmY2V0NVUVhqM2pzeWdDN1o4X2ppaS1OU1Zvckd1dEVaMlpCSTNuTnBITmFrYVJ1cUo3T2pLZHhxdWlQVjJZeUVsbXI2M2dPR1FtWmRTNWZkWHl3dzhwZnhIYTBzWVZmSzRMTElweS04VDVLOHVsLTBEYkxxUnJCVGIyaXNPcFdCeVd2S3BadXExV2dySlpJd1lPT19SRHZFNWVv?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "common cold",
-          "keyword": "rhume",
-          "related_drugs": [
-            {
-              "slug": "droperidol",
-              "name": "Droperidol",
-              "url": "/drugs/droperidol/"
-            },
-            {
-              "slug": "meclizine",
-              "name": "Meclizine",
-              "url": "/drugs/meclizine/"
-            },
-            {
-              "slug": "methadone",
-              "name": "Methadone",
-              "url": "/drugs/methadone/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
-            },
-            {
-              "slug": "yohimbine",
-              "name": "Yohimbine",
-              "url": "/drugs/yohimbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "00cebed2f7f0",
-      "title": "Cancer du sein : ces célèbres médicaments pour maigrir pourraient limiter les récidives",
-      "published": "2026-12-02T10:25:48+00:00",
-      "sources": [
-        {
-          "name": "ma-sante.news",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUXlSejl1LXFzQm1VcGFxSk1jdi1ESFRfQV8zSU5RNVJxRTJ3RHY5bDZyVks4MU51UTFCQjZVOVgxbmRvMVpHYkxMd0FJZFMwZ1hqTldENjRiRE8wZmtJZXZVUW90T0Y1SUlxd0gwOUdBTjhCc2hmYkMtcnJtNXk5bGVZajJUVmtvRy1CZE1R?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            },
-            {
-              "slug": "idelalisib",
-              "name": "Idelalisib",
-              "url": "/drugs/idelalisib/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "lomustine",
-              "name": "Lomustine",
-              "url": "/drugs/lomustine/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "ofatumumab",
-              "name": "Ofatumumab",
-              "url": "/drugs/ofatumumab/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "panobinostat",
-              "name": "Panobinostat",
-              "url": "/drugs/panobinostat/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "ribociclib",
-              "name": "Ribociclib",
-              "url": "/drugs/ribociclib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vandetanib",
-              "name": "Vandetanib",
-              "url": "/drugs/vandetanib/"
-            },
-            {
-              "slug": "venetoclax",
-              "name": "Venetoclax",
-              "url": "/drugs/venetoclax/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
             }
           ]
         }

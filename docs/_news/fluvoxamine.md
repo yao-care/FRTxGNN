@@ -1,16 +1,100 @@
 ---
-layout: id_redirect
-permalink: /news/fluvoxamine/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Actualités sur Fluvoxamine"
+parent: Actualités santé
 nav_exclude: true
+description: "Actualités santé concernant Fluvoxamine. 9 indications prédites."
+permalink: /news/fluvoxamine/
+last_modified_at: 2026-12-05
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/fluvoxamine/">
-<meta http-equiv="refresh" content="0; url=/drugs/fluvoxamine/">
-<script>location="/drugs/fluvoxamine/"</script>
-<a href="/drugs/fluvoxamine/">/drugs/fluvoxamine/</a>
-</html>
+
+# Actualités sur Fluvoxamine
+
+[← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Quelles actualités concernent Fluvoxamine ?">
+<strong>Fluvoxamine</strong> compte actuellement <strong>1 articles d’actualité</strong> et 9 indications prédites.
+</p>
+
+<div class="key-takeaway">
+Cette page associe les indications prédites par l’IA pour Fluvoxamine aux dernières actualités santé. Les indications surlignées en orange ont fait l’objet d’une couverture médiatique récente.
+</div>
+
+<div class="drug-info-card">
+<strong>Informations sur le médicament</strong>
+<ul>
+<li><strong>Niveau de preuve</strong>: L5</li>
+<li><strong>Indications prédites (9)</strong>:<ul>
+<li>trouble de la personnalité schizotypique (schizotypal personality disorder)</li>
+<li>schizoid personality disorder</li>
+<li>histrionic personality disorder (disease)</li>
+<li>paranoid personality disorder</li>
+<li>Trouble anxieux (anxiety disorder)</li>
+<li>Agoraphobie (agoraphobia)</li>
+<li>torticolis paroxystique bénin du nourrisson (benign paroxysmal torticollis of infancy)</li>
+<li>dependent personality disorder</li>
+<li class="indication-matched">narcissistic personality disorder<span class="indication-tag">📰 pervers narcissique</span></li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/fluvoxamine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
+</div>
+
+## Actualités associées (1)
+
+### [«Il y a des rôles qui nous traversent le corps» : Monia Chokri incarne une femme sous l’emprise d’un pervers narcissique dans «Si tu penses bien» - Le Journal de Montréal](https://news.google.com/rss/articles/CBMikAJBVV95cUxQMVg4bkVsZWUxdEpsMVBhNVF1MU5LMWlxSFZ0NU13WnllM0Y2SHBlWXJNUmU4LV9jNHRnUF9yWjNqNGxTTVRDOS1vdU1wUXVGcXFwcTdkN2l0Y0xvbE5ISHBBMS11dzBKV2JxSVNnU2JzdTRZX1FlSlljdERkNXJPeGs2cWhTekl6ZnpMcEY3R3hJbTQ4aXY0dl8xT09Xei1MZlp3aV9XeDJQVjlkSDlkaXNLc3hOV0hzSU05ZEhKZEcxcmtieDdXcG94YWlYUHVJbUhvVFpGWGpPY3pWOHd0eDdSeDlYZ2p0VTZYSml4czBFejRoVzJTMDZiUlAtcjdxRHo2emc1UmdvRW1fYmFQRQ?oc=5)
+
+2026-11-29 <span class="news-indication-tag">pervers narcissique</span>
+
+<span class="news-basis">Lien: “pervers narcissique” → indication prédite «&nbsp;narcissistic personality disorder&nbsp;» (L5)</span>
+
+Source: [Le Journal de Montréal](https://news.google.com/rss/articles/CBMikAJBVV95cUxQMVg4bkVsZWUxdEpsMVBhNVF1MU5LMWlxSFZ0NU13WnllM0Y2SHBlWXJNUmU4LV9jNHRnUF9yWjNqNGxTTVRDOS1vdU1wUXVGcXFwcTdkN2l0Y0xvbE5ISHBBMS11dzBKV2JxSVNnU2JzdTRZX1FlSlljdERkNXJPeGs2cWhTekl6ZnpMcEY3R3hJbTQ4aXY0dl8xT09Xei1MZlp3aV9XeDJQVjlkSDlkaXNLc3hOV0hzSU05ZEhKZEcxcmtieDdXcG94YWlYUHVJbUhvVFpGWGpPY3pWOHd0eDdSeDlYZ2p0VTZYSml4czBFejRoVzJTMDZiUlAtcjdxRHo2emc1UmdvRW1fYmFQRQ?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Avertissement</strong>: Les actualités de cette page sont collectées automatiquement et servent uniquement de référence pour la recherche ; elles ne constituent pas un avis médical.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

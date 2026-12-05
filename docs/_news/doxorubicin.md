@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Doxorubicin. 8 indications prédites."
 permalink: /news/doxorubicin/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Actualités sur Doxorubicin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Doxorubicin ?">
-<strong>Doxorubicin</strong> compte actuellement <strong>17 articles d’actualité</strong> et 8 indications prédites.
+<strong>Doxorubicin</strong> compte actuellement <strong>18 articles d’actualité</strong> et 8 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Cette page associe les indications prédites par l’IA pour Doxorubicin aux der
 <p><a href="{{ '/drugs/doxorubicin/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (17)
+## Actualités associées (18)
 
 ### [Tumeur cérébrale et pilule : ce que révèle la nouvelle étude sur le Désogestrel et le méningiome](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVmFSeXVmUVFpc3QzclBucDNWYjZ2OEpJR0RtWEZJb1V5SDZZYm0tV0F1alN0QW91UWVtZzFBNVpjSFY3M0pPZHNjODctNlo3TU9xMml4RF8tekZnY2trVlJncHNWZDlqRmY5bWFvcWYxS0Z4QXRndlY4WEFBUnN3b1BlOXJjbnUyalR1SEtCQ1RMSUJ6V3UwdG45ekJiX25hVWh3bE1IcmlVc01jalhhTWRtUi11QVNnOWNndmR0TjFwQTU0UjhnZWF2LUticFZ4UGxMMzZhVjItaGRsckRoWEFn?oc=5)
 
@@ -78,7 +78,7 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxNd0k1VV
 
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L1)</span>
 
-Source: [TradingView](https://news.google.com/rss/articles/CBMid0FVX3lxTE5CUi1rb3pBQUc3RDliMktrbmxOakZCR0xsMXdSVFFVSGJ4bklzYjFKaTdQT1RTT3YycTF6WTFLTWtvNWVZdTNrUDJ2SnQ2cVAzUnk2N3RFT1ptZG1mSFBPWnNaUzhEZy12RDN5cy02aUxMb2VTLWM0?oc=5) · [Boursorama](https://news.google.com/rss/articles/CBMiugJBVV95cUxNemV2T2R5dHFTWFdLZkR0VXN6WDBJVE1WcGZIZXRQVXJKNWFBdk1NT3otNEp6b3hIN3NGX1NUUV9RZ04ybkNiR3M1Uk1RSy1vX0FDcFZwVERtUTlES0VuTmI2ZmtqX2hvTl9pWTNRaDhYY1J6eU5VTVp4ZTBFSEU0V0s4MGthdWFGNkRYZm5WU2w4Z0tfVnIyZlpvLWtOamNjXzBsb3k0TEV5TExkRXVmVUhaRjJZN3l1VnpobElubHNfRVgtTlRsN2J1WFdvRXZmWjAybU5rUkRjZEppTXV6QjNKZXh4U3YxZnBNR29pR3V3dUFKdE95T3ZweThhakNiaXFTai1xTHduNjhRc0UwbzVZMHp6bjlERk4tMVJEV0xJMlY4YllfeGNFOWwxMmRIUGMyRE5fdWVrUdIBvwJBVV95cUxPbUZCdDN3QzNwYUNDd2h5V1pxR3VGdkQtY3p5UTRpaFpuUVdnTkpjclBLWW4yWFVVMlNDRWF1dzZsWXN0d2JfVjJmTzRzcUpjbmQ3VGF6Mk5LOGpDTmRyZEZzOWNCR1lkNFVDc2RlcnNxN2NsaU9qZGRNaHZnR05yMU5EYTJaTE5tVV9lb2xYYkQyQTFRdGhvX0s3ZjBIanJ3SHVnT0Z3cV9vdlNpRGlibEhRcXdSbTZNOWxLb2JySEMtd2NXY2RlUFZVc08tb3I0LUtTN3FBQlNWbUR1UTRVdFJHb3VCeDlkVzRGc2pKOTVZRi03NTVlNEY3aV9KMHcySl9nX2NpSzdUU0ZXX0JGa01UdnhzcFFTX01QVDRtUFpLekN1dThMTzNWTm41MGhRd1ZmemRyMWJyNzU2ck84?oc=5)
+Source: [TradingView](https://news.google.com/rss/articles/CBMid0FVX3lxTE5CUi1rb3pBQUc3RDliMktrbmxOakZCR0xsMXdSVFFVSGJ4bklzYjFKaTdQT1RTT3YycTF6WTFLTWtvNWVZdTNrUDJ2SnQ2cVAzUnk2N3RFT1ptZG1mSFBPWnNaUzhEZy12RDN5cy02aUxMb2VTLWM0?oc=5) · [Boursorama](https://news.google.com/rss/articles/CBMivwJBVV95cUxPbUZCdDN3QzNwYUNDd2h5V1pxR3VGdkQtY3p5UTRpaFpuUVdnTkpjclBLWW4yWFVVMlNDRWF1dzZsWXN0d2JfVjJmTzRzcUpjbmQ3VGF6Mk5LOGpDTmRyZEZzOWNCR1lkNFVDc2RlcnNxN2NsaU9qZGRNaHZnR05yMU5EYTJaTE5tVV9lb2xYYkQyQTFRdGhvX0s3ZjBIanJ3SHVnT0Z3cV9vdlNpRGlibEhRcXdSbTZNOWxLb2JySEMtd2NXY2RlUFZVc08tb3I0LUtTN3FBQlNWbUR1UTRVdFJHb3VCeDlkVzRGc2pKOTVZRi03NTVlNEY3aV9KMHcySl9nX2NpSzdUU0ZXX0JGa01UdnhzcFFTX01QVDRtUFpLekN1dThMTzNWTm41MGhRd1ZmemRyMWJyNzU2ck840gG_AkFVX3lxTE9tRkJ0M3dDM3BhQ0N3aHlXWnFHdUZ2RC1jenlRNGloWm5RV2dOSmNyUEtZbjJYVVUyU0NFYXV3NmxZc3R3Yl9WMmZPNHNxSmNuZDdUYXoyTks4akNOZHJkRnM5Y0JHWWQ0VUNzZGVyc3E3Y2xpT2pkZE1odmdHTnIxTkRhMlpMTm1VX2VvbFhiRDJBMVF0aG9fSzdmMEhqcndIdWdPRndxX292U2lEaWJsSFFxd1JtNk05bEtvYnJIQy13Y1djZGVQVlVzTy1vcjQtS1M3cUFCU1ZtRHVRNFV0UkdvdUJ4OWRXNEZzako5NVlGLTc1NWU0RjdpX0owdzJKX2dfY2lLN1RTRldfQkZrTVR2eHNwUVNfTVBUNG1QWkt6Q3V1OExPM1ZObjUwaFF3VmZ6ZHIxYnI3NTZyTzg?oc=5)
 
 ---
 
@@ -199,6 +199,16 @@ Source: [Demócrata](https://news.google.com/rss/articles/CBMi7gFBVV95cUxONUZtQU
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L1)</span>
 
 Source: [JeChange](https://news.google.com/rss/articles/CBMixgFBVV95cUxQS19TdlhOUkxKa3llTnBvYnE0bkVoeTNwMmVXNUxJNkFFRklEc09aeXV5U25ZZDVpSE14ZW5wWmR0VVZmRTRZQW5NSEdJbWFCQmtla3Z2alY1LWlCRDQwOUFDa0dUVF93OWFrY0l5RkdwRjg0U2xVRnppcEtjUzZESnU5MEVSMDZaSzBFOXFtNVpOaW9aZEdQZjZWUWtsMkJfU3NJcTNFb1gtbTVoX2ctRk5pMENoQmV0YkxaTmdzYUQ5VXk4bnc?oc=5)
+
+---
+
+### [Cancer colorectal : ce test qui pourrait tout changer dans le dépistage précoce de la maladie](https://news.google.com/rss/articles/CBMiywFBVV95cUxOajZCSUlpRVN4OHFUUEZkMTZmbUc2OTY3b3d5aHBGXzdUczMxcWtlbFppY0lkLTRwTktlSTZPbDRiWUU5X2FMcVZpZjRhQ1Y5Z0lFWGh1cmlBU1htem5Tb3pMWnlnQm9RYVEyMm9oOEs0WUQ2REpKbUprSFJyVktLLUdqZ0F0OVA3cWdfcS0zYWVEQzd2QmNSaDQzdm9YVTRiT29qcG9yX3diOF9QdHdJSjVyUjBIZ1JXd3N5cnpGQ29Mb1BqNFB3QjRhZw?oc=5)
+
+2026-11-29 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L1)</span>
+
+Source: [Cosmopolitan.fr](https://news.google.com/rss/articles/CBMiywFBVV95cUxOajZCSUlpRVN4OHFUUEZkMTZmbUc2OTY3b3d5aHBGXzdUczMxcWtlbFppY0lkLTRwTktlSTZPbDRiWUU5X2FMcVZpZjRhQ1Y5Z0lFWGh1cmlBU1htem5Tb3pMWnlnQm9RYVEyMm9oOEs0WUQ2REpKbUprSFJyVktLLUdqZ0F0OVA3cWdfcS0zYWVEQzd2QmNSaDQzdm9YVTRiT29qcG9yX3diOF9QdHdJSjVyUjBIZ1JXd3N5cnpGQ29Mb1BqNFB3QjRhZw?oc=5)
 
 ---
 
