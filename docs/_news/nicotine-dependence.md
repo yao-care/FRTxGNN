@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Actualités sur tabagisme (nicotine dependence)"
+title: "Actualités sur addiction au tabac (nicotine dependence)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur tabagisme (nicotine dependence). 5 articles, 1 médicaments associés."
+description: "Actualités santé sur addiction au tabac (nicotine dependence). 6 articles, 1 médicaments associés."
 permalink: /news/nicotine-dependence/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
-# Actualités sur tabagisme (nicotine dependence)
+# Actualités sur addiction au tabac (nicotine dependence)
 
 [← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Quelles actualités concernent tabagisme (nicotine dependence) ?">
-<strong>tabagisme (nicotine dependence)</strong> compte actuellement <strong>5 articles d’actualité</strong> et 1 médicaments associés.
+<p class="key-answer" data-question="Quelles actualités concernent addiction au tabac (nicotine dependence) ?">
+<strong>addiction au tabac (nicotine dependence)</strong> compte actuellement <strong>6 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
-Cette page rassemble les dernières actualités santé sur «&nbsp;tabagisme&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
+Cette page rassemble les dernières actualités santé sur «&nbsp;addiction au tabac&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;tabagisme&nbs
 </ul>
 </div>
 
-## Actualités associées (5)
+## Actualités associées (6)
+
+### [Toulon-sur-Arroux. Contre l’addiction au tabac, l’Ehpad s’engage - Le JSL](https://news.google.com/rss/articles/CBMiiwFBVV95cUxObDlSY1hvODdPdGZubWRobHZFWlpUbGFEajh4M2VjTzdUbnAyUl9XT1lLdmQ1SUN0WW5JdGlrTVZmLWdnZVRsSGo1NElBWTFRZG51NFBUVzNjNTBKRHNTb3lidTJTQl93X3M0b3VXRkRLaHl1RFhMRHp5ekRlZU4zdWlMYzFpcTBoOGM0?oc=5)
+
+2026-12-05
+
+Source: [Le JSL](https://news.google.com/rss/articles/CBMiiwFBVV95cUxObDlSY1hvODdPdGZubWRobHZFWlpUbGFEajh4M2VjTzdUbnAyUl9XT1lLdmQ1SUN0WW5JdGlrTVZmLWdnZVRsSGo1NElBWTFRZG51NFBUVzNjNTBKRHNTb3lidTJTQl93X3M0b3VXRkRLaHl1RFhMRHp5ekRlZU4zdWlMYzFpcTBoOGM0?oc=5)
+
+---
 
 ### [Côte d’Ivoire-AIP/ Tabagisme : 11 000 personnes meurent chaque année des conséquences du tabac (ministre) - AIP - Agence Ivoirienne de Presse](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM2I2MXg5YUctaVpTTy0tQXNqZUYtVnFMU0VydWdrNmV3UmxHTkpPZUE2ZWlVZVJEa1MwUkdUa2lveDU2WmI4eFpzREtLWUN6ZDN3a1hhNU1fZUYxM1V6TnNJNVQtSE54QXRRakhMS2tpRVBRQlUycTUwVVhLY2Ruc29jaDYxNzU1UW91dXVEUmlReTNkUDRWQjRYR3FiY2NQU21kRDFzcmY4Z21FWmwxY1dLd0t3Mk00QlMw?oc=5)
 

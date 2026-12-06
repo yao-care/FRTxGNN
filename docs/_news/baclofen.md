@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Baclofen ?">
-<strong>Baclofen</strong> compte actuellement <strong>10 articles d’actualité</strong> et 2 indications prédites.
+<strong>Baclofen</strong> compte actuellement <strong>14 articles d’actualité</strong> et 2 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,47 @@ Cette page associe les indications prédites par l’IA pour Baclofen aux derni�
 <p><a href="{{ '/drugs/baclofen/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (10)
+## Actualités associées (14)
+
+### [Grossesse et TDAH : faut-il arrêter son traitement après un test positif ?](https://news.google.com/rss/articles/CBMizAFBVV95cUxNRjlLUGxETTJMTUFJYnFrbVRUVUxBdHJONnNrWDdzc0lCY2xKUldNMG1paVJkc1JweTZISkxJMW1RbmdGUV9OeERzLVRRemlFMUotQWU0QTdySzFJQkRTMmxpYUF3MUpqeWlyRDJiZVo0cWFwWWo0VGlWTlVyQXQ1eVR1TXNWTU5tcDNpdWxjVGVsSkZLbmtEendJdHhSck9qaG8tWEtLSGQ4VVBwUWl6SGVESS04T2pydEhJNDdoN0otM1BmV25SSm0ybUs?oc=5)
+
+2026-12-06 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
+
+Source: [Doctissimo](https://news.google.com/rss/articles/CBMizAFBVV95cUxNRjlLUGxETTJMTUFJYnFrbVRUVUxBdHJONnNrWDdzc0lCY2xKUldNMG1paVJkc1JweTZISkxJMW1RbmdGUV9OeERzLVRRemlFMUotQWU0QTdySzFJQkRTMmxpYUF3MUpqeWlyRDJiZVo0cWFwWWo0VGlWTlVyQXQ1eVR1TXNWTU5tcDNpdWxjVGVsSkZLbmtEendJdHhSck9qaG8tWEtLSGQ4VVBwUWl6SGVESS04T2pydEhJNDdoN0otM1BmV25SSm0ybUs?oc=5)
+
+---
+
+### [Dolomieu. 120 personnes pour parler de l'autisme et du TDAH - Le Dauphiné Libéré](https://news.google.com/rss/articles/CBMimwFBVV95cUxPdlg3Q0dzSjZRbFQ3Mml6dEFHOVAxVlBtd0tZVlRPaHdvQ0IwMzZRY1JWT2llUWdtVTYxRHR2VFgyd2pNU1ZPeVhHWWtoRWZ5RWR2djdRSGhIaDBrcW5lOHhDdnFmY01mOGNDUWwwZ1lDcnFfYThSWjhOSTF2bTV1SFQ3TUcyUENWb05mTzJaQ01QdWpJQkU5Q2pDOA?oc=5)
+
+2026-12-06 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
+
+Source: [Le Dauphiné Libéré](https://news.google.com/rss/articles/CBMimwFBVV95cUxPdlg3Q0dzSjZRbFQ3Mml6dEFHOVAxVlBtd0tZVlRPaHdvQ0IwMzZRY1JWT2llUWdtVTYxRHR2VFgyd2pNU1ZPeVhHWWtoRWZ5RWR2djdRSGhIaDBrcW5lOHhDdnFmY01mOGNDUWwwZ1lDcnFfYThSWjhOSTF2bTV1SFQ3TUcyUENWb05mTzJaQ01QdWpJQkU5Q2pDOA?oc=5)
+
+---
+
+### [Commentez sur l'article "Le Trégor - TDAH, autisme ou hypersensibilité : pause cocooning pour les enfants avec Magalie Petitbon près de Lannion"](https://news.google.com/rss/articles/CBMiygFBVV95cUxNQWxHVkIxZjRBNDRORG1HODdyQ0oteWVIYVB2QkwwNFhGOTc5WEdMT3RySVdCUU9vTXhra0c3V2h1R0x3cDc3VGFWdXMwNnNxSnpGdTktdFYya1Q1TWRaY2tVRFUzWk1CSkY4SzdCYnBtdHhtVEljUk9jaE9jNkVDSHA3b0pKd1RJQVRtRjQzOXdXNGlUUWZPLWFBTmd1OVhWeDVBMU8xcG95dXc1N2lBRERIWG9vSHIxVjVGcTBfTm42LUVGdDJ3MWt3?oc=5)
+
+2026-12-06 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
+
+Source: [Actu.fr](https://news.google.com/rss/articles/CBMiygFBVV95cUxNQWxHVkIxZjRBNDRORG1HODdyQ0oteWVIYVB2QkwwNFhGOTc5WEdMT3RySVdCUU9vTXhra0c3V2h1R0x3cDc3VGFWdXMwNnNxSnpGdTktdFYya1Q1TWRaY2tVRFUzWk1CSkY4SzdCYnBtdHhtVEljUk9jaE9jNkVDSHA3b0pKd1RJQVRtRjQzOXdXNGlUUWZPLWFBTmd1OVhWeDVBMU8xcG95dXc1N2lBRERIWG9vSHIxVjVGcTBfTm42LUVGdDJ3MWt3?oc=5) · [Actu.fr](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMXR4cnFIb3U3YWlELXpoTGtNQXo1X2FWVmJlQlo4ZHZrdGh4bnFBRFpwRnhlSmhnRFZfQzZJb1gzb0JxbG5mUDdhNndsZlF1X25EUTVzd0lTQUQ4dDJEN2ZrYjVDQjhzQzI4anN4WENLNGlJVlJjV1pQTHZXajVfeThlSFJKQk9rcWM2NzNhcDVFRUpTWkkyZXJuZ0lIQmJvRkI3OFpGN0xOVGJ0Qm1WODcwSVprQ0J0QmxETmphQzN6VWlZYjgya3dCc2ZWX25FNlRqd29CcVhwVmJxbEdBZ05PU2llSkFlMXZjOUlCVQ?oc=5)
+
+---
+
+### [Toulon-sur-Arroux. Contre l’addiction au tabac, l’Ehpad s’engage - Le JSL](https://news.google.com/rss/articles/CBMiiwFBVV95cUxObDlSY1hvODdPdGZubWRobHZFWlpUbGFEajh4M2VjTzdUbnAyUl9XT1lLdmQ1SUN0WW5JdGlrTVZmLWdnZVRsSGo1NElBWTFRZG51NFBUVzNjNTBKRHNTb3lidTJTQl93X3M0b3VXRkRLaHl1RFhMRHp5ekRlZU4zdWlMYzFpcTBoOGM0?oc=5)
+
+2026-12-05 <span class="news-indication-tag">addiction au tabac</span>
+
+<span class="news-basis">Lien: “addiction au tabac” → indication prédite «&nbsp;nicotine dependence&nbsp;» (L5)</span>
+
+Source: [Le JSL](https://news.google.com/rss/articles/CBMiiwFBVV95cUxObDlSY1hvODdPdGZubWRobHZFWlpUbGFEajh4M2VjTzdUbnAyUl9XT1lLdmQ1SUN0WW5JdGlrTVZmLWdnZVRsSGo1NElBWTFRZG51NFBUVzNjNTBKRHNTb3lidTJTQl93X3M0b3VXRkRLaHl1RFhMRHp5ekRlZU4zdWlMYzFpcTBoOGM0?oc=5)
+
+---
 
 ### [Les étudiants permettent aux jeunes de mieux comprendre le TDAH.](https://news.google.com/rss/articles/CBMigAFBVV95cUxOUkx4dHgwUFpMNFhiSkVQZDhKTFNmVG90YkNsVzEyV0FxV2NIV095OF9hRE9DYUdzNVlZRTh1Wml4S2NBZmp5aEhnXzdjczFiWWEzQS11UUt2N2ZoNVZfRFRxUHFhd0tkMElnN0RIUEQ3Qkx3LVVTbnYwd2lCODBkdg?oc=5)
 

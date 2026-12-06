@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Ribociclib ?">
-<strong>Ribociclib</strong> compte actuellement <strong>30 articles d’actualité</strong> et 4 indications prédites.
+<strong>Ribociclib</strong> compte actuellement <strong>31 articles d’actualité</strong> et 4 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ Cette page associe les indications prédites par l’IA pour Ribociclib aux dern
 <p><a href="{{ '/drugs/ribociclib/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (30)
+## Actualités associées (31)
 
 ### [Parkinson, sclérose en plaques, cancer: comment 12 patients ont vaincu le Mont Olympe, un défi à découvrir en film à Nassogne](https://news.google.com/rss/articles/CBMitwJBVV95cUxNRWduZkRORUhvQnEtczBQdzk5ZmxVOFJiNXVETExDZmtGU3l6cUV5Q1JFdjAyNkh0ZnFRYmItdDRJSVN5SldfY2E3ZF83NWM5T2NYdFBQeGY1djBMdnhMT1hqWVBsMmc3b2F6WjZqaVE4Z1lwMnUxQVBCcVZCWWtfY0ROOWtRdVJxVU5aZGc0N09hU2VRek9EczNrbUc2MmtvcnlCVElIN2pGdUVPR09Wak1kSnF6aE1xZDh5MGh5WmQ1Sk9pNTduekpNUXh3cWxlN2dxb0FKaXZodlFXRFViT0gtQTNrTi1TbjU2NFdiaTRQcy1ScXAzdVdwWVl4QUZWNlJDMnA3MHdOVGwtN0NHcm1ILTItTlZ6RmFzQTBnZ2lsNTZaMEtfU0JzQlZEMk83UFhWNmJyNA?oc=5)
 
@@ -75,6 +75,16 @@ Source: [Quartz en Français](https://news.google.com/rss/articles/CBMihwFBVV95c
 <span class="news-basis">Lien: “tumeur” → indication prédite «&nbsp;Leucémie myéloïde (myeloid leukemia)&nbsp;» (L4)</span>
 
 Source: [Doctissimo](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVmFSeXVmUVFpc3QzclBucDNWYjZ2OEpJR0RtWEZJb1V5SDZZYm0tV0F1alN0QW91UWVtZzFBNVpjSFY3M0pPZHNjODctNlo3TU9xMml4RF8tekZnY2trVlJncHNWZDlqRmY5bWFvcWYxS0Z4QXRndlY4WEFBUnN3b1BlOXJjbnUyalR1SEtCQ1RMSUJ6V3UwdG45ekJiX25hVWh3bE1IcmlVc01jalhhTWRtUi11QVNnOWNndmR0TjFwQTU0UjhnZWF2LUticFZ4UGxMMzZhVjItaGRsckRoWEFn?oc=5)
+
+---
+
+### [Viagra et cancer : une nouvelle piste pour freiner les métastases ?](https://news.google.com/rss/articles/CBMipgFBVV95cUxOUVUxRzVRRHFET0cyQ05VTFRyM2NBVHR4RXQ1dnFPR25HY3NGMFR0OWM0T0FtZW43YWlTazJja1huQ0hRcEhFTk9Ldjd2RENzT3VFbUtSOEpBS0tYWjkxWktta1l1Y3oyN0NaMmNuZXFvMEFseWdFLTlNRldCM0lOdjNNSEVwZHdlYnlEXzQzVEcwdEVmUlIwNHFNNGNlQ2ROVWJNanFB?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Leucémie myéloïde (myeloid leukemia)&nbsp;» (L4)</span>
+
+Source: [E-Sante.fr](https://news.google.com/rss/articles/CBMipgFBVV95cUxOUVUxRzVRRHFET0cyQ05VTFRyM2NBVHR4RXQ1dnFPR25HY3NGMFR0OWM0T0FtZW43YWlTazJja1huQ0hRcEhFTk9Ldjd2RENzT3VFbUtSOEpBS0tYWjkxWktta1l1Y3oyN0NaMmNuZXFvMEFseWdFLTlNRldCM0lOdjNNSEVwZHdlYnlEXzQzVEcwdEVmUlIwNHFNNGNlQ2ROVWJNanFB?oc=5)
 
 ---
 
