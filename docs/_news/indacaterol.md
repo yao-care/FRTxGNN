@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Indacaterol. 10 indications prédites."
 permalink: /news/indacaterol/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Actualités sur Indacaterol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Indacaterol ?">
-<strong>Indacaterol</strong> compte actuellement <strong>4 articles d’actualité</strong> et 10 indications prédites.
+<strong>Indacaterol</strong> compte actuellement <strong>6 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Cette page associe les indications prédites par l’IA pour Indacaterol aux der
 <p><a href="{{ '/drugs/indacaterol/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (4)
+## Actualités associées (6)
+
+### [Maux de tête persistants chez les jeunes : attention aux tumeurs cérébrales et aux infections fongiques dangereuses.](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMno1X1pMdTBlWmhhS3ZzQkxCZHNqanNOci1SemQzUGR4QUlRVXhmc1ZFZ1JJOWdTRjIwUnRWX2hZZldnaE5seTlBTEE1VHJQdVVsMjZ1blRzdnJzUzRlQldPczdJZVNaUE9FYW1QcFA3Q2x5UXBxdGdfRHlidG10R2Jrb0JrVFNtdkpmcTR0cGlFVjg?oc=5)
+
+2026-12-06 <span class="news-indication-tag">maux de tête</span>
+
+<span class="news-basis">Lien: “maux de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMno1X1pMdTBlWmhhS3ZzQkxCZHNqanNOci1SemQzUGR4QUlRVXhmc1ZFZ1JJOWdTRjIwUnRWX2hZZldnaE5seTlBTEE1VHJQdVVsMjZ1blRzdnJzUzRlQldPczdJZVNaUE9FYW1QcFA3Q2x5UXBxdGdfRHlidG10R2Jrb0JrVFNtdkpmcTR0cGlFVjg?oc=5)
+
+---
+
+### [Les médecins déconseillent de prendre à la légère les maux de tête persistants.](https://news.google.com/rss/articles/CBMikgFBVV95cUxPckl1cjdhR2tLRHdIbzNxa1pqT3pHckN0eW9hZGNLSlpSMzhwbjc4MjVCT1VqOGN4ejhfd281alNRZEdEd29GYzU5OS1fV3ZvSkVBeDYtcWxZOHdSUGdyb2xLcTZiRDRuNzMyaDRtc3pOMW9rYm5ndHJfRmVKUURZT0VEcW83VV9Ga0FXTVNDUjEzdw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">maux de tête</span>
+
+<span class="news-basis">Lien: “maux de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxPckl1cjdhR2tLRHdIbzNxa1pqT3pHckN0eW9hZGNLSlpSMzhwbjc4MjVCT1VqOGN4ejhfd281alNRZEdEd29GYzU5OS1fV3ZvSkVBeDYtcWxZOHdSUGdyb2xLcTZiRDRuNzMyaDRtc3pOMW9rYm5ndHJfRmVKUURZT0VEcW83VV9Ga0FXTVNDUjEzdw?oc=5)
+
+---
 
 ### [Comment réduire la congestion nasale et les maux de tête en cas de sinusite aiguë](https://news.google.com/rss/articles/CBMinAFBVV95cUxOREQ3bUxfZzF0aWlIZENfRE5GMXhESERyYi1aZkgxOVV6OHoyVUlUbS1UaTd3VFVuc25td2g3dXY4Z0RKLVlJOU5MQ0RfRERJb1UyS1BUYnNFcVdDUlVUalVpWWpVLTRmcWFQS0tCQllGN2pOZjNPT3AwY1JBS3FJQmtpYlJ0RGVGcGdGZDV0NkVycERpZVNaQXRfVUs?oc=5)
 

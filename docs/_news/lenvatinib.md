@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Lenvatinib. 5 indications prédites."
 permalink: /news/lenvatinib/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Actualités sur Lenvatinib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Lenvatinib ?">
-<strong>Lenvatinib</strong> compte actuellement <strong>24 articles d’actualité</strong> et 5 indications prédites.
+<strong>Lenvatinib</strong> compte actuellement <strong>28 articles d’actualité</strong> et 5 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ Cette page associe les indications prédites par l’IA pour Lenvatinib aux dern
 <p><a href="{{ '/drugs/lenvatinib/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (24)
+## Actualités associées (28)
 
 ### [Parkinson, sclérose en plaques, cancer: comment 12 patients ont vaincu le Mont Olympe, un défi à découvrir en film à Nassogne](https://news.google.com/rss/articles/CBMitwJBVV95cUxNRWduZkRORUhvQnEtczBQdzk5ZmxVOFJiNXVETExDZmtGU3l6cUV5Q1JFdjAyNkh0ZnFRYmItdDRJSVN5SldfY2E3ZF83NWM5T2NYdFBQeGY1djBMdnhMT1hqWVBsMmc3b2F6WjZqaVE4Z1lwMnUxQVBCcVZCWWtfY0ROOWtRdVJxVU5aZGc0N09hU2VRek9EczNrbUc2MmtvcnlCVElIN2pGdUVPR09Wak1kSnF6aE1xZDh5MGh5WmQ1Sk9pNTduekpNUXh3cWxlN2dxb0FKaXZodlFXRFViT0gtQTNrTi1TbjU2NFdiaTRQcy1ScXAzdVdwWVl4QUZWNlJDMnA3MHdOVGwtN0NHcm1ILTItTlZ6RmFzQTBnZ2lsNTZaMEtfU0JzQlZEMk83UFhWNmJyNA?oc=5)
 
@@ -56,6 +56,16 @@ Source: [L'Avenir](https://news.google.com/rss/articles/CBMitwJBVV95cUxNRWduZkRO
 <span class="news-basis">Lien: “tumeur” → indication prédite «&nbsp;Liposarcome (liposarcoma)&nbsp;» (L3)</span>
 
 Source: [Le Populaire du Centre](https://news.google.com/rss/articles/CBMijAJBVV95cUxOcEZ4Z0psbF80UE1Ka3dTS0xVMXVnZzdNb3ZmaU9CQ1R3bnRSd2pCZXEteEpfTjJNeDNEYjl0R0stTVk1ckoycDE5M2RvRnZpYUlFN0hscTRYWkxhNG9ibndrZlBVdDg5OE1HVHd2UUJ4cExnVkwyU3RRcmV4RGxteWYtSnJNU2l2czViU21sVS1PZldGMlJnTTVxbDRlcUJOVWVRa1JKNU82aFM4dnR4ZWY1dFYycERmMDZfRXY2cDdUYmhqeHlORHZlTm5BSmc3RVZoZUJ3MXFhYkV0YUg1VDRXMUdLeE90eENiVHRKZGJwcWduWDNoOGIxc2VYOEQ0WEM3c01JQVVGYkVn?oc=5)
+
+---
+
+### [La FDA met à jour les normes des vaccins à ARNm alors qu'un vaccin contre le cancer approche de l'examen. - Quartz en Français](https://news.google.com/rss/articles/CBMihwFBVV95cUxNTU5CMzFwaHFPLUtMZUdqeFdXZjVrMGtkTXFVcTZnUi1kSDRPVFY0Xy1MWElxWF9KeTFvRzI3LUlzVXVFYnFuSllWVEo4dnlpN3hDekp0U0NBaGRkZ3pqZU9MVkUzWGNBbHhhMDF0OE5VTDFtd1VJMnNDMFYzX3JRbGFZcWFIbG8?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Liposarcome (liposarcoma)&nbsp;» (L3)</span>
+
+Source: [Quartz en Français](https://news.google.com/rss/articles/CBMihwFBVV95cUxNTU5CMzFwaHFPLUtMZUdqeFdXZjVrMGtkTXFVcTZnUi1kSDRPVFY0Xy1MWElxWF9KeTFvRzI3LUlzVXVFYnFuSllWVEo4dnlpN3hDekp0U0NBaGRkZ3pqZU9MVkUzWGNBbHhhMDF0OE5VTDFtd1VJMnNDMFYzX3JRbGFZcWFIbG8?oc=5)
 
 ---
 
@@ -86,6 +96,16 @@ Source: [Fondation ARC pour la recherche sur le cancer](https://news.google.com/
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Liposarcome (liposarcoma)&nbsp;» (L3)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxNd0k1VVpIUXdSVmN6STdNNzRJT0ZYSnJQQ1U2aEZnSTZwZWV6a2p3MTVfXzdCcUpqWEpHeFNUOTdvVnVGdjRhWlpzYzJGV2dNb3AwZGVXUy1QaEdja20tVE5qSVhBbUFVclNETmY2ZDZyWFczZHpNZ09zMHlBWHcwM08yMDNFM0dwVC1SMFRDLWE?oc=5)
+
+---
+
+### [Moderna Has Ripped 734% in 2026. Is It Too Late to Buy Before Its Kidney Cancer Data?](https://news.google.com/rss/articles/CBMisgFBVV95cUxQdUZvdDZXaDJvY1VUaEhPTGJhVkVzUnRSVGViQm9SVkR3LWF5X1hwemQ4TWVxQ1hHVTB0Tnl1Q25pRTVaSHhKNy1mTGtRaUxNOENYQnc0NUxaMkUzRHhBTWpMaV9MNk5nN2Z2OThCcUVHU3ZUYl9LaGVCVFVsYm5UU29ObURGSGhqdDJJdjlIak1tZWM4QUNnMEZWU1lfZkwyRnRfNjNrbzNSTnFqOHItU2lR?oc=5)
+
+2026-12-03 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Liposarcome (liposarcoma)&nbsp;» (L3)</span>
+
+Source: [TIKR.com](https://news.google.com/rss/articles/CBMisgFBVV95cUxQdUZvdDZXaDJvY1VUaEhPTGJhVkVzUnRSVGViQm9SVkR3LWF5X1hwemQ4TWVxQ1hHVTB0Tnl1Q25pRTVaSHhKNy1mTGtRaUxNOENYQnc0NUxaMkUzRHhBTWpMaV9MNk5nN2Z2OThCcUVHU3ZUYl9LaGVCVFVsYm5UU29ObURGSGhqdDJJdjlIak1tZWM4QUNnMEZWU1lfZkwyRnRfNjNrbzNSTnFqOHItU2lR?oc=5)
 
 ---
 
@@ -169,6 +189,16 @@ Source: [Top Santé](https://news.google.com/rss/articles/CBMiygFBVV95cUxOZGhWYm
 
 ---
 
+### [Un vaccin ARN sur mesure et un inhibiteur de RAS ont marqué 2026, mais ces progrès contre le cancer restent ciblés - Daily Geek Show](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5SY1FaQ0pqeElFRnFNeE1sQ0ZKeG1UV3BwVXoyaTFSR0oxeU9sdGRqYUFHeElHN0ZkekJIMVpxNWRicTRpQkJHYVh1ZFM?oc=5)
+
+2026-12-02 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Liposarcome (liposarcoma)&nbsp;» (L3)</span>
+
+Source: [Daily Geek Show](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5SY1FaQ0pqeElFRnFNeE1sQ0ZKeG1UV3BwVXoyaTFSR0oxeU9sdGRqYUFHeElHN0ZkekJIMVpxNWRicTRpQkJHYVh1ZFM?oc=5)
+
+---
+
 ### [Cancer du pancréas : comment le daraxonrasib a fait disparaître des tumeurs - Courrier international](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcE1EWlZwM1lMWlk3N1pfUzBWZmZsZnhiMjRKbmdMbEM2TUVPalE5MmQyWlpRQ0NNWUdMemdaa1V1bnhvRVJWT0wtUXBCWTlHbUVrWGl1bU5KN2RRMUFOdXJ1YXlFWDF2bUZyNG1qOFRTUDJEUVRQTGYyMDBGQThHOG9ydjRQeXEtUzhGWW1TYXdqMTRMUlF6ODBHQkhGdTBoOS1lVTBXRWt3NFFLVXdNbWRKRWdHb1NoZ0toOWFkUi14V0ZURDkwY09ZLUFxZnp4?oc=5)
 
 2026-12-02 <span class="news-indication-tag">cancer</span>
@@ -246,6 +276,16 @@ Source: [Ma Clinique](https://news.google.com/rss/articles/CBMivgFBVV95cUxQQi1OQ
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Liposarcome (liposarcoma)&nbsp;» (L3)</span>
 
 Source: [Demócrata](https://news.google.com/rss/articles/CBMi7gFBVV95cUxONUZtQUQ5TWJhcGtXcXBJZVY3cC1aMF9aVndyOUFLV1NubVowdHgwRHljNlExLUplT2dWazFQaHVPcWlJdUlyTGFCSXQ4TjVuTEJIZFZHVjg4MzZNSEJ1Q2NpYU1FVkg4Q1VSalRRUnUybWlZQTNaeVRUU3c1ZzN0ald3R1R4aG1NLTlVOU5fZmNzYnF6OF9aZS1JN05KdlRCb0tjQk1jcHYxZFZTeFN3UE9IaENPOXVPUFJTTkc0NkprSExFeXd2aWRScUtSODhfWjliemE3d0NnNDZwdFVwN1JzQTV2RUdxd3VvdmZn0gHzAUFVX3lxTE5aWkViQmdZaldGVldRa0V5TUhianZuOFhnTmtlZS1HUkdQckJ0UVpTOEtzOUVXeHBFS2VkNjJKTTE3cDhtX3o1VUZSU1FLWnViaEk4UGFBWnJZdWd1eUg3cUk1UndFblVEUGhmNUtxTTA3ZWNfRXU1NnpEMERaSDhva3YwWmdDYlI1LWFjWnEzclZEc1NhNWtoczA2eWhCbkNONFlTNnQtVDZDT2VBSzZJcFRRQVJXSjByUWk3QzE3ZUZfT1Rtek84TnB0MnF3c2NjRVpXWC1vWEN1MUNxZl9yYy13NlBPcFYxNFh4VEQwNi1Uaw?oc=5)
+
+---
+
+### [Étude | Un test sanguin pourrait dépister le cancer de l’ovaire - La Presse](https://news.google.com/rss/articles/CBMivAFBVV95cUxQTjhPN25Wb1cwZnhDdHRvR2llWVppTERONVNGZGQ2bmpBNFFMckVybElYRUJrTWdPb2VGVEJmYUJYaFM4ZkNCcHJrLUJULU9UaXRKMk90VFpKaUlRclFQaDJRX2dsNGsxS2xZcE9KWkRyZ0JPMHM0RXgyV1VFMTVzU2Q0bzJ4SExJbk8wNXZnMlF1cXBqdzZtZjV5THA1VUFVcWdRQ1hReHBna2V0TVlSXzM1Nm9iZXJpNDc2eA?oc=5)
+
+2026-12-01 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Liposarcome (liposarcoma)&nbsp;» (L3)</span>
+
+Source: [La Presse](https://news.google.com/rss/articles/CBMivAFBVV95cUxQTjhPN25Wb1cwZnhDdHRvR2llWVppTERONVNGZGQ2bmpBNFFMckVybElYRUJrTWdPb2VGVEJmYUJYaFM4ZkNCcHJrLUJULU9UaXRKMk90VFpKaUlRclFQaDJRX2dsNGsxS2xZcE9KWkRyZ0JPMHM0RXgyV1VFMTVzU2Q0bzJ4SExJbk8wNXZnMlF1cXBqdzZtZjV5THA1VUFVcWdRQ1hReHBna2V0TVlSXzM1Nm9iZXJpNDc2eA?oc=5)
 
 ---
 

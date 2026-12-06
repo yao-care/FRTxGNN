@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Clofazimine. 3 indications prédites."
 permalink: /news/clofazimine/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Actualités sur Clofazimine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Clofazimine ?">
-<strong>Clofazimine</strong> compte actuellement <strong>9 articles d’actualité</strong> et 3 indications prédites.
+<strong>Clofazimine</strong> compte actuellement <strong>12 articles d’actualité</strong> et 3 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,37 @@ Cette page associe les indications prédites par l’IA pour Clofazimine aux der
 <p><a href="{{ '/drugs/clofazimine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (9)
+## Actualités associées (12)
+
+### [Ne soyez pas subjectif face aux fièvres après un voyage dans une zone de circulation du paludisme](https://news.google.com/rss/articles/CBMisAFBVV95cUxQMTFtYmJjTzB5YXZpQ3VRb2xsdE9vRThQZ0czUndvU2tJbGtTQlo3R0JHWUNKckVnZGVyY3gyTUFPaURnc2l1OHMxRjZlTWo4alhtY3NjaTlVZDJxWDdsb3g2YXpzNS0xakM4Y0c0SERFazRFcU5zYXdTNlVXdWlWWTNTbGNMS0ZnU2RWUktSYWhKQXZPcEpvUmVIQ3V0LTlrYTR2RzdESDlQOG5jMkFHXw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">paludisme</span>
+
+<span class="news-basis">Lien: “paludisme” → indication prédite «&nbsp;malaria&nbsp;» (L5)</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMisAFBVV95cUxQMTFtYmJjTzB5YXZpQ3VRb2xsdE9vRThQZ0czUndvU2tJbGtTQlo3R0JHWUNKckVnZGVyY3gyTUFPaURnc2l1OHMxRjZlTWo4alhtY3NjaTlVZDJxWDdsb3g2YXpzNS0xakM4Y0c0SERFazRFcU5zYXdTNlVXdWlWWTNTbGNMS0ZnU2RWUktSYWhKQXZPcEpvUmVIQ3V0LTlrYTR2RzdESDlQOG5jMkFHXw?oc=5)
+
+---
+
+### [Trois personnes ont contracté le paludisme à leur retour d'Afrique.](https://news.google.com/rss/articles/CBMifkFVX3lxTE9tWW55Zmk1RUdvbWV0MXVQeF9WaVpCQ3pMaU5BMGpWcHdFRF9LbHFsSHVPdGt5TGlTbDZiZFBWUll0Yk1Hb0M3bnlKM1RnemtsVTMtd1AxSFE2cDJHNmlFeE9ienFOSUtobzNId2Y1NkkwUGowZUpKMUE4ZkpQQQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">paludisme</span>
+
+<span class="news-basis">Lien: “paludisme” → indication prédite «&nbsp;malaria&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTE9tWW55Zmk1RUdvbWV0MXVQeF9WaVpCQ3pMaU5BMGpWcHdFRF9LbHFsSHVPdGt5TGlTbDZiZFBWUll0Yk1Hb0M3bnlKM1RnemtsVTMtd1AxSFE2cDJHNmlFeE9ienFOSUtobzNId2Y1NkkwUGowZUpKMUE4ZkpQQQ?oc=5)
+
+---
+
+### [De retour d'Afrique, 3 personnes hospitalisées pour paludisme avec une forte fièvre qui ne baisse pas](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWFlzdUVzQUR6NG9mYWFLS2txdkp2S3NvSWlwZm8xZGF0WnQ0c0dLaG1kLVVNOENhSHhWQWd1N0FGamlENEpCOWlHNWdST0JvZjFMNVpHdkdQTVZhR2YtdXpMdi1veENqTUh5UklWb0tFS29UdEdiRWFjSVBwdnZ4MnRDeVpLTEl3WDRmOE9xOEd3WUxFR2c2YzJKNmpwWmNub3lsTzBhUnQxdDNpNTNDZ0hvblJEbTluMTJr?oc=5)
+
+2026-12-05 <span class="news-indication-tag">paludisme</span>
+
+<span class="news-basis">Lien: “paludisme” → indication prédite «&nbsp;malaria&nbsp;» (L5)</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWFlzdUVzQUR6NG9mYWFLS2txdkp2S3NvSWlwZm8xZGF0WnQ0c0dLaG1kLVVNOENhSHhWQWd1N0FGamlENEpCOWlHNWdST0JvZjFMNVpHdkdQTVZhR2YtdXpMdi1veENqTUh5UklWb0tFS29UdEdiRWFjSVBwdnZ4MnRDeVpLTEl3WDRmOE9xOEd3WUxFR2c2YzJKNmpwWmNub3lsTzBhUnQxdDNpNTNDZ0hvblJEbTluMTJr?oc=5)
+
+---
 
 ### [Le coût de la Stratégie de lutte contre VIH, tuberculose et paludisme sur 2027-2029,évaluée à environ 116 millions USD](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNV1VJM0lzYnczb1YzY0xkV0JNQTN1LXdoaDNPWnRVUEpDR2M1VF9NbURobHNHQUVsSnc3dDA3NkxqUFFvWFQwNUt0Z3cxN0R2a1R0dWRFM0RETWZzNWRGWjdNOTVkbml5X0VyTWtsTDd3ZUlyWE8tSUNZRU1xZk5CQ1lpZ3ZLOGd3cnctUnM3RzN5LTBmQnl0MXBsM2ZTakcyaUVrX1ZnZVNvbHF2U0FiTFFVVjlSQmlyWDNvRFFPUzRaV1NUZTQxU2hLZkpMR3hlSFlzYUhuUGtJNlZNLVhzUXREWUU?oc=5)
 

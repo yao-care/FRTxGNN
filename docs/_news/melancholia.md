@@ -1,0 +1,54 @@
+---
+layout: default
+title: "Actualités sur mélancolie (melancholia)"
+parent: Actualités santé
+nav_exclude: true
+description: "Actualités santé sur mélancolie (melancholia). 2 articles, 1 médicaments associés."
+permalink: /news/melancholia/
+last_modified_at: 2026-12-06
+---
+
+# Actualités sur mélancolie (melancholia)
+
+[← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Quelles actualités concernent mélancolie (melancholia) ?">
+<strong>mélancolie (melancholia)</strong> compte actuellement <strong>2 articles d’actualité</strong> et 1 médicaments associés.
+</p>
+
+<div class="key-takeaway">
+Cette page rassemble les dernières actualités santé sur «&nbsp;mélancolie&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
+</div>
+
+<div class="related-drugs-card">
+<strong>Médicaments ayant une indication prédite liée</strong>
+<p>Les indications prédites par l'IA des médicaments suivants incluent cette maladie. Les prédictions n'ont pas été validées cliniquement :</p>
+<ul>
+<li><a href="{{ '/drugs/alverine/' | relative_url }}">Alverine</a></li>
+</ul>
+</div>
+
+## Actualités associées (2)
+
+### [« La mélancolie des paquebots : des hommes déboussolés](https://news.google.com/rss/articles/CBMidEFVX3lxTE93bEcyN3NHV1VnUmVQRnRrN21WRHV1WExDRnFzOWhMVlktQ0FWelFBMG1URldoUktNZkpEdXdyWV81ZmdvYlVXUjZVQnl0ZUhqYmhadzhCSzhsNExYVHRZZ21fdXpiZWlPSjBhR3BVYmRLNF9Z?oc=5)
+
+2026-12-06
+
+Source: [Sceneweb](https://news.google.com/rss/articles/CBMidEFVX3lxTE93bEcyN3NHV1VnUmVQRnRrN21WRHV1WExDRnFzOWhMVlktQ0FWelFBMG1URldoUktNZkpEdXdyWV81ZmdvYlVXUjZVQnl0ZUhqYmhadzhCSzhsNExYVHRZZ21fdXpiZWlPSjBhR3BVYmRLNF9Z?oc=5)
+
+---
+
+### [« Another Day » d’Henry Aberson : la mélancolie soul à fleur de peau - IGGY Magazine](https://news.google.com/rss/articles/CBMilgFBVV95cUxNN0tNLU1Ubk9LNnl3dDZkNjhPcWhhc0g1QXpJVHVGOHRPcTQ5WDF2bjIybG05SEJ4S1AzUUZTRDU1RXBvbmtrN1BBWWMwSHlnNGFVNDNydm1rS1ZzZmdlWWVkTGFCMG16am1HZ29FRmRoQ2pqZ1U0b3RQSEV1b2lkRnQ3V0JmMm5sOW1mRTN3eUF3b0lFM0E?oc=5)
+
+2026-12-04
+
+Source: [IGGY Magazine](https://news.google.com/rss/articles/CBMilgFBVV95cUxNN0tNLU1Ubk9LNnl3dDZkNjhPcWhhc0g1QXpJVHVGOHRPcTQ5WDF2bjIybG05SEJ4S1AzUUZTRDU1RXBvbmtrN1BBWWMwSHlnNGFVNDNydm1rS1ZzZmdlWWVkTGFCMG16am1HZ29FRmRoQ2pqZ1U0b3RQSEV1b2lkRnQ3V0JmMm5sOW1mRTN3eUF3b0lFM0E?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Avertissement</strong>: Les actualités de cette page sont collectées automatiquement et servent uniquement de référence pour la recherche ; elles ne constituent pas un avis médical.
+</div>

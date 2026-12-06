@@ -1,16 +1,121 @@
 ---
-layout: id_redirect
-permalink: /news/prucalopride/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Actualités sur Prucalopride"
+parent: Actualités santé
 nav_exclude: true
+description: "Actualités santé concernant Prucalopride. 10 indications prédites."
+permalink: /news/prucalopride/
+last_modified_at: 2026-12-06
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/prucalopride/">
-<meta http-equiv="refresh" content="0; url=/drugs/prucalopride/">
-<script>location="/drugs/prucalopride/"</script>
-<a href="/drugs/prucalopride/">/drugs/prucalopride/</a>
-</html>
+
+# Actualités sur Prucalopride
+
+[← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Quelles actualités concernent Prucalopride ?">
+<strong>Prucalopride</strong> compte actuellement <strong>3 articles d’actualité</strong> et 10 indications prédites.
+</p>
+
+<div class="key-takeaway">
+Cette page associe les indications prédites par l’IA pour Prucalopride aux dernières actualités santé. Les indications surlignées en orange ont fait l’objet d’une couverture médiatique récente.
+</div>
+
+<div class="drug-info-card">
+<strong>Informations sur le médicament</strong>
+<ul>
+<li><strong>Niveau de preuve</strong>: L5</li>
+<li><strong>Indications prédites (10)</strong>:<ul>
+<li>Hypoalphalipoprotéinémie (hypoalphalipoproteinemia)</li>
+<li>Hypercholestérolémie familiale homozygote (homozygous familial hypercholesterolemia)</li>
+<li>Ulcère duodénal (duodenal ulcer (disease))</li>
+<li>Candidose buccale (oral candidiasis)</li>
+<li>obsolete familial combined hyperlipidemia</li>
+<li>amyloidosis (disease)</li>
+<li>Strongyloïdose (strongyloidiasis)</li>
+<li>Infection par le VIH (HIV infectious disease)</li>
+<li>primary amyloidosis</li>
+<li>acquired amyloid peripheral neuropathy</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/prucalopride/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
+</div>
+
+## Actualités associées (3)
+
+### [Muguet des Bois : palmarès et performances](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5aaVE1bFBENTd1RjhfUldIVDNHQUwySElta3dtRUR2bnhiS0xQYmdOQjhWRWpseVJFVDc1ZkpLaU9ZM05HXzlNZUpFOHBWNzZBekZtblh3QUMzUGp5ejRCOXdNSVVYZw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">muguet</span>
+
+<span class="news-basis">Lien: “muguet” → indication prédite «&nbsp;Candidose buccale (oral candidiasis)&nbsp;» (L5)</span>
+
+Source: [ParisTurf](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5aaVE1bFBENTd1RjhfUldIVDNHQUwySElta3dtRUR2bnhiS0xQYmdOQjhWRWpseVJFVDc1ZkpLaU9ZM05HXzlNZUpFOHBWNzZBekZtblh3QUMzUGp5ejRCOXdNSVVYZw?oc=5)
+
+---
+
+### [Claude Muguet publie un livre sur le patrimoine de Châlons-en-Champagne](https://news.google.com/rss/articles/CBMivgFBVV95cUxNakxISlh1STZhUjdkcVgtZWdCMFluaE1WTlVuUGlLaWZLNjNiMlhGb0ZkNER3Y015Ymd2ckRMaTE1elVkRUxmeEp5T2ZsSnBac3NYeW5pTWRlaTk2ZGJRTWY3V0RKbVdxMEROTXdFcFBlVnl3V2NWVVB2cFFvWlY0V1h1dG1nLU9XWi0tZS1GckZRc241eWtLR1U3dGxUZUtLRFF5NkZUTFA3Y2FHZDk2dU9CaGFWNEE5azNpb013?oc=5)
+
+2026-12-04 <span class="news-indication-tag">muguet</span>
+
+<span class="news-basis">Lien: “muguet” → indication prédite «&nbsp;Candidose buccale (oral candidiasis)&nbsp;» (L5)</span>
+
+Source: [L'Union](https://news.google.com/rss/articles/CBMivgFBVV95cUxNakxISlh1STZhUjdkcVgtZWdCMFluaE1WTlVuUGlLaWZLNjNiMlhGb0ZkNER3Y015Ymd2ckRMaTE1elVkRUxmeEp5T2ZsSnBac3NYeW5pTWRlaTk2ZGJRTWY3V0RKbVdxMEROTXdFcFBlVnl3V2NWVVB2cFFvWlY0V1h1dG1nLU9XWi0tZS1GckZRc241eWtLR1U3dGxUZUtLRFF5NkZUTFA3Y2FHZDk2dU9CaGFWNEE5azNpb013?oc=5)
+
+---
+
+### [À Saint-Sébastien-sur-Loire, l’Ehpad du Muguet réduit son recours au gaz grâce à la géothermie](https://news.google.com/rss/articles/CBMikwFBVV95cUxNdE1aTXdYOEpxalFIZHBCUkFINnVvR1Nwb3l2c0VIN2dtZ04zZ1VKQW5JcEktSFJkWHpEdGRWMEVUN0k1d01Nc1haTV96ZThVckI2RERGamZYUExUSTNldVlmTHZGQlJzNG9PYlE0bGJBS1phOHB0cU9IcTBYNFpReXl0bGxUcFVhaGJhOU5SalpPbHM?oc=5)
+
+2026-12-03 <span class="news-indication-tag">muguet</span>
+
+<span class="news-basis">Lien: “muguet” → indication prédite «&nbsp;Candidose buccale (oral candidiasis)&nbsp;» (L5)</span>
+
+Source: [https://infos-media-nantes.fr/](https://news.google.com/rss/articles/CBMikwFBVV95cUxNdE1aTXdYOEpxalFIZHBCUkFINnVvR1Nwb3l2c0VIN2dtZ04zZ1VKQW5JcEktSFJkWHpEdGRWMEVUN0k1d01Nc1haTV96ZThVckI2RERGamZYUExUSTNldVlmTHZGQlJzNG9PYlE0bGJBS1phOHB0cU9IcTBYNFpReXl0bGxUcFVhaGJhOU5SalpPbHM?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Avertissement</strong>: Les actualités de cette page sont collectées automatiquement et servent uniquement de référence pour la recherche ; elles ne constituent pas un avis médical.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

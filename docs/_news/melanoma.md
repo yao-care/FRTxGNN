@@ -1,0 +1,86 @@
+---
+layout: default
+title: "Actualités sur mélanome (melanoma)"
+parent: Actualités santé
+nav_exclude: true
+description: "Actualités santé sur mélanome (melanoma). 5 articles, 2 médicaments associés."
+permalink: /news/melanoma/
+last_modified_at: 2026-12-06
+---
+
+# Actualités sur mélanome (melanoma)
+
+[← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Quelles actualités concernent mélanome (melanoma) ?">
+<strong>mélanome (melanoma)</strong> compte actuellement <strong>5 articles d’actualité</strong> et 2 médicaments associés.
+</p>
+
+<div class="key-takeaway">
+Cette page rassemble les dernières actualités santé sur «&nbsp;mélanome&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
+</div>
+
+<div class="related-drugs-card">
+<strong>Médicaments ayant une indication prédite liée</strong>
+<p>Les indications prédites par l'IA des médicaments suivants incluent cette maladie. Les prédictions n'ont pas été validées cliniquement :</p>
+<ul>
+<li><a href="{{ '/drugs/carfilzomib/' | relative_url }}">Carfilzomib</a></li>
+</ul>
+</div>
+
+<div class="related-drugs-card">
+<strong>Médicaments dont l'indication d'origine mentionne cette maladie</strong>
+<p>Le texte de l'indication d'origine des médicaments suivants mentionne cette maladie. Il s'agit d'un usage existant, pas d'une prédiction :</p>
+<ul>
+<li><a href="{{ '/drugs/ipilimumab/' | relative_url }}">Ipilimumab</a></li>
+</ul>
+</div>
+
+## Actualités associées (5)
+
+### [Cheveux gris : ce que des chercheurs de Tokyo ont découvert à la racine pourrait vous protéger du mélanome - Le Tribunal du Net](https://news.google.com/rss/articles/CBMijwFBVV95cUxNVnh1QVgxblEzTWlwb0Q0MUN2bFpvb3BBYkM0Y1dGMXVQTng1QW1TckZjdTBRX0xJNmdwbERGS3Q2SFNLMmdZbkNpVFFNNktuRkM0WTBmSUw1TlczQVByVDh0NXNINW1jRFFxeVBYVEtRak85dU9KNTFvY3Y2NlZlVHVsNXFFTHVlWkVUVFl1Zw?oc=5)
+
+2026-12-05
+
+Source: [Le Tribunal du Net](https://news.google.com/rss/articles/CBMijwFBVV95cUxNVnh1QVgxblEzTWlwb0Q0MUN2bFpvb3BBYkM0Y1dGMXVQTng1QW1TckZjdTBRX0xJNmdwbERGS3Q2SFNLMmdZbkNpVFFNNktuRkM0WTBmSUw1TlczQVByVDh0NXNINW1jRFFxeVBYVEtRak85dU9KNTFvY3Y2NlZlVHVsNXFFTHVlWkVUVFl1Zw?oc=5)
+
+---
+
+### [IDEAYA Biosciences annonce l'acceptation par la FDA de sa demande d'autorisation de mise sur le marché pour le darovasertib en association avec le crizotinib chez les patients atteints de mélanome uvéal métastatique - AIM at Melanoma Foundation](https://news.google.com/rss/articles/CBMiigNBVV95cUxNc1dqSnFOY0xaMWJZMnJueGpmeENBX1VBWkFPTkt1eWhpREtsMzdldFNNTUJUSy1hUUswRnFLMnpMZEZpYm9vbVU4cTdZMzU5U1pqV3FxTHpEalZENXBzSGhETjk0MDBGU3NRYTV0ajJOTmc0UnE3Q2tmdENQeENybGF5UHFsM2lrVFhmQThOWkl5SzlOdWtOb2V5REE5dnNQRFhxWm9od1RaTVRqOXhqQV9QQl9lclRmd2VwU0ZHc04zczhwLVZiNFAyM2h3WkhTN3F0MW1jcmxWM0p3ZEY1ZE9IMS1ja1pTOHlycnZoTzhFbFBzNS1NbEJ2dkVnUkcyT0V2dEI3SUNyQ3Z2MVE1MV9uUktMV3pTSV95eDZ6bkcwUHRGQUh6YVVKQW5BT0w1a2YwcGdBSW9odHNxNnAyc1p6MDJMQk9xU052SkZpOFJPbDgxNzV1cnlxSUlyV1p0Ql91b1Frdl9JdDB1NUtHT2llMUpmM1gyX3plWUtTQ3JXWHpyWmprVnpn?oc=5)
+
+2026-12-04
+
+Source: [AIM at Melanoma Foundation](https://news.google.com/rss/articles/CBMiigNBVV95cUxNc1dqSnFOY0xaMWJZMnJueGpmeENBX1VBWkFPTkt1eWhpREtsMzdldFNNTUJUSy1hUUswRnFLMnpMZEZpYm9vbVU4cTdZMzU5U1pqV3FxTHpEalZENXBzSGhETjk0MDBGU3NRYTV0ajJOTmc0UnE3Q2tmdENQeENybGF5UHFsM2lrVFhmQThOWkl5SzlOdWtOb2V5REE5dnNQRFhxWm9od1RaTVRqOXhqQV9QQl9lclRmd2VwU0ZHc04zczhwLVZiNFAyM2h3WkhTN3F0MW1jcmxWM0p3ZEY1ZE9IMS1ja1pTOHlycnZoTzhFbFBzNS1NbEJ2dkVnUkcyT0V2dEI3SUNyQ3Z2MVE1MV9uUktMV3pTSV95eDZ6bkcwUHRGQUh6YVVKQW5BT0w1a2YwcGdBSW9odHNxNnAyc1p6MDJMQk9xU052SkZpOFJPbDgxNzV1cnlxSUlyV1p0Ql91b1Frdl9JdDB1NUtHT2llMUpmM1gyX3plWUtTQ3JXWHpyWmprVnpn?oc=5)
+
+---
+
+### [Un vaccin personnalisé pourrait venir renforcer l’arsenal thérapeutique contre la rechute du mélanome - Le Temps](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNek5CNFR2TVBCWTNCNkpITUNtOWxyc2g3N2tna1FEbFVVcVNlQTVUblVtaGFQVWJtRWlKYi1tV1d5NFZVdjNQUmoyN0RqU2JlODl2WFFCODd5TEM2UGktRlcwaUxrOEZmZ2hxc0dVQ251djQ2UnFlOF9yc2tnblRLVlh1Y1NfY2tUT25WaWlvRGNIamdwZmJSZzV6VlZYREZYaEVyajhkTXgySkhWYm5GTjkyc1ZPOTRKREVZeUYzaXNQejJFNmNBUGV6WkZ3OWtZTk9zVTZ3?oc=5)
+
+2026-12-03
+
+Source: [Le Temps](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNek5CNFR2TVBCWTNCNkpITUNtOWxyc2g3N2tna1FEbFVVcVNlQTVUblVtaGFQVWJtRWlKYi1tV1d5NFZVdjNQUmoyN0RqU2JlODl2WFFCODd5TEM2UGktRlcwaUxrOEZmZ2hxc0dVQ251djQ2UnFlOF9yc2tnblRLVlh1Y1NfY2tUT25WaWlvRGNIamdwZmJSZzV6VlZYREZYaEVyajhkTXgySkhWYm5GTjkyc1ZPOTRKREVZeUYzaXNQejJFNmNBUGV6WkZ3OWtZTk9zVTZ3?oc=5)
+
+---
+
+### [MDNA11 : Un espoir renouvelé contre le mélanome réfractaire - Il Mattino](https://news.google.com/rss/articles/CBMinwFBVV95cUxPZVdyWW5sX0tTY2syQy1ybFhkd2U3a0tLWTUzMl9ydkYwNm1QTzQ5RV9DQm9mNlJqZVpLeVlqeE0yY3kyb2RBWTZHZlZyUmdQdV9mOGlqcW5wZDBEa2dURnZPamZQM0wtUHlYdE9nU1pQT2hDaXVkSHRzZ3hneWkxcnZBbDZwTEpKV1FjSGF5YlZ4Q05YbGthTXN4ejlWRFnSAaQBQVVfeXFMUGhEVTBtZzlOeWoza0IxOEFUVVp2OGhZbEV5a2YyU0gxYThYSF9CeWNjbTBFa2d1eXJGbHlFYjk3TWpXNXFkUWZWa0lyTGZZWlJXdE1pemhENWd2VV8tR3Q0am1pRURTTmhvdHB2dnowZmd0Z0xDQmowVWZROENoazdtNXhaa1dpYXJjdkVpd1FfTkk3b1dxUFc5VGxWVGFMMTJ0dUM?oc=5)
+
+2026-12-01
+
+Source: [Il Mattino](https://news.google.com/rss/articles/CBMinwFBVV95cUxPZVdyWW5sX0tTY2syQy1ybFhkd2U3a0tLWTUzMl9ydkYwNm1QTzQ5RV9DQm9mNlJqZVpLeVlqeE0yY3kyb2RBWTZHZlZyUmdQdV9mOGlqcW5wZDBEa2dURnZPamZQM0wtUHlYdE9nU1pQT2hDaXVkSHRzZ3hneWkxcnZBbDZwTEpKV1FjSGF5YlZ4Q05YbGthTXN4ejlWRFnSAaQBQVVfeXFMUGhEVTBtZzlOeWoza0IxOEFUVVp2OGhZbEV5a2YyU0gxYThYSF9CeWNjbTBFa2d1eXJGbHlFYjk3TWpXNXFkUWZWa0lyTGZZWlJXdE1pemhENWd2VV8tR3Q0am1pRURTTmhvdHB2dnowZmd0Z0xDQmowVWZROENoazdtNXhaa1dpYXJjdkVpd1FfTkk3b1dxUFc5VGxWVGFMMTJ0dUM?oc=5)
+
+---
+
+### [Mélanome : peut-on faire confiance au dépistage en pharmacie ? - Pourquoi Docteur](https://news.google.com/rss/articles/CBMitAFBVV95cUxQOUIzemxYRWxlYjhGVjZncW4wMzlPVjN3dW8xSGxVRVVNS0tQVXNRSkhuSnVEaVZnSVRQa2JZNWF0aHFoRzRQX3NmM2tEVFFlWFFuVkZ1cy1mN1NEUk9EWmJ0c2F3T3lBVjJvMFRFZi11a0hVWXcxNm4wR2lpY2VvX1dBV2IyMjNoMFhpVU1hYTlKUG9jb2d3S2pmQnBnQzVnRG1UaklTaUpJNm1nS3RRMEx5bDI?oc=5)
+
+2026-12-01
+
+Source: [Pourquoi Docteur](https://news.google.com/rss/articles/CBMitAFBVV95cUxQOUIzemxYRWxlYjhGVjZncW4wMzlPVjN3dW8xSGxVRVVNS0tQVXNRSkhuSnVEaVZnSVRQa2JZNWF0aHFoRzRQX3NmM2tEVFFlWFFuVkZ1cy1mN1NEUk9EWmJ0c2F3T3lBVjJvMFRFZi11a0hVWXcxNm4wR2lpY2VvX1dBV2IyMjNoMFhpVU1hYTlKUG9jb2d3S2pmQnBnQzVnRG1UaklTaUpJNm1nS3RRMEx5bDI?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Avertissement</strong>: Les actualités de cette page sont collectées automatiquement et servent uniquement de référence pour la recherche ; elles ne constituent pas un avis médical.
+</div>

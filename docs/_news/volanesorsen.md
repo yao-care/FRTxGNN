@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Volanesorsen. 10 indications prédites."
 permalink: /news/volanesorsen/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # Actualités sur Volanesorsen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Volanesorsen ?">
-<strong>Volanesorsen</strong> compte actuellement <strong>5 articles d’actualité</strong> et 10 indications prédites.
+<strong>Volanesorsen</strong> compte actuellement <strong>13 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,14 @@ Cette page associe les indications prédites par l’IA pour Volanesorsen aux de
 <li>sickle cell-beta-thalassemia disease syndrome</li>
 <li>sickle cell-hemoglobin c disease syndrome</li>
 <li>hereditary persistence of fetal hemoglobin-sickle cell disease syndrome</li>
-<li>meningococcal infection</li>
+<li class="indication-matched">meningococcal infection<span class="indication-tag">📰 méningite à méningocoque</span></li>
 <li>paroxysmal nocturnal hemoglobinuria</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/volanesorsen/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (5)
+## Actualités associées (13)
 
 ### [Kinshasa : les élèves d’une école sensibilisés à la prévention de la drépanocytose - ACP | Agence Congolaise de Presse](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcUZ4MWpzY1VCRzdRRjFLdC1Gc3NhcjZGUlYxc0ctVXZxc0VoOG9YcjY5SWp3OTVpdDEtbWIzYnNUdnpXOWhnQm9ITHlQd2xNQm1VUUxwZUNLVTdJa3owTTFDMnBQQm4wT1JFdzVJZGdDakw5RnNma25hNGd5T2IxMXVOU0pKWk5rX1lNcjRCbThrODNrUm1lZ09NNkEwZzROR0xEVUdTRnM3ZlRmdVlGdzVqSEtZa3VtLXVoYjNHY3U?oc=5)
 
@@ -51,6 +51,86 @@ Cette page associe les indications prédites par l’IA pour Volanesorsen aux de
 <span class="news-basis">Lien: “drépanocytose” → indication prédite «&nbsp;sickle cell disease and related diseases&nbsp;» (L5)</span>
 
 Source: [ACP | Agence Congolaise de Presse](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcUZ4MWpzY1VCRzdRRjFLdC1Gc3NhcjZGUlYxc0ctVXZxc0VoOG9YcjY5SWp3OTVpdDEtbWIzYnNUdnpXOWhnQm9ITHlQd2xNQm1VUUxwZUNLVTdJa3owTTFDMnBQQm4wT1JFdzVJZGdDakw5RnNma25hNGd5T2IxMXVOU0pKWk5rX1lNcjRCbThrODNrUm1lZ09NNkEwZzROR0xEVUdTRnM3ZlRmdVlGdzVqSEtZa3VtLXVoYjNHY3U?oc=5)
+
+---
+
+### [Des élèves de la province de Ca Mau ont été diagnostiqués atteints de méningite à méningocoque ; 307 personnes ont été en contact étroit avec eux.](https://news.google.com/rss/articles/CBMimwFBVV95cUxOamw4c0IwR0JBdGExLUFHc0NuXzY4Zk5pRkpNQm1JX1BKOERDTnJ2c3FCOXEwdEkxcnlfVXpHZUxCWHd3SFNlcVRudTZFYXg4bkx5RmJ0TTJvV1V0SnBoZ1BBMHhGUzFMX3UxSHQ2cEJ3bXpJeGJPYU1hem9xZHB5UHNxNzk5VVFRbmZ5QzFJQkxIWUhfYTg4MWdzWQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">méningite</span> <span class="news-indication-tag">méningite à méningocoque</span>
+
+<span class="news-basis">Lien: “méningite à méningocoque” → indication prédite «&nbsp;meningococcal infection&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxOamw4c0IwR0JBdGExLUFHc0NuXzY4Zk5pRkpNQm1JX1BKOERDTnJ2c3FCOXEwdEkxcnlfVXpHZUxCWHd3SFNlcVRudTZFYXg4bkx5RmJ0TTJvV1V0SnBoZ1BBMHhGUzFMX3UxSHQ2cEJ3bXpJeGJPYU1hem9xZHB5UHNxNzk5VVFRbmZ5QzFJQkxIWUhfYTg4MWdzWQ?oc=5)
+
+---
+
+### [Plus de 300 personnes ayant été en contact avec l'étudiant de Ca Mau infecté par une méningite à méningocoque ont reçu des antibiotiques à titre prophylactique.](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRnZFZHk2RklhNlNUemV3bjNUZFpJQUJjQTNSNExuclExMVpWWEQ4RlNUaVU1Z3pOOE03T3djYWJBVS1QbHFCQjd5Wk1CZWVWc0puZkJ5cmRxN1hyMU50YldiaUdabDU0VTVuNng4aFpwaVotSTdIai1WZkFXSHBjQnpGOWdHWlZnZzZ0bEFoU1VON1NwSWRJMHVoemx3RDREUHVSeVhYankxX1loMmF0ZldtaF9yQ2Nn?oc=5)
+
+2026-12-04 <span class="news-indication-tag">méningite</span> <span class="news-indication-tag">méningite à méningocoque</span>
+
+<span class="news-basis">Lien: “méningite à méningocoque” → indication prédite «&nbsp;meningococcal infection&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRnZFZHk2RklhNlNUemV3bjNUZFpJQUJjQTNSNExuclExMVpWWEQ4RlNUaVU1Z3pOOE03T3djYWJBVS1QbHFCQjd5Wk1CZWVWc0puZkJ5cmRxN1hyMU50YldiaUdabDU0VTVuNng4aFpwaVotSTdIai1WZkFXSHBjQnpGOWdHWlZnZzZ0bEFoU1VON1NwSWRJMHVoemx3RDREUHVSeVhYankxX1loMmF0ZldtaF9yQ2Nn?oc=5)
+
+---
+
+### [Un garçon de 10 ans est atteint de méningite à méningocoque, et plus de 300 personnes ont reçu des antibiotiques à titre prophylactique.](https://news.google.com/rss/articles/CBMiowFBVV95cUxNNDZoeXNMMlMwN2xPcy1VdTd1YUczWVl3RFl6ZFFJTmVKQWlGcThKTm8wQTlXei1iLTJJZ245dVFmd3NZZVZ1clpZMExuamZvb0dueFBJT3hNcXVBRkduR290OGFiT2IyYVNoOThBWTRMaTlNZG5BT1BrTmRkMGtqR3ROaDhuLV9QNUQ3dVNIOXJheG5od2drbDA3MXl6YzZ3R1F3?oc=5)
+
+2026-12-04 <span class="news-indication-tag">méningite</span> <span class="news-indication-tag">méningite à méningocoque</span>
+
+<span class="news-basis">Lien: “méningite à méningocoque” → indication prédite «&nbsp;meningococcal infection&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxNNDZoeXNMMlMwN2xPcy1VdTd1YUczWVl3RFl6ZFFJTmVKQWlGcThKTm8wQTlXei1iLTJJZ245dVFmd3NZZVZ1clpZMExuamZvb0dueFBJT3hNcXVBRkduR290OGFiT2IyYVNoOThBWTRMaTlNZG5BT1BrTmRkMGtqR3ROaDhuLV9QNUQ3dVNIOXJheG5od2drbDA3MXl6YzZ3R1F3?oc=5) · [Vietnam.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxPMThQYTg3Z1oxNmVaUXJOc05qSkVKZzlHTEViUUNJSEZjSWxzOWdOcnVaWUJvcDg5WVo3UEM1ak50UnNVM2FDR0t2dTZwV0FJbExyY3VYMWE2STNONFA5bGJXaXd2R2dGcDdXMk9CZDZBMXVSUzFyMTdUUURrb3NNOFBTS3JjRW5YT1BDb2RsTlFPOUdxTGt6VFgxUHZCUTBhaUNEaGxKbzVidGpuUmJXcHJ4dw?oc=5)
+
+---
+
+### [Suite à la détection d'un cas de méningite à méningocoque, la province de Ca Mau a recherché en urgence 307 personnes ayant été en contact avec le patient.](https://news.google.com/rss/articles/CBMipAFBVV95cUxQT1hTaGx4elZfb0VTczFhLWZsTXpzVm9tUUs1RmMzUWRtZm9xQXJUeDBJbzNqT2paZ2JnVWc3UXhLbnhpdzVsRTg5WWM1ZGdlbjNOZUotX2NhUlFTSEdvTEVILTBScjNtUEtFbk9IcFlEOHVEQmtzS3VvS2FCX09RQ3U5NEtPRVZPV1JYSXhZS2l2RHBIZG5oa19GdGU0N0Z0Qk9VUQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">méningite</span> <span class="news-indication-tag">méningite à méningocoque</span>
+
+<span class="news-basis">Lien: “méningite à méningocoque” → indication prédite «&nbsp;meningococcal infection&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxQT1hTaGx4elZfb0VTczFhLWZsTXpzVm9tUUs1RmMzUWRtZm9xQXJUeDBJbzNqT2paZ2JnVWc3UXhLbnhpdzVsRTg5WWM1ZGdlbjNOZUotX2NhUlFTSEdvTEVILTBScjNtUEtFbk9IcFlEOHVEQmtzS3VvS2FCX09RQ3U5NEtPRVZPV1JYSXhZS2l2RHBIZG5oa19GdGU0N0Z0Qk9VUQ?oc=5)
+
+---
+
+### [Un enfant est atteint de méningite à méningocoque ; les autorités de Ca Mau sont en train de retracer ses contacts.](https://news.google.com/rss/articles/CBMihAFBVV95cUxPWmRfTW40X0Jpcy05Y1B1dkItTTl3OE5QeXpIRVd1RFhoWVJyNWxVbmxkOU9ySGlnWVpzT2MwWVZEWmE3Znd4S3dPbTlHRm1vNmszLXAtQTB4cDlxMHZvR3VPVExTUHIyTGdUV1hkc0V3MGMya2FRS0NON2U1MzNyMUF1R3Q?oc=5)
+
+2026-12-04 <span class="news-indication-tag">méningite</span> <span class="news-indication-tag">méningite à méningocoque</span>
+
+<span class="news-basis">Lien: “méningite à méningocoque” → indication prédite «&nbsp;meningococcal infection&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxPWmRfTW40X0Jpcy05Y1B1dkItTTl3OE5QeXpIRVd1RFhoWVJyNWxVbmxkOU9ySGlnWVpzT2MwWVZEWmE3Znd4S3dPbTlHRm1vNmszLXAtQTB4cDlxMHZvR3VPVExTUHIyTGdUV1hkc0V3MGMya2FRS0NON2U1MzNyMUF1R3Q?oc=5)
+
+---
+
+### [Confinement et traitement des cas de méningite à méningocoque dans la commune de Luong The Tran.](https://news.google.com/rss/articles/CBMilAFBVV95cUxOLUJCcXhxdzlMZkg4NmJIa2FOWXRvcUk4YlVuVWFNUkFzMkdpbHVmRjhhdU9DbEZtenVSSnowOXFaU1RtVVBIdEVrUThXcVVKMEFxQjVEdlRSRmI5Sjd3RklPVjNLTzJtekkySWotUFRnNHdhNHpMMV93VWJoaVlUZnJIUFpOWDlvbVVEaHdqZG5qaEY2?oc=5)
+
+2026-12-04 <span class="news-indication-tag">méningite</span> <span class="news-indication-tag">méningite à méningocoque</span>
+
+<span class="news-basis">Lien: “méningite à méningocoque” → indication prédite «&nbsp;meningococcal infection&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxOLUJCcXhxdzlMZkg4NmJIa2FOWXRvcUk4YlVuVWFNUkFzMkdpbHVmRjhhdU9DbEZtenVSSnowOXFaU1RtVVBIdEVrUThXcVVKMEFxQjVEdlRSRmI5Sjd3RklPVjNLTzJtekkySWotUFRnNHdhNHpMMV93VWJoaVlUZnJIUFpOWDlvbVVEaHdqZG5qaEY2?oc=5)
+
+---
+
+### [Un garçon de 10 ans a contracté une méningite à méningocoque et plus de 300 personnes ont été en contact avec lui.](https://news.google.com/rss/articles/CBMihwFBVV95cUxNak84MmRjMlBuVGNucUJheGI5YUw1SDFwRFpVMGYzUndVeGdzMTNsYm5QUVJXNGs3cG13RUhibXF6S2ZudkdKUEZLQU9iVGpFSjJDWHd6MURQNjd6dnNKQXhQR2tiWEh1eURwX3FvVXdpSG5OakZ6d3VFNEJVc050YkRybWs4V0k?oc=5)
+
+2026-12-04 <span class="news-indication-tag">méningite</span> <span class="news-indication-tag">méningite à méningocoque</span>
+
+<span class="news-basis">Lien: “méningite à méningocoque” → indication prédite «&nbsp;meningococcal infection&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxNak84MmRjMlBuVGNucUJheGI5YUw1SDFwRFpVMGYzUndVeGdzMTNsYm5QUVJXNGs3cG13RUhibXF6S2ZudkdKUEZLQU9iVGpFSjJDWHd6MURQNjd6dnNKQXhQR2tiWEh1eURwX3FvVXdpSG5OakZ6d3VFNEJVc050YkRybWs4V0k?oc=5)
+
+---
+
+### [Un garçon suspecté d'avoir une méningite à méningocoque ; plus de 300 personnes ont eu besoin d'antibiotiques.](https://news.google.com/rss/articles/CBMimAFBVV95cUxPekgwT29XNUlVRVlRM08zV2hwVjh4MTM3TmNTV3RBcG5wWDc3d1A4UlBoYnAtN2JsRUpHUF91NE5vWl9sME9yN0RQNUJEdGczc05ieXRuYVk1dndPbS1iSldoMUlNaG5CUC1WUW0yZ29LS09iM3lGX3VzNHZnM1VpOHNtRkpNMW9aNVlUY2lMUXVTNXFXZlEwZg?oc=5)
+
+2026-12-04 <span class="news-indication-tag">méningite</span> <span class="news-indication-tag">méningite à méningocoque</span>
+
+<span class="news-basis">Lien: “méningite à méningocoque” → indication prédite «&nbsp;meningococcal infection&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxPekgwT29XNUlVRVlRM08zV2hwVjh4MTM3TmNTV3RBcG5wWDc3d1A4UlBoYnAtN2JsRUpHUF91NE5vWl9sME9yN0RQNUJEdGczc05ieXRuYVk1dndPbS1iSldoMUlNaG5CUC1WUW0yZ29LS09iM3lGX3VzNHZnM1VpOHNtRkpNMW9aNVlUY2lMUXVTNXFXZlEwZg?oc=5)
 
 ---
 

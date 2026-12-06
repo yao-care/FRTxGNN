@@ -1,0 +1,150 @@
+---
+layout: default
+title: "Actualités sur méningite (infectious meningitis)"
+parent: Actualités santé
+nav_exclude: true
+description: "Actualités santé sur méningite (infectious meningitis). 14 articles, 1 médicaments associés."
+permalink: /news/infectious-meningitis/
+last_modified_at: 2026-12-06
+---
+
+# Actualités sur méningite (infectious meningitis)
+
+[← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Quelles actualités concernent méningite (infectious meningitis) ?">
+<strong>méningite (infectious meningitis)</strong> compte actuellement <strong>14 articles d’actualité</strong> et 1 médicaments associés.
+</p>
+
+<div class="key-takeaway">
+Cette page rassemble les dernières actualités santé sur «&nbsp;méningite&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
+</div>
+
+<div class="related-drugs-card">
+<strong>Médicaments ayant une indication prédite liée</strong>
+<p>Les indications prédites par l'IA des médicaments suivants incluent cette maladie. Les prédictions n'ont pas été validées cliniquement :</p>
+<ul>
+<li><a href="{{ '/drugs/inotersen/' | relative_url }}">Inotersen</a></li>
+</ul>
+</div>
+
+## Actualités associées (14)
+
+### [L'OMS met en garde contre la propagation de la méningite à Gaza, sur fond de pénurie d'équipements de laboratoire - وكالة سبأ](https://news.google.com/rss/articles/CBMiT0FVX3lxTE94c3R0cGZVUXJCSThSY09OMTY1V0w3ekgwN3NFUF9zNFpaaFRaTFV0R3F1enlMYnh5VFl0RV9yWU5DRVFhX1psX09HQ3haYVE?oc=5)
+
+2026-12-05
+
+Source: [وكالة سبأ](https://news.google.com/rss/articles/CBMiT0FVX3lxTE94c3R0cGZVUXJCSThSY09OMTY1V0w3ekgwN3NFUF9zNFpaaFRaTFV0R3F1enlMYnh5VFl0RV9yWU5DRVFhX1psX09HQ3haYVE?oc=5)
+
+---
+
+### [L’OMS a porté à plus de 570 le nombre de cas présumés de méningite à Gaza depuis octobre.](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQ2x6NGNHRTB5cmRCM2JLSkxXNEhXN2VVbUJWTGtaeTdyUmp4OERtekhHTEJxUGFJRndHZU0zazBJVHhWc3lZTnZna013YnNZbmYzbkhRQmJXUXVmWmdSTDluV2k5N0ZWZl9xYkJ1VzlZbFBjWXFYLTk0bDJIRHkwRVFnZXNqZTZtRklleHpQczNFempIQl8tSVBSZ2JyYU1fS28yeTF5cUNvNGNldHo5VV9adERralI0c2FVWFFzVmtBc0VxVEIycWdBUXc0eUMy0gHQAUFVX3lxTE9DbHo0Y0dFMHlyZEIzYktKTFc0SFc3ZVVtQlZMa1p5N3JSang4RG16SEdMQnFQYUlGd0dlTTNrMElUeFZzeVlOdmdrTXdic1luZjNuSFFCYldRdWZaZ1JMOW5XaTk3RlZmX3FiQnVXOVlsUGNZcVgtOTRsMkhEeTBFUWdlc2plNm1GSWV4elBzM0V6akhCXy1JUFJnYnJhTV9LbzJ5MXlxQ280Y2V0ejlVX1p0RGtqUjRzYVVYUXNWa0FzRXFUQjJxZ0FRdzR5QzI?oc=5)
+
+2026-12-04
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQ2x6NGNHRTB5cmRCM2JLSkxXNEhXN2VVbUJWTGtaeTdyUmp4OERtekhHTEJxUGFJRndHZU0zazBJVHhWc3lZTnZna013YnNZbmYzbkhRQmJXUXVmWmdSTDluV2k5N0ZWZl9xYkJ1VzlZbFBjWXFYLTk0bDJIRHkwRVFnZXNqZTZtRklleHpQczNFempIQl8tSVBSZ2JyYU1fS28yeTF5cUNvNGNldHo5VV9adERralI0c2FVWFFzVmtBc0VxVEIycWdBUXc0eUMy0gHQAUFVX3lxTE9DbHo0Y0dFMHlyZEIzYktKTFc0SFc3ZVVtQlZMa1p5N3JSang4RG16SEdMQnFQYUlGd0dlTTNrMElUeFZzeVlOdmdrTXdic1luZjNuSFFCYldRdWZaZ1JMOW5XaTk3RlZmX3FiQnVXOVlsUGNZcVgtOTRsMkhEeTBFUWdlc2plNm1GSWV4elBzM0V6akhCXy1JUFJnYnJhTV9LbzJ5MXlxQ280Y2V0ejlVX1p0RGtqUjRzYVVYUXNWa0FzRXFUQjJxZ0FRdzR5QzI?oc=5)
+
+---
+
+### [OMS : 570 cas suspects de méningite et 3 décès à Gaza - وكالة الانباء والمعلومات الفلسطينية](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xTnJOX2NnWU1tdi0xRmNGZ1cxQlBFTUhzZzdsRG41b0wxcGx4SGFOSXlHd014QTkzYzlPdkVJVVFOdEprbGJjNTNEbEJpeDJsOV9jY1FB?oc=5)
+
+2026-12-04
+
+Source: [وكالة الانباء والمعلومات الفلسطينية - وفا](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xTnJOX2NnWU1tdi0xRmNGZ1cxQlBFTUhzZzdsRG41b0wxcGx4SGFOSXlHd014QTkzYzlPdkVJVVFOdEprbGJjNTNEbEJpeDJsOV9jY1FB?oc=5)
+
+---
+
+### [OMS : 570 cas suspects de méningite à Gaza, la plupart chez les nourrissons - وكالة سوا الإخبارية](https://news.google.com/rss/articles/CBMivAFBVV95cUxOMnh0OVh5VngxQTdZNGUzajg5Ym5ZUFBfVmJISmdVNzE2R2VpcHBGX2FoQUtIaEljRXVFV2lFWk1JUkpPa3VTSXZJSzc3UmNEYWRFbEJSWG5sVEZwTHJHcTNrQ0RvUnlMeFprYzBIOFFQdkI2TkdObnJhalFvbnJNOGJ2cWlUaXJDM09mU282aEJ6STRxeTRCY3RjUWNVWVpHbzgwc1ZhaXN5QVJSQ0NYTlRmU2xqdXRMOU9kbQ?oc=5)
+
+2026-12-04
+
+Source: [وكالة سوا الإخبارية](https://news.google.com/rss/articles/CBMivAFBVV95cUxOMnh0OVh5VngxQTdZNGUzajg5Ym5ZUFBfVmJISmdVNzE2R2VpcHBGX2FoQUtIaEljRXVFV2lFWk1JUkpPa3VTSXZJSzc3UmNEYWRFbEJSWG5sVEZwTHJHcTNrQ0RvUnlMeFprYzBIOFFQdkI2TkdObnJhalFvbnJNOGJ2cWlUaXJDM09mU282aEJ6STRxeTRCY3RjUWNVWVpHbzgwc1ZhaXN5QVJSQ0NYTlRmU2xqdXRMOU9kbQ?oc=5)
+
+---
+
+### [Gaza : les cas de méningite quadruplent, les nourrissons en première ligne - UN News](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1hUE1WUkRQLTJRTlEycUF5YUJUMGp0cWZCU1BERWJPbENoX1MyVDl5LTNNRzRBR2MycEZ2amF5ajlhcGFkZzVfTEZBWlZUX3h2M0RnRTNtTQ?oc=5)
+
+2026-12-04
+
+Source: [UN News](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1hUE1WUkRQLTJRTlEycUF5YUJUMGp0cWZCU1BERWJPbENoX1MyVDl5LTNNRzRBR2MycEZ2amF5ajlhcGFkZzVfTEZBWlZUX3h2M0RnRTNtTQ?oc=5)
+
+---
+
+### [L'OMS met en garde contre une épidémie de méningite à Gaza et appelle à l'acheminement de fournitures médicales - وكالة سبأ](https://news.google.com/rss/articles/CBMiT0FVX3lxTFB1MENvbWhDWmRKenhIRXNHQkUwTEsyMjhraUxQZ0hvTE1oeGIzSTNWVEl0NFZOTmhVd1JqRllmRU53RnplNXBHWmtVanBQV2c?oc=5)
+
+2026-12-04
+
+Source: [وكالة سبأ](https://news.google.com/rss/articles/CBMiT0FVX3lxTFB1MENvbWhDWmRKenhIRXNHQkUwTEsyMjhraUxQZ0hvTE1oeGIzSTNWVEl0NFZOTmhVd1JqRllmRU53RnplNXBHWmtVanBQV2c?oc=5)
+
+---
+
+### [Des élèves de la province de Ca Mau ont été diagnostiqués atteints de méningite à méningocoque ; 307 personnes ont été en contact étroit avec eux.](https://news.google.com/rss/articles/CBMimwFBVV95cUxOamw4c0IwR0JBdGExLUFHc0NuXzY4Zk5pRkpNQm1JX1BKOERDTnJ2c3FCOXEwdEkxcnlfVXpHZUxCWHd3SFNlcVRudTZFYXg4bkx5RmJ0TTJvV1V0SnBoZ1BBMHhGUzFMX3UxSHQ2cEJ3bXpJeGJPYU1hem9xZHB5UHNxNzk5VVFRbmZ5QzFJQkxIWUhfYTg4MWdzWQ?oc=5)
+
+2026-12-04
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxOamw4c0IwR0JBdGExLUFHc0NuXzY4Zk5pRkpNQm1JX1BKOERDTnJ2c3FCOXEwdEkxcnlfVXpHZUxCWHd3SFNlcVRudTZFYXg4bkx5RmJ0TTJvV1V0SnBoZ1BBMHhGUzFMX3UxSHQ2cEJ3bXpJeGJPYU1hem9xZHB5UHNxNzk5VVFRbmZ5QzFJQkxIWUhfYTg4MWdzWQ?oc=5)
+
+---
+
+### [Plus de 300 personnes ayant été en contact avec l'étudiant de Ca Mau infecté par une méningite à méningocoque ont reçu des antibiotiques à titre prophylactique.](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRnZFZHk2RklhNlNUemV3bjNUZFpJQUJjQTNSNExuclExMVpWWEQ4RlNUaVU1Z3pOOE03T3djYWJBVS1QbHFCQjd5Wk1CZWVWc0puZkJ5cmRxN1hyMU50YldiaUdabDU0VTVuNng4aFpwaVotSTdIai1WZkFXSHBjQnpGOWdHWlZnZzZ0bEFoU1VON1NwSWRJMHVoemx3RDREUHVSeVhYankxX1loMmF0ZldtaF9yQ2Nn?oc=5)
+
+2026-12-04
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRnZFZHk2RklhNlNUemV3bjNUZFpJQUJjQTNSNExuclExMVpWWEQ4RlNUaVU1Z3pOOE03T3djYWJBVS1QbHFCQjd5Wk1CZWVWc0puZkJ5cmRxN1hyMU50YldiaUdabDU0VTVuNng4aFpwaVotSTdIai1WZkFXSHBjQnpGOWdHWlZnZzZ0bEFoU1VON1NwSWRJMHVoemx3RDREUHVSeVhYankxX1loMmF0ZldtaF9yQ2Nn?oc=5)
+
+---
+
+### [Un garçon de 10 ans est atteint de méningite à méningocoque, et plus de 300 personnes ont reçu des antibiotiques à titre prophylactique.](https://news.google.com/rss/articles/CBMiowFBVV95cUxNNDZoeXNMMlMwN2xPcy1VdTd1YUczWVl3RFl6ZFFJTmVKQWlGcThKTm8wQTlXei1iLTJJZ245dVFmd3NZZVZ1clpZMExuamZvb0dueFBJT3hNcXVBRkduR290OGFiT2IyYVNoOThBWTRMaTlNZG5BT1BrTmRkMGtqR3ROaDhuLV9QNUQ3dVNIOXJheG5od2drbDA3MXl6YzZ3R1F3?oc=5)
+
+2026-12-04
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxNNDZoeXNMMlMwN2xPcy1VdTd1YUczWVl3RFl6ZFFJTmVKQWlGcThKTm8wQTlXei1iLTJJZ245dVFmd3NZZVZ1clpZMExuamZvb0dueFBJT3hNcXVBRkduR290OGFiT2IyYVNoOThBWTRMaTlNZG5BT1BrTmRkMGtqR3ROaDhuLV9QNUQ3dVNIOXJheG5od2drbDA3MXl6YzZ3R1F3?oc=5) · [Vietnam.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxPMThQYTg3Z1oxNmVaUXJOc05qSkVKZzlHTEViUUNJSEZjSWxzOWdOcnVaWUJvcDg5WVo3UEM1ak50UnNVM2FDR0t2dTZwV0FJbExyY3VYMWE2STNONFA5bGJXaXd2R2dGcDdXMk9CZDZBMXVSUzFyMTdUUURrb3NNOFBTS3JjRW5YT1BDb2RsTlFPOUdxTGt6VFgxUHZCUTBhaUNEaGxKbzVidGpuUmJXcHJ4dw?oc=5)
+
+---
+
+### [Suite à la détection d'un cas de méningite à méningocoque, la province de Ca Mau a recherché en urgence 307 personnes ayant été en contact avec le patient.](https://news.google.com/rss/articles/CBMipAFBVV95cUxQT1hTaGx4elZfb0VTczFhLWZsTXpzVm9tUUs1RmMzUWRtZm9xQXJUeDBJbzNqT2paZ2JnVWc3UXhLbnhpdzVsRTg5WWM1ZGdlbjNOZUotX2NhUlFTSEdvTEVILTBScjNtUEtFbk9IcFlEOHVEQmtzS3VvS2FCX09RQ3U5NEtPRVZPV1JYSXhZS2l2RHBIZG5oa19GdGU0N0Z0Qk9VUQ?oc=5)
+
+2026-12-04
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxQT1hTaGx4elZfb0VTczFhLWZsTXpzVm9tUUs1RmMzUWRtZm9xQXJUeDBJbzNqT2paZ2JnVWc3UXhLbnhpdzVsRTg5WWM1ZGdlbjNOZUotX2NhUlFTSEdvTEVILTBScjNtUEtFbk9IcFlEOHVEQmtzS3VvS2FCX09RQ3U5NEtPRVZPV1JYSXhZS2l2RHBIZG5oa19GdGU0N0Z0Qk9VUQ?oc=5)
+
+---
+
+### [Un enfant est atteint de méningite à méningocoque ; les autorités de Ca Mau sont en train de retracer ses contacts.](https://news.google.com/rss/articles/CBMihAFBVV95cUxPWmRfTW40X0Jpcy05Y1B1dkItTTl3OE5QeXpIRVd1RFhoWVJyNWxVbmxkOU9ySGlnWVpzT2MwWVZEWmE3Znd4S3dPbTlHRm1vNmszLXAtQTB4cDlxMHZvR3VPVExTUHIyTGdUV1hkc0V3MGMya2FRS0NON2U1MzNyMUF1R3Q?oc=5)
+
+2026-12-04
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxPWmRfTW40X0Jpcy05Y1B1dkItTTl3OE5QeXpIRVd1RFhoWVJyNWxVbmxkOU9ySGlnWVpzT2MwWVZEWmE3Znd4S3dPbTlHRm1vNmszLXAtQTB4cDlxMHZvR3VPVExTUHIyTGdUV1hkc0V3MGMya2FRS0NON2U1MzNyMUF1R3Q?oc=5)
+
+---
+
+### [Confinement et traitement des cas de méningite à méningocoque dans la commune de Luong The Tran.](https://news.google.com/rss/articles/CBMilAFBVV95cUxOLUJCcXhxdzlMZkg4NmJIa2FOWXRvcUk4YlVuVWFNUkFzMkdpbHVmRjhhdU9DbEZtenVSSnowOXFaU1RtVVBIdEVrUThXcVVKMEFxQjVEdlRSRmI5Sjd3RklPVjNLTzJtekkySWotUFRnNHdhNHpMMV93VWJoaVlUZnJIUFpOWDlvbVVEaHdqZG5qaEY2?oc=5)
+
+2026-12-04
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxOLUJCcXhxdzlMZkg4NmJIa2FOWXRvcUk4YlVuVWFNUkFzMkdpbHVmRjhhdU9DbEZtenVSSnowOXFaU1RtVVBIdEVrUThXcVVKMEFxQjVEdlRSRmI5Sjd3RklPVjNLTzJtekkySWotUFRnNHdhNHpMMV93VWJoaVlUZnJIUFpOWDlvbVVEaHdqZG5qaEY2?oc=5)
+
+---
+
+### [Un garçon de 10 ans a contracté une méningite à méningocoque et plus de 300 personnes ont été en contact avec lui.](https://news.google.com/rss/articles/CBMihwFBVV95cUxNak84MmRjMlBuVGNucUJheGI5YUw1SDFwRFpVMGYzUndVeGdzMTNsYm5QUVJXNGs3cG13RUhibXF6S2ZudkdKUEZLQU9iVGpFSjJDWHd6MURQNjd6dnNKQXhQR2tiWEh1eURwX3FvVXdpSG5OakZ6d3VFNEJVc050YkRybWs4V0k?oc=5)
+
+2026-12-04
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxNak84MmRjMlBuVGNucUJheGI5YUw1SDFwRFpVMGYzUndVeGdzMTNsYm5QUVJXNGs3cG13RUhibXF6S2ZudkdKUEZLQU9iVGpFSjJDWHd6MURQNjd6dnNKQXhQR2tiWEh1eURwX3FvVXdpSG5OakZ6d3VFNEJVc050YkRybWs4V0k?oc=5)
+
+---
+
+### [Un garçon suspecté d'avoir une méningite à méningocoque ; plus de 300 personnes ont eu besoin d'antibiotiques.](https://news.google.com/rss/articles/CBMimAFBVV95cUxPekgwT29XNUlVRVlRM08zV2hwVjh4MTM3TmNTV3RBcG5wWDc3d1A4UlBoYnAtN2JsRUpHUF91NE5vWl9sME9yN0RQNUJEdGczc05ieXRuYVk1dndPbS1iSldoMUlNaG5CUC1WUW0yZ29LS09iM3lGX3VzNHZnM1VpOHNtRkpNMW9aNVlUY2lMUXVTNXFXZlEwZg?oc=5)
+
+2026-12-04
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxPekgwT29XNUlVRVlRM08zV2hwVjh4MTM3TmNTV3RBcG5wWDc3d1A4UlBoYnAtN2JsRUpHUF91NE5vWl9sME9yN0RQNUJEdGczc05ieXRuYVk1dndPbS1iSldoMUlNaG5CUC1WUW0yZ29LS09iM3lGX3VzNHZnM1VpOHNtRkpNMW9aNVlUY2lMUXVTNXFXZlEwZg?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Avertissement</strong>: Les actualités de cette page sont collectées automatiquement et servent uniquement de référence pour la recherche ; elles ne constituent pas un avis médical.
+</div>
