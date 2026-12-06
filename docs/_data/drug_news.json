@@ -92,12 +92,12 @@
     {
       "url": "/news/alprazolam/",
       "title": "Actualités sur Alprazolam",
-      "count": 3
+      "count": 6
     },
     {
       "url": "/news/anxiety/",
       "title": "Actualités sur anxiété (anxiety)",
-      "count": 3
+      "count": 6
     }
   ],
   "/drugs/alverine/": [
@@ -208,6 +208,18 @@
       "count": 1
     }
   ],
+  "/drugs/avapritinib/": [
+    {
+      "url": "/news/avapritinib/",
+      "title": "Actualités sur Avapritinib",
+      "count": 1
+    },
+    {
+      "url": "/news/amyotrophic-lateral-sclerosis/",
+      "title": "Actualités sur maladie de Charcot (amyotrophic lateral sclerosis)",
+      "count": 1
+    }
+  ],
   "/drugs/avibactam/": [
     {
       "url": "/news/avibactam/",
@@ -224,17 +236,17 @@
     {
       "url": "/news/baclofen/",
       "title": "Actualités sur Baclofen",
-      "count": 7
+      "count": 10
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
+      "count": 5
     },
     {
       "url": "/news/nicotine-dependence/",
       "title": "Actualités sur tabagisme (nicotine dependence)",
       "count": 5
-    },
-    {
-      "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
-      "count": 2
     }
   ],
   "/drugs/bicalutamide/": [
@@ -313,12 +325,12 @@
     {
       "url": "/news/chlorobutanol/",
       "title": "Actualités sur Chlorobutanol",
-      "count": 3
+      "count": 6
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
-      "count": 2
+      "count": 5
     },
     {
       "url": "/news/migraine-disorder/",
@@ -338,13 +350,13 @@
       "count": 3
     },
     {
-      "url": "/news/sinusitis/",
-      "title": "Actualités sur sinusite (sinusitis)",
+      "url": "/news/staphylococcus-aureus-infection/",
+      "title": "Actualités sur Staphylococcus aureus (staphylococcus aureus infection)",
       "count": 1
     },
     {
-      "url": "/news/staphylococcus-aureus-infection/",
-      "title": "Actualités sur Staphylococcus aureus (staphylococcus aureus infection)",
+      "url": "/news/sinusitis/",
+      "title": "Actualités sur sinusite (sinusitis)",
       "count": 1
     }
   ],
@@ -412,12 +424,12 @@
     {
       "url": "/news/clomipramine/",
       "title": "Actualités sur Clomipramine",
-      "count": 2
+      "count": 5
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
-      "count": 2
+      "count": 5
     }
   ],
   "/drugs/clonidine/": [
@@ -465,12 +477,24 @@
     {
       "url": "/news/clozapine/",
       "title": "Actualités sur Clozapine",
-      "count": 2
+      "count": 5
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
-      "count": 2
+      "count": 5
+    }
+  ],
+  "/drugs/cobimetinib/": [
+    {
+      "url": "/news/cobimetinib/",
+      "title": "Actualités sur Cobimetinib",
+      "count": 1
+    },
+    {
+      "url": "/news/amyotrophic-lateral-sclerosis/",
+      "title": "Actualités sur maladie de Charcot (amyotrophic lateral sclerosis)",
+      "count": 1
     }
   ],
   "/drugs/colchicine/": [
@@ -559,12 +583,12 @@
     {
       "url": "/news/diazepam/",
       "title": "Actualités sur Diazepam",
-      "count": 2
+      "count": 5
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
-      "count": 2
+      "count": 5
     }
   ],
   "/drugs/diazoxide/": [
@@ -607,12 +631,12 @@
     {
       "url": "/news/disopyramide/",
       "title": "Actualités sur Disopyramide",
-      "count": 2
+      "count": 5
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
-      "count": 2
+      "count": 5
     }
   ],
   "/drugs/docetaxel/": [
@@ -655,17 +679,17 @@
     {
       "url": "/news/droperidol/",
       "title": "Actualités sur Droperidol",
-      "count": 7
+      "count": 10
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
+      "count": 5
     },
     {
       "url": "/news/common-cold/",
       "title": "Actualités sur rhume (common cold)",
       "count": 3
-    },
-    {
-      "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
-      "count": 2
     },
     {
       "url": "/news/headache-disorder/",
@@ -706,6 +730,18 @@
     {
       "url": "/news/obstructive-lung-disease/",
       "title": "Actualités sur bronchopneumopathie chronique obstructive (obstructive lung disease)",
+      "count": 1
+    }
+  ],
+  "/drugs/erdafitinib/": [
+    {
+      "url": "/news/erdafitinib/",
+      "title": "Actualités sur Erdafitinib",
+      "count": 1
+    },
+    {
+      "url": "/news/amyotrophic-lateral-sclerosis/",
+      "title": "Actualités sur maladie de Charcot (amyotrophic lateral sclerosis)",
       "count": 1
     }
   ],
@@ -802,12 +838,12 @@
     {
       "url": "/news/flavoxate/",
       "title": "Actualités sur Flavoxate",
-      "count": 2
+      "count": 5
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
-      "count": 2
+      "count": 5
     }
   ],
   "/drugs/fludarabine/": [
@@ -985,12 +1021,12 @@
     {
       "url": "/news/imipramine/",
       "title": "Actualités sur Imipramine",
-      "count": 2
+      "count": 5
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
-      "count": 2
+      "count": 5
     }
   ],
   "/drugs/indacaterol/": [
@@ -1026,12 +1062,12 @@
     {
       "url": "/news/iohexol/",
       "title": "Actualités sur Iohexol",
-      "count": 3
+      "count": 6
     },
     {
       "url": "/news/anxiety/",
       "title": "Actualités sur anxiété (anxiety)",
-      "count": 3
+      "count": 6
     }
   ],
   "/drugs/iopromide/": [
@@ -1218,12 +1254,12 @@
     {
       "url": "/news/lormetazepam/",
       "title": "Actualités sur Lormetazepam",
-      "count": 3
+      "count": 6
     },
     {
       "url": "/news/anxiety/",
       "title": "Actualités sur anxiété (anxiety)",
-      "count": 3
+      "count": 6
     }
   ],
   "/drugs/lumacaftor/": [
@@ -1543,12 +1579,12 @@
     {
       "url": "/news/oxazepam/",
       "title": "Actualités sur Oxazepam",
-      "count": 3
+      "count": 6
     },
     {
       "url": "/news/anxiety/",
       "title": "Actualités sur anxiété (anxiety)",
-      "count": 3
+      "count": 6
     }
   ],
   "/drugs/palonosetron/": [
@@ -1611,6 +1647,18 @@
       "count": 1
     }
   ],
+  "/drugs/pemigatinib/": [
+    {
+      "url": "/news/pemigatinib/",
+      "title": "Actualités sur Pemigatinib",
+      "count": 1
+    },
+    {
+      "url": "/news/amyotrophic-lateral-sclerosis/",
+      "title": "Actualités sur maladie de Charcot (amyotrophic lateral sclerosis)",
+      "count": 1
+    }
+  ],
   "/drugs/phenol/": [
     {
       "url": "/news/phenol/",
@@ -1639,29 +1687,29 @@
     {
       "url": "/news/pimozide/",
       "title": "Actualités sur Pimozide",
-      "count": 2
+      "count": 5
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
-      "count": 2
+      "count": 5
     }
   ],
   "/drugs/pramipexole/": [
     {
       "url": "/news/pramipexole/",
       "title": "Actualités sur Pramipexole",
-      "count": 6
+      "count": 9
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
+      "count": 5
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Actualités sur schizophrénie (schizophrenia)",
       "count": 4
-    },
-    {
-      "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
-      "count": 2
     }
   ],
   "/drugs/prasugrel/": [
@@ -1885,17 +1933,17 @@
     {
       "url": "/news/ropinirole/",
       "title": "Actualités sur Ropinirole",
-      "count": 6
+      "count": 9
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
+      "count": 5
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Actualités sur schizophrénie (schizophrenia)",
       "count": 4
-    },
-    {
-      "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
-      "count": 2
     }
   ],
   "/drugs/ropivacaine/": [
@@ -1914,17 +1962,17 @@
     {
       "url": "/news/rotigotine/",
       "title": "Actualités sur Rotigotine",
-      "count": 6
+      "count": 9
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
+      "count": 5
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Actualités sur schizophrénie (schizophrenia)",
       "count": 4
-    },
-    {
-      "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
-      "count": 2
     }
   ],
   "/drugs/roxadustat/": [
@@ -1996,12 +2044,12 @@
     {
       "url": "/news/serotonin/",
       "title": "Actualités sur Serotonin",
-      "count": 4
+      "count": 7
     },
     {
       "url": "/news/anxiety/",
       "title": "Actualités sur anxiété (anxiety)",
-      "count": 3
+      "count": 6
     },
     {
       "url": "/news/migraine-disorder/",
@@ -2023,6 +2071,18 @@
     {
       "url": "/news/tendinitis/",
       "title": "Actualités sur tendinite (tendinitis)",
+      "count": 1
+    }
+  ],
+  "/drugs/siltuximab/": [
+    {
+      "url": "/news/siltuximab/",
+      "title": "Actualités sur Siltuximab",
+      "count": 1
+    },
+    {
+      "url": "/news/autosomal-dominant-familial-periodic-fever/",
+      "title": "Actualités sur TRAPS (autosomal dominant familial periodic fever)",
       "count": 1
     }
   ],
@@ -2095,12 +2155,12 @@
     {
       "url": "/news/terazosin/",
       "title": "Actualités sur Terazosin",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/hypertension/",
       "title": "Actualités sur hypertension",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/alopecia/",
@@ -2230,12 +2290,12 @@
     {
       "url": "/news/trihexyphenidyl/",
       "title": "Actualités sur Trihexyphenidyl",
-      "count": 2
+      "count": 5
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
-      "count": 2
+      "count": 5
     }
   ],
   "/drugs/trimebutine/": [
@@ -2411,17 +2471,17 @@
     {
       "url": "/news/yohimbine/",
       "title": "Actualités sur Yohimbine",
-      "count": 8
+      "count": 11
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
+      "count": 5
     },
     {
       "url": "/news/common-cold/",
       "title": "Actualités sur rhume (common cold)",
       "count": 3
-    },
-    {
-      "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
-      "count": 2
     },
     {
       "url": "/news/headache-disorder/",

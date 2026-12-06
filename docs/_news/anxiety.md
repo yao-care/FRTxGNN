@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur anxiété (anxiety)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur anxiété (anxiety). 3 articles, 5 médicaments associés."
+description: "Actualités santé sur anxiété (anxiety). 6 articles, 5 médicaments associés."
 permalink: /news/anxiety/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Actualités sur anxiété (anxiety)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent anxiété (anxiety) ?">
-<strong>anxiété (anxiety)</strong> compte actuellement <strong>3 articles d’actualité</strong> et 5 médicaments associés.
+<strong>anxiété (anxiety)</strong> compte actuellement <strong>6 articles d’actualité</strong> et 5 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;anxiété&nbs
 </ul>
 </div>
 
-## Actualités associées (3)
+## Actualités associées (6)
+
+### [Anxiété des étudiants : l'activité physique aide, sans recette miracle](https://news.google.com/rss/articles/CBMipwFBVV95cUxOSEx4dnNpeUU1UG81STNTaHpHc2ZyYUJPSzdhQ3FyX08xN1FveTI3WjFUQnJsdS1teTdfUWkxUVNhYVFaRVVzYXo3UVNtWHB3bEt6MUlKUU1uSUdZYlNISVM5ZVoxZ1I4M2dUcTREd2NlUFhCTzMzaGJqMllKcWVFTDZiZHBYUFNCVDhCa3hWSzFuY0hJRkk5bmctY2J6R0xsYndPY09tQQ?oc=5)
+
+2026-12-04
+
+Source: [JIM.fr](https://news.google.com/rss/articles/CBMipwFBVV95cUxOSEx4dnNpeUU1UG81STNTaHpHc2ZyYUJPSzdhQ3FyX08xN1FveTI3WjFUQnJsdS1teTdfUWkxUVNhYVFaRVVzYXo3UVNtWHB3bEt6MUlKUU1uSUdZYlNISVM5ZVoxZ1I4M2dUcTREd2NlUFhCTzMzaGJqMllKcWVFTDZiZHBYUFNCVDhCa3hWSzFuY0hJRkk5bmctY2J6R0xsYndPY09tQQ?oc=5)
+
+---
 
 ### [Dépression, anxiété : ces psychiatres veulent que l'activité physique soit prescrite comme un traitement - Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPRFhJZ050LTBCZm8tY2dNUHFhSmtudWV6Y3ZROFljQ2tSSG11a2dRanVPVjlPUHA5bjQ1T21BSGJZX0tzbjlCQWR5OGhER1BRamphN2wyWFVYaHJ6RHhDczk0aXhuejRVejVqUEF3UkJYTkkzWkxyczZ6Q0RSemdhQm5hbUtfMnREVDBELWV3Nkg3a2lvaWR3TW52Z0lhcVRfUEo1NFh2aVlaZjBJNXlZVzR0a1hweVQyb2pDdFduNk1HVjZVM0lNeEZ4N1JjenhMenFRekdSYktpX1U4cFNXRDFyY0toYzdVSEx6dEc0OEZ1TzA?oc=5)
 
@@ -59,11 +67,27 @@ Source: [Doctissimo](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQnluOD
 
 ---
 
+### [Attention au cercle vicieux des maladies cardiovasculaires et de l'anxiété.](https://news.google.com/rss/articles/CBMigAFBVV95cUxPM293b3ZSQXVYMk5PbHNqMHRDbnAwTXRmYkRHcHU1aWw3SkJ5UklYelFST2VVLUdyZ0gwRTNtRVUxak9MV1dfaDgzQ0Ria21GbTFZZkFULWVCNktuUEsyaVc1dTB0cU1Cb2VnYkd3TmZuUjVJeU1jNzBhSGJWd0FHSg?oc=5)
+
+2026-12-04
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxPM293b3ZSQXVYMk5PbHNqMHRDbnAwTXRmYkRHcHU1aWw3SkJ5UklYelFST2VVLUdyZ0gwRTNtRVUxak9MV1dfaDgzQ0Ria21GbTFZZkFULWVCNktuUEsyaVc1dTB0cU1Cb2VnYkd3TmZuUjVJeU1jNzBhSGJWd0FHSg?oc=5)
+
+---
+
 ### [L’anxiété augmente le risque d’AVC de 71 % : les patients cardiaques ne doivent pas se montrer négligents.](https://news.google.com/rss/articles/CBMikAFBVV95cUxPZXhIZmpPa3lLajUzNmhxVXpaR1E5QU1FSU9LSUdGX210TG5VWC1oRWFaSEdSQ2sxd0dfV09kYllwamxaOTAySlliNkVjWnJBMkN0SmJnNzlzX2FtYW43UFJHYTc0UEJIM3kwYVB5a3ZHRV9kSU92SlJZTE90MnYzM0E5MDhfQ0NfYjNfRm5ydEM?oc=5)
 
 2026-12-02
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxPZXhIZmpPa3lLajUzNmhxVXpaR1E5QU1FSU9LSUdGX210TG5VWC1oRWFaSEdSQ2sxd0dfV09kYllwamxaOTAySlliNkVjWnJBMkN0SmJnNzlzX2FtYW43UFJHYTc0UEJIM3kwYVB5a3ZHRV9kSU92SlJZTE90MnYzM0E5MDhfQ0NfYjNfRm5ydEM?oc=5)
+
+---
+
+### [Plus un ado fait de l’activité physique moins il souffre d’anxiété sociale - Presse Santé](https://news.google.com/rss/articles/CBMiowFBVV95cUxQREd4QW1uRVhwQlJGQVdtZHpESUFMQ0NHRTMta296aUpQLTB4T1RhRGtyUnAzNXJJMDV4Q1ZyWWVCcnRVRVU5aXlOWElSenFPa2ZjSWxWVy1ZYnp2WGR6dG9vck5yMnNRZlVmSzBKVUhLSTlBMGtpUDdST0psbi1LU0ZjYXlsVUpjWGdVa3FQLVVQMTY3Y2xUSVZrcTNHRE5XRDNZ?oc=5)
+
+2026-12-01
+
+Source: [Presse Santé](https://news.google.com/rss/articles/CBMiowFBVV95cUxQREd4QW1uRVhwQlJGQVdtZHpESUFMQ0NHRTMta296aUpQLTB4T1RhRGtyUnAzNXJJMDV4Q1ZyWWVCcnRVRVU5aXlOWElSenFPa2ZjSWxWVy1ZYnp2WGR6dG9vck5yMnNRZlVmSzBKVUhLSTlBMGtpUDdST0psbi1LU0ZjYXlsVUpjWGdVa3FQLVVQMTY3Y2xUSVZrcTNHRE5XRDNZ?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur hypertension"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur hypertension. 2 articles, 1 médicaments associés."
+description: "Actualités santé sur hypertension. 4 articles, 1 médicaments associés."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Actualités sur hypertension
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent hypertension ?">
-<strong>hypertension</strong> compte actuellement <strong>2 articles d’actualité</strong> et 1 médicaments associés.
+<strong>hypertension</strong> compte actuellement <strong>4 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,29 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;hypertension&
 </ul>
 </div>
 
-## Actualités associées (2)
+## Actualités associées (4)
 
 ### [Hypertension hormonale : un médicament pourrait éviter un traitement à vie](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOai1ZQV9WYTA3bEY4ZWpmemhLM2hRYm5EcVlNTTBwelBEV3kxS2xibzdHUWZ4eTBYNkVnQjNkWXprTDhCQWxXWXVybDlfSTNsMTZaQ3luMFE1NDlWbkkxUXdnQ2l1VWExNkpqRUJoWFBMQW1rZjNxZjYtRE1MeEdFOHUwV09SeXNfZVQ1enFuMUtPbDRuSXJyUjVmRG9KcWdkZjdQU1pMR080YXpHdUlWTVFzTTZEeTZnamNjaEl6QVc5QQ?oc=5)
 
 2026-12-05
 
 Source: [Webmanagercenter](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOai1ZQV9WYTA3bEY4ZWpmemhLM2hRYm5EcVlNTTBwelBEV3kxS2xibzdHUWZ4eTBYNkVnQjNkWXprTDhCQWxXWXVybDlfSTNsMTZaQ3luMFE1NDlWbkkxUXdnQ2l1VWExNkpqRUJoWFBMQW1rZjNxZjYtRE1MeEdFOHUwV09SeXNfZVQ1enFuMUtPbDRuSXJyUjVmRG9KcWdkZjdQU1pMR080YXpHdUlWTVFzTTZEeTZnamNjaEl6QVc5QQ?oc=5)
+
+---
+
+### [« Il est crucial de faire des contrôles réguliers » : une action pour sensibiliser à l’hypertension artérielle, principale cause d’AVC](https://news.google.com/rss/articles/CBMimAJBVV95cUxPNEpSZGZKU1VlZ3NGWkxLYU9mT0ZkTXVoMkxKOTc0a2pfQTQyY1FHd0hzeFphLW9YV0psSXBkbk84R0xCdC1RUjR2ZTh2ZjM3R3B2aVJNN3Y5UG80ellpbXBNNUYxMnlfQ0hMaC1QcGN4UHNGTjUtVVJEVVNsWVU2SlFVSzgtREgwSmtpWjlQaVBIZHpFNEZmd1dYRTlhT0FYRWNwMTJoWnRadFh4VnpuMlhYM0R1b0NLak1laGlfV0wtb2JqTXFnUVJ2Zk0zbW9OYUZCa05tTzFaZGp1R25ZSEp0Z1NzY1l0NGZZdF8yNjRNcjA2bVJMWGNsREpUbVJkWDEydVlVS1lKNDc0QjhTbkpMYlk0cjAx?oc=5)
+
+2026-12-04
+
+Source: [maville.com](https://news.google.com/rss/articles/CBMimAJBVV95cUxPNEpSZGZKU1VlZ3NGWkxLYU9mT0ZkTXVoMkxKOTc0a2pfQTQyY1FHd0hzeFphLW9YV0psSXBkbk84R0xCdC1RUjR2ZTh2ZjM3R3B2aVJNN3Y5UG80ellpbXBNNUYxMnlfQ0hMaC1QcGN4UHNGTjUtVVJEVVNsWVU2SlFVSzgtREgwSmtpWjlQaVBIZHpFNEZmd1dYRTlhT0FYRWNwMTJoWnRadFh4VnpuMlhYM0R1b0NLak1laGlfV0wtb2JqTXFnUVJ2Zk0zbW9OYUZCa05tTzFaZGp1R25ZSEp0Z1NzY1l0NGZZdF8yNjRNcjA2bVJMWGNsREpUbVJkWDEydVlVS1lKNDc0QjhTbkpMYlk0cjAx?oc=5) · [Ouest-France](https://news.google.com/rss/articles/CBMixgJBVV95cUxOOFIxU1JOVGphcDJCa0c0TjJUTE92c2dUNFI5V184T1o3UzlqWG5sSkFibVNKNVM0eVNWWkE3OEgtdnVkc0tqbno0cDUxWXNGc2dZTllQNktlUjNXXzN4Zmc2c2cxY1RVNUlOdmw3T2JRRzJ2eXJLLUQ1R0xSMjNqZmtSZlN6M3hDY3RrbzZEbGx1ZElYVHZsMFhaUmJFZjhzVTR3WHE4NDZuTG9DZFBNSlp2a2dacDc3SldSZDBUZWZNU0dJZHduLWs4enhBS1JCRE8ya2NfWlVvLWw4WVNJcHVFT3dLZEhYREkyMFplejdZSDhaRXEtbjdlRnZFTzQ4eS12THVTNFZFOWJ6WFZuc1hVRHVpbDBPYWRjSjVoeWxzZkUzRktmSlNlMWJBWjUwanZ3U29Kcy0zVWNjX1UzcjJzRUF5QQ?oc=5)
+
+---
+
+### [Hypertension pendant la grossesse : un signal d'alerte pour infarctus et AVC futurs](https://news.google.com/rss/articles/CBMitgFBVV95cUxQYXVndm1HMVBvTkc5N1VIcGZDYkU0bFNzWThLY09sN1c4TmpJS1c3Z1lIVnQ1ZW42RGp3UVlHdWdVYVROSE9uSzdPV1p1UFpic1I0QkJFX2ZDdV81QzkyMjZlSXl2TG1rNTJrYTFwRWg1UDYzVS04c2tCOGswWi1qcVZGSHdvR1RUWU1XUENBTE82SGxJV05GZHY5ZUVvcHlWTkgydTB5anFYdjlHMGI5M3llbVdLQQ?oc=5)
+
+2026-12-02
+
+Source: [Euronews.com](https://news.google.com/rss/articles/CBMitgFBVV95cUxQYXVndm1HMVBvTkc5N1VIcGZDYkU0bFNzWThLY09sN1c4TmpJS1c3Z1lIVnQ1ZW42RGp3UVlHdWdVYVROSE9uSzdPV1p1UFpic1I0QkJFX2ZDdV81QzkyMjZlSXl2TG1rNTJrYTFwRWg1UDYzVS04c2tCOGswWi1qcVZGSHdvR1RUWU1XUENBTE82SGxJV05GZHY5ZUVvcHlWTkgydTB5anFYdjlHMGI5M3llbVdLQQ?oc=5)
 
 ---
 
