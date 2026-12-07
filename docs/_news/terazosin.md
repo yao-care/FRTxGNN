@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Terazosin ?">
-<strong>Terazosin</strong> compte actuellement <strong>15 articles d’actualité</strong> et 10 indications prédites.
+<strong>Terazosin</strong> compte actuellement <strong>16 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Cette page associe les indications prédites par l’IA pour Terazosin aux derni
 <p><a href="{{ '/drugs/terazosin/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (15)
+## Actualités associées (16)
 
 ### [Hypertension artérielle : Ne croyez pas que le simple fait de prendre vos médicaments régulièrement vous permette de manger des aliments salés sans restriction.](https://news.google.com/rss/articles/CBMikwFBVV95cUxPSDRRLUZMdUpjbTVfd0tkc2tNZlF1Sk5YMTRhSy1JYlNzZnk0ME9GN1d3TXNiaUVqX2hjOEZnZ3A1QUlUcnB3UW5RLUtDTTVmeXBhMVVRdTJJNkJaSmwyNlhNRVctVjMxbG9adF93TTJGdk5LWnFiajQxRHZGQXYySDVGNm1zaGdVX3FuT2xqWFZKV1U?oc=5)
 
@@ -100,7 +100,7 @@ Source: [Euronews.com](https://news.google.com/rss/articles/CBMiogFBVV95cUxOOXpH
 
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
-Source: [franceinfo](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVUZWOXd1QlRBeFJibW1rZmdzaHEwLVJGdS1DQU9haUpJUU1EQVk1Rm5GcmpxcGpodk9XRzI0Q0t3MkJ3YU1QcVB6Y1l4clYwWlczeVA3c0tJemdfdTBPVXlOMWdNdmdMeDRFLVlJWllLSmZ0ME40VW9UUzBocVQ3eFhMY042NF9fZW5jU0szZTdSbDFUMWRqYWtrWDBkNFdyMG1GblNmMUYwVk92MVRFVVZRbFE2Zkw5Y2l4b1R6WkdqcEtvVFdVY2VHSlRLdkl4WFE?oc=5)
+Source: [Franceinfo](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVUZWOXd1QlRBeFJibW1rZmdzaHEwLVJGdS1DQU9haUpJUU1EQVk1Rm5GcmpxcGpodk9XRzI0Q0t3MkJ3YU1QcVB6Y1l4clYwWlczeVA3c0tJemdfdTBPVXlOMWdNdmdMeDRFLVlJWllLSmZ0ME40VW9UUzBocVQ3eFhMY042NF9fZW5jU0szZTdSbDFUMWRqYWtrWDBkNFdyMG1GblNmMUYwVk92MVRFVVZRbFE2Zkw5Y2l4b1R6WkdqcEtvVFdVY2VHSlRLdkl4WFE?oc=5)
 
 ---
 
@@ -131,6 +131,16 @@ Source: [IMDb](https://news.google.com/rss/articles/CBMidEFVX3lxTE51ZlNmTE1iYW5N
 <span class="news-basis">Lien: “hypertension” → indication d'origine</span>
 
 Source: [maville.com](https://news.google.com/rss/articles/CBMimAJBVV95cUxPNEpSZGZKU1VlZ3NGWkxLYU9mT0ZkTXVoMkxKOTc0a2pfQTQyY1FHd0hzeFphLW9YV0psSXBkbk84R0xCdC1RUjR2ZTh2ZjM3R3B2aVJNN3Y5UG80ellpbXBNNUYxMnlfQ0hMaC1QcGN4UHNGTjUtVVJEVVNsWVU2SlFVSzgtREgwSmtpWjlQaVBIZHpFNEZmd1dYRTlhT0FYRWNwMTJoWnRadFh4VnpuMlhYM0R1b0NLak1laGlfV0wtb2JqTXFnUVJ2Zk0zbW9OYUZCa05tTzFaZGp1R25ZSEp0Z1NzY1l0NGZZdF8yNjRNcjA2bVJMWGNsREpUbVJkWDEydVlVS1lKNDc0QjhTbkpMYlk0cjAx?oc=5) · [Ouest-France](https://news.google.com/rss/articles/CBMixgJBVV95cUxOOFIxU1JOVGphcDJCa0c0TjJUTE92c2dUNFI5V184T1o3UzlqWG5sSkFibVNKNVM0eVNWWkE3OEgtdnVkc0tqbno0cDUxWXNGc2dZTllQNktlUjNXXzN4Zmc2c2cxY1RVNUlOdmw3T2JRRzJ2eXJLLUQ1R0xSMjNqZmtSZlN6M3hDY3RrbzZEbGx1ZElYVHZsMFhaUmJFZjhzVTR3WHE4NDZuTG9DZFBNSlp2a2dacDc3SldSZDBUZWZNU0dJZHduLWs4enhBS1JCRE8ya2NfWlVvLWw4WVNJcHVFT3dLZEhYREkyMFplejdZSDhaRXEtbjdlRnZFTzQ4eS12THVTNFZFOWJ6WFZuc1hVRHVpbDBPYWRjSjVoeWxzZkUzRktmSlNlMWJBWjUwanZ3U29Kcy0zVWNjX1UzcjJzRUF5QQ?oc=5)
+
+---
+
+### [Hypertension pendant la grossesse, un signal fort pour le cœur ensuite](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPU3AtZWNCb0JoSThlaURnRmRlbjFKRk9VZWhSeVh2MXE2eE1RLUYxQkhFd1ptcTZrX29TTFRGYzBZMDJvU2c5Q2lMbWFuaHJQV0pCaUdrd3Q0a3JpaUJJM0paYi0wZTU2RTVxU1lEM0k2ZEdYSmJOaGtleVNpUkNYbE5tRWkwWk1iNHozLVdkLVdrMGd6NHRnZnc1TWNJbHZVUzlfNV9QMjRYSWc?oc=5)
+
+2026-12-04 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Lien: “hypertension” → indication d'origine</span>
+
+Source: [Actusante.net](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPU3AtZWNCb0JoSThlaURnRmRlbjFKRk9VZWhSeVh2MXE2eE1RLUYxQkhFd1ptcTZrX29TTFRGYzBZMDJvU2c5Q2lMbWFuaHJQV0pCaUdrd3Q0a3JpaUJJM0paYi0wZTU2RTVxU1lEM0k2ZEdYSmJOaGtleVNpUkNYbE5tRWkwWk1iNHozLVdkLVdrMGd6NHRnZnc1TWNJbHZVUzlfNV9QMjRYSWc?oc=5)
 
 ---
 

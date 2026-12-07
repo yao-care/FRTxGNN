@@ -68,6 +68,11 @@
     {
       "url": "/news/alitretinoin/",
       "title": "Actualités sur Alitretinoin",
+      "count": 2
+    },
+    {
+      "url": "/news/amenorrhea/",
+      "title": "Actualités sur aménorrhée (amenorrhea)",
       "count": 1
     },
     {
@@ -451,24 +456,24 @@
     {
       "url": "/news/clobetasol/",
       "title": "Actualités sur Clobetasol",
-      "count": 43
+      "count": 45
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 43
+      "count": 45
     }
   ],
   "/drugs/clofarabine/": [
     {
       "url": "/news/clofarabine/",
       "title": "Actualités sur Clofarabine",
-      "count": 44
+      "count": 46
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 43
+      "count": 45
     },
     {
       "url": "/news/myeloid-leukemia/",
@@ -624,18 +629,35 @@
     {
       "url": "/news/cytarabine/",
       "title": "Actualités sur Cytarabine",
-      "count": 43
+      "count": 45
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 43
+      "count": 45
+    }
+  ],
+  "/drugs/danazol/": [
+    {
+      "url": "/news/danazol/",
+      "title": "Actualités sur Danazol",
+      "count": 1
+    },
+    {
+      "url": "/news/amenorrhea/",
+      "title": "Actualités sur aménorrhée (amenorrhea)",
+      "count": 1
     }
   ],
   "/drugs/desogestrel/": [
     {
       "url": "/news/desogestrel/",
       "title": "Actualités sur Desogestrel",
+      "count": 2
+    },
+    {
+      "url": "/news/amenorrhea/",
+      "title": "Actualités sur aménorrhée (amenorrhea)",
       "count": 1
     },
     {
@@ -690,6 +712,18 @@
       "count": 2
     }
   ],
+  "/drugs/dienogest/": [
+    {
+      "url": "/news/dienogest/",
+      "title": "Actualités sur Dienogest",
+      "count": 1
+    },
+    {
+      "url": "/news/amenorrhea/",
+      "title": "Actualités sur aménorrhée (amenorrhea)",
+      "count": 1
+    }
+  ],
   "/drugs/dihydralazine/": [
     {
       "url": "/news/dihydralazine/",
@@ -714,6 +748,18 @@
       "count": 4
     }
   ],
+  "/drugs/diosmin/": [
+    {
+      "url": "/news/diosmin/",
+      "title": "Actualités sur Diosmin",
+      "count": 1
+    },
+    {
+      "url": "/news/amenorrhea/",
+      "title": "Actualités sur aménorrhée (amenorrhea)",
+      "count": 1
+    }
+  ],
   "/drugs/disopyramide/": [
     {
       "url": "/news/disopyramide/",
@@ -730,12 +776,12 @@
     {
       "url": "/news/docetaxel/",
       "title": "Actualités sur Docetaxel",
-      "count": 43
+      "count": 45
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 43
+      "count": 45
     }
   ],
   "/drugs/doxazosin/": [
@@ -754,12 +800,12 @@
     {
       "url": "/news/doxorubicin/",
       "title": "Actualités sur Doxorubicin",
-      "count": 43
+      "count": 45
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 43
+      "count": 45
     }
   ],
   "/drugs/droperidol/": [
@@ -782,6 +828,18 @@
       "url": "/news/headache-disorder/",
       "title": "Actualités sur maux de tête (headache disorder)",
       "count": 4
+    }
+  ],
+  "/drugs/elafibranor/": [
+    {
+      "url": "/news/elafibranor/",
+      "title": "Actualités sur Elafibranor",
+      "count": 1
+    },
+    {
+      "url": "/news/amenorrhea/",
+      "title": "Actualités sur aménorrhée (amenorrhea)",
+      "count": 1
     }
   ],
   "/drugs/elbasvir/": [
@@ -836,12 +894,17 @@
     {
       "url": "/news/erdafitinib/",
       "title": "Actualités sur Erdafitinib",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/amyotrophic-lateral-sclerosis/",
       "title": "Actualités sur maladie de Charcot (amyotrophic lateral sclerosis)",
       "count": 3
+    },
+    {
+      "url": "/news/amenorrhea/",
+      "title": "Actualités sur aménorrhée (amenorrhea)",
+      "count": 1
     }
   ],
   "/drugs/eslicarbazepine/": [
@@ -868,6 +931,30 @@
       "count": 2
     }
   ],
+  "/drugs/estriol/": [
+    {
+      "url": "/news/estriol/",
+      "title": "Actualités sur Estriol",
+      "count": 1
+    },
+    {
+      "url": "/news/amenorrhea/",
+      "title": "Actualités sur aménorrhée (amenorrhea)",
+      "count": 1
+    }
+  ],
+  "/drugs/etonogestrel/": [
+    {
+      "url": "/news/etonogestrel/",
+      "title": "Actualités sur Etonogestrel",
+      "count": 1
+    },
+    {
+      "url": "/news/amenorrhea/",
+      "title": "Actualités sur aménorrhée (amenorrhea)",
+      "count": 1
+    }
+  ],
   "/drugs/etoricoxib/": [
     {
       "url": "/news/etoricoxib/",
@@ -889,24 +976,29 @@
     {
       "url": "/news/everolimus/",
       "title": "Actualités sur Everolimus",
-      "count": 43
+      "count": 45
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 43
+      "count": 45
     }
   ],
   "/drugs/exemestane/": [
     {
       "url": "/news/exemestane/",
       "title": "Actualités sur Exemestane",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Actualités sur migraine (migraine disorder)",
       "count": 8
+    },
+    {
+      "url": "/news/amenorrhea/",
+      "title": "Actualités sur aménorrhée (amenorrhea)",
+      "count": 1
     }
   ],
   "/drugs/famciclovir/": [
@@ -961,12 +1053,12 @@
     {
       "url": "/news/fludarabine/",
       "title": "Actualités sur Fludarabine",
-      "count": 44
+      "count": 46
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 43
+      "count": 45
     },
     {
       "url": "/news/plasma-cell-myeloma/",
@@ -1022,10 +1114,27 @@
       "count": 8
     }
   ],
+  "/drugs/gemeprost/": [
+    {
+      "url": "/news/gemeprost/",
+      "title": "Actualités sur Gemeprost",
+      "count": 1
+    },
+    {
+      "url": "/news/amenorrhea/",
+      "title": "Actualités sur aménorrhée (amenorrhea)",
+      "count": 1
+    }
+  ],
   "/drugs/ginseng/": [
     {
       "url": "/news/ginseng/",
       "title": "Actualités sur Ginseng",
+      "count": 2
+    },
+    {
+      "url": "/news/amenorrhea/",
+      "title": "Actualités sur aménorrhée (amenorrhea)",
       "count": 1
     },
     {
@@ -1075,6 +1184,18 @@
       "count": 1
     }
   ],
+  "/drugs/goserelin/": [
+    {
+      "url": "/news/goserelin/",
+      "title": "Actualités sur Goserelin",
+      "count": 1
+    },
+    {
+      "url": "/news/amenorrhea/",
+      "title": "Actualités sur aménorrhée (amenorrhea)",
+      "count": 1
+    }
+  ],
   "/drugs/grazoprevir/": [
     {
       "url": "/news/grazoprevir/",
@@ -1103,12 +1224,12 @@
     {
       "url": "/news/idelalisib/",
       "title": "Actualités sur Idelalisib",
-      "count": 44
+      "count": 46
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 43
+      "count": 45
     },
     {
       "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
@@ -1327,12 +1448,12 @@
     {
       "url": "/news/lenalidomide/",
       "title": "Actualités sur Lenalidomide",
-      "count": 44
+      "count": 46
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 43
+      "count": 45
     },
     {
       "url": "/news/myeloid-leukemia/",
@@ -1344,12 +1465,12 @@
     {
       "url": "/news/lenvatinib/",
       "title": "Actualités sur Lenvatinib",
-      "count": 43
+      "count": 45
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 43
+      "count": 45
     }
   ],
   "/drugs/levonorgestrel/": [
@@ -1380,12 +1501,12 @@
     {
       "url": "/news/lomustine/",
       "title": "Actualités sur Lomustine",
-      "count": 43
+      "count": 45
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 43
+      "count": 45
     }
   ],
   "/drugs/lonafarnib/": [
@@ -1464,12 +1585,12 @@
     {
       "url": "/news/mercaptopurine/",
       "title": "Actualités sur Mercaptopurine",
-      "count": 44
+      "count": 46
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 43
+      "count": 45
     },
     {
       "url": "/news/myeloid-leukemia/",
@@ -1576,6 +1697,18 @@
       "count": 2
     }
   ],
+  "/drugs/misoprostol/": [
+    {
+      "url": "/news/misoprostol/",
+      "title": "Actualités sur Misoprostol",
+      "count": 1
+    },
+    {
+      "url": "/news/amenorrhea/",
+      "title": "Actualités sur aménorrhée (amenorrhea)",
+      "count": 1
+    }
+  ],
   "/drugs/molsidomine/": [
     {
       "url": "/news/molsidomine/",
@@ -1665,6 +1798,18 @@
       "count": 8
     }
   ],
+  "/drugs/norelgestromin/": [
+    {
+      "url": "/news/norelgestromin/",
+      "title": "Actualités sur Norelgestromin",
+      "count": 1
+    },
+    {
+      "url": "/news/amenorrhea/",
+      "title": "Actualités sur aménorrhée (amenorrhea)",
+      "count": 1
+    }
+  ],
   "/drugs/norepinephrine/": [
     {
       "url": "/news/norepinephrine/",
@@ -1681,12 +1826,12 @@
     {
       "url": "/news/ofatumumab/",
       "title": "Actualités sur Ofatumumab",
-      "count": 44
+      "count": 46
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 43
+      "count": 45
     },
     {
       "url": "/news/follicular-lymphoma/",
@@ -1727,12 +1872,12 @@
     {
       "url": "/news/oxaliplatin/",
       "title": "Actualités sur Oxaliplatin",
-      "count": 43
+      "count": 45
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 43
+      "count": 45
     }
   ],
   "/drugs/oxazepam/": [
@@ -1775,12 +1920,12 @@
     {
       "url": "/news/panobinostat/",
       "title": "Actualités sur Panobinostat",
-      "count": 44
+      "count": 46
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 43
+      "count": 45
     },
     {
       "url": "/news/myeloid-leukemia/",
@@ -1804,12 +1949,12 @@
     {
       "url": "/news/pazopanib/",
       "title": "Actualités sur Pazopanib",
-      "count": 43
+      "count": 45
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 43
+      "count": 45
     }
   ],
   "/drugs/pegaspargase/": [
@@ -1828,12 +1973,17 @@
     {
       "url": "/news/pemigatinib/",
       "title": "Actualités sur Pemigatinib",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/amyotrophic-lateral-sclerosis/",
       "title": "Actualités sur maladie de Charcot (amyotrophic lateral sclerosis)",
       "count": 3
+    },
+    {
+      "url": "/news/amenorrhea/",
+      "title": "Actualités sur aménorrhée (amenorrhea)",
+      "count": 1
     }
   ],
   "/drugs/phenol/": [
@@ -2047,24 +2197,24 @@
     {
       "url": "/news/regorafenib/",
       "title": "Actualités sur Regorafenib",
-      "count": 43
+      "count": 45
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 43
+      "count": 45
     }
   ],
   "/drugs/ribociclib/": [
     {
       "url": "/news/ribociclib/",
       "title": "Actualités sur Ribociclib",
-      "count": 46
+      "count": 48
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 43
+      "count": 45
     },
     {
       "url": "/news/thrombocytopenia/",
@@ -2303,12 +2453,12 @@
     {
       "url": "/news/siltuximab/",
       "title": "Actualités sur Siltuximab",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/autosomal-dominant-familial-periodic-fever/",
       "title": "Actualités sur TRAPS (autosomal dominant familial periodic fever)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/sofosbuvir/": [
@@ -2339,12 +2489,12 @@
     {
       "url": "/news/sunitinib/",
       "title": "Actualités sur Sunitinib",
-      "count": 43
+      "count": 45
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 43
+      "count": 45
     }
   ],
   "/drugs/temsirolimus/": [
@@ -2380,7 +2530,7 @@
     {
       "url": "/news/terazosin/",
       "title": "Actualités sur Terazosin",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/migraine-disorder/",
@@ -2390,12 +2540,24 @@
     {
       "url": "/news/hypertension/",
       "title": "Actualités sur hypertension",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/alopecia/",
       "title": "Actualités sur chute de cheveux (alopecia)",
       "count": 2
+    }
+  ],
+  "/drugs/teriparatide/": [
+    {
+      "url": "/news/teriparatide/",
+      "title": "Actualités sur Teriparatide",
+      "count": 1
+    },
+    {
+      "url": "/news/amenorrhea/",
+      "title": "Actualités sur aménorrhée (amenorrhea)",
+      "count": 1
     }
   ],
   "/drugs/terlipressin/": [
@@ -2479,6 +2641,11 @@
     {
       "url": "/news/tocofersolan/",
       "title": "Actualités sur Tocofersolan",
+      "count": 2
+    },
+    {
+      "url": "/news/amenorrhea/",
+      "title": "Actualités sur aménorrhée (amenorrhea)",
       "count": 1
     },
     {
@@ -2597,12 +2764,12 @@
     {
       "url": "/news/vandetanib/",
       "title": "Actualités sur Vandetanib",
-      "count": 43
+      "count": 45
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 43
+      "count": 45
     },
     {
       "url": "/news/renal-carcinoma/",
@@ -2648,12 +2815,12 @@
     {
       "url": "/news/venetoclax/",
       "title": "Actualités sur Venetoclax",
-      "count": 45
+      "count": 47
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 43
+      "count": 45
     },
     {
       "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
@@ -2670,12 +2837,12 @@
     {
       "url": "/news/vinorelbine/",
       "title": "Actualités sur Vinorelbine",
-      "count": 43
+      "count": 45
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 43
+      "count": 45
     }
   ],
   "/drugs/volanesorsen/": [

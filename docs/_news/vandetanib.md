@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Vandetanib ?">
-<strong>Vandetanib</strong> compte actuellement <strong>43 articles d’actualité</strong> et 10 indications prédites.
+<strong>Vandetanib</strong> compte actuellement <strong>45 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Cette page associe les indications prédites par l’IA pour Vandetanib aux dern
 <p><a href="{{ '/drugs/vandetanib/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (43)
+## Actualités associées (45)
 
 ### [Bethesda invite un fan atteint d'un cancer en phase terminale à jouer à The Elder Scrolls 6 bien avant sa sortie - La Crème Du Gaming](https://news.google.com/rss/articles/CBMipAJBVV95cUxPTWNDYWg0emhQVGRIOWYyRjY2aDBIeTM2YWpkaDJxR1NSVXNsWjBfbGUyNmJrRjlpNmtIeHRRbnp4TnkyNU9hZnpNamV0a2EzYmFlekxxVzNMa1M0RGx3eTlTOTJWSmxOeEpidEp2VjhWeW5RN1NubktyTGQzbFc2cHhOdlhsZ2lfU2ctaVdoWUxUYURIZkdpeXdlYzBIVnA5NEg5cmhnMUpxSG5EcjREcjYweGRlZjBjYzZ1Wm1WRUtwRlhhMERRLTdpd3UxWi1HZjJTS09IdHZBc0tNdzhPY2VIbHlxN2xJSTRiWTdLNW1SWnlxcWYyaENVVEtKSnlmWTd4ajc5bS1hSXNmNW9ObHU3bU9oSzVQLVh2RG9GVllWU1FI?oc=5)
 
@@ -61,6 +61,16 @@ Source: [La Crème Du Gaming](https://news.google.com/rss/articles/CBMipAJBVV95c
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Carcinome à cellules rénales (renal cell carcinoma (disease))&nbsp;» (L3)</span>
 
 Source: [Xboxygen](https://news.google.com/rss/articles/CBMijAFBVV95cUxONlBuQ2RNWnB3T2hydnRQV3BsZ084d1NGRUw2UkpObjlRdldtREVZYzBKSXJITEtxYzIzVGRXSjVDTGpDUUxmYmQwQUtoNzBmQnpxeDBGVkh5bGpxZkh5VkQ1SkFMUHkzdm5ZTFluUFNIQXFpbHEtVDdnYmtHRXJfU2E5enJ4VnBpejJGdA?oc=5)
+
+---
+
+### [Une perte de poids anormale peut être un signe avant-coureur de cancer](https://news.google.com/rss/articles/CBMinAFBVV95cUxPVUdiUnBNdUdvdDBWRVk0MEVUSGJSdUpXdjZSeWViNFp6Y3RoYnlrQXp5SEpVci1aZUFHVmY3Q2JsUkszck5NRDdMX3ZBMm03UU91YlA0TnVUT2xyNDV5a1JTZ3RWRjlFbnhmTXJPUWRfR2stUllsM2QtRVVTeUhQNV94UWZ3UDVaNVN0dGtuREpGVGxOQkZFUXpUYUk?oc=5)
+
+2026-12-07 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Carcinome à cellules rénales (renal cell carcinoma (disease))&nbsp;» (L3)</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPVUdiUnBNdUdvdDBWRVk0MEVUSGJSdUpXdjZSeWViNFp6Y3RoYnlrQXp5SEpVci1aZUFHVmY3Q2JsUkszck5NRDdMX3ZBMm03UU91YlA0TnVUT2xyNDV5a1JTZ3RWRjlFbnhmTXJPUWRfR2stUllsM2QtRVVTeUhQNV94UWZ3UDVaNVN0dGtuREpGVGxOQkZFUXpUYUk?oc=5)
 
 ---
 
@@ -281,6 +291,16 @@ Source: [Medi-Sphere](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPeWgtM
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Carcinome à cellules rénales (renal cell carcinoma (disease))&nbsp;» (L3)</span>
 
 Source: [ma-sante.news](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPREhsOENjS0xlY1c2MFM1VzFkUVVrQy1WaFA3MVIzYkJOYWUtRU5mMDlxQ3QtZzJwWmVsTk5TSmJyVkRYTGx5SnJJaXVMOXVrZVdBbHNvN2Ria3ZLU1ZpUERwS3B1NDFHSkVYbDJLMThZV1dzTzgtdzQ3NnNkcGQ1akUtcUFDRWRJYl9B?oc=5)
+
+---
+
+### [L'aménorrhée, la fatigue prolongée à la puberté peuvent alerter contre le cancer du sang](https://news.google.com/rss/articles/CBMisAFBVV95cUxPT3ZzT0hFMGJ1UWs5aXRtQ2drTDBDcndCbEhYZFVmSTVUOW9CbThvZWxFblRVQ2ZNNUtMOU1sbXh4VWR0X01kTWJNcWl3N2lxQlBhM1FDUU1IbG1CRlBBbFhhR0dvM0dGQmZQTlhWd3J5RU55UnRDWGJSOXBkNFBMZHk5dmFrTDVDZWtNckVoVDJzQmpGUzBnUWNyUDFDNUhkNktldWpwYmlzMjR5NldYWg?oc=5)
+
+2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">aménorrhée</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Carcinome à cellules rénales (renal cell carcinoma (disease))&nbsp;» (L3)</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMisAFBVV95cUxPT3ZzT0hFMGJ1UWs5aXRtQ2drTDBDcndCbEhYZFVmSTVUOW9CbThvZWxFblRVQ2ZNNUtMOU1sbXh4VWR0X01kTWJNcWl3N2lxQlBhM1FDUU1IbG1CRlBBbFhhR0dvM0dGQmZQTlhWd3J5RU55UnRDWGJSOXBkNFBMZHk5dmFrTDVDZWtNckVoVDJzQmpGUzBnUWNyUDFDNUhkNktldWpwYmlzMjR5NldYWg?oc=5)
 
 ---
 

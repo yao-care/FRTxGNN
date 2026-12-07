@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Siltuximab. 8 indications prédites."
 permalink: /news/siltuximab/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Actualités sur Siltuximab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Siltuximab ?">
-<strong>Siltuximab</strong> compte actuellement <strong>1 articles d’actualité</strong> et 8 indications prédites.
+<strong>Siltuximab</strong> compte actuellement <strong>2 articles d’actualité</strong> et 8 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Cette page associe les indications prédites par l’IA pour Siltuximab aux dern
 <p><a href="{{ '/drugs/siltuximab/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (1)
+## Actualités associées (2)
+
+### [5 Traps Ryan Murphy's Glee Reboot Has To Avoid](https://news.google.com/rss/articles/CBMiakFVX3lxTE1DWkcwMWp3U2NhYk9iNUhUZ1liRUtsU2M1M3JPTnJmVDlCYlFHd21vV0p2VmZYNjduRVN6ajAyd25aUWxRZ3FsX05tWHJxbzZSMHVHQm90SThpQTZCbkxsVDQ4Z1hWTGMtQnc?oc=5)
+
+2026-12-07 <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Lien: “TRAPS” → indication prédite «&nbsp;autosomal dominant familial periodic fever&nbsp;» (L5)</span>
+
+Source: [IMDb](https://news.google.com/rss/articles/CBMiakFVX3lxTE1DWkcwMWp3U2NhYk9iNUhUZ1liRUtsU2M1M3JPTnJmVDlCYlFHd21vV0p2VmZYNjduRVN6ajAyd25aUWxRZ3FsX05tWHJxbzZSMHVHQm90SThpQTZCbkxsVDQ4Z1hWTGMtQnc?oc=5)
+
+---
 
 ### [Trudy Sets Booby Traps! 🪤 #ViolentNight #Shorts](https://news.google.com/rss/articles/CBMikAFBVV95cUxNaTJGRzVIVXF4TVB5RHRmNXEyNWpwa29CcnpVTHdSbXIyck9zeE4zc0V1OHF2NndoYzhrQ1RsN3BURXZWRWtFZ3NaQTZRMWd0LUN0elp5MGhKajRYeWZmajFlUjI1a1Z0aXBMSXVKdE5HQlBLSmtFeHpyeEdkNl9jNFhCX1pCd2c2U2tGRHdnWHA?oc=5)
 
