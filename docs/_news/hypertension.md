@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur hypertension"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur hypertension. 4 articles, 1 médicaments associés."
+description: "Actualités santé sur hypertension. 5 articles, 1 médicaments associés."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Actualités sur hypertension
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent hypertension ?">
-<strong>hypertension</strong> compte actuellement <strong>4 articles d’actualité</strong> et 1 médicaments associés.
+<strong>hypertension</strong> compte actuellement <strong>5 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;hypertension&
 </ul>
 </div>
 
-## Actualités associées (4)
+## Actualités associées (5)
+
+### [Hypertension artérielle : Ne croyez pas que le simple fait de prendre vos médicaments régulièrement vous permette de manger des aliments salés sans restriction.](https://news.google.com/rss/articles/CBMikwFBVV95cUxPSDRRLUZMdUpjbTVfd0tkc2tNZlF1Sk5YMTRhSy1JYlNzZnk0ME9GN1d3TXNiaUVqX2hjOEZnZ3A1QUlUcnB3UW5RLUtDTTVmeXBhMVVRdTJJNkJaSmwyNlhNRVctVjMxbG9adF93TTJGdk5LWnFiajQxRHZGQXYySDVGNm1zaGdVX3FuT2xqWFZKV1U?oc=5)
+
+2026-12-07
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxPSDRRLUZMdUpjbTVfd0tkc2tNZlF1Sk5YMTRhSy1JYlNzZnk0ME9GN1d3TXNiaUVqX2hjOEZnZ3A1QUlUcnB3UW5RLUtDTTVmeXBhMVVRdTJJNkJaSmwyNlhNRVctVjMxbG9adF93TTJGdk5LWnFiajQxRHZGQXYySDVGNm1zaGdVX3FuT2xqWFZKV1U?oc=5)
+
+---
 
 ### [Hypertension hormonale : un médicament pourrait éviter un traitement à vie](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOai1ZQV9WYTA3bEY4ZWpmemhLM2hRYm5EcVlNTTBwelBEV3kxS2xibzdHUWZ4eTBYNkVnQjNkWXprTDhCQWxXWXVybDlfSTNsMTZaQ3luMFE1NDlWbkkxUXdnQ2l1VWExNkpqRUJoWFBMQW1rZjNxZjYtRE1MeEdFOHUwV09SeXNfZVQ1enFuMUtPbDRuSXJyUjVmRG9KcWdkZjdQU1pMR080YXpHdUlWTVFzTTZEeTZnamNjaEl6QVc5QQ?oc=5)
 

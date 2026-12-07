@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Pazopanib. 6 indications prédites."
 permalink: /news/pazopanib/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Actualités sur Pazopanib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Pazopanib ?">
-<strong>Pazopanib</strong> compte actuellement <strong>29 articles d’actualité</strong> et 6 indications prédites.
+<strong>Pazopanib</strong> compte actuellement <strong>34 articles d’actualité</strong> et 6 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ Cette page associe les indications prédites par l’IA pour Pazopanib aux derni
 <p><a href="{{ '/drugs/pazopanib/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (29)
+## Actualités associées (34)
 
 ### [Parkinson, sclérose en plaques, cancer: comment 12 patients ont vaincu le Mont Olympe, un défi à découvrir en film à Nassogne](https://news.google.com/rss/articles/CBMitwJBVV95cUxNRWduZkRORUhvQnEtczBQdzk5ZmxVOFJiNXVETExDZmtGU3l6cUV5Q1JFdjAyNkh0ZnFRYmItdDRJSVN5SldfY2E3ZF83NWM5T2NYdFBQeGY1djBMdnhMT1hqWVBsMmc3b2F6WjZqaVE4Z1lwMnUxQVBCcVZCWWtfY0ROOWtRdVJxVU5aZGc0N09hU2VRek9EczNrbUc2MmtvcnlCVElIN2pGdUVPR09Wak1kSnF6aE1xZDh5MGh5WmQ1Sk9pNTduekpNUXh3cWxlN2dxb0FKaXZodlFXRFViT0gtQTNrTi1TbjU2NFdiaTRQcy1ScXAzdVdwWVl4QUZWNlJDMnA3MHdOVGwtN0NHcm1ILTItTlZ6RmFzQTBnZ2lsNTZaMEtfU0JzQlZEMk83UFhWNmJyNA?oc=5)
 
@@ -70,6 +70,16 @@ Source: [Quartz en Français](https://news.google.com/rss/articles/CBMihwFBVV95c
 
 ---
 
+### [Le cycliste Aurélien Paret-Peintre annonce qu’il a un cancer à 30 ans : de quel lymphome on lui a diagnostiqué](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWmxtN2hIVC1ocWFtN0NjMjVIamNIWkJweGliUFJocXZnTjgxZEhaWkxtR25LTzY0MHNYTmVQNWdobXR1MDdKTUx2M1c2eWtjWkZyZWY3WGNEUDBHa3R5ekJENVdWU29mb3Z4YWtwLXhFekRHSDhSRU1wSUpraTZucUNJb2lUeDVraEk0T1E3Nkc3YjAyRlM3QVlfTElRSEhZY1VRd2ZWSEI4eG8zRmY1WElQZmdjRTlfcFc5S3h2QVRqUW1HSDg5V0tMZ0lhZUxldkR4U1UzMGdJN21D0gHiAUFVX3lxTFBoS1VGazVUN2RrTmJBR29XV2NtQkhCVU82dG1kMmZMWnlrNmpOWkFCSWZaWFRxbjk3ZnlBSGprWE9SZnBDelkyNVo4TG5jZGgtWUZZRUNSUHVHay1PT0JEWU5ROWNKU1VkZ2ZGdmdPZ3F2akRDOFJ6eE0tZDMwUkhMOUJ4SEc2UWoxRklvdXROcFZ6U3FIQlFpdzZFOHRMckQxTWpieGRlczU3WG5qWlNsOWNxOW5ldEh5enJNeWJBN0Juc1h1RWhFQXUwS2VxQjRLeWYxRW8wbExhWjhURzFYSEE?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;liposarcome (liposarcoma)&nbsp;» (L2), indication prédite «&nbsp;Dermatofibrosarcome protubérant (dermatofibrosarcoma protuberans)&nbsp;» (L2)</span>
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWmxtN2hIVC1ocWFtN0NjMjVIamNIWkJweGliUFJocXZnTjgxZEhaWkxtR25LTzY0MHNYTmVQNWdobXR1MDdKTUx2M1c2eWtjWkZyZWY3WGNEUDBHa3R5ekJENVdWU29mb3Z4YWtwLXhFekRHSDhSRU1wSUpraTZucUNJb2lUeDVraEk0T1E3Nkc3YjAyRlM3QVlfTElRSEhZY1VRd2ZWSEI4eG8zRmY1WElQZmdjRTlfcFc5S3h2QVRqUW1HSDg5V0tMZ0lhZUxldkR4U1UzMGdJN21D0gHiAUFVX3lxTFBoS1VGazVUN2RrTmJBR29XV2NtQkhCVU82dG1kMmZMWnlrNmpOWkFCSWZaWFRxbjk3ZnlBSGprWE9SZnBDelkyNVo4TG5jZGgtWUZZRUNSUHVHay1PT0JEWU5ROWNKU1VkZ2ZGdmdPZ3F2akRDOFJ6eE0tZDMwUkhMOUJ4SEc2UWoxRklvdXROcFZ6U3FIQlFpdzZFOHRMckQxTWpieGRlczU3WG5qWlNsOWNxOW5ldEh5enJNeWJBN0Juc1h1RWhFQXUwS2VxQjRLeWYxRW8wbExhWjhURzFYSEE?oc=5)
+
+---
+
 ### [Tumeur cérébrale et pilule : ce que révèle la nouvelle étude sur le Désogestrel et le méningiome](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVmFSeXVmUVFpc3QzclBucDNWYjZ2OEpJR0RtWEZJb1V5SDZZYm0tV0F1alN0QW91UWVtZzFBNVpjSFY3M0pPZHNjODctNlo3TU9xMml4RF8tekZnY2trVlJncHNWZDlqRmY5bWFvcWYxS0Z4QXRndlY4WEFBUnN3b1BlOXJjbnUyalR1SEtCQ1RMSUJ6V3UwdG45ekJiX25hVWh3bE1IcmlVc01jalhhTWRtUi11QVNnOWNndmR0TjFwQTU0UjhnZWF2LUticFZ4UGxMMzZhVjItaGRsckRoWEFn?oc=5)
 
 2026-12-04 <span class="news-indication-tag">tumeur</span>
@@ -97,6 +107,16 @@ Source: [E-Sante.fr](https://news.google.com/rss/articles/CBMipgFBVV95cUxOUVUxRz
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;liposarcome (liposarcoma)&nbsp;» (L2), indication prédite «&nbsp;Dermatofibrosarcome protubérant (dermatofibrosarcoma protuberans)&nbsp;» (L2)</span>
 
 Source: [Fondation ARC pour la recherche sur le cancer](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPdTFJeUpfSmg2N1BoNC1BVjVPNXNpR1V2RUx5eUluUFFVazVXamZlTUtxdEZ3RTNJM1FfZWs5c0pKU2lTcXJIUmVrcE5tcUtzNXZGeGlxOXFjWTZpWXlyOGpMRU9YYmREUjRGRnEtZDFMNm9MSGdWQmxXMkE3Y0QxV2NLYUJVZzdrSUlnY2txalVtVEdRbzFsWDVfbTNWUldmLUVheGtWUUFPV0RyRFlXcGlBU2s4Rmc2YWxTUkRDcHZxRnFYQnhVbUJ3QzNZOU9TMXJnR19FQkstTGpTdXZaNzd5YWxSbzRaOWc?oc=5)
+
+---
+
+### [Maladie de Hodgkin : réduction de fréquence avec les nouveaux traitements de survenue d'un second cancer. - Fréquence médicale](https://news.google.com/rss/articles/CBMigAJBVV95cUxQMlZTbWk1ME05NmNPekNKZ1JvZHpPZF9PdlpxUXc5bFRGWjJja3NNV00wck83NXJ6bjdiYnhudGRiOGMtWXgwRjhuOVNpRTE0SUZYd2NYaG43TzJScTBiQ0h2T2JBOWV6VFkxODJMNXE3YVJyX242aUc3RU5WZ1hvRExSamtqVkhZUml2aXl5b0NwZjEzMmYyMFM3b0I0VU5YYWQ0TFZXSDRFZVdNcTZJRFgwY0JCcjJWSkpPc2NUVlY0U09KeDRLOFVrWWRYek9uMWM0d0hfZTRDVlZaa1VPZ21hLXRTSHFxWDBKQWxnbWdUZVhMbl9TUDRMdHJCdnFv?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;liposarcome (liposarcoma)&nbsp;» (L2), indication prédite «&nbsp;Dermatofibrosarcome protubérant (dermatofibrosarcoma protuberans)&nbsp;» (L2)</span>
+
+Source: [Fréquence médicale](https://news.google.com/rss/articles/CBMigAJBVV95cUxQMlZTbWk1ME05NmNPekNKZ1JvZHpPZF9PdlpxUXc5bFRGWjJja3NNV00wck83NXJ6bjdiYnhudGRiOGMtWXgwRjhuOVNpRTE0SUZYd2NYaG43TzJScTBiQ0h2T2JBOWV6VFkxODJMNXE3YVJyX242aUc3RU5WZ1hvRExSamtqVkhZUml2aXl5b0NwZjEzMmYyMFM3b0I0VU5YYWQ0TFZXSDRFZVdNcTZJRFgwY0JCcjJWSkpPc2NUVlY0U09KeDRLOFVrWWRYek9uMWM0d0hfZTRDVlZaa1VPZ21hLXRTSHFxWDBKQWxnbWdUZVhMbl9TUDRMdHJCdnFv?oc=5)
 
 ---
 
@@ -180,6 +200,16 @@ Source: [ma-sante.news](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPREh
 
 ---
 
+### [Diane Rehm révèle un cancer rare et évoque l'aide à mourir](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQ3BCSkpjUTdUVEJEQ3VBckhWU0RBcG5QdXlpV2trSkdFWS0zM2JmbWtXT1pyUUI0QllRUGJfZ0dHYldxd2RJeDBaM28yaVUwSjVNbUdPV1E2S1psbnNBVzYyUk93TjJ0QkJVRVBmUURfTHBpdTA3NUFBZ05pQjFHUG4xRlhFMkNsTDFweC1pcXpOR3lxZVBiT2U3a1B3bGM5OHhjZTBPcXBHRVNLeUxtUmdoWEJ5MGdTd0dKZTIyQnpzVGc?oc=5)
+
+2026-12-03 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;liposarcome (liposarcoma)&nbsp;» (L2), indication prédite «&nbsp;Dermatofibrosarcome protubérant (dermatofibrosarcoma protuberans)&nbsp;» (L2)</span>
+
+Source: [KarloBag.eu](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQ3BCSkpjUTdUVEJEQ3VBckhWU0RBcG5QdXlpV2trSkdFWS0zM2JmbWtXT1pyUUI0QllRUGJfZ0dHYldxd2RJeDBaM28yaVUwSjVNbUdPV1E2S1psbnNBVzYyUk93TjJ0QkJVRVBmUURfTHBpdTA3NUFBZ05pQjFHUG4xRlhFMkNsTDFweC1pcXpOR3lxZVBiT2U3a1B3bGM5OHhjZTBPcXBHRVNLeUxtUmdoWEJ5MGdTd0dKZTIyQnpzVGc?oc=5)
+
+---
+
 ### [Les médicaments GLP-1 présentent des avantages potentiels au-delà de la perte de poids pour les survivantes du cancer du sein - Ma Clinique](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNaFIxbmRPZmgydF83aVBOd2NhMXJKYURFRzZZTkJBWV9oX3RVNlZWWXdmRTdGNWRJZ05PaHdHXzVlVl9GSExpYjQ4RkhNM0JpLWZiSExubmRQd3dVUi01ejVQMVl0c3FJZmZXX0R3bmhYT1V6aTNTY0k5VnV1UUJKR0R5UVE2OFdweWdYcmttU0plUFF0Qmo1aG42X0J5ckxGUFFsT0pZTEFMTGJ1Xy01VUZHTmFaa3lBTEtOazhMM0pJbWdfX2hJMWY3SWFRV2R2b3lmTFpDeVBjOFN6RExuYU5R?oc=5)
 
 2026-12-02 <span class="news-indication-tag">cancer</span>
@@ -220,6 +250,16 @@ Source: [Courrier international](https://news.google.com/rss/articles/CBMi0AFBVV
 
 ---
 
+### [Après son cancer, Alexandra Diaz annonce une bonne nouvelle dans sa vie - Vedette Québec](https://news.google.com/rss/articles/CBMingFBVV95cUxNYk42SkFlMHVGNzJOVjdyVG5VUmdrZmpVdW1vYVAxX0hPam1qT1I5dVdWVEdTb0VTNV9jbW94TmREQWRXLW9UNkRrZXg1bTFPMThZVmJpY3h2SDRKRXdpMzZmLVNqLUoxYTdrUFhuVkZyRUhKSFpzNHljNHdzRFByZU9GblBZTHZ4TzF2VHRpNmFoejJ1Rnh3b0FmVUhXdw?oc=5)
+
+2026-12-02 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;liposarcome (liposarcoma)&nbsp;» (L2), indication prédite «&nbsp;Dermatofibrosarcome protubérant (dermatofibrosarcoma protuberans)&nbsp;» (L2)</span>
+
+Source: [Vedette Québec](https://news.google.com/rss/articles/CBMingFBVV95cUxNYk42SkFlMHVGNzJOVjdyVG5VUmdrZmpVdW1vYVAxX0hPam1qT1I5dVdWVEdTb0VTNV9jbW94TmREQWRXLW9UNkRrZXg1bTFPMThZVmJpY3h2SDRKRXdpMzZmLVNqLUoxYTdrUFhuVkZyRUhKSFpzNHljNHdzRFByZU9GblBZTHZ4TzF2VHRpNmFoejJ1Rnh3b0FmVUhXdw?oc=5)
+
+---
+
 ### [Cancer du sein : ces célèbres médicaments pour maigrir pourraient limiter les récidives](https://news.google.com/rss/articles/CBMijgFBVV95cUxOUXlSejl1LXFzQm1VcGFxSk1jdi1ESFRfQV8zSU5RNVJxRTJ3RHY5bDZyVks4MU51UTFCQjZVOVgxbmRvMVpHYkxMd0FJZFMwZ1hqTldENjRiRE8wZmtJZXZVUW90T0Y1SUlxd0gwOUdBTjhCc2hmYkMtcnJtNXk5bGVZajJUVmtvRy1CZE1R?oc=5)
 
 2026-12-02 <span class="news-indication-tag">cancer</span>
@@ -247,6 +287,16 @@ Source: [El Watan](https://news.google.com/rss/articles/CBMijwFBVV95cUxNVG96SW1h
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;liposarcome (liposarcoma)&nbsp;» (L2), indication prédite «&nbsp;Dermatofibrosarcome protubérant (dermatofibrosarcoma protuberans)&nbsp;» (L2)</span>
 
 Source: [Laodong.vn](https://news.google.com/rss/articles/CBMiywFBVV95cUxObEUzMG1BR2hGWWF0VjJ5SmdCUEJiNC1YTE13LW5SMUtMV05ETG4xZEhNYWJXTHJuTVpNTE9YWVBGc281eUwwem92NVNibTBfdnlHUEJxbDF3LXhhRm1wLXo4RFFURm1wRWNrWWlPNW1UQ01pX0hXSmlXRFBDMVM2ZGpweGtmaEE1ajlzeU41Qlp3Q3FUbmlfclBnUDcwRk00emtOZnkxQTRxTFBuQWxyRmhWUlByUWFXVlUwc1YzZTFmZEgyMFd1V1dtWQ?oc=5)
+
+---
+
+### [Cameron et Thomas ont combattu le même cancer : aujourd’hui, le Diable rouge Timothy Castagne devient le parrain de leur ASBL](https://news.google.com/rss/articles/CBMizAFBVV95cUxPV0Eyc1l5THJQR3JYc05nV0I0MVZ0ZmNnTFh0UVYwNXYtQ3k4NFpoX2JyVld0YmQxWkFMTVc2V253YklHUmVxbE5XaGZJZkdTbC1SOFFjYmdNQWZhX3VYVmxkci15T1F5Zy1lR2l0dUFucktyNzZjYnkwUjBKazdMLVpMVjhGNXdyaFlSZFJMTmtPS2FGdmNOSVhNd3pWV0o2VE9HRHBTbkRJS01aV1ZvOFdzSlFvOGE0c1RJYVgxMk9tMzJENkxDSDlXLVQ?oc=5)
+
+2026-12-02 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;liposarcome (liposarcoma)&nbsp;» (L2), indication prédite «&nbsp;Dermatofibrosarcome protubérant (dermatofibrosarcoma protuberans)&nbsp;» (L2)</span>
+
+Source: [Sudinfo](https://news.google.com/rss/articles/CBMizAFBVV95cUxPV0Eyc1l5THJQR3JYc05nV0I0MVZ0ZmNnTFh0UVYwNXYtQ3k4NFpoX2JyVld0YmQxWkFMTVc2V253YklHUmVxbE5XaGZJZkdTbC1SOFFjYmdNQWZhX3VYVmxkci15T1F5Zy1lR2l0dUFucktyNzZjYnkwUjBKazdMLVpMVjhGNXdyaFlSZFJMTmtPS2FGdmNOSVhNd3pWV0o2VE9HRHBTbkRJS01aV1ZvOFdzSlFvOGE0c1RJYVgxMk9tMzJENkxDSDlXLVQ?oc=5)
 
 ---
 

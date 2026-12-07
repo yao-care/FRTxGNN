@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Triamterene. 5 indications prédites."
 permalink: /news/triamterene/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Actualités sur Triamterene
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Triamterene ?">
-<strong>Triamterene</strong> compte actuellement <strong>4 articles d’actualité</strong> et 5 indications prédites.
+<strong>Triamterene</strong> compte actuellement <strong>5 articles d’actualité</strong> et 5 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Cette page associe les indications prédites par l’IA pour Triamterene aux der
 <p><a href="{{ '/drugs/triamterene/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (4)
+## Actualités associées (5)
+
+### [Interview Vous êtes essoufflés, entendez moins, avez de l'arthrose : vous avez peut-être la maladie cardiaque du caméléon](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcFI3UUl4Vm16VlhTUmRBZ1lSQ1BlNlhRV3dWUkkzdmxWam1qNUFlM1VCMlppcllpT21ZRXFReFZoSnZQZlJqdWJpUVp4aXk4b3czbFRRU0I2X2k4cGRSLWhqZml0WERoNWZQUjM1VzhCUmtFYmNPVGpPOGZRNHo2bENWLUtpd2xvWHQ2MWRFRVZDTjNTU2R4eTZqQ3hpRVFZckRoTU1NaFAtVjAybUp0Z1ZfT3h1WWlOT29QMjhQbUVXcXJxYTdiLTRZSENodm1FZHUtbWZLRVBObFVIbzlOX3V3?oc=5)
+
+2026-12-06 <span class="news-indication-tag">maladie cardiaque</span> <span class="news-indication-tag">arthrose</span>
+
+<span class="news-basis">Lien: “maladie cardiaque” → indication prédite «&nbsp;chronic pulmonary heart disease&nbsp;» (L4)</span>
+
+Source: [Actu.fr](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcFI3UUl4Vm16VlhTUmRBZ1lSQ1BlNlhRV3dWUkkzdmxWam1qNUFlM1VCMlppcllpT21ZRXFReFZoSnZQZlJqdWJpUVp4aXk4b3czbFRRU0I2X2k4cGRSLWhqZml0WERoNWZQUjM1VzhCUmtFYmNPVGpPOGZRNHo2bENWLUtpd2xvWHQ2MWRFRVZDTjNTU2R4eTZqQ3hpRVFZckRoTU1NaFAtVjAybUp0Z1ZfT3h1WWlOT29QMjhQbUVXcXJxYTdiLTRZSENodm1FZHUtbWZLRVBObFVIbzlOX3V3?oc=5)
+
+---
 
 ### [Dépistage gratuit des maladies cardiaques pour les enfants à Nghe An.](https://news.google.com/rss/articles/CBMihwFBVV95cUxOOVU4TnZPZ25FQXJoaFc4NG5IN0ZsWWc0bUo0NlQ2T2hWVU5VM0tfQkdxRXhGZFBuWnM0R0RHSU83NHFocTVFOVRkcFN1MG11M0RJNjRRbGVyQnU0Z0ZNYWdKV2NlSWhxb3RGUkNRdzBWZmVzWWpsVmdOTk5lNDBlcWtfVUl0b00?oc=5)
 

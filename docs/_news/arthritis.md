@@ -1,0 +1,46 @@
+---
+layout: default
+title: "Actualités sur arthrose (arthritis)"
+parent: Actualités santé
+nav_exclude: true
+description: "Actualités santé sur arthrose (arthritis). 1 articles, 1 médicaments associés."
+permalink: /news/arthritis/
+last_modified_at: 2026-12-07
+---
+
+# Actualités sur arthrose (arthritis)
+
+[← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Quelles actualités concernent arthrose (arthritis) ?">
+<strong>arthrose (arthritis)</strong> compte actuellement <strong>1 articles d’actualité</strong> et 1 médicaments associés.
+</p>
+
+<div class="key-takeaway">
+Cette page rassemble les dernières actualités santé sur «&nbsp;arthrose&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
+</div>
+
+<div class="related-drugs-card">
+<strong>Médicaments dont l'indication d'origine mentionne cette maladie</strong>
+<p>Le texte de l'indication d'origine des médicaments suivants mentionne cette maladie. Il s'agit d'un usage existant, pas d'une prédiction :</p>
+<ul>
+<li><a href="{{ '/drugs/chloroquine/' | relative_url }}">Chloroquine</a></li>
+</ul>
+</div>
+
+## Actualités associées (1)
+
+### [Interview Vous êtes essoufflés, entendez moins, avez de l'arthrose : vous avez peut-être la maladie cardiaque du caméléon](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcFI3UUl4Vm16VlhTUmRBZ1lSQ1BlNlhRV3dWUkkzdmxWam1qNUFlM1VCMlppcllpT21ZRXFReFZoSnZQZlJqdWJpUVp4aXk4b3czbFRRU0I2X2k4cGRSLWhqZml0WERoNWZQUjM1VzhCUmtFYmNPVGpPOGZRNHo2bENWLUtpd2xvWHQ2MWRFRVZDTjNTU2R4eTZqQ3hpRVFZckRoTU1NaFAtVjAybUp0Z1ZfT3h1WWlOT29QMjhQbUVXcXJxYTdiLTRZSENodm1FZHUtbWZLRVBObFVIbzlOX3V3?oc=5)
+
+2026-12-06
+
+Source: [Actu.fr](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcFI3UUl4Vm16VlhTUmRBZ1lSQ1BlNlhRV3dWUkkzdmxWam1qNUFlM1VCMlppcllpT21ZRXFReFZoSnZQZlJqdWJpUVp4aXk4b3czbFRRU0I2X2k4cGRSLWhqZml0WERoNWZQUjM1VzhCUmtFYmNPVGpPOGZRNHo2bENWLUtpd2xvWHQ2MWRFRVZDTjNTU2R4eTZqQ3hpRVFZckRoTU1NaFAtVjAybUp0Z1ZfT3h1WWlOT29QMjhQbUVXcXJxYTdiLTRZSENodm1FZHUtbWZLRVBObFVIbzlOX3V3?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Avertissement</strong>: Les actualités de cette page sont collectées automatiquement et servent uniquement de référence pour la recherche ; elles ne constituent pas un avis médical.
+</div>

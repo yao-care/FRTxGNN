@@ -254,6 +254,18 @@
       "count": 6
     }
   ],
+  "/drugs/bendamustine/": [
+    {
+      "url": "/news/bendamustine/",
+      "title": "Actualités sur Bendamustine",
+      "count": 1
+    },
+    {
+      "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
+      "title": "Actualités sur leucémie myéloïde chronique (chronic myelogenous leukemia, bcr-abl1 positive)",
+      "count": 1
+    }
+  ],
   "/drugs/bicalutamide/": [
     {
       "url": "/news/bicalutamide/",
@@ -318,12 +330,17 @@
     {
       "url": "/news/camphor/",
       "title": "Actualités sur Camphor",
-      "count": 8
+      "count": 13
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Actualités sur migraine (migraine disorder)",
       "count": 8
+    },
+    {
+      "url": "/news/erectile-dysfunction/",
+      "title": "Actualités sur impuissance (erectile dysfunction)",
+      "count": 5
     }
   ],
   "/drugs/carfilzomib/": [
@@ -342,7 +359,7 @@
     {
       "url": "/news/chlorobutanol/",
       "title": "Actualités sur Chlorobutanol",
-      "count": 16
+      "count": 21
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -353,6 +370,23 @@
       "url": "/news/migraine-disorder/",
       "title": "Actualités sur migraine (migraine disorder)",
       "count": 8
+    },
+    {
+      "url": "/news/erectile-dysfunction/",
+      "title": "Actualités sur impuissance (erectile dysfunction)",
+      "count": 5
+    }
+  ],
+  "/drugs/chloroquine/": [
+    {
+      "url": "/news/chloroquine/",
+      "title": "Actualités sur Chloroquine",
+      "count": 1
+    },
+    {
+      "url": "/news/arthritis/",
+      "title": "Actualités sur arthrose (arthritis)",
+      "count": 1
     }
   ],
   "/drugs/cilastatin/": [
@@ -401,28 +435,45 @@
       "count": 8
     }
   ],
+  "/drugs/clobazam/": [
+    {
+      "url": "/news/clobazam/",
+      "title": "Actualités sur Clobazam",
+      "count": 2
+    },
+    {
+      "url": "/news/restless-legs-syndrome/",
+      "title": "Actualités sur impatiences (restless legs syndrome)",
+      "count": 2
+    }
+  ],
   "/drugs/clobetasol/": [
     {
       "url": "/news/clobetasol/",
       "title": "Actualités sur Clobetasol",
-      "count": 29
+      "count": 34
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 29
+      "count": 34
     }
   ],
   "/drugs/clofarabine/": [
     {
       "url": "/news/clofarabine/",
       "title": "Actualités sur Clofarabine",
-      "count": 29
+      "count": 35
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 29
+      "count": 34
+    },
+    {
+      "url": "/news/myeloid-leukemia/",
+      "title": "Actualités sur Leucémie myéloïde (myeloid leukemia)",
+      "count": 1
     }
   ],
   "/drugs/clofazimine/": [
@@ -447,6 +498,18 @@
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
       "count": 8
+    }
+  ],
+  "/drugs/clonazepam/": [
+    {
+      "url": "/news/clonazepam/",
+      "title": "Actualités sur Clonazepam",
+      "count": 2
+    },
+    {
+      "url": "/news/restless-legs-syndrome/",
+      "title": "Actualités sur impatiences (restless legs syndrome)",
+      "count": 2
     }
   ],
   "/drugs/clonidine/": [
@@ -561,12 +624,12 @@
     {
       "url": "/news/cytarabine/",
       "title": "Actualités sur Cytarabine",
-      "count": 29
+      "count": 34
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 29
+      "count": 34
     }
   ],
   "/drugs/desogestrel/": [
@@ -631,12 +694,12 @@
     {
       "url": "/news/dihydralazine/",
       "title": "Actualités sur Dihydralazine",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/heart-disease/",
-      "title": "Actualités sur maladies cardiaques (heart disease)",
-      "count": 4
+      "title": "Actualités sur maladie cardiaque (heart disease)",
+      "count": 5
     }
   ],
   "/drugs/dihydrocodeine/": [
@@ -667,12 +730,12 @@
     {
       "url": "/news/docetaxel/",
       "title": "Actualités sur Docetaxel",
-      "count": 29
+      "count": 34
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 29
+      "count": 34
     }
   ],
   "/drugs/doxazosin/": [
@@ -691,12 +754,12 @@
     {
       "url": "/news/doxorubicin/",
       "title": "Actualités sur Doxorubicin",
-      "count": 29
+      "count": 34
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 29
+      "count": 34
     }
   ],
   "/drugs/droperidol/": [
@@ -757,6 +820,18 @@
       "count": 1
     }
   ],
+  "/drugs/epirubicin/": [
+    {
+      "url": "/news/epirubicin/",
+      "title": "Actualités sur Epirubicin",
+      "count": 1
+    },
+    {
+      "url": "/news/myeloid-leukemia/",
+      "title": "Actualités sur Leucémie myéloïde (myeloid leukemia)",
+      "count": 1
+    }
+  ],
   "/drugs/erdafitinib/": [
     {
       "url": "/news/erdafitinib/",
@@ -781,6 +856,18 @@
       "count": 8
     }
   ],
+  "/drugs/estazolam/": [
+    {
+      "url": "/news/estazolam/",
+      "title": "Actualités sur Estazolam",
+      "count": 2
+    },
+    {
+      "url": "/news/restless-legs-syndrome/",
+      "title": "Actualités sur impatiences (restless legs syndrome)",
+      "count": 2
+    }
+  ],
   "/drugs/etoricoxib/": [
     {
       "url": "/news/etoricoxib/",
@@ -802,12 +889,12 @@
     {
       "url": "/news/everolimus/",
       "title": "Actualités sur Everolimus",
-      "count": 29
+      "count": 34
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 29
+      "count": 34
     }
   ],
   "/drugs/exemestane/": [
@@ -874,12 +961,12 @@
     {
       "url": "/news/fludarabine/",
       "title": "Actualités sur Fludarabine",
-      "count": 30
+      "count": 35
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 29
+      "count": 34
     },
     {
       "url": "/news/plasma-cell-myeloma/",
@@ -1016,12 +1103,22 @@
     {
       "url": "/news/idelalisib/",
       "title": "Actualités sur Idelalisib",
-      "count": 29
+      "count": 35
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 29
+      "count": 34
+    },
+    {
+      "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
+      "title": "Actualités sur leucémie myéloïde chronique (chronic myelogenous leukemia, bcr-abl1 positive)",
+      "count": 1
+    },
+    {
+      "url": "/news/myeloid-leukemia/",
+      "title": "Actualités sur Leucémie myéloïde (myeloid leukemia)",
+      "count": 1
     }
   ],
   "/drugs/imipenem/": [
@@ -1230,24 +1327,29 @@
     {
       "url": "/news/lenalidomide/",
       "title": "Actualités sur Lenalidomide",
-      "count": 29
+      "count": 35
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 29
+      "count": 34
+    },
+    {
+      "url": "/news/myeloid-leukemia/",
+      "title": "Actualités sur Leucémie myéloïde (myeloid leukemia)",
+      "count": 1
     }
   ],
   "/drugs/lenvatinib/": [
     {
       "url": "/news/lenvatinib/",
       "title": "Actualités sur Lenvatinib",
-      "count": 29
+      "count": 34
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 29
+      "count": 34
     }
   ],
   "/drugs/levonorgestrel/": [
@@ -1278,12 +1380,12 @@
     {
       "url": "/news/lomustine/",
       "title": "Actualités sur Lomustine",
-      "count": 29
+      "count": 34
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 29
+      "count": 34
     }
   ],
   "/drugs/lonafarnib/": [
@@ -1362,12 +1464,17 @@
     {
       "url": "/news/mercaptopurine/",
       "title": "Actualités sur Mercaptopurine",
-      "count": 29
+      "count": 35
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 29
+      "count": 34
+    },
+    {
+      "url": "/news/myeloid-leukemia/",
+      "title": "Actualités sur Leucémie myéloïde (myeloid leukemia)",
+      "count": 1
     }
   ],
   "/drugs/meropenem/": [
@@ -1485,12 +1592,17 @@
     {
       "url": "/news/morphine/",
       "title": "Actualités sur Morphine",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Actualités sur migraine (migraine disorder)",
       "count": 8
+    },
+    {
+      "url": "/news/restless-legs-syndrome/",
+      "title": "Actualités sur impatiences (restless legs syndrome)",
+      "count": 2
     }
   ],
   "/drugs/moxonidine/": [
@@ -1569,12 +1681,12 @@
     {
       "url": "/news/ofatumumab/",
       "title": "Actualités sur Ofatumumab",
-      "count": 30
+      "count": 35
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 29
+      "count": 34
     },
     {
       "url": "/news/follicular-lymphoma/",
@@ -1615,12 +1727,12 @@
     {
       "url": "/news/oxaliplatin/",
       "title": "Actualités sur Oxaliplatin",
-      "count": 29
+      "count": 34
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 29
+      "count": 34
     }
   ],
   "/drugs/oxazepam/": [
@@ -1633,6 +1745,18 @@
       "url": "/news/anxiety/",
       "title": "Actualités sur anxiété (anxiety)",
       "count": 6
+    }
+  ],
+  "/drugs/oxcarbazepine/": [
+    {
+      "url": "/news/oxcarbazepine/",
+      "title": "Actualités sur Oxcarbazepine",
+      "count": 2
+    },
+    {
+      "url": "/news/restless-legs-syndrome/",
+      "title": "Actualités sur impatiences (restless legs syndrome)",
+      "count": 2
     }
   ],
   "/drugs/palonosetron/": [
@@ -1651,12 +1775,17 @@
     {
       "url": "/news/panobinostat/",
       "title": "Actualités sur Panobinostat",
-      "count": 29
+      "count": 35
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 29
+      "count": 34
+    },
+    {
+      "url": "/news/myeloid-leukemia/",
+      "title": "Actualités sur Leucémie myéloïde (myeloid leukemia)",
+      "count": 1
     }
   ],
   "/drugs/parecoxib/": [
@@ -1675,12 +1804,12 @@
     {
       "url": "/news/pazopanib/",
       "title": "Actualités sur Pazopanib",
-      "count": 29
+      "count": 34
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 29
+      "count": 34
     }
   ],
   "/drugs/pegaspargase/": [
@@ -1741,6 +1870,18 @@
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
       "count": 8
+    }
+  ],
+  "/drugs/plerixafor/": [
+    {
+      "url": "/news/plerixafor/",
+      "title": "Actualités sur Plerixafor",
+      "count": 1
+    },
+    {
+      "url": "/news/myeloid-leukemia/",
+      "title": "Actualités sur Leucémie myéloïde (myeloid leukemia)",
+      "count": 1
     }
   ],
   "/drugs/pramipexole/": [
@@ -1839,12 +1980,12 @@
     {
       "url": "/news/propafenone/",
       "title": "Actualités sur Propafenone",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/heart-disease/",
-      "title": "Actualités sur maladies cardiaques (heart disease)",
-      "count": 4
+      "title": "Actualités sur maladie cardiaque (heart disease)",
+      "count": 5
     }
   ],
   "/drugs/propofol/": [
@@ -1899,29 +2040,34 @@
     {
       "url": "/news/regorafenib/",
       "title": "Actualités sur Regorafenib",
-      "count": 29
+      "count": 34
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 29
+      "count": 34
     }
   ],
   "/drugs/ribociclib/": [
     {
       "url": "/news/ribociclib/",
       "title": "Actualités sur Ribociclib",
-      "count": 31
+      "count": 37
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 29
+      "count": 34
     },
     {
       "url": "/news/thrombocytopenia/",
       "title": "Actualités sur thrombopénie (thrombocytopenia)",
       "count": 2
+    },
+    {
+      "url": "/news/myeloid-leukemia/",
+      "title": "Actualités sur Leucémie myéloïde (myeloid leukemia)",
+      "count": 1
     }
   ],
   "/drugs/rifabutin/": [
@@ -2186,12 +2332,12 @@
     {
       "url": "/news/sunitinib/",
       "title": "Actualités sur Sunitinib",
-      "count": 29
+      "count": 34
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 29
+      "count": 34
     }
   ],
   "/drugs/temsirolimus/": [
@@ -2227,7 +2373,7 @@
     {
       "url": "/news/terazosin/",
       "title": "Actualités sur Terazosin",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/migraine-disorder/",
@@ -2237,7 +2383,7 @@
     {
       "url": "/news/hypertension/",
       "title": "Actualités sur hypertension",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/alopecia/",
@@ -2338,12 +2484,12 @@
     {
       "url": "/news/triamterene/",
       "title": "Actualités sur Triamterene",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/heart-disease/",
-      "title": "Actualités sur maladies cardiaques (heart disease)",
-      "count": 4
+      "title": "Actualités sur maladie cardiaque (heart disease)",
+      "count": 5
     }
   ],
   "/drugs/trifarotene/": [
@@ -2382,6 +2528,18 @@
       "count": 8
     }
   ],
+  "/drugs/tryptophan/": [
+    {
+      "url": "/news/tryptophan/",
+      "title": "Actualités sur Tryptophan",
+      "count": 2
+    },
+    {
+      "url": "/news/restless-legs-syndrome/",
+      "title": "Actualités sur impatiences (restless legs syndrome)",
+      "count": 2
+    }
+  ],
   "/drugs/tyrosine/": [
     {
       "url": "/news/tyrosine/",
@@ -2398,7 +2556,7 @@
     {
       "url": "/news/urofollitropin/",
       "title": "Actualités sur Urofollitropin",
-      "count": 19
+      "count": 21
     },
     {
       "url": "/news/postural-orthostatic-tachycardia-syndrome/",
@@ -2409,6 +2567,11 @@
       "url": "/news/migraine-disorder/",
       "title": "Actualités sur migraine (migraine disorder)",
       "count": 8
+    },
+    {
+      "url": "/news/restless-legs-syndrome/",
+      "title": "Actualités sur impatiences (restless legs syndrome)",
+      "count": 2
     }
   ],
   "/drugs/vancomycin/": [
@@ -2427,12 +2590,12 @@
     {
       "url": "/news/vandetanib/",
       "title": "Actualités sur Vandetanib",
-      "count": 29
+      "count": 34
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 29
+      "count": 34
     },
     {
       "url": "/news/renal-carcinoma/",
@@ -2478,12 +2641,17 @@
     {
       "url": "/news/venetoclax/",
       "title": "Actualités sur Venetoclax",
-      "count": 30
+      "count": 36
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 29
+      "count": 34
+    },
+    {
+      "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
+      "title": "Actualités sur leucémie myéloïde chronique (chronic myelogenous leukemia, bcr-abl1 positive)",
+      "count": 1
     },
     {
       "url": "/news/follicular-lymphoma/",
@@ -2495,12 +2663,12 @@
     {
       "url": "/news/vinorelbine/",
       "title": "Actualités sur Vinorelbine",
-      "count": 29
+      "count": 34
     },
     {
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
-      "count": 29
+      "count": 34
     }
   ],
   "/drugs/volanesorsen/": [
@@ -2580,6 +2748,18 @@
     {
       "url": "/news/pyelonephritis/",
       "title": "Actualités sur Pyélonéphrite (pyelonephritis)",
+      "count": 1
+    }
+  ],
+  "/drugs/zanubrutinib/": [
+    {
+      "url": "/news/zanubrutinib/",
+      "title": "Actualités sur Zanubrutinib",
+      "count": 1
+    },
+    {
+      "url": "/news/myeloid-leukemia/",
+      "title": "Actualités sur Leucémie myéloïde (myeloid leukemia)",
       "count": 1
     }
   ],

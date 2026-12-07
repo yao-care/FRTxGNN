@@ -1,16 +1,97 @@
 ---
-layout: id_redirect
-permalink: /news/plerixafor/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Actualités sur Plerixafor"
+parent: Actualités santé
 nav_exclude: true
+description: "Actualités santé concernant Plerixafor. 6 indications prédites."
+permalink: /news/plerixafor/
+last_modified_at: 2026-12-07
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/plerixafor/">
-<meta http-equiv="refresh" content="0; url=/drugs/plerixafor/">
-<script>location="/drugs/plerixafor/"</script>
-<a href="/drugs/plerixafor/">/drugs/plerixafor/</a>
-</html>
+
+# Actualités sur Plerixafor
+
+[← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Quelles actualités concernent Plerixafor ?">
+<strong>Plerixafor</strong> compte actuellement <strong>1 articles d’actualité</strong> et 6 indications prédites.
+</p>
+
+<div class="key-takeaway">
+Cette page associe les indications prédites par l’IA pour Plerixafor aux dernières actualités santé. Les indications surlignées en orange ont fait l’objet d’une couverture médiatique récente.
+</div>
+
+<div class="drug-info-card">
+<strong>Informations sur le médicament</strong>
+<ul>
+<li><strong>Niveau de preuve</strong>: L5</li>
+<li><strong>Indications prédites (6)</strong>:<ul>
+<li>CMM7</li>
+<li>pediatric leptomeningeal melanoma</li>
+<li>epithelioid cell uveal melanoma</li>
+<li>bronchite (bronchitis)</li>
+<li>vulvar melanoma (disease)</li>
+<li>Leucémie myéloïde (myeloid leukemia)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/plerixafor/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
+</div>
+
+## Actualités associées (1)
+
+### [Impulser le traitement dès le début, défi clé dans la leucémie myéloïde chronique](https://news.google.com/rss/articles/CBMitgFBVV95cUxQck8xbDJiNEczQXBwVWxhUmU2VjFtcE5HVnFHcVQ0enppZVZtTDczTUNIbi1CNzVORlJLeTRaa0hYVWlSRXI2Sm96OFZTYlBtZDl0ejVoTzRVdGNjNFZfY2dFcFQ5d1RSY2dsN3dpUnlXU3N5MlFQX1U5LUZoSUlGQ2pUanFZRncxMFQ5Q1dkbTVFa3lRdTNISGgzMmV3Yzd0Y2Fqc0pPLXM5NVBXT1JPT2NSSmpSd9IBuwFBVV95cUxNbWhPeVdTdFBvZThuVVAzWWVaUDB3bjZfT3dRUC1kUkxYZE83bDhqSnp5RlE1WHRmWmh4OUR1N1JNZ2szbkJKM2xWRFJUczZpcGF3dEc5djJSb1gyVUFWR1JfcEZvbXlLakIxc2JyREQyRzJtU3k5Um1ETW1vZ0ViRGpvWlZBcGc1TXk2UlRwS1N1bnVVT09Vd3F2S00xMF9NWTNfSGZPTUNfMWtZekFJSXhSQnAwRGRhbk5F?oc=5)
+
+2026-12-04 <span class="news-indication-tag">leucémie myéloïde chronique</span> <span class="news-indication-tag">Leucémie myéloïde</span>
+
+<span class="news-basis">Lien: “Leucémie myéloïde” → indication prédite «&nbsp;Leucémie myéloïde (myeloid leukemia)&nbsp;» (L5)</span>
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMitgFBVV95cUxQck8xbDJiNEczQXBwVWxhUmU2VjFtcE5HVnFHcVQ0enppZVZtTDczTUNIbi1CNzVORlJLeTRaa0hYVWlSRXI2Sm96OFZTYlBtZDl0ejVoTzRVdGNjNFZfY2dFcFQ5d1RSY2dsN3dpUnlXU3N5MlFQX1U5LUZoSUlGQ2pUanFZRncxMFQ5Q1dkbTVFa3lRdTNISGgzMmV3Yzd0Y2Fqc0pPLXM5NVBXT1JPT2NSSmpSd9IBuwFBVV95cUxNbWhPeVdTdFBvZThuVVAzWWVaUDB3bjZfT3dRUC1kUkxYZE83bDhqSnp5RlE1WHRmWmh4OUR1N1JNZ2szbkJKM2xWRFJUczZpcGF3dEc5djJSb1gyVUFWR1JfcEZvbXlLakIxc2JyREQyRzJtU3k5Um1ETW1vZ0ViRGpvWlZBcGc1TXk2UlRwS1N1bnVVT09Vd3F2S00xMF9NWTNfSGZPTUNfMWtZekFJSXhSQnAwRGRhbk5F?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Avertissement</strong>: Les actualités de cette page sont collectées automatiquement et servent uniquement de référence pour la recherche ; elles ne constituent pas un avis médical.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Actualités sur maladies cardiaques (heart disease)"
+title: "Actualités sur maladie cardiaque (heart disease)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur maladies cardiaques (heart disease). 4 articles, 3 médicaments associés."
+description: "Actualités santé sur maladie cardiaque (heart disease). 5 articles, 3 médicaments associés."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
-# Actualités sur maladies cardiaques (heart disease)
+# Actualités sur maladie cardiaque (heart disease)
 
 [← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Quelles actualités concernent maladies cardiaques (heart disease) ?">
-<strong>maladies cardiaques (heart disease)</strong> compte actuellement <strong>4 articles d’actualité</strong> et 3 médicaments associés.
+<p class="key-answer" data-question="Quelles actualités concernent maladie cardiaque (heart disease) ?">
+<strong>maladie cardiaque (heart disease)</strong> compte actuellement <strong>5 articles d’actualité</strong> et 3 médicaments associés.
 </p>
 
 <div class="key-takeaway">
-Cette page rassemble les dernières actualités santé sur «&nbsp;maladies cardiaques&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
+Cette page rassemble les dernières actualités santé sur «&nbsp;maladie cardiaque&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;maladies card
 </ul>
 </div>
 
-## Actualités associées (4)
+## Actualités associées (5)
+
+### [Interview Vous êtes essoufflés, entendez moins, avez de l'arthrose : vous avez peut-être la maladie cardiaque du caméléon](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcFI3UUl4Vm16VlhTUmRBZ1lSQ1BlNlhRV3dWUkkzdmxWam1qNUFlM1VCMlppcllpT21ZRXFReFZoSnZQZlJqdWJpUVp4aXk4b3czbFRRU0I2X2k4cGRSLWhqZml0WERoNWZQUjM1VzhCUmtFYmNPVGpPOGZRNHo2bENWLUtpd2xvWHQ2MWRFRVZDTjNTU2R4eTZqQ3hpRVFZckRoTU1NaFAtVjAybUp0Z1ZfT3h1WWlOT29QMjhQbUVXcXJxYTdiLTRZSENodm1FZHUtbWZLRVBObFVIbzlOX3V3?oc=5)
+
+2026-12-06
+
+Source: [Actu.fr](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcFI3UUl4Vm16VlhTUmRBZ1lSQ1BlNlhRV3dWUkkzdmxWam1qNUFlM1VCMlppcllpT21ZRXFReFZoSnZQZlJqdWJpUVp4aXk4b3czbFRRU0I2X2k4cGRSLWhqZml0WERoNWZQUjM1VzhCUmtFYmNPVGpPOGZRNHo2bENWLUtpd2xvWHQ2MWRFRVZDTjNTU2R4eTZqQ3hpRVFZckRoTU1NaFAtVjAybUp0Z1ZfT3h1WWlOT29QMjhQbUVXcXJxYTdiLTRZSENodm1FZHUtbWZLRVBObFVIbzlOX3V3?oc=5)
+
+---
 
 ### [Dépistage gratuit des maladies cardiaques pour les enfants à Nghe An.](https://news.google.com/rss/articles/CBMihwFBVV95cUxOOVU4TnZPZ25FQXJoaFc4NG5IN0ZsWWc0bUo0NlQ2T2hWVU5VM0tfQkdxRXhGZFBuWnM0R0RHSU83NHFocTVFOVRkcFN1MG11M0RJNjRRbGVyQnU0Z0ZNYWdKV2NlSWhxb3RGUkNRdzBWZmVzWWpsVmdOTk5lNDBlcWtfVUl0b00?oc=5)
 

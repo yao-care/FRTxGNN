@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Chlorobutanol. 9 indications prédites."
 permalink: /news/chlorobutanol/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Actualités sur Chlorobutanol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Chlorobutanol ?">
-<strong>Chlorobutanol</strong> compte actuellement <strong>16 articles d’actualité</strong> et 9 indications prédites.
+<strong>Chlorobutanol</strong> compte actuellement <strong>21 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Cette page associe les indications prédites par l’IA pour Chlorobutanol aux d
 <p><a href="{{ '/drugs/chlorobutanol/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (16)
+## Actualités associées (21)
+
+### [L’impuissance d’une mère, action contre la vie chère, victoire de l’USON… L’actu de la semaine dans la Nièvre en images - Le Journal du Centre](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOUFdpOE40RjVYazI2X2tMUXh6TGxUMWJtSFVYZUxwcG1MdzVFdndMcnJNMjdWMmtTdTBTaUhPZUlIZFVnXzNCLTgwMVpnLXJ5LWlYRFVORU1aU0Y2YXgxSkw1NjJJVDVFTk1xZ2lDNlZTR1Y2MWlUS3FiU2FpN2lBa0pXa0VremUwUGQ2emFuYkdGbG9EYzM5WDZEMmIxSkU4cHl6OG9YWXhMOUZ4c3lyMWk5ZXZHTWxRbmxPMldiZE02ZEo5YWFLQzh1MGtkU01reUkyQ1p4OUdlbG9WNFIyQVpYTVdJTGJSOTl2TFJvWWZYYlRFZzhVRkFxWQ?oc=5)
+
+2026-12-06 <span class="news-indication-tag">impuissance</span>
+
+<span class="news-basis">Lien: “impuissance” → indication prédite «&nbsp;Dysfonction érectile (erectile dysfunction (disease))&nbsp;» (L5)</span>
+
+Source: [Le Journal du Centre](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOUFdpOE40RjVYazI2X2tMUXh6TGxUMWJtSFVYZUxwcG1MdzVFdndMcnJNMjdWMmtTdTBTaUhPZUlIZFVnXzNCLTgwMVpnLXJ5LWlYRFVORU1aU0Y2YXgxSkw1NjJJVDVFTk1xZ2lDNlZTR1Y2MWlUS3FiU2FpN2lBa0pXa0VremUwUGQ2emFuYkdGbG9EYzM5WDZEMmIxSkU4cHl6OG9YWXhMOUZ4c3lyMWk5ZXZHTWxRbmxPMldiZE02ZEo5YWFLQzh1MGtkU01reUkyQ1p4OUdlbG9WNFIyQVpYTVdJTGJSOTl2TFJvWWZYYlRFZzhVRkFxWQ?oc=5)
+
+---
 
 ### [Grossesse et TDAH : faut-il arrêter son traitement après un test positif ?](https://news.google.com/rss/articles/CBMizAFBVV95cUxNRjlLUGxETTJMTUFJYnFrbVRUVUxBdHJONnNrWDdzc0lCY2xKUldNMG1paVJkc1JweTZISkxJMW1RbmdGUV9OeERzLVRRemlFMUotQWU0QTdySzFJQkRTMmxpYUF3MUpqeWlyRDJiZVo0cWFwWWo0VGlWTlVyQXQ1eVR1TXNWTU5tcDNpdWxjVGVsSkZLbmtEendJdHhSck9qaG8tWEtLSGQ4VVBwUWl6SGVESS04T2pydEhJNDdoN0otM1BmV25SSm0ybUs?oc=5)
 
@@ -50,6 +60,16 @@ Cette page associe les indications prédites par l’IA pour Chlorobutanol aux d
 <span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
 
 Source: [Doctissimo](https://news.google.com/rss/articles/CBMizAFBVV95cUxNRjlLUGxETTJMTUFJYnFrbVRUVUxBdHJONnNrWDdzc0lCY2xKUldNMG1paVJkc1JweTZISkxJMW1RbmdGUV9OeERzLVRRemlFMUotQWU0QTdySzFJQkRTMmxpYUF3MUpqeWlyRDJiZVo0cWFwWWo0VGlWTlVyQXQ1eVR1TXNWTU5tcDNpdWxjVGVsSkZLbmtEendJdHhSck9qaG8tWEtLSGQ4VVBwUWl6SGVESS04T2pydEhJNDdoN0otM1BmV25SSm0ybUs?oc=5)
+
+---
+
+### [Troubles de l’érection : pourquoi l’évolution n’a-t-elle pas éliminé l’impuissance ? - Le Point](https://news.google.com/rss/articles/CBMirAFBVV95cUxOWUt2WVh1OXZWOGQwQjBpUTh1VFBPdG1nY3FTenZxcEYxMmNjN2tNV3UwMXU3NVZ2SWpQVS1Sbkx6dVFOR05pZjNCWjAycjZjdkt5bFVUbVJwY2ZxbXFIbF8yb1dpOVhPeGpTbDVuQzVXZ1B2XzcxWTlFbkZ1V3Z4SThHZExoUGZGd050TXd6NGxpVDg0cE5DYzVSb3BFTy1ncWQyUUtXakQ0VElM?oc=5)
+
+2026-12-06 <span class="news-indication-tag">impuissance</span>
+
+<span class="news-basis">Lien: “impuissance” → indication prédite «&nbsp;Dysfonction érectile (erectile dysfunction (disease))&nbsp;» (L5)</span>
+
+Source: [Le Point](https://news.google.com/rss/articles/CBMirAFBVV95cUxOWUt2WVh1OXZWOGQwQjBpUTh1VFBPdG1nY3FTenZxcEYxMmNjN2tNV3UwMXU3NVZ2SWpQVS1Sbkx6dVFOR05pZjNCWjAycjZjdkt5bFVUbVJwY2ZxbXFIbF8yb1dpOVhPeGpTbDVuQzVXZ1B2XzcxWTlFbkZ1V3Z4SThHZExoUGZGd050TXd6NGxpVDg0cE5DYzVSb3BFTy1ncWQyUUtXakQ0VElM?oc=5)
 
 ---
 
@@ -80,6 +100,36 @@ Source: [Actu.fr](https://news.google.com/rss/articles/CBMiygFBVV95cUxNQWxHVkIxZ
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbmJxemJtQ3BfZ1JkMTNWSERWMlJYTnM5bmUwcnE3RGhzYTFoWVdmQ0xEMTA3OS1OS2o3N2tlLW5nRVNQOEZpWEo1SUN3SnhGQkE0b0FRbHNpTk9tWi1lVHFBMEg5cFV3YnVhT2pYemk0SUtsVGE4T2dJemFEbngzakQzY2RFZHdkNzFYeGdSUDZlUQ?oc=5)
+
+---
+
+### [Face aux divagations d’animaux, la maire de Boutenac entre impuissance et sentiment d’abandon](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVm5qck1scjAwX2ZLLXEtWTEyZUtGMlpKM0toME9yLVVJZHhtZElTUGVxX0FaOXBnT096enN5ei1Pa0RucUtkNkZIU0lpMHVRZThJaUlZemx6N0F1TC1OdDI1bEZKZzJpSjBaemNNay13RVRLWWhySEJFQVJ3Ym9rd1hiUEpBODBkOWhQWE9xaG5kYjVlTUtfR0hRSkVnNlJKVW1NeFpVSGt0MTczMUpuR3lpZzJwOEw4Y3MyNGl6QmRsLWJqQVpUa1hYMDgxX21FZ3JzQ2Utc3NuZw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">impuissance</span>
+
+<span class="news-basis">Lien: “impuissance” → indication prédite «&nbsp;Dysfonction érectile (erectile dysfunction (disease))&nbsp;» (L5)</span>
+
+Source: [L'Indépendant](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVm5qck1scjAwX2ZLLXEtWTEyZUtGMlpKM0toME9yLVVJZHhtZElTUGVxX0FaOXBnT096enN5ei1Pa0RucUtkNkZIU0lpMHVRZThJaUlZemx6N0F1TC1OdDI1bEZKZzJpSjBaemNNay13RVRLWWhySEJFQVJ3Ym9rd1hiUEpBODBkOWhQWE9xaG5kYjVlTUtfR0hRSkVnNlJKVW1NeFpVSGt0MTczMUpuR3lpZzJwOEw4Y3MyNGl6QmRsLWJqQVpUa1hYMDgxX21FZ3JzQ2Utc3NuZw?oc=5)
+
+---
+
+### [Étrangers radicalisés : l'impuissance du politique](https://news.google.com/rss/articles/CBMikgFBVV95cUxQUjJqN2ZhUmI1VTRWRGp2Z2FuNG80clJGemtkblRNVmE5Ul91VU5PRjVqbGJNdXRXbEZtOVUxVVh3YTFaWTgtWDY1MHMzY0FhU180M2d2SzlpNWU2N2lJbDdwbkdaZ3o2c1ZpeF9YLXJKSkh0MGZlZFU5UmNBU002OXhTRExtQl9WWEprUUUyM0lvdw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">impuissance</span>
+
+<span class="news-basis">Lien: “impuissance” → indication prédite «&nbsp;Dysfonction érectile (erectile dysfunction (disease))&nbsp;» (L5)</span>
+
+Source: [Frontières](https://news.google.com/rss/articles/CBMikgFBVV95cUxQUjJqN2ZhUmI1VTRWRGp2Z2FuNG80clJGemtkblRNVmE5Ul91VU5PRjVqbGJNdXRXbEZtOVUxVVh3YTFaWTgtWDY1MHMzY0FhU180M2d2SzlpNWU2N2lJbDdwbkdaZ3o2c1ZpeF9YLXJKSkh0MGZlZFU5UmNBU002OXhTRExtQl9WWEprUUUyM0lvdw?oc=5)
+
+---
+
+### [Affaire Ménard : quand l’État organise sa propre impuissance](https://news.google.com/rss/articles/CBMimwFBVV95cUxQUWxtY3hxb3ZPb1RHRmZLU0RoalhoZC1BUDFnSE5wa1ZHaGRJZTVramUtVFlEckFGLVFlaW4yaFl4Z0xRME43Y2hCYm91UHl1Q0pCSGVnYU5DTk4yOUoxMllMWFVPbGY3V1pYbk14VHJwWFpFUnduZ1liaWtucVc1U1dtSjhaZHU4QlV0VHd5TzRuRTZvRmdZcnMwRQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">impuissance</span>
+
+<span class="news-basis">Lien: “impuissance” → indication prédite «&nbsp;Dysfonction érectile (erectile dysfunction (disease))&nbsp;» (L5)</span>
+
+Source: [lejdd.fr](https://news.google.com/rss/articles/CBMimwFBVV95cUxQUWxtY3hxb3ZPb1RHRmZLU0RoalhoZC1BUDFnSE5wa1ZHaGRJZTVramUtVFlEckFGLVFlaW4yaFl4Z0xRME43Y2hCYm91UHl1Q0pCSGVnYU5DTk4yOUoxMllMWFVPbGY3V1pYbk14VHJwWFpFUnduZ1liaWtucVc1U1dtSjhaZHU4QlV0VHd5TzRuRTZvRmdZcnMwRQ?oc=5)
 
 ---
 

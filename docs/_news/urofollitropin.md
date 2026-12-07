@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Urofollitropin. 9 indications prédites."
 permalink: /news/urofollitropin/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Actualités sur Urofollitropin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Urofollitropin ?">
-<strong>Urofollitropin</strong> compte actuellement <strong>19 articles d’actualité</strong> et 9 indications prédites.
+<strong>Urofollitropin</strong> compte actuellement <strong>21 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Cette page associe les indications prédites par l’IA pour Urofollitropin aux 
 <p><a href="{{ '/drugs/urofollitropin/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (19)
+## Actualités associées (21)
 
 ### [Migraine chronique et MDPH : quel taux d’incapacité, quelle AAH, quelle RQTH et quel recours en cas de refus - Hassan KOHEN](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbmJxemJtQ3BfZ1JkMTNWSERWMlJYTnM5bmUwcnE3RGhzYTFoWVdmQ0xEMTA3OS1OS2o3N2tlLW5nRVNQOEZpWEo1SUN3SnhGQkE0b0FRbHNpTk9tWi1lVHFBMEg5cFV3YnVhT2pYemk0SUtsVGE4T2dJemFEbngzakQzY2RFZHdkNzFYeGdSUDZlUQ?oc=5)
 
@@ -83,6 +83,16 @@ Source: [franceinfo](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVUZWOX
 
 ---
 
+### [« Si on continue comme ça… » : aux côtés d’Édouard Philippe, les impatiences de Gérald Darmanin - Le Figaro](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOR3lWUjMwMURSM1NnX3hHdkNHSk9GYklVLVY2OWpzd1BfbkJPSE1PZHIxVklxZkJKRlU2QUZCLW9xV092UEotNWhtUGVRS3J2WGdPelFYOW1nQ3Y5dHNYTEhUZ2tDN3dXRmctNER1VnBuZFBIN2JuUzRYV2dGblVteDNFYjhqaHJuOGZNU2syUDg2ejJEMTVMTmJucUpsSEN1dncwWDU1dV80TzR6SFBaVEdUcE9RajUwN21oQkJRS1dHcG1YQjRuQXVmY2VwejdDd1NBbmI1aUFRSy1XU0xN?oc=5)
+
+2026-12-04 <span class="news-indication-tag">impatiences</span>
+
+<span class="news-basis">Lien: “impatiences” → indication prédite «&nbsp;Syndrome des jambes sans repos (restless legs syndrome)&nbsp;» (L5)</span>
+
+Source: [Le Figaro](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOR3lWUjMwMURSM1NnX3hHdkNHSk9GYklVLVY2OWpzd1BfbkJPSE1PZHIxVklxZkJKRlU2QUZCLW9xV092UEotNWhtUGVRS3J2WGdPelFYOW1nQ3Y5dHNYTEhUZ2tDN3dXRmctNER1VnBuZFBIN2JuUzRYV2dGblVteDNFYjhqaHJuOGZNU2syUDg2ejJEMTVMTmJucUpsSEN1dncwWDU1dV80TzR6SFBaVEdUcE9RajUwN21oQkJRS1dHcG1YQjRuQXVmY2VwejdDd1NBbmI1aUFRSy1XU0xN?oc=5)
+
+---
+
 ### [La Clinique Beau Soleil AÉSIO Santé récompensée pour son parcours innovant dédié aux migraines sévères - Mutualité Française Occitanie](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRk1mNU9KVXlOQURsOWNjX2d0X0ZVS3IzWTd1WHQtZ2gtZEcwZjBhdDlqWHdzV0xnNmo0OENGc2ZrUmFTWVl6Q3Z1X29QV2wtYXF4X2FTc3FOcDgta01feEhYM0EzMTBwU2NHWTZqRkVQcHY2YXQzMXR0Y1VxRFNVMmkzTzd4YUxqZnVyMC01UG9QMkplMHJwRUp4ZmJnQlZVWWJkRVpBNkVUa0Z0WDl1RFNCVmlRSnBMTHJjeXVTNWhPcEFKamR2ZWNDTXhaR2JNYXg4Qk1EdmRlcEFPekE?oc=5)
 
 2026-12-04 <span class="news-indication-tag">migraines</span>
@@ -120,6 +130,16 @@ Source: [Midi Libre](https://news.google.com/rss/articles/CBMimgJBVV95cUxOSHdGQz
 <span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
 
 Source: [Le Quotidien Jurassien](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNNFI0LTZtVVhtZ2dCYUJ5NlhBMnp0YWN2TExjWk5ReFVfQkFQZlJCWmNBYy1DUDlkWjJyc3NadUVvdnJmNU43ckl1N04tRHBiTmlZLVdMMmtlMTVBeTJOcjI5TDl0QVRJcmQ1d21yeTlaMjZfWTBRdE1vSjNkSk56WFRUcmFLRWJhVFVIT2xpSzFrTDZMc2hmVzB0MGowYVhDbDVLTEdlRGUteEplZE9HNlNYVjRvNGFIZEJ6ckJBbEVLdmZHQTBVT09UVjhLYXhMUDE2VXJzRjNpd3I2NXFGY0tPSHZoc3AwazJKQUZiMnU0Zw?oc=5)
+
+---
+
+### [Charolles. Des massages ayurvédiques à retrouver aux Impatiences de Jeanne avec Hélène Lurton - Le JSL](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOENMcEMtSXB2ZG9iRmZNT09lQzNTZ1ViNHVnQm5GRWktUE02QWdvVUVCSnFrV0JVWldUdnlIVjkzdEl2aUpLSkJFNFc5X2hWYUJ3NmQ4b1dSX2FrS2xSdlBPOG0zOTQwNTd3SEQ0Mk05ZEpFelJnN1ExNzlOYjZaeU10QmxXbWVIel8waHNxekYyeUplUFFXZVpDbHV6eHZGNW5QWVNacm94SFMyVV85TXRuTkpCMXZhcF82cTI5SWFwUQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">impatiences</span>
+
+<span class="news-basis">Lien: “impatiences” → indication prédite «&nbsp;Syndrome des jambes sans repos (restless legs syndrome)&nbsp;» (L5)</span>
+
+Source: [Le JSL](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOENMcEMtSXB2ZG9iRmZNT09lQzNTZ1ViNHVnQm5GRWktUE02QWdvVUVCSnFrV0JVWldUdnlIVjkzdEl2aUpLSkJFNFc5X2hWYUJ3NmQ4b1dSX2FrS2xSdlBPOG0zOTQwNTd3SEQ0Mk05ZEpFelJnN1ExNzlOYjZaeU10QmxXbWVIel8waHNxekYyeUplUFFXZVpDbHV6eHZGNW5QWVNacm94SFMyVV85TXRuTkpCMXZhcF82cTI5SWFwUQ?oc=5)
 
 ---
 
