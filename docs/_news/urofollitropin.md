@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Urofollitropin ?">
-<strong>Urofollitropin</strong> compte actuellement <strong>21 articles d’actualité</strong> et 9 indications prédites.
+<strong>Urofollitropin</strong> compte actuellement <strong>25 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,47 @@ Cette page associe les indications prédites par l’IA pour Urofollitropin aux 
 <p><a href="{{ '/drugs/urofollitropin/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (21)
+## Actualités associées (25)
+
+### [450 pots de tabac, des cartouches et des milliers d'euros saisis](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPS2lFcjM4NGxIbkpsbmNhTGhJOFd2NnhpSGtGdk9WVUY4TTEzUmYzeTZ3ekltWXM2Z3ZiLUlPNVA0bm50VVlMZDZXbDduQ1JxN0VEV0MxYzhQUFZ3ZlgyLVpPMmg5WHFWa3pZLVVQYWs4aEpBZGV6UHBiOTlxU3NhdVlXcGJwX00xZWx3LVFub1VwWDViRDdHWXJOMkVVZkVISVFCSVo3TlpqRGZNRTF2SE8tTjhXT01NckFDVE5MVFh3bnM?oc=5)
+
+2026-12-07 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
+
+Source: [L'essentiel](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPS2lFcjM4NGxIbkpsbmNhTGhJOFd2NnhpSGtGdk9WVUY4TTEzUmYzeTZ3ekltWXM2Z3ZiLUlPNVA0bm50VVlMZDZXbDduQ1JxN0VEV0MxYzhQUFZ3ZlgyLVpPMmg5WHFWa3pZLVVQYWs4aEpBZGV6UHBiOTlxU3NhdVlXcGJwX00xZWx3LVFub1VwWDViRDdHWXJOMkVVZkVISVFCSVo3TlpqRGZNRTF2SE8tTjhXT01NckFDVE5MVFh3bnM?oc=5)
+
+---
+
+### [Un citoyen albanais a été arrêté après avoir proféré des menaces et offert des pots-de-vin à des policiers.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTjFKQTRCNExNNmphVUo1VDhDQ3FWUUdsVm53bUtWc3Q3cVJaNzVVN3dRUUlZdzMxZTlzTWVldXhyS2ZkUXhQb1QwYnh4X1hEcTlORlFOckpFZVIzNS1ReEt6alRWODR1SlBjbS1sb3pUb0tvYUo1YnlpLU1NcW1MZlg5d3F0UHNNTzBhTDJ1dUkzQkpUbDV3em1tSDFCUmp3ZmVZSXo2eXY?oc=5)
+
+2026-12-07 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
+
+Source: [KOHA.net](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTjFKQTRCNExNNmphVUo1VDhDQ3FWUUdsVm53bUtWc3Q3cVJaNzVVN3dRUUlZdzMxZTlzTWVldXhyS2ZkUXhQb1QwYnh4X1hEcTlORlFOckpFZVIzNS1ReEt6alRWODR1SlBjbS1sb3pUb0tvYUo1YnlpLU1NcW1MZlg5d3F0UHNNTzBhTDJ1dUkzQkpUbDV3em1tSDFCUmp3ZmVZSXo2eXY?oc=5)
+
+---
+
+### [5 pots, 12 groupes, 2 scénarios et des contraintes : tout comprendre sur le tirage ultra-complexe de l'Euro 2028 pour les Diables rouges - Football Addict](https://news.google.com/rss/articles/CBMitgJBVV95cUxQV3N2Mks3Q3lYcXdhaXEzYzBMWFJOYWFMS2x4TkpRUk5jbDN2emVIMGR3dzhOSTFSaHFoYjJOZF9WQ0M0Y1hNN0JUcy1pUjJWYTIxejBPOXBkOGVMQ3VQbEhDQTVfVGF6dW5ZTjk3SVhUdW5sRnhwcXNVbEJuOUVkXzlPSkItUk9rdlhScmpTaTdlT2s0YmxXYV9YTF9Db2pDeWxRT1NlOTRlOFExVDZoSkZic3N1QkhhQnhPNkFrSWFBVDk3U2xOb3NUbGVEdmtDNzJuZmhzUjRNT2w4S2pkSHRnUUFDR0lPNlF5WTVoN2toYWttellJM1VSeHNHQTVlU0dONHlQME9MUjM5bEtoWXFteTNBUklWaEFIclYxNjJ2UXFGdHJVXzRrVWxtNUxGZjdSZ2J3?oc=5)
+
+2026-12-06 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
+
+Source: [Football Addict](https://news.google.com/rss/articles/CBMitgJBVV95cUxQV3N2Mks3Q3lYcXdhaXEzYzBMWFJOYWFMS2x4TkpRUk5jbDN2emVIMGR3dzhOSTFSaHFoYjJOZF9WQ0M0Y1hNN0JUcy1pUjJWYTIxejBPOXBkOGVMQ3VQbEhDQTVfVGF6dW5ZTjk3SVhUdW5sRnhwcXNVbEJuOUVkXzlPSkItUk9rdlhScmpTaTdlT2s0YmxXYV9YTF9Db2pDeWxRT1NlOTRlOFExVDZoSkZic3N1QkhhQnhPNkFrSWFBVDk3U2xOb3NUbGVEdmtDNzJuZmhzUjRNT2w4S2pkSHRnUUFDR0lPNlF5WTVoN2toYWttellJM1VSeHNHQTVlU0dONHlQME9MUjM5bEtoWXFteTNBUklWaEFIclYxNjJ2UXFGdHJVXzRrVWxtNUxGZjdSZ2J3?oc=5) · [DHnet](https://news.google.com/rss/articles/CBMiwwJBVV95cUxQUko4ajM2SC1SZUZGN3Y1ZlNRY1M3RDZ4Vnc0eFpCN2Zvd3VBQ0JEUTA4SThjeUxjdU9aVHIzVE5SOHRQeE1pZjBIdlAwenpScEltSEZiclBTTzVnRC03RU1TU1NMcXBzVHlJcW56Z2NNWmduUlh0Vm1SNmZjVFN6NUZ3d3VpZG56YmkzRWZ2UE56cVdYUEhWTXE5UDFwWTRUcHlNRkk3bEhLQUNfQXA4aVlBYnVoeW5jUzVsTTNrSF8tVG40UnZvYk5WQ2hGSzFVeW1aUk9haXFVTmhrbEpqMWFvczd3cTltM1djQUNIZUxpZXhjT0hfdHVXbmphc0w4Wk1vQWJBNl9WNDJVZVFoUmxtb29ZZWtzR2FiRUFTek85c011VnctYm9weGZTVkNzZ2FFZVpXdWZibHVvcXNpOTU3QQ?oc=5)
+
+---
+
+### [Les 9 meilleurs arbres qui prospèrent en pots et en conteneurs, selon les experts en plantes - Mon Jardin ma maison](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPRWEta0xSTm1QSl9ZN3l0aG9TaVF1ZUFEQ2tVVl83UTh2T05uWDlJaEpvSzF0S0tuNlhMeTNJYnRwYmlRdDZYcVR6T1phc2d3LVVzSWktQzJmT3dfR0MwZU5iYnJDS3dvM1pTSUk1MEYxcmxmTkVSeUtBWVdrR2xVZGxjbkppS203czZjQlJNTjV6Qkp2QzlTYlppcXhxZUM0V2VwVUMtT2NSVmhWX2VsR09KSnJySG1NaWlabU1PbHduYUdJZDFhczcyV29Ic1RyRmhZQi1fblJHYkJrNXdMNEE0OG1PSHpGT053RERDNnJIdEJwWVRHVDl5MkU?oc=5)
+
+2026-12-06 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
+
+Source: [Mon Jardin ma maison](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPRWEta0xSTm1QSl9ZN3l0aG9TaVF1ZUFEQ2tVVl83UTh2T05uWDlJaEpvSzF0S0tuNlhMeTNJYnRwYmlRdDZYcVR6T1phc2d3LVVzSWktQzJmT3dfR0MwZU5iYnJDS3dvM1pTSUk1MEYxcmxmTkVSeUtBWVdrR2xVZGxjbkppS203czZjQlJNTjV6Qkp2QzlTYlppcXhxZUM0V2VwVUMtT2NSVmhWX2VsR09KSnJySG1NaWlabU1PbHduYUdJZDFhczcyV29Ic1RyRmhZQi1fblJHYkJrNXdMNEE0OG1PSHpGT053RERDNnJIdEJwWVRHVDl5MkU?oc=5)
+
+---
 
 ### [Migraine chronique et MDPH : quel taux d’incapacité, quelle AAH, quelle RQTH et quel recours en cas de refus - Hassan KOHEN](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbmJxemJtQ3BfZ1JkMTNWSERWMlJYTnM5bmUwcnE3RGhzYTFoWVdmQ0xEMTA3OS1OS2o3N2tlLW5nRVNQOEZpWEo1SUN3SnhGQkE0b0FRbHNpTk9tWi1lVHFBMEg5cFV3YnVhT2pYemk0SUtsVGE4T2dJemFEbngzakQzY2RFZHdkNzFYeGdSUDZlUQ?oc=5)
 
@@ -79,7 +119,7 @@ Source: [Euronews.com](https://news.google.com/rss/articles/CBMiogFBVV95cUxOOXpH
 
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
-Source: [franceinfo](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVUZWOXd1QlRBeFJibW1rZmdzaHEwLVJGdS1DQU9haUpJUU1EQVk1Rm5GcmpxcGpodk9XRzI0Q0t3MkJ3YU1QcVB6Y1l4clYwWlczeVA3c0tJemdfdTBPVXlOMWdNdmdMeDRFLVlJWllLSmZ0ME40VW9UUzBocVQ3eFhMY042NF9fZW5jU0szZTdSbDFUMWRqYWtrWDBkNFdyMG1GblNmMUYwVk92MVRFVVZRbFE2Zkw5Y2l4b1R6WkdqcEtvVFdVY2VHSlRLdkl4WFE?oc=5) · [franceinfo](https://news.google.com/rss/articles/CBMiXEFVX3lxTE45NWJTR2ZZMEFFbmtFTnRRODJPcUZPbDJXVVRmcElDM1hHNkF5QmRhVUNzWU41NXpQYlZsQ2xULWVzNFlSZzUwTGNYbU1ETWpHQ1NiNFZvYlhuSFJx?oc=5)
+Source: [franceinfo](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVUZWOXd1QlRBeFJibW1rZmdzaHEwLVJGdS1DQU9haUpJUU1EQVk1Rm5GcmpxcGpodk9XRzI0Q0t3MkJ3YU1QcVB6Y1l4clYwWlczeVA3c0tJemdfdTBPVXlOMWdNdmdMeDRFLVlJWllLSmZ0ME40VW9UUzBocVQ3eFhMY042NF9fZW5jU0szZTdSbDFUMWRqYWtrWDBkNFdyMG1GblNmMUYwVk92MVRFVVZRbFE2Zkw5Y2l4b1R6WkdqcEtvVFdVY2VHSlRLdkl4WFE?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Docetaxel ?">
-<strong>Docetaxel</strong> compte actuellement <strong>34 articles d’actualité</strong> et 7 indications prédites.
+<strong>Docetaxel</strong> compte actuellement <strong>43 articles d’actualité</strong> et 7 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,67 @@ Cette page associe les indications prédites par l’IA pour Docetaxel aux derni
 <p><a href="{{ '/drugs/docetaxel/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (34)
+## Actualités associées (43)
+
+### [Bethesda invite un fan atteint d'un cancer en phase terminale à jouer à The Elder Scrolls 6 bien avant sa sortie - La Crème Du Gaming](https://news.google.com/rss/articles/CBMipAJBVV95cUxPTWNDYWg0emhQVGRIOWYyRjY2aDBIeTM2YWpkaDJxR1NSVXNsWjBfbGUyNmJrRjlpNmtIeHRRbnp4TnkyNU9hZnpNamV0a2EzYmFlekxxVzNMa1M0RGx3eTlTOTJWSmxOeEpidEp2VjhWeW5RN1NubktyTGQzbFc2cHhOdlhsZ2lfU2ctaVdoWUxUYURIZkdpeXdlYzBIVnA5NEg5cmhnMUpxSG5EcjREcjYweGRlZjBjYzZ1Wm1WRUtwRlhhMERRLTdpd3UxWi1HZjJTS09IdHZBc0tNdzhPY2VIbHlxN2xJSTRiWTdLNW1SWnlxcWYyaENVVEtKSnlmWTd4ajc5bS1hSXNmNW9ObHU3bU9oSzVQLVh2RG9GVllWU1FI?oc=5)
+
+2026-12-07 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L2)</span>
+
+Source: [La Crème Du Gaming](https://news.google.com/rss/articles/CBMipAJBVV95cUxPTWNDYWg0emhQVGRIOWYyRjY2aDBIeTM2YWpkaDJxR1NSVXNsWjBfbGUyNmJrRjlpNmtIeHRRbnp4TnkyNU9hZnpNamV0a2EzYmFlekxxVzNMa1M0RGx3eTlTOTJWSmxOeEpidEp2VjhWeW5RN1NubktyTGQzbFc2cHhOdlhsZ2lfU2ctaVdoWUxUYURIZkdpeXdlYzBIVnA5NEg5cmhnMUpxSG5EcjREcjYweGRlZjBjYzZ1Wm1WRUtwRlhhMERRLTdpd3UxWi1HZjJTS09IdHZBc0tNdzhPY2VIbHlxN2xJSTRiWTdLNW1SWnlxcWYyaENVVEtKSnlmWTd4ajc5bS1hSXNmNW9ObHU3bU9oSzVQLVh2RG9GVllWU1FI?oc=5)
+
+---
+
+### [The Elder Scrolls 6 : Bethesda réalise le rêve d'un joueur atteint d'un cancer](https://news.google.com/rss/articles/CBMijAFBVV95cUxONlBuQ2RNWnB3T2hydnRQV3BsZ084d1NGRUw2UkpObjlRdldtREVZYzBKSXJITEtxYzIzVGRXSjVDTGpDUUxmYmQwQUtoNzBmQnpxeDBGVkh5bGpxZkh5VkQ1SkFMUHkzdm5ZTFluUFNIQXFpbHEtVDdnYmtHRXJfU2E5enJ4VnBpejJGdA?oc=5)
+
+2026-12-07 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L2)</span>
+
+Source: [Xboxygen](https://news.google.com/rss/articles/CBMijAFBVV95cUxONlBuQ2RNWnB3T2hydnRQV3BsZ084d1NGRUw2UkpObjlRdldtREVZYzBKSXJITEtxYzIzVGRXSjVDTGpDUUxmYmQwQUtoNzBmQnpxeDBGVkh5bGpxZkh5VkQ1SkFMUHkzdm5ZTFluUFNIQXFpbHEtVDdnYmtHRXJfU2E5enJ4VnBpejJGdA?oc=5)
+
+---
+
+### [Développer à Miami une technologie qui ouvre de nouveaux espoirs pour les enfants atteints de cancer : Comment cela fonctionne-t-il ?](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbmw2RFBIZ2gwTHZoVE9uNG9tN3FJTjZiXzFnNHkycVZCbTJrXzNRblVHeGl5SEhKSzNpdmxjMHk1VmlrczNMTkYwRDFlM3U4SGdvRFoxR3pHNUp5RFUwUklxbDFDWk4tcXZFTmh0QWN3by13QURJQ2dsa2l6aXZZdVVJS3ZYTUpmUnNMZ3JPWFBKY2dCYzlkR0tWbEhuX2x5N0VLaUQ5VkNncU5QdngxM1pzMHRvYmlwUWJuNngyUERHQQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L2)</span>
+
+Source: [CiberCuba](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbmw2RFBIZ2gwTHZoVE9uNG9tN3FJTjZiXzFnNHkycVZCbTJrXzNRblVHeGl5SEhKSzNpdmxjMHk1VmlrczNMTkYwRDFlM3U4SGdvRFoxR3pHNUp5RFUwUklxbDFDWk4tcXZFTmh0QWN3by13QURJQ2dsa2l6aXZZdVVJS3ZYTUpmUnNMZ3JPWFBKY2dCYzlkR0tWbEhuX2x5N0VLaUQ5VkNncU5QdngxM1pzMHRvYmlwUWJuNngyUERHQQ?oc=5)
+
+---
+
+### [Atteint d’un cancer, un fan invité par Bethesda joue 1h40 à The Elder Scrolls VI: Sentinel : « Ce sera ce que les](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZVd2QUlBV1V6OW5Jend6MmJqaHExa3BaSk5rSGdMOEdLb0xFMGp6TDQwbXhkMFo5NlB3UExNTm9uMmd5MFRuRHJXUEl5NWlmcjJJYU5pWXFMN05DTkRLRnRQR3NQeGd6bHlYdEpvMGYzb0cySWEzSV9kWmZnckdzdzlhWF9lWm5zejVB?oc=5)
+
+2026-12-07 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L2)</span>
+
+Source: [pro-gamer.fr](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZVd2QUlBV1V6OW5Jend6MmJqaHExa3BaSk5rSGdMOEdLb0xFMGp6TDQwbXhkMFo5NlB3UExNTm9uMmd5MFRuRHJXUEl5NWlmcjJJYU5pWXFMN05DTkRLRnRQR3NQeGd6bHlYdEpvMGYzb0cySWEzSV9kWmZnckdzdzlhWF9lWm5zejVB?oc=5)
+
+---
+
+### [Bethesda a emmené un fan d'Elder Scrolls atteint d'un cancer pour jouer à une première version de Sentinel : "Chaque question que j'ai posée sur ce que je voulais était déjà prévue pour être dedans ou dedans" - Fun Academy](https://news.google.com/rss/articles/CBMiwwJBVV95cUxORnB0dUcxRlFOcmlyclBYSG5Mek9fN1lZVjcxVTlsTFR0aGdTMU1jVmZRSFVLRXVUVmJ1YzJ1OXdLSXd4V1NOcTdVdWdSdl9odWw1enJ0aUlaUmVLTU1CaWNiUTdDdHIyZFREbU96aWNBdElXQWJsOU41MmdpM0xNbkRKREVjOEhuLWhWcGsyU3I0dVNJdlA1WXhkWVBrbUlXa1F4X0lIZXQ5ZUYwSU1DWDZDcXFSVjl3M0gyV2o1VXJQc3FnRHZtZFdnU2RtNkdZTWJfVHF4YkpUanV0VDNQTGhWQmkzRXRZVjRTLWNBSXJrUkp3MlJQMHR3NXlVeGMwUGNRU2JxclZYdTFHSTJmS2dDSURNaElLcW8xaGtRQ0VGOWtMXzNacUk3aGFBa3U2eUYzUHNaeS16c3pxWUNDYXkzYw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L2)</span>
+
+Source: [Fun Academy](https://news.google.com/rss/articles/CBMiwwJBVV95cUxORnB0dUcxRlFOcmlyclBYSG5Mek9fN1lZVjcxVTlsTFR0aGdTMU1jVmZRSFVLRXVUVmJ1YzJ1OXdLSXd4V1NOcTdVdWdSdl9odWw1enJ0aUlaUmVLTU1CaWNiUTdDdHIyZFREbU96aWNBdElXQWJsOU41MmdpM0xNbkRKREVjOEhuLWhWcGsyU3I0dVNJdlA1WXhkWVBrbUlXa1F4X0lIZXQ5ZUYwSU1DWDZDcXFSVjl3M0gyV2o1VXJQc3FnRHZtZFdnU2RtNkdZTWJfVHF4YkpUanV0VDNQTGhWQmkzRXRZVjRTLWNBSXJrUkp3MlJQMHR3NXlVeGMwUGNRU2JxclZYdTFHSTJmS2dDSURNaElLcW8xaGtRQ0VGOWtMXzNacUk3aGFBa3U2eUYzUHNaeS16c3pxWUNDYXkzYw?oc=5)
+
+---
+
+### [Bethesda invite un patient atteint d’un cancer à jouer à The Elder Scrolls 6, malgré une fuite annonçant sa sortie en 2029](https://news.google.com/rss/articles/CBMi-gFBVV95cUxONHZvaGxsWElCY1RJWDRNZ3ZfanJHbG4yWFRWMXkybVBJMUROaXo4S1hsQmhPOXZNOExHRnJmSGJENmliLVJuRm93YUtRNm5MWDdkVG8wOTBwNVl0dTNaY05meHNJYlk2c2VwQ01VOE84eEZ1ZmhObHNoamtQQkZlZnJvNHplTXQ1a1NGcDlUcF9odDU5emt3U2JROFI1aWNiU2o3SXZHQnlJRnp4SHRJNU51UnFJQ0IxUDZoYWlwaWR6eGdvZnFjaEtHeUs2UVJTcVdpWW9RU3Q0dnpnODRIc0VxZl9iUm1qV1I3bzRwQzU1NHRYU0EzaEtB?oc=5)
+
+2026-12-06 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L2)</span>
+
+Source: [Notebookcheck.fr](https://news.google.com/rss/articles/CBMi-gFBVV95cUxONHZvaGxsWElCY1RJWDRNZ3ZfanJHbG4yWFRWMXkybVBJMUROaXo4S1hsQmhPOXZNOExHRnJmSGJENmliLVJuRm93YUtRNm5MWDdkVG8wOTBwNVl0dTNaY05meHNJYlk2c2VwQ01VOE84eEZ1ZmhObHNoamtQQkZlZnJvNHplTXQ1a1NGcDlUcF9odDU5emt3U2JROFI1aWNiU2o3SXZHQnlJRnp4SHRJNU51UnFJQ0IxUDZoYWlwaWR6eGdvZnFjaEtHeUs2UVJTcVdpWW9RU3Q0dnpnODRIc0VxZl9iUm1qV1I3bzRwQzU1NHRYU0EzaEtB?oc=5)
+
+---
 
 ### [Parkinson, sclérose en plaques, cancer: comment 12 patients ont vaincu le Mont Olympe, un défi à découvrir en film à Nassogne](https://news.google.com/rss/articles/CBMitwJBVV95cUxNRWduZkRORUhvQnEtczBQdzk5ZmxVOFJiNXVETExDZmtGU3l6cUV5Q1JFdjAyNkh0ZnFRYmItdDRJSVN5SldfY2E3ZF83NWM5T2NYdFBQeGY1djBMdnhMT1hqWVBsMmc3b2F6WjZqaVE4Z1lwMnUxQVBCcVZCWWtfY0ROOWtRdVJxVU5aZGc0N09hU2VRek9EczNrbUc2MmtvcnlCVElIN2pGdUVPR09Wak1kSnF6aE1xZDh5MGh5WmQ1Sk9pNTduekpNUXh3cWxlN2dxb0FKaXZodlFXRFViT0gtQTNrTi1TbjU2NFdiaTRQcy1ScXAzdVdwWVl4QUZWNlJDMnA3MHdOVGwtN0NHcm1ILTItTlZ6RmFzQTBnZ2lsNTZaMEtfU0JzQlZEMk83UFhWNmJyNA?oc=5)
 
@@ -58,6 +118,16 @@ Source: [L'Avenir](https://news.google.com/rss/articles/CBMitwJBVV95cUxNRWduZkRO
 <span class="news-basis">Lien: “tumeur” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L2)</span>
 
 Source: [Le Populaire du Centre](https://news.google.com/rss/articles/CBMijAJBVV95cUxOcEZ4Z0psbF80UE1Ka3dTS0xVMXVnZzdNb3ZmaU9CQ1R3bnRSd2pCZXEteEpfTjJNeDNEYjl0R0stTVk1ckoycDE5M2RvRnZpYUlFN0hscTRYWkxhNG9ibndrZlBVdDg5OE1HVHd2UUJ4cExnVkwyU3RRcmV4RGxteWYtSnJNU2l2czViU21sVS1PZldGMlJnTTVxbDRlcUJOVWVRa1JKNU82aFM4dnR4ZWY1dFYycERmMDZfRXY2cDdUYmhqeHlORHZlTm5BSmc3RVZoZUJ3MXFhYkV0YUg1VDRXMUdLeE90eENiVHRKZGJwcWduWDNoOGIxc2VYOEQ0WEM3c01JQVVGYkVn?oc=5)
+
+---
+
+### [Les biopsies transpérinéales de la prostate améliorent la détection et la sécurité du cancer - Ma Clinique](https://news.google.com/rss/articles/CBMitgFBVV95cUxNVlZXLUVBMEs0OUtuTTY0V2RyMlo1bWJaOEtqaGtMUUVzRmt3MkRZdkc0U2VRcWR1WllRZEM4dV9EeHRkX1Q2RHlWWWZqb3hlcFFFeklIekZMbUtzN242aU04bmppSEVxSFZ6REtFZjdha29ocHRJa3U5ZnBDbXI2Ri1ucUNYSUVJNm01VWUxR1MwRDFkNUVwQ19pOHRIa2dXVEZ3Z3R4UWtNUWZQdFpmVS1PSE4zUQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L2)</span>
+
+Source: [Ma Clinique](https://news.google.com/rss/articles/CBMitgFBVV95cUxNVlZXLUVBMEs0OUtuTTY0V2RyMlo1bWJaOEtqaGtMUUVzRmt3MkRZdkc0U2VRcWR1WllRZEM4dV9EeHRkX1Q2RHlWWWZqb3hlcFFFeklIekZMbUtzN242aU04bmppSEVxSFZ6REtFZjdha29ocHRJa3U5ZnBDbXI2Ri1ucUNYSUVJNm01VWUxR1MwRDFkNUVwQ19pOHRIa2dXVEZ3Z3R4UWtNUWZQdFpmVS1PSE4zUQ?oc=5)
 
 ---
 
@@ -118,6 +188,16 @@ Source: [Fondation ARC pour la recherche sur le cancer](https://news.google.com/
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L2)</span>
 
 Source: [Fréquence médicale](https://news.google.com/rss/articles/CBMigAJBVV95cUxQMlZTbWk1ME05NmNPekNKZ1JvZHpPZF9PdlpxUXc5bFRGWjJja3NNV00wck83NXJ6bjdiYnhudGRiOGMtWXgwRjhuOVNpRTE0SUZYd2NYaG43TzJScTBiQ0h2T2JBOWV6VFkxODJMNXE3YVJyX242aUc3RU5WZ1hvRExSamtqVkhZUml2aXl5b0NwZjEzMmYyMFM3b0I0VU5YYWQ0TFZXSDRFZVdNcTZJRFgwY0JCcjJWSkpPc2NUVlY0U09KeDRLOFVrWWRYek9uMWM0d0hfZTRDVlZaa1VPZ21hLXRTSHFxWDBKQWxnbWdUZVhMbl9TUDRMdHJCdnFv?oc=5)
+
+---
+
+### [Le groupe Menarini présente deux analyses de sous-groupes issues de l'essai pivot d'ELZONRIS® (tagraxofusp) chez les patients atteints de néoplasie à cellules dendritiques plasmacytoïdes blastiques (BPDCN), évaluant plus en détail le profil de sécurité lo - PR Newswire](https://news.google.com/rss/articles/CBMijwNBVV95cUxOb00xSm1CMHNibkJVTTdPODZxQ0FxczgtX1I3SkNUNjBkTW8yUHhLZ25OWkdEQm1EODllZEY4QXZidm83ZDdKdWNUUkRPeFNPbnV3Z0tjSkxaQ0E3aEwtWF93X2VaTzBNUlVHMlBFUWV6NGFtd2ZSNXFLMF9uUDZsWGJGTjZ1Qjg1Y01KdzR2ZjhpOGlSbXJYb0FqY0YtbkEyZWdGZmtpdHJiYTdVNXlCRVp4U0hpQjBqWTRkYTRUamNrSktjbzRaWER2UGRRMFlkV3o0T3lVc241eGtRUkp6QlFJX0RzTkV4Nkh0bXhXUG5EbXZxbmhCN1dua2NYTmdhM1FVRFVwTHN2dk80UWJ1QjU1X3lHU1hXLXFRN2JZVDgtR3FXb0NVcUFaT0ZZYlFLTEZsaGFjQTMzNVdreDVrREpELUFOMUxKb0VoZEg5U3JTUXgxRVBHRXpTeDhhaHdrTVN4UTNrcE9pR0xtNWRiRTlVQmZ5UXFodHJtaGtnNDVHS1lyV1VuOGpRUG5pb1E?oc=5)
+
+2026-12-04 <span class="news-indication-tag">néoplasie</span>
+
+<span class="news-basis">Lien: “néoplasie” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L2)</span>
+
+Source: [PR Newswire](https://news.google.com/rss/articles/CBMijwNBVV95cUxOb00xSm1CMHNibkJVTTdPODZxQ0FxczgtX1I3SkNUNjBkTW8yUHhLZ25OWkdEQm1EODllZEY4QXZidm83ZDdKdWNUUkRPeFNPbnV3Z0tjSkxaQ0E3aEwtWF93X2VaTzBNUlVHMlBFUWV6NGFtd2ZSNXFLMF9uUDZsWGJGTjZ1Qjg1Y01KdzR2ZjhpOGlSbXJYb0FqY0YtbkEyZWdGZmtpdHJiYTdVNXlCRVp4U0hpQjBqWTRkYTRUamNrSktjbzRaWER2UGRRMFlkV3o0T3lVc241eGtRUkp6QlFJX0RzTkV4Nkh0bXhXUG5EbXZxbmhCN1dua2NYTmdhM1FVRFVwTHN2dk80UWJ1QjU1X3lHU1hXLXFRN2JZVDgtR3FXb0NVcUFaT0ZZYlFLTEZsaGFjQTMzNVdreDVrREpELUFOMUxKb0VoZEg5U3JTUXgxRVBHRXpTeDhhaHdrTVN4UTNrcE9pR0xtNWRiRTlVQmZ5UXFodHJtaGtnNDVHS1lyV1VuOGpRUG5pb1E?oc=5)
 
 ---
 
@@ -258,6 +338,16 @@ Source: [Courrier international](https://news.google.com/rss/articles/CBMi0AFBVV
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L2)</span>
 
 Source: [Vedette Québec](https://news.google.com/rss/articles/CBMingFBVV95cUxNYk42SkFlMHVGNzJOVjdyVG5VUmdrZmpVdW1vYVAxX0hPam1qT1I5dVdWVEdTb0VTNV9jbW94TmREQWRXLW9UNkRrZXg1bTFPMThZVmJpY3h2SDRKRXdpMzZmLVNqLUoxYTdrUFhuVkZyRUhKSFpzNHljNHdzRFByZU9GblBZTHZ4TzF2VHRpNmFoejJ1Rnh3b0FmVUhXdw?oc=5)
+
+---
+
+### [Les cellules NK du sang de cordon semblent prometteuses contre le cancer colorectal résiduel - Ma Clinique](https://news.google.com/rss/articles/CBMitgFBVV95cUxPWndDNTVYZGRfQkRlSjFmT1NGV1hLU3RBa1BXMHlDWEdvNlc1aU54eUNBZ0ZZOXZqWkxDQ1ZXMzgtWHI0SFE4R2NPVEszZ180cmlETkpNSGw4MG9hR2lSTVZNd3U4OWJfREZYN3RJV2Zjb0I0ejByZjVyVmM0bnlxQjRPMnJmUWVlQXRZc0sxMjZRdVY3V19DOFJPX2tKakFjd1dQNTVDMTllaXI2T3Y3Z0RTVjBDQQ?oc=5)
+
+2026-12-02 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L2)</span>
+
+Source: [Ma Clinique](https://news.google.com/rss/articles/CBMitgFBVV95cUxPWndDNTVYZGRfQkRlSjFmT1NGV1hLU3RBa1BXMHlDWEdvNlc1aU54eUNBZ0ZZOXZqWkxDQ1ZXMzgtWHI0SFE4R2NPVEszZ180cmlETkpNSGw4MG9hR2lSTVZNd3U4OWJfREZYN3RJV2Zjb0I0ejByZjVyVmM0bnlxQjRPMnJmUWVlQXRZc0sxMjZRdVY3V19DOFJPX2tKakFjd1dQNTVDMTllaXI2T3Y3Z0RTVjBDQQ?oc=5)
 
 ---
 

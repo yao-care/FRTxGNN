@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Iobenguane. 4 indications prédites."
 permalink: /news/iobenguane/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-07
 ---
 
 # Actualités sur Iobenguane
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Iobenguane ?">
-<strong>Iobenguane</strong> compte actuellement <strong>11 articles d’actualité</strong> et 4 indications prédites.
+<strong>Iobenguane</strong> compte actuellement <strong>15 articles d’actualité</strong> et 4 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,47 @@ Cette page associe les indications prédites par l’IA pour Iobenguane aux dern
 <p><a href="{{ '/drugs/iobenguane/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (11)
+## Actualités associées (15)
+
+### [450 pots de tabac, des cartouches et des milliers d'euros saisis](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPS2lFcjM4NGxIbkpsbmNhTGhJOFd2NnhpSGtGdk9WVUY4TTEzUmYzeTZ3ekltWXM2Z3ZiLUlPNVA0bm50VVlMZDZXbDduQ1JxN0VEV0MxYzhQUFZ3ZlgyLVpPMmg5WHFWa3pZLVVQYWs4aEpBZGV6UHBiOTlxU3NhdVlXcGJwX00xZWx3LVFub1VwWDViRDdHWXJOMkVVZkVISVFCSVo3TlpqRGZNRTF2SE8tTjhXT01NckFDVE5MVFh3bnM?oc=5)
+
+2026-12-07 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
+
+Source: [L'essentiel](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPS2lFcjM4NGxIbkpsbmNhTGhJOFd2NnhpSGtGdk9WVUY4TTEzUmYzeTZ3ekltWXM2Z3ZiLUlPNVA0bm50VVlMZDZXbDduQ1JxN0VEV0MxYzhQUFZ3ZlgyLVpPMmg5WHFWa3pZLVVQYWs4aEpBZGV6UHBiOTlxU3NhdVlXcGJwX00xZWx3LVFub1VwWDViRDdHWXJOMkVVZkVISVFCSVo3TlpqRGZNRTF2SE8tTjhXT01NckFDVE5MVFh3bnM?oc=5)
+
+---
+
+### [Un citoyen albanais a été arrêté après avoir proféré des menaces et offert des pots-de-vin à des policiers.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTjFKQTRCNExNNmphVUo1VDhDQ3FWUUdsVm53bUtWc3Q3cVJaNzVVN3dRUUlZdzMxZTlzTWVldXhyS2ZkUXhQb1QwYnh4X1hEcTlORlFOckpFZVIzNS1ReEt6alRWODR1SlBjbS1sb3pUb0tvYUo1YnlpLU1NcW1MZlg5d3F0UHNNTzBhTDJ1dUkzQkpUbDV3em1tSDFCUmp3ZmVZSXo2eXY?oc=5)
+
+2026-12-07 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
+
+Source: [KOHA.net](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTjFKQTRCNExNNmphVUo1VDhDQ3FWUUdsVm53bUtWc3Q3cVJaNzVVN3dRUUlZdzMxZTlzTWVldXhyS2ZkUXhQb1QwYnh4X1hEcTlORlFOckpFZVIzNS1ReEt6alRWODR1SlBjbS1sb3pUb0tvYUo1YnlpLU1NcW1MZlg5d3F0UHNNTzBhTDJ1dUkzQkpUbDV3em1tSDFCUmp3ZmVZSXo2eXY?oc=5)
+
+---
+
+### [5 pots, 12 groupes, 2 scénarios et des contraintes : tout comprendre sur le tirage ultra-complexe de l'Euro 2028 pour les Diables rouges - Football Addict](https://news.google.com/rss/articles/CBMitgJBVV95cUxQV3N2Mks3Q3lYcXdhaXEzYzBMWFJOYWFMS2x4TkpRUk5jbDN2emVIMGR3dzhOSTFSaHFoYjJOZF9WQ0M0Y1hNN0JUcy1pUjJWYTIxejBPOXBkOGVMQ3VQbEhDQTVfVGF6dW5ZTjk3SVhUdW5sRnhwcXNVbEJuOUVkXzlPSkItUk9rdlhScmpTaTdlT2s0YmxXYV9YTF9Db2pDeWxRT1NlOTRlOFExVDZoSkZic3N1QkhhQnhPNkFrSWFBVDk3U2xOb3NUbGVEdmtDNzJuZmhzUjRNT2w4S2pkSHRnUUFDR0lPNlF5WTVoN2toYWttellJM1VSeHNHQTVlU0dONHlQME9MUjM5bEtoWXFteTNBUklWaEFIclYxNjJ2UXFGdHJVXzRrVWxtNUxGZjdSZ2J3?oc=5)
+
+2026-12-06 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
+
+Source: [Football Addict](https://news.google.com/rss/articles/CBMitgJBVV95cUxQV3N2Mks3Q3lYcXdhaXEzYzBMWFJOYWFMS2x4TkpRUk5jbDN2emVIMGR3dzhOSTFSaHFoYjJOZF9WQ0M0Y1hNN0JUcy1pUjJWYTIxejBPOXBkOGVMQ3VQbEhDQTVfVGF6dW5ZTjk3SVhUdW5sRnhwcXNVbEJuOUVkXzlPSkItUk9rdlhScmpTaTdlT2s0YmxXYV9YTF9Db2pDeWxRT1NlOTRlOFExVDZoSkZic3N1QkhhQnhPNkFrSWFBVDk3U2xOb3NUbGVEdmtDNzJuZmhzUjRNT2w4S2pkSHRnUUFDR0lPNlF5WTVoN2toYWttellJM1VSeHNHQTVlU0dONHlQME9MUjM5bEtoWXFteTNBUklWaEFIclYxNjJ2UXFGdHJVXzRrVWxtNUxGZjdSZ2J3?oc=5) · [DHnet](https://news.google.com/rss/articles/CBMiwwJBVV95cUxQUko4ajM2SC1SZUZGN3Y1ZlNRY1M3RDZ4Vnc0eFpCN2Zvd3VBQ0JEUTA4SThjeUxjdU9aVHIzVE5SOHRQeE1pZjBIdlAwenpScEltSEZiclBTTzVnRC03RU1TU1NMcXBzVHlJcW56Z2NNWmduUlh0Vm1SNmZjVFN6NUZ3d3VpZG56YmkzRWZ2UE56cVdYUEhWTXE5UDFwWTRUcHlNRkk3bEhLQUNfQXA4aVlBYnVoeW5jUzVsTTNrSF8tVG40UnZvYk5WQ2hGSzFVeW1aUk9haXFVTmhrbEpqMWFvczd3cTltM1djQUNIZUxpZXhjT0hfdHVXbmphc0w4Wk1vQWJBNl9WNDJVZVFoUmxtb29ZZWtzR2FiRUFTek85c011VnctYm9weGZTVkNzZ2FFZVpXdWZibHVvcXNpOTU3QQ?oc=5)
+
+---
+
+### [Les 9 meilleurs arbres qui prospèrent en pots et en conteneurs, selon les experts en plantes - Mon Jardin ma maison](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPRWEta0xSTm1QSl9ZN3l0aG9TaVF1ZUFEQ2tVVl83UTh2T05uWDlJaEpvSzF0S0tuNlhMeTNJYnRwYmlRdDZYcVR6T1phc2d3LVVzSWktQzJmT3dfR0MwZU5iYnJDS3dvM1pTSUk1MEYxcmxmTkVSeUtBWVdrR2xVZGxjbkppS203czZjQlJNTjV6Qkp2QzlTYlppcXhxZUM0V2VwVUMtT2NSVmhWX2VsR09KSnJySG1NaWlabU1PbHduYUdJZDFhczcyV29Ic1RyRmhZQi1fblJHYkJrNXdMNEE0OG1PSHpGT053RERDNnJIdEJwWVRHVDl5MkU?oc=5)
+
+2026-12-06 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
+
+Source: [Mon Jardin ma maison](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPRWEta0xSTm1QSl9ZN3l0aG9TaVF1ZUFEQ2tVVl83UTh2T05uWDlJaEpvSzF0S0tuNlhMeTNJYnRwYmlRdDZYcVR6T1phc2d3LVVzSWktQzJmT3dfR0MwZU5iYnJDS3dvM1pTSUk1MEYxcmxmTkVSeUtBWVdrR2xVZGxjbkppS203czZjQlJNTjV6Qkp2QzlTYlppcXhxZUM0V2VwVUMtT2NSVmhWX2VsR09KSnJySG1NaWlabU1PbHduYUdJZDFhczcyV29Ic1RyRmhZQi1fblJHYkJrNXdMNEE0OG1PSHpGT053RERDNnJIdEJwWVRHVDl5MkU?oc=5)
+
+---
 
 ### ["Ce n’est pas aux maires de payer les pots cassés" : le président de l’Association des maires de l’Hérault réagit à la condamnation de Robert Ménard - Midi Libre](https://news.google.com/rss/articles/CBMimgJBVV95cUxOSHdGQzR2bXVzNjIwaXhSOTZmOEp0R2p1ZDNvUE5vdzAwNTB2NjA3U1pYWmt2YXhIZkFxVzFPcVZ1QmZXTjgtM0FVdEE2aFppbkxnUUdaeFgyTmdhcUxFaG5RN3VsS0xHUHZDTUFCOUdsUXNBYk0tMFJLLXk4akFpczhIQkFibjZTOWxyZ2xvcWtiMGZ4cjJMajB4dGxvaXhQa2Z5bFN4dnMxM2RBUUM0bzhiZ2tlVld5N3c3YlFMVnVrUmFLSFZHQVZRSEFrc3JDaGRudXY1Q1BPb051NVRDdTl5dnpRVEZ3UGIzcF9EdzFrZ2JUdS0wTnMzNmVfWWFEQVlzakFPVTNFQWJvY2twUGlTNjNTdmw1R3c?oc=5)
 
