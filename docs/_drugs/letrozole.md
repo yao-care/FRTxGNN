@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 446
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-08
 monitor_inn: "letrozole"
 predicted_indications: ["nipple carcinoma", "Ehrlich tumor carcinoma", "breast fibrocystic disease", "benign mammary dysplasia"]
 description: "Letrozole : nouvelle indication prédite, Carcinome du mamelon (nipple carcinoma) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20"
@@ -49,7 +49,7 @@ Le modèle TxGNN prédit qu'il pourrait être efficace pour le **carcinome du ma
 | Nouvelle Indication Prédite | Carcinome du mamelon (nipple carcinoma) |
 | Score de Prédiction TxGNN | 0.9976 |
 | Niveau de Preuve | L5 |
-| Statut de Marché en France | Commercialisé (autorisations valides : au moins 18) |
+| Statut de Marché en France | Commercialisé (autorisations valides : au moins 17) |
 | Nombre d'AMM | au moins 20 |
 | Décision Recommandée | Hold |
 
@@ -95,7 +95,6 @@ Le létrozole est commercialisé en France sous forme de comprimés pelliculés.
 | 64492112 | FEMARA 2,5 mg, comprimé pelliculé | Comprimé pelliculé | NOVARTIS PHARMA | Active |
 | 64722435 | FEMARA 2,5 mg, comprimé pelliculé | Comprimé pelliculé | BB FARMA (ITALIE) | Active |
 | 69489312 | LETROZOLE ACCORD HEALTHCARE 2,5 mg, comprimé pelliculé | Comprimé pelliculé | ACCORD HEALTHCARE FRANCE | Active |
-| 63831823 | LETROZOLE CRISTERS 2,5 mg, comprimé pelliculé | Comprimé pelliculé | CRISTERS | Active |
 | 67399300 | LETROZOLE ALMUS 2,5 mg, comprimé pelliculé | Comprimé pelliculé | ALMUS FRANCE | Active |
 | 65543531 | LETROZOLE BLUEFISH 2,5 mg, comprimé pelliculé | Comprimé pelliculé | BLUEFISH PHARMACEUTICALS (SUEDE) | Active |
 | 66935695 | LETROZOLE BIOGARAN 2,5 mg, comprimé peliculé | Comprimé pelliculé | BIOGARAN | Active |
@@ -110,6 +109,7 @@ Le létrozole est commercialisé en France sous forme de comprimés pelliculés.
 | 64721664 | FEMARA 2,5 mg, comprimé pelliculé | Comprimé pelliculé | BB FARMA (ITALIE) | Active |
 | 63255320 | LETROZOLE ZYDUS 2,5 mg, comprimé pelliculé | Comprimé pelliculé | ZYDUS FRANCE | Active |
 | 68432511 | FEMARA 2,5 mg, comprimé pelliculé | Comprimé pelliculé | DIFARMED (ESPAGNE) | Active |
+| 63831823 | LETROZOLE CRISTERS 2,5 mg, comprimé pelliculé | Comprimé pelliculé | CRISTERS | Archivée |
 | 66107736 | LETROZOLE ARROW 2,5 mg, comprimé pelliculé | Comprimé pelliculé | ARROW GENERIQUES | Archivée |
 | 62883226 | LETROZOLE ALTER 2,5 mg, comprimé pelliculé | Comprimé pelliculé | LABORATOIRES ALTER | Abrogée |
 

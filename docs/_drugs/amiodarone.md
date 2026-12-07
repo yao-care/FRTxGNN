@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 58
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-08
 monitor_inn: "AMIODARONE"
 predicted_indications: ["catecholaminergic polymorphic ventricular tachycardia", "incessant infant ventricular tachycardia", "obsolete bundle branch block", "rheumatoid arthritis", "brachydactyly-syndactyly syndrome", "heparin cofactor 2 deficiency", "trichotillomania", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "gout"]
 description: "Amiodarone : nouvelle indication prédite, Tachycardie ventriculaire polymorphe catécholaminergique (catecholaminergic polymorphic ventricular tachycardia) (niveau de preuve L5)."
@@ -50,8 +50,8 @@ Aucun essai clinique n'est enregistré et aucune étude ne teste l'amiodarone da
 | Nouvelle Indication Prédite | Tachycardie ventriculaire polymorphe catécholaminergique (catecholaminergic polymorphic ventricular tachycardia) |
 | Score de Prédiction TxGNN | 0.9978 |
 | Niveau de Preuve | L5 |
-| Statut de Marché en France | Commercialisé (autorisations valides : 12 sur 14) |
-| Nombre d'AMM | 14 (valides : 12) |
+| Statut de Marché en France | Commercialisé (autorisations valides : 13 sur 15) |
+| Nombre d'AMM | 15 (valides : 13) |
 | Décision Recommandée | Hold |
 
 ## Pourquoi Cette Prédiction est-elle Raisonnable ?
@@ -100,6 +100,7 @@ Les publications ci-dessous portent sur la maladie prédite ou sur des sujets vo
 | 65865831 | AMIODARONE CRISTERS 200 mg, comprimé sécable | Comprimé sécable | CRISTERS | Active |
 | 67745624 | AMIODARONE BIOGARAN 200 mg, comprimé sécable | Comprimé sécable | BIOGARAN | Active |
 | 69364999 | AMIODARONE ALMUS 200 mg, comprimé sécable | Comprimé sécable | BIOGARAN | Active |
+| 60214247 | AMIODARONE EVOLUGEN 200 mg, comprimé sécable | Comprimé sécable | EVOLUPHARM | Active |
 | 60177044 | AMIODARONE SUN 200 mg, comprimé sécable | Comprimé sécable | SUN PHARMA FRANCE | Abrogée |
 | 60514006 | AMIODARONE ARROW 200 mg, comprimé sécable | Comprimé sécable | ARROW GENERIQUES | Abrogée |
 

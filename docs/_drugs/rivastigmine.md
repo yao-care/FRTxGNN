@@ -5,10 +5,10 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 676
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-08
 monitor_inn: "RIVASTIGMINE"
 predicted_indications: ["glaucoma"]
-description: "Rivastigmine : nouvelle indication prédite, Glaucome (glaucoma) (niveau de preuve L5). En France, AMM dans la BDPM : 16 (valides : 16)"
+description: "Rivastigmine : nouvelle indication prédite, Glaucome (glaucoma) (niveau de preuve L5). En France, AMM dans la BDPM : 16 (valides : 15)"
 ---
 
 # Rivastigmine
@@ -51,8 +51,8 @@ Le modèle TxGNN prédit qu'elle pourrait être efficace pour le **glaucome**, m
 | Nouvelle Indication Prédite | Glaucome (glaucoma) |
 | Score de Prédiction TxGNN | 0.9927 |
 | Niveau de Preuve | L5 |
-| Statut de Marché en France | Commercialisé (autorisations valides : 16 sur 16) |
-| Nombre d'AMM | 16 (valides : 16) |
+| Statut de Marché en France | Commercialisé (autorisations valides : 15 sur 16) |
+| Nombre d'AMM | 16 (valides : 15) |
 | Décision Recommandée | Hold |
 
 ---
@@ -112,13 +112,13 @@ Le statut des AMM recensées figure dans l'Aperçu rapide et dans le tableau ci-
 | 66442631 | RIVASTIGMINE VIATRIS 9,5 mg/24 heures, dispositif transdermique | Dispositif | VIATRIS SANTE | Active |
 | 63140325 | RIVASTIGMINE EG LABO 4,6 mg/24 h, patch transdermique | Patch | EG LABO - LABORATOIRES EUROGENERICS | Active |
 | 66177624 | RIVASTIGMINE ARROW 9,5 mg/24 heures, dispositif transdermique | Dispositif | ARROW GENERIQUES | Active |
-| 64501892 | RIVASTIGMINE EG 4,6 mg/24 h, dispositif transdermique | Dispositif | EG LABO - LABORATOIRES EUROGENERICS | Active |
 | 63927615 | RIVASTIGMINE SANDOZ 4,6 mg/24 h, dispositif transdermique | Dispositif | SANDOZ | Active |
 | 63093669 | EXELON 9,5 mg/24 h, dispositif transdermique | Dispositif | NOVARTIS EUROPHARM (IRLANDE) | Active |
 | 63290816 | RIVASTIGMINE ZENTIVA 4,6 mg/24 heures, dispositif transdermique | Dispositif | ZENTIVA FRANCE | Active |
 | 67764293 | RIVASTIGMINE SANDOZ 9,5 mg/24 h, dispositif transdermique | Dispositif | SANDOZ | Active |
 | 67885398 | EXELON 4,6 mg/24 h, dispositif transdermique | Dispositif | NOVARTIS EUROPHARM (IRLANDE) | Active |
 | 69978449 | RIVASTIGMINE ZENTIVA 9,5 mg/24 heures, dispositif transdermique | Dispositif | ZENTIVA FRANCE | Active |
+| 64501892 | RIVASTIGMINE EG 4,6 mg/24 h, dispositif transdermique | Dispositif | EG LABO - LABORATOIRES EUROGENERICS | Archivée |
 
 Source : Base de données publique des médicaments (BDPM), statut administratif de l'AMM ; AMM actives en premier.
 

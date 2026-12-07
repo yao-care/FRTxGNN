@@ -5,10 +5,10 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 690
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-08
 monitor_inn: "SALBUTAMOL"
 predicted_indications: ["papillary conjunctivitis", "nasal cavity disease", "pharyngitis", "acute laryngopharyngitis", "anaphylaxis", "common cold", "atopic conjunctivitis", "anorectal stricture"]
-description: "Salbutamol : nouvelle indication prédite, Conjonctivite papillaire (papillary conjunctivitis) (niveau de preuve L5). En France, AMM dans la BDPM : 26 (valides : 24)"
+description: "Salbutamol : nouvelle indication prédite, Conjonctivite papillaire (papillary conjunctivitis) (niveau de preuve L5). En France, AMM dans la BDPM : 26 (valides : 23)"
 ---
 
 # Salbutamol
@@ -52,8 +52,8 @@ mais **aucun essai clinique** et **aucune publication** ne soutiennent actuellem
 | Nouvelle indication prédite | Conjonctivite papillaire (papillary conjunctivitis) |
 | Score de prédiction TxGNN | 1.0000 |
 | Niveau de preuve | L5 |
-| Statut de Marché en France | Commercialisé (autorisations valides : 24 sur 26) |
-| Nombre d'AMM | 26 (valides : 24) |
+| Statut de Marché en France | Commercialisé (autorisations valides : 23 sur 26) |
+| Nombre d'AMM | 26 (valides : 23) |
 | Décision recommandée | Hold |
 
 ---
@@ -87,7 +87,6 @@ Aucune littérature associée disponible actuellement.
 | Numéro d'AMM | Nom du Produit | Forme Pharmaceutique | Titulaire | Statut |
 |------|------|------|------|------|
 | 60928110 | VENTOLINE 100 microgrammes/dose, suspension pour inhalation en flacon pressurisé | Suspension pour inhalation | BB FARMA (ITALIE) | Active |
-| 61187493 | VENTOLINE 100 microgrammes/dose, suspension pour inhalation en flacon pressurisé | Suspension pour inhalation | DIFARMED (ESPAGNE) | Active |
 | 61754100 | VENTOLINE 100 microgrammes/dose, suspension pour inhalation en flacon pressurisé | Suspension pour inhalation | DIFARMED (ESPAGNE) | Active |
 | 63196690 | SALBUTAMOL TEVA 5 mg/2,5 mL, solution pour inhalation par nébuliseur en récipient unidose | Solution pour inhalation par nébuliseur | TEVA SANTE | Active |
 | 63266758 | SALBUTAMOL RENAUDIN 5 mg/5 ml, solution injectable | Solution injectable | LABORATOIRE RENAUDIN | Active |
@@ -110,6 +109,7 @@ Aucune littérature associée disponible actuellement.
 | 68563941 | SALBUTAMOL ARROW 2,5 mg/2,5 mL, solution pour inhalation par nébuliseur en récipient unid… | Solution pour inhalation par nébuliseur | ARROW GENERIQUES | Active |
 | 68886446 | SALBUTAMOL VIATRIS 5 mg/2,5 ml, solution pour inhalation par nébuliseur en récipient unid… | Solution pour inhalation par nébuliseur | VIATRIS SANTE | Active |
 | 69077942 | VENTOLINE 0,5 mg/1 ml, solution injectable par voie sous-cutanée en ampoule | Solution injectable | GLAXOSMITHKLINE | Active |
+| 61187493 | VENTOLINE 100 microgrammes/dose, suspension pour inhalation en flacon pressurisé | Suspension pour inhalation | DIFARMED (ESPAGNE) | Abrogée |
 | 65195719 | VENTOLINE 100 microgrammes/dose, suspension pour inhalation en flacon pressurisé | Suspension pour inhalation | PHARMA LAB | Abrogée |
 | 66179486 | VENTOLINE 100 microgrammes/dose, suspension pour inhalation en flacon pressurisé | Suspension pour inhalation | PHARMA LAB | Abrogée |
 

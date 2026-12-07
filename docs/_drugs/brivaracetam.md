@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "brivaracetam"
 predicted_indications: ["beta-ketothiolase deficiency"]
-last_modified_at: 2026-11-24
-description: "Brivaracetam : nouvelle indication prédite, Déficit en bêta-cétothiolase (beta-ketothiolase deficiency) (niveau de preuve L5). En France, AMM dans la BDPM : 16 (valides : 16)"
+last_modified_at: 2026-12-08
+description: "Brivaracetam : nouvelle indication prédite, Déficit en bêta-cétothiolase (beta-ketothiolase deficiency) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20"
 ---
 
 # Brivaracetam
@@ -48,8 +48,8 @@ Le brivaracétam est un médicament antiépileptique dont les données détaill�
 | Nouvelle Indication Prédite | Déficit en bêta-cétothiolase (beta-ketothiolase deficiency) |
 | Score de Prédiction TxGNN | 0,9914 |
 | Niveau de Preuve | L5 |
-| Statut de Marché en France | Commercialisé (autorisations valides : 16 sur 16) |
-| Nombre d'AMM | 16 (valides : 16) |
+| Statut de Marché en France | Commercialisé (autorisations valides : au moins 20) |
+| Nombre d'AMM | au moins 20 |
 | Décision Recommandée | Hold |
 
 ## Pourquoi Cette Prédiction est-elle Raisonnable ?
@@ -96,8 +96,13 @@ Les AMM recensées (tableau ci-dessous) concernent toutes des spécialités à b
 | 65528013 | BRIVARACETAM TEVA 100 mg, comprimé pelliculé | Comprimé pelliculé | TEVA (PAYS-BAS) | Active |
 | 67062087 | BRIVARACETAM TEVA 75 mg, comprimé pelliculé | Comprimé pelliculé | TEVA (PAYS-BAS) | Active |
 | 67759008 | BRIVARACETAM ZENTIVA 25 mg, comprimé pelliculé | Comprimé pelliculé | ZENTIVA FRANCE | Active |
+| 62597545 | BRIVARACETAM BIOGARAN 25 mg, comprimé pelliculé | Comprimé pelliculé | BIOGARAN | Active |
+| 62908697 | BRIVARACETAM BIOGARAN 50 mg, comprimé pelliculé | Comprimé pelliculé | BIOGARAN | Active |
+| 67413508 | BRIVARACETAM BIOGARAN 100 mg, comprimé pelliculé | Comprimé pelliculé | BIOGARAN | Active |
+| 69571243 | BRIVARACETAM BIOGARAN 75 mg, comprimé pelliculé | Comprimé pelliculé | BIOGARAN | Active |
 
 Source : Base de données publique des médicaments (BDPM), statut administratif de l'AMM ; AMM actives en premier.
+Les données ne contiennent qu'une partie des autorisations ; la liste peut être incomplète.
 
 <!-- licenses:end -->
 

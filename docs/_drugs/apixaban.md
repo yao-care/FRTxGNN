@@ -5,10 +5,10 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 68
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-08
 monitor_inn: "APIXABAN"
 predicted_indications: ["migraine disorder"]
-description: "Apixaban : nouvelle indication prédite, Trouble migraineux (migraine disorder) (niveau de preuve L5). En France, AMM dans la BDPM : 6 (valides : 6)"
+description: "Apixaban : nouvelle indication prédite, Trouble migraineux (migraine disorder) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20"
 ---
 
 # Apixaban
@@ -49,8 +49,8 @@ Le modèle TxGNN le prédit comme potentiellement efficace pour le **trouble mig
 | Nouvelle indication prédite | Trouble migraineux (migraine disorder) |
 | Score de prédiction TxGNN | 0.9902 |
 | Niveau de preuve | L5 |
-| Statut de Marché en France | Commercialisé (autorisations valides : 6 sur 6) |
-| Nombre d'AMM | 6 (valides : 6) |
+| Statut de Marché en France | Commercialisé (autorisations valides : au moins 20) |
+| Nombre d'AMM | au moins 20 |
 | Décision recommandée | Hold |
 
 ## Pourquoi cette prédiction est-elle raisonnable ?
@@ -89,8 +89,23 @@ L'apixaban est commercialisé en France (6 AMM valides, spécialité ELIQUIS, Br
 | 63078845 | ELIQUIS 0,5 mg, granulés enrobés en sachet | Granulés enrobé | BRISTOL-MYERS SQUIBB / PFIZER EEIG (IRLANDE) | Active |
 | 61425336 | ELIQUIS 2 mg, granulés enrobés en sachet | Granulés enrobé | BRISTOL-MYERS SQUIBB / PFIZER EEIG (IRLANDE) | Active |
 | 69815128 | ELIQUIS 1,5 mg, granulés enrobés en sachet | Granulés enrobé | BRISTOL-MYERS SQUIBB / PFIZER EEIG (IRLANDE) | Active |
+| 61923397 | APIXABAN ZYDUS 5 mg, comprimé pelliculé | Comprimé pelliculé | ZYDUS FRANCE | Active |
+| 61960157 | APIXABAN ZENTIVA 2,5 mg, comprimé pelliculé | Comprimé pelliculé | ZENTIVA FRANCE | Active |
+| 62290457 | APIXABAN ARROW 5 mg, comprimé pelliculé | Comprimé pelliculé | ARROW GENERIQUES | Active |
+| 62613145 | APIXABAN ACCORD 5 mg, comprimé pelliculé | Comprimé pelliculé | ACCORD HEALTHCARE (ESPAGNE) | Active |
+| 63314847 | APIXABAN BIOGARAN 2,5 mg, comprimé pelliculé | Comprimé pelliculé | BIOGARAN | Active |
+| 64257623 | APIXABAN KRKA 2,5 mg, comprimé pelliculé | Comprimé pelliculé | KRKA (SLOVENIE) | Active |
+| 64927333 | APIXABAN SANDOZ 2,5 mg, comprimé pelliculé | Comprimé pelliculé | SANDOZ | Active |
+| 65619527 | APIXABAN SANDOZ 5 mg, comprimé pelliculé | Comprimé pelliculé | SANDOZ | Active |
+| 65795393 | APIXABAN ZENTIVA 5 mg, comprimé pelliculé | Comprimé pelliculé | ZENTIVA FRANCE | Active |
+| 65994274 | APIXABAN ALMUS 2,5 mg, comprimé pelliculé | Comprimé pelliculé | ALMUS FRANCE | Active |
+| 66060208 | APIXABAN EVOLUGEN 2,5 mg, comprimé pelliculé | Comprimé pelliculé | EVOLUPHARM | Active |
+| 66347891 | APIXABAN ZYDUS 2,5 mg, comprimé pelliculé | Comprimé pelliculé | ZYDUS FRANCE | Active |
+| 66369464 | APIXABAN EG 5 mg, comprimé pelliculé sécable | Comprimé pelliculé sécable | EG LABO - LABORATOIRES EUROGENERICS | Active |
+| 66411493 | APIXABAN ALMUS 5 mg, comprimé pelliculé | Comprimé pelliculé | ALMUS FRANCE | Active |
 
 Source : Base de données publique des médicaments (BDPM), statut administratif de l'AMM ; AMM actives en premier.
+Les données ne contiennent qu'une partie des autorisations ; la liste peut être incomplète.
 
 <!-- licenses:end -->
 

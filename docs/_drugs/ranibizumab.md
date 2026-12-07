@@ -5,10 +5,10 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 651
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-08
 monitor_inn: "RANIBIZUMAB"
 predicted_indications: ["immature cataract", "mature cataract", "tetanic cataract", "craniostenosis cataract", "diabetes mellitus type 2 associated cataract", "nuclear senile cataract", "cortical cataract", "senile cataract", "hemorrhagic disease of newborn"]
-description: "Ranibizumab : nouvelle indication prédite, Immature cataract (niveau de preuve L5). En France, AMM dans la BDPM : 7 (valides : 7)"
+description: "Ranibizumab : nouvelle indication prédite, Immature cataract (niveau de preuve L5). En France, AMM dans la BDPM : 8 (valides : 8)"
 ---
 
 # Ranibizumab
@@ -49,8 +49,8 @@ avec **19 publications** soutenant actuellement cette direction, mais **aucun es
 | Nouvelle Indication Prédite | Immature cataract |
 | Score de Prédiction TxGNN | 0.9999 |
 | Niveau de Preuve | L5 (à confirmer, voir ci-dessous) |
-| Statut de Marché en France | Commercialisé (autorisations valides : 7 sur 7) |
-| Nombre d'AMM | 7 (valides : 7) |
+| Statut de Marché en France | Commercialisé (autorisations valides : 8 sur 8) |
+| Nombre d'AMM | 8 (valides : 8) |
 | Décision Recommandée | Proceed with Guardrails |
 
 ## Pourquoi Cette Prédiction est-elle Raisonnable ?
@@ -99,6 +99,7 @@ Aucun essai clinique associé enregistré actuellement pour cette indication.
 | 67026689 | XIMLUCI 10 mg/mL, solution injectable | Solution injectable | STADA ARZNEIMITTEL AG | Active |
 | 61190863 | RIMMYRAH 10 mg/ml, solution injectable | Solution injectable | QILU PHARMA SPAIN (ESPAGNE) | Active |
 | 66082489 | BYOOVIZ 10 mg/mL, solution injectable en seringue préremplie | Solution injectable | SAMSUNG BIOEPIS NL (PAYS-BAS) | Active |
+| 66199439 | RANLUSPEC 10 mg/mL, solution injectable en seringue préremplie | Solution injectable | LUPIN EUROPE (ALLEMAGNE) | Active |
 
 Source : Base de données publique des médicaments (BDPM), statut administratif de l'AMM ; AMM actives en premier.
 

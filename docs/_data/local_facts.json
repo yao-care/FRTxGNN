@@ -12,13 +12,13 @@
  "public_pages": 813,
  "licence_snapshot": "fr_licenses.json.gz",
  "licence": {
-  "drugs_with_data": 669,
-  "drugs_with_current": 663,
+  "drugs_with_data": 667,
+  "drugs_with_current": 661,
   "drugs_none_current": 6,
-  "drugs_without_data": 144,
+  "drugs_without_data": 146,
   "drugs_partial": 0,
-  "items_total": 3703,
-  "items_current": 3484
+  "items_total": 3690,
+  "items_current": 3469
  },
  "reviews": {
   "records": 1871,
@@ -39,7 +39,7 @@
    "u": "/drugs/salbutamol/",
    "l": "L5",
    "lt": 26,
-   "lv": 24,
+   "lv": 23,
    "r": 1,
    "i": "Conjonctivite papillaire"
   },

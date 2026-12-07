@@ -5,10 +5,10 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 200
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-08
 monitor_inn: "CRIZOTINIB"
 predicted_indications: ["fibromatosis, gingival", "fibroma of lung", "hamartoma of lung", "lung benign neoplasm", "pulmonary sulcus neoplasm", "lung germ cell tumor", "inclusion body myopathy with early-onset Paget disease with or without frontotemporal dementia", "junctional epidermolysis bullosa", "Leukomelanoderma-infantilism-intellectual disability-hypodontia-hypotrichosis syndrome"]
-description: "Crizotinib : nouvelle indication prédite, Fibromatose gingivale (fibromatosis, gingival) (niveau de preuve L5). En France, AMM dans la BDPM : 2 (valides : 2)"
+description: "Crizotinib : nouvelle indication prédite, Fibromatose gingivale (fibromatosis, gingival) (niveau de preuve L5). En France, AMM dans la BDPM : 5 (valides : 5)"
 ---
 
 # Crizotinib
@@ -49,8 +49,8 @@ Le modèle TxGNN prédit qu'il pourrait être efficace pour la **fibromatose gin
 | Nouvelle Indication Prédite | Fibromatose gingivale (fibromatosis, gingival) |
 | Score de Prédiction TxGNN | 0.9981 |
 | Niveau de Preuve | L5 |
-| Statut de Marché en France | Commercialisé (autorisations valides : 2 sur 2) |
-| Nombre d'AMM | 2 (valides : 2) |
+| Statut de Marché en France | Commercialisé (autorisations valides : 5 sur 5) |
+| Nombre d'AMM | 5 (valides : 5) |
 | Décision Recommandée | Hold |
 
 ## Pourquoi Cette Prédiction est-elle Raisonnable ?
@@ -79,6 +79,9 @@ Aucune littérature associée n'est disponible actuellement pour la fibromatose 
 |------|------|------|------|------|
 | 66937155 | XALKORI 200 mg, gélule | Gélule | PFIZER EUROPE MA EEIG (BELGIQUE) | Active |
 | 61506083 | XALKORI 250 mg, gélule | Gélule | PFIZER EUROPE MA EEIG (BELGIQUE) | Active |
+| 63534583 | XALKORI 50 mg, granulés en gélules à ouvrir | Granulés en gélule | PFIZER EUROPE MA EEIG (BELGIQUE) | Active |
+| 65911410 | XALKORI 20 mg, granulés en gélules à ouvrir | Granulés en gélule | PFIZER EUROPE MA EEIG (BELGIQUE) | Active |
+| 68271321 | XALKORI 150 mg, granulés en gélules à ouvrir | Granulés en gélule | PFIZER EUROPE MA EEIG (BELGIQUE) | Active |
 
 Source : Base de données publique des médicaments (BDPM), statut administratif de l'AMM ; AMM actives en premier.
 

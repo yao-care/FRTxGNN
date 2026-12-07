@@ -1475,7 +1475,7 @@
   },
   "with_current": 646,
   "none_current": 5,
-  "without_data": 113,
+  "without_data": 115,
   "with_reviews": 649,
   "rows": [
    {
@@ -1484,7 +1484,7 @@
     "l": "L5",
     "i": "Conjonctivite papillaire",
     "lt": 26,
-    "lv": 24,
+    "lv": 23,
     "r": 1,
     "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
     "x": 0
@@ -1505,6 +1505,17 @@
     "u": "/drugs/adalimumab/",
     "l": "L5",
     "i": "Hypermobilité du coccyx",
+    "lt": 0,
+    "lv": 20,
+    "r": 1,
+    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "x": 0
+   },
+   {
+    "t": "Apixaban",
+    "u": "/drugs/apixaban/",
+    "l": "L5",
+    "i": "Trouble migraineux",
     "lt": 0,
     "lv": 20,
     "r": 1,
@@ -1564,6 +1575,17 @@
     "lv": 20,
     "r": 1,
     "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "x": 0
+   },
+   {
+    "t": "Brivaracetam",
+    "u": "/drugs/brivaracetam/",
+    "l": "L5",
+    "i": "Déficit en bêta-cétothiolase",
+    "lt": 0,
+    "lv": 20,
+    "r": 2,
+    "rs": "Nombre d'AMM mis à jour",
     "x": 0
    },
    {
@@ -2004,17 +2026,6 @@
     "lv": 20,
     "r": 2,
     "rs": "Supprimé : « Les 20 AMM sont annulées »",
-    "x": 0
-   },
-   {
-    "t": "Quetiapine",
-    "u": "/drugs/quetiapine/",
-    "l": "L5",
-    "i": "retinal dystrophy with or without extraocular anomalies",
-    "lt": 0,
-    "lv": 20,
-    "r": 4,
-    "rs": "phrase « 20 AMM valides » supprimée",
     "x": 0
    },
    {
@@ -2623,17 +2634,6 @@
     "x": 0
    },
    {
-    "t": "Letrozole",
-    "u": "/drugs/letrozole/",
-    "l": "L5",
-    "i": "Carcinome du mamelon",
-    "lt": 0,
-    "lv": 18,
-    "r": 2,
-    "rs": "Supprimé : « Les 20 AMM enregistrées sont valides ; »",
-    "x": 0
-   },
-   {
     "t": "Lidocaine",
     "u": "/drugs/lidocaine/",
     "l": "L5",
@@ -2711,6 +2711,17 @@
     "x": 0
    },
    {
+    "t": "Quetiapine",
+    "u": "/drugs/quetiapine/",
+    "l": "L5",
+    "i": "retinal dystrophy with or without extraocular anomalies",
+    "lt": 0,
+    "lv": 18,
+    "r": 4,
+    "rs": "phrase « 20 AMM valides » supprimée",
+    "x": 0
+   },
+   {
     "t": "Tadalafil",
     "u": "/drugs/tadalafil/",
     "l": "L5",
@@ -2785,6 +2796,17 @@
     "lv": 17,
     "r": 2,
     "rs": "« Clarifier le statut réglementaire (AMM annulées) » → « Clarifier le statut réglementaire (la plupart des »",
+    "x": 0
+   },
+   {
+    "t": "Letrozole",
+    "u": "/drugs/letrozole/",
+    "l": "L5",
+    "i": "Carcinome du mamelon",
+    "lt": 0,
+    "lv": 17,
+    "r": 2,
+    "rs": "Supprimé : « Les 20 AMM enregistrées sont valides ; »",
     "x": 0
    },
    {
@@ -2876,17 +2898,6 @@
     "x": 0
    },
    {
-    "t": "Brivaracetam",
-    "u": "/drugs/brivaracetam/",
-    "l": "L5",
-    "i": "Déficit en bêta-cétothiolase",
-    "lt": 16,
-    "lv": 16,
-    "r": 2,
-    "rs": "Nombre d'AMM mis à jour",
-    "x": 0
-   },
-   {
     "t": "Candesartan Cilexetil",
     "u": "/drugs/candesartan-cilexetil/",
     "l": "L5",
@@ -2949,17 +2960,6 @@
     "lt": 0,
     "lv": 16,
     "r": 3,
-    "rs": "Nombre d'AMM mis à jour",
-    "x": 0
-   },
-   {
-    "t": "Rivastigmine",
-    "u": "/drugs/rivastigmine/",
-    "l": "L5",
-    "i": "Glaucome",
-    "lt": 16,
-    "lv": 16,
-    "r": 4,
     "rs": "Nombre d'AMM mis à jour",
     "x": 0
    },
@@ -3060,6 +3060,17 @@
     "lv": 15,
     "r": 3,
     "rs": "Supprimé : « (AMM annulées) »",
+    "x": 0
+   },
+   {
+    "t": "Rivastigmine",
+    "u": "/drugs/rivastigmine/",
+    "l": "L5",
+    "i": "Glaucome",
+    "lt": 16,
+    "lv": 15,
+    "r": 4,
+    "rs": "Nombre d'AMM mis à jour",
     "x": 0
    },
    {
@@ -3184,6 +3195,17 @@
     "x": 0
    },
    {
+    "t": "Amiodarone",
+    "u": "/drugs/amiodarone/",
+    "l": "L5",
+    "i": "Tachycardie ventriculaire polymorphe catécholaminergique",
+    "lt": 15,
+    "lv": 13,
+    "r": 2,
+    "rs": "Nombre d'AMM mis à jour",
+    "x": 0
+   },
+   {
     "t": "Bosentan",
     "u": "/drugs/bosentan/",
     "l": "L5",
@@ -3272,17 +3294,6 @@
     "x": 0
    },
    {
-    "t": "Amiodarone",
-    "u": "/drugs/amiodarone/",
-    "l": "L5",
-    "i": "Tachycardie ventriculaire polymorphe catécholaminergique",
-    "lt": 14,
-    "lv": 12,
-    "r": 2,
-    "rs": "Nombre d'AMM mis à jour",
-    "x": 0
-   },
-   {
     "t": "Caspofungin",
     "u": "/drugs/caspofungin/",
     "l": "L5",
@@ -3335,6 +3346,17 @@
     "lv": 12,
     "r": 3,
     "rs": "Supprimé : « (AMM annulées) »",
+    "x": 0
+   },
+   {
+    "t": "Nefopam",
+    "u": "/drugs/nefopam/",
+    "l": "L5",
+    "i": "craniostenosis cataract",
+    "lt": 12,
+    "lv": 12,
+    "r": 2,
+    "rs": "Supprimé : « et clarifier le statut réglementaire de l'AMM abrogée »",
     "x": 0
    },
    {
@@ -3478,17 +3500,6 @@
     "lv": 11,
     "r": 2,
     "rs": "Supprimé : « (AMM toutes annulées) »",
-    "x": 0
-   },
-   {
-    "t": "Nefopam",
-    "u": "/drugs/nefopam/",
-    "l": "L5",
-    "i": "craniostenosis cataract",
-    "lt": 11,
-    "lv": 11,
-    "r": 2,
-    "rs": "Supprimé : « et clarifier le statut réglementaire de l'AMM abrogée »",
     "x": 0
    },
    {
@@ -3954,6 +3965,17 @@
     "x": 0
    },
    {
+    "t": "Ranibizumab",
+    "u": "/drugs/ranibizumab/",
+    "l": "L5",
+    "i": "immature cataract",
+    "lt": 8,
+    "lv": 8,
+    "r": 3,
+    "rs": "Supprimé : « (AMM annulées ; autres procédures éventuelles) »",
+    "x": 0
+   },
+   {
     "t": "Rotigotine",
     "u": "/drugs/rotigotine/",
     "l": "L5",
@@ -3996,6 +4018,17 @@
     "r": 2,
     "rs": "Supprimé : « Justification de l'intérêt d'un médicament dont les AMM sont annulées par rapport aux…",
     "x": 2
+   },
+   {
+    "t": "Varenicline",
+    "u": "/drugs/varenicline/",
+    "l": "L5",
+    "i": "Trouble migraineux",
+    "lt": 8,
+    "lv": 8,
+    "r": 3,
+    "rs": "Supprimé : « (AMM annulees) »",
+    "x": 0
    },
    {
     "t": "Zidovudine",
@@ -4240,17 +4273,6 @@
     "x": 0
    },
    {
-    "t": "Ranibizumab",
-    "u": "/drugs/ranibizumab/",
-    "l": "L5",
-    "i": "immature cataract",
-    "lt": 7,
-    "lv": 7,
-    "r": 3,
-    "rs": "Supprimé : « (AMM annulées ; autres procédures éventuelles) »",
-    "x": 0
-   },
-   {
     "t": "Rocuronium",
     "u": "/drugs/rocuronium/",
     "l": "L5",
@@ -4303,17 +4325,6 @@
     "lv": 7,
     "r": 2,
     "rs": "Nombre d'AMM mis à jour",
-    "x": 0
-   },
-   {
-    "t": "Apixaban",
-    "u": "/drugs/apixaban/",
-    "l": "L5",
-    "i": "Trouble migraineux",
-    "lt": 6,
-    "lv": 6,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
     "x": 0
    },
    {
@@ -4581,6 +4592,17 @@
     "x": 0
    },
    {
+    "t": "Crizotinib",
+    "u": "/drugs/crizotinib/",
+    "l": "L5",
+    "i": "Fibromatose gingivale",
+    "lt": 5,
+    "lv": 5,
+    "r": 3,
+    "rs": "« les deux AMM valides » → titulaire conservé, renvoi au tableau",
+    "x": 0
+   },
+   {
     "t": "Dexketoprofen",
     "u": "/drugs/dexketoprofen/",
     "l": "L5",
@@ -4798,17 +4820,6 @@
     "lv": 5,
     "r": 3,
     "rs": "Nombre d'AMM mis à jour",
-    "x": 0
-   },
-   {
-    "t": "Varenicline",
-    "u": "/drugs/varenicline/",
-    "l": "L5",
-    "i": "Trouble migraineux",
-    "lt": 5,
-    "lv": 5,
-    "r": 3,
-    "rs": "Supprimé : « (AMM annulees) »",
     "x": 0
    },
    {
@@ -6217,17 +6228,6 @@
     "lv": 2,
     "r": 2,
     "rs": "Supprimé : « es deux AMM françaises sont annulées et l »",
-    "x": 0
-   },
-   {
-    "t": "Crizotinib",
-    "u": "/drugs/crizotinib/",
-    "l": "L5",
-    "i": "Fibromatose gingivale",
-    "lt": 2,
-    "lv": 2,
-    "r": 3,
-    "rs": "« les deux AMM valides » → titulaire conservé, renvoi au tableau",
     "x": 0
    },
    {

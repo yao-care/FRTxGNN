@@ -132,9 +132,9 @@
       "date": "2026-11-24"
     },
     "apixaban": {
-      "tail": "En France, AMM dans la BDPM : 6 (valides : 6)",
+      "tail": "En France, AMM dans la BDPM : au moins 20",
       "original": "Indication d'origine : Non renseignée dans les données locales",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "arginine": {
       "tail": "En France, AMM dans la BDPM : au moins 20",
@@ -237,9 +237,9 @@
       "date": "2026-11-19"
     },
     "brivaracetam": {
-      "tail": "En France, AMM dans la BDPM : 16 (valides : 16)",
+      "tail": "En France, AMM dans la BDPM : au moins 20",
       "original": "Indication d'origine : Non renseignée dans les données locales",
-      "date": "2026-11-24"
+      "date": "2026-12-07"
     },
     "budesonide": {
       "tail": "En France, AMM dans la BDPM : au moins 20",
@@ -472,9 +472,9 @@
       "date": "2026-11-19"
     },
     "crizotinib": {
-      "tail": "En France, AMM dans la BDPM : 2 (valides : 2)",
+      "tail": "En France, AMM dans la BDPM : 5 (valides : 5)",
       "original": "Indication d'origine : Non renseignée dans les données locales",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "cyclopentolate": {
       "tail": "En France, AMM dans la BDPM : 1 (valides : 1)",
@@ -1722,9 +1722,9 @@
       "date": "2026-11-19"
     },
     "ranibizumab": {
-      "tail": "En France, AMM dans la BDPM : 7 (valides : 7)",
+      "tail": "En France, AMM dans la BDPM : 8 (valides : 8)",
       "original": "Indication d'origine : Non renseignée dans les données locales",
-      "date": "2026-11-24"
+      "date": "2026-12-07"
     },
     "rasburicase": {
       "tail": "En France, AMM dans la BDPM : 1 (valides : 1)",
@@ -1772,9 +1772,9 @@
       "date": "2026-11-19"
     },
     "rivastigmine": {
-      "tail": "En France, AMM dans la BDPM : 16 (valides : 16)",
+      "tail": "En France, AMM dans la BDPM : 16 (valides : 15)",
       "original": "Indication d'origine : Non renseignée dans les données locales",
-      "date": "2026-11-24"
+      "date": "2026-12-07"
     },
     "ropinirole": {
       "tail": "En France, AMM dans la BDPM : au moins 20",
@@ -1822,9 +1822,9 @@
       "date": "2026-11-19"
     },
     "salbutamol": {
-      "tail": "En France, AMM dans la BDPM : 26 (valides : 24)",
+      "tail": "En France, AMM dans la BDPM : 26 (valides : 23)",
       "original": "Indication d'origine : Non renseignée dans les données locales",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "salicylic_acid": {
       "tail": "En France, AMM dans la BDPM : 2 (valides : 2)",
@@ -6088,6 +6088,48 @@
       "date": "2026-11-24",
       "from": "\"Zolmitriptan : nouvelle indication prédite, Atrophoderma vermiculata (niveau de preuve L5). En France, AMM dans la BDPM : 20 (valides : 20)\"",
       "to": "\"Zolmitriptan : nouvelle indication prédite, Atrophoderma vermiculata (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/apixaban.md",
+      "date": "2026-12-07",
+      "from": "\"Apixaban : nouvelle indication prédite, Trouble migraineux (migraine disorder) (niveau de preuve L5). En France, AMM dans la BDPM : 6 (valides : 6)\"",
+      "to": "\"Apixaban : nouvelle indication prédite, Trouble migraineux (migraine disorder) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/brivaracetam.md",
+      "date": "2026-12-07",
+      "from": "\"Brivaracetam : nouvelle indication prédite, Déficit en bêta-cétothiolase (beta-ketothiolase deficiency) (niveau de preuve L5). En France, AMM dans la BDPM : 16 (valides : 16)\"",
+      "to": "\"Brivaracetam : nouvelle indication prédite, Déficit en bêta-cétothiolase (beta-ketothiolase deficiency) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/crizotinib.md",
+      "date": "2026-12-07",
+      "from": "\"Crizotinib : nouvelle indication prédite, Fibromatose gingivale (fibromatosis, gingival) (niveau de preuve L5). En France, AMM dans la BDPM : 2 (valides : 2)\"",
+      "to": "\"Crizotinib : nouvelle indication prédite, Fibromatose gingivale (fibromatosis, gingival) (niveau de preuve L5). En France, AMM dans la BDPM : 5 (valides : 5)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ranibizumab.md",
+      "date": "2026-12-07",
+      "from": "\"Ranibizumab : nouvelle indication prédite, Immature cataract (niveau de preuve L5). En France, AMM dans la BDPM : 7 (valides : 7)\"",
+      "to": "\"Ranibizumab : nouvelle indication prédite, Immature cataract (niveau de preuve L5). En France, AMM dans la BDPM : 8 (valides : 8)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/rivastigmine.md",
+      "date": "2026-12-07",
+      "from": "\"Rivastigmine : nouvelle indication prédite, Glaucome (glaucoma) (niveau de preuve L5). En France, AMM dans la BDPM : 16 (valides : 16)\"",
+      "to": "\"Rivastigmine : nouvelle indication prédite, Glaucome (glaucoma) (niveau de preuve L5). En France, AMM dans la BDPM : 16 (valides : 15)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/salbutamol.md",
+      "date": "2026-12-07",
+      "from": "\"Salbutamol : nouvelle indication prédite, Conjonctivite papillaire (papillary conjunctivitis) (niveau de preuve L5). En France, AMM dans la BDPM : 26 (valides : 24)\"",
+      "to": "\"Salbutamol : nouvelle indication prédite, Conjonctivite papillaire (papillary conjunctivitis) (niveau de preuve L5). En France, AMM dans la BDPM : 26 (valides : 23)\"",
       "tool": ".claude/drug_meta_description.py --apply"
     }
   ]

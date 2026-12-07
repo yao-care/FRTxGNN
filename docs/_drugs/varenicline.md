@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 806
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-08
 description: "Varenicline : nouvelle indication prédite, Trouble migraineux (migraine disorder) (niveau de preuve L5). Indication d'origine : Non renseignee dans les donnees d'AMM compilees (le texte d'indicatio…"
 monitor_inn: "varenicline"
 predicted_indications: ["migraine disorder", "migraine with brainstem aura", "congenital hypotrichosis milia", "hypotrichosis simplex of the scalp", "diffuse alopecia areata", "alopecia", "open-angle glaucoma", "primary hereditary glaucoma", "headache disorder", "pulmonary hypertension"]
@@ -48,8 +48,8 @@ La varenicline (CHAMPIX) est un medicament d'aide au sevrage tabagique. Le model
 | Nouvelle Indication Predite | Trouble migraineux (migraine disorder) |
 | Score de Prediction TxGNN | 0,9992 |
 | Niveau de Preuve | L5 |
-| Statut de Marché en France | Commercialisé (autorisations valides : 5 sur 5) |
-| Nombre d'AMM | 5 (valides : 5) |
+| Statut de Marché en France | Commercialisé (autorisations valides : 8 sur 8) |
+| Nombre d'AMM | 8 (valides : 8) |
 | Decision Recommandee | Hold |
 
 ## Pourquoi Cette Prediction est-elle Raisonnable ?
@@ -93,6 +93,9 @@ Le texte d'indication approuvee n'est pas renseigne.
 | 60442838 | CHAMPIX 1 mg, comprimé pelliculé | Comprimé pelliculé | PFIZER EUROPE MA EEIG (BELGIQUE) | Active |
 | 64912922 | VARENICLINE ARROW 0,5 mg, comprimé pelliculé | Comprimé pelliculé | ARROW GENERIQUES | Active |
 | 67607242 | VARENICLINE ARROW 1 mg, comprimé pelliculé | Comprimé pelliculé | ARROW GENERIQUES | Active |
+| 63612719 | VARENICLINE EG 1 mg, comprimé pelliculé | Comprimé pelliculé | EG LABO - LABORATOIRES EUROGENERICS | Active |
+| 64394718 | VARENICLINE EG 0,5 mg, comprimé pelliculé | Comprimé pelliculé | EG LABO - LABORATOIRES EUROGENERICS | Active |
+| 63368528 | VARENICLINE ARROW 0,5 mg, comprimé pelliculé. VARENICLINE ARROW 1 mg, comprimé pelliculé.… | Comprimé pelliculé et comprimé pelliculé pelliculé | ARROW GENERIQUES | Active |
 
 Source : Base de données publique des médicaments (BDPM), statut administratif de l'AMM ; AMM actives en premier.
 
