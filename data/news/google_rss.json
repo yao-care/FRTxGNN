@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T02:32:54.123369+00:00",
+  "fetched_at": "2026-12-08T02:56:25.899034+00:00",
   "source": "Google News Health RSS",
   "count": 100,
   "articles": [
@@ -64,6 +64,16 @@
       }
     },
     {
+      "id": "317c167778e6",
+      "title": "La liste noire 2027 des médicaments à éviter est tombée, avec 4 nouveaux traitements visés - Top Santé",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbE5XRnJxWWR1X0kzdGszYmlZMlZVR0ZwSzNBUjlrMXpLUk9hbUhyOFdmc21sOW01RTBYalFmQURqeUUxREEtaU85X2xjQUowNmVTdjBsMmxCRjE5aS1OYnVfNHdlVjMwRHdyUEhPSEkxbHcweHBub2hxajZ5V0I3SVJ0OEs0UTQxUDBHcS1GajdDcVVZMC0zblEyNHpwWE9lWVBOTWhyNTByUTdIaTYzSlA4dmJaYThDREhNZklHOTJuZzczMUJCNnBFa0RuYl9DSTZ4V0FTdFUwUUU?oc=5",
+      "published": "2026-12-05T09:17:55+00:00",
+      "source": {
+        "name": "Top Santé",
+        "url": "https://www.topsante.com"
+      }
+    },
+    {
       "id": "9cbe5f6dd0f6",
       "title": "Médicaments et pamplemousse : voici les molécules à risque et les réflexes à adopter selon le Dr Gérald Kierzek - Doctissimo",
       "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOQkE3ZzFHVThMRDRsdl9pdk9vVzRMazdGeUItbG0wRWJxNWlLcGNOVUlzV3JIbHVsdjh0SHBuU3A1WjRiTzVpOG8tRDQ4cmJMT1M2RjFtTDdadm5SdE1OZEFlWUY1MXl2cHhJVHMwQ29uRFNKWVBKeXA1YkMzcUlpRkJKUXhWZ0E0ZTg4NFFmejhBeW03c0ZiQmNPelBuT3hscFdVWklmc0RmOGxRbktPMENDcnhnTzZQc1JjVmxIUG51d3hxU3EwYmEtMkd5WjRUNDFHdXNfcHl1SGVQQTV2TFJrWFB5bjRyVk11Zl9Jbm5BSDlKY3c?oc=5",
@@ -91,16 +101,6 @@
       "source": {
         "name": "Sanofi",
         "url": "https://www.sanofi.fr"
-      }
-    },
-    {
-      "id": "43f6add924ee",
-      "title": "Les Sud-Coréens se ruent sur une île japonaise en quête de médicaments anti-obésité - Courrier international",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQV3poREMtY2hvcHEzTUh5VmV5b01oSVdCWmUwWDJsSFgydTgxdVVOSHdjeVAtS3JBNTNLYVAwUXdrSkNtRmtjSjR3MGlBTm13ZEhicFNhSkY5bjFYT2NUZ1pCWWJLMGJQSkozT2RvSl9ncDFSTnpSTEV2TUYzUGRLWGI3TEFxVmVYQ3NiTk9NZ194d0N2dEFwSXhlbmJlSHl4djNKOUxtY0M2b0FqbXp5S0oyTHROSlRDeTFHdEdJeGk4UVBWRU1MQW90Yi0ta2doQmZFQUtWc29BUQ?oc=5",
-      "published": "2026-12-04T16:48:10+00:00",
-      "source": {
-        "name": "Courrier international",
-        "url": "https://www.courrierinternational.com"
       }
     },
     {
@@ -144,16 +144,6 @@
       }
     },
     {
-      "id": "bdff5cf15f14",
-      "title": "Tiers payant : les pharmaciens menacés par des rejets massifs de factures dans quelques jours - Le Moniteur des pharmacies",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQY3JBSm9GdGVaazU3U2s2R3FrbFB2LTFodjliQlpaeGdrMDJ1U0hFU0pNN1RNQXh4anVjRWo5c2hQeUVsT2NmRG0tTHFVY3BRZlRRWGtYNXk4UUVnZjl0X2lZaTdnaTE3djU0bnVmRnhuRmZwYnhGb25iN2VFcG5aNnV0MmJyaG9XREhRWVhRRURsMmlNQUhvLVpKaDRTZ2x2Qk9rdkFHeXh0VW9sN0hSRVpfa0luRjlNN04tcVN0MFdaMzVFei1RZ0VnamhtU0lYUGpaWFpzY3VSTF91WlJ4OGxYUExKNHlpOEM0dUczUFYtS2txY0pvTzNCNmRvUQ?oc=5",
-      "published": "2026-12-07T12:36:37+00:00",
-      "source": {
-        "name": "Le Moniteur des pharmacies",
-        "url": "https://www.lemoniteurdespharmacies.fr"
-      }
-    },
-    {
       "id": "78e65d2fa090",
       "title": "Ces médicaments qui ne sont plus remboursés depuis le 2 décembre - Santé Magazine",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNc1F5ck1adkZEZ2tIUkRmeXBpejJIRjF5NTMzd2JqU2REWHdRVHNlWkszQzJvOXdXTmdaQ3JPVGF1X3BpZnFPa0dUcVpGYi0ycngwNGxJNlhSRDFYMmo5cUdkdDNRQV9NeG1xNG5NUVYySGowZ3RTc0huQzhSX0JjT0lnd0JpY2ZMczh3QjhUVHE5c2lhRzJoQW5lRThrNDVHQ3dFTHdyd3RLSWpfWFdkRDlRaw?oc=5",
@@ -161,6 +151,16 @@
       "source": {
         "name": "Santé Magazine",
         "url": "https://www.santemagazine.fr"
+      }
+    },
+    {
+      "id": "bdff5cf15f14",
+      "title": "Tiers payant : les pharmaciens menacés par des rejets massifs de factures dans quelques jours - Le Moniteur des pharmacies",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQY3JBSm9GdGVaazU3U2s2R3FrbFB2LTFodjliQlpaeGdrMDJ1U0hFU0pNN1RNQXh4anVjRWo5c2hQeUVsT2NmRG0tTHFVY3BRZlRRWGtYNXk4UUVnZjl0X2lZaTdnaTE3djU0bnVmRnhuRmZwYnhGb25iN2VFcG5aNnV0MmJyaG9XREhRWVhRRURsMmlNQUhvLVpKaDRTZ2x2Qk9rdkFHeXh0VW9sN0hSRVpfa0luRjlNN04tcVN0MFdaMzVFei1RZ0VnamhtU0lYUGpaWFpzY3VSTF91WlJ4OGxYUExKNHlpOEM0dUczUFYtS2txY0pvTzNCNmRvUQ?oc=5",
+      "published": "2026-12-07T12:36:37+00:00",
+      "source": {
+        "name": "Le Moniteur des pharmacies",
+        "url": "https://www.lemoniteurdespharmacies.fr"
       }
     },
     {
@@ -194,6 +194,16 @@
       }
     },
     {
+      "id": "0aeecb646d19",
+      "title": "NÎMES Le CHU mise sur la robotisation pour sécuriser le circuit du médicament - www.objectifsud.fr",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNUUwMUxUSFpCOUFjMmpBRVcyNU9DTllvb2thWGJFelpvcllhUEp3bVJIQjZvLTlxeW1lSzZDc2t4SmZoTHFEc2h5VVI3Y2MtcnBnZlQ0dEVGVHRlNTBRMG1kbVdUa25LX3A4R0xLc1ZuNFA5OXRfVXU5X3pCbjU5aEpBLUJaeGd3YWl6TURIRHE3cXAtQXdBT0E1Q1E4RjZrS0dBck9PZ29Bckxpc0JkMVM2WE1WeV80SlBGTUxR?oc=5",
+      "published": "2026-12-07T12:52:05+00:00",
+      "source": {
+        "name": "www.objectifsud.fr",
+        "url": "https://www.objectifsud.fr"
+      }
+    },
+    {
       "id": "642bd78fff3e",
       "title": "Stylo d'adrénaline Anapen : le 500 µg revient après 2 ans de rupture, la date à vérifier avant Noël - Selectra",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQVpGZDktWlVUNk5GcFZjdmo0cTZKekJ0VVVsenQ5T3RrcW4xZF9lOVRtZTRtNTVXeVNCLWpqNjdTYXMyTFVub3BoRWVxNkpZUTlLZkNScXNuWFY3VUdOUF9iNzZqeDdnR05sOXNuWDZvdHI4TTkyblEyTnZXcUlrLWJDUThaQXZIWHlUZ3hVV3FQUF9R?oc=5",
@@ -204,13 +214,13 @@
       }
     },
     {
-      "id": "0aeecb646d19",
-      "title": "NÎMES Le CHU mise sur la robotisation pour sécuriser le circuit du médicament - www.objectifsud.fr",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNUUwMUxUSFpCOUFjMmpBRVcyNU9DTllvb2thWGJFelpvcllhUEp3bVJIQjZvLTlxeW1lSzZDc2t4SmZoTHFEc2h5VVI3Y2MtcnBnZlQ0dEVGVHRlNTBRMG1kbVdUa25LX3A4R0xLc1ZuNFA5OXRfVXU5X3pCbjU5aEpBLUJaeGd3YWl6TURIRHE3cXAtQXdBT0E1Q1E4RjZrS0dBck9PZ29Bckxpc0JkMVM2WE1WeV80SlBGTUxR?oc=5",
-      "published": "2026-12-07T12:52:05+00:00",
+      "id": "fc4bf4b7380a",
+      "title": "Médicaments à éviter : ces 107 traitements jugés plus dangereux qu'utiles - Santé Magazine",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaDFwY3lnREhwdXBULW16anJyVWRyMHlrRk9zS1NNVlF1LUtUbk5MZk9QTEp2R3E2ZExvbEItbUJMSGRZVmlRYVRDNHhJR2daVjU4el82T0pZd3luU1RsT3cwb0Vfa3FKdXNFanNDUkJ0RThpUFZPNlZKU3lQbFVzbDl4UU92cV9EVDNWRl9ORE5MbS1wNlRmMnloaEkybzI5MWxZdTFaaEdEengtS1lyYncwbGxZVHhTcVR5TGVNXy1lYkc4ZUVJN1llU3Y1ZmhWTkRqRA?oc=5",
+      "published": "2026-12-04T15:08:00+00:00",
       "source": {
-        "name": "www.objectifsud.fr",
-        "url": "https://www.objectifsud.fr"
+        "name": "Santé Magazine",
+        "url": "https://www.santemagazine.fr"
       }
     },
     {
@@ -224,13 +234,13 @@
       }
     },
     {
-      "id": "fc4bf4b7380a",
-      "title": "Médicaments à éviter : ces 107 traitements jugés plus dangereux qu'utiles - Santé Magazine",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaDFwY3lnREhwdXBULW16anJyVWRyMHlrRk9zS1NNVlF1LUtUbk5MZk9QTEp2R3E2ZExvbEItbUJMSGRZVmlRYVRDNHhJR2daVjU4el82T0pZd3luU1RsT3cwb0Vfa3FKdXNFanNDUkJ0RThpUFZPNlZKU3lQbFVzbDl4UU92cV9EVDNWRl9ORE5MbS1wNlRmMnloaEkybzI5MWxZdTFaaEdEengtS1lyYncwbGxZVHhTcVR5TGVNXy1lYkc4ZUVJN1llU3Y1ZmhWTkRqRA?oc=5",
-      "published": "2026-12-04T15:08:00+00:00",
+      "id": "4a885f2868c1",
+      "title": "Ozempic et Wegovy : des études mettent en garde contre un risque rare mais grave de cécité - Science et vie",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcktYNFJmS1prcnVnaUFNZElMalJjbmlRU3BfN0VRSHBvRUhVOWx0NFVieTNMT2FKZmVQZGg3N0hSajNaTkNRaFhMYkU1Q2lzeFFUQlpaYno1MTZBRnExMmM3T01EZXN5d1dFLUtEMEFyYXFKdXpZWFJ1VnNod1hlRzdCc2NVeFhJbE9UX1AtQW9WVFl3TDhiYkg3a3ZFNFp1SHpSRjdUaHUxZkZmbnVQTDIzcndfRDZHRWREbjdvaWEweDZIcTVwcHNFcl9VemsyYXhiT1h1U3pHSWs?oc=5",
+      "published": "2026-12-07T11:20:31+00:00",
       "source": {
-        "name": "Santé Magazine",
-        "url": "https://www.santemagazine.fr"
+        "name": "Science et vie",
+        "url": "https://www.science-et-vie.com"
       }
     },
     {
@@ -274,6 +284,16 @@
       }
     },
     {
+      "id": "f464cd09fdb3",
+      "title": "VIH : tout savoir sur le lénacapavir, la nouvelle PrEP par injection tous les six mois qui révolutionne la prévention - Doctissimo",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPbEZIMUtHcGxSVEp0c3JvaURmN2hySjZuRVB5bkV4TlF4V3hnOEx5b0JSZXpYOHN3Z2VicE9qVC1LUjhTZUhmWHVYSG0weG9NQzZqczFDblQxM0dhY0dISTVudWNmbkRFYkJfVlFDaTI4WFdnUzZIOG04SjBsbDhmOFJiWWl6LWpzLXNVQkRrOTJBSUo1UFg3OFFGaExveUY1QjY1MEwtSFV6N0NJT0FsWGN0V1ZabjZKQ2RYeThMeGtRbFRXclBxUDZ1US15X1FTdWFpSXQtUHpoVUF2SzVaY1BRX2xPQ3J4bjJ3MUd2ZjUwQXEtOUlzNUZOUjc?oc=5",
+      "published": "2026-12-07T20:15:46+00:00",
+      "source": {
+        "name": "Doctissimo",
+        "url": "https://www.doctissimo.fr"
+      }
+    },
+    {
       "id": "6812d2ca261b",
       "title": "Médicaments plus dangereux qu'utiles : Prescrire ajoute quatre traitements à sa liste noire 2027, dont deux contre Alzheimer, et vos boîtes sont à vérifier - SeniorActu",
       "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOc0pQeFhIRVBUMXNLNEFtVTV1YmItQXAzdjU0Y293dUo1aS1lVkJXLVhLaEdvdmxlcGxKcnE5NklzWGVrRlVQcl8wMkQxNURYTjVvUVlhNTUyNE1tTHlHSVp5Z0RtWW91U0VENEV1TzM5M2pxQW5nZlJQUnpOc0p4ZVZaUFhKajU4LWdJYWNwT19PQlpUdDNoc1ZWOFdrb0xNaGdFNDlqejNUZmdYelI0MjJTNG1SZXVRdVFtc0xUTmg1bF9mTEJoMURRWEtVMk41bF9DbVhJWXc3SUZKMmRWWXI5cTQ?oc=5",
@@ -304,13 +324,23 @@
       }
     },
     {
-      "id": "4a885f2868c1",
-      "title": "Ozempic et Wegovy : des études mettent en garde contre un risque rare mais grave de cécité - Science et vie",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcktYNFJmS1prcnVnaUFNZElMalJjbmlRU3BfN0VRSHBvRUhVOWx0NFVieTNMT2FKZmVQZGg3N0hSajNaTkNRaFhMYkU1Q2lzeFFUQlpaYno1MTZBRnExMmM3T01EZXN5d1dFLUtEMEFyYXFKdXpZWFJ1VnNod1hlRzdCc2NVeFhJbE9UX1AtQW9WVFl3TDhiYkg3a3ZFNFp1SHpSRjdUaHUxZkZmbnVQTDIzcndfRDZHRWREbjdvaWEweDZIcTVwcHNFcl9VemsyYXhiT1h1U3pHSWs?oc=5",
-      "published": "2026-12-07T11:20:31+00:00",
+      "id": "96b665e70bbe",
+      "title": "Smecta, Toplexil, Voltarène… Voici la liste noire des médicaments à éviter pour 2027 - ma-sante.news",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdmVmc29pU2lKZEs5LXNIelZIcFdUNTJtT21pWTIxM3hXazRFZU92ZDluRUNfcnc5Q3RPbXNnenpvaUJMM3E4ZVhEM2pfTWtIb3RsOFNrajI3RzdwX2JZREZmNjVJUjBMN0k1U3Rrc3lNWHBOb2x3WkJxUjRjQ0NYaGQxWkotUFBJT2ZBNWNtUVEtTTB4dXh1UzZB?oc=5",
+      "published": "2026-12-04T08:49:00+00:00",
       "source": {
-        "name": "Science et vie",
-        "url": "https://www.science-et-vie.com"
+        "name": "ma-sante.news",
+        "url": "https://ma-sante.news"
+      }
+    },
+    {
+      "id": "43f6add924ee",
+      "title": "Les Sud-Coréens se ruent sur une île japonaise en quête de médicaments anti-obésité - Courrier international",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQV3poREMtY2hvcHEzTUh5VmV5b01oSVdCWmUwWDJsSFgydTgxdVVOSHdjeVAtS3JBNTNLYVAwUXdrSkNtRmtjSjR3MGlBTm13ZEhicFNhSkY5bjFYT2NUZ1pCWWJLMGJQSkozT2RvSl9ncDFSTnpSTEV2TUYzUGRLWGI3TEFxVmVYQ3NiTk9NZ194d0N2dEFwSXhlbmJlSHl4djNKOUxtY0M2b0FqbXp5S0oyTHROSlRDeTFHdEdJeGk4UVBWRU1MQW90Yi0ta2doQmZFQUtWc29BUQ?oc=5",
+      "published": "2026-12-04T16:48:10+00:00",
+      "source": {
+        "name": "Courrier international",
+        "url": "https://www.courrierinternational.com"
       }
     },
     {
@@ -324,16 +354,6 @@
       }
     },
     {
-      "id": "96b665e70bbe",
-      "title": "Smecta, Toplexil, Voltarène… Voici la liste noire des médicaments à éviter pour 2027 - ma-sante.news",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdmVmc29pU2lKZEs5LXNIelZIcFdUNTJtT21pWTIxM3hXazRFZU92ZDluRUNfcnc5Q3RPbXNnenpvaUJMM3E4ZVhEM2pfTWtIb3RsOFNrajI3RzdwX2JZREZmNjVJUjBMN0k1U3Rrc3lNWHBOb2x3WkJxUjRjQ0NYaGQxWkotUFBJT2ZBNWNtUVEtTTB4dXh1UzZB?oc=5",
-      "published": "2026-12-04T08:49:00+00:00",
-      "source": {
-        "name": "ma-sante.news",
-        "url": "https://ma-sante.news"
-      }
-    },
-    {
       "id": "bc305efd2f94",
       "title": "4 médicaments à éviter après 65 ans : ils peuvent nuire au cerveau et à la santé mentale - Journal des Femmes Santé",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZzAyVHFMUENibFhsa2JvQlhJWWJtMXh2U0NiOTNzY29aeExscWtVTGhRX0tVSjExdlhXMzNlQ2VwdVhJRTBwRXlJZlFMRlNZQnhFVE05THY1N1RudGVWaV90ekd6ZmlsdENjWEZMT0dfOWVIek5BX3B5bzk0d1NiR1BRa21EVzg3cnVWbEgxbktaYjI5QUhyTkpKcmc?oc=5",
@@ -344,70 +364,10 @@
       }
     },
     {
-      "id": "f464cd09fdb3",
-      "title": "VIH : tout savoir sur le lénacapavir, la nouvelle PrEP par injection tous les six mois qui révolutionne la prévention - Doctissimo",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPbEZIMUtHcGxSVEp0c3JvaURmN2hySjZuRVB5bkV4TlF4V3hnOEx5b0JSZXpYOHN3Z2VicE9qVC1LUjhTZUhmWHVYSG0weG9NQzZqczFDblQxM0dhY0dISTVudWNmbkRFYkJfVlFDaTI4WFdnUzZIOG04SjBsbDhmOFJiWWl6LWpzLXNVQkRrOTJBSUo1UFg3OFFGaExveUY1QjY1MEwtSFV6N0NJT0FsWGN0V1ZabjZKQ2RYeThMeGtRbFRXclBxUDZ1US15X1FTdWFpSXQtUHpoVUF2SzVaY1BRX2xPQ3J4bjJ3MUd2ZjUwQXEtOUlzNUZOUjc?oc=5",
-      "published": "2026-12-07T20:15:46+00:00",
-      "source": {
-        "name": "Doctissimo",
-        "url": "https://www.doctissimo.fr"
-      }
-    },
-    {
       "id": "694d046c8409",
       "title": "Actualité - Tensions en furosémide 20 et 40 mg : l’ANSM met en place de nouvelles mesures pour permettre la continuité de traitement des patients - ANSM",
       "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOT2d4LUMxdjY0ZFBHd3FsNnNneFd6UkxwWjdDR1I5Smk5V1llNEhFelJwTzNVOGNtdDl6MGdxd3hDVGM4WEoyX1IwY0J5Mkxfb1VxTGZMMUFvbHIwVVpIbnhNYjVIb1RRci1BV2tURmpFZVVGQVF0WVl3amxNR1VzdE5iRUNhNHJpSG90SFplbEhGRXpXTTNkZzNteFFFVWkybEwwaVdGSkdDSEVxZVJYMGkwLVhVdjBUc1BtZFhVdG5Sdi1Sc2hvVW1WVGRtRlFnT0NsT3JObFM3aXdhQ2ExWW92WWdfY2NSVXp6VFpKMXJ6OGtTX2c?oc=5",
       "published": "2026-11-18T08:00:00+00:00",
-      "source": {
-        "name": "ANSM",
-        "url": "https://ansm.sante.fr"
-      }
-    },
-    {
-      "id": "d233dad14c32",
-      "title": "Migraine : un nouvel espoir de guérison pour les patients qui ne répondent à aucun traitement - franceinfo",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVUZWOXd1QlRBeFJibW1rZmdzaHEwLVJGdS1DQU9haUpJUU1EQVk1Rm5GcmpxcGpodk9XRzI0Q0t3MkJ3YU1QcVB6Y1l4clYwWlczeVA3c0tJemdfdTBPVXlOMWdNdmdMeDRFLVlJWllLSmZ0ME40VW9UUzBocVQ3eFhMY042NF9fZW5jU0szZTdSbDFUMWRqYWtrWDBkNFdyMG1GblNmMUYwVk92MVRFVVZRbFE2Zkw5Y2l4b1R6WkdqcEtvVFdVY2VHSlRLdkl4WFE?oc=5",
-      "published": "2026-12-04T20:11:17+00:00",
-      "source": {
-        "name": "franceinfo",
-        "url": "https://www.franceinfo.fr"
-      }
-    },
-    {
-      "id": "2d8c25370fb6",
-      "title": "Erreurs médicamenteuses en ESMS - Agence régionale de santé Hauts-de-France",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBCSndseHlmZlFIU1g1NUlmaTJaQzNISjhGQk9PTUNTb1oya1ZZTU9rTkFmU2dmQTFsRVJmSE1PQ1hrOGlyTTdtdmlRNm9FaW54eDhvQm5iTC1sQW95Z2tPYV81QkRsbXUzd0dac3k2RXZELW0yS242R3dIS29BQm8?oc=5",
-      "published": "2026-11-24T08:00:00+00:00",
-      "source": {
-        "name": "Agence régionale de santé Hauts-de-France",
-        "url": "https://www.hauts-de-france.ars.sante.fr"
-      }
-    },
-    {
-      "id": "24f8717acf2f",
-      "title": "Médicaments dans l’UE : la plus grande réforme depuis 20 ans - Medscape",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeWZaOG1pNFJYVDFrcVlkOW5qQlZ6Yk1tVVprNmtiS2MxVEN4Rko5Q2tOU2VXWmpUUzNlWWItS1IxQ1pGVWgwLWVOMXctR0dyR0lnWTU3aXVBN1ZrXzQ4UlBEdldreVZOeHctYVA2NFM4OGJkak50dlRkNmJvTmtpTksteGYxTnVBc01WZmhyTGJsYllSZk1HOVAyLUcwY3paMkE?oc=5",
-      "published": "2026-12-04T11:28:55+00:00",
-      "source": {
-        "name": "Medscape",
-        "url": "https://francais.medscape.com"
-      }
-    },
-    {
-      "id": "dac0974ce0ab",
-      "title": "Effets indésirables des médicaments : quels sont vos droits ? en replay - La santé, c'est mon droit - France TV",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWV9SV216Y2lHWV92VDJibzZXUDhBV2hfTDZ0bkFyajNIaFpQcFlVaFpFc2pqcVZuRVJDcm1adWlBb0xRSzJyNExkM1lSaW45cEJQeE1tSEliSHhBWUs2a05GbjlaMmYzNkRhZnJtSkhkMnh5YjFVOVJJMGxtY2N2UjJ2OW9oTkIwNUQzNS0yR09OYUQ4ZmRPdk1fTEE1RVFFeEJFR3hhWV9mbVh5azdjTUgyLXgtLThDb2N3bnQ4Slk?oc=5",
-      "published": "2026-11-23T08:00:00+00:00",
-      "source": {
-        "name": "France TV",
-        "url": "https://www.france.tv"
-      }
-    },
-    {
-      "id": "2a5a90d96eb9",
-      "title": "Actualité - L’ANSM active le plan 2026-2027 de suivi des médicaments et des dispositifs médicaux de l’hiver - ANSM",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUHRxVWwyQUk5OTNwVVRSZ2JTcWVfSjdQUFk1TmxGOU5WNHhHZnVVRDJFQng1ZTVYc1hjV2ZCaFo3NkxRVG1Oemw1dm54OW50SHNlZ0lkMklFSkFKZ0tIbjdQUmk2Rmp4cG9nd1ItdWotNncyWUNJQUJ0SjQ2MnVMVDRjNExTU3czUmxYdGdKMWNNakNPd2dhR190N3lfVlFDd1pwOExIdzBKZHRaM3BRUlJNdE5VdDNWNm5QTTZIaVljQzdU?oc=5",
-      "published": "2026-10-13T07:00:00+00:00",
       "source": {
         "name": "ANSM",
         "url": "https://ansm.sante.fr"
@@ -434,6 +394,56 @@
       }
     },
     {
+      "id": "d233dad14c32",
+      "title": "Migraine : un nouvel espoir de guérison pour les patients qui ne répondent à aucun traitement - franceinfo",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVUZWOXd1QlRBeFJibW1rZmdzaHEwLVJGdS1DQU9haUpJUU1EQVk1Rm5GcmpxcGpodk9XRzI0Q0t3MkJ3YU1QcVB6Y1l4clYwWlczeVA3c0tJemdfdTBPVXlOMWdNdmdMeDRFLVlJWllLSmZ0ME40VW9UUzBocVQ3eFhMY042NF9fZW5jU0szZTdSbDFUMWRqYWtrWDBkNFdyMG1GblNmMUYwVk92MVRFVVZRbFE2Zkw5Y2l4b1R6WkdqcEtvVFdVY2VHSlRLdkl4WFE?oc=5",
+      "published": "2026-12-04T20:11:17+00:00",
+      "source": {
+        "name": "franceinfo",
+        "url": "https://www.franceinfo.fr"
+      }
+    },
+    {
+      "id": "24f8717acf2f",
+      "title": "Médicaments dans l’UE : la plus grande réforme depuis 20 ans - Medscape",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeWZaOG1pNFJYVDFrcVlkOW5qQlZ6Yk1tVVprNmtiS2MxVEN4Rko5Q2tOU2VXWmpUUzNlWWItS1IxQ1pGVWgwLWVOMXctR0dyR0lnWTU3aXVBN1ZrXzQ4UlBEdldreVZOeHctYVA2NFM4OGJkak50dlRkNmJvTmtpTksteGYxTnVBc01WZmhyTGJsYllSZk1HOVAyLUcwY3paMkE?oc=5",
+      "published": "2026-12-04T11:28:55+00:00",
+      "source": {
+        "name": "Medscape",
+        "url": "https://francais.medscape.com"
+      }
+    },
+    {
+      "id": "2d8c25370fb6",
+      "title": "Erreurs médicamenteuses en ESMS - Agence régionale de santé Hauts-de-France",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBCSndseHlmZlFIU1g1NUlmaTJaQzNISjhGQk9PTUNTb1oya1ZZTU9rTkFmU2dmQTFsRVJmSE1PQ1hrOGlyTTdtdmlRNm9FaW54eDhvQm5iTC1sQW95Z2tPYV81QkRsbXUzd0dac3k2RXZELW0yS242R3dIS29BQm8?oc=5",
+      "published": "2026-11-24T08:00:00+00:00",
+      "source": {
+        "name": "Agence régionale de santé Hauts-de-France",
+        "url": "https://www.hauts-de-france.ars.sante.fr"
+      }
+    },
+    {
+      "id": "36382101adad",
+      "title": "Le Brésil propose à Cuba de produire un vaccin expérimental à ARN messager contre le cancer - CiberCuba",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNd3N5SGFTMDVXS1NPZlVHV1VReEk2NU9SNmdHT2hsNlQtQkdCYm03TTRXVGVXOXFjd1J2RlA3TzVhUTZYdnRkSVZ2NFltNEk5dnlLUWZtWVVLTkdWRnQtYXAyQjVZSDN2dzlIMUpvSFlhNHd2VG1CYUFqT3hQQmUtQzMtamwwVHQzU3BIdlBLNklyeG4xa2xHbWVMR0xSOGxIa005WHdWQVg2dzNPN05tbVJoWl9Vbm1Ub0FTM09nZVM3OHc?oc=5",
+      "published": "2026-12-07T23:06:08+00:00",
+      "source": {
+        "name": "CiberCuba",
+        "url": "https://fr.cibercuba.com"
+      }
+    },
+    {
+      "id": "dac0974ce0ab",
+      "title": "Effets indésirables des médicaments : quels sont vos droits ? en replay - La santé, c'est mon droit - France TV",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWV9SV216Y2lHWV92VDJibzZXUDhBV2hfTDZ0bkFyajNIaFpQcFlVaFpFc2pqcVZuRVJDcm1adWlBb0xRSzJyNExkM1lSaW45cEJQeE1tSEliSHhBWUs2a05GbjlaMmYzNkRhZnJtSkhkMnh5YjFVOVJJMGxtY2N2UjJ2OW9oTkIwNUQzNS0yR09OYUQ4ZmRPdk1fTEE1RVFFeEJFR3hhWV9mbVh5azdjTUgyLXgtLThDb2N3bnQ4Slk?oc=5",
+      "published": "2026-11-23T08:00:00+00:00",
+      "source": {
+        "name": "France TV",
+        "url": "https://www.france.tv"
+      }
+    },
+    {
       "id": "104e9f7a8c3b",
       "title": "Obésité : un nouveau médicament surpasse tous ses concurrents en termes de perte de poids - Entrevue.fr",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQVQ2bkVDOENIY1FzYTNjQWpWZjlRaHdXSnB4dmkyNjZDQ3dlVlZBckJFWHBKQzdsSzJnbGJSbk1Bd0pWMFgwWV9jQzYtMlQ4STBJSU9laUhpWUtDaXF0QmozVHMwTzlaSTJHM0szWUpuN01KemYwWEZiMVBtTFMwYllITUtGRC1qYkFRdXd5enJNX0ZlQlRUTjd3X1dJVTdOOHNxTFphMUphM19VeG9Ocg?oc=5",
@@ -454,6 +464,26 @@
       }
     },
     {
+      "id": "2a5a90d96eb9",
+      "title": "Actualité - L’ANSM active le plan 2026-2027 de suivi des médicaments et des dispositifs médicaux de l’hiver - ANSM",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUHRxVWwyQUk5OTNwVVRSZ2JTcWVfSjdQUFk1TmxGOU5WNHhHZnVVRDJFQng1ZTVYc1hjV2ZCaFo3NkxRVG1Oemw1dm54OW50SHNlZ0lkMklFSkFKZ0tIbjdQUmk2Rmp4cG9nd1ItdWotNncyWUNJQUJ0SjQ2MnVMVDRjNExTU3czUmxYdGdKMWNNakNPd2dhR190N3lfVlFDd1pwOExIdzBKZHRaM3BRUlJNdE5VdDNWNm5QTTZIaVljQzdU?oc=5",
+      "published": "2026-10-13T07:00:00+00:00",
+      "source": {
+        "name": "ANSM",
+        "url": "https://ansm.sante.fr"
+      }
+    },
+    {
+      "id": "c7e8e76cb632",
+      "title": "Médecine génomique : un traitement contre la leucémie sauve deux sœurs d'une maladie du sang rarissime et épuisante - Doctissimo",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNQXFLTzA3UXZrSTBFaFM5QkMwTWhLWDQ4dWk1WGFCbHVjM0Y4VURCdlZTRnJ5V2ZYbUZ4a1VTY3A1Z09hcll5YUZ2dUNCMWxiUV96UkUtZXpnVFJ0clpQSFVrLTZ3VllEMUJsbzBsNnVuZjJOVUMxM1BtLXVRWXYweUhjbTVQT2hJeDZwb3NlU25GaDdBOGtvVGNYSTlxV2t2dXVESENULUtUYTUwRU5rSW0zU28xMnptUXRoWUJIdHp1WjNxbERIQmUwQ3pHUHBKdVBWRENBeDNlQTU5NXFwWG0zZzlsRHR0VDVYdUZjZE1Cd01EbDVMeXZnTQ?oc=5",
+      "published": "2026-12-06T12:12:10+00:00",
+      "source": {
+        "name": "Doctissimo",
+        "url": "https://www.doctissimo.fr"
+      }
+    },
+    {
       "id": "aec13800ec9c",
       "title": "Du développement à la mise sur le marché des médicaments - Université de Montpellier",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZmxvLUN0eFlQTnE3R3M4VmNhbHEwMFFJSU5hRDZkZXhqeFdVaVdDb0Etb1ZSeDFmbzZTal9NYWxhMC1ZRzVGYjNlVk9xZnRhcnZpUzNuR2dYamJLNmJzWmtobUdpb2Z1azQ3NC1oal9fa0I3VU9vQ2xoZnVhU2F2NEIxVzVadUtNVzZoRl9uc1FRWmFWVGc?oc=5",
@@ -461,46 +491,6 @@
       "source": {
         "name": "Université de Montpellier",
         "url": "https://www.umontpellier.fr"
-      }
-    },
-    {
-      "id": "317c167778e6",
-      "title": "La liste noire 2027 des médicaments à éviter est tombée, avec 4 nouveaux traitements visés - Top Santé",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbE5XRnJxWWR1X0kzdGszYmlZMlZVR0ZwSzNBUjlrMXpLUk9hbUhyOFdmc21sOW01RTBYalFmQURqeUUxREEtaU85X2xjQUowNmVTdjBsMmxCRjE5aS1OYnVfNHdlVjMwRHdyUEhPSEkxbHcweHBub2hxajZ5V0I3SVJ0OEs0UTQxUDBHcS1GajdDcVVZMC0zblEyNHpwWE9lWVBOTWhyNTByUTdIaTYzSlA4dmJaYThDREhNZklHOTJuZzczMUJCNnBFa0RuYl9DSTZ4V0FTdFUwUUU?oc=5",
-      "published": "2026-12-05T09:17:55+00:00",
-      "source": {
-        "name": "Top Santé",
-        "url": "https://www.topsante.com"
-      }
-    },
-    {
-      "id": "f977e394d056",
-      "title": "La liste des médicaments stratégiques d'un point de vue industriel et sanitaire (MSIS) vient d'être actualisée - Direction générale des Entreprises",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNb1JlZ0hLSGVqQ1d3UDh3RUtUZEZNX3hDLUdmUFU1dUZIN0NNZHhiaUJaV20weGk4dHpJX2hPQ3pMV1hWWXQyNUdFbWRyalhycmtxNEp4Y2pIYkdiTDJzb0JneXQzZ3Q0dWhiM1RNOG5YSmtjb29YODF2WDRhR0hodG1mYlBueElOM0t6bS14NHpFejRNUHNVQ2MtZ09YOWFQM3JLQ0k1eE1IVVZhSTN4a3R3QmZhQmQ5R1EwcURwZ2M2SzhtNWsw?oc=5",
-      "published": "2026-09-21T07:00:00+00:00",
-      "source": {
-        "name": "Direction générale des Entreprises",
-        "url": "https://www.entreprises.gouv.fr"
-      }
-    },
-    {
-      "id": "ee863b8bf343",
-      "title": "Allô le doc : Cholestérol, et si une seule injection suffisait ? - TF1 Info",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORmJ4Ty1VSWJXWE1nQkdURFREU0o2cDNMUVdvZEZWempQN1dGamdCcU5QNW5OYmdHUWJzY3FKMXphNWM2Sk1tc1J1WDY2M2ZKUFpqVlVFWHIxNGdPaTNsaGI0SDh1bFFCNWJsb2dnbUEtdFJHRGpYd2Q5MDNTaEwzR19HLVZnT3kyYkk4ZVR4OE5yNmRNd0RLX3NNOFUwczNpaU04R0R1R3Z1MEFZa2RudFFrTTN6cWNYT2pYRQ?oc=5",
-      "published": "2026-12-07T07:50:15+00:00",
-      "source": {
-        "name": "TF1 Info",
-        "url": "https://www.tf1info.fr"
-      }
-    },
-    {
-      "id": "8d51740aa241",
-      "title": "Pénuries de médicaments : le Sénat choisit d’affaiblir les stocks de sécurité - France Assos Santé",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNb3gxRVZCRm5aaHBxd1plUzBSUnBxMGxnaEZxRldFbmhOMUI4SElVY2trNTdJdVJtUVFWTmFTUDZFMThVcGhVQ3NNd0JEVHBWcFVjSERWX1ZGb0oxOElYNE8zeGxza0dIQXlCckpnbVZhMHJyQm0zZzZxNzc0MHVmbEV5RzM4LVFJZEJkRlgtRWRicnJhbXJGb0VPNVRjd2ZJYkp5NGlEdGJfZnh5MHZ4ZmdpNEprQQ?oc=5",
-      "published": "2026-10-16T07:00:00+00:00",
-      "source": {
-        "name": "France Assos Santé",
-        "url": "https://france-assos-sante.org"
       }
     },
     {
@@ -514,6 +504,16 @@
       }
     },
     {
+      "id": "f977e394d056",
+      "title": "La liste des médicaments stratégiques d'un point de vue industriel et sanitaire (MSIS) vient d'être actualisée - Direction générale des Entreprises",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNb1JlZ0hLSGVqQ1d3UDh3RUtUZEZNX3hDLUdmUFU1dUZIN0NNZHhiaUJaV20weGk4dHpJX2hPQ3pMV1hWWXQyNUdFbWRyalhycmtxNEp4Y2pIYkdiTDJzb0JneXQzZ3Q0dWhiM1RNOG5YSmtjb29YODF2WDRhR0hodG1mYlBueElOM0t6bS14NHpFejRNUHNVQ2MtZ09YOWFQM3JLQ0k1eE1IVVZhSTN4a3R3QmZhQmQ5R1EwcURwZ2M2SzhtNWsw?oc=5",
+      "published": "2026-09-21T07:00:00+00:00",
+      "source": {
+        "name": "Direction générale des Entreprises",
+        "url": "https://www.entreprises.gouv.fr"
+      }
+    },
+    {
       "id": "afd34977c549",
       "title": "Un nouveau médicament pourrait changer la façon dont l’hépatite B est traitée au Canada - Noovo Info",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOV0RsOE9BMk5DZmRNZ2RsWWwxaWFiZE1ZaW1SSUFDWkV4TVNYWDVWSTlmUm91aUZVTjl1ZGJMTUNsYzdXOXJvSmp4ZVJtSFZRM1JBTzFURFMtWFFTLWFxbVVWSDloLVZSSnVseVYwRnNIb3VzM2g3TWlNa1BhZWJUQUFYVmdlbzlIdmFsOHBFdlNBVlp5TVNFNWplOHpRZVdMcXNWYmdjM1pvZFdJNUdwVE9IUnFpSlRwTDJxWFd5T2xhNmc1T1oxbEJBQ3BhRHM?oc=5",
@@ -521,6 +521,26 @@
       "source": {
         "name": "Noovo Info",
         "url": "https://www.noovo.info"
+      }
+    },
+    {
+      "id": "8d51740aa241",
+      "title": "Pénuries de médicaments : le Sénat choisit d’affaiblir les stocks de sécurité - France Assos Santé",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNb3gxRVZCRm5aaHBxd1plUzBSUnBxMGxnaEZxRldFbmhOMUI4SElVY2trNTdJdVJtUVFWTmFTUDZFMThVcGhVQ3NNd0JEVHBWcFVjSERWX1ZGb0oxOElYNE8zeGxza0dIQXlCckpnbVZhMHJyQm0zZzZxNzc0MHVmbEV5RzM4LVFJZEJkRlgtRWRicnJhbXJGb0VPNVRjd2ZJYkp5NGlEdGJfZnh5MHZ4ZmdpNEprQQ?oc=5",
+      "published": "2026-10-16T07:00:00+00:00",
+      "source": {
+        "name": "France Assos Santé",
+        "url": "https://france-assos-sante.org"
+      }
+    },
+    {
+      "id": "ee863b8bf343",
+      "title": "Allô le doc : Cholestérol, et si une seule injection suffisait ? - TF1 Info",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORmJ4Ty1VSWJXWE1nQkdURFREU0o2cDNMUVdvZEZWempQN1dGamdCcU5QNW5OYmdHUWJzY3FKMXphNWM2Sk1tc1J1WDY2M2ZKUFpqVlVFWHIxNGdPaTNsaGI0SDh1bFFCNWJsb2dnbUEtdFJHRGpYd2Q5MDNTaEwzR19HLVZnT3kyYkk4ZVR4OE5yNmRNd0RLX3NNOFUwczNpaU04R0R1R3Z1MEFZa2RudFFrTTN6cWNYT2pYRQ?oc=5",
+      "published": "2026-12-07T07:50:15+00:00",
+      "source": {
+        "name": "TF1 Info",
+        "url": "https://www.tf1info.fr"
       }
     },
     {
@@ -541,16 +561,6 @@
       "source": {
         "name": "Le Monde.fr",
         "url": "https://www.lemonde.fr"
-      }
-    },
-    {
-      "id": "c7e8e76cb632",
-      "title": "Médecine génomique : un traitement contre la leucémie sauve deux sœurs d'une maladie du sang rarissime et épuisante - Doctissimo",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNQXFLTzA3UXZrSTBFaFM5QkMwTWhLWDQ4dWk1WGFCbHVjM0Y4VURCdlZTRnJ5V2ZYbUZ4a1VTY3A1Z09hcll5YUZ2dUNCMWxiUV96UkUtZXpnVFJ0clpQSFVrLTZ3VllEMUJsbzBsNnVuZjJOVUMxM1BtLXVRWXYweUhjbTVQT2hJeDZwb3NlU25GaDdBOGtvVGNYSTlxV2t2dXVESENULUtUYTUwRU5rSW0zU28xMnptUXRoWUJIdHp1WjNxbERIQmUwQ3pHUHBKdVBWRENBeDNlQTU5NXFwWG0zZzlsRHR0VDVYdUZjZE1Cd01EbDVMeXZnTQ?oc=5",
-      "published": "2026-12-06T12:12:10+00:00",
-      "source": {
-        "name": "Doctissimo",
-        "url": "https://www.doctissimo.fr"
       }
     },
     {
@@ -584,6 +594,16 @@
       }
     },
     {
+      "id": "6768c3b59ff5",
+      "title": "Donald Trump veut faire baisser le prix des médicaments aux États-Unis: les patients belges risquent-ils de payer la facture? - DHnet",
+      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQeHBUUl9ZMkpRSFVlOERWYlA4LVN4STBKRFJGZjBRUDFGd243anNHOXd6dDFIVzRpck5TLTNoUlRhcEVrMk11TlFfTDRpbEdYRTgzR2pDSm95TXJxWEtkTmpOd0hpVHgzVFREZjVJejZkS0xoaW1tb05wNWllaDlXeUd6QkkzdXBFVC1IS3NFSVJzOHNCaGFsZzV4NG5RdmJPUmVkMVhNT21nc0NWRGMwbzU0UEFtcWJOWV91UDRFZnZLRWd1U1ppalItN3dubm5FNEhsc093U1JwN2hIamN3MHZrSW1aUlk4V2tuZHpYdUpSYnlVZllHbE43bTNaMUpfSWc4RFM0UDdmQ3hsUDVYbTBUVkdLMTEzbzZJb1prRQ?oc=5",
+      "published": "2026-12-05T09:04:00+00:00",
+      "source": {
+        "name": "DHnet",
+        "url": "https://www.dhnet.be"
+      }
+    },
+    {
       "id": "696d3729e5d9",
       "title": "MOOC « aide à la prise des médicaments en EHPAD » - ARS Pays de la Loire",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVDRtNjhzdFBVZjEzMVpnVWRTd0tpaFYxREtKTlE2MTJWYmN2dlBZTkJzV19pT0dTeEpDTkFkaGF2U3JSSm1IMUFHUW5rNGZXWkZ1SUNXRUhRSXBMRm5ueEw0akZ4dXZWRW1Ddk9tamRsNWhkUjk3X1NmT054M002TFdVWVl2eTRSdHY0dW5iOXdXZVdtcWVKVEFhcw?oc=5",
@@ -604,13 +624,13 @@
       }
     },
     {
-      "id": "6768c3b59ff5",
-      "title": "Donald Trump veut faire baisser le prix des médicaments aux États-Unis: les patients belges risquent-ils de payer la facture? - DHnet",
-      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQeHBUUl9ZMkpRSFVlOERWYlA4LVN4STBKRFJGZjBRUDFGd243anNHOXd6dDFIVzRpck5TLTNoUlRhcEVrMk11TlFfTDRpbEdYRTgzR2pDSm95TXJxWEtkTmpOd0hpVHgzVFREZjVJejZkS0xoaW1tb05wNWllaDlXeUd6QkkzdXBFVC1IS3NFSVJzOHNCaGFsZzV4NG5RdmJPUmVkMVhNT21nc0NWRGMwbzU0UEFtcWJOWV91UDRFZnZLRWd1U1ppalItN3dubm5FNEhsc093U1JwN2hIamN3MHZrSW1aUlk4V2tuZHpYdUpSYnlVZllHbE43bTNaMUpfSWc4RFM0UDdmQ3hsUDVYbTBUVkdLMTEzbzZJb1prRQ?oc=5",
-      "published": "2026-12-05T09:04:00+00:00",
+      "id": "f3dbdf74bfce",
+      "title": "L’oncologie de précision, une méthode “révolutionnaire” pour cibler les tumeurs - Courrier international",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcVNhTU1RazBjQUZwcFI1b1ZKTnRTSVB0R3FWWVB1RXB0MS12eUM5MWxOQ25nQjhManV0ZkU2ektwdXJublFySlVzUW5BMl9aY2RXOERIU1cwc0tzUlRUUzJSTzJENW02Z2hxLUdqaF9XTk5xdWxlQXREd1VUd1NLMUdoMF9rNFlQa25jNXdMNXZsb0c0bklubVBXUEhQamdaX0Y1eWU5SzIzSEFMdG1vZFFrdFUzQlExQkRYUDlnMHhuNk9jemZ5bXJuNVJOMlBJ?oc=5",
+      "published": "2026-12-05T07:02:04+00:00",
       "source": {
-        "name": "DHnet",
-        "url": "https://www.dhnet.be"
+        "name": "Courrier international",
+        "url": "https://www.courrierinternational.com"
       }
     },
     {
@@ -724,6 +744,16 @@
       }
     },
     {
+      "id": "1a38b25991e7",
+      "title": "En plein milieu de la crise sanitaire, des patients souffrant d'épilepsie pharmacorésistante s'améliorent grâce à une thérapie avec un dispositif cubain - CiberCuba",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxON1ZiTTRIcHF0MjAxUEVlQ3hXMVplbFRieEFQOV8yZGplc0liaHItT3llZVBsTXpMOTRRVXpLbUxyVHYzM2M0WEtoYzI2OVpIQVVpUExIdDVpekxsVTZSOGFtMzVWLTB6MWtwekEwWGdxekpkaTlsVnVqTGNvSkZZazFxWWFkdGx1dk9ueXc4aE43cHUwY2s5OVV2TWtVd0l3R1BQUGZOZ2ZRcTh0YXFsb1VOTUJEWi1TVVBF?oc=5",
+      "published": "2026-12-07T05:08:11+00:00",
+      "source": {
+        "name": "CiberCuba",
+        "url": "https://fr.cibercuba.com"
+      }
+    },
+    {
       "id": "e88b73babfa6",
       "title": "Actualités santé : une analyse suggère que les médicaments amaigrissants à base de GLP-1 pourraient retarder l - Boursorama",
       "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNemV2T2R5dHFTWFdLZkR0VXN6WDBJVE1WcGZIZXRQVXJKNWFBdk1NT3otNEp6b3hIN3NGX1NUUV9RZ04ybkNiR3M1Uk1RSy1vX0FDcFZwVERtUTlES0VuTmI2ZmtqX2hvTl9pWTNRaDhYY1J6eU5VTVp4ZTBFSEU0V0s4MGthdWFGNkRYZm5WU2w4Z0tfVnIyZlpvLWtOamNjXzBsb3k0TEV5TExkRXVmVUhaRjJZN3l1VnpobElubHNfRVgtTlRsN2J1WFdvRXZmWjAybU5rUkRjZEppTXV6QjNKZXh4U3YxZnBNR29pR3V3dUFKdE95T3ZweThhakNiaXFTai1xTHduNjhRc0UwbzVZMHp6bjlERk4tMVJEV0xJMlY4YllfeGNFOWwxMmRIUGMyRE5fdWVrUdIBvwJBVV95cUxPbUZCdDN3QzNwYUNDd2h5V1pxR3VGdkQtY3p5UTRpaFpuUVdnTkpjclBLWW4yWFVVMlNDRWF1dzZsWXN0d2JfVjJmTzRzcUpjbmQ3VGF6Mk5LOGpDTmRyZEZzOWNCR1lkNFVDc2RlcnNxN2NsaU9qZGRNaHZnR05yMU5EYTJaTE5tVV9lb2xYYkQyQTFRdGhvX0s3ZjBIanJ3SHVnT0Z3cV9vdlNpRGlibEhRcXdSbTZNOWxLb2JySEMtd2NXY2RlUFZVc08tb3I0LUtTN3FBQlNWbUR1UTRVdFJHb3VCeDlkVzRGc2pKOTVZRi03NTVlNEY3aV9KMHcySl9nX2NpSzdUU0ZXX0JGa01UdnhzcFFTX01QVDRtUFpLekN1dThMTzNWTm41MGhRd1ZmemRyMWJyNzU2ck84?oc=5",
@@ -784,6 +814,16 @@
       }
     },
     {
+      "id": "b42a38843502",
+      "title": "33 médicaments bientôt sans ordonnance : un soulagement pour les Français ? - Santé Magazine",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxObVlmSzlMdkdmdWJfUzlaSHVQNHZ0cVk0V0t4TWlHd3B0SUs1TWlqUU55WTkwRjFwZHBqd21XdlhnQXlUN1ZLQ25EV1FLZmZQVVowNk8ySFJtRFFKbnQ4d1FLSFZGc2cyOTZWaUNiandYOEh0SGdzWldMaEJYT0tiMGkzQzlpajUxMEdscU1BQkYyVkpJcDZWV1NSMFZ6Yk5iUWF5ZnBMakp1Y1UwSFlDaEJiWGJhTU1FaXpuVU1PZWNncUVNZXBPN2JNQ0hrV0J2MGM3X1dDOTRrV2hFZWJLVU56ZTJCQ0xsUG9FQ3pOWFlFODVxUHFSTHdLMGpfdw?oc=5",
+      "published": "2026-09-24T07:00:00+00:00",
+      "source": {
+        "name": "Santé Magazine",
+        "url": "https://www.santemagazine.fr"
+      }
+    },
+    {
       "id": "49b0ac56fef3",
       "title": "Santé : certains médicaments sans ordonnance peuvent-ils être dangereux ? - franceinfo",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcFVBSUh1NWFwVnBQRXF2OTdLZWoyM201dGtKY29rYVNpTFZIZ3VHZklPSnVXcGFWN2prSVYzd3JfbXNBMlYyeTl5NXBIQVpNV2NzWE1ZaWtwQWxPUjJvUXZxLWxxaFlfVHlOZFdUZEU5cW1HRGtLQm9wU3BlM1o0bDY3S2NWbjZWVzNaZGhhX1FIVk5waHZOVGRBX3hNLXFMMXN3dTA3dVROZzJE?oc=5",
@@ -834,6 +874,16 @@
       }
     },
     {
+      "id": "ec0fd06d6293",
+      "title": "Pourquoi la France rate 40% des médicaments approuvés selon le PDG de Moderna - Santé Magazine",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQR2pHZnFlRVI0bWxob1dwY3pzQ0hGRGxPTEFtVEdtQUlTeDBUdms0aVFUZ2t5MElFV0xzRjl6NGpKeFNYaTJpeVRBYkd0LVlrZ3VUUDcxQ3RrZW5RTTV1anotcXQxRVRwbjQ1OWx4SjNvckR6Q3FBd0hvOEFNLWVzMTJPTzA0QnJTM3RwQy1mRkVnWUUtRnN5bTRzUjRmLWRITl9JOV9SZzRxU182OW4xLXNKNzFZX2dxaVNETzBrYVRTQ0N0QjltcG5KMFJZOE1GVWI3MA?oc=5",
+      "published": "2026-06-23T07:00:00+00:00",
+      "source": {
+        "name": "Santé Magazine",
+        "url": "https://www.santemagazine.fr"
+      }
+    },
+    {
       "id": "3cd49cf26955",
       "title": "Session 37 - Santé, médicament : nouveau terrain de jeu politique - Les Rencontres Économiques",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcGpKZmNoT2dvUHNBVkZMbjV3aDNzSERqM255eG15RVlLUlZ5VUtHZFhLbkRJQTNjb2dFcVFzT1QxaXBYSktzdlpTX2dBOHdlVWNfSHJLOFYtWGVVazBVaGhkUnBlVmdsWnY4bDRnQnZuT0hlTjZEb1hlc3pNMkdiVGtyYUc5aXUwOGRXbDdwOHV5blMyaGRLSGxRNlhVRDRJOVE1dVp3QTJaU1AtMXRFNVln?oc=5",
@@ -841,26 +891,6 @@
       "source": {
         "name": "Les Rencontres Économiques",
         "url": "https://www.lesrencontreseconomiques.fr"
-      }
-    },
-    {
-      "id": "3ca7a8fc9d18",
-      "title": "Je veux savoir s'il existe des interactions avec mes médicaments - Cité des sciences et de l'industrie",
-      "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOMjJ2SmFpYUNmcWtIQWxxR1JXOVR5Rm5xY3JGNmtueEZ3cUFrM293UXJjTDdLWDZ2MlJjSGMyMXU2WHBYMFc0ekNGN1lvQWFUOWxiS2RKNUZWOVNGLWdieFE1UzRkeHM1Y2RCMzJVc3lSVnc1bEZsZVIwa3V1eVBxd09sYW10cUQ4RmtqMVF3d0J4MEFxbDRVd2haRlhObTEzdjE4Rkk0eXpTam03U29VRWsyNnFUakE5MWhxMk1OSzlHcnFNOE1DSGVDd2FSMWpMdTJqUElKUlc0bzZaSFg4WC1nSUxvYVByZzJhVG55Y19zSG1lU2xuR25pZUQzN1NmZF9sMWNFTVFEVklvNXdsR0lPVVVSYTJjUlFrZmNyQlI?oc=5",
-      "published": "2026-09-02T21:20:45+00:00",
-      "source": {
-        "name": "Cité des sciences et de l'industrie",
-        "url": "https://www.cite-sciences.fr"
-      }
-    },
-    {
-      "id": "2f6029f6e39a",
-      "title": "Le rétatrutide d’Eli Lilly bat son propre Zepbound avec 25,7 % de perte de poids - Martin Cid Magazine",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNb05TRjc1NDJVNFdyX2ZsVEV4U2hxNWR4a1daZEdkZXFlWW5vN0ZpMjkwQXZ3NmxkckkyaE02SlNJdWUwRXk3ZnVxbWhXUzM3a1lxSE9KRWZ6dkVJM2hrRkF6MnBjUXJFT2tkVm9DTTUydFhBZ0NtNFF1MjBKQ01sSGFFNXB0WlhWdTZtQ1pzNTNOXzlFbjZjbmlDSldsTExoVjl0c2V2YWQweGQ2dldV?oc=5",
-      "published": "2026-12-07T11:51:06+00:00",
-      "source": {
-        "name": "Martin Cid Magazine",
-        "url": "https://fr.martincid.com"
       }
     },
     {
@@ -874,13 +904,33 @@
       }
     },
     {
-      "id": "b42a38843502",
-      "title": "33 médicaments bientôt sans ordonnance : un soulagement pour les Français ? - Santé Magazine",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxObVlmSzlMdkdmdWJfUzlaSHVQNHZ0cVk0V0t4TWlHd3B0SUs1TWlqUU55WTkwRjFwZHBqd21XdlhnQXlUN1ZLQ25EV1FLZmZQVVowNk8ySFJtRFFKbnQ4d1FLSFZGc2cyOTZWaUNiandYOEh0SGdzWldMaEJYT0tiMGkzQzlpajUxMEdscU1BQkYyVkpJcDZWV1NSMFZ6Yk5iUWF5ZnBMakp1Y1UwSFlDaEJiWGJhTU1FaXpuVU1PZWNncUVNZXBPN2JNQ0hrV0J2MGM3X1dDOTRrV2hFZWJLVU56ZTJCQ0xsUG9FQ3pOWFlFODVxUHFSTHdLMGpfdw?oc=5",
-      "published": "2026-09-24T07:00:00+00:00",
+      "id": "3ca7a8fc9d18",
+      "title": "Je veux savoir s'il existe des interactions avec mes médicaments - Cité des sciences et de l'industrie",
+      "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOMjJ2SmFpYUNmcWtIQWxxR1JXOVR5Rm5xY3JGNmtueEZ3cUFrM293UXJjTDdLWDZ2MlJjSGMyMXU2WHBYMFc0ekNGN1lvQWFUOWxiS2RKNUZWOVNGLWdieFE1UzRkeHM1Y2RCMzJVc3lSVnc1bEZsZVIwa3V1eVBxd09sYW10cUQ4RmtqMVF3d0J4MEFxbDRVd2haRlhObTEzdjE4Rkk0eXpTam03U29VRWsyNnFUakE5MWhxMk1OSzlHcnFNOE1DSGVDd2FSMWpMdTJqUElKUlc0bzZaSFg4WC1nSUxvYVByZzJhVG55Y19zSG1lU2xuR25pZUQzN1NmZF9sMWNFTVFEVklvNXdsR0lPVVVSYTJjUlFrZmNyQlI?oc=5",
+      "published": "2026-09-02T21:20:45+00:00",
       "source": {
-        "name": "Santé Magazine",
-        "url": "https://www.santemagazine.fr"
+        "name": "Cité des sciences et de l'industrie",
+        "url": "https://www.cite-sciences.fr"
+      }
+    },
+    {
+      "id": "6949d0497542",
+      "title": "Médicaments : la bonne idée antigaspi qui irrite les labos - Reporterre, le média de l'écologie",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZjM4OXhCV3ZjV1dTNDlkcU94LU5jNFMzMmdWN092REpVcXlWRHNDWjd1ZTJDa3p3d2I3MEdMQ2wwS182UkZYdkV2LXhlR3ZwSm0yQ0lka19qS2hRVjh3ck9vSXhvMGw2Qm1adXRiRzRQMlBITUIyYllfaDUwRjBuWWRrS3RySDhjSlQ5dkNzektrUQ?oc=5",
+      "published": "2026-09-14T07:00:00+00:00",
+      "source": {
+        "name": "Reporterre, le média de l'écologie",
+        "url": "https://reporterre.net"
+      }
+    },
+    {
+      "id": "2f6029f6e39a",
+      "title": "Le rétatrutide d’Eli Lilly bat son propre Zepbound avec 25,7 % de perte de poids - Martin Cid Magazine",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNb05TRjc1NDJVNFdyX2ZsVEV4U2hxNWR4a1daZEdkZXFlWW5vN0ZpMjkwQXZ3NmxkckkyaE02SlNJdWUwRXk3ZnVxbWhXUzM3a1lxSE9KRWZ6dkVJM2hrRkF6MnBjUXJFT2tkVm9DTTUydFhBZ0NtNFF1MjBKQ01sSGFFNXB0WlhWdTZtQ1pzNTNOXzlFbjZjbmlDSldsTExoVjl0c2V2YWQweGQ2dldV?oc=5",
+      "published": "2026-12-07T11:51:06+00:00",
+      "source": {
+        "name": "Martin Cid Magazine",
+        "url": "https://fr.martincid.com"
       }
     },
     {
@@ -904,26 +954,6 @@
       }
     },
     {
-      "id": "af81da1018c3",
-      "title": "Santé : Comment Recordati Rare Diseases sécurise l'accès aux médicaments orphelins en France - Les Echos",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVDdrQ0NPSDdxOGQ4NlYta0RFeXowdld5RjJiNi1zNkRLR2NqSWRTV2dPODk5VlF5LS1CTk16bkhxQjNSNmZEV2lzeTM2NXVHbVBwNkRodVVXRU5ydnpzMkJTOHdid0thRzlMSG44WU8tdUFkZm9WejZLOW8zcnZUWFl0WFpNOVp3OFN1TDVELUdudnF2amxqbEJ2TzBaRnpRQ2RLcm4xaDZKSkRUR3VnaW1lQ1FlYTJTRkZ0cUZoYkM5UVBwVnZwbmVLY0JzXzNfdVpVTTVvbENlUQ?oc=5",
-      "published": "2026-10-19T07:00:00+00:00",
-      "source": {
-        "name": "Les Echos",
-        "url": "https://www.lesechos.fr"
-      }
-    },
-    {
-      "id": "6949d0497542",
-      "title": "Médicaments : la bonne idée antigaspi qui irrite les labos - Reporterre, le média de l'écologie",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZjM4OXhCV3ZjV1dTNDlkcU94LU5jNFMzMmdWN092REpVcXlWRHNDWjd1ZTJDa3p3d2I3MEdMQ2wwS182UkZYdkV2LXhlR3ZwSm0yQ0lka19qS2hRVjh3ck9vSXhvMGw2Qm1adXRiRzRQMlBITUIyYllfaDUwRjBuWWRrS3RySDhjSlQ5dkNzektrUQ?oc=5",
-      "published": "2026-09-14T07:00:00+00:00",
-      "source": {
-        "name": "Reporterre, le média de l'écologie",
-        "url": "https://reporterre.net"
-      }
-    },
-    {
       "id": "dc591e11a548",
       "title": "Pénuries de médicaments : des laboratoires impunis - France Assos Santé",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYmtaLTU2djVYRFVMS1M3MGN3UERKdDM4ZVhZRUp2MjBFSGlkMVZZTzJSV3JKWFhMZzhsQjV3X1lFWnJ2cmVKMzV4QjY1TUdvTF9CYUcxN2ZIUTNBZUMzSldxWG1ial9Ua0d2aXM1OHE4bkp4M2VDWVE5VGVBa2Z5SS1IZGRVeWRvSERfNmJnSzJJaTg?oc=5",
@@ -941,16 +971,6 @@
       "source": {
         "name": "Santé Mentale",
         "url": "https://www.santementale.fr"
-      }
-    },
-    {
-      "id": "ec0fd06d6293",
-      "title": "Pourquoi la France rate 40% des médicaments approuvés selon le PDG de Moderna - Santé Magazine",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQR2pHZnFlRVI0bWxob1dwY3pzQ0hGRGxPTEFtVEdtQUlTeDBUdms0aVFUZ2t5MElFV0xzRjl6NGpKeFNYaTJpeVRBYkd0LVlrZ3VUUDcxQ3RrZW5RTTV1anotcXQxRVRwbjQ1OWx4SjNvckR6Q3FBd0hvOEFNLWVzMTJPTzA0QnJTM3RwQy1mRkVnWUUtRnN5bTRzUjRmLWRITl9JOV9SZzRxU182OW4xLXNKNzFZX2dxaVNETzBrYVRTQ0N0QjltcG5KMFJZOE1GVWI3MA?oc=5",
-      "published": "2026-06-23T07:00:00+00:00",
-      "source": {
-        "name": "Santé Magazine",
-        "url": "https://www.santemagazine.fr"
       }
     },
     {
@@ -981,26 +1001,6 @@
       "source": {
         "name": "Que Choisir",
         "url": "https://www.quechoisir.org"
-      }
-    },
-    {
-      "id": "9e7ba7191b4c",
-      "title": "Obésité infantile : l’OMS mise sur la prévention plutôt que les médicaments | ONU Info - UN News",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBqLXB5R1lJMzFwVlNkeGVQNndTeHRLMV80YUNINWxPOWlGb3pxOU10ajdKWk1MSFFzdHR6MkhydEowZVYxbEJPVzNVa3ZlLXc0RlE3ZUNWbw?oc=5",
-      "published": "2026-10-07T07:00:00+00:00",
-      "source": {
-        "name": "UN News",
-        "url": "https://news.un.org"
-      }
-    },
-    {
-      "id": "5f26ee8883b5",
-      "title": "Santé : le médicament Tavneos retiré du marché en raison de risques graves - Sud Ouest",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQk5nOE42TGh0WkVnWk5oNHQ5MUtwYzVBcXBwRFZla2F4cl9wcEh5TGRmMk4ybWxLeTZKWFVfWW95ajM1Y2RVcW1ZUVNPQ1RuZ0FEVzdHTFF6QkdnVFp6dFBvV3NHdDUza2tFOVdWWmgwRXItNmpHbmRKeHhmYmFucE41dEFHcHZaTWliN1BzY21vRmhVM2tiUHpEbEdxN2dBVHQzTVA1RWg3M1RsdUd5bWlvTDNuNE5hekVpZFlmNEtoYkdETmc?oc=5",
-      "published": "2026-08-20T07:00:00+00:00",
-      "source": {
-        "name": "Sud Ouest",
-        "url": "https://www.sudouest.fr"
       }
     }
   ]

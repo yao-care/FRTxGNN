@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-08T02:34:26.709288+00:00",
-  "total_count": 314,
-  "matched_count": 220,
+  "last_updated": "2026-12-08T02:58:00.611917+00:00",
+  "total_count": 317,
+  "matched_count": 222,
   "news": [
     {
       "id": "a4b87292bd9b",
@@ -69,6 +69,25 @@
       "matched_keywords": []
     },
     {
+      "id": "36382101adad",
+      "title": "Le Brésil propose à Cuba de produire un vaccin expérimental à ARN messager contre le cancer",
+      "published": "2026-12-07T23:06:08+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "CiberCuba",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNd3N5SGFTMDVXS1NPZlVHV1VReEk2NU9SNmdHT2hsNlQtQkdCYm03TTRXVGVXOXFjd1J2RlA3TzVhUTZYdnRkSVZ2NFltNEk5dnlLUWZtWVVLTkdWRnQtYXAyQjVZSDN2dzlIMUpvSFlhNHd2VG1CYUFqT3hQQmUtQzMtamwwVHQzU3BIdlBLNklyeG4xa2xHbWVMR0xSOGxIa005WHdWQVg2dzNPN05tbVJoWl9Vbm1Ub0FTM09nZVM3OHc?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer"
+        }
+      ]
+    },
+    {
       "id": "616405261b6f",
       "title": "Santé : 4 médicaments contre Alzheimer et le TDAH jugés trop dangereux par Prescrire",
       "published": "2026-12-07T22:09:28+00:00",
@@ -128,19 +147,6 @@
         {
           "name": "Doctissimo",
           "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPbEZIMUtHcGxSVEp0c3JvaURmN2hySjZuRVB5bkV4TlF4V3hnOEx5b0JSZXpYOHN3Z2VicE9qVC1LUjhTZUhmWHVYSG0weG9NQzZqczFDblQxM0dhY0dISTVudWNmbkRFYkJfVlFDaTI4WFdnUzZIOG04SjBsbDhmOFJiWWl6LWpzLXNVQkRrOTJBSUo1UFg3OFFGaExveUY1QjY1MEwtSFV6N0NJT0FsWGN0V1ZabjZKQ2RYeThMeGtRbFRXclBxUDZ1US15X1FTdWFpSXQtUHpoVUF2SzVaY1BRX2xPQ3J4bjJ3MUd2ZjUwQXEtOUlzNUZOUjc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "aff79859a474",
-      "title": "Le maire de Laval revient au travail après s'être...",
-      "published": "2026-12-07T18:40:41+00:00",
-      "summary": "Le maire de Laval revient au travail après s'être...&nbsp;&nbsp;arabcanadanews.ca",
-      "sources": [
-        {
-          "name": "arabcanadanews.ca",
-          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxORTNGLWtpY0JzYWNQM29qeFNWTVVOWTJHcnhQZ2tydWs4aTFHZFhtSlZvRmRkTHpQelFLS2tqRjBXa1lhaWhUNHRZMjJSb05SU3FLZEt1M2NWbVcwQTI5WFVQRE9ERVhrbWNuZnJFekNiZDVmNXpNd0pxWmZKc1NGTTBoRU91dU5hSVNET3dCdHkzczFFVlhIaWJVdmRpRzBUUzZPX0JUUnpibC1FbV8yaUdPTTZwbVFRUENDbWRWdElpTEIzQWM4SGlZWDFtczNkQlJXQUFNTWFPdGMwQmNYUEN1alRscUowc1RmME9KTExJelhGUlltaU9R?oc=5"
         }
       ],
       "matched_keywords": []
@@ -404,19 +410,6 @@
       ]
     },
     {
-      "id": "f0d6b9304589",
-      "title": "Canule imprimée en 3D : le MIT développe un implant à ultrasons pour traiter les tumeurs cérébrales",
-      "published": "2026-12-07T12:08:39+00:00",
-      "summary": "Canule imprimée en 3D : le MIT développe un implant à ultrasons pour traiter les tumeurs cérébrales&nbsp;&nbsp;3Druck.com",
-      "sources": [
-        {
-          "name": "3Druck.com",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeHhqTy14cGFUV3hSbjhEb1FIbVJWV0J5VnVROXJnVkU2NktxOG9sNmhNRkx3NnV2Vk5GOVJ1bGJWZHE3Q3lGelRHc2pZd3BVUmdUWHJobVk3NmJjV3c4OWhMLTVqM0hXWm5uSjc3OVZaSFIwVnNoSHZTdk83cjFOeU1zMzRPM0oyMzk0ZUVCNzh1dWl5b016UXg4ZG9OZkpWcWp6VS03U3FRZnBVb2tDanRQclUzS19DT1FIUDA0bmdzZHFpeEE5ZU5aY1RNVHVmMU56Y1ZhQQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "0cbaebe4b9b9",
       "title": "\"Une seule injection\" : cette découverte scientifique pourrait-elle permettre de se passer des comprimés contre le cholestérol - TF1 Info",
       "published": "2026-12-07T12:00:27+00:00",
@@ -425,19 +418,6 @@
         {
           "name": "TF1 Info",
           "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOM3VfN01DTUVaYi0tN0dzUmV0a2YxOW5fbGNSQXFNSkpUSmkyTTJzdjFQdWhVamRZbHN0cUVENjhibjdQUkNwcWdhUlU2eFZxdi1pc1NDaGpfWTZMcV8xZmE2SmpKbGpqUGU1LU9jSWx4STVrODdDNjRPbmthd0pVTmQwQ2NhSlNhRDVJeDJoZkFpazhBX1o4NjQ2a2szVlBHaVZmamJJM2hodm9hVUhvNkctQWJYZGtXSjQwVVpncFRORW5NRktVVjg5NzZBR3I3V2FnVEU4cm9xVHNWUU5hRFZyNFN0MmxKTHpsZXkyNjhUSThaZlVN?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "db002235f1b5",
-      "title": "Novembre bleu : les travailleurs d'une société brassicole sensibilisés aux maladies prostatiques - ACP | Agence Congolaise de Presse",
-      "published": "2026-12-07T11:59:02+00:00",
-      "summary": "Novembre bleu : les travailleurs d'une société brassicole sensibilisés aux maladies prostatiques&nbsp;&nbsp;ACP | Agence Congolaise de Presse",
-      "sources": [
-        {
-          "name": "ACP | Agence Congolaise de Presse",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWjYxVWZJT3NZMUNmYmxZTmFCNUtQanZpTTRoWDdHMnRXU20xd2FvLUtyUWJYdlhJTlg3X0hXdmdTdFVzZXdNeDlSQ2o5ck9aV0J5cHMta1NFeHNWZEl1Wm9NdXhra212enFIOFdpelc3N2N4UUE2MWxEWVVpNWxLQ3NmQU5qWkstUW5WM3VSamYtaTdQMVJ4MTRid29WcEpuNjllRzZPYThHdFJnUUgyeldOVVo3aXFJeklSeGRsd1c3OWtnbVBZeFk5eE81bkZPQzZ3?oc=5"
         }
       ],
       "matched_keywords": []
@@ -495,6 +475,19 @@
       "matched_keywords": []
     },
     {
+      "id": "de704ea40fd0",
+      "title": "L’IA révèle des structures tumorales cachées et des profils immunitaires",
+      "published": "2026-12-07T09:31:28+00:00",
+      "summary": "L’IA révèle des structures tumorales cachées et des profils immunitaires&nbsp;&nbsp;Dataconomy",
+      "sources": [
+        {
+          "name": "Dataconomy",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQa09oUGFoLVcyeWJ2UUNjWEVyYXZsZi1mbHl5RzUtV0dzN2RVQ085QjhGMF9sQXFsQ2EtTWd0MXRiSnpsSEQ3cXRMejVWaG5NSjZzbDhEZTBKX1E1YTNFUW5nM0VjT1RnMzZBcmZuM1BZdFVGNVRUbUl3am9HeDVvdnRjcXJ4cVJRMXZISjlCRElNMXB0V2o1STE2Z3VUZDlXVE0zQnd3cXg5WFZGX3c?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "5c0c25ededd5",
       "title": "Données de patients et de soignants : Roche enquête sur une possible cyberattaque",
       "published": "2026-12-07T09:26:00+00:00",
@@ -547,6 +540,19 @@
       "matched_keywords": []
     },
     {
+      "id": "e073f4181307",
+      "title": "Conseils sur les facteurs de risque et les moyens de prévenir la fibrose utérine",
+      "published": "2026-12-07T08:30:00+00:00",
+      "summary": "Conseils sur les facteurs de risque et les moyens de prévenir la fibrose utérine&nbsp;&nbsp;Laodong.vn",
+      "sources": [
+        {
+          "name": "Laodong.vn",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ2d3NG9VTHVTcnQ4REpZMWhVY1p4dndYeG5VS2d3MEd6MmdDaEFySWN6NUtnWUtWMmo1eUtyMG1FbUYyVXY3X0o0akF3aV9PYy04d0ZUcFlxN1VnUExUdUhlbHNqOS1zc1RZY2lySUVBb0JBWW9Yb1A0TkpIUkozSV9tdDI5RHVpdkQ1Q2FuWnlmaHhkanBmZGxaQUM5RUJBeFpfWWJmRHJLSGtMcUE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "ee863b8bf343",
       "title": "Allô le doc : Cholestérol, et si une seule injection suffisait ? - TF1 Info",
       "published": "2026-12-07T07:50:15+00:00",
@@ -568,6 +574,19 @@
         {
           "name": "Tribune de Lyon",
           "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSmtRcWs2clhIbHVmb0cyRFdSbm96T0JHNTZ5bE1PSTh6TDVMSmwwekE4SWhKZEhJQ0FVc2NVS3ZKaGd5X0tKR3BndDJTbWFNbko0TjRVVmpyVXYyc3ItZ2tWOFU1RWxqSGhDbU9rbkRjblNhWVUwMlRFdkw3djhsNzRHbFZ0aHpUeS1vSi14QnNLUEdaMXc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "1a38b25991e7",
+      "title": "En plein milieu de la crise sanitaire, des patients souffrant d'épilepsie pharmacorésistante s'améliorent grâce à une thérapie avec un dispositif cubain",
+      "published": "2026-12-07T05:08:11+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "CiberCuba",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxON1ZiTTRIcHF0MjAxUEVlQ3hXMVplbFRieEFQOV8yZGplc0liaHItT3llZVBsTXpMOTRRVXpLbUxyVHYzM2M0WEtoYzI2OVpIQVVpUExIdDVpekxsVTZSOGFtMzVWLTB6MWtwekEwWGdxekpkaTlsVnVqTGNvSkZZazFxWWFkdGx1dk9ueXc4aE43cHUwY2s5OVV2TWtVd0l3R1BQUGZOZ2ZRcTh0YXFsb1VOTUJEWi1TVVBF?oc=5"
         }
       ],
       "matched_keywords": []
@@ -881,6 +900,25 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "f3dbdf74bfce",
+      "title": "L’oncologie de précision, une méthode “révolutionnaire” pour cibler les tumeurs - Courrier international",
+      "published": "2026-12-05T07:02:04+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Courrier international",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcVNhTU1RazBjQUZwcFI1b1ZKTnRTSVB0R3FWWVB1RXB0MS12eUM5MWxOQ25nQjhManV0ZkU2ektwdXJublFySlVzUW5BMl9aY2RXOERIU1cwc0tzUlRUUzJSTzJENW02Z2hxLUdqaF9XTk5xdWxlQXREd1VUd1NLMUdoMF9rNFlQa25jNXdMNXZsb0c0bklubVBXUEhQamdaX0Y1eWU5SzIzSEFMdG1vZFFrdFUzQlExQkRYUDlnMHhuNk9jemZ5bXJuNVJOMlBJ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "oncologie"
+        }
+      ]
     },
     {
       "id": "079035fc4565",
@@ -1285,6 +1323,19 @@
         {
           "name": "Le Tribunal du Net",
           "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRW1lWmZURnBYN1oxdUdVZGdBT0ozWU9wb0prbEJ3Tlh2RjlvdWdqSDh4azdpYzNpTlBtLTVtaXJ0MER3MUVCRUlpdlZmcF9GLUVTM3BZQkJyZUU5bjU0RjFBUHA0dFd1U1FrMFVkYTlXRlVoX2h5MkN0dnh5d19ESU5pTjRPaUFXRUhGRERR?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "88998be41168",
+      "title": "Sous-ministre de la Santé : Le vieillissement de la population accroît le fardeau des maladies neurologiques.",
+      "published": "2026-12-02T11:28:31+00:00",
+      "summary": "Sous-ministre de la Santé : Le vieillissement de la population accroît le fardeau des maladies neurologiques.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUG9Bem8tUVJRMGYtNGxYYi1HdWt3SEUzUXpjUEMyX2lTbFZ6Ri1waVNvX1luaUxrWDdfU2l1OGYzcmhDaThyOHA0azBsWGdjUXZJbEZRUVVaNmhMdGt6UnVnMHBxem9Jb3NOT2R4SzNlMFpMMmF4SE4wQ21iSE1PNFVNNTZtWGV0anlxdElZSEozYTQ1MHBvM1FIeWhjQQ?oc=5"
         }
       ],
       "matched_keywords": []

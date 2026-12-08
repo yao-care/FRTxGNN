@@ -42,6 +42,16 @@ Cette page associe les indications prédites par l’IA pour Regorafenib aux der
 
 ## Actualités associées (50)
 
+### [Le Brésil propose à Cuba de produire un vaccin expérimental à ARN messager contre le cancer](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNd3N5SGFTMDVXS1NPZlVHV1VReEk2NU9SNmdHT2hsNlQtQkdCYm03TTRXVGVXOXFjd1J2RlA3TzVhUTZYdnRkSVZ2NFltNEk5dnlLUWZtWVVLTkdWRnQtYXAyQjVZSDN2dzlIMUpvSFlhNHd2VG1CYUFqT3hQQmUtQzMtamwwVHQzU3BIdlBLNklyeG4xa2xHbWVMR0xSOGxIa005WHdWQVg2dzNPN05tbVJoWl9Vbm1Ub0FTM09nZVM3OHc?oc=5)
+
+2026-12-07 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Liposarcome (liposarcoma)&nbsp;» (L2)</span>
+
+Source: [CiberCuba](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNd3N5SGFTMDVXS1NPZlVHV1VReEk2NU9SNmdHT2hsNlQtQkdCYm03TTRXVGVXOXFjd1J2RlA3TzVhUTZYdnRkSVZ2NFltNEk5dnlLUWZtWVVLTkdWRnQtYXAyQjVZSDN2dzlIMUpvSFlhNHd2VG1CYUFqT3hQQmUtQzMtamwwVHQzU3BIdlBLNklyeG4xa2xHbWVMR0xSOGxIa005WHdWQVg2dzNPN05tbVJoWl9Vbm1Ub0FTM09nZVM3OHc?oc=5)
+
+---
+
 ### ["C’est prometteur, mais dans combien de temps ?" : à Tours, des femmes touchées par le cancer du sein à la rencontre des inventeurs de médicaments](https://news.google.com/rss/articles/CBMipwJBVV95cUxQZktQa1c1MUNvQmRwcGRrTVFicWxrR1pQamJaMVJYa3luT0daOHVhdVl6Rlc1MTA5b04zQllqUUs0VnBfVGh2UWpkd2FaYW1iZm5BejBQOWU0TC0tRWxkMl9yQ2dkSGlRaU5SQkhZZEtfS3dwcmRwbExRV2lxb3VXZ1RneXY5dDNFZXlsd0NxZHFPWUktX2dZNUNldFZORTdEUE9vWVlGUU9NS2FlTm1EVVMwUC1rUzROVktZSzdtaUducEhIWkdhaGV2VVV6anFxYTNJNXRSUU9IZGtWVURsMTNjVHBBRkU1a1NnRGRlUG00QWFJRHhIY3BnejhvelN2SHF3RExWM0pTWXBJVUkyS0tWT2RiVTMtaTdPbzlQX0hGdUVOdGJR?oc=5)
 
 2026-12-07 <span class="news-indication-tag">cancer</span>
@@ -169,6 +179,16 @@ Source: [Fun Academy](https://news.google.com/rss/articles/CBMiwwJBVV95cUxORnB0d
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Liposarcome (liposarcoma)&nbsp;» (L2)</span>
 
 Source: [Notebookcheck.fr](https://news.google.com/rss/articles/CBMi-gFBVV95cUxONHZvaGxsWElCY1RJWDRNZ3ZfanJHbG4yWFRWMXkybVBJMUROaXo4S1hsQmhPOXZNOExHRnJmSGJENmliLVJuRm93YUtRNm5MWDdkVG8wOTBwNVl0dTNaY05meHNJYlk2c2VwQ01VOE84eEZ1ZmhObHNoamtQQkZlZnJvNHplTXQ1a1NGcDlUcF9odDU5emt3U2JROFI1aWNiU2o3SXZHQnlJRnp4SHRJNU51UnFJQ0IxUDZoYWlwaWR6eGdvZnFjaEtHeUs2UVJTcVdpWW9RU3Q0dnpnODRIc0VxZl9iUm1qV1I3bzRwQzU1NHRYU0EzaEtB?oc=5)
+
+---
+
+### [L’oncologie de précision, une méthode “révolutionnaire” pour cibler les tumeurs - Courrier international](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcVNhTU1RazBjQUZwcFI1b1ZKTnRTSVB0R3FWWVB1RXB0MS12eUM5MWxOQ25nQjhManV0ZkU2ektwdXJublFySlVzUW5BMl9aY2RXOERIU1cwc0tzUlRUUzJSTzJENW02Z2hxLUdqaF9XTk5xdWxlQXREd1VUd1NLMUdoMF9rNFlQa25jNXdMNXZsb0c0bklubVBXUEhQamdaX0Y1eWU5SzIzSEFMdG1vZFFrdFUzQlExQkRYUDlnMHhuNk9jemZ5bXJuNVJOMlBJ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">oncologie</span>
+
+<span class="news-basis">Lien: “oncologie” → indication prédite «&nbsp;Liposarcome (liposarcoma)&nbsp;» (L2)</span>
+
+Source: [Courrier international](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcVNhTU1RazBjQUZwcFI1b1ZKTnRTSVB0R3FWWVB1RXB0MS12eUM5MWxOQ25nQjhManV0ZkU2ektwdXJublFySlVzUW5BMl9aY2RXOERIU1cwc0tzUlRUUzJSTzJENW02Z2hxLUdqaF9XTk5xdWxlQXREd1VUd1NLMUdoMF9rNFlQa25jNXdMNXZsb0c0bklubVBXUEhQamdaX0Y1eWU5SzIzSEFMdG1vZFFrdFUzQlExQkRYUDlnMHhuNk9jemZ5bXJuNVJOMlBJ?oc=5)
 
 ---
 
@@ -519,26 +539,6 @@ Source: [Notre Temps](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZURYW
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Liposarcome (liposarcoma)&nbsp;» (L2)</span>
 
 Source: [Ma Clinique](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeGVjNEtjUENwV0hJYjFXc2xfXzJSYldMLXA5Qnl0bExDVGZxQzg2WnZMN1V5Vl9PSzlGakh5cEdUVVU2OHljb25LR0FpWlNLdHJobWZ0Z0tsTWk2bG0zb2tBQW1UUlNGbmlRczhyNjhKS0FYV3U3LUhyYWdGZ3VpWm1ZWEpPeFJESExGRmFkX3lEUEdwSnlUSFJpOU1Jd0EwRGRzY0duMmZZQmJJWnFYYjJ4ZmxfaE56b0lKM0YyMmN0VXFybkZRQzRDc2NoSFJW?oc=5)
-
----
-
-### [Le NCCN lance des fonctionnalités de chat IA pour les directives cliniques numérisées en oncologie - Ma Clinique](https://news.google.com/rss/articles/CBMivgFBVV95cUxQQi1OQTlCMVZ1YkFTX25ZWEtNN010SjJTbWpJRDBpWEpsMGxUb3JyN1o5a1I2bjE3bWEtN2hvNWdrMl9pUkltdE1CX3UxRG11OXkwUGFJbUxtekJNQ0pEZWpTV29RX1U1V1RFQUVFYjVDajBkekNsR2J3bnBjekVvczF2RWpnZHFzc21uNHRic1ozb21mQ18xOWJCWXhsZWlIaXB6Vlgyc211T0FLU1Jqall6aGhfMlRJX0RvOTF3?oc=5)
-
-2026-12-01 <span class="news-indication-tag">oncologie</span>
-
-<span class="news-basis">Lien: “oncologie” → indication prédite «&nbsp;Liposarcome (liposarcoma)&nbsp;» (L2)</span>
-
-Source: [Ma Clinique](https://news.google.com/rss/articles/CBMivgFBVV95cUxQQi1OQTlCMVZ1YkFTX25ZWEtNN010SjJTbWpJRDBpWEpsMGxUb3JyN1o5a1I2bjE3bWEtN2hvNWdrMl9pUkltdE1CX3UxRG11OXkwUGFJbUxtekJNQ0pEZWpTV29RX1U1V1RFQUVFYjVDajBkekNsR2J3bnBjekVvczF2RWpnZHFzc21uNHRic1ozb21mQ18xOWJCWXhsZWlIaXB6Vlgyc211T0FLU1Jqall6aGhfMlRJX0RvOTF3?oc=5)
-
----
-
-### [Jusqu’à 70 % des enfants guéris du cancer gardent des séquelles en raison de la toxicité des traitements, alerte un oncologue](https://news.google.com/rss/articles/CBMi7gFBVV95cUxONUZtQUQ5TWJhcGtXcXBJZVY3cC1aMF9aVndyOUFLV1NubVowdHgwRHljNlExLUplT2dWazFQaHVPcWlJdUlyTGFCSXQ4TjVuTEJIZFZHVjg4MzZNSEJ1Q2NpYU1FVkg4Q1VSalRRUnUybWlZQTNaeVRUU3c1ZzN0ald3R1R4aG1NLTlVOU5fZmNzYnF6OF9aZS1JN05KdlRCb0tjQk1jcHYxZFZTeFN3UE9IaENPOXVPUFJTTkc0NkprSExFeXd2aWRScUtSODhfWjliemE3d0NnNDZwdFVwN1JzQTV2RUdxd3VvdmZn0gHzAUFVX3lxTE5aWkViQmdZaldGVldRa0V5TUhianZuOFhnTmtlZS1HUkdQckJ0UVpTOEtzOUVXeHBFS2VkNjJKTTE3cDhtX3o1VUZSU1FLWnViaEk4UGFBWnJZdWd1eUg3cUk1UndFblVEUGhmNUtxTTA3ZWNfRXU1NnpEMERaSDhva3YwWmdDYlI1LWFjWnEzclZEc1NhNWtoczA2eWhCbkNONFlTNnQtVDZDT2VBSzZJcFRRQVJXSjByUWk3QzE3ZUZfT1Rtek84TnB0MnF3c2NjRVpXWC1vWEN1MUNxZl9yYy13NlBPcFYxNFh4VEQwNi1Uaw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Liposarcome (liposarcoma)&nbsp;» (L2)</span>
-
-Source: [Demócrata](https://news.google.com/rss/articles/CBMi7gFBVV95cUxONUZtQUQ5TWJhcGtXcXBJZVY3cC1aMF9aVndyOUFLV1NubVowdHgwRHljNlExLUplT2dWazFQaHVPcWlJdUlyTGFCSXQ4TjVuTEJIZFZHVjg4MzZNSEJ1Q2NpYU1FVkg4Q1VSalRRUnUybWlZQTNaeVRUU3c1ZzN0ald3R1R4aG1NLTlVOU5fZmNzYnF6OF9aZS1JN05KdlRCb0tjQk1jcHYxZFZTeFN3UE9IaENPOXVPUFJTTkc0NkprSExFeXd2aWRScUtSODhfWjliemE3d0NnNDZwdFVwN1JzQTV2RUdxd3VvdmZn0gHzAUFVX3lxTE5aWkViQmdZaldGVldRa0V5TUhianZuOFhnTmtlZS1HUkdQckJ0UVpTOEtzOUVXeHBFS2VkNjJKTTE3cDhtX3o1VUZSU1FLWnViaEk4UGFBWnJZdWd1eUg3cUk1UndFblVEUGhmNUtxTTA3ZWNfRXU1NnpEMERaSDhva3YwWmdDYlI1LWFjWnEzclZEc1NhNWtoczA2eWhCbkNONFlTNnQtVDZDT2VBSzZJcFRRQVJXSjByUWk3QzE3ZUZfT1Rtek84TnB0MnF3c2NjRVpXWC1vWEN1MUNxZl9yYy13NlBPcFYxNFh4VEQwNi1Uaw?oc=5)
 
 ---
 
