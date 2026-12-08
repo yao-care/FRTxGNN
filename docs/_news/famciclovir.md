@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Famciclovir. 9 indications prédites."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-08
 ---
 
 # Actualités sur Famciclovir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Famciclovir ?">
-<strong>Famciclovir</strong> compte actuellement <strong>8 articles d’actualité</strong> et 9 indications prédites.
+<strong>Famciclovir</strong> compte actuellement <strong>9 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ Cette page associe les indications prédites par l’IA pour Famciclovir aux der
 <li>Mésothéliome pleural malin (malignant pleural mesothelioma)</li>
 <li>AIDS-related disorder</li>
 <li>malignant epithelioid mesothelioma</li>
-<li>chickenpox</li>
+<li class="indication-matched">chickenpox<span class="indication-tag">📰 varicelle</span></li>
 <li>sarcomatoid mesothelioma</li>
 <li>malignant visceral pleura tumor</li>
 </ul></li>
@@ -41,7 +41,7 @@ Cette page associe les indications prédites par l’IA pour Famciclovir aux der
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (8)
+## Actualités associées (9)
 
 ### [Covid long, dépression et anxiété : un volume de matière blanche plus élevé observé dans le cerveau](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQnluODJpNFVjUVNJWTN1a0RxRW5KQ1Y3eFFPY3ZtR1laa3hKcFBTaUJCNlRTVk5NeTZHU2xmMFdkUE03VDF3aE9LbVJaM0pZYUtpZTYzNGN0WmlKV2ItT1pZUkREOWN6N3RUaDg5bHZzc0J2RmVCLVlsNkZVSzVBY3RsZUVHNFZYWWNLZjVnbWRfYzFqem1zR0hLMnNGdHBWNWVBSWJVRTduSTNhUjIwaHItM2g5UWlhSm1UQ3dYdWFiWnZzZFRvVDRrNUlsMW02Q0kydUd4bWZ3eE1FaE9zZ2s0NlI?oc=5)
 
@@ -50,6 +50,16 @@ Cette page associe les indications prédites par l’IA pour Famciclovir aux der
 <span class="news-basis">Lien: “covid long” → indication prédite «&nbsp;sequela of COVID-19&nbsp;» (L5)</span>
 
 Source: [Doctissimo](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQnluODJpNFVjUVNJWTN1a0RxRW5KQ1Y3eFFPY3ZtR1laa3hKcFBTaUJCNlRTVk5NeTZHU2xmMFdkUE03VDF3aE9LbVJaM0pZYUtpZTYzNGN0WmlKV2ItT1pZUkREOWN6N3RUaDg5bHZzc0J2RmVCLVlsNkZVSzVBY3RsZUVHNFZYWWNLZjVnbWRfYzFqem1zR0hLMnNGdHBWNWVBSWJVRTduSTNhUjIwaHItM2g5UWlhSm1UQ3dYdWFiWnZzZFRvVDRrNUlsMW02Q0kydUd4bWZ3eE1FaE9zZ2s0NlI?oc=5)
+
+---
+
+### [Les boutons ressemblant à la varicelle ou à l'herpès pourraient être un signe de variole du singe.](https://news.google.com/rss/articles/CBMilwFBVV95cUxNanBpTVNhZGt0MG1MeFdfeXRJeUhicENwcnVfWm1yY3lLWkNYcnZOUExpcUg5UGRrYkF4ZE82N2d1ck9xOWhDZ1djTDRBVDk4RUtFb1Z5X2RvTFp2OU90NC1lWEF6dWxjNW03REtjV1BrMkJTUlBiaWpEUE5MNHk4TU01S3BldkNJbjBSRTlTZzlDTGRoN1lz?oc=5)
+
+2026-12-03 <span class="news-indication-tag">varicelle</span>
+
+<span class="news-basis">Lien: “varicelle” → indication prédite «&nbsp;chickenpox&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxNanBpTVNhZGt0MG1MeFdfeXRJeUhicENwcnVfWm1yY3lLWkNYcnZOUExpcUg5UGRrYkF4ZE82N2d1ck9xOWhDZ1djTDRBVDk4RUtFb1Z5X2RvTFp2OU90NC1lWEF6dWxjNW03REtjV1BrMkJTUlBiaWpEUE5MNHk4TU01S3BldkNJbjBSRTlTZzlDTGRoN1lz?oc=5)
 
 ---
 

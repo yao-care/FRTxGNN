@@ -1,577 +1,720 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-07T13:07:43.991842+00:00",
-  "count": 39,
+  "fetched_at": "2026-12-08T02:33:01.304227+00:00",
+  "count": 50,
   "queries": [
-    "TRAPS",
-    "TVPC",
-    "Tachycardie ventriculaire polymorphe catécholaminergique",
-    "Teigne du corps",
-    "Thrombocytose réactive",
-    "Torticolis paroxystique bénin du nourrisson",
-    "Trichotillomanie",
-    "Trouble affectif majeur",
-    "Trouble anxieux",
-    "Trouble bipolaire de type maniaque",
-    "Trouble déficitaire de l'attention avec hyperactivité",
-    "Trouble hypertensif",
-    "Trouble névrotique",
-    "Trouble obsessionnel-compulsif",
-    "Troubles du mouvement psychogènes",
-    "Tuberculose de l'uretère",
-    "Tumeur de la queue de cheval",
-    "Tumeur des voies aérodigestives supérieures",
-    "Tumeur du nerf trijumeau",
-    "Tumeur liée à l'herpèsvirus humain 8",
-    "Ulcère duodénal",
-    "Urétrite à Ureaplasma",
-    "VIH congénital",
-    "Vaginite atrophique postménopausique",
-    "Vulvovaginite",
-    "Vulvovaginite à Trichomonas",
-    "abcès du sein",
-    "abcès mammaire",
-    "accident vasculaire cérébral",
-    "accident vasculaire cérébral ischémique",
-    "acrochordon",
-    "addiction au tabac",
-    "addiction aux drogues",
-    "adénocarcinome colique",
-    "adénocarcinome du côlon",
-    "adénocarcinome mucineux du côlon",
-    "adénocarcinome mucineux du rectum",
-    "adénocarcinome rénal",
-    "adénome de la prostate",
-    "adénome prostatique",
-    "adénome surrénalien",
-    "adénose mammaire",
-    "agénésie pancréatique",
-    "agénésie rénale bilatérale",
-    "alopécie areata",
-    "alopécie mucineuse",
-    "amibiase intestinale",
-    "amylose AL",
-    "amylose primitive",
-    "aménorrhée",
-    "analbuminémie congénitale",
-    "angine de Prinzmetal",
-    "angine diphtérique",
-    "angio-œdème",
-    "angio-œdème aux IEC",
-    "angio-œdème héréditaire",
-    "angiodysplasie",
-    "angiodysplasie gastrique",
-    "angiolipome",
-    "angiomyxome"
+    "troubles de l'érection",
+    "troubles du mouvement",
+    "troubles moteurs fonctionnels",
+    "troubles obsessionnels compulsifs",
+    "tuberculose génitale féminine",
+    "tuberculose génito-urinaire",
+    "tuberculose urogénitale",
+    "tuberculose urétérale",
+    "tumeur",
+    "tumeur d'Ewing",
+    "tumeur de Brenner",
+    "tumeur de Pancoast",
+    "tumeur de l'épiglotte",
+    "tumeur de la moelle épinière",
+    "tumeur de la vessie",
+    "tumeur germinale non séminomateuse",
+    "tumeur pseudopapillaire solide du pancréas",
+    "tumeur rhabdoïde",
+    "tumeur rétropéritonéale",
+    "tumeur trophoblastique gestationnelle",
+    "typhoïde",
+    "tératome kystique",
+    "tétraplégie spastique",
+    "ulcère du duodénum",
+    "ulcère gastroduodénal",
+    "ulcère peptique",
+    "ulcère perforé",
+    "ulcération vulvaire",
+    "urticaire allergique",
+    "urticaire au froid",
+    "urticaire papuleuse",
+    "urétrite gonococcique",
+    "uvéite",
+    "valvulopathie pulmonaire",
+    "varicelle",
+    "varices",
+    "varices pelviennes",
+    "verrue commune",
+    "verrue séborrhéique",
+    "verrue vulgaire",
+    "verrues génitales",
+    "virus de l'immunodéficience simienne",
+    "vulvite",
+    "vulvovaginite herpétique",
+    "xérodermie pigmentaire",
+    "zinc plasmatique élevé",
+    "Épiglottite",
+    "Érythrodermie ichtyosiforme congénitale",
+    "Ésotropie",
+    "épiblépharon",
+    "épidermolyse bulleuse jonctionnelle",
+    "épidermolyse staphylococcique",
+    "épilepsie de sursaut",
+    "épilepsie occipitale bénigne",
+    "épisode maniaque",
+    "épulis",
+    "érythroblastose fœtale",
+    "œdème de Quincke",
+    "œdème de Quincke aux IEC",
+    "œil sec"
   ],
-  "failed": 2,
+  "failed": 0,
   "news": [
     {
-      "id": "c218f216d006",
-      "title": "5 Traps Ryan Murphy's Glee Reboot Has To Avoid - IMDb",
-      "published": "2026-12-07T02:22:38+00:00",
-      "summary": "5 Traps Ryan Murphy's Glee Reboot Has To Avoid&nbsp;&nbsp;IMDb",
+      "id": "6eb65cd4ad92",
+      "title": "Viagra, l'histoire de la petite pilule bleue le lundi 14 décembre à 20h40 sur La Chaîne parlementaire - CesoirTV",
+      "published": "2026-12-07T23:24:11+00:00",
+      "summary": "Viagra, l'histoire de la petite pilule bleue le lundi 14 décembre à 20h40 sur La Chaîne parlementaire&nbsp;&nbsp;CesoirTV",
       "sources": [
         {
-          "name": "IMDb",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DWkcwMWp3U2NhYk9iNUhUZ1liRUtsU2M1M3JPTnJmVDlCYlFHd21vV0p2VmZYNjduRVN6ajAyd25aUWxRZ3FsX05tWHJxbzZSMHVHQm90SThpQTZCbkxsVDQ4Z1hWTGMtQnc?oc=5"
+          "name": "CesoirTV",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMTctaFdwLW93Ym9ZSUotdXdVYTZHZnlGQnFDcEFfR2ZVOUJDSGJadlMtVW5Mb3pSY3J4aS1jTzBmNUNzbEpEZzZSMnVLMy1SWUxob0c2U3BvOGxFWlgtbTB4QWF4aDZPR21KbkxQXzgtVFN0UXhLcG1PcENnTUh0U1JoenV5eE83MXVQdjJOX1NzSWRfRzYwcA?oc=5"
         }
       ],
-      "query": "TRAPS"
+      "query": "troubles de l'érection"
     },
     {
-      "id": "7d5c52ebaddb",
-      "title": "Tinder, drones et menaces : l'industrie norvégienne de la défense relève la garde - France 24",
-      "published": "2026-12-03T07:01:39+00:00",
-      "summary": "Tinder, drones et menaces : l'industrie norvégienne de la défense relève la garde&nbsp;&nbsp;France 24",
+      "id": "db002235f1b5",
+      "title": "Novembre bleu : les travailleurs d'une société brassicole sensibilisés aux maladies prostatiques - ACP | Agence Congolaise de Presse",
+      "published": "2026-12-07T11:59:02+00:00",
+      "summary": "Novembre bleu : les travailleurs d'une société brassicole sensibilisés aux maladies prostatiques&nbsp;&nbsp;ACP | Agence Congolaise de Presse",
       "sources": [
         {
-          "name": "France 24",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPWU5zU3VfZklWWmlzbElJRTJZRDVkWWJmai1qajdITVVmSk5Tb190dGV4b3RyeXZlMmJMZGRfOEpwczZYRk5aTS1obXU1WHJvQXZjYzlUUmlHN0xRcDBZODBXOUJJaEg0TDBvQlRUVUdHMnZrZDFNb1VPTEVySzBCNTZpemlfQlR2U0xqM3I2ZnlPd3E2MC12UjktdzUtTFNwRUUyYWl3c2d3S3RYSE4wcXY4SUhBREZHVjN0dmRHUzlCMkl0QlVMZENKM01iLXZLNG00U1FVVjVsS1Jhc0xN?oc=5"
+          "name": "ACP | Agence Congolaise de Presse",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWjYxVWZJT3NZMUNmYmxZTmFCNUtQanZpTTRoWDdHMnRXU20xd2FvLUtyUWJYdlhJTlg3X0hXdmdTdFVzZXdNeDlSQ2o5ck9aV0J5cHMta1NFeHNWZEl1Wm9NdXhra212enFIOFdpelc3N2N4UUE2MWxEWVVpNWxLQ3NmQU5qWkstUW5WM3VSamYtaTdQMVJ4MTRid29WcEpuNjllRzZPYThHdFJnUUgyeldOVVo3aXFJeklSeGRsd1c3OWtnbVBZeFk5eE81bkZPQzZ3?oc=5"
         }
       ],
-      "query": "TRAPS"
+      "query": "troubles de l'érection"
     },
     {
-      "id": "237605f02ead",
-      "title": "Se reposer sur son foyer durant une période tumultueuse. - Vietnam.vn",
-      "published": "2026-12-06T08:05:15+00:00",
-      "summary": "Se reposer sur son foyer durant une période tumultueuse.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBEOHNqMDJZTDJkcEtqQ0ZyeXFPSFdDUS03R1JUVndmRDhrbzcxWnJGX3FQT1pxcHNGS3VtWUg4Q19zcFVJRW01R2dZWkMyVjdvTXp3eHB3dVh6X1FkNTJub0lXS3I3R2FMdUNmR3NldGpsOUU?oc=5"
-        }
-      ],
-      "query": "Trouble anxieux"
-    },
-    {
-      "id": "f76e035a4e7a",
-      "title": "Anxiété des étudiants : l'activité physique aide, sans recette miracle - JIM.fr",
-      "published": "2026-12-04T16:02:20+00:00",
-      "summary": "Anxiété des étudiants : l'activité physique aide, sans recette miracle&nbsp;&nbsp;JIM.fr",
-      "sources": [
-        {
-          "name": "JIM.fr",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSEx4dnNpeUU1UG81STNTaHpHc2ZyYUJPSzdhQ3FyX08xN1FveTI3WjFUQnJsdS1teTdfUWkxUVNhYVFaRVVzYXo3UVNtWHB3bEt6MUlKUU1uSUdZYlNISVM5ZVoxZ1I4M2dUcTREd2NlUFhCTzMzaGJqMllKcWVFTDZiZHBYUFNCVDhCa3hWSzFuY0hJRkk5bmctY2J6R0xsYndPY09tQQ?oc=5"
-        }
-      ],
-      "query": "Trouble anxieux"
-    },
-    {
-      "id": "aa19e53d472d",
-      "title": "Attention au cercle vicieux des maladies cardiovasculaires et de l'anxiété. - Vietnam.vn",
-      "published": "2026-12-04T03:39:43+00:00",
-      "summary": "Attention au cercle vicieux des maladies cardiovasculaires et de l'anxiété.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPM293b3ZSQXVYMk5PbHNqMHRDbnAwTXRmYkRHcHU1aWw3SkJ5UklYelFST2VVLUdyZ0gwRTNtRVUxak9MV1dfaDgzQ0Ria21GbTFZZkFULWVCNktuUEsyaVc1dTB0cU1Cb2VnYkd3TmZuUjVJeU1jNzBhSGJWd0FHSg?oc=5"
-        }
-      ],
-      "query": "Trouble anxieux"
-    },
-    {
-      "id": "7bc8b9432b44",
-      "title": "Arrêts maladie : la France dépasse l’Allemagne et la moyenne de l’OCDE, découvrez les chiffres - Doctissimo",
-      "published": "2026-12-03T10:47:53+00:00",
-      "summary": "Arrêts maladie : la France dépasse l’Allemagne et la moyenne de l’OCDE, découvrez les chiffres&nbsp;&nbsp;Doctissimo",
-      "sources": [
-        {
-          "name": "Doctissimo",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbmlyTUNHaUhpM3paQUJmRFBLQUllV05ha0hPSlFZOXNDRUwtS1VRMHQyTDdENEE5NDNDc3hYdkVUYnhVbEt4ME1zTlptZ2d6NmFtdjRaVHBDbW9Ed0tPWkJ4UHoza29zYUI1eV9jZC1PMFRrNDMwOHo5NGxHb0tqSHMxSEZNRTNVN0ZDOXpSZ2sxcm52aDVYTE1YckYzaDlqS0VHeWpLcnkyWGdGNWhKSEhkOS1BUmxSWDB4emp6OEZxYmczVFpKelNVMllEVGx6SktvVGtjNVdRaWc?oc=5"
-        }
-      ],
-      "query": "Trouble anxieux"
-    },
-    {
-      "id": "72b48ebdc5c8",
-      "title": "L'hôpital psychiatrique de Hô Chi Minh-Ville agrandit ses installations avec un projet d'ajout de 1 000 lits. - Vietnam.vn",
-      "published": "2026-12-03T09:00:02+00:00",
-      "summary": "L'hôpital psychiatrique de Hô Chi Minh-Ville agrandit ses installations avec un projet d'ajout de 1 000 lits.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSXA1Z0ZhVXNCeTJkUFI2ZWJNRUhXNnF5Tko2S0xDenc3dDROb1poakZ0bGhwdE83MnZZd2xrVzZLTUNNRjI2cDFTeHRrY2NjakFJU0o1RDVmcDJfcU5rM1lPZzdjQ2JYcUlBVFZlblV0S1h3TmRibnRzVEFtdUFkY0M5OGJSb2ppQTdNbnZ3TVY5SnFYeGRvSWRya1E?oc=5"
-        }
-      ],
-      "query": "Trouble anxieux"
-    },
-    {
-      "id": "36cd1a4227e3",
-      "title": "« Un monde pas taillé pour nous » : au travail, les personnes neuroatypiques tentent de survivre face aux clichés - NVO",
-      "published": "2026-12-02T15:51:53+00:00",
-      "summary": "« Un monde pas taillé pour nous » : au travail, les personnes neuroatypiques tentent de survivre face aux clichés&nbsp;&nbsp;NVO",
-      "sources": [
-        {
-          "name": "NVO",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUXZvTl9yM2xSdGxTdkZUUkhXck94QkRYVmo1cW13NGtVS0xRdGFBeEkwZnZmbGdnZ0NmZlZhNGZ0WF9FTUxPSmhROXNRYW95dlB2d3ZKcEI1cU8yVXF6MmhqUnhQR0R1RWQ0Q3RZVERDX1NXYkg2UmtlcVpqT19vVFEwdktrQUxyTVVlY0Z6VTlKbXpOOTJGdWdsYXdCMmJFYnhnbTNCRXhacUJsQkR3RFA1MWVMU3E0bkNudjhBYw?oc=5"
-        }
-      ],
-      "query": "Trouble anxieux"
-    },
-    {
-      "id": "1ca2c03ef7a9",
-      "title": "Trois millions de Suédois, deux façons de dessiner le même tableau : la comorbidité psychiatrique repose sur une charpente héritée - EurekAlert!",
-      "published": "2026-12-02T03:02:29+00:00",
-      "summary": "Trois millions de Suédois, deux façons de dessiner le même tableau : la comorbidité psychiatrique repose sur une charpente héritée&nbsp;&nbsp;EurekAlert!",
-      "sources": [
-        {
-          "name": "EurekAlert!",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1RelR5RDFUSWVveXpLZjk1eVJkSWxZakxsMTBxZlhVY2h5OXZWRnFTSlZDbXN4Q01QS2h5MkV0TWVZTjVkR0s4NVNuZko2cnZVeWIxcHlsY1dMdEo5TVpqd1RQYnR6dDcwSHAzM3ZPem90dw?oc=5"
-        }
-      ],
-      "query": "Trouble anxieux"
-    },
-    {
-      "id": "b5489bfb474c",
-      "title": "Pourquoi l’action Helus Pharma chute-t-elle aujourd’hui ? - Investing.com France",
-      "published": "2026-12-01T21:50:00+00:00",
-      "summary": "Pourquoi l’action Helus Pharma chute-t-elle aujourd’hui ?&nbsp;&nbsp;Investing.com France",
-      "sources": [
-        {
-          "name": "Investing.com France",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRUR4Wm9XdGpqcHM5MnhJOHZsV3pOMXpSd1hka3JVNF90V3hOaUNWdnpNZzRHdC1BdDN5R2hZWG1QRGdCMzAwSUZ3UU1SczVuZU9FMkxLVXRJRmdHcTkzdkVQamNnSkhsWlIwanBnM1VMM1ZtZklNdnRNS2FlVVdRZ0RGTlNwNU43QzZFbmIzMWduY3ROWURWaEhWZTNHLTlyQzNpblFjNWtoODk4a0RrRndIcw?oc=5"
-        }
-      ],
-      "query": "Trouble anxieux"
-    },
-    {
-      "id": "b6aefa49a212",
-      "title": "Données - Santé publique France",
-      "published": "2026-12-01T15:14:30+00:00",
-      "summary": "Données&nbsp;&nbsp;Santé publique France",
-      "sources": [
-        {
-          "name": "Santé publique France",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqcl93V21jalRUY3hUc1NRVkFRRWlLd0VIYXhHV01uV0llazVwMUczbURCbG1yZTJleDdyZWEzTWcyaG1yMnJha1ZUZjgwWlJKQ2hfYVU2TDduREdkdFhmMVp1d2J2bFU?oc=5"
-        }
-      ],
-      "query": "Trouble anxieux"
-    },
-    {
-      "id": "73c9542fe65e",
-      "title": "Plus un ado fait de l’activité physique moins il souffre d’anxiété sociale - Presse Santé",
-      "published": "2026-12-01T07:00:00+00:00",
-      "summary": "Plus un ado fait de l’activité physique moins il souffre d’anxiété sociale&nbsp;&nbsp;Presse Santé",
-      "sources": [
-        {
-          "name": "Presse Santé",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQREd4QW1uRVhwQlJGQVdtZHpESUFMQ0NHRTMta296aUpQLTB4T1RhRGtyUnAzNXJJMDV4Q1ZyWWVCcnRVRVU5aXlOWElSenFPa2ZjSWxWVy1ZYnp2WGR6dG9vck5yMnNRZlVmSzBKVUhLSTlBMGtpUDdST0psbi1LU0ZjYXlsVUpjWGdVa3FQLVVQMTY3Y2xUSVZrcTNHRE5XRDNZ?oc=5"
-        }
-      ],
-      "query": "Trouble anxieux"
-    },
-    {
-      "id": "a481677283ca",
-      "title": "AUTISME et PESTICIDES : Des effets de l’exposition prénatale aux organophosphorés - Santé log",
-      "published": "2026-12-06T08:13:21+00:00",
-      "summary": "AUTISME et PESTICIDES : Des effets de l’exposition prénatale aux organophosphorés&nbsp;&nbsp;Santé log",
-      "sources": [
-        {
-          "name": "Santé log",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMTFfaWdMZ1ZpeXZ6STFNdDd2WjNydlVvY0Q2TWFoSm5ra3Z3T0pQakdyenFwbnpEcnMtOXkxTWFqdzhwNzBQNUUydGI5Ukh1bzZ6MUg3ZjdDZlJlNExtSWdOalU3VGVaLVdYcWxrbVJ4LXpXS2MtTEVWNWZXQWtyNEVrQjRMX2NNWXg2NHoyR0NLMDFkZFgzRVd3Uy1WUXdxRXp0U2ZPeVFIUkhzTURWdkc0RVE?oc=5"
-        }
-      ],
-      "query": "Trouble déficitaire de l'attention avec hyperactivité"
-    },
-    {
-      "id": "bf248d699dab",
-      "title": "Grossesse : ce trouble cardiaque double le risque d’infarctus et d’AVC - Pourquoi Docteur",
-      "published": "2026-12-07T09:25:00+00:00",
-      "summary": "Grossesse : ce trouble cardiaque double le risque d’infarctus et d’AVC&nbsp;&nbsp;Pourquoi Docteur",
-      "sources": [
-        {
-          "name": "Pourquoi Docteur",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOVQ3QUlzWHVrSmc5QXdCaFFuNEdSNkJBWl92d0R0bHhqQ20zckJERHMyOEt5TWM0bm5NTl9BUnJkT2JodWZqaFlsYVZBTmdYTWxnUzFqNTE3TkRxMmpTZkUwVGJHRm9wNzIwMnMtX0g2dkVKZWFjdkctMEgzYVZKYWRTcGxXMERFVnVDRzB5Y3hobUVlYTBpYWdFRjN0b0U2TUZwdHNpb3dUNlRUZ0NsQlZ4VHNrN2x6R3lWR1Rn?oc=5"
-        }
-      ],
-      "query": "Trouble hypertensif"
-    },
-    {
-      "id": "047dc907265d",
-      "title": "Hypertension pendant la grossesse, un signal fort pour le cœur ensuite - Actusante.net",
-      "published": "2026-12-04T08:00:54+00:00",
-      "summary": "Hypertension pendant la grossesse, un signal fort pour le cœur ensuite&nbsp;&nbsp;Actusante.net",
-      "sources": [
-        {
-          "name": "Actusante.net",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPU3AtZWNCb0JoSThlaURnRmRlbjFKRk9VZWhSeVh2MXE2eE1RLUYxQkhFd1ptcTZrX29TTFRGYzBZMDJvU2c5Q2lMbWFuaHJQV0pCaUdrd3Q0a3JpaUJJM0paYi0wZTU2RTVxU1lEM0k2ZEdYSmJOaGtleVNpUkNYbE5tRWkwWk1iNHozLVdkLVdrMGd6NHRnZnc1TWNJbHZVUzlfNV9QMjRYSWc?oc=5"
-        }
-      ],
-      "query": "Trouble hypertensif"
-    },
-    {
-      "id": "6a5af7d3e814",
-      "title": "Hypertension pendant la grossesse : un signal d'alerte pour infarctus et AVC futurs - Euronews.com",
-      "published": "2026-12-02T11:44:45+00:00",
-      "summary": "Hypertension pendant la grossesse : un signal d'alerte pour infarctus et AVC futurs&nbsp;&nbsp;Euronews.com",
-      "sources": [
-        {
-          "name": "Euronews.com",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYXVndm1HMVBvTkc5N1VIcGZDYkU0bFNzWThLY09sN1c4TmpJS1c3Z1lIVnQ1ZW42RGp3UVlHdWdVYVROSE9uSzdPV1p1UFpic1I0QkJFX2ZDdV81QzkyMjZlSXl2TG1rNTJrYTFwRWg1UDYzVS04c2tCOGswWi1qcVZGSHdvR1RUWU1XUENBTE82SGxJV05GZHY5ZUVvcHlWTkgydTB5anFYdjlHMGI5M3llbVdLQQ?oc=5"
-        }
-      ],
-      "query": "Trouble hypertensif"
-    },
-    {
-      "id": "0687ecad3f38",
-      "title": "Les personnes qui vérifient le ticket de caisse avant de quitter le magasin ont une façon bien particulière de vivre la vie chère - Psychologies.com",
-      "published": "2026-12-06T06:07:07+00:00",
-      "summary": "Les personnes qui vérifient le ticket de caisse avant de quitter le magasin ont une façon bien particulière de vivre la vie chère&nbsp;&nbsp;Psychologies.com",
+      "id": "540b36ae63c8",
+      "title": "\"Couple-pause\" : comment mieux vivre la ménopause et l'andropause à deux ? - Psychologies.com",
+      "published": "2026-12-07T08:59:13+00:00",
+      "summary": "\"Couple-pause\" : comment mieux vivre la ménopause et l'andropause à deux ?&nbsp;&nbsp;Psychologies.com",
       "sources": [
         {
           "name": "Psychologies.com",
-          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNT2ZMSnZRQ3VFVXhfMkNwaHZqcVJFeTBEU0dncmVDakttSWtMcGhYY1l5aXpsODlFaGs2c3RQTG5FV2Z4UjB4ajgyNzJzN0lTS2dhb1YwVlhSVXhqTVBvMVRwOHNOSExwbTRhZ1B6NzBoLW1QRmgtOXJFMnNVM1RlRktiVXJzdWV0OEpEeDEtSVE0VlNzbjVLbDRVal9YVHdFRjktM2RpdHFPT2JBMlhzc2FJWHJUVjdtUjVqNWxnNmdNS2FYb2NWLXZlbEFheURlaEc5RmtpWGN2UDZmb25nTUl2RXg2RTJtVFB2UDBHQlNtX2NxQTlNTWZBWTFlZw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeDRpeC10cmxsam9VYUstT3JJZHZmWnJ4VUI0aHdmdVY1Mi14dXB3VXdJeERrMENDREptclNNNHlRb1VuOF85azZaeThkSm5SVlBORGJYeDdpazhhYmktQzV0XzdKMFVmNzhGa2JaMHdMNXBEU2o4LVgzOHRYNm9uTnIyRzNHWC1LY1Q3VVZpQUx6QWkwWXRQOXFFQ2FaNUJOSlVIRTNOVWViSDdkT1YyekRXb1VkX0t2Si1j?oc=5"
         }
       ],
-      "query": "Trouble obsessionnel-compulsif"
+      "query": "troubles de l'érection"
     },
     {
-      "id": "8de567d86c78",
-      "title": "La flotte fantôme se porte bien, le cerveau européen beaucoup moins - Réseau International",
-      "published": "2026-12-05T11:09:28+00:00",
-      "summary": "La flotte fantôme se porte bien, le cerveau européen beaucoup moins&nbsp;&nbsp;Réseau International",
+      "id": "ea0de52810bc",
+      "title": "Troubles de l’érection : pourquoi l’évolution n’a-t-elle pas éliminé l’impuissance ? - Le Point",
+      "published": "2026-12-06T19:00:00+00:00",
+      "summary": "Troubles de l’érection : pourquoi l’évolution n’a-t-elle pas éliminé l’impuissance ?&nbsp;&nbsp;Le Point",
       "sources": [
         {
-          "name": "Réseau International",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRGNOZWU5RFQxazRhNVRXNHNUV2hQaWdYUWM0RVJJbFdxSksyaUVEQTM1eTZ6VEgtM0QwOWNGR2VWNHBNVHNta2g4endtcUdEXzBQblJabm5udWVnbERGUjFXMGE1SkRjTUZOX2JaQlI1c25NMUttQ216ZjBxbEdSUEdVRkx3cnp6VkY0U3dPVHYzQnlxd1h2WE1NczZ5RlQ0?oc=5"
+          "name": "Le Point",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWUt2WVh1OXZWOGQwQjBpUTh1VFBPdG1nY3FTenZxcEYxMmNjN2tNV3UwMXU3NVZ2SWpQVS1Sbkx6dVFOR05pZjNCWjAycjZjdkt5bFVUbVJwY2ZxbXFIbF8yb1dpOVhPeGpTbDVuQzVXZ1B2XzcxWTlFbkZ1V3Z4SThHZExoUGZGd050TXd6NGxpVDg0cE5DYzVSb3BFTy1ncWQyUUtXakQ0VElM?oc=5"
         }
       ],
-      "query": "Trouble obsessionnel-compulsif"
+      "query": "troubles de l'érection"
     },
     {
-      "id": "e607d95b0779",
-      "title": "Une étude prouve l'impact des infections respiratoires sur le risque de souffrir d'un accident cardiovasculaire - Cosmopolitan.fr",
-      "published": "2026-12-05T06:05:00+00:00",
-      "summary": "Une étude prouve l'impact des infections respiratoires sur le risque de souffrir d'un accident cardiovasculaire&nbsp;&nbsp;Cosmopolitan.fr",
+      "id": "b8459b003ca7",
+      "title": "Fuites urinaires et troubles de l’érection chez les hommes, un tabou qu’une physiothérapeute s’emploie à briser à Courgenay - Le Quotidien Jurassien",
+      "published": "2026-12-05T12:25:00+00:00",
+      "summary": "Fuites urinaires et troubles de l’érection chez les hommes, un tabou qu’une physiothérapeute s’emploie à briser à Courgenay&nbsp;&nbsp;Le Quotidien Jurassien",
       "sources": [
         {
-          "name": "Cosmopolitan.fr",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQSHNRYnl6aVQyUjhydngyZVlUcDlsMnB4bVlCSUd4Mms3eFJEeVBodkJGelNYMXhYVndfcDNQc3RZOExaOGtYOERZRE5mSmc0N05CMFNJazN6SllBSXl5WTQzeFZGRklseFpKN2hJWWY4MHU2VE5WRElTWjNpYjFLRXIxVERaYUd1Y2N1Q0JBbEFrOW50QWZhN1RmMWl1ZERZNi1fSm9RTEg3eDV4bXl4Vl9TczRlcHdOMXI0ejlFQmJYQmdEemhCZUVVb1BXRnNWZktjZS00YjVXY0FMZ2xwRmRNSmgwUWlMZnJF?oc=5"
+          "name": "Le Quotidien Jurassien",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQaFlNMTdrQWFOTzhXY2VDVGE1alVWaTJ4UDJtRlZzcW1NZG4zSTMyTUFjZnhZejZHVDhMZVRNSnZBUlg1am04NjdoT1dJSFBxSmxIM1ZrX0V5S2VWY2JGVG5zbUk1LThEUFJoaEdPbk91WEkyWVZ0bzJrRnZmWDlnMmt4MWlOeHJOdVc0MjZlbm1ySlVDRDJhSmtFeTY4VzlJcU8zeDlyYTd0TDQzT3dPYS05ZTU2TUsydE9hYXBmTldORmxpMjlvdDF6Yy1BR2JnbWM4NDJjZTNTWlhjZXk4SkZYdGV2REhubHc?oc=5"
         }
       ],
-      "query": "accident vasculaire cérébral ischémique"
+      "query": "troubles de l'érection"
     },
     {
-      "id": "07b83346e0b1",
-      "title": "Caserta : un double visage entre urgences neurologiques et excellence cardiovasculaire - Il Mattino",
-      "published": "2026-12-04T01:55:01+00:00",
-      "summary": "Caserta : un double visage entre urgences neurologiques et excellence cardiovasculaire&nbsp;&nbsp;Il Mattino",
+      "id": "83bbce775672",
+      "title": "Briser le mur du silence : l’importance du dépistage du cancer de la prostate - Le Temps News",
+      "published": "2026-12-04T08:22:12+00:00",
+      "summary": "Briser le mur du silence : l’importance du dépistage du cancer de la prostate&nbsp;&nbsp;Le Temps News",
       "sources": [
         {
-          "name": "Il Mattino",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNR0JWZC1DYTloaFBBWEhRRDh3TUQzSXRpcm9FUUdCcGh6a2swbXlWQXA4dzJ6LUlsZzVrOW1hM0V6T2ItZ3hhai1IdGRiYWlHZkhBX1pRY1FqN05qNXQxZnZLbElSRDJRMmtpZ2NRY2RPOGJTcDM3OUxXV3VQY2hDTGJVMmZyby1hMk8xRXVucFU5NjBjcGx5LURfLUk3aUtmSndObGdKNTV0N2pQdnpGWmc3RUgtWjdKU0w3azY5cDNYSk3SAcgBQVVfeXFMTzhCcVBPMFBSVjVjamhHUWkxNHRMZzBmcF9uS0xwRjlEZlg3MjBiMV95NGdOR0k1Y21XM1Rybk8wZmFKRzUwUXhzczRFZmtwVjVBZHdkWk9RVVVzNXR4MEllYnFLNG1ZQ1VLTXRIMHJDcEplT2NJTmIweUdxQjQ4OGp5TDBhdnpMMmVhUHhpTzkzX01LR1dQX2hJeHRFRUVlVV9ZdG5iU1dyeUM2VE45cWhScjRZN1psTE42NW82TzVPTUJ0RjdlNmM?oc=5"
+          "name": "Le Temps News",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSXpWX3gwNnVJd211M2I4Y1VqdW1hejhaOXVERVBwYXl0RkhNX0xueGJhNUhaXzZhVTFxT1JCY2ZsS1pRZklmOHE5UUdUNDA5Z0JQVU1BZWdpejNJYUYxa3ZjNFlfQ0RLRDY2WjdLUXBYZ2V4S2xOUEVkdTRHb0pvZWVYVlhlS0hHZjUwNGM0WEt1dkpnLUFPNS11RVB5OHVoUXdwQ1J5NWxFUTTSAbABQVVfeXFMTnM5Zmc4Z29GVF9GMDBab3ZPNUlXcHRyc29mVmViMll3QTdEQXE4cDlOM3VoM08ySWY5U1RRWVF5MmFtUU9VYUtVVVhqSW5leHBHc3dnR2xMNTMtUldLWm81QTI0andETmg1blY3cTZyUC1lYWdSenRJTFMxNGNLN1JkeXhEdzBfNGo3UUtvaFpUaGwzNEtlVXluUDJKWk55ZUliQXp6U09LdGtYYU5fcDA?oc=5"
         }
       ],
-      "query": "accident vasculaire cérébral ischémique"
+      "query": "troubles de l'érection"
     },
     {
-      "id": "eb999c3eda90",
-      "title": "L'hôpital militaire 87 a parfaitement rempli sa mission au sein du Mouvement d'émulation pour la victoire. - Vietnam.vn",
-      "published": "2026-12-03T15:50:59+00:00",
-      "summary": "L'hôpital militaire 87 a parfaitement rempli sa mission au sein du Mouvement d'émulation pour la victoire.&nbsp;&nbsp;Vietnam.vn",
+      "id": "5912a01d9666",
+      "title": "Les difficultés de recrutement d’Alabama, la publicité de Paige Spiranac pour un traitement contre les troubles de l’érection et les questions sur Tiger Woods - Mezha.net",
+      "published": "2026-12-03T21:41:00+00:00",
+      "summary": "Les difficultés de recrutement d’Alabama, la publicité de Paige Spiranac pour un traitement contre les troubles de l’érection et les questions sur Tiger Woods&nbsp;&nbsp;Mezha.net",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYXduUXByZm9LdVdFNWg0MDcyQm1sd2pPVkRGanMyTUQ1S2JRZndTZjdCT2RqVmpaVkpuZHNkWEt4STVVeWZiX0xPVWZzX0ZVc0hIdTRtcWVpelVsOG1CXzg1YlYtNnBLVTcwRzZhS056OTdYcGZ3MG9DQXJYQ2EyVnNLWjdWbDRUVWFGY2ZLXzUxR3hoWU9pNXlxc21PNnl5U2lCTWNFT1ZXLUN3VEVIYg?oc=5"
+          "name": "Mezha.net",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPV0pvUmc3Y1BEX0FGd0ROSzFOcVBCSk1TYmk0RDBVRXJLdWVTdlJLclY1dng4YjUteTBYc0tGa0FOZjlXYWdKazQ2bUdUTGloLWtvTGlUaGNyaWZWdF81SzRwMEVuUktScUxHZEVPSV9RY2cxdEVyWnQ3UTlMMDVjTzJLNTV4WTFVWVVnUUJHQXE0WjFzdXZ1alFaQ0VMSVE?oc=5"
         }
       ],
-      "query": "accident vasculaire cérébral ischémique"
+      "query": "troubles de l'érection"
     },
     {
-      "id": "0172fcd3e383",
-      "title": "Hôpital général régional de Dong Trieu : Une action communautaire efficace qui commence par la prise en compte des besoins des patients. - Vietnam.vn",
-      "published": "2026-12-03T05:54:08+00:00",
-      "summary": "Hôpital général régional de Dong Trieu : Une action communautaire efficace qui commence par la prise en compte des besoins des patients.&nbsp;&nbsp;Vietnam.vn",
+      "id": "29e260307099",
+      "title": "Une courbure du pénis qui touche jusqu’à 8 % des hommes : qu’est-ce que la Maladie de Lapeyronie ? - Sud Ouest",
+      "published": "2026-12-03T14:50:07+00:00",
+      "summary": "Une courbure du pénis qui touche jusqu’à 8 % des hommes : qu’est-ce que la Maladie de Lapeyronie ?&nbsp;&nbsp;Sud Ouest",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOc2gzUVlHMHY0VDg2WjZ3Z1pKcXJTUmZLRmxsYzh0QkxEZFlualZlR0hIVG5uRG9sWVREbm9TMkFISmFfVDBMcU9VMGF4ZHdBbklyUlp1TUpPWGZXUEUxVEpWb05UczJvRTNCNU9GU0RXN1A4cko4bUhEbHE0T3hUOFdJMXhsVjFmMWZtT2NDQWxteWJxZUVhNG5NdmgwWTQ5clBJQk5obw?oc=5"
+          "name": "Sud Ouest",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMG1qWmxyR19mbzdrQ0c1RUtpRWx4MVFwV1ROWWtIMzVHVmpILXB3WWl2TGp4UXdpT3ZScU5vaUhPT2NKVDlFSjk5QV80bzZHTTVJUVBlcWVCOVBlWGhQWVAtb0xLd3Q1WFlMeklXQjVza3VSdjFGUW1fSkUwSWVMbWtYaTc5RVcwWkpwYUpNQ3dqUDlkcmV2cnVxNGY5U2tCcURuTGs4cjdINFVLZFZHUEQ2OUt0R2p0UFVobzZtLV9TVHdJN2xSUUJjVl8zWDJQQlVqaTJVMzI3S3lWeDRHTUpnT213TGpB?oc=5"
         }
       ],
-      "query": "accident vasculaire cérébral ischémique"
+      "query": "troubles de l'érection"
     },
     {
-      "id": "b949fb8cc3ec",
-      "title": "Des microrobots contre les caillots sanguins : quand le médicament a besoin d’un courant - Unidivers",
-      "published": "2026-12-02T20:58:48+00:00",
-      "summary": "Des microrobots contre les caillots sanguins : quand le médicament a besoin d’un courant&nbsp;&nbsp;Unidivers",
+      "id": "bd7cc93b394a",
+      "title": "Cancer : la petite pilule bleue pourrait limiter la formation de métastases - Top Santé",
+      "published": "2026-12-02T18:27:01+00:00",
+      "summary": "Cancer : la petite pilule bleue pourrait limiter la formation de métastases&nbsp;&nbsp;Top Santé",
       "sources": [
         {
-          "name": "Unidivers",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1fTVFrX25lczBLMkR2Y1I4WHlncnZzVGFHVUIzRlpaUndMR3dXeVN2SlpTZXlUT3c1QWM5RnF2WmlZbGlGUmtLNGxqLUdISzA5bm13NjR0YldmZWNWenFJUHlsc2RsOFNyYnQ2REFwT2M?oc=5"
+          "name": "Top Santé",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZGhWYmttWkVaZTRVaGlqS0NBVFBaOXJ6WTZTSVBnVlRxd0JwV210QXZYM3AzclBpeDg5QS1UX1dWNG1ZRHRqbV9FZnlqekNOaUFsZVlXOUNNcXRWV0hwbTByYkQ1S3owcUZ3WUxJVHJzYXJ5REFQMVBVWHlWaE1ZR0k4eWltUHd0d081Z0hGU1pzV2FOOGgxYks2ZnV3MzJWX00xelJCUkJsUWhGNnhaeU9Jd2RNR0VDa2NHSk1qQmkzZ2VyMzFyb2xR?oc=5"
         }
       ],
-      "query": "accident vasculaire cérébral ischémique"
+      "query": "troubles de l'érection"
     },
     {
-      "id": "f8385be49283",
-      "title": "La régularité du sommeil pourrait réduire les risques cardiovasculaires - Medscape",
-      "published": "2026-12-01T17:24:42+00:00",
-      "summary": "La régularité du sommeil pourrait réduire les risques cardiovasculaires&nbsp;&nbsp;Medscape",
+      "id": "6704f53ae9a9",
+      "title": "Cancer: le Viagra pourrait-il freiner les métastases? Ce que révèle une étude prometteuse - Notre Temps",
+      "published": "2026-12-02T03:06:01+00:00",
+      "summary": "Cancer: le Viagra pourrait-il freiner les métastases? Ce que révèle une étude prometteuse&nbsp;&nbsp;Notre Temps",
       "sources": [
         {
-          "name": "Medscape",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMDdsZFc5MFQ1LUNrcHRFUTVYLVRXdFdldW9Pa1lMXzJoY1RFbTlvWHFyakRxaWdLT0hjLV9zVGhSWjZwUW5OV2FrUExiWnlqUy1EYW1rOWNjZi1UOW1QRXc2b1pzeGlFRTdEclRkdEFDLW1YRnl3LUg5N3dsRzlMaUx5T2huQXBBYzg0ZDNtei1tclM5UElWdXpJbVhjRS0xU0dNZWQ3U3JRZ0ph?oc=5"
+          "name": "Notre Temps",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZURYWkk5djhGNElTcGwzQXB5OUl5UTQ1S1ljOE5NTVNsdXFfRWFudXZhVHZkdl9Ga3dNaHlmQmVRci1HMDBFNzJGTXh4aDk5M3c1S0pFNWtIcWllVlNteE9uZGxwcHBkVHNBTmthcFJqT1V0RHVEYmZiRXRjZjZOQTBudm1PaUQ2R1FLNGZnUEV6b0c5Rzl5VkdZNmNCTndHT2I1R0w2TExRdkpwcVVhVDltWGdLTURmUWFwRHc1aFFzb3B6cVVPNXBQX2c4ZzRESFVfU1o4SzBnYS14bGQ4?oc=5"
         }
       ],
-      "query": "accident vasculaire cérébral ischémique"
+      "query": "troubles de l'érection"
     },
     {
-      "id": "4bc0136b57ab",
-      "title": "Toulon-sur-Arroux. Contre l’addiction au tabac, l’Ehpad s’engage - Le JSL",
-      "published": "2026-12-05T00:48:36+00:00",
-      "summary": "Toulon-sur-Arroux. Contre l’addiction au tabac, l’Ehpad s’engage&nbsp;&nbsp;Le JSL",
+      "id": "1a41c2d229b2",
+      "title": "Play RTS - rts.ch",
+      "published": "2026-12-04T18:41:44+00:00",
+      "summary": "Play RTS&nbsp;&nbsp;rts.ch",
       "sources": [
         {
-          "name": "Le JSL",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObDlSY1hvODdPdGZubWRobHZFWlpUbGFEajh4M2VjTzdUbnAyUl9XT1lLdmQ1SUN0WW5JdGlrTVZmLWdnZVRsSGo1NElBWTFRZG51NFBUVzNjNTBKRHNTb3lidTJTQl93X3M0b3VXRkRLaHl1RFhMRHp5ekRlZU4zdWlMYzFpcTBoOGM0?oc=5"
+          "name": "rts.ch",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRERPTHhrMlB1cnN4bTRCMlVLY0VQR094alBJOTlZLXF5NnBadGdWU2hoTDY2dDdBemQ1N19UN3Nqd3puc2RqMnV6SHRGaWIzUkpoYTVxcGpHZnRiWDRjTmkzRUtScFRCM25sQmxESjlSQTZrNzBtMk9QODZjU2hjdlJxQ1lkUWtobEV2YWtjZTgxYS03?oc=5"
         }
       ],
-      "query": "addiction au tabac"
+      "query": "troubles du mouvement"
     },
     {
-      "id": "e7c936fbca63",
-      "title": "En Valais et à Berne, la lutte contre l'addiction aux produits du tabac continue - Radio Chablais",
-      "published": "2026-11-30T15:00:31+00:00",
-      "summary": "En Valais et à Berne, la lutte contre l'addiction aux produits du tabac continue&nbsp;&nbsp;Radio Chablais",
+      "id": "b069a6c7bc72",
+      "title": "Play RTS - rts.ch",
+      "published": "2026-12-03T14:22:48+00:00",
+      "summary": "Play RTS&nbsp;&nbsp;rts.ch",
       "sources": [
         {
-          "name": "Radio Chablais",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVHlVUFNOTzQxTG1aeVBndlE4eFJSMDY5MlUtR2NGZnNWdnNFSE5VUHdwUHlKR25pUDhHb2hmeXFyMGpwdnhUTnh1cms2SnNMLVJWR1c4REx3MFd1WEJTR2ctNGlTWEpNNENvZzl2dmJEY29zOWl0M3pXRl9WYnM5U0pvVllVNHRad2VrMUxQc2RNeTJ5cEpXTUF1YUViN2ZnTmdEN1dXRUdoR0txcnZiU1FqQ0VuY3M?oc=5"
+          "name": "rts.ch",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVmNnLW51R3Z3ZkdFQWR6Y1N4aThZZF82elNZSkpScS1qODZYVmM1TmJNb1hLVkNDRFZPX2toenFqa3lXWWoycXY0Y21yQXNKQ3F6ZWIzM25MeGo2ZFdCMGZWTEZYWTlZVTkwUVVpYTBwaGJLa2ZqUHhQVWdBWU1vT1JKNGxwQmdCTVJ2TXMzdTFieGo2?oc=5"
         }
       ],
-      "query": "addiction au tabac"
+      "query": "troubles du mouvement"
     },
     {
-      "id": "25995a4fb36a",
-      "title": "Tunis abrite le 3e congrès scientifique international sur l’addiction - Nessma TV",
-      "published": "2026-12-04T10:23:00+00:00",
-      "summary": "Tunis abrite le 3e congrès scientifique international sur l’addiction&nbsp;&nbsp;Nessma TV",
+      "id": "a534830059c3",
+      "title": "Brainsway Ltd. annonce l’autorisation de la FDA élargissant les indications de la stimulation magnétique transcrânienne profonde au traitement de la dépression caractérisée et des symptômes de TSPT comorbides - Zonebourse",
+      "published": "2026-12-07T15:52:40+00:00",
+      "summary": "Brainsway Ltd. annonce l’autorisation de la FDA élargissant les indications de la stimulation magnétique transcrânienne profonde au traitement de la dépression caractérisée et des symptômes de TSPT comorbides&nbsp;&nbsp;Zonebourse",
       "sources": [
         {
-          "name": "Nessma TV",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLXdGOGZIaDBjUGw2RUdxZjlmSHBPTmdBeFNkNjczVjVoUWVqX0c2VzAwR19IWXRMamgyNnNsV0lIdzRuNEkyWDhLcGtfV1dJdDZIa3B5YUEzeWoxZ2Q2UC1yTFZnVEtCanhfd1AwMEpGb214SzduektSVFU2LVZrbEVmQzhwMzZrMm5zX2xDS3lpeHY3cTE0RHhEdkJVSWJQeXpWYTFPMVRwN3JSdGV6cnNnbnd5QQ?oc=5"
+          "name": "Zonebourse",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQTXNTN183WkltTDdOc2FpRGNHTUxWS2JJRDFQZmd3MzhuYkUyekZJc3k5RVRFV3lHNXRYWWdOdkZJWWRoc21NOTlYR3Zya3FmWk5yQThScWFyMmVQSTdnR2dNRjJ4S3BycmVnYzlxYnd3ODFYWl9IZWxyR19JSGpsa1dRRjRONTdXTGNjeWE3djQ3c09VWkQzTmRadHhnRG14YUsxY2FTb3RBc2RyMDVpRWVkclN2VzZFRFg5UEVzUnFvd0ZRa3RoaU9TS1dVUXBDcHNnOV9ETHAtb2JuRWRSVGFDMFcyXzI5dDZ6SEpTZ2Y?oc=5"
         }
       ],
-      "query": "addiction aux drogues"
+      "query": "troubles obsessionnels compulsifs"
     },
     {
-      "id": "ac3a01c13710",
-      "title": "À quel âge faut-il commencer à surveiller sa prostate ? La réponse d'un oncologue - Femme Actuelle",
-      "published": "2026-12-04T16:17:47+00:00",
-      "summary": "À quel âge faut-il commencer à surveiller sa prostate ? La réponse d'un oncologue&nbsp;&nbsp;Femme Actuelle",
+      "id": "144ba0ecfba3",
+      "title": "Les Thibautins dans TOC TOC de Laurent Baffie (Ligue contre le cancer) - jds.fr",
+      "published": "2026-12-07T03:36:50+00:00",
+      "summary": "Les Thibautins dans TOC TOC de Laurent Baffie (Ligue contre le cancer)&nbsp;&nbsp;jds.fr",
       "sources": [
         {
-          "name": "Femme Actuelle",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVTdGR2hDb08xblpjTjM1V095U1JieUp4U0t1UDg0bEttcFQtdmQ3QTVUTVVqbjkweGE3TVlGXzhOSHMxRHBxTWJQYTZicE5kNmVUcHNRYTFnZHF4UzZwaGxxVlAyOW9NMFM5M1NrMm1WeExLSXdWc2toaTdtZGJ3QThOdy1uSFVCWDVXTGltS0pqaGdXd293S2tlTVB6NUhxb0FsTEZYb3Q0bUlKamZhdkhDUXVSVTlaTHpMWFlsUQ?oc=5"
+          "name": "jds.fr",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeTJueDVteDV3aFU2endxQ3prRGFFYWpnUWZaZGk5ZUhyeHRkNHZ2ZkVYWkFrMF9adFI2bjE2czVaQk1uM3F4TmtUZHVucUZWbXd1ZE0wMURDY2xGMXhKWTFSQy1HUkxqODFkd0tNa0hYc0dNR19FOGtWN1pyS2xId1ozODAyMlFGUms0eDVKLVZ6Wm1CaVBPc0tCVXR3SGZqSTQxWWxqdjFzUTFOOHhJQVRqcUxzbmlHVUZzNlpkM1c0cDRCc25yVQ?oc=5"
         }
       ],
-      "query": "adénome de la prostate"
+      "query": "troubles obsessionnels compulsifs"
     },
     {
-      "id": "f884d1469fcd",
-      "title": "Le CHU de Toulouse reste sur le podium des meilleurs hôpitaux de France, découvrez ceux d'Occitanie dans le Top 10 suivant leurs spécialités - Centre Presse Aveyron",
-      "published": "2026-12-04T05:01:00+00:00",
-      "summary": "Le CHU de Toulouse reste sur le podium des meilleurs hôpitaux de France, découvrez ceux d'Occitanie dans le Top 10 suivant leurs spécialités&nbsp;&nbsp;Centre Presse Aveyron",
-      "sources": [
-        {
-          "name": "Centre Presse Aveyron",
-          "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPY2RBd05SUjI2X1VrQXUtSkFEanFkd2N3VHhRbFE0TXAyNzBYVHhadlYtazhMZ0MxaWlXMHNncUF3M05nNHJKN0ZNUklTRm5nN1JnZ08wbGRkX05tWnVSaldzTXZrdnB1TDJ0QzFfWHZTaDUtbXlNdVZYUkpaYjdscEI3N1hJeXY0ZmlGMW5vTUcyWV9Eb3lsanQtbE9ldlBjSUJCbDBsb211bnppcTU4RjlDZl9wb2tRNElUcExfNEJiR09kYnppWmNDTWpNREllemgteDdKMWo5YUdzeUl1ZDE1bmNBaHp5clZMSGo5d1h0VzNtNjMzRU03TGR4ay12TGRoQ2pNclhKTENiYTBPSGRfTXUtdXB0Ry1mcy1MMDBPeEk?oc=5"
-        }
-      ],
-      "query": "adénome de la prostate"
-    },
-    {
-      "id": "50c311c30287",
-      "title": "La Clinique Bon Secours parmi les établissements de référence en urologie au classement Le Point 2026 - Elsan",
-      "published": "2026-12-03T08:00:00+00:00",
-      "summary": "La Clinique Bon Secours parmi les établissements de référence en urologie au classement Le Point 2026&nbsp;&nbsp;Elsan",
-      "sources": [
-        {
-          "name": "Elsan",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNejhzZlh0X3hIVndDWnJFNmlLa0ZuOS1xT2ZDclI5OFBoNkxYWTBLWllGXzFVaHZBc3QxZjdPNTNMY1QyNUlpNE5GdHIyNlFYYV9hMzNTWHd3djl5LXpsSkc2YUxhUElGYmdRbzFNTUdLcThQNnRuZDlxNWpkTEFzbUpFLVcwQWZPdDRHWkJqd3p1X25WTmtSYTZvY1V1NWppMVJVZHdKVUJtTkVDVTNsT2lVc3pyWGtJZEZ3SnF5UTM?oc=5"
-        }
-      ],
-      "query": "adénome de la prostate"
-    },
-    {
-      "id": "a9c75c44637c",
-      "title": "Classement Le Point 2026 : La Polyclinique Médipôle Saint-Roch confirme son rang parmi les établissements de référence - Elsan",
-      "published": "2026-12-03T08:00:00+00:00",
-      "summary": "Classement Le Point 2026 : La Polyclinique Médipôle Saint-Roch confirme son rang parmi les établissements de référence&nbsp;&nbsp;Elsan",
-      "sources": [
-        {
-          "name": "Elsan",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQd0NEa3lpUnRoM09IbWVZLVhaM3RGY0YyOS1ubE9xeXpleWJON0pPMC1PTjhaWWhOTFJWVFUzZkMtVFBhTGJjUXEyUkE1UG51eFhXTC1aTFQtNFpPVnBlZHQtZXV2UEszTmd2aENpcTlmdnQ0RlhPZUJpdk83dDlFdFpFdVB0UHZ6Q1NFcm82VzN4Zm5nS3ZhUm9uWnhyN3hEc212QlJLUTRTNGZudVFPWm55bFMxcmUzZ1hFejVn?oc=5"
-        }
-      ],
-      "query": "adénome de la prostate"
-    },
-    {
-      "id": "3ca5b5f39cd6",
-      "title": "Sylvie s’est lancée en tant qu’infirmière à domicile indépendante - www.passionsante.be",
-      "published": "2026-12-01T09:34:28+00:00",
-      "summary": "Sylvie s’est lancée en tant qu’infirmière à domicile indépendante&nbsp;&nbsp;www.passionsante.be",
-      "sources": [
-        {
-          "name": "www.passionsante.be",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdnpNdndfaFZsMVpDVy1wS3ViX0otMGZzZTZxYVluaUI4ZFp6UEgwWXhhbThheWhmN1JmUTNNZ1daaDBNeElteTdHX1dTNEF4MlAwWmQ3NHB5bmNuMVNiUXdsd0FFODc2U1JYWmlSMjd0REtuMU1PLWdZQ2VabDh0dEFYemFiXzhIMUROM2FEU0JTWURqZUFfbFI1c2NUaTlZZlhWTlJ4UUN4RGpUMW01elZGOUFZdXF1U3hVbzNXTEt5ai1LdGszelRxdFg?oc=5"
-        }
-      ],
-      "query": "adénome de la prostate"
-    },
-    {
-      "id": "bf748c0c0d9d",
-      "title": "Une perte de poids anormale peut être un signe avant-coureur de cancer - Laodong.vn",
-      "published": "2026-12-07T02:11:50+00:00",
-      "summary": "Une perte de poids anormale peut être un signe avant-coureur de cancer&nbsp;&nbsp;Laodong.vn",
-      "sources": [
-        {
-          "name": "Laodong.vn",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVUdiUnBNdUdvdDBWRVk0MEVUSGJSdUpXdjZSeWViNFp6Y3RoYnlrQXp5SEpVci1aZUFHVmY3Q2JsUkszck5NRDdMX3ZBMm03UU91YlA0TnVUT2xyNDV5a1JTZ3RWRjlFbnhmTXJPUWRfR2stUllsM2QtRVVTeUhQNV94UWZ3UDVaNVN0dGtuREpGVGxOQkZFUXpUYUk?oc=5"
-        }
-      ],
-      "query": "aménorrhée"
-    },
-    {
-      "id": "bc13b590f43c",
-      "title": "Son accouchement vire au cauchemar : devenue incontinente, elle réclame 3,3 millions d’euros - Parents.fr",
-      "published": "2026-12-06T15:00:00+00:00",
-      "summary": "Son accouchement vire au cauchemar : devenue incontinente, elle réclame 3,3 millions d’euros&nbsp;&nbsp;Parents.fr",
-      "sources": [
-        {
-          "name": "Parents.fr",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZ2lfcWxsVGJPU0pfODJfVWNLdXIwanp1eUd3OUZCeXY0OWxCUEhvSS0xdHFyalB6bWVqSHZwLXVJRGVJaERKakl4aEliS2dYa0lFWm1EUVVRVWNDMDNtaXRzcWtKODhDTGNsdVlnYTEwTnJ1T1RxVktRU0RiaUk0OUlvc2UzcjRFT1lZVnZwR29QRG9iQ0t5MTMzZEZnYmt5WHpvTWl3eVdqaE84aElQNDctczFNNURnLTRWVEJIYTN3OWVZVVh0VjNsa0N4N0VnVG14eERfeXI?oc=5"
-        }
-      ],
-      "query": "aménorrhée"
-    },
-    {
-      "id": "11b358bf3771",
-      "title": "Moins de bébés hospitalisés en raison de la bronchiolite grâce à des mesures proposées à la femme enceinte ou au nouveau-né - Ouest-France",
-      "published": "2026-12-04T05:45:31+00:00",
-      "summary": "Moins de bébés hospitalisés en raison de la bronchiolite grâce à des mesures proposées à la femme enceinte ou au nouveau-né&nbsp;&nbsp;Ouest-France",
-      "sources": [
-        {
-          "name": "Ouest-France",
-          "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNX2JzWEZHRWFLVEJCb01SS3ZKQ25sTWdpeU5fbnBuQ21HUlNaa1c2UFBkbUNXcHJvNWM0RmZMR1VoTWc2U3ZiZXhMd0JteEc4N0luUEowbGhWSEZjam9hVWRtYUVSNHhORGF2ak1PcmdqbndCQzJOMzBTN2tZR0ZFTjdUQlI1dng3S2lOdG5jd0lkNG1Gci1sc2UzWEZsb2RsMkhxa1dBeEdvSFRUWXVkclVHaGZnRDF4dWU3cVg4WldKVU9RWU51Xzk3b2RzM0s4TzdMOXNCRnl1WmRFQWZWeWc5SmUtWk5tNDBCVVY4NTlmTFg4RUlVT3JtQThERWx0M1ltODhxaHJQY3B6ZWZNNzYwSnNoS1phZEc1bUU4cw?oc=5"
-        }
-      ],
-      "query": "aménorrhée"
-    },
-    {
-      "id": "7e18775d0be4",
-      "title": "Aider les enfants prématurés à bien grandir - | LeHavre.fr",
-      "published": "2026-12-03T09:40:35+00:00",
-      "summary": "Aider les enfants prématurés à bien grandir&nbsp;&nbsp;| LeHavre.fr",
-      "sources": [
-        {
-          "name": "| LeHavre.fr",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZTl4cnFJTTlRekFycUNLZDdqR1FPcU1yMkVLRE1YZE1lLThxLXZDdVVpU3dRMDBjTFAxY0NZNlRGS3h3UEl4bHZLUHBzcm56NVBTUmQwcEpTdFpYMDFZOGU3clZ3ejdJX2UtS1BiT29lZ1M1WEhjTUctT2loZGtBYTIzTTdqR0h4VWs5NVBBT21JTU9HTkhB?oc=5"
-        }
-      ],
-      "query": "aménorrhée"
-    },
-    {
-      "id": "706207e938e1",
-      "title": "L'aménorrhée, la fatigue prolongée à la puberté peuvent alerter contre le cancer du sang - Laodong.vn",
-      "published": "2026-12-03T07:19:34+00:00",
-      "summary": "L'aménorrhée, la fatigue prolongée à la puberté peuvent alerter contre le cancer du sang&nbsp;&nbsp;Laodong.vn",
-      "sources": [
-        {
-          "name": "Laodong.vn",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPT3ZzT0hFMGJ1UWs5aXRtQ2drTDBDcndCbEhYZFVmSTVUOW9CbThvZWxFblRVQ2ZNNUtMOU1sbXh4VWR0X01kTWJNcWl3N2lxQlBhM1FDUU1IbG1CRlBBbFhhR0dvM0dGQmZQTlhWd3J5RU55UnRDWGJSOXBkNFBMZHk5dmFrTDVDZWtNckVoVDJzQmpGUzBnUWNyUDFDNUhkNktldWpwYmlzMjR5NldYWg?oc=5"
-        }
-      ],
-      "query": "aménorrhée"
-    },
-    {
-      "id": "6e9ba65e5643",
-      "title": "La diphtérie, cette maladie quasiment disparue, refait surface en France : quels symptômes doivent vous alerter ? - Actu.fr",
-      "published": "2026-12-07T11:41:00+00:00",
-      "summary": "La diphtérie, cette maladie quasiment disparue, refait surface en France : quels symptômes doivent vous alerter ?&nbsp;&nbsp;Actu.fr",
+      "id": "e135f0eb3e87",
+      "title": "Trois nouvelles praticiennes s'installent au cabinet pluridisciplinaire des Pupilles à Aurillac - Actu.fr",
+      "published": "2026-12-06T17:31:10+00:00",
+      "summary": "Trois nouvelles praticiennes s'installent au cabinet pluridisciplinaire des Pupilles à Aurillac&nbsp;&nbsp;Actu.fr",
       "sources": [
         {
           "name": "Actu.fr",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOby1fcm5xaVVjUUdMNnBsb1YwRDE3bXJoZmhva2JYOFRtNHE4MHJ4ZWt5dlBIZU9iOUFXWUZJTjRpNTFCZzFpN0dseE1HOWdacmwzbXJVMlNDWkdWVFR2THBQbTU1aktsVjFtZndkcDJPd3FzcGFyUkFJYUVaTE5GNnV1Q2FlRGlQQ2Q2NXBmR2ZpT2lqd2dtcjl1dV9XQTJqbEZjRlNMWVZiUjRkOEs2UFhjdU5xcUhaNVlMNXhMV1R2dHpnOERfM3c3cjFjdzloYmUzaEhNWklwSXJXckE?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNTmdZOUE3MVhqTDl5cDYzdUdLMlZaZlFuNFFvZ29iSXpkN3lndXRWaTNHTEtZSWVBLTFGUEFfeWFoV0dTZnREQUJTbGxNMFhoX0huc0U2NTFCMWNkUFFrMG5TdXhYVjBEMUxiZWNSWW5VRDlsN096T004eWYzdGU4UHZoUVRqbGRCdVZleVZTdlA0dGEyYWk1Tm9GUGlUcEZwdmZBNlZtaFh3R2J3SWFpN0lWYmQ3NU1YZkdERUlYSG41ME9kQ2RoYUFDQjd6ZVpPbU5Yb2xhd05Zem1nYUdoUDV4YXFBQUZhU3YxczltRkctZw?oc=5"
         }
       ],
-      "query": "angine diphtérique"
+      "query": "troubles obsessionnels compulsifs"
     },
     {
-      "id": "84a0e0b5880e",
-      "title": "Maladies rares : la recherche clinique, une piste à développer pour les patients marocains (Entretien) - Le Matin.ma",
-      "published": "2026-12-06T14:54:00+00:00",
-      "summary": "Maladies rares : la recherche clinique, une piste à développer pour les patients marocains (Entretien)&nbsp;&nbsp;Le Matin.ma",
+      "id": "f701fd710024",
+      "title": "\"Les cafards rentrent chez moi\" : leur voisin atteint du syndrome de Diogène, ils vivent un calvaire au quotidien - Actu.fr",
+      "published": "2026-12-02T16:31:12+00:00",
+      "summary": "\"Les cafards rentrent chez moi\" : leur voisin atteint du syndrome de Diogène, ils vivent un calvaire au quotidien&nbsp;&nbsp;Actu.fr",
       "sources": [
         {
-          "name": "Le Matin.ma",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPb24zQ2NNLVdJZXZyMGtRQkJjMGpUeklyME9wTm1sZU15UTZRMEN6TVY4QTZNcEhvbVBMRVRPWl9tVGVRSEQ5TGxOTjRjblVzZHk3Um15QnYwOHZfc3RIUlVmbDJ0Z2JtS1dpU0NFeEtVakJxcjUzMXdPdVMxOS1qV0ViOFR6bHRHOXRMNFFhQXBEQVh2Z2puVzhFb2VHYTZ6SUHSAacBQVVfeXFMUG92dTFLa2t4Ry1YY3NtOUkxNGNSMkY2U0VYYnRaTTY4SG8tVEpxZS0wRUphMWZWVEJ0Y3ItU2gyNzBkYlViTEJNVmxnMHhVWXFTbk85anlra3A4em1TWGg1ODJNX25oaUprSktqVnpBWkhVZkJhbTVKaDBhdHgzMGNwNEJXRTZSZ2t0dVB0SllXSG5LUlhSbnZLUEExaExFUVJMV2RRNVU?oc=5"
+          "name": "Actu.fr",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdmdZSmgzQmJpV2FXYWFDQUp6TXNYOU1jUE5sTnhGVHdUSjNldGdzR2hZYTEwUWhTLTdJcFJBMVZZZVNSTlU2bkhfekdVVkpYaTJEV3FfMWhnd2RMeHRjd0x4TndRY2ZqX00zV2QtS3hMajR5bGVSVVZpTlJrTWoyWktjT0xURDFpRWwzSjh6OEVoODNUY05vTFFEdVRQZTBsdUpmWVdWYU94N1R5RHM5Wml0Wi02Z1owMEQ3T1lvWUNNN1gtS2FrRmtOakh6eHhKRDJCVDQxMjdKOXM3Uml3?oc=5"
         }
       ],
-      "query": "angio-œdème"
+      "query": "troubles obsessionnels compulsifs"
+    },
+    {
+      "id": "ec44e3db1f70",
+      "title": "Toc Toc de Laurent Baffie à Lille 2027 | billetterie - jds.fr",
+      "published": "2026-12-02T09:16:00+00:00",
+      "summary": "Toc Toc de Laurent Baffie à Lille 2027 | billetterie&nbsp;&nbsp;jds.fr",
+      "sources": [
+        {
+          "name": "jds.fr",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aZ2VXVjdPajJyVjFja3ZhQWRHSHBTNzFiSGw2X2J5NExwbERJcFVtQUFidEF3YmtoRENzWnFaZGxyUzdGOGh5VW5EaGJ1Sk9TVHloVW5OeHBKclRqeVpyZVFEMWpaQU1QUUZyOQ?oc=5"
+        }
+      ],
+      "query": "troubles obsessionnels compulsifs"
+    },
+    {
+      "id": "aff79859a474",
+      "title": "Le maire de Laval revient au travail après s'être... - arabcanadanews.ca",
+      "published": "2026-12-07T18:40:41+00:00",
+      "summary": "Le maire de Laval revient au travail après s'être...&nbsp;&nbsp;arabcanadanews.ca",
+      "sources": [
+        {
+          "name": "arabcanadanews.ca",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxORTNGLWtpY0JzYWNQM29qeFNWTVVOWTJHcnhQZ2tydWs4aTFHZFhtSlZvRmRkTHpQelFLS2tqRjBXa1lhaWhUNHRZMjJSb05SU3FLZEt1M2NWbVcwQTI5WFVQRE9ERVhrbWNuZnJFekNiZDVmNXpNd0pxWmZKc1NGTTBoRU91dU5hSVNET3dCdHkzczFFVlhIaWJVdmRpRzBUUzZPX0JUUnpibC1FbV8yaUdPTTZwbVFRUENDbWRWdElpTEIzQWM4SGlZWDFtczNkQlJXQUFNTWFPdGMwQmNYUEN1alRscUowc1RmME9KTExJelhGUlltaU9R?oc=5"
+        }
+      ],
+      "query": "tumeur"
+    },
+    {
+      "id": "e080ef87ae51",
+      "title": "De retour au travail après une opération pour une tumeur au cerveau: le maire Stéphane Boyer fait le point - Noovo Info",
+      "published": "2026-12-07T18:17:00+00:00",
+      "summary": "De retour au travail après une opération pour une tumeur au cerveau: le maire Stéphane Boyer fait le point&nbsp;&nbsp;Noovo Info",
+      "sources": [
+        {
+          "name": "Noovo Info",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQMGxKcU91YzVQbnNEc0JXNVJXSVkxcHV4UnlvVGpxQklVZ1ZxMjYxanZzeUJJS2lVRzBGSW95LTdWVWpaakVVaGVVMFB4TzlwVHJCdjl6V3RzX2F0S2dZYVMtX3JPaFUxYVByTEhoeDNXb00wT003WGRvS05hTmduX2xPU3FEbGQzbzJEaGtSRnBkdklNREppUnpWOHVCU2NwT2h5bXY5VGE4SUwwT2JkXzFWTXgwdzlkZnJ4V0NwbWJwUnljU0VpZ1dNa0c3MEZHQU9HRUU1MHFuTzZkX2VGZk5wclgtdEV4?oc=5"
+        }
+      ],
+      "query": "tumeur"
+    },
+    {
+      "id": "281ec69317e3",
+      "title": "Pierre-Yves Lord trouve que l’IRM de la tumeur au cerveau du maire de Laval ressemble à un colley - Le Sac de chips",
+      "published": "2026-12-07T17:24:19+00:00",
+      "summary": "Pierre-Yves Lord trouve que l’IRM de la tumeur au cerveau du maire de Laval ressemble à un colley&nbsp;&nbsp;Le Sac de chips",
+      "sources": [
+        {
+          "name": "Le Sac de chips",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcmpLMk85T2VsRTk5X0lqVkNIRHVSZmtiWVFvUl95OEMwZGxsVV9tdnZNX2toaFpRSWktYVNuRUNzYmx0VnVuTHVZNnVqOTFWdlRURTFtTGtpZlpjdERWcWxSMlJFa3EzQkNBUkF3Y2l2a1djWS1kbE9JTUl1YnJRODJZTmV4aXpQbzdCdldpRVhvOFBneERvZDJJQzluWDJDZ3YxbnVTR1U4Vll4bUtrZlB5UGI0VlhOUXZWcmJIaWxlVHdFUG5yRWtwbWxqQXVUbEE?oc=5"
+        }
+      ],
+      "query": "tumeur"
+    },
+    {
+      "id": "aae202505f55",
+      "title": "« Tout le monde en parle» : Un commentaire de Pierre-Yves Lord fait jaser - Showbizz.net",
+      "published": "2026-12-07T16:00:00+00:00",
+      "summary": "« Tout le monde en parle» : Un commentaire de Pierre-Yves Lord fait jaser&nbsp;&nbsp;Showbizz.net",
+      "sources": [
+        {
+          "name": "Showbizz.net",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdU9McFN3T3BOOUxDWXFVTG9zV1hBVGJvd3lUSnR3R3lCZW9sb0tHbkMxMWZ2cTZhSHdtSXllbDIwZWRZSHJPTFhlTDFrR1U3M3JIa05NNTBFVFJMc2h1Xzk4MkQxVkprUGR4MzhXbkdkX1NHc1ZOMUpkcHlweGozbk4yNEVUU21SVC11bUxpMjktRUZDNy02eEFZNHEtMzRwYl9XZFYxSzVjUQ?oc=5"
+        }
+      ],
+      "query": "tumeur"
+    },
+    {
+      "id": "d9af81cf250a",
+      "title": "«Même s'il me restait un an à vivre, je continuerais à faire ce que je fais» - 98.5 Montréal",
+      "published": "2026-12-07T15:34:00+00:00",
+      "summary": "«Même s'il me restait un an à vivre, je continuerais à faire ce que je fais»&nbsp;&nbsp;98.5 Montréal",
+      "sources": [
+        {
+          "name": "98.5 Montréal",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMDFvVDFDRVRZZ2ZUekdBVnBVQnlDY3FaSUh0WTBSMl81RTB5WUs5OUVGWktzTkExRkVSUnJCV050UFF2T1dvQ3d1ZnAzX29fRkJlOUFqeFBaenhHTVhRNkRYZTJFNFNxcUItRkdjd21lM2d2QXNVUkgtRTVVUy1HM2Q2NUYwVV9ncmlHbWJSbkZ1ejZob2V5a1o3b3VCeVdfMDFHeVJvai1KUTA?oc=5"
+        }
+      ],
+      "query": "tumeur"
+    },
+    {
+      "id": "55c255a86687",
+      "title": "«J’ai perdu beaucoup de sang»: Stéphane Boyer revient sur son opération, qui a été «deux fois plus longue» que prévu - Journal de Québec",
+      "published": "2026-12-07T15:20:03+00:00",
+      "summary": "«J’ai perdu beaucoup de sang»: Stéphane Boyer revient sur son opération, qui a été «deux fois plus longue» que prévu&nbsp;&nbsp;Journal de Québec",
+      "sources": [
+        {
+          "name": "Journal de Québec",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPV20xdkNMU3dHN2daNHIxZlRXX0IzNWZ4ZzZ5N1hXbWxvRU9Ua2pLSTFLQjVER2pTTk9fZS1kX2I2Z3BUeWUtWUJDTkthUEJob1NuY25BMFZCdHNKZTUxTHM2OVNEU3p4RlVmcTcwR1Z6bTVRaGhod1hTRUtPT0tiS1o1aWFOVkU4WHI1ZHJhVFppeHJGQVFlRThoNW84Qk9oNXNzU3JyY2g4clRCMElfR0hEQzZ2Sl96NXJvekpaclVaMzh5UGtIVzQ4bWw5aEFGZ1lQYTBwUGVTWmJJZUhVeHNiMlQ1b2s?oc=5"
+        }
+      ],
+      "query": "tumeur"
+    },
+    {
+      "id": "68d20ac50cad",
+      "title": "Un commentaire de Pierre-Yves Lord ne passe pas à Tout le monde en parle - Vedette Québec",
+      "published": "2026-12-07T14:31:50+00:00",
+      "summary": "Un commentaire de Pierre-Yves Lord ne passe pas à Tout le monde en parle&nbsp;&nbsp;Vedette Québec",
+      "sources": [
+        {
+          "name": "Vedette Québec",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNkJ4dWw2cENlY0dram1iTTF1UU5XYW5PM1dmRGFXYnd4S2JhWDJ5REd3QVpWd3dEOXVsdHZVTFp1Zlo2enFUdDhpdmJBRDZ1anpKSGpKb3FqUUp6Z3RjMjFVdFAwZjBBN0RCemF5VWZIcWZDY1ZvTkpXVFlqdVQtR3gzbFUzMXdzWVNNdlRXdXM5VVBlYm5xdFVqdWR2OHBUTWhxSQ?oc=5"
+        }
+      ],
+      "query": "tumeur"
+    },
+    {
+      "id": "23a2f2239cf8",
+      "title": "Pierre-Yves Lord fait un commentaire malaisant au maire de Laval et tout le plateau de Tout le monde en parle est en silence - Petit Petit Gamin",
+      "published": "2026-12-07T13:56:18+00:00",
+      "summary": "Pierre-Yves Lord fait un commentaire malaisant au maire de Laval et tout le plateau de Tout le monde en parle est en silence&nbsp;&nbsp;Petit Petit Gamin",
+      "sources": [
+        {
+          "name": "Petit Petit Gamin",
+          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQXzE1Nm9OM19NSVctQXZkYm9rY3RDa2JZbllHRDJJaUdOV1dVb0h3eVI5T1pjUXk1QlhCZ29kcXZhY24zalpmTlRGdUU4ajhlQ2ZJYjQwemVoZGlmSU03TV82TkI5TUc4NHVZWC0tTVZPQXV6eC1PWVZhcHVHc1FxTVZTVzVKVlh2Qjl5NFFkcktyMUJ4MWNEMVUyUFN4ald2Qk1GMWtqMUVZbWFqZ2xMWXVoVE5DQWFwMkRFc2k2NGlIdGNhMVdRRUhuN2Vid055d2lDNlJ6ZkxxQnBXYi1HeDZKTzBJenpWYVJLaDZ2TDlVSmM3WmxmLU10Z1c?oc=5"
+        }
+      ],
+      "query": "tumeur"
+    },
+    {
+      "id": "eb8bccc6d6ba",
+      "title": "Un commentaire de PY Lord sur la tumeur de Stéphane Boyer créé un malaise à Tout le monde en parle - Monde de Stars",
+      "published": "2026-12-07T13:47:43+00:00",
+      "summary": "Un commentaire de PY Lord sur la tumeur de Stéphane Boyer créé un malaise à Tout le monde en parle&nbsp;&nbsp;Monde de Stars",
+      "sources": [
+        {
+          "name": "Monde de Stars",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOFhEWkhuMGViMTJRSVlvVG1Sd0EwSk4wVktJTFZpS3B5dXp1Y2w2a1p2QTR1R1JkV0c1enZCQzd1dTB6aGR1dkphVnMyUl83VGN1d1JrSU9oeF90dHFGREtTdlVldVlOMmtPMDhtN2ptX29JM0RfemNmYUZ3US1GZ2l2ZnNVVTNrVmlSMWJtRW5BUk1ybkVWUFlPWUtQMFpYeFM1am5ZSXF1RmN5VnRZbHNLYzJ5SWJvQ0RwUVpyOWNydGhPeTNULXNR?oc=5"
+        }
+      ],
+      "query": "tumeur"
+    },
+    {
+      "id": "f0d6b9304589",
+      "title": "Canule imprimée en 3D : le MIT développe un implant à ultrasons pour traiter les tumeurs cérébrales - 3Druck.com",
+      "published": "2026-12-07T12:08:39+00:00",
+      "summary": "Canule imprimée en 3D : le MIT développe un implant à ultrasons pour traiter les tumeurs cérébrales&nbsp;&nbsp;3Druck.com",
+      "sources": [
+        {
+          "name": "3Druck.com",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeHhqTy14cGFUV3hSbjhEb1FIbVJWV0J5VnVROXJnVkU2NktxOG9sNmhNRkx3NnV2Vk5GOVJ1bGJWZHE3Q3lGelRHc2pZd3BVUmdUWHJobVk3NmJjV3c4OWhMLTVqM0hXWm5uSjc3OVZaSFIwVnNoSHZTdk83cjFOeU1zMzRPM0oyMzk0ZUVCNzh1dWl5b016UXg4ZG9OZkpWcWp6VS03U3FRZnBVb2tDanRQclUzS19DT1FIUDA0bmdzZHFpeEE5ZU5aY1RNVHVmMU56Y1ZhQQ?oc=5"
+        }
+      ],
+      "query": "tumeur"
+    },
+    {
+      "id": "70537ffe1b56",
+      "title": "Hospitalisé pour des douleurs dorsales, un jeune homme s'est vu découvrir de manière inattendue une tumeur rare dans l'intestin grêle. - Vietnam.vn",
+      "published": "2026-12-02T11:02:42+00:00",
+      "summary": "Hospitalisé pour des douleurs dorsales, un jeune homme s'est vu découvrir de manière inattendue une tumeur rare dans l'intestin grêle.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSU1CdFdlOXh2SUk5NFBpSDhORFBCWU0yQXhUdllxVHBSNGFoTm1tUllDRmtmdHRJU1BMSFZmZTVkSmJyV0d1bkd1MW44N2FzVDdDLXdYQnZCdWRETVo4dEZ2ZUE1WlFCUmVKWVVrMGNfVHRQUElhNTRZcXFSQW5UQV9Pbjh2eEZZcnN3bUMyWkNvdFVfRGpfeExMZHRrMTBIeXRqRi00SUhuaHlnLWc?oc=5"
+        }
+      ],
+      "query": "tumeur de la vessie"
+    },
+    {
+      "id": "76f4332c9c92",
+      "title": "Saint-Laurent-des-Autels. La Nativité à la chapelle des Martyrs - Ouest-France",
+      "published": "2026-12-07T05:08:02+00:00",
+      "summary": "Saint-Laurent-des-Autels. La Nativité à la chapelle des Martyrs&nbsp;&nbsp;Ouest-France",
+      "sources": [
+        {
+          "name": "Ouest-France",
+          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOTGhwLWFfZjVqR2hLT0taUUtYTUxiUXJDemNfaVJFd2trTElScExCd1M2d29VWWg1ZDlxWGJCTkZhQWh5Y2xjaEJmbUFMVkY5bjNUc09jeHNmT1k5dFhEb3JlTTFaTUplUFJKaHlTZjJwbFpUdkxLZmJ3bUxPcjlzcXFpek50Zm5yOEpHUmJLSWhra3AzeXZVV0NpemxJay16V05mS2xlTC1kTmhqaW0xY1czOEhIR0hXMGZjbGE3UGpfREhuY1JGT09QX0pQc181N21RVF9QcVpyd1pxMWRXZjZpMUdmdFItQXdrR2FiUGNyRmVvSTh5NmE5VTJHSmJETVlnVW1n?oc=5"
+        }
+      ],
+      "query": "typhoïde"
+    },
+    {
+      "id": "646f4008feae",
+      "title": "Seilhac : conférence sur l'évolution de l'eau, de la ressource sauvage à l'eau domestique - La Montagne",
+      "published": "2026-12-06T05:33:00+00:00",
+      "summary": "Seilhac : conférence sur l'évolution de l'eau, de la ressource sauvage à l'eau domestique&nbsp;&nbsp;La Montagne",
+      "sources": [
+        {
+          "name": "La Montagne",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNT0ZGTXBWSVJYZzg2SGdvNklMV2RObzgteHIwTVp4NEltRFU5LWhXX253ZE9vQ2NycFhFLVdqdzFlaWJaX2dvbEFQRkZIR3FoZ2RXclRxSy1weDBudHFqc1UwdTQxZlBPSEkzcUllbUNDMi1UUXg4dGVIS3pnb3AzbVhrT3F0Y3EwNV94dlV3OFRGcUh3NE5hdjRockg3eXlMb2xJcklaRldjbDRIWHlvV1NlU0cxZGlCOHRmejFZSUI4ZGl5dlREQVZxalpGdFFkdWFQT1BkUGNqV2RweWhzLQ?oc=5"
+        }
+      ],
+      "query": "typhoïde"
+    },
+    {
+      "id": "079035fc4565",
+      "title": "Infirmier stagiaire à Bobo-Dioulasso (8) - Actusoins",
+      "published": "2026-12-04T20:49:49+00:00",
+      "summary": "Infirmier stagiaire à Bobo-Dioulasso (8)&nbsp;&nbsp;Actusoins",
+      "sources": [
+        {
+          "name": "Actusoins",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FWHpTVGZ6Mkh5N3dsTURpYmd0azF1TDh3TWRCRlpxSFRncWtLcDZDOHpMUUFSMXhqNEtqTElfUGVXMUdpbDl1dE1JbVRkTERlZ2w1U2xyaGpIYkdsSzFseS12YmFZRkVSd0VYNXNacmxNWVNnTUE?oc=5"
+        }
+      ],
+      "query": "typhoïde"
+    },
+    {
+      "id": "db5c4a538a51",
+      "title": "Thrombus du VG et haut risque hémorragique : l’anticoagulation sur le fil du rasoir - Journal International de Médecine",
+      "published": "2026-12-02T15:57:39+00:00",
+      "summary": "Thrombus du VG et haut risque hémorragique : l’anticoagulation sur le fil du rasoir&nbsp;&nbsp;Journal International de Médecine",
+      "sources": [
+        {
+          "name": "Journal International de Médecine",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaTFjWk1QX0VlTzFWT3NQczBQbnhrR3VibzlzLXdhcFA0U05qbFE0Y1Z5SXJBZU56QUIwTl9kRVZkN0FMd0t3OGNLUTJUTVhnT2pUNUp0dXBsZlRCRDBmM3AtaUptaTYyb2RnRXlodDQ1TnJPaTJWWlJQNk1wS1NOTjROeFM4OHFwaFIzU0dkRnJUTmZqUkE?oc=5"
+        }
+      ],
+      "query": "ulcère gastroduodénal"
+    },
+    {
+      "id": "accd40d36be9",
+      "title": "Vous avez des démangeaisons en hiver ? Voici pourquoi et comment les traiter - Periskopi",
+      "published": "2026-12-07T09:13:39+00:00",
+      "summary": "Vous avez des démangeaisons en hiver ? Voici pourquoi et comment les traiter&nbsp;&nbsp;Periskopi",
+      "sources": [
+        {
+          "name": "Periskopi",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1HMnJDT0RsdGY1QXJYaWFKck1tcFo2UF9zQ2RyYUk4VHhCTnVoVk5nZmVIWE81ZGh1ck91bnhiNjJ5UUFVZ3dJRE82SmJELXdxM3dtT2xHZWkxNlNZT2QxUUFPSFlHMGExNWJWRA?oc=5"
+        }
+      ],
+      "query": "urticaire au froid"
+    },
+    {
+      "id": "a4b87292bd9b",
+      "title": "Forte augmentation des cas de variole du singe, Toronto déclare une épidémie. - Vietnam.vn",
+      "published": "2026-12-08T02:23:31+00:00",
+      "summary": "Forte augmentation des cas de variole du singe, Toronto déclare une épidémie.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBIM2xLVUtXSDVNdmNuRjR5cWU0SHNHWnFxSUdKdXR0aDRvTXRKNEVTSDhGWjFudDlzT25RMklwTXdrWF9GSENWUHFsOEk5VWI5M0JQbFVSR2hvSjdoZ2lHanQ3RkR2SVVRT3BEcDBMVGpydTdYa20xeXVQVQ?oc=5"
+        }
+      ],
+      "query": "varicelle"
+    },
+    {
+      "id": "ba63c24ab072",
+      "title": "La Floride progresse dans la suppression de quatre exigences de vaccination infantile : quelles vaccinations resteraient obligatoires ? - CiberCuba",
+      "published": "2026-12-07T20:47:02+00:00",
+      "summary": "La Floride progresse dans la suppression de quatre exigences de vaccination infantile : quelles vaccinations resteraient obligatoires ?&nbsp;&nbsp;CiberCuba",
+      "sources": [
+        {
+          "name": "CiberCuba",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVEQwdzZUeXFYMnVENW5iNEJmUWRjMWNsdTdldHhTc3hGdTFBOW1GTm9XdDlkYWpscnFwTkstaUlxczctQVBLTUdfZGhmb25IYktZTUJ0dzZ5amNFZkVaUExZU1BWRUtDbGtEa182NUxSRlhWbTktRXNPcWdIUXJRejA5VzZGLUk4Rk5xakxDTXRvTnZkdVdRWnBCcEdNRzFWcWVMOU5COV9DYW40ZDZXX1U5X3hsdW1Q?oc=5"
+        }
+      ],
+      "query": "varicelle"
+    },
+    {
+      "id": "825f57cab7b6",
+      "title": "« Notre Nation a exprimé sa générosité » : pour ce Téléthon 2026, les Azuréens ont encore fait de très belles promesses de dons, voici les chiffres - Nice-Matin",
+      "published": "2026-12-06T06:48:28+00:00",
+      "summary": "« Notre Nation a exprimé sa générosité » : pour ce Téléthon 2026, les Azuréens ont encore fait de très belles promesses de dons, voici les chiffres&nbsp;&nbsp;Nice-Matin",
+      "sources": [
+        {
+          "name": "Nice-Matin",
+          "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxONjRYcG9GR2tsM3RhTWs0U0ZGZlQ3RDUxa3RNLWVmWW1BZXk0d2s5cW5rR1NXdzRjMWFpT0hjTGEwSHFQbjM4empsUUFTMFJudGlEQkdiamJwRzB0YXhQYTdhcEQ4WTVQa0lUZmxvVVgtc3J1REc1dG5HYnlNdGItaG1HN0ljbmlpUE0wdUtIdjBGckRhNkR6ZVpHajBFUmI3VFhqTmZULVBIalhWWWtRamsxRXNXUGhTSVdXMThMVzh4Nm9VSFY1b2JZV2x5ak1yNDRVQ0hqbXdSeUIxYmZlTDNPM2lFS1BMS1NfeEdKeDQzTktmX0NIMkttaUEtWEIyUEJUaTlPMFFVWHZUenZYTTBobnY5d1I0N080SGJ0S1ZyS3M?oc=5"
+        }
+      ],
+      "query": "varicelle"
+    },
+    {
+      "id": "60152000312d",
+      "title": "Casque de Charles Leclerc, places pour le Festival de Cannes, nuit au Negresco, récompense de Santa... Tous ces lots liés à la Côte d’Azur en jeu lors de la grande tombola du Téléthon 2026 - Nice-Matin",
+      "published": "2026-12-04T08:00:00+00:00",
+      "summary": "Casque de Charles Leclerc, places pour le Festival de Cannes, nuit au Negresco, récompense de Santa... Tous ces lots liés à la Côte d’Azur en jeu lors de la grande tombola du Téléthon 2026&nbsp;&nbsp;Nice-Matin",
+      "sources": [
+        {
+          "name": "Nice-Matin",
+          "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxPd1VYRldMRWNfWndyNmZYRU01Z3dUNndMWkZ4bFZsNlJuRjBkM0FEbzZGSU5UUjVNV3ZGUzEyWWgzVnZRRm9sS0pVTFBoY1FnODJQWjQzUk1xbzFLTXJ0T1BhOS0tRW9kWlhMdVE3alphV3gxeHpLekFEZENHRWpSQlFfckdRc09LeGJvQTFDVVZDS1ZSQUN5UEZ2S2EtdlRRczl6bXFXeWZFUENnQW8tZXVyRXowUTBtV19JWFFsNUkxeEJTQ1U1djVGNG9kZkY1QWdiRHJyWElMeDBHMlZ6NVF2cFdNRjVlYVE4RnFCVGF6X193XzVsakVtekFzd1RqeHVhUVVpOGhlWHhRMjNpM2tVVktFSlMzNTVSUGRXS2d5NDd6MGxJdTRaYmh2bk5vTnhkZ05FbVFMdnY4YmkwT0FsbldrRWZaVDVLcS1kSE9pT2V5WGRwT3NCd2M?oc=5"
+        }
+      ],
+      "query": "varicelle"
+    },
+    {
+      "id": "0b9fa3546669",
+      "title": "« Je vois que je suis un vrai miraculé » : sauvé par un traitement révolutionnaire, cet ancien « bébé bulle » installé à Nice témoignera sur le plateau du Téléthon - Nice-Matin",
+      "published": "2026-12-03T05:07:01+00:00",
+      "summary": "« Je vois que je suis un vrai miraculé » : sauvé par un traitement révolutionnaire, cet ancien « bébé bulle » installé à Nice témoignera sur le plateau du Téléthon&nbsp;&nbsp;Nice-Matin",
+      "sources": [
+        {
+          "name": "Nice-Matin",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQVGlHVUYzSnQya2ZYUTZiLW9pRHZoNUgtb0dBbVo2bTJyWVBMenRhckFVYl9UYWFQbF96Y05Bc1dvaGVSS0I4VzdxbDVTdDJLWjgtN3NwVy1LYzFXcUFKVEJsa25zSjdicXhvNjl1U1VXZGxjU0lQRDVpYVUwdlRQcHNXdXBkVjh5RjhQMm40a0RBaG9WRGlOd0NFRTBoRFJqOWxHOEpRZFlMNlBUbEJ5TVZqOENUbmpqRThoSmhNRzB3UWozUUpZQWN4bUpWZWlXOEdHbENfbTRxcmFka21kb0pibUs1X0ZkanFxVmFpUHV0WEM4N2c?oc=5"
+        }
+      ],
+      "query": "varicelle"
+    },
+    {
+      "id": "08c39d2b84f1",
+      "title": "Les boutons ressemblant à la varicelle ou à l'herpès pourraient être un signe de variole du singe. - Vietnam.vn",
+      "published": "2026-12-03T03:37:25+00:00",
+      "summary": "Les boutons ressemblant à la varicelle ou à l'herpès pourraient être un signe de variole du singe.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNanBpTVNhZGt0MG1MeFdfeXRJeUhicENwcnVfWm1yY3lLWkNYcnZOUExpcUg5UGRrYkF4ZE82N2d1ck9xOWhDZ1djTDRBVDk4RUtFb1Z5X2RvTFp2OU90NC1lWEF6dWxjNW03REtjV1BrMkJTUlBiaWpEUE5MNHk4TU01S3BldkNJbjBSRTlTZzlDTGRoN1lz?oc=5"
+        }
+      ],
+      "query": "varicelle"
+    },
+    {
+      "id": "3b8acfd0bba1",
+      "title": "9 mois dans une bulle stérile à la naissance : Armand, 26 ans, raconte le traitement inédit qui l'a sauvé - Le Tribunal du Net",
+      "published": "2026-12-02T12:30:00+00:00",
+      "summary": "9 mois dans une bulle stérile à la naissance : Armand, 26 ans, raconte le traitement inédit qui l'a sauvé&nbsp;&nbsp;Le Tribunal du Net",
+      "sources": [
+        {
+          "name": "Le Tribunal du Net",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRW1lWmZURnBYN1oxdUdVZGdBT0ozWU9wb0prbEJ3Tlh2RjlvdWdqSDh4azdpYzNpTlBtLTVtaXJ0MER3MUVCRUlpdlZmcF9GLUVTM3BZQkJyZUU5bjU0RjFBUHA0dFd1U1FrMFVkYTlXRlVoX2h5MkN0dnh5d19ESU5pTjRPaUFXRUhGRERR?oc=5"
+        }
+      ],
+      "query": "varicelle"
+    },
+    {
+      "id": "64659f5e182b",
+      "title": "Harry Sweeny mise sur Healy et Geoghegan Hart pour l’EF de l’après-Carapaz - TodayCycling",
+      "published": "2026-12-02T09:38:38+00:00",
+      "summary": "Harry Sweeny mise sur Healy et Geoghegan Hart pour l’EF de l’après-Carapaz&nbsp;&nbsp;TodayCycling",
+      "sources": [
+        {
+          "name": "TodayCycling",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBrMlRrSklvQjVKZGRyQlNsTGIyQkR2N3YtUFcxd0dMVXlpWU9raVZ0RWxJTS1qZlpxc1h6NHZZSXRCYlFSaDB2WElaaVRmXzlHQm56dXVyckhLb1J1WTVJRi1QTzFDQ2sxRHptRA?oc=5"
+        }
+      ],
+      "query": "varicelle"
+    },
+    {
+      "id": "a786c933fde6",
+      "title": "Armand a été un enfant bulle : le Niçois présente le protocole unique au monde qui lui a sauvé la vie - Actu.fr",
+      "published": "2026-12-01T10:15:37+00:00",
+      "summary": "Armand a été un enfant bulle : le Niçois présente le protocole unique au monde qui lui a sauvé la vie&nbsp;&nbsp;Actu.fr",
+      "sources": [
+        {
+          "name": "Actu.fr",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQaFd6NUVvSGVkRXJhNnk3dTloWDhkdDJBdFdGR1NJQ2xwZVpSOVVBTjVnS0tBVGN0T0pCbGdCWHVjcm44YlhCS0NBeXBwQ0dZX3pfVzlCTVVZR1BFbDkxakpQUVF2cFRFMVhZVUd3akk3SWlKUVlITUhnMlZ3UG1QVTVIbTNELTc0OTAzbTJBMXl5VVlMU0ZNUXdxMFZzUEc0LTZhVWNOX05Id1g1emotRkF2Ql9kQ19FeE5EbVZoN2tzVGhMWFVWWUM1c1Vla1Nyc2hqS1V3Mjkxam9Va1B2b253aHJUYm5wY1JPUmhTR1dLY3IwZ2lmX3JzWQ?oc=5"
+        }
+      ],
+      "query": "varicelle"
+    },
+    {
+      "id": "63ce06169edb",
+      "title": "Le CHU de Dijon parmi les meilleurs hôpitaux de France : voici les huit spécialités dans lesquelles il brille - Actu.fr",
+      "published": "2026-12-07T05:02:02+00:00",
+      "summary": "Le CHU de Dijon parmi les meilleurs hôpitaux de France : voici les huit spécialités dans lesquelles il brille&nbsp;&nbsp;Actu.fr",
+      "sources": [
+        {
+          "name": "Actu.fr",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPWHl2OHRzcEdBMWoxNGJxZHlqbUlLZUluMDE0czV6Ni1uM2ptM250ZGZFdHpFNzFlSHRvaWplLVJsQ2lPTlRTRTV5bjl6YnB4aEJPMTdLTU84REFjX0FKUkJUTFlOU0pHclBOZDdUNVhGMWdCN1dBRnVHREloRXJsZlBBOVZaYW9CbEdMclhSamdCVFgtWnRzbC1RZUt6MWFtSlZVbHAyZnlwWjJmYWg4WnRZVWM3T0JwejlQekFwcGRjdE5yc2FrWTg2c29kRlpHckhJN2ZlbE41RVdiS3plTTUzZ3NndEFOSzVKOVBKQ20?oc=5"
+        }
+      ],
+      "query": "varices"
+    },
+    {
+      "id": "1106045ec9ba",
+      "title": "Baveno VIII : l'endo-hépatologie et les tests non invasifs à l'honneur - JIM.fr",
+      "published": "2026-12-04T16:02:18+00:00",
+      "summary": "Baveno VIII : l'endo-hépatologie et les tests non invasifs à l'honneur&nbsp;&nbsp;JIM.fr",
+      "sources": [
+        {
+          "name": "JIM.fr",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaUVBTnMwdGlkODh5am5UOG9Ed2lNVW10THoza2NLTVJCMEpvVkV2NkdxN3d3SEp1MlhheG1MSVc0aG0wNU14NTh4WDJubE5vRFVZdEF2U2Y0OWsxbGpXd2ZDNnFReGNxNmlIMzFlWlJnem5YOXJFNE1aWEFwZzZzamZMTGhGaldBLW9CY0djOXFMbEt2UVcyTHUzZkw5V05XU0E?oc=5"
+        }
+      ],
+      "query": "varices"
+    },
+    {
+      "id": "7d2508bcbcd7",
+      "title": "Croiser les jambes n'abîme ni le dos ni les articulations à condition de se lever régulièrement, révèle une vaste étude - Science et vie",
+      "published": "2026-12-04T08:00:00+00:00",
+      "summary": "Croiser les jambes n'abîme ni le dos ni les articulations à condition de se lever régulièrement, révèle une vaste étude&nbsp;&nbsp;Science et vie",
+      "sources": [
+        {
+          "name": "Science et vie",
+          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxONU01aURoSDN3QWtneTNNeWs4cmJoMy1icHhuUjdiM2k5aGlROFFDNTRFdU80S1oybFVWcUxSWkZqMHJBREVXYzNUNm1Ub09XNzJxQlYxYnVuRzdidm95QUw3VnpVdFliSjJnNVhsQjJZcU0xVnlDLUlwV1VzTnpCNFNQM0x3YVQ2R0kySG05cEFWS3VYUHlia0dtLWJDTTZBS1dtTmVqdFZsRXRHcEN5eDh5MDhfRG5zVlVWVmg2MklpZXE1SWZodmxtUTNodk9KWGFiTEdhOXFxZk1DQzEyVlF5ZElUSFFKekJsRGdGY0F4SVBZY2JFWVZDQ0JIcC04c1pUMy1R?oc=5"
+        }
+      ],
+      "query": "varices"
+    },
+    {
+      "id": "1b17e7463796",
+      "title": "Un nouveau traitement révolutionnaire contre les varices est proposé à l'Hôpital privé Pays de Savoie - Le Faucigny",
+      "published": "2026-12-03T09:03:17+00:00",
+      "summary": "Un nouveau traitement révolutionnaire contre les varices est proposé à l'Hôpital privé Pays de Savoie&nbsp;&nbsp;Le Faucigny",
+      "sources": [
+        {
+          "name": "Le Faucigny",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORzVUOVZNSzZYMnZDQW5xYVk2NXctT256cE42Vk91TFNpNnVCYzJPRl9HT1BkREZtWVpWVW9tcUtMbjFxVEhJSmRPSUw0Vl8yUVJoM0hrSVduUlJPaW9sVHMtOVZyVERhRnc2YnFicE5tdXRDbEItajFNaUItM1FISXF5MFRlSjhBQjI3Q3pINEl1ek5odEZuRTRHOExZemt0aVd1NHRpTDFyb3R2eXE5SDlxVHN2THJzWEhmeVljY3hVcUI4VmxJRHRBWTZFNE1JRmc?oc=5"
+        }
+      ],
+      "query": "varices"
+    },
+    {
+      "id": "22176da6f5c3",
+      "title": "Au service des patients et professionnels de santé de l’hôpital, le fonds de dotation Erispoë a déjà investi 327 426 €, à Vannes - Ouest-France",
+      "published": "2026-12-02T20:25:11+00:00",
+      "summary": "Au service des patients et professionnels de santé de l’hôpital, le fonds de dotation Erispoë a déjà investi 327 426 €, à Vannes&nbsp;&nbsp;Ouest-France",
+      "sources": [
+        {
+          "name": "Ouest-France",
+          "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxObW11ZzcxUm1vV1RQQ3FPeGo2TmhOVVhRNEJ1UmRnVTN5NVlQMDllXzFleE5vTkNuSGdlbUMwV0ZBcjI2RFoxWjhGN1dnbEdUQkRSZmhHMFJnQ0ZFQjQ1emZyakhLOC1yQzlMQS0yRkJreVJTQzRwbjRWX0dGclZ0STktSndhaHYtSXhwMVNXeHBmSngxLXp2TnJHTnMwUzVvQXZTOEd6ZDdNRnZMaGtJNlUxcm5FOXgzUGFDTER6bWNyeU02NHFKeHpqOG1NdnBYNWMxUGtCOVZzZXpZY2xIcm9XNWtJcnhnVTMzbC1ld1A0bjlvdU5NVUcwYi1saEk5aWx1SkNteUlLTzFtNWNaejcxekJHaTA2RGtRMWtrS01GdXpDVHd4N0JJaG41UHZ6T0xFY2JJZHI2QTJN?oc=5"
+        }
+      ],
+      "query": "varices pelviennes"
+    },
+    {
+      "id": "1c7a4165538b",
+      "title": "Journée mondiale contre le sida 2026 : ces 11 idées reçues qui persistent autour de la maladie - CNews",
+      "published": "2026-12-01T06:23:56+00:00",
+      "summary": "Journée mondiale contre le sida 2026 : ces 11 idées reçues qui persistent autour de la maladie&nbsp;&nbsp;CNews",
+      "sources": [
+        {
+          "name": "CNews",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWUNKLU4zVVRpRTZ3YlphQWZNTHRaMHZ2QjlXWl92OGlhekpDTHJXb0FYWDJIUXdHUzBMZW9SZkFPNUt5M25OUk9HdG9UNDdqYWVwVGxIU2xrNDVaTGxFR2pmel9MUDRqSFR3UnRPZnlvaUxnTlNTellmZWw5VTZ5Z25Oa21GdFRsejkzb1R3c0pEbThVOWdJNDgxNm5WWDF1cTBuRFZkRmhIY3FyMkVxTU9MODJaU3dzZkpvUg?oc=5"
+        }
+      ],
+      "query": "virus de l'immunodéficience simienne"
+    },
+    {
+      "id": "082fb202ad5e",
+      "title": "« Un patient ne doit jamais interrompre seul un traitement prescrit » selon le pharmacologue Jean-Luc Faillie, le lien entre arrêt du Mounjaro et psychose reste fragile - Science et vie",
+      "published": "2026-12-05T08:00:00+00:00",
+      "summary": "« Un patient ne doit jamais interrompre seul un traitement prescrit » selon le pharmacologue Jean-Luc Faillie, le lien entre arrêt du Mounjaro et psychose reste fragile&nbsp;&nbsp;Science et vie",
+      "sources": [
+        {
+          "name": "Science et vie",
+          "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOY0llNTBoSVgtREtOZUV4djd1ODRmVmt4YVFJNUVReTVlczF6ZmxzSWU2SWhPLXVSZ3lSaHJoQ2VHWkxibzAwbHlGbTMyWG9DckN6ZVEyTF9SeHBYeEs1UGptcUF3OGVacUppOFN4d1BSNWN2aHItdmFHYm53MlRHS2dmZEw1eW5qQW9KOXEtRTdFTTVGdnJLUy1hRktsZFJsT3VKdEUzNDlhSS0zd1pzckhxZjk3WnIyOFdsRjFOdE1oaDd3ZWJGZkQwa2ltLU5LeGl3R3l6djE0ZHZFU0laQmxTQUNwaDhlT1AxTDQ5cDBJTXRTUVYtV2ZqVzBmV09CeXVaZkNCbnpJeW92Wnh2N3daMENBTXJ0dUVaS25UTVNVVVNzZFRTYjZWalg4S282NTJEaEhLal9DX1M0eV9CTUs4bw?oc=5"
+        }
+      ],
+      "query": "épisode maniaque"
+    },
+    {
+      "id": "cada7f194634",
+      "title": "Le directeur financier de Sight Sciences vend des actions pour 29.535$ - Investing.com France",
+      "published": "2026-12-07T11:31:00+00:00",
+      "summary": "Le directeur financier de Sight Sciences vend des actions pour 29.535$&nbsp;&nbsp;Investing.com France",
+      "sources": [
+        {
+          "name": "Investing.com France",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcTdtYTh3X2FOYzdRTExsTllUN0pxalBaZERVNHplbEJGeUZnMlZPVEdZbENzNklyemZYZHVFaTZzbDJrU0ZBNmhDOENVQll0QlRWZVdEWHFEcldxNWtOT2dRQjE3RHlRdW04dUx6NnJCYS1fb2RfOEV5VWd1cUd5MGVTRE1aSE5ya0hlcHpvdDUxYUtRT19TcnJiZHluY1FCZmZQVjVTb3ZsdXlJbFVyZHNQc2h1dW1Rd0x6My14RkVMY0o4cmpESHBGeEg?oc=5"
+        }
+      ],
+      "query": "œil sec"
     }
   ]
 }
