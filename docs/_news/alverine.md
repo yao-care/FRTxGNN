@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Alverine ?">
-<strong>Alverine</strong> compte actuellement <strong>22 articles d’actualité</strong> et 9 indications prédites.
+<strong>Alverine</strong> compte actuellement <strong>23 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Cette page associe les indications prédites par l’IA pour Alverine aux derni�
 <p><a href="{{ '/drugs/alverine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (22)
+## Actualités associées (23)
 
 ### [Migraine : un traitement expérimental donne des résultats prometteurs, un nouvel espoir pour 12 millions de Français ?](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPa0ppTHBSaWVZLWNUVWtZaS1MalhhS2JYbDI0bW5CT2RfOXZOSGN6bjZ0M21LOGJlc1FLQ090OU92dW9xNzVPSmRqUzY3czRUdVhPNzBiX2UtME5oQnRGUjVpOWVKSVA1UjNLX2JPQk0zLVlsMXJZTV9GVmRFN1VieHp5cEpFVVJlUmx1UU1iaXN5SmV5QTBmWUREZHlhdUV0eDRSRVl1bjFIbTBpTlE3aE9ENnJ3Skt5RjFUVTMzcUZQT2NDalBVWTlJYU5NQTBhNVBRZWh6WHNxbUlGa2E4NjZ0OGJsZw?oc=5)
 
@@ -60,6 +60,16 @@ Source: [Actu.fr](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPa0ppTHBSa
 <span class="news-basis">Lien: “migraines” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [BFM Bourse](https://news.google.com/rss/articles/CBMi3wJBVV95cUxOOHpOYWJqNUQxLTRmQWFXMU5lR01CWnFWQVk1a3VHSko4VXJKRzAyWXZHZWxVbm8yVVN1UTRRZGRUQW9sWjZuS3ZOMW1YWTJ5WTJkU1dHVjRYXzA2WWN4OTIyWmZiVWR2OHFleHl6NlN3d01Rc3VEOEhJWHplZ0tFcDA3ZERjNGdJWXplaXVuV2o0NHNRN3RIT0FDdHJxcUw3LXN0aWZvQjlNNTVkSVpvcy1LcVRXWmN0ZmpRek01cGM5cW9OdFRqS0czd2E0aTNsMktDcWtIbmM3NWVMdWVLMkhxVEZVRnVKTloxOFc3MUFPZVpyOV9uWmR3bWNGLUdoYTJnUE9GVlFDVUo5Z0tIbFhjLWg4aU5rcml3U3dVMXgyck9MX0NSbU9HR0Y4VWxrdWNYV1g4c0REY2t4SlJRcmhiUTBaclRLWEJlNjdPYmoyQUxibWEtR0ZtSGxlMzg?oc=5)
+
+---
+
+### [« Faire du mot mélancolie un verbe m’a plu » : Souchon commente 60 de ses textes édités par Seghers - Sud Ouest](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQRmJKYkFrQmFieWVORWJQU1ZBZmFjeEl1aUZQSzVoanhLUlZNSzRhNXFQOTdfX0FCUV96TTZ6UXRWS1FOQWNoc2dscXdKNlNKcTdHQ1YzUFU3MlBuQ2ZwZ2dyV3lLcGVTVndMYk5WWXNfMXZvX2Q5dS1PN3JLdXBMN0ZyczUxT3ppeG53dU1IR1d0UmtLc2pfVlBfa1ZqbUJEVjJDdV8tYVZ3SmxzX2VsX0pXREMzSl80LUNXNTFna083MVBpVjdjTm1XOXZhdWRmd3o2Wi12LU9LeGNJZVEzOFJQbXhMT0lJSE9zVjR1cjhxSG9wNHVv?oc=5)
+
+2026-12-08 <span class="news-indication-tag">mélancolie</span>
+
+<span class="news-basis">Lien: “mélancolie” → indication prédite «&nbsp;melancholia&nbsp;» (L5)</span>
+
+Source: [Sud Ouest](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQRmJKYkFrQmFieWVORWJQU1ZBZmFjeEl1aUZQSzVoanhLUlZNSzRhNXFQOTdfX0FCUV96TTZ6UXRWS1FOQWNoc2dscXdKNlNKcTdHQ1YzUFU3MlBuQ2ZwZ2dyV3lLcGVTVndMYk5WWXNfMXZvX2Q5dS1PN3JLdXBMN0ZyczUxT3ppeG53dU1IR1d0UmtLc2pfVlBfa1ZqbUJEVjJDdV8tYVZ3SmxzX2VsX0pXREMzSl80LUNXNTFna083MVBpVjdjTm1XOXZhdWRmd3o2Wi12LU9LeGNJZVEzOFJQbXhMT0lJSE9zVjR1cjhxSG9wNHVv?oc=5)
 
 ---
 

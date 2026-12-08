@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Carfilzomib. 5 indications prédites."
 permalink: /news/carfilzomib/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Actualités sur Carfilzomib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Carfilzomib ?">
-<strong>Carfilzomib</strong> compte actuellement <strong>5 articles d’actualité</strong> et 5 indications prédites.
+<strong>Carfilzomib</strong> compte actuellement <strong>7 articles d’actualité</strong> et 5 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ Cette page associe les indications prédites par l’IA pour Carfilzomib aux der
 <p><a href="{{ '/drugs/carfilzomib/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (5)
+## Actualités associées (7)
+
+### [Mélanome : la VUB précise le mode d’action d’un virus oncolytique](https://news.google.com/rss/articles/CBMivgFBVV95cUxQZVdSVEpvY3RPY3U0NzFDOUJPLUZOYTFBcE93UElxeHFpYXlpNDZGQk1PbkhXaG9XTTRQZGRST2ZfajBVWjVvNW1CbHBHWk9OdUVoS2piOWg5SlhjYnc4ZjlaakRQSk9Zd2JSdTVDMWh4QVJnbTUtNFRoWGJZd05uMEVMRkNYZEs3S3dHWWhvcWdHSWE0b1MwMVphZ3dRMlNBVl9XMzc1NEFyT2VvMzBJNURHamtZWTRjWW51NGtn?oc=5)
+
+2026-12-07 <span class="news-indication-tag">mélanome</span>
+
+<span class="news-basis">Lien: “mélanome” → indication prédite «&nbsp;melanoma&nbsp;» (L5)</span>
+
+Source: [Medi-Sphere](https://news.google.com/rss/articles/CBMivgFBVV95cUxQZVdSVEpvY3RPY3U0NzFDOUJPLUZOYTFBcE93UElxeHFpYXlpNDZGQk1PbkhXaG9XTTRQZGRST2ZfajBVWjVvNW1CbHBHWk9OdUVoS2piOWg5SlhjYnc4ZjlaakRQSk9Zd2JSdTVDMWh4QVJnbTUtNFRoWGJZd05uMEVMRkNYZEs3S3dHWWhvcWdHSWE0b1MwMVphZ3dRMlNBVl9XMzc1NEFyT2VvMzBJNURHamtZWTRjWW51NGtn?oc=5)
+
+---
+
+### [Warning for Moderna: Trump’s FDA Launches a Review of mRNA Standards as It Prepares a Melanoma Vaccine Filing](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX0sxUXJnSGtIUllyaER0ay1GeTlOOW1YR2lidWMzTXEzY3dNVHlrd2FMbzNTcWZaZ2p3dFFETzNHSDNCaWk2RG0xeks5NFlHUEk5TmlhNWFXcVRnXzdxVFpZOVlZUjE5a2wxU2hraUJRalZ6XzZVdVRQTXlQQ0F2cERQem90N3ZNa2tKS1VGRWRTOG1OLXpqanVLMy1vR0tpemRvYlNTdmRjZmJEZGQ1LXE4OGNQNjh4RFhvR01hUHJHVnpsTExkTGxqNXVXXzYycVE?oc=5)
+
+2026-12-07 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Lien: “melanoma” → indication prédite «&nbsp;melanoma&nbsp;» (L5)</span>
+
+Source: [TIKR.com](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX0sxUXJnSGtIUllyaER0ay1GeTlOOW1YR2lidWMzTXEzY3dNVHlrd2FMbzNTcWZaZ2p3dFFETzNHSDNCaWk2RG0xeks5NFlHUEk5TmlhNWFXcVRnXzdxVFpZOVlZUjE5a2wxU2hraUJRalZ6XzZVdVRQTXlQQ0F2cERQem90N3ZNa2tKS1VGRWRTOG1OLXpqanVLMy1vR0tpemRvYlNTdmRjZmJEZGQ1LXE4OGNQNjh4RFhvR01hUHJHVnpsTExkTGxqNXVXXzYycVE?oc=5)
+
+---
 
 ### [Cheveux gris : ce que des chercheurs de Tokyo ont découvert à la racine pourrait vous protéger du mélanome - Le Tribunal du Net](https://news.google.com/rss/articles/CBMijwFBVV95cUxNVnh1QVgxblEzTWlwb0Q0MUN2bFpvb3BBYkM0Y1dGMXVQTng1QW1TckZjdTBRX0xJNmdwbERGS3Q2SFNLMmdZbkNpVFFNNktuRkM0WTBmSUw1TlczQVByVDh0NXNINW1jRFFxeVBYVEtRak85dU9KNTFvY3Y2NlZlVHVsNXFFTHVlWkVUVFl1Zw?oc=5)
 

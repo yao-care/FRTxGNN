@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Imipenem. 9 indications prédites."
 permalink: /news/imipenem/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # Actualités sur Imipenem
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Imipenem ?">
-<strong>Imipenem</strong> compte actuellement <strong>4 articles d’actualité</strong> et 9 indications prédites.
+<strong>Imipenem</strong> compte actuellement <strong>5 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Cette page associe les indications prédites par l’IA pour Imipenem aux derni�
 <li class="indication-matched">salmonellosis<span class="indication-tag">📰 salmonellose</span></li>
 <li class="indication-matched">sinusitis<span class="indication-tag">📰 sinusite</span></li>
 <li>chronic rhinosinusitis</li>
-<li>typhoid fever</li>
+<li class="indication-matched">typhoid fever<span class="indication-tag">📰 fièvre typhoïde</span></li>
 <li>chronic ethmoidal sinusitis</li>
 <li>paranasal sinus neoplasm (disease)</li>
 <li>eosinophilia-myalgia syndrome</li>
@@ -41,7 +41,17 @@ Cette page associe les indications prédites par l’IA pour Imipenem aux derni�
 <p><a href="{{ '/drugs/imipenem/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (4)
+## Actualités associées (5)
+
+### [Méningite et fièvre typhoïde : l’OMS et les pays africains réunis à Dakar pour accélérer la riposte sanitaire - Mali Actu](https://news.google.com/rss/articles/CBMixwFBVV95cUxNdzNSNEl3RXZzeXBCTkNLb0RYV2J6ZTBLdWlqdU41alUwVmlqTVdKNXk1enFoV0ptRVNSRzU2NGcwOUo0eGhzR1ZrblNKNjVGWkJQTnlldmZBLUZMTEdHVGdxUUZjNlAtd1JQSE5iWkxEOVRDR0FzN2pXcTdmNHFWZU9ZVlo4cnY4Y0pBUXZvZ3ozWmc1Qm1HV1g5TGxZYV9aQUVCVENnNlYxcWhtWnQ0MVYyMzFIUFo3YlN5MEpLU19XNUwzM2pn0gHPAUFVX3lxTE9vcXp5d1lLSGRXQXhQc1IwSWN3RWg4cU9IcGVPR1lnb1pmQnRhbjFLTGZMMGJCODhCSE4yU1VPdWF3MlUxY2FyVFl0MVk5dm9Ual8zZC0xWEt3NFhYdnhOYldWeE5NN0NBUk5qTGc1empNTmx1ZHRkQzNyck9yVGIwTjZsQ3d5VTRXUkxsYlUwRFYwMjFiUEt6bWhIdms4NTlYcU9ZYU9BSVlLX2I2cjZzZ0Z2SkVpYTdvc3AwWF9FSWZRQjlxVV9YOW1yeUstWQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">fièvre typhoïde</span> <span class="news-indication-tag">méningite</span>
+
+<span class="news-basis">Lien: “fièvre typhoïde” → indication prédite «&nbsp;typhoid fever&nbsp;» (L5)</span>
+
+Source: [Mali Actu](https://news.google.com/rss/articles/CBMixwFBVV95cUxNdzNSNEl3RXZzeXBCTkNLb0RYV2J6ZTBLdWlqdU41alUwVmlqTVdKNXk1enFoV0ptRVNSRzU2NGcwOUo0eGhzR1ZrblNKNjVGWkJQTnlldmZBLUZMTEdHVGdxUUZjNlAtd1JQSE5iWkxEOVRDR0FzN2pXcTdmNHFWZU9ZVlo4cnY4Y0pBUXZvZ3ozWmc1Qm1HV1g5TGxZYV9aQUVCVENnNlYxcWhtWnQ0MVYyMzFIUFo3YlN5MEpLU19XNUwzM2pn0gHPAUFVX3lxTE9vcXp5d1lLSGRXQXhQc1IwSWN3RWg4cU9IcGVPR1lnb1pmQnRhbjFLTGZMMGJCODhCSE4yU1VPdWF3MlUxY2FyVFl0MVk5dm9Ual8zZC0xWEt3NFhYdnhOYldWeE5NN0NBUk5qTGc1empNTmx1ZHRkQzNyck9yVGIwTjZsQ3d5VTRXUkxsYlUwRFYwMjFiUEt6bWhIdms4NTlYcU9ZYU9BSVlLX2I2cjZzZ0Z2SkVpYTdvc3AwWF9FSWZRQjlxVV9YOW1yeUstWQ?oc=5)
+
+---
 
 ### [Comment réduire la congestion nasale et les maux de tête en cas de sinusite aiguë](https://news.google.com/rss/articles/CBMinAFBVV95cUxOREQ3bUxfZzF0aWlIZENfRE5GMXhESERyYi1aZkgxOVV6OHoyVUlUbS1UaTd3VFVuc25td2g3dXY4Z0RKLVlJOU5MQ0RfRERJb1UyS1BUYnNFcVdDUlVUalVpWWpVLTRmcWFQS0tCQllGN2pOZjNPT3AwY1JBS3FJQmtpYlJ0RGVGcGdGZDV0NkVycERpZVNaQXRfVUs?oc=5)
 

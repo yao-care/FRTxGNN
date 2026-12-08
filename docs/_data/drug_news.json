@@ -109,7 +109,7 @@
     {
       "url": "/news/alverine/",
       "title": "Actualités sur Alverine",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/migraine-disorder/",
@@ -119,7 +119,7 @@
     {
       "url": "/news/melancholia/",
       "title": "Actualités sur mélancolie (melancholia)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/amifampridine/": [
@@ -138,12 +138,17 @@
     {
       "url": "/news/amikacin/",
       "title": "Actualités sur Amikacin",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Actualités sur salmonellose (salmonellosis)",
       "count": 3
+    },
+    {
+      "url": "/news/typhoid-fever/",
+      "title": "Actualités sur fièvre typhoïde (typhoid fever)",
+      "count": 1
     }
   ],
   "/drugs/aminophylline/": [
@@ -352,12 +357,12 @@
     {
       "url": "/news/carfilzomib/",
       "title": "Actualités sur Carfilzomib",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/melanoma/",
       "title": "Actualités sur mélanome (melanoma)",
-      "count": 5
+      "count": 7
     }
   ],
   "/drugs/chlorobutanol/": [
@@ -485,12 +490,12 @@
     {
       "url": "/news/clofazimine/",
       "title": "Actualités sur Clofazimine",
-      "count": 12
+      "count": 21
     },
     {
       "url": "/news/malaria/",
       "title": "Actualités sur paludisme (malaria)",
-      "count": 12
+      "count": 21
     }
   ],
   "/drugs/clomipramine/": [
@@ -1054,6 +1059,18 @@
       "count": 15
     }
   ],
+  "/drugs/fidaxomicin/": [
+    {
+      "url": "/news/fidaxomicin/",
+      "title": "Actualités sur Fidaxomicin",
+      "count": 3
+    },
+    {
+      "url": "/news/hordeolum/",
+      "title": "Actualités sur orgelet (hordeolum)",
+      "count": 3
+    }
+  ],
   "/drugs/flavoxate/": [
     {
       "url": "/news/flavoxate/",
@@ -1263,12 +1280,17 @@
     {
       "url": "/news/imipenem/",
       "title": "Actualités sur Imipenem",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Actualités sur salmonellose (salmonellosis)",
       "count": 3
+    },
+    {
+      "url": "/news/typhoid-fever/",
+      "title": "Actualités sur fièvre typhoïde (typhoid fever)",
+      "count": 1
     },
     {
       "url": "/news/sinusitis/",
@@ -1314,12 +1336,12 @@
     {
       "url": "/news/inotersen/",
       "title": "Actualités sur Inotersen",
-      "count": 15
+      "count": 21
     },
     {
       "url": "/news/infectious-meningitis/",
       "title": "Actualités sur méningite (infectious meningitis)",
-      "count": 15
+      "count": 21
     }
   ],
   "/drugs/iobenguane/": [
@@ -1374,12 +1396,12 @@
     {
       "url": "/news/ipilimumab/",
       "title": "Actualités sur Ipilimumab",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/melanoma/",
       "title": "Actualités sur mélanome (melanoma)",
-      "count": 5
+      "count": 7
     }
   ],
   "/drugs/ipratropium/": [
@@ -2142,12 +2164,17 @@
     {
       "url": "/news/prilocaine/",
       "title": "Actualités sur Prilocaine",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Actualités sur migraine (migraine disorder)",
       "count": 20
+    },
+    {
+      "url": "/news/neuralgia/",
+      "title": "Actualités sur névralgie (neuralgia)",
+      "count": 1
     },
     {
       "url": "/news/rhinitis/",
@@ -2159,12 +2186,24 @@
     {
       "url": "/news/primaquine/",
       "title": "Actualités sur Primaquine",
-      "count": 12
+      "count": 21
     },
     {
       "url": "/news/malaria/",
       "title": "Actualités sur paludisme (malaria)",
-      "count": 12
+      "count": 21
+    }
+  ],
+  "/drugs/pristinamycin/": [
+    {
+      "url": "/news/pristinamycin/",
+      "title": "Actualités sur Pristinamycin",
+      "count": 1
+    },
+    {
+      "url": "/news/pudendal-neuralgia/",
+      "title": "Actualités sur névralgie pudendale (pudendal neuralgia)",
+      "count": 1
     }
   ],
   "/drugs/propafenone/": [
@@ -2634,12 +2673,12 @@
     {
       "url": "/news/theophylline/",
       "title": "Actualités sur Theophylline",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/asthma/",
       "title": "Actualités sur asthme (asthma)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/thiopental/": [
@@ -2798,12 +2837,17 @@
     {
       "url": "/news/vancomycin/",
       "title": "Actualités sur Vancomycin",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Actualités sur salmonellose (salmonellosis)",
       "count": 3
+    },
+    {
+      "url": "/news/typhoid-fever/",
+      "title": "Actualités sur fièvre typhoïde (typhoid fever)",
+      "count": 1
     }
   ],
   "/drugs/vandetanib/": [
@@ -2895,12 +2939,12 @@
     {
       "url": "/news/volanesorsen/",
       "title": "Actualités sur Volanesorsen",
-      "count": 14
+      "count": 16
     },
     {
       "url": "/news/meningococcal-infection/",
       "title": "Actualités sur méningite à méningocoque (meningococcal infection)",
-      "count": 9
+      "count": 11
     },
     {
       "url": "/news/sickle-cell-disease-and-related-diseases/",

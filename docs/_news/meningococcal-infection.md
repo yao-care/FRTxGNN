@@ -3,7 +3,7 @@ layout: default
 title: "Actualités sur méningite à méningocoque (meningococcal infection)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur méningite à méningocoque (meningococcal infection). 9 articles, 1 médicaments associés."
+description: "Actualités santé sur méningite à méningocoque (meningococcal infection). 11 articles, 1 médicaments associés."
 permalink: /news/meningococcal-infection/
 last_modified_at: 2026-12-08
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent méningite à méningocoque (meningococcal infection) ?">
-<strong>méningite à méningocoque (meningococcal infection)</strong> compte actuellement <strong>9 articles d’actualité</strong> et 1 médicaments associés.
+<strong>méningite à méningocoque (meningococcal infection)</strong> compte actuellement <strong>11 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;méningite à
 </ul>
 </div>
 
-## Actualités associées (9)
+## Actualités associées (11)
 
 ### [Prévenir de manière proactive la propagation de la méningite à méningocoque dans la communauté.](https://news.google.com/rss/articles/CBMilAFBVV95cUxOY0dheXFnb3pRQTZEMzgyT3oyWEctR05QSEMwVFljVXFiX1Q0T2Q5dkpXSjZFaHBZQ2NMOGJYNU0tMDl6eDQwR0MzdEV1bFI1cWd3R2ZvNVR3emRoeW9LbzZVUy1MSXlrMGVpbjFrN1FYelJkazl4R2lMOTM3RGc1Qkl3UVFDeTJtbVhXcGxaZlFzUFZh?oc=5)
 
 2026-12-08
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxOY0dheXFnb3pRQTZEMzgyT3oyWEctR05QSEMwVFljVXFiX1Q0T2Q5dkpXSjZFaHBZQ2NMOGJYNU0tMDl6eDQwR0MzdEV1bFI1cWd3R2ZvNVR3emRoeW9LbzZVUy1MSXlrMGVpbjFrN1FYelJkazl4R2lMOTM3RGc1Qkl3UVFDeTJtbVhXcGxaZlFzUFZh?oc=5)
+
+---
+
+### [Lutte contre la méningite à méningocoque dans la commune de Luong The Tran : aucun nouveau cas suspect n’a été enregistré.](https://news.google.com/rss/articles/CBMirAFBVV95cUxNQU5IeU9HNVhVMXN0Zlc3cFBLX3M2eDZ6c0l3aTFZUC1Ra3VNYmNDN25mRDRtcW9QYVltSnIzaUZMU3dERXlZM2VCUnAxdGVDLWNCLTlhZjR6RGlDaDF0MlNKNndEaXFnSWpSZUJVSVlIcDBJVjVYVXNWRlI2V1k1clZuNTc5VGxMeExnNTNhSjVUZWVUOEpZOGx4ZjlhTTRaR3cySUJhVk13TWRI?oc=5)
+
+2026-12-07
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxNQU5IeU9HNVhVMXN0Zlc3cFBLX3M2eDZ6c0l3aTFZUC1Ra3VNYmNDN25mRDRtcW9QYVltSnIzaUZMU3dERXlZM2VCUnAxdGVDLWNCLTlhZjR6RGlDaDF0MlNKNndEaXFnSWpSZUJVSVlIcDBJVjVYVXNWRlI2V1k1clZuNTc5VGxMeExnNTNhSjVUZWVUOEpZOGx4ZjlhTTRaR3cySUJhVk13TWRI?oc=5)
 
 ---
 
@@ -53,14 +61,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxOamw4c0
 2026-12-04
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRnZFZHk2RklhNlNUemV3bjNUZFpJQUJjQTNSNExuclExMVpWWEQ4RlNUaVU1Z3pOOE03T3djYWJBVS1QbHFCQjd5Wk1CZWVWc0puZkJ5cmRxN1hyMU50YldiaUdabDU0VTVuNng4aFpwaVotSTdIai1WZkFXSHBjQnpGOWdHWlZnZzZ0bEFoU1VON1NwSWRJMHVoemx3RDREUHVSeVhYankxX1loMmF0ZldtaF9yQ2Nn?oc=5)
-
----
-
-### [Un garçon de 10 ans est atteint de méningite à méningocoque, et plus de 300 personnes ont reçu des antibiotiques à titre prophylactique.](https://news.google.com/rss/articles/CBMiowFBVV95cUxNNDZoeXNMMlMwN2xPcy1VdTd1YUczWVl3RFl6ZFFJTmVKQWlGcThKTm8wQTlXei1iLTJJZ245dVFmd3NZZVZ1clpZMExuamZvb0dueFBJT3hNcXVBRkduR290OGFiT2IyYVNoOThBWTRMaTlNZG5BT1BrTmRkMGtqR3ROaDhuLV9QNUQ3dVNIOXJheG5od2drbDA3MXl6YzZ3R1F3?oc=5)
-
-2026-12-04
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxNNDZoeXNMMlMwN2xPcy1VdTd1YUczWVl3RFl6ZFFJTmVKQWlGcThKTm8wQTlXei1iLTJJZ245dVFmd3NZZVZ1clpZMExuamZvb0dueFBJT3hNcXVBRkduR290OGFiT2IyYVNoOThBWTRMaTlNZG5BT1BrTmRkMGtqR3ROaDhuLV9QNUQ3dVNIOXJheG5od2drbDA3MXl6YzZ3R1F3?oc=5) · [Vietnam.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxPMThQYTg3Z1oxNmVaUXJOc05qSkVKZzlHTEViUUNJSEZjSWxzOWdOcnVaWUJvcDg5WVo3UEM1ak50UnNVM2FDR0t2dTZwV0FJbExyY3VYMWE2STNONFA5bGJXaXd2R2dGcDdXMk9CZDZBMXVSUzFyMTdUUURrb3NNOFBTS3JjRW5YT1BDb2RsTlFPOUdxTGt6VFgxUHZCUTBhaUNEaGxKbzVidGpuUmJXcHJ4dw?oc=5)
 
 ---
 
@@ -96,11 +96,27 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxNak84Mm
 
 ---
 
+### [Un élève de sexe masculin de l'école Ca Mau est suspecté d'être atteint de méningite à méningocoque, ce qui a entraîné la fermeture des écoles pour toute la classe.](https://news.google.com/rss/articles/CBMijAFBVV95cUxNTmVSUFpPUUh3alhTZk5aLTFyZFN4aUR6eFlucWdpVkViR3VON0FzT19zYzZfdnNQRks4ZkE5a1RjMEY4RDNfbkV5TldsMWpmRDV0ejBFTmVsRG1VaVVlN3YzRjlxdnprMzNoaFc4ZXJHSUIzSE9qZXAtR0JzX3JYbDgtWjRwbjFKTm0xcg?oc=5)
+
+2026-12-04
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxNTmVSUFpPUUh3alhTZk5aLTFyZFN4aUR6eFlucWdpVkViR3VON0FzT19zYzZfdnNQRks4ZkE5a1RjMEY4RDNfbkV5TldsMWpmRDV0ejBFTmVsRG1VaVVlN3YzRjlxdnprMzNoaFc4ZXJHSUIzSE9qZXAtR0JzX3JYbDgtWjRwbjFKTm0xcg?oc=5)
+
+---
+
 ### [Un garçon suspecté d'avoir une méningite à méningocoque ; plus de 300 personnes ont eu besoin d'antibiotiques.](https://news.google.com/rss/articles/CBMimAFBVV95cUxPekgwT29XNUlVRVlRM08zV2hwVjh4MTM3TmNTV3RBcG5wWDc3d1A4UlBoYnAtN2JsRUpHUF91NE5vWl9sME9yN0RQNUJEdGczc05ieXRuYVk1dndPbS1iSldoMUlNaG5CUC1WUW0yZ29LS09iM3lGX3VzNHZnM1VpOHNtRkpNMW9aNVlUY2lMUXVTNXFXZlEwZg?oc=5)
 
 2026-12-04
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxPekgwT29XNUlVRVlRM08zV2hwVjh4MTM3TmNTV3RBcG5wWDc3d1A4UlBoYnAtN2JsRUpHUF91NE5vWl9sME9yN0RQNUJEdGczc05ieXRuYVk1dndPbS1iSldoMUlNaG5CUC1WUW0yZ29LS09iM3lGX3VzNHZnM1VpOHNtRkpNMW9aNVlUY2lMUXVTNXFXZlEwZg?oc=5)
+
+---
+
+### [Un garçon de 10 ans est atteint de méningite à méningocoque, et plus de 300 personnes ont reçu des antibiotiques à titre prophylactique.](https://news.google.com/rss/articles/CBMiowFBVV95cUxNNDZoeXNMMlMwN2xPcy1VdTd1YUczWVl3RFl6ZFFJTmVKQWlGcThKTm8wQTlXei1iLTJJZ245dVFmd3NZZVZ1clpZMExuamZvb0dueFBJT3hNcXVBRkduR290OGFiT2IyYVNoOThBWTRMaTlNZG5BT1BrTmRkMGtqR3ROaDhuLV9QNUQ3dVNIOXJheG5od2drbDA3MXl6YzZ3R1F3?oc=5)
+
+2026-12-04
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxNNDZoeXNMMlMwN2xPcy1VdTd1YUczWVl3RFl6ZFFJTmVKQWlGcThKTm8wQTlXei1iLTJJZ245dVFmd3NZZVZ1clpZMExuamZvb0dueFBJT3hNcXVBRkduR290OGFiT2IyYVNoOThBWTRMaTlNZG5BT1BrTmRkMGtqR3ROaDhuLV9QNUQ3dVNIOXJheG5od2drbDA3MXl6YzZ3R1F3?oc=5) · [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQeHlyZUV2RDBsZHVOMk1WWUJ5bVNHbXV3YWdqRS1uYlB6T3oxbnpEM0htTWhXaUdPamttMFAtWVRoUnptWGZ1S2ZtNXRDeGg5LXMycEtSaDF1U3lDWmJ4Ym05eElkaUF6RXN2VHJkRzdIU3pTWUc5TWd6bjN5X0RtbFowVlJHUVJrb1VVbkhqaUZ3X1FIRDZJSnh1QWtHdw?oc=5)
 
 ---
 

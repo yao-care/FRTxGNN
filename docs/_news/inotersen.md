@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Inotersen ?">
-<strong>Inotersen</strong> compte actuellement <strong>15 articles d’actualité</strong> et 10 indications prédites.
+<strong>Inotersen</strong> compte actuellement <strong>21 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Cette page associe les indications prédites par l’IA pour Inotersen aux derni
 <p><a href="{{ '/drugs/inotersen/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (15)
+## Actualités associées (21)
+
+### [Grippe ou méningite ? Le Dr Gérald Kierzek alerte sur les symptômes qui doivent vous faire appeler le 15](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOUU1TeFAxWk1OaVN4ZzVrOXdEZkhSZGtySWItUzUwN3pENkFPVko0eF8zR1ZtNmdpQV9JM3hZZnV2dWVIakxwZW5aSThjdlRZVlMyM1pNcDJDdDhWeElTb2hhZFpsYjVXck5YRXRsUDRJcDdBOVFiaHRRR2drNnR2TEF0bDU2MVE4VnZTbHV0VkdjQ1g4V3JWLUpRYTdic1htS2E4ZzNlS0dnNWpCM3ZRSHBRd2Eyc1AtOVMxMzJlbUExUm1qMVBSNGpLRWFqaC10eWFCRWVqczU0cVM0TWNra1RSb3JueXlvajNYRA?oc=5)
+
+2026-12-08 <span class="news-indication-tag">méningite</span>
+
+<span class="news-basis">Lien: “méningite” → indication prédite «&nbsp;infectious meningitis&nbsp;» (L5)</span>
+
+Source: [Doctissimo](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOUU1TeFAxWk1OaVN4ZzVrOXdEZkhSZGtySWItUzUwN3pENkFPVko0eF8zR1ZtNmdpQV9JM3hZZnV2dWVIakxwZW5aSThjdlRZVlMyM1pNcDJDdDhWeElTb2hhZFpsYjVXck5YRXRsUDRJcDdBOVFiaHRRR2drNnR2TEF0bDU2MVE4VnZTbHV0VkdjQ1g4V3JWLUpRYTdic1htS2E4ZzNlS0dnNWpCM3ZRSHBRd2Eyc1AtOVMxMzJlbUExUm1qMVBSNGpLRWFqaC10eWFCRWVqczU0cVM0TWNra1RSb3JueXlvajNYRA?oc=5)
+
+---
+
+### [Méningite et fièvre typhoïde : l’OMS et les pays africains réunis à Dakar pour accélérer la riposte sanitaire - Mali Actu](https://news.google.com/rss/articles/CBMixwFBVV95cUxNdzNSNEl3RXZzeXBCTkNLb0RYV2J6ZTBLdWlqdU41alUwVmlqTVdKNXk1enFoV0ptRVNSRzU2NGcwOUo0eGhzR1ZrblNKNjVGWkJQTnlldmZBLUZMTEdHVGdxUUZjNlAtd1JQSE5iWkxEOVRDR0FzN2pXcTdmNHFWZU9ZVlo4cnY4Y0pBUXZvZ3ozWmc1Qm1HV1g5TGxZYV9aQUVCVENnNlYxcWhtWnQ0MVYyMzFIUFo3YlN5MEpLU19XNUwzM2pn0gHPAUFVX3lxTE9vcXp5d1lLSGRXQXhQc1IwSWN3RWg4cU9IcGVPR1lnb1pmQnRhbjFLTGZMMGJCODhCSE4yU1VPdWF3MlUxY2FyVFl0MVk5dm9Ual8zZC0xWEt3NFhYdnhOYldWeE5NN0NBUk5qTGc1empNTmx1ZHRkQzNyck9yVGIwTjZsQ3d5VTRXUkxsYlUwRFYwMjFiUEt6bWhIdms4NTlYcU9ZYU9BSVlLX2I2cjZzZ0Z2SkVpYTdvc3AwWF9FSWZRQjlxVV9YOW1yeUstWQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">fièvre typhoïde</span> <span class="news-indication-tag">méningite</span>
+
+<span class="news-basis">Lien: “méningite” → indication prédite «&nbsp;infectious meningitis&nbsp;» (L5)</span>
+
+Source: [Mali Actu](https://news.google.com/rss/articles/CBMixwFBVV95cUxNdzNSNEl3RXZzeXBCTkNLb0RYV2J6ZTBLdWlqdU41alUwVmlqTVdKNXk1enFoV0ptRVNSRzU2NGcwOUo0eGhzR1ZrblNKNjVGWkJQTnlldmZBLUZMTEdHVGdxUUZjNlAtd1JQSE5iWkxEOVRDR0FzN2pXcTdmNHFWZU9ZVlo4cnY4Y0pBUXZvZ3ozWmc1Qm1HV1g5TGxZYV9aQUVCVENnNlYxcWhtWnQ0MVYyMzFIUFo3YlN5MEpLU19XNUwzM2pn0gHPAUFVX3lxTE9vcXp5d1lLSGRXQXhQc1IwSWN3RWg4cU9IcGVPR1lnb1pmQnRhbjFLTGZMMGJCODhCSE4yU1VPdWF3MlUxY2FyVFl0MVk5dm9Ual8zZC0xWEt3NFhYdnhOYldWeE5NN0NBUk5qTGc1empNTmx1ZHRkQzNyck9yVGIwTjZsQ3d5VTRXUkxsYlUwRFYwMjFiUEt6bWhIdms4NTlYcU9ZYU9BSVlLX2I2cjZzZ0Z2SkVpYTdvc3AwWF9FSWZRQjlxVV9YOW1yeUstWQ?oc=5)
+
+---
 
 ### [Prévenir de manière proactive la propagation de la méningite à méningocoque dans la communauté.](https://news.google.com/rss/articles/CBMilAFBVV95cUxOY0dheXFnb3pRQTZEMzgyT3oyWEctR05QSEMwVFljVXFiX1Q0T2Q5dkpXSjZFaHBZQ2NMOGJYNU0tMDl6eDQwR0MzdEV1bFI1cWd3R2ZvNVR3emRoeW9LbzZVUy1MSXlrMGVpbjFrN1FYelJkazl4R2lMOTM3RGc1Qkl3UVFDeTJtbVhXcGxaZlFzUFZh?oc=5)
 
@@ -51,6 +71,36 @@ Cette page associe les indications prédites par l’IA pour Inotersen aux derni
 <span class="news-basis">Lien: “méningite” → indication prédite «&nbsp;infectious meningitis&nbsp;» (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxOY0dheXFnb3pRQTZEMzgyT3oyWEctR05QSEMwVFljVXFiX1Q0T2Q5dkpXSjZFaHBZQ2NMOGJYNU0tMDl6eDQwR0MzdEV1bFI1cWd3R2ZvNVR3emRoeW9LbzZVUy1MSXlrMGVpbjFrN1FYelJkazl4R2lMOTM3RGc1Qkl3UVFDeTJtbVhXcGxaZlFzUFZh?oc=5)
+
+---
+
+### [Gaza : eaux usées et pluies menacent de propager la méningite chez les enfants - وكالة سوا الإخبارية](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQTZsWFl0UEVaN2FDeW9IVTFqNm82VjB0a0V3TE5ubXFiQTEydXZ0N2EzbS01UGg0U3Z1djlac0RHSnJzdTNCS0NkbU1vVnJJNUphdXNSQmFrTTF4UU1IdjVhRnBIOUJYUVhTRUIwUXc2NXVRMXZWRzc5SHR1bWRpMDJXX25MQ00yVXlTcEhqR0IwTW1nU0JFYlQxczQzWVhHNENMLUVLU3psa0lOWnVPM1RoSnA3RmVtZWxZX1FBTzZPQ0tfUW9uajl5RVhMa1NmWUE?oc=5)
+
+2026-12-07 <span class="news-indication-tag">méningite</span>
+
+<span class="news-basis">Lien: “méningite” → indication prédite «&nbsp;infectious meningitis&nbsp;» (L5)</span>
+
+Source: [وكالة سوا الإخبارية](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQTZsWFl0UEVaN2FDeW9IVTFqNm82VjB0a0V3TE5ubXFiQTEydXZ0N2EzbS01UGg0U3Z1djlac0RHSnJzdTNCS0NkbU1vVnJJNUphdXNSQmFrTTF4UU1IdjVhRnBIOUJYUVhTRUIwUXc2NXVRMXZWRzc5SHR1bWRpMDJXX25MQ00yVXlTcEhqR0IwTW1nU0JFYlQxczQzWVhHNENMLUVLU3psa0lOWnVPM1RoSnA3RmVtZWxZX1FBTzZPQ0tfUW9uajl5RVhMa1NmWUE?oc=5)
+
+---
+
+### [Lutte contre la méningite à méningocoque dans la commune de Luong The Tran : aucun nouveau cas suspect n’a été enregistré.](https://news.google.com/rss/articles/CBMirAFBVV95cUxNQU5IeU9HNVhVMXN0Zlc3cFBLX3M2eDZ6c0l3aTFZUC1Ra3VNYmNDN25mRDRtcW9QYVltSnIzaUZMU3dERXlZM2VCUnAxdGVDLWNCLTlhZjR6RGlDaDF0MlNKNndEaXFnSWpSZUJVSVlIcDBJVjVYVXNWRlI2V1k1clZuNTc5VGxMeExnNTNhSjVUZWVUOEpZOGx4ZjlhTTRaR3cySUJhVk13TWRI?oc=5)
+
+2026-12-07 <span class="news-indication-tag">méningite</span> <span class="news-indication-tag">méningite à méningocoque</span>
+
+<span class="news-basis">Lien: “méningite” → indication prédite «&nbsp;infectious meningitis&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxNQU5IeU9HNVhVMXN0Zlc3cFBLX3M2eDZ6c0l3aTFZUC1Ra3VNYmNDN25mRDRtcW9QYVltSnIzaUZMU3dERXlZM2VCUnAxdGVDLWNCLTlhZjR6RGlDaDF0MlNKNndEaXFnSWpSZUJVSVlIcDBJVjVYVXNWRlI2V1k1clZuNTc5VGxMeExnNTNhSjVUZWVUOEpZOGx4ZjlhTTRaR3cySUJhVk13TWRI?oc=5)
+
+---
+
+### [Listen2Future se clôt avec des capteurs acoustiques qui réduisent le dépistage de la méningite à trois minutes](https://news.google.com/rss/articles/CBMisAFBVV95cUxPRk5HWXFUcFk0OGttNjFsLVlhR3hQTU9kVUxyaDhvRGlmbE9jenMyd3dlSnRYc2RpMnNWQ0xTaVYzOHROOTh5RzF6RUFKWkJEdVkxVUdtWGZiZlpBZjFqMElRRVUtLWJ1U3BPOFdjOWFOQ3g2T1pWOWNWYVRSSFVPR0VCc3p2NnJMMUR1SWtzN2d6U0FmbFBFNFI3bF9hbkpTY2RDWTdUVjFVa09HNDN1UQ?oc=5)
+
+2026-12-06 <span class="news-indication-tag">méningite</span>
+
+<span class="news-basis">Lien: “méningite” → indication prédite «&nbsp;infectious meningitis&nbsp;» (L5)</span>
+
+Source: [Foro3D](https://news.google.com/rss/articles/CBMisAFBVV95cUxPRk5HWXFUcFk0OGttNjFsLVlhR3hQTU9kVUxyaDhvRGlmbE9jenMyd3dlSnRYc2RpMnNWQ0xTaVYzOHROOTh5RzF6RUFKWkJEdVkxVUdtWGZiZlpBZjFqMElRRVUtLWJ1U3BPOFdjOWFOQ3g2T1pWOWNWYVRSSFVPR0VCc3p2NnJMMUR1SWtzN2d6U0FmbFBFNFI3bF9hbkpTY2RDWTdUVjFVa09HNDN1UQ?oc=5)
 
 ---
 
@@ -134,16 +184,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRnZFZH
 
 ---
 
-### [Un garçon de 10 ans est atteint de méningite à méningocoque, et plus de 300 personnes ont reçu des antibiotiques à titre prophylactique.](https://news.google.com/rss/articles/CBMiowFBVV95cUxNNDZoeXNMMlMwN2xPcy1VdTd1YUczWVl3RFl6ZFFJTmVKQWlGcThKTm8wQTlXei1iLTJJZ245dVFmd3NZZVZ1clpZMExuamZvb0dueFBJT3hNcXVBRkduR290OGFiT2IyYVNoOThBWTRMaTlNZG5BT1BrTmRkMGtqR3ROaDhuLV9QNUQ3dVNIOXJheG5od2drbDA3MXl6YzZ3R1F3?oc=5)
-
-2026-12-04 <span class="news-indication-tag">méningite</span> <span class="news-indication-tag">méningite à méningocoque</span>
-
-<span class="news-basis">Lien: “méningite” → indication prédite «&nbsp;infectious meningitis&nbsp;» (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxNNDZoeXNMMlMwN2xPcy1VdTd1YUczWVl3RFl6ZFFJTmVKQWlGcThKTm8wQTlXei1iLTJJZ245dVFmd3NZZVZ1clpZMExuamZvb0dueFBJT3hNcXVBRkduR290OGFiT2IyYVNoOThBWTRMaTlNZG5BT1BrTmRkMGtqR3ROaDhuLV9QNUQ3dVNIOXJheG5od2drbDA3MXl6YzZ3R1F3?oc=5) · [Vietnam.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxPMThQYTg3Z1oxNmVaUXJOc05qSkVKZzlHTEViUUNJSEZjSWxzOWdOcnVaWUJvcDg5WVo3UEM1ak50UnNVM2FDR0t2dTZwV0FJbExyY3VYMWE2STNONFA5bGJXaXd2R2dGcDdXMk9CZDZBMXVSUzFyMTdUUURrb3NNOFBTS3JjRW5YT1BDb2RsTlFPOUdxTGt6VFgxUHZCUTBhaUNEaGxKbzVidGpuUmJXcHJ4dw?oc=5)
-
----
-
 ### [Suite à la détection d'un cas de méningite à méningocoque, la province de Ca Mau a recherché en urgence 307 personnes ayant été en contact avec le patient.](https://news.google.com/rss/articles/CBMipAFBVV95cUxQT1hTaGx4elZfb0VTczFhLWZsTXpzVm9tUUs1RmMzUWRtZm9xQXJUeDBJbzNqT2paZ2JnVWc3UXhLbnhpdzVsRTg5WWM1ZGdlbjNOZUotX2NhUlFTSEdvTEVILTBScjNtUEtFbk9IcFlEOHVEQmtzS3VvS2FCX09RQ3U5NEtPRVZPV1JYSXhZS2l2RHBIZG5oa19GdGU0N0Z0Qk9VUQ?oc=5)
 
 2026-12-04 <span class="news-indication-tag">méningite</span> <span class="news-indication-tag">méningite à méningocoque</span>
@@ -184,6 +224,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxNak84Mm
 
 ---
 
+### [Un élève de sexe masculin de l'école Ca Mau est suspecté d'être atteint de méningite à méningocoque, ce qui a entraîné la fermeture des écoles pour toute la classe.](https://news.google.com/rss/articles/CBMijAFBVV95cUxNTmVSUFpPUUh3alhTZk5aLTFyZFN4aUR6eFlucWdpVkViR3VON0FzT19zYzZfdnNQRks4ZkE5a1RjMEY4RDNfbkV5TldsMWpmRDV0ejBFTmVsRG1VaVVlN3YzRjlxdnprMzNoaFc4ZXJHSUIzSE9qZXAtR0JzX3JYbDgtWjRwbjFKTm0xcg?oc=5)
+
+2026-12-04 <span class="news-indication-tag">méningite</span> <span class="news-indication-tag">méningite à méningocoque</span>
+
+<span class="news-basis">Lien: “méningite” → indication prédite «&nbsp;infectious meningitis&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxNTmVSUFpPUUh3alhTZk5aLTFyZFN4aUR6eFlucWdpVkViR3VON0FzT19zYzZfdnNQRks4ZkE5a1RjMEY4RDNfbkV5TldsMWpmRDV0ejBFTmVsRG1VaVVlN3YzRjlxdnprMzNoaFc4ZXJHSUIzSE9qZXAtR0JzX3JYbDgtWjRwbjFKTm0xcg?oc=5)
+
+---
+
 ### [Un garçon suspecté d'avoir une méningite à méningocoque ; plus de 300 personnes ont eu besoin d'antibiotiques.](https://news.google.com/rss/articles/CBMimAFBVV95cUxPekgwT29XNUlVRVlRM08zV2hwVjh4MTM3TmNTV3RBcG5wWDc3d1A4UlBoYnAtN2JsRUpHUF91NE5vWl9sME9yN0RQNUJEdGczc05ieXRuYVk1dndPbS1iSldoMUlNaG5CUC1WUW0yZ29LS09iM3lGX3VzNHZnM1VpOHNtRkpNMW9aNVlUY2lMUXVTNXFXZlEwZg?oc=5)
 
 2026-12-04 <span class="news-indication-tag">méningite</span> <span class="news-indication-tag">méningite à méningocoque</span>
@@ -191,6 +241,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxNak84Mm
 <span class="news-basis">Lien: “méningite” → indication prédite «&nbsp;infectious meningitis&nbsp;» (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxPekgwT29XNUlVRVlRM08zV2hwVjh4MTM3TmNTV3RBcG5wWDc3d1A4UlBoYnAtN2JsRUpHUF91NE5vWl9sME9yN0RQNUJEdGczc05ieXRuYVk1dndPbS1iSldoMUlNaG5CUC1WUW0yZ29LS09iM3lGX3VzNHZnM1VpOHNtRkpNMW9aNVlUY2lMUXVTNXFXZlEwZg?oc=5)
+
+---
+
+### [Un garçon de 10 ans est atteint de méningite à méningocoque, et plus de 300 personnes ont reçu des antibiotiques à titre prophylactique.](https://news.google.com/rss/articles/CBMiowFBVV95cUxNNDZoeXNMMlMwN2xPcy1VdTd1YUczWVl3RFl6ZFFJTmVKQWlGcThKTm8wQTlXei1iLTJJZ245dVFmd3NZZVZ1clpZMExuamZvb0dueFBJT3hNcXVBRkduR290OGFiT2IyYVNoOThBWTRMaTlNZG5BT1BrTmRkMGtqR3ROaDhuLV9QNUQ3dVNIOXJheG5od2drbDA3MXl6YzZ3R1F3?oc=5)
+
+2026-12-04 <span class="news-indication-tag">méningite</span> <span class="news-indication-tag">méningite à méningocoque</span>
+
+<span class="news-basis">Lien: “méningite” → indication prédite «&nbsp;infectious meningitis&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxNNDZoeXNMMlMwN2xPcy1VdTd1YUczWVl3RFl6ZFFJTmVKQWlGcThKTm8wQTlXei1iLTJJZ245dVFmd3NZZVZ1clpZMExuamZvb0dueFBJT3hNcXVBRkduR290OGFiT2IyYVNoOThBWTRMaTlNZG5BT1BrTmRkMGtqR3ROaDhuLV9QNUQ3dVNIOXJheG5od2drbDA3MXl6YzZ3R1F3?oc=5) · [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQeHlyZUV2RDBsZHVOMk1WWUJ5bVNHbXV3YWdqRS1uYlB6T3oxbnpEM0htTWhXaUdPamttMFAtWVRoUnptWGZ1S2ZtNXRDeGg5LXMycEtSaDF1U3lDWmJ4Ym05eElkaUF6RXN2VHJkRzdIU3pTWUc5TWd6bjN5X0RtbFowVlJHUVJrb1VVbkhqaUZ3X1FIRDZJSnh1QWtHdw?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur paludisme (malaria)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur paludisme (malaria). 12 articles, 2 médicaments associés."
+description: "Actualités santé sur paludisme (malaria). 21 articles, 2 médicaments associés."
 permalink: /news/malaria/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Actualités sur paludisme (malaria)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent paludisme (malaria) ?">
-<strong>paludisme (malaria)</strong> compte actuellement <strong>12 articles d’actualité</strong> et 2 médicaments associés.
+<strong>paludisme (malaria)</strong> compte actuellement <strong>21 articles d’actualité</strong> et 2 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,71 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;paludisme&nbs
 </ul>
 </div>
 
-## Actualités associées (12)
+## Actualités associées (21)
+
+### [Paludisme et malnutrition en Centrafrique la double peine pour les enfants](https://news.google.com/rss/articles/CBMib0FVX3lxTE1nZ1FDekhkY2xlbC1WVWdTeXJNRG80d3hFOFUtanpxVGVRcUEzNUdJN3lxNENFNUhaV2NleFRNOHlVRXdQZUFHcm9KeDhJUmZHdWJJb1JQRWJyX2xsMmhnSVd1ekRhelo5MnZnaFVXSQ?oc=5)
+
+2026-12-08
+
+Source: [allAfrica.fr](https://news.google.com/rss/articles/CBMib0FVX3lxTE1nZ1FDekhkY2xlbC1WVWdTeXJNRG80d3hFOFUtanpxVGVRcUEzNUdJN3lxNENFNUhaV2NleFRNOHlVRXdQZUFHcm9KeDhJUmZHdWJJb1JQRWJyX2xsMmhnSVd1ekRhelo5MnZnaFVXSQ?oc=5)
+
+---
+
+### [Le nombre de cas de paludisme diminuera de 96 % par rapport à 2025.](https://news.google.com/rss/articles/CBMidkFVX3lxTE5jQjU1eFQtcWNhU0Y3VWxJMk1EN3oxNkF1c3VWcm5QWVFheUVhQ0sxbjQzOEY1NGJld0l2RWVCY0dEd3NBVG9SeEl0dWxIUnpqT2dFekxVZE1pNS1IS2xTTmZHRnM4elhoNEdCQmE1dE5FZm51TGc?oc=5)
+
+2026-12-08
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMidkFVX3lxTE5jQjU1eFQtcWNhU0Y3VWxJMk1EN3oxNkF1c3VWcm5QWVFheUVhQ0sxbjQzOEY1NGJld0l2RWVCY0dEd3NBVG9SeEl0dWxIUnpqT2dFekxVZE1pNS1IS2xTTmZHRnM4elhoNEdCQmE1dE5FZm51TGc?oc=5)
+
+---
+
+### [Paludisme et malnutrition : la double peine pour les enfants de la République centrafricaine - Médecins Sans Frontières](https://news.google.com/rss/articles/CBMivAFBVV95cUxPYnN4R3FoZW51cVZ2RWlCNEVocGswRzE0SVV1dU8yZHRzdG9RcVY2bl9OYWRqMFh0OTdzOTJMNGdTQWlaVXhhRnFqbU1rb0tvcG1wWVd5b0YxcWhFTC1ieVIxRE51eXlFcFlXWEJySEVxM1g0b2pPYmNZajU0eGRJUzhiR1pEZUs3S2JVcTEtN1FTXzBwVDJnSEFSdFdKZFJ6X0UycUFRc2VBYk1CdklGb3ZMUTZadDVDZmZxTw?oc=5)
+
+2026-12-08
+
+Source: [Médecins Sans Frontières](https://news.google.com/rss/articles/CBMivAFBVV95cUxPYnN4R3FoZW51cVZ2RWlCNEVocGswRzE0SVV1dU8yZHRzdG9RcVY2bl9OYWRqMFh0OTdzOTJMNGdTQWlaVXhhRnFqbU1rb0tvcG1wWVd5b0YxcWhFTC1ieVIxRE51eXlFcFlXWEJySEVxM1g0b2pPYmNZajU0eGRJUzhiR1pEZUs3S2JVcTEtN1FTXzBwVDJnSEFSdFdKZFJ6X0UycUFRc2VBYk1CdklGb3ZMUTZadDVDZmZxTw?oc=5)
+
+---
+
+### [Lutte contre le paludisme : Le PNLP sensibilise les médias sur les stratégies de prévention](https://news.google.com/rss/articles/CBMirwFBVV95cUxObDBHcWxqOUZZeWV0NzRaaWVjNk5OZ2xBQlk5VjdPQmtGOHpKQjZYSnhOazhmOTExS3hWUl9uV3o2cmFXOV8tclpXZi1TVEVGbTRZSUZGZUZ5ZVlUODFqWEZyQnczNzJMYkUxWkw3NUIwTGhtV2lNYmxoaHBRdDNhb3AxMHhrNEczMTRLTGRsQUl5cVJpd0tSX1FqSF9jZDgwLW14bU41ZWdMVHdCTEln?oc=5)
+
+2026-12-07
+
+Source: [www.atpe.td](https://news.google.com/rss/articles/CBMirwFBVV95cUxObDBHcWxqOUZZeWV0NzRaaWVjNk5OZ2xBQlk5VjdPQmtGOHpKQjZYSnhOazhmOTExS3hWUl9uV3o2cmFXOV8tclpXZi1TVEVGbTRZSUZGZUZ5ZVlUODFqWEZyQnczNzJMYkUxWkw3NUIwTGhtV2lNYmxoaHBRdDNhb3AxMHhrNEczMTRLTGRsQUl5cVJpd0tSX1FqSF9jZDgwLW14bU41ZWdMVHdCTEln?oc=5)
+
+---
+
+### [Tchad : Une campagne pour renforcer la lutte contre le paludisme et le choléra](https://news.google.com/rss/articles/CBMingFBVV95cUxOczcxVGMzbnE1ekJLMklxR0x2N19kZVNxSF9fNXBGSmFYZ1V1NnVJOXdiM2VPT3pxRlVhTnItcmNUYklDazRhbWVZS0ZBd2RIbXI0M2V3a3djT3JMMzNnRHEzMkI5S2d3SFJqTkNJZnU0WWdKeWlyb1hhYXpyMUZGMWplTE1DWWhTakZiamdHQkxJRm9JajEzSXNWc21OUQ?oc=5)
+
+2026-12-07
+
+Source: [www.atpe.td](https://news.google.com/rss/articles/CBMingFBVV95cUxOczcxVGMzbnE1ekJLMklxR0x2N19kZVNxSF9fNXBGSmFYZ1V1NnVJOXdiM2VPT3pxRlVhTnItcmNUYklDazRhbWVZS0ZBd2RIbXI0M2V3a3djT3JMMzNnRHEzMkI5S2d3SFJqTkNJZnU0WWdKeWlyb1hhYXpyMUZGMWplTE1DWWhTakZiamdHQkxJRm9JajEzSXNWc21OUQ?oc=5)
+
+---
+
+### [Cas de paludisme au Kosovo : un spécialiste des maladies infectieuses donne des conseils aux voyageurs - Bota Sot](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZEh3VXZLNFUtYnE2d0t6VXcycENsUHlkUzZVbDVnVUh4QmY2Z2YwazJBRl9ja2hQM2kyYlBseHZueDhJS1VPUzVUSlBfa01pb3FvWmRtSklTUnd2UHNTYUhqY0EzTDJVeEg3UXlkTmUxdklZOTRHY3RBRDhkX0JaU09jSTBvWGNfdEFsdTlKdFN1WUl4NGVMQkE0NkdqQjRQZ0RXYVE4S3F0QXZqNE9ZUkxZWmFUV3cxZV8xWlVpZV9SYkM0Y2xJcA?oc=5)
+
+2026-12-07
+
+Source: [Bota Sot](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZEh3VXZLNFUtYnE2d0t6VXcycENsUHlkUzZVbDVnVUh4QmY2Z2YwazJBRl9ja2hQM2kyYlBseHZueDhJS1VPUzVUSlBfa01pb3FvWmRtSklTUnd2UHNTYUhqY0EzTDJVeEg3UXlkTmUxdklZOTRHY3RBRDhkX0JaU09jSTBvWGNfdEFsdTlKdFN1WUl4NGVMQkE0NkdqQjRQZ0RXYVE4S3F0QXZqNE9ZUkxZWmFUV3cxZV8xWlVpZV9SYkM0Y2xJcA?oc=5)
+
+---
+
+### [Côte d’Ivoire-AIP/ Des journalistes, blogueurs et influenceurs outillés pour mieux communiquer sur la tuberculose, le VIH, le paludisme et la santé maternelle - AIP - Agence Ivoirienne de Presse - AIP - Agence Ivoirienne de Presse](https://news.google.com/rss/articles/CBMigwJBVV95cUxORzBkU0FYTHIwTUdfaXVrZVlyMEwyUHB0dlhWMzZ6bnAwc21XT3pmdkxNV1RXYXNJYXh4c1VpY0xhRVZpU2dnYVVSV1o2XzBLZEdkN1paVFM5b2wwdXZZMmJYUkhhcjBKclhIZFNKR1VHZDNGTDJsNXZsUzlPOWVCODlyVnhVRW51d0Q4a1o0dVJHVXdFWjZwMHlGOFBTTGlBWEtFSjdRRmpwNTk2V0VjRDBDUmxoTEF1LTRkczhRUm1Bd1JZYlpKRm1KbVIwWHlqbU9Tandwb0sxWkFxZDY1dW1pR0J6ZXFJX19oWXg2Y0JSS1JfcUhDdGRQS21fNEtPZEF3?oc=5)
+
+2026-12-07
+
+Source: [AIP - Agence Ivoirienne de Presse](https://news.google.com/rss/articles/CBMigwJBVV95cUxORzBkU0FYTHIwTUdfaXVrZVlyMEwyUHB0dlhWMzZ6bnAwc21XT3pmdkxNV1RXYXNJYXh4c1VpY0xhRVZpU2dnYVVSV1o2XzBLZEdkN1paVFM5b2wwdXZZMmJYUkhhcjBKclhIZFNKR1VHZDNGTDJsNXZsUzlPOWVCODlyVnhVRW51d0Q4a1o0dVJHVXdFWjZwMHlGOFBTTGlBWEtFSjdRRmpwNTk2V0VjRDBDUmxoTEF1LTRkczhRUm1Bd1JZYlpKRm1KbVIwWHlqbU9Tandwb0sxWkFxZDY1dW1pR0J6ZXFJX19oWXg2Y0JSS1JfcUhDdGRQS21fNEtPZEF3?oc=5)
+
+---
+
+### [Côte d’Ivoire-AIP/ Des acteurs de la lutte contre le paludisme s’imprègnent des actions sanitaires de la mine de Lafigué - AIP - Agence Ivoirienne de Presse](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYWFLOHcyYUhmN0wtcFZFb0FSWUdST0xEVUs3LTRhcHJrN0pfblV6RVBLMzQ5VjR0YzZ6VGtkMjhzNFpleDhSQUZKeFMta1BQU1ZzZFhWRDFXZnVfZjgxVlItMmRsYXZfMkpBVTZ6ZmVidDg0TXdtVlAxRmItdGhtY2pmUGlWemVZa3JlLTMwWFNIMG9BM0NIU3Z0VS03c09HZG05Mm9Hc0szRE5FeFRReVZCeklpVVBPTXV2bzdodFlMSkRTaXk4ZW5QTU83dnNGZjBN?oc=5)
+
+2026-12-06
+
+Source: [AIP - Agence Ivoirienne de Presse](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYWFLOHcyYUhmN0wtcFZFb0FSWUdST0xEVUs3LTRhcHJrN0pfblV6RVBLMzQ5VjR0YzZ6VGtkMjhzNFpleDhSQUZKeFMta1BQU1ZzZFhWRDFXZnVfZjgxVlItMmRsYXZfMkpBVTZ6ZmVidDg0TXdtVlAxRmItdGhtY2pmUGlWemVZa3JlLTMwWFNIMG9BM0NIU3Z0VS03c09HZG05Mm9Hc0szRE5FeFRReVZCeklpVVBPTXV2bzdodFlMSkRTaXk4ZW5QTU83dnNGZjBN?oc=5)
+
+---
 
 ### [Ne soyez pas subjectif face aux fièvres après un voyage dans une zone de circulation du paludisme](https://news.google.com/rss/articles/CBMisAFBVV95cUxQMTFtYmJjTzB5YXZpQ3VRb2xsdE9vRThQZ0czUndvU2tJbGtTQlo3R0JHWUNKckVnZGVyY3gyTUFPaURnc2l1OHMxRjZlTWo4alhtY3NjaTlVZDJxWDdsb3g2YXpzNS0xakM4Y0c0SERFazRFcU5zYXdTNlVXdWlWWTNTbGNMS0ZnU2RWUktSYWhKQXZPcEpvUmVIQ3V0LTlrYTR2RzdESDlQOG5jMkFHXw?oc=5)
 
@@ -53,6 +117,14 @@ Source: [Laodong.vn](https://news.google.com/rss/articles/CBMisAFBVV95cUxQMTFtYm
 2026-12-05
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTE9tWW55Zmk1RUdvbWV0MXVQeF9WaVpCQ3pMaU5BMGpWcHdFRF9LbHFsSHVPdGt5TGlTbDZiZFBWUll0Yk1Hb0M3bnlKM1RnemtsVTMtd1AxSFE2cDJHNmlFeE9ienFOSUtobzNId2Y1NkkwUGowZUpKMUE4ZkpQQQ?oc=5)
+
+---
+
+### [Lancement d'une campagne de dépistage et de détection précoce de la tuberculose et du paludisme à la maison d'arrêt centrale d'Ibb - وكالة سبأ](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vc3dkVVVteWgyaFNfZm1xek02RVdvTTlDWU03R3l2azluUE1EYlZPQUU5elFMeTU0SF9WamdMN2pnMWZLLXkwRE80TkNnSUU?oc=5)
+
+2026-12-05
+
+Source: [وكالة سبأ](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vc3dkVVVteWgyaFNfZm1xek02RVdvTTlDWU03R3l2azluUE1EYlZPQUU5elFMeTU0SF9WamdMN2pnMWZLLXkwRE80TkNnSUU?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Prilocaine ?">
-<strong>Prilocaine</strong> compte actuellement <strong>21 articles d’actualité</strong> et 10 indications prédites.
+<strong>Prilocaine</strong> compte actuellement <strong>22 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Cette page associe les indications prédites par l’IA pour Prilocaine aux dern
 <li>Trouble bipolaire de type maniaque (manic bipolar affective disorder)</li>
 <li>bronchite (bronchitis)</li>
 <li>migraine (migraine disorder)</li>
-<li>neuralgia</li>
+<li class="indication-matched">neuralgia<span class="indication-tag">📰 névralgie</span></li>
 <li>migraine avec aura du tronc cérébral (migraine with brainstem aura)</li>
 <li>Eczéma atopique (atopic eczema)</li>
 <li>allergic asthma</li>
@@ -42,7 +42,7 @@ Cette page associe les indications prédites par l’IA pour Prilocaine aux dern
 <p><a href="{{ '/drugs/prilocaine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (21)
+## Actualités associées (22)
 
 ### [Migraine : un traitement expérimental donne des résultats prometteurs, un nouvel espoir pour 12 millions de Français ?](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPa0ppTHBSaWVZLWNUVWtZaS1MalhhS2JYbDI0bW5CT2RfOXZOSGN6bjZ0M21LOGJlc1FLQ090OU92dW9xNzVPSmRqUzY3czRUdVhPNzBiX2UtME5oQnRGUjVpOWVKSVA1UjNLX2JPQk0zLVlsMXJZTV9GVmRFN1VieHp5cEpFVVJlUmx1UU1iaXN5SmV5QTBmWUREZHlhdUV0eDRSRVl1bjFIbTBpTlE3aE9ENnJ3Skt5RjFUVTMzcUZQT2NDalBVWTlJYU5NQTBhNVBRZWh6WHNxbUlGa2E4NjZ0OGJsZw?oc=5)
 
@@ -231,6 +231,16 @@ Source: [IMDb](https://news.google.com/rss/articles/CBMidEFVX3lxTE51ZlNmTE1iYW5N
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [Demócrata](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNZzdGSEtqajRXanZkTktheFMzUGl0ckNfNmsyV2V2U0RLSlEwV3BCOEM5QllLa2hRXzFpUVhmZk1FRlp2dlNueklUV1FXUTB2SWtWWFhxUXp6LUtlM0ZSTDRnWktjcnZIRXJIRW41b25oWE1wc05MU0g1NHNVSnJTXzBIS2Zkb1JST24wa1FmaDBlOG5yUGpDUm0zZm9IRThpdUo2SVYzdE82T05kR21fWW5nWjhhREdvTVUwa0lFaWlWVVl1RmVrZ0Z6d05ENlZXZFRfdlZDRXA4UWJnLVJuSVRzT2NINVFKdG50UEF6YWZjWldYV2kw0gH3AUFVX3lxTE1nN0ZIS2pqNFdqdmROS2F4UzNQaXRyQ182azJXZXZTREtKUTBXcEI4QzlCWUtraFFfMWlRWGZmTUVGWnZ2U256SVRXUVdRMHZJa1ZYWHFRenotS2UzRlJMNGdaS2NydkhFckhFbjVvbmhYTXBzTkxTSDU0c1VKclNfMEhLZmRvUlJPbjBrUWZoMGU4bnJQakNSbTNmb0hFOGl1SjZJVjN0TzZPTmRHbV9ZbmdaOGFER29NVTBrSUVpaVZVWXVGZWtnRnp3TkQ2VldkVF92VkNFcDhRYmctUm5JVHNPY0g1UUp0bnRQQXphZmNaV1hXaTA?oc=5)
+
+---
+
+### [La névralgie pudendale en droit du dommage corporel : errance diagnostique, lésion du nerf et indemnisation entre faute et solidarité nationale - Hassan KOHEN](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNnBnYW82NHlfc243MWRJcXBlY2UxeV8yRlZpanMwZkpFenI4MjJLUXF5ZFdnTTFLa21FejRjSzk3eUM2OS1vVkFqVUxVaTlSd2ZlSEc2SEl6LXdZX0FoMnRGN1FFQkl5b1pzU0pxNThnZk12VVZmc0FFMV9nQl9zcHRTb2JmSGtOYzdTc1ptS1dDSkxIM1FQOWcyTXNmWUctdk9QS1JmZUlzNEtxTTZLdUpKNmpEa2VhUHhoUWxMSVE?oc=5)
+
+2026-12-02 <span class="news-indication-tag">névralgie</span> <span class="news-indication-tag">névralgie pudendale</span>
+
+<span class="news-basis">Lien: “névralgie” → indication prédite «&nbsp;neuralgia&nbsp;» (L5)</span>
+
+Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNnBnYW82NHlfc243MWRJcXBlY2UxeV8yRlZpanMwZkpFenI4MjJLUXF5ZFdnTTFLa21FejRjSzk3eUM2OS1vVkFqVUxVaTlSd2ZlSEc2SEl6LXdZX0FoMnRGN1FFQkl5b1pzU0pxNThnZk12VVZmc0FFMV9nQl9zcHRTb2JmSGtOYzdTc1ptS1dDSkxIM1FQOWcyTXNmWUctdk9QS1JmZUlzNEtxTTZLdUpKNmpEa2VhUHhoUWxMSVE?oc=5)
 
 ---
 

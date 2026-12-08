@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Theophylline. 6 indications prédites."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # Actualités sur Theophylline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Theophylline ?">
-<strong>Theophylline</strong> compte actuellement <strong>1 articles d’actualité</strong> et 6 indications prédites.
+<strong>Theophylline</strong> compte actuellement <strong>2 articles d’actualité</strong> et 6 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ Cette page associe les indications prédites par l’IA pour Theophylline aux de
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (1)
+## Actualités associées (2)
+
+### [L’air respiré par votre grand-mère pourrait-il affecter votre risque d’asthme ? - Ma Clinique](https://news.google.com/rss/articles/CBMinwFBVV95cUxQM1lTaTJnTjlONmpnZkNlRW1za2ZIM0RMR1FoN25YWEZlOGVVV0R5WkJJSDFLc1VaUVpPTFlVaVkyYW00X3o3bkc2czh3MTdyaUVudGNfeDd5YmVkYnNLU0JDOUtLdmlNSV9WNmJlNzBGcWZUYTQ0YmpLYjZFZjc2X3c1aUtmbEhfYXBVZkxQN2lKTzZVYVlHZEJhQjB1SWc?oc=5)
+
+2026-12-08 <span class="news-indication-tag">asthme</span>
+
+<span class="news-basis">Lien: “asthme” → indication d'origine</span>
+
+Source: [Ma Clinique](https://news.google.com/rss/articles/CBMinwFBVV95cUxQM1lTaTJnTjlONmpnZkNlRW1za2ZIM0RMR1FoN25YWEZlOGVVV0R5WkJJSDFLc1VaUVpPTFlVaVkyYW00X3o3bkc2czh3MTdyaUVudGNfeDd5YmVkYnNLU0JDOUtLdmlNSV9WNmJlNzBGcWZUYTQ0YmpLYjZFZjc2X3c1aUtmbEhfYXBVZkxQN2lKTzZVYVlHZEJhQjB1SWc?oc=5)
+
+---
 
 ### [Asthme et allergies : voici la règle des 10 minutes pour assainir votre maison dès aujourd'hui - Top Santé](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOQmotMkFKZFBaRm5CcWVjZTY3Y1Z4d3ZFNGFIRDlYVXV1dE5CdGJkSmduQnk5SHU4VkNvalY2eDZFNlNjYjE1X1pXbFF1S19sLUhraXF1cTZEUmV1cUxmeG5LZGhaMXIwQm0zcXl0dnZjbnZ0blFxNkllNEstTTdfU1Q2a0hKZTcyX1V2NG1fVnJBdkh6RUpfY3ZJdUJ2SUhiaVBpdWw1aXZocmpGNkwtQ1FVMjJzQ1pMdVVHVFpMRkpzZW1nb040NU1uZER2TUJmbGZ3Z1VSOWlwblFYWHk3djFXdGZ5TmUwSnNEbFd3?oc=5)
 
