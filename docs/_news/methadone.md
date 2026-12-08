@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Methadone. 7 indications prédites."
 permalink: /news/methadone/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Actualités sur Methadone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Methadone ?">
-<strong>Methadone</strong> compte actuellement <strong>8 articles d’actualité</strong> et 7 indications prédites.
+<strong>Methadone</strong> compte actuellement <strong>11 articles d’actualité</strong> et 7 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,37 @@ Cette page associe les indications prédites par l’IA pour Methadone aux derni
 <p><a href="{{ '/drugs/methadone/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (8)
+## Actualités associées (11)
+
+### [Les propriétaires de MacBook Pro à écran OLED se plaignent de maux de tête](https://news.google.com/rss/articles/CBMibkFVX3lxTE5mcFczdmZ3T2diUEVHZ2xaM0xMVVh3U3pnOHotMW9TR000elhVWWF4MFg5ZlFmaDNfbExvNXp4SldZaC1BRjkxN3B3ZjZCSk01OEdQZmU2R19jNGVRdTY5LUNtaVNWRElwaW5TNk5n?oc=5)
+
+2026-12-08 <span class="news-indication-tag">maux de tête</span>
+
+<span class="news-basis">Lien: “maux de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L5)</span>
+
+Source: [mobidevices.com](https://news.google.com/rss/articles/CBMibkFVX3lxTE5mcFczdmZ3T2diUEVHZ2xaM0xMVVh3U3pnOHotMW9TR000elhVWWF4MFg5ZlFmaDNfbExvNXp4SldZaC1BRjkxN3B3ZjZCSk01OEdQZmU2R19jNGVRdTY5LUNtaVNWRElwaW5TNk5n?oc=5)
+
+---
+
+### [Maux de tête, vertiges, fatigue visuelle : Apple se pencherait sur les plaintes de propriétaires du MacBook Pro tactile](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOdE51V013aWxIeTdNQlFtaEp2SkF0UkswU2Q1d3ZLRFVRVi1tNFFVVkZhVEh6V1NOVUVlRHVWZUhjdWpmTVEwdmYyZnRDMmhFdGtIeVNWOEIwWU1uT0llQjJCMURJd0l0b0tZOXJ1ajRWRGFaVTI0SUtfa1BzMjVYNGg4NkMzOEktN1JaUGl4cVMxT29KUGdIU09ua3ZBbnFQbjcwX09BX1JQa1dqNkNuWUZRbm5OSVVuNXZyMFJSU0JjbjV2ZXFjU3U2RkhOckpCaWo2aGIyRUVpaUlOMXZ5LVVSaTlmdm5PYXpZckZmOHB1dw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">maux de tête</span>
+
+<span class="news-basis">Lien: “maux de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L5)</span>
+
+Source: [Clubic.com](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOdE51V013aWxIeTdNQlFtaEp2SkF0UkswU2Q1d3ZLRFVRVi1tNFFVVkZhVEh6V1NOVUVlRHVWZUhjdWpmTVEwdmYyZnRDMmhFdGtIeVNWOEIwWU1uT0llQjJCMURJd0l0b0tZOXJ1ajRWRGFaVTI0SUtfa1BzMjVYNGg4NkMzOEktN1JaUGl4cVMxT29KUGdIU09ua3ZBbnFQbjcwX09BX1JQa1dqNkNuWUZRbm5OSVVuNXZyMFJSU0JjbjV2ZXFjU3U2RkhOckpCaWo2aGIyRUVpaUlOMXZ5LVVSaTlmdm5PYXpZckZmOHB1dw?oc=5)
+
+---
+
+### [Les médecins de l'hôpital Bach Mai mettent en garde contre des symptômes de maux de tête dangereux.](https://news.google.com/rss/articles/CBMikAFBVV95cUxOVG5QQjFQSXhDODdHODNKNVNMZThMLWVsTjloZ2Z0RnZad0FlRFM4RjRzUi1QT2RNUU91Q2JlbEgyY0RsOHVfbkRQMHYteDBYRXl4OWdhaG9nX2dGUzBaYU43VlpxUVNPcURrTzNDZU55d01tckx1ZUdwWnY3Y0tqZTRkOW12d1ZGd3Y0ZnFTa0c?oc=5)
+
+2026-12-07 <span class="news-indication-tag">maux de tête</span>
+
+<span class="news-basis">Lien: “maux de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxOVG5QQjFQSXhDODdHODNKNVNMZThMLWVsTjloZ2Z0RnZad0FlRFM4RjRzUi1QT2RNUU91Q2JlbEgyY0RsOHVfbkRQMHYteDBYRXl4OWdhaG9nX2dGUzBaYU43VlpxUVNPcURrTzNDZU55d01tckx1ZUdwWnY3Y0tqZTRkOW12d1ZGd3Y0ZnFTa0c?oc=5)
+
+---
 
 ### [Rhume, reflux, douleurs : quels sont ces médicaments dangereux ou inefficaces à éviter en 2027 - Centre Presse Aveyron](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQclpIdGNzRGptLVpwWEJfbVJIX3ZJUTJBdUV5NHcxVmhtVWplWWpCQzItWWlsN3VKZW1lazQ4M1lSV2IxaGRqbTVmenBCZHgtRjQ1TThaS2tiajlaU0xabXlJeGNuYVoxdDIwWHhtZzI5TGRlbUpZdWhfcTJVRU13QUJ3WUtfT19aUHVpdWhSTlFkRWowcEJ2RjNkdlFlM0o5dzBhYkhPeE90RWNIVnRKZVpXMlNrNzgtdmxYNmJub25YS0hoNV84SGhBcVFuaVpjQnJFYUdVMlpDRFlrc25vRWFNQQ?oc=5)
 

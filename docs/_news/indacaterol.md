@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Indacaterol. 10 indications prédites."
 permalink: /news/indacaterol/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Actualités sur Indacaterol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Indacaterol ?">
-<strong>Indacaterol</strong> compte actuellement <strong>6 articles d’actualité</strong> et 10 indications prédites.
+<strong>Indacaterol</strong> compte actuellement <strong>10 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Cette page associe les indications prédites par l’IA pour Indacaterol aux der
 <li>calcific tendinitis</li>
 <li>Hypertrichose (hypertrichosis (disease))</li>
 <li>Maladie bronchique (bronchial disease)</li>
-<li>myositis</li>
+<li class="indication-matched">myositis<span class="indication-tag">📰 myosite</span></li>
 <li>Anaphylaxie (anaphylaxis)</li>
 <li>Hypertrichose universelle congénitale de type Ambras (Ambras type hypertrichosis universalis congenita)</li>
 </ul></li>
@@ -42,7 +42,47 @@ Cette page associe les indications prédites par l’IA pour Indacaterol aux der
 <p><a href="{{ '/drugs/indacaterol/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (6)
+## Actualités associées (10)
+
+### [Les propriétaires de MacBook Pro à écran OLED se plaignent de maux de tête](https://news.google.com/rss/articles/CBMibkFVX3lxTE5mcFczdmZ3T2diUEVHZ2xaM0xMVVh3U3pnOHotMW9TR000elhVWWF4MFg5ZlFmaDNfbExvNXp4SldZaC1BRjkxN3B3ZjZCSk01OEdQZmU2R19jNGVRdTY5LUNtaVNWRElwaW5TNk5n?oc=5)
+
+2026-12-08 <span class="news-indication-tag">maux de tête</span>
+
+<span class="news-basis">Lien: “maux de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L5)</span>
+
+Source: [mobidevices.com](https://news.google.com/rss/articles/CBMibkFVX3lxTE5mcFczdmZ3T2diUEVHZ2xaM0xMVVh3U3pnOHotMW9TR000elhVWWF4MFg5ZlFmaDNfbExvNXp4SldZaC1BRjkxN3B3ZjZCSk01OEdQZmU2R19jNGVRdTY5LUNtaVNWRElwaW5TNk5n?oc=5)
+
+---
+
+### [Maux de tête, vertiges, fatigue visuelle : Apple se pencherait sur les plaintes de propriétaires du MacBook Pro tactile](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOdE51V013aWxIeTdNQlFtaEp2SkF0UkswU2Q1d3ZLRFVRVi1tNFFVVkZhVEh6V1NOVUVlRHVWZUhjdWpmTVEwdmYyZnRDMmhFdGtIeVNWOEIwWU1uT0llQjJCMURJd0l0b0tZOXJ1ajRWRGFaVTI0SUtfa1BzMjVYNGg4NkMzOEktN1JaUGl4cVMxT29KUGdIU09ua3ZBbnFQbjcwX09BX1JQa1dqNkNuWUZRbm5OSVVuNXZyMFJSU0JjbjV2ZXFjU3U2RkhOckpCaWo2aGIyRUVpaUlOMXZ5LVVSaTlmdm5PYXpZckZmOHB1dw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">maux de tête</span>
+
+<span class="news-basis">Lien: “maux de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L5)</span>
+
+Source: [Clubic.com](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOdE51V013aWxIeTdNQlFtaEp2SkF0UkswU2Q1d3ZLRFVRVi1tNFFVVkZhVEh6V1NOVUVlRHVWZUhjdWpmTVEwdmYyZnRDMmhFdGtIeVNWOEIwWU1uT0llQjJCMURJd0l0b0tZOXJ1ajRWRGFaVTI0SUtfa1BzMjVYNGg4NkMzOEktN1JaUGl4cVMxT29KUGdIU09ua3ZBbnFQbjcwX09BX1JQa1dqNkNuWUZRbm5OSVVuNXZyMFJSU0JjbjV2ZXFjU3U2RkhOckpCaWo2aGIyRUVpaUlOMXZ5LVVSaTlmdm5PYXpZckZmOHB1dw?oc=5)
+
+---
+
+### [La myosite nécrosante auto-immune est plus sévère chez les personnes âgées exposées aux statines - Institut Myologie](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZlVJdkZSWVktR3NiQTNiWllRX3N3R1pGdVFQOFZRbkl0Z29kT0JTZkx1dnNib0FDQmR2SWpMMllid2M1clBCUXMxSUxZY1llT2QwZjBybVpqb05KNEdxU0MwYlZROWkwakU3SmJVdEgzdkhXb2RpZnpBWWIwaWcxTWtlVXRDanI2M2NfRTRyTXI2d1hqdGVGa09RZ3dEQU9WR3RfNmt2WTgyclRkLVJDbVcwSVlIMGExVEN1WHVvNk1XYzE4SkJLZDZQVm5ETWg4dVlYLUZXYVZtbHVyaWNsRXVaamVaZw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">myosite</span>
+
+<span class="news-basis">Lien: “myosite” → indication prédite «&nbsp;myositis&nbsp;» (L5)</span>
+
+Source: [Institut Myologie](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZlVJdkZSWVktR3NiQTNiWllRX3N3R1pGdVFQOFZRbkl0Z29kT0JTZkx1dnNib0FDQmR2SWpMMllid2M1clBCUXMxSUxZY1llT2QwZjBybVpqb05KNEdxU0MwYlZROWkwakU3SmJVdEgzdkhXb2RpZnpBWWIwaWcxTWtlVXRDanI2M2NfRTRyTXI2d1hqdGVGa09RZ3dEQU9WR3RfNmt2WTgyclRkLVJDbVcwSVlIMGExVEN1WHVvNk1XYzE4SkJLZDZQVm5ETWg4dVlYLUZXYVZtbHVyaWNsRXVaamVaZw?oc=5)
+
+---
+
+### [Les médecins de l'hôpital Bach Mai mettent en garde contre des symptômes de maux de tête dangereux.](https://news.google.com/rss/articles/CBMikAFBVV95cUxOVG5QQjFQSXhDODdHODNKNVNMZThMLWVsTjloZ2Z0RnZad0FlRFM4RjRzUi1QT2RNUU91Q2JlbEgyY0RsOHVfbkRQMHYteDBYRXl4OWdhaG9nX2dGUzBaYU43VlpxUVNPcURrTzNDZU55d01tckx1ZUdwWnY3Y0tqZTRkOW12d1ZGd3Y0ZnFTa0c?oc=5)
+
+2026-12-07 <span class="news-indication-tag">maux de tête</span>
+
+<span class="news-basis">Lien: “maux de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxOVG5QQjFQSXhDODdHODNKNVNMZThMLWVsTjloZ2Z0RnZad0FlRFM4RjRzUi1QT2RNUU91Q2JlbEgyY0RsOHVfbkRQMHYteDBYRXl4OWdhaG9nX2dGUzBaYU43VlpxUVNPcURrTzNDZU55d01tckx1ZUdwWnY3Y0tqZTRkOW12d1ZGd3Y0ZnFTa0c?oc=5)
+
+---
 
 ### [Maux de tête persistants chez les jeunes : attention aux tumeurs cérébrales et aux infections fongiques dangereuses.](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMno1X1pMdTBlWmhhS3ZzQkxCZHNqanNOci1SemQzUGR4QUlRVXhmc1ZFZ1JJOWdTRjIwUnRWX2hZZldnaE5seTlBTEE1VHJQdVVsMjZ1blRzdnJzUzRlQldPczdJZVNaUE9FYW1QcFA3Q2x5UXBxdGdfRHlidG10R2Jrb0JrVFNtdkpmcTR0cGlFVjg?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur méningite à méningocoque (meningococcal infection)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur méningite à méningocoque (meningococcal infection). 8 articles, 1 médicaments associés."
+description: "Actualités santé sur méningite à méningocoque (meningococcal infection). 9 articles, 1 médicaments associés."
 permalink: /news/meningococcal-infection/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Actualités sur méningite à méningocoque (meningococcal infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent méningite à méningocoque (meningococcal infection) ?">
-<strong>méningite à méningocoque (meningococcal infection)</strong> compte actuellement <strong>8 articles d’actualité</strong> et 1 médicaments associés.
+<strong>méningite à méningocoque (meningococcal infection)</strong> compte actuellement <strong>9 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;méningite à
 </ul>
 </div>
 
-## Actualités associées (8)
+## Actualités associées (9)
+
+### [Prévenir de manière proactive la propagation de la méningite à méningocoque dans la communauté.](https://news.google.com/rss/articles/CBMilAFBVV95cUxOY0dheXFnb3pRQTZEMzgyT3oyWEctR05QSEMwVFljVXFiX1Q0T2Q5dkpXSjZFaHBZQ2NMOGJYNU0tMDl6eDQwR0MzdEV1bFI1cWd3R2ZvNVR3emRoeW9LbzZVUy1MSXlrMGVpbjFrN1FYelJkazl4R2lMOTM3RGc1Qkl3UVFDeTJtbVhXcGxaZlFzUFZh?oc=5)
+
+2026-12-08
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxOY0dheXFnb3pRQTZEMzgyT3oyWEctR05QSEMwVFljVXFiX1Q0T2Q5dkpXSjZFaHBZQ2NMOGJYNU0tMDl6eDQwR0MzdEV1bFI1cWd3R2ZvNVR3emRoeW9LbzZVUy1MSXlrMGVpbjFrN1FYelJkazl4R2lMOTM3RGc1Qkl3UVFDeTJtbVhXcGxaZlFzUFZh?oc=5)
+
+---
 
 ### [Des élèves de la province de Ca Mau ont été diagnostiqués atteints de méningite à méningocoque ; 307 personnes ont été en contact étroit avec eux.](https://news.google.com/rss/articles/CBMimwFBVV95cUxOamw4c0IwR0JBdGExLUFHc0NuXzY4Zk5pRkpNQm1JX1BKOERDTnJ2c3FCOXEwdEkxcnlfVXpHZUxCWHd3SFNlcVRudTZFYXg4bkx5RmJ0TTJvV1V0SnBoZ1BBMHhGUzFMX3UxSHQ2cEJ3bXpJeGJPYU1hem9xZHB5UHNxNzk5VVFRbmZ5QzFJQkxIWUhfYTg4MWdzWQ?oc=5)
 

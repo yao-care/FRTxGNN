@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Volanesorsen. 10 indications prédites."
 permalink: /news/volanesorsen/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Actualités sur Volanesorsen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Volanesorsen ?">
-<strong>Volanesorsen</strong> compte actuellement <strong>13 articles d’actualité</strong> et 10 indications prédites.
+<strong>Volanesorsen</strong> compte actuellement <strong>14 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Cette page associe les indications prédites par l’IA pour Volanesorsen aux de
 <p><a href="{{ '/drugs/volanesorsen/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (13)
+## Actualités associées (14)
+
+### [Prévenir de manière proactive la propagation de la méningite à méningocoque dans la communauté.](https://news.google.com/rss/articles/CBMilAFBVV95cUxOY0dheXFnb3pRQTZEMzgyT3oyWEctR05QSEMwVFljVXFiX1Q0T2Q5dkpXSjZFaHBZQ2NMOGJYNU0tMDl6eDQwR0MzdEV1bFI1cWd3R2ZvNVR3emRoeW9LbzZVUy1MSXlrMGVpbjFrN1FYelJkazl4R2lMOTM3RGc1Qkl3UVFDeTJtbVhXcGxaZlFzUFZh?oc=5)
+
+2026-12-08 <span class="news-indication-tag">méningite</span> <span class="news-indication-tag">méningite à méningocoque</span>
+
+<span class="news-basis">Lien: “méningite à méningocoque” → indication prédite «&nbsp;meningococcal infection&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxOY0dheXFnb3pRQTZEMzgyT3oyWEctR05QSEMwVFljVXFiX1Q0T2Q5dkpXSjZFaHBZQ2NMOGJYNU0tMDl6eDQwR0MzdEV1bFI1cWd3R2ZvNVR3emRoeW9LbzZVUy1MSXlrMGVpbjFrN1FYelJkazl4R2lMOTM3RGc1Qkl3UVFDeTJtbVhXcGxaZlFzUFZh?oc=5)
+
+---
 
 ### [Kinshasa : les élèves d’une école sensibilisés à la prévention de la drépanocytose - ACP | Agence Congolaise de Presse](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcUZ4MWpzY1VCRzdRRjFLdC1Gc3NhcjZGUlYxc0ctVXZxc0VoOG9YcjY5SWp3OTVpdDEtbWIzYnNUdnpXOWhnQm9ITHlQd2xNQm1VUUxwZUNLVTdJa3owTTFDMnBQQm4wT1JFdzVJZGdDakw5RnNma25hNGd5T2IxMXVOU0pKWk5rX1lNcjRCbThrODNrUm1lZ09NNkEwZzROR0xEVUdTRnM3ZlRmdVlGdzVqSEtZa3VtLXVoYjNHY3U?oc=5)
 

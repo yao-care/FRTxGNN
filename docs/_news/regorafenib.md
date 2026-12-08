@@ -42,6 +42,26 @@ Cette page associe les indications prédites par l’IA pour Regorafenib aux der
 
 ## Actualités associées (50)
 
+### [Blocus des États-Unis : le Brésil livre 300 kg de médicaments à Cuba pour soigner les patients atteints de cancer](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQTUw5QVA1ZUFIbjJnbDlkaTBUeVJhSVhraWxSZFB1RXRhSGl2QmhsckhnVW03dTN6dXVLV05GTjk1SkNjb1F0SzZ1T05JcXBwdnNqWm9kUnhkejJPc0hIWFQ1dUR6bVVCM0hIdXNkcmR4WEY3MEg2Q0huN2ItTGd6WENYMkVnWTRpMy1vemFaaGJzOVllejBRN2dkMndpZEQ5Q04xcWxqREo2d0habzlqSlEtQ0pBNS1kZDQ4VEpNenBNT1VOLWtXZVV2bmFQcFhwdzRUZjJ3Mm5ZZzROVUZUZnMyYnk3YWVTb2k4cw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Liposarcome (liposarcoma)&nbsp;» (L2)</span>
+
+Source: [L'Humanité](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQTUw5QVA1ZUFIbjJnbDlkaTBUeVJhSVhraWxSZFB1RXRhSGl2QmhsckhnVW03dTN6dXVLV05GTjk1SkNjb1F0SzZ1T05JcXBwdnNqWm9kUnhkejJPc0hIWFQ1dUR6bVVCM0hIdXNkcmR4WEY3MEg2Q0huN2ItTGd6WENYMkVnWTRpMy1vemFaaGJzOVllejBRN2dkMndpZEQ5Q04xcWxqREo2d0habzlqSlEtQ0pBNS1kZDQ4VEpNenBNT1VOLWtXZVV2bmFQcFhwdzRUZjJ3Mm5ZZzROVUZUZnMyYnk3YWVTb2k4cw?oc=5)
+
+---
+
+### [Un médicament contre le cancer pourrait coûter 126 millions de francs par an](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeHpIamY1YUkzUTA0cy1scmdJVGpONldWcFoyN3Z1Q2pPOXBrVHVORDJXMnN6VGxCdkdjaWQ0cnE5Yk13US1fSVpIZUxfN1dweVV5YlVWQy1BUzF3anVPR2FZTUROOTJBdDdRenBUMG11MG1Qc3dIM3hDd1ZxZW5aQzNMdXlZaEJUd3Q1YS1WeWg1ZjNGOEFiRHljVUR6WlhNRUJNbWlCaUVCTUE?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Liposarcome (liposarcoma)&nbsp;» (L2)</span>
+
+Source: [Watson](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeHpIamY1YUkzUTA0cy1scmdJVGpONldWcFoyN3Z1Q2pPOXBrVHVORDJXMnN6VGxCdkdjaWQ0cnE5Yk13US1fSVpIZUxfN1dweVV5YlVWQy1BUzF3anVPR2FZTUROOTJBdDdRenBUMG11MG1Qc3dIM3hDd1ZxZW5aQzNMdXlZaEJUd3Q1YS1WeWg1ZjNGOEFiRHljVUR6WlhNRUJNbWlCaUVCTUE?oc=5)
+
+---
+
 ### [Le Brésil propose à Cuba de produire un vaccin expérimental à ARN messager contre le cancer](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNd3N5SGFTMDVXS1NPZlVHV1VReEk2NU9SNmdHT2hsNlQtQkdCYm03TTRXVGVXOXFjd1J2RlA3TzVhUTZYdnRkSVZ2NFltNEk5dnlLUWZtWVVLTkdWRnQtYXAyQjVZSDN2dzlIMUpvSFlhNHd2VG1CYUFqT3hQQmUtQzMtamwwVHQzU3BIdlBLNklyeG4xa2xHbWVMR0xSOGxIa005WHdWQVg2dzNPN05tbVJoWl9Vbm1Ub0FTM09nZVM3OHc?oc=5)
 
 2026-12-07 <span class="news-indication-tag">cancer</span>
@@ -519,26 +539,6 @@ Source: [Sudinfo](https://news.google.com/rss/articles/CBMizAFBVV95cUxPV0Eyc1l5T
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Liposarcome (liposarcoma)&nbsp;» (L2)</span>
 
 Source: [Marie Claire](https://news.google.com/rss/articles/CBMijgFBVV95cUxPcFE0OWRaRlQtS21EXzhxeGczU3NhZlpRWFdjNzZ1R3ZiaThTVzBRczFJYm82YzVTVWM3MG9ZOXQyNTJ4ZGxEWmhTMzVZS1JVNEtLejZZa2JOcTk3cW1YamdSZF9PUkdvaTBJbGFUTzdzMUR6djVHbWdsR3dyQkV0Ml9BXzVNbXRNRC1nMkhn?oc=5)
-
----
-
-### [Cancer: le Viagra pourrait-il freiner les métastases? Ce que révèle une étude prometteuse - Notre Temps](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZURYWkk5djhGNElTcGwzQXB5OUl5UTQ1S1ljOE5NTVNsdXFfRWFudXZhVHZkdl9Ga3dNaHlmQmVRci1HMDBFNzJGTXh4aDk5M3c1S0pFNWtIcWllVlNteE9uZGxwcHBkVHNBTmthcFJqT1V0RHVEYmZiRXRjZjZOQTBudm1PaUQ2R1FLNGZnUEV6b0c5Rzl5VkdZNmNCTndHT2I1R0w2TExRdkpwcVVhVDltWGdLTURmUWFwRHc1aFFzb3B6cVVPNXBQX2c4ZzRESFVfU1o4SzBnYS14bGQ4?oc=5)
-
-2026-12-02 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Liposarcome (liposarcoma)&nbsp;» (L2)</span>
-
-Source: [Notre Temps](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZURYWkk5djhGNElTcGwzQXB5OUl5UTQ1S1ljOE5NTVNsdXFfRWFudXZhVHZkdl9Ga3dNaHlmQmVRci1HMDBFNzJGTXh4aDk5M3c1S0pFNWtIcWllVlNteE9uZGxwcHBkVHNBTmthcFJqT1V0RHVEYmZiRXRjZjZOQTBudm1PaUQ2R1FLNGZnUEV6b0c5Rzl5VkdZNmNCTndHT2I1R0w2TExRdkpwcVVhVDltWGdLTURmUWFwRHc1aFFzb3B6cVVPNXBQX2c4ZzRESFVfU1o4SzBnYS14bGQ4?oc=5)
-
----
-
-### [Un nouveau test respiratoire pourrait détecter un cancer du poumon à un stade précoce avant les analyses de sang - Ma Clinique](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeGVjNEtjUENwV0hJYjFXc2xfXzJSYldMLXA5Qnl0bExDVGZxQzg2WnZMN1V5Vl9PSzlGakh5cEdUVVU2OHljb25LR0FpWlNLdHJobWZ0Z0tsTWk2bG0zb2tBQW1UUlNGbmlRczhyNjhKS0FYV3U3LUhyYWdGZ3VpWm1ZWEpPeFJESExGRmFkX3lEUEdwSnlUSFJpOU1Jd0EwRGRzY0duMmZZQmJJWnFYYjJ4ZmxfaE56b0lKM0YyMmN0VXFybkZRQzRDc2NoSFJW?oc=5)
-
-2026-12-01 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Liposarcome (liposarcoma)&nbsp;» (L2)</span>
-
-Source: [Ma Clinique](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeGVjNEtjUENwV0hJYjFXc2xfXzJSYldMLXA5Qnl0bExDVGZxQzg2WnZMN1V5Vl9PSzlGakh5cEdUVVU2OHljb25LR0FpWlNLdHJobWZ0Z0tsTWk2bG0zb2tBQW1UUlNGbmlRczhyNjhKS0FYV3U3LUhyYWdGZ3VpWm1ZWEpPeFJESExGRmFkX3lEUEdwSnlUSFJpOU1Jd0EwRGRzY0duMmZZQmJJWnFYYjJ4ZmxfaE56b0lKM0YyMmN0VXFybkZRQzRDc2NoSFJW?oc=5)
 
 ---
 

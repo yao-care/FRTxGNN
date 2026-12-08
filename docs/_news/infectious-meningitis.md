@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur méningite (infectious meningitis)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur méningite (infectious meningitis). 14 articles, 1 médicaments associés."
+description: "Actualités santé sur méningite (infectious meningitis). 15 articles, 1 médicaments associés."
 permalink: /news/infectious-meningitis/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Actualités sur méningite (infectious meningitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent méningite (infectious meningitis) ?">
-<strong>méningite (infectious meningitis)</strong> compte actuellement <strong>14 articles d’actualité</strong> et 1 médicaments associés.
+<strong>méningite (infectious meningitis)</strong> compte actuellement <strong>15 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;méningite&nb
 </ul>
 </div>
 
-## Actualités associées (14)
+## Actualités associées (15)
+
+### [Prévenir de manière proactive la propagation de la méningite à méningocoque dans la communauté.](https://news.google.com/rss/articles/CBMilAFBVV95cUxOY0dheXFnb3pRQTZEMzgyT3oyWEctR05QSEMwVFljVXFiX1Q0T2Q5dkpXSjZFaHBZQ2NMOGJYNU0tMDl6eDQwR0MzdEV1bFI1cWd3R2ZvNVR3emRoeW9LbzZVUy1MSXlrMGVpbjFrN1FYelJkazl4R2lMOTM3RGc1Qkl3UVFDeTJtbVhXcGxaZlFzUFZh?oc=5)
+
+2026-12-08
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxOY0dheXFnb3pRQTZEMzgyT3oyWEctR05QSEMwVFljVXFiX1Q0T2Q5dkpXSjZFaHBZQ2NMOGJYNU0tMDl6eDQwR0MzdEV1bFI1cWd3R2ZvNVR3emRoeW9LbzZVUy1MSXlrMGVpbjFrN1FYelJkazl4R2lMOTM3RGc1Qkl3UVFDeTJtbVhXcGxaZlFzUFZh?oc=5)
+
+---
 
 ### [L'OMS met en garde contre la propagation de la méningite à Gaza, sur fond de pénurie d'équipements de laboratoire - وكالة سبأ](https://news.google.com/rss/articles/CBMiT0FVX3lxTE94c3R0cGZVUXJCSThSY09OMTY1V0w3ekgwN3NFUF9zNFpaaFRaTFV0R3F1enlMYnh5VFl0RV9yWU5DRVFhX1psX09HQ3haYVE?oc=5)
 
