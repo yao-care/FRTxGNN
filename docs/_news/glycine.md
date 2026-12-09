@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Glycine. 1 indications prédites."
 permalink: /news/glycine/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-09
 ---
 
 # Actualités sur Glycine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Glycine ?">
-<strong>Glycine</strong> compte actuellement <strong>1 articles d’actualité</strong> et 1 indications prédites.
+<strong>Glycine</strong> compte actuellement <strong>2 articles d’actualité</strong> et 1 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Cette page associe les indications prédites par l’IA pour Glycine aux derniè
 <p><a href="{{ '/drugs/glycine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (1)
+## Actualités associées (2)
+
+### [Rhinite allergique : quels médicaments soulagent vraiment ? 6 produits étudiés - 60 Millions de Consommateurs](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQU9DS0FsdXVPSmdEQV9HWkY1ZHd0S2cydnVNOUdhc2E0cXRlSk1rV0pXb282T1NXSDdwOXlVRmJ3cHk2YVFZWlhBWnBVdXhkMjlqczl0VG8xUzNUMWdRNVNwa2pGbUJzQmN2T256dGhKQW94T2hub2hfUkI4WC1lR01weW1GclBEeVlFV2FwOUlQU3FoeEY0X0dHQlhCSkYtT1BDZXBrMVNOUm1yMHlNdjBOSDNGeDJoSXJJN05hVnRXaWFjOUVPaHA5VG56Mzh6TXI2SzRn?oc=5)
+
+2026-12-09 <span class="news-indication-tag">rhinite</span>
+
+<span class="news-basis">Lien: “rhinite” → indication d'origine</span>
+
+Source: [60 Millions de Consommateurs](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQU9DS0FsdXVPSmdEQV9HWkY1ZHd0S2cydnVNOUdhc2E0cXRlSk1rV0pXb282T1NXSDdwOXlVRmJ3cHk2YVFZWlhBWnBVdXhkMjlqczl0VG8xUzNUMWdRNVNwa2pGbUJzQmN2T256dGhKQW94T2hub2hfUkI4WC1lR01weW1GclBEeVlFV2FwOUlQU3FoeEY0X0dHQlhCSkYtT1BDZXBrMVNOUm1yMHlNdjBOSDNGeDJoSXJJN05hVnRXaWFjOUVPaHA5VG56Mzh6TXI2SzRn?oc=5)
+
+---
 
 ### [Nez bouché par le spray : la rhinite médicamenteuse s'installe après 5 jours, et le sevrage prend des semaines](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWVR0M0dGdHNkZWpaN0lmMjRBbjZWazlvOWRYcFlldTQwVXhTZ3J2VE9tLXBkdFFfNWNzU2JiLXRzeDY4c0VFUjN4bXo0ZjNSdzUtMEF0a0w1SFNiMGxNNDNjOVVKMk5aUnptcU1sZXA1TjdLX0RiR1pFR0pIbUNISzM0Z015SnlCVFlac0VzeDdkVmFaM3J4TGMwTWJabDE0YlZMNGdJZmYwaEFoSkRCTXhCRFQ3TVpnakpz?oc=5)
 

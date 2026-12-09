@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Yohimbine ?">
-<strong>Yohimbine</strong> compte actuellement <strong>46 articles d’actualité</strong> et 9 indications prédites.
+<strong>Yohimbine</strong> compte actuellement <strong>48 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Cette page associe les indications prédites par l’IA pour Yohimbine aux derni
 <p><a href="{{ '/drugs/yohimbine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (46)
+## Actualités associées (48)
+
+### [Traitements pour le TDAH ou l'Alzheimer, Smecta, Toplexil... Ces médicaments "à écarter" selon la revue Prescrire](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNV2ZSeEc0cVZoVC14NkVVMkd0clVmWER6ekgwZEJFdlVKaHpHUGo5ejNCOFRjTi1mTlViRWhBd21YSG9RVGRUbFB0MU1WSmxCQmo5dWdIV3l1dko1c1FabXQxY0tkRENPcElsTjBwOWpVQWhnYzFHVFFRSGhPcEZNN25PZnR5MTZLRFBhWXRiRzh4XzNNX1RnSnFXNVZHalBCRHE2emJXLTdDSDBDZm1aV19CeWlsZXM1ZWFlM2dTSzZtSWY3QWJIWDZacDJQLU8xWWRBT1Q3bDhEd1ZOUXE4UGVNaHplNWoyaDhv?oc=5)
+
+2026-12-09 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L4)</span>
+
+Source: [BFM](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNV2ZSeEc0cVZoVC14NkVVMkd0clVmWER6ekgwZEJFdlVKaHpHUGo5ejNCOFRjTi1mTlViRWhBd21YSG9RVGRUbFB0MU1WSmxCQmo5dWdIV3l1dko1c1FabXQxY0tkRENPcElsTjBwOWpVQWhnYzFHVFFRSGhPcEZNN25PZnR5MTZLRFBhWXRiRzh4XzNNX1RnSnFXNVZHalBCRHE2emJXLTdDSDBDZm1aV19CeWlsZXM1ZWFlM2dTSzZtSWY3QWJIWDZacDJQLU8xWWRBT1Q3bDhEd1ZOUXE4UGVNaHplNWoyaDhv?oc=5)
+
+---
+
+### [Ce qu'il faut savoir sur ce traitement expérimental contre la migraine - Santé Magazine](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdW5qazRvb0pta3JJRWhucDljNERvUnVvX3B6ZU41eTN2N3hkVS00S1NORzhRdDNPOHN5ZjJZazZvamFmQTBpQ3ZXTmFWQ0pJa3cxNTlLdVU2OVZVcVl6SU5GTUV1UTRCb3hPdmduTERZb1U2YTg5TnVEaVJfUWNSYTZOMWRSbXo0NVJsS3FINHhVaEVMNEZ1ZVhUZmR0SGQzU3N2a1VfMUpLUnJPRm9xLW9zWm03QUdTSGt4dFB4ZngtZGpCZlpkcmVNeEZmbHJFMWhYbjJn?oc=5)
+
+2026-12-09 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [Santé Magazine](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdW5qazRvb0pta3JJRWhucDljNERvUnVvX3B6ZU41eTN2N3hkVS00S1NORzhRdDNPOHN5ZjJZazZvamFmQTBpQ3ZXTmFWQ0pJa3cxNTlLdVU2OVZVcVl6SU5GTUV1UTRCb3hPdmduTERZb1U2YTg5TnVEaVJfUWNSYTZOMWRSbXo0NVJsS3FINHhVaEVMNEZ1ZVhUZmR0SGQzU3N2a1VfMUpLUnJPRm9xLW9zWm03QUdTSGt4dFB4ZngtZGpCZlpkcmVNeEZmbHJFMWhYbjJn?oc=5)
+
+---
 
 ### [Médicaments contre le TDAH | La consommation se stabilise chez les jeunes au Québec - La Presse](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYVV3RkUzQndVOHhLZDFCcE1sV0VzRl96b014SzV4WncteW1XWW0tX0tTc3NBbEpJLWFNNEFISF9lYVI2akNpd0RNdjlKZmZESTBJcEdnMXpIZkxrNWFjSlphMGdnZVl1akE4Z18yal9La245bFZkV216M1I1WHE2Nnp5aGtUcjlOUlptTURtUjdLN095QkVjZUJtNzdlOGdNdGRtV29wZ0tLWUpkT3NFS0MtNXl0M2JLcUtQTFJOUkRRa3BTSGcyZ1BoX3BJdDlpVzhn?oc=5)
 

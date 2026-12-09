@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur hypertension"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur hypertension. 6 articles, 1 médicaments associés."
+description: "Actualités santé sur hypertension. 7 articles, 1 médicaments associés."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-09
 ---
 
 # Actualités sur hypertension
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent hypertension ?">
-<strong>hypertension</strong> compte actuellement <strong>6 articles d’actualité</strong> et 1 médicaments associés.
+<strong>hypertension</strong> compte actuellement <strong>7 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;hypertension&
 </ul>
 </div>
 
-## Actualités associées (6)
+## Actualités associées (7)
+
+### [Médicaments contre l'hypertension : 4 idées reçues dangereuses](https://news.google.com/rss/articles/CBMidkFVX3lxTE16cGxfZ2Y3cFNpS3dhcS1BS3FyY2FiRDJfQVZBYzlZTUlhYTZKNER2Ql95YTdCNTZDVDFtM2VMcWhoNTAwSHMxU2RpUUJfWmkzNWlSME5QVmU1a1R5VkFNbVlXQWNDNERrRTR4dmktaW1TRUFYZmc?oc=5)
+
+2026-12-09
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMidkFVX3lxTE16cGxfZ2Y3cFNpS3dhcS1BS3FyY2FiRDJfQVZBYzlZTUlhYTZKNER2Ql95YTdCNTZDVDFtM2VMcWhoNTAwSHMxU2RpUUJfWmkzNWlSME5QVmU1a1R5VkFNbVlXQWNDNERrRTR4dmktaW1TRUFYZmc?oc=5)
+
+---
 
 ### [Hypertension artérielle : Ne croyez pas que le simple fait de prendre vos médicaments régulièrement vous permette de manger des aliments salés sans restriction.](https://news.google.com/rss/articles/CBMikwFBVV95cUxPSDRRLUZMdUpjbTVfd0tkc2tNZlF1Sk5YMTRhSy1JYlNzZnk0ME9GN1d3TXNiaUVqX2hjOEZnZ3A1QUlUcnB3UW5RLUtDTTVmeXBhMVVRdTJJNkJaSmwyNlhNRVctVjMxbG9adF93TTJGdk5LWnFiajQxRHZGQXYySDVGNm1zaGdVX3FuT2xqWFZKV1U?oc=5)
 

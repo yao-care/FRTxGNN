@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Terazosin ?">
-<strong>Terazosin</strong> compte actuellement <strong>32 articles d’actualité</strong> et 10 indications prédites.
+<strong>Terazosin</strong> compte actuellement <strong>34 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Cette page associe les indications prédites par l’IA pour Terazosin aux derni
 <p><a href="{{ '/drugs/terazosin/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (32)
+## Actualités associées (34)
+
+### [Médicaments contre l'hypertension : 4 idées reçues dangereuses](https://news.google.com/rss/articles/CBMidkFVX3lxTE16cGxfZ2Y3cFNpS3dhcS1BS3FyY2FiRDJfQVZBYzlZTUlhYTZKNER2Ql95YTdCNTZDVDFtM2VMcWhoNTAwSHMxU2RpUUJfWmkzNWlSME5QVmU1a1R5VkFNbVlXQWNDNERrRTR4dmktaW1TRUFYZmc?oc=5)
+
+2026-12-09 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Lien: “hypertension” → indication d'origine</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMidkFVX3lxTE16cGxfZ2Y3cFNpS3dhcS1BS3FyY2FiRDJfQVZBYzlZTUlhYTZKNER2Ql95YTdCNTZDVDFtM2VMcWhoNTAwSHMxU2RpUUJfWmkzNWlSME5QVmU1a1R5VkFNbVlXQWNDNERrRTR4dmktaW1TRUFYZmc?oc=5)
+
+---
+
+### [Ce qu'il faut savoir sur ce traitement expérimental contre la migraine - Santé Magazine](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdW5qazRvb0pta3JJRWhucDljNERvUnVvX3B6ZU41eTN2N3hkVS00S1NORzhRdDNPOHN5ZjJZazZvamFmQTBpQ3ZXTmFWQ0pJa3cxNTlLdVU2OVZVcVl6SU5GTUV1UTRCb3hPdmduTERZb1U2YTg5TnVEaVJfUWNSYTZOMWRSbXo0NVJsS3FINHhVaEVMNEZ1ZVhUZmR0SGQzU3N2a1VfMUpLUnJPRm9xLW9zWm03QUdTSGt4dFB4ZngtZGpCZlpkcmVNeEZmbHJFMWhYbjJn?oc=5)
+
+2026-12-09 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [Santé Magazine](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdW5qazRvb0pta3JJRWhucDljNERvUnVvX3B6ZU41eTN2N3hkVS00S1NORzhRdDNPOHN5ZjJZazZvamFmQTBpQ3ZXTmFWQ0pJa3cxNTlLdVU2OVZVcVl6SU5GTUV1UTRCb3hPdmduTERZb1U2YTg5TnVEaVJfUWNSYTZOMWRSbXo0NVJsS3FINHhVaEVMNEZ1ZVhUZmR0SGQzU3N2a1VfMUpLUnJPRm9xLW9zWm03QUdTSGt4dFB4ZngtZGpCZlpkcmVNeEZmbHJFMWhYbjJn?oc=5)
+
+---
 
 ### [Migraine : un traitement expérimental donne des résultats prometteurs, un nouvel espoir pour 12 millions de Français ?](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPa0ppTHBSaWVZLWNUVWtZaS1MalhhS2JYbDI0bW5CT2RfOXZOSGN6bjZ0M21LOGJlc1FLQ090OU92dW9xNzVPSmRqUzY3czRUdVhPNzBiX2UtME5oQnRGUjVpOWVKSVA1UjNLX2JPQk0zLVlsMXJZTV9GVmRFN1VieHp5cEpFVVJlUmx1UU1iaXN5SmV5QTBmWUREZHlhdUV0eDRSRVl1bjFIbTBpTlE3aE9ENnJ3Skt5RjFUVTMzcUZQT2NDalBVWTlJYU5NQTBhNVBRZWh6WHNxbUlGa2E4NjZ0OGJsZw?oc=5)
 

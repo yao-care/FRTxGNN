@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Prasugrel ?">
-<strong>Prasugrel</strong> compte actuellement <strong>25 articles d’actualité</strong> et 9 indications prédites.
+<strong>Prasugrel</strong> compte actuellement <strong>27 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Cette page associe les indications prédites par l’IA pour Prasugrel aux derni
 <p><a href="{{ '/drugs/prasugrel/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (25)
+## Actualités associées (27)
+
+### [Ce qu'il faut savoir sur ce traitement expérimental contre la migraine - Santé Magazine](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdW5qazRvb0pta3JJRWhucDljNERvUnVvX3B6ZU41eTN2N3hkVS00S1NORzhRdDNPOHN5ZjJZazZvamFmQTBpQ3ZXTmFWQ0pJa3cxNTlLdVU2OVZVcVl6SU5GTUV1UTRCb3hPdmduTERZb1U2YTg5TnVEaVJfUWNSYTZOMWRSbXo0NVJsS3FINHhVaEVMNEZ1ZVhUZmR0SGQzU3N2a1VfMUpLUnJPRm9xLW9zWm03QUdTSGt4dFB4ZngtZGpCZlpkcmVNeEZmbHJFMWhYbjJn?oc=5)
+
+2026-12-09 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [Santé Magazine](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdW5qazRvb0pta3JJRWhucDljNERvUnVvX3B6ZU41eTN2N3hkVS00S1NORzhRdDNPOHN5ZjJZazZvamFmQTBpQ3ZXTmFWQ0pJa3cxNTlLdVU2OVZVcVl6SU5GTUV1UTRCb3hPdmduTERZb1U2YTg5TnVEaVJfUWNSYTZOMWRSbXo0NVJsS3FINHhVaEVMNEZ1ZVhUZmR0SGQzU3N2a1VfMUpLUnJPRm9xLW9zWm03QUdTSGt4dFB4ZngtZGpCZlpkcmVNeEZmbHJFMWhYbjJn?oc=5)
+
+---
 
 ### [Migraine : un traitement expérimental donne des résultats prometteurs, un nouvel espoir pour 12 millions de Français ?](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPa0ppTHBSaWVZLWNUVWtZaS1MalhhS2JYbDI0bW5CT2RfOXZOSGN6bjZ0M21LOGJlc1FLQ090OU92dW9xNzVPSmRqUzY3czRUdVhPNzBiX2UtME5oQnRGUjVpOWVKSVA1UjNLX2JPQk0zLVlsMXJZTV9GVmRFN1VieHp5cEpFVVJlUmx1UU1iaXN5SmV5QTBmWUREZHlhdUV0eDRSRVl1bjFIbTBpTlE3aE9ENnJ3Skt5RjFUVTMzcUZQT2NDalBVWTlJYU5NQTBhNVBRZWh6WHNxbUlGa2E4NjZ0OGJsZw?oc=5)
 
@@ -270,6 +280,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxNVGVjdi
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [Demócrata](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNZzdGSEtqajRXanZkTktheFMzUGl0ckNfNmsyV2V2U0RLSlEwV3BCOEM5QllLa2hRXzFpUVhmZk1FRlp2dlNueklUV1FXUTB2SWtWWFhxUXp6LUtlM0ZSTDRnWktjcnZIRXJIRW41b25oWE1wc05MU0g1NHNVSnJTXzBIS2Zkb1JST24wa1FmaDBlOG5yUGpDUm0zZm9IRThpdUo2SVYzdE82T05kR21fWW5nWjhhREdvTVUwa0lFaWlWVVl1RmVrZ0Z6d05ENlZXZFRfdlZDRXA4UWJnLVJuSVRzT2NINVFKdG50UEF6YWZjWldYV2kw0gH3AUFVX3lxTE1nN0ZIS2pqNFdqdmROS2F4UzNQaXRyQ182azJXZXZTREtKUTBXcEI4QzlCWUtraFFfMWlRWGZmTUVGWnZ2U256SVRXUVdRMHZJa1ZYWHFRenotS2UzRlJMNGdaS2NydkhFckhFbjVvbmhYTXBzTkxTSDU0c1VKclNfMEhLZmRvUlJPbjBrUWZoMGU4bnJQakNSbTNmb0hFOGl1SjZJVjN0TzZPTmRHbV9ZbmdaOGFER29NVTBrSUVpaVZVWXVGZWtnRnp3TkQ2VldkVF92VkNFcDhRYmctUm5JVHNPY0g1UUp0bnRQQXphZmNaV1hXaTA?oc=5)
+
+---
+
+### [Enseigner l’inclusion, construire l’appartenance : l’éducation inclusive pour lutter contre la stigmatisation liée à la lèpre (maladie de Hansen) - Education International](https://news.google.com/rss/articles/CBMigwJBVV95cUxOaWk4VVdNaFpMZDZETmN6SWs4Q3FjS1VHdmtQZUkwNmFjMk9WdTE5ZnNoQXlqQUxyVGtOVTg3NmVEek1LQk54ZC1VdEFoMVRSY09LUERLalZ4Y21hSHY1R1p3NGRKWmE0U3g1Q25DN1ItaXhJUzR0TG9jMERBVF8xN3pKSnBERFp6R0pReHlITXBmNU1nZEhjV3dhaG1jbnVTcm9Fd25xeHNXS2RQeE9CemlsRzVfNmxDenZrYThabnlQbmdwZDhZRFowRU1KYlFybjNkRG1uS1h4UDM1aXg0RWMyT21iSXBTMHdzdEZfWU0yWjNJdmRiTk8yOTRyanJfZGtv?oc=5)
+
+2026-12-03 <span class="news-indication-tag">Lèpre</span>
+
+<span class="news-basis">Lien: “Lèpre” → indication prédite «&nbsp;Lèpre (leprosy)&nbsp;» (L5)</span>
+
+Source: [Education International](https://news.google.com/rss/articles/CBMigwJBVV95cUxOaWk4VVdNaFpMZDZETmN6SWs4Q3FjS1VHdmtQZUkwNmFjMk9WdTE5ZnNoQXlqQUxyVGtOVTg3NmVEek1LQk54ZC1VdEFoMVRSY09LUERLalZ4Y21hSHY1R1p3NGRKWmE0U3g1Q25DN1ItaXhJUzR0TG9jMERBVF8xN3pKSnBERFp6R0pReHlITXBmNU1nZEhjV3dhaG1jbnVTcm9Fd25xeHNXS2RQeE9CemlsRzVfNmxDenZrYThabnlQbmdwZDhZRFowRU1KYlFybjNkRG1uS1h4UDM1aXg0RWMyT21iSXBTMHdzdEZfWU0yWjNJdmRiTk8yOTRyanJfZGtv?oc=5)
 
 ---
 

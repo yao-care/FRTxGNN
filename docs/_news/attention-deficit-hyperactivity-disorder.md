@@ -3,7 +3,7 @@ layout: default
 title: "Actualités sur TDAH (attention deficit-hyperactivity disorder)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur TDAH (attention deficit-hyperactivity disorder). 12 articles, 15 médicaments associés."
+description: "Actualités santé sur TDAH (attention deficit-hyperactivity disorder). 13 articles, 15 médicaments associés."
 permalink: /news/attention-deficit-hyperactivity-disorder/
 last_modified_at: 2026-12-09
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent TDAH (attention deficit-hyperactivity disorder) ?">
-<strong>TDAH (attention deficit-hyperactivity disorder)</strong> compte actuellement <strong>12 articles d’actualité</strong> et 15 médicaments associés.
+<strong>TDAH (attention deficit-hyperactivity disorder)</strong> compte actuellement <strong>13 articles d’actualité</strong> et 15 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -44,7 +44,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;TDAH&nbsp;» 
 </ul>
 </div>
 
-## Actualités associées (12)
+## Actualités associées (13)
+
+### [Traitements pour le TDAH ou l'Alzheimer, Smecta, Toplexil... Ces médicaments "à écarter" selon la revue Prescrire](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNV2ZSeEc0cVZoVC14NkVVMkd0clVmWER6ekgwZEJFdlVKaHpHUGo5ejNCOFRjTi1mTlViRWhBd21YSG9RVGRUbFB0MU1WSmxCQmo5dWdIV3l1dko1c1FabXQxY0tkRENPcElsTjBwOWpVQWhnYzFHVFFRSGhPcEZNN25PZnR5MTZLRFBhWXRiRzh4XzNNX1RnSnFXNVZHalBCRHE2emJXLTdDSDBDZm1aV19CeWlsZXM1ZWFlM2dTSzZtSWY3QWJIWDZacDJQLU8xWWRBT1Q3bDhEd1ZOUXE4UGVNaHplNWoyaDhv?oc=5)
+
+2026-12-09
+
+Source: [BFM](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNV2ZSeEc0cVZoVC14NkVVMkd0clVmWER6ekgwZEJFdlVKaHpHUGo5ejNCOFRjTi1mTlViRWhBd21YSG9RVGRUbFB0MU1WSmxCQmo5dWdIV3l1dko1c1FabXQxY0tkRENPcElsTjBwOWpVQWhnYzFHVFFRSGhPcEZNN25PZnR5MTZLRFBhWXRiRzh4XzNNX1RnSnFXNVZHalBCRHE2emJXLTdDSDBDZm1aV19CeWlsZXM1ZWFlM2dTSzZtSWY3QWJIWDZacDJQLU8xWWRBT1Q3bDhEd1ZOUXE4UGVNaHplNWoyaDhv?oc=5)
+
+---
 
 ### [Médicaments contre le TDAH | La consommation se stabilise chez les jeunes au Québec - La Presse](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYVV3RkUzQndVOHhLZDFCcE1sV0VzRl96b014SzV4WncteW1XWW0tX0tTc3NBbEpJLWFNNEFISF9lYVI2akNpd0RNdjlKZmZESTBJcEdnMXpIZkxrNWFjSlphMGdnZVl1akE4Z18yal9La245bFZkV216M1I1WHE2Nnp5aGtUcjlOUlptTURtUjdLN095QkVjZUJtNzdlOGdNdGRtV29wZ0tLWUpkT3NFS0MtNXl0M2JLcUtQTFJOUkRRa3BTSGcyZ1BoX3BJdDlpVzhn?oc=5)
 

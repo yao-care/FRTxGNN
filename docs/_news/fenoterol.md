@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Fenoterol. 8 indications prédites."
 permalink: /news/fenoterol/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-09
 ---
 
 # Actualités sur Fenoterol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Fenoterol ?">
-<strong>Fenoterol</strong> compte actuellement <strong>15 articles d’actualité</strong> et 8 indications prédites.
+<strong>Fenoterol</strong> compte actuellement <strong>20 articles d’actualité</strong> et 8 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,57 @@ Cette page associe les indications prédites par l’IA pour Fenoterol aux derni
 <p><a href="{{ '/drugs/fenoterol/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (15)
+## Actualités associées (20)
+
+### [Conchy-les-Pots (60490) - Résultats de l'élection présidentielle 2027 - Le Figaro](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSFpHVVJiNm9RTHB6WGhzamNkd2dydERpSzVtMjJYTG41QmNaRGhNaVZVbDZJZ2g4TnM2cjlnQVFaZEJFczFyNHl4MlJTeW9FakpPZVpjRmg3dEVRcjZZRUVyV3FVdjIxYjNMVHo0N28zdTJSSTVITVloZzFxdVBBMU1lR2k1U3RCajdRQnMyOEd6S0RwVjJPUndVeDNRRmVjSy1rZ184YzJTYWM?oc=5)
+
+2026-12-09 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
+
+Source: [Le Figaro](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSFpHVVJiNm9RTHB6WGhzamNkd2dydERpSzVtMjJYTG41QmNaRGhNaVZVbDZJZ2g4TnM2cjlnQVFaZEJFczFyNHl4MlJTeW9FakpPZVpjRmg3dEVRcjZZRUVyV3FVdjIxYjNMVHo0N28zdTJSSTVITVloZzFxdVBBMU1lR2k1U3RCajdRQnMyOEd6S0RwVjJPUndVeDNRRmVjSy1rZ184YzJTYWM?oc=5)
+
+---
+
+### [Aloxe-Corton. Un apiculteur offre des pots de miel lors du repas des aînés - Le Bien Public](https://news.google.com/rss/articles/CBMitAFBVV95cUxNUHhRUWctMVE5WUZnaEJlTU8weXl1QlNndmNXM3lZRkNQeGZoNmwyX205WGwzUVU0RkJEakNCWVpiamxQbG43S0M5eTdmaEU4UmV5aURlS0szLUpiYVlDRWRGcFBHQ3lMdmxlb0pFOVhoenpHR1BmWFY2a1U0TVl0NVUyMjkxZXVjOGhVM29sYVBuUjNDMTRCZXc0cE5Gb0ZLZ3FKVFFfU3l3RTl3UUQ3b3FlZ0c?oc=5)
+
+2026-12-09 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
+
+Source: [Le Bien Public](https://news.google.com/rss/articles/CBMitAFBVV95cUxNUHhRUWctMVE5WUZnaEJlTU8weXl1QlNndmNXM3lZRkNQeGZoNmwyX205WGwzUVU0RkJEakNCWVpiamxQbG43S0M5eTdmaEU4UmV5aURlS0szLUpiYVlDRWRGcFBHQ3lMdmxlb0pFOVhoenpHR1BmWFY2a1U0TVl0NVUyMjkxZXVjOGhVM29sYVBuUjNDMTRCZXc0cE5Gb0ZLZ3FKVFFfU3l3RTl3UUQ3b3FlZ0c?oc=5)
+
+---
+
+### [2027 FIFA Women’s World Cup Draw: Pots Unveiled](https://news.google.com/rss/articles/CBMipgFBVV95cUxQcWdfeC1lYWRXZmpVdl9vNjRXekZsSHlWblpxVEdTajUyMTB1X2h5UnhpczVJdVN6LTdXVkhvWkwtOW42VTd1NHR0YXBXbm56VENhUld5TWh6SFk4SXNJd2Q5bUhsdERRMVAxUmhOdDdFWjY0eTluSWwzc1BIWHFhelBKVjNNWWNrM2ZkRndOeml0Wjlzdk9UUzN6SWlCYVl0dUFtU0xn?oc=5)
+
+2026-12-09 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
+
+Source: [Cameroon-Tribune](https://news.google.com/rss/articles/CBMipgFBVV95cUxQcWdfeC1lYWRXZmpVdl9vNjRXekZsSHlWblpxVEdTajUyMTB1X2h5UnhpczVJdVN6LTdXVkhvWkwtOW42VTd1NHR0YXBXbm56VENhUld5TWh6SFk4SXNJd2Q5bUhsdERRMVAxUmhOdDdFWjY0eTluSWwzc1BIWHFhelBKVjNNWWNrM2ZkRndOeml0Wjlzdk9UUzN6SWlCYVl0dUFtU0xn?oc=5)
+
+---
+
+### [En décembre, les jardiniers expérimentés surélèvent leurs pots d’hortensias à l’aide de deux briques pour une raison qui n’a rien à voir avec le froid - Mon Jardin ma maison](https://news.google.com/rss/articles/CBMi9AJBVV95cUxQeGluamI0VTJKQjhaZlI2ZE1MQUhqblh1SUxfT2xCYnM2WExyLTBscEdFZFpFQ19oNHJkTkROQjg5cDN3ZjJWdmNjeWpNQVNOSUdHUG8wOUtpRGRXVzJNbGZaTFNLdXVQNi1DWVROdGVDY2RMVE5sb2hwRmFHQWJoMC1xYXlYU2drd2R2SXQwbWVtenlrX1VDMXFoS0FFWWtyNzc5QzFQTGVqWEV3REZ6bmM3dFhSU1dBUnJSR3FDN0hUaHdVWmVpMzZSTm52aGVMM0JZdGFNZWtyMFlmM1hhVWY0N2FhcFctRDM2Mm1IOFlpQTJRSWpIdHFYdnZ5X24tczJRV20xNkNPa25odzVDZmNhNkZaMDcxWjdkZjBRUGpMU2tkaWhCb0wzbWJjN3FvUk1FbmlERHZjUC0xME9MaE1kZlZzY1IzSHRLUU9vSm5WaHhMT010eDloV1RsdDJKR04zS3J0MEQ5VjB3X013dV9BWi0?oc=5)
+
+2026-12-08 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
+
+Source: [Mon Jardin ma maison](https://news.google.com/rss/articles/CBMi9AJBVV95cUxQeGluamI0VTJKQjhaZlI2ZE1MQUhqblh1SUxfT2xCYnM2WExyLTBscEdFZFpFQ19oNHJkTkROQjg5cDN3ZjJWdmNjeWpNQVNOSUdHUG8wOUtpRGRXVzJNbGZaTFNLdXVQNi1DWVROdGVDY2RMVE5sb2hwRmFHQWJoMC1xYXlYU2drd2R2SXQwbWVtenlrX1VDMXFoS0FFWWtyNzc5QzFQTGVqWEV3REZ6bmM3dFhSU1dBUnJSR3FDN0hUaHdVWmVpMzZSTm52aGVMM0JZdGFNZWtyMFlmM1hhVWY0N2FhcFctRDM2Mm1IOFlpQTJRSWpIdHFYdnZ5X24tczJRV20xNkNPa25odzVDZmNhNkZaMDcxWjdkZjBRUGpMU2tkaWhCb0wzbWJjN3FvUk1FbmlERHZjUC0xME9MaE1kZlZzY1IzSHRLUU9vSm5WaHhMT010eDloV1RsdDJKR04zS3J0MEQ5VjB3X013dV9BWi0?oc=5)
+
+---
+
+### [Envoyer Dylan Larkin au Minnesota: l’idée folle pour réparer les pots cassés](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY3gxcTRTMFRwaUlOQXQ1Wi1UdWJLZWE1dWtxbldxS1FMS2hfLVBSWU54SlJjUXVVYXk1a25zdHVLZkNpQ2pwQmpRU0xkaVZ6QUlIVWZBYUdJUVMtbTZhVVdIYmdWeWUyZF9MSmxQa1F5aWJpalhkYXBnOHJhN0tDXzhGNUEyclBuVEVtVk12MEs0aTB1bE1lWmh5Vms3dWJUa2NXVjBud2trQQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
+
+Source: [Hockey30](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY3gxcTRTMFRwaUlOQXQ1Wi1UdWJLZWE1dWtxbldxS1FMS2hfLVBSWU54SlJjUXVVYXk1a25zdHVLZkNpQ2pwQmpRU0xkaVZ6QUlIVWZBYUdJUVMtbTZhVVdIYmdWeWUyZF9MSmxQa1F5aWJpalhkYXBnOHJhN0tDXzhGNUEyclBuVEVtVk12MEs0aTB1bE1lWmh5Vms3dWJUa2NXVjBud2trQQ?oc=5)
+
+---
 
 ### [450 pots de tabac, des cartouches et des milliers d'euros saisis](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPS2lFcjM4NGxIbkpsbmNhTGhJOFd2NnhpSGtGdk9WVUY4TTEzUmYzeTZ3ekltWXM2Z3ZiLUlPNVA0bm50VVlMZDZXbDduQ1JxN0VEV0MxYzhQUFZ3ZlgyLVpPMmg5WHFWa3pZLVVQYWs4aEpBZGV6UHBiOTlxU3NhdVlXcGJwX00xZWx3LVFub1VwWDViRDdHWXJOMkVVZkVISVFCSVo3TlpqRGZNRTF2SE8tTjhXT01NckFDVE5MVFh3bnM?oc=5)
 

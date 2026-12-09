@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Urofollitropin ?">
-<strong>Urofollitropin</strong> compte actuellement <strong>39 articles d’actualité</strong> et 9 indications prédites.
+<strong>Urofollitropin</strong> compte actuellement <strong>45 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,57 @@ Cette page associe les indications prédites par l’IA pour Urofollitropin aux 
 <p><a href="{{ '/drugs/urofollitropin/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (39)
+## Actualités associées (45)
+
+### [Conchy-les-Pots (60490) - Résultats de l'élection présidentielle 2027 - Le Figaro](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSFpHVVJiNm9RTHB6WGhzamNkd2dydERpSzVtMjJYTG41QmNaRGhNaVZVbDZJZ2g4TnM2cjlnQVFaZEJFczFyNHl4MlJTeW9FakpPZVpjRmg3dEVRcjZZRUVyV3FVdjIxYjNMVHo0N28zdTJSSTVITVloZzFxdVBBMU1lR2k1U3RCajdRQnMyOEd6S0RwVjJPUndVeDNRRmVjSy1rZ184YzJTYWM?oc=5)
+
+2026-12-09 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
+
+Source: [Le Figaro](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSFpHVVJiNm9RTHB6WGhzamNkd2dydERpSzVtMjJYTG41QmNaRGhNaVZVbDZJZ2g4TnM2cjlnQVFaZEJFczFyNHl4MlJTeW9FakpPZVpjRmg3dEVRcjZZRUVyV3FVdjIxYjNMVHo0N28zdTJSSTVITVloZzFxdVBBMU1lR2k1U3RCajdRQnMyOEd6S0RwVjJPUndVeDNRRmVjSy1rZ184YzJTYWM?oc=5)
+
+---
+
+### [Aloxe-Corton. Un apiculteur offre des pots de miel lors du repas des aînés - Le Bien Public](https://news.google.com/rss/articles/CBMitAFBVV95cUxNUHhRUWctMVE5WUZnaEJlTU8weXl1QlNndmNXM3lZRkNQeGZoNmwyX205WGwzUVU0RkJEakNCWVpiamxQbG43S0M5eTdmaEU4UmV5aURlS0szLUpiYVlDRWRGcFBHQ3lMdmxlb0pFOVhoenpHR1BmWFY2a1U0TVl0NVUyMjkxZXVjOGhVM29sYVBuUjNDMTRCZXc0cE5Gb0ZLZ3FKVFFfU3l3RTl3UUQ3b3FlZ0c?oc=5)
+
+2026-12-09 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
+
+Source: [Le Bien Public](https://news.google.com/rss/articles/CBMitAFBVV95cUxNUHhRUWctMVE5WUZnaEJlTU8weXl1QlNndmNXM3lZRkNQeGZoNmwyX205WGwzUVU0RkJEakNCWVpiamxQbG43S0M5eTdmaEU4UmV5aURlS0szLUpiYVlDRWRGcFBHQ3lMdmxlb0pFOVhoenpHR1BmWFY2a1U0TVl0NVUyMjkxZXVjOGhVM29sYVBuUjNDMTRCZXc0cE5Gb0ZLZ3FKVFFfU3l3RTl3UUQ3b3FlZ0c?oc=5)
+
+---
+
+### [Ce qu'il faut savoir sur ce traitement expérimental contre la migraine - Santé Magazine](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdW5qazRvb0pta3JJRWhucDljNERvUnVvX3B6ZU41eTN2N3hkVS00S1NORzhRdDNPOHN5ZjJZazZvamFmQTBpQ3ZXTmFWQ0pJa3cxNTlLdVU2OVZVcVl6SU5GTUV1UTRCb3hPdmduTERZb1U2YTg5TnVEaVJfUWNSYTZOMWRSbXo0NVJsS3FINHhVaEVMNEZ1ZVhUZmR0SGQzU3N2a1VfMUpLUnJPRm9xLW9zWm03QUdTSGt4dFB4ZngtZGpCZlpkcmVNeEZmbHJFMWhYbjJn?oc=5)
+
+2026-12-09 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [Santé Magazine](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdW5qazRvb0pta3JJRWhucDljNERvUnVvX3B6ZU41eTN2N3hkVS00S1NORzhRdDNPOHN5ZjJZazZvamFmQTBpQ3ZXTmFWQ0pJa3cxNTlLdVU2OVZVcVl6SU5GTUV1UTRCb3hPdmduTERZb1U2YTg5TnVEaVJfUWNSYTZOMWRSbXo0NVJsS3FINHhVaEVMNEZ1ZVhUZmR0SGQzU3N2a1VfMUpLUnJPRm9xLW9zWm03QUdTSGt4dFB4ZngtZGpCZlpkcmVNeEZmbHJFMWhYbjJn?oc=5)
+
+---
+
+### [2027 FIFA Women’s World Cup Draw: Pots Unveiled](https://news.google.com/rss/articles/CBMipgFBVV95cUxQcWdfeC1lYWRXZmpVdl9vNjRXekZsSHlWblpxVEdTajUyMTB1X2h5UnhpczVJdVN6LTdXVkhvWkwtOW42VTd1NHR0YXBXbm56VENhUld5TWh6SFk4SXNJd2Q5bUhsdERRMVAxUmhOdDdFWjY0eTluSWwzc1BIWHFhelBKVjNNWWNrM2ZkRndOeml0Wjlzdk9UUzN6SWlCYVl0dUFtU0xn?oc=5)
+
+2026-12-09 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
+
+Source: [Cameroon-Tribune](https://news.google.com/rss/articles/CBMipgFBVV95cUxQcWdfeC1lYWRXZmpVdl9vNjRXekZsSHlWblpxVEdTajUyMTB1X2h5UnhpczVJdVN6LTdXVkhvWkwtOW42VTd1NHR0YXBXbm56VENhUld5TWh6SFk4SXNJd2Q5bUhsdERRMVAxUmhOdDdFWjY0eTluSWwzc1BIWHFhelBKVjNNWWNrM2ZkRndOeml0Wjlzdk9UUzN6SWlCYVl0dUFtU0xn?oc=5)
+
+---
+
+### [En décembre, les jardiniers expérimentés surélèvent leurs pots d’hortensias à l’aide de deux briques pour une raison qui n’a rien à voir avec le froid - Mon Jardin ma maison](https://news.google.com/rss/articles/CBMi9AJBVV95cUxQeGluamI0VTJKQjhaZlI2ZE1MQUhqblh1SUxfT2xCYnM2WExyLTBscEdFZFpFQ19oNHJkTkROQjg5cDN3ZjJWdmNjeWpNQVNOSUdHUG8wOUtpRGRXVzJNbGZaTFNLdXVQNi1DWVROdGVDY2RMVE5sb2hwRmFHQWJoMC1xYXlYU2drd2R2SXQwbWVtenlrX1VDMXFoS0FFWWtyNzc5QzFQTGVqWEV3REZ6bmM3dFhSU1dBUnJSR3FDN0hUaHdVWmVpMzZSTm52aGVMM0JZdGFNZWtyMFlmM1hhVWY0N2FhcFctRDM2Mm1IOFlpQTJRSWpIdHFYdnZ5X24tczJRV20xNkNPa25odzVDZmNhNkZaMDcxWjdkZjBRUGpMU2tkaWhCb0wzbWJjN3FvUk1FbmlERHZjUC0xME9MaE1kZlZzY1IzSHRLUU9vSm5WaHhMT010eDloV1RsdDJKR04zS3J0MEQ5VjB3X013dV9BWi0?oc=5)
+
+2026-12-08 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
+
+Source: [Mon Jardin ma maison](https://news.google.com/rss/articles/CBMi9AJBVV95cUxQeGluamI0VTJKQjhaZlI2ZE1MQUhqblh1SUxfT2xCYnM2WExyLTBscEdFZFpFQ19oNHJkTkROQjg5cDN3ZjJWdmNjeWpNQVNOSUdHUG8wOUtpRGRXVzJNbGZaTFNLdXVQNi1DWVROdGVDY2RMVE5sb2hwRmFHQWJoMC1xYXlYU2drd2R2SXQwbWVtenlrX1VDMXFoS0FFWWtyNzc5QzFQTGVqWEV3REZ6bmM3dFhSU1dBUnJSR3FDN0hUaHdVWmVpMzZSTm52aGVMM0JZdGFNZWtyMFlmM1hhVWY0N2FhcFctRDM2Mm1IOFlpQTJRSWpIdHFYdnZ5X24tczJRV20xNkNPa25odzVDZmNhNkZaMDcxWjdkZjBRUGpMU2tkaWhCb0wzbWJjN3FvUk1FbmlERHZjUC0xME9MaE1kZlZzY1IzSHRLUU9vSm5WaHhMT010eDloV1RsdDJKR04zS3J0MEQ5VjB3X013dV9BWi0?oc=5)
+
+---
 
 ### [Migraine : un traitement expérimental donne des résultats prometteurs, un nouvel espoir pour 12 millions de Français ?](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPa0ppTHBSaWVZLWNUVWtZaS1MalhhS2JYbDI0bW5CT2RfOXZOSGN6bjZ0M21LOGJlc1FLQ090OU92dW9xNzVPSmRqUzY3czRUdVhPNzBiX2UtME5oQnRGUjVpOWVKSVA1UjNLX2JPQk0zLVlsMXJZTV9GVmRFN1VieHp5cEpFVVJlUmx1UU1iaXN5SmV5QTBmWUREZHlhdUV0eDRSRVl1bjFIbTBpTlE3aE9ENnJ3Skt5RjFUVTMzcUZQT2NDalBVWTlJYU5NQTBhNVBRZWh6WHNxbUlGa2E4NjZ0OGJsZw?oc=5)
 
@@ -170,6 +220,16 @@ Source: [Bourse Direct](https://news.google.com/rss/articles/CBMikAJBVV95cUxOXzd
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [Boursier.com](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQc0QyLTBHaTJidGxfdDgyNWxQLXBLdWxGVEJyMjlMWWNyblRUclRtYVQzOEFZOHUyWWRrVm5EYm9DNVpNRkpBdUxYZldzUE5FS2x0VmEtaml3aXRoVV9sbUEtbzlydDRFRk9GUDltNFFpcElRalVvU1BtRE9OazV2cmhFZ0JPckJIOUZXX0VRUlhtZmNCYUJJdGJtUXQ0aGRmcFhTSks5X1NsX2NPTHBFSHRtUzlKMEhOV1RrYjVjbU1tWXlDU3AwWld1LTFFNE1NaGxv?oc=5)
+
+---
+
+### [Envoyer Dylan Larkin au Minnesota: l’idée folle pour réparer les pots cassés](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY3gxcTRTMFRwaUlOQXQ1Wi1UdWJLZWE1dWtxbldxS1FMS2hfLVBSWU54SlJjUXVVYXk1a25zdHVLZkNpQ2pwQmpRU0xkaVZ6QUlIVWZBYUdJUVMtbTZhVVdIYmdWeWUyZF9MSmxQa1F5aWJpalhkYXBnOHJhN0tDXzhGNUEyclBuVEVtVk12MEs0aTB1bE1lWmh5Vms3dWJUa2NXVjBud2trQQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
+
+Source: [Hockey30](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY3gxcTRTMFRwaUlOQXQ1Wi1UdWJLZWE1dWtxbldxS1FMS2hfLVBSWU54SlJjUXVVYXk1a25zdHVLZkNpQ2pwQmpRU0xkaVZ6QUlIVWZBYUdJUVMtbTZhVVdIYmdWeWUyZF9MSmxQa1F5aWJpalhkYXBnOHJhN0tDXzhGNUEyclBuVEVtVk12MEs0aTB1bE1lWmh5Vms3dWJUa2NXVjBud2trQQ?oc=5)
 
 ---
 

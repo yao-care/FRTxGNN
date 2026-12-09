@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Pretomanid. 5 indications prédites."
 permalink: /news/pretomanid/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-09
 ---
 
 # Actualités sur Pretomanid
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Pretomanid ?">
-<strong>Pretomanid</strong> compte actuellement <strong>3 articles d’actualité</strong> et 5 indications prédites.
+<strong>Pretomanid</strong> compte actuellement <strong>4 articles d’actualité</strong> et 5 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ Cette page associe les indications prédites par l’IA pour Pretomanid aux dern
 <p><a href="{{ '/drugs/pretomanid/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (3)
+## Actualités associées (4)
 
 ### [Ne vous laissez pas aller à la complaisance face à la lèpre, même si le nombre de nouveaux cas a fortement diminué.](https://news.google.com/rss/articles/CBMiigFBVV95cUxOSFpBNzFTVFBOeTlGZ2p6QWZiNWRUQXE3dHE3bUY5NDJkWEY0R1hJbHJHc3pKNk1mNG9nUHpESlE3Q21GVUkwQmVZUXZYZDBabHIxX2g0c21zQUNUQTE3bFBpVy1yUmRsNkM1TGlJemh0TXNxU1MxZURpUVpLTzZPYWltb2J1UElHUVE?oc=5)
 
@@ -56,6 +56,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxOSFpBNz
 <span class="news-basis">Lien: “Lèpre” → indication prédite «&nbsp;Lèpre (leprosy)&nbsp;» (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxNVGVjdi1vdVZVZG1hOFBTUjFhSGlTVzhYbmNjZDlJUUlhMDRvR0JwaGNpZjhOZk56eWFrNFp4VTRLVTBvZFVsQllaV1VlV3lacGp0d3JmQ2NKMHRPWWZyRFptUVlObDdMd3U1WG5jUEFJR2hZWExoSWt3dXRHa2JTaGdUMHVONmg1bDdwdkEwODl3X1FRRlBvNk5vZmhiQkQz?oc=5)
+
+---
+
+### [Enseigner l’inclusion, construire l’appartenance : l’éducation inclusive pour lutter contre la stigmatisation liée à la lèpre (maladie de Hansen) - Education International](https://news.google.com/rss/articles/CBMigwJBVV95cUxOaWk4VVdNaFpMZDZETmN6SWs4Q3FjS1VHdmtQZUkwNmFjMk9WdTE5ZnNoQXlqQUxyVGtOVTg3NmVEek1LQk54ZC1VdEFoMVRSY09LUERLalZ4Y21hSHY1R1p3NGRKWmE0U3g1Q25DN1ItaXhJUzR0TG9jMERBVF8xN3pKSnBERFp6R0pReHlITXBmNU1nZEhjV3dhaG1jbnVTcm9Fd25xeHNXS2RQeE9CemlsRzVfNmxDenZrYThabnlQbmdwZDhZRFowRU1KYlFybjNkRG1uS1h4UDM1aXg0RWMyT21iSXBTMHdzdEZfWU0yWjNJdmRiTk8yOTRyanJfZGtv?oc=5)
+
+2026-12-03 <span class="news-indication-tag">Lèpre</span>
+
+<span class="news-basis">Lien: “Lèpre” → indication prédite «&nbsp;Lèpre (leprosy)&nbsp;» (L5)</span>
+
+Source: [Education International](https://news.google.com/rss/articles/CBMigwJBVV95cUxOaWk4VVdNaFpMZDZETmN6SWs4Q3FjS1VHdmtQZUkwNmFjMk9WdTE5ZnNoQXlqQUxyVGtOVTg3NmVEek1LQk54ZC1VdEFoMVRSY09LUERLalZ4Y21hSHY1R1p3NGRKWmE0U3g1Q25DN1ItaXhJUzR0TG9jMERBVF8xN3pKSnBERFp6R0pReHlITXBmNU1nZEhjV3dhaG1jbnVTcm9Fd25xeHNXS2RQeE9CemlsRzVfNmxDenZrYThabnlQbmdwZDhZRFowRU1KYlFybjNkRG1uS1h4UDM1aXg0RWMyT21iSXBTMHdzdEZfWU0yWjNJdmRiTk8yOTRyanJfZGtv?oc=5)
 
 ---
 

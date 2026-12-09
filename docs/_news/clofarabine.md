@@ -42,6 +42,46 @@ Cette page associe les indications prédites par l’IA pour Clofarabine aux der
 
 ## Actualités associées (50)
 
+### [Zoladex déremboursé : les profits d’AstraZeneca avant les malades du cancer - NPA](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcTZjNUE0cVotY1UtRV9FRzdFc3NkT2dYMDQ4endGTW5Oa3hjdk1fd0ZLU25uX1Q3VHEta1RyaENveDBud0FLbFRWMUwyeFJTQ1J1Z2lNbnNPT0gtTnZVRVk0T05DQzVjb2NVQnozUkduNGlpQW5ScDhaRzU0bGctSVFoc2ZyQlhPRnlHb1g2c2pPMXNHQWlLcHptNjBTQ01UT0dIRlhSSEZTOFUwNkR6ZVRmbE1PS2df?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Neuroblastome (neuroblastoma)&nbsp;» (L4)</span>
+
+Source: [NPA - L’Anticapitaliste](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcTZjNUE0cVotY1UtRV9FRzdFc3NkT2dYMDQ4endGTW5Oa3hjdk1fd0ZLU25uX1Q3VHEta1RyaENveDBud0FLbFRWMUwyeFJTQ1J1Z2lNbnNPT0gtTnZVRVk0T05DQzVjb2NVQnozUkduNGlpQW5ScDhaRzU0bGctSVFoc2ZyQlhPRnlHb1g2c2pPMXNHQWlLcHptNjBTQ01UT0dIRlhSSEZTOFUwNkR6ZVRmbE1PS2df?oc=5)
+
+---
+
+### [LD26275: Les grands-parents maternels luttent pour élever un petit-enfant atteint d'un cancer](https://news.google.com/rss/articles/CBMipgFBVV95cUxOcmtBZUdlTHJ3NXUtU2FGel83THNRRDhueEZvdnVRMjU0cmV2TVhxQWN6eHNzSmhqLXd6NmNBa0VxM05yTXJiOENGUFhMMGhsTlhHWWx0Sm4yTk5QazRNT0dRRktSYXItUE15Y0ZYZngzeGF4YUt5RWZ6bnUta1BJZzF4MUVIS0RHTVpRYUdOcFR6SnpROGJRSzFFTzl2RFBRWGtjamxB?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Neuroblastome (neuroblastoma)&nbsp;» (L4)</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxOcmtBZUdlTHJ3NXUtU2FGel83THNRRDhueEZvdnVRMjU0cmV2TVhxQWN6eHNzSmhqLXd6NmNBa0VxM05yTXJiOENGUFhMMGhsTlhHWWx0Sm4yTk5QazRNT0dRRktSYXItUE15Y0ZYZngzeGF4YUt5RWZ6bnUta1BJZzF4MUVIS0RHTVpRYUdOcFR6SnpROGJRSzFFTzl2RFBRWGtjamxB?oc=5)
+
+---
+
+### [CRIS Contre le Cancer lance une étude sur les bactéries intestinales et leur lien possible avec le cancer colorectal](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPdU1JYzVLa19mTHhoemNxT2lRVDRUSnJwNWJrazNGcUpEOExuaXZaR0E1MXEzWE5hRDF1YnJNTmktbmlTMnFrTkE4WFBCTmJla3RKYkxtMUF3ZUpIV1FobkhZT29VR3dXWGRvaVZRWXFOUXl6aHFYV1lIbGJOOUNTdkhnWGxVTjlVYjRKVlcwdUVDOUJNUHlwZWQ2RzVMNEtCc2d6ejBxdENvVTVZYVEtQy1IdmVYci1qZWFVaVlYckYtWEtkUUt5QV9jMTBJOGdBMVVhT2RfemN2Nlpsby1HN1dfdTZNZ9IB6wFBVV95cUxOVzNQQXUzaEFQRE5RUkxPSVlJUDh2UHRVanFURERSX1NXUjRWQzJ3UzUyaUVBSWFqRV9uTXQtWlgzU0lBd1p4Uldrby1xTmNmUGl0YUM5S09oTEdkOTEwLXZROGRwQS1ZVlFUTG9TRklnV1dNX05oMUh3MnpTdXN6YUM5UlZQbFBuOVVmQl9WeUJFbFNBd3NxY3RXWTA3SEhaTmVtc0tJVFVsXzVJVEZYUGI2TDZHa1JfR1hQOFoyQlAtM0xvRmFDME1Vell5NEpPX2t4UEhRVGFxNE9pTVFoMW9UdDdGZ1N2eGZn?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Neuroblastome (neuroblastoma)&nbsp;» (L4)</span>
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPdU1JYzVLa19mTHhoemNxT2lRVDRUSnJwNWJrazNGcUpEOExuaXZaR0E1MXEzWE5hRDF1YnJNTmktbmlTMnFrTkE4WFBCTmJla3RKYkxtMUF3ZUpIV1FobkhZT29VR3dXWGRvaVZRWXFOUXl6aHFYV1lIbGJOOUNTdkhnWGxVTjlVYjRKVlcwdUVDOUJNUHlwZWQ2RzVMNEtCc2d6ejBxdENvVTVZYVEtQy1IdmVYci1qZWFVaVlYckYtWEtkUUt5QV9jMTBJOGdBMVVhT2RfemN2Nlpsby1HN1dfdTZNZ9IB6wFBVV95cUxOVzNQQXUzaEFQRE5RUkxPSVlJUDh2UHRVanFURERSX1NXUjRWQzJ3UzUyaUVBSWFqRV9uTXQtWlgzU0lBd1p4Uldrby1xTmNmUGl0YUM5S09oTEdkOTEwLXZROGRwQS1ZVlFUTG9TRklnV1dNX05oMUh3MnpTdXN6YUM5UlZQbFBuOVVmQl9WeUJFbFNBd3NxY3RXWTA3SEhaTmVtc0tJVFVsXzVJVEZYUGI2TDZHa1JfR1hQOFoyQlAtM0xvRmFDME1Vell5NEpPX2t4UEhRVGFxNE9pTVFoMW9UdDdGZ1N2eGZn?oc=5)
+
+---
+
+### [La Russie approuve la distribution de trois nouveaux médicaments contre le cancer.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQ0Y4SVMzMXpnb1JVZ1h3TWNFc3o3UTk4Tjk0YS0tQk84U1NXQkZGNGxaSHp2WU5UMWp3WVpQemhmak8zRUU3cUVnamIxeE00UDBJOEo2Uk5pUlRsZDBudkFYbkczV2loZVU3ajJsaHlWZm5yMTg0aDFBdTV3OGdfV2x1NlhoNzJY?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Neuroblastome (neuroblastoma)&nbsp;» (L4)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQ0Y4SVMzMXpnb1JVZ1h3TWNFc3o3UTk4Tjk0YS0tQk84U1NXQkZGNGxaSHp2WU5UMWp3WVpQemhmak8zRUU3cUVnamIxeE00UDBJOEo2Uk5pUlRsZDBudkFYbkczV2loZVU3ajJsaHlWZm5yMTg0aDFBdTV3OGdfV2x1NlhoNzJY?oc=5)
+
+---
+
 ### [Cancer de l'œsophage : les boissons à cette température triplent les risques - Pourquoi Docteur](https://news.google.com/rss/articles/CBMivwFBVV95cUxPc2x3YUZCaU14LUF3Y19hS2dNYURITHRxc1R0RlFWYUhkczZzQmFyYmFiMmM3UDZPeEdmQlQycVJZWm9xck9ZN09TcWx6N2hNY05NSmRPVUF6OUI3QXZnaU5DSkU5MGVSQjVnT3Yzci1oTFRHdG1jaUR5U1BZOVZfWVRKTzFrLXprZ284VU1NSzRTUXlOeHBBV0ozckFCSm1vVzYzVUoxdDdXMURnc3R3Z0dCNEFDbm51ZHl1dmZPNA?oc=5)
 
 2026-12-08 <span class="news-indication-tag">cancer</span>
@@ -109,6 +149,16 @@ Source: [JIM.fr](https://news.google.com/rss/articles/CBMimAFBVV95cUxNY0VlR0JtdV
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Neuroblastome (neuroblastoma)&nbsp;» (L4)</span>
 
 Source: [Le Quotidien du Pharmacien](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQODdzMm1nMjRvT0dsTUJXYXNkdUtuSFNwUDBJMHNNQWlXYzlwdlZzMzdBbEwwZnJOTWQ4TGg3RTk2SjVFV0otb1RFM2wyWGlvaHZTdEZial8tQklhdUluTHlIMFpDYkRxUVE0UHpzVnkyTXFvWU9lMk4zVm9MWnVsR0kwTGV6Q3BXTjVzeUI3TGRZU0lmZ1A1WkVuTXlTQlhQZUxMcHlvbUJLMDNNckhTOXZCeDlFRXpNWkoxalJRWDNJT1ZuQXBweC1HSW5UcExzM0VaMTF3?oc=5)
+
+---
+
+### [Lipides et cancer : quand et comment atteindre les cibles ?](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQaGg0U215TkpQUWtrUW1VU2RHQm81UEVtbldXcXZwMTRucm5JeUVlZlZUTU1qMkpfSFdRVzllekNSTm5pZzFGdkthelhzLTN5dnB5X1BRTzhWM1ZmaFNaU3Z4dUg1YU9fNUtJX2x0Skw3alhoV1duNkhVMV9QSmw4RzZWeDNXc1JRSnZ3TlUwNnRQVjM5NzZ1SENaTjdFRnQwNTdKN19faTFPbnN4ZEl0U2ZucmkzMEpLVUNpWjJwRTh5dS1ueDlmQUhSRkY3Q2lFXzEzQjJidHZkTDN5ZXVzaFgzZlo?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Neuroblastome (neuroblastoma)&nbsp;» (L4)</span>
+
+Source: [Cardio-online](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQaGg0U215TkpQUWtrUW1VU2RHQm81UEVtbldXcXZwMTRucm5JeUVlZlZUTU1qMkpfSFdRVzllekNSTm5pZzFGdkthelhzLTN5dnB5X1BRTzhWM1ZmaFNaU3Z4dUg1YU9fNUtJX2x0Skw3alhoV1duNkhVMV9QSmw4RzZWeDNXc1JRSnZ3TlUwNnRQVjM5NzZ1SENaTjdFRnQwNTdKN19faTFPbnN4ZEl0U2ZucmkzMEpLVUNpWjJwRTh5dS1ueDlmQUhSRkY3Q2lFXzEzQjJidHZkTDN5ZXVzaFgzZlo?oc=5)
 
 ---
 
@@ -342,6 +392,16 @@ Source: [Ouest-France](https://news.google.com/rss/articles/CBMisgJBVV95cUxObDFY
 
 ---
 
+### [Bethesda fait tester The Elder Scrolls VI à un fan atteint d’un cancer](https://news.google.com/rss/articles/CBMimwFBVV95cUxOWmxUUVRhN0EyRG1acmFaU2JmbUlPVkM4YS1HNDlTMFhuUmJnVDk0dnEzbTNKa2RodWlXV25MQjFIRUV5NmRKekpiU2l2X2VnTEFmdFZEN2pmSEhKVEFPbXE4WjBYMkQxb2tVaXZCeG5pU21VTDlDM2JQaEo3T2lSdGRKX1RTMm83TmxqcGVUOGMwY2tpYU54eXVhZw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Neuroblastome (neuroblastoma)&nbsp;» (L4)</span>
+
+Source: [Le-Joueur.fr](https://news.google.com/rss/articles/CBMimwFBVV95cUxOWmxUUVRhN0EyRG1acmFaU2JmbUlPVkM4YS1HNDlTMFhuUmJnVDk0dnEzbTNKa2RodWlXV25MQjFIRUV5NmRKekpiU2l2X2VnTEFmdFZEN2pmSEhKVEFPbXE4WjBYMkQxb2tVaXZCeG5pU21VTDlDM2JQaEo3T2lSdGRKX1RTMm83TmxqcGVUOGMwY2tpYU54eXVhZw?oc=5)
+
+---
+
 ### [Un nouveau bâtiment dédié à la neurologie et à l'oncologie aux Hôpitaux civils de Colmar](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZ1NROUd5S1RPSnEyVzM3aEx4SkRfYmxPNUllMnNPY1VUQzlaYWRlZDcwSTRXdTY3b2NOUEw4NTRZd1BaeElUb1NTQVdGWlhDTzJqTHRaMi1YX1prSXl4TzFmeDJNSE5RekdRVGNoZGE5cG1zTXM3MWpXNVZFRnFjX0dHRWcwdHdpRjN6d3dxTnZDdTBicUFBOHF3TzNkSjFCRUJYcC1CU1htTHFzbVlJbzc1TkxYUjhaei1peUoxMVpyNV9oV1RiUg?oc=5)
 
 2026-12-07 <span class="news-indication-tag">oncologie</span>
@@ -369,6 +429,16 @@ Source: [Monde de Stars](https://news.google.com/rss/articles/CBMiygFBVV95cUxQOF
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Neuroblastome (neuroblastoma)&nbsp;» (L4)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMifEFVX3lxTE4xZ0p2VWRQNUJDUy14ZEh4Wmt1R2ZGQWxUZDhPM1VRRjdVeks3Mk0wT0d3SERvQ1FVOEI2REhzU1Zoejd1bWtodjh2Zm9SMEN5MERXQ1dVbjdiYnpKOUVKUnYwZWp1ZS1ZNUZVVGtSRHJ6aGs5Vm5hU2RmYms?oc=5)
+
+---
+
+### [La génétique et les habitudes malsaines augmentent conjointement le risque de cancer colorectal - Ma Clinique](https://news.google.com/rss/articles/CBMiugFBVV95cUxQY0tMOXhjZVVsNjhGVHlaeTBhVzJuQlZnNkEwcVBlZ2FMX1hiUzBHamxKekNiaWNHeVhNN1htRXBKdE0tQUN5c3B2UThNczFiaTdZd1ZLSlZkczEyMzlqY2hJcENILWNzQjNlZDJKLWt3OXRQU1lpb01CWEtKdE0zZmlrMXRfMDBRSElZaUtScld3ampqX0xTQ1JjclFkMGQyVV9kR1M0M0d4TWFCbGpIU29YUC0zM1hDQWc?oc=5)
+
+2026-12-07 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Neuroblastome (neuroblastoma)&nbsp;» (L4)</span>
+
+Source: [Ma Clinique](https://news.google.com/rss/articles/CBMiugFBVV95cUxQY0tMOXhjZVVsNjhGVHlaeTBhVzJuQlZnNkEwcVBlZ2FMX1hiUzBHamxKekNiaWNHeVhNN1htRXBKdE0tQUN5c3B2UThNczFiaTdZd1ZLSlZkczEyMzlqY2hJcENILWNzQjNlZDJKLWt3OXRQU1lpb01CWEtKdE0zZmlrMXRfMDBRSElZaUtScld3ampqX0xTQ1JjclFkMGQyVV9kR1M0M0d4TWFCbGpIU29YUC0zM1hDQWc?oc=5)
 
 ---
 
@@ -469,76 +539,6 @@ Source: [Laodong.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPVUdiUn
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Neuroblastome (neuroblastoma)&nbsp;» (L4)</span>
 
 Source: [CiberCuba](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbmw2RFBIZ2gwTHZoVE9uNG9tN3FJTjZiXzFnNHkycVZCbTJrXzNRblVHeGl5SEhKSzNpdmxjMHk1VmlrczNMTkYwRDFlM3U4SGdvRFoxR3pHNUp5RFUwUklxbDFDWk4tcXZFTmh0QWN3by13QURJQ2dsa2l6aXZZdVVJS3ZYTUpmUnNMZ3JPWFBKY2dCYzlkR0tWbEhuX2x5N0VLaUQ5VkNncU5QdngxM1pzMHRvYmlwUWJuNngyUERHQQ?oc=5)
-
----
-
-### [Atteint d’un cancer, un fan invité par Bethesda joue 1h40 à The Elder Scrolls VI: Sentinel : « Ce sera ce que les](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZVd2QUlBV1V6OW5Jend6MmJqaHExa3BaSk5rSGdMOEdLb0xFMGp6TDQwbXhkMFo5NlB3UExNTm9uMmd5MFRuRHJXUEl5NWlmcjJJYU5pWXFMN05DTkRLRnRQR3NQeGd6bHlYdEpvMGYzb0cySWEzSV9kWmZnckdzdzlhWF9lWm5zejVB?oc=5)
-
-2026-12-07 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Neuroblastome (neuroblastoma)&nbsp;» (L4)</span>
-
-Source: [pro-gamer.fr](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZVd2QUlBV1V6OW5Jend6MmJqaHExa3BaSk5rSGdMOEdLb0xFMGp6TDQwbXhkMFo5NlB3UExNTm9uMmd5MFRuRHJXUEl5NWlmcjJJYU5pWXFMN05DTkRLRnRQR3NQeGd6bHlYdEpvMGYzb0cySWEzSV9kWmZnckdzdzlhWF9lWm5zejVB?oc=5)
-
----
-
-### [Bethesda a emmené un fan d'Elder Scrolls atteint d'un cancer pour jouer à une première version de Sentinel : "Chaque question que j'ai posée sur ce que je voulais était déjà prévue pour être dedans ou dedans" - Fun Academy](https://news.google.com/rss/articles/CBMiwwJBVV95cUxORnB0dUcxRlFOcmlyclBYSG5Mek9fN1lZVjcxVTlsTFR0aGdTMU1jVmZRSFVLRXVUVmJ1YzJ1OXdLSXd4V1NOcTdVdWdSdl9odWw1enJ0aUlaUmVLTU1CaWNiUTdDdHIyZFREbU96aWNBdElXQWJsOU41MmdpM0xNbkRKREVjOEhuLWhWcGsyU3I0dVNJdlA1WXhkWVBrbUlXa1F4X0lIZXQ5ZUYwSU1DWDZDcXFSVjl3M0gyV2o1VXJQc3FnRHZtZFdnU2RtNkdZTWJfVHF4YkpUanV0VDNQTGhWQmkzRXRZVjRTLWNBSXJrUkp3MlJQMHR3NXlVeGMwUGNRU2JxclZYdTFHSTJmS2dDSURNaElLcW8xaGtRQ0VGOWtMXzNacUk3aGFBa3U2eUYzUHNaeS16c3pxWUNDYXkzYw?oc=5)
-
-2026-12-06 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Neuroblastome (neuroblastoma)&nbsp;» (L4)</span>
-
-Source: [Fun Academy](https://news.google.com/rss/articles/CBMiwwJBVV95cUxORnB0dUcxRlFOcmlyclBYSG5Mek9fN1lZVjcxVTlsTFR0aGdTMU1jVmZRSFVLRXVUVmJ1YzJ1OXdLSXd4V1NOcTdVdWdSdl9odWw1enJ0aUlaUmVLTU1CaWNiUTdDdHIyZFREbU96aWNBdElXQWJsOU41MmdpM0xNbkRKREVjOEhuLWhWcGsyU3I0dVNJdlA1WXhkWVBrbUlXa1F4X0lIZXQ5ZUYwSU1DWDZDcXFSVjl3M0gyV2o1VXJQc3FnRHZtZFdnU2RtNkdZTWJfVHF4YkpUanV0VDNQTGhWQmkzRXRZVjRTLWNBSXJrUkp3MlJQMHR3NXlVeGMwUGNRU2JxclZYdTFHSTJmS2dDSURNaElLcW8xaGtRQ0VGOWtMXzNacUk3aGFBa3U2eUYzUHNaeS16c3pxWUNDYXkzYw?oc=5)
-
----
-
-### [Cette adolescente pensait souffrir de la chaleur, ses maux de tête cachaient une tumeur cérébrale - Science et vie](https://news.google.com/rss/articles/CBMijAJBVV95cUxQQXdrLXl6RVlvZ0ZzS09zMG5HSmtrRk9RdXJ5YmFZempDc2FWOW43cDRrcjA3RGZyY0FjekszOVdEUUd0VGUzalNaekM3XzhGMy1hUGdMX05mMDZ0eUMxQVdXek1BRnNvR3l1YVBwSDZVbnhDQmZ5TExDX3dvSUZMTnJkZlRyN1VYeWc1eHQ4OGNaTV91S0hSSDBPQ050ZmhRUUJrXzdIUncxUTFvblVBcVJ5azJzSVI4ZDZaVkZDeW1nZEFwTERhOEJuWHM5ZGN5X0JzeVBHQVpkdFE3VUZXTllYUUdHUlRhTWxpWlU4NllCZl9wRTVvV2hva0J1bHFuN3lsaGtrRG41cWNk?oc=5)
-
-2026-12-06 <span class="news-indication-tag">tumeur</span> <span class="news-indication-tag">maux de tête</span>
-
-<span class="news-basis">Lien: “tumeur” → indication prédite «&nbsp;Neuroblastome (neuroblastoma)&nbsp;» (L4)</span>
-
-Source: [Science et vie](https://news.google.com/rss/articles/CBMijAJBVV95cUxQQXdrLXl6RVlvZ0ZzS09zMG5HSmtrRk9RdXJ5YmFZempDc2FWOW43cDRrcjA3RGZyY0FjekszOVdEUUd0VGUzalNaekM3XzhGMy1hUGdMX05mMDZ0eUMxQVdXek1BRnNvR3l1YVBwSDZVbnhDQmZ5TExDX3dvSUZMTnJkZlRyN1VYeWc1eHQ4OGNaTV91S0hSSDBPQ050ZmhRUUJrXzdIUncxUTFvblVBcVJ5azJzSVI4ZDZaVkZDeW1nZEFwTERhOEJuWHM5ZGN5X0JzeVBHQVpkdFE3VUZXTllYUUdHUlRhTWxpWlU4NllCZl9wRTVvV2hva0J1bHFuN3lsaGtrRG41cWNk?oc=5)
-
----
-
-### [Peut-on prévenir l'apparition d'un cancer de la prostate ? - Allo Docteurs](https://news.google.com/rss/articles/CBMimAFBVV95cUxQc3Z6OUd2Sk4tMXBna1VqSVZXSndZdnBELWxhN211NmFtWFM5UXZTMUhoM3FtQUhCQkdQMUFJQXJENmVvakwtY1o0cHUtbWxuaGk2RnVLN0tXU3RzVjVLMjVGd1VDN2FDNGw5emc4YlhmYUE0TTdrbVJEWDVWMFlBU3JVU19zYmY4Ty1HM29OdGktcjBiOEJ1WA?oc=5)
-
-2026-12-06 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Neuroblastome (neuroblastoma)&nbsp;» (L4)</span>
-
-Source: [Allo Docteurs](https://news.google.com/rss/articles/CBMimAFBVV95cUxQc3Z6OUd2Sk4tMXBna1VqSVZXSndZdnBELWxhN211NmFtWFM5UXZTMUhoM3FtQUhCQkdQMUFJQXJENmVvakwtY1o0cHUtbWxuaGk2RnVLN0tXU3RzVjVLMjVGd1VDN2FDNGw5emc4YlhmYUE0TTdrbVJEWDVWMFlBU3JVU19zYmY4Ty1HM29OdGktcjBiOEJ1WA?oc=5)
-
----
-
-### [Frank Michael emporté par le cancer du poumon : les 7 signes d'alerte à connaître absolument](https://news.google.com/rss/articles/CBMihAJBVV95cUxOenRXN19NQlYwbGhBSUFLWlZyWVh5UGNFOU82ejkzUmhxVFBuM21BRFhUcHVGMGVRdk01aDVlM3NmZVBBeUNqekZwNzgtdWlSak1iQ3Z5VnhWVGZjQk1vRkYxTkhQLVd6Njc5QVI0Tm1oMDVVelluNlkzSFFPLUlBbmplVy1IazM1RnZUbzA3RzNzekRrQWdpSjVrMjNQa3lCb19wa3E4UEh5ZmR6a2ZlYmphclg2VVRUMlB4bUhmSV9RNXB1VUZ1MlhRSktoamtFNllDeXZiTmNXVGs1Q2pndlplRVlsSjJwRVlaLVNpZDMwSENnbU1sTWpoS1hjbDJTTzV3UQ?oc=5)
-
-2026-12-06 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Neuroblastome (neuroblastoma)&nbsp;» (L4)</span>
-
-Source: [Doctissimo](https://news.google.com/rss/articles/CBMihAJBVV95cUxOenRXN19NQlYwbGhBSUFLWlZyWVh5UGNFOU82ejkzUmhxVFBuM21BRFhUcHVGMGVRdk01aDVlM3NmZVBBeUNqekZwNzgtdWlSak1iQ3Z5VnhWVGZjQk1vRkYxTkhQLVd6Njc5QVI0Tm1oMDVVelluNlkzSFFPLUlBbmplVy1IazM1RnZUbzA3RzNzekRrQWdpSjVrMjNQa3lCb19wa3E4UEh5ZmR6a2ZlYmphclg2VVRUMlB4bUhmSV9RNXB1VUZ1MlhRSktoamtFNllDeXZiTmNXVGs1Q2pndlplRVlsSjJwRVlaLVNpZDMwSENnbU1sTWpoS1hjbDJTTzV3UQ?oc=5)
-
----
-
-### [Lula passe par le bloc opératoire pour retirer un cancer de la peau au niveau du bras et se faire opérer des paupières](https://news.google.com/rss/articles/CBMi-AFBVV95cUxPZDhTVDAzOVF6MTFoM09KLUk1ZjhTeU02Y01rUmdCWEwwQkhEZE51SmNfYmZEcFB4UHVTMXJmYmFHQnhnaDVuVVYwSUhjRTB5N0xZOXhDN05SdFk3cnIwSWVpX016aVctZUZ1UjMwNUI3TERnV1NmRng3UFVQekVyN0prcXhsb2dZSVZwRmgwZUVHRVF2a3ZReGU5QW9RWTlzUnRieC1jVE5la3dramxoaFNCYUptRkc1a0lwV1N3OFFTRWtfMkVXS0JnNF9LbVBwODNnZTYwTVh0Qk0taXdsMGtKU0xzenFjR2s5RUREOTB2YUNmbVE5a9IB-AFBVV95cUxPZDhTVDAzOVF6MTFoM09KLUk1ZjhTeU02Y01rUmdCWEwwQkhEZE51SmNfYmZEcFB4UHVTMXJmYmFHQnhnaDVuVVYwSUhjRTB5N0xZOXhDN05SdFk3cnIwSWVpX016aVctZUZ1UjMwNUI3TERnV1NmRng3UFVQekVyN0prcXhsb2dZSVZwRmgwZUVHRVF2a3ZReGU5QW9RWTlzUnRieC1jVE5la3dramxoaFNCYUptRkc1a0lwV1N3OFFTRWtfMkVXS0JnNF9LbVBwODNnZTYwTVh0Qk0taXdsMGtKU0xzenFjR2s5RUREOTB2YUNmbVE5aw?oc=5)
-
-2026-12-06 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Neuroblastome (neuroblastoma)&nbsp;» (L4)</span>
-
-Source: [Demócrata](https://news.google.com/rss/articles/CBMi-AFBVV95cUxPZDhTVDAzOVF6MTFoM09KLUk1ZjhTeU02Y01rUmdCWEwwQkhEZE51SmNfYmZEcFB4UHVTMXJmYmFHQnhnaDVuVVYwSUhjRTB5N0xZOXhDN05SdFk3cnIwSWVpX016aVctZUZ1UjMwNUI3TERnV1NmRng3UFVQekVyN0prcXhsb2dZSVZwRmgwZUVHRVF2a3ZReGU5QW9RWTlzUnRieC1jVE5la3dramxoaFNCYUptRkc1a0lwV1N3OFFTRWtfMkVXS0JnNF9LbVBwODNnZTYwTVh0Qk0taXdsMGtKU0xzenFjR2s5RUREOTB2YUNmbVE5a9IB-AFBVV95cUxPZDhTVDAzOVF6MTFoM09KLUk1ZjhTeU02Y01rUmdCWEwwQkhEZE51SmNfYmZEcFB4UHVTMXJmYmFHQnhnaDVuVVYwSUhjRTB5N0xZOXhDN05SdFk3cnIwSWVpX016aVctZUZ1UjMwNUI3TERnV1NmRng3UFVQekVyN0prcXhsb2dZSVZwRmgwZUVHRVF2a3ZReGU5QW9RWTlzUnRieC1jVE5la3dramxoaFNCYUptRkc1a0lwV1N3OFFTRWtfMkVXS0JnNF9LbVBwODNnZTYwTVh0Qk0taXdsMGtKU0xzenFjR2s5RUREOTB2YUNmbVE5aw?oc=5)
-
----
-
-### [Bethesda invite un patient atteint d’un cancer à jouer à The Elder Scrolls 6, malgré une fuite annonçant sa sortie en 2029](https://news.google.com/rss/articles/CBMi-gFBVV95cUxONHZvaGxsWElCY1RJWDRNZ3ZfanJHbG4yWFRWMXkybVBJMUROaXo4S1hsQmhPOXZNOExHRnJmSGJENmliLVJuRm93YUtRNm5MWDdkVG8wOTBwNVl0dTNaY05meHNJYlk2c2VwQ01VOE84eEZ1ZmhObHNoamtQQkZlZnJvNHplTXQ1a1NGcDlUcF9odDU5emt3U2JROFI1aWNiU2o3SXZHQnlJRnp4SHRJNU51UnFJQ0IxUDZoYWlwaWR6eGdvZnFjaEtHeUs2UVJTcVdpWW9RU3Q0dnpnODRIc0VxZl9iUm1qV1I3bzRwQzU1NHRYU0EzaEtB?oc=5)
-
-2026-12-06 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Neuroblastome (neuroblastoma)&nbsp;» (L4)</span>
-
-Source: [Notebookcheck.fr](https://news.google.com/rss/articles/CBMi-gFBVV95cUxONHZvaGxsWElCY1RJWDRNZ3ZfanJHbG4yWFRWMXkybVBJMUROaXo4S1hsQmhPOXZNOExHRnJmSGJENmliLVJuRm93YUtRNm5MWDdkVG8wOTBwNVl0dTNaY05meHNJYlk2c2VwQ01VOE84eEZ1ZmhObHNoamtQQkZlZnJvNHplTXQ1a1NGcDlUcF9odDU5emt3U2JROFI1aWNiU2o3SXZHQnlJRnp4SHRJNU51UnFJQ0IxUDZoYWlwaWR6eGdvZnFjaEtHeUs2UVJTcVdpWW9RU3Q0dnpnODRIc0VxZl9iUm1qV1I3bzRwQzU1NHRYU0EzaEtB?oc=5)
 
 ---
 
