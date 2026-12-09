@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Actualités sur maladies cardiaques (heart disease)"
+title: "Actualités sur cardiopathie (heart disease)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur maladies cardiaques (heart disease). 6 articles, 3 médicaments associés."
+description: "Actualités santé sur cardiopathie (heart disease). 8 articles, 3 médicaments associés."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
-# Actualités sur maladies cardiaques (heart disease)
+# Actualités sur cardiopathie (heart disease)
 
 [← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Quelles actualités concernent maladies cardiaques (heart disease) ?">
-<strong>maladies cardiaques (heart disease)</strong> compte actuellement <strong>6 articles d’actualité</strong> et 3 médicaments associés.
+<p class="key-answer" data-question="Quelles actualités concernent cardiopathie (heart disease) ?">
+<strong>cardiopathie (heart disease)</strong> compte actuellement <strong>8 articles d’actualité</strong> et 3 médicaments associés.
 </p>
 
 <div class="key-takeaway">
-Cette page rassemble les dernières actualités santé sur «&nbsp;maladies cardiaques&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
+Cette page rassemble les dernières actualités santé sur «&nbsp;cardiopathie&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
 </div>
 
 <div class="related-drugs-card">
@@ -32,13 +32,29 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;maladies card
 </ul>
 </div>
 
-## Actualités associées (6)
+## Actualités associées (8)
+
+### [De nouvelles approches chirurgicales améliorent les résultats pour les enfants atteints d’une cardiopathie congénitale complexe - Ma Clinique](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQS1BRSkNFbm9ybXhQenJ0VWNHdWJPeDRCTXI4bzJZNl9RdXhyZ1hKRGZ2a2U4YnFVZzdRWUgwOTRVSjJSYW1mZ1RzVmVxRG5JNUlFdi1OdkFFT2RXQWNSZ1NhdXA5SHVoRy1wSmpmeEFYWktTZktPR3F6QzdrV0VidW5idVhHOGlQYlBJT0luWkliOHdfY3lIMU1FcGV2VXhTNUFmWExaOHJualFsa1pmel91NzJmS19CaThUdGZCTWIzdXc5cWZfc0hHX3VOYlhiYlg2N01sOWUzMnViR2lUbGc5VQ?oc=5)
+
+2026-12-08
+
+Source: [Ma Clinique](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQS1BRSkNFbm9ybXhQenJ0VWNHdWJPeDRCTXI4bzJZNl9RdXhyZ1hKRGZ2a2U4YnFVZzdRWUgwOTRVSjJSYW1mZ1RzVmVxRG5JNUlFdi1OdkFFT2RXQWNSZ1NhdXA5SHVoRy1wSmpmeEFYWktTZktPR3F6QzdrV0VidW5idVhHOGlQYlBJT0luWkliOHdfY3lIMU1FcGV2VXhTNUFmWExaOHJualFsa1pmel91NzJmS19CaThUdGZCTWIzdXc5cWZfc0hHX3VOYlhiYlg2N01sOWUzMnViR2lUbGc5VQ?oc=5)
+
+---
 
 ### [Dans la province de Nghe An, de nombreux enfants handicapés et atteints de maladies cardiaques bénéficient d'examens médicaux et de traitements gratuits.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaGtoZ2k3d0JkRTlRc0Y4NXVEbGlnV3dwOFVGcjExY3V6U19nTnZjMFFBcDdBYk5HYnR4NW9aUXQydzlMaFRIYi03aC04YUpDRUNlQlB0VTRxa2NfUmxKYVVVRnJqaHVrNTJwa3ZTaVZRZ3Z3WFl6Nm1fVTRwaXBiamJfSjhINFlWbUV5N210WFhBaFh5SGE4WHVyMzNISjhhcGRxSGl1aTlBNFU?oc=5)
 
 2026-12-08
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaGtoZ2k3d0JkRTlRc0Y4NXVEbGlnV3dwOFVGcjExY3V6U19nTnZjMFFBcDdBYk5HYnR4NW9aUXQydzlMaFRIYi03aC04YUpDRUNlQlB0VTRxa2NfUmxKYVVVRnJqaHVrNTJwa3ZTaVZRZ3Z3WFl6Nm1fVTRwaXBiamJfSjhINFlWbUV5N210WFhBaFh5SGE4WHVyMzNISjhhcGRxSGl1aTlBNFU?oc=5)
+
+---
+
+### [Avec seulement 1 % de chances de survie, la mère atteinte d'une cardiopathie congénitale a accouché sans problème de son enfant.](https://news.google.com/rss/articles/CBMimwFBVV95cUxOYnl6akhLellaazlYenhNS2pZSlJCUkpZLWRFeDl0eXdJMlF4cVJGcjF6UTQ5VE9iR1NRRGFORkVQc0huZlZHMWEwY0tUYVdubDhCcUUxY1NFbDVod3ktQnFmVnVFcEVYdTBQeXFDZFJqb3NRRE1YM3haVkZWYkFRLW1ETzJYNEJzWlRtZ2pwdmdJS2daMmV6Sl9USQ?oc=5)
+
+2026-12-07
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxOYnl6akhLellaazlYenhNS2pZSlJCUkpZLWRFeDl0eXdJMlF4cVJGcjF6UTQ5VE9iR1NRRGFORkVQc0huZlZHMWEwY0tUYVdubDhCcUUxY1NFbDVod3ktQnFmVnVFcEVYdTBQeXFDZFJqb3NRRE1YM3haVkZWYkFRLW1ETzJYNEJzWlRtZ2pwdmdJS2daMmV6Sl9USQ?oc=5)
 
 ---
 

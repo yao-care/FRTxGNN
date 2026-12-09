@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Ioversol. 9 indications prédites."
 permalink: /news/ioversol/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-09
 ---
 
 # Actualités sur Ioversol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Ioversol ?">
-<strong>Ioversol</strong> compte actuellement <strong>2 articles d’actualité</strong> et 9 indications prédites.
+<strong>Ioversol</strong> compte actuellement <strong>3 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Cette page associe les indications prédites par l’IA pour Ioversol aux derni�
 <p><a href="{{ '/drugs/ioversol/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (2)
+## Actualités associées (3)
+
+### [Calvitie : ce peigne électrique fait presque repousser tous les poils en 28 jours chez la souris, une piste très prometteuse pour les cheveux - Charente Libre](https://news.google.com/rss/articles/CBMilwJBVV95cUxOYWRjMktLZ18xQ2ZNWlRWekNWX25DQV8ySDNRY0ZacUFhT29QaGlBbmM4dEN2cWpsQmV6aWpWQVNCLWI2UTVDblkycFgweUZyeHQzQ25zMnZYd0FGSWxwVTVfRTlSY0prRGhPRGJBWE5BVlF4TlJ3NVM4Q0x1dC02bjRkM0dRdlVmSEEtT1YzY1FmSGFmZjNDeHA2elVQMHZObDZJR3U3TXNoWjBEb0R1bHpkamhFa2o5ZkwtakZzMjY0R1lnWU1UdzNqWXRQbkU5dkt4Qk5FckIyR2pvbmRiM212c1FZMVRBSG9fTXU5ZDNDSjRENzQ2Zm1oUk1hbkRWS3V5dzdreWMzNzN2V1ZnZ1hFN0lQQzQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">calvitie</span>
+
+<span class="news-basis">Lien: “calvitie” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L5)</span>
+
+Source: [Charente Libre](https://news.google.com/rss/articles/CBMilwJBVV95cUxOYWRjMktLZ18xQ2ZNWlRWekNWX25DQV8ySDNRY0ZacUFhT29QaGlBbmM4dEN2cWpsQmV6aWpWQVNCLWI2UTVDblkycFgweUZyeHQzQ25zMnZYd0FGSWxwVTVfRTlSY0prRGhPRGJBWE5BVlF4TlJ3NVM4Q0x1dC02bjRkM0dRdlVmSEEtT1YzY1FmSGFmZjNDeHA2elVQMHZObDZJR3U3TXNoWjBEb0R1bHpkamhFa2o5ZkwtakZzMjY0R1lnWU1UdzNqWXRQbkU5dkt4Qk5FckIyR2pvbmRiM212c1FZMVRBSG9fTXU5ZDNDSjRENzQ2Zm1oUk1hbkRWS3V5dzdreWMzNzN2V1ZnZ1hFN0lQQzQ?oc=5)
+
+---
 
 ### [Photo : La chute de cheveux touche de nombreuses personnes et suscite souvent de l'inquiétude lorsqu'elle s'installe au fil des années.](https://news.google.com/rss/articles/CBMibEFVX3lxTFBLVWZLa2wzSTNsS3hOcDJha3RONkUyNWhpdF9tMnhyQ3o4WU91RHMtcGpHaEpnUkFyYzlrc21TTXA3c3RMZHg1d3NsMVlkbWd2SUNEYmhjUDhSNFliaEZPemxUcWJKcklhMHdqcQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Temsirolimus. 3 indications prédites."
 permalink: /news/temsirolimus/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-09
 ---
 
 # Actualités sur Temsirolimus
@@ -43,7 +43,7 @@ Cette page associe les indications prédites par l’IA pour Temsirolimus aux de
 
 <span class="news-basis">Lien: “cancer du rein” → indication d'origine</span>
 
-Source: [Medi-Sphere](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPeWgtM2t6TVBvbUswRmpsaDRtTGQyX3pTVkRZM2d4XzFlY1VFWWJLeGlJM2JHYW50NzE5MXB4R1pINUlKdlZ6U2hRSloxWGFBX0ctWndJOFVtU0JIR2xxMVdDQUNkUUZOTWZud2I2OG9UQU1lelJfVFhHMGtQWjFRRHp4SnZoUlRRNF9hXzFDdTVGb2VCa2dUajA5cC1hSkkzYTQxOG8xRkhONWxpNGNtd1RrUDZ3aDgxNS1kWkxRd2Y1Zm9oY3FURW1wakliUnBabEtOby1nN3Y0di1sclJESnF3?oc=5)
+Source: [Medi-Sphere](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPeWgtM2t6TVBvbUswRmpsaDRtTGQyX3pTVkRZM2d4XzFlY1VFWWJLeGlJM2JHYW50NzE5MXB4R1pINUlKdlZ6U2hRSloxWGFBX0ctWndJOFVtU0JIR2xxMVdDQUNkUUZOTWZud2I2OG9UQU1lelJfVFhHMGtQWjFRRHp4SnZoUlRRNF9hXzFDdTVGb2VCa2dUajA5cC1hSkkzYTQxOG8xRkhONWxpNGNtd1RrUDZ3aDgxNS1kWkxRd2Y1Zm9oY3FURW1wakliUnBabEtOby1nN3Y0di1sclJESnF3?oc=5) · [Le Spécialiste](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPUUVzRWMxdDB1OUE4ekRSZTFnMlByeTV4R3JGZUNMQUoxc2lGRFdlSVQzSlNSQzVtX2xjTWVnODJhUkF0UVZIN2xlYTd5RnJqMTM1LUZLajR6S1gtYl9uMEp1akZCR09hOWZFQzZXWjJpdm4zZzdueHYydHZYXzNTTE1Wc3k2WUJGWkxLblE5cVg0bFJNZHNtRnY5d2JZQ1c0WUhxNTF2WEF5Z3ZCR0RYdjhjOWRZeHc1UXk5YWh3MVhicnNoRWZWZmRkc0pnZlVzQ0wzVGk2cjBGU2U2dG5KUlNlZTg?oc=5)
 
 ---
 

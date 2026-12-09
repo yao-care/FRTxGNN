@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Prilocaine. 10 indications prédites."
 permalink: /news/prilocaine/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Actualités sur Prilocaine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Prilocaine ?">
-<strong>Prilocaine</strong> compte actuellement <strong>22 articles d’actualité</strong> et 10 indications prédites.
+<strong>Prilocaine</strong> compte actuellement <strong>23 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Cette page associe les indications prédites par l’IA pour Prilocaine aux dern
 <p><a href="{{ '/drugs/prilocaine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (22)
+## Actualités associées (23)
 
 ### [Migraine : un traitement expérimental donne des résultats prometteurs, un nouvel espoir pour 12 millions de Français ?](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPa0ppTHBSaWVZLWNUVWtZaS1MalhhS2JYbDI0bW5CT2RfOXZOSGN6bjZ0M21LOGJlc1FLQ090OU92dW9xNzVPSmRqUzY3czRUdVhPNzBiX2UtME5oQnRGUjVpOWVKSVA1UjNLX2JPQk0zLVlsMXJZTV9GVmRFN1VieHp5cEpFVVJlUmx1UU1iaXN5SmV5QTBmWUREZHlhdUV0eDRSRVl1bjFIbTBpTlE3aE9ENnJ3Skt5RjFUVTMzcUZQT2NDalBVWTlJYU5NQTBhNVBRZWh6WHNxbUlGa2E4NjZ0OGJsZw?oc=5)
 
@@ -221,6 +221,16 @@ Source: [Mutualité Française Occitanie](https://news.google.com/rss/articles/C
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [IMDb](https://news.google.com/rss/articles/CBMidEFVX3lxTE51ZlNmTE1iYW5NYVJudDI5MTAzaW9QQmpjRkpZZ2dMQ25qQWhLYWFMVm9ERkF3VjFoUjlaWWUxeDF6anA5cFY2SGhSOTBXaTdvUHhSUklNdlZpZV8wU0pUQkU3dGFtN25zRG1tYS1XN3R3QWhS?oc=5)
+
+---
+
+### [Bronchite ou Covid : différences et symptômes](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1jNGVRYXJFWWNSQUF1OEJZM21TQ21ocUJEWV9vZGlyY2ZEcERONm13cVI4S3pNN0ZtM1VoejFzUWV1UkQxWi1WWFI3cU9nNUd1S0ZBQQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">bronchite</span>
+
+<span class="news-basis">Lien: “bronchite” → indication prédite «&nbsp;bronchite (bronchitis)&nbsp;» (L5)</span>
+
+Source: [Qare](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1jNGVRYXJFWWNSQUF1OEJZM21TQ21ocUJEWV9vZGlyY2ZEcERONm13cVI4S3pNN0ZtM1VoejFzUWV1UkQxWi1WWFI3cU9nNUd1S0ZBQQ?oc=5)
 
 ---
 

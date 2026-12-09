@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur cardiomyopathie hypertrophique (hypertrophic cardiomyopathy)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur cardiomyopathie hypertrophique (hypertrophic cardiomyopathy). 1 articles, 1 médicaments associés."
+description: "Actualités santé sur cardiomyopathie hypertrophique (hypertrophic cardiomyopathy). 2 articles, 1 médicaments associés."
 permalink: /news/hypertrophic-cardiomyopathy/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-09
 ---
 
 # Actualités sur cardiomyopathie hypertrophique (hypertrophic cardiomyopathy)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent cardiomyopathie hypertrophique (hypertrophic cardiomyopathy) ?">
-<strong>cardiomyopathie hypertrophique (hypertrophic cardiomyopathy)</strong> compte actuellement <strong>1 articles d’actualité</strong> et 1 médicaments associés.
+<strong>cardiomyopathie hypertrophique (hypertrophic cardiomyopathy)</strong> compte actuellement <strong>2 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;cardiomyopath
 </ul>
 </div>
 
-## Actualités associées (1)
+## Actualités associées (2)
+
+### [Cardiomyopathie hypertrophique (CMH) : 9 Français sur 10 ne la connaissent pas - Bristol Myers Squibb](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc29zSjJaZW1wS0ROWGIyMDlscFZJQkNzWVJzNEVkR05UMlRfMnRlNG52OVZXQlpGYVNqOFhGRXc0cmljOVBBSlNFVGxFcDZBd3pqb1ZXWGJMUFJLN2VjSzVxTEFlMzF5aTF5RFNnekVqck0wT2hJcVdfR3lHRXk2S2pWOF9fUmY5dUp0d0NKaUQ1a2J3b3JTUndQQzd5SXZadWMyUWowanVGVG1fZXp3ZnVVNHdBV3VsVTlubkJwM2E?oc=5)
+
+2026-12-07
+
+Source: [Bristol Myers Squibb](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc29zSjJaZW1wS0ROWGIyMDlscFZJQkNzWVJzNEVkR05UMlRfMnRlNG52OVZXQlpGYVNqOFhGRXc0cmljOVBBSlNFVGxFcDZBd3pqb1ZXWGJMUFJLN2VjSzVxTEFlMzF5aTF5RFNnekVqck0wT2hJcVdfR3lHRXk2S2pWOF9fUmY5dUp0d0NKaUQ1a2J3b3JTUndQQzd5SXZadWMyUWowanVGVG1fZXp3ZnVVNHdBV3VsVTlubkJwM2E?oc=5)
+
+---
 
 ### [Signes d’alerte, hérédité : ce qu’il faut savoir sur la cardiomyopathie hypertrophique - Yahoo Life France](https://news.google.com/rss/articles/CBMijAFBVV95cUxPcVF5RVZMVHdrTnFvYndQVWxVVkE5UFg2T1RSYUFpWnNFY0pvS2FrWUNzemR6a0k2Q3FLdm44OGdjMVpEWXV0YWNXdWRESm9qUTRrMHEzZTFXVVVNVjF0REtJaG0xQnh0b1ZQR0ZQbGwySDBEOFlSdzk0MmYzV1ZMcGZuak93LVVSelJUUg?oc=5)
 

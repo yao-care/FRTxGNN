@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Actualités sur chute de cheveux (alopecia)"
+title: "Actualités sur calvitie (alopecia)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur chute de cheveux (alopecia). 2 articles, 17 médicaments associés."
+description: "Actualités santé sur calvitie (alopecia). 3 articles, 17 médicaments associés."
 permalink: /news/alopecia/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-09
 ---
 
-# Actualités sur chute de cheveux (alopecia)
+# Actualités sur calvitie (alopecia)
 
 [← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Quelles actualités concernent chute de cheveux (alopecia) ?">
-<strong>chute de cheveux (alopecia)</strong> compte actuellement <strong>2 articles d’actualité</strong> et 17 médicaments associés.
+<p class="key-answer" data-question="Quelles actualités concernent calvitie (alopecia) ?">
+<strong>calvitie (alopecia)</strong> compte actuellement <strong>3 articles d’actualité</strong> et 17 médicaments associés.
 </p>
 
 <div class="key-takeaway">
-Cette page rassemble les dernières actualités santé sur «&nbsp;chute de cheveux&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
+Cette page rassemble les dernières actualités santé sur «&nbsp;calvitie&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
 </div>
 
 <div class="related-drugs-card">
@@ -46,7 +46,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;chute de chev
 </ul>
 </div>
 
-## Actualités associées (2)
+## Actualités associées (3)
+
+### [Calvitie : ce peigne électrique fait presque repousser tous les poils en 28 jours chez la souris, une piste très prometteuse pour les cheveux - Charente Libre](https://news.google.com/rss/articles/CBMilwJBVV95cUxOYWRjMktLZ18xQ2ZNWlRWekNWX25DQV8ySDNRY0ZacUFhT29QaGlBbmM4dEN2cWpsQmV6aWpWQVNCLWI2UTVDblkycFgweUZyeHQzQ25zMnZYd0FGSWxwVTVfRTlSY0prRGhPRGJBWE5BVlF4TlJ3NVM4Q0x1dC02bjRkM0dRdlVmSEEtT1YzY1FmSGFmZjNDeHA2elVQMHZObDZJR3U3TXNoWjBEb0R1bHpkamhFa2o5ZkwtakZzMjY0R1lnWU1UdzNqWXRQbkU5dkt4Qk5FckIyR2pvbmRiM212c1FZMVRBSG9fTXU5ZDNDSjRENzQ2Zm1oUk1hbkRWS3V5dzdreWMzNzN2V1ZnZ1hFN0lQQzQ?oc=5)
+
+2026-12-04
+
+Source: [Charente Libre](https://news.google.com/rss/articles/CBMilwJBVV95cUxOYWRjMktLZ18xQ2ZNWlRWekNWX25DQV8ySDNRY0ZacUFhT29QaGlBbmM4dEN2cWpsQmV6aWpWQVNCLWI2UTVDblkycFgweUZyeHQzQ25zMnZYd0FGSWxwVTVfRTlSY0prRGhPRGJBWE5BVlF4TlJ3NVM4Q0x1dC02bjRkM0dRdlVmSEEtT1YzY1FmSGFmZjNDeHA2elVQMHZObDZJR3U3TXNoWjBEb0R1bHpkamhFa2o5ZkwtakZzMjY0R1lnWU1UdzNqWXRQbkU5dkt4Qk5FckIyR2pvbmRiM212c1FZMVRBSG9fTXU5ZDNDSjRENzQ2Zm1oUk1hbkRWS3V5dzdreWMzNzN2V1ZnZ1hFN0lQQzQ?oc=5)
+
+---
 
 ### [Photo : La chute de cheveux touche de nombreuses personnes et suscite souvent de l'inquiétude lorsqu'elle s'installe au fil des années.](https://news.google.com/rss/articles/CBMibEFVX3lxTFBLVWZLa2wzSTNsS3hOcDJha3RONkUyNWhpdF9tMnhyQ3o4WU91RHMtcGpHaEpnUkFyYzlrc21TTXA3c3RMZHg1d3NsMVlkbWd2SUNEYmhjUDhSNFliaEZPemxUcWJKcklhMHdqcQ?oc=5)
 

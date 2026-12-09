@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Venetoclax. 6 indications prédites."
 permalink: /news/venetoclax/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Actualités sur Venetoclax
@@ -39,6 +39,136 @@ Cette page associe les indications prédites par l’IA pour Venetoclax aux dern
 </div>
 
 ## Actualités associées (50)
+
+### [Cancer de l'œsophage : les boissons à cette température triplent les risques - Pourquoi Docteur](https://news.google.com/rss/articles/CBMivwFBVV95cUxPc2x3YUZCaU14LUF3Y19hS2dNYURITHRxc1R0RlFWYUhkczZzQmFyYmFiMmM3UDZPeEdmQlQycVJZWm9xck9ZN09TcWx6N2hNY05NSmRPVUF6OUI3QXZnaU5DSkU5MGVSQjVnT3Yzci1oTFRHdG1jaUR5U1BZOVZfWVRKTzFrLXprZ284VU1NSzRTUXlOeHBBV0ozckFCSm1vVzYzVUoxdDdXMURnc3R3Z0dCNEFDbm51ZHl1dmZPNA?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
+
+Source: [Pourquoi Docteur](https://news.google.com/rss/articles/CBMivwFBVV95cUxPc2x3YUZCaU14LUF3Y19hS2dNYURITHRxc1R0RlFWYUhkczZzQmFyYmFiMmM3UDZPeEdmQlQycVJZWm9xck9ZN09TcWx6N2hNY05NSmRPVUF6OUI3QXZnaU5DSkU5MGVSQjVnT3Yzci1oTFRHdG1jaUR5U1BZOVZfWVRKTzFrLXprZ284VU1NSzRTUXlOeHBBV0ozckFCSm1vVzYzVUoxdDdXMURnc3R3Z0dCNEFDbm51ZHl1dmZPNA?oc=5)
+
+---
+
+### [Intégrer l'IA plus profondément dans le décryptage de la vie et le traitement du cancer.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdkRGcmdVNHBkd05xRVJYZEpnd2xRTHNNQzZQalRvdnlhRTVsMjQxUkV1VldaMjd2cndZcm0yNmFGMFBnOERRdTNlbXBUa1FJMlJDRTBfclA4azZKcGloVkdRa2IxNkRvWnM2cUxhZjRRa1BxZkdkMGttYjdNbW5HWlgzX2hYdmtl?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdkRGcmdVNHBkd05xRVJYZEpnd2xRTHNNQzZQalRvdnlhRTVsMjQxUkV1VldaMjd2cndZcm0yNmFGMFBnOERRdTNlbXBUa1FJMlJDRTBfclA4azZKcGloVkdRa2IxNkRvWnM2cUxhZjRRa1BxZkdkMGttYjdNbW5HWlgzX2hYdmtl?oc=5)
+
+---
+
+### [TÉMOIGNAGE. "Une grande victoire pour moi" : malade du cancer et sous immunothérapie, Emmanuelle a bouclé son semi-marathon et récolté des fonds pour la Ligue](https://news.google.com/rss/articles/CBMiogJBVV95cUxON2xNRjBlR05yTVdsMTlTZnZXWkdiV1NqVVBQeVZzM1YyTURYNk8ydEJpTlloa1owYTM4T2kwUVZnb2p2dHZHZllMeVNiU1NvOVZFbjVwNWJfLXkwTGhEWldWaERpLWpSLUZOTEZ0aU9CekZaWkowNTM5Z2VibTRoci1fTlRwaldlOHh2eTVYNXFwNlpuR1plOExGTkl0VE42ZmZHQVo0aHI0UmR5M0RJWTdKaWZwYXhSWHBtMUFIb2N0QlJxRnp5LW0xdTdsMENYX0xMRC1ueEVfR2I3allNZ19ITEx0a2x5NW9teG5RamF4LWdIRGs2dGwwLVhNVmIxczJnZmtpdDNuZHlVNlFRbGF6aU5UZjJkdTM3U2tYWnRJQQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
+
+Source: [NRPyrenees.fr](https://news.google.com/rss/articles/CBMiogJBVV95cUxON2xNRjBlR05yTVdsMTlTZnZXWkdiV1NqVVBQeVZzM1YyTURYNk8ydEJpTlloa1owYTM4T2kwUVZnb2p2dHZHZllMeVNiU1NvOVZFbjVwNWJfLXkwTGhEWldWaERpLWpSLUZOTEZ0aU9CekZaWkowNTM5Z2VibTRoci1fTlRwaldlOHh2eTVYNXFwNlpuR1plOExGTkl0VE42ZmZHQVo0aHI0UmR5M0RJWTdKaWZwYXhSWHBtMUFIb2N0QlJxRnp5LW0xdTdsMENYX0xMRC1ueEVfR2I3allNZ19ITEx0a2x5NW9teG5RamF4LWdIRGs2dGwwLVhNVmIxczJnZmtpdDNuZHlVNlFRbGF6aU5UZjJkdTM3U2tYWnRJQQ?oc=5)
+
+---
+
+### [Cancer : le détecter par une simple prise de sang, mieux le soigner… Trois pistes explorées à Dijon](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQN2pxVGRLRHJ1THhQRS1Ob21pQllzSWI0YjRNc1hRMlJGQXo1YzZzU3VOZGF1cVlfZzlPNG1JRDJSTTRMY2lweFhjaU5pNEprYUZlcDVPeHlQVHMwYW1xQW50QVRHS25sUmZFVzExUU4tRkxmOEZkVGV3YVRYVUx0Q1lYRDlqUl9ScXV5dXdtVWZfV3NvTFJfYUhiQWd2SEFxZEtlQkZsQXNjYi1lWlFPMFczMGpVRlNSVWpjRVl4bWItOU5acGRzWUN0dlFwcFQxaTZvLVIzNTZFYk1qS014SnQ4NnVrTWl5emV1Rk1fb3ctXzBtc0h0U0tR?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
+
+Source: [Actu.fr](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQN2pxVGRLRHJ1THhQRS1Ob21pQllzSWI0YjRNc1hRMlJGQXo1YzZzU3VOZGF1cVlfZzlPNG1JRDJSTTRMY2lweFhjaU5pNEprYUZlcDVPeHlQVHMwYW1xQW50QVRHS25sUmZFVzExUU4tRkxmOEZkVGV3YVRYVUx0Q1lYRDlqUl9ScXV5dXdtVWZfV3NvTFJfYUhiQWd2SEFxZEtlQkZsQXNjYi1lWlFPMFczMGpVRlNSVWpjRVl4bWItOU5acGRzWUN0dlFwcFQxaTZvLVIzNTZFYk1qS014SnQ4NnVrTWl5emV1Rk1fb3ctXzBtc0h0U0tR?oc=5)
+
+---
+
+### [Cancer du pancréas : quand le daraxonrasib sera-t-il disponible en France ? - RoseUp Association](https://news.google.com/rss/articles/CBMijAFBVV95cUxQdEJVOVhSNU5zaV92azFUY19waEo0WFV6NW1ZajJub1lFVzZLS1luVl9EZWpGRFBYSkFZTXQ2azFBZTB5enlxekRsdFhFMkszeGFxWVIxSWN4SUtSeS0zZjBEczUwUXNOc3NyRVVVQkwyMUJKYXNuWVMwSGw0MC1DUEJQTkFvaVhaYlpOZw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
+
+Source: [RoseUp Association](https://news.google.com/rss/articles/CBMijAFBVV95cUxQdEJVOVhSNU5zaV92azFUY19waEo0WFV6NW1ZajJub1lFVzZLS1luVl9EZWpGRFBYSkFZTXQ2azFBZTB5enlxekRsdFhFMkszeGFxWVIxSWN4SUtSeS0zZjBEczUwUXNOc3NyRVVVQkwyMUJKYXNuWVMwSGw0MC1DUEJQTkFvaVhaYlpOZw?oc=5)
+
+---
+
+### [Pronostic du cancer du côlon opéré : les comorbidités plus que la précarité](https://news.google.com/rss/articles/CBMimAFBVV95cUxNY0VlR0JtdVBCVjBJM1BZTEF1aHVVZFpXMnp2OXFuTFp4MnhZY0QybFhnWV8xTkZSSGRBTWxvQlhhMC1ldnUtWnZxTTd5VVpKOFd0QUI5SHZxT0FhZmtQbkxaN2ZEcFQ4bUVtaHpQMVFrVUpyWFhyaUUzQ0UxbkExdGlIVF8wMU1oZmhDeFhHNzRnOEMxeWpRRw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
+
+Source: [JIM.fr](https://news.google.com/rss/articles/CBMimAFBVV95cUxNY0VlR0JtdVBCVjBJM1BZTEF1aHVVZFpXMnp2OXFuTFp4MnhZY0QybFhnWV8xTkZSSGRBTWxvQlhhMC1ldnUtWnZxTTd5VVpKOFd0QUI5SHZxT0FhZmtQbkxaN2ZEcFQ4bUVtaHpQMVFrVUpyWFhyaUUzQ0UxbkExdGlIVF8wMU1oZmhDeFhHNzRnOEMxeWpRRw?oc=5)
+
+---
+
+### [Cancer du pancréas : un nouveau traitement dans les mains de la HAS - Le Quotidien du Pharmacien](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQODdzMm1nMjRvT0dsTUJXYXNkdUtuSFNwUDBJMHNNQWlXYzlwdlZzMzdBbEwwZnJOTWQ4TGg3RTk2SjVFV0otb1RFM2wyWGlvaHZTdEZial8tQklhdUluTHlIMFpDYkRxUVE0UHpzVnkyTXFvWU9lMk4zVm9MWnVsR0kwTGV6Q3BXTjVzeUI3TGRZU0lmZ1A1WkVuTXlTQlhQZUxMcHlvbUJLMDNNckhTOXZCeDlFRXpNWkoxalJRWDNJT1ZuQXBweC1HSW5UcExzM0VaMTF3?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
+
+Source: [Le Quotidien du Pharmacien](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQODdzMm1nMjRvT0dsTUJXYXNkdUtuSFNwUDBJMHNNQWlXYzlwdlZzMzdBbEwwZnJOTWQ4TGg3RTk2SjVFV0otb1RFM2wyWGlvaHZTdEZial8tQklhdUluTHlIMFpDYkRxUVE0UHpzVnkyTXFvWU9lMk4zVm9MWnVsR0kwTGV6Q3BXTjVzeUI3TGRZU0lmZ1A1WkVuTXlTQlhQZUxMcHlvbUJLMDNNckhTOXZCeDlFRXpNWkoxalJRWDNJT1ZuQXBweC1HSW5UcExzM0VaMTF3?oc=5)
+
+---
+
+### [Se réconcilier avec son reflet lors d'un cancer en replay - De l'autre côté du miroir - France TV](https://news.google.com/rss/articles/CBMitAFBVV95cUxNOVRnTHlIM2Y0UHZ4M01McEJRUDNzRDl4NmlleW5pSTNUYnp5MHVEZ0h6b0JjSlFmQ2VLTGt4M20xejBfWk9TZHB0X1RkNkpxaU9DQ1IwdjMzSmxEbHljZXRnYlpGT3R5RzlqSTlkOVJKbGt2R3loWmUtMlBfb3FBRHg2WUFyVDBPNzFLNTZWZ1gxN0dCenk1QUpaN1oxaEtRX3VJSTVoZDBZQkdqVFJpd04tYjM?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
+
+Source: [France TV](https://news.google.com/rss/articles/CBMitAFBVV95cUxNOVRnTHlIM2Y0UHZ4M01McEJRUDNzRDl4NmlleW5pSTNUYnp5MHVEZ0h6b0JjSlFmQ2VLTGt4M20xejBfWk9TZHB0X1RkNkpxaU9DQ1IwdjMzSmxEbHljZXRnYlpGT3R5RzlqSTlkOVJKbGt2R3loWmUtMlBfb3FBRHg2WUFyVDBPNzFLNTZWZ1gxN0dCenk1QUpaN1oxaEtRX3VJSTVoZDBZQkdqVFJpd04tYjM?oc=5)
+
+---
+
+### [Rose : alcool, cocaïne, cancer : comment j’ai choisi la vie en replay - Le goût de la vie - France TV](https://news.google.com/rss/articles/CBMisgFBVV95cUxPUXNCUFo4M3RzYzdVaU9ENTBnaTVvT1pqeG9SeC11UFdhYVBFYkpzSkFjeEExY2JOVVliek1vSkpoNXdaSFFRTHduTUh3MVZLMF9QaGhYTUt6N2hyZzlSNEJaNkJtRGIxbFVFVWptZ0NEbmdfYzhLbHJlMnRtVF9ia1pRV0o1SWZ2eGtfd1gwZjU5dm50aDJIUHpFTmxodnJNZDc2Tm1lNmJHdlA2NHpZRXdB?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
+
+Source: [France TV](https://news.google.com/rss/articles/CBMisgFBVV95cUxPUXNCUFo4M3RzYzdVaU9ENTBnaTVvT1pqeG9SeC11UFdhYVBFYkpzSkFjeEExY2JOVVliek1vSkpoNXdaSFFRTHduTUh3MVZLMF9QaGhYTUt6N2hyZzlSNEJaNkJtRGIxbFVFVWptZ0NEbmdfYzhLbHJlMnRtVF9ia1pRV0o1SWZ2eGtfd1gwZjU5dm50aDJIUHpFTmxodnJNZDc2Tm1lNmJHdlA2NHpZRXdB?oc=5)
+
+---
+
+### [Isabelle Matuidi est en rémission d’un cancer : « J’avais cette intime conviction que j’allais y arriver - La Voix du Nord](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMTN2T21CbDVTWW02azloSFI5TC1KaXpaeTlOX3VMNEtscXVvT196dzJDNzlVX0NrdjVSTUFUMnJZbjA0YjREYU9RTS1CY2tpMjZ4THNJalZLaTdlWlVzM3lUU21MMU1leXhRMFU5cXU0NGR5MmszSFp5VHY0dVZNdm95R0hWa2sxUEVlVHJnYVRadVpxVXJ4ajhHYndCNjdTOHd1MENlNmFkTXIyRW9GclhnLVR6VnFPXzdSeGlZdU5lT2haSFF4cmNqcUJ6ODJkZEQzSg?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
+
+Source: [La Voix du Nord](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMTN2T21CbDVTWW02azloSFI5TC1KaXpaeTlOX3VMNEtscXVvT196dzJDNzlVX0NrdjVSTUFUMnJZbjA0YjREYU9RTS1CY2tpMjZ4THNJalZLaTdlWlVzM3lUU21MMU1leXhRMFU5cXU0NGR5MmszSFp5VHY0dVZNdm95R0hWa2sxUEVlVHJnYVRadVpxVXJ4ajhHYndCNjdTOHd1MENlNmFkTXIyRW9GclhnLVR6VnFPXzdSeGlZdU5lT2haSFF4cmNqcUJ6ODJkZEQzSg?oc=5)
+
+---
+
+### [Journée mondiale contre le cancer 2027 : les cancers chez les jeunes adultes - HUG - Hôpitaux universitaires de Genève](https://news.google.com/rss/articles/CBMilwFBVV95cUxPRG8wNGlFT0hnMFJKcFpCMjlXN0Y2LWFWMl9QT0VqT0ZTOTZ6RUw4THdwSW4zNFJYRzJJWEJlcC1GRm1nMlM3MjJxc1RPM0dES0hzYkVMYnk2NkVjZTFYQ3Z1X1JFcVgyc0tlVXctUkVRVG9IQjdOQ2xsZGJYRUROb1dSczFhZU1JSGRUNXRQYW1qSnJnWTlj?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
+
+Source: [HUG - Hôpitaux universitaires de Genève](https://news.google.com/rss/articles/CBMilwFBVV95cUxPRG8wNGlFT0hnMFJKcFpCMjlXN0Y2LWFWMl9QT0VqT0ZTOTZ6RUw4THdwSW4zNFJYRzJJWEJlcC1GRm1nMlM3MjJxc1RPM0dES0hzYkVMYnk2NkVjZTFYQ3Z1X1JFcVgyc0tlVXctUkVRVG9IQjdOQ2xsZGJYRUROb1dSczFhZU1JSGRUNXRQYW1qSnJnWTlj?oc=5)
+
+---
+
+### ["Comme une seconde naissance": la femme de Blaise Matuidi annonce être en rémission après son cancer - RMC Sport](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOa0M2MnJtUVZKMXNkajZYYnF4QW1NN1hlVkRLOUlhY2R1TGhuSWNvRFpzbXBxbkJvNlRLTzljMEd3djA3a0cydVk0RFpvc1FkWDFrMWNIcl9Pb05BZGUzRGV2b2JRZ0R4YWFkY0E0YlBFV0twVnNFZFNfeXlrenk0YVQ0Y193cVg5aDdzYU9XNjNjLXRiWVlKcHRKckhMejh2VW9Mbk5TWGNIaEVkcVZWNmVYelRfZV9WYVJzcEdiN0ZZTElzYmw2LWdSYlNJNGtyanVYY0U0YWFVekNlMGdPVWNrYkdVbDd2T2c?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
+
+Source: [RMC Sport](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOa0M2MnJtUVZKMXNkajZYYnF4QW1NN1hlVkRLOUlhY2R1TGhuSWNvRFpzbXBxbkJvNlRLTzljMEd3djA3a0cydVk0RFpvc1FkWDFrMWNIcl9Pb05BZGUzRGV2b2JRZ0R4YWFkY0E0YlBFV0twVnNFZFNfeXlrenk0YVQ0Y193cVg5aDdzYU9XNjNjLXRiWVlKcHRKckhMejh2VW9Mbk5TWGNIaEVkcVZWNmVYelRfZV9WYVJzcEdiN0ZZTElzYmw2LWdSYlNJNGtyanVYY0U0YWFVekNlMGdPVWNrYkdVbDd2T2c?oc=5)
+
+---
+
+### [Travail et cancer du sein : que révèlent les études scientifiques ? - Pourquoi Docteur](https://news.google.com/rss/articles/CBMisAFBVV95cUxNUEkyN2JYZDZON0pqWF9rWkJVTmxTSkVkaFpWV1pPZ0kyU2pHbF92R3hZckZwQ3hvYmkwdjdaOUtpeEM5WmRvbk1mWUM5RDNlUzRSX2QzcHlEMWtseGt1Snp5MEVaSVlmVzJFNkQ2enJCLXFLVVNtaVd0TmVYX0Z1YzZ2emU4ZDNKOXRUVHVEYVMwZ1RKS05MN0R6ekxrRmItanhBdVA1YTB5T1lVUEF5dg?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
+
+Source: [Pourquoi Docteur](https://news.google.com/rss/articles/CBMisAFBVV95cUxNUEkyN2JYZDZON0pqWF9rWkJVTmxTSkVkaFpWV1pPZ0kyU2pHbF92R3hZckZwQ3hvYmkwdjdaOUtpeEM5WmRvbk1mWUM5RDNlUzRSX2QzcHlEMWtseGt1Snp5MEVaSVlmVzJFNkQ2enJCLXFLVVNtaVd0TmVYX0Z1YzZ2emU4ZDNKOXRUVHVEYVMwZ1RKS05MN0R6ekxrRmItanhBdVA1YTB5T1lVUEF5dg?oc=5)
+
+---
 
 ### [Un homme de 57 ans souffre d'un cancer des tissus mous rechu dans le bras](https://news.google.com/rss/articles/CBMiswFBVV95cUxQTE96LUJTT2pCc1hYLUpDQ0ZzZ3hyMWp1WVdLQV9xNGU4bjl1UHBJUWNjYlVmWGdCZTc1SWdCQXhDVGs4cUNIMld2d2NmLVNMd2lHY1ZuWDZBM3dmTHc0aUllN3hrUmczOVl5Z3J0eExUSWlCdmpOc2JjemZoaFlQR2poU3ktM0RNWUVZSldha3FfdXl3MFRoNkp6aC0xRnpMdlM4UHMtRmN2Yk10M1BxLXRjZw?oc=5)
 
@@ -80,6 +210,26 @@ Source: [L'Humanité](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQTUw5Q
 
 ---
 
+### [Lula opéré d’une lésion basocellulaire : découvrez les signes d’alerte de ce cancer de la peau fréquent.](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdl92QUFvMXJmMHVHVGFwQ2tjRGEzOXl2VU45SzMzZTJpc0o3Z3hvV0tzRlFwcE03WEM4Q2VBRk1JSXgtSWUzclNpT3lwV2xDcE9EVUJiNG1nNWxiUlAyTVIwNHdJeWdpbTFhcHFfT1Q2MFYwZDRJdlZwdndjSlB0TGcyN1Y3bTY5Smp5cFpna0xTUFE5S1ByN2ZkTExaMUEzQV85Q3UtdUttVVJRcEFaRFlBSlROa0RBd2RLN2hHWlBwZk5BTzhNYThoVm9aS2FsT3Y5NFlVODhKWGlySmZFeGdDcmhhTVF5?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
+
+Source: [Doctissimo](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdl92QUFvMXJmMHVHVGFwQ2tjRGEzOXl2VU45SzMzZTJpc0o3Z3hvV0tzRlFwcE03WEM4Q2VBRk1JSXgtSWUzclNpT3lwV2xDcE9EVUJiNG1nNWxiUlAyTVIwNHdJeWdpbTFhcHFfT1Q2MFYwZDRJdlZwdndjSlB0TGcyN1Y3bTY5Smp5cFpna0xTUFE5S1ByN2ZkTExaMUEzQV85Q3UtdUttVVJRcEFaRFlBSlROa0RBd2RLN2hHWlBwZk5BTzhNYThoVm9aS2FsT3Y5NFlVODhKWGlySmZFeGdDcmhhTVF5?oc=5)
+
+---
+
+### [Après avoir interrompu son traitement antiviral contre l'hépatite B il y a plus de 20 ans et avoir commencé à consommer régulièrement de l'alcool, cet homme a découvert qu'il était atteint d'un cancer du foie.](https://news.google.com/rss/articles/CBMixgFBVV95cUxNTC1ZY0tYVE9HNW96Y1Zqb1NMazhIUV9EY3BMUVNUZVFKYzQ3UF80MWpXOWpmcnFVYmJ4azNiZ05vUTVmazF0cGJleE5TTlNLaGFHN3NERVJ6SGRRWkpVcndSOGF6OFBKN2JMMXl0OTUya0h5d0hFdWYtcUpYVkhXWF96SU5hYm5VYlE2RTRfbDFnNmhsODMyUTQwSjJNUEJFQllkQkRBa19iVnBmOUR2emZYOUlWSHVlWjJHbVF4YUJrbDdlc0E?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">hépatite B</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMixgFBVV95cUxNTC1ZY0tYVE9HNW96Y1Zqb1NMazhIUV9EY3BMUVNUZVFKYzQ3UF80MWpXOWpmcnFVYmJ4azNiZ05vUTVmazF0cGJleE5TTlNLaGFHN3NERVJ6SGRRWkpVcndSOGF6OFBKN2JMMXl0OTUya0h5d0hFdWYtcUpYVkhXWF96SU5hYm5VYlE2RTRfbDFnNmhsODMyUTQwSjJNUEJFQllkQkRBa19iVnBmOUR2emZYOUlWSHVlWjJHbVF4YUJrbDdlc0E?oc=5)
+
+---
+
 ### [Traitement du cancer colorectal, une femme continue de contracter un cancer de l'utérus](https://news.google.com/rss/articles/CBMisgFBVV95cUxNSnB3VlVyS3RxWVN3N2ZjZWZZSGpiTm92Tld1SjFXZzRSYWdwWHhRQjZoS1ZYbk1DX1NqQ0NFUEEySnU5QS1rWnJjVnRwWEVDQ2UxY2VmZWdSMnktSTI2Qk5RUmJLT29yMTEwR3pKMk5nb3h2RmZrcXN1VWdzYkVOMDRBUk5PWUdna3VjOE9ZSmI3anpZOHRuWmFCR3VFZE9GS3ZGM0JvakhqUDY0a2JwVDZn?oc=5)
 
 2026-12-08 <span class="news-indication-tag">cancer</span>
@@ -87,6 +237,26 @@ Source: [L'Humanité](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQTUw5Q
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
 
 Source: [Laodong.vn](https://news.google.com/rss/articles/CBMisgFBVV95cUxNSnB3VlVyS3RxWVN3N2ZjZWZZSGpiTm92Tld1SjFXZzRSYWdwWHhRQjZoS1ZYbk1DX1NqQ0NFUEEySnU5QS1rWnJjVnRwWEVDQ2UxY2VmZWdSMnktSTI2Qk5RUmJLT29yMTEwR3pKMk5nb3h2RmZrcXN1VWdzYkVOMDRBUk5PWUdna3VjOE9ZSmI3anpZOHRuWmFCR3VFZE9GS3ZGM0JvakhqUDY0a2JwVDZn?oc=5)
+
+---
+
+### [Genfit lance la phase 2a de son essai contre un cancer des voies biliaires après des résultats positifs - Idéal Investisseur](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNMHhaWllJUnM1d2U4dFR1UXF6eEZRVTRMbnJTOUkzbkhiMHlvSmVBWWNWQ3dJRG1FczIzSEF5S0xhWUw3MUM2cjl2d2JVbEZ4NDhtVnExZ2ZjSWpDSlZ5WTJZUkF4REp4dVZQeXd2a1FRNXJNeVZQak9abktNcXlJV1h1WlItMGF1RUsyWDdvTUxJQVJXckk4QzEteTI5cnN5MHVrOUhIQnB6b0N6OHVNZlNMYkZhdFNfOHJzdFN0cTZhdXBPVVZJVWVaeUE3cllwM2wxb3M4dUFVX01jZmdwOUFoY0dUSW1TS25pOTNrRQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">cancer des voies biliaires</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
+
+Source: [Idéal Investisseur](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNMHhaWllJUnM1d2U4dFR1UXF6eEZRVTRMbnJTOUkzbkhiMHlvSmVBWWNWQ3dJRG1FczIzSEF5S0xhWUw3MUM2cjl2d2JVbEZ4NDhtVnExZ2ZjSWpDSlZ5WTJZUkF4REp4dVZQeXd2a1FRNXJNeVZQak9abktNcXlJV1h1WlItMGF1RUsyWDdvTUxJQVJXckk4QzEteTI5cnN5MHVrOUhIQnB6b0N6OHVNZlNMYkZhdFNfOHJzdFN0cTZhdXBPVVZJVWVaeUE3cllwM2wxb3M4dUFVX01jZmdwOUFoY0dUSW1TS25pOTNrRQ?oc=5)
+
+---
+
+### [Cancer de la peau détecté à partir d'une lésion indolore et non démangeante sur le doigt.](https://news.google.com/rss/articles/CBMilwFBVV95cUxPc1p5dUFEYmVkSVJLa2t2VnJlYlNYRHZYNm41ejM4SHc0OWg4eXYwdTgyajBvWW4zR1ZvczRVN0M5MkFQRVlWYTBWak5BM3FLXzhnTldCcnl5NzBMMk93blB0SlhKMUVwLXkzNUhWQkVNbFNTOG8wdDE5WkJXd2k5Y1lQNmFwY011VWhZZFFKUlVrMXBDOXlZ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxPc1p5dUFEYmVkSVJLa2t2VnJlYlNYRHZYNm41ejM4SHc0OWg4eXYwdTgyajBvWW4zR1ZvczRVN0M5MkFQRVlWYTBWak5BM3FLXzhnTldCcnl5NzBMMk93blB0SlhKMUVwLXkzNUhWQkVNbFNTOG8wdDE5WkJXd2k5Y1lQNmFwY011VWhZZFFKUlVrMXBDOXlZ?oc=5)
 
 ---
 
@@ -190,6 +360,16 @@ Source: [Monde de Stars](https://news.google.com/rss/articles/CBMiygFBVV95cUxQOF
 
 ---
 
+### [Cancer détecté à partir d'un petit hématome près de l'ongle.](https://news.google.com/rss/articles/CBMifEFVX3lxTE4xZ0p2VWRQNUJDUy14ZEh4Wmt1R2ZGQWxUZDhPM1VRRjdVeks3Mk0wT0d3SERvQ1FVOEI2REhzU1Zoejd1bWtodjh2Zm9SMEN5MERXQ1dVbjdiYnpKOUVKUnYwZWp1ZS1ZNUZVVGtSRHJ6aGs5Vm5hU2RmYms?oc=5)
+
+2026-12-07 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMifEFVX3lxTE4xZ0p2VWRQNUJDUy14ZEh4Wmt1R2ZGQWxUZDhPM1VRRjdVeks3Mk0wT0d3SERvQ1FVOEI2REhzU1Zoejd1bWtodjh2Zm9SMEN5MERXQ1dVbjdiYnpKOUVKUnYwZWp1ZS1ZNUZVVGtSRHJ6aGs5Vm5hU2RmYms?oc=5)
+
+---
+
 ### [Nouveaux médicaments, perspective de vaccin… La lutte contre le cancer peut-elle vraiment l’emporter ?](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNOEV1OXgzaEpBWGRnTW1yQlJBSVI0SG12cjgwUk5NeVF2OTNJWndmT080dWl1OEpfbEh5V09WM1VTTmVfamVzUVJ2MzhCWF81a2ViUU94X2J3cExUV1dlS2NlVGJ2NzV2T0JKUlJUYkt5UUtaWGE4YmxuUTBKS3dHdmFXVFRMSVg0dDcwbzYwV0prcndvbmZ2Q3p1QlgxcXpOcWFqVUhKRVdOMnpUaVhDcjZLUFZpSXFlTmlvZktpTWhRUG1lekprWWVUTkw4cUtGaVE?oc=5)
 
 2026-12-07 <span class="news-indication-tag">cancer</span>
@@ -197,6 +377,16 @@ Source: [Monde de Stars](https://news.google.com/rss/articles/CBMiygFBVV95cUxQOF
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
 
 Source: [L'Humanité](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNOEV1OXgzaEpBWGRnTW1yQlJBSVI0SG12cjgwUk5NeVF2OTNJWndmT080dWl1OEpfbEh5V09WM1VTTmVfamVzUVJ2MzhCWF81a2ViUU94X2J3cExUV1dlS2NlVGJ2NzV2T0JKUlJUYkt5UUtaWGE4YmxuUTBKS3dHdmFXVFRMSVg0dDcwbzYwV0prcndvbmZ2Q3p1QlgxcXpOcWFqVUhKRVdOMnpUaVhDcjZLUFZpSXFlTmlvZktpTWhRUG1lekprWWVUTkw4cUtGaVE?oc=5)
+
+---
+
+### [Une petite tache violette à la base de l'ongle s'est avérée être un cancer de la peau.](https://news.google.com/rss/articles/CBMieEFVX3lxTE01cG1EWm9IeTNzcVdoMEM4b1gzX0g4YlEwTnZKZldqTzVsV1gtSHRzVTlQT3ZqbWR1MEthOTRTb25KUUZKdy1rM2thYXpIZXhzN0hla0xtQXMzOTNZSUhIZ0hnVGVXVjIxSm93MC1rNEl0M0VxUVZwcg?oc=5)
+
+2026-12-07 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMieEFVX3lxTE01cG1EWm9IeTNzcVdoMEM4b1gzX0g4YlEwTnZKZldqTzVsV1gtSHRzVTlQT3ZqbWR1MEthOTRTb25KUUZKdy1rM2thYXpIZXhzN0hla0xtQXMzOTNZSUhIZ0hnVGVXVjIxSm93MC1rNEl0M0VxUVZwcg?oc=5)
 
 ---
 
@@ -220,6 +410,16 @@ Source: [Xboxygen](https://news.google.com/rss/articles/CBMijAFBVV95cUxONlBuQ2RN
 
 ---
 
+### [Une patiente ayant bénéficié d'une greffe de rein a découvert un cancer à partir d'une petite tache violette sur son ongle.](https://news.google.com/rss/articles/CBMijgFBVV95cUxPam5vR05mMWo0d1h1ajFLem1Fb1dpSnY4aDFPX2EzaUZoYy13bXdoZmRfcmExcDRkZm1seWM0WE9vdlFqMV9POXNEdFpqaWM0eDhNQ1RxZFg3LXZqakJZTTdwYkZTWUYzZnFGaWhzMUpNaXpsbktneEgyUFozbHRtTGI4eng3NEE1S0dHR3Fn?oc=5)
+
+2026-12-07 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxPam5vR05mMWo0d1h1ajFLem1Fb1dpSnY4aDFPX2EzaUZoYy13bXdoZmRfcmExcDRkZm1seWM0WE9vdlFqMV9POXNEdFpqaWM0eDhNQ1RxZFg3LXZqakJZTTdwYkZTWUYzZnFGaWhzMUpNaXpsbktneEgyUFozbHRtTGI4eng3NEE1S0dHR3Fn?oc=5)
+
+---
+
 ### [Une vétérane américaine atteinte d’un cancer affirme que le Canada lui a proposé l’euthanasie avant qu’elle ne voie un oncologue.](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNbUwteHRQRlJ0aGVveUwxRW5aaW1ORlJFclhFMkxKNWZDYWF4Qk1sa3JvaUJNVnl1ZWlRMlAtUFFDUVZuU18xS0Y2ZUxuQ2VBTVk2dkxDeWtUWjlIS2dFQ0VBZXFTUm1qUllWQm9OdHNPZVU3d0Jmc29VbjdPZ3NuVjItNFN3R2ltUUxlWU93V0ViXzUyREY5aVZ6LUd4X3h5eFYxWVFwYXhnQjFxcm1ud293LU90UTNhZzZJOU9YSS0yQ3N3OEhoMU1LeVNSeW1DcTJBQVJ4YUo2TnZjMlRfaVpycnNBRjEwdUlWY0c2bw?oc=5)
 
 2026-12-07 <span class="news-indication-tag">cancer</span>
@@ -237,6 +437,16 @@ Source: [Infovaticana.com](https://news.google.com/rss/articles/CBMi7wFBVV95cUxN
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
 
 Source: [jds.fr](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeTJueDVteDV3aFU2endxQ3prRGFFYWpnUWZaZGk5ZUhyeHRkNHZ2ZkVYWkFrMF9adFI2bjE2czVaQk1uM3F4TmtUZHVucUZWbXd1ZE0wMURDY2xGMXhKWTFSQy1HUkxqODFkd0tNa0hYc0dNR19FOGtWN1pyS2xId1ozODAyMlFGUms0eDVKLVZ6Wm1CaVBPc0tCVXR3SGZqSTQxWWxqdjFzUTFOOHhJQVRqcUxzbmlHVUZzNlpkM1c0cDRCc25yVQ?oc=5)
+
+---
+
+### [Le chanteur Frank Michael décédé à 79 ans d'un cancer du poumon : que sait-on des cancers dit "foudroyants" - Top Santé](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRFRGVzByTDlXZHZOY1FIQmJwclhtSTN6c3Y1cjRXeXB3dXNIcmxmYjBtVHV6NzR0RHJST0NSMG91bUxCUENLWjJpYVpxTnVjWElmUnY0N1hMZzB3MUtrc0FkZ2tnVDVfckpnU1hEUEx5SDhObC1QX1pmWjZmLTN0N1RvR29sR1BGWkVzWklzdng3SzNHazlwMGs3M0ZpQm9rSjhST3hwSldROGRsNVViVER2eW1abHdLaHdoeC1SMksxb3Q5ZzFjcjB6eWc3S1J5dWhneEYxUWJKajE2UnYwSHBiaWR0dw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
+
+Source: [Top Santé](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRFRGVzByTDlXZHZOY1FIQmJwclhtSTN6c3Y1cjRXeXB3dXNIcmxmYjBtVHV6NzR0RHJST0NSMG91bUxCUENLWjJpYVpxTnVjWElmUnY0N1hMZzB3MUtrc0FkZ2tnVDVfckpnU1hEUEx5SDhObC1QX1pmWjZmLTN0N1RvR29sR1BGWkVzWklzdng3SzNHazlwMGs3M0ZpQm9rSjhST3hwSldROGRsNVViVER2eW1abHdLaHdoeC1SMksxb3Q5ZzFjcjB6eWc3S1J5dWhneEYxUWJKajE2UnYwSHBiaWR0dw?oc=5)
 
 ---
 
@@ -280,6 +490,36 @@ Source: [Fun Academy](https://news.google.com/rss/articles/CBMiwwJBVV95cUxORnB0d
 
 ---
 
+### [Peut-on prévenir l'apparition d'un cancer de la prostate ? - Allo Docteurs](https://news.google.com/rss/articles/CBMimAFBVV95cUxQc3Z6OUd2Sk4tMXBna1VqSVZXSndZdnBELWxhN211NmFtWFM5UXZTMUhoM3FtQUhCQkdQMUFJQXJENmVvakwtY1o0cHUtbWxuaGk2RnVLN0tXU3RzVjVLMjVGd1VDN2FDNGw5emc4YlhmYUE0TTdrbVJEWDVWMFlBU3JVU19zYmY4Ty1HM29OdGktcjBiOEJ1WA?oc=5)
+
+2026-12-06 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
+
+Source: [Allo Docteurs](https://news.google.com/rss/articles/CBMimAFBVV95cUxQc3Z6OUd2Sk4tMXBna1VqSVZXSndZdnBELWxhN211NmFtWFM5UXZTMUhoM3FtQUhCQkdQMUFJQXJENmVvakwtY1o0cHUtbWxuaGk2RnVLN0tXU3RzVjVLMjVGd1VDN2FDNGw5emc4YlhmYUE0TTdrbVJEWDVWMFlBU3JVU19zYmY4Ty1HM29OdGktcjBiOEJ1WA?oc=5)
+
+---
+
+### [Frank Michael emporté par le cancer du poumon : les 7 signes d'alerte à connaître absolument](https://news.google.com/rss/articles/CBMihAJBVV95cUxOenRXN19NQlYwbGhBSUFLWlZyWVh5UGNFOU82ejkzUmhxVFBuM21BRFhUcHVGMGVRdk01aDVlM3NmZVBBeUNqekZwNzgtdWlSak1iQ3Z5VnhWVGZjQk1vRkYxTkhQLVd6Njc5QVI0Tm1oMDVVelluNlkzSFFPLUlBbmplVy1IazM1RnZUbzA3RzNzekRrQWdpSjVrMjNQa3lCb19wa3E4UEh5ZmR6a2ZlYmphclg2VVRUMlB4bUhmSV9RNXB1VUZ1MlhRSktoamtFNllDeXZiTmNXVGs1Q2pndlplRVlsSjJwRVlaLVNpZDMwSENnbU1sTWpoS1hjbDJTTzV3UQ?oc=5)
+
+2026-12-06 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
+
+Source: [Doctissimo](https://news.google.com/rss/articles/CBMihAJBVV95cUxOenRXN19NQlYwbGhBSUFLWlZyWVh5UGNFOU82ejkzUmhxVFBuM21BRFhUcHVGMGVRdk01aDVlM3NmZVBBeUNqekZwNzgtdWlSak1iQ3Z5VnhWVGZjQk1vRkYxTkhQLVd6Njc5QVI0Tm1oMDVVelluNlkzSFFPLUlBbmplVy1IazM1RnZUbzA3RzNzekRrQWdpSjVrMjNQa3lCb19wa3E4UEh5ZmR6a2ZlYmphclg2VVRUMlB4bUhmSV9RNXB1VUZ1MlhRSktoamtFNllDeXZiTmNXVGs1Q2pndlplRVlsSjJwRVlaLVNpZDMwSENnbU1sTWpoS1hjbDJTTzV3UQ?oc=5)
+
+---
+
+### [Lula passe par le bloc opératoire pour retirer un cancer de la peau au niveau du bras et se faire opérer des paupières](https://news.google.com/rss/articles/CBMi-AFBVV95cUxPZDhTVDAzOVF6MTFoM09KLUk1ZjhTeU02Y01rUmdCWEwwQkhEZE51SmNfYmZEcFB4UHVTMXJmYmFHQnhnaDVuVVYwSUhjRTB5N0xZOXhDN05SdFk3cnIwSWVpX016aVctZUZ1UjMwNUI3TERnV1NmRng3UFVQekVyN0prcXhsb2dZSVZwRmgwZUVHRVF2a3ZReGU5QW9RWTlzUnRieC1jVE5la3dramxoaFNCYUptRkc1a0lwV1N3OFFTRWtfMkVXS0JnNF9LbVBwODNnZTYwTVh0Qk0taXdsMGtKU0xzenFjR2s5RUREOTB2YUNmbVE5a9IB-AFBVV95cUxPZDhTVDAzOVF6MTFoM09KLUk1ZjhTeU02Y01rUmdCWEwwQkhEZE51SmNfYmZEcFB4UHVTMXJmYmFHQnhnaDVuVVYwSUhjRTB5N0xZOXhDN05SdFk3cnIwSWVpX016aVctZUZ1UjMwNUI3TERnV1NmRng3UFVQekVyN0prcXhsb2dZSVZwRmgwZUVHRVF2a3ZReGU5QW9RWTlzUnRieC1jVE5la3dramxoaFNCYUptRkc1a0lwV1N3OFFTRWtfMkVXS0JnNF9LbVBwODNnZTYwTVh0Qk0taXdsMGtKU0xzenFjR2s5RUREOTB2YUNmbVE5aw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMi-AFBVV95cUxPZDhTVDAzOVF6MTFoM09KLUk1ZjhTeU02Y01rUmdCWEwwQkhEZE51SmNfYmZEcFB4UHVTMXJmYmFHQnhnaDVuVVYwSUhjRTB5N0xZOXhDN05SdFk3cnIwSWVpX016aVctZUZ1UjMwNUI3TERnV1NmRng3UFVQekVyN0prcXhsb2dZSVZwRmgwZUVHRVF2a3ZReGU5QW9RWTlzUnRieC1jVE5la3dramxoaFNCYUptRkc1a0lwV1N3OFFTRWtfMkVXS0JnNF9LbVBwODNnZTYwTVh0Qk0taXdsMGtKU0xzenFjR2s5RUREOTB2YUNmbVE5a9IB-AFBVV95cUxPZDhTVDAzOVF6MTFoM09KLUk1ZjhTeU02Y01rUmdCWEwwQkhEZE51SmNfYmZEcFB4UHVTMXJmYmFHQnhnaDVuVVYwSUhjRTB5N0xZOXhDN05SdFk3cnIwSWVpX016aVctZUZ1UjMwNUI3TERnV1NmRng3UFVQekVyN0prcXhsb2dZSVZwRmgwZUVHRVF2a3ZReGU5QW9RWTlzUnRieC1jVE5la3dramxoaFNCYUptRkc1a0lwV1N3OFFTRWtfMkVXS0JnNF9LbVBwODNnZTYwTVh0Qk0taXdsMGtKU0xzenFjR2s5RUREOTB2YUNmbVE5aw?oc=5)
+
+---
+
 ### [Bethesda invite un patient atteint d’un cancer à jouer à The Elder Scrolls 6, malgré une fuite annonçant sa sortie en 2029](https://news.google.com/rss/articles/CBMi-gFBVV95cUxONHZvaGxsWElCY1RJWDRNZ3ZfanJHbG4yWFRWMXkybVBJMUROaXo4S1hsQmhPOXZNOExHRnJmSGJENmliLVJuRm93YUtRNm5MWDdkVG8wOTBwNVl0dTNaY05meHNJYlk2c2VwQ01VOE84eEZ1ZmhObHNoamtQQkZlZnJvNHplTXQ1a1NGcDlUcF9odDU5emt3U2JROFI1aWNiU2o3SXZHQnlJRnp4SHRJNU51UnFJQ0IxUDZoYWlwaWR6eGdvZnFjaEtHeUs2UVJTcVdpWW9RU3Q0dnpnODRIc0VxZl9iUm1qV1I3bzRwQzU1NHRYU0EzaEtB?oc=5)
 
 2026-12-06 <span class="news-indication-tag">cancer</span>
@@ -290,253 +530,13 @@ Source: [Notebookcheck.fr](https://news.google.com/rss/articles/CBMi-gFBVV95cUxO
 
 ---
 
-### [L’oncologie de précision, une méthode “révolutionnaire” pour cibler les tumeurs - Courrier international](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcVNhTU1RazBjQUZwcFI1b1ZKTnRTSVB0R3FWWVB1RXB0MS12eUM5MWxOQ25nQjhManV0ZkU2ektwdXJublFySlVzUW5BMl9aY2RXOERIU1cwc0tzUlRUUzJSTzJENW02Z2hxLUdqaF9XTk5xdWxlQXREd1VUd1NLMUdoMF9rNFlQa25jNXdMNXZsb0c0bklubVBXUEhQamdaX0Y1eWU5SzIzSEFMdG1vZFFrdFUzQlExQkRYUDlnMHhuNk9jemZ5bXJuNVJOMlBJ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">oncologie</span>
-
-<span class="news-basis">Lien: “oncologie” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
-
-Source: [Courrier international](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcVNhTU1RazBjQUZwcFI1b1ZKTnRTSVB0R3FWWVB1RXB0MS12eUM5MWxOQ25nQjhManV0ZkU2ektwdXJublFySlVzUW5BMl9aY2RXOERIU1cwc0tzUlRUUzJSTzJENW02Z2hxLUdqaF9XTk5xdWxlQXREd1VUd1NLMUdoMF9rNFlQa25jNXdMNXZsb0c0bklubVBXUEhQamdaX0Y1eWU5SzIzSEFMdG1vZFFrdFUzQlExQkRYUDlnMHhuNk9jemZ5bXJuNVJOMlBJ?oc=5)
-
----
-
-### [Parkinson, sclérose en plaques, cancer: comment 12 patients ont vaincu le Mont Olympe, un défi à découvrir en film à Nassogne](https://news.google.com/rss/articles/CBMitwJBVV95cUxNRWduZkRORUhvQnEtczBQdzk5ZmxVOFJiNXVETExDZmtGU3l6cUV5Q1JFdjAyNkh0ZnFRYmItdDRJSVN5SldfY2E3ZF83NWM5T2NYdFBQeGY1djBMdnhMT1hqWVBsMmc3b2F6WjZqaVE4Z1lwMnUxQVBCcVZCWWtfY0ROOWtRdVJxVU5aZGc0N09hU2VRek9EczNrbUc2MmtvcnlCVElIN2pGdUVPR09Wak1kSnF6aE1xZDh5MGh5WmQ1Sk9pNTduekpNUXh3cWxlN2dxb0FKaXZodlFXRFViT0gtQTNrTi1TbjU2NFdiaTRQcy1ScXAzdVdwWVl4QUZWNlJDMnA3MHdOVGwtN0NHcm1ILTItTlZ6RmFzQTBnZ2lsNTZaMEtfU0JzQlZEMk83UFhWNmJyNA?oc=5)
+### [Zoladex : ce traitement du cancer du sein et de la prostate ne sera plus remboursé le 15 décembre, soit 1 100 € par an - Le Tribunal du Net](https://news.google.com/rss/articles/CBMinwFBVV95cUxPRVlDVkNmZ1UzMHQ1QnNyVXJuUFhlY2JUMTB6RC1pZTNoT0JoRTQ0dkFNd1RTOC1RdFZyT0R6V05aRmh6RG1LU0lZVEVTelV6SHd0dmxzWS1VR1I4TlpJdTZWdTJGWFA5Y2xSdTN6RG54cjdSVlV5b1ZQWEZGbHg2V0ltekdmbWJNMnF0ZE9nVmtqcDhHZ19iNWE2T0JxMWc?oc=5)
 
 2026-12-05 <span class="news-indication-tag">cancer</span>
 
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
 
-Source: [L'Avenir](https://news.google.com/rss/articles/CBMitwJBVV95cUxNRWduZkRORUhvQnEtczBQdzk5ZmxVOFJiNXVETExDZmtGU3l6cUV5Q1JFdjAyNkh0ZnFRYmItdDRJSVN5SldfY2E3ZF83NWM5T2NYdFBQeGY1djBMdnhMT1hqWVBsMmc3b2F6WjZqaVE4Z1lwMnUxQVBCcVZCWWtfY0ROOWtRdVJxVU5aZGc0N09hU2VRek9EczNrbUc2MmtvcnlCVElIN2pGdUVPR09Wak1kSnF6aE1xZDh5MGh5WmQ1Sk9pNTduekpNUXh3cWxlN2dxb0FKaXZodlFXRFViT0gtQTNrTi1TbjU2NFdiaTRQcy1ScXAzdVdwWVl4QUZWNlJDMnA3MHdOVGwtN0NHcm1ILTItTlZ6RmFzQTBnZ2lsNTZaMEtfU0JzQlZEMk83UFhWNmJyNA?oc=5)
-
----
-
-### [Bloquer un virus pour freiner une tumeur cérébrale : des scientifiques de Limoges reçoivent 20.000 € pour leurs recherches - Le Populaire du Centre](https://news.google.com/rss/articles/CBMijAJBVV95cUxOcEZ4Z0psbF80UE1Ka3dTS0xVMXVnZzdNb3ZmaU9CQ1R3bnRSd2pCZXEteEpfTjJNeDNEYjl0R0stTVk1ckoycDE5M2RvRnZpYUlFN0hscTRYWkxhNG9ibndrZlBVdDg5OE1HVHd2UUJ4cExnVkwyU3RRcmV4RGxteWYtSnJNU2l2czViU21sVS1PZldGMlJnTTVxbDRlcUJOVWVRa1JKNU82aFM4dnR4ZWY1dFYycERmMDZfRXY2cDdUYmhqeHlORHZlTm5BSmc3RVZoZUJ3MXFhYkV0YUg1VDRXMUdLeE90eENiVHRKZGJwcWduWDNoOGIxc2VYOEQ0WEM3c01JQVVGYkVn?oc=5)
-
-2026-12-05 <span class="news-indication-tag">tumeur</span>
-
-<span class="news-basis">Lien: “tumeur” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
-
-Source: [Le Populaire du Centre](https://news.google.com/rss/articles/CBMijAJBVV95cUxOcEZ4Z0psbF80UE1Ka3dTS0xVMXVnZzdNb3ZmaU9CQ1R3bnRSd2pCZXEteEpfTjJNeDNEYjl0R0stTVk1ckoycDE5M2RvRnZpYUlFN0hscTRYWkxhNG9ibndrZlBVdDg5OE1HVHd2UUJ4cExnVkwyU3RRcmV4RGxteWYtSnJNU2l2czViU21sVS1PZldGMlJnTTVxbDRlcUJOVWVRa1JKNU82aFM4dnR4ZWY1dFYycERmMDZfRXY2cDdUYmhqeHlORHZlTm5BSmc3RVZoZUJ3MXFhYkV0YUg1VDRXMUdLeE90eENiVHRKZGJwcWduWDNoOGIxc2VYOEQ0WEM3c01JQVVGYkVn?oc=5)
-
----
-
-### [Les biopsies transpérinéales de la prostate améliorent la détection et la sécurité du cancer - Ma Clinique](https://news.google.com/rss/articles/CBMitgFBVV95cUxNVlZXLUVBMEs0OUtuTTY0V2RyMlo1bWJaOEtqaGtMUUVzRmt3MkRZdkc0U2VRcWR1WllRZEM4dV9EeHRkX1Q2RHlWWWZqb3hlcFFFeklIekZMbUtzN242aU04bmppSEVxSFZ6REtFZjdha29ocHRJa3U5ZnBDbXI2Ri1ucUNYSUVJNm01VWUxR1MwRDFkNUVwQ19pOHRIa2dXVEZ3Z3R4UWtNUWZQdFpmVS1PSE4zUQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
-
-Source: [Ma Clinique](https://news.google.com/rss/articles/CBMitgFBVV95cUxNVlZXLUVBMEs0OUtuTTY0V2RyMlo1bWJaOEtqaGtMUUVzRmt3MkRZdkc0U2VRcWR1WllRZEM4dV9EeHRkX1Q2RHlWWWZqb3hlcFFFeklIekZMbUtzN242aU04bmppSEVxSFZ6REtFZjdha29ocHRJa3U5ZnBDbXI2Ri1ucUNYSUVJNm01VWUxR1MwRDFkNUVwQ19pOHRIa2dXVEZ3Z3R4UWtNUWZQdFpmVS1PSE4zUQ?oc=5)
-
----
-
-### [La FDA met à jour les normes des vaccins à ARNm alors qu'un vaccin contre le cancer approche de l'examen. - Quartz en Français](https://news.google.com/rss/articles/CBMihwFBVV95cUxNTU5CMzFwaHFPLUtMZUdqeFdXZjVrMGtkTXFVcTZnUi1kSDRPVFY0Xy1MWElxWF9KeTFvRzI3LUlzVXVFYnFuSllWVEo4dnlpN3hDekp0U0NBaGRkZ3pqZU9MVkUzWGNBbHhhMDF0OE5VTDFtd1VJMnNDMFYzX3JRbGFZcWFIbG8?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
-
-Source: [Quartz en Français](https://news.google.com/rss/articles/CBMihwFBVV95cUxNTU5CMzFwaHFPLUtMZUdqeFdXZjVrMGtkTXFVcTZnUi1kSDRPVFY0Xy1MWElxWF9KeTFvRzI3LUlzVXVFYnFuSllWVEo4dnlpN3hDekp0U0NBaGRkZ3pqZU9MVkUzWGNBbHhhMDF0OE5VTDFtd1VJMnNDMFYzX3JRbGFZcWFIbG8?oc=5)
-
----
-
-### [Le cycliste Aurélien Paret-Peintre annonce qu’il a un cancer à 30 ans : de quel lymphome on lui a diagnostiqué](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWmxtN2hIVC1ocWFtN0NjMjVIamNIWkJweGliUFJocXZnTjgxZEhaWkxtR25LTzY0MHNYTmVQNWdobXR1MDdKTUx2M1c2eWtjWkZyZWY3WGNEUDBHa3R5ekJENVdWU29mb3Z4YWtwLXhFekRHSDhSRU1wSUpraTZucUNJb2lUeDVraEk0T1E3Nkc3YjAyRlM3QVlfTElRSEhZY1VRd2ZWSEI4eG8zRmY1WElQZmdjRTlfcFc5S3h2QVRqUW1HSDg5V0tMZ0lhZUxldkR4U1UzMGdJN21D0gHiAUFVX3lxTFBoS1VGazVUN2RrTmJBR29XV2NtQkhCVU82dG1kMmZMWnlrNmpOWkFCSWZaWFRxbjk3ZnlBSGprWE9SZnBDelkyNVo4TG5jZGgtWUZZRUNSUHVHay1PT0JEWU5ROWNKU1VkZ2ZGdmdPZ3F2akRDOFJ6eE0tZDMwUkhMOUJ4SEc2UWoxRklvdXROcFZ6U3FIQlFpdzZFOHRMckQxTWpieGRlczU3WG5qWlNsOWNxOW5ldEh5enJNeWJBN0Juc1h1RWhFQXUwS2VxQjRLeWYxRW8wbExhWjhURzFYSEE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
-
-Source: [Demócrata](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWmxtN2hIVC1ocWFtN0NjMjVIamNIWkJweGliUFJocXZnTjgxZEhaWkxtR25LTzY0MHNYTmVQNWdobXR1MDdKTUx2M1c2eWtjWkZyZWY3WGNEUDBHa3R5ekJENVdWU29mb3Z4YWtwLXhFekRHSDhSRU1wSUpraTZucUNJb2lUeDVraEk0T1E3Nkc3YjAyRlM3QVlfTElRSEhZY1VRd2ZWSEI4eG8zRmY1WElQZmdjRTlfcFc5S3h2QVRqUW1HSDg5V0tMZ0lhZUxldkR4U1UzMGdJN21D0gHiAUFVX3lxTFBoS1VGazVUN2RrTmJBR29XV2NtQkhCVU82dG1kMmZMWnlrNmpOWkFCSWZaWFRxbjk3ZnlBSGprWE9SZnBDelkyNVo4TG5jZGgtWUZZRUNSUHVHay1PT0JEWU5ROWNKU1VkZ2ZGdmdPZ3F2akRDOFJ6eE0tZDMwUkhMOUJ4SEc2UWoxRklvdXROcFZ6U3FIQlFpdzZFOHRMckQxTWpieGRlczU3WG5qWlNsOWNxOW5ldEh5enJNeWJBN0Juc1h1RWhFQXUwS2VxQjRLeWYxRW8wbExhWjhURzFYSEE?oc=5)
-
----
-
-### [Tumeur cérébrale et pilule : ce que révèle la nouvelle étude sur le Désogestrel et le méningiome](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVmFSeXVmUVFpc3QzclBucDNWYjZ2OEpJR0RtWEZJb1V5SDZZYm0tV0F1alN0QW91UWVtZzFBNVpjSFY3M0pPZHNjODctNlo3TU9xMml4RF8tekZnY2trVlJncHNWZDlqRmY5bWFvcWYxS0Z4QXRndlY4WEFBUnN3b1BlOXJjbnUyalR1SEtCQ1RMSUJ6V3UwdG45ekJiX25hVWh3bE1IcmlVc01jalhhTWRtUi11QVNnOWNndmR0TjFwQTU0UjhnZWF2LUticFZ4UGxMMzZhVjItaGRsckRoWEFn?oc=5)
-
-2026-12-04 <span class="news-indication-tag">tumeur</span>
-
-<span class="news-basis">Lien: “tumeur” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
-
-Source: [Doctissimo](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVmFSeXVmUVFpc3QzclBucDNWYjZ2OEpJR0RtWEZJb1V5SDZZYm0tV0F1alN0QW91UWVtZzFBNVpjSFY3M0pPZHNjODctNlo3TU9xMml4RF8tekZnY2trVlJncHNWZDlqRmY5bWFvcWYxS0Z4QXRndlY4WEFBUnN3b1BlOXJjbnUyalR1SEtCQ1RMSUJ6V3UwdG45ekJiX25hVWh3bE1IcmlVc01jalhhTWRtUi11QVNnOWNndmR0TjFwQTU0UjhnZWF2LUticFZ4UGxMMzZhVjItaGRsckRoWEFn?oc=5)
-
----
-
-### [Viagra et cancer : une nouvelle piste pour freiner les métastases ?](https://news.google.com/rss/articles/CBMipgFBVV95cUxOUVUxRzVRRHFET0cyQ05VTFRyM2NBVHR4RXQ1dnFPR25HY3NGMFR0OWM0T0FtZW43YWlTazJja1huQ0hRcEhFTk9Ldjd2RENzT3VFbUtSOEpBS0tYWjkxWktta1l1Y3oyN0NaMmNuZXFvMEFseWdFLTlNRldCM0lOdjNNSEVwZHdlYnlEXzQzVEcwdEVmUlIwNHFNNGNlQ2ROVWJNanFB?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
-
-Source: [E-Sante.fr](https://news.google.com/rss/articles/CBMipgFBVV95cUxOUVUxRzVRRHFET0cyQ05VTFRyM2NBVHR4RXQ1dnFPR25HY3NGMFR0OWM0T0FtZW43YWlTazJja1huQ0hRcEhFTk9Ldjd2RENzT3VFbUtSOEpBS0tYWjkxWktta1l1Y3oyN0NaMmNuZXFvMEFseWdFLTlNRldCM0lOdjNNSEVwZHdlYnlEXzQzVEcwdEVmUlIwNHFNNGNlQ2ROVWJNanFB?oc=5)
-
----
-
-### [Impulser le traitement dès le début, défi clé dans la leucémie myéloïde chronique](https://news.google.com/rss/articles/CBMitgFBVV95cUxQck8xbDJiNEczQXBwVWxhUmU2VjFtcE5HVnFHcVQ0enppZVZtTDczTUNIbi1CNzVORlJLeTRaa0hYVWlSRXI2Sm96OFZTYlBtZDl0ejVoTzRVdGNjNFZfY2dFcFQ5d1RSY2dsN3dpUnlXU3N5MlFQX1U5LUZoSUlGQ2pUanFZRncxMFQ5Q1dkbTVFa3lRdTNISGgzMmV3Yzd0Y2Fqc0pPLXM5NVBXT1JPT2NSSmpSd9IBuwFBVV95cUxNbWhPeVdTdFBvZThuVVAzWWVaUDB3bjZfT3dRUC1kUkxYZE83bDhqSnp5RlE1WHRmWmh4OUR1N1JNZ2szbkJKM2xWRFJUczZpcGF3dEc5djJSb1gyVUFWR1JfcEZvbXlLakIxc2JyREQyRzJtU3k5Um1ETW1vZ0ViRGpvWlZBcGc1TXk2UlRwS1N1bnVVT09Vd3F2S00xMF9NWTNfSGZPTUNfMWtZekFJSXhSQnAwRGRhbk5F?oc=5)
-
-2026-12-04 <span class="news-indication-tag">leucémie myéloïde chronique</span> <span class="news-indication-tag">Leucémie myéloïde</span>
-
-<span class="news-basis">Lien: “leucémie myéloïde chronique” → indication prédite «&nbsp;chronic myelogenous leukemia, BCR-ABL1 positive&nbsp;» (L5)</span>
-
-Source: [Demócrata](https://news.google.com/rss/articles/CBMitgFBVV95cUxQck8xbDJiNEczQXBwVWxhUmU2VjFtcE5HVnFHcVQ0enppZVZtTDczTUNIbi1CNzVORlJLeTRaa0hYVWlSRXI2Sm96OFZTYlBtZDl0ejVoTzRVdGNjNFZfY2dFcFQ5d1RSY2dsN3dpUnlXU3N5MlFQX1U5LUZoSUlGQ2pUanFZRncxMFQ5Q1dkbTVFa3lRdTNISGgzMmV3Yzd0Y2Fqc0pPLXM5NVBXT1JPT2NSSmpSd9IBuwFBVV95cUxNbWhPeVdTdFBvZThuVVAzWWVaUDB3bjZfT3dRUC1kUkxYZE83bDhqSnp5RlE1WHRmWmh4OUR1N1JNZ2szbkJKM2xWRFJUczZpcGF3dEc5djJSb1gyVUFWR1JfcEZvbXlLakIxc2JyREQyRzJtU3k5Um1ETW1vZ0ViRGpvWlZBcGc1TXk2UlRwS1N1bnVVT09Vd3F2S00xMF9NWTNfSGZPTUNfMWtZekFJSXhSQnAwRGRhbk5F?oc=5)
-
----
-
-### [Vers de nouvelles pistes thérapeutiques contre les cancers du sang - Fondation ARC pour la recherche sur le cancer](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPdTFJeUpfSmg2N1BoNC1BVjVPNXNpR1V2RUx5eUluUFFVazVXamZlTUtxdEZ3RTNJM1FfZWs5c0pKU2lTcXJIUmVrcE5tcUtzNXZGeGlxOXFjWTZpWXlyOGpMRU9YYmREUjRGRnEtZDFMNm9MSGdWQmxXMkE3Y0QxV2NLYUJVZzdrSUlnY2txalVtVEdRbzFsWDVfbTNWUldmLUVheGtWUUFPV0RyRFlXcGlBU2s4Rmc2YWxTUkRDcHZxRnFYQnhVbUJ3QzNZOU9TMXJnR19FQkstTGpTdXZaNzd5YWxSbzRaOWc?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
-
-Source: [Fondation ARC pour la recherche sur le cancer](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPdTFJeUpfSmg2N1BoNC1BVjVPNXNpR1V2RUx5eUluUFFVazVXamZlTUtxdEZ3RTNJM1FfZWs5c0pKU2lTcXJIUmVrcE5tcUtzNXZGeGlxOXFjWTZpWXlyOGpMRU9YYmREUjRGRnEtZDFMNm9MSGdWQmxXMkE3Y0QxV2NLYUJVZzdrSUlnY2txalVtVEdRbzFsWDVfbTNWUldmLUVheGtWUUFPV0RyRFlXcGlBU2s4Rmc2YWxTUkRDcHZxRnFYQnhVbUJ3QzNZOU9TMXJnR19FQkstTGpTdXZaNzd5YWxSbzRaOWc?oc=5)
-
----
-
-### [Maladie de Hodgkin : réduction de fréquence avec les nouveaux traitements de survenue d'un second cancer. - Fréquence médicale](https://news.google.com/rss/articles/CBMigAJBVV95cUxQMlZTbWk1ME05NmNPekNKZ1JvZHpPZF9PdlpxUXc5bFRGWjJja3NNV00wck83NXJ6bjdiYnhudGRiOGMtWXgwRjhuOVNpRTE0SUZYd2NYaG43TzJScTBiQ0h2T2JBOWV6VFkxODJMNXE3YVJyX242aUc3RU5WZ1hvRExSamtqVkhZUml2aXl5b0NwZjEzMmYyMFM3b0I0VU5YYWQ0TFZXSDRFZVdNcTZJRFgwY0JCcjJWSkpPc2NUVlY0U09KeDRLOFVrWWRYek9uMWM0d0hfZTRDVlZaa1VPZ21hLXRTSHFxWDBKQWxnbWdUZVhMbl9TUDRMdHJCdnFv?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
-
-Source: [Fréquence médicale](https://news.google.com/rss/articles/CBMigAJBVV95cUxQMlZTbWk1ME05NmNPekNKZ1JvZHpPZF9PdlpxUXc5bFRGWjJja3NNV00wck83NXJ6bjdiYnhudGRiOGMtWXgwRjhuOVNpRTE0SUZYd2NYaG43TzJScTBiQ0h2T2JBOWV6VFkxODJMNXE3YVJyX242aUc3RU5WZ1hvRExSamtqVkhZUml2aXl5b0NwZjEzMmYyMFM3b0I0VU5YYWQ0TFZXSDRFZVdNcTZJRFgwY0JCcjJWSkpPc2NUVlY0U09KeDRLOFVrWWRYek9uMWM0d0hfZTRDVlZaa1VPZ21hLXRTSHFxWDBKQWxnbWdUZVhMbl9TUDRMdHJCdnFv?oc=5)
-
----
-
-### [Briser le mur du silence : l’importance du dépistage du cancer de la prostate - Le Temps News](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSXpWX3gwNnVJd211M2I4Y1VqdW1hejhaOXVERVBwYXl0RkhNX0xueGJhNUhaXzZhVTFxT1JCY2ZsS1pRZklmOHE5UUdUNDA5Z0JQVU1BZWdpejNJYUYxa3ZjNFlfQ0RLRDY2WjdLUXBYZ2V4S2xOUEVkdTRHb0pvZWVYVlhlS0hHZjUwNGM0WEt1dkpnLUFPNS11RVB5OHVoUXdwQ1J5NWxFUTTSAbABQVVfeXFMTnM5Zmc4Z29GVF9GMDBab3ZPNUlXcHRyc29mVmViMll3QTdEQXE4cDlOM3VoM08ySWY5U1RRWVF5MmFtUU9VYUtVVVhqSW5leHBHc3dnR2xMNTMtUldLWm81QTI0andETmg1blY3cTZyUC1lYWdSenRJTFMxNGNLN1JkeXhEdzBfNGo3UUtvaFpUaGwzNEtlVXluUDJKWk55ZUliQXp6U09LdGtYYU5fcDA?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
-
-Source: [Le Temps News](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSXpWX3gwNnVJd211M2I4Y1VqdW1hejhaOXVERVBwYXl0RkhNX0xueGJhNUhaXzZhVTFxT1JCY2ZsS1pRZklmOHE5UUdUNDA5Z0JQVU1BZWdpejNJYUYxa3ZjNFlfQ0RLRDY2WjdLUXBYZ2V4S2xOUEVkdTRHb0pvZWVYVlhlS0hHZjUwNGM0WEt1dkpnLUFPNS11RVB5OHVoUXdwQ1J5NWxFUTTSAbABQVVfeXFMTnM5Zmc4Z29GVF9GMDBab3ZPNUlXcHRyc29mVmViMll3QTdEQXE4cDlOM3VoM08ySWY5U1RRWVF5MmFtUU9VYUtVVVhqSW5leHBHc3dnR2xMNTMtUldLWm81QTI0andETmg1blY3cTZyUC1lYWdSenRJTFMxNGNLN1JkeXhEdzBfNGo3UUtvaFpUaGwzNEtlVXluUDJKWk55ZUliQXp6U09LdGtYYU5fcDA?oc=5)
-
----
-
-### [Le groupe Menarini présente deux analyses de sous-groupes issues de l'essai pivot d'ELZONRIS® (tagraxofusp) chez les patients atteints de néoplasie à cellules dendritiques plasmacytoïdes blastiques (BPDCN), évaluant plus en détail le profil de sécurité lo - PR Newswire](https://news.google.com/rss/articles/CBMijwNBVV95cUxOb00xSm1CMHNibkJVTTdPODZxQ0FxczgtX1I3SkNUNjBkTW8yUHhLZ25OWkdEQm1EODllZEY4QXZidm83ZDdKdWNUUkRPeFNPbnV3Z0tjSkxaQ0E3aEwtWF93X2VaTzBNUlVHMlBFUWV6NGFtd2ZSNXFLMF9uUDZsWGJGTjZ1Qjg1Y01KdzR2ZjhpOGlSbXJYb0FqY0YtbkEyZWdGZmtpdHJiYTdVNXlCRVp4U0hpQjBqWTRkYTRUamNrSktjbzRaWER2UGRRMFlkV3o0T3lVc241eGtRUkp6QlFJX0RzTkV4Nkh0bXhXUG5EbXZxbmhCN1dua2NYTmdhM1FVRFVwTHN2dk80UWJ1QjU1X3lHU1hXLXFRN2JZVDgtR3FXb0NVcUFaT0ZZYlFLTEZsaGFjQTMzNVdreDVrREpELUFOMUxKb0VoZEg5U3JTUXgxRVBHRXpTeDhhaHdrTVN4UTNrcE9pR0xtNWRiRTlVQmZ5UXFodHJtaGtnNDVHS1lyV1VuOGpRUG5pb1E?oc=5)
-
-2026-12-04 <span class="news-indication-tag">néoplasie</span>
-
-<span class="news-basis">Lien: “néoplasie” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
-
-Source: [PR Newswire](https://news.google.com/rss/articles/CBMijwNBVV95cUxOb00xSm1CMHNibkJVTTdPODZxQ0FxczgtX1I3SkNUNjBkTW8yUHhLZ25OWkdEQm1EODllZEY4QXZidm83ZDdKdWNUUkRPeFNPbnV3Z0tjSkxaQ0E3aEwtWF93X2VaTzBNUlVHMlBFUWV6NGFtd2ZSNXFLMF9uUDZsWGJGTjZ1Qjg1Y01KdzR2ZjhpOGlSbXJYb0FqY0YtbkEyZWdGZmtpdHJiYTdVNXlCRVp4U0hpQjBqWTRkYTRUamNrSktjbzRaWER2UGRRMFlkV3o0T3lVc241eGtRUkp6QlFJX0RzTkV4Nkh0bXhXUG5EbXZxbmhCN1dua2NYTmdhM1FVRFVwTHN2dk80UWJ1QjU1X3lHU1hXLXFRN2JZVDgtR3FXb0NVcUFaT0ZZYlFLTEZsaGFjQTMzNVdreDVrREpELUFOMUxKb0VoZEg5U3JTUXgxRVBHRXpTeDhhaHdrTVN4UTNrcE9pR0xtNWRiRTlVQmZ5UXFodHJtaGtnNDVHS1lyV1VuOGpRUG5pb1E?oc=5)
-
----
-
-### [Avertissement concernant le risque de cancer lié à l'exposition à la fumée secondaire.](https://news.google.com/rss/articles/CBMikAFBVV95cUxNd0k1VVpIUXdSVmN6STdNNzRJT0ZYSnJQQ1U2aEZnSTZwZWV6a2p3MTVfXzdCcUpqWEpHeFNUOTdvVnVGdjRhWlpzYzJGV2dNb3AwZGVXUy1QaEdja20tVE5qSVhBbUFVclNETmY2ZDZyWFczZHpNZ09zMHlBWHcwM08yMDNFM0dwVC1SMFRDLWE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxNd0k1VVpIUXdSVmN6STdNNzRJT0ZYSnJQQ1U2aEZnSTZwZWV6a2p3MTVfXzdCcUpqWEpHeFNUOTdvVnVGdjRhWlpzYzJGV2dNb3AwZGVXUy1QaEdja20tVE5qSVhBbUFVclNETmY2ZDZyWFczZHpNZ09zMHlBWHcwM08yMDNFM0dwVC1SMFRDLWE?oc=5)
-
----
-
-### [Hospitalisé pour des douleurs dorsales, un homme de 21 ans s'est vu découvrir de manière inattendue une tumeur rare dans l'intestin grêle.](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSlBSSHUyOEtyZmFyUFhVN0p1cVpHTEJSRXdkT3hnbk95b2lkcEpHNE9fSnJkV2t3M0FWWUdpQVViZ1puVGp4YXFJNGtzMUVNZnBkS09sRDJ3LTI0azA3dFpsc0hsUHBVWFZQaUZOa2JnWUdfVW9va3BTUUhhdmlva1VReC1lOE5nLXhiRHVBX2FpdXZHcm9wMzdBV2daZXRINEVqanY3c3JnWGV1MWhJdzJiWEN0RnU0?oc=5)
-
-2026-12-04 <span class="news-indication-tag">tumeur</span>
-
-<span class="news-basis">Lien: “tumeur” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSlBSSHUyOEtyZmFyUFhVN0p1cVpHTEJSRXdkT3hnbk95b2lkcEpHNE9fSnJkV2t3M0FWWUdpQVViZ1puVGp4YXFJNGtzMUVNZnBkS09sRDJ3LTI0azA3dFpsc0hsUHBVWFZQaUZOa2JnWUdfVW9va3BTUUhhdmlva1VReC1lOE5nLXhiRHVBX2FpdXZHcm9wMzdBV2daZXRINEVqanY3c3JnWGV1MWhJdzJiWEN0RnU0?oc=5)
-
----
-
-### [Moderna Has Ripped 734% in 2026. Is It Too Late to Buy Before Its Kidney Cancer Data?](https://news.google.com/rss/articles/CBMisAFBVV95cUxOM3IycDJ3QXFCRHk1YU5iWkIxeXVZRENjSFNhYzFLR0hVUHVSR2pENXgwRy0zNWY2UG1CRkdYWXpMbTFDdU5HY2szLUdjLXVSYjJWLUFzNmp2R0xnbkp6ci1SVzQ1LTBkTW8ySUFXM3pSRHZPTVlENEdQckNuQ2pWdEJ4OEJQZW9OVEl2cnNJc2Q4ckdqTnhTa09NUzh1MjdKalBsS2tCdTVjRmdCWkhUQw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
-
-Source: [TIKR.com](https://news.google.com/rss/articles/CBMisAFBVV95cUxOM3IycDJ3QXFCRHk1YU5iWkIxeXVZRENjSFNhYzFLR0hVUHVSR2pENXgwRy0zNWY2UG1CRkdYWXpMbTFDdU5HY2szLUdjLXVSYjJWLUFzNmp2R0xnbkp6ci1SVzQ1LTBkTW8ySUFXM3pSRHZPTVlENEdQckNuQ2pWdEJ4OEJQZW9OVEl2cnNJc2Q4ckdqTnhTa09NUzh1MjdKalBsS2tCdTVjRmdCWkhUQw?oc=5)
-
----
-
-### [Moderna Has Ripped 734% in 2026. Is It Too Late to Buy Before Its Kidney Cancer Data?](https://news.google.com/rss/articles/CBMisgFBVV95cUxQdUZvdDZXaDJvY1VUaEhPTGJhVkVzUnRSVGViQm9SVkR3LWF5X1hwemQ4TWVxQ1hHVTB0Tnl1Q25pRTVaSHhKNy1mTGtRaUxNOENYQnc0NUxaMkUzRHhBTWpMaV9MNk5nN2Z2OThCcUVHU3ZUYl9LaGVCVFVsYm5UU29ObURGSGhqdDJJdjlIak1tZWM4QUNnMEZWU1lfZkwyRnRfNjNrbzNSTnFqOHItU2lR?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
-
-Source: [TIKR.com](https://news.google.com/rss/articles/CBMisgFBVV95cUxQdUZvdDZXaDJvY1VUaEhPTGJhVkVzUnRSVGViQm9SVkR3LWF5X1hwemQ4TWVxQ1hHVTB0Tnl1Q25pRTVaSHhKNy1mTGtRaUxNOENYQnc0NUxaMkUzRHhBTWpMaV9MNk5nN2Z2OThCcUVHU3ZUYl9LaGVCVFVsYm5UU29ObURGSGhqdDJJdjlIak1tZWM4QUNnMEZWU1lfZkwyRnRfNjNrbzNSTnFqOHItU2lR?oc=5)
-
----
-
-### [Actualités santé : une analyse suggère que les médicaments amaigrissants à base de GLP-1 pourraient retarder la récidive du cancer du sein](https://news.google.com/rss/articles/CBMid0FVX3lxTE5CUi1rb3pBQUc3RDliMktrbmxOakZCR0xsMXdSVFFVSGJ4bklzYjFKaTdQT1RTT3YycTF6WTFLTWtvNWVZdTNrUDJ2SnQ2cVAzUnk2N3RFT1ptZG1mSFBPWnNaUzhEZy12RDN5cy02aUxMb2VTLWM0?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
-
-Source: [TradingView](https://news.google.com/rss/articles/CBMid0FVX3lxTE5CUi1rb3pBQUc3RDliMktrbmxOakZCR0xsMXdSVFFVSGJ4bklzYjFKaTdQT1RTT3YycTF6WTFLTWtvNWVZdTNrUDJ2SnQ2cVAzUnk2N3RFT1ptZG1mSFBPWnNaUzhEZy12RDN5cy02aUxMb2VTLWM0?oc=5) · [Boursorama](https://news.google.com/rss/articles/CBMivwJBVV95cUxPbUZCdDN3QzNwYUNDd2h5V1pxR3VGdkQtY3p5UTRpaFpuUVdnTkpjclBLWW4yWFVVMlNDRWF1dzZsWXN0d2JfVjJmTzRzcUpjbmQ3VGF6Mk5LOGpDTmRyZEZzOWNCR1lkNFVDc2RlcnNxN2NsaU9qZGRNaHZnR05yMU5EYTJaTE5tVV9lb2xYYkQyQTFRdGhvX0s3ZjBIanJ3SHVnT0Z3cV9vdlNpRGlibEhRcXdSbTZNOWxLb2JySEMtd2NXY2RlUFZVc08tb3I0LUtTN3FBQlNWbUR1UTRVdFJHb3VCeDlkVzRGc2pKOTVZRi03NTVlNEY3aV9KMHcySl9nX2NpSzdUU0ZXX0JGa01UdnhzcFFTX01QVDRtUFpLekN1dThMTzNWTm41MGhRd1ZmemRyMWJyNzU2ck840gG_AkFVX3lxTE9tRkJ0M3dDM3BhQ0N3aHlXWnFHdUZ2RC1jenlRNGloWm5RV2dOSmNyUEtZbjJYVVUyU0NFYXV3NmxZc3R3Yl9WMmZPNHNxSmNuZDdUYXoyTks4akNOZHJkRnM5Y0JHWWQ0VUNzZGVyc3E3Y2xpT2pkZE1odmdHTnIxTkRhMlpMTm1VX2VvbFhiRDJBMVF0aG9fSzdmMEhqcndIdWdPRndxX292U2lEaWJsSFFxd1JtNk05bEtvYnJIQy13Y1djZGVQVlVzTy1vcjQtS1M3cUFCU1ZtRHVRNFV0UkdvdUJ4OWRXNEZzako5NVlGLTc1NWU0RjdpX0owdzJKX2dfY2lLN1RTRldfQkZrTVR2eHNwUVNfTVBUNG1QWkt6Q3V1OExPM1ZObjUwaFF3VmZ6ZHIxYnI3NTZyTzg?oc=5)
-
----
-
-### [Le groupe Menarini présente deux analyses de sous-groupes issues de l'essai pivot d'ELZONRIS® (tagraxofusp) chez les patients atteints de néoplasie à cellules dendritiques plasmacytoïdes blastiques (BPDCN), évaluant plus en détail le profil de sécurité lo - Yahoo Finance France](https://news.google.com/rss/articles/CBMinwFBVV95cUxPVXpETEJGN1ZBd1JtR3ZwMWNuazB3VTlieU1LSzVUWTFzY3UyX0tYZU9DZGFPRzluU1BIdV9ya1BzMjhVNVU5amVkaDV2MHhjMkZQUHAtVWdka0JDQ1g5Mk5FVXJ0VklWaEM4U3ZmYmlncjV4QUlkQ21LbUNYbG13ZDRWc0xuU0l1TEtOY1JXT1lha2Vnb0xZWDJyZDRIaEU?oc=5)
-
-2026-12-03 <span class="news-indication-tag">néoplasie</span>
-
-<span class="news-basis">Lien: “néoplasie” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
-
-Source: [Yahoo Finance France](https://news.google.com/rss/articles/CBMinwFBVV95cUxPVXpETEJGN1ZBd1JtR3ZwMWNuazB3VTlieU1LSzVUWTFzY3UyX0tYZU9DZGFPRzluU1BIdV9ya1BzMjhVNVU5amVkaDV2MHhjMkZQUHAtVWdka0JDQ1g5Mk5FVXJ0VklWaEM4U3ZmYmlncjV4QUlkQ21LbUNYbG13ZDRWc0xuU0l1TEtOY1JXT1lha2Vnb0xZWDJyZDRIaEU?oc=5)
-
----
-
-### [Aifa autorise le daraxonrasib gratuit en Italie pour le cancer du pancréas métastatique - Yahoo Actualités](https://news.google.com/rss/articles/CBMiigFBVV95cUxOYlVTQnRDVkRESVA4Q3lMeUF3M19vS1lmLUh0WWx4VEdUNVhEZEpoVmRYSmdnbmhUY1NES2RXRWZJYjBRYy1kejRTblhHelZpSHF1UmJ0LW55TktWMlZKdFJyb3VCcGgtNmVFd19SQWdfbmJWVzhXaVh1VkpuUXBXeFpmekx1SW5FZHc?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
-
-Source: [Yahoo Actualités](https://news.google.com/rss/articles/CBMiigFBVV95cUxOYlVTQnRDVkRESVA4Q3lMeUF3M19vS1lmLUh0WWx4VEdUNVhEZEpoVmRYSmdnbmhUY1NES2RXRWZJYjBRYy1kejRTblhHelZpSHF1UmJ0LW55TktWMlZKdFJyb3VCcGgtNmVFd19SQWdfbmJWVzhXaVh1VkpuUXBXeFpmekx1SW5FZHc?oc=5)
-
----
-
-### [Aifa autorise le daraxonrasib gratuit en Italie pour le cancer du pancréas métastatique](https://news.google.com/rss/articles/CBMivwFBVV95cUxPMWVUUHN4NHc2U1RualBIYUtIMm5tVUZueUN2VjFaa1otRFY5bVljVnBFQmJ6TVVmQVp5STVmOTRud0Q2WGlIbWJHYzJhalItdXJXczhrblo0Q3ZNbko0cWxiQ2RCblBYbFN3RUpxYjdLTW5DZ1dYMjJfMndqRm9Ga2U2Q0ZYNnhZaGFDOTJOZG1ocEttZGRKalRENkxqWDlWdEx0NXc5Qk02QWljLWNfZzA5c3ZGWjAtczNKVnN1dw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
-
-Source: [Euronews.com](https://news.google.com/rss/articles/CBMivwFBVV95cUxPMWVUUHN4NHc2U1RualBIYUtIMm5tVUZueUN2VjFaa1otRFY5bVljVnBFQmJ6TVVmQVp5STVmOTRud0Q2WGlIbWJHYzJhalItdXJXczhrblo0Q3ZNbko0cWxiQ2RCblBYbFN3RUpxYjdLTW5DZ1dYMjJfMndqRm9Ga2U2Q0ZYNnhZaGFDOTJOZG1ocEttZGRKalRENkxqWDlWdEx0NXc5Qk02QWljLWNfZzA5c3ZGWjAtczNKVnN1dw?oc=5)
-
----
-
-### [Médicaments, AIFA : feu vert pour le daraxonrasib dans le traitement du cancer du pancréas, pris en charge par le SSN - LaPresse News](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOSnA0RFU2MFg3YUZ4WS1XenBrZHRRWjU1b1pjZWVPRVc1NHV0TzhoZFFEVURsSTZXNHVRLXlOX1JQREU1VHZKY1BPQmcxcGc0ZXdDbEV1aEIweURlUWE1MVdtVWxDQTE2aDU3Tmc3Q2J1SHcxclpZQ01PYWNzVWdYRUNtV2RVSURZdG4ycGpLS3hvN2RSMHdzZExZWjAzdFYzeGlRTVpGSXVsTDRFTjM1Rkk0bGdZZWYyWUFUOVhseDFaalM5cjBHNDBoYWpNaWZMa1hyQ0ozS0kwYS1tZjIzT283V1JpdzhzZ1R4SVhtSQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
-
-Source: [LaPresse News](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOSnA0RFU2MFg3YUZ4WS1XenBrZHRRWjU1b1pjZWVPRVc1NHV0TzhoZFFEVURsSTZXNHVRLXlOX1JQREU1VHZKY1BPQmcxcGc0ZXdDbEV1aEIweURlUWE1MVdtVWxDQTE2aDU3Tmc3Q2J1SHcxclpZQ01PYWNzVWdYRUNtV2RVSURZdG4ycGpLS3hvN2RSMHdzZExZWjAzdFYzeGlRTVpGSXVsTDRFTjM1Rkk0bGdZZWYyWUFUOVhseDFaalM5cjBHNDBoYWpNaWZMa1hyQ0ozS0kwYS1tZjIzT283V1JpdzhzZ1R4SVhtSQ?oc=5)
-
----
-
-### [Cancer du rein : une immunothérapie administrée plus tôt dans la journée associée à une meilleure survie](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPeWgtM2t6TVBvbUswRmpsaDRtTGQyX3pTVkRZM2d4XzFlY1VFWWJLeGlJM2JHYW50NzE5MXB4R1pINUlKdlZ6U2hRSloxWGFBX0ctWndJOFVtU0JIR2xxMVdDQUNkUUZOTWZud2I2OG9UQU1lelJfVFhHMGtQWjFRRHp4SnZoUlRRNF9hXzFDdTVGb2VCa2dUajA5cC1hSkkzYTQxOG8xRkhONWxpNGNtd1RrUDZ3aDgxNS1kWkxRd2Y1Zm9oY3FURW1wakliUnBabEtOby1nN3Y0di1sclJESnF3?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">cancer du rein</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
-
-Source: [Medi-Sphere](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPeWgtM2t6TVBvbUswRmpsaDRtTGQyX3pTVkRZM2d4XzFlY1VFWWJLeGlJM2JHYW50NzE5MXB4R1pINUlKdlZ6U2hRSloxWGFBX0ctWndJOFVtU0JIR2xxMVdDQUNkUUZOTWZud2I2OG9UQU1lelJfVFhHMGtQWjFRRHp4SnZoUlRRNF9hXzFDdTVGb2VCa2dUajA5cC1hSkkzYTQxOG8xRkhONWxpNGNtd1RrUDZ3aDgxNS1kWkxRd2Y1Zm9oY3FURW1wakliUnBabEtOby1nN3Y0di1sclJESnF3?oc=5)
-
----
-
-### [Cancer du sein : les députés votent pour sa reconnaissance comme maladie professionnelle](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPREhsOENjS0xlY1c2MFM1VzFkUVVrQy1WaFA3MVIzYkJOYWUtRU5mMDlxQ3QtZzJwWmVsTk5TSmJyVkRYTGx5SnJJaXVMOXVrZVdBbHNvN2Ria3ZLU1ZpUERwS3B1NDFHSkVYbDJLMThZV1dzTzgtdzQ3NnNkcGQ1akUtcUFDRWRJYl9B?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
-
-Source: [ma-sante.news](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPREhsOENjS0xlY1c2MFM1VzFkUVVrQy1WaFA3MVIzYkJOYWUtRU5mMDlxQ3QtZzJwWmVsTk5TSmJyVkRYTGx5SnJJaXVMOXVrZVdBbHNvN2Ria3ZLU1ZpUERwS3B1NDFHSkVYbDJLMThZV1dzTzgtdzQ3NnNkcGQ1akUtcUFDRWRJYl9B?oc=5)
-
----
-
-### [L'aménorrhée, la fatigue prolongée à la puberté peuvent alerter contre le cancer du sang](https://news.google.com/rss/articles/CBMisAFBVV95cUxPT3ZzT0hFMGJ1UWs5aXRtQ2drTDBDcndCbEhYZFVmSTVUOW9CbThvZWxFblRVQ2ZNNUtMOU1sbXh4VWR0X01kTWJNcWl3N2lxQlBhM1FDUU1IbG1CRlBBbFhhR0dvM0dGQmZQTlhWd3J5RU55UnRDWGJSOXBkNFBMZHk5dmFrTDVDZWtNckVoVDJzQmpGUzBnUWNyUDFDNUhkNktldWpwYmlzMjR5NldYWg?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">aménorrhée</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
-
-Source: [Laodong.vn](https://news.google.com/rss/articles/CBMisAFBVV95cUxPT3ZzT0hFMGJ1UWs5aXRtQ2drTDBDcndCbEhYZFVmSTVUOW9CbThvZWxFblRVQ2ZNNUtMOU1sbXh4VWR0X01kTWJNcWl3N2lxQlBhM1FDUU1IbG1CRlBBbFhhR0dvM0dGQmZQTlhWd3J5RU55UnRDWGJSOXBkNFBMZHk5dmFrTDVDZWtNckVoVDJzQmpGUzBnUWNyUDFDNUhkNktldWpwYmlzMjR5NldYWg?oc=5)
+Source: [Le Tribunal du Net](https://news.google.com/rss/articles/CBMinwFBVV95cUxPRVlDVkNmZ1UzMHQ1QnNyVXJuUFhlY2JUMTB6RC1pZTNoT0JoRTQ0dkFNd1RTOC1RdFZyT0R6V05aRmh6RG1LU0lZVEVTelV6SHd0dmxzWS1VR1I4TlpJdTZWdTJGWFA5Y2xSdTN6RG54cjdSVlV5b1ZQWEZGbHg2V0ltekdmbWJNMnF0ZE9nVmtqcDhHZ19iNWE2T0JxMWc?oc=5)
 
 ---
 

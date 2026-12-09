@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Actualités sur bronchopneumopathie chronique obstructive (obstructive lung disease)"
+title: "Actualités sur BPCO (obstructive lung disease)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur bronchopneumopathie chronique obstructive (obstructive lung disease). 1 articles, 2 médicaments associés."
+description: "Actualités santé sur BPCO (obstructive lung disease). 3 articles, 2 médicaments associés."
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-09
 ---
 
-# Actualités sur bronchopneumopathie chronique obstructive (obstructive lung disease)
+# Actualités sur BPCO (obstructive lung disease)
 
 [← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Quelles actualités concernent bronchopneumopathie chronique obstructive (obstructive lung disease) ?">
-<strong>bronchopneumopathie chronique obstructive (obstructive lung disease)</strong> compte actuellement <strong>1 articles d’actualité</strong> et 2 médicaments associés.
+<p class="key-answer" data-question="Quelles actualités concernent BPCO (obstructive lung disease) ?">
+<strong>BPCO (obstructive lung disease)</strong> compte actuellement <strong>3 articles d’actualité</strong> et 2 médicaments associés.
 </p>
 
 <div class="key-takeaway">
-Cette page rassemble les dernières actualités santé sur «&nbsp;bronchopneumopathie chronique obstructive&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
+Cette page rassemble les dernières actualités santé sur «&nbsp;BPCO&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,23 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;bronchopneumo
 </ul>
 </div>
 
-## Actualités associées (1)
+## Actualités associées (3)
+
+### [Centre de santé de Bouargoub: caravane de dépistage de la BPCO du 11 décembre - Nessma TV](https://news.google.com/rss/articles/CBMisgFBVV95cUxPSkx4d1YzQVpxekl4NVdjWG52Rjhva3RFWjhIdjRZbkFWWUJPeUJxYW5ibFo0VTBtUzRTakFjSVUtVEZTaTlpS1MxVU5ndHV3RnFLNFJYNEQyeFJBSmhzZGN1UWFWX1paSHZVQXdlUGs2aHAtNkFHR3FDbUNveDZ5aXMwUUFEbFJzSG5TS0pjU2lvaGdvTmVhMWlpWkhNLTNiM0hDXzdaaDJUcnRyNlRGcUpn0gG3AUFVX3lxTE02cUJaNFdoRF9tMWZXaEJIQWtsN0FRS01wdEVRTnFiNC1abmRzVjVTT1hCc21VZlYyU0h3MFd6WFBkUTJYbGxfQmZPNnNhUmdSNW5IYy1zX1NKaVNYT2ZkS3l0RkVTUkVLU09CN2tOVVNzbXlTOFpNYm10RnFmVC1xY21aLWt0eExfejhkaHFtSkdtMkwwTnBubDFJSi14aVZneEtiRDA4RkhIcEY2WEItX3pDbFFCSQ?oc=5)
+
+2026-12-08
+
+Source: [Nessma TV](https://news.google.com/rss/articles/CBMisgFBVV95cUxPSkx4d1YzQVpxekl4NVdjWG52Rjhva3RFWjhIdjRZbkFWWUJPeUJxYW5ibFo0VTBtUzRTakFjSVUtVEZTaTlpS1MxVU5ndHV3RnFLNFJYNEQyeFJBSmhzZGN1UWFWX1paSHZVQXdlUGs2aHAtNkFHR3FDbUNveDZ5aXMwUUFEbFJzSG5TS0pjU2lvaGdvTmVhMWlpWkhNLTNiM0hDXzdaaDJUcnRyNlRGcUpn0gG3AUFVX3lxTE02cUJaNFdoRF9tMWZXaEJIQWtsN0FRS01wdEVRTnFiNC1abmRzVjVTT1hCc21VZlYyU0h3MFd6WFBkUTJYbGxfQmZPNnNhUmdSNW5IYy1zX1NKaVNYT2ZkS3l0RkVTUkVLU09CN2tOVVNzbXlTOFpNYm10RnFmVC1xY21aLWt0eExfejhkaHFtSkdtMkwwTnBubDFJSi14aVZneEtiRDA4RkhIcEY2WEItX3pDbFFCSQ?oc=5)
+
+---
+
+### [La CNAS lance le guide destiné aux patients atteints de BPCO : consultations, traitements et services médicaux pris en charge](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbEh1cE9VNXc1cE83OVVtSjZWRVFsY21ESGF3S1hJUEZyTzhIOVA1QVhvWHl4UlNXSHJ5ZUFfMkh5dld1R2NKWXl6ZnRMOE1La3NFdzJyUnpZd3ZDaVZ4QXZHdllPdmlWYThiVERKZ0M3M1NvLWlfVkttU3VTcGJjcXlIUzRRcTRfUmIwcDM2WjItRFQxZ1o4UGk3U1pZZDVkYjkyZVF1M3ZLV29TSEwtSlNRV3JVb3d1WGNZQ3Ywek00QzM0THVMNlBhdjhvbVVrTXc?oc=5)
+
+2026-12-07
+
+Source: [Informat.ro](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbEh1cE9VNXc1cE83OVVtSjZWRVFsY21ESGF3S1hJUEZyTzhIOVA1QVhvWHl4UlNXSHJ5ZUFfMkh5dld1R2NKWXl6ZnRMOE1La3NFdzJyUnpZd3ZDaVZ4QXZHdllPdmlWYThiVERKZ0M3M1NvLWlfVkttU3VTcGJjcXlIUzRRcTRfUmIwcDM2WjItRFQxZ1o4UGk3U1pZZDVkYjkyZVF1M3ZLV29TSEwtSlNRV3JVb3d1WGNZQ3Ywek00QzM0THVMNlBhdjhvbVVrTXc?oc=5)
+
+---
 
 ### [Des étudiants de l'UIT publient dans une revue SCIE Q1 un modèle d'IA soutenant le dépistage de la bronchopneumopathie chronique obstructive (BPCO) avec une précision de 92,2 %.](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPWFBqT0dWNC03a3luaHRndXRoUU9yaC1ub1ZnR243NXBkajNzeDdHWkpTNTBieUFHbF9tVjNPUnh3YWh4a2ZIQTBEWHVfMUl4R1BWMXE3R3Uza3YySFU0eWxtZTlJZm0tblRaYUVZSWY4M2J3azYyRkh3bzlfbFZ5Y29TTmtRZHlxU0VIZHd5YVp0dWhsUFdCNGVNODg5VEtzUU83NVdhdEZ2S2dEX2d2SEFaTFZnWVdmSi1sRFFSLTZaaEVLaHZJbE5zT0YtenNmdXNnQXFCcjV0VHYzZlVn?oc=5)
 

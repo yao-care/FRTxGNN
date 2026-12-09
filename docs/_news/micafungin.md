@@ -1,16 +1,92 @@
 ---
-layout: id_redirect
-permalink: /news/micafungin/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Actualités sur Micafungin"
+parent: Actualités santé
 nav_exclude: true
+description: "Actualités santé concernant Micafungin. 1 indications prédites."
+permalink: /news/micafungin/
+last_modified_at: 2026-12-09
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/micafungin/">
-<meta http-equiv="refresh" content="0; url=/drugs/micafungin/">
-<script>location="/drugs/micafungin/"</script>
-<a href="/drugs/micafungin/">/drugs/micafungin/</a>
-</html>
+
+# Actualités sur Micafungin
+
+[← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Quelles actualités concernent Micafungin ?">
+<strong>Micafungin</strong> compte actuellement <strong>1 articles d’actualité</strong> et 1 indications prédites.
+</p>
+
+<div class="key-takeaway">
+Cette page associe les indications prédites par l’IA pour Micafungin aux dernières actualités santé. Les indications surlignées en orange ont fait l’objet d’une couverture médiatique récente.
+</div>
+
+<div class="drug-info-card">
+<strong>Informations sur le médicament</strong>
+<ul>
+<li><strong>Niveau de preuve</strong>: L3</li>
+<li><strong>Indications prédites (1)</strong>:<ul>
+<li>Infection des voies urinaires (urinary tract infection (disease))</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/micafungin/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
+</div>
+
+## Actualités associées (1)
+
+### [Prescrire la PrEP, traiter une cystite, instaurer un traitement chronique… Ce que les pharmaciens québécois pourront faire dès le 9 décembre - Le Moniteur des pharmacies](https://news.google.com/rss/articles/CBMisAJBVV95cUxNOXJwQmVhb3diUjZUMnpVR1hTQUxnT2pZVGdWVFFncFJfSzdlTUFySFNpVTd4LXhGQkIxOXdISG1BM2NGckJaMjg2bnllZDdpdW5OM0NFSUpGSUt6WDV3bmdkMHNiRVFPVzVYR3NSYzBSOG41dkpZY1NPNTVvamkxZzNLUEJoU3R1WHdkck9BWFpIVl9xQjE4WHZzeHlVbmZfZDRfcWdHQUdKUW9yUlRhZ09RdlJXT3M5bUltUFdpeFZ2ejV5XzZTZ0JJNVg3M3BGdHplalJFQVFJekhSckRvTm1MTVFBX2lDdXhZYUtFMmY1d0xZYzcwOHhvaWF1THRKZlYyZmdwdXBkaktVYTZYMy1hejVQR3lxTlhTeDJTd19NVUFrV1NGd1U5ZElSVHg2?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cystite</span>
+
+<span class="news-basis">Lien: “cystite” → indication prédite «&nbsp;Infection des voies urinaires (urinary tract infection (disease))&nbsp;» (L3)</span>
+
+Source: [Le Moniteur des pharmacies](https://news.google.com/rss/articles/CBMisAJBVV95cUxNOXJwQmVhb3diUjZUMnpVR1hTQUxnT2pZVGdWVFFncFJfSzdlTUFySFNpVTd4LXhGQkIxOXdISG1BM2NGckJaMjg2bnllZDdpdW5OM0NFSUpGSUt6WDV3bmdkMHNiRVFPVzVYR3NSYzBSOG41dkpZY1NPNTVvamkxZzNLUEJoU3R1WHdkck9BWFpIVl9xQjE4WHZzeHlVbmZfZDRfcWdHQUdKUW9yUlRhZ09RdlJXT3M5bUltUFdpeFZ2ejV5XzZTZ0JJNVg3M3BGdHplalJFQVFJekhSckRvTm1MTVFBX2lDdXhZYUtFMmY1d0xZYzcwOHhvaWF1THRKZlYyZmdwdXBkaktVYTZYMy1hejVQR3lxTlhTeDJTd19NVUFrV1NGd1U5ZElSVHg2?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Avertissement</strong>: Les actualités de cette page sont collectées automatiquement et servent uniquement de référence pour la recherche ; elles ne constituent pas un avis médical.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

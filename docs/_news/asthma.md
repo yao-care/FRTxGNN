@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur asthme (asthma)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur asthme (asthma). 2 articles, 1 médicaments associés."
+description: "Actualités santé sur asthme (asthma). 3 articles, 1 médicaments associés."
 permalink: /news/asthma/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Actualités sur asthme (asthma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent asthme (asthma) ?">
-<strong>asthme (asthma)</strong> compte actuellement <strong>2 articles d’actualité</strong> et 1 médicaments associés.
+<strong>asthme (asthma)</strong> compte actuellement <strong>3 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;asthme&nbsp;�
 </ul>
 </div>
 
-## Actualités associées (2)
+## Actualités associées (3)
 
 ### [L’air respiré par votre grand-mère pourrait-il affecter votre risque d’asthme ? - Ma Clinique](https://news.google.com/rss/articles/CBMinwFBVV95cUxQM1lTaTJnTjlONmpnZkNlRW1za2ZIM0RMR1FoN25YWEZlOGVVV0R5WkJJSDFLc1VaUVpPTFlVaVkyYW00X3o3bkc2czh3MTdyaUVudGNfeDd5YmVkYnNLU0JDOUtLdmlNSV9WNmJlNzBGcWZUYTQ0YmpLYjZFZjc2X3c1aUtmbEhfYXBVZkxQN2lKTzZVYVlHZEJhQjB1SWc?oc=5)
 
 2026-12-08
 
 Source: [Ma Clinique](https://news.google.com/rss/articles/CBMinwFBVV95cUxQM1lTaTJnTjlONmpnZkNlRW1za2ZIM0RMR1FoN25YWEZlOGVVV0R5WkJJSDFLc1VaUVpPTFlVaVkyYW00X3o3bkc2czh3MTdyaUVudGNfeDd5YmVkYnNLU0JDOUtLdmlNSV9WNmJlNzBGcWZUYTQ0YmpLYjZFZjc2X3c1aUtmbEhfYXBVZkxQN2lKTzZVYVlHZEJhQjB1SWc?oc=5)
+
+---
+
+### [Je suis pneumologue et voici toutes les raisons qui peuvent expliquer votre respiration sifflante (et ce n'est pas forcément de l'asthme) - Top Santé](https://news.google.com/rss/articles/CBMiqAJBVV95cUxQUFBEWm1LY1FUNnNDd3ZoZWszQTUyQU5YRmhBNW1CUURiNWJwNFR5NDF3dTc5Qk9TbVJ5MFFqbjF3STZ2MDNhempvMkc2QTdvb1JPQ0Z3RmNjcDhRNVFqS2prZUdyQ0VleXJWaTZxUGV1Zi1oUnhrclhEMUI2OW52U2k4anl0N3djT3JlaFJxTnlaZm5XeTQ5ZHRqeGZRZV81Q0Ixc1E2QTcwMkcyZHVpMmh5Q24xTzN6dnpMcGJiMHkxNDE1V2VkTFBvdGpVVU1qX0tJVkcxWElpakdUSEhFbDF5QWpzT18wY1J5Mk5NTW9obkJMZWNOUEU1THc1Y280VVNoTGRBbU1iLUh5cHpkWml2Nm44akk2T2ZvU0s3aEFhaWtleGZ6aQ?oc=5)
+
+2026-12-06
+
+Source: [Top Santé](https://news.google.com/rss/articles/CBMiqAJBVV95cUxQUFBEWm1LY1FUNnNDd3ZoZWszQTUyQU5YRmhBNW1CUURiNWJwNFR5NDF3dTc5Qk9TbVJ5MFFqbjF3STZ2MDNhempvMkc2QTdvb1JPQ0Z3RmNjcDhRNVFqS2prZUdyQ0VleXJWaTZxUGV1Zi1oUnhrclhEMUI2OW52U2k4anl0N3djT3JlaFJxTnlaZm5XeTQ5ZHRqeGZRZV81Q0Ixc1E2QTcwMkcyZHVpMmh5Q24xTzN6dnpMcGJiMHkxNDE1V2VkTFBvdGpVVU1qX0tJVkcxWElpakdUSEhFbDF5QWpzT18wY1J5Mk5NTW9obkJMZWNOUEU1THc1Y280VVNoTGRBbU1iLUh5cHpkWml2Nm44akk2T2ZvU0s3aEFhaWtleGZ6aQ?oc=5)
 
 ---
 

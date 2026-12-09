@@ -1,0 +1,48 @@
+---
+layout: default
+title: "Actualités sur cystite (urinary tract infection)"
+parent: Actualités santé
+nav_exclude: true
+description: "Actualités santé sur cystite (urinary tract infection). 1 articles, 3 médicaments associés."
+permalink: /news/urinary-tract-infection/
+last_modified_at: 2026-12-09
+---
+
+# Actualités sur cystite (urinary tract infection)
+
+[← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Quelles actualités concernent cystite (urinary tract infection) ?">
+<strong>cystite (urinary tract infection)</strong> compte actuellement <strong>1 articles d’actualité</strong> et 3 médicaments associés.
+</p>
+
+<div class="key-takeaway">
+Cette page rassemble les dernières actualités santé sur «&nbsp;cystite&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
+</div>
+
+<div class="related-drugs-card">
+<strong>Médicaments ayant une indication prédite liée</strong>
+<p>Les indications prédites par l'IA des médicaments suivants incluent cette maladie. Les prédictions n'ont pas été validées cliniquement :</p>
+<ul>
+<li><a href="{{ '/drugs/framycetin/' | relative_url }}">Framycetin</a></li>
+<li><a href="{{ '/drugs/micafungin/' | relative_url }}">Micafungin</a></li>
+<li><a href="{{ '/drugs/oxacillin/' | relative_url }}">Oxacillin</a></li>
+</ul>
+</div>
+
+## Actualités associées (1)
+
+### [Prescrire la PrEP, traiter une cystite, instaurer un traitement chronique… Ce que les pharmaciens québécois pourront faire dès le 9 décembre - Le Moniteur des pharmacies](https://news.google.com/rss/articles/CBMisAJBVV95cUxNOXJwQmVhb3diUjZUMnpVR1hTQUxnT2pZVGdWVFFncFJfSzdlTUFySFNpVTd4LXhGQkIxOXdISG1BM2NGckJaMjg2bnllZDdpdW5OM0NFSUpGSUt6WDV3bmdkMHNiRVFPVzVYR3NSYzBSOG41dkpZY1NPNTVvamkxZzNLUEJoU3R1WHdkck9BWFpIVl9xQjE4WHZzeHlVbmZfZDRfcWdHQUdKUW9yUlRhZ09RdlJXT3M5bUltUFdpeFZ2ejV5XzZTZ0JJNVg3M3BGdHplalJFQVFJekhSckRvTm1MTVFBX2lDdXhZYUtFMmY1d0xZYzcwOHhvaWF1THRKZlYyZmdwdXBkaktVYTZYMy1hejVQR3lxTlhTeDJTd19NVUFrV1NGd1U5ZElSVHg2?oc=5)
+
+2026-12-08
+
+Source: [Le Moniteur des pharmacies](https://news.google.com/rss/articles/CBMisAJBVV95cUxNOXJwQmVhb3diUjZUMnpVR1hTQUxnT2pZVGdWVFFncFJfSzdlTUFySFNpVTd4LXhGQkIxOXdISG1BM2NGckJaMjg2bnllZDdpdW5OM0NFSUpGSUt6WDV3bmdkMHNiRVFPVzVYR3NSYzBSOG41dkpZY1NPNTVvamkxZzNLUEJoU3R1WHdkck9BWFpIVl9xQjE4WHZzeHlVbmZfZDRfcWdHQUdKUW9yUlRhZ09RdlJXT3M5bUltUFdpeFZ2ejV5XzZTZ0JJNVg3M3BGdHplalJFQVFJekhSckRvTm1MTVFBX2lDdXhZYUtFMmY1d0xZYzcwOHhvaWF1THRKZlYyZmdwdXBkaktVYTZYMy1hejVQR3lxTlhTeDJTd19NVUFrV1NGd1U5ZElSVHg2?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Avertissement</strong>: Les actualités de cette page sont collectées automatiquement et servent uniquement de référence pour la recherche ; elles ne constituent pas un avis médical.
+</div>

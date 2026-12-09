@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Theophylline. 6 indications prédites."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Actualités sur Theophylline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Theophylline ?">
-<strong>Theophylline</strong> compte actuellement <strong>2 articles d’actualité</strong> et 6 indications prédites.
+<strong>Theophylline</strong> compte actuellement <strong>3 articles d’actualité</strong> et 6 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ Cette page associe les indications prédites par l’IA pour Theophylline aux de
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (2)
+## Actualités associées (3)
 
 ### [L’air respiré par votre grand-mère pourrait-il affecter votre risque d’asthme ? - Ma Clinique](https://news.google.com/rss/articles/CBMinwFBVV95cUxQM1lTaTJnTjlONmpnZkNlRW1za2ZIM0RMR1FoN25YWEZlOGVVV0R5WkJJSDFLc1VaUVpPTFlVaVkyYW00X3o3bkc2czh3MTdyaUVudGNfeDd5YmVkYnNLU0JDOUtLdmlNSV9WNmJlNzBGcWZUYTQ0YmpLYjZFZjc2X3c1aUtmbEhfYXBVZkxQN2lKTzZVYVlHZEJhQjB1SWc?oc=5)
 
@@ -47,6 +47,16 @@ Cette page associe les indications prédites par l’IA pour Theophylline aux de
 <span class="news-basis">Lien: “asthme” → indication d'origine</span>
 
 Source: [Ma Clinique](https://news.google.com/rss/articles/CBMinwFBVV95cUxQM1lTaTJnTjlONmpnZkNlRW1za2ZIM0RMR1FoN25YWEZlOGVVV0R5WkJJSDFLc1VaUVpPTFlVaVkyYW00X3o3bkc2czh3MTdyaUVudGNfeDd5YmVkYnNLU0JDOUtLdmlNSV9WNmJlNzBGcWZUYTQ0YmpLYjZFZjc2X3c1aUtmbEhfYXBVZkxQN2lKTzZVYVlHZEJhQjB1SWc?oc=5)
+
+---
+
+### [Je suis pneumologue et voici toutes les raisons qui peuvent expliquer votre respiration sifflante (et ce n'est pas forcément de l'asthme) - Top Santé](https://news.google.com/rss/articles/CBMiqAJBVV95cUxQUFBEWm1LY1FUNnNDd3ZoZWszQTUyQU5YRmhBNW1CUURiNWJwNFR5NDF3dTc5Qk9TbVJ5MFFqbjF3STZ2MDNhempvMkc2QTdvb1JPQ0Z3RmNjcDhRNVFqS2prZUdyQ0VleXJWaTZxUGV1Zi1oUnhrclhEMUI2OW52U2k4anl0N3djT3JlaFJxTnlaZm5XeTQ5ZHRqeGZRZV81Q0Ixc1E2QTcwMkcyZHVpMmh5Q24xTzN6dnpMcGJiMHkxNDE1V2VkTFBvdGpVVU1qX0tJVkcxWElpakdUSEhFbDF5QWpzT18wY1J5Mk5NTW9obkJMZWNOUEU1THc1Y280VVNoTGRBbU1iLUh5cHpkWml2Nm44akk2T2ZvU0s3aEFhaWtleGZ6aQ?oc=5)
+
+2026-12-06 <span class="news-indication-tag">asthme</span>
+
+<span class="news-basis">Lien: “asthme” → indication d'origine</span>
+
+Source: [Top Santé](https://news.google.com/rss/articles/CBMiqAJBVV95cUxQUFBEWm1LY1FUNnNDd3ZoZWszQTUyQU5YRmhBNW1CUURiNWJwNFR5NDF3dTc5Qk9TbVJ5MFFqbjF3STZ2MDNhempvMkc2QTdvb1JPQ0Z3RmNjcDhRNVFqS2prZUdyQ0VleXJWaTZxUGV1Zi1oUnhrclhEMUI2OW52U2k4anl0N3djT3JlaFJxTnlaZm5XeTQ5ZHRqeGZRZV81Q0Ixc1E2QTcwMkcyZHVpMmh5Q24xTzN6dnpMcGJiMHkxNDE1V2VkTFBvdGpVVU1qX0tJVkcxWElpakdUSEhFbDF5QWpzT18wY1J5Mk5NTW9obkJMZWNOUEU1THc1Y280VVNoTGRBbU1iLUh5cHpkWml2Nm44akk2T2ZvU0s3aEFhaWtleGZ6aQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Acetazolamide. 10 indications prédites."
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-09
 ---
 
 # Actualités sur Acetazolamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Acetazolamide ?">
-<strong>Acetazolamide</strong> compte actuellement <strong>1 articles d’actualité</strong> et 10 indications prédites.
+<strong>Acetazolamide</strong> compte actuellement <strong>2 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Cette page associe les indications prédites par l’IA pour Acetazolamide aux d
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (1)
+## Actualités associées (2)
+
+### [Cardiomyopathie hypertrophique (CMH) : 9 Français sur 10 ne la connaissent pas - Bristol Myers Squibb](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc29zSjJaZW1wS0ROWGIyMDlscFZJQkNzWVJzNEVkR05UMlRfMnRlNG52OVZXQlpGYVNqOFhGRXc0cmljOVBBSlNFVGxFcDZBd3pqb1ZXWGJMUFJLN2VjSzVxTEFlMzF5aTF5RFNnekVqck0wT2hJcVdfR3lHRXk2S2pWOF9fUmY5dUp0d0NKaUQ1a2J3b3JTUndQQzd5SXZadWMyUWowanVGVG1fZXp3ZnVVNHdBV3VsVTlubkJwM2E?oc=5)
+
+2026-12-07 <span class="news-indication-tag">cardiomyopathie hypertrophique</span> <span class="news-indication-tag">cardiomyopathie</span>
+
+<span class="news-basis">Lien: “cardiomyopathie hypertrophique” → indication prédite «&nbsp;hypertrophic cardiomyopathy&nbsp;» (L5); “cardiomyopathie” → indication prédite «&nbsp;cardiomyopathy&nbsp;» (L5)</span>
+
+Source: [Bristol Myers Squibb](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc29zSjJaZW1wS0ROWGIyMDlscFZJQkNzWVJzNEVkR05UMlRfMnRlNG52OVZXQlpGYVNqOFhGRXc0cmljOVBBSlNFVGxFcDZBd3pqb1ZXWGJMUFJLN2VjSzVxTEFlMzF5aTF5RFNnekVqck0wT2hJcVdfR3lHRXk2S2pWOF9fUmY5dUp0d0NKaUQ1a2J3b3JTUndQQzd5SXZadWMyUWowanVGVG1fZXp3ZnVVNHdBV3VsVTlubkJwM2E?oc=5)
+
+---
 
 ### [Signes d’alerte, hérédité : ce qu’il faut savoir sur la cardiomyopathie hypertrophique - Yahoo Life France](https://news.google.com/rss/articles/CBMijAFBVV95cUxPcVF5RVZMVHdrTnFvYndQVWxVVkE5UFg2T1RSYUFpWnNFY0pvS2FrWUNzemR6a0k2Q3FLdm44OGdjMVpEWXV0YWNXdWRESm9qUTRrMHEzZTFXVVVNVjF0REtJaG0xQnh0b1ZQR0ZQbGwySDBEOFlSdzk0MmYzV1ZMcGZuak93LVVSelJUUg?oc=5)
 

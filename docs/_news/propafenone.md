@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Propafenone. 6 indications prédites."
 permalink: /news/propafenone/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Actualités sur Propafenone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Propafenone ?">
-<strong>Propafenone</strong> compte actuellement <strong>6 articles d’actualité</strong> et 6 indications prédites.
+<strong>Propafenone</strong> compte actuellement <strong>8 articles d’actualité</strong> et 6 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ Cette page associe les indications prédites par l’IA pour Propafenone aux der
 <p><a href="{{ '/drugs/propafenone/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (6)
+## Actualités associées (8)
+
+### [De nouvelles approches chirurgicales améliorent les résultats pour les enfants atteints d’une cardiopathie congénitale complexe - Ma Clinique](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQS1BRSkNFbm9ybXhQenJ0VWNHdWJPeDRCTXI4bzJZNl9RdXhyZ1hKRGZ2a2U4YnFVZzdRWUgwOTRVSjJSYW1mZ1RzVmVxRG5JNUlFdi1OdkFFT2RXQWNSZ1NhdXA5SHVoRy1wSmpmeEFYWktTZktPR3F6QzdrV0VidW5idVhHOGlQYlBJT0luWkliOHdfY3lIMU1FcGV2VXhTNUFmWExaOHJualFsa1pmel91NzJmS19CaThUdGZCTWIzdXc5cWZfc0hHX3VOYlhiYlg2N01sOWUzMnViR2lUbGc5VQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cardiopathie</span>
+
+<span class="news-basis">Lien: “cardiopathie” → indication prédite «&nbsp;arrhythmogenic right ventricular cardiomyopathy&nbsp;» (L4)</span>
+
+Source: [Ma Clinique](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQS1BRSkNFbm9ybXhQenJ0VWNHdWJPeDRCTXI4bzJZNl9RdXhyZ1hKRGZ2a2U4YnFVZzdRWUgwOTRVSjJSYW1mZ1RzVmVxRG5JNUlFdi1OdkFFT2RXQWNSZ1NhdXA5SHVoRy1wSmpmeEFYWktTZktPR3F6QzdrV0VidW5idVhHOGlQYlBJT0luWkliOHdfY3lIMU1FcGV2VXhTNUFmWExaOHJualFsa1pmel91NzJmS19CaThUdGZCTWIzdXc5cWZfc0hHX3VOYlhiYlg2N01sOWUzMnViR2lUbGc5VQ?oc=5)
+
+---
 
 ### [Dans la province de Nghe An, de nombreux enfants handicapés et atteints de maladies cardiaques bénéficient d'examens médicaux et de traitements gratuits.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaGtoZ2k3d0JkRTlRc0Y4NXVEbGlnV3dwOFVGcjExY3V6U19nTnZjMFFBcDdBYk5HYnR4NW9aUXQydzlMaFRIYi03aC04YUpDRUNlQlB0VTRxa2NfUmxKYVVVRnJqaHVrNTJwa3ZTaVZRZ3Z3WFl6Nm1fVTRwaXBiamJfSjhINFlWbUV5N210WFhBaFh5SGE4WHVyMzNISjhhcGRxSGl1aTlBNFU?oc=5)
 
@@ -47,6 +57,16 @@ Cette page associe les indications prédites par l’IA pour Propafenone aux der
 <span class="news-basis">Lien: “maladies cardiaques” → indication prédite «&nbsp;arrhythmogenic right ventricular cardiomyopathy&nbsp;» (L4)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaGtoZ2k3d0JkRTlRc0Y4NXVEbGlnV3dwOFVGcjExY3V6U19nTnZjMFFBcDdBYk5HYnR4NW9aUXQydzlMaFRIYi03aC04YUpDRUNlQlB0VTRxa2NfUmxKYVVVRnJqaHVrNTJwa3ZTaVZRZ3Z3WFl6Nm1fVTRwaXBiamJfSjhINFlWbUV5N210WFhBaFh5SGE4WHVyMzNISjhhcGRxSGl1aTlBNFU?oc=5)
+
+---
+
+### [Avec seulement 1 % de chances de survie, la mère atteinte d'une cardiopathie congénitale a accouché sans problème de son enfant.](https://news.google.com/rss/articles/CBMimwFBVV95cUxOYnl6akhLellaazlYenhNS2pZSlJCUkpZLWRFeDl0eXdJMlF4cVJGcjF6UTQ5VE9iR1NRRGFORkVQc0huZlZHMWEwY0tUYVdubDhCcUUxY1NFbDVod3ktQnFmVnVFcEVYdTBQeXFDZFJqb3NRRE1YM3haVkZWYkFRLW1ETzJYNEJzWlRtZ2pwdmdJS2daMmV6Sl9USQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">cardiopathie</span>
+
+<span class="news-basis">Lien: “cardiopathie” → indication prédite «&nbsp;arrhythmogenic right ventricular cardiomyopathy&nbsp;» (L4)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxOYnl6akhLellaazlYenhNS2pZSlJCUkpZLWRFeDl0eXdJMlF4cVJGcjF6UTQ5VE9iR1NRRGFORkVQc0huZlZHMWEwY0tUYVdubDhCcUUxY1NFbDVod3ktQnFmVnVFcEVYdTBQeXFDZFJqb3NRRE1YM3haVkZWYkFRLW1ETzJYNEJzWlRtZ2pwdmdJS2daMmV6Sl9USQ?oc=5)
 
 ---
 

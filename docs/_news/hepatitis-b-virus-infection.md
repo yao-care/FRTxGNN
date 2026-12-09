@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur hépatite B (hepatitis b virus infection)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur hépatite B (hepatitis b virus infection). 1 articles, 10 médicaments associés."
+description: "Actualités santé sur hépatite B (hepatitis b virus infection). 2 articles, 10 médicaments associés."
 permalink: /news/hepatitis-b-virus-infection/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-09
 ---
 
 # Actualités sur hépatite B (hepatitis b virus infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent hépatite B (hepatitis b virus infection) ?">
-<strong>hépatite B (hepatitis b virus infection)</strong> compte actuellement <strong>1 articles d’actualité</strong> et 10 médicaments associés.
+<strong>hépatite B (hepatitis b virus infection)</strong> compte actuellement <strong>2 articles d’actualité</strong> et 10 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -45,7 +45,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;hépatite B&n
 </ul>
 </div>
 
-## Actualités associées (1)
+## Actualités associées (2)
+
+### [Après avoir interrompu son traitement antiviral contre l'hépatite B il y a plus de 20 ans et avoir commencé à consommer régulièrement de l'alcool, cet homme a découvert qu'il était atteint d'un cancer du foie.](https://news.google.com/rss/articles/CBMixgFBVV95cUxNTC1ZY0tYVE9HNW96Y1Zqb1NMazhIUV9EY3BMUVNUZVFKYzQ3UF80MWpXOWpmcnFVYmJ4azNiZ05vUTVmazF0cGJleE5TTlNLaGFHN3NERVJ6SGRRWkpVcndSOGF6OFBKN2JMMXl0OTUya0h5d0hFdWYtcUpYVkhXWF96SU5hYm5VYlE2RTRfbDFnNmhsODMyUTQwSjJNUEJFQllkQkRBa19iVnBmOUR2emZYOUlWSHVlWjJHbVF4YUJrbDdlc0E?oc=5)
+
+2026-12-08
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMixgFBVV95cUxNTC1ZY0tYVE9HNW96Y1Zqb1NMazhIUV9EY3BMUVNUZVFKYzQ3UF80MWpXOWpmcnFVYmJ4azNiZ05vUTVmazF0cGJleE5TTlNLaGFHN3NERVJ6SGRRWkpVcndSOGF6OFBKN2JMMXl0OTUya0h5d0hFdWYtcUpYVkhXWF96SU5hYm5VYlE2RTRfbDFnNmhsODMyUTQwSjJNUEJFQllkQkRBa19iVnBmOUR2emZYOUlWSHVlWjJHbVF4YUJrbDdlc0E?oc=5)
+
+---
 
 ### [Un nouveau médicament pourrait changer la façon dont l’hépatite B est traitée au Canada - Noovo Info](https://news.google.com/rss/articles/CBMizwFBVV95cUxOV0RsOE9BMk5DZmRNZ2RsWWwxaWFiZE1ZaW1SSUFDWkV4TVNYWDVWSTlmUm91aUZVTjl1ZGJMTUNsYzdXOXJvSmp4ZVJtSFZRM1JBTzFURFMtWFFTLWFxbVVWSDloLVZSSnVseVYwRnNIb3VzM2g3TWlNa1BhZWJUQUFYVmdlbzlIdmFsOHBFdlNBVlp5TVNFNWplOHpRZVdMcXNWYmdjM1pvZFdJNUdwVE9IUnFpSlRwTDJxWFd5T2xhNmc1T1oxbEJBQ3BhRHM?oc=5)
 
