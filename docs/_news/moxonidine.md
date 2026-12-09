@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Moxonidine ?">
-<strong>Moxonidine</strong> compte actuellement <strong>3 articles d’actualité</strong> et 9 indications prédites.
+<strong>Moxonidine</strong> compte actuellement <strong>4 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Cette page associe les indications prédites par l’IA pour Moxonidine aux dern
 <p><a href="{{ '/drugs/moxonidine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (3)
+## Actualités associées (4)
+
+### [Chute de cheveux due au stress causé par la pandémie - Bota Sot](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTzRpb3Vjcm5LaU4xSTNobFpsNGhpcWVyN0MtUUZUdGxRcXVHUmlFTkRvNml3Y0F4azBYYmNvdm1ra2IwY2FKY3pNbkFHMWx3Qk1nRnBQcU5JQmZQNWJqYm9HUTFsMkNoc01YNVZVcjFMUUpLY3M4UEY1aFdPUjV1T01fLTRzdFJUX2ZFQlY5dzFwN3djUlFmTDdsZGZ6REdoak1ydU9OMTYtc09IbjdUN19kNTc2Q003?oc=5)
+
+2026-12-08 <span class="news-indication-tag">chute de cheveux</span>
+
+<span class="news-basis">Lien: “chute de cheveux” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L5)</span>
+
+Source: [Bota Sot](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTzRpb3Vjcm5LaU4xSTNobFpsNGhpcWVyN0MtUUZUdGxRcXVHUmlFTkRvNml3Y0F4azBYYmNvdm1ra2IwY2FKY3pNbkFHMWx3Qk1nRnBQcU5JQmZQNWJqYm9HUTFsMkNoc01YNVZVcjFMUUpLY3M4UEY1aFdPUjV1T01fLTRzdFJUX2ZFQlY5dzFwN3djUlFmTDdsZGZ6REdoak1ydU9OMTYtc09IbjdUN19kNTc2Q003?oc=5)
+
+---
 
 ### [Calvitie : ce peigne électrique fait presque repousser tous les poils en 28 jours chez la souris, une piste très prometteuse pour les cheveux - Charente Libre](https://news.google.com/rss/articles/CBMilwJBVV95cUxOYWRjMktLZ18xQ2ZNWlRWekNWX25DQV8ySDNRY0ZacUFhT29QaGlBbmM4dEN2cWpsQmV6aWpWQVNCLWI2UTVDblkycFgweUZyeHQzQ25zMnZYd0FGSWxwVTVfRTlSY0prRGhPRGJBWE5BVlF4TlJ3NVM4Q0x1dC02bjRkM0dRdlVmSEEtT1YzY1FmSGFmZjNDeHA2elVQMHZObDZJR3U3TXNoWjBEb0R1bHpkamhFa2o5ZkwtakZzMjY0R1lnWU1UdzNqWXRQbkU5dkt4Qk5FckIyR2pvbmRiM212c1FZMVRBSG9fTXU5ZDNDSjRENzQ2Zm1oUk1hbkRWS3V5dzdreWMzNzN2V1ZnZ1hFN0lQQzQ?oc=5)
 

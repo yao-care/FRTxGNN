@@ -489,6 +489,16 @@ Source: [Fun Academy](https://news.google.com/rss/articles/CBMiwwJBVV95cUxORnB0d
 
 ---
 
+### [Cette adolescente pensait souffrir de la chaleur, ses maux de tête cachaient une tumeur cérébrale - Science et vie](https://news.google.com/rss/articles/CBMijAJBVV95cUxQQXdrLXl6RVlvZ0ZzS09zMG5HSmtrRk9RdXJ5YmFZempDc2FWOW43cDRrcjA3RGZyY0FjekszOVdEUUd0VGUzalNaekM3XzhGMy1hUGdMX05mMDZ0eUMxQVdXek1BRnNvR3l1YVBwSDZVbnhDQmZ5TExDX3dvSUZMTnJkZlRyN1VYeWc1eHQ4OGNaTV91S0hSSDBPQ050ZmhRUUJrXzdIUncxUTFvblVBcVJ5azJzSVI4ZDZaVkZDeW1nZEFwTERhOEJuWHM5ZGN5X0JzeVBHQVpkdFE3VUZXTllYUUdHUlRhTWxpWlU4NllCZl9wRTVvV2hva0J1bHFuN3lsaGtrRG41cWNk?oc=5)
+
+2026-12-06 <span class="news-indication-tag">tumeur</span> <span class="news-indication-tag">maux de tête</span>
+
+<span class="news-basis">Lien: “tumeur” → indication prédite «&nbsp;Liposarcome (liposarcoma)&nbsp;» (L3)</span>
+
+Source: [Science et vie](https://news.google.com/rss/articles/CBMijAJBVV95cUxQQXdrLXl6RVlvZ0ZzS09zMG5HSmtrRk9RdXJ5YmFZempDc2FWOW43cDRrcjA3RGZyY0FjekszOVdEUUd0VGUzalNaekM3XzhGMy1hUGdMX05mMDZ0eUMxQVdXek1BRnNvR3l1YVBwSDZVbnhDQmZ5TExDX3dvSUZMTnJkZlRyN1VYeWc1eHQ4OGNaTV91S0hSSDBPQ050ZmhRUUJrXzdIUncxUTFvblVBcVJ5azJzSVI4ZDZaVkZDeW1nZEFwTERhOEJuWHM5ZGN5X0JzeVBHQVpkdFE3VUZXTllYUUdHUlRhTWxpWlU4NllCZl9wRTVvV2hva0J1bHFuN3lsaGtrRG41cWNk?oc=5)
+
+---
+
 ### [Peut-on prévenir l'apparition d'un cancer de la prostate ? - Allo Docteurs](https://news.google.com/rss/articles/CBMimAFBVV95cUxQc3Z6OUd2Sk4tMXBna1VqSVZXSndZdnBELWxhN211NmFtWFM5UXZTMUhoM3FtQUhCQkdQMUFJQXJENmVvakwtY1o0cHUtbWxuaGk2RnVLN0tXU3RzVjVLMjVGd1VDN2FDNGw5emc4YlhmYUE0TTdrbVJEWDVWMFlBU3JVU19zYmY4Ty1HM29OdGktcjBiOEJ1WA?oc=5)
 
 2026-12-06 <span class="news-indication-tag">cancer</span>
@@ -526,16 +536,6 @@ Source: [Demócrata](https://news.google.com/rss/articles/CBMi-AFBVV95cUxPZDhTVD
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Liposarcome (liposarcoma)&nbsp;» (L3)</span>
 
 Source: [Notebookcheck.fr](https://news.google.com/rss/articles/CBMi-gFBVV95cUxONHZvaGxsWElCY1RJWDRNZ3ZfanJHbG4yWFRWMXkybVBJMUROaXo4S1hsQmhPOXZNOExHRnJmSGJENmliLVJuRm93YUtRNm5MWDdkVG8wOTBwNVl0dTNaY05meHNJYlk2c2VwQ01VOE84eEZ1ZmhObHNoamtQQkZlZnJvNHplTXQ1a1NGcDlUcF9odDU5emt3U2JROFI1aWNiU2o3SXZHQnlJRnp4SHRJNU51UnFJQ0IxUDZoYWlwaWR6eGdvZnFjaEtHeUs2UVJTcVdpWW9RU3Q0dnpnODRIc0VxZl9iUm1qV1I3bzRwQzU1NHRYU0EzaEtB?oc=5)
-
----
-
-### [Zoladex : ce traitement du cancer du sein et de la prostate ne sera plus remboursé le 15 décembre, soit 1 100 € par an - Le Tribunal du Net](https://news.google.com/rss/articles/CBMinwFBVV95cUxPRVlDVkNmZ1UzMHQ1QnNyVXJuUFhlY2JUMTB6RC1pZTNoT0JoRTQ0dkFNd1RTOC1RdFZyT0R6V05aRmh6RG1LU0lZVEVTelV6SHd0dmxzWS1VR1I4TlpJdTZWdTJGWFA5Y2xSdTN6RG54cjdSVlV5b1ZQWEZGbHg2V0ltekdmbWJNMnF0ZE9nVmtqcDhHZ19iNWE2T0JxMWc?oc=5)
-
-2026-12-05 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Liposarcome (liposarcoma)&nbsp;» (L3)</span>
-
-Source: [Le Tribunal du Net](https://news.google.com/rss/articles/CBMinwFBVV95cUxPRVlDVkNmZ1UzMHQ1QnNyVXJuUFhlY2JUMTB6RC1pZTNoT0JoRTQ0dkFNd1RTOC1RdFZyT0R6V05aRmh6RG1LU0lZVEVTelV6SHd0dmxzWS1VR1I4TlpJdTZWdTJGWFA5Y2xSdTN6RG54cjdSVlV5b1ZQWEZGbHg2V0ltekdmbWJNMnF0ZE9nVmtqcDhHZ19iNWE2T0JxMWc?oc=5)
 
 ---
 

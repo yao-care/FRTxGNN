@@ -1,16 +1,100 @@
 ---
-layout: id_redirect
-permalink: /news/prednisone/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Actualités sur Prednisone"
+parent: Actualités santé
 nav_exclude: true
+description: "Actualités santé concernant Prednisone. 9 indications prédites."
+permalink: /news/prednisone/
+last_modified_at: 2026-12-09
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/prednisone/">
-<meta http-equiv="refresh" content="0; url=/drugs/prednisone/">
-<script>location="/drugs/prednisone/"</script>
-<a href="/drugs/prednisone/">/drugs/prednisone/</a>
-</html>
+
+# Actualités sur Prednisone
+
+[← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Quelles actualités concernent Prednisone ?">
+<strong>Prednisone</strong> compte actuellement <strong>1 articles d’actualité</strong> et 9 indications prédites.
+</p>
+
+<div class="key-takeaway">
+Cette page associe les indications prédites par l’IA pour Prednisone aux dernières actualités santé. Les indications surlignées en orange ont fait l’objet d’une couverture médiatique récente.
+</div>
+
+<div class="drug-info-card">
+<strong>Informations sur le médicament</strong>
+<ul>
+<li><strong>Niveau de preuve</strong>: L3</li>
+<li><strong>Indications prédites (9)</strong>:<ul>
+<li>Pelade (alopecia areata)</li>
+<li>alopécie mucineuse (alopecia mucinosa)</li>
+<li>telogen effluvium</li>
+<li>Quinquaud's folliculitis decalvans</li>
+<li>alopecia antibody deficiency</li>
+<li>hereditary hypotrichosis with recurrent skin vesicles</li>
+<li>alopecia-intellectual disability-hypergonadotropic hypogonadism syndrome</li>
+<li>atrichia with papular lesions</li>
+<li>prolapse of lacrimal gland</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/prednisone/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
+</div>
+
+## Actualités associées (1)
+
+### [Vitiligo et pelade : 90 % des patients victimes de remarques qui minimisent leur réelle souffrance psychologique](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPbW01cnJROGxGbG1GOGRESmVMajJqQ2V6UjN2U0hJbGgxcFhnUlVDQUVIU3docHhVUDJRbDN1NzNMamdhSDNSNVk1ekVfQ0F4TU43OWhHSlllZjBROG1weVowUXR2dE1NYi1xS3BFM3V6TnFKM3BWVU1saVpORlNoVExoYmJoYTFjT3ZSbW44QWNYOG9TUWkwUHNCcWZCMFl1TUEwdHEyOWI5NUpGZ2VYVUk2U1ppR0xpTWJFNWkxZjQwbEFiM0lscUo4cjdiZVdlZTN4MURTRkUyeHVSSWt6MzVxOTE0dk0wdDlkMmdfc3JodWtO?oc=5)
+
+2026-12-08 <span class="news-indication-tag">pelade</span>
+
+<span class="news-basis">Lien: “pelade” → indication prédite «&nbsp;Pelade (alopecia areata)&nbsp;» (L3)</span>
+
+Source: [Doctissimo](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPbW01cnJROGxGbG1GOGRESmVMajJqQ2V6UjN2U0hJbGgxcFhnUlVDQUVIU3docHhVUDJRbDN1NzNMamdhSDNSNVk1ekVfQ0F4TU43OWhHSlllZjBROG1weVowUXR2dE1NYi1xS3BFM3V6TnFKM3BWVU1saVpORlNoVExoYmJoYTFjT3ZSbW44QWNYOG9TUWkwUHNCcWZCMFl1TUEwdHEyOWI5NUpGZ2VYVUk2U1ppR0xpTWJFNWkxZjQwbEFiM0lscUo4cjdiZVdlZTN4MURTRkUyeHVSSWt6MzVxOTE0dk0wdDlkMmdfc3JodWtO?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Avertissement</strong>: Les actualités de cette page sont collectées automatiquement et servent uniquement de référence pour la recherche ; elles ne constituent pas un avis médical.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Ketorolac. 3 indications prédites."
 permalink: /news/ketorolac/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Actualités sur Ketorolac
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Ketorolac ?">
-<strong>Ketorolac</strong> compte actuellement <strong>7 articles d’actualité</strong> et 3 indications prédites.
+<strong>Ketorolac</strong> compte actuellement <strong>8 articles d’actualité</strong> et 3 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ Cette page associe les indications prédites par l’IA pour Ketorolac aux derni
 <p><a href="{{ '/drugs/ketorolac/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (7)
+## Actualités associées (8)
 
 ### [Les propriétaires de MacBook Pro à écran OLED se plaignent de maux de tête](https://news.google.com/rss/articles/CBMibkFVX3lxTE5mcFczdmZ3T2diUEVHZ2xaM0xMVVh3U3pnOHotMW9TR000elhVWWF4MFg5ZlFmaDNfbExvNXp4SldZaC1BRjkxN3B3ZjZCSk01OEdQZmU2R19jNGVRdTY5LUNtaVNWRElwaW5TNk5n?oc=5)
 
@@ -64,6 +64,16 @@ Source: [Clubic.com](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOdE51V0
 <span class="news-basis">Lien: “maux de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L1)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxOVG5QQjFQSXhDODdHODNKNVNMZThMLWVsTjloZ2Z0RnZad0FlRFM4RjRzUi1QT2RNUU91Q2JlbEgyY0RsOHVfbkRQMHYteDBYRXl4OWdhaG9nX2dGUzBaYU43VlpxUVNPcURrTzNDZU55d01tckx1ZUdwWnY3Y0tqZTRkOW12d1ZGd3Y0ZnFTa0c?oc=5)
+
+---
+
+### [Cette adolescente pensait souffrir de la chaleur, ses maux de tête cachaient une tumeur cérébrale - Science et vie](https://news.google.com/rss/articles/CBMijAJBVV95cUxQQXdrLXl6RVlvZ0ZzS09zMG5HSmtrRk9RdXJ5YmFZempDc2FWOW43cDRrcjA3RGZyY0FjekszOVdEUUd0VGUzalNaekM3XzhGMy1hUGdMX05mMDZ0eUMxQVdXek1BRnNvR3l1YVBwSDZVbnhDQmZ5TExDX3dvSUZMTnJkZlRyN1VYeWc1eHQ4OGNaTV91S0hSSDBPQ050ZmhRUUJrXzdIUncxUTFvblVBcVJ5azJzSVI4ZDZaVkZDeW1nZEFwTERhOEJuWHM5ZGN5X0JzeVBHQVpkdFE3VUZXTllYUUdHUlRhTWxpWlU4NllCZl9wRTVvV2hva0J1bHFuN3lsaGtrRG41cWNk?oc=5)
+
+2026-12-06 <span class="news-indication-tag">tumeur</span> <span class="news-indication-tag">maux de tête</span>
+
+<span class="news-basis">Lien: “maux de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L1)</span>
+
+Source: [Science et vie](https://news.google.com/rss/articles/CBMijAJBVV95cUxQQXdrLXl6RVlvZ0ZzS09zMG5HSmtrRk9RdXJ5YmFZempDc2FWOW43cDRrcjA3RGZyY0FjekszOVdEUUd0VGUzalNaekM3XzhGMy1hUGdMX05mMDZ0eUMxQVdXek1BRnNvR3l1YVBwSDZVbnhDQmZ5TExDX3dvSUZMTnJkZlRyN1VYeWc1eHQ4OGNaTV91S0hSSDBPQ050ZmhRUUJrXzdIUncxUTFvblVBcVJ5azJzSVI4ZDZaVkZDeW1nZEFwTERhOEJuWHM5ZGN5X0JzeVBHQVpkdFE3VUZXTllYUUdHUlRhTWxpWlU4NllCZl9wRTVvV2hva0J1bHFuN3lsaGtrRG41cWNk?oc=5)
 
 ---
 

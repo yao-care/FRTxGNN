@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur maux de tête (headache disorder)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur maux de tête (headache disorder). 7 articles, 14 médicaments associés."
+description: "Actualités santé sur maux de tête (headache disorder). 8 articles, 14 médicaments associés."
 permalink: /news/headache-disorder/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Actualités sur maux de tête (headache disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent maux de tête (headache disorder) ?">
-<strong>maux de tête (headache disorder)</strong> compte actuellement <strong>7 articles d’actualité</strong> et 14 médicaments associés.
+<strong>maux de tête (headache disorder)</strong> compte actuellement <strong>8 articles d’actualité</strong> et 14 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,7 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;maux de tête
 </ul>
 </div>
 
-## Actualités associées (7)
+## Actualités associées (8)
 
 ### [Les propriétaires de MacBook Pro à écran OLED se plaignent de maux de tête](https://news.google.com/rss/articles/CBMibkFVX3lxTE5mcFczdmZ3T2diUEVHZ2xaM0xMVVh3U3pnOHotMW9TR000elhVWWF4MFg5ZlFmaDNfbExvNXp4SldZaC1BRjkxN3B3ZjZCSk01OEdQZmU2R19jNGVRdTY5LUNtaVNWRElwaW5TNk5n?oc=5)
 
@@ -66,6 +66,14 @@ Source: [Clubic.com](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOdE51V0
 2026-12-07
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxOVG5QQjFQSXhDODdHODNKNVNMZThMLWVsTjloZ2Z0RnZad0FlRFM4RjRzUi1QT2RNUU91Q2JlbEgyY0RsOHVfbkRQMHYteDBYRXl4OWdhaG9nX2dGUzBaYU43VlpxUVNPcURrTzNDZU55d01tckx1ZUdwWnY3Y0tqZTRkOW12d1ZGd3Y0ZnFTa0c?oc=5)
+
+---
+
+### [Cette adolescente pensait souffrir de la chaleur, ses maux de tête cachaient une tumeur cérébrale - Science et vie](https://news.google.com/rss/articles/CBMijAJBVV95cUxQQXdrLXl6RVlvZ0ZzS09zMG5HSmtrRk9RdXJ5YmFZempDc2FWOW43cDRrcjA3RGZyY0FjekszOVdEUUd0VGUzalNaekM3XzhGMy1hUGdMX05mMDZ0eUMxQVdXek1BRnNvR3l1YVBwSDZVbnhDQmZ5TExDX3dvSUZMTnJkZlRyN1VYeWc1eHQ4OGNaTV91S0hSSDBPQ050ZmhRUUJrXzdIUncxUTFvblVBcVJ5azJzSVI4ZDZaVkZDeW1nZEFwTERhOEJuWHM5ZGN5X0JzeVBHQVpkdFE3VUZXTllYUUdHUlRhTWxpWlU4NllCZl9wRTVvV2hva0J1bHFuN3lsaGtrRG41cWNk?oc=5)
+
+2026-12-06
+
+Source: [Science et vie](https://news.google.com/rss/articles/CBMijAJBVV95cUxQQXdrLXl6RVlvZ0ZzS09zMG5HSmtrRk9RdXJ5YmFZempDc2FWOW43cDRrcjA3RGZyY0FjekszOVdEUUd0VGUzalNaekM3XzhGMy1hUGdMX05mMDZ0eUMxQVdXek1BRnNvR3l1YVBwSDZVbnhDQmZ5TExDX3dvSUZMTnJkZlRyN1VYeWc1eHQ4OGNaTV91S0hSSDBPQ050ZmhRUUJrXzdIUncxUTFvblVBcVJ5azJzSVI4ZDZaVkZDeW1nZEFwTERhOEJuWHM5ZGN5X0JzeVBHQVpkdFE3VUZXTllYUUdHUlRhTWxpWlU4NllCZl9wRTVvV2hva0J1bHFuN3lsaGtrRG41cWNk?oc=5)
 
 ---
 

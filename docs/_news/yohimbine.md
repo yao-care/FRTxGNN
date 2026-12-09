@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Yohimbine ?">
-<strong>Yohimbine</strong> compte actuellement <strong>43 articles d’actualité</strong> et 9 indications prédites.
+<strong>Yohimbine</strong> compte actuellement <strong>46 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Cette page associe les indications prédites par l’IA pour Yohimbine aux derni
 <p><a href="{{ '/drugs/yohimbine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (43)
+## Actualités associées (46)
 
 ### [Médicaments contre le TDAH | La consommation se stabilise chez les jeunes au Québec - La Presse](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYVV3RkUzQndVOHhLZDFCcE1sV0VzRl96b014SzV4WncteW1XWW0tX0tTc3NBbEpJLWFNNEFISF9lYVI2akNpd0RNdjlKZmZESTBJcEdnMXpIZkxrNWFjSlphMGdnZVl1akE4Z18yal9La245bFZkV216M1I1WHE2Nnp5aGtUcjlOUlptTURtUjdLN095QkVjZUJtNzdlOGdNdGRtV29wZ0tLWUpkT3NFS0MtNXl0M2JLcUtQTFJOUkRRa3BTSGcyZ1BoX3BJdDlpVzhn?oc=5)
 
@@ -183,6 +183,26 @@ Source: [Zonebourse Suisse](https://news.google.com/rss/articles/CBMivwFBVV95cUx
 
 ---
 
+### [Des données d'efficacité positives pour Ipsen dans la migraine - Bourse Direct](https://news.google.com/rss/articles/CBMikAJBVV95cUxOXzdaYnJZNEd4ejBiUWdjMGd2bjd4MC1XQTViaTN2dUpBdzFsdTlKNkhScGZqWkVwS3BoTWw0SEZuV1pFa3NRRTgtVVNzYmg5bW1JRmFlZWE2bGplTjItWVpiUWVuNE5nRVZyckVfTFNTWHRkd2NXV2Q3OFhSUDBaUGgxWktDU1kzMm9HYWpkTUZ0UkM4Nlp5aENrbWl1YXBVVlZXNEpJbG9iaVNoQWo4OXctTzFlb3hFcVBnX0loR0s0cVdDWWtNU1F6eEpTU1BiNUh1OEJnNmplQi1Za0N1RGF6T0xoNW9hUlVNMWVQaXcxeERkZkFTdndqN1llWDVxQ21xQlBUdEQzN1ZwVU1tcg?oc=5)
+
+2026-12-08 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [Bourse Direct](https://news.google.com/rss/articles/CBMikAJBVV95cUxOXzdaYnJZNEd4ejBiUWdjMGd2bjd4MC1XQTViaTN2dUpBdzFsdTlKNkhScGZqWkVwS3BoTWw0SEZuV1pFa3NRRTgtVVNzYmg5bW1JRmFlZWE2bGplTjItWVpiUWVuNE5nRVZyckVfTFNTWHRkd2NXV2Q3OFhSUDBaUGgxWktDU1kzMm9HYWpkTUZ0UkM4Nlp5aENrbWl1YXBVVlZXNEpJbG9iaVNoQWo4OXctTzFlb3hFcVBnX0loR0s0cVdDWWtNU1F6eEpTU1BiNUh1OEJnNmplQi1Za0N1RGF6T0xoNW9hUlVNMWVQaXcxeERkZkFTdndqN1llWDVxQ21xQlBUdEQzN1ZwVU1tcg?oc=5)
+
+---
+
+### [Ipsen : Dysport a réduit le nombre de jours de migraine par rapport au placebo](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQc0QyLTBHaTJidGxfdDgyNWxQLXBLdWxGVEJyMjlMWWNyblRUclRtYVQzOEFZOHUyWWRrVm5EYm9DNVpNRkpBdUxYZldzUE5FS2x0VmEtaml3aXRoVV9sbUEtbzlydDRFRk9GUDltNFFpcElRalVvU1BtRE9OazV2cmhFZ0JPckJIOUZXX0VRUlhtZmNCYUJJdGJtUXQ0aGRmcFhTSks5X1NsX2NPTHBFSHRtUzlKMEhOV1RrYjVjbU1tWXlDU3AwWld1LTFFNE1NaGxv?oc=5)
+
+2026-12-08 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [Boursier.com](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQc0QyLTBHaTJidGxfdDgyNWxQLXBLdWxGVEJyMjlMWWNyblRUclRtYVQzOEFZOHUyWWRrVm5EYm9DNVpNRkpBdUxYZldzUE5FS2x0VmEtaml3aXRoVV9sbUEtbzlydDRFRk9GUDltNFFpcElRalVvU1BtRE9OazV2cmhFZ0JPckJIOUZXX0VRUlhtZmNCYUJJdGJtUXQ0aGRmcFhTSks5X1NsX2NPTHBFSHRtUzlKMEhOV1RrYjVjbU1tWXlDU3AwWld1LTFFNE1NaGxv?oc=5)
+
+---
+
 ### [Santé : 4 médicaments contre Alzheimer et le TDAH jugés trop dangereux par Prescrire](https://news.google.com/rss/articles/CBMivwFBVV95cUxQaEwwdGRFYW5YdXVkMVIyWGl6M0loMkQzTExqQ1NQV19saDBQTHF2MW45ZlpEOFRBUzdxVGJ3eUEzWHhVbFRaaUxFMGRjYXk5WFFFTkp4ZW1MdzE1czVMcjhCQXNabFNhVnlvVjBuYUw5Z2tQLWJkYzA0TkphQ0QwV0ZsTGRSckpwWG1FMXhmOGY3eHlJMVBFUEhkS1VMekVaU0dqWlB3N2xfVHZwVmdnNG93ajdJRVU3NnBkQWV3VQ?oc=5)
 
 2026-12-07 <span class="news-indication-tag">TDAH</span>
@@ -220,6 +240,16 @@ Source: [L'Echo](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQUpZWHBULW
 <span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L4)</span>
 
 Source: [Handicap.fr](https://news.google.com/rss/articles/CBMipwFBVV95cUxOQWRCR2pMbUM1QXRpM2l0TE9qWVRCYmVHdGxBbDFhUlNVQmJNMnd3cEFQMURPMHF3V3dSYnpnYjVUWFZPZ25tUmlhNldEcEhGOWVyOExTVDNKNy1rdHJjVmlpZDZaUERSaHdkdGprdGRVSTVjSkpJb1c1TlJWR0lIcVNONjBxYkY2RGtBNTVWdlZBQ2syWGk0d1BJWEdmVzdELWI0TmdEYw?oc=5)
+
+---
+
+### [Cette adolescente pensait souffrir de la chaleur, ses maux de tête cachaient une tumeur cérébrale - Science et vie](https://news.google.com/rss/articles/CBMijAJBVV95cUxQQXdrLXl6RVlvZ0ZzS09zMG5HSmtrRk9RdXJ5YmFZempDc2FWOW43cDRrcjA3RGZyY0FjekszOVdEUUd0VGUzalNaekM3XzhGMy1hUGdMX05mMDZ0eUMxQVdXek1BRnNvR3l1YVBwSDZVbnhDQmZ5TExDX3dvSUZMTnJkZlRyN1VYeWc1eHQ4OGNaTV91S0hSSDBPQ050ZmhRUUJrXzdIUncxUTFvblVBcVJ5azJzSVI4ZDZaVkZDeW1nZEFwTERhOEJuWHM5ZGN5X0JzeVBHQVpkdFE3VUZXTllYUUdHUlRhTWxpWlU4NllCZl9wRTVvV2hva0J1bHFuN3lsaGtrRG41cWNk?oc=5)
+
+2026-12-06 <span class="news-indication-tag">tumeur</span> <span class="news-indication-tag">maux de tête</span>
+
+<span class="news-basis">Lien: “maux de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L5)</span>
+
+Source: [Science et vie](https://news.google.com/rss/articles/CBMijAJBVV95cUxQQXdrLXl6RVlvZ0ZzS09zMG5HSmtrRk9RdXJ5YmFZempDc2FWOW43cDRrcjA3RGZyY0FjekszOVdEUUd0VGUzalNaekM3XzhGMy1hUGdMX05mMDZ0eUMxQVdXek1BRnNvR3l1YVBwSDZVbnhDQmZ5TExDX3dvSUZMTnJkZlRyN1VYeWc1eHQ4OGNaTV91S0hSSDBPQ050ZmhRUUJrXzdIUncxUTFvblVBcVJ5azJzSVI4ZDZaVkZDeW1nZEFwTERhOEJuWHM5ZGN5X0JzeVBHQVpkdFE3VUZXTllYUUdHUlRhTWxpWlU4NllCZl9wRTVvV2hva0J1bHFuN3lsaGtrRG41cWNk?oc=5)
 
 ---
 

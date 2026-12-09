@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur covid long (sequela of covid-19)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur covid long (sequela of covid-19). 8 articles, 2 médicaments associés."
+description: "Actualités santé sur covid long (sequela of covid-19). 10 articles, 2 médicaments associés."
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-09
 ---
 
 # Actualités sur covid long (sequela of covid-19)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent covid long (sequela of covid-19) ?">
-<strong>covid long (sequela of covid-19)</strong> compte actuellement <strong>8 articles d’actualité</strong> et 2 médicaments associés.
+<strong>covid long (sequela of covid-19)</strong> compte actuellement <strong>10 articles d’actualité</strong> et 2 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;covid long&nb
 </ul>
 </div>
 
-## Actualités associées (8)
+## Actualités associées (10)
+
+### [Un dispositif pilote mis en place dans l’Hérault pour diagnostiquer davantage le Covid long : comment ça fonctionne](https://news.google.com/rss/articles/CBMiiwJBVV95cUxOTzkzbGpsY2FZd2F2LXBCendIYmtDRVI4d01XUkxJZG81aXA3WTFuTVZVZVJhcUdBMEkyMHFFQnpaVzhlRGw4SGJwTjlHZ2FnYzlWdHRXY29lOUtsNGx6TXBSaGlEQnQtQjNLQUxidXQ4QkhtOE9TcnB4ZWNuaTJPa0xLVHNvcW5VLVJtOVM1WUs0OXhKZk9nR2IxUUx6bGJEbUZ1WktrX2JITVVUUEhiTDNoRmlTMnhoZ1FRT2NiQWpudHFWS0xSLVB6TVkwc3QzRzM3aWN2M1BsRjQ1SEJsTTgzaUhfTDl2ZUR0Y2RicFFrWk9xSEpyS3JiWUZEaWhlVERDTE5YQ3R6VjQ?oc=5)
+
+2026-12-07
+
+Source: [maville.com](https://news.google.com/rss/articles/CBMiiwJBVV95cUxOTzkzbGpsY2FZd2F2LXBCendIYmtDRVI4d01XUkxJZG81aXA3WTFuTVZVZVJhcUdBMEkyMHFFQnpaVzhlRGw4SGJwTjlHZ2FnYzlWdHRXY29lOUtsNGx6TXBSaGlEQnQtQjNLQUxidXQ4QkhtOE9TcnB4ZWNuaTJPa0xLVHNvcW5VLVJtOVM1WUs0OXhKZk9nR2IxUUx6bGJEbUZ1WktrX2JITVVUUEhiTDNoRmlTMnhoZ1FRT2NiQWpudHFWS0xSLVB6TVkwc3QzRzM3aWN2M1BsRjQ1SEJsTTgzaUhfTDl2ZUR0Y2RicFFrWk9xSEpyS3JiWUZEaWhlVERDTE5YQ3R6VjQ?oc=5) · [Ouest-France](https://news.google.com/rss/articles/CBMilwJBVV95cUxPQ1loUW9BYUU0SkRHdEhqMzk0Vm1lX1R2alU1cWJXYURHME5OM290aG5FVURzMmpVaDlGeVZrUHhwYjBLRTNpUng3eXpHT29zZjFKSTVfMnlrX25VdDVBNE5Ca1I5Sk1ia2IwVS1aUVVVZlpLRFlPUTRTaUZWTkVHNUo4NHVuYUxjTnhheW1VVEJoQzRnVTZoNTZOcURVYnJiZ011UlFOTjZWb2ZJVlRkSzZhc1J6RndQbmtJSkdzU01RYWdXQzJEcGtDUkdzbWxMQ01VS0RQQ1ZVMFRWZWZ5SXV2OWc0cTlGczNzUllXbVk2TkJVbGdXa3RLRklGQWlYR0V4UDBKUkxqeFMxWC1NWU9aOGdVWTQ?oc=5)
+
+---
+
+### [Colloque à Moulins : échanges sur le Covid long et les séquelles post-vaccinales avec 700 participants - La Montagne](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNVFcwYVdCalJ2UjlFYnBYR3E2VUpFNU1SSGdwOVZPMFROYlVDT3BaR01id2hEckM0VjlyVVh4YllkRU5CTHk4MDhad3h4RmlqVTBIQ0VlUGZmVkF0cHJjYlk4UUpIZW1FejZrM0poTGJoYUR0OHlvR3VnVFJYdUo4d0JucHJYd0dRY292UHFCSWNSZHdQX2dDYTNROTBoY2FkRkVRdnRZSC1vZDB5ejdSQ3l2TU9jR3FCem9HaFlhNGtHZ0RZbW4yMnh6Ny1MZTVQZkx3T015Qm03am11MkhrZ0F4aG5ISmJiMU9iZkJGVDlIcm8?oc=5)
+
+2026-12-07
+
+Source: [La Montagne](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNVFcwYVdCalJ2UjlFYnBYR3E2VUpFNU1SSGdwOVZPMFROYlVDT3BaR01id2hEckM0VjlyVVh4YllkRU5CTHk4MDhad3h4RmlqVTBIQ0VlUGZmVkF0cHJjYlk4UUpIZW1FejZrM0poTGJoYUR0OHlvR3VnVFJYdUo4d0JucHJYd0dRY292UHFCSWNSZHdQX2dDYTNROTBoY2FkRkVRdnRZSC1vZDB5ejdSQ3l2TU9jR3FCem9HaFlhNGtHZ0RZbW4yMnh6Ny1MZTVQZkx3T015Qm03am11MkhrZ0F4aG5ISmJiMU9iZkJGVDlIcm8?oc=5)
+
+---
 
 ### [Covid long, dépression et anxiété : un volume de matière blanche plus élevé observé dans le cerveau](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQnluODJpNFVjUVNJWTN1a0RxRW5KQ1Y3eFFPY3ZtR1laa3hKcFBTaUJCNlRTVk5NeTZHU2xmMFdkUE03VDF3aE9LbVJaM0pZYUtpZTYzNGN0WmlKV2ItT1pZUkREOWN6N3RUaDg5bHZzc0J2RmVCLVlsNkZVSzVBY3RsZUVHNFZYWWNLZjVnbWRfYzFqem1zR0hLMnNGdHBWNWVBSWJVRTduSTNhUjIwaHItM2g5UWlhSm1UQ3dYdWFiWnZzZFRvVDRrNUlsMW02Q0kydUd4bWZ3eE1FaE9zZ2s0NlI?oc=5)
 

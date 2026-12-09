@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Lactulose ?">
-<strong>Lactulose</strong> compte actuellement <strong>4 articles d’actualité</strong> et 8 indications prédites.
+<strong>Lactulose</strong> compte actuellement <strong>6 articles d’actualité</strong> et 8 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -34,13 +34,13 @@ Cette page associe les indications prédites par l’IA pour Lactulose aux derni
 <li>biliary tract disease</li>
 <li>hyperphosphatemia (disease)</li>
 <li>hyperthermie maligne d'effort (exercise-induced malignant hyperthermia)</li>
-<li class="indication-matched">bile duct neoplasm<span class="indication-tag">📰 cancer des voies biliaires</span></li>
+<li class="indication-matched">bile duct neoplasm<span class="indication-tag">📰 cholangiocarcinome</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/lactulose/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (4)
+## Actualités associées (6)
 
 ### [Genfit lance la phase 2a de son essai contre un cancer des voies biliaires après des résultats positifs - Idéal Investisseur](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNMHhaWllJUnM1d2U4dFR1UXF6eEZRVTRMbnJTOUkzbkhiMHlvSmVBWWNWQ3dJRG1FczIzSEF5S0xhWUw3MUM2cjl2d2JVbEZ4NDhtVnExZ2ZjSWpDSlZ5WTJZUkF4REp4dVZQeXd2a1FRNXJNeVZQak9abktNcXlJV1h1WlItMGF1RUsyWDdvTUxJQVJXckk4QzEteTI5cnN5MHVrOUhIQnB6b0N6OHVNZlNMYkZhdFNfOHJzdFN0cTZhdXBPVVZJVWVaeUE3cllwM2wxb3M4dUFVX01jZmdwOUFoY0dUSW1TS25pOTNrRQ?oc=5)
 
@@ -49,6 +49,26 @@ Cette page associe les indications prédites par l’IA pour Lactulose aux derni
 <span class="news-basis">Lien: “cancer des voies biliaires” → indication prédite «&nbsp;bile duct neoplasm&nbsp;» (L5)</span>
 
 Source: [Idéal Investisseur](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNMHhaWllJUnM1d2U4dFR1UXF6eEZRVTRMbnJTOUkzbkhiMHlvSmVBWWNWQ3dJRG1FczIzSEF5S0xhWUw3MUM2cjl2d2JVbEZ4NDhtVnExZ2ZjSWpDSlZ5WTJZUkF4REp4dVZQeXd2a1FRNXJNeVZQak9abktNcXlJV1h1WlItMGF1RUsyWDdvTUxJQVJXckk4QzEteTI5cnN5MHVrOUhIQnB6b0N6OHVNZlNMYkZhdFNfOHJzdFN0cTZhdXBPVVZJVWVaeUE3cllwM2wxb3M4dUFVX01jZmdwOUFoY0dUSW1TS25pOTNrRQ?oc=5)
+
+---
+
+### [Genfit : des avancées dans l'étude évaluant GNS561 dans le cholangiocarcinome](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdlRfNjd5ZlZCeDU4QXJWUzVESUJ1c3lFcWw3SFlaalB4eW9EeUVldURBUzhoS1lpcHFMbGFPeGJlc1U0YkVNd2tJZlZXUUlxdi1PME1KRENyd3QyS0R2ZlBMdVpUdDRvZW1LLVhQNUtpb2M0MUNCUEFfaHpFclFJTWYxR0swbXg1WVBzQm16UW12a1llZXNwMnB5QjJfb21MMi1STkM5TmJYOVZNT2x5YUp5aDR3UWl6U1EwVE5WamhhOXhsNG5oOWdNQzcwNTNXUWc?oc=5)
+
+2026-12-07 <span class="news-indication-tag">cholangiocarcinome</span>
+
+<span class="news-basis">Lien: “cholangiocarcinome” → indication prédite «&nbsp;bile duct neoplasm&nbsp;» (L5)</span>
+
+Source: [Boursier.com](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdlRfNjd5ZlZCeDU4QXJWUzVESUJ1c3lFcWw3SFlaalB4eW9EeUVldURBUzhoS1lpcHFMbGFPeGJlc1U0YkVNd2tJZlZXUUlxdi1PME1KRENyd3QyS0R2ZlBMdVpUdDRvZW1LLVhQNUtpb2M0MUNCUEFfaHpFclFJTWYxR0swbXg1WVBzQm16UW12a1llZXNwMnB5QjJfb21MMi1STkM5TmJYOVZNT2x5YUp5aDR3UWl6U1EwVE5WamhhOXhsNG5oOWdNQzcwNTNXUWc?oc=5)
+
+---
+
+### [Genfit a lancé la phase 2a de l'étude consacrée à "GNS561" dans le cholangiocarcinome - ABC Bourse](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRHR6bExNS0J0SGIyQXpHYW90QXhyT2V5aElLZUhfRmFsMmlHd1V6Z2EtQzV2ZlcyakRUSTVnbjNhX1otY2lYRi1aWEVvN01vd0otU05rbm1BeTg2Wjh1TVVUNWlpQ3YxcmN3Nmx0aHFQUjZJTFBYeWFfM21ORF80QkN0N2R5c1JWbm9xYS14TDhMSGFkS0RqenYxN0ZlbFhGTjFxNlFPcU9IWXIxZjVIZ1VoMkFIZWlkODNz?oc=5)
+
+2026-12-07 <span class="news-indication-tag">cholangiocarcinome</span>
+
+<span class="news-basis">Lien: “cholangiocarcinome” → indication prédite «&nbsp;bile duct neoplasm&nbsp;» (L5)</span>
+
+Source: [ABC Bourse](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRHR6bExNS0J0SGIyQXpHYW90QXhyT2V5aElLZUhfRmFsMmlHd1V6Z2EtQzV2ZlcyakRUSTVnbjNhX1otY2lYRi1aWEVvN01vd0otU05rbm1BeTg2Wjh1TVVUNWlpQ3YxcmN3Nmx0aHFQUjZJTFBYeWFfM21ORF80QkN0N2R5c1JWbm9xYS14TDhMSGFkS0RqenYxN0ZlbFhGTjFxNlFPcU9IWXIxZjVIZ1VoMkFIZWlkODNz?oc=5)
 
 ---
 
