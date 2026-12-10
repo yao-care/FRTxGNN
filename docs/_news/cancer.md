@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé sur tumeur (cancer). 50 articles, 22 médicaments associés."
 permalink: /news/cancer/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Actualités sur tumeur (cancer)
@@ -52,6 +52,14 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;tumeur&nbsp;�
 </div>
 
 ## Actualités associées (50)
+
+### [Médicaments contre le cancer: une motion contre la loterie des remboursements - Le Temps](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOR0F1X0wwVURRZ1duOGJoWFV6YXRVZnV2QnAtYWRJdV9icDlKTXlCdjNkaG02RExIUVA3RFpkVUtaOEVfM1JFUVgyeGJVQW5RbExPQWl5ejhOTU4yOG8xMm9MNWdSRGtacl9NRkd4STg2WjVVME45SGxNWFdrd21NSk9kamc4WVRqVTVoV19EakgtQnpuM1c2Q3FGdTl4cEJsTGl2aDFjbktDQQ?oc=5)
+
+2026-12-10
+
+Source: [Le Temps](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOR0F1X0wwVURRZ1duOGJoWFV6YXRVZnV2QnAtYWRJdV9icDlKTXlCdjNkaG02RExIUVA3RFpkVUtaOEVfM1JFUVgyeGJVQW5RbExPQWl5ejhOTU4yOG8xMm9MNWdSRGtacl9NRkd4STg2WjVVME45SGxNWFdrd21NSk9kamc4WVRqVTVoV19EakgtQnpuM1c2Q3FGdTl4cEJsTGl2aDFjbktDQQ?oc=5)
+
+---
 
 ### [Zoladex déremboursé : les profits d’AstraZeneca avant les malades du cancer - NPA](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcTZjNUE0cVotY1UtRV9FRzdFc3NkT2dYMDQ4endGTW5Oa3hjdk1fd0ZLU25uX1Q3VHEta1RyaENveDBud0FLbFRWMUwyeFJTQ1J1Z2lNbnNPT0gtTnZVRVk0T05DQzVjb2NVQnozUkduNGlpQW5ScDhaRzU0bGctSVFoc2ZyQlhPRnlHb1g2c2pPMXNHQWlLcHptNjBTQ01UT0dIRlhSSEZTOFUwNkR6ZVRmbE1PS2df?oc=5)
 
@@ -442,14 +450,6 @@ Source: [Top Santé](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRFRGVz
 2026-12-07
 
 Source: [Laodong.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPVUdiUnBNdUdvdDBWRVk0MEVUSGJSdUpXdjZSeWViNFp6Y3RoYnlrQXp5SEpVci1aZUFHVmY3Q2JsUkszck5NRDdMX3ZBMm03UU91YlA0TnVUT2xyNDV5a1JTZ3RWRjlFbnhmTXJPUWRfR2stUllsM2QtRVVTeUhQNV94UWZ3UDVaNVN0dGtuREpGVGxOQkZFUXpUYUk?oc=5)
-
----
-
-### [Développer à Miami une technologie qui ouvre de nouveaux espoirs pour les enfants atteints de cancer : Comment cela fonctionne-t-il ?](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbmw2RFBIZ2gwTHZoVE9uNG9tN3FJTjZiXzFnNHkycVZCbTJrXzNRblVHeGl5SEhKSzNpdmxjMHk1VmlrczNMTkYwRDFlM3U4SGdvRFoxR3pHNUp5RFUwUklxbDFDWk4tcXZFTmh0QWN3by13QURJQ2dsa2l6aXZZdVVJS3ZYTUpmUnNMZ3JPWFBKY2dCYzlkR0tWbEhuX2x5N0VLaUQ5VkNncU5QdngxM1pzMHRvYmlwUWJuNngyUERHQQ?oc=5)
-
-2026-12-07
-
-Source: [CiberCuba](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbmw2RFBIZ2gwTHZoVE9uNG9tN3FJTjZiXzFnNHkycVZCbTJrXzNRblVHeGl5SEhKSzNpdmxjMHk1VmlrczNMTkYwRDFlM3U4SGdvRFoxR3pHNUp5RFUwUklxbDFDWk4tcXZFTmh0QWN3by13QURJQ2dsa2l6aXZZdVVJS3ZYTUpmUnNMZ3JPWFBKY2dCYzlkR0tWbEhuX2x5N0VLaUQ5VkNncU5QdngxM1pzMHRvYmlwUWJuNngyUERHQQ?oc=5)
 
 ---
 

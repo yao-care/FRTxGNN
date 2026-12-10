@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Morphine ?">
-<strong>Morphine</strong> compte actuellement <strong>27 articles d’actualité</strong> et 10 indications prédites.
+<strong>Morphine</strong> compte actuellement <strong>28 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Cette page associe les indications prédites par l’IA pour Morphine aux derni�
 <p><a href="{{ '/drugs/morphine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (27)
+## Actualités associées (28)
+
+### [Pourquoi les migraines peuvent-elles s’intensifier en hiver ? - Femmes du Maroc](https://news.google.com/rss/articles/CBMipgFBVV95cUxNN011ZWVnT0JCaWdNbGlWRDNQVTFjeWgwMVhQcGpmQ2xETjJRVFdxSWszUmVrOVNlMHhhV01sU0lZdVdJYjctaDFmTHBzRXBkVTVfbFBiRGJqcE9jNGFnUVRGeEdkUWtOZ3NaWldObzlobGt6RFhwTE92T3puR3NKUTdIRG8tcmE0Zkl3ZG5FOGZ6TU96X3B5aDBRV0ZWNllzOElUYTBR?oc=5)
+
+2026-12-10 <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Lien: “migraines” → indication prédite «&nbsp;Migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [Femmes du Maroc](https://news.google.com/rss/articles/CBMipgFBVV95cUxNN011ZWVnT0JCaWdNbGlWRDNQVTFjeWgwMVhQcGpmQ2xETjJRVFdxSWszUmVrOVNlMHhhV01sU0lZdVdJYjctaDFmTHBzRXBkVTVfbFBiRGJqcE9jNGFnUVRGeEdkUWtOZ3NaWldObzlobGt6RFhwTE92T3puR3NKUTdIRG8tcmE0Zkl3ZG5FOGZ6TU96X3B5aDBRV0ZWNllzOElUYTBR?oc=5)
+
+---
 
 ### [Migraine et tabac : le risque d’AVC serait plus élevé chez les femmes qui cumulent les deux](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNYnA5ZjB4aTVqTGROWUxJaThDbHpWcXNRTFZ3M1o1YXZfVmVCSERYd2l5bVNKSjVEWEtDM1NFWDZPSUl1Nm1VVTVDRF9fcGtwMGtJVGhleGtmOVZqQW9xcHVfS1E0cUJyUjNoZWZQZmNYWVhURUxMOUYzcUVTTGpiRVNlVVBWMnhaUmVEZVNhVUF1QVowd2g2SlJQZFpQaTV0T2V5MTlUWE5oQWV4V25OQzF0V29yUG83NWxscmFQUFVCa2c5UHpZZVlQUGtOamdkYTFuRWp6ZTc1QQ?oc=5)
 

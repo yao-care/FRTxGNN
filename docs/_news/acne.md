@@ -3,7 +3,7 @@ layout: default
 title: "Actualités sur Acné (acne)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur Acné (acne). 4 articles, 17 médicaments associés."
+description: "Actualités santé sur Acné (acne). 5 articles, 17 médicaments associés."
 permalink: /news/acne/
 last_modified_at: 2026-12-10
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Acné (acne) ?">
-<strong>Acné (acne)</strong> compte actuellement <strong>4 articles d’actualité</strong> et 17 médicaments associés.
+<strong>Acné (acne)</strong> compte actuellement <strong>5 articles d’actualité</strong> et 17 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -53,7 +53,7 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;Acné&nbsp;»
 </ul>
 </div>
 
-## Actualités associées (4)
+## Actualités associées (5)
 
 ### [Musculation et acné : et si votre programme d'entraînement avait un impact négatif sur votre peau](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNcFFoTDZPeENQcE5laGJGNnVKdUd5YmZQLXZfdnVEenhDU25wMWRvRzA1ejN2QXctbHFwbE1yOUJ2ZjRXTHlZb3J2MF9hOHBVYmVlcTM1Q1FlV2Z2YWpKWWJZSy1EbWl5NHE0UW91eU5Pd1BZNzV5cldudDluQ3FtbjNMd1RubEFUWHczbTc3a3UzM01uQkszS1NjOC1Id3hNcFFLVzNwdTNjME00dGswQUkzazgxQWNHVEZVLUpvZW80RjNZZ09YSy1Gc3lxUy05QXlGWUd4bjZKdjVJSXFj?oc=5)
 
@@ -63,11 +63,19 @@ Source: [ELLE](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNcFFoTDZPeENQ
 
 ---
 
-### [Peut-on vraiment traiter ses boutons d’acné avec du dentifrice ?](https://news.google.com/rss/articles/CBMiywFBVV95cUxQbV9WWGVjZzRLTzZkMmhzZE13anh4ZUpSUzVzVTJSb1ZicGROcWdFc2U3WUVvVkw4MUdqSmlaeG1GenRsTGlacEhlMlVjdnlHZjRYOGxzSkRtU3AwV1N2Y2IzVzlwRDdTTkJhUEdCQy1MOXM3NVBDTmUyZGVBdDYtQXFYY3kwRHZVVmFuc1d3bkM1UExoTjd3c0NwXzluRHBEZnhXeTZTTFpPUlJrMGtwdmNGVHZKQmpBQ2Z2X29aNi1WejFvVzRJVVhCdw?oc=5)
+### [Peut-on vraiment traiter ses boutons d’acné avec du dentifrice ?](https://news.google.com/rss/articles/CBMixwFBVV95cUxPOVdMWmVTdXhMd3FvSkgteHN2aEhweVc4SGxDbGNGWXdCQmtIWUtOOW9DQ2tzWnd1dWZqbjRDU1h0cWpRVmxqWm41bFBmTUMxSnlIQmVSQnVVYVhlRGphSi1TNVk0cm1seEcyU0RjOEtFN2N6S2JUZmcyZ0FhY19UaGZrQ2tuUGdrdnVwMm1qVHdaSWFLc1NMYXJoTnloamJkYlpKaS1VTURXdWlYM1pGM0Z6UllKbDZ5Y3RCbXZuNHR0Wndkdm1F?oc=5)
 
 2026-12-08
 
-Source: [maville.com](https://news.google.com/rss/articles/CBMiywFBVV95cUxQbV9WWGVjZzRLTzZkMmhzZE13anh4ZUpSUzVzVTJSb1ZicGROcWdFc2U3WUVvVkw4MUdqSmlaeG1GenRsTGlacEhlMlVjdnlHZjRYOGxzSkRtU3AwV1N2Y2IzVzlwRDdTTkJhUEdCQy1MOXM3NVBDTmUyZGVBdDYtQXFYY3kwRHZVVmFuc1d3bkM1UExoTjd3c0NwXzluRHBEZnhXeTZTTFpPUlJrMGtwdmNGVHZKQmpBQ2Z2X29aNi1WejFvVzRJVVhCdw?oc=5) · [Ouest-France](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQWFlsXzFqRGVKdDZxVThYdU9wMjl1SlZRMEprVTZ6dHotV1hWY3ctWjJtekpmM3lLekpBUVV5NzJPb1hqeWtrZmRCOFdmbWMzSzN4dUVONmlKSUtwQ2R3NHZLcnJnNnhQa0w0dEdwSzNwNWMyUGxBTUs1NWVjQ2JTZ0lrckwwcnNqMkwtaENDVFNtdl90QkhrMFY4SDgwVERXcHBjUHR3RWFyZVlBS0d6Y2lxbXZpU0x1M3JZTUlYb1FvX0d3YnBHUUhDNHNtRFV6dlJXZEota0hHT0RuLXZ2Y3RGU3FtOUZL?oc=5)
+Source: [maville.com](https://news.google.com/rss/articles/CBMixwFBVV95cUxPOVdMWmVTdXhMd3FvSkgteHN2aEhweVc4SGxDbGNGWXdCQmtIWUtOOW9DQ2tzWnd1dWZqbjRDU1h0cWpRVmxqWm41bFBmTUMxSnlIQmVSQnVVYVhlRGphSi1TNVk0cm1seEcyU0RjOEtFN2N6S2JUZmcyZ0FhY19UaGZrQ2tuUGdrdnVwMm1qVHdaSWFLc1NMYXJoTnloamJkYlpKaS1VTURXdWlYM1pGM0Z6UllKbDZ5Y3RCbXZuNHR0Wndkdm1F?oc=5) · [Ouest-France](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQWFlsXzFqRGVKdDZxVThYdU9wMjl1SlZRMEprVTZ6dHotV1hWY3ctWjJtekpmM3lLekpBUVV5NzJPb1hqeWtrZmRCOFdmbWMzSzN4dUVONmlKSUtwQ2R3NHZLcnJnNnhQa0w0dEdwSzNwNWMyUGxBTUs1NWVjQ2JTZ0lrckwwcnNqMkwtaENDVFNtdl90QkhrMFY4SDgwVERXcHBjUHR3RWFyZVlBS0d6Y2lxbXZpU0x1M3JZTUlYb1FvX0d3YnBHUUhDNHNtRFV6dlJXZEota0hHT0RuLXZ2Y3RGU3FtOUZL?oc=5)
+
+---
+
+### [Maxime Siggen, rédacteur en chef de Canal 9, se confie: «Je faisais de la télé à 15 ans avec de l’acné et les cheveux gras» - Le Nouvelliste](https://news.google.com/rss/articles/CBMisAJBVV95cUxPNlB4SjlOV0VKNVlLc01XNHJNSWk5MzNRdGgyNXpHeVcwUnhoWllhWVg1OWZGLWlHZnRfb0E3ZWpBc3k2Z0J0M0FRY1FrU2s3cXE1LUltZFp5VTBtMkIzMVI0ckVhWG9pblJUd21IU2piLWF1RF9MSk5sd2gtTGFnSEtWc19MX0NIZnBEeEtUNmdBMFBPU3BwaS1MWXU1a2FmOW5BWnZSc1l2ME82NTJKaGxpV2F6WGNuM3FXdWs2aWJWcGRVQWtGVUJHb0FqTUttSm5WNzZtd2JZbkJHa25xOENBMWg2ZjJzTm8zZHlMQ3BHS2Fra1U2YW8yMW1hQzBpRjlIQktNMGo5MTBHOS1XRmhlZE9KV1hMcHB5NUlscW9qNnlBUlRvUXVOZlRNVlow?oc=5)
+
+2026-12-05
+
+Source: [Le Nouvelliste](https://news.google.com/rss/articles/CBMisAJBVV95cUxPNlB4SjlOV0VKNVlLc01XNHJNSWk5MzNRdGgyNXpHeVcwUnhoWllhWVg1OWZGLWlHZnRfb0E3ZWpBc3k2Z0J0M0FRY1FrU2s3cXE1LUltZFp5VTBtMkIzMVI0ckVhWG9pblJUd21IU2piLWF1RF9MSk5sd2gtTGFnSEtWc19MX0NIZnBEeEtUNmdBMFBPU3BwaS1MWXU1a2FmOW5BWnZSc1l2ME82NTJKaGxpV2F6WGNuM3FXdWs2aWJWcGRVQWtGVUJHb0FqTUttSm5WNzZtd2JZbkJHa25xOENBMWg2ZjJzTm8zZHlMQ3BHS2Fra1U2YW8yMW1hQzBpRjlIQktNMGo5MTBHOS1XRmhlZE9KV1hMcHB5NUlscW9qNnlBUlRvUXVOZlRNVlow?oc=5)
 
 ---
 

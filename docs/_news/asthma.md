@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur asthme (asthma)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur asthme (asthma). 3 articles, 1 médicaments associés."
+description: "Actualités santé sur asthme (asthma). 5 articles, 1 médicaments associés."
 permalink: /news/asthma/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Actualités sur asthme (asthma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent asthme (asthma) ?">
-<strong>asthme (asthma)</strong> compte actuellement <strong>3 articles d’actualité</strong> et 1 médicaments associés.
+<strong>asthme (asthma)</strong> compte actuellement <strong>5 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;asthme&nbsp;�
 </ul>
 </div>
 
-## Actualités associées (3)
+## Actualités associées (5)
+
+### [Progrès du Vietnam en matière de politique et de gestion du traitement de l'asthme.](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeVUwTW4wSmRpVURHLUxhR1lMajd0cTRsdFo0ZDVzT1luS3VPWjByR1dpc1JHZFIzSi1maVF0QVBrOUdqZGdzcDY0N0h3cDFFQ3p2clJMRU1nblI4R0VnczhUVDhkNDhKSEdYVGRwNU9OdXhIendjdjVsZFZXdVdTR3lyZVNZRGpudkJVd0pyYXhPeGVnNURBeTlONWZRR3RkODJUM2J0VVZRdw?oc=5)
+
+2026-12-10
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeVUwTW4wSmRpVURHLUxhR1lMajd0cTRsdFo0ZDVzT1luS3VPWjByR1dpc1JHZFIzSi1maVF0QVBrOUdqZGdzcDY0N0h3cDFFQ3p2clJMRU1nblI4R0VnczhUVDhkNDhKSEdYVGRwNU9OdXhIendjdjVsZFZXdVdTR3lyZVNZRGpudkJVd0pyYXhPeGVnNURBeTlONWZRR3RkODJUM2J0VVZRdw?oc=5)
+
+---
+
+### [La mise en œuvre de mesures de prévention et de prise en charge au niveau des « points de contact communautaires » contribue à réduire les taux de mortalité liés à l'asthme.](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeUxSY3dwbXRyUEFvMzhVUDRINWFLajFBTmtDU3FENGY0S1NnMGZfQm83VFZyU2xyOXFUZFpPM1ZOTXM2OHNHTkFCMF9qWUV1Y052Tl9ZZGt3YkRlc0lnU2FyZnh1R0UyejJfV1hLQzVyaFNGQ29Sd3VVa2pfWjJsajNVYlAwMFZ2QTE5bkF1Uks5Y3hXUUR2TkE2ejVIdmxDMGUxYzA1TjA5OXhLRjcya3VrQTMzZjdGYkt3Wk81X3VWOVk?oc=5)
+
+2026-12-09
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeUxSY3dwbXRyUEFvMzhVUDRINWFLajFBTmtDU3FENGY0S1NnMGZfQm83VFZyU2xyOXFUZFpPM1ZOTXM2OHNHTkFCMF9qWUV1Y052Tl9ZZGt3YkRlc0lnU2FyZnh1R0UyejJfV1hLQzVyaFNGQ29Sd3VVa2pfWjJsajNVYlAwMFZ2QTE5bkF1Uks5Y3hXUUR2TkE2ejVIdmxDMGUxYzA1TjA5OXhLRjcya3VrQTMzZjdGYkt3Wk81X3VWOVk?oc=5)
+
+---
 
 ### [L’air respiré par votre grand-mère pourrait-il affecter votre risque d’asthme ? - Ma Clinique](https://news.google.com/rss/articles/CBMinwFBVV95cUxQM1lTaTJnTjlONmpnZkNlRW1za2ZIM0RMR1FoN25YWEZlOGVVV0R5WkJJSDFLc1VaUVpPTFlVaVkyYW00X3o3bkc2czh3MTdyaUVudGNfeDd5YmVkYnNLU0JDOUtLdmlNSV9WNmJlNzBGcWZUYTQ0YmpLYjZFZjc2X3c1aUtmbEhfYXBVZkxQN2lKTzZVYVlHZEJhQjB1SWc?oc=5)
 

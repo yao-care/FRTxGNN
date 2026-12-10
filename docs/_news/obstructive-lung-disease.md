@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur BPCO (obstructive lung disease)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur BPCO (obstructive lung disease). 3 articles, 2 médicaments associés."
+description: "Actualités santé sur BPCO (obstructive lung disease). 4 articles, 2 médicaments associés."
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Actualités sur BPCO (obstructive lung disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent BPCO (obstructive lung disease) ?">
-<strong>BPCO (obstructive lung disease)</strong> compte actuellement <strong>3 articles d’actualité</strong> et 2 médicaments associés.
+<strong>BPCO (obstructive lung disease)</strong> compte actuellement <strong>4 articles d’actualité</strong> et 2 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;BPCO&nbsp;» 
 </ul>
 </div>
 
-## Actualités associées (3)
+## Actualités associées (4)
+
+### [BPCO : le tennis de table au secours des patients à Guyancourt - Presse Agence](https://news.google.com/rss/articles/CBMiugFBVV95cUxNSWdzYmRybEdFZFNsZ3poM1RqVk0zVHBiTmtEWUVoSVUtWDA0Q3lZMjhuTjhaQUJfTC1vZUQtRFA1MkJPdDU0R0djc3dHdTBUcE1ZbGZPV3hySXM2VFVGNzJPay10X2xTMWEtM3RwR1JVbXpNaDZmNnA0VzlYX2IzbFBTdC01SHBwREdiNjlqZTdvZHZMQkRPWTdDYlhXbllyX3FMM1lXa2N2UkVZNDdPLWRNTm5rNkNzaXc?oc=5)
+
+2026-12-10
+
+Source: [Presse Agence](https://news.google.com/rss/articles/CBMiugFBVV95cUxNSWdzYmRybEdFZFNsZ3poM1RqVk0zVHBiTmtEWUVoSVUtWDA0Q3lZMjhuTjhaQUJfTC1vZUQtRFA1MkJPdDU0R0djc3dHdTBUcE1ZbGZPV3hySXM2VFVGNzJPay10X2xTMWEtM3RwR1JVbXpNaDZmNnA0VzlYX2IzbFBTdC01SHBwREdiNjlqZTdvZHZMQkRPWTdDYlhXbllyX3FMM1lXa2N2UkVZNDdPLWRNTm5rNkNzaXc?oc=5)
+
+---
 
 ### [Centre de santé de Bouargoub: caravane de dépistage de la BPCO du 11 décembre - Nessma TV](https://news.google.com/rss/articles/CBMisgFBVV95cUxPSkx4d1YzQVpxekl4NVdjWG52Rjhva3RFWjhIdjRZbkFWWUJPeUJxYW5ibFo0VTBtUzRTakFjSVUtVEZTaTlpS1MxVU5ndHV3RnFLNFJYNEQyeFJBSmhzZGN1UWFWX1paSHZVQXdlUGs2aHAtNkFHR3FDbUNveDZ5aXMwUUFEbFJzSG5TS0pjU2lvaGdvTmVhMWlpWkhNLTNiM0hDXzdaaDJUcnRyNlRGcUpn0gG3AUFVX3lxTE02cUJaNFdoRF9tMWZXaEJIQWtsN0FRS01wdEVRTnFiNC1abmRzVjVTT1hCc21VZlYyU0h3MFd6WFBkUTJYbGxfQmZPNnNhUmdSNW5IYy1zX1NKaVNYT2ZkS3l0RkVTUkVLU09CN2tOVVNzbXlTOFpNYm10RnFmVC1xY21aLWt0eExfejhkaHFtSkdtMkwwTnBubDFJSi14aVZneEtiRDA4RkhIcEY2WEItX3pDbFFCSQ?oc=5)
 
