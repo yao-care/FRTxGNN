@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur impuissance (erectile dysfunction)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur impuissance (erectile dysfunction). 5 articles, 2 médicaments associés."
+description: "Actualités santé sur impuissance (erectile dysfunction). 6 articles, 2 médicaments associés."
 permalink: /news/erectile-dysfunction/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-10
 ---
 
 # Actualités sur impuissance (erectile dysfunction)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent impuissance (erectile dysfunction) ?">
-<strong>impuissance (erectile dysfunction)</strong> compte actuellement <strong>5 articles d’actualité</strong> et 2 médicaments associés.
+<strong>impuissance (erectile dysfunction)</strong> compte actuellement <strong>6 articles d’actualité</strong> et 2 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;impuissance&n
 </ul>
 </div>
 
-## Actualités associées (5)
+## Actualités associées (6)
+
+### [Impuissance sexuelle, quand l'érection devient problématique](https://news.google.com/rss/articles/CBMijgFBVV95cUxOaUxYVlpLN0dRN1NEbnNVclV2alZHMExBWDJ3MlU3dy1YZFVGTE9ubkFJV1dTSWowbnByU1pCTGw5QUR1SHdrRnlKaU9BYWdpWG1hQ0JROXBkUk5hblYyN1ZNZXlCTmpnNllJd3ZrOVN0U0FFcWozTTlZa1hZR3VxeFFadW54Q0dMNk5lMVRR?oc=5)
+
+2026-12-08
+
+Source: [DW.com](https://news.google.com/rss/articles/CBMijgFBVV95cUxOaUxYVlpLN0dRN1NEbnNVclV2alZHMExBWDJ3MlU3dy1YZFVGTE9ubkFJV1dTSWowbnByU1pCTGw5QUR1SHdrRnlKaU9BYWdpWG1hQ0JROXBkUk5hblYyN1ZNZXlCTmpnNllJd3ZrOVN0U0FFcWozTTlZa1hZR3VxeFFadW54Q0dMNk5lMVRR?oc=5)
+
+---
 
 ### [L’impuissance d’une mère, action contre la vie chère, victoire de l’USON… L’actu de la semaine dans la Nièvre en images - Le Journal du Centre](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOUFdpOE40RjVYazI2X2tMUXh6TGxUMWJtSFVYZUxwcG1MdzVFdndMcnJNMjdWMmtTdTBTaUhPZUlIZFVnXzNCLTgwMVpnLXJ5LWlYRFVORU1aU0Y2YXgxSkw1NjJJVDVFTk1xZ2lDNlZTR1Y2MWlUS3FiU2FpN2lBa0pXa0VremUwUGQ2emFuYkdGbG9EYzM5WDZEMmIxSkU4cHl6OG9YWXhMOUZ4c3lyMWk5ZXZHTWxRbmxPMldiZE02ZEo5YWFLQzh1MGtkU01reUkyQ1p4OUdlbG9WNFIyQVpYTVdJTGJSOTl2TFJvWWZYYlRFZzhVRkFxWQ?oc=5)
 

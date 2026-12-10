@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Chlorobutanol. 9 indications prédites."
 permalink: /news/chlorobutanol/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Actualités sur Chlorobutanol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Chlorobutanol ?">
-<strong>Chlorobutanol</strong> compte actuellement <strong>41 articles d’actualité</strong> et 9 indications prédites.
+<strong>Chlorobutanol</strong> compte actuellement <strong>44 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Cette page associe les indications prédites par l’IA pour Chlorobutanol aux d
 <p><a href="{{ '/drugs/chlorobutanol/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (41)
+## Actualités associées (44)
+
+### [Migraine et tabac : le risque d’AVC serait plus élevé chez les femmes qui cumulent les deux](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNYnA5ZjB4aTVqTGROWUxJaThDbHpWcXNRTFZ3M1o1YXZfVmVCSERYd2l5bVNKSjVEWEtDM1NFWDZPSUl1Nm1VVTVDRF9fcGtwMGtJVGhleGtmOVZqQW9xcHVfS1E0cUJyUjNoZWZQZmNYWVhURUxMOUYzcUVTTGpiRVNlVVBWMnhaUmVEZVNhVUF1QVowd2g2SlJQZFpQaTV0T2V5MTlUWE5oQWV4V25OQzF0V29yUG83NWxscmFQUFVCa2c5UHpZZVlQUGtOamdkYTFuRWp6ZTc1QQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [Doctissimo](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNYnA5ZjB4aTVqTGROWUxJaThDbHpWcXNRTFZ3M1o1YXZfVmVCSERYd2l5bVNKSjVEWEtDM1NFWDZPSUl1Nm1VVTVDRF9fcGtwMGtJVGhleGtmOVZqQW9xcHVfS1E0cUJyUjNoZWZQZmNYWVhURUxMOUYzcUVTTGpiRVNlVVBWMnhaUmVEZVNhVUF1QVowd2g2SlJQZFpQaTV0T2V5MTlUWE5oQWV4V25OQzF0V29yUG83NWxscmFQUFVCa2c5UHpZZVlQUGtOamdkYTFuRWp6ZTc1QQ?oc=5)
+
+---
 
 ### [Traitements pour le TDAH ou l'Alzheimer, Smecta, Toplexil... Ces médicaments "à écarter" selon la revue Prescrire](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNV2ZSeEc0cVZoVC14NkVVMkd0clVmWER6ekgwZEJFdlVKaHpHUGo5ejNCOFRjTi1mTlViRWhBd21YSG9RVGRUbFB0MU1WSmxCQmo5dWdIV3l1dko1c1FabXQxY0tkRENPcElsTjBwOWpVQWhnYzFHVFFRSGhPcEZNN25PZnR5MTZLRFBhWXRiRzh4XzNNX1RnSnFXNVZHalBCRHE2emJXLTdDSDBDZm1aV19CeWlsZXM1ZWFlM2dTSzZtSWY3QWJIWDZacDJQLU8xWWRBT1Q3bDhEd1ZOUXE4UGVNaHplNWoyaDhv?oc=5)
 
@@ -60,6 +70,26 @@ Source: [BFM](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNV2ZSeEc0cVZoV
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [Santé Magazine](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdW5qazRvb0pta3JJRWhucDljNERvUnVvX3B6ZU41eTN2N3hkVS00S1NORzhRdDNPOHN5ZjJZazZvamFmQTBpQ3ZXTmFWQ0pJa3cxNTlLdVU2OVZVcVl6SU5GTUV1UTRCb3hPdmduTERZb1U2YTg5TnVEaVJfUWNSYTZOMWRSbXo0NVJsS3FINHhVaEVMNEZ1ZVhUZmR0SGQzU3N2a1VfMUpLUnJPRm9xLW9zWm03QUdTSGt4dFB4ZngtZGpCZlpkcmVNeEZmbHJFMWhYbjJn?oc=5)
+
+---
+
+### [Tabac et migraine : risque d'AVC précoce x3,6 chez les femmes - Daily Beirut](https://news.google.com/rss/articles/CBMinAFBVV95cUxQLVNmSk9hencydXRNd1BLQnNGQjRtTTl3RGVKMUlLa3l5Q2JkZ19rVi1ZejA1VHd3aHZiYVI1UEtuQU1nUUZsdHBfY0Ixck1NMDBtMUJ2U05uSlphV0xkQktwSXFnYmxZM2ZRNmtLakVSUVZNUXhQYURFb0ZKZzl3QXI4aDNhaFNSTUUzSHpjbnhwcnNScEt6Y19IOVI?oc=5)
+
+2026-12-09 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [Daily Beirut](https://news.google.com/rss/articles/CBMinAFBVV95cUxQLVNmSk9hencydXRNd1BLQnNGQjRtTTl3RGVKMUlLa3l5Q2JkZ19rVi1ZejA1VHd3aHZiYVI1UEtuQU1nUUZsdHBfY0Ixck1NMDBtMUJ2U05uSlphV0xkQktwSXFnYmxZM2ZRNmtLakVSUVZNUXhQYURFb0ZKZzl3QXI4aDNhaFNSTUUzSHpjbnhwcnNScEt6Y19IOVI?oc=5)
+
+---
+
+### [Impuissance sexuelle, quand l'érection devient problématique](https://news.google.com/rss/articles/CBMijgFBVV95cUxOaUxYVlpLN0dRN1NEbnNVclV2alZHMExBWDJ3MlU3dy1YZFVGTE9ubkFJV1dTSWowbnByU1pCTGw5QUR1SHdrRnlKaU9BYWdpWG1hQ0JROXBkUk5hblYyN1ZNZXlCTmpnNllJd3ZrOVN0U0FFcWozTTlZa1hZR3VxeFFadW54Q0dMNk5lMVRR?oc=5)
+
+2026-12-08 <span class="news-indication-tag">impuissance</span>
+
+<span class="news-basis">Lien: “impuissance” → indication prédite «&nbsp;Dysfonction érectile (erectile dysfunction (disease))&nbsp;» (L5)</span>
+
+Source: [DW.com](https://news.google.com/rss/articles/CBMijgFBVV95cUxOaUxYVlpLN0dRN1NEbnNVclV2alZHMExBWDJ3MlU3dy1YZFVGTE9ubkFJV1dTSWowbnByU1pCTGw5QUR1SHdrRnlKaU9BYWdpWG1hQ0JROXBkUk5hblYyN1ZNZXlCTmpnNllJd3ZrOVN0U0FFcWozTTlZa1hZR3VxeFFadW54Q0dMNk5lMVRR?oc=5)
 
 ---
 

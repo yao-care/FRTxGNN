@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Prednisone. 9 indications prédites."
 permalink: /news/prednisone/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Actualités sur Prednisone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Prednisone ?">
-<strong>Prednisone</strong> compte actuellement <strong>1 articles d’actualité</strong> et 9 indications prédites.
+<strong>Prednisone</strong> compte actuellement <strong>2 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Cette page associe les indications prédites par l’IA pour Prednisone aux dern
 <p><a href="{{ '/drugs/prednisone/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (1)
+## Actualités associées (2)
+
+### [Vitiligo, pelade : les idées reçues sont encore nombreuses, même chez les médecins - Pourquoi Docteur](https://news.google.com/rss/articles/CBMitAFBVV95cUxQZFMzcmJEa2JSMVpIWUswb3RERTZkZkxsTm5vblMwT3N2YkJTZTcxemdjWHpqdVA2c09vLVFtQVNvaEpGVkM4YU9lMmtXQTBacmk2ZUQ5bTVWYXpMUE41bGlLOEpNUXJ3M3gtNmZZaXBxNG9pVnVtXzRkNDk4NXpNa1BXRzE3Mll3blNSNUpGU05TblhXZmhOX0d2YWFrZjNXMGc1azl1ZWdELWdjT3BPeXBaM2s?oc=5)
+
+2026-12-09 <span class="news-indication-tag">pelade</span>
+
+<span class="news-basis">Lien: “pelade” → indication prédite «&nbsp;Pelade (alopecia areata)&nbsp;» (L3)</span>
+
+Source: [Pourquoi Docteur](https://news.google.com/rss/articles/CBMitAFBVV95cUxQZFMzcmJEa2JSMVpIWUswb3RERTZkZkxsTm5vblMwT3N2YkJTZTcxemdjWHpqdVA2c09vLVFtQVNvaEpGVkM4YU9lMmtXQTBacmk2ZUQ5bTVWYXpMUE41bGlLOEpNUXJ3M3gtNmZZaXBxNG9pVnVtXzRkNDk4NXpNa1BXRzE3Mll3blNSNUpGU05TblhXZmhOX0d2YWFrZjNXMGc1azl1ZWdELWdjT3BPeXBaM2s?oc=5)
+
+---
 
 ### [Vitiligo et pelade : 90 % des patients victimes de remarques qui minimisent leur réelle souffrance psychologique](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPbW01cnJROGxGbG1GOGRESmVMajJqQ2V6UjN2U0hJbGgxcFhnUlVDQUVIU3docHhVUDJRbDN1NzNMamdhSDNSNVk1ekVfQ0F4TU43OWhHSlllZjBROG1weVowUXR2dE1NYi1xS3BFM3V6TnFKM3BWVU1saVpORlNoVExoYmJoYTFjT3ZSbW44QWNYOG9TUWkwUHNCcWZCMFl1TUEwdHEyOWI5NUpGZ2VYVUk2U1ppR0xpTWJFNWkxZjQwbEFiM0lscUo4cjdiZVdlZTN4MURTRkUyeHVSSWt6MzVxOTE0dk0wdDlkMmdfc3JodWtO?oc=5)
 

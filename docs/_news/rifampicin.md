@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Rifampicin. 10 indications prédites."
 permalink: /news/rifampicin/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-10
 ---
 
 # Actualités sur Rifampicin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Rifampicin ?">
-<strong>Rifampicin</strong> compte actuellement <strong>1 articles d’actualité</strong> et 10 indications prédites.
+<strong>Rifampicin</strong> compte actuellement <strong>4 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ Cette page associe les indications prédites par l’IA pour Rifampicin aux dern
 <p><a href="{{ '/drugs/rifampicin/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (1)
+## Actualités associées (4)
+
+### [Musculation et acné : et si votre programme d'entraînement avait un impact négatif sur votre peau](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNcFFoTDZPeENQcE5laGJGNnVKdUd5YmZQLXZfdnVEenhDU25wMWRvRzA1ejN2QXctbHFwbE1yOUJ2ZjRXTHlZb3J2MF9hOHBVYmVlcTM1Q1FlV2Z2YWpKWWJZSy1EbWl5NHE0UW91eU5Pd1BZNzV5cldudDluQ3FtbjNMd1RubEFUWHczbTc3a3UzM01uQkszS1NjOC1Id3hNcFFLVzNwdTNjME00dGswQUkzazgxQWNHVEZVLUpvZW80RjNZZ09YSy1Gc3lxUy05QXlGWUd4bjZKdjVJSXFj?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Acné</span>
+
+<span class="news-basis">Lien: “Acné” → indication prédite «&nbsp;Acné (acne (disease))&nbsp;» (L5)</span>
+
+Source: [ELLE](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNcFFoTDZPeENQcE5laGJGNnVKdUd5YmZQLXZfdnVEenhDU25wMWRvRzA1ejN2QXctbHFwbE1yOUJ2ZjRXTHlZb3J2MF9hOHBVYmVlcTM1Q1FlV2Z2YWpKWWJZSy1EbWl5NHE0UW91eU5Pd1BZNzV5cldudDluQ3FtbjNMd1RubEFUWHczbTc3a3UzM01uQkszS1NjOC1Id3hNcFFLVzNwdTNjME00dGswQUkzazgxQWNHVEZVLUpvZW80RjNZZ09YSy1Gc3lxUy05QXlGWUd4bjZKdjVJSXFj?oc=5)
+
+---
+
+### [Peut-on vraiment traiter ses boutons d’acné avec du dentifrice ?](https://news.google.com/rss/articles/CBMiywFBVV95cUxQbV9WWGVjZzRLTzZkMmhzZE13anh4ZUpSUzVzVTJSb1ZicGROcWdFc2U3WUVvVkw4MUdqSmlaeG1GenRsTGlacEhlMlVjdnlHZjRYOGxzSkRtU3AwV1N2Y2IzVzlwRDdTTkJhUEdCQy1MOXM3NVBDTmUyZGVBdDYtQXFYY3kwRHZVVmFuc1d3bkM1UExoTjd3c0NwXzluRHBEZnhXeTZTTFpPUlJrMGtwdmNGVHZKQmpBQ2Z2X29aNi1WejFvVzRJVVhCdw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Acné</span>
+
+<span class="news-basis">Lien: “Acné” → indication prédite «&nbsp;Acné (acne (disease))&nbsp;» (L5)</span>
+
+Source: [maville.com](https://news.google.com/rss/articles/CBMiywFBVV95cUxQbV9WWGVjZzRLTzZkMmhzZE13anh4ZUpSUzVzVTJSb1ZicGROcWdFc2U3WUVvVkw4MUdqSmlaeG1GenRsTGlacEhlMlVjdnlHZjRYOGxzSkRtU3AwV1N2Y2IzVzlwRDdTTkJhUEdCQy1MOXM3NVBDTmUyZGVBdDYtQXFYY3kwRHZVVmFuc1d3bkM1UExoTjd3c0NwXzluRHBEZnhXeTZTTFpPUlJrMGtwdmNGVHZKQmpBQ2Z2X29aNi1WejFvVzRJVVhCdw?oc=5) · [Ouest-France](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQWFlsXzFqRGVKdDZxVThYdU9wMjl1SlZRMEprVTZ6dHotV1hWY3ctWjJtekpmM3lLekpBUVV5NzJPb1hqeWtrZmRCOFdmbWMzSzN4dUVONmlKSUtwQ2R3NHZLcnJnNnhQa0w0dEdwSzNwNWMyUGxBTUs1NWVjQ2JTZ0lrckwwcnNqMkwtaENDVFNtdl90QkhrMFY4SDgwVERXcHBjUHR3RWFyZVlBS0d6Y2lxbXZpU0x1M3JZTUlYb1FvX0d3YnBHUUhDNHNtRFV6dlJXZEota0hHT0RuLXZ2Y3RGU3FtOUZL?oc=5)
+
+---
+
+### [Mon amour secret : «Même s’il prend des traitements contre l’acné, j‘ai souvent très envie de l’embrasser](https://news.google.com/rss/articles/CBMijAJBVV95cUxQRHpadVEtUHAySy1KQUF5Ym04a18xUmlUME5rUVhndUxfRFVPT3FTVW1tc0twRGtnRkJQeWlPZ1BhQWhDLW5mOXlMeTBsdU40a0tkbFppZUZERHFteXBYVnR6SUZ4Xy1Mb3R1cFNuNk56LXRWdFBwLUM0ZGhWZENDYXB0UlQ5MGdjSE5aTHowUjFtS3F5bFFpb0pKNTJsVVo2SjdYZjNGWXZQZ2xBUTRRb25PdTVyd0VrNTl0NDRDdGctdTdUM1IxNkpxVFpFLXk3V0lIWEZyN25KaGlHUUxrNEVhSHNYdC1LdlZoVUlyRFZ6VE4taEhZOE15Tko2SUl6NTZzZDRZQjZRQklX?oc=5)
+
+2026-12-04 <span class="news-indication-tag">Acné</span>
+
+<span class="news-basis">Lien: “Acné” → indication prédite «&nbsp;Acné (acne (disease))&nbsp;» (L5)</span>
+
+Source: [Libération](https://news.google.com/rss/articles/CBMijAJBVV95cUxQRHpadVEtUHAySy1KQUF5Ym04a18xUmlUME5rUVhndUxfRFVPT3FTVW1tc0twRGtnRkJQeWlPZ1BhQWhDLW5mOXlMeTBsdU40a0tkbFppZUZERHFteXBYVnR6SUZ4Xy1Mb3R1cFNuNk56LXRWdFBwLUM0ZGhWZENDYXB0UlQ5MGdjSE5aTHowUjFtS3F5bFFpb0pKNTJsVVo2SjdYZjNGWXZQZ2xBUTRRb25PdTVyd0VrNTl0NDRDdGctdTdUM1IxNkpxVFpFLXk3V0lIWEZyN25KaGlHUUxrNEVhSHNYdC1LdlZoVUlyRFZ6VE4taEhZOE15Tko2SUl6NTZzZDRZQjZRQklX?oc=5)
+
+---
 
 ### [WINLEVI : nouvelle option pour le traitement local de l'acné](https://news.google.com/rss/articles/CBMiowFBVV95cUxPQjZsSXB0TV85X05kem5JYjFwc3pNeFcxbWxLcXVkSTdhRHA0bV9ubnc3RjF0eVlXbk4wam1Ia2lsa1dibmtCREozSnlUMXk0V3M4YWc0MW53cHdSSGJDXzhiWkRPZlN6blpJT0lNMnE4THJqWWQ1VFgwX0ZBNC1qNjZjUHAyU0RyN1FZT3dlZktzTVdOd3lMZUlvMkNxZDRER1Fj?oc=5)
 
