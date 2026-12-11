@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Inotersen. 10 indications prédites."
 permalink: /news/inotersen/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-11
 ---
 
 # Actualités sur Inotersen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Inotersen ?">
-<strong>Inotersen</strong> compte actuellement <strong>21 articles d’actualité</strong> et 10 indications prédites.
+<strong>Inotersen</strong> compte actuellement <strong>22 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ Cette page associe les indications prédites par l’IA pour Inotersen aux derni
 <li><strong>Niveau de preuve</strong>: L5</li>
 <li><strong>Indications prédites (10)</strong>:<ul>
 <li>Porphyrie aiguë intermittente (acute intermittent porphyria)</li>
-<li>appendicitis</li>
+<li class="indication-matched">appendicitis<span class="indication-tag">📰 appendicite</span></li>
 <li>IgG4-related pachymeningitis</li>
 <li>IgG4-related retroperitoneal fibrosis</li>
 <li>non-infectious meningitis</li>
@@ -42,7 +42,17 @@ Cette page associe les indications prédites par l’IA pour Inotersen aux derni
 <p><a href="{{ '/drugs/inotersen/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (21)
+## Actualités associées (22)
+
+### [Bac Ninh : Une intervention chirurgicale d'urgence réalisée à temps pour une appendicite révèle une malformation congénitale rare.](https://news.google.com/rss/articles/CBMivgFBVV95cUxOU1VlMFl3OEdWalpIWk51VlBWbXJSWXJaWEItbGNBQVMzclFzMkNodXpHeE44a3VORUg2MURkVW1YeE1lRjZoN2NVUmtsMlkxM1pnYlp2OW1KN2IzX3BhMWRHRGJ0VXBVeTlTSnREUGxvTURjWFV2UjZlN3ZRbVp4OVpqelAxNEJ1WUFfcDFOLXZqVXlraTk0elZzazF0bTRnY2k1b0daWjNORW1OMWZBOGd3NFhFMTlfWmRIbTRR?oc=5)
+
+2026-12-09 <span class="news-indication-tag">appendicite</span>
+
+<span class="news-basis">Lien: “appendicite” → indication prédite «&nbsp;appendicitis&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMivgFBVV95cUxOU1VlMFl3OEdWalpIWk51VlBWbXJSWXJaWEItbGNBQVMzclFzMkNodXpHeE44a3VORUg2MURkVW1YeE1lRjZoN2NVUmtsMlkxM1pnYlp2OW1KN2IzX3BhMWRHRGJ0VXBVeTlTSnREUGxvTURjWFV2UjZlN3ZRbVp4OVpqelAxNEJ1WUFfcDFOLXZqVXlraTk0elZzazF0bTRnY2k1b0daWjNORW1OMWZBOGd3NFhFMTlfWmRIbTRR?oc=5)
+
+---
 
 ### [Grippe ou méningite ? Le Dr Gérald Kierzek alerte sur les symptômes qui doivent vous faire appeler le 15](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOUU1TeFAxWk1OaVN4ZzVrOXdEZkhSZGtySWItUzUwN3pENkFPVko0eF8zR1ZtNmdpQV9JM3hZZnV2dWVIakxwZW5aSThjdlRZVlMyM1pNcDJDdDhWeElTb2hhZFpsYjVXck5YRXRsUDRJcDdBOVFiaHRRR2drNnR2TEF0bDU2MVE4VnZTbHV0VkdjQ1g4V3JWLUpRYTdic1htS2E4ZzNlS0dnNWpCM3ZRSHBRd2Eyc1AtOVMxMzJlbUExUm1qMVBSNGpLRWFqaC10eWFCRWVqczU0cVM0TWNra1RSb3JueXlvajNYRA?oc=5)
 

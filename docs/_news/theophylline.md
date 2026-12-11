@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Theophylline. 6 indications prédites."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Actualités sur Theophylline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Theophylline ?">
-<strong>Theophylline</strong> compte actuellement <strong>5 articles d’actualité</strong> et 6 indications prédites.
+<strong>Theophylline</strong> compte actuellement <strong>6 articles d’actualité</strong> et 6 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ Cette page associe les indications prédites par l’IA pour Theophylline aux de
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (5)
+## Actualités associées (6)
+
+### [Asthme et troubles du sommeil : identifier les traits traitables - Fréquence médicale](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOc21wdG9Lek0yZ1ROUGpKSGd6bDhTVXl0NWpadE56RWduZURvQklpbTdhcXN0bVM0VkhxdGdYVHhxNFI4Ykc3XzNvRWtaSF8xalNfaWJxQkVQUk9vODBKMVIxQ2NaZ3Z0Ry1icjcyQ1NENzBKZnYtSVJMSFpaaTdCR2NnSWFBcXdZNDlvZlB1bVdhSUh2NWVab2RFeGFVcEVielVFVGVxQWJ6M3RTUmpscktzajNKU2R1Ry0xeVdOdjRtd1U?oc=5)
+
+2026-12-10 <span class="news-indication-tag">asthme</span>
+
+<span class="news-basis">Lien: “asthme” → indication d'origine</span>
+
+Source: [Fréquence médicale](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOc21wdG9Lek0yZ1ROUGpKSGd6bDhTVXl0NWpadE56RWduZURvQklpbTdhcXN0bVM0VkhxdGdYVHhxNFI4Ykc3XzNvRWtaSF8xalNfaWJxQkVQUk9vODBKMVIxQ2NaZ3Z0Ry1icjcyQ1NENzBKZnYtSVJMSFpaaTdCR2NnSWFBcXdZNDlvZlB1bVdhSUh2NWVab2RFeGFVcEVielVFVGVxQWJ6M3RTUmpscktzajNKU2R1Ry0xeVdOdjRtd1U?oc=5)
+
+---
 
 ### [Progrès du Vietnam en matière de politique et de gestion du traitement de l'asthme.](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeVUwTW4wSmRpVURHLUxhR1lMajd0cTRsdFo0ZDVzT1luS3VPWjByR1dpc1JHZFIzSi1maVF0QVBrOUdqZGdzcDY0N0h3cDFFQ3p2clJMRU1nblI4R0VnczhUVDhkNDhKSEdYVGRwNU9OdXhIendjdjVsZFZXdVdTR3lyZVNZRGpudkJVd0pyYXhPeGVnNURBeTlONWZRR3RkODJUM2J0VVZRdw?oc=5)
 

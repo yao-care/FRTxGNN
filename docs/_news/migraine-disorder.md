@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Actualités sur migraines (migraine disorder)"
+title: "Actualités sur migraine (migraine disorder)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur migraines (migraine disorder). 26 articles, 48 médicaments associés."
+description: "Actualités santé sur migraine (migraine disorder). 27 articles, 48 médicaments associés."
 permalink: /news/migraine-disorder/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
-# Actualités sur migraines (migraine disorder)
+# Actualités sur migraine (migraine disorder)
 
 [← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Quelles actualités concernent migraines (migraine disorder) ?">
-<strong>migraines (migraine disorder)</strong> compte actuellement <strong>26 articles d’actualité</strong> et 48 médicaments associés.
+<p class="key-answer" data-question="Quelles actualités concernent migraine (migraine disorder) ?">
+<strong>migraine (migraine disorder)</strong> compte actuellement <strong>27 articles d’actualité</strong> et 48 médicaments associés.
 </p>
 
 <div class="key-takeaway">
-Cette page rassemble les dernières actualités santé sur «&nbsp;migraines&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
+Cette page rassemble les dernières actualités santé sur «&nbsp;migraine&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
 </div>
 
 <div class="related-drugs-card">
@@ -82,7 +82,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;migraines&nbs
 </ul>
 </div>
 
-## Actualités associées (26)
+## Actualités associées (27)
+
+### [Migraine : cette stimulation magnétique du cerveau pourrait aider les patients qui ne répondent plus aux traitements](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPUU9xcnFoa1k5dW1GQmQ1ckx1ZnliYnBXUGdVeFJIVXlDVk1xTnloY3M0eXRwV19Zdmc4QVFhOXlwelg1Y1B3cm80X3ZEOWdDRHFWQnE2SVhrU2R5cXBobDI2eVh5UU5vSkVHQTQxVDF5ZGRkdU9CYVA0QnE0cDRiel9ISkN5TjhhY1F5cVQwTUhMVHBRa0Rrc3RCMVlTM3RIajZ6WktyOUs2UzlFenVFcmx3aTh1Qm9RWHlfeWMyZW9tR180YnVuWUg3dWM4Q3ZlWFBnNFpIYTd4SlZUaS1jLUc2eVl4OXB2VzNyVUFUc1hGYWNHalRkWlN5YTI?oc=5)
+
+2026-12-11
+
+Source: [Doctissimo](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPUU9xcnFoa1k5dW1GQmQ1ckx1ZnliYnBXUGdVeFJIVXlDVk1xTnloY3M0eXRwV19Zdmc4QVFhOXlwelg1Y1B3cm80X3ZEOWdDRHFWQnE2SVhrU2R5cXBobDI2eVh5UU5vSkVHQTQxVDF5ZGRkdU9CYVA0QnE0cDRiel9ISkN5TjhhY1F5cVQwTUhMVHBRa0Rrc3RCMVlTM3RIajZ6WktyOUs2UzlFenVFcmx3aTh1Qm9RWHlfeWMyZW9tR180YnVuWUg3dWM4Q3ZlWFBnNFpIYTd4SlZUaS1jLUc2eVl4OXB2VzNyVUFUc1hGYWNHalRkWlN5YTI?oc=5)
+
+---
 
 ### [Pourquoi les migraines peuvent-elles s’intensifier en hiver ? - Femmes du Maroc](https://news.google.com/rss/articles/CBMipgFBVV95cUxNN011ZWVnT0JCaWdNbGlWRDNQVTFjeWgwMVhQcGpmQ2xETjJRVFdxSWszUmVrOVNlMHhhV01sU0lZdVdJYjctaDFmTHBzRXBkVTVfbFBiRGJqcE9jNGFnUVRGeEdkUWtOZ3NaWldObzlobGt6RFhwTE92T3puR3NKUTdIRG8tcmE0Zkl3ZG5FOGZ6TU96X3B5aDBRV0ZWNllzOElUYTBR?oc=5)
 

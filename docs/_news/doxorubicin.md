@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Doxorubicin. 8 indications prédites."
 permalink: /news/doxorubicin/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Actualités sur Doxorubicin
@@ -79,6 +79,16 @@ Source: [Laodong.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxOcmtBZU
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L1)</span>
 
 Source: [Demócrata](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPdU1JYzVLa19mTHhoemNxT2lRVDRUSnJwNWJrazNGcUpEOExuaXZaR0E1MXEzWE5hRDF1YnJNTmktbmlTMnFrTkE4WFBCTmJla3RKYkxtMUF3ZUpIV1FobkhZT29VR3dXWGRvaVZRWXFOUXl6aHFYV1lIbGJOOUNTdkhnWGxVTjlVYjRKVlcwdUVDOUJNUHlwZWQ2RzVMNEtCc2d6ejBxdENvVTVZYVEtQy1IdmVYci1qZWFVaVlYckYtWEtkUUt5QV9jMTBJOGdBMVVhT2RfemN2Nlpsby1HN1dfdTZNZ9IB6wFBVV95cUxOVzNQQXUzaEFQRE5RUkxPSVlJUDh2UHRVanFURERSX1NXUjRWQzJ3UzUyaUVBSWFqRV9uTXQtWlgzU0lBd1p4Uldrby1xTmNmUGl0YUM5S09oTEdkOTEwLXZROGRwQS1ZVlFUTG9TRklnV1dNX05oMUh3MnpTdXN6YUM5UlZQbFBuOVVmQl9WeUJFbFNBd3NxY3RXWTA3SEhaTmVtc0tJVFVsXzVJVEZYUGI2TDZHa1JfR1hQOFoyQlAtM0xvRmFDME1Vell5NEpPX2t4UEhRVGFxNE9pTVFoMW9UdDdGZ1N2eGZn?oc=5)
+
+---
+
+### [Eradiquer le cancer, développer des médicaments… les ambitions des géants de l'IA dans la pharma - Les Echos](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOQTF6OHJsa01HY0ZRMGdIYnRqcFNfT1p0SnU3UHdyaFBoZ3hYb2FNNUw3ZHNXN2lqd1RwUkpCNWxLajU4UnRMQ214OW5hVW80MEdRcXZ3WkVmYTBRSUZfWEJwcDdKa3czRW9ndi1tbVpnZF9tbTJLZXBndkVrR0JuUTVvb2pFRDNseUN4NHFJQkFKc29DaHlfaTlFR2M2bU9XX0RHSTRCM29ySXpsR2ZqRmNpV0VyTEppYkZJYmpZZzRuWm1MelAtVXQ2RWZ4YTdHazBONlY0X3QtbXdaOEEtNWRZcjVfNXpsR1FQZkxWdXZGNXRDc3c?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L1)</span>
+
+Source: [Les Echos](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOQTF6OHJsa01HY0ZRMGdIYnRqcFNfT1p0SnU3UHdyaFBoZ3hYb2FNNUw3ZHNXN2lqd1RwUkpCNWxLajU4UnRMQ214OW5hVW80MEdRcXZ3WkVmYTBRSUZfWEJwcDdKa3czRW9ndi1tbVpnZF9tbTJLZXBndkVrR0JuUTVvb2pFRDNseUN4NHFJQkFKc29DaHlfaTlFR2M2bU9XX0RHSTRCM29ySXpsR2ZqRmNpV0VyTEppYkZJYmpZZzRuWm1MelAtVXQ2RWZ4YTdHazBONlY0X3QtbXdaOEEtNWRZcjVfNXpsR1FQZkxWdXZGNXRDc3c?oc=5)
 
 ---
 
@@ -529,16 +539,6 @@ Source: [jds.fr](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeTJueDVteD
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L1)</span>
 
 Source: [Top Santé](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRFRGVzByTDlXZHZOY1FIQmJwclhtSTN6c3Y1cjRXeXB3dXNIcmxmYjBtVHV6NzR0RHJST0NSMG91bUxCUENLWjJpYVpxTnVjWElmUnY0N1hMZzB3MUtrc0FkZ2tnVDVfckpnU1hEUEx5SDhObC1QX1pmWjZmLTN0N1RvR29sR1BGWkVzWklzdng3SzNHazlwMGs3M0ZpQm9rSjhST3hwSldROGRsNVViVER2eW1abHdLaHdoeC1SMksxb3Q5ZzFjcjB6eWc3S1J5dWhneEYxUWJKajE2UnYwSHBiaWR0dw?oc=5)
-
----
-
-### [Une perte de poids anormale peut être un signe avant-coureur de cancer](https://news.google.com/rss/articles/CBMinAFBVV95cUxPVUdiUnBNdUdvdDBWRVk0MEVUSGJSdUpXdjZSeWViNFp6Y3RoYnlrQXp5SEpVci1aZUFHVmY3Q2JsUkszck5NRDdMX3ZBMm03UU91YlA0TnVUT2xyNDV5a1JTZ3RWRjlFbnhmTXJPUWRfR2stUllsM2QtRVVTeUhQNV94UWZ3UDVaNVN0dGtuREpGVGxOQkZFUXpUYUk?oc=5)
-
-2026-12-07 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L1)</span>
-
-Source: [Laodong.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPVUdiUnBNdUdvdDBWRVk0MEVUSGJSdUpXdjZSeWViNFp6Y3RoYnlrQXp5SEpVci1aZUFHVmY3Q2JsUkszck5NRDdMX3ZBMm03UU91YlA0TnVUT2xyNDV5a1JTZ3RWRjlFbnhmTXJPUWRfR2stUllsM2QtRVVTeUhQNV94UWZ3UDVaNVN0dGtuREpGVGxOQkZFUXpUYUk?oc=5)
 
 ---
 

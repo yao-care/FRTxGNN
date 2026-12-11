@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Clofazimine. 3 indications prédites."
 permalink: /news/clofazimine/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-11
 ---
 
 # Actualités sur Clofazimine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Clofazimine ?">
-<strong>Clofazimine</strong> compte actuellement <strong>21 articles d’actualité</strong> et 3 indications prédites.
+<strong>Clofazimine</strong> compte actuellement <strong>22 articles d’actualité</strong> et 3 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ Cette page associe les indications prédites par l’IA pour Clofazimine aux der
 <p><a href="{{ '/drugs/clofazimine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (21)
+## Actualités associées (22)
+
+### [Paludisme : comment les parasites résistants échappent-ils au filtre de la rate ? - Salle de presse de l'Inserm](https://news.google.com/rss/articles/CBMirgFBVV95cUxQaGVWVUFXUHRjRmZLN2RTeGJhdFVMYTRwbFo1YThMZmUxaVpGSVhOeF9LZUMzYV9PRjdJdWhKMXpWcEpyc0dUU2daRVRlWFRlZG5wa3Q3VUpNNkZrM2VmSnk3MTF6cHB6YzlrRHlRNkRGcVczVkN5c0lvRlJQVG5WdWQyTlJRVnllWndJY3d4bk1fcDdkLXNVYV9MNWpqNDc5UDJKMXZYc0dUdHQteVE?oc=5)
+
+2026-12-11 <span class="news-indication-tag">paludisme</span>
+
+<span class="news-basis">Lien: “paludisme” → indication prédite «&nbsp;malaria&nbsp;» (L5)</span>
+
+Source: [Salle de presse de l'Inserm](https://news.google.com/rss/articles/CBMirgFBVV95cUxQaGVWVUFXUHRjRmZLN2RTeGJhdFVMYTRwbFo1YThMZmUxaVpGSVhOeF9LZUMzYV9PRjdJdWhKMXpWcEpyc0dUU2daRVRlWFRlZG5wa3Q3VUpNNkZrM2VmSnk3MTF6cHB6YzlrRHlRNkRGcVczVkN5c0lvRlJQVG5WdWQyTlJRVnllWndJY3d4bk1fcDdkLXNVYV9MNWpqNDc5UDJKMXZYc0dUdHQteVE?oc=5)
+
+---
 
 ### [Paludisme et malnutrition en Centrafrique la double peine pour les enfants](https://news.google.com/rss/articles/CBMib0FVX3lxTE1nZ1FDekhkY2xlbC1WVWdTeXJNRG80d3hFOFUtanpxVGVRcUEzNUdJN3lxNENFNUhaV2NleFRNOHlVRXdQZUFHcm9KeDhJUmZHdWJJb1JQRWJyX2xsMmhnSVd1ekRhelo5MnZnaFVXSQ?oc=5)
 

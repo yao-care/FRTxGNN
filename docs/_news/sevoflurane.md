@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Sevoflurane. 10 indications prédites."
 permalink: /news/sevoflurane/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Actualités sur Sevoflurane
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Sevoflurane ?">
-<strong>Sevoflurane</strong> compte actuellement <strong>27 articles d’actualité</strong> et 10 indications prédites.
+<strong>Sevoflurane</strong> compte actuellement <strong>28 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Cette page associe les indications prédites par l’IA pour Sevoflurane aux der
 <p><a href="{{ '/drugs/sevoflurane/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (27)
+## Actualités associées (28)
+
+### [Migraine : cette stimulation magnétique du cerveau pourrait aider les patients qui ne répondent plus aux traitements](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPUU9xcnFoa1k5dW1GQmQ1ckx1ZnliYnBXUGdVeFJIVXlDVk1xTnloY3M0eXRwV19Zdmc4QVFhOXlwelg1Y1B3cm80X3ZEOWdDRHFWQnE2SVhrU2R5cXBobDI2eVh5UU5vSkVHQTQxVDF5ZGRkdU9CYVA0QnE0cDRiel9ISkN5TjhhY1F5cVQwTUhMVHBRa0Rrc3RCMVlTM3RIajZ6WktyOUs2UzlFenVFcmx3aTh1Qm9RWHlfeWMyZW9tR180YnVuWUg3dWM4Q3ZlWFBnNFpIYTd4SlZUaS1jLUc2eVl4OXB2VzNyVUFUc1hGYWNHalRkWlN5YTI?oc=5)
+
+2026-12-11 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [Doctissimo](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPUU9xcnFoa1k5dW1GQmQ1ckx1ZnliYnBXUGdVeFJIVXlDVk1xTnloY3M0eXRwV19Zdmc4QVFhOXlwelg1Y1B3cm80X3ZEOWdDRHFWQnE2SVhrU2R5cXBobDI2eVh5UU5vSkVHQTQxVDF5ZGRkdU9CYVA0QnE0cDRiel9ISkN5TjhhY1F5cVQwTUhMVHBRa0Rrc3RCMVlTM3RIajZ6WktyOUs2UzlFenVFcmx3aTh1Qm9RWHlfeWMyZW9tR180YnVuWUg3dWM4Q3ZlWFBnNFpIYTd4SlZUaS1jLUc2eVl4OXB2VzNyVUFUc1hGYWNHalRkWlN5YTI?oc=5)
+
+---
 
 ### [Pourquoi les migraines peuvent-elles s’intensifier en hiver ? - Femmes du Maroc](https://news.google.com/rss/articles/CBMipgFBVV95cUxNN011ZWVnT0JCaWdNbGlWRDNQVTFjeWgwMVhQcGpmQ2xETjJRVFdxSWszUmVrOVNlMHhhV01sU0lZdVdJYjctaDFmTHBzRXBkVTVfbFBiRGJqcE9jNGFnUVRGeEdkUWtOZ3NaWldObzlobGt6RFhwTE92T3puR3NKUTdIRG8tcmE0Zkl3ZG5FOGZ6TU96X3B5aDBRV0ZWNllzOElUYTBR?oc=5)
 

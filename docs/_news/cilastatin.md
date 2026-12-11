@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Cilastatin. 9 indications prédites."
 permalink: /news/cilastatin/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-11
 ---
 
 # Actualités sur Cilastatin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Cilastatin ?">
-<strong>Cilastatin</strong> compte actuellement <strong>6 articles d’actualité</strong> et 9 indications prédites.
+<strong>Cilastatin</strong> compte actuellement <strong>10 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,47 @@ Cette page associe les indications prédites par l’IA pour Cilastatin aux dern
 <p><a href="{{ '/drugs/cilastatin/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (6)
+## Actualités associées (10)
+
+### [La salmonelle présente dans les œufs reste l’une des principales causes des foyers d’infection d’origine alimentaire dans l’UE](https://news.google.com/rss/articles/CBMimwFBVV95cUxOM0tUSjRSUEtmM1FrTUIyaVU2bEgySUNNczJ2NTl2RnlCQi05OTFpR1l1RUdBUXlKMi10LU1FRW5aNUt5a2VabG84MWhkMDM5M2xaQ19BemFPd3pIZFlUMHlZZlZYdHZSYTM5cWZDdjdBUkxjMU9hZ2xmT09TaXZzOGN3OFh1dDhVVkdZSkxXQ1d3RGlvZFBTZ3BTVQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">salmonelle</span>
+
+<span class="news-basis">Lien: “salmonelle” → indication prédite «&nbsp;salmonellosis&nbsp;» (L5)</span>
+
+Source: [EFSA](https://news.google.com/rss/articles/CBMimwFBVV95cUxOM0tUSjRSUEtmM1FrTUIyaVU2bEgySUNNczJ2NTl2RnlCQi05OTFpR1l1RUdBUXlKMi10LU1FRW5aNUt5a2VabG84MWhkMDM5M2xaQ19BemFPd3pIZFlUMHlZZlZYdHZSYTM5cWZDdjdBUkxjMU9hZ2xmT09TaXZzOGN3OFh1dDhVVkdZSkxXQ1d3RGlvZFBTZ3BTVQ?oc=5)
+
+---
+
+### [Les œufs et les ovoproduits ont causé 83 foyers de salmonellose dans l’UE pendant 2025](https://news.google.com/rss/articles/CBMixAFBVV95cUxObHdJSW1JRmpFYUFMa0hiYzlUV01TOXNaYmVfVEpIQ2g5WWZIUzV6UllPVWdpcGoxa1ZfSkxFNGJZb2x4NUgzTnNBb3BfTF9sbEFYV29zelVXeGRXdWpja1hRdE9VSTdydnlfNWR6eFp0VEdfVEdPeFZENDFudEs3aXZEbmdaQkVvTENzNGF4MlZaUE9lUEJhRnZ4QjZrd1pKUXhiQXVmOE1ndUlZRy1lTlY4T1JONEVYMjRMS2NZUjhSODQx0gHEAUFVX3lxTE5sd0lJbUlGakVhQUxrSGJjOVRXTVM5c1piZV9USkhDaDlZZkhTNXpSWU9VZ2lwajFrVl9KTEU0YllvbHg1SDNOc0FvcF9MX2xsQVhXb3N6VVd4ZFd1amNrWFF0T1VJN3J2eV81ZHp4WnRUR19UR094VkQ0MW50SzdpdkRuZ1pCRW9MQ3M0YXgyVlpQT2VQQmFGdnhCNmt3WkpReGJBdWY4TWd1SVlHLWVOVjhPUk40RVgyNExLY1lSOFI4NDE?oc=5)
+
+2026-12-10 <span class="news-indication-tag">salmonellose</span>
+
+<span class="news-basis">Lien: “salmonellose” → indication prédite «&nbsp;salmonellosis&nbsp;» (L5)</span>
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMixAFBVV95cUxObHdJSW1JRmpFYUFMa0hiYzlUV01TOXNaYmVfVEpIQ2g5WWZIUzV6UllPVWdpcGoxa1ZfSkxFNGJZb2x4NUgzTnNBb3BfTF9sbEFYV29zelVXeGRXdWpja1hRdE9VSTdydnlfNWR6eFp0VEdfVEdPeFZENDFudEs3aXZEbmdaQkVvTENzNGF4MlZaUE9lUEJhRnZ4QjZrd1pKUXhiQXVmOE1ndUlZRy1lTlY4T1JONEVYMjRMS2NZUjhSODQx0gHEAUFVX3lxTE5sd0lJbUlGakVhQUxrSGJjOVRXTVM5c1piZV9USkhDaDlZZkhTNXpSWU9VZ2lwajFrVl9KTEU0YllvbHg1SDNOc0FvcF9MX2xsQVhXb3N6VVd4ZFd1amNrWFF0T1VJN3J2eV81ZHp4WnRUR19UR094VkQ0MW50SzdpdkRuZ1pCRW9MQ3M0YXgyVlpQT2VQQmFGdnhCNmt3WkpReGJBdWY4TWd1SVlHLWVOVjhPUk40RVgyNExLY1lSOFI4NDE?oc=5)
+
+---
+
+### [Les intoxications alimentaires à la salmonelle ont été multipliées par plus de 5 en 9 ans : un contrôle dès les élevages de poules pondeuses](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlakVPU3FWNk5sUi1QN0pSSEZOSV93SC16QUFGTGx4OW9JZXNyNTBsRmN3Yzl3bWl4ajFZa0NkY3liMDZuU1RKNFdSZmZ6NEJOMHVkZ0xrWV8xajdWajc2NA?oc=5)
+
+2026-12-09 <span class="news-indication-tag">salmonelle</span>
+
+<span class="news-basis">Lien: “salmonelle” → indication prédite «&nbsp;salmonellosis&nbsp;» (L5)</span>
+
+Source: [재경일보](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlakVPU3FWNk5sUi1QN0pSSEZOSV93SC16QUFGTGx4OW9JZXNyNTBsRmN3Yzl3bWl4ajFZa0NkY3liMDZuU1RKNFdSZmZ6NEJOMHVkZ0xrWV8xajdWajc2NA?oc=5)
+
+---
+
+### [Une série d'avortements due à la salmonellose dans un troupeau de 130 vaches](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQVBUSURhSjhoaE9kRXc1ZDNHUEptYzA1bV9KN2hfUmlsNDQ0ZU5YNzNJY2wzdTJVb1VWelhKZEVmc2NxR1BpQVVFMkhPbVJxQ2FlcEVqbTNOQUU2TmVybV9oYmFLeTdNQWt0QVRzcHh1VWdJd2wxWDBKWG5rZTFoZWdGWGZkcm5ZTS1sVHpTQUE3b3V1ZTk5aHFQZ2FaX25fQlhWMWJ6Ulk?oc=5)
+
+2026-12-08 <span class="news-indication-tag">salmonellose</span>
+
+<span class="news-basis">Lien: “salmonellose” → indication prédite «&nbsp;salmonellosis&nbsp;» (L5)</span>
+
+Source: [www.reussir.fr](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQVBUSURhSjhoaE9kRXc1ZDNHUEptYzA1bV9KN2hfUmlsNDQ0ZU5YNzNJY2wzdTJVb1VWelhKZEVmc2NxR1BpQVVFMkhPbVJxQ2FlcEVqbTNOQUU2TmVybV9oYmFLeTdNQWt0QVRzcHh1VWdJd2wxWDBKWG5rZTFoZWdGWGZkcm5ZTS1sVHpTQUE3b3V1ZTk5aHFQZ2FaX25fQlhWMWJ6Ulk?oc=5)
+
+---
 
 ### [Bronchite ou Covid : différences et symptômes](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1jNGVRYXJFWWNSQUF1OEJZM21TQ21ocUJEWV9vZGlyY2ZEcERONm13cVI4S3pNN0ZtM1VoejFzUWV1UkQxWi1WWFI3cU9nNUd1S0ZBQQ?oc=5)
 

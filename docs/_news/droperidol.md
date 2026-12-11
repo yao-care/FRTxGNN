@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Droperidol. 10 indications prédites."
 permalink: /news/droperidol/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-11
 ---
 
 # Actualités sur Droperidol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Droperidol ?">
-<strong>Droperidol</strong> compte actuellement <strong>25 articles d’actualité</strong> et 10 indications prédites.
+<strong>Droperidol</strong> compte actuellement <strong>29 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,47 @@ Cette page associe les indications prédites par l’IA pour Droperidol aux dern
 <p><a href="{{ '/drugs/droperidol/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (25)
+## Actualités associées (29)
+
+### [Smecta, Toplexil, traitements contre Alzheimer ou le TDAH : plus d’une centaine de médicaments à éviter selon la revue « Prescrire » - Sud Ouest](https://news.google.com/rss/articles/CBMiiwJBVV95cUxPVmxtNHB3Z0hUUGdBWkpsSUJ1Q2JGc3oxa0dOaHZWODQ0RGJ2ZTJJQkhUNnNfRk9vb3VxSGRzb1RUOFktVDYzSkZUS2QtOEc5cUFMVEtJdEg5OEFYUjdkdHNSU1hRM29fQ3FFT2hOY2swUG92YnlIeGZ1M2NMN1hxV2NXeXBzekNsUW9Pc3BpQkhxeTNaYjdUeDBQR2pvY1VPN3VaTVVJWXNmUHdmNl9laV82QzhtZUlOei1jQTZHM1Zzd295QUhJLUlqTkdaa05SWU56cUx1Z2ZjOGpSNDVJUDgxMzhBMGZaQnc5MWRqbThKcFE2NTI1Q3ZkNlNYbHF2WUxXVjNjZ1laOVk?oc=5)
+
+2026-12-11 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
+
+Source: [Sud Ouest](https://news.google.com/rss/articles/CBMiiwJBVV95cUxPVmxtNHB3Z0hUUGdBWkpsSUJ1Q2JGc3oxa0dOaHZWODQ0RGJ2ZTJJQkhUNnNfRk9vb3VxSGRzb1RUOFktVDYzSkZUS2QtOEc5cUFMVEtJdEg5OEFYUjdkdHNSU1hRM29fQ3FFT2hOY2swUG92YnlIeGZ1M2NMN1hxV2NXeXBzekNsUW9Pc3BpQkhxeTNaYjdUeDBQR2pvY1VPN3VaTVVJWXNmUHdmNl9laV82QzhtZUlOei1jQTZHM1Zzd295QUhJLUlqTkdaa05SWU56cUx1Z2ZjOGpSNDVJUDgxMzhBMGZaQnc5MWRqbThKcFE2NTI1Q3ZkNlNYbHF2WUxXVjNjZ1laOVk?oc=5)
+
+---
+
+### [La reine Sonja absente des cérémonies du Nobel de la paix pour cause de rhume, le roi Haakon la représentera](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQTJNOFFCdEtpNWlpM2JhVUNxcFVEZmxGM0RfMEEtMm43N0RQQWVET0FDSG95X29XODR2cWMxV2pWQUxHTkFySWEyUlJCNmRLQkRjMVZ4dzZuSFV6MkZKZUZJZnYzWDNqR3JRamx2eHFnQ1dXYXVieGVPd0tKUGJMQzJQcWJfSHpLQXR2VS1FTVVhbXZ4TTNPUUZsei1ZY1BSamJTdUdoRkdkTEtFQzB3XzVQeUZEeDB6bFdRbGFTektwdU0?oc=5)
+
+2026-12-10 <span class="news-indication-tag">rhume</span>
+
+<span class="news-basis">Lien: “rhume” → indication prédite «&nbsp;common cold&nbsp;» (L5)</span>
+
+Source: [KarloBag.eu](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQTJNOFFCdEtpNWlpM2JhVUNxcFVEZmxGM0RfMEEtMm43N0RQQWVET0FDSG95X29XODR2cWMxV2pWQUxHTkFySWEyUlJCNmRLQkRjMVZ4dzZuSFV6MkZKZUZJZnYzWDNqR3JRamx2eHFnQ1dXYXVieGVPd0tKUGJMQzJQcWJfSHpLQXR2VS1FTVVhbXZ4TTNPUUZsei1ZY1BSamJTdUdoRkdkTEtFQzB3XzVQeUZEeDB6bFdRbGFTektwdU0?oc=5)
+
+---
+
+### [Rhume, grippe, Covid : l’hiver débarque au Liban - Ici Beyrouth](https://news.google.com/rss/articles/CBMijgFBVV95cUxPNlRlc2J2bWJIWTJqcWFrNFg2UjV2UUNjNF9RdWN0aENDMXVETFhCTEgwTTVPN290RGNnMUF2dUNCV3FRVDEyZmpmNnNCWk1XeFRVREhvSEcwdkhjbGRubW5scWtHM180eDVKQzh3Y2pKNlFQTE1rZE5VREVoNGk1QmpHV2xad2hER3AyZldn?oc=5)
+
+2026-12-09 <span class="news-indication-tag">rhume</span>
+
+<span class="news-basis">Lien: “rhume” → indication prédite «&nbsp;common cold&nbsp;» (L5)</span>
+
+Source: [Ici Beyrouth](https://news.google.com/rss/articles/CBMijgFBVV95cUxPNlRlc2J2bWJIWTJqcWFrNFg2UjV2UUNjNF9RdWN0aENDMXVETFhCTEgwTTVPN290RGNnMUF2dUNCV3FRVDEyZmpmNnNCWk1XeFRVREhvSEcwdkhjbGRubW5scWtHM180eDVKQzh3Y2pKNlFQTE1rZE5VREVoNGk1QmpHV2xad2hER3AyZldn?oc=5)
+
+---
+
+### [Biathlon | « Ça a tourné en gros rhume » : malade et forfait la semaine passée en Autriche, Lou Jeanmonnot est bien présente au Grand-Bornand - Nordic Mag](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOOW80a1VMU25LUFV6RmZweFpjV2ROSEhHOGtfS3NzbXROV2tzVlc1ZnNzalFZN3ZDaTlRN2ZKaVZGT1B2LV82blg1Mk95ZUtlQlMtQTRkd0hGbkhxVnpoRWlBOWs1VEpHdW9ieVhBM080VV9TSnp3TEgtUXZHZEVwcGM4ck5kTjBBa1NZQmVHci1DYzEtZXk0XzRSdGRITHQtcURORk1nY3lNTGxwSzlXcEZwdTNKdmhfS0xuSmNxZ25aUy0zaXJBWlgwVmxOTE1GM3Y4VzNkU1JxNzRZUTVGYWVJaHI5cFhoM2lMZTloSjktcmdNZGtyUA?oc=5)
+
+2026-12-09 <span class="news-indication-tag">rhume</span>
+
+<span class="news-basis">Lien: “rhume” → indication prédite «&nbsp;common cold&nbsp;» (L5)</span>
+
+Source: [Nordic Mag](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOOW80a1VMU25LUFV6RmZweFpjV2ROSEhHOGtfS3NzbXROV2tzVlc1ZnNzalFZN3ZDaTlRN2ZKaVZGT1B2LV82blg1Mk95ZUtlQlMtQTRkd0hGbkhxVnpoRWlBOWs1VEpHdW9ieVhBM080VV9TSnp3TEgtUXZHZEVwcGM4ck5kTjBBa1NZQmVHci1DYzEtZXk0XzRSdGRITHQtcURORk1nY3lNTGxwSzlXcEZwdTNKdmhfS0xuSmNxZ25aUy0zaXJBWlgwVmxOTE1GM3Y4VzNkU1JxNzRZUTVGYWVJaHI5cFhoM2lMZTloSjktcmdNZGtyUA?oc=5)
+
+---
 
 ### [Traitements pour le TDAH ou l'Alzheimer, Smecta, Toplexil... Ces médicaments "à écarter" selon la revue Prescrire](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNV2ZSeEc0cVZoVC14NkVVMkd0clVmWER6ekgwZEJFdlVKaHpHUGo5ejNCOFRjTi1mTlViRWhBd21YSG9RVGRUbFB0MU1WSmxCQmo5dWdIV3l1dko1c1FabXQxY0tkRENPcElsTjBwOWpVQWhnYzFHVFFRSGhPcEZNN25PZnR5MTZLRFBhWXRiRzh4XzNNX1RnSnFXNVZHalBCRHE2emJXLTdDSDBDZm1aV19CeWlsZXM1ZWFlM2dTSzZtSWY3QWJIWDZacDJQLU8xWWRBT1Q3bDhEd1ZOUXE4UGVNaHplNWoyaDhv?oc=5)
 

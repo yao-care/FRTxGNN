@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur asthme (asthma)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur asthme (asthma). 5 articles, 1 médicaments associés."
+description: "Actualités santé sur asthme (asthma). 6 articles, 1 médicaments associés."
 permalink: /news/asthma/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Actualités sur asthme (asthma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent asthme (asthma) ?">
-<strong>asthme (asthma)</strong> compte actuellement <strong>5 articles d’actualité</strong> et 1 médicaments associés.
+<strong>asthme (asthma)</strong> compte actuellement <strong>6 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;asthme&nbsp;�
 </ul>
 </div>
 
-## Actualités associées (5)
+## Actualités associées (6)
+
+### [Asthme et troubles du sommeil : identifier les traits traitables - Fréquence médicale](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOc21wdG9Lek0yZ1ROUGpKSGd6bDhTVXl0NWpadE56RWduZURvQklpbTdhcXN0bVM0VkhxdGdYVHhxNFI4Ykc3XzNvRWtaSF8xalNfaWJxQkVQUk9vODBKMVIxQ2NaZ3Z0Ry1icjcyQ1NENzBKZnYtSVJMSFpaaTdCR2NnSWFBcXdZNDlvZlB1bVdhSUh2NWVab2RFeGFVcEVielVFVGVxQWJ6M3RTUmpscktzajNKU2R1Ry0xeVdOdjRtd1U?oc=5)
+
+2026-12-10
+
+Source: [Fréquence médicale](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOc21wdG9Lek0yZ1ROUGpKSGd6bDhTVXl0NWpadE56RWduZURvQklpbTdhcXN0bVM0VkhxdGdYVHhxNFI4Ykc3XzNvRWtaSF8xalNfaWJxQkVQUk9vODBKMVIxQ2NaZ3Z0Ry1icjcyQ1NENzBKZnYtSVJMSFpaaTdCR2NnSWFBcXdZNDlvZlB1bVdhSUh2NWVab2RFeGFVcEVielVFVGVxQWJ6M3RTUmpscktzajNKU2R1Ry0xeVdOdjRtd1U?oc=5)
+
+---
 
 ### [Progrès du Vietnam en matière de politique et de gestion du traitement de l'asthme.](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeVUwTW4wSmRpVURHLUxhR1lMajd0cTRsdFo0ZDVzT1luS3VPWjByR1dpc1JHZFIzSi1maVF0QVBrOUdqZGdzcDY0N0h3cDFFQ3p2clJMRU1nblI4R0VnczhUVDhkNDhKSEdYVGRwNU9OdXhIendjdjVsZFZXdVdTR3lyZVNZRGpudkJVd0pyYXhPeGVnNURBeTlONWZRR3RkODJUM2J0VVZRdw?oc=5)
 

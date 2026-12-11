@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur rupture d'anévrisme (brain aneurysm)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur rupture d'anévrisme (brain aneurysm). 2 articles, 1 médicaments associés."
+description: "Actualités santé sur rupture d'anévrisme (brain aneurysm). 3 articles, 1 médicaments associés."
 permalink: /news/brain-aneurysm/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-11
 ---
 
 # Actualités sur rupture d'anévrisme (brain aneurysm)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent rupture d'anévrisme (brain aneurysm) ?">
-<strong>rupture d'anévrisme (brain aneurysm)</strong> compte actuellement <strong>2 articles d’actualité</strong> et 1 médicaments associés.
+<strong>rupture d'anévrisme (brain aneurysm)</strong> compte actuellement <strong>3 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;rupture d'an�
 </ul>
 </div>
 
-## Actualités associées (2)
+## Actualités associées (3)
+
+### [Victime d'une rupture d'anévrisme à 65 ans, ce musicien emblémati ... - Télé Star](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZmd1bXlQcWNwMkMxVkdNdmxWYlpnalJWNHVGdXduemtlY0JhQlpDTkF0dmcyZ21nOVUxM0ZJUzBsWm9KSDRHd2ZwSTJJcnJZcFFtOVhydC0xMU1xd1d6Y3lFcXY3OUdyRUpkbDAwMkhFa1BjLWdmTUJQT2t0SllWejhPRjRuMDRwbE1xQ3V2SU5YWEFfQUJpNXZpa0FRbGszTmpvSDdiVVNXQk1PeGViVmZaT3ZJT3dENkZSYWxlbkoxTzNtdzNoOFpOVTNxYXFmRHd5OS05U0trSldyRUZiV2VsYXhyLVN6WFFF?oc=5)
+
+2026-12-10
+
+Source: [Télé Star](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZmd1bXlQcWNwMkMxVkdNdmxWYlpnalJWNHVGdXduemtlY0JhQlpDTkF0dmcyZ21nOVUxM0ZJUzBsWm9KSDRHd2ZwSTJJcnJZcFFtOVhydC0xMU1xd1d6Y3lFcXY3OUdyRUpkbDAwMkhFa1BjLWdmTUJQT2t0SllWejhPRjRuMDRwbE1xQ3V2SU5YWEFfQUJpNXZpa0FRbGszTmpvSDdiVVNXQk1PeGViVmZaT3ZJT3dENkZSYWxlbkoxTzNtdzNoOFpOVTNxYXFmRHd5OS05U0trSldyRUZiV2VsYXhyLVN6WFFF?oc=5)
+
+---
 
 ### [Miraculée, Cécile Giroud retrouve le "Grand Cactus" ce soir et se confie sur sa violente rupture d'anévrisme : "90 % des gens ne survivent pas à ça"](https://news.google.com/rss/articles/CBMivAJBVV95cUxPcEdjQmstRUNMeHdWMFpoZkpNLWZkeDNnMVJZRGFZQWhlcUw1eVk5bHdUUTJrS0c5cHkwYzQzMWt2Y0t5NUoxOE83bERVaEd1ZzRTRnlCeUxRdE4wa2NEUWFsN0lMUjhrWXZMMUF1djdrMU9xSHZod1NXTlhlb0hGNUdHTU9QZmtBMFVvVnpaQ0FlbkNMc2dTUlRrVmJvQWZrWFVyUHBEUDNUVlNsOGo4c2MxUHdsbFluUXlxb3dBeEUya2RPNGllSG4zel9zbnhqVjBwVTVuV3pLQVpjRXFYRFFFTURmNGYwVEg4Rnk5aS1oRFJKOHpvSmNQRkF5WVdwYWpaM0RVY05iSXhvbkQ3OTNnYjgtUXZYTUlLZVh2c2Q1dGtmLVlrS0ZaeTNkaUtTWi02YXlGZl9KYVVs?oc=5)
 

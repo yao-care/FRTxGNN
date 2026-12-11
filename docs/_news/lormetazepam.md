@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Lormetazepam. 8 indications prédites."
 permalink: /news/lormetazepam/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-11
 ---
 
 # Actualités sur Lormetazepam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Lormetazepam ?">
-<strong>Lormetazepam</strong> compte actuellement <strong>6 articles d’actualité</strong> et 8 indications prédites.
+<strong>Lormetazepam</strong> compte actuellement <strong>7 articles d’actualité</strong> et 8 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Cette page associe les indications prédites par l’IA pour Lormetazepam aux de
 <p><a href="{{ '/drugs/lormetazepam/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (6)
+## Actualités associées (7)
+
+### [Douleurs, névralgies, anxiété: la stimulation du nerf vague ouvre une nouvelle piste - Notre Temps](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNy1EQjNPbEJXTTJRZ3kxeV9od0dlaU05T1I4NEFubTUteW9yNTczaEhKWnFRNXdHNXZ4cnQ4YkFpS0FqTVJSdElXS2xLWVZpTHZDTlNjYnUzVXJzYXY5Vkd3M3JfZUk0SDdmOGlrS0tPNGlhUmg2dUJUWktOZ2dzTG5yb2o2YW1DZm9kcUF6Z215TmZxZWRGbHEzclFSd3ZRa3Z5TVc5RGtMRnI4cXN4SEdtZXdRRlZKMDVCNjJDWGNKamJ3alNQSDZRYjc4WGo5MExHLVNEaw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">anxiété</span>
+
+<span class="news-basis">Lien: “anxiété” → indication prédite «&nbsp;anxiety&nbsp;» (L5)</span>
+
+Source: [Notre Temps](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNy1EQjNPbEJXTTJRZ3kxeV9od0dlaU05T1I4NEFubTUteW9yNTczaEhKWnFRNXdHNXZ4cnQ4YkFpS0FqTVJSdElXS2xLWVZpTHZDTlNjYnUzVXJzYXY5Vkd3M3JfZUk0SDdmOGlrS0tPNGlhUmg2dUJUWktOZ2dzTG5yb2o2YW1DZm9kcUF6Z215TmZxZWRGbHEzclFSd3ZRa3Z5TVc5RGtMRnI4cXN4SEdtZXdRRlZKMDVCNjJDWGNKamJ3alNQSDZRYjc4WGo5MExHLVNEaw?oc=5)
+
+---
 
 ### [Anxiété des étudiants : l'activité physique aide, sans recette miracle](https://news.google.com/rss/articles/CBMipwFBVV95cUxOSEx4dnNpeUU1UG81STNTaHpHc2ZyYUJPSzdhQ3FyX08xN1FveTI3WjFUQnJsdS1teTdfUWkxUVNhYVFaRVVzYXo3UVNtWHB3bEt6MUlKUU1uSUdZYlNISVM5ZVoxZ1I4M2dUcTREd2NlUFhCTzMzaGJqMllKcWVFTDZiZHBYUFNCVDhCa3hWSzFuY0hJRkk5bmctY2J6R0xsYndPY09tQQ?oc=5)
 

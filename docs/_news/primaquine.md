@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Primaquine. 7 indications prédites."
 permalink: /news/primaquine/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-11
 ---
 
 # Actualités sur Primaquine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Primaquine ?">
-<strong>Primaquine</strong> compte actuellement <strong>21 articles d’actualité</strong> et 7 indications prédites.
+<strong>Primaquine</strong> compte actuellement <strong>22 articles d’actualité</strong> et 7 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Cette page associe les indications prédites par l’IA pour Primaquine aux dern
 <p><a href="{{ '/drugs/primaquine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (21)
+## Actualités associées (22)
+
+### [Paludisme : comment les parasites résistants échappent-ils au filtre de la rate ? - Salle de presse de l'Inserm](https://news.google.com/rss/articles/CBMirgFBVV95cUxQaGVWVUFXUHRjRmZLN2RTeGJhdFVMYTRwbFo1YThMZmUxaVpGSVhOeF9LZUMzYV9PRjdJdWhKMXpWcEpyc0dUU2daRVRlWFRlZG5wa3Q3VUpNNkZrM2VmSnk3MTF6cHB6YzlrRHlRNkRGcVczVkN5c0lvRlJQVG5WdWQyTlJRVnllWndJY3d4bk1fcDdkLXNVYV9MNWpqNDc5UDJKMXZYc0dUdHQteVE?oc=5)
+
+2026-12-11 <span class="news-indication-tag">paludisme</span>
+
+<span class="news-basis">Lien: “paludisme” → indication d'origine</span>
+
+Source: [Salle de presse de l'Inserm](https://news.google.com/rss/articles/CBMirgFBVV95cUxQaGVWVUFXUHRjRmZLN2RTeGJhdFVMYTRwbFo1YThMZmUxaVpGSVhOeF9LZUMzYV9PRjdJdWhKMXpWcEpyc0dUU2daRVRlWFRlZG5wa3Q3VUpNNkZrM2VmSnk3MTF6cHB6YzlrRHlRNkRGcVczVkN5c0lvRlJQVG5WdWQyTlJRVnllWndJY3d4bk1fcDdkLXNVYV9MNWpqNDc5UDJKMXZYc0dUdHQteVE?oc=5)
+
+---
 
 ### [Paludisme et malnutrition en Centrafrique la double peine pour les enfants](https://news.google.com/rss/articles/CBMib0FVX3lxTE1nZ1FDekhkY2xlbC1WVWdTeXJNRG80d3hFOFUtanpxVGVRcUEzNUdJN3lxNENFNUhaV2NleFRNOHlVRXdQZUFHcm9KeDhJUmZHdWJJb1JQRWJyX2xsMmhnSVd1ekRhelo5MnZnaFVXSQ?oc=5)
 

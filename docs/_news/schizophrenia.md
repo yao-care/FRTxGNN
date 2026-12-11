@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur schizophrénie (schizophrenia)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur schizophrénie (schizophrenia). 4 articles, 4 médicaments associés."
+description: "Actualités santé sur schizophrénie (schizophrenia). 5 articles, 4 médicaments associés."
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-11
 ---
 
 # Actualités sur schizophrénie (schizophrenia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent schizophrénie (schizophrenia) ?">
-<strong>schizophrénie (schizophrenia)</strong> compte actuellement <strong>4 articles d’actualité</strong> et 4 médicaments associés.
+<strong>schizophrénie (schizophrenia)</strong> compte actuellement <strong>5 articles d’actualité</strong> et 4 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;schizophréni
 </ul>
 </div>
 
-## Actualités associées (4)
+## Actualités associées (5)
+
+### [Ce danger caché de la schizophrénie - Pourquoi Docteur](https://news.google.com/rss/articles/CBMilgFBVV95cUxPSVJsYWVmaVBHWHJFM1gxNzA4VDJfRHNtT2NFX3dCd3JUSW9kdHh0ZUtnVUtMRElHRlJaMWZMbjBXNEswZnVxdURYVF9uS0RwWWhodjh2a0YxRVo0SnNQWDJueTV6NGFib001c0FhZEE0aDI5ZjlDYkRSZVNJVXNDYXNxajVPdjg2U0pqUl9MQWNjQW5Ed1E?oc=5)
+
+2026-12-09
+
+Source: [Pourquoi Docteur](https://news.google.com/rss/articles/CBMilgFBVV95cUxPSVJsYWVmaVBHWHJFM1gxNzA4VDJfRHNtT2NFX3dCd3JUSW9kdHh0ZUtnVUtMRElHRlJaMWZMbjBXNEswZnVxdURYVF9uS0RwWWhodjh2a0YxRVo0SnNQWDJueTV6NGFib001c0FhZEE0aDI5ZjlDYkRSZVNJVXNDYXNxajVPdjg2U0pqUl9MQWNjQW5Ed1E?oc=5)
+
+---
 
 ### [Autisme, dépression et schizophrénie : des chercheurs auraient retrouvé un même motif cérébral dans ces trois troubles après avoir étudié 3 311 IRM - Science et vie](https://news.google.com/rss/articles/CBMitgJBVV95cUxOeE9sMVFmTktXX1NQdG4xLW5IZzZQcVMybTN6V1JNMlVBLVh4ZlZJZkMxeWhfanNRV3ZhZW8yTF92YnlxOUxDN2lMbllCb3p4NEJyaGN1QW9BdUdGMWFGYllxZ3Nxd2RGZUpaTkFtVXZZekZzSEhqQW5fZThGQXlQU0Myc3lkQ1lsV3lEZGNuSWlQZ3Q3Rk5MWmZISWg4SUsyT2Y1N05zUURjUmVBZC1USkplQTFKVC1pY0w1bEgxOXNxYXdLVTZuZzNQMnc3bmExRTVOWW9yNzlzTWhzeWtRd0dvSy1CcWhsRHY1dm5MX0hhZnV5LTZybFl1VWlYdEFiSEQ4Ql9xWm1sOGhKenhpREh2WEg1Smk1MkZjRjY0djg3ZloxVGxVa3VZS05QQjUwQjJRUGVn?oc=5)
 

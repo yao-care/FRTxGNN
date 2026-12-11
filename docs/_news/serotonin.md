@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Serotonin. 9 indications prédites."
 permalink: /news/serotonin/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Actualités sur Serotonin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Serotonin ?">
-<strong>Serotonin</strong> compte actuellement <strong>32 articles d’actualité</strong> et 9 indications prédites.
+<strong>Serotonin</strong> compte actuellement <strong>34 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Cette page associe les indications prédites par l’IA pour Serotonin aux derni
 <p><a href="{{ '/drugs/serotonin/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (32)
+## Actualités associées (34)
+
+### [Migraine : cette stimulation magnétique du cerveau pourrait aider les patients qui ne répondent plus aux traitements](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPUU9xcnFoa1k5dW1GQmQ1ckx1ZnliYnBXUGdVeFJIVXlDVk1xTnloY3M0eXRwV19Zdmc4QVFhOXlwelg1Y1B3cm80X3ZEOWdDRHFWQnE2SVhrU2R5cXBobDI2eVh5UU5vSkVHQTQxVDF5ZGRkdU9CYVA0QnE0cDRiel9ISkN5TjhhY1F5cVQwTUhMVHBRa0Rrc3RCMVlTM3RIajZ6WktyOUs2UzlFenVFcmx3aTh1Qm9RWHlfeWMyZW9tR180YnVuWUg3dWM4Q3ZlWFBnNFpIYTd4SlZUaS1jLUc2eVl4OXB2VzNyVUFUc1hGYWNHalRkWlN5YTI?oc=5)
+
+2026-12-11 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [Doctissimo](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPUU9xcnFoa1k5dW1GQmQ1ckx1ZnliYnBXUGdVeFJIVXlDVk1xTnloY3M0eXRwV19Zdmc4QVFhOXlwelg1Y1B3cm80X3ZEOWdDRHFWQnE2SVhrU2R5cXBobDI2eVh5UU5vSkVHQTQxVDF5ZGRkdU9CYVA0QnE0cDRiel9ISkN5TjhhY1F5cVQwTUhMVHBRa0Rrc3RCMVlTM3RIajZ6WktyOUs2UzlFenVFcmx3aTh1Qm9RWHlfeWMyZW9tR180YnVuWUg3dWM4Q3ZlWFBnNFpIYTd4SlZUaS1jLUc2eVl4OXB2VzNyVUFUc1hGYWNHalRkWlN5YTI?oc=5)
+
+---
 
 ### [Pourquoi les migraines peuvent-elles s’intensifier en hiver ? - Femmes du Maroc](https://news.google.com/rss/articles/CBMipgFBVV95cUxNN011ZWVnT0JCaWdNbGlWRDNQVTFjeWgwMVhQcGpmQ2xETjJRVFdxSWszUmVrOVNlMHhhV01sU0lZdVdJYjctaDFmTHBzRXBkVTVfbFBiRGJqcE9jNGFnUVRGeEdkUWtOZ3NaWldObzlobGt6RFhwTE92T3puR3NKUTdIRG8tcmE0Zkl3ZG5FOGZ6TU96X3B5aDBRV0ZWNllzOElUYTBR?oc=5)
 
@@ -80,6 +90,16 @@ Source: [Santé Magazine](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPd
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [Daily Beirut](https://news.google.com/rss/articles/CBMinAFBVV95cUxQLVNmSk9hencydXRNd1BLQnNGQjRtTTl3RGVKMUlLa3l5Q2JkZ19rVi1ZejA1VHd3aHZiYVI1UEtuQU1nUUZsdHBfY0Ixck1NMDBtMUJ2U05uSlphV0xkQktwSXFnYmxZM2ZRNmtLakVSUVZNUXhQYURFb0ZKZzl3QXI4aDNhaFNSTUUzSHpjbnhwcnNScEt6Y19IOVI?oc=5)
+
+---
+
+### [Douleurs, névralgies, anxiété: la stimulation du nerf vague ouvre une nouvelle piste - Notre Temps](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNy1EQjNPbEJXTTJRZ3kxeV9od0dlaU05T1I4NEFubTUteW9yNTczaEhKWnFRNXdHNXZ4cnQ4YkFpS0FqTVJSdElXS2xLWVZpTHZDTlNjYnUzVXJzYXY5Vkd3M3JfZUk0SDdmOGlrS0tPNGlhUmg2dUJUWktOZ2dzTG5yb2o2YW1DZm9kcUF6Z215TmZxZWRGbHEzclFSd3ZRa3Z5TVc5RGtMRnI4cXN4SEdtZXdRRlZKMDVCNjJDWGNKamJ3alNQSDZRYjc4WGo5MExHLVNEaw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">anxiété</span>
+
+<span class="news-basis">Lien: “anxiété” → indication prédite «&nbsp;anxiety&nbsp;» (L5)</span>
+
+Source: [Notre Temps](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNy1EQjNPbEJXTTJRZ3kxeV9od0dlaU05T1I4NEFubTUteW9yNTczaEhKWnFRNXdHNXZ4cnQ4YkFpS0FqTVJSdElXS2xLWVZpTHZDTlNjYnUzVXJzYXY5Vkd3M3JfZUk0SDdmOGlrS0tPNGlhUmg2dUJUWktOZ2dzTG5yb2o2YW1DZm9kcUF6Z215TmZxZWRGbHEzclFSd3ZRa3Z5TVc5RGtMRnI4cXN4SEdtZXdRRlZKMDVCNjJDWGNKamJ3alNQSDZRYjc4WGo5MExHLVNEaw?oc=5)
 
 ---
 

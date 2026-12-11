@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur paludisme (malaria)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur paludisme (malaria). 21 articles, 2 médicaments associés."
+description: "Actualités santé sur paludisme (malaria). 22 articles, 2 médicaments associés."
 permalink: /news/malaria/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-11
 ---
 
 # Actualités sur paludisme (malaria)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent paludisme (malaria) ?">
-<strong>paludisme (malaria)</strong> compte actuellement <strong>21 articles d’actualité</strong> et 2 médicaments associés.
+<strong>paludisme (malaria)</strong> compte actuellement <strong>22 articles d’actualité</strong> et 2 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;paludisme&nbs
 </ul>
 </div>
 
-## Actualités associées (21)
+## Actualités associées (22)
+
+### [Paludisme : comment les parasites résistants échappent-ils au filtre de la rate ? - Salle de presse de l'Inserm](https://news.google.com/rss/articles/CBMirgFBVV95cUxQaGVWVUFXUHRjRmZLN2RTeGJhdFVMYTRwbFo1YThMZmUxaVpGSVhOeF9LZUMzYV9PRjdJdWhKMXpWcEpyc0dUU2daRVRlWFRlZG5wa3Q3VUpNNkZrM2VmSnk3MTF6cHB6YzlrRHlRNkRGcVczVkN5c0lvRlJQVG5WdWQyTlJRVnllWndJY3d4bk1fcDdkLXNVYV9MNWpqNDc5UDJKMXZYc0dUdHQteVE?oc=5)
+
+2026-12-11
+
+Source: [Salle de presse de l'Inserm](https://news.google.com/rss/articles/CBMirgFBVV95cUxQaGVWVUFXUHRjRmZLN2RTeGJhdFVMYTRwbFo1YThMZmUxaVpGSVhOeF9LZUMzYV9PRjdJdWhKMXpWcEpyc0dUU2daRVRlWFRlZG5wa3Q3VUpNNkZrM2VmSnk3MTF6cHB6YzlrRHlRNkRGcVczVkN5c0lvRlJQVG5WdWQyTlJRVnllWndJY3d4bk1fcDdkLXNVYV9MNWpqNDc5UDJKMXZYc0dUdHQteVE?oc=5)
+
+---
 
 ### [Paludisme et malnutrition en Centrafrique la double peine pour les enfants](https://news.google.com/rss/articles/CBMib0FVX3lxTE1nZ1FDekhkY2xlbC1WVWdTeXJNRG80d3hFOFUtanpxVGVRcUEzNUdJN3lxNENFNUhaV2NleFRNOHlVRXdQZUFHcm9KeDhJUmZHdWJJb1JQRWJyX2xsMmhnSVd1ekRhelo5MnZnaFVXSQ?oc=5)
 
