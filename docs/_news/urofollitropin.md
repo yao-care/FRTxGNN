@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Urofollitropin. 9 indications prédites."
 permalink: /news/urofollitropin/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Actualités sur Urofollitropin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Urofollitropin ?">
-<strong>Urofollitropin</strong> compte actuellement <strong>49 articles d’actualité</strong> et 9 indications prédites.
+<strong>Urofollitropin</strong> compte actuellement <strong>50 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Cette page associe les indications prédites par l’IA pour Urofollitropin aux 
 <p><a href="{{ '/drugs/urofollitropin/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (49)
+## Actualités associées (50)
+
+### [Migraine : ces injections pourraient faire gagner plusieurs jours sans douleur chaque mois - Top Santé](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUm1aTVdUT01vdjNMSjhvLW1tNzJWQXoxMjBhQWtNRlZ6elNQYU1sRnplTGpXNGgtTUEwOG0zbDZVazNpTlpUXzQzZTd5ZWlzem92YzVHa0VvXzBVOURXSGhRa3BFT1lVZ1RscW9RN0E1SGQyX2NVWDJndFgySmh2NkVTcV92WV9Ba0Y3Y0ozVkNPNGdyaVJYS3U5Y0lIbDBvQmVvellYSGhjWUp4c19iS1lEZ1hnX2s4dkdQTVhEMVFYOGRvZ0w3Vm43emtKcERuNzFZOTJDcl9JUjVhWTJuaVFTT2dneXlDSVdnNDFTVUI4b0RO?oc=5)
+
+2026-12-11 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [Top Santé](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUm1aTVdUT01vdjNMSjhvLW1tNzJWQXoxMjBhQWtNRlZ6elNQYU1sRnplTGpXNGgtTUEwOG0zbDZVazNpTlpUXzQzZTd5ZWlzem92YzVHa0VvXzBVOURXSGhRa3BFT1lVZ1RscW9RN0E1SGQyX2NVWDJndFgySmh2NkVTcV92WV9Ba0Y3Y0ozVkNPNGdyaVJYS3U5Y0lIbDBvQmVvellYSGhjWUp4c19iS1lEZ1hnX2s4dkdQTVhEMVFYOGRvZ0w3Vm43emtKcERuNzFZOTJDcl9JUjVhWTJuaVFTT2dneXlDSVdnNDFTVUI4b0RO?oc=5)
+
+---
+
+### [Santé : un concurrent du botox pour réduire les migraines](https://news.google.com/rss/articles/CBMipgFBVV95cUxOZFNta1QwQVRnRDVYUE41MVlKa0E2WE1jNVdpSnpEbzlhRDZUN3JfNmlCc3RFcHdQc2F5S3RpMktqZjhSMG5uYnBQbnRVODNjSlNOMGlqT1dOQkFDcUhTbWtVWG9xZmU4VXNLTFJtQUpwS1RJOFltb3BsVlAtMmRkMnoxZTlFNFR3Nk5tSU0xQXAtaXduV29IeVZfVVBQM2NpZ21QUlV3?oc=5)
+
+2026-12-11 <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Lien: “migraines” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [ici.fr](https://news.google.com/rss/articles/CBMipgFBVV95cUxOZFNta1QwQVRnRDVYUE41MVlKa0E2WE1jNVdpSnpEbzlhRDZUN3JfNmlCc3RFcHdQc2F5S3RpMktqZjhSMG5uYnBQbnRVODNjSlNOMGlqT1dOQkFDcUhTbWtVWG9xZmU4VXNLTFJtQUpwS1RJOFltb3BsVlAtMmRkMnoxZTlFNFR3Nk5tSU0xQXAtaXduV29IeVZfVVBQM2NpZ21QUlV3?oc=5)
+
+---
 
 ### [Migraine : cette stimulation magnétique du cerveau pourrait aider les patients qui ne répondent plus aux traitements](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPUU9xcnFoa1k5dW1GQmQ1ckx1ZnliYnBXUGdVeFJIVXlDVk1xTnloY3M0eXRwV19Zdmc4QVFhOXlwelg1Y1B3cm80X3ZEOWdDRHFWQnE2SVhrU2R5cXBobDI2eVh5UU5vSkVHQTQxVDF5ZGRkdU9CYVA0QnE0cDRiel9ISkN5TjhhY1F5cVQwTUhMVHBRa0Rrc3RCMVlTM3RIajZ6WktyOUs2UzlFenVFcmx3aTh1Qm9RWHlfeWMyZW9tR180YnVuWUg3dWM4Q3ZlWFBnNFpIYTd4SlZUaS1jLUc2eVl4OXB2VzNyVUFUc1hGYWNHalRkWlN5YTI?oc=5)
 
@@ -520,16 +540,6 @@ Source: [L'Avenir](https://news.google.com/rss/articles/CBMivwJBVV95cUxORGxFR0NC
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [TradingView](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNTk5tVUZ0ek16eERfTjNIZUFiNF84ZjhXc3RfOWtWNUp2alp4SV9JZEg0cWtDcG5mNnBGYkwzT3ZUNTJmS0NuLUFPSThRd2d2UmRKSWI4RUstc2NheGphYnZtTkI4WU0zR1dCM00zcmtVWk5aM1Q2MXFCeUh6OVJYbDJQd2tyQk9UbGFfTGtSTkhraUw3N2ttX01RMFUtdklFNzFTVUtjYzdMNmpIUUJGMGdrdXBfTTZCaUZGZ1lHak9pQnI5MG1NQ1ZtRm9WVW5xajJxQUhQU3dCMllPamFwa1l0aS1kOXpWN0hZZmdMUQ?oc=5)
-
----
-
-### [Syndrome POTS : Bella Hadid témoigne de ce trouble invisible qui rend la station debout épuisante](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQNnZXclVrdm5OLUR0OXJIVU5fekNIbkQ2MDB0NmhRaktTQVNDNWFDOEhVWkh0TDBFaGsta1p2cVY4YmY1R2VnUS1SVDlRbW1NeXpBZU83a1pycjlIdTVUTTk0dDctVHhSNnI3emRETXAwUURVOUhCMFJwR05aWkREQ0s0X2cybTE4Mzk5NVpWRzlRdmJjX1dCX211QWcwcHYwcXFlVm5CWlpOWHRKU3ltWVpHN0pjZWFydk9fSkRwRHRrTFVrWDRJNk9zeHUtVzRTNU9GWUNvMHhLeF9FaFRZbFByRQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">POTS</span>
-
-<span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
-
-Source: [Doctissimo](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQNnZXclVrdm5OLUR0OXJIVU5fekNIbkQ2MDB0NmhRaktTQVNDNWFDOEhVWkh0TDBFaGsta1p2cVY4YmY1R2VnUS1SVDlRbW1NeXpBZU83a1pycjlIdTVUTTk0dDctVHhSNnI3emRETXAwUURVOUhCMFJwR05aWkREQ0s0X2cybTE4Mzk5NVpWRzlRdmJjX1dCX211QWcwcHYwcXFlVm5CWlpOWHRKU3ltWVpHN0pjZWFydk9fSkRwRHRrTFVrWDRJNk9zeHUtVzRTNU9GWUNvMHhLeF9FaFRZbFByRQ?oc=5)
 
 ---
 

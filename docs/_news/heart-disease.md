@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Actualités sur cardiopathie (heart disease)"
+title: "Actualités sur maladies cardiaques (heart disease)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur cardiopathie (heart disease). 8 articles, 3 médicaments associés."
+description: "Actualités santé sur maladies cardiaques (heart disease). 9 articles, 3 médicaments associés."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-12
 ---
 
-# Actualités sur cardiopathie (heart disease)
+# Actualités sur maladies cardiaques (heart disease)
 
 [← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Quelles actualités concernent cardiopathie (heart disease) ?">
-<strong>cardiopathie (heart disease)</strong> compte actuellement <strong>8 articles d’actualité</strong> et 3 médicaments associés.
+<p class="key-answer" data-question="Quelles actualités concernent maladies cardiaques (heart disease) ?">
+<strong>maladies cardiaques (heart disease)</strong> compte actuellement <strong>9 articles d’actualité</strong> et 3 médicaments associés.
 </p>
 
 <div class="key-takeaway">
-Cette page rassemble les dernières actualités santé sur «&nbsp;cardiopathie&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
+Cette page rassemble les dernières actualités santé sur «&nbsp;maladies cardiaques&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;cardiopathie&
 </ul>
 </div>
 
-## Actualités associées (8)
+## Actualités associées (9)
+
+### [Transplantation de microbiote fécal : une seule dose pourrait réduire le risque de diabète et de maladies cardiaques - Top Santé](https://news.google.com/rss/articles/CBMihwJBVV95cUxPczZfcmxsTU9LelNhcEhBcFhTR1pTcjA4MVhGZ1htRWw0ZHl0cmpUUnR5QkoxVlN2bE1MTXBtOElUUDJQRU81UzlBdHZ5Y2J4Q0tvUUMxcUxjekJPWGZNdl81enJYd3JLWmQ4S2NBZ2gtRWREa1RNVktTcjBMZEYtS0w0RS1XSGxhRm5KdlNOZHlmQU5fTHBWc2xVRERYa3JPVlZKU2ZmTk5DbFJ6LVhFRUFmcGZ3U2lWbjdJVE9rS29YLXk0TUR0TmpOUHY5MXVVT1ZJdTVtZGsweTU1WTlvRGFUaUQ2c3JJQVBSVjNDYlMzUEJyOEZRMm85clpNT0M4TnY1Zk5NRQ?oc=5)
+
+2026-12-10
+
+Source: [Top Santé](https://news.google.com/rss/articles/CBMihwJBVV95cUxPczZfcmxsTU9LelNhcEhBcFhTR1pTcjA4MVhGZ1htRWw0ZHl0cmpUUnR5QkoxVlN2bE1MTXBtOElUUDJQRU81UzlBdHZ5Y2J4Q0tvUUMxcUxjekJPWGZNdl81enJYd3JLWmQ4S2NBZ2gtRWREa1RNVktTcjBMZEYtS0w0RS1XSGxhRm5KdlNOZHlmQU5fTHBWc2xVRERYa3JPVlZKU2ZmTk5DbFJ6LVhFRUFmcGZ3U2lWbjdJVE9rS29YLXk0TUR0TmpOUHY5MXVVT1ZJdTVtZGsweTU1WTlvRGFUaUQ2c3JJQVBSVjNDYlMzUEJyOEZRMm85clpNT0M4TnY1Zk5NRQ?oc=5)
+
+---
 
 ### [De nouvelles approches chirurgicales améliorent les résultats pour les enfants atteints d’une cardiopathie congénitale complexe - Ma Clinique](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQS1BRSkNFbm9ybXhQenJ0VWNHdWJPeDRCTXI4bzJZNl9RdXhyZ1hKRGZ2a2U4YnFVZzdRWUgwOTRVSjJSYW1mZ1RzVmVxRG5JNUlFdi1OdkFFT2RXQWNSZ1NhdXA5SHVoRy1wSmpmeEFYWktTZktPR3F6QzdrV0VidW5idVhHOGlQYlBJT0luWkliOHdfY3lIMU1FcGV2VXhTNUFmWExaOHJualFsa1pmel91NzJmS19CaThUdGZCTWIzdXc5cWZfc0hHX3VOYlhiYlg2N01sOWUzMnViR2lUbGc5VQ?oc=5)
 

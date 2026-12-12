@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Yohimbine. 9 indications prédites."
 permalink: /news/yohimbine/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Actualités sur Yohimbine
@@ -42,6 +42,26 @@ Cette page associe les indications prédites par l’IA pour Yohimbine aux derni
 </div>
 
 ## Actualités associées (50)
+
+### [Migraine : ces injections pourraient faire gagner plusieurs jours sans douleur chaque mois - Top Santé](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUm1aTVdUT01vdjNMSjhvLW1tNzJWQXoxMjBhQWtNRlZ6elNQYU1sRnplTGpXNGgtTUEwOG0zbDZVazNpTlpUXzQzZTd5ZWlzem92YzVHa0VvXzBVOURXSGhRa3BFT1lVZ1RscW9RN0E1SGQyX2NVWDJndFgySmh2NkVTcV92WV9Ba0Y3Y0ozVkNPNGdyaVJYS3U5Y0lIbDBvQmVvellYSGhjWUp4c19iS1lEZ1hnX2s4dkdQTVhEMVFYOGRvZ0w3Vm43emtKcERuNzFZOTJDcl9JUjVhWTJuaVFTT2dneXlDSVdnNDFTVUI4b0RO?oc=5)
+
+2026-12-11 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [Top Santé](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUm1aTVdUT01vdjNMSjhvLW1tNzJWQXoxMjBhQWtNRlZ6elNQYU1sRnplTGpXNGgtTUEwOG0zbDZVazNpTlpUXzQzZTd5ZWlzem92YzVHa0VvXzBVOURXSGhRa3BFT1lVZ1RscW9RN0E1SGQyX2NVWDJndFgySmh2NkVTcV92WV9Ba0Y3Y0ozVkNPNGdyaVJYS3U5Y0lIbDBvQmVvellYSGhjWUp4c19iS1lEZ1hnX2s4dkdQTVhEMVFYOGRvZ0w3Vm43emtKcERuNzFZOTJDcl9JUjVhWTJuaVFTT2dneXlDSVdnNDFTVUI4b0RO?oc=5)
+
+---
+
+### [Santé : un concurrent du botox pour réduire les migraines](https://news.google.com/rss/articles/CBMipgFBVV95cUxOZFNta1QwQVRnRDVYUE41MVlKa0E2WE1jNVdpSnpEbzlhRDZUN3JfNmlCc3RFcHdQc2F5S3RpMktqZjhSMG5uYnBQbnRVODNjSlNOMGlqT1dOQkFDcUhTbWtVWG9xZmU4VXNLTFJtQUpwS1RJOFltb3BsVlAtMmRkMnoxZTlFNFR3Nk5tSU0xQXAtaXduV29IeVZfVVBQM2NpZ21QUlV3?oc=5)
+
+2026-12-11 <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Lien: “migraines” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [ici.fr](https://news.google.com/rss/articles/CBMipgFBVV95cUxOZFNta1QwQVRnRDVYUE41MVlKa0E2WE1jNVdpSnpEbzlhRDZUN3JfNmlCc3RFcHdQc2F5S3RpMktqZjhSMG5uYnBQbnRVODNjSlNOMGlqT1dOQkFDcUhTbWtVWG9xZmU4VXNLTFJtQUpwS1RJOFltb3BsVlAtMmRkMnoxZTlFNFR3Nk5tSU0xQXAtaXduV29IeVZfVVBQM2NpZ21QUlV3?oc=5)
+
+---
 
 ### [Smecta, Toplexil, traitements contre Alzheimer ou le TDAH : plus d’une centaine de médicaments à éviter selon la revue « Prescrire » - Sud Ouest](https://news.google.com/rss/articles/CBMiiwJBVV95cUxPVmxtNHB3Z0hUUGdBWkpsSUJ1Q2JGc3oxa0dOaHZWODQ0RGJ2ZTJJQkhUNnNfRk9vb3VxSGRzb1RUOFktVDYzSkZUS2QtOEc5cUFMVEtJdEg5OEFYUjdkdHNSU1hRM29fQ3FFT2hOY2swUG92YnlIeGZ1M2NMN1hxV2NXeXBzekNsUW9Pc3BpQkhxeTNaYjdUeDBQR2pvY1VPN3VaTVVJWXNmUHdmNl9laV82QzhtZUlOei1jQTZHM1Zzd295QUhJLUlqTkdaa05SWU56cUx1Z2ZjOGpSNDVJUDgxMzhBMGZaQnc5MWRqbThKcFE2NTI1Q3ZkNlNYbHF2WUxXVjNjZ1laOVk?oc=5)
 
@@ -520,26 +540,6 @@ Source: [Top Santé](https://news.google.com/rss/articles/CBMinAFBVV95cUxOVnFDRD
 <span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L4)</span>
 
 Source: [Doctissimo](https://news.google.com/rss/articles/CBMi-AFBVV95cUxPSHlJd0JfY0tmSDFEaDloWnFFWER4N2lLaFgxeWpzd25BV1RLSFBQZ2ZxbmhDYVV6ZDRBTzZsV2Vyb2dzMTNiRG1Oc3BqVWQyZmNtYWUtSkhNUEtTNXUyZG1xcHZKaVlqcWNSN200Sm9IRGNlLU5aNnpPTWVNcW0tbXJPSEFFN3NxNEoxVDM2NFJsTVlsNlFDeW1CSTZDWlBJc2haanBHTVJaUkw4X05XRVB6X0loQzJIdFJMVDR2cmt2NzJHN2xvcjRaTGZZelA0OHNZV2E3RzF6RVBSR21hQzNTcng2T2doZ0FhbTFURUVORWFCNUF1LQ?oc=5)
-
----
-
-### [Prescrire met en liste noire 4 nouveaux médicaments du TDAH et d’Alzheimer](https://news.google.com/rss/articles/CBMixgFBVV95cUxNSkhVbVF4S0dBVmRmcUVMQmZtc1FjY3dVaTJJYUNXOFRNaHh1V3RPY282cTB4TDhMX0NqOFdXVEJ2SkNINmdubjJOMmgtdHRITm4tSG05eFlWcTZaeVY4S1BXV0dzTlkzdUpHcDJpWkltX2w2XzFKd19oaDdEVjFpOC1kODl0Z3pyejFHX1dDckVPWkY2WFY5cFpZeVRXQUFibHhyNUdDSjdXaWtLaVBZcUZMdmdrcEhwU0haU1VsS3lLczVJV3c?oc=5)
-
-2026-12-03 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L4)</span>
-
-Source: [Doctissimo](https://news.google.com/rss/articles/CBMixgFBVV95cUxNSkhVbVF4S0dBVmRmcUVMQmZtc1FjY3dVaTJJYUNXOFRNaHh1V3RPY282cTB4TDhMX0NqOFdXVEJ2SkNINmdubjJOMmgtdHRITm4tSG05eFlWcTZaeVY4S1BXV0dzTlkzdUpHcDJpWkltX2w2XzFKd19oaDdEVjFpOC1kODl0Z3pyejFHX1dDckVPWkY2WFY5cFpZeVRXQUFibHhyNUdDSjdXaWtLaVBZcUZMdmdrcEhwU0haU1VsS3lLczVJV3c?oc=5)
-
----
-
-### [[Long format] À Pau, un habitat partagé dédié aux jeunes avec un TDAH - Le Media Social](https://news.google.com/rss/articles/CBMipAFBVV95cUxOdEVLcFBYRDROTjMwZGZaMGdmdUU3VnNXN0wyVHFhdDdETXEtY2tMMXV6dnhWaDlmSFRVeWZ6ZHV1S05QdnFKMUljdG8yMFBvdWFxVGFmR0N5Y0RBb1Z0NjhNa0xHX19GR0xjcnJlWURiR1VhU2I5bUdaSlZWa2ViWi1LTHdUbVRFVmtoVVRVamRUQlk0LWk1dXRWYkdER3FSNmJ2dg?oc=5)
-
-2026-12-03 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L4)</span>
-
-Source: [Le Media Social](https://news.google.com/rss/articles/CBMipAFBVV95cUxOdEVLcFBYRDROTjMwZGZaMGdmdUU3VnNXN0wyVHFhdDdETXEtY2tMMXV6dnhWaDlmSFRVeWZ6ZHV1S05QdnFKMUljdG8yMFBvdWFxVGFmR0N5Y0RBb1Z0NjhNa0xHX19GR0xjcnJlWURiR1VhU2I5bUdaSlZWa2ViWi1LTHdUbVRFVmtoVVRVamRUQlk0LWk1dXRWYkdER3FSNmJ2dg?oc=5)
 
 ---
 

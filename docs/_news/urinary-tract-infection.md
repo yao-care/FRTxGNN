@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur cystite (urinary tract infection)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur cystite (urinary tract infection). 1 articles, 3 médicaments associés."
+description: "Actualités santé sur cystite (urinary tract infection). 2 articles, 3 médicaments associés."
 permalink: /news/urinary-tract-infection/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-12
 ---
 
 # Actualités sur cystite (urinary tract infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent cystite (urinary tract infection) ?">
-<strong>cystite (urinary tract infection)</strong> compte actuellement <strong>1 articles d’actualité</strong> et 3 médicaments associés.
+<strong>cystite (urinary tract infection)</strong> compte actuellement <strong>2 articles d’actualité</strong> et 3 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;cystite&nbsp;
 </ul>
 </div>
 
-## Actualités associées (1)
+## Actualités associées (2)
+
+### [Cystite en hiver : facteurs de risque, prévention, quand consulter - Santé sur le Net](https://news.google.com/rss/articles/CBMipAFBVV95cUxOak9kTm5VaGJQN3ZXUXB4RFVZd3Nua3NQOG9lYmlCRTM0VjNRcWNhZENha0s4aFRBeEF2WkVrNkJUMjUtUmdBUm1waUVYdDFhV1ltUnZqM05xXzhVaW5CeWxnMzF1ZlMxeld5NllYS01GRjUyNkdYOXpxQ2VIN0M2YnJieV9TN1d6SENiSzhGS2huVjRpX0ZVUExzdURQUXQ3TXdnNA?oc=5)
+
+2026-12-10
+
+Source: [Santé sur le Net](https://news.google.com/rss/articles/CBMipAFBVV95cUxOak9kTm5VaGJQN3ZXUXB4RFVZd3Nua3NQOG9lYmlCRTM0VjNRcWNhZENha0s4aFRBeEF2WkVrNkJUMjUtUmdBUm1waUVYdDFhV1ltUnZqM05xXzhVaW5CeWxnMzF1ZlMxeld5NllYS01GRjUyNkdYOXpxQ2VIN0M2YnJieV9TN1d6SENiSzhGS2huVjRpX0ZVUExzdURQUXQ3TXdnNA?oc=5)
+
+---
 
 ### [Prescrire la PrEP, traiter une cystite, instaurer un traitement chronique… Ce que les pharmaciens québécois pourront faire dès le 9 décembre - Le Moniteur des pharmacies](https://news.google.com/rss/articles/CBMisAJBVV95cUxNOXJwQmVhb3diUjZUMnpVR1hTQUxnT2pZVGdWVFFncFJfSzdlTUFySFNpVTd4LXhGQkIxOXdISG1BM2NGckJaMjg2bnllZDdpdW5OM0NFSUpGSUt6WDV3bmdkMHNiRVFPVzVYR3NSYzBSOG41dkpZY1NPNTVvamkxZzNLUEJoU3R1WHdkck9BWFpIVl9xQjE4WHZzeHlVbmZfZDRfcWdHQUdKUW9yUlRhZ09RdlJXT3M5bUltUFdpeFZ2ejV5XzZTZ0JJNVg3M3BGdHplalJFQVFJekhSckRvTm1MTVFBX2lDdXhZYUtFMmY1d0xZYzcwOHhvaWF1THRKZlYyZmdwdXBkaktVYTZYMy1hejVQR3lxTlhTeDJTd19NVUFrV1NGd1U5ZElSVHg2?oc=5)
 

@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Idelalisib. 6 indications prédites."
 permalink: /news/idelalisib/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Actualités sur Idelalisib
@@ -39,6 +39,26 @@ Cette page associe les indications prédites par l’IA pour Idelalisib aux dern
 </div>
 
 ## Actualités associées (50)
+
+### [Québec devient la première province à prendre en charge un traitement novateur contre le cancer de l’ovaire - Noovo Info](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPcXRINGhiQmYxTzAtdXc3WUI3OHRHVGNIb0Qwd1FlT1hMejNtMXlmMF9JQmJsaU5jazJMZFY0RzZUbHRZLVhISGlOcWluRE9tQWdqRDBrbTVra3hvQ2FDeWZfVklJamVzeVE4OEd2NDlJYnQxdmF0RENMekljVmlPbW5kemRqUGIwZ1dwdDNUZUVyZm1ObHlQZGEwY2RqdTVZd3d4cjVqNzVtYXFxNEdQVVNDTlozY3k3NTBNdHctUW1VVEpuS0JGQWQzbHNwcGtZQVRHcjVDN29XdWpHQVY0Z3NSY1oxZjh2QXVZZmln?oc=5)
+
+2026-12-11 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
+
+Source: [Noovo Info](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPcXRINGhiQmYxTzAtdXc3WUI3OHRHVGNIb0Qwd1FlT1hMejNtMXlmMF9JQmJsaU5jazJMZFY0RzZUbHRZLVhISGlOcWluRE9tQWdqRDBrbTVra3hvQ2FDeWZfVklJamVzeVE4OEd2NDlJYnQxdmF0RENMekljVmlPbW5kemRqUGIwZ1dwdDNUZUVyZm1ObHlQZGEwY2RqdTVZd3d4cjVqNzVtYXFxNEdQVVNDTlozY3k3NTBNdHctUW1VVEpuS0JGQWQzbHNwcGtZQVRHcjVDN29XdWpHQVY0Z3NSY1oxZjh2QXVZZmln?oc=5)
+
+---
+
+### [Fumer du cannabis pourrait favoriser le développement du cancer du testicule, selon l'OMS - TVA Nouvelles](https://news.google.com/rss/articles/CBMixAFBVV95cUxQaTZVTi12WmlqSnppUFI4dk42SGxlUzNFRnBCRklfbnNYb0J1Mkd1aHZNVTFlOEFpVWF2ZDFvdzNKWlEybzIxekhUcy02UEZKREhVRFdqa1FOUlRfMnFMMm4zamhMVjFJcjlDNF9kR1JQN2hLQ0Y0emVwVUtwclJsQzdTN3NVRmxPTU1hUXJNa3Yxb1BXZDdsb1dFTzhjeExFVVczNXVCRXVvTGlHdF9TaC1fblhzdmdiNElLdmM1LXF4clJE?oc=5)
+
+2026-12-11 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
+
+Source: [TVA Nouvelles](https://news.google.com/rss/articles/CBMixAFBVV95cUxQaTZVTi12WmlqSnppUFI4dk42SGxlUzNFRnBCRklfbnNYb0J1Mkd1aHZNVTFlOEFpVWF2ZDFvdzNKWlEybzIxekhUcy02UEZKREhVRFdqa1FOUlRfMnFMMm4zamhMVjFJcjlDNF9kR1JQN2hLQ0Y0emVwVUtwclJsQzdTN3NVRmxPTU1hUXJNa3Yxb1BXZDdsb1dFTzhjeExFVVczNXVCRXVvTGlHdF9TaC1fblhzdmdiNElLdmM1LXF4clJE?oc=5)
+
+---
 
 ### [Médicaments contre le cancer: une motion contre la loterie des remboursements - Le Temps](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOR0F1X0wwVURRZ1duOGJoWFV6YXRVZnV2QnAtYWRJdV9icDlKTXlCdjNkaG02RExIUVA3RFpkVUtaOEVfM1JFUVgyeGJVQW5RbExPQWl5ejhOTU4yOG8xMm9MNWdSRGtacl9NRkd4STg2WjVVME45SGxNWFdrd21NSk9kamc4WVRqVTVoV19EakgtQnpuM1c2Q3FGdTl4cEJsTGl2aDFjbktDQQ?oc=5)
 
@@ -517,26 +537,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxPam5vR0
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
 
 Source: [Infovaticana.com](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNbUwteHRQRlJ0aGVveUwxRW5aaW1ORlJFclhFMkxKNWZDYWF4Qk1sa3JvaUJNVnl1ZWlRMlAtUFFDUVZuU18xS0Y2ZUxuQ2VBTVk2dkxDeWtUWjlIS2dFQ0VBZXFTUm1qUllWQm9OdHNPZVU3d0Jmc29VbjdPZ3NuVjItNFN3R2ltUUxlWU93V0ViXzUyREY5aVZ6LUd4X3h5eFYxWVFwYXhnQjFxcm1ud293LU90UTNhZzZJOU9YSS0yQ3N3OEhoMU1LeVNSeW1DcTJBQVJ4YUo2TnZjMlRfaVpycnNBRjEwdUlWY0c2bw?oc=5)
-
----
-
-### [Les Thibautins dans TOC TOC de Laurent Baffie (Ligue contre le cancer)](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeTJueDVteDV3aFU2endxQ3prRGFFYWpnUWZaZGk5ZUhyeHRkNHZ2ZkVYWkFrMF9adFI2bjE2czVaQk1uM3F4TmtUZHVucUZWbXd1ZE0wMURDY2xGMXhKWTFSQy1HUkxqODFkd0tNa0hYc0dNR19FOGtWN1pyS2xId1ozODAyMlFGUms0eDVKLVZ6Wm1CaVBPc0tCVXR3SGZqSTQxWWxqdjFzUTFOOHhJQVRqcUxzbmlHVUZzNlpkM1c0cDRCc25yVQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
-
-Source: [jds.fr](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeTJueDVteDV3aFU2endxQ3prRGFFYWpnUWZaZGk5ZUhyeHRkNHZ2ZkVYWkFrMF9adFI2bjE2czVaQk1uM3F4TmtUZHVucUZWbXd1ZE0wMURDY2xGMXhKWTFSQy1HUkxqODFkd0tNa0hYc0dNR19FOGtWN1pyS2xId1ozODAyMlFGUms0eDVKLVZ6Wm1CaVBPc0tCVXR3SGZqSTQxWWxqdjFzUTFOOHhJQVRqcUxzbmlHVUZzNlpkM1c0cDRCc25yVQ?oc=5)
-
----
-
-### [Le chanteur Frank Michael décédé à 79 ans d'un cancer du poumon : que sait-on des cancers dit "foudroyants" - Top Santé](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRFRGVzByTDlXZHZOY1FIQmJwclhtSTN6c3Y1cjRXeXB3dXNIcmxmYjBtVHV6NzR0RHJST0NSMG91bUxCUENLWjJpYVpxTnVjWElmUnY0N1hMZzB3MUtrc0FkZ2tnVDVfckpnU1hEUEx5SDhObC1QX1pmWjZmLTN0N1RvR29sR1BGWkVzWklzdng3SzNHazlwMGs3M0ZpQm9rSjhST3hwSldROGRsNVViVER2eW1abHdLaHdoeC1SMksxb3Q5ZzFjcjB6eWc3S1J5dWhneEYxUWJKajE2UnYwSHBiaWR0dw?oc=5)
-
-2026-12-07 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
-
-Source: [Top Santé](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRFRGVzByTDlXZHZOY1FIQmJwclhtSTN6c3Y1cjRXeXB3dXNIcmxmYjBtVHV6NzR0RHJST0NSMG91bUxCUENLWjJpYVpxTnVjWElmUnY0N1hMZzB3MUtrc0FkZ2tnVDVfckpnU1hEUEx5SDhObC1QX1pmWjZmLTN0N1RvR29sR1BGWkVzWklzdng3SzNHazlwMGs3M0ZpQm9rSjhST3hwSldROGRsNVViVER2eW1abHdLaHdoeC1SMksxb3Q5ZzFjcjB6eWc3S1J5dWhneEYxUWJKajE2UnYwSHBiaWR0dw?oc=5)
 
 ---
 

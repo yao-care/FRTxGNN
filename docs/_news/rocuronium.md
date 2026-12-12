@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Rocuronium. 9 indications prédites."
 permalink: /news/rocuronium/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Actualités sur Rocuronium
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Rocuronium ?">
-<strong>Rocuronium</strong> compte actuellement <strong>35 articles d’actualité</strong> et 9 indications prédites.
+<strong>Rocuronium</strong> compte actuellement <strong>38 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Cette page associe les indications prédites par l’IA pour Rocuronium aux dern
 <p><a href="{{ '/drugs/rocuronium/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (35)
+## Actualités associées (38)
+
+### [Migraine : ces injections pourraient faire gagner plusieurs jours sans douleur chaque mois - Top Santé](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUm1aTVdUT01vdjNMSjhvLW1tNzJWQXoxMjBhQWtNRlZ6elNQYU1sRnplTGpXNGgtTUEwOG0zbDZVazNpTlpUXzQzZTd5ZWlzem92YzVHa0VvXzBVOURXSGhRa3BFT1lVZ1RscW9RN0E1SGQyX2NVWDJndFgySmh2NkVTcV92WV9Ba0Y3Y0ozVkNPNGdyaVJYS3U5Y0lIbDBvQmVvellYSGhjWUp4c19iS1lEZ1hnX2s4dkdQTVhEMVFYOGRvZ0w3Vm43emtKcERuNzFZOTJDcl9JUjVhWTJuaVFTT2dneXlDSVdnNDFTVUI4b0RO?oc=5)
+
+2026-12-11 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [Top Santé](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUm1aTVdUT01vdjNMSjhvLW1tNzJWQXoxMjBhQWtNRlZ6elNQYU1sRnplTGpXNGgtTUEwOG0zbDZVazNpTlpUXzQzZTd5ZWlzem92YzVHa0VvXzBVOURXSGhRa3BFT1lVZ1RscW9RN0E1SGQyX2NVWDJndFgySmh2NkVTcV92WV9Ba0Y3Y0ozVkNPNGdyaVJYS3U5Y0lIbDBvQmVvellYSGhjWUp4c19iS1lEZ1hnX2s4dkdQTVhEMVFYOGRvZ0w3Vm43emtKcERuNzFZOTJDcl9JUjVhWTJuaVFTT2dneXlDSVdnNDFTVUI4b0RO?oc=5)
+
+---
+
+### [Santé : un concurrent du botox pour réduire les migraines](https://news.google.com/rss/articles/CBMipgFBVV95cUxOZFNta1QwQVRnRDVYUE41MVlKa0E2WE1jNVdpSnpEbzlhRDZUN3JfNmlCc3RFcHdQc2F5S3RpMktqZjhSMG5uYnBQbnRVODNjSlNOMGlqT1dOQkFDcUhTbWtVWG9xZmU4VXNLTFJtQUpwS1RJOFltb3BsVlAtMmRkMnoxZTlFNFR3Nk5tSU0xQXAtaXduV29IeVZfVVBQM2NpZ21QUlV3?oc=5)
+
+2026-12-11 <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Lien: “migraines” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [ici.fr](https://news.google.com/rss/articles/CBMipgFBVV95cUxOZFNta1QwQVRnRDVYUE41MVlKa0E2WE1jNVdpSnpEbzlhRDZUN3JfNmlCc3RFcHdQc2F5S3RpMktqZjhSMG5uYnBQbnRVODNjSlNOMGlqT1dOQkFDcUhTbWtVWG9xZmU4VXNLTFJtQUpwS1RJOFltb3BsVlAtMmRkMnoxZTlFNFR3Nk5tSU0xQXAtaXduV29IeVZfVVBQM2NpZ21QUlV3?oc=5)
+
+---
 
 ### [Migraine : cette stimulation magnétique du cerveau pourrait aider les patients qui ne répondent plus aux traitements](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPUU9xcnFoa1k5dW1GQmQ1ckx1ZnliYnBXUGdVeFJIVXlDVk1xTnloY3M0eXRwV19Zdmc4QVFhOXlwelg1Y1B3cm80X3ZEOWdDRHFWQnE2SVhrU2R5cXBobDI2eVh5UU5vSkVHQTQxVDF5ZGRkdU9CYVA0QnE0cDRiel9ISkN5TjhhY1F5cVQwTUhMVHBRa0Rrc3RCMVlTM3RIajZ6WktyOUs2UzlFenVFcmx3aTh1Qm9RWHlfeWMyZW9tR180YnVuWUg3dWM4Q3ZlWFBnNFpIYTd4SlZUaS1jLUc2eVl4OXB2VzNyVUFUc1hGYWNHalRkWlN5YTI?oc=5)
 
@@ -250,6 +270,16 @@ Source: [Boursier.com](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQc0Qy
 <span class="news-basis">Lien: “maux de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxOVG5QQjFQSXhDODdHODNKNVNMZThMLWVsTjloZ2Z0RnZad0FlRFM4RjRzUi1QT2RNUU91Q2JlbEgyY0RsOHVfbkRQMHYteDBYRXl4OWdhaG9nX2dGUzBaYU43VlpxUVNPcURrTzNDZU55d01tckx1ZUdwWnY3Y0tqZTRkOW12d1ZGd3Y0ZnFTa0c?oc=5)
+
+---
+
+### [Clinique sur la nourriture et la digestion | Le syndrome du côlon irritable plus répandu qu’on ne le pense - 98.5 Montréal](https://news.google.com/rss/articles/CBMimwFBVV95cUxNWTZEWDdPVDM2aU9Dcklhd2lyUmtSYmVuT2MxOGduUElXM0lrQ0FiWG02NUZlQUg3bUlCTWNHcEtfWW9UWXpGTkdKVnVDTTR6M2xmS08zT0RLUFp4dy02dDB1ZnRFblpiRmNqLUdWRkZZNHY2c1ZoWXdGdWZXZ2tSc2dIS2RXY3FsZHhhbmR6bEJYTUJEaUVhTElDYw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">syndrome du côlon irritable</span>
+
+<span class="news-basis">Lien: “syndrome du côlon irritable” → indication prédite «&nbsp;Syndrome de l'intestin irritable (irritable bowel syndrome)&nbsp;» (L5)</span>
+
+Source: [98.5 Montréal](https://news.google.com/rss/articles/CBMimwFBVV95cUxNWTZEWDdPVDM2aU9Dcklhd2lyUmtSYmVuT2MxOGduUElXM0lrQ0FiWG02NUZlQUg3bUlCTWNHcEtfWW9UWXpGTkdKVnVDTTR6M2xmS08zT0RLUFp4dy02dDB1ZnRFblpiRmNqLUdWRkZZNHY2c1ZoWXdGdWZXZ2tSc2dIS2RXY3FsZHhhbmR6bEJYTUJEaUVhTElDYw?oc=5)
 
 ---
 

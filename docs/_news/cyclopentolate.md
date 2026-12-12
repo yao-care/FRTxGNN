@@ -1,16 +1,94 @@
 ---
-layout: id_redirect
-permalink: /news/cyclopentolate/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Actualités sur Cyclopentolate"
+parent: Actualités santé
 nav_exclude: true
+description: "Actualités santé concernant Cyclopentolate. 3 indications prédites."
+permalink: /news/cyclopentolate/
+last_modified_at: 2026-12-12
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/cyclopentolate/">
-<meta http-equiv="refresh" content="0; url=/drugs/cyclopentolate/">
-<script>location="/drugs/cyclopentolate/"</script>
-<a href="/drugs/cyclopentolate/">/drugs/cyclopentolate/</a>
-</html>
+
+# Actualités sur Cyclopentolate
+
+[← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Quelles actualités concernent Cyclopentolate ?">
+<strong>Cyclopentolate</strong> compte actuellement <strong>1 articles d’actualité</strong> et 3 indications prédites.
+</p>
+
+<div class="key-takeaway">
+Cette page associe les indications prédites par l’IA pour Cyclopentolate aux dernières actualités santé. Les indications surlignées en orange ont fait l’objet d’une couverture médiatique récente.
+</div>
+
+<div class="drug-info-card">
+<strong>Informations sur le médicament</strong>
+<ul>
+<li><strong>Niveau de preuve</strong>: L5</li>
+<li><strong>Indications prédites (3)</strong>:<ul>
+<li>Syndrome de la queue de cheval (cauda equina syndrome)</li>
+<li>obsolete neurogenic bladder (disease)</li>
+<li>Syndrome de l'intestin irritable (irritable bowel syndrome)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/cyclopentolate/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
+</div>
+
+## Actualités associées (1)
+
+### [Clinique sur la nourriture et la digestion | Le syndrome du côlon irritable plus répandu qu’on ne le pense - 98.5 Montréal](https://news.google.com/rss/articles/CBMimwFBVV95cUxNWTZEWDdPVDM2aU9Dcklhd2lyUmtSYmVuT2MxOGduUElXM0lrQ0FiWG02NUZlQUg3bUlCTWNHcEtfWW9UWXpGTkdKVnVDTTR6M2xmS08zT0RLUFp4dy02dDB1ZnRFblpiRmNqLUdWRkZZNHY2c1ZoWXdGdWZXZ2tSc2dIS2RXY3FsZHhhbmR6bEJYTUJEaUVhTElDYw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">syndrome du côlon irritable</span>
+
+<span class="news-basis">Lien: “syndrome du côlon irritable” → indication prédite «&nbsp;Syndrome de l'intestin irritable (irritable bowel syndrome)&nbsp;» (L5)</span>
+
+Source: [98.5 Montréal](https://news.google.com/rss/articles/CBMimwFBVV95cUxNWTZEWDdPVDM2aU9Dcklhd2lyUmtSYmVuT2MxOGduUElXM0lrQ0FiWG02NUZlQUg3bUlCTWNHcEtfWW9UWXpGTkdKVnVDTTR6M2xmS08zT0RLUFp4dy02dDB1ZnRFblpiRmNqLUdWRkZZNHY2c1ZoWXdGdWZXZ2tSc2dIS2RXY3FsZHhhbmR6bEJYTUJEaUVhTElDYw?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Avertissement</strong>: Les actualités de cette page sont collectées automatiquement et servent uniquement de référence pour la recherche ; elles ne constituent pas un avis médical.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

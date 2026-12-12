@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur covid long (sequela of covid-19)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur covid long (sequela of covid-19). 10 articles, 2 médicaments associés."
+description: "Actualités santé sur covid long (sequela of covid-19). 11 articles, 2 médicaments associés."
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-12
 ---
 
 # Actualités sur covid long (sequela of covid-19)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent covid long (sequela of covid-19) ?">
-<strong>covid long (sequela of covid-19)</strong> compte actuellement <strong>10 articles d’actualité</strong> et 2 médicaments associés.
+<strong>covid long (sequela of covid-19)</strong> compte actuellement <strong>11 articles d’actualité</strong> et 2 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;covid long&nb
 </ul>
 </div>
 
-## Actualités associées (10)
+## Actualités associées (11)
+
+### [Novo Nordisk et les NIH lancent un essai de l'ingrédient de médicament pour la perte de poids pour le Covid long. - Quartz en Français](https://news.google.com/rss/articles/CBMiekFVX3lxTE5mU2puVXNFaFNfTDNpeE1yaFJTdTRzemxkYmNaYnlPV0ZZaEYxM0F1enhRM1c4NG1Dc2dnaHBVQzNjWG9ZY0tCc1RBdGtGU1Zad1pXLUh2aFFaM1pIcnA2Qm9wdVppOS1LOFkyb1Z4TnF4bkVwajkyRDd3?oc=5)
+
+2026-12-11
+
+Source: [Quartz en Français](https://news.google.com/rss/articles/CBMiekFVX3lxTE5mU2puVXNFaFNfTDNpeE1yaFJTdTRzemxkYmNaYnlPV0ZZaEYxM0F1enhRM1c4NG1Dc2dnaHBVQzNjWG9ZY0tCc1RBdGtGU1Zad1pXLUh2aFFaM1pIcnA2Qm9wdVppOS1LOFkyb1Z4TnF4bkVwajkyRDd3?oc=5)
+
+---
 
 ### [Un dispositif pilote mis en place dans l’Hérault pour diagnostiquer davantage le Covid long : comment ça fonctionne](https://news.google.com/rss/articles/CBMiiwJBVV95cUxOTzkzbGpsY2FZd2F2LXBCendIYmtDRVI4d01XUkxJZG81aXA3WTFuTVZVZVJhcUdBMEkyMHFFQnpaVzhlRGw4SGJwTjlHZ2FnYzlWdHRXY29lOUtsNGx6TXBSaGlEQnQtQjNLQUxidXQ4QkhtOE9TcnB4ZWNuaTJPa0xLVHNvcW5VLVJtOVM1WUs0OXhKZk9nR2IxUUx6bGJEbUZ1WktrX2JITVVUUEhiTDNoRmlTMnhoZ1FRT2NiQWpudHFWS0xSLVB6TVkwc3QzRzM3aWN2M1BsRjQ1SEJsTTgzaUhfTDl2ZUR0Y2RicFFrWk9xSEpyS3JiWUZEaWhlVERDTE5YQ3R6VjQ?oc=5)
 

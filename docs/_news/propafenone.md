@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Propafenone. 6 indications prédites."
 permalink: /news/propafenone/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-12
 ---
 
 # Actualités sur Propafenone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Propafenone ?">
-<strong>Propafenone</strong> compte actuellement <strong>8 articles d’actualité</strong> et 6 indications prédites.
+<strong>Propafenone</strong> compte actuellement <strong>9 articles d’actualité</strong> et 6 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ Cette page associe les indications prédites par l’IA pour Propafenone aux der
 <p><a href="{{ '/drugs/propafenone/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (8)
+## Actualités associées (9)
+
+### [Transplantation de microbiote fécal : une seule dose pourrait réduire le risque de diabète et de maladies cardiaques - Top Santé](https://news.google.com/rss/articles/CBMihwJBVV95cUxPczZfcmxsTU9LelNhcEhBcFhTR1pTcjA4MVhGZ1htRWw0ZHl0cmpUUnR5QkoxVlN2bE1MTXBtOElUUDJQRU81UzlBdHZ5Y2J4Q0tvUUMxcUxjekJPWGZNdl81enJYd3JLWmQ4S2NBZ2gtRWREa1RNVktTcjBMZEYtS0w0RS1XSGxhRm5KdlNOZHlmQU5fTHBWc2xVRERYa3JPVlZKU2ZmTk5DbFJ6LVhFRUFmcGZ3U2lWbjdJVE9rS29YLXk0TUR0TmpOUHY5MXVVT1ZJdTVtZGsweTU1WTlvRGFUaUQ2c3JJQVBSVjNDYlMzUEJyOEZRMm85clpNT0M4TnY1Zk5NRQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">maladies cardiaques</span>
+
+<span class="news-basis">Lien: “maladies cardiaques” → indication prédite «&nbsp;arrhythmogenic right ventricular cardiomyopathy&nbsp;» (L4)</span>
+
+Source: [Top Santé](https://news.google.com/rss/articles/CBMihwJBVV95cUxPczZfcmxsTU9LelNhcEhBcFhTR1pTcjA4MVhGZ1htRWw0ZHl0cmpUUnR5QkoxVlN2bE1MTXBtOElUUDJQRU81UzlBdHZ5Y2J4Q0tvUUMxcUxjekJPWGZNdl81enJYd3JLWmQ4S2NBZ2gtRWREa1RNVktTcjBMZEYtS0w0RS1XSGxhRm5KdlNOZHlmQU5fTHBWc2xVRERYa3JPVlZKU2ZmTk5DbFJ6LVhFRUFmcGZ3U2lWbjdJVE9rS29YLXk0TUR0TmpOUHY5MXVVT1ZJdTVtZGsweTU1WTlvRGFUaUQ2c3JJQVBSVjNDYlMzUEJyOEZRMm85clpNT0M4TnY1Zk5NRQ?oc=5)
+
+---
 
 ### [De nouvelles approches chirurgicales améliorent les résultats pour les enfants atteints d’une cardiopathie congénitale complexe - Ma Clinique](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQS1BRSkNFbm9ybXhQenJ0VWNHdWJPeDRCTXI4bzJZNl9RdXhyZ1hKRGZ2a2U4YnFVZzdRWUgwOTRVSjJSYW1mZ1RzVmVxRG5JNUlFdi1OdkFFT2RXQWNSZ1NhdXA5SHVoRy1wSmpmeEFYWktTZktPR3F6QzdrV0VidW5idVhHOGlQYlBJT0luWkliOHdfY3lIMU1FcGV2VXhTNUFmWExaOHJualFsa1pmel91NzJmS19CaThUdGZCTWIzdXc5cWZfc0hHX3VOYlhiYlg2N01sOWUzMnViR2lUbGc5VQ?oc=5)
 

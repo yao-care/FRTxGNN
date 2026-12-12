@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Actualités sur addiction au tabac (nicotine dependence)"
+title: "Actualités sur tabagisme (nicotine dependence)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur addiction au tabac (nicotine dependence). 6 articles, 1 médicaments associés."
+description: "Actualités santé sur tabagisme (nicotine dependence). 10 articles, 1 médicaments associés."
 permalink: /news/nicotine-dependence/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-12
 ---
 
-# Actualités sur addiction au tabac (nicotine dependence)
+# Actualités sur tabagisme (nicotine dependence)
 
 [← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Quelles actualités concernent addiction au tabac (nicotine dependence) ?">
-<strong>addiction au tabac (nicotine dependence)</strong> compte actuellement <strong>6 articles d’actualité</strong> et 1 médicaments associés.
+<p class="key-answer" data-question="Quelles actualités concernent tabagisme (nicotine dependence) ?">
+<strong>tabagisme (nicotine dependence)</strong> compte actuellement <strong>10 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
-Cette page rassemble les dernières actualités santé sur «&nbsp;addiction au tabac&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
+Cette page rassemble les dernières actualités santé sur «&nbsp;tabagisme&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,39 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;addiction au 
 </ul>
 </div>
 
-## Actualités associées (6)
+## Actualités associées (10)
+
+### [La taxe sur les produits de vapotage dans l'UE jugée "décevante" par une association de lutte contre le tabagisme](https://news.google.com/rss/articles/CBMiowJBVV95cUxOVHpJU2d4T0lzTC13R3Z0SzF2bHdtU1h3NU4wLW5SQ3FfSTEybHF4SFR0WnhzSGFndHBiQ05HRXRiYzJHQXU0UmY5TUFpT3RyYTZXUEhUZjh4OUtMOXF2UFRSamVxZW1mcjI5VHp4SFFEbm1hZ0VJM1Z2RWpJS1F0RUlIN3RVVGY1bGFINXVRb3RyU2ZkRnN4VHlYM3FxQkw3VHh5Z0FPZ2JVNl92Nm1aOFBrWlBUMXNLZXFJTUo5UWFqOURNOE5fOUEzbXkxOW1RTG9EU0xzMDdnclNmSHN4bjU5eFljaGJ1OWotRE5uckxubHdGZGE2M29BM3FEbjMzbmRVVE1LT1g3NEJnOEo3VGNwbTZnUWxyWnRZUHZwUXJNWk0?oc=5)
+
+2026-12-11
+
+Source: [franceinfo](https://news.google.com/rss/articles/CBMiowJBVV95cUxOVHpJU2d4T0lzTC13R3Z0SzF2bHdtU1h3NU4wLW5SQ3FfSTEybHF4SFR0WnhzSGFndHBiQ05HRXRiYzJHQXU0UmY5TUFpT3RyYTZXUEhUZjh4OUtMOXF2UFRSamVxZW1mcjI5VHp4SFFEbm1hZ0VJM1Z2RWpJS1F0RUlIN3RVVGY1bGFINXVRb3RyU2ZkRnN4VHlYM3FxQkw3VHh5Z0FPZ2JVNl92Nm1aOFBrWlBUMXNLZXFJTUo5UWFqOURNOE5fOUEzbXkxOW1RTG9EU0xzMDdnclNmSHN4bjU5eFljaGJ1OWotRE5uckxubHdGZGE2M29BM3FEbjMzbmRVVE1LT1g3NEJnOEo3VGNwbTZnUWxyWnRZUHZwUXJNWk0?oc=5)
+
+---
+
+### [Tabagisme au Sénégal : 4 500 morts par an et un âge d’initiation tombé à 7 ans](https://news.google.com/rss/articles/CBMiygFBVV95cUxOSHVPeEs4WEZqWXNVUjZoWlFCQWNaQlRfVXJmcHdqTXdna0FwMFZBNk1xM0tTaXFodlREQjRsN2ZJT0pRbjN6MHBBdERSZHlyQmQzYUdkNEpxX3A1cWV4dGwxZFIwZm5wN1hpVHlfelZXUEd5ZHUxS0xlWXN6T3ZqZzhRWHZfOF9zOEVneVk3TEhlUGxKTWJsdjdrR0pHV20xTFhiQl85THREMmtJdEtDTFZ6UEtQaUJLal9YZFB3ZjBFVFlBM1Vyb3p3?oc=5)
+
+2026-12-11
+
+Source: [Seneweb](https://news.google.com/rss/articles/CBMiygFBVV95cUxOSHVPeEs4WEZqWXNVUjZoWlFCQWNaQlRfVXJmcHdqTXdna0FwMFZBNk1xM0tTaXFodlREQjRsN2ZJT0pRbjN6MHBBdERSZHlyQmQzYUdkNEpxX3A1cWV4dGwxZFIwZm5wN1hpVHlfelZXUEd5ZHUxS0xlWXN6T3ZqZzhRWHZfOF9zOEVneVk3TEhlUGxKTWJsdjdrR0pHV20xTFhiQl85THREMmtJdEtDTFZ6UEtQaUJLal9YZFB3ZjBFVFlBM1Vyb3p3?oc=5)
+
+---
+
+### [Lutte contre le tabagisme : l’UE va taxer davantage les cigarettes électroniques et les patchs nicotines - Midi Libre](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcGVXcnZTS3kzQ24wbVd1ZEFIdElmR2pnaTFfVmJrVE1TTGN1ek9BcXYwZVlUVnJsdEJ6ZTh1TWw4VVdTOHpETVhCVU5FRUs1WDRKbC1PU2VtUklUWGVuVFBzemhWNDNJNWZ4em9wNXRoVEJzWE52cHBWbFFCNWFFRjgzaGRuQUZYNUtrd0p5SjhsN1FaZ3hBbk9XSHRkSkFIcS1XR3VmbThrN3dqdGhHUi13ZTZZOFo1ZDEwRG5QVkZkY09ERkxwMEotX1BiQWMyekE0dVd5Sm8tUXdHMVRFc1AzbDc?oc=5)
+
+2026-12-11
+
+Source: [Midi Libre](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcGVXcnZTS3kzQ24wbVd1ZEFIdElmR2pnaTFfVmJrVE1TTGN1ek9BcXYwZVlUVnJsdEJ6ZTh1TWw4VVdTOHpETVhCVU5FRUs1WDRKbC1PU2VtUklUWGVuVFBzemhWNDNJNWZ4em9wNXRoVEJzWE52cHBWbFFCNWFFRjgzaGRuQUZYNUtrd0p5SjhsN1FaZ3hBbk9XSHRkSkFIcS1XR3VmbThrN3dqdGhHUi13ZTZZOFo1ZDEwRG5QVkZkY09ERkxwMEotX1BiQWMyekE0dVd5Sm8tUXdHMVRFc1AzbDc?oc=5)
+
+---
+
+### [Rioz. Conseil municipal : la lutte contre le tabagisme se poursuit - L'Est Républicain](https://news.google.com/rss/articles/CBMirgFBVV95cUxQM001TFpqcGxKeEFzMmhNcno0TmtxYXV5V2J2UFhDXy14N2ZfdTN1akhVWTJaWFpnendpUVdBUWFCUk1TblloWG5ldlk4eldzRERuM3d5TUdYMC1ISl8zU0FlWDN5YXl2cnRtZDNqVEtlVEVMSmllMnY3emFPYXZaTUhkY1oydlJaNHpOMFlFbUI5MVBpV0FFa3h3TlpFX2lEQTdLbGdnazRaQ1R0enc?oc=5)
+
+2026-12-10
+
+Source: [L'Est Républicain](https://news.google.com/rss/articles/CBMirgFBVV95cUxQM001TFpqcGxKeEFzMmhNcno0TmtxYXV5V2J2UFhDXy14N2ZfdTN1akhVWTJaWFpnendpUVdBUWFCUk1TblloWG5ldlk4eldzRERuM3d5TUdYMC1ISl8zU0FlWDN5YXl2cnRtZDNqVEtlVEVMSmllMnY3emFPYXZaTUhkY1oydlJaNHpOMFlFbUI5MVBpV0FFa3h3TlpFX2lEQTdLbGdnazRaQ1R0enc?oc=5)
+
+---
 
 ### [Toulon-sur-Arroux. Contre l’addiction au tabac, l’Ehpad s’engage - Le JSL](https://news.google.com/rss/articles/CBMiiwFBVV95cUxObDlSY1hvODdPdGZubWRobHZFWlpUbGFEajh4M2VjTzdUbnAyUl9XT1lLdmQ1SUN0WW5JdGlrTVZmLWdnZVRsSGo1NElBWTFRZG51NFBUVzNjNTBKRHNTb3lidTJTQl93X3M0b3VXRkRLaHl1RFhMRHp5ekRlZU4zdWlMYzFpcTBoOGM0?oc=5)
 
