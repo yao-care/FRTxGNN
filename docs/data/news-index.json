@@ -1,27 +1,262 @@
 {
-  "generated": "2026-12-12T05:49:33.831191+00:00",
-  "count": 406,
+  "generated": "2026-12-12T22:02:20.569203+00:00",
+  "count": 408,
   "news": [
     {
-      "id": "15d22880178f",
-      "title": "La taxe sur les produits de vapotage dans l'UE jugée \"décevante\" par une association de lutte contre le tabagisme",
-      "published": "2026-12-11T21:44:30+00:00",
+      "id": "207f1f2c4840",
+      "title": "« Ça bouge dans le cancer du pancréas » : comment le Rasonque est devenu le premier médicament à agir sur ce cancer incurable - Les Echos",
+      "published": "2026-12-12T12:05:13+00:00",
       "sources": [
         {
-          "name": "franceinfo",
-          "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOVHpJU2d4T0lzTC13R3Z0SzF2bHdtU1h3NU4wLW5SQ3FfSTEybHF4SFR0WnhzSGFndHBiQ05HRXRiYzJHQXU0UmY5TUFpT3RyYTZXUEhUZjh4OUtMOXF2UFRSamVxZW1mcjI5VHp4SFFEbm1hZ0VJM1Z2RWpJS1F0RUlIN3RVVGY1bGFINXVRb3RyU2ZkRnN4VHlYM3FxQkw3VHh5Z0FPZ2JVNl92Nm1aOFBrWlBUMXNLZXFJTUo5UWFqOURNOE5fOUEzbXkxOW1RTG9EU0xzMDdnclNmSHN4bjU5eFljaGJ1OWotRE5uckxubHdGZGE2M29BM3FEbjMzbmRVVE1LT1g3NEJnOEo3VGNwbTZnUWxyWnRZUHZwUXJNWk0?oc=5"
+          "name": "Les Echos",
+          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNTWg5Nk1aVEhnZ3pfMzBPU0U2ZmZaZm4xYkcweTJvTWE2bW5oWDZSTndJMGEwNGlCTGZsTWpPQUN0NHBmVV9ZNjhMWmVSMnJkVFhPRUtxcGxjRVpkbnM5OVVxbXJZcC1NRUpNeDNxRWFuLXBDSU50NDdKWkN2ZFBiS05BUVpidnVKVm1mb3hfaWpBbjBILUliSjh3dGFtS3otbHpfcHV0QnJyZ1MxOHdSMEdyajlTRlFQdGxPWHJmdkFnZnpHZzBvazVwUDNqTDlJSTJ3QlNSM1EzeHhIcE9jOWh2UTVtYjJjdGNOcjNUODk3QmdvbzhzQw?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "nicotine dependence",
-          "keyword": "tabagisme",
+          "name": "cancer",
+          "keyword": "cancer",
           "related_drugs": [
             {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lomustine",
+              "name": "Lomustine",
+              "url": "/drugs/lomustine/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7c9d938efe93",
+      "title": "« Mes jours sont comptés » : le cri d’alerte de cette personnalité toulonnaise pour l’accès à un médicament « révolutionnaire » contre le cancer du pancréas",
+      "published": "2026-12-12T11:10:06+00:00",
+      "sources": [
+        {
+          "name": "Nice-Matin",
+          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNa29paEUtcGFycmtZdGxBZDByWGRWNFpkNDdlclA2ZVZITXc5cWpBTHYyUXllWFlEMXlsMDB2Qk9VU0pGa1ZBVUpQQjNvTUpUVmtNM3puWFAzdUNlUHlnZnNERWFPcndFYTZ3TTVjRWZPWmVPTF91OXBvZ0pSSmI3Tm9EUm5fbExYSUFCU044Y3dfMjFaNU1sYTFNQk5iblJaR2F1T1JsenBkTmdXaUdqcTB5WGhRSmFBMkduN0QxT3dLclZFVEllSmd3d1drdTR6aVVqby1xaFNvZkFkdVJDLVJaUWxpbVVRakhiRHdmeHplMHZvNERRc2dBaUhoZDBaakFaZm9EdXo1UkdCWE81OWpUbkdkY0Nq?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lomustine",
+              "name": "Lomustine",
+              "url": "/drugs/lomustine/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
             }
           ]
         }
@@ -268,36 +503,6 @@
       ]
     },
     {
-      "id": "7c772e8f7f98",
-      "title": "Novo Nordisk et les NIH lancent un essai de l'ingrédient de médicament pour la perte de poids pour le Covid long. - Quartz en Français",
-      "published": "2026-12-11T13:35:27+00:00",
-      "sources": [
-        {
-          "name": "Quartz en Français",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5mU2puVXNFaFNfTDNpeE1yaFJTdTRzemxkYmNaYnlPV0ZZaEYxM0F1enhRM1c4NG1Dc2dnaHBVQzNjWG9ZY0tCc1RBdGtGU1Zad1pXLUh2aFFaM1pIcnA2Qm9wdVppOS1LOFkyb1Z4TnF4bkVwajkyRDd3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "sequela of covid-19",
-          "keyword": "covid long",
-          "related_drugs": [
-            {
-              "slug": "acyclovir",
-              "name": "Acyclovir",
-              "url": "/drugs/acyclovir/"
-            },
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "fc7ed65c4733",
       "title": "Québec devient la première province à prendre en charge un traitement novateur contre le cancer de l’ovaire - Noovo Info",
       "published": "2026-12-11T13:19:42+00:00",
@@ -422,186 +627,6 @@
               "slug": "vinorelbine",
               "name": "Vinorelbine",
               "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "83c7bf28cd3b",
-      "title": "Fumer du cannabis pourrait favoriser le développement du cancer du testicule, selon l'OMS - TVA Nouvelles",
-      "published": "2026-12-11T12:02:06+00:00",
-      "sources": [
-        {
-          "name": "TVA Nouvelles",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaTZVTi12WmlqSnppUFI4dk42SGxlUzNFRnBCRklfbnNYb0J1Mkd1aHZNVTFlOEFpVWF2ZDFvdzNKWlEybzIxekhUcy02UEZKREhVRFdqa1FOUlRfMnFMMm4zamhMVjFJcjlDNF9kR1JQN2hLQ0Y0emVwVUtwclJsQzdTN3NVRmxPTU1hUXJNa3Yxb1BXZDdsb1dFTzhjeExFVVczNXVCRXVvTGlHdF9TaC1fblhzdmdiNElLdmM1LXF4clJE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            },
-            {
-              "slug": "idelalisib",
-              "name": "Idelalisib",
-              "url": "/drugs/idelalisib/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "lomustine",
-              "name": "Lomustine",
-              "url": "/drugs/lomustine/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "ofatumumab",
-              "name": "Ofatumumab",
-              "url": "/drugs/ofatumumab/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "panobinostat",
-              "name": "Panobinostat",
-              "url": "/drugs/panobinostat/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "ribociclib",
-              "name": "Ribociclib",
-              "url": "/drugs/ribociclib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vandetanib",
-              "name": "Vandetanib",
-              "url": "/drugs/vandetanib/"
-            },
-            {
-              "slug": "venetoclax",
-              "name": "Venetoclax",
-              "url": "/drugs/venetoclax/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "bb9ac4991d8f",
-      "title": "Tabagisme au Sénégal : 4 500 morts par an et un âge d’initiation tombé à 7 ans",
-      "published": "2026-12-11T11:37:59+00:00",
-      "sources": [
-        {
-          "name": "Seneweb",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSHVPeEs4WEZqWXNVUjZoWlFCQWNaQlRfVXJmcHdqTXdna0FwMFZBNk1xM0tTaXFodlREQjRsN2ZJT0pRbjN6MHBBdERSZHlyQmQzYUdkNEpxX3A1cWV4dGwxZFIwZm5wN1hpVHlfelZXUEd5ZHUxS0xlWXN6T3ZqZzhRWHZfOF9zOEVneVk3TEhlUGxKTWJsdjdrR0pHV20xTFhiQl85THREMmtJdEtDTFZ6UEtQaUJLal9YZFB3ZjBFVFlBM1Vyb3p3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "nicotine dependence",
-          "keyword": "tabagisme",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "0d6645638f19",
-      "title": "Lutte contre le tabagisme : l’UE va taxer davantage les cigarettes électroniques et les patchs nicotines - Midi Libre",
-      "published": "2026-12-11T11:37:00+00:00",
-      "sources": [
-        {
-          "name": "Midi Libre",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcGVXcnZTS3kzQ24wbVd1ZEFIdElmR2pnaTFfVmJrVE1TTGN1ek9BcXYwZVlUVnJsdEJ6ZTh1TWw4VVdTOHpETVhCVU5FRUs1WDRKbC1PU2VtUklUWGVuVFBzemhWNDNJNWZ4em9wNXRoVEJzWE52cHBWbFFCNWFFRjgzaGRuQUZYNUtrd0p5SjhsN1FaZ3hBbk9XSHRkSkFIcS1XR3VmbThrN3dqdGhHUi13ZTZZOFo1ZDEwRG5QVkZkY09ERkxwMEotX1BiQWMyekE0dVd5Sm8tUXdHMVRFc1AzbDc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "nicotine dependence",
-          "keyword": "tabagisme",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
             }
           ]
         }
@@ -1183,31 +1208,6 @@
       ]
     },
     {
-      "id": "bd0d1abaa64f",
-      "title": "Rioz. Conseil municipal : la lutte contre le tabagisme se poursuit - L'Est Républicain",
-      "published": "2026-12-10T23:35:06+00:00",
-      "sources": [
-        {
-          "name": "L'Est Républicain",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQM001TFpqcGxKeEFzMmhNcno0TmtxYXV5V2J2UFhDXy14N2ZfdTN1akhVWTJaWFpnendpUVdBUWFCUk1TblloWG5ldlk4eldzRERuM3d5TUdYMC1ISl8zU0FlWDN5YXl2cnRtZDNqVEtlVEVMSmllMnY3emFPYXZaTUhkY1oydlJaNHpOMFlFbUI5MVBpV0FFa3h3TlpFX2lEQTdLbGdnazRaQ1R0enc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "nicotine dependence",
-          "keyword": "tabagisme",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "4318f3bdcee4",
       "title": "Médicaments contre le cancer: une motion contre la loterie des remboursements - Le Temps",
       "published": "2026-12-10T16:07:54+00:00",
@@ -1338,76 +1338,6 @@
       ]
     },
     {
-      "id": "fc5c92a67ab1",
-      "title": "Cystite en hiver : facteurs de risque, prévention, quand consulter - Santé sur le Net",
-      "published": "2026-12-10T09:46:20+00:00",
-      "sources": [
-        {
-          "name": "Santé sur le Net",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOak9kTm5VaGJQN3ZXUXB4RFVZd3Nua3NQOG9lYmlCRTM0VjNRcWNhZENha0s4aFRBeEF2WkVrNkJUMjUtUmdBUm1waUVYdDFhV1ltUnZqM05xXzhVaW5CeWxnMzF1ZlMxeld5NllYS01GRjUyNkdYOXpxQ2VIN0M2YnJieV9TN1d6SENiSzhGS2huVjRpX0ZVUExzdURQUXQ3TXdnNA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "urinary tract infection",
-          "keyword": "cystite",
-          "related_drugs": [
-            {
-              "slug": "framycetin",
-              "name": "Framycetin",
-              "url": "/drugs/framycetin/"
-            },
-            {
-              "slug": "micafungin",
-              "name": "Micafungin",
-              "url": "/drugs/micafungin/"
-            },
-            {
-              "slug": "oxacillin",
-              "name": "Oxacillin",
-              "url": "/drugs/oxacillin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c17f47385a6a",
-      "title": "Transplantation de microbiote fécal : une seule dose pourrait réduire le risque de diabète et de maladies cardiaques - Top Santé",
-      "published": "2026-12-10T08:08:53+00:00",
-      "sources": [
-        {
-          "name": "Top Santé",
-          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPczZfcmxsTU9LelNhcEhBcFhTR1pTcjA4MVhGZ1htRWw0ZHl0cmpUUnR5QkoxVlN2bE1MTXBtOElUUDJQRU81UzlBdHZ5Y2J4Q0tvUUMxcUxjekJPWGZNdl81enJYd3JLWmQ4S2NBZ2gtRWREa1RNVktTcjBMZEYtS0w0RS1XSGxhRm5KdlNOZHlmQU5fTHBWc2xVRERYa3JPVlZKU2ZmTk5DbFJ6LVhFRUFmcGZ3U2lWbjdJVE9rS29YLXk0TUR0TmpOUHY5MXVVT1ZJdTVtZGsweTU1WTlvRGFUaUQ2c3JJQVBSVjNDYlMzUEJyOEZRMm85clpNT0M4TnY1Zk5NRQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "heart disease",
-          "keyword": "maladies cardiaques",
-          "related_drugs": [
-            {
-              "slug": "dihydralazine",
-              "name": "Dihydralazine",
-              "url": "/drugs/dihydralazine/"
-            },
-            {
-              "slug": "propafenone",
-              "name": "Propafenone",
-              "url": "/drugs/propafenone/"
-            },
-            {
-              "slug": "triamterene",
-              "name": "Triamterene",
-              "url": "/drugs/triamterene/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "7f032ff1cbe8",
       "title": "Traitements pour le TDAH ou l'Alzheimer, Smecta, Toplexil... Ces médicaments \"à écarter\" selon la revue Prescrire",
       "published": "2026-12-09T13:53:10+00:00",
@@ -1532,6 +1462,371 @@
               "slug": "serotonin",
               "name": "Serotonin",
               "url": "/drugs/serotonin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d41dc6ad3670",
+      "title": "Spondylarthrite ankylosante et MDPH : taux d'incapacité, AAH, carte mobilité inclusion et recours en cas de refus - Hassan KOHEN",
+      "published": "2026-12-05T22:28:00+00:00",
+      "sources": [
+        {
+          "name": "Hassan KOHEN",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUVR2bTNwdXhtM081bVhxTGhiUkxXSmlxcUkwRlZWV3RUX0xnUFFpd3ZucHdGY1Q3d1luVHJiZGppdTc2a3JfVUM0NDQ2NElPQjloa3BaQVM4b3hlODR2UjZ3RnFQRTFjdHdpUG52cjZfYlFra1lyYXYtZjJSb3U3dGdBZWpMZE5TREpVYmF5SVFsREVnNXBXdGc2eUdYMHBjdHRzVHFrcmNobU1QaGN2SHlrcG13Nnh0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "ankylosing spondylitis",
+          "keyword": "spondylarthrite ankylosante",
+          "related_drugs": [
+            {
+              "slug": "abatacept",
+              "name": "Abatacept",
+              "url": "/drugs/abatacept/"
+            },
+            {
+              "slug": "fenoprofen",
+              "name": "Fenoprofen",
+              "url": "/drugs/fenoprofen/"
+            },
+            {
+              "slug": "tocilizumab",
+              "name": "Tocilizumab",
+              "url": "/drugs/tocilizumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "15d22880178f",
+      "title": "La taxe sur les produits de vapotage dans l'UE jugée \"décevante\" par une association de lutte contre le tabagisme",
+      "published": "2026-12-11T21:44:30+00:00",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOVHpJU2d4T0lzTC13R3Z0SzF2bHdtU1h3NU4wLW5SQ3FfSTEybHF4SFR0WnhzSGFndHBiQ05HRXRiYzJHQXU0UmY5TUFpT3RyYTZXUEhUZjh4OUtMOXF2UFRSamVxZW1mcjI5VHp4SFFEbm1hZ0VJM1Z2RWpJS1F0RUlIN3RVVGY1bGFINXVRb3RyU2ZkRnN4VHlYM3FxQkw3VHh5Z0FPZ2JVNl92Nm1aOFBrWlBUMXNLZXFJTUo5UWFqOURNOE5fOUEzbXkxOW1RTG9EU0xzMDdnclNmSHN4bjU5eFljaGJ1OWotRE5uckxubHdGZGE2M29BM3FEbjMzbmRVVE1LT1g3NEJnOEo3VGNwbTZnUWxyWnRZUHZwUXJNWk0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nicotine dependence",
+          "keyword": "tabagisme",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7c772e8f7f98",
+      "title": "Novo Nordisk et les NIH lancent un essai de l'ingrédient de médicament pour la perte de poids pour le Covid long. - Quartz en Français",
+      "published": "2026-12-11T13:35:27+00:00",
+      "sources": [
+        {
+          "name": "Quartz en Français",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5mU2puVXNFaFNfTDNpeE1yaFJTdTRzemxkYmNaYnlPV0ZZaEYxM0F1enhRM1c4NG1Dc2dnaHBVQzNjWG9ZY0tCc1RBdGtGU1Zad1pXLUh2aFFaM1pIcnA2Qm9wdVppOS1LOFkyb1Z4TnF4bkVwajkyRDd3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "covid long",
+          "related_drugs": [
+            {
+              "slug": "acyclovir",
+              "name": "Acyclovir",
+              "url": "/drugs/acyclovir/"
+            },
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "83c7bf28cd3b",
+      "title": "Fumer du cannabis pourrait favoriser le développement du cancer du testicule, selon l'OMS - TVA Nouvelles",
+      "published": "2026-12-11T12:02:06+00:00",
+      "sources": [
+        {
+          "name": "TVA Nouvelles",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaTZVTi12WmlqSnppUFI4dk42SGxlUzNFRnBCRklfbnNYb0J1Mkd1aHZNVTFlOEFpVWF2ZDFvdzNKWlEybzIxekhUcy02UEZKREhVRFdqa1FOUlRfMnFMMm4zamhMVjFJcjlDNF9kR1JQN2hLQ0Y0emVwVUtwclJsQzdTN3NVRmxPTU1hUXJNa3Yxb1BXZDdsb1dFTzhjeExFVVczNXVCRXVvTGlHdF9TaC1fblhzdmdiNElLdmM1LXF4clJE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lomustine",
+              "name": "Lomustine",
+              "url": "/drugs/lomustine/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bb9ac4991d8f",
+      "title": "Tabagisme au Sénégal : 4 500 morts par an et un âge d’initiation tombé à 7 ans",
+      "published": "2026-12-11T11:37:59+00:00",
+      "sources": [
+        {
+          "name": "Seneweb",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSHVPeEs4WEZqWXNVUjZoWlFCQWNaQlRfVXJmcHdqTXdna0FwMFZBNk1xM0tTaXFodlREQjRsN2ZJT0pRbjN6MHBBdERSZHlyQmQzYUdkNEpxX3A1cWV4dGwxZFIwZm5wN1hpVHlfelZXUEd5ZHUxS0xlWXN6T3ZqZzhRWHZfOF9zOEVneVk3TEhlUGxKTWJsdjdrR0pHV20xTFhiQl85THREMmtJdEtDTFZ6UEtQaUJLal9YZFB3ZjBFVFlBM1Vyb3p3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nicotine dependence",
+          "keyword": "tabagisme",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0d6645638f19",
+      "title": "Lutte contre le tabagisme : l’UE va taxer davantage les cigarettes électroniques et les patchs nicotines - Midi Libre",
+      "published": "2026-12-11T11:37:00+00:00",
+      "sources": [
+        {
+          "name": "Midi Libre",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcGVXcnZTS3kzQ24wbVd1ZEFIdElmR2pnaTFfVmJrVE1TTGN1ek9BcXYwZVlUVnJsdEJ6ZTh1TWw4VVdTOHpETVhCVU5FRUs1WDRKbC1PU2VtUklUWGVuVFBzemhWNDNJNWZ4em9wNXRoVEJzWE52cHBWbFFCNWFFRjgzaGRuQUZYNUtrd0p5SjhsN1FaZ3hBbk9XSHRkSkFIcS1XR3VmbThrN3dqdGhHUi13ZTZZOFo1ZDEwRG5QVkZkY09ERkxwMEotX1BiQWMyekE0dVd5Sm8tUXdHMVRFc1AzbDc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nicotine dependence",
+          "keyword": "tabagisme",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bd0d1abaa64f",
+      "title": "Rioz. Conseil municipal : la lutte contre le tabagisme se poursuit - L'Est Républicain",
+      "published": "2026-12-10T23:35:06+00:00",
+      "sources": [
+        {
+          "name": "L'Est Républicain",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQM001TFpqcGxKeEFzMmhNcno0TmtxYXV5V2J2UFhDXy14N2ZfdTN1akhVWTJaWFpnendpUVdBUWFCUk1TblloWG5ldlk4eldzRERuM3d5TUdYMC1ISl8zU0FlWDN5YXl2cnRtZDNqVEtlVEVMSmllMnY3emFPYXZaTUhkY1oydlJaNHpOMFlFbUI5MVBpV0FFa3h3TlpFX2lEQTdLbGdnazRaQ1R0enc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nicotine dependence",
+          "keyword": "tabagisme",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fc5c92a67ab1",
+      "title": "Cystite en hiver : facteurs de risque, prévention, quand consulter - Santé sur le Net",
+      "published": "2026-12-10T09:46:20+00:00",
+      "sources": [
+        {
+          "name": "Santé sur le Net",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOak9kTm5VaGJQN3ZXUXB4RFVZd3Nua3NQOG9lYmlCRTM0VjNRcWNhZENha0s4aFRBeEF2WkVrNkJUMjUtUmdBUm1waUVYdDFhV1ltUnZqM05xXzhVaW5CeWxnMzF1ZlMxeld5NllYS01GRjUyNkdYOXpxQ2VIN0M2YnJieV9TN1d6SENiSzhGS2huVjRpX0ZVUExzdURQUXQ3TXdnNA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "urinary tract infection",
+          "keyword": "cystite",
+          "related_drugs": [
+            {
+              "slug": "framycetin",
+              "name": "Framycetin",
+              "url": "/drugs/framycetin/"
+            },
+            {
+              "slug": "micafungin",
+              "name": "Micafungin",
+              "url": "/drugs/micafungin/"
+            },
+            {
+              "slug": "oxacillin",
+              "name": "Oxacillin",
+              "url": "/drugs/oxacillin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c17f47385a6a",
+      "title": "Transplantation de microbiote fécal : une seule dose pourrait réduire le risque de diabète et de maladies cardiaques - Top Santé",
+      "published": "2026-12-10T08:08:53+00:00",
+      "sources": [
+        {
+          "name": "Top Santé",
+          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPczZfcmxsTU9LelNhcEhBcFhTR1pTcjA4MVhGZ1htRWw0ZHl0cmpUUnR5QkoxVlN2bE1MTXBtOElUUDJQRU81UzlBdHZ5Y2J4Q0tvUUMxcUxjekJPWGZNdl81enJYd3JLWmQ4S2NBZ2gtRWREa1RNVktTcjBMZEYtS0w0RS1XSGxhRm5KdlNOZHlmQU5fTHBWc2xVRERYa3JPVlZKU2ZmTk5DbFJ6LVhFRUFmcGZ3U2lWbjdJVE9rS29YLXk0TUR0TmpOUHY5MXVVT1ZJdTVtZGsweTU1WTlvRGFUaUQ2c3JJQVBSVjNDYlMzUEJyOEZRMm85clpNT0M4TnY1Zk5NRQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "maladies cardiaques",
+          "related_drugs": [
+            {
+              "slug": "dihydralazine",
+              "name": "Dihydralazine",
+              "url": "/drugs/dihydralazine/"
+            },
+            {
+              "slug": "propafenone",
+              "name": "Propafenone",
+              "url": "/drugs/propafenone/"
+            },
+            {
+              "slug": "triamterene",
+              "name": "Triamterene",
+              "url": "/drugs/triamterene/"
             }
           ]
         }
@@ -2516,41 +2811,6 @@
               "slug": "yohimbine",
               "name": "Yohimbine",
               "url": "/drugs/yohimbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d41dc6ad3670",
-      "title": "Spondylarthrite ankylosante et MDPH : taux d'incapacité, AAH, carte mobilité inclusion et recours en cas de refus - Hassan KOHEN",
-      "published": "2026-12-05T22:28:00+00:00",
-      "sources": [
-        {
-          "name": "Hassan KOHEN",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUVR2bTNwdXhtM081bVhxTGhiUkxXSmlxcUkwRlZWV3RUX0xnUFFpd3ZucHdGY1Q3d1luVHJiZGppdTc2a3JfVUM0NDQ2NElPQjloa3BaQVM4b3hlODR2UjZ3RnFQRTFjdHdpUG52cjZfYlFra1lyYXYtZjJSb3U3dGdBZWpMZE5TREpVYmF5SVFsREVnNXBXdGc2eUdYMHBjdHRzVHFrcmNobU1QaGN2SHlrcG13Nnh0?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "ankylosing spondylitis",
-          "keyword": "spondylarthrite ankylosante",
-          "related_drugs": [
-            {
-              "slug": "abatacept",
-              "name": "Abatacept",
-              "url": "/drugs/abatacept/"
-            },
-            {
-              "slug": "fenoprofen",
-              "name": "Fenoprofen",
-              "url": "/drugs/fenoprofen/"
-            },
-            {
-              "slug": "tocilizumab",
-              "name": "Tocilizumab",
-              "url": "/drugs/tocilizumab/"
             }
           ]
         }

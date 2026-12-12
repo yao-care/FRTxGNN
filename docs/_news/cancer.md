@@ -53,6 +53,22 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;tumeur&nbsp;�
 
 ## Actualités associées (50)
 
+### [« Ça bouge dans le cancer du pancréas » : comment le Rasonque est devenu le premier médicament à agir sur ce cancer incurable - Les Echos](https://news.google.com/rss/articles/CBMi-AFBVV95cUxNTWg5Nk1aVEhnZ3pfMzBPU0U2ZmZaZm4xYkcweTJvTWE2bW5oWDZSTndJMGEwNGlCTGZsTWpPQUN0NHBmVV9ZNjhMWmVSMnJkVFhPRUtxcGxjRVpkbnM5OVVxbXJZcC1NRUpNeDNxRWFuLXBDSU50NDdKWkN2ZFBiS05BUVpidnVKVm1mb3hfaWpBbjBILUliSjh3dGFtS3otbHpfcHV0QnJyZ1MxOHdSMEdyajlTRlFQdGxPWHJmdkFnZnpHZzBvazVwUDNqTDlJSTJ3QlNSM1EzeHhIcE9jOWh2UTVtYjJjdGNOcjNUODk3QmdvbzhzQw?oc=5)
+
+2026-12-12
+
+Source: [Les Echos](https://news.google.com/rss/articles/CBMi-AFBVV95cUxNTWg5Nk1aVEhnZ3pfMzBPU0U2ZmZaZm4xYkcweTJvTWE2bW5oWDZSTndJMGEwNGlCTGZsTWpPQUN0NHBmVV9ZNjhMWmVSMnJkVFhPRUtxcGxjRVpkbnM5OVVxbXJZcC1NRUpNeDNxRWFuLXBDSU50NDdKWkN2ZFBiS05BUVpidnVKVm1mb3hfaWpBbjBILUliSjh3dGFtS3otbHpfcHV0QnJyZ1MxOHdSMEdyajlTRlFQdGxPWHJmdkFnZnpHZzBvazVwUDNqTDlJSTJ3QlNSM1EzeHhIcE9jOWh2UTVtYjJjdGNOcjNUODk3QmdvbzhzQw?oc=5)
+
+---
+
+### [« Mes jours sont comptés » : le cri d’alerte de cette personnalité toulonnaise pour l’accès à un médicament « révolutionnaire » contre le cancer du pancréas](https://news.google.com/rss/articles/CBMimAJBVV95cUxNa29paEUtcGFycmtZdGxBZDByWGRWNFpkNDdlclA2ZVZITXc5cWpBTHYyUXllWFlEMXlsMDB2Qk9VU0pGa1ZBVUpQQjNvTUpUVmtNM3puWFAzdUNlUHlnZnNERWFPcndFYTZ3TTVjRWZPWmVPTF91OXBvZ0pSSmI3Tm9EUm5fbExYSUFCU044Y3dfMjFaNU1sYTFNQk5iblJaR2F1T1JsenBkTmdXaUdqcTB5WGhRSmFBMkduN0QxT3dLclZFVEllSmd3d1drdTR6aVVqby1xaFNvZkFkdVJDLVJaUWxpbVVRakhiRHdmeHplMHZvNERRc2dBaUhoZDBaakFaZm9EdXo1UkdCWE81OWpUbkdkY0Nq?oc=5)
+
+2026-12-12
+
+Source: [Nice-Matin](https://news.google.com/rss/articles/CBMimAJBVV95cUxNa29paEUtcGFycmtZdGxBZDByWGRWNFpkNDdlclA2ZVZITXc5cWpBTHYyUXllWFlEMXlsMDB2Qk9VU0pGa1ZBVUpQQjNvTUpUVmtNM3puWFAzdUNlUHlnZnNERWFPcndFYTZ3TTVjRWZPWmVPTF91OXBvZ0pSSmI3Tm9EUm5fbExYSUFCU044Y3dfMjFaNU1sYTFNQk5iblJaR2F1T1JsenBkTmdXaUdqcTB5WGhRSmFBMkduN0QxT3dLclZFVEllSmd3d1drdTR6aVVqby1xaFNvZkFkdVJDLVJaUWxpbVVRakhiRHdmeHplMHZvNERRc2dBaUhoZDBaakFaZm9EdXo1UkdCWE81OWpUbkdkY0Nq?oc=5)
+
+---
+
 ### [Québec devient la première province à prendre en charge un traitement novateur contre le cancer de l’ovaire - Noovo Info](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPcXRINGhiQmYxTzAtdXc3WUI3OHRHVGNIb0Qwd1FlT1hMejNtMXlmMF9JQmJsaU5jazJMZFY0RzZUbHRZLVhISGlOcWluRE9tQWdqRDBrbTVra3hvQ2FDeWZfVklJamVzeVE4OEd2NDlJYnQxdmF0RENMekljVmlPbW5kemRqUGIwZ1dwdDNUZUVyZm1ObHlQZGEwY2RqdTVZd3d4cjVqNzVtYXFxNEdQVVNDTlozY3k3NTBNdHctUW1VVEpuS0JGQWQzbHNwcGtZQVRHcjVDN29XdWpHQVY0Z3NSY1oxZjh2QXVZZmln?oc=5)
 
 2026-12-11
@@ -434,22 +450,6 @@ Source: [La Crème Du Gaming](https://news.google.com/rss/articles/CBMipAJBVV95c
 2026-12-07
 
 Source: [Xboxygen](https://news.google.com/rss/articles/CBMijAFBVV95cUxONlBuQ2RNWnB3T2hydnRQV3BsZ084d1NGRUw2UkpObjlRdldtREVZYzBKSXJITEtxYzIzVGRXSjVDTGpDUUxmYmQwQUtoNzBmQnpxeDBGVkh5bGpxZkh5VkQ1SkFMUHkzdm5ZTFluUFNIQXFpbHEtVDdnYmtHRXJfU2E5enJ4VnBpejJGdA?oc=5)
-
----
-
-### [Une patiente ayant bénéficié d'une greffe de rein a découvert un cancer à partir d'une petite tache violette sur son ongle.](https://news.google.com/rss/articles/CBMijgFBVV95cUxPam5vR05mMWo0d1h1ajFLem1Fb1dpSnY4aDFPX2EzaUZoYy13bXdoZmRfcmExcDRkZm1seWM0WE9vdlFqMV9POXNEdFpqaWM0eDhNQ1RxZFg3LXZqakJZTTdwYkZTWUYzZnFGaWhzMUpNaXpsbktneEgyUFozbHRtTGI4eng3NEE1S0dHR3Fn?oc=5)
-
-2026-12-07
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxPam5vR05mMWo0d1h1ajFLem1Fb1dpSnY4aDFPX2EzaUZoYy13bXdoZmRfcmExcDRkZm1seWM0WE9vdlFqMV9POXNEdFpqaWM0eDhNQ1RxZFg3LXZqakJZTTdwYkZTWUYzZnFGaWhzMUpNaXpsbktneEgyUFozbHRtTGI4eng3NEE1S0dHR3Fn?oc=5)
-
----
-
-### [Une vétérane américaine atteinte d’un cancer affirme que le Canada lui a proposé l’euthanasie avant qu’elle ne voie un oncologue.](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNbUwteHRQRlJ0aGVveUwxRW5aaW1ORlJFclhFMkxKNWZDYWF4Qk1sa3JvaUJNVnl1ZWlRMlAtUFFDUVZuU18xS0Y2ZUxuQ2VBTVk2dkxDeWtUWjlIS2dFQ0VBZXFTUm1qUllWQm9OdHNPZVU3d0Jmc29VbjdPZ3NuVjItNFN3R2ltUUxlWU93V0ViXzUyREY5aVZ6LUd4X3h5eFYxWVFwYXhnQjFxcm1ud293LU90UTNhZzZJOU9YSS0yQ3N3OEhoMU1LeVNSeW1DcTJBQVJ4YUo2TnZjMlRfaVpycnNBRjEwdUlWY0c2bw?oc=5)
-
-2026-12-07
-
-Source: [Infovaticana.com](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNbUwteHRQRlJ0aGVveUwxRW5aaW1ORlJFclhFMkxKNWZDYWF4Qk1sa3JvaUJNVnl1ZWlRMlAtUFFDUVZuU18xS0Y2ZUxuQ2VBTVk2dkxDeWtUWjlIS2dFQ0VBZXFTUm1qUllWQm9OdHNPZVU3d0Jmc29VbjdPZ3NuVjItNFN3R2ltUUxlWU93V0ViXzUyREY5aVZ6LUd4X3h5eFYxWVFwYXhnQjFxcm1ud293LU90UTNhZzZJOU9YSS0yQ3N3OEhoMU1LeVNSeW1DcTJBQVJ4YUo2TnZjMlRfaVpycnNBRjEwdUlWY0c2bw?oc=5)
 
 ---
 
