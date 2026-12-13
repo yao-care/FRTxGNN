@@ -1,16 +1,101 @@
 ---
-layout: id_redirect
-permalink: /news/difluprednate/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Actualités sur Difluprednate"
+parent: Actualités santé
 nav_exclude: true
+description: "Actualités santé concernant Difluprednate. 10 indications prédites."
+permalink: /news/difluprednate/
+last_modified_at: 2026-12-13
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/difluprednate/">
-<meta http-equiv="refresh" content="0; url=/drugs/difluprednate/">
-<script>location="/drugs/difluprednate/"</script>
-<a href="/drugs/difluprednate/">/drugs/difluprednate/</a>
-</html>
+
+# Actualités sur Difluprednate
+
+[← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Quelles actualités concernent Difluprednate ?">
+<strong>Difluprednate</strong> compte actuellement <strong>1 articles d’actualité</strong> et 10 indications prédites.
+</p>
+
+<div class="key-takeaway">
+Cette page associe les indications prédites par l’IA pour Difluprednate aux dernières actualités santé. Les indications surlignées en orange ont fait l’objet d’une couverture médiatique récente.
+</div>
+
+<div class="drug-info-card">
+<strong>Informations sur le médicament</strong>
+<ul>
+<li><strong>Niveau de preuve</strong>: L5</li>
+<li><strong>Indications prédites (10)</strong>:<ul>
+<li>familial adrenal hypoplasia with absent pituitary luteinizing hormone</li>
+<li>Kératose séborrhéique (seborrheic keratosis)</li>
+<li>PAGOD syndrome</li>
+<li>Kératose inverse folliculaire vulvaire (vulvar inverted follicular keratosis)</li>
+<li class="indication-matched">adrenocortical insufficiency<span class="indication-tag">📰 insuffisance surrénalienne</span></li>
+<li>Dermatite séborrhéique (seborrheic dermatitis)</li>
+<li>46,XY disorder of sex development</li>
+<li>necrobiosis lipoidica</li>
+<li>nephrotic syndrome</li>
+<li>iris disease</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/difluprednate/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
+</div>
+
+## Actualités associées (1)
+
+### [Les patients atteints de goutte développent des déformations articulaires et une insuffisance surrénalienne en raison de l'automédication.](https://news.google.com/rss/articles/CBMimwFBVV95cUxOSDV0V1pHWXVTdWVjSmVBbXUzcHZiamVyY0szUkUxVjRNSEQ0bmJ3RGpGOTV2REFxUDNvRzZIdUI4YWRrcm5sa3Vva0RMLTB3X1lBMkhxLUZZZ3BjMnZkdzJZaGpHdUdFdmt5N0FmR3c2YlFHbVZabEpESDUwakZqX3hvUllHZ2Q4ZExUVFYtdDlDdmwwUHBxSldncw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">insuffisance surrénalienne</span>
+
+<span class="news-basis">Lien: “insuffisance surrénalienne” → indication prédite «&nbsp;adrenocortical insufficiency&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxOSDV0V1pHWXVTdWVjSmVBbXUzcHZiamVyY0szUkUxVjRNSEQ0bmJ3RGpGOTV2REFxUDNvRzZIdUI4YWRrcm5sa3Vva0RMLTB3X1lBMkhxLUZZZ3BjMnZkdzJZaGpHdUdFdmt5N0FmR3c2YlFHbVZabEpESDUwakZqX3hvUllHZ2Q4ZExUVFYtdDlDdmwwUHBxSldncw?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Avertissement</strong>: Les actualités de cette page sont collectées automatiquement et servent uniquement de référence pour la recherche ; elles ne constituent pas un avis médical.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Idelalisib. 6 indications prédites."
 permalink: /news/idelalisib/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Actualités sur Idelalisib
@@ -40,6 +40,16 @@ Cette page associe les indications prédites par l’IA pour Idelalisib aux dern
 
 ## Actualités associées (50)
 
+### [Les données de l'étude MANGROVE de phase 3 sur BRUKINSA de BeOne présentées à l'ASH montrent une survie sans progression sans précédent chez les patients atteints d'un lymphome à cellules du manteau non traité auparavant](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNFNJZUZ0Z0gwOEFMUHMxLWFCR1JjVi01Q2hiY1I4MExUaHVLY1ZvMnBLZVZURzVCSjlGeU13UkdZemVublIxWE9wODdHcm8xZ013MjBoaDdZTjBWZjA4OHh3bUl3VDNJbzlVX1Z5LTdrY3JFLVpjQXlkdWRhelgyVElkMU1Yb2xlNWNoUXZ5dXVnTENJYjFBZ1Jfcm11X01UVVVJNGQtRlBvUlNia3Y1d0U1dXQxUVpKVWZrcGNhdXl4MW8zdWVaTG02OXhCRzRDQ0x5MHlMRTVfVl9feVhR?oc=5)
+
+2026-12-12 <span class="news-indication-tag">lymphome à cellules du manteau</span>
+
+<span class="news-basis">Lien: “lymphome à cellules du manteau” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
+
+Source: [Lelezard](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNFNJZUZ0Z0gwOEFMUHMxLWFCR1JjVi01Q2hiY1I4MExUaHVLY1ZvMnBLZVZURzVCSjlGeU13UkdZemVublIxWE9wODdHcm8xZ013MjBoaDdZTjBWZjA4OHh3bUl3VDNJbzlVX1Z5LTdrY3JFLVpjQXlkdWRhelgyVElkMU1Yb2xlNWNoUXZ5dXVnTENJYjFBZ1Jfcm11X01UVVVJNGQtRlBvUlNia3Y1d0U1dXQxUVpKVWZrcGNhdXl4MW8zdWVaTG02OXhCRzRDQ0x5MHlMRTVfVl9feVhR?oc=5) · [Yahoo Finance France](https://news.google.com/rss/articles/CBMinAFBVV95cUxNMnZNTUNOZkpVQjNVbW5ITHJEMTlqR0lKNGwyaGs0MG5qbm1ETUVFM2R0NF9VZmpLV0hvc0kwbUlSUXd0TW9obEdHT2p0NHJtZWtMa3VaWG9uWnhyN190VWVnRzZhWGM0Yk5sNnNudkZmNUgzcE9meDcxbkVnbnltMFVwdDFVdHQ0clJqdVVzXzZvVGdQTVl5SFZGVjE?oc=5)
+
+---
+
 ### [« Ça bouge dans le cancer du pancréas » : comment le Rasonque est devenu le premier médicament à agir sur ce cancer incurable - Les Echos](https://news.google.com/rss/articles/CBMi-AFBVV95cUxNTWg5Nk1aVEhnZ3pfMzBPU0U2ZmZaZm4xYkcweTJvTWE2bW5oWDZSTndJMGEwNGlCTGZsTWpPQUN0NHBmVV9ZNjhMWmVSMnJkVFhPRUtxcGxjRVpkbnM5OVVxbXJZcC1NRUpNeDNxRWFuLXBDSU50NDdKWkN2ZFBiS05BUVpidnVKVm1mb3hfaWpBbjBILUliSjh3dGFtS3otbHpfcHV0QnJyZ1MxOHdSMEdyajlTRlFQdGxPWHJmdkFnZnpHZzBvazVwUDNqTDlJSTJ3QlNSM1EzeHhIcE9jOWh2UTVtYjJjdGNOcjNUODk3QmdvbzhzQw?oc=5)
 
 2026-12-12 <span class="news-indication-tag">cancer</span>
@@ -57,6 +67,16 @@ Source: [Les Echos](https://news.google.com/rss/articles/CBMi-AFBVV95cUxNTWg5Nk1
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
 
 Source: [Nice-Matin](https://news.google.com/rss/articles/CBMimAJBVV95cUxNa29paEUtcGFycmtZdGxBZDByWGRWNFpkNDdlclA2ZVZITXc5cWpBTHYyUXllWFlEMXlsMDB2Qk9VU0pGa1ZBVUpQQjNvTUpUVmtNM3puWFAzdUNlUHlnZnNERWFPcndFYTZ3TTVjRWZPWmVPTF91OXBvZ0pSSmI3Tm9EUm5fbExYSUFCU044Y3dfMjFaNU1sYTFNQk5iblJaR2F1T1JsenBkTmdXaUdqcTB5WGhRSmFBMkduN0QxT3dLclZFVEllSmd3d1drdTR6aVVqby1xaFNvZkFkdVJDLVJaUWxpbVVRakhiRHdmeHplMHZvNERRc2dBaUhoZDBaakFaZm9EdXo1UkdCWE81OWpUbkdkY0Nq?oc=5)
+
+---
+
+### [Fred Pellerin se confie sur le cancer de sa fille, aujourd'hui future infirmière à Sainte-Justine - Monde de Stars](https://news.google.com/rss/articles/CBMizwFBVV95cUxQUVIxX2FiSDQxZ2k0REJobURiZWpmX280N3RSSGRWQ0s2dFZxWjN4eUNmeVhyeUR5dHhBNmdiUnpEbFdzbWNjZ0t2STBELTE5dWNXbUd4Tkd0dTRVX1d3b1J0cXJ6ZmtvMnpXVU5razF2U01ubjVORGtwYnJOdXNNaGVXdGJ2dzlBdUZfQ2twRU02RGp5NXhzNER6Nm9jWDc2Q1E3UVRpSG9URUtqbDN6eC1SUXpJZnBIcmVKS1ZtUXdsbUctRk8yNV92XzNVRm8?oc=5)
+
+2026-12-11 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
+
+Source: [Monde de Stars](https://news.google.com/rss/articles/CBMizwFBVV95cUxQUVIxX2FiSDQxZ2k0REJobURiZWpmX280N3RSSGRWQ0s2dFZxWjN4eUNmeVhyeUR5dHhBNmdiUnpEbFdzbWNjZ0t2STBELTE5dWNXbUd4Tkd0dTRVX1d3b1J0cXJ6ZmtvMnpXVU5razF2U01ubjVORGtwYnJOdXNNaGVXdGJ2dzlBdUZfQ2twRU02RGp5NXhzNER6Nm9jWDc2Q1E3UVRpSG9URUtqbDN6eC1SUXpJZnBIcmVKS1ZtUXdsbUctRk8yNV92XzNVRm8?oc=5)
 
 ---
 
@@ -517,26 +537,6 @@ Source: [L'Humanité](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNOEV1O
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMieEFVX3lxTE01cG1EWm9IeTNzcVdoMEM4b1gzX0g4YlEwTnZKZldqTzVsV1gtSHRzVTlQT3ZqbWR1MEthOTRTb25KUUZKdy1rM2thYXpIZXhzN0hla0xtQXMzOTNZSUhIZ0hnVGVXVjIxSm93MC1rNEl0M0VxUVZwcg?oc=5)
-
----
-
-### [Bethesda invite un fan atteint d'un cancer en phase terminale à jouer à The Elder Scrolls 6 bien avant sa sortie - La Crème Du Gaming](https://news.google.com/rss/articles/CBMipAJBVV95cUxPTWNDYWg0emhQVGRIOWYyRjY2aDBIeTM2YWpkaDJxR1NSVXNsWjBfbGUyNmJrRjlpNmtIeHRRbnp4TnkyNU9hZnpNamV0a2EzYmFlekxxVzNMa1M0RGx3eTlTOTJWSmxOeEpidEp2VjhWeW5RN1NubktyTGQzbFc2cHhOdlhsZ2lfU2ctaVdoWUxUYURIZkdpeXdlYzBIVnA5NEg5cmhnMUpxSG5EcjREcjYweGRlZjBjYzZ1Wm1WRUtwRlhhMERRLTdpd3UxWi1HZjJTS09IdHZBc0tNdzhPY2VIbHlxN2xJSTRiWTdLNW1SWnlxcWYyaENVVEtKSnlmWTd4ajc5bS1hSXNmNW9ObHU3bU9oSzVQLVh2RG9GVllWU1FI?oc=5)
-
-2026-12-07 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
-
-Source: [La Crème Du Gaming](https://news.google.com/rss/articles/CBMipAJBVV95cUxPTWNDYWg0emhQVGRIOWYyRjY2aDBIeTM2YWpkaDJxR1NSVXNsWjBfbGUyNmJrRjlpNmtIeHRRbnp4TnkyNU9hZnpNamV0a2EzYmFlekxxVzNMa1M0RGx3eTlTOTJWSmxOeEpidEp2VjhWeW5RN1NubktyTGQzbFc2cHhOdlhsZ2lfU2ctaVdoWUxUYURIZkdpeXdlYzBIVnA5NEg5cmhnMUpxSG5EcjREcjYweGRlZjBjYzZ1Wm1WRUtwRlhhMERRLTdpd3UxWi1HZjJTS09IdHZBc0tNdzhPY2VIbHlxN2xJSTRiWTdLNW1SWnlxcWYyaENVVEtKSnlmWTd4ajc5bS1hSXNmNW9ObHU3bU9oSzVQLVh2RG9GVllWU1FI?oc=5)
-
----
-
-### [The Elder Scrolls 6 : Bethesda réalise le rêve d'un joueur atteint d'un cancer](https://news.google.com/rss/articles/CBMijAFBVV95cUxONlBuQ2RNWnB3T2hydnRQV3BsZ084d1NGRUw2UkpObjlRdldtREVZYzBKSXJITEtxYzIzVGRXSjVDTGpDUUxmYmQwQUtoNzBmQnpxeDBGVkh5bGpxZkh5VkQ1SkFMUHkzdm5ZTFluUFNIQXFpbHEtVDdnYmtHRXJfU2E5enJ4VnBpejJGdA?oc=5)
-
-2026-12-07 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
-
-Source: [Xboxygen](https://news.google.com/rss/articles/CBMijAFBVV95cUxONlBuQ2RNWnB3T2hydnRQV3BsZ084d1NGRUw2UkpObjlRdldtREVZYzBKSXJITEtxYzIzVGRXSjVDTGpDUUxmYmQwQUtoNzBmQnpxeDBGVkh5bGpxZkh5VkQ1SkFMUHkzdm5ZTFluUFNIQXFpbHEtVDdnYmtHRXJfU2E5enJ4VnBpejJGdA?oc=5)
 
 ---
 

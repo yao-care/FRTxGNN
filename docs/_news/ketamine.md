@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Ketamine. 1 indications prédites."
 permalink: /news/ketamine/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-13
 ---
 
 # Actualités sur Ketamine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Ketamine ?">
-<strong>Ketamine</strong> compte actuellement <strong>8 articles d’actualité</strong> et 1 indications prédites.
+<strong>Ketamine</strong> compte actuellement <strong>9 articles d’actualité</strong> et 1 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Cette page associe les indications prédites par l’IA pour Ketamine aux derni�
 <p><a href="{{ '/drugs/ketamine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (8)
+## Actualités associées (9)
+
+### [FNB Momentum : profiter des rendements sans maux de tête - Les Affaires](https://news.google.com/rss/articles/CBMilAFBVV95cUxQaWVfLXo5RV95aE9jUFNLZUwxaHdFVW5ZNUdRM2dzRjkzdXlmTFdEX1JzUC1VUF9VSkU1MUFrcWZTa0tsYUZXazVpQXFlMUd4RC1rWHhISGNHRzd3ODZZQ1ZLNER5eEgxeHV0UmNDbUFObzQyMlczNnFkbGVYNjduTTJVb25sc2k4dWpVYTBkYl96cGgz?oc=5)
+
+2026-12-09 <span class="news-indication-tag">maux de tête</span>
+
+<span class="news-basis">Lien: “maux de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L1)</span>
+
+Source: [Les Affaires](https://news.google.com/rss/articles/CBMilAFBVV95cUxQaWVfLXo5RV95aE9jUFNLZUwxaHdFVW5ZNUdRM2dzRjkzdXlmTFdEX1JzUC1VUF9VSkU1MUFrcWZTa0tsYUZXazVpQXFlMUd4RC1rWHhISGNHRzd3ODZZQ1ZLNER5eEgxeHV0UmNDbUFObzQyMlczNnFkbGVYNjduTTJVb25sc2k4dWpVYTBkYl96cGgz?oc=5)
+
+---
 
 ### [Les propriétaires de MacBook Pro à écran OLED se plaignent de maux de tête](https://news.google.com/rss/articles/CBMibkFVX3lxTE5mcFczdmZ3T2diUEVHZ2xaM0xMVVh3U3pnOHotMW9TR000elhVWWF4MFg5ZlFmaDNfbExvNXp4SldZaC1BRjkxN3B3ZjZCSk01OEdQZmU2R19jNGVRdTY5LUNtaVNWRElwaW5TNk5n?oc=5)
 

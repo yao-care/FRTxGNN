@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Actualités sur Sclérose latérale amyotrophique (amyotrophic lateral sclerosis)"
+title: "Actualités sur maladie de Charcot (amyotrophic lateral sclerosis)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur Sclérose latérale amyotrophique (amyotrophic lateral sclerosis). 6 articles, 4 médicaments associés."
+description: "Actualités santé sur maladie de Charcot (amyotrophic lateral sclerosis). 9 articles, 4 médicaments associés."
 permalink: /news/amyotrophic-lateral-sclerosis/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-13
 ---
 
-# Actualités sur Sclérose latérale amyotrophique (amyotrophic lateral sclerosis)
+# Actualités sur maladie de Charcot (amyotrophic lateral sclerosis)
 
 [← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Quelles actualités concernent Sclérose latérale amyotrophique (amyotrophic lateral sclerosis) ?">
-<strong>Sclérose latérale amyotrophique (amyotrophic lateral sclerosis)</strong> compte actuellement <strong>6 articles d’actualité</strong> et 4 médicaments associés.
+<p class="key-answer" data-question="Quelles actualités concernent maladie de Charcot (amyotrophic lateral sclerosis) ?">
+<strong>maladie de Charcot (amyotrophic lateral sclerosis)</strong> compte actuellement <strong>9 articles d’actualité</strong> et 4 médicaments associés.
 </p>
 
 <div class="key-takeaway">
-Cette page rassemble les dernières actualités santé sur «&nbsp;Sclérose latérale amyotrophique&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
+Cette page rassemble les dernières actualités santé sur «&nbsp;maladie de Charcot&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
 </div>
 
 <div class="related-drugs-card">
@@ -33,7 +33,31 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;Sclérose lat
 </ul>
 </div>
 
-## Actualités associées (6)
+## Actualités associées (9)
+
+### [Antoine Mesnier - Son combat contre la maladie de Charcot en replay - C dans l'air l'invité - France TV](https://news.google.com/rss/articles/CBMilAFBVV95cUxOVTZ4QnE5OTc0aEpWdHc0MDBGQlJEM1pOZEZMaDAzbEZGaFZzaDN2dEV1dmhGd0t1Y1VzSV9KNmpwVlRGM2RCTUtDREZEQ2J5RmtRalRIbjlhUW12SlRMcDEwdmY4SHRPQkpNcUgtcEIzN19ZdWFFaHYwMnhwbVI3U0t2bVBZVGtYWmNlWWROSVd0eFpw?oc=5)
+
+2026-12-11
+
+Source: [France TV](https://news.google.com/rss/articles/CBMilAFBVV95cUxOVTZ4QnE5OTc0aEpWdHc0MDBGQlJEM1pOZEZMaDAzbEZGaFZzaDN2dEV1dmhGd0t1Y1VzSV9KNmpwVlRGM2RCTUtDREZEQ2J5RmtRalRIbjlhUW12SlRMcDEwdmY4SHRPQkpNcUgtcEIzN19ZdWFFaHYwMnhwbVI3U0t2bVBZVGtYWmNlWWROSVd0eFpw?oc=5)
+
+---
+
+### [Carry-le-Rouet : un relais aux flambeaux contre la maladie de Charcot](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNmZaOEpONElCNDA2NHkyYlAwelJ5cU5oc1p0cXI0NlZPQUFmZTdzTjNtSU1pYkxQWFRRSXRLbERPVlNrLXA0dUxuUzkyZmVUelgzWWRQSFZpUG83MU5IblljbXMycWpNUEFGa2lnRnh3WThEb01LSGpQelV3NVBRSjJBWGczOGNrdUQwMUQ2Vk5hbTRxZENZQnlqR0V0dWZUQWM1ZjJwMkxQTjRwNzNmUXlINkpfQ1Z4V21wU24wM29ZQk0?oc=5)
+
+2026-12-11
+
+Source: [Maritima](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNmZaOEpONElCNDA2NHkyYlAwelJ5cU5oc1p0cXI0NlZPQUFmZTdzTjNtSU1pYkxQWFRRSXRLbERPVlNrLXA0dUxuUzkyZmVUelgzWWRQSFZpUG83MU5IblljbXMycWpNUEFGa2lnRnh3WThEb01LSGpQelV3NVBRSjJBWGczOGNrdUQwMUQ2Vk5hbTRxZENZQnlqR0V0dWZUQWM1ZjJwMkxQTjRwNzNmUXlINkpfQ1Z4V21wU24wM29ZQk0?oc=5)
+
+---
+
+### [Lu pour vous. Un sexagénaire affronte la maladie de Charcot avec son écureuil - Le Progrès](https://news.google.com/rss/articles/CBMitgFBVV95cUxQOTZhZUxkTDhjdU9EaGRRdG8tdHJ2UTdyWFBOSGdwczN5MEZVVk5TR1loWk8wckJaMk5iMzhZLUZITVRmTTFTWVctLXRFTFJIcTdHb0FGamg1b2kxUklLNHJ3UkVyNkpRUTB2cUFxdjNuU044UzE3TnJJQ2RRU19zb25pT0M2VnVwRlBHZXlSeXBndDFzWURSaGYzQzNWMTZCLUxhczFOQTA5ek5tUUw1Tzc1MXpFZw?oc=5)
+
+2026-12-11
+
+Source: [Le Progrès](https://news.google.com/rss/articles/CBMitgFBVV95cUxQOTZhZUxkTDhjdU9EaGRRdG8tdHJ2UTdyWFBOSGdwczN5MEZVVk5TR1loWk8wckJaMk5iMzhZLUZITVRmTTFTWVctLXRFTFJIcTdHb0FGamg1b2kxUklLNHJ3UkVyNkpRUTB2cUFxdjNuU044UzE3TnJJQ2RRU19zb25pT0M2VnVwRlBHZXlSeXBndDFzWURSaGYzQzNWMTZCLUxhczFOQTA5ek5tUUw1Tzc1MXpFZw?oc=5)
+
+---
 
 ### [Martin Lavoie s’est éteint hier, le 7 décembre, à l’issue d’un combat courageux contre la sclérose latérale amyotrophique (SLA). - Média Photos Charlevoix](https://news.google.com/rss/articles/CBMi8AFBVV95cUxORnhsaHVxMnFrYjluc2xKZXRzc192NEo0MU4xaWdUZ2tyNE02WkNDRV9aOVhQLUhNc2hRVWd6ZDJDX1RaMjkxZlMwQncyVlNEd2dwM2hlZDZDU3VLQWhobXF3YUhwZ0E1d01mSVZ2dEF6M2VlUURoSEJiVVpaNzBoSjUtQmtuVjZYZ3lXaFVNZURXSWNzajItOWtxaUlCNEwzel9QNTVZbktheGpmcTFzWmVfeGRnWmNWUkxUTWdqYXlPdjlPUWt2dG13Wi1JQ1pWMVhadkdNb0R1RzRyV2NTRTlZY1dwV19xMVYyaGdEYXM?oc=5)
 

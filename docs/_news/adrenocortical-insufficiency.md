@@ -1,0 +1,46 @@
+---
+layout: default
+title: "Actualités sur insuffisance surrénalienne (adrenocortical insufficiency)"
+parent: Actualités santé
+nav_exclude: true
+description: "Actualités santé sur insuffisance surrénalienne (adrenocortical insufficiency). 1 articles, 1 médicaments associés."
+permalink: /news/adrenocortical-insufficiency/
+last_modified_at: 2026-12-13
+---
+
+# Actualités sur insuffisance surrénalienne (adrenocortical insufficiency)
+
+[← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Quelles actualités concernent insuffisance surrénalienne (adrenocortical insufficiency) ?">
+<strong>insuffisance surrénalienne (adrenocortical insufficiency)</strong> compte actuellement <strong>1 articles d’actualité</strong> et 1 médicaments associés.
+</p>
+
+<div class="key-takeaway">
+Cette page rassemble les dernières actualités santé sur «&nbsp;insuffisance surrénalienne&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
+</div>
+
+<div class="related-drugs-card">
+<strong>Médicaments ayant une indication prédite liée</strong>
+<p>Les indications prédites par l'IA des médicaments suivants incluent cette maladie. Les prédictions n'ont pas été validées cliniquement :</p>
+<ul>
+<li><a href="{{ '/drugs/difluprednate/' | relative_url }}">Difluprednate</a></li>
+</ul>
+</div>
+
+## Actualités associées (1)
+
+### [Les patients atteints de goutte développent des déformations articulaires et une insuffisance surrénalienne en raison de l'automédication.](https://news.google.com/rss/articles/CBMimwFBVV95cUxOSDV0V1pHWXVTdWVjSmVBbXUzcHZiamVyY0szUkUxVjRNSEQ0bmJ3RGpGOTV2REFxUDNvRzZIdUI4YWRrcm5sa3Vva0RMLTB3X1lBMkhxLUZZZ3BjMnZkdzJZaGpHdUdFdmt5N0FmR3c2YlFHbVZabEpESDUwakZqX3hvUllHZ2Q4ZExUVFYtdDlDdmwwUHBxSldncw?oc=5)
+
+2026-12-11
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxOSDV0V1pHWXVTdWVjSmVBbXUzcHZiamVyY0szUkUxVjRNSEQ0bmJ3RGpGOTV2REFxUDNvRzZIdUI4YWRrcm5sa3Vva0RMLTB3X1lBMkhxLUZZZ3BjMnZkdzJZaGpHdUdFdmt5N0FmR3c2YlFHbVZabEpESDUwakZqX3hvUllHZ2Q4ZExUVFYtdDlDdmwwUHBxSldncw?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Avertissement</strong>: Les actualités de cette page sont collectées automatiquement et servent uniquement de référence pour la recherche ; elles ne constituent pas un avis médical.
+</div>

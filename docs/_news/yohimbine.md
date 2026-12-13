@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Yohimbine. 9 indications prédites."
 permalink: /news/yohimbine/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Actualités sur Yohimbine
@@ -100,6 +100,16 @@ Source: [Femmes du Maroc](https://news.google.com/rss/articles/CBMipgFBVV95cUxNN
 <span class="news-basis">Lien: “rhume” → indication prédite «&nbsp;common cold&nbsp;» (L5)</span>
 
 Source: [KarloBag.eu](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQTJNOFFCdEtpNWlpM2JhVUNxcFVEZmxGM0RfMEEtMm43N0RQQWVET0FDSG95X29XODR2cWMxV2pWQUxHTkFySWEyUlJCNmRLQkRjMVZ4dzZuSFV6MkZKZUZJZnYzWDNqR3JRamx2eHFnQ1dXYXVieGVPd0tKUGJMQzJQcWJfSHpLQXR2VS1FTVVhbXZ4TTNPUUZsei1ZY1BSamJTdUdoRkdkTEtFQzB3XzVQeUZEeDB6bFdRbGFTektwdU0?oc=5)
+
+---
+
+### [FNB Momentum : profiter des rendements sans maux de tête - Les Affaires](https://news.google.com/rss/articles/CBMilAFBVV95cUxQaWVfLXo5RV95aE9jUFNLZUwxaHdFVW5ZNUdRM2dzRjkzdXlmTFdEX1JzUC1VUF9VSkU1MUFrcWZTa0tsYUZXazVpQXFlMUd4RC1rWHhISGNHRzd3ODZZQ1ZLNER5eEgxeHV0UmNDbUFObzQyMlczNnFkbGVYNjduTTJVb25sc2k4dWpVYTBkYl96cGgz?oc=5)
+
+2026-12-09 <span class="news-indication-tag">maux de tête</span>
+
+<span class="news-basis">Lien: “maux de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L5)</span>
+
+Source: [Les Affaires](https://news.google.com/rss/articles/CBMilAFBVV95cUxQaWVfLXo5RV95aE9jUFNLZUwxaHdFVW5ZNUdRM2dzRjkzdXlmTFdEX1JzUC1VUF9VSkU1MUFrcWZTa0tsYUZXazVpQXFlMUd4RC1rWHhISGNHRzd3ODZZQ1ZLNER5eEgxeHV0UmNDbUFObzQyMlczNnFkbGVYNjduTTJVb25sc2k4dWpVYTBkYl96cGgz?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [IMDb](https://news.google.com/rss/articles/CBMidEFVX3lxTE51ZlNmTE1iYW5N
 <span class="news-basis">Lien: “rhume” → indication prédite «&nbsp;common cold&nbsp;» (L5)</span>
 
 Source: [Top Santé](https://news.google.com/rss/articles/CBMinAFBVV95cUxOVnFDRDNScWVFcGZYbHc2RlFDXy1RZVJSUkk1WkIzUlNMdkZ2cW9VZVp6VjdWWmxqSkxvQWRYZmktRU5iMGFaMDVYdk9QcTM0R21YUmYySXRYSm9LNlpOSFdjTmZweWFob2hZSVFsdW12TU1VT09VRkJaRWdrQ0s5ai1Vb29HME80cGNnNTl5MXQzcURhaHpiMElCTzY?oc=5)
-
----
-
-### [TDAH : Une simple mode ? Le consensus de 118 experts de 29 pays rétablit enfin la vérité sur ce trouble](https://news.google.com/rss/articles/CBMi-AFBVV95cUxPSHlJd0JfY0tmSDFEaDloWnFFWER4N2lLaFgxeWpzd25BV1RLSFBQZ2ZxbmhDYVV6ZDRBTzZsV2Vyb2dzMTNiRG1Oc3BqVWQyZmNtYWUtSkhNUEtTNXUyZG1xcHZKaVlqcWNSN200Sm9IRGNlLU5aNnpPTWVNcW0tbXJPSEFFN3NxNEoxVDM2NFJsTVlsNlFDeW1CSTZDWlBJc2haanBHTVJaUkw4X05XRVB6X0loQzJIdFJMVDR2cmt2NzJHN2xvcjRaTGZZelA0OHNZV2E3RzF6RVBSR21hQzNTcng2T2doZ0FhbTFURUVORWFCNUF1LQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L4)</span>
-
-Source: [Doctissimo](https://news.google.com/rss/articles/CBMi-AFBVV95cUxPSHlJd0JfY0tmSDFEaDloWnFFWER4N2lLaFgxeWpzd25BV1RLSFBQZ2ZxbmhDYVV6ZDRBTzZsV2Vyb2dzMTNiRG1Oc3BqVWQyZmNtYWUtSkhNUEtTNXUyZG1xcHZKaVlqcWNSN200Sm9IRGNlLU5aNnpPTWVNcW0tbXJPSEFFN3NxNEoxVDM2NFJsTVlsNlFDeW1CSTZDWlBJc2haanBHTVJaUkw4X05XRVB6X0loQzJIdFJMVDR2cmt2NzJHN2xvcjRaTGZZelA0OHNZV2E3RzF6RVBSR21hQzNTcng2T2doZ0FhbTFURUVORWFCNUF1LQ?oc=5)
 
 ---
 

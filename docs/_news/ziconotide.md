@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Ziconotide. 9 indications prédites."
 permalink: /news/ziconotide/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Actualités sur Ziconotide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Ziconotide ?">
-<strong>Ziconotide</strong> compte actuellement <strong>29 articles d’actualité</strong> et 9 indications prédites.
+<strong>Ziconotide</strong> compte actuellement <strong>30 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -35,13 +35,23 @@ Cette page associe les indications prédites par l’IA pour Ziconotide aux dern
 <li>open-angle glaucoma</li>
 <li>obsolete neurogenic bladder (disease)</li>
 <li>glaucome héréditaire primitif (primary hereditary glaucoma)</li>
-<li>preeclampsia</li>
+<li class="indication-matched">preeclampsia<span class="indication-tag">📰 prééclampsie</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/ziconotide/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (29)
+## Actualités associées (30)
+
+### [Endométriose, prééclampsie, ménopause précoce : ces antécédents féminins qui peuvent alerter sur le risque d'infarctus - Top Santé](https://news.google.com/rss/articles/CBMijwJBVV95cUxQYXhkcFQtN0JMOGQ0NVZRd2hUSkZpeWRuR0hXbTFnMURnWmRlcHpleDhVcWlvMGtObmNHTThXczdDX1Y0SldaZ1gzeThZXzA1Zk02XzRxdE9udDNwVS0weWR1dFhxaXB4M3E5QW5vaDJvUGJpVzEzbDA4UTFobVlDUmlrNkRKX3lXQTYyNE9ORzc1ZVRqRjY0X0l3R1JKSGFZd1NHcEVoMk9MTnpYckdOZldnTlFLRkRJZzV1M1FtQ0gzcThQdlBmZlRDQkI0UGlRcDRGTlZtOFhpaHMta3MxSFgtQ1pESjh1MDNNWUtMeUZEMmVzTjdISUc2akh1Y0htVktKdHJFRmdtUzdsYkRv?oc=5)
+
+2026-12-13 <span class="news-indication-tag">prééclampsie</span> <span class="news-indication-tag">ménopause précoce</span>
+
+<span class="news-basis">Lien: “prééclampsie” → indication prédite «&nbsp;preeclampsia&nbsp;» (L5)</span>
+
+Source: [Top Santé](https://news.google.com/rss/articles/CBMijwJBVV95cUxQYXhkcFQtN0JMOGQ0NVZRd2hUSkZpeWRuR0hXbTFnMURnWmRlcHpleDhVcWlvMGtObmNHTThXczdDX1Y0SldaZ1gzeThZXzA1Zk02XzRxdE9udDNwVS0weWR1dFhxaXB4M3E5QW5vaDJvUGJpVzEzbDA4UTFobVlDUmlrNkRKX3lXQTYyNE9ORzc1ZVRqRjY0X0l3R1JKSGFZd1NHcEVoMk9MTnpYckdOZldnTlFLRkRJZzV1M1FtQ0gzcThQdlBmZlRDQkI0UGlRcDRGTlZtOFhpaHMta3MxSFgtQ1pESjh1MDNNWUtMeUZEMmVzTjdISUc2akh1Y0htVktKdHJFRmdtUzdsYkRv?oc=5)
+
+---
 
 ### [Migraine : ces injections pourraient faire gagner plusieurs jours sans douleur chaque mois - Top Santé](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUm1aTVdUT01vdjNMSjhvLW1tNzJWQXoxMjBhQWtNRlZ6elNQYU1sRnplTGpXNGgtTUEwOG0zbDZVazNpTlpUXzQzZTd5ZWlzem92YzVHa0VvXzBVOURXSGhRa3BFT1lVZ1RscW9RN0E1SGQyX2NVWDJndFgySmh2NkVTcV92WV9Ba0Y3Y0ozVkNPNGdyaVJYS3U5Y0lIbDBvQmVvellYSGhjWUp4c19iS1lEZ1hnX2s4dkdQTVhEMVFYOGRvZ0w3Vm43emtKcERuNzFZOTJDcl9JUjVhWTJuaVFTT2dneXlDSVdnNDFTVUI4b0RO?oc=5)
 

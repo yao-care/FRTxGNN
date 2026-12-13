@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Cobimetinib. 9 indications prédites."
 permalink: /news/cobimetinib/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-13
 ---
 
 # Actualités sur Cobimetinib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Cobimetinib ?">
-<strong>Cobimetinib</strong> compte actuellement <strong>6 articles d’actualité</strong> et 9 indications prédites.
+<strong>Cobimetinib</strong> compte actuellement <strong>9 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,37 @@ Cette page associe les indications prédites par l’IA pour Cobimetinib aux der
 <p><a href="{{ '/drugs/cobimetinib/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (6)
+## Actualités associées (9)
+
+### [Antoine Mesnier - Son combat contre la maladie de Charcot en replay - C dans l'air l'invité - France TV](https://news.google.com/rss/articles/CBMilAFBVV95cUxOVTZ4QnE5OTc0aEpWdHc0MDBGQlJEM1pOZEZMaDAzbEZGaFZzaDN2dEV1dmhGd0t1Y1VzSV9KNmpwVlRGM2RCTUtDREZEQ2J5RmtRalRIbjlhUW12SlRMcDEwdmY4SHRPQkpNcUgtcEIzN19ZdWFFaHYwMnhwbVI3U0t2bVBZVGtYWmNlWWROSVd0eFpw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">maladie de Charcot</span>
+
+<span class="news-basis">Lien: “maladie de Charcot” → indication prédite «&nbsp;Sclérose latérale amyotrophique (amyotrophic lateral sclerosis)&nbsp;» (L5)</span>
+
+Source: [France TV](https://news.google.com/rss/articles/CBMilAFBVV95cUxOVTZ4QnE5OTc0aEpWdHc0MDBGQlJEM1pOZEZMaDAzbEZGaFZzaDN2dEV1dmhGd0t1Y1VzSV9KNmpwVlRGM2RCTUtDREZEQ2J5RmtRalRIbjlhUW12SlRMcDEwdmY4SHRPQkpNcUgtcEIzN19ZdWFFaHYwMnhwbVI3U0t2bVBZVGtYWmNlWWROSVd0eFpw?oc=5)
+
+---
+
+### [Carry-le-Rouet : un relais aux flambeaux contre la maladie de Charcot](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNmZaOEpONElCNDA2NHkyYlAwelJ5cU5oc1p0cXI0NlZPQUFmZTdzTjNtSU1pYkxQWFRRSXRLbERPVlNrLXA0dUxuUzkyZmVUelgzWWRQSFZpUG83MU5IblljbXMycWpNUEFGa2lnRnh3WThEb01LSGpQelV3NVBRSjJBWGczOGNrdUQwMUQ2Vk5hbTRxZENZQnlqR0V0dWZUQWM1ZjJwMkxQTjRwNzNmUXlINkpfQ1Z4V21wU24wM29ZQk0?oc=5)
+
+2026-12-11 <span class="news-indication-tag">maladie de Charcot</span>
+
+<span class="news-basis">Lien: “maladie de Charcot” → indication prédite «&nbsp;Sclérose latérale amyotrophique (amyotrophic lateral sclerosis)&nbsp;» (L5)</span>
+
+Source: [Maritima](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNmZaOEpONElCNDA2NHkyYlAwelJ5cU5oc1p0cXI0NlZPQUFmZTdzTjNtSU1pYkxQWFRRSXRLbERPVlNrLXA0dUxuUzkyZmVUelgzWWRQSFZpUG83MU5IblljbXMycWpNUEFGa2lnRnh3WThEb01LSGpQelV3NVBRSjJBWGczOGNrdUQwMUQ2Vk5hbTRxZENZQnlqR0V0dWZUQWM1ZjJwMkxQTjRwNzNmUXlINkpfQ1Z4V21wU24wM29ZQk0?oc=5)
+
+---
+
+### [Lu pour vous. Un sexagénaire affronte la maladie de Charcot avec son écureuil - Le Progrès](https://news.google.com/rss/articles/CBMitgFBVV95cUxQOTZhZUxkTDhjdU9EaGRRdG8tdHJ2UTdyWFBOSGdwczN5MEZVVk5TR1loWk8wckJaMk5iMzhZLUZITVRmTTFTWVctLXRFTFJIcTdHb0FGamg1b2kxUklLNHJ3UkVyNkpRUTB2cUFxdjNuU044UzE3TnJJQ2RRU19zb25pT0M2VnVwRlBHZXlSeXBndDFzWURSaGYzQzNWMTZCLUxhczFOQTA5ek5tUUw1Tzc1MXpFZw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">maladie de Charcot</span>
+
+<span class="news-basis">Lien: “maladie de Charcot” → indication prédite «&nbsp;Sclérose latérale amyotrophique (amyotrophic lateral sclerosis)&nbsp;» (L5)</span>
+
+Source: [Le Progrès](https://news.google.com/rss/articles/CBMitgFBVV95cUxQOTZhZUxkTDhjdU9EaGRRdG8tdHJ2UTdyWFBOSGdwczN5MEZVVk5TR1loWk8wckJaMk5iMzhZLUZITVRmTTFTWVctLXRFTFJIcTdHb0FGamg1b2kxUklLNHJ3UkVyNkpRUTB2cUFxdjNuU044UzE3TnJJQ2RRU19zb25pT0M2VnVwRlBHZXlSeXBndDFzWURSaGYzQzNWMTZCLUxhczFOQTA5ek5tUUw1Tzc1MXpFZw?oc=5)
+
+---
 
 ### [Martin Lavoie s’est éteint hier, le 7 décembre, à l’issue d’un combat courageux contre la sclérose latérale amyotrophique (SLA). - Média Photos Charlevoix](https://news.google.com/rss/articles/CBMi8AFBVV95cUxORnhsaHVxMnFrYjluc2xKZXRzc192NEo0MU4xaWdUZ2tyNE02WkNDRV9aOVhQLUhNc2hRVWd6ZDJDX1RaMjkxZlMwQncyVlNEd2dwM2hlZDZDU3VLQWhobXF3YUhwZ0E1d01mSVZ2dEF6M2VlUURoSEJiVVpaNzBoSjUtQmtuVjZYZ3lXaFVNZURXSWNzajItOWtxaUlCNEwzel9QNTVZbktheGpmcTFzWmVfeGRnWmNWUkxUTWdqYXlPdjlPUWt2dG13Wi1JQ1pWMVhadkdNb0R1RzRyV2NTRTlZY1dwV19xMVYyaGdEYXM?oc=5)
 

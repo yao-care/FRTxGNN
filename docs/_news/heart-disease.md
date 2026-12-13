@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Actualités sur maladies cardiaques (heart disease)"
+title: "Actualités sur insuffisance cardiaque (heart disease)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur maladies cardiaques (heart disease). 9 articles, 3 médicaments associés."
+description: "Actualités santé sur insuffisance cardiaque (heart disease). 14 articles, 3 médicaments associés."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
-# Actualités sur maladies cardiaques (heart disease)
+# Actualités sur insuffisance cardiaque (heart disease)
 
 [← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Quelles actualités concernent maladies cardiaques (heart disease) ?">
-<strong>maladies cardiaques (heart disease)</strong> compte actuellement <strong>9 articles d’actualité</strong> et 3 médicaments associés.
+<p class="key-answer" data-question="Quelles actualités concernent insuffisance cardiaque (heart disease) ?">
+<strong>insuffisance cardiaque (heart disease)</strong> compte actuellement <strong>14 articles d’actualité</strong> et 3 médicaments associés.
 </p>
 
 <div class="key-takeaway">
-Cette page rassemble les dernières actualités santé sur «&nbsp;maladies cardiaques&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
+Cette page rassemble les dernières actualités santé sur «&nbsp;insuffisance cardiaque&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
 </div>
 
 <div class="related-drugs-card">
@@ -32,13 +32,45 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;maladies card
 </ul>
 </div>
 
-## Actualités associées (9)
+## Actualités associées (14)
+
+### [Les personnes atteintes de diabète doivent faire attention aux symptômes de l'insuffisance cardiaque](https://news.google.com/rss/articles/CBMinAFBVV95cUxPdlRYZE9RMk40OEd5Q2toOTN5UXFwMUlkZ3BNcDJ4RmxNcW1GeVRmNTJIdTlLT0UtYmVmZi0zMkkwMDdTRkZwakV1RGMwbEJUTDNIbDNfUjlWR1dSSFhEdDB6S2lhdUh2Ukc1X3FLYi11R2RTN2llSWt0S1Y5WFFiRU1kTGE0U0FlV1FGbllLWTU1VFhmdDJ0T3JxX2k?oc=5)
+
+2026-12-13
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPdlRYZE9RMk40OEd5Q2toOTN5UXFwMUlkZ3BNcDJ4RmxNcW1GeVRmNTJIdTlLT0UtYmVmZi0zMkkwMDdTRkZwakV1RGMwbEJUTDNIbDNfUjlWR1dSSFhEdDB6S2lhdUh2Ukc1X3FLYi11R2RTN2llSWt0S1Y5WFFiRU1kTGE0U0FlV1FGbllLWTU1VFhmdDJ0T3JxX2k?oc=5)
+
+---
+
+### [Quand on a une maladie cardiaque, dormir plus de 9 heures chaque jour serait lié à un risque de décès supérieur de moitié environ, selon une étude américaine - Science et vie](https://news.google.com/rss/articles/CBMiuAJBVV95cUxQNGhBMUlTOW5JNkxZQjhJMzJUbjl0ZUQ2R2FlTm1OQzlkSXp4SGR5WnlGOFJSSjNiSjY1WGhYRkppQW9NTEJZRG9nNGlOVnB4ZWg4RWlZUW9RcGhQTGpyTlhLNVRTbE40Q194UmdRekdZLS1QVW5XRFZhdGpzYkE5WHpHTDJZXzlsRFdkNFlkRzJXcUhJUU8xMUhuSFpFNkVwNnI1N2lyZVpHY0xqVGYzRmJOLTMyaHV6VjE5VnQ5RDNrUXo2bFRyX1ZmMkt6dGpJdkpBdlc4TkFwTXBGb1Zkdy1KM1hldWRYbC1PcGlFNERrbHRsblpGaG5rNnJOSExWZHkwektEVzFxSzFPLXJxMkt3cWFjYXAza3ZqQ2tqdE5vc0Z0VVNHQi1ZYTBBaVRoVkdjMkNEaTQ?oc=5)
+
+2026-12-11
+
+Source: [Science et vie](https://news.google.com/rss/articles/CBMiuAJBVV95cUxQNGhBMUlTOW5JNkxZQjhJMzJUbjl0ZUQ2R2FlTm1OQzlkSXp4SGR5WnlGOFJSSjNiSjY1WGhYRkppQW9NTEJZRG9nNGlOVnB4ZWg4RWlZUW9RcGhQTGpyTlhLNVRTbE40Q194UmdRekdZLS1QVW5XRFZhdGpzYkE5WHpHTDJZXzlsRFdkNFlkRzJXcUhJUU8xMUhuSFpFNkVwNnI1N2lyZVpHY0xqVGYzRmJOLTMyaHV6VjE5VnQ5RDNrUXo2bFRyX1ZmMkt6dGpJdkpBdlc4TkFwTXBGb1Zkdy1KM1hldWRYbC1PcGlFNERrbHRsblpGaG5rNnJOSExWZHkwektEVzFxSzFPLXJxMkt3cWFjYXAza3ZqQ2tqdE5vc0Z0VVNHQi1ZYTBBaVRoVkdjMkNEaTQ?oc=5)
+
+---
+
+### [Ces microbes de l’intestin associés à une forme fréquente de maladie cardiaque - Top Santé](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPS0hpTUY1SzFmM25Ra2NHNEdUMG9XWVNOT0xZN3FVWlBBTzVjbTNxWThsZEZsRGx6ZVZjNVZnZmlpd29KSGs5czdNZjhiU2twVkhiTi14Q3dvOVR6YlNra0Vic3JTa2Rlcjd2U3doSDJOeEhKMEs1QXlRZ25rOFBrV3RQeXhYN3lIUy1EY2p1ZFlzbkhvZEZFckd2MVVHdHhvd0pabWJTNWlXd2tVbnpsbDRyT2ZhX01YcUpIRVVBSjkzYkYtWjhoeURKeEg5a2VvdFZTMGpjd2VZOFBBSnc?oc=5)
+
+2026-12-11
+
+Source: [Top Santé](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPS0hpTUY1SzFmM25Ra2NHNEdUMG9XWVNOT0xZN3FVWlBBTzVjbTNxWThsZEZsRGx6ZVZjNVZnZmlpd29KSGs5czdNZjhiU2twVkhiTi14Q3dvOVR6YlNra0Vic3JTa2Rlcjd2U3doSDJOeEhKMEs1QXlRZ25rOFBrV3RQeXhYN3lIUy1EY2p1ZFlzbkhvZEZFckd2MVVHdHhvd0pabWJTNWlXd2tVbnpsbDRyT2ZhX01YcUpIRVVBSjkzYkYtWjhoeURKeEg5a2VvdFZTMGpjd2VZOFBBSnc?oc=5)
+
+---
 
 ### [Transplantation de microbiote fécal : une seule dose pourrait réduire le risque de diabète et de maladies cardiaques - Top Santé](https://news.google.com/rss/articles/CBMihwJBVV95cUxPczZfcmxsTU9LelNhcEhBcFhTR1pTcjA4MVhGZ1htRWw0ZHl0cmpUUnR5QkoxVlN2bE1MTXBtOElUUDJQRU81UzlBdHZ5Y2J4Q0tvUUMxcUxjekJPWGZNdl81enJYd3JLWmQ4S2NBZ2gtRWREa1RNVktTcjBMZEYtS0w0RS1XSGxhRm5KdlNOZHlmQU5fTHBWc2xVRERYa3JPVlZKU2ZmTk5DbFJ6LVhFRUFmcGZ3U2lWbjdJVE9rS29YLXk0TUR0TmpOUHY5MXVVT1ZJdTVtZGsweTU1WTlvRGFUaUQ2c3JJQVBSVjNDYlMzUEJyOEZRMm85clpNT0M4TnY1Zk5NRQ?oc=5)
 
 2026-12-10
 
 Source: [Top Santé](https://news.google.com/rss/articles/CBMihwJBVV95cUxPczZfcmxsTU9LelNhcEhBcFhTR1pTcjA4MVhGZ1htRWw0ZHl0cmpUUnR5QkoxVlN2bE1MTXBtOElUUDJQRU81UzlBdHZ5Y2J4Q0tvUUMxcUxjekJPWGZNdl81enJYd3JLWmQ4S2NBZ2gtRWREa1RNVktTcjBMZEYtS0w0RS1XSGxhRm5KdlNOZHlmQU5fTHBWc2xVRERYa3JPVlZKU2ZmTk5DbFJ6LVhFRUFmcGZ3U2lWbjdJVE9rS29YLXk0TUR0TmpOUHY5MXVVT1ZJdTVtZGsweTU1WTlvRGFUaUQ2c3JJQVBSVjNDYlMzUEJyOEZRMm85clpNT0M4TnY1Zk5NRQ?oc=5)
+
+---
+
+### [Oura insuffisance cardiaque IA : le projet CONDUIT-HF](https://news.google.com/rss/articles/CBMijAFBVV95cUxNaFNxSTFJZFJtZlJUSWVZQldoaXpLN21qQmNJWGN5Z0cxM0UwUEtGZ0tzYVhmMEc2NkdIZF9KT3p5djMyLV85bzVENjlaSl9Ld21yX25pMTByMHFFa2Y5cmtuaGU3c0RGV2xyNktMMHVRS2hYYnJCQ1NyQnVfTDlNdTVMbG0ybGFLbGp2Tw?oc=5)
+
+2026-12-09
+
+Source: [NeoTeo](https://news.google.com/rss/articles/CBMijAFBVV95cUxNaFNxSTFJZFJtZlJUSWVZQldoaXpLN21qQmNJWGN5Z0cxM0UwUEtGZ0tzYVhmMEc2NkdIZF9KT3p5djMyLV85bzVENjlaSl9Ld21yX25pMTByMHFFa2Y5cmtuaGU3c0RGV2xyNktMMHVRS2hYYnJCQ1NyQnVfTDlNdTVMbG0ybGFLbGp2Tw?oc=5)
 
 ---
 
@@ -55,6 +87,14 @@ Source: [Ma Clinique](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQS1BRS
 2026-12-08
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaGtoZ2k3d0JkRTlRc0Y4NXVEbGlnV3dwOFVGcjExY3V6U19nTnZjMFFBcDdBYk5HYnR4NW9aUXQydzlMaFRIYi03aC04YUpDRUNlQlB0VTRxa2NfUmxKYVVVRnJqaHVrNTJwa3ZTaVZRZ3Z3WFl6Nm1fVTRwaXBiamJfSjhINFlWbUV5N210WFhBaFh5SGE4WHVyMzNISjhhcGRxSGl1aTlBNFU?oc=5)
+
+---
+
+### [Un garçon survit après avoir été atteint d'une grave maladie cardiaque découverte lors d'un bilan de santé national.](https://news.google.com/rss/articles/CBMioAFBVV95cUxNNWEtTzEyVGFlTXpsWElwS0xyNnAybHRrSHR2ZzhiZmIwOXdzNHB3SllNOFBzS05ZWEZCNWVqWlh6TzV4OTgycmgyR3U2TVpubjY5OEQxVUFCRlVyM3RZdDFXMGg4Z09FaTNhWnVLVG9RRkJBZ2xlVjFZX0I5M3FMV242LWlBRXMwOGNZRS1rS2JScDZRZG1RenZuM0ZWZVVL?oc=5)
+
+2026-12-08
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxNNWEtTzEyVGFlTXpsWElwS0xyNnAybHRrSHR2ZzhiZmIwOXdzNHB3SllNOFBzS05ZWEZCNWVqWlh6TzV4OTgycmgyR3U2TVpubjY5OEQxVUFCRlVyM3RZdDFXMGg4Z09FaTNhWnVLVG9RRkJBZ2xlVjFZX0I5M3FMV242LWlBRXMwOGNZRS1rS2JScDZRZG1RenZuM0ZWZVVL?oc=5)
 
 ---
 

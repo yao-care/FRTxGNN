@@ -261,12 +261,12 @@
     {
       "url": "/news/avapritinib/",
       "title": "Actualités sur Avapritinib",
-      "count": 6
+      "count": 9
     },
     {
       "url": "/news/amyotrophic-lateral-sclerosis/",
-      "title": "Actualités sur Sclérose latérale amyotrophique (amyotrophic lateral sclerosis)",
-      "count": 6
+      "title": "Actualités sur maladie de Charcot (amyotrophic lateral sclerosis)",
+      "count": 9
     }
   ],
   "/drugs/avibactam/": [
@@ -302,6 +302,11 @@
     {
       "url": "/news/bendamustine/",
       "title": "Actualités sur Bendamustine",
+      "count": 2
+    },
+    {
+      "url": "/news/mantle-cell-lymphoma/",
+      "title": "Actualités sur lymphome à cellules du manteau (mantle cell lymphoma)",
       "count": 1
     },
     {
@@ -560,12 +565,17 @@
     {
       "url": "/news/cisatracurium/",
       "title": "Actualités sur Cisatracurium",
-      "count": 30
+      "count": 31
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Actualités sur migraine (migraine disorder)",
       "count": 29
+    },
+    {
+      "url": "/news/preeclampsia/",
+      "title": "Actualités sur prééclampsie (preeclampsia)",
+      "count": 1
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
@@ -712,12 +722,12 @@
     {
       "url": "/news/cobimetinib/",
       "title": "Actualités sur Cobimetinib",
-      "count": 6
+      "count": 9
     },
     {
       "url": "/news/amyotrophic-lateral-sclerosis/",
-      "title": "Actualités sur Sclérose latérale amyotrophique (amyotrophic lateral sclerosis)",
-      "count": 6
+      "title": "Actualités sur maladie de Charcot (amyotrophic lateral sclerosis)",
+      "count": 9
     }
   ],
   "/drugs/colchicine/": [
@@ -815,12 +825,17 @@
     {
       "url": "/news/desogestrel/",
       "title": "Actualités sur Desogestrel",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/acne/",
       "title": "Actualités sur Acné (acne)",
       "count": 5
+    },
+    {
+      "url": "/news/primary-ovarian-failure/",
+      "title": "Actualités sur ménopause précoce (primary ovarian failure)",
+      "count": 1
     },
     {
       "url": "/news/amenorrhea/",
@@ -832,7 +847,7 @@
     {
       "url": "/news/dexketoprofen/",
       "title": "Actualités sur Dexketoprofen",
-      "count": 38
+      "count": 39
     },
     {
       "url": "/news/migraine-disorder/",
@@ -842,7 +857,7 @@
     {
       "url": "/news/headache-disorder/",
       "title": "Actualités sur maux de tête (headache disorder)",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/tendinitis/",
@@ -878,6 +893,11 @@
     {
       "url": "/news/dienogest/",
       "title": "Actualités sur Dienogest",
+      "count": 2
+    },
+    {
+      "url": "/news/primary-ovarian-failure/",
+      "title": "Actualités sur ménopause précoce (primary ovarian failure)",
       "count": 1
     },
     {
@@ -886,28 +906,40 @@
       "count": 1
     }
   ],
+  "/drugs/difluprednate/": [
+    {
+      "url": "/news/difluprednate/",
+      "title": "Actualités sur Difluprednate",
+      "count": 1
+    },
+    {
+      "url": "/news/adrenocortical-insufficiency/",
+      "title": "Actualités sur insuffisance surrénalienne (adrenocortical insufficiency)",
+      "count": 1
+    }
+  ],
   "/drugs/dihydralazine/": [
     {
       "url": "/news/dihydralazine/",
       "title": "Actualités sur Dihydralazine",
-      "count": 9
+      "count": 14
     },
     {
       "url": "/news/heart-disease/",
-      "title": "Actualités sur maladies cardiaques (heart disease)",
-      "count": 9
+      "title": "Actualités sur insuffisance cardiaque (heart disease)",
+      "count": 14
     }
   ],
   "/drugs/dihydrocodeine/": [
     {
       "url": "/news/dihydrocodeine/",
       "title": "Actualités sur Dihydrocodeine",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Actualités sur maux de tête (headache disorder)",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/dimercaprol/": [
@@ -986,7 +1018,7 @@
     {
       "url": "/news/droperidol/",
       "title": "Actualités sur Droperidol",
-      "count": 29
+      "count": 30
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -996,7 +1028,7 @@
     {
       "url": "/news/headache-disorder/",
       "title": "Actualités sur maux de tête (headache disorder)",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/common-cold/",
@@ -1020,6 +1052,18 @@
     {
       "url": "/news/durvalumab/",
       "title": "Actualités sur Durvalumab",
+      "count": 1
+    }
+  ],
+  "/drugs/ebastine/": [
+    {
+      "url": "/news/ebastine/",
+      "title": "Actualités sur Ebastine",
+      "count": 1
+    },
+    {
+      "url": "/news/coronary-artery-disease/",
+      "title": "Actualités sur maladie coronaire (coronary artery disease)",
       "count": 1
     }
   ],
@@ -1087,12 +1131,12 @@
     {
       "url": "/news/erdafitinib/",
       "title": "Actualités sur Erdafitinib",
-      "count": 7
+      "count": 10
     },
     {
       "url": "/news/amyotrophic-lateral-sclerosis/",
-      "title": "Actualités sur Sclérose latérale amyotrophique (amyotrophic lateral sclerosis)",
-      "count": 6
+      "title": "Actualités sur maladie de Charcot (amyotrophic lateral sclerosis)",
+      "count": 9
     },
     {
       "url": "/news/amenorrhea/",
@@ -1152,7 +1196,7 @@
     {
       "url": "/news/etoricoxib/",
       "title": "Actualités sur Etoricoxib",
-      "count": 37
+      "count": 38
     },
     {
       "url": "/news/migraine-disorder/",
@@ -1162,7 +1206,7 @@
     {
       "url": "/news/headache-disorder/",
       "title": "Actualités sur maux de tête (headache disorder)",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/everolimus/": [
@@ -1505,6 +1549,11 @@
       "count": 50
     },
     {
+      "url": "/news/mantle-cell-lymphoma/",
+      "title": "Actualités sur lymphome à cellules du manteau (mantle cell lymphoma)",
+      "count": 1
+    },
+    {
       "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
       "title": "Actualités sur leucémie myéloïde chronique (chronic myelogenous leukemia, bcr-abl1 positive)",
       "count": 1
@@ -1553,12 +1602,12 @@
     {
       "url": "/news/indacaterol/",
       "title": "Actualités sur Indacaterol",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Actualités sur maux de tête (headache disorder)",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/anaphylaxis/",
@@ -1676,12 +1725,12 @@
     {
       "url": "/news/ketamine/",
       "title": "Actualités sur Ketamine",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Actualités sur maux de tête (headache disorder)",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/ketoconazole/": [
@@ -1700,12 +1749,12 @@
     {
       "url": "/news/ketorolac/",
       "title": "Actualités sur Ketorolac",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Actualités sur maux de tête (headache disorder)",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/lacosamide/": [
@@ -1919,12 +1968,12 @@
     {
       "url": "/news/methadone/",
       "title": "Actualités sur Methadone",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Actualités sur maux de tête (headache disorder)",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/common-cold/",
@@ -2013,7 +2062,7 @@
     {
       "url": "/news/milrinone/",
       "title": "Actualités sur Milrinone",
-      "count": 41
+      "count": 42
     },
     {
       "url": "/news/migraine-disorder/",
@@ -2023,7 +2072,7 @@
     {
       "url": "/news/headache-disorder/",
       "title": "Actualités sur maux de tête (headache disorder)",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/alopecia/",
@@ -2367,12 +2416,12 @@
     {
       "url": "/news/pemigatinib/",
       "title": "Actualités sur Pemigatinib",
-      "count": 7
+      "count": 10
     },
     {
       "url": "/news/amyotrophic-lateral-sclerosis/",
-      "title": "Actualités sur Sclérose latérale amyotrophique (amyotrophic lateral sclerosis)",
-      "count": 6
+      "title": "Actualités sur maladie de Charcot (amyotrophic lateral sclerosis)",
+      "count": 9
     },
     {
       "url": "/news/amenorrhea/",
@@ -2519,12 +2568,17 @@
     {
       "url": "/news/pretomanid/",
       "title": "Actualités sur Pretomanid",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/leprosy/",
       "title": "Actualités sur Lèpre (leprosy)",
       "count": 4
+    },
+    {
+      "url": "/news/coronary-artery-disease/",
+      "title": "Actualités sur maladie coronaire (coronary artery disease)",
+      "count": 1
     }
   ],
   "/drugs/prilocaine/": [
@@ -2582,12 +2636,12 @@
     {
       "url": "/news/propafenone/",
       "title": "Actualités sur Propafenone",
-      "count": 9
+      "count": 14
     },
     {
       "url": "/news/heart-disease/",
-      "title": "Actualités sur maladies cardiaques (heart disease)",
-      "count": 9
+      "title": "Actualités sur insuffisance cardiaque (heart disease)",
+      "count": 14
     }
   ],
   "/drugs/propofol/": [
@@ -2736,7 +2790,7 @@
     {
       "url": "/news/rocuronium/",
       "title": "Actualités sur Rocuronium",
-      "count": 38
+      "count": 39
     },
     {
       "url": "/news/migraine-disorder/",
@@ -2746,7 +2800,7 @@
     {
       "url": "/news/headache-disorder/",
       "title": "Actualités sur maux de tête (headache disorder)",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
@@ -2975,12 +3029,12 @@
     {
       "url": "/news/tenoxicam/",
       "title": "Actualités sur Tenoxicam",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Actualités sur maux de tête (headache disorder)",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/alopecia/",
@@ -3038,12 +3092,12 @@
     {
       "url": "/news/terlipressin/",
       "title": "Actualités sur Terlipressin",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Actualités sur maux de tête (headache disorder)",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/tetracaine/": [
@@ -3154,12 +3208,12 @@
     {
       "url": "/news/triamterene/",
       "title": "Actualités sur Triamterene",
-      "count": 9
+      "count": 14
     },
     {
       "url": "/news/heart-disease/",
-      "title": "Actualités sur maladies cardiaques (heart disease)",
-      "count": 9
+      "title": "Actualités sur insuffisance cardiaque (heart disease)",
+      "count": 14
     }
   ],
   "/drugs/trifarotene/": [
@@ -3294,7 +3348,7 @@
     {
       "url": "/news/varenicline/",
       "title": "Actualités sur Varenicline",
-      "count": 41
+      "count": 42
     },
     {
       "url": "/news/migraine-disorder/",
@@ -3304,7 +3358,7 @@
     {
       "url": "/news/headache-disorder/",
       "title": "Actualités sur maux de tête (headache disorder)",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/alopecia/",
@@ -3418,7 +3472,7 @@
     {
       "url": "/news/headache-disorder/",
       "title": "Actualités sur maux de tête (headache disorder)",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/common-cold/",
@@ -3454,12 +3508,17 @@
     {
       "url": "/news/ziconotide/",
       "title": "Actualités sur Ziconotide",
-      "count": 29
+      "count": 30
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Actualités sur migraine (migraine disorder)",
       "count": 29
+    },
+    {
+      "url": "/news/preeclampsia/",
+      "title": "Actualités sur prééclampsie (preeclampsia)",
+      "count": 1
     }
   ]
 }

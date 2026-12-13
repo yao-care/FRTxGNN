@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Pretomanid. 5 indications prédites."
 permalink: /news/pretomanid/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-13
 ---
 
 # Actualités sur Pretomanid
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Pretomanid ?">
-<strong>Pretomanid</strong> compte actuellement <strong>4 articles d’actualité</strong> et 5 indications prédites.
+<strong>Pretomanid</strong> compte actuellement <strong>5 articles d’actualité</strong> et 5 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Cette page associe les indications prédites par l’IA pour Pretomanid aux dern
 <p><a href="{{ '/drugs/pretomanid/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (4)
+## Actualités associées (5)
+
+### [Maladie coronaire et obésité associée, pourquoi et comment gérer ?](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPdlpnMU9iSm54SWlwMEVLWmhMLXVXY2U0bWltazVDVTBoWVpDQ3dJenBtWWZ5Rm9Eb2xncXc3WjZuNE5uUm1RZWZJa0hJX0ZseW5rbHF4dVFHeTA1Zk1aT2dyUk85TkNsMG10MzliclVzVlEwQXlaQWk5UElpNEJ4dno2LVZJeVBBRXFwVFhUTktvVk0zSDRXdXpLdEpkYlp2Q3k4UEdnaFE1Zy1qRlNqbnRIcXEzRTZQQjY4dDBBRGozcVlwSEhaUGplOWdKVUpmeEhDZ0hUS2I5Z0QzV1c3a21sU203TTRUYk44QmtRZ3daOHNBakdHVFN3?oc=5)
+
+2026-12-10 <span class="news-indication-tag">maladie coronaire</span>
+
+<span class="news-basis">Lien: “maladie coronaire” → indication prédite «&nbsp;Maladie coronarienne (coronary artery disease)&nbsp;» (L5)</span>
+
+Source: [Cardio-online](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPdlpnMU9iSm54SWlwMEVLWmhMLXVXY2U0bWltazVDVTBoWVpDQ3dJenBtWWZ5Rm9Eb2xncXc3WjZuNE5uUm1RZWZJa0hJX0ZseW5rbHF4dVFHeTA1Zk1aT2dyUk85TkNsMG10MzliclVzVlEwQXlaQWk5UElpNEJ4dno2LVZJeVBBRXFwVFhUTktvVk0zSDRXdXpLdEpkYlp2Q3k4UEdnaFE1Zy1qRlNqbnRIcXEzRTZQQjY4dDBBRGozcVlwSEhaUGplOWdKVUpmeEhDZ0hUS2I5Z0QzV1c3a21sU203TTRUYk44QmtRZ3daOHNBakdHVFN3?oc=5) · [Cardio-online](https://news.google.com/rss/articles/CBMigAJBVV95cUxQeE5wRk5hRmUzTWtxVGlVZUVFbjRNVG5fcGlhM0VPUW5YRG83R25IazZKV0lUTUFmcVN5LWV1U1J3UzVQWjhmUFV6RWlPQS1LTzBFblEzZG1xUjBSMkpHZ1NGM2VRZjZkc1JIZVR4ODlpWER1enctNjVvenZZNl8xYm1hSjdfQ3h6X2VORDBSRHhxNFZ6Vnd3ejl1XzJwMFF0NlE3aGhaQjZVZllwNjREakFBSW5qR0gyMnl0TDNycHRfZGlUOWdmWUU4Rk9mMTVpai1nbXltMEpMX3Z2M3ZwREE1Z1FSVGU4Z1JWSVpJQ1UzRzRPb2VTX18yMldYdkRf?oc=5)
+
+---
 
 ### [Ne vous laissez pas aller à la complaisance face à la lèpre, même si le nombre de nouveaux cas a fortement diminué.](https://news.google.com/rss/articles/CBMiigFBVV95cUxOSFpBNzFTVFBOeTlGZ2p6QWZiNWRUQXE3dHE3bUY5NDJkWEY0R1hJbHJHc3pKNk1mNG9nUHpESlE3Q21GVUkwQmVZUXZYZDBabHIxX2g0c21zQUNUQTE3bFBpVy1yUmRsNkM1TGlJemh0TXNxU1MxZURpUVpLTzZPYWltb2J1UElHUVE?oc=5)
 
