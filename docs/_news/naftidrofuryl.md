@@ -1,16 +1,102 @@
 ---
-layout: id_redirect
-permalink: /news/naftidrofuryl/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Actualités sur Naftidrofuryl"
+parent: Actualités santé
 nav_exclude: true
+description: "Actualités santé concernant Naftidrofuryl. 1 indications prédites."
+permalink: /news/naftidrofuryl/
+last_modified_at: 2026-12-14
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/naftidrofuryl/">
-<meta http-equiv="refresh" content="0; url=/drugs/naftidrofuryl/">
-<script>location="/drugs/naftidrofuryl/"</script>
-<a href="/drugs/naftidrofuryl/">/drugs/naftidrofuryl/</a>
-</html>
+
+# Actualités sur Naftidrofuryl
+
+[← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Quelles actualités concernent Naftidrofuryl ?">
+<strong>Naftidrofuryl</strong> compte actuellement <strong>2 articles d’actualité</strong> et 1 indications prédites.
+</p>
+
+<div class="key-takeaway">
+Cette page associe les indications prédites par l’IA pour Naftidrofuryl aux dernières actualités santé. Les indications surlignées en orange ont fait l’objet d’une couverture médiatique récente.
+</div>
+
+<div class="drug-info-card">
+<strong>Informations sur le médicament</strong>
+<ul>
+<li><strong>Niveau de preuve</strong>: L2</li>
+<li><strong>Indications prédites (1)</strong>:<ul>
+<li>Accident vasculaire cérébral (stroke disorder)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/naftidrofuryl/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
+</div>
+
+## Actualités associées (2)
+
+### [Mesurer la tension artérielle au bon moment aide à contrôler le risque d'accident vasculaire cérébral](https://news.google.com/rss/articles/CBMioAFBVV95cUxQZ0loLWRLNjlsOHJBSTkxRkdIN2NJWG5yNm9jZmY0OFJMTTNuRlgyd0pzM25sUk1PWGZVMVVJbVFBcFJfVzBpMlo4TndYZWJra044N3dyRnBOYmt3VEx2b0VuVTFWeldOY29zai1lV3JVdkFXRG9MNFI0TllYeUFFcVRKZXdiUUNDaUpDd1QtWVRBdi0yU2plUnFhNUg4b3Jl?oc=5)
+
+2026-12-12 <span class="news-indication-tag">accident vasculaire cérébral</span>
+
+<span class="news-basis">Lien: “accident vasculaire cérébral” → indication prédite «&nbsp;Accident vasculaire cérébral (stroke disorder)&nbsp;» (L2)</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxQZ0loLWRLNjlsOHJBSTkxRkdIN2NJWG5yNm9jZmY0OFJMTTNuRlgyd0pzM25sUk1PWGZVMVVJbVFBcFJfVzBpMlo4TndYZWJra044N3dyRnBOYmt3VEx2b0VuVTFWeldOY29zai1lV3JVdkFXRG9MNFI0TllYeUFFcVRKZXdiUUNDaUpDd1QtWVRBdi0yU2plUnFhNUg4b3Jl?oc=5)
+
+---
+
+### [Une femme victime d'un accident vasculaire cérébral en rentrant chez elle, heureuse d'être secourue à temps par l'hôpital](https://news.google.com/rss/articles/CBMivgFBVV95cUxQZjAxTUJtMVJQQlZWWVRueWlnQTVfUTN2YzNYQ1VPZjNfelIyWm1CQmpLaTNybVIxN0VoN1VmLXR5c1YxLUMtS2hjdmwwQkltOE1jcnlCazVRWjNJalBEVGFINVg5MHRKNnhUVmJydzdlaUpYa1piZGV4dHpPYzRnN3ZNeHo4dzZkZlJza2hLSEx2MS1XSVZvOGxCdjVseEFkQzhacjBCV2paSDVoSzVnbDV1d1RjMEhYYUZNaV93?oc=5)
+
+2026-12-09 <span class="news-indication-tag">accident vasculaire cérébral</span>
+
+<span class="news-basis">Lien: “accident vasculaire cérébral” → indication prédite «&nbsp;Accident vasculaire cérébral (stroke disorder)&nbsp;» (L2)</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMivgFBVV95cUxQZjAxTUJtMVJQQlZWWVRueWlnQTVfUTN2YzNYQ1VPZjNfelIyWm1CQmpLaTNybVIxN0VoN1VmLXR5c1YxLUMtS2hjdmwwQkltOE1jcnlCazVRWjNJalBEVGFINVg5MHRKNnhUVmJydzdlaUpYa1piZGV4dHpPYzRnN3ZNeHo4dzZkZlJza2hLSEx2MS1XSVZvOGxCdjVseEFkQzhacjBCV2paSDVoSzVnbDV1d1RjMEhYYUZNaV93?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Avertissement</strong>: Les actualités de cette page sont collectées automatiquement et servent uniquement de référence pour la recherche ; elles ne constituent pas un avis médical.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

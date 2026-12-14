@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Dihydralazine. 10 indications prédites."
 permalink: /news/dihydralazine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Actualités sur Dihydralazine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Dihydralazine ?">
-<strong>Dihydralazine</strong> compte actuellement <strong>14 articles d’actualité</strong> et 10 indications prédites.
+<strong>Dihydralazine</strong> compte actuellement <strong>16 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Cette page associe les indications prédites par l’IA pour Dihydralazine aux d
 <p><a href="{{ '/drugs/dihydralazine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (14)
+## Actualités associées (16)
+
+### [Après seulement deux jours de fièvre et de toux, la femme a développé une insuffisance cardiaque sévère, avec un pronostic défavorable.](https://news.google.com/rss/articles/CBMilwFBVV95cUxNUE9HcmZDYng0WEM1TTkwcVNYMTVlX1haeFRybjh1MkozYlExcElDNldZNUxlQi1NYkQyeXNTbnJfS3RXVVJCeTNrd3NEXzhqQ2E5LWhVanU5N1IxZjZhaVdxd3F4bTAwbW1lTjVFQXlWY2dhS2Q2aFpjWmVMcnQybng5TmhEQkJzdXlkaFM5TTZPNTVldlVN?oc=5)
+
+2026-12-13 <span class="news-indication-tag">insuffisance cardiaque</span>
+
+<span class="news-basis">Lien: “insuffisance cardiaque” → indication prédite «&nbsp;maladie cardiaque (heart disease)&nbsp;» (L3)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxNUE9HcmZDYng0WEM1TTkwcVNYMTVlX1haeFRybjh1MkozYlExcElDNldZNUxlQi1NYkQyeXNTbnJfS3RXVVJCeTNrd3NEXzhqQ2E5LWhVanU5N1IxZjZhaVdxd3F4bTAwbW1lTjVFQXlWY2dhS2Q2aFpjWmVMcnQybng5TmhEQkJzdXlkaFM5TTZPNTVldlVN?oc=5)
+
+---
 
 ### [Les personnes atteintes de diabète doivent faire attention aux symptômes de l'insuffisance cardiaque](https://news.google.com/rss/articles/CBMinAFBVV95cUxPdlRYZE9RMk40OEd5Q2toOTN5UXFwMUlkZ3BNcDJ4RmxNcW1GeVRmNTJIdTlLT0UtYmVmZi0zMkkwMDdTRkZwakV1RGMwbEJUTDNIbDNfUjlWR1dSSFhEdDB6S2lhdUh2Ukc1X3FLYi11R2RTN2llSWt0S1Y5WFFiRU1kTGE0U0FlV1FGbllLWTU1VFhmdDJ0T3JxX2k?oc=5)
 
@@ -71,6 +81,16 @@ Source: [Science et vie](https://news.google.com/rss/articles/CBMiuAJBVV95cUxQNG
 <span class="news-basis">Lien: “maladie cardiaque” → indication prédite «&nbsp;maladie cardiaque (heart disease)&nbsp;» (L3)</span>
 
 Source: [Top Santé](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPS0hpTUY1SzFmM25Ra2NHNEdUMG9XWVNOT0xZN3FVWlBBTzVjbTNxWThsZEZsRGx6ZVZjNVZnZmlpd29KSGs5czdNZjhiU2twVkhiTi14Q3dvOVR6YlNra0Vic3JTa2Rlcjd2U3doSDJOeEhKMEs1QXlRZ25rOFBrV3RQeXhYN3lIUy1EY2p1ZFlzbkhvZEZFckd2MVVHdHhvd0pabWJTNWlXd2tVbnpsbDRyT2ZhX01YcUpIRVVBSjkzYkYtWjhoeURKeEg5a2VvdFZTMGpjd2VZOFBBSnc?oc=5)
+
+---
+
+### [Insuffisance cardiaque et obésité associée, pourquoi et comment gérer ?](https://news.google.com/rss/articles/CBMigAJBVV95cUxQeE5wRk5hRmUzTWtxVGlVZUVFbjRNVG5fcGlhM0VPUW5YRG83R25IazZKV0lUTUFmcVN5LWV1U1J3UzVQWjhmUFV6RWlPQS1LTzBFblEzZG1xUjBSMkpHZ1NGM2VRZjZkc1JIZVR4ODlpWER1enctNjVvenZZNl8xYm1hSjdfQ3h6X2VORDBSRHhxNFZ6Vnd3ejl1XzJwMFF0NlE3aGhaQjZVZllwNjREakFBSW5qR0gyMnl0TDNycHRfZGlUOWdmWUU4Rk9mMTVpai1nbXltMEpMX3Z2M3ZwREE1Z1FSVGU4Z1JWSVpJQ1UzRzRPb2VTX18yMldYdkRf?oc=5)
+
+2026-12-10 <span class="news-indication-tag">insuffisance cardiaque</span>
+
+<span class="news-basis">Lien: “insuffisance cardiaque” → indication prédite «&nbsp;maladie cardiaque (heart disease)&nbsp;» (L3)</span>
+
+Source: [Cardio-online](https://news.google.com/rss/articles/CBMigAJBVV95cUxQeE5wRk5hRmUzTWtxVGlVZUVFbjRNVG5fcGlhM0VPUW5YRG83R25IazZKV0lUTUFmcVN5LWV1U1J3UzVQWjhmUFV6RWlPQS1LTzBFblEzZG1xUjBSMkpHZ1NGM2VRZjZkc1JIZVR4ODlpWER1enctNjVvenZZNl8xYm1hSjdfQ3h6X2VORDBSRHhxNFZ6Vnd3ejl1XzJwMFF0NlE3aGhaQjZVZllwNjREakFBSW5qR0gyMnl0TDNycHRfZGlUOWdmWUU4Rk9mMTVpai1nbXltMEpMX3Z2M3ZwREE1Z1FSVGU4Z1JWSVpJQ1UzRzRPb2VTX18yMldYdkRf?oc=5)
 
 ---
 

@@ -1,16 +1,92 @@
 ---
-layout: id_redirect
-permalink: /news/alpelisib/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Actualités sur Alpelisib"
+parent: Actualités santé
 nav_exclude: true
+description: "Actualités santé concernant Alpelisib. 1 indications prédites."
+permalink: /news/alpelisib/
+last_modified_at: 2026-12-14
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/alpelisib/">
-<meta http-equiv="refresh" content="0; url=/drugs/alpelisib/">
-<script>location="/drugs/alpelisib/"</script>
-<a href="/drugs/alpelisib/">/drugs/alpelisib/</a>
-</html>
+
+# Actualités sur Alpelisib
+
+[← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Quelles actualités concernent Alpelisib ?">
+<strong>Alpelisib</strong> compte actuellement <strong>1 articles d’actualité</strong> et 1 indications prédites.
+</p>
+
+<div class="key-takeaway">
+Cette page associe les indications prédites par l’IA pour Alpelisib aux dernières actualités santé. Les indications surlignées en orange ont fait l’objet d’une couverture médiatique récente.
+</div>
+
+<div class="drug-info-card">
+<strong>Informations sur le médicament</strong>
+<ul>
+<li><strong>Niveau de preuve</strong>: L5</li>
+<li><strong>Indications prédites (1)</strong>:<ul>
+<li>Hypertension pulmonaire (pulmonary hypertension)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/alpelisib/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
+</div>
+
+## Actualités associées (1)
+
+### [La Fondation contre l’Hypertension Pulmonaire augmente le financement de PASION-HP et d’EMPATHY](https://news.google.com/rss/articles/CBMizwFBVV95cUxQazRxclRqcDhGcGVmNGVCV3pfRkVabFVndkFIOTU2NnJOYlFTNml2a3V3a1Y2dmNKY255VjB3aDVydjh1eFkwOEg1X3pOTnp1Y004bEIxTUgyN0F5NmFFQVNkYUUxOTFIYkJMRVJoc3FSakg3ZFZEdWFQeFNzSVJDUnB3cnpIcDdiRkRmMXJ0T24zWjdkNlo4dHQxTm5mejR1WXhuNVg2cEh0Vkplc0llR29ub2xFRW5NY0t2clRCWWxOY1JjcjRyeGV2LVFCSW_SAc8BQVVfeXFMUGs0cXJUanA4RnBlZjRlQld6X0ZFWmxVZ3ZBSDk1NjZyTmJRUzZpdmt1d2tWNnZjSmNueVYwd2g1cnY4dXhZMDhINV96Tk56dWNNOGxCMU1IMjdBeTZhRUFTZGFFMTkxSGJCTEVSaHNxUmpIN2RWRHVhUHhTc0lSQ1Jwd3J6SHA3YkZEZjFydE9uM1o3ZDZaOHR0MU5uZno0dVl4bjVYNnBIdFZKZXNJZUdvbm9sRUVuTWNLdnJUQllsTmNSY3I0cnhldi1RQklv?oc=5)
+
+2026-12-11 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">Hypertension pulmonaire</span>
+
+<span class="news-basis">Lien: “Hypertension pulmonaire” → indication prédite «&nbsp;Hypertension pulmonaire (pulmonary hypertension)&nbsp;» (L5)</span>
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMizwFBVV95cUxQazRxclRqcDhGcGVmNGVCV3pfRkVabFVndkFIOTU2NnJOYlFTNml2a3V3a1Y2dmNKY255VjB3aDVydjh1eFkwOEg1X3pOTnp1Y004bEIxTUgyN0F5NmFFQVNkYUUxOTFIYkJMRVJoc3FSakg3ZFZEdWFQeFNzSVJDUnB3cnpIcDdiRkRmMXJ0T24zWjdkNlo4dHQxTm5mejR1WXhuNVg2cEh0Vkplc0llR29ub2xFRW5NY0t2clRCWWxOY1JjcjRyeGV2LVFCSW_SAc8BQVVfeXFMUGs0cXJUanA4RnBlZjRlQld6X0ZFWmxVZ3ZBSDk1NjZyTmJRUzZpdmt1d2tWNnZjSmNueVYwd2g1cnY4dXhZMDhINV96Tk56dWNNOGxCMU1IMjdBeTZhRUFTZGFFMTkxSGJCTEVSaHNxUmpIN2RWRHVhUHhTc0lSQ1Jwd3J6SHA3YkZEZjFydE9uM1o3ZDZaOHR0MU5uZno0dVl4bjVYNnBIdFZKZXNJZUdvbm9sRUVuTWNLdnJUQllsTmNSY3I0cnhldi1RQklv?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Avertissement</strong>: Les actualités de cette page sont collectées automatiquement et servent uniquement de référence pour la recherche ; elles ne constituent pas un avis médical.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

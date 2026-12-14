@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Erdafitinib. 6 indications prédites."
 permalink: /news/erdafitinib/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Actualités sur Erdafitinib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Erdafitinib ?">
-<strong>Erdafitinib</strong> compte actuellement <strong>10 articles d’actualité</strong> et 6 indications prédites.
+<strong>Erdafitinib</strong> compte actuellement <strong>11 articles d’actualité</strong> et 6 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ Cette page associe les indications prédites par l’IA pour Erdafitinib aux der
 <p><a href="{{ '/drugs/erdafitinib/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (10)
+## Actualités associées (11)
 
 ### [Antoine Mesnier - Son combat contre la maladie de Charcot en replay - C dans l'air l'invité - France TV](https://news.google.com/rss/articles/CBMilAFBVV95cUxOVTZ4QnE5OTc0aEpWdHc0MDBGQlJEM1pOZEZMaDAzbEZGaFZzaDN2dEV1dmhGd0t1Y1VzSV9KNmpwVlRGM2RCTUtDREZEQ2J5RmtRalRIbjlhUW12SlRMcDEwdmY4SHRPQkpNcUgtcEIzN19ZdWFFaHYwMnhwbVI3U0t2bVBZVGtYWmNlWWROSVd0eFpw?oc=5)
 
@@ -57,6 +57,16 @@ Source: [France TV](https://news.google.com/rss/articles/CBMilAFBVV95cUxOVTZ4QnE
 <span class="news-basis">Lien: “maladie de Charcot” → indication prédite «&nbsp;Sclérose latérale amyotrophique (amyotrophic lateral sclerosis)&nbsp;» (L5)</span>
 
 Source: [Maritima](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNmZaOEpONElCNDA2NHkyYlAwelJ5cU5oc1p0cXI0NlZPQUFmZTdzTjNtSU1pYkxQWFRRSXRLbERPVlNrLXA0dUxuUzkyZmVUelgzWWRQSFZpUG83MU5IblljbXMycWpNUEFGa2lnRnh3WThEb01LSGpQelV3NVBRSjJBWGczOGNrdUQwMUQ2Vk5hbTRxZENZQnlqR0V0dWZUQWM1ZjJwMkxQTjRwNzNmUXlINkpfQ1Z4V21wU24wM29ZQk0?oc=5)
+
+---
+
+### [La Fondation contre l’Hypertension Pulmonaire augmente le financement de PASION-HP et d’EMPATHY](https://news.google.com/rss/articles/CBMizwFBVV95cUxQazRxclRqcDhGcGVmNGVCV3pfRkVabFVndkFIOTU2NnJOYlFTNml2a3V3a1Y2dmNKY255VjB3aDVydjh1eFkwOEg1X3pOTnp1Y004bEIxTUgyN0F5NmFFQVNkYUUxOTFIYkJMRVJoc3FSakg3ZFZEdWFQeFNzSVJDUnB3cnpIcDdiRkRmMXJ0T24zWjdkNlo4dHQxTm5mejR1WXhuNVg2cEh0Vkplc0llR29ub2xFRW5NY0t2clRCWWxOY1JjcjRyeGV2LVFCSW_SAc8BQVVfeXFMUGs0cXJUanA4RnBlZjRlQld6X0ZFWmxVZ3ZBSDk1NjZyTmJRUzZpdmt1d2tWNnZjSmNueVYwd2g1cnY4dXhZMDhINV96Tk56dWNNOGxCMU1IMjdBeTZhRUFTZGFFMTkxSGJCTEVSaHNxUmpIN2RWRHVhUHhTc0lSQ1Jwd3J6SHA3YkZEZjFydE9uM1o3ZDZaOHR0MU5uZno0dVl4bjVYNnBIdFZKZXNJZUdvbm9sRUVuTWNLdnJUQllsTmNSY3I0cnhldi1RQklv?oc=5)
+
+2026-12-11 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">Hypertension pulmonaire</span>
+
+<span class="news-basis">Lien: “Hypertension pulmonaire” → indication prédite «&nbsp;Hypertension pulmonaire (pulmonary hypertension)&nbsp;» (L5)</span>
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMizwFBVV95cUxQazRxclRqcDhGcGVmNGVCV3pfRkVabFVndkFIOTU2NnJOYlFTNml2a3V3a1Y2dmNKY255VjB3aDVydjh1eFkwOEg1X3pOTnp1Y004bEIxTUgyN0F5NmFFQVNkYUUxOTFIYkJMRVJoc3FSakg3ZFZEdWFQeFNzSVJDUnB3cnpIcDdiRkRmMXJ0T24zWjdkNlo4dHQxTm5mejR1WXhuNVg2cEh0Vkplc0llR29ub2xFRW5NY0t2clRCWWxOY1JjcjRyeGV2LVFCSW_SAc8BQVVfeXFMUGs0cXJUanA4RnBlZjRlQld6X0ZFWmxVZ3ZBSDk1NjZyTmJRUzZpdmt1d2tWNnZjSmNueVYwd2g1cnY4dXhZMDhINV96Tk56dWNNOGxCMU1IMjdBeTZhRUFTZGFFMTkxSGJCTEVSaHNxUmpIN2RWRHVhUHhTc0lSQ1Jwd3J6SHA3YkZEZjFydE9uM1o3ZDZaOHR0MU5uZno0dVl4bjVYNnBIdFZKZXNJZUdvbm9sRUVuTWNLdnJUQllsTmNSY3I0cnhldi1RQklv?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Gemeprost. 5 indications prédites."
 permalink: /news/gemeprost/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-14
 ---
 
 # Actualités sur Gemeprost
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Gemeprost ?">
-<strong>Gemeprost</strong> compte actuellement <strong>1 articles d’actualité</strong> et 5 indications prédites.
+<strong>Gemeprost</strong> compte actuellement <strong>2 articles d’actualité</strong> et 5 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Cette page associe les indications prédites par l’IA pour Gemeprost aux derni
 <p><a href="{{ '/drugs/gemeprost/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (1)
+## Actualités associées (2)
+
+### [La Fondation contre l’Hypertension Pulmonaire augmente le financement de PASION-HP et d’EMPATHY](https://news.google.com/rss/articles/CBMizwFBVV95cUxQazRxclRqcDhGcGVmNGVCV3pfRkVabFVndkFIOTU2NnJOYlFTNml2a3V3a1Y2dmNKY255VjB3aDVydjh1eFkwOEg1X3pOTnp1Y004bEIxTUgyN0F5NmFFQVNkYUUxOTFIYkJMRVJoc3FSakg3ZFZEdWFQeFNzSVJDUnB3cnpIcDdiRkRmMXJ0T24zWjdkNlo4dHQxTm5mejR1WXhuNVg2cEh0Vkplc0llR29ub2xFRW5NY0t2clRCWWxOY1JjcjRyeGV2LVFCSW_SAc8BQVVfeXFMUGs0cXJUanA4RnBlZjRlQld6X0ZFWmxVZ3ZBSDk1NjZyTmJRUzZpdmt1d2tWNnZjSmNueVYwd2g1cnY4dXhZMDhINV96Tk56dWNNOGxCMU1IMjdBeTZhRUFTZGFFMTkxSGJCTEVSaHNxUmpIN2RWRHVhUHhTc0lSQ1Jwd3J6SHA3YkZEZjFydE9uM1o3ZDZaOHR0MU5uZno0dVl4bjVYNnBIdFZKZXNJZUdvbm9sRUVuTWNLdnJUQllsTmNSY3I0cnhldi1RQklv?oc=5)
+
+2026-12-11 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">Hypertension pulmonaire</span>
+
+<span class="news-basis">Lien: “Hypertension pulmonaire” → indication prédite «&nbsp;Hypertension pulmonaire (pulmonary hypertension)&nbsp;» (L5)</span>
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMizwFBVV95cUxQazRxclRqcDhGcGVmNGVCV3pfRkVabFVndkFIOTU2NnJOYlFTNml2a3V3a1Y2dmNKY255VjB3aDVydjh1eFkwOEg1X3pOTnp1Y004bEIxTUgyN0F5NmFFQVNkYUUxOTFIYkJMRVJoc3FSakg3ZFZEdWFQeFNzSVJDUnB3cnpIcDdiRkRmMXJ0T24zWjdkNlo4dHQxTm5mejR1WXhuNVg2cEh0Vkplc0llR29ub2xFRW5NY0t2clRCWWxOY1JjcjRyeGV2LVFCSW_SAc8BQVVfeXFMUGs0cXJUanA4RnBlZjRlQld6X0ZFWmxVZ3ZBSDk1NjZyTmJRUzZpdmt1d2tWNnZjSmNueVYwd2g1cnY4dXhZMDhINV96Tk56dWNNOGxCMU1IMjdBeTZhRUFTZGFFMTkxSGJCTEVSaHNxUmpIN2RWRHVhUHhTc0lSQ1Jwd3J6SHA3YkZEZjFydE9uM1o3ZDZaOHR0MU5uZno0dVl4bjVYNnBIdFZKZXNJZUdvbm9sRUVuTWNLdnJUQllsTmNSY3I0cnhldi1RQklv?oc=5)
+
+---
 
 ### [L'aménorrhée, la fatigue prolongée à la puberté peuvent alerter contre le cancer du sang](https://news.google.com/rss/articles/CBMisAFBVV95cUxPT3ZzT0hFMGJ1UWs5aXRtQ2drTDBDcndCbEhYZFVmSTVUOW9CbThvZWxFblRVQ2ZNNUtMOU1sbXh4VWR0X01kTWJNcWl3N2lxQlBhM1FDUU1IbG1CRlBBbFhhR0dvM0dGQmZQTlhWd3J5RU55UnRDWGJSOXBkNFBMZHk5dmFrTDVDZWtNckVoVDJzQmpGUzBnUWNyUDFDNUhkNktldWpwYmlzMjR5NldYWg?oc=5)
 

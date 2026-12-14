@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Terazosin. 10 indications prédites."
 permalink: /news/terazosin/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-14
 ---
 
 # Actualités sur Terazosin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Terazosin ?">
-<strong>Terazosin</strong> compte actuellement <strong>40 articles d’actualité</strong> et 10 indications prédites.
+<strong>Terazosin</strong> compte actuellement <strong>43 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Cette page associe les indications prédites par l’IA pour Terazosin aux derni
 <p><a href="{{ '/drugs/terazosin/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (40)
+## Actualités associées (43)
+
+### [Les chercheurs identifient un mécanisme vasculaire reliant l’arthrose et l’hypertension - Ma Clinique](https://news.google.com/rss/articles/CBMirAFBVV95cUxPbzEwSDRwbkdDTXppeFFhSnFvYU56eWt2dUlFMEwxR1BGV0drUzhLbHZLa1hJNkNYblFWZDFlTzhQZHNPbV9QbW9IbG5hb1RIR05NMDkzNzBzSXQ2Z0E4UzAtTXFBQU1tYks2UDV4U0Q4cTJVaEQtVWFoRmI3bDlZMERrYU9VS0ZUOXdBVHNuWFdNQ2RhSklLam5KT19Mam52bE5OVEtacDFhckVJ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">arthrose</span>
+
+<span class="news-basis">Lien: “hypertension” → indication d'origine</span>
+
+Source: [Ma Clinique](https://news.google.com/rss/articles/CBMirAFBVV95cUxPbzEwSDRwbkdDTXppeFFhSnFvYU56eWt2dUlFMEwxR1BGV0drUzhLbHZLa1hJNkNYblFWZDFlTzhQZHNPbV9QbW9IbG5hb1RIR05NMDkzNzBzSXQ2Z0E4UzAtTXFBQU1tYks2UDV4U0Q4cTJVaEQtVWFoRmI3bDlZMERrYU9VS0ZUOXdBVHNuWFdNQ2RhSklLam5KT19Mam52bE5OVEtacDFhckVJ?oc=5)
+
+---
 
 ### [Migraine : ces injections pourraient faire gagner plusieurs jours sans douleur chaque mois - Top Santé](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUm1aTVdUT01vdjNMSjhvLW1tNzJWQXoxMjBhQWtNRlZ6elNQYU1sRnplTGpXNGgtTUEwOG0zbDZVazNpTlpUXzQzZTd5ZWlzem92YzVHa0VvXzBVOURXSGhRa3BFT1lVZ1RscW9RN0E1SGQyX2NVWDJndFgySmh2NkVTcV92WV9Ba0Y3Y0ozVkNPNGdyaVJYS3U5Y0lIbDBvQmVvellYSGhjWUp4c19iS1lEZ1hnX2s4dkdQTVhEMVFYOGRvZ0w3Vm43emtKcERuNzFZOTJDcl9JUjVhWTJuaVFTT2dneXlDSVdnNDFTVUI4b0RO?oc=5)
 
@@ -51,6 +61,16 @@ Cette page associe les indications prédites par l’IA pour Terazosin aux derni
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [Top Santé](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUm1aTVdUT01vdjNMSjhvLW1tNzJWQXoxMjBhQWtNRlZ6elNQYU1sRnplTGpXNGgtTUEwOG0zbDZVazNpTlpUXzQzZTd5ZWlzem92YzVHa0VvXzBVOURXSGhRa3BFT1lVZ1RscW9RN0E1SGQyX2NVWDJndFgySmh2NkVTcV92WV9Ba0Y3Y0ozVkNPNGdyaVJYS3U5Y0lIbDBvQmVvellYSGhjWUp4c19iS1lEZ1hnX2s4dkdQTVhEMVFYOGRvZ0w3Vm43emtKcERuNzFZOTJDcl9JUjVhWTJuaVFTT2dneXlDSVdnNDFTVUI4b0RO?oc=5)
+
+---
+
+### [La Fondation contre l’Hypertension Pulmonaire augmente le financement de PASION-HP et d’EMPATHY](https://news.google.com/rss/articles/CBMizwFBVV95cUxQazRxclRqcDhGcGVmNGVCV3pfRkVabFVndkFIOTU2NnJOYlFTNml2a3V3a1Y2dmNKY255VjB3aDVydjh1eFkwOEg1X3pOTnp1Y004bEIxTUgyN0F5NmFFQVNkYUUxOTFIYkJMRVJoc3FSakg3ZFZEdWFQeFNzSVJDUnB3cnpIcDdiRkRmMXJ0T24zWjdkNlo4dHQxTm5mejR1WXhuNVg2cEh0Vkplc0llR29ub2xFRW5NY0t2clRCWWxOY1JjcjRyeGV2LVFCSW_SAc8BQVVfeXFMUGs0cXJUanA4RnBlZjRlQld6X0ZFWmxVZ3ZBSDk1NjZyTmJRUzZpdmt1d2tWNnZjSmNueVYwd2g1cnY4dXhZMDhINV96Tk56dWNNOGxCMU1IMjdBeTZhRUFTZGFFMTkxSGJCTEVSaHNxUmpIN2RWRHVhUHhTc0lSQ1Jwd3J6SHA3YkZEZjFydE9uM1o3ZDZaOHR0MU5uZno0dVl4bjVYNnBIdFZKZXNJZUdvbm9sRUVuTWNLdnJUQllsTmNSY3I0cnhldi1RQklv?oc=5)
+
+2026-12-11 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">Hypertension pulmonaire</span>
+
+<span class="news-basis">Lien: “hypertension” → indication d'origine</span>
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMizwFBVV95cUxQazRxclRqcDhGcGVmNGVCV3pfRkVabFVndkFIOTU2NnJOYlFTNml2a3V3a1Y2dmNKY255VjB3aDVydjh1eFkwOEg1X3pOTnp1Y004bEIxTUgyN0F5NmFFQVNkYUUxOTFIYkJMRVJoc3FSakg3ZFZEdWFQeFNzSVJDUnB3cnpIcDdiRkRmMXJ0T24zWjdkNlo4dHQxTm5mejR1WXhuNVg2cEh0Vkplc0llR29ub2xFRW5NY0t2clRCWWxOY1JjcjRyeGV2LVFCSW_SAc8BQVVfeXFMUGs0cXJUanA4RnBlZjRlQld6X0ZFWmxVZ3ZBSDk1NjZyTmJRUzZpdmt1d2tWNnZjSmNueVYwd2g1cnY4dXhZMDhINV96Tk56dWNNOGxCMU1IMjdBeTZhRUFTZGFFMTkxSGJCTEVSaHNxUmpIN2RWRHVhUHhTc0lSQ1Jwd3J6SHA3YkZEZjFydE9uM1o3ZDZaOHR0MU5uZno0dVl4bjVYNnBIdFZKZXNJZUdvbm9sRUVuTWNLdnJUQllsTmNSY3I0cnhldi1RQklv?oc=5)
 
 ---
 
@@ -71,6 +91,16 @@ Source: [ici.fr](https://news.google.com/rss/articles/CBMipgFBVV95cUxOZFNta1QwQV
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [Doctissimo](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPUU9xcnFoa1k5dW1GQmQ1ckx1ZnliYnBXUGdVeFJIVXlDVk1xTnloY3M0eXRwV19Zdmc4QVFhOXlwelg1Y1B3cm80X3ZEOWdDRHFWQnE2SVhrU2R5cXBobDI2eVh5UU5vSkVHQTQxVDF5ZGRkdU9CYVA0QnE0cDRiel9ISkN5TjhhY1F5cVQwTUhMVHBRa0Rrc3RCMVlTM3RIajZ6WktyOUs2UzlFenVFcmx3aTh1Qm9RWHlfeWMyZW9tR180YnVuWUg3dWM4Q3ZlWFBnNFpIYTd4SlZUaS1jLUc2eVl4OXB2VzNyVUFUc1hGYWNHalRkWlN5YTI?oc=5)
+
+---
+
+### [AliveGen obtient la désignation de médicament orphelin de la Commission européenne pour l’ALG-801 dans le traitement de l’hypertension artérielle pulmonaire - Yahoo Finance France](https://news.google.com/rss/articles/CBMiswFBVV95cUxOS2o4WGZPUUQ3Qm1LSVpXVlZGT0ZvdDR0Q3E0a21vdEJDemJUaUtvVy1veWlfa3RNTDRyQ3V0ZnhqODgwRldpc1RBS1ROVUZmUC1pODRkejVpQ05nVDRublJCS0ViOTVKY3k3S3ExS3VKam1CQUQ3M2FSOEdkSGRPTjVzdXJwR3ZNVENBTXl0TzZxd04wR0FlbkNQU3ZXZGJrVDJjNlBvY1E1TnhEbmQwMjVYQQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">hypertension artérielle pulmonaire</span>
+
+<span class="news-basis">Lien: “hypertension” → indication d'origine</span>
+
+Source: [Yahoo Finance France](https://news.google.com/rss/articles/CBMiswFBVV95cUxOS2o4WGZPUUQ3Qm1LSVpXVlZGT0ZvdDR0Q3E0a21vdEJDemJUaUtvVy1veWlfa3RNTDRyQ3V0ZnhqODgwRldpc1RBS1ROVUZmUC1pODRkejVpQ05nVDRublJCS0ViOTVKY3k3S3ExS3VKam1CQUQ3M2FSOEdkSGRPTjVzdXJwR3ZNVENBTXl0TzZxd04wR0FlbkNQU3ZXZGJrVDJjNlBvY1E1TnhEbmQwMjVYQQ?oc=5) · [Business Wire](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tWjBsT3JBQlItbVdIV2tXY3M0SGlqMm1xYXZDbkVaSUNQYU5kU0l6M0xVWUpub0oyckNhWTF3X2dkTThRUlI0a21GRldFVlhwNkwzblVBeXNlX0YxVXRVdWc2QTJNdUE?oc=5)
 
 ---
 

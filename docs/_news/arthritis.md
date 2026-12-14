@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur arthrose (arthritis)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur arthrose (arthritis). 1 articles, 1 médicaments associés."
+description: "Actualités santé sur arthrose (arthritis). 2 articles, 1 médicaments associés."
 permalink: /news/arthritis/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-14
 ---
 
 # Actualités sur arthrose (arthritis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent arthrose (arthritis) ?">
-<strong>arthrose (arthritis)</strong> compte actuellement <strong>1 articles d’actualité</strong> et 1 médicaments associés.
+<strong>arthrose (arthritis)</strong> compte actuellement <strong>2 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;arthrose&nbsp
 </ul>
 </div>
 
-## Actualités associées (1)
+## Actualités associées (2)
+
+### [Les chercheurs identifient un mécanisme vasculaire reliant l’arthrose et l’hypertension - Ma Clinique](https://news.google.com/rss/articles/CBMirAFBVV95cUxPbzEwSDRwbkdDTXppeFFhSnFvYU56eWt2dUlFMEwxR1BGV0drUzhLbHZLa1hJNkNYblFWZDFlTzhQZHNPbV9QbW9IbG5hb1RIR05NMDkzNzBzSXQ2Z0E4UzAtTXFBQU1tYks2UDV4U0Q4cTJVaEQtVWFoRmI3bDlZMERrYU9VS0ZUOXdBVHNuWFdNQ2RhSklLam5KT19Mam52bE5OVEtacDFhckVJ?oc=5)
+
+2026-12-12
+
+Source: [Ma Clinique](https://news.google.com/rss/articles/CBMirAFBVV95cUxPbzEwSDRwbkdDTXppeFFhSnFvYU56eWt2dUlFMEwxR1BGV0drUzhLbHZLa1hJNkNYblFWZDFlTzhQZHNPbV9QbW9IbG5hb1RIR05NMDkzNzBzSXQ2Z0E4UzAtTXFBQU1tYks2UDV4U0Q4cTJVaEQtVWFoRmI3bDlZMERrYU9VS0ZUOXdBVHNuWFdNQ2RhSklLam5KT19Mam52bE5OVEtacDFhckVJ?oc=5)
+
+---
 
 ### [Interview Vous êtes essoufflés, entendez moins, avez de l'arthrose : vous avez peut-être la maladie cardiaque du caméléon](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcFI3UUl4Vm16VlhTUmRBZ1lSQ1BlNlhRV3dWUkkzdmxWam1qNUFlM1VCMlppcllpT21ZRXFReFZoSnZQZlJqdWJpUVp4aXk4b3czbFRRU0I2X2k4cGRSLWhqZml0WERoNWZQUjM1VzhCUmtFYmNPVGpPOGZRNHo2bENWLUtpd2xvWHQ2MWRFRVZDTjNTU2R4eTZqQ3hpRVFZckRoTU1NaFAtVjAybUp0Z1ZfT3h1WWlOT29QMjhQbUVXcXJxYTdiLTRZSENodm1FZHUtbWZLRVBObFVIbzlOX3V3?oc=5)
 

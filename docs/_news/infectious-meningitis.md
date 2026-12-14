@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur méningite (infectious meningitis)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur méningite (infectious meningitis). 21 articles, 1 médicaments associés."
+description: "Actualités santé sur méningite (infectious meningitis). 22 articles, 1 médicaments associés."
 permalink: /news/infectious-meningitis/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-14
 ---
 
 # Actualités sur méningite (infectious meningitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent méningite (infectious meningitis) ?">
-<strong>méningite (infectious meningitis)</strong> compte actuellement <strong>21 articles d’actualité</strong> et 1 médicaments associés.
+<strong>méningite (infectious meningitis)</strong> compte actuellement <strong>22 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;méningite&nb
 </ul>
 </div>
 
-## Actualités associées (21)
+## Actualités associées (22)
+
+### [Østigård, deux hospitalisations et méningite écartée - Tu Futbolero](https://news.google.com/rss/articles/CBMioAFBVV95cUxPMWxZM3JSNjc3YUwwTnl1czFNZmtZbDJYQ3V1M29MTTFDd1JMTzB3dEZndEw3d0FaRW9TRFI3T2FjQVoxXzNHbk1VbThKbHBVeEZMcTNqUjVyYmpsN0RTS3VYQzB6R0dYUEhtMnB4RUJ0N3ZCR00xMHdfU3BRTmNQd0ZDanRpbFFwYXRURVc3SFREYW9fVTVMa3Y0eHplR21J?oc=5)
+
+2026-12-09
+
+Source: [Tu Futbolero](https://news.google.com/rss/articles/CBMioAFBVV95cUxPMWxZM3JSNjc3YUwwTnl1czFNZmtZbDJYQ3V1M29MTTFDd1JMTzB3dEZndEw3d0FaRW9TRFI3T2FjQVoxXzNHbk1VbThKbHBVeEZMcTNqUjVyYmpsN0RTS3VYQzB6R0dYUEhtMnB4RUJ0N3ZCR00xMHdfU3BRTmNQd0ZDanRpbFFwYXRURVc3SFREYW9fVTVMa3Y0eHplR21J?oc=5)
+
+---
 
 ### [Grippe ou méningite ? Le Dr Gérald Kierzek alerte sur les symptômes qui doivent vous faire appeler le 15](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOUU1TeFAxWk1OaVN4ZzVrOXdEZkhSZGtySWItUzUwN3pENkFPVko0eF8zR1ZtNmdpQV9JM3hZZnV2dWVIakxwZW5aSThjdlRZVlMyM1pNcDJDdDhWeElTb2hhZFpsYjVXck5YRXRsUDRJcDdBOVFiaHRRR2drNnR2TEF0bDU2MVE4VnZTbHV0VkdjQ1g4V3JWLUpRYTdic1htS2E4ZzNlS0dnNWpCM3ZRSHBRd2Eyc1AtOVMxMzJlbUExUm1qMVBSNGpLRWFqaC10eWFCRWVqczU0cVM0TWNra1RSb3JueXlvajNYRA?oc=5)
 

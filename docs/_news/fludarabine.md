@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Fludarabine. 10 indications prédites."
 permalink: /news/fludarabine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Actualités sur Fludarabine
@@ -43,6 +43,16 @@ Cette page associe les indications prédites par l’IA pour Fludarabine aux der
 </div>
 
 ## Actualités associées (50)
+
+### [L'elranatamab en monothérapie améliore les résultats du myélome multiple précédemment traité - Ma Clinique](https://news.google.com/rss/articles/CBMitAFBVV95cUxPbzQySkRSVE1HcWlPZUl2TkJnamlBUmpfZndPTl9UbWJmRDhaeC11eFBIMC1teVNNdTA4dW93NWYxQXZSclNxMGZKVDhEUEVKYmZMVDBFZk1UcGxWaGJYUy1CWjJwcEdwQmRZbzM1MU1TN2JsZG1TLVR3NFQ0UzNVRjRGRnQ2aF82N09lbHJRNHFMTnhlLTdfRXVLblZlSFd6RnNrakxlWWR4UWNOYjJSX2M5ODM?oc=5)
+
+2026-12-13 <span class="news-indication-tag">Myélome multiple</span>
+
+<span class="news-basis">Lien: “Myélome multiple” → indication prédite «&nbsp;Myélome multiple (plasmocytome) (plasma cell myeloma)&nbsp;» (L2)</span>
+
+Source: [Ma Clinique](https://news.google.com/rss/articles/CBMitAFBVV95cUxPbzQySkRSVE1HcWlPZUl2TkJnamlBUmpfZndPTl9UbWJmRDhaeC11eFBIMC1teVNNdTA4dW93NWYxQXZSclNxMGZKVDhEUEVKYmZMVDBFZk1UcGxWaGJYUy1CWjJwcEdwQmRZbzM1MU1TN2JsZG1TLVR3NFQ0UzNVRjRGRnQ2aF82N09lbHJRNHFMTnhlLTdfRXVLblZlSFd6RnNrakxlWWR4UWNOYjJSX2M5ODM?oc=5)
+
+---
 
 ### [« Ça bouge dans le cancer du pancréas » : comment le Rasonque est devenu le premier médicament à agir sur ce cancer incurable - Les Echos](https://news.google.com/rss/articles/CBMi-AFBVV95cUxNTWg5Nk1aVEhnZ3pfMzBPU0U2ZmZaZm4xYkcweTJvTWE2bW5oWDZSTndJMGEwNGlCTGZsTWpPQUN0NHBmVV9ZNjhMWmVSMnJkVFhPRUtxcGxjRVpkbnM5OVVxbXJZcC1NRUpNeDNxRWFuLXBDSU50NDdKWkN2ZFBiS05BUVpidnVKVm1mb3hfaWpBbjBILUliSjh3dGFtS3otbHpfcHV0QnJyZ1MxOHdSMEdyajlTRlFQdGxPWHJmdkFnZnpHZzBvazVwUDNqTDlJSTJ3QlNSM1EzeHhIcE9jOWh2UTVtYjJjdGNOcjNUODk3QmdvbzhzQw?oc=5)
 
@@ -344,7 +354,7 @@ Source: [Doctissimo](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdl92QU
 
 ---
 
-### [Après avoir interrompu son traitement antiviral contre l'hépatite B il y a plus de 20 ans et avoir commencé à consommer régulièrement de l'alcool, cet homme a découvert qu'il était atteint d'un cancer du foie.](https://news.google.com/rss/articles/CBMixgFBVV95cUxNTC1ZY0tYVE9HNW96Y1Zqb1NMazhIUV9EY3BMUVNUZVFKYzQ3UF80MWpXOWpmcnFVYmJ4azNiZ05vUTVmazF0cGJleE5TTlNLaGFHN3NERVJ6SGRRWkpVcndSOGF6OFBKN2JMMXl0OTUya0h5d0hFdWYtcUpYVkhXWF96SU5hYm5VYlE2RTRfbDFnNmhsODMyUTQwSjJNUEJFQllkQkRBa19iVnBmOUR2emZYOUlWSHVlWjJHbVF4YUJrbDdlc0E?oc=5)
+### [Après avoir interrompu son traitement antiviral contre l'hépatite B il y a plus de 20 ans et avoir commencé à consommer régulièrement de l'alcool, cet homme a découvert qu'il avait un cancer du foie.](https://news.google.com/rss/articles/CBMixgFBVV95cUxNTC1ZY0tYVE9HNW96Y1Zqb1NMazhIUV9EY3BMUVNUZVFKYzQ3UF80MWpXOWpmcnFVYmJ4azNiZ05vUTVmazF0cGJleE5TTlNLaGFHN3NERVJ6SGRRWkpVcndSOGF6OFBKN2JMMXl0OTUya0h5d0hFdWYtcUpYVkhXWF96SU5hYm5VYlE2RTRfbDFnNmhsODMyUTQwSjJNUEJFQllkQkRBa19iVnBmOUR2emZYOUlWSHVlWjJHbVF4YUJrbDdlc0E?oc=5)
 
 2026-12-08 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">hépatite B</span>
 
@@ -531,16 +541,6 @@ Source: [L'Humanité](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNOEV1O
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Myélome multiple (plasmocytome) (plasma cell myeloma)&nbsp;» (L2)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMieEFVX3lxTE01cG1EWm9IeTNzcVdoMEM4b1gzX0g4YlEwTnZKZldqTzVsV1gtSHRzVTlQT3ZqbWR1MEthOTRTb25KUUZKdy1rM2thYXpIZXhzN0hla0xtQXMzOTNZSUhIZ0hnVGVXVjIxSm93MC1rNEl0M0VxUVZwcg?oc=5)
-
----
-
-### [Bethesda invite un fan atteint d'un cancer en phase terminale à jouer à The Elder Scrolls 6 bien avant sa sortie - La Crème Du Gaming](https://news.google.com/rss/articles/CBMipAJBVV95cUxPTWNDYWg0emhQVGRIOWYyRjY2aDBIeTM2YWpkaDJxR1NSVXNsWjBfbGUyNmJrRjlpNmtIeHRRbnp4TnkyNU9hZnpNamV0a2EzYmFlekxxVzNMa1M0RGx3eTlTOTJWSmxOeEpidEp2VjhWeW5RN1NubktyTGQzbFc2cHhOdlhsZ2lfU2ctaVdoWUxUYURIZkdpeXdlYzBIVnA5NEg5cmhnMUpxSG5EcjREcjYweGRlZjBjYzZ1Wm1WRUtwRlhhMERRLTdpd3UxWi1HZjJTS09IdHZBc0tNdzhPY2VIbHlxN2xJSTRiWTdLNW1SWnlxcWYyaENVVEtKSnlmWTd4ajc5bS1hSXNmNW9ObHU3bU9oSzVQLVh2RG9GVllWU1FI?oc=5)
-
-2026-12-07 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Myélome multiple (plasmocytome) (plasma cell myeloma)&nbsp;» (L2)</span>
-
-Source: [La Crème Du Gaming](https://news.google.com/rss/articles/CBMipAJBVV95cUxPTWNDYWg0emhQVGRIOWYyRjY2aDBIeTM2YWpkaDJxR1NSVXNsWjBfbGUyNmJrRjlpNmtIeHRRbnp4TnkyNU9hZnpNamV0a2EzYmFlekxxVzNMa1M0RGx3eTlTOTJWSmxOeEpidEp2VjhWeW5RN1NubktyTGQzbFc2cHhOdlhsZ2lfU2ctaVdoWUxUYURIZkdpeXdlYzBIVnA5NEg5cmhnMUpxSG5EcjREcjYweGRlZjBjYzZ1Wm1WRUtwRlhhMERRLTdpd3UxWi1HZjJTS09IdHZBc0tNdzhPY2VIbHlxN2xJSTRiWTdLNW1SWnlxcWYyaENVVEtKSnlmWTd4ajc5bS1hSXNmNW9ObHU3bU9oSzVQLVh2RG9GVllWU1FI?oc=5)
 
 ---
 

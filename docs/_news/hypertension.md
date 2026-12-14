@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur hypertension"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur hypertension. 7 articles, 1 médicaments associés."
+description: "Actualités santé sur hypertension. 10 articles, 1 médicaments associés."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-14
 ---
 
 # Actualités sur hypertension
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent hypertension ?">
-<strong>hypertension</strong> compte actuellement <strong>7 articles d’actualité</strong> et 1 médicaments associés.
+<strong>hypertension</strong> compte actuellement <strong>10 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;hypertension&
 </ul>
 </div>
 
-## Actualités associées (7)
+## Actualités associées (10)
+
+### [Les chercheurs identifient un mécanisme vasculaire reliant l’arthrose et l’hypertension - Ma Clinique](https://news.google.com/rss/articles/CBMirAFBVV95cUxPbzEwSDRwbkdDTXppeFFhSnFvYU56eWt2dUlFMEwxR1BGV0drUzhLbHZLa1hJNkNYblFWZDFlTzhQZHNPbV9QbW9IbG5hb1RIR05NMDkzNzBzSXQ2Z0E4UzAtTXFBQU1tYks2UDV4U0Q4cTJVaEQtVWFoRmI3bDlZMERrYU9VS0ZUOXdBVHNuWFdNQ2RhSklLam5KT19Mam52bE5OVEtacDFhckVJ?oc=5)
+
+2026-12-12
+
+Source: [Ma Clinique](https://news.google.com/rss/articles/CBMirAFBVV95cUxPbzEwSDRwbkdDTXppeFFhSnFvYU56eWt2dUlFMEwxR1BGV0drUzhLbHZLa1hJNkNYblFWZDFlTzhQZHNPbV9QbW9IbG5hb1RIR05NMDkzNzBzSXQ2Z0E4UzAtTXFBQU1tYks2UDV4U0Q4cTJVaEQtVWFoRmI3bDlZMERrYU9VS0ZUOXdBVHNuWFdNQ2RhSklLam5KT19Mam52bE5OVEtacDFhckVJ?oc=5)
+
+---
+
+### [La Fondation contre l’Hypertension Pulmonaire augmente le financement de PASION-HP et d’EMPATHY](https://news.google.com/rss/articles/CBMizwFBVV95cUxQazRxclRqcDhGcGVmNGVCV3pfRkVabFVndkFIOTU2NnJOYlFTNml2a3V3a1Y2dmNKY255VjB3aDVydjh1eFkwOEg1X3pOTnp1Y004bEIxTUgyN0F5NmFFQVNkYUUxOTFIYkJMRVJoc3FSakg3ZFZEdWFQeFNzSVJDUnB3cnpIcDdiRkRmMXJ0T24zWjdkNlo4dHQxTm5mejR1WXhuNVg2cEh0Vkplc0llR29ub2xFRW5NY0t2clRCWWxOY1JjcjRyeGV2LVFCSW_SAc8BQVVfeXFMUGs0cXJUanA4RnBlZjRlQld6X0ZFWmxVZ3ZBSDk1NjZyTmJRUzZpdmt1d2tWNnZjSmNueVYwd2g1cnY4dXhZMDhINV96Tk56dWNNOGxCMU1IMjdBeTZhRUFTZGFFMTkxSGJCTEVSaHNxUmpIN2RWRHVhUHhTc0lSQ1Jwd3J6SHA3YkZEZjFydE9uM1o3ZDZaOHR0MU5uZno0dVl4bjVYNnBIdFZKZXNJZUdvbm9sRUVuTWNLdnJUQllsTmNSY3I0cnhldi1RQklv?oc=5)
+
+2026-12-11
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMizwFBVV95cUxQazRxclRqcDhGcGVmNGVCV3pfRkVabFVndkFIOTU2NnJOYlFTNml2a3V3a1Y2dmNKY255VjB3aDVydjh1eFkwOEg1X3pOTnp1Y004bEIxTUgyN0F5NmFFQVNkYUUxOTFIYkJMRVJoc3FSakg3ZFZEdWFQeFNzSVJDUnB3cnpIcDdiRkRmMXJ0T24zWjdkNlo4dHQxTm5mejR1WXhuNVg2cEh0Vkplc0llR29ub2xFRW5NY0t2clRCWWxOY1JjcjRyeGV2LVFCSW_SAc8BQVVfeXFMUGs0cXJUanA4RnBlZjRlQld6X0ZFWmxVZ3ZBSDk1NjZyTmJRUzZpdmt1d2tWNnZjSmNueVYwd2g1cnY4dXhZMDhINV96Tk56dWNNOGxCMU1IMjdBeTZhRUFTZGFFMTkxSGJCTEVSaHNxUmpIN2RWRHVhUHhTc0lSQ1Jwd3J6SHA3YkZEZjFydE9uM1o3ZDZaOHR0MU5uZno0dVl4bjVYNnBIdFZKZXNJZUdvbm9sRUVuTWNLdnJUQllsTmNSY3I0cnhldi1RQklv?oc=5)
+
+---
+
+### [AliveGen obtient la désignation de médicament orphelin de la Commission européenne pour l’ALG-801 dans le traitement de l’hypertension artérielle pulmonaire - Yahoo Finance France](https://news.google.com/rss/articles/CBMiswFBVV95cUxOS2o4WGZPUUQ3Qm1LSVpXVlZGT0ZvdDR0Q3E0a21vdEJDemJUaUtvVy1veWlfa3RNTDRyQ3V0ZnhqODgwRldpc1RBS1ROVUZmUC1pODRkejVpQ05nVDRublJCS0ViOTVKY3k3S3ExS3VKam1CQUQ3M2FSOEdkSGRPTjVzdXJwR3ZNVENBTXl0TzZxd04wR0FlbkNQU3ZXZGJrVDJjNlBvY1E1TnhEbmQwMjVYQQ?oc=5)
+
+2026-12-10
+
+Source: [Yahoo Finance France](https://news.google.com/rss/articles/CBMiswFBVV95cUxOS2o4WGZPUUQ3Qm1LSVpXVlZGT0ZvdDR0Q3E0a21vdEJDemJUaUtvVy1veWlfa3RNTDRyQ3V0ZnhqODgwRldpc1RBS1ROVUZmUC1pODRkejVpQ05nVDRublJCS0ViOTVKY3k3S3ExS3VKam1CQUQ3M2FSOEdkSGRPTjVzdXJwR3ZNVENBTXl0TzZxd04wR0FlbkNQU3ZXZGJrVDJjNlBvY1E1TnhEbmQwMjVYQQ?oc=5) · [Business Wire](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tWjBsT3JBQlItbVdIV2tXY3M0SGlqMm1xYXZDbkVaSUNQYU5kU0l6M0xVWUpub0oyckNhWTF3X2dkTThRUlI0a21GRldFVlhwNkwzblVBeXNlX0YxVXRVdWc2QTJNdUE?oc=5)
+
+---
 
 ### [Médicaments contre l'hypertension : 4 idées reçues dangereuses](https://news.google.com/rss/articles/CBMidkFVX3lxTE16cGxfZ2Y3cFNpS3dhcS1BS3FyY2FiRDJfQVZBYzlZTUlhYTZKNER2Ql95YTdCNTZDVDFtM2VMcWhoNTAwSHMxU2RpUUJfWmkzNWlSME5QVmU1a1R5VkFNbVlXQWNDNERrRTR4dmktaW1TRUFYZmc?oc=5)
 

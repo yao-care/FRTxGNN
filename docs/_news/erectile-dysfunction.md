@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur impuissance (erectile dysfunction)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur impuissance (erectile dysfunction). 6 articles, 2 médicaments associés."
+description: "Actualités santé sur impuissance (erectile dysfunction). 13 articles, 2 médicaments associés."
 permalink: /news/erectile-dysfunction/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-14
 ---
 
 # Actualités sur impuissance (erectile dysfunction)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent impuissance (erectile dysfunction) ?">
-<strong>impuissance (erectile dysfunction)</strong> compte actuellement <strong>6 articles d’actualité</strong> et 2 médicaments associés.
+<strong>impuissance (erectile dysfunction)</strong> compte actuellement <strong>13 articles d’actualité</strong> et 2 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,63 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;impuissance&n
 </ul>
 </div>
 
-## Actualités associées (6)
+## Actualités associées (13)
+
+### [Une impuissance qui devient très préoccupante pour l’OL ! - Foot Mercato](https://news.google.com/rss/articles/CBMipgFBVV95cUxQS29wekFzNHBKdXdiN2JOXzEzamQ0R0JwNlBCemVlTmFKRndNNFRWYVJRbWNWWDJzR1hiR2dnbkNhWkFrT3Ixa3U3bHVCUGQydE5lbVUxV1kwSHVrOE1qUk9jRTJ5M1dJVHlTN1BxY3R1cVUtNUJ1SkNkTk1PbWJlQjU0U1RiMTN2QUNYUXBsT25FeUN4NzB4NHAwNDk4c0drQ2Vaa3Z3?oc=5)
+
+2026-12-13
+
+Source: [Foot Mercato](https://news.google.com/rss/articles/CBMipgFBVV95cUxQS29wekFzNHBKdXdiN2JOXzEzamQ0R0JwNlBCemVlTmFKRndNNFRWYVJRbWNWWDJzR1hiR2dnbkNhWkFrT3Ixa3U3bHVCUGQydE5lbVUxV1kwSHVrOE1qUk9jRTJ5M1dJVHlTN1BxY3R1cVUtNUJ1SkNkTk1PbWJlQjU0U1RiMTN2QUNYUXBsT25FeUN4NzB4NHAwNDk4c0drQ2Vaa3Z3?oc=5)
+
+---
+
+### [Rennes-Monaco : une partition Rouge et Noir, Tambouret soigne sa sortie, l’impuissance de l’ASM… Les tops et les flops - Le Figaro](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNcHpNOFptcmw3aDZPaVd3NEpVdW5sYUhGT1pVblhZdFlDVmlEN0dQcnpHNGh1SV9EbG5xWDRQSDdwTUVqMl9Pb1h4ZURNanU3Q3BNRkJGdUtlaUNXc0ZiM005VURWbXdFWFYxaGxsc29BWURZcVg1bV9ldWJmTjFVbFNSemtwVnk3cDFQM2VYcThDMThnN0JZRzZXMS1MSzd2dmVIT0FzeGhzNGw2LVlmTC1FR1BhaEJ6bW81V2stRms1RVZsbTVTVlZTa2FISTNSblplZndQcjVydWgxRXFwSjJ4MWV6TWNOeTI0S19jbUEwQTFjZmpRcFcxZ3ZtLTg?oc=5)
+
+2026-12-13
+
+Source: [Le Figaro](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNcHpNOFptcmw3aDZPaVd3NEpVdW5sYUhGT1pVblhZdFlDVmlEN0dQcnpHNGh1SV9EbG5xWDRQSDdwTUVqMl9Pb1h4ZURNanU3Q3BNRkJGdUtlaUNXc0ZiM005VURWbXdFWFYxaGxsc29BWURZcVg1bV9ldWJmTjFVbFNSemtwVnk3cDFQM2VYcThDMThnN0JZRzZXMS1MSzd2dmVIT0FzeGhzNGw2LVlmTC1FR1BhaEJ6bW81V2stRms1RVZsbTVTVlZTa2FISTNSblplZndQcjVydWgxRXFwSjJ4MWV6TWNOeTI0S19jbUEwQTFjZmpRcFcxZ3ZtLTg?oc=5)
+
+---
+
+### [Sécurité: “Il est temps de mettre fin à l’impuissance de l’État” déclare David Lisnard, candidat Nouvelle Énergie à la présidentielle](https://news.google.com/rss/articles/CBMiuAJBVV95cUxNOXplT3E4dGIwZnBLSERLS1VMa1dxTk1qM2Z2Y1JITmpBSm1zVkc0ZV85WVc5YnJVc2F0TUcxdXdXbjRHOEVJbnFFT1FYbE5iNElIVmp0ZnZEUHM5OVhHbFFvQU05dVAySlhRRVBGbFpLenMtbUdUa0JrdVEwcmRUVkR3dHRmLU1NX196Tjg5NFVpS3p6Mm1xc3liekJ4VTFMNzVjSldXWmhaLTJIQWJSczRQX2EtWVNsYTFhX1luTkNzQ3B3ZTdnTlcwZDVIZGpYT1psY3N5TTJEOHFTSnJrY3BHOE1RQjFNOHFtQzNaczNuaV9pb3BCX3Bia1dMT2UtZ1JZTzVOMGxjZ0F5aXRIS1kyZzVjaTRWa0FnY3QzRExMYnNUMC1GR2hQQlVOdjFMU2JVb01nalo?oc=5)
+
+2026-12-13
+
+Source: [BFM](https://news.google.com/rss/articles/CBMiuAJBVV95cUxNOXplT3E4dGIwZnBLSERLS1VMa1dxTk1qM2Z2Y1JITmpBSm1zVkc0ZV85WVc5YnJVc2F0TUcxdXdXbjRHOEVJbnFFT1FYbE5iNElIVmp0ZnZEUHM5OVhHbFFvQU05dVAySlhRRVBGbFpLenMtbUdUa0JrdVEwcmRUVkR3dHRmLU1NX196Tjg5NFVpS3p6Mm1xc3liekJ4VTFMNzVjSldXWmhaLTJIQWJSczRQX2EtWVNsYTFhX1luTkNzQ3B3ZTdnTlcwZDVIZGpYT1psY3N5TTJEOHFTSnJrY3BHOE1RQjFNOHFtQzNaczNuaV9pb3BCX3Bia1dMT2UtZ1JZTzVOMGxjZ0F5aXRIS1kyZzVjaTRWa0FnY3QzRExMYnNUMC1GR2hQQlVOdjFMU2JVb01nalo?oc=5)
+
+---
+
+### [Washington et Moscou renouent le dialogue : L’Europe face à son impuissance diplomatique - La patrie news](https://news.google.com/rss/articles/CBMirwFBVV95cUxPYWFSS19UbXdTeGZKbUpMd3Q0QUVGRUppQUstem5tZzlVbHdyZFBVSWtya2MtV3M4Nm1kYXlqS2MxS202Q09NRXB5aWxCSDdUMTE1VHRoS3VBNHNnWGRYNjVXcTk2c1hqd1VVUnEwQWdKOTNDbHhHX2g0WkhtMVlLZ3B0Z2dLdzh3QU13cEc1SnYyNlZrY2YwM2NxNVFjTWV1R05HaFg5WS14YXM3RERz?oc=5)
+
+2026-12-13
+
+Source: [La patrie news](https://news.google.com/rss/articles/CBMirwFBVV95cUxPYWFSS19UbXdTeGZKbUpMd3Q0QUVGRUppQUstem5tZzlVbHdyZFBVSWtya2MtV3M4Nm1kYXlqS2MxS202Q09NRXB5aWxCSDdUMTE1VHRoS3VBNHNnWGRYNjVXcTk2c1hqd1VVUnEwQWdKOTNDbHhHX2g0WkhtMVlLZ3B0Z2dLdzh3QU13cEc1SnYyNlZrY2YwM2NxNVFjTWV1R05HaFg5WS14YXM3RERz?oc=5)
+
+---
+
+### [L'absence de Salah révèle l'impuissance de Liverpool : une comparaison « à zéro » montre l'écart catastrophique entre Slot et Iraola](https://news.google.com/rss/articles/CBMihgJBVV95cUxNN1dGMVF3NldKLWtVVkxlQUtIWmtWVjhBYVVRZEdnZnRVUnV5LU0zWjZQN0RjRU5mdWZPS3FwUTBhWXVWSl9sNDdOYmdFaWhUajYxcjZJWHBtTkpSWnhjaWdkY0Q4UlJjNE9rWDMtOW16RE5sYTJLZE9QTUU4VlVPNTR2UlNxcWJXR3VrNG9naUx0ZFJISHd5YjNXbzgyZURlbHI0dG1pSUpqV0xRU3h5WC1wRnMzb0I2U3RkajFGdTJtSG9MRFpzNW9ZRjhCTzFFRWtJOW8yVDd5U3UtQk4tNnRsNm0wN0lqdXdfYzhHbUtpWkxUR3hvRlllZ0dKTG9jR2tWWlp3?oc=5)
+
+2026-12-13
+
+Source: [Goal.com](https://news.google.com/rss/articles/CBMihgJBVV95cUxNN1dGMVF3NldKLWtVVkxlQUtIWmtWVjhBYVVRZEdnZnRVUnV5LU0zWjZQN0RjRU5mdWZPS3FwUTBhWXVWSl9sNDdOYmdFaWhUajYxcjZJWHBtTkpSWnhjaWdkY0Q4UlJjNE9rWDMtOW16RE5sYTJLZE9QTUU4VlVPNTR2UlNxcWJXR3VrNG9naUx0ZFJISHd5YjNXbzgyZURlbHI0dG1pSUpqV0xRU3h5WC1wRnMzb0I2U3RkajFGdTJtSG9MRFpzNW9ZRjhCTzFFRWtJOW8yVDd5U3UtQk4tNnRsNm0wN0lqdXdfYzhHbUtpWkxUR3hvRlllZ0dKTG9jR2tWWlp3?oc=5)
+
+---
+
+### [« À force de vouloir faire le bien, on a fini par renoncer à faire le nécessaire » : Julia de Funès dénonce les ressorts de l’impuissance politique](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQanNXcGVOdWh6T0tjd0tUN1NxQXJQWl9sSzZLcTdmSERFVk5LRjNEVUIwSU1BRjhNekpmVkQycWlwejUwcWFIaFFaU01qVnFEd2xLaUZJUFpqWFpMVlN1Ym5Nb20tbGtuQmlWQ3NEc1JIUWhrMEtVZWpUNUtKWmJiejd1emVCRVd2VjZfSVNsUkpNdzk2YkRRdHlkSEFyckRESktKRFVaNHJCaUtsX1JkUE5vbC1xeEFRVThfRThRMk11b1NVdUVpVUtPRXBuOWo5eUp0cnhoZzBPYk1uclJrRWhQMW90N3NWMVB1OTljeGFhRVp2?oc=5)
+
+2026-12-13
+
+Source: [21News](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQanNXcGVOdWh6T0tjd0tUN1NxQXJQWl9sSzZLcTdmSERFVk5LRjNEVUIwSU1BRjhNekpmVkQycWlwejUwcWFIaFFaU01qVnFEd2xLaUZJUFpqWFpMVlN1Ym5Nb20tbGtuQmlWQ3NEc1JIUWhrMEtVZWpUNUtKWmJiejd1emVCRVd2VjZfSVNsUkpNdzk2YkRRdHlkSEFyckRESktKRFVaNHJCaUtsX1JkUE5vbC1xeEFRVThfRThRMk11b1NVdUVpVUtPRXBuOWo5eUp0cnhoZzBPYk1uclJrRWhQMW90N3NWMVB1OTljeGFhRVp2?oc=5)
+
+---
+
+### [Le ciblage des civils témoigne de l'impuissance saoudienne et constitue une tentative de dissimuler les défaites humiliantes de Ben Salmane : rapport - وكالة سبأ](https://news.google.com/rss/articles/CBMiT0FVX3lxTFA3OHRsdFhDYndTWXkyN0Z4eDZzOUVmNUZSZUZsWTBfTXY4MktyMkQ0dEw1XzhWaTR0ZVZYeXVsTHVTOUY0Ylo5MXgtTFo1WTA?oc=5)
+
+2026-12-13
+
+Source: [وكالة سبأ](https://news.google.com/rss/articles/CBMiT0FVX3lxTFA3OHRsdFhDYndTWXkyN0Z4eDZzOUVmNUZSZUZsWTBfTXY4MktyMkQ0dEw1XzhWaTR0ZVZYeXVsTHVTOUY0Ylo5MXgtTFo1WTA?oc=5)
+
+---
 
 ### [Impuissance sexuelle, quand l'érection devient problématique](https://news.google.com/rss/articles/CBMijgFBVV95cUxOaUxYVlpLN0dRN1NEbnNVclV2alZHMExBWDJ3MlU3dy1YZFVGTE9ubkFJV1dTSWowbnByU1pCTGw5QUR1SHdrRnlKaU9BYWdpWG1hQ0JROXBkUk5hblYyN1ZNZXlCTmpnNllJd3ZrOVN0U0FFcWozTTlZa1hZR3VxeFFadW54Q0dMNk5lMVRR?oc=5)
 

@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Minoxidil. 10 indications prédites."
 permalink: /news/minoxidil/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-14
 ---
 
 # Actualités sur Minoxidil
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Minoxidil ?">
-<strong>Minoxidil</strong> compte actuellement <strong>1 articles d’actualité</strong> et 10 indications prédites.
+<strong>Minoxidil</strong> compte actuellement <strong>2 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Cette page associe les indications prédites par l’IA pour Minoxidil aux derni
 <li>congenital hypotrichosis milia</li>
 <li>diffuse alopecia areata</li>
 <li>pseudopelade of Brocq</li>
-<li>pulmonary arterial hypertension</li>
+<li class="indication-matched">pulmonary arterial hypertension<span class="indication-tag">📰 hypertension artérielle pulmonaire</span></li>
 <li>malformation artério-veineuse pulmonaire (pulmonary arteriovenous malformation (disease))</li>
 <li>pulmonary arterial hypertension associated with congenital heart disease</li>
 <li>Glaucome héréditaire primaire (primary hereditary glaucoma)</li>
@@ -42,7 +42,17 @@ Cette page associe les indications prédites par l’IA pour Minoxidil aux derni
 <p><a href="{{ '/drugs/minoxidil/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (1)
+## Actualités associées (2)
+
+### [AliveGen obtient la désignation de médicament orphelin de la Commission européenne pour l’ALG-801 dans le traitement de l’hypertension artérielle pulmonaire - Yahoo Finance France](https://news.google.com/rss/articles/CBMiswFBVV95cUxOS2o4WGZPUUQ3Qm1LSVpXVlZGT0ZvdDR0Q3E0a21vdEJDemJUaUtvVy1veWlfa3RNTDRyQ3V0ZnhqODgwRldpc1RBS1ROVUZmUC1pODRkejVpQ05nVDRublJCS0ViOTVKY3k3S3ExS3VKam1CQUQ3M2FSOEdkSGRPTjVzdXJwR3ZNVENBTXl0TzZxd04wR0FlbkNQU3ZXZGJrVDJjNlBvY1E1TnhEbmQwMjVYQQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">hypertension artérielle pulmonaire</span>
+
+<span class="news-basis">Lien: “hypertension artérielle pulmonaire” → indication prédite «&nbsp;pulmonary arterial hypertension&nbsp;» (L5)</span>
+
+Source: [Yahoo Finance France](https://news.google.com/rss/articles/CBMiswFBVV95cUxOS2o4WGZPUUQ3Qm1LSVpXVlZGT0ZvdDR0Q3E0a21vdEJDemJUaUtvVy1veWlfa3RNTDRyQ3V0ZnhqODgwRldpc1RBS1ROVUZmUC1pODRkejVpQ05nVDRublJCS0ViOTVKY3k3S3ExS3VKam1CQUQ3M2FSOEdkSGRPTjVzdXJwR3ZNVENBTXl0TzZxd04wR0FlbkNQU3ZXZGJrVDJjNlBvY1E1TnhEbmQwMjVYQQ?oc=5) · [Business Wire](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tWjBsT3JBQlItbVdIV2tXY3M0SGlqMm1xYXZDbkVaSUNQYU5kU0l6M0xVWUpub0oyckNhWTF3X2dkTThRUlI0a21GRldFVlhwNkwzblVBeXNlX0YxVXRVdWc2QTJNdUE?oc=5)
+
+---
 
 ### [Minoxidil : un danger méconnu pour les chats et les chiens - Passeport Santé](https://news.google.com/rss/articles/CBMimgFBVV95cUxPWkg5RzVtZ0pPbUdhOHM4UVBONU1Ka0NYSGphRWU0UDJHRm15UUpWNm50MFVjRU5jWk01WnNMM2tyRnNYbUxCV1h0SWRuVTJQRWtRSDVQc0dYVERVTDFMcDR5T0daZXRzUGdLQlRMSU9kNG5kXzJNZWhSVDlEMkgyVnU4Q1J5R1BhR1haYlNXUTdidi1DRHhaRTJR?oc=5)
 

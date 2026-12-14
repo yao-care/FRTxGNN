@@ -1,16 +1,100 @@
 ---
-layout: id_redirect
-permalink: /news/amlodipine/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Actualités sur Amlodipine"
+parent: Actualités santé
 nav_exclude: true
+description: "Actualités santé concernant Amlodipine. 9 indications prédites."
+permalink: /news/amlodipine/
+last_modified_at: 2026-12-14
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/amlodipine/">
-<meta http-equiv="refresh" content="0; url=/drugs/amlodipine/">
-<script>location="/drugs/amlodipine/"</script>
-<a href="/drugs/amlodipine/">/drugs/amlodipine/</a>
-</html>
+
+# Actualités sur Amlodipine
+
+[← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Quelles actualités concernent Amlodipine ?">
+<strong>Amlodipine</strong> compte actuellement <strong>1 articles d’actualité</strong> et 9 indications prédites.
+</p>
+
+<div class="key-takeaway">
+Cette page associe les indications prédites par l’IA pour Amlodipine aux dernières actualités santé. Les indications surlignées en orange ont fait l’objet d’une couverture médiatique récente.
+</div>
+
+<div class="drug-info-card">
+<strong>Informations sur le médicament</strong>
+<ul>
+<li><strong>Niveau de preuve</strong>: L5</li>
+<li><strong>Indications prédites (9)</strong>:<ul>
+<li>Infarctus du tronc cérébral (brain stem infarction)</li>
+<li>pulmonary hypertension owing to lung disease and/or hypoxia</li>
+<li>pulmonary hypertension with unclear multifactorial mechanism</li>
+<li>Néphropathie hypertensive maligne (malignant hypertensive renal disease)</li>
+<li>cerebral artery occlusion</li>
+<li>Braddock syndrome</li>
+<li>MRI defined brain infarct</li>
+<li>ABri amyloidosis</li>
+<li class="indication-matched">intracerebral hemorrhage<span class="indication-tag">📰 hémorragie cérébrale</span></li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/amlodipine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
+</div>
+
+## Actualités associées (1)
+
+### [Sans la vitamine K donnée à la naissance, le risque d'hémorragie cérébrale est 2,4 fois plus élevé](https://news.google.com/rss/articles/CBMizAFBVV95cUxPcVdyanhubTRzRGxvYzVHNFpkUFMwSzVtTG5DY2hfM0Jrd0ZDYVVQcGZWZWlTUGlpaUlmTFRULTlsYW96cEJPYUJIR1NXY01pZTBfNWhPa0E3Vk56UGVvVzN2ZXU0Q0Z1emFkVXZvRHBFME9LRzlfVnJNZ3A3Wk9YdTFhb3I3R3lkMVJxX09uYTFhV3FkVFZZUjA4ODdfZ2dWbjRmVDR6X0RoZUpLdE1jVkRZS3N6NWNaZ1BOcU05enRKeXlGUGw3bnE2YzM?oc=5)
+
+2026-12-11 <span class="news-indication-tag">hémorragie cérébrale</span>
+
+<span class="news-basis">Lien: “hémorragie cérébrale” → indication prédite «&nbsp;intracerebral hemorrhage&nbsp;» (L5)</span>
+
+Source: [JeChange](https://news.google.com/rss/articles/CBMizAFBVV95cUxPcVdyanhubTRzRGxvYzVHNFpkUFMwSzVtTG5DY2hfM0Jrd0ZDYVVQcGZWZWlTUGlpaUlmTFRULTlsYW96cEJPYUJIR1NXY01pZTBfNWhPa0E3Vk56UGVvVzN2ZXU0Q0Z1emFkVXZvRHBFME9LRzlfVnJNZ3A3Wk9YdTFhb3I3R3lkMVJxX09uYTFhV3FkVFZZUjA4ODdfZ2dWbjRmVDR6X0RoZUpLdE1jVkRZS3N6NWNaZ1BOcU05enRKeXlGUGw3bnE2YzM?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Avertissement</strong>: Les actualités de cette page sont collectées automatiquement et servent uniquement de référence pour la recherche ; elles ne constituent pas un avis médical.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

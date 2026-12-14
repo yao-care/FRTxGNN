@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Camphor. 9 indications prédites."
 permalink: /news/camphor/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-14
 ---
 
 # Actualités sur Camphor
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Camphor ?">
-<strong>Camphor</strong> compte actuellement <strong>35 articles d’actualité</strong> et 9 indications prédites.
+<strong>Camphor</strong> compte actuellement <strong>43 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,77 @@ Cette page associe les indications prédites par l’IA pour Camphor aux derniè
 <p><a href="{{ '/drugs/camphor/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (35)
+## Actualités associées (43)
+
+### [Une impuissance qui devient très préoccupante pour l’OL ! - Foot Mercato](https://news.google.com/rss/articles/CBMipgFBVV95cUxQS29wekFzNHBKdXdiN2JOXzEzamQ0R0JwNlBCemVlTmFKRndNNFRWYVJRbWNWWDJzR1hiR2dnbkNhWkFrT3Ixa3U3bHVCUGQydE5lbVUxV1kwSHVrOE1qUk9jRTJ5M1dJVHlTN1BxY3R1cVUtNUJ1SkNkTk1PbWJlQjU0U1RiMTN2QUNYUXBsT25FeUN4NzB4NHAwNDk4c0drQ2Vaa3Z3?oc=5)
+
+2026-12-13 <span class="news-indication-tag">impuissance</span>
+
+<span class="news-basis">Lien: “impuissance” → indication prédite «&nbsp;Dysfonction érectile (erectile dysfunction (disease))&nbsp;» (L5)</span>
+
+Source: [Foot Mercato](https://news.google.com/rss/articles/CBMipgFBVV95cUxQS29wekFzNHBKdXdiN2JOXzEzamQ0R0JwNlBCemVlTmFKRndNNFRWYVJRbWNWWDJzR1hiR2dnbkNhWkFrT3Ixa3U3bHVCUGQydE5lbVUxV1kwSHVrOE1qUk9jRTJ5M1dJVHlTN1BxY3R1cVUtNUJ1SkNkTk1PbWJlQjU0U1RiMTN2QUNYUXBsT25FeUN4NzB4NHAwNDk4c0drQ2Vaa3Z3?oc=5)
+
+---
+
+### [Rennes-Monaco : une partition Rouge et Noir, Tambouret soigne sa sortie, l’impuissance de l’ASM… Les tops et les flops - Le Figaro](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNcHpNOFptcmw3aDZPaVd3NEpVdW5sYUhGT1pVblhZdFlDVmlEN0dQcnpHNGh1SV9EbG5xWDRQSDdwTUVqMl9Pb1h4ZURNanU3Q3BNRkJGdUtlaUNXc0ZiM005VURWbXdFWFYxaGxsc29BWURZcVg1bV9ldWJmTjFVbFNSemtwVnk3cDFQM2VYcThDMThnN0JZRzZXMS1MSzd2dmVIT0FzeGhzNGw2LVlmTC1FR1BhaEJ6bW81V2stRms1RVZsbTVTVlZTa2FISTNSblplZndQcjVydWgxRXFwSjJ4MWV6TWNOeTI0S19jbUEwQTFjZmpRcFcxZ3ZtLTg?oc=5)
+
+2026-12-13 <span class="news-indication-tag">impuissance</span>
+
+<span class="news-basis">Lien: “impuissance” → indication prédite «&nbsp;Dysfonction érectile (erectile dysfunction (disease))&nbsp;» (L5)</span>
+
+Source: [Le Figaro](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNcHpNOFptcmw3aDZPaVd3NEpVdW5sYUhGT1pVblhZdFlDVmlEN0dQcnpHNGh1SV9EbG5xWDRQSDdwTUVqMl9Pb1h4ZURNanU3Q3BNRkJGdUtlaUNXc0ZiM005VURWbXdFWFYxaGxsc29BWURZcVg1bV9ldWJmTjFVbFNSemtwVnk3cDFQM2VYcThDMThnN0JZRzZXMS1MSzd2dmVIT0FzeGhzNGw2LVlmTC1FR1BhaEJ6bW81V2stRms1RVZsbTVTVlZTa2FISTNSblplZndQcjVydWgxRXFwSjJ4MWV6TWNOeTI0S19jbUEwQTFjZmpRcFcxZ3ZtLTg?oc=5)
+
+---
+
+### [Sécurité: “Il est temps de mettre fin à l’impuissance de l’État” déclare David Lisnard, candidat Nouvelle Énergie à la présidentielle](https://news.google.com/rss/articles/CBMiuAJBVV95cUxNOXplT3E4dGIwZnBLSERLS1VMa1dxTk1qM2Z2Y1JITmpBSm1zVkc0ZV85WVc5YnJVc2F0TUcxdXdXbjRHOEVJbnFFT1FYbE5iNElIVmp0ZnZEUHM5OVhHbFFvQU05dVAySlhRRVBGbFpLenMtbUdUa0JrdVEwcmRUVkR3dHRmLU1NX196Tjg5NFVpS3p6Mm1xc3liekJ4VTFMNzVjSldXWmhaLTJIQWJSczRQX2EtWVNsYTFhX1luTkNzQ3B3ZTdnTlcwZDVIZGpYT1psY3N5TTJEOHFTSnJrY3BHOE1RQjFNOHFtQzNaczNuaV9pb3BCX3Bia1dMT2UtZ1JZTzVOMGxjZ0F5aXRIS1kyZzVjaTRWa0FnY3QzRExMYnNUMC1GR2hQQlVOdjFMU2JVb01nalo?oc=5)
+
+2026-12-13 <span class="news-indication-tag">impuissance</span>
+
+<span class="news-basis">Lien: “impuissance” → indication prédite «&nbsp;Dysfonction érectile (erectile dysfunction (disease))&nbsp;» (L5)</span>
+
+Source: [BFM](https://news.google.com/rss/articles/CBMiuAJBVV95cUxNOXplT3E4dGIwZnBLSERLS1VMa1dxTk1qM2Z2Y1JITmpBSm1zVkc0ZV85WVc5YnJVc2F0TUcxdXdXbjRHOEVJbnFFT1FYbE5iNElIVmp0ZnZEUHM5OVhHbFFvQU05dVAySlhRRVBGbFpLenMtbUdUa0JrdVEwcmRUVkR3dHRmLU1NX196Tjg5NFVpS3p6Mm1xc3liekJ4VTFMNzVjSldXWmhaLTJIQWJSczRQX2EtWVNsYTFhX1luTkNzQ3B3ZTdnTlcwZDVIZGpYT1psY3N5TTJEOHFTSnJrY3BHOE1RQjFNOHFtQzNaczNuaV9pb3BCX3Bia1dMT2UtZ1JZTzVOMGxjZ0F5aXRIS1kyZzVjaTRWa0FnY3QzRExMYnNUMC1GR2hQQlVOdjFMU2JVb01nalo?oc=5)
+
+---
+
+### [Washington et Moscou renouent le dialogue : L’Europe face à son impuissance diplomatique - La patrie news](https://news.google.com/rss/articles/CBMirwFBVV95cUxPYWFSS19UbXdTeGZKbUpMd3Q0QUVGRUppQUstem5tZzlVbHdyZFBVSWtya2MtV3M4Nm1kYXlqS2MxS202Q09NRXB5aWxCSDdUMTE1VHRoS3VBNHNnWGRYNjVXcTk2c1hqd1VVUnEwQWdKOTNDbHhHX2g0WkhtMVlLZ3B0Z2dLdzh3QU13cEc1SnYyNlZrY2YwM2NxNVFjTWV1R05HaFg5WS14YXM3RERz?oc=5)
+
+2026-12-13 <span class="news-indication-tag">impuissance</span>
+
+<span class="news-basis">Lien: “impuissance” → indication prédite «&nbsp;Dysfonction érectile (erectile dysfunction (disease))&nbsp;» (L5)</span>
+
+Source: [La patrie news](https://news.google.com/rss/articles/CBMirwFBVV95cUxPYWFSS19UbXdTeGZKbUpMd3Q0QUVGRUppQUstem5tZzlVbHdyZFBVSWtya2MtV3M4Nm1kYXlqS2MxS202Q09NRXB5aWxCSDdUMTE1VHRoS3VBNHNnWGRYNjVXcTk2c1hqd1VVUnEwQWdKOTNDbHhHX2g0WkhtMVlLZ3B0Z2dLdzh3QU13cEc1SnYyNlZrY2YwM2NxNVFjTWV1R05HaFg5WS14YXM3RERz?oc=5)
+
+---
+
+### [L'absence de Salah révèle l'impuissance de Liverpool : une comparaison « à zéro » montre l'écart catastrophique entre Slot et Iraola](https://news.google.com/rss/articles/CBMihgJBVV95cUxNN1dGMVF3NldKLWtVVkxlQUtIWmtWVjhBYVVRZEdnZnRVUnV5LU0zWjZQN0RjRU5mdWZPS3FwUTBhWXVWSl9sNDdOYmdFaWhUajYxcjZJWHBtTkpSWnhjaWdkY0Q4UlJjNE9rWDMtOW16RE5sYTJLZE9QTUU4VlVPNTR2UlNxcWJXR3VrNG9naUx0ZFJISHd5YjNXbzgyZURlbHI0dG1pSUpqV0xRU3h5WC1wRnMzb0I2U3RkajFGdTJtSG9MRFpzNW9ZRjhCTzFFRWtJOW8yVDd5U3UtQk4tNnRsNm0wN0lqdXdfYzhHbUtpWkxUR3hvRlllZ0dKTG9jR2tWWlp3?oc=5)
+
+2026-12-13 <span class="news-indication-tag">impuissance</span>
+
+<span class="news-basis">Lien: “impuissance” → indication prédite «&nbsp;Dysfonction érectile (erectile dysfunction (disease))&nbsp;» (L5)</span>
+
+Source: [Goal.com](https://news.google.com/rss/articles/CBMihgJBVV95cUxNN1dGMVF3NldKLWtVVkxlQUtIWmtWVjhBYVVRZEdnZnRVUnV5LU0zWjZQN0RjRU5mdWZPS3FwUTBhWXVWSl9sNDdOYmdFaWhUajYxcjZJWHBtTkpSWnhjaWdkY0Q4UlJjNE9rWDMtOW16RE5sYTJLZE9QTUU4VlVPNTR2UlNxcWJXR3VrNG9naUx0ZFJISHd5YjNXbzgyZURlbHI0dG1pSUpqV0xRU3h5WC1wRnMzb0I2U3RkajFGdTJtSG9MRFpzNW9ZRjhCTzFFRWtJOW8yVDd5U3UtQk4tNnRsNm0wN0lqdXdfYzhHbUtpWkxUR3hvRlllZ0dKTG9jR2tWWlp3?oc=5)
+
+---
+
+### [« À force de vouloir faire le bien, on a fini par renoncer à faire le nécessaire » : Julia de Funès dénonce les ressorts de l’impuissance politique](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQanNXcGVOdWh6T0tjd0tUN1NxQXJQWl9sSzZLcTdmSERFVk5LRjNEVUIwSU1BRjhNekpmVkQycWlwejUwcWFIaFFaU01qVnFEd2xLaUZJUFpqWFpMVlN1Ym5Nb20tbGtuQmlWQ3NEc1JIUWhrMEtVZWpUNUtKWmJiejd1emVCRVd2VjZfSVNsUkpNdzk2YkRRdHlkSEFyckRESktKRFVaNHJCaUtsX1JkUE5vbC1xeEFRVThfRThRMk11b1NVdUVpVUtPRXBuOWo5eUp0cnhoZzBPYk1uclJrRWhQMW90N3NWMVB1OTljeGFhRVp2?oc=5)
+
+2026-12-13 <span class="news-indication-tag">impuissance</span>
+
+<span class="news-basis">Lien: “impuissance” → indication prédite «&nbsp;Dysfonction érectile (erectile dysfunction (disease))&nbsp;» (L5)</span>
+
+Source: [21News](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQanNXcGVOdWh6T0tjd0tUN1NxQXJQWl9sSzZLcTdmSERFVk5LRjNEVUIwSU1BRjhNekpmVkQycWlwejUwcWFIaFFaU01qVnFEd2xLaUZJUFpqWFpMVlN1Ym5Nb20tbGtuQmlWQ3NEc1JIUWhrMEtVZWpUNUtKWmJiejd1emVCRVd2VjZfSVNsUkpNdzk2YkRRdHlkSEFyckRESktKRFVaNHJCaUtsX1JkUE5vbC1xeEFRVThfRThRMk11b1NVdUVpVUtPRXBuOWo5eUp0cnhoZzBPYk1uclJrRWhQMW90N3NWMVB1OTljeGFhRVp2?oc=5)
+
+---
+
+### [Le ciblage des civils témoigne de l'impuissance saoudienne et constitue une tentative de dissimuler les défaites humiliantes de Ben Salmane : rapport - وكالة سبأ](https://news.google.com/rss/articles/CBMiT0FVX3lxTFA3OHRsdFhDYndTWXkyN0Z4eDZzOUVmNUZSZUZsWTBfTXY4MktyMkQ0dEw1XzhWaTR0ZVZYeXVsTHVTOUY0Ylo5MXgtTFo1WTA?oc=5)
+
+2026-12-13 <span class="news-indication-tag">impuissance</span>
+
+<span class="news-basis">Lien: “impuissance” → indication prédite «&nbsp;Dysfonction érectile (erectile dysfunction (disease))&nbsp;» (L5)</span>
+
+Source: [وكالة سبأ](https://news.google.com/rss/articles/CBMiT0FVX3lxTFA3OHRsdFhDYndTWXkyN0Z4eDZzOUVmNUZSZUZsWTBfTXY4MktyMkQ0dEw1XzhWaTR0ZVZYeXVsTHVTOUY0Ylo5MXgtTFo1WTA?oc=5)
+
+---
 
 ### [Migraine : ces injections pourraient faire gagner plusieurs jours sans douleur chaque mois - Top Santé](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUm1aTVdUT01vdjNMSjhvLW1tNzJWQXoxMjBhQWtNRlZ6elNQYU1sRnplTGpXNGgtTUEwOG0zbDZVazNpTlpUXzQzZTd5ZWlzem92YzVHa0VvXzBVOURXSGhRa3BFT1lVZ1RscW9RN0E1SGQyX2NVWDJndFgySmh2NkVTcV92WV9Ba0Y3Y0ozVkNPNGdyaVJYS3U5Y0lIbDBvQmVvellYSGhjWUp4c19iS1lEZ1hnX2s4dkdQTVhEMVFYOGRvZ0w3Vm43emtKcERuNzFZOTJDcl9JUjVhWTJuaVFTT2dneXlDSVdnNDFTVUI4b0RO?oc=5)
 
@@ -50,6 +120,16 @@ Cette page associe les indications prédites par l’IA pour Camphor aux derniè
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [Top Santé](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUm1aTVdUT01vdjNMSjhvLW1tNzJWQXoxMjBhQWtNRlZ6elNQYU1sRnplTGpXNGgtTUEwOG0zbDZVazNpTlpUXzQzZTd5ZWlzem92YzVHa0VvXzBVOURXSGhRa3BFT1lVZ1RscW9RN0E1SGQyX2NVWDJndFgySmh2NkVTcV92WV9Ba0Y3Y0ozVkNPNGdyaVJYS3U5Y0lIbDBvQmVvellYSGhjWUp4c19iS1lEZ1hnX2s4dkdQTVhEMVFYOGRvZ0w3Vm43emtKcERuNzFZOTJDcl9JUjVhWTJuaVFTT2dneXlDSVdnNDFTVUI4b0RO?oc=5)
+
+---
+
+### [La Fondation contre l’Hypertension Pulmonaire augmente le financement de PASION-HP et d’EMPATHY](https://news.google.com/rss/articles/CBMizwFBVV95cUxQazRxclRqcDhGcGVmNGVCV3pfRkVabFVndkFIOTU2NnJOYlFTNml2a3V3a1Y2dmNKY255VjB3aDVydjh1eFkwOEg1X3pOTnp1Y004bEIxTUgyN0F5NmFFQVNkYUUxOTFIYkJMRVJoc3FSakg3ZFZEdWFQeFNzSVJDUnB3cnpIcDdiRkRmMXJ0T24zWjdkNlo4dHQxTm5mejR1WXhuNVg2cEh0Vkplc0llR29ub2xFRW5NY0t2clRCWWxOY1JjcjRyeGV2LVFCSW_SAc8BQVVfeXFMUGs0cXJUanA4RnBlZjRlQld6X0ZFWmxVZ3ZBSDk1NjZyTmJRUzZpdmt1d2tWNnZjSmNueVYwd2g1cnY4dXhZMDhINV96Tk56dWNNOGxCMU1IMjdBeTZhRUFTZGFFMTkxSGJCTEVSaHNxUmpIN2RWRHVhUHhTc0lSQ1Jwd3J6SHA3YkZEZjFydE9uM1o3ZDZaOHR0MU5uZno0dVl4bjVYNnBIdFZKZXNJZUdvbm9sRUVuTWNLdnJUQllsTmNSY3I0cnhldi1RQklv?oc=5)
+
+2026-12-11 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">Hypertension pulmonaire</span>
+
+<span class="news-basis">Lien: “Hypertension pulmonaire” → indication prédite «&nbsp;Hypertension pulmonaire (pulmonary hypertension)&nbsp;» (L5)</span>
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMizwFBVV95cUxQazRxclRqcDhGcGVmNGVCV3pfRkVabFVndkFIOTU2NnJOYlFTNml2a3V3a1Y2dmNKY255VjB3aDVydjh1eFkwOEg1X3pOTnp1Y004bEIxTUgyN0F5NmFFQVNkYUUxOTFIYkJMRVJoc3FSakg3ZFZEdWFQeFNzSVJDUnB3cnpIcDdiRkRmMXJ0T24zWjdkNlo4dHQxTm5mejR1WXhuNVg2cEh0Vkplc0llR29ub2xFRW5NY0t2clRCWWxOY1JjcjRyeGV2LVFCSW_SAc8BQVVfeXFMUGs0cXJUanA4RnBlZjRlQld6X0ZFWmxVZ3ZBSDk1NjZyTmJRUzZpdmt1d2tWNnZjSmNueVYwd2g1cnY4dXhZMDhINV96Tk56dWNNOGxCMU1IMjdBeTZhRUFTZGFFMTkxSGJCTEVSaHNxUmpIN2RWRHVhUHhTc0lSQ1Jwd3J6SHA3YkZEZjFydE9uM1o3ZDZaOHR0MU5uZno0dVl4bjVYNnBIdFZKZXNJZUdvbm9sRUVuTWNLdnJUQllsTmNSY3I0cnhldi1RQklv?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Amsacrine. 5 indications prédites."
 permalink: /news/amsacrine/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-14
 ---
 
 # Actualités sur Amsacrine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Amsacrine ?">
-<strong>Amsacrine</strong> compte actuellement <strong>2 articles d’actualité</strong> et 5 indications prédites.
+<strong>Amsacrine</strong> compte actuellement <strong>3 articles d’actualité</strong> et 5 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Cette page associe les indications prédites par l’IA pour Amsacrine aux derni
 <p><a href="{{ '/drugs/amsacrine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (2)
+## Actualités associées (3)
+
+### [L'elranatamab en monothérapie améliore les résultats du myélome multiple précédemment traité - Ma Clinique](https://news.google.com/rss/articles/CBMitAFBVV95cUxPbzQySkRSVE1HcWlPZUl2TkJnamlBUmpfZndPTl9UbWJmRDhaeC11eFBIMC1teVNNdTA4dW93NWYxQXZSclNxMGZKVDhEUEVKYmZMVDBFZk1UcGxWaGJYUy1CWjJwcEdwQmRZbzM1MU1TN2JsZG1TLVR3NFQ0UzNVRjRGRnQ2aF82N09lbHJRNHFMTnhlLTdfRXVLblZlSFd6RnNrakxlWWR4UWNOYjJSX2M5ODM?oc=5)
+
+2026-12-13 <span class="news-indication-tag">Myélome multiple</span>
+
+<span class="news-basis">Lien: “Myélome multiple” → indication prédite «&nbsp;Myélome multiple (plasmocytome) (plasma cell myeloma)&nbsp;» (L5)</span>
+
+Source: [Ma Clinique](https://news.google.com/rss/articles/CBMitAFBVV95cUxPbzQySkRSVE1HcWlPZUl2TkJnamlBUmpfZndPTl9UbWJmRDhaeC11eFBIMC1teVNNdTA4dW93NWYxQXZSclNxMGZKVDhEUEVKYmZMVDBFZk1UcGxWaGJYUy1CWjJwcEdwQmRZbzM1MU1TN2JsZG1TLVR3NFQ0UzNVRjRGRnQ2aF82N09lbHJRNHFMTnhlLTdfRXVLblZlSFd6RnNrakxlWWR4UWNOYjJSX2M5ODM?oc=5)
+
+---
 
 ### [Bronchite ou Covid : différences et symptômes](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1jNGVRYXJFWWNSQUF1OEJZM21TQ21ocUJEWV9vZGlyY2ZEcERONm13cVI4S3pNN0ZtM1VoejFzUWV1UkQxWi1WWFI3cU9nNUd1S0ZBQQ?oc=5)
 

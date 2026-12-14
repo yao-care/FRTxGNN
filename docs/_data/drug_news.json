@@ -110,6 +110,18 @@
       "count": 29
     }
   ],
+  "/drugs/alpelisib/": [
+    {
+      "url": "/news/alpelisib/",
+      "title": "Actualités sur Alpelisib",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Actualités sur Hypertension pulmonaire (pulmonary hypertension)",
+      "count": 1
+    }
+  ],
   "/drugs/alprazolam/": [
     {
       "url": "/news/alprazolam/",
@@ -172,24 +184,41 @@
     {
       "url": "/news/aminophylline/",
       "title": "Actualités sur Aminophylline",
-      "count": 29
+      "count": 30
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Actualités sur migraine (migraine disorder)",
       "count": 29
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Actualités sur Hypertension pulmonaire (pulmonary hypertension)",
+      "count": 1
+    }
+  ],
+  "/drugs/amlodipine/": [
+    {
+      "url": "/news/amlodipine/",
+      "title": "Actualités sur Amlodipine",
+      "count": 1
+    },
+    {
+      "url": "/news/intracerebral-hemorrhage/",
+      "title": "Actualités sur hémorragie cérébrale (intracerebral hemorrhage)",
+      "count": 1
     }
   ],
   "/drugs/amsacrine/": [
     {
       "url": "/news/amsacrine/",
       "title": "Actualités sur Amsacrine",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/plasma-cell-myeloma/",
       "title": "Actualités sur Myélome multiple (plasma cell myeloma)",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/bronchitis/",
@@ -225,12 +254,17 @@
     {
       "url": "/news/aprepitant/",
       "title": "Actualités sur Aprepitant",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/leprosy/",
       "title": "Actualités sur Lèpre (leprosy)",
       "count": 4
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Actualités sur Hypertension pulmonaire (pulmonary hypertension)",
+      "count": 1
     }
   ],
   "/drugs/atosiban/": [
@@ -319,12 +353,17 @@
     {
       "url": "/news/bicalutamide/",
       "title": "Actualités sur Bicalutamide",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/leprosy/",
       "title": "Actualités sur Lèpre (leprosy)",
       "count": 4
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Actualités sur Hypertension pulmonaire (pulmonary hypertension)",
+      "count": 1
     }
   ],
   "/drugs/bimatoprost/": [
@@ -427,7 +466,7 @@
     {
       "url": "/news/camphor/",
       "title": "Actualités sur Camphor",
-      "count": 35
+      "count": 43
     },
     {
       "url": "/news/migraine-disorder/",
@@ -437,7 +476,24 @@
     {
       "url": "/news/erectile-dysfunction/",
       "title": "Actualités sur impuissance (erectile dysfunction)",
-      "count": 6
+      "count": 13
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Actualités sur Hypertension pulmonaire (pulmonary hypertension)",
+      "count": 1
+    }
+  ],
+  "/drugs/caplacizumab/": [
+    {
+      "url": "/news/caplacizumab/",
+      "title": "Actualités sur Caplacizumab",
+      "count": 1
+    },
+    {
+      "url": "/news/hemophilia/",
+      "title": "Actualités sur hémophilie (hemophilia)",
+      "count": 1
     }
   ],
   "/drugs/carfilzomib/": [
@@ -468,7 +524,7 @@
     {
       "url": "/news/chlorobutanol/",
       "title": "Actualités sur Chlorobutanol",
-      "count": 49
+      "count": 50
     },
     {
       "url": "/news/migraine-disorder/",
@@ -483,19 +539,19 @@
     {
       "url": "/news/erectile-dysfunction/",
       "title": "Actualités sur impuissance (erectile dysfunction)",
-      "count": 6
+      "count": 13
     }
   ],
   "/drugs/chloroquine/": [
     {
       "url": "/news/chloroquine/",
       "title": "Actualités sur Chloroquine",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/arthritis/",
       "title": "Actualités sur arthrose (arthritis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/ciclesonide/": [
@@ -669,7 +725,7 @@
     {
       "url": "/news/clonidine/",
       "title": "Actualités sur Clonidine",
-      "count": 29
+      "count": 30
     },
     {
       "url": "/news/migraine-disorder/",
@@ -922,12 +978,12 @@
     {
       "url": "/news/dihydralazine/",
       "title": "Actualités sur Dihydralazine",
-      "count": 14
+      "count": 16
     },
     {
       "url": "/news/heart-disease/",
       "title": "Actualités sur insuffisance cardiaque (heart disease)",
-      "count": 14
+      "count": 16
     }
   ],
   "/drugs/dihydrocodeine/": [
@@ -1014,6 +1070,18 @@
       "count": 50
     }
   ],
+  "/drugs/dronedarone/": [
+    {
+      "url": "/news/dronedarone/",
+      "title": "Actualités sur Dronedarone",
+      "count": 2
+    },
+    {
+      "url": "/news/stroke/",
+      "title": "Actualités sur accident vasculaire cérébral (stroke)",
+      "count": 2
+    }
+  ],
   "/drugs/droperidol/": [
     {
       "url": "/news/droperidol/",
@@ -1055,18 +1123,6 @@
       "count": 1
     }
   ],
-  "/drugs/ebastine/": [
-    {
-      "url": "/news/ebastine/",
-      "title": "Actualités sur Ebastine",
-      "count": 1
-    },
-    {
-      "url": "/news/coronary-artery-disease/",
-      "title": "Actualités sur maladie coronaire (coronary artery disease)",
-      "count": 1
-    }
-  ],
   "/drugs/elafibranor/": [
     {
       "url": "/news/elafibranor/",
@@ -1083,24 +1139,24 @@
     {
       "url": "/news/elbasvir/",
       "title": "Actualités sur Elbasvir",
-      "count": 2
+      "count": 5
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Actualités sur hépatite B (hepatitis b virus infection)",
-      "count": 2
+      "count": 5
     }
   ],
   "/drugs/entecavir/": [
     {
       "url": "/news/entecavir/",
       "title": "Actualités sur Entecavir",
-      "count": 2
+      "count": 5
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Actualités sur hépatite B (hepatitis b virus infection)",
-      "count": 2
+      "count": 5
     }
   ],
   "/drugs/epinephrine/": [
@@ -1131,12 +1187,17 @@
     {
       "url": "/news/erdafitinib/",
       "title": "Actualités sur Erdafitinib",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/amyotrophic-lateral-sclerosis/",
       "title": "Actualités sur maladie de Charcot (amyotrophic lateral sclerosis)",
       "count": 9
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Actualités sur Hypertension pulmonaire (pulmonary hypertension)",
+      "count": 1
     },
     {
       "url": "/news/amenorrhea/",
@@ -1196,7 +1257,7 @@
     {
       "url": "/news/etoricoxib/",
       "title": "Actualités sur Etoricoxib",
-      "count": 38
+      "count": 39
     },
     {
       "url": "/news/migraine-disorder/",
@@ -1207,6 +1268,11 @@
       "url": "/news/headache-disorder/",
       "title": "Actualités sur maux de tête (headache disorder)",
       "count": 9
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Actualités sur Hypertension pulmonaire (pulmonary hypertension)",
+      "count": 1
     }
   ],
   "/drugs/everolimus/": [
@@ -1320,6 +1386,18 @@
       "count": 1
     }
   ],
+  "/drugs/flecainide/": [
+    {
+      "url": "/news/flecainide/",
+      "title": "Actualités sur Flecainide",
+      "count": 2
+    },
+    {
+      "url": "/news/stroke/",
+      "title": "Actualités sur accident vasculaire cérébral (stroke)",
+      "count": 2
+    }
+  ],
   "/drugs/fludarabine/": [
     {
       "url": "/news/fludarabine/",
@@ -1334,7 +1412,7 @@
     {
       "url": "/news/plasma-cell-myeloma/",
       "title": "Actualités sur Myélome multiple (plasma cell myeloma)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/fluticasone/": [
@@ -1365,12 +1443,12 @@
     {
       "url": "/news/framycetin/",
       "title": "Actualités sur Framycetin",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/urinary-tract-infection/",
-      "title": "Actualités sur cystite (urinary tract infection)",
-      "count": 2
+      "title": "Actualités sur infection urinaire (urinary tract infection)",
+      "count": 3
     }
   ],
   "/drugs/fulvestrant/": [
@@ -1401,6 +1479,11 @@
     {
       "url": "/news/gemeprost/",
       "title": "Actualités sur Gemeprost",
+      "count": 2
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Actualités sur Hypertension pulmonaire (pulmonary hypertension)",
       "count": 1
     },
     {
@@ -1430,12 +1513,12 @@
     {
       "url": "/news/glecaprevir/",
       "title": "Actualités sur Glecaprevir",
-      "count": 2
+      "count": 5
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Actualités sur hépatite B (hepatitis b virus infection)",
-      "count": 2
+      "count": 5
     }
   ],
   "/drugs/glucagon/": [
@@ -1500,12 +1583,24 @@
     {
       "url": "/news/grazoprevir/",
       "title": "Actualités sur Grazoprevir",
-      "count": 2
+      "count": 5
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Actualités sur hépatite B (hepatitis b virus infection)",
-      "count": 2
+      "count": 5
+    }
+  ],
+  "/drugs/hemin/": [
+    {
+      "url": "/news/hemin/",
+      "title": "Actualités sur Hemin",
+      "count": 1
+    },
+    {
+      "url": "/news/hemophilia/",
+      "title": "Actualités sur hémophilie (hemophilia)",
+      "count": 1
     }
   ],
   "/drugs/hydrocortisone/": [
@@ -1624,12 +1719,12 @@
     {
       "url": "/news/inotersen/",
       "title": "Actualités sur Inotersen",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/infectious-meningitis/",
       "title": "Actualités sur méningite (infectious meningitis)",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/appendicitis/",
@@ -1790,12 +1885,12 @@
     {
       "url": "/news/ledipasvir/",
       "title": "Actualités sur Ledipasvir",
-      "count": 2
+      "count": 5
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Actualités sur hépatite B (hepatitis b virus infection)",
-      "count": 2
+      "count": 5
     }
   ],
   "/drugs/lenalidomide/": [
@@ -1903,12 +1998,17 @@
     {
       "url": "/news/manidipine/",
       "title": "Actualités sur Manidipine",
-      "count": 29
+      "count": 30
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Actualités sur migraine (migraine disorder)",
       "count": 29
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Actualités sur Hypertension pulmonaire (pulmonary hypertension)",
+      "count": 1
     }
   ],
   "/drugs/maraviroc/": [
@@ -2014,12 +2114,17 @@
     {
       "url": "/news/methylergometrine/",
       "title": "Actualités sur Methylergometrine",
-      "count": 29
+      "count": 30
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Actualités sur migraine (migraine disorder)",
       "count": 29
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Actualités sur Hypertension pulmonaire (pulmonary hypertension)",
+      "count": 1
     }
   ],
   "/drugs/metyrapone/": [
@@ -2038,12 +2143,12 @@
     {
       "url": "/news/micafungin/",
       "title": "Actualités sur Micafungin",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/urinary-tract-infection/",
-      "title": "Actualités sur cystite (urinary tract infection)",
-      "count": 2
+      "title": "Actualités sur infection urinaire (urinary tract infection)",
+      "count": 3
     }
   ],
   "/drugs/miconazole/": [
@@ -2084,6 +2189,11 @@
     {
       "url": "/news/minoxidil/",
       "title": "Actualités sur Minoxidil",
+      "count": 2
+    },
+    {
+      "url": "/news/pulmonary-arterial-hypertension/",
+      "title": "Actualités sur hypertension artérielle pulmonaire (pulmonary arterial hypertension)",
       "count": 1
     }
   ],
@@ -2152,6 +2262,18 @@
       "count": 4
     }
   ],
+  "/drugs/naftidrofuryl/": [
+    {
+      "url": "/news/naftidrofuryl/",
+      "title": "Actualités sur Naftidrofuryl",
+      "count": 2
+    },
+    {
+      "url": "/news/stroke/",
+      "title": "Actualités sur accident vasculaire cérébral (stroke)",
+      "count": 2
+    }
+  ],
   "/drugs/naphazoline/": [
     {
       "url": "/news/naphazoline/",
@@ -2209,12 +2331,17 @@
     {
       "url": "/news/nitrendipine/",
       "title": "Actualités sur Nitrendipine",
-      "count": 29
+      "count": 30
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Actualités sur migraine (migraine disorder)",
       "count": 29
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Actualités sur Hypertension pulmonaire (pulmonary hypertension)",
+      "count": 1
     }
   ],
   "/drugs/norelgestromin/": [
@@ -2262,7 +2389,7 @@
     {
       "url": "/news/olmesartan/",
       "title": "Actualités sur Olmesartan",
-      "count": 33
+      "count": 34
     },
     {
       "url": "/news/migraine-disorder/",
@@ -2273,6 +2400,11 @@
       "url": "/news/alopecia/",
       "title": "Actualités sur chute de cheveux (alopecia)",
       "count": 4
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Actualités sur Hypertension pulmonaire (pulmonary hypertension)",
+      "count": 1
     }
   ],
   "/drugs/olsalazine/": [
@@ -2303,12 +2435,12 @@
     {
       "url": "/news/oxacillin/",
       "title": "Actualités sur Oxacillin",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/urinary-tract-infection/",
-      "title": "Actualités sur cystite (urinary tract infection)",
-      "count": 2
+      "title": "Actualités sur infection urinaire (urinary tract infection)",
+      "count": 3
     }
   ],
   "/drugs/oxaliplatin/": [
@@ -2380,12 +2512,17 @@
     {
       "url": "/news/parecoxib/",
       "title": "Actualités sur Parecoxib",
-      "count": 29
+      "count": 30
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Actualités sur migraine (migraine disorder)",
       "count": 29
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Actualités sur Hypertension pulmonaire (pulmonary hypertension)",
+      "count": 1
     }
   ],
   "/drugs/pazopanib/": [
@@ -2445,12 +2582,12 @@
     {
       "url": "/news/pibrentasvir/",
       "title": "Actualités sur Pibrentasvir",
-      "count": 2
+      "count": 5
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Actualités sur hépatite B (hepatitis b virus infection)",
-      "count": 2
+      "count": 5
     }
   ],
   "/drugs/pimozide/": [
@@ -2510,7 +2647,7 @@
     {
       "url": "/news/prasugrel/",
       "title": "Actualités sur Prasugrel",
-      "count": 33
+      "count": 34
     },
     {
       "url": "/news/migraine-disorder/",
@@ -2521,6 +2658,11 @@
       "url": "/news/leprosy/",
       "title": "Actualités sur Lèpre (leprosy)",
       "count": 4
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Actualités sur Hypertension pulmonaire (pulmonary hypertension)",
+      "count": 1
     }
   ],
   "/drugs/prednisolone/": [
@@ -2568,17 +2710,12 @@
     {
       "url": "/news/pretomanid/",
       "title": "Actualités sur Pretomanid",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/leprosy/",
       "title": "Actualités sur Lèpre (leprosy)",
       "count": 4
-    },
-    {
-      "url": "/news/coronary-artery-disease/",
-      "title": "Actualités sur maladie coronaire (coronary artery disease)",
-      "count": 1
     }
   ],
   "/drugs/prilocaine/": [
@@ -2636,12 +2773,12 @@
     {
       "url": "/news/propafenone/",
       "title": "Actualités sur Propafenone",
-      "count": 14
+      "count": 16
     },
     {
       "url": "/news/heart-disease/",
       "title": "Actualités sur insuffisance cardiaque (heart disease)",
-      "count": 14
+      "count": 16
     }
   ],
   "/drugs/propofol/": [
@@ -2677,6 +2814,18 @@
     {
       "url": "/news/lyme-disease/",
       "title": "Actualités sur maladie de Lyme (lyme disease)",
+      "count": 1
+    }
+  ],
+  "/drugs/ramipril/": [
+    {
+      "url": "/news/ramipril/",
+      "title": "Actualités sur Ramipril",
+      "count": 1
+    },
+    {
+      "url": "/news/intracerebral-hemorrhage/",
+      "title": "Actualités sur hémorragie cérébrale (intracerebral hemorrhage)",
       "count": 1
     }
   ],
@@ -2870,12 +3019,17 @@
     {
       "url": "/news/roxithromycin/",
       "title": "Actualités sur Roxithromycin",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/leprosy/",
       "title": "Actualités sur Lèpre (leprosy)",
       "count": 4
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Actualités sur Hypertension pulmonaire (pulmonary hypertension)",
+      "count": 1
     }
   ],
   "/drugs/salbutamol/": [
@@ -2899,12 +3053,17 @@
     {
       "url": "/news/selpercatinib/",
       "title": "Actualités sur Selpercatinib",
-      "count": 29
+      "count": 30
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Actualités sur migraine (migraine disorder)",
       "count": 29
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Actualités sur Hypertension pulmonaire (pulmonary hypertension)",
+      "count": 1
     }
   ],
   "/drugs/sennosides/": [
@@ -2969,12 +3128,12 @@
     {
       "url": "/news/sofosbuvir/",
       "title": "Actualités sur Sofosbuvir",
-      "count": 2
+      "count": 5
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Actualités sur hépatite B (hepatitis b virus infection)",
-      "count": 2
+      "count": 5
     }
   ],
   "/drugs/streptomycin/": [
@@ -3001,6 +3160,13 @@
       "count": 50
     }
   ],
+  "/drugs/tadalafil/": [
+    {
+      "url": "/news/tadalafil/",
+      "title": "Actualités sur Tadalafil",
+      "count": 1
+    }
+  ],
   "/drugs/talc/": [
     {
       "url": "/news/talc/",
@@ -3010,6 +3176,18 @@
     {
       "url": "/news/bronchitis/",
       "title": "Actualités sur bronchite (bronchitis)",
+      "count": 1
+    }
+  ],
+  "/drugs/telmisartan/": [
+    {
+      "url": "/news/telmisartan/",
+      "title": "Actualités sur Telmisartan",
+      "count": 1
+    },
+    {
+      "url": "/news/intracerebral-hemorrhage/",
+      "title": "Actualités sur hémorragie cérébrale (intracerebral hemorrhage)",
       "count": 1
     }
   ],
@@ -3058,7 +3236,7 @@
     {
       "url": "/news/terazosin/",
       "title": "Actualités sur Terazosin",
-      "count": 40
+      "count": 43
     },
     {
       "url": "/news/migraine-disorder/",
@@ -3068,7 +3246,7 @@
     {
       "url": "/news/hypertension/",
       "title": "Actualités sur hypertension",
-      "count": 7
+      "count": 10
     },
     {
       "url": "/news/alopecia/",
@@ -3092,12 +3270,17 @@
     {
       "url": "/news/terlipressin/",
       "title": "Actualités sur Terlipressin",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Actualités sur maux de tête (headache disorder)",
       "count": 9
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Actualités sur Hypertension pulmonaire (pulmonary hypertension)",
+      "count": 1
     }
   ],
   "/drugs/tetracaine/": [
@@ -3208,12 +3391,12 @@
     {
       "url": "/news/triamterene/",
       "title": "Actualités sur Triamterene",
-      "count": 14
+      "count": 16
     },
     {
       "url": "/news/heart-disease/",
       "title": "Actualités sur insuffisance cardiaque (heart disease)",
-      "count": 14
+      "count": 16
     }
   ],
   "/drugs/trifarotene/": [
@@ -3348,7 +3531,7 @@
     {
       "url": "/news/varenicline/",
       "title": "Actualités sur Varenicline",
-      "count": 42
+      "count": 43
     },
     {
       "url": "/news/migraine-disorder/",
@@ -3364,18 +3547,23 @@
       "url": "/news/alopecia/",
       "title": "Actualités sur chute de cheveux (alopecia)",
       "count": 4
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Actualités sur Hypertension pulmonaire (pulmonary hypertension)",
+      "count": 1
     }
   ],
   "/drugs/velpatasvir/": [
     {
       "url": "/news/velpatasvir/",
       "title": "Actualités sur Velpatasvir",
-      "count": 2
+      "count": 5
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Actualités sur hépatite B (hepatitis b virus infection)",
-      "count": 2
+      "count": 5
     }
   ],
   "/drugs/venetoclax/": [
@@ -3445,12 +3633,12 @@
     {
       "url": "/news/voxilaprevir/",
       "title": "Actualités sur Voxilaprevir",
-      "count": 2
+      "count": 5
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Actualités sur hépatite B (hepatitis b virus infection)",
-      "count": 2
+      "count": 5
     }
   ],
   "/drugs/yohimbine/": [

@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur hépatite B (hepatitis b virus infection)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur hépatite B (hepatitis b virus infection). 2 articles, 10 médicaments associés."
+description: "Actualités santé sur hépatite B (hepatitis b virus infection). 5 articles, 10 médicaments associés."
 permalink: /news/hepatitis-b-virus-infection/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-14
 ---
 
 # Actualités sur hépatite B (hepatitis b virus infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent hépatite B (hepatitis b virus infection) ?">
-<strong>hépatite B (hepatitis b virus infection)</strong> compte actuellement <strong>2 articles d’actualité</strong> et 10 médicaments associés.
+<strong>hépatite B (hepatitis b virus infection)</strong> compte actuellement <strong>5 articles d’actualité</strong> et 10 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -45,13 +45,37 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;hépatite B&n
 </ul>
 </div>
 
-## Actualités associées (2)
+## Actualités associées (5)
 
-### [Après avoir interrompu son traitement antiviral contre l'hépatite B il y a plus de 20 ans et avoir commencé à consommer régulièrement de l'alcool, cet homme a découvert qu'il était atteint d'un cancer du foie.](https://news.google.com/rss/articles/CBMixgFBVV95cUxNTC1ZY0tYVE9HNW96Y1Zqb1NMazhIUV9EY3BMUVNUZVFKYzQ3UF80MWpXOWpmcnFVYmJ4azNiZ05vUTVmazF0cGJleE5TTlNLaGFHN3NERVJ6SGRRWkpVcndSOGF6OFBKN2JMMXl0OTUya0h5d0hFdWYtcUpYVkhXWF96SU5hYm5VYlE2RTRfbDFnNmhsODMyUTQwSjJNUEJFQllkQkRBa19iVnBmOUR2emZYOUlWSHVlWjJHbVF4YUJrbDdlc0E?oc=5)
+### [Aligos réduit ses effectifs de 60% pour se concentrer sur l’hépatite B - Investing.com France](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMy1sRHpwZ1BrRVFLV1VIS0FDSUo2aHZTeTNwa0ZQQ1IwQ2NicWhNdGp1ZU5oc2w2SmdmMmxQQVFIdmZoQ0Zmem1VNTltTkpyV0pqdmxFeldIWGxtbzhrVG5Hd2dOTUc5cUh3OTAzSlBkWHBJTmw4cGd3bkhzYlI2dk0zWEVuUlJVOFZua0xfQXkzQVk0Snk2WjRFRXkzeXBkdUk5Z0dZZUlaVzh2eG1PSTdpakxiaW5XMkxtSGtfbGhsdw?oc=5)
+
+2026-12-09
+
+Source: [Investing.com France](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMy1sRHpwZ1BrRVFLV1VIS0FDSUo2aHZTeTNwa0ZQQ1IwQ2NicWhNdGp1ZU5oc2w2SmdmMmxQQVFIdmZoQ0Zmem1VNTltTkpyV0pqdmxFeldIWGxtbzhrVG5Hd2dOTUc5cUh3OTAzSlBkWHBJTmw4cGd3bkhzYlI2dk0zWEVuUlJVOFZua0xfQXkzQVk0Snk2WjRFRXkzeXBkdUk5Z0dZZUlaVzh2eG1PSTdpakxiaW5XMkxtSGtfbGhsdw?oc=5)
+
+---
+
+### [Pourquoi les enfants nés de mères infectées par l'hépatite B ont-ils besoin d'une vaccination et d'immunoglobulines ?](https://news.google.com/rss/articles/CBMioAFBVV95cUxNSzVPUVBGdUY2XzdDSHNxazlXNEVGWWZQdlByQmVxYVY2bzB6b0E3ME4zeE4zZDVmRDRXOEVRS1RBeV9oRGpFREJRZDNqWFo5WVUzUks4THcwLVU1dW9UWXRNUzhWLTZydVpEY0V6aXFqQndwSWc5WTFSZ0xpVG53UjI2RW96Wl90WHFSTUlCdmlUYUpLeTJwd2dsYTMtZzZS?oc=5)
+
+2026-12-09
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxNSzVPUVBGdUY2XzdDSHNxazlXNEVGWWZQdlByQmVxYVY2bzB6b0E3ME4zeE4zZDVmRDRXOEVRS1RBeV9oRGpFREJRZDNqWFo5WVUzUks4THcwLVU1dW9UWXRNUzhWLTZydVpEY0V6aXFqQndwSWc5WTFSZ0xpVG53UjI2RW96Wl90WHFSTUlCdmlUYUpLeTJwd2dsYTMtZzZS?oc=5)
+
+---
+
+### [Après avoir interrompu son traitement antiviral contre l'hépatite B il y a plus de 20 ans et avoir commencé à consommer régulièrement de l'alcool, cet homme a découvert qu'il avait un cancer du foie.](https://news.google.com/rss/articles/CBMixgFBVV95cUxNTC1ZY0tYVE9HNW96Y1Zqb1NMazhIUV9EY3BMUVNUZVFKYzQ3UF80MWpXOWpmcnFVYmJ4azNiZ05vUTVmazF0cGJleE5TTlNLaGFHN3NERVJ6SGRRWkpVcndSOGF6OFBKN2JMMXl0OTUya0h5d0hFdWYtcUpYVkhXWF96SU5hYm5VYlE2RTRfbDFnNmhsODMyUTQwSjJNUEJFQllkQkRBa19iVnBmOUR2emZYOUlWSHVlWjJHbVF4YUJrbDdlc0E?oc=5)
 
 2026-12-08
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMixgFBVV95cUxNTC1ZY0tYVE9HNW96Y1Zqb1NMazhIUV9EY3BMUVNUZVFKYzQ3UF80MWpXOWpmcnFVYmJ4azNiZ05vUTVmazF0cGJleE5TTlNLaGFHN3NERVJ6SGRRWkpVcndSOGF6OFBKN2JMMXl0OTUya0h5d0hFdWYtcUpYVkhXWF96SU5hYm5VYlE2RTRfbDFnNmhsODMyUTQwSjJNUEJFQllkQkRBa19iVnBmOUR2emZYOUlWSHVlWjJHbVF4YUJrbDdlc0E?oc=5)
+
+---
+
+### [HPV, rougeole, hépatite B : les vaccins qui sauvent le plus de vies](https://news.google.com/rss/articles/CBMisAFBVV95cUxPZF9ZNVdrVVJERF9vNWtEMUhFM214aUExaUIzWXdxcV9UQ3l0eGstLUJZUTRHblFYVFNEcDFxSlMzQjhNeVFEbW9pVGs3NHNjMTZKS3VBWHE4Yk8tNHc1VFNDNnMzcHdkTGVBbWdrUlRKLWh6eTljbzg1Q3RGOW9HMVVaMGkxanVkcExmN19ndWl0UERCUWlldzJrMkxDYzF3OXFnbmFudEhwdDVVM29zXw?oc=5)
+
+2026-12-07
+
+Source: [vih.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxPZF9ZNVdrVVJERF9vNWtEMUhFM214aUExaUIzWXdxcV9UQ3l0eGstLUJZUTRHblFYVFNEcDFxSlMzQjhNeVFEbW9pVGs3NHNjMTZKS3VBWHE4Yk8tNHc1VFNDNnMzcHdkTGVBbWdrUlRKLWh6eTljbzg1Q3RGOW9HMVVaMGkxanVkcExmN19ndWl0UERCUWlldzJrMkxDYzF3OXFnbmFudEhwdDVVM29zXw?oc=5)
 
 ---
 

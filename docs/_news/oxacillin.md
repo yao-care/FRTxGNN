@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Oxacillin. 4 indications prédites."
 permalink: /news/oxacillin/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-14
 ---
 
 # Actualités sur Oxacillin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Oxacillin ?">
-<strong>Oxacillin</strong> compte actuellement <strong>2 articles d’actualité</strong> et 4 indications prédites.
+<strong>Oxacillin</strong> compte actuellement <strong>3 articles d’actualité</strong> et 4 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ Cette page associe les indications prédites par l’IA pour Oxacillin aux derni
 <p><a href="{{ '/drugs/oxacillin/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (2)
+## Actualités associées (3)
+
+### [Effets secondaires après une cystoscopie : que faire si une infection urinaire est diagnostiquée - Hassan KOHEN](https://news.google.com/rss/articles/CBMijgFBVV95cUxPcjVEWEs5c2hFbWc5cFVKNjM3X2lCa09vY2twX1htaDdPM3FqY0ZHVEJIN1ZIbE1kTkV0clVpRmIxblNqc2Q4TVU0TEU3YzlVaUMzMWFva3RBbWF5Q0F4dkNnX09xRzF0QzJDNWR5SVpfcUdqcjRvUnByZkxSMzUxNm5TNDFoY0ZBQ3pnZVl3?oc=5)
+
+2026-12-14 <span class="news-indication-tag">infection urinaire</span>
+
+<span class="news-basis">Lien: “infection urinaire” → indication prédite «&nbsp;Infection des voies urinaires (urinary tract infection (disease))&nbsp;» (L5)</span>
+
+Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMijgFBVV95cUxPcjVEWEs5c2hFbWc5cFVKNjM3X2lCa09vY2twX1htaDdPM3FqY0ZHVEJIN1ZIbE1kTkV0clVpRmIxblNqc2Q4TVU0TEU3YzlVaUMzMWFva3RBbWF5Q0F4dkNnX09xRzF0QzJDNWR5SVpfcUdqcjRvUnByZkxSMzUxNm5TNDFoY0ZBQ3pnZVl3?oc=5)
+
+---
 
 ### [Cystite en hiver : facteurs de risque, prévention, quand consulter - Santé sur le Net](https://news.google.com/rss/articles/CBMipAFBVV95cUxOak9kTm5VaGJQN3ZXUXB4RFVZd3Nua3NQOG9lYmlCRTM0VjNRcWNhZENha0s4aFRBeEF2WkVrNkJUMjUtUmdBUm1waUVYdDFhV1ltUnZqM05xXzhVaW5CeWxnMzF1ZlMxeld5NllYS01GRjUyNkdYOXpxQ2VIN0M2YnJieV9TN1d6SENiSzhGS2huVjRpX0ZVUExzdURQUXQ3TXdnNA?oc=5)
 

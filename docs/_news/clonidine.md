@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Clonidine. 10 indications prédites."
 permalink: /news/clonidine/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-14
 ---
 
 # Actualités sur Clonidine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Clonidine ?">
-<strong>Clonidine</strong> compte actuellement <strong>29 articles d’actualité</strong> et 10 indications prédites.
+<strong>Clonidine</strong> compte actuellement <strong>30 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Cette page associe les indications prédites par l’IA pour Clonidine aux derni
 <p><a href="{{ '/drugs/clonidine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (29)
+## Actualités associées (30)
 
 ### [Migraine : ces injections pourraient faire gagner plusieurs jours sans douleur chaque mois - Top Santé](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUm1aTVdUT01vdjNMSjhvLW1tNzJWQXoxMjBhQWtNRlZ6elNQYU1sRnplTGpXNGgtTUEwOG0zbDZVazNpTlpUXzQzZTd5ZWlzem92YzVHa0VvXzBVOURXSGhRa3BFT1lVZ1RscW9RN0E1SGQyX2NVWDJndFgySmh2NkVTcV92WV9Ba0Y3Y0ozVkNPNGdyaVJYS3U5Y0lIbDBvQmVvellYSGhjWUp4c19iS1lEZ1hnX2s4dkdQTVhEMVFYOGRvZ0w3Vm43emtKcERuNzFZOTJDcl9JUjVhWTJuaVFTT2dneXlDSVdnNDFTVUI4b0RO?oc=5)
 
@@ -241,6 +241,16 @@ Source: [Bourse Direct](https://news.google.com/rss/articles/CBMikAJBVV95cUxOXzd
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [Boursier.com](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQc0QyLTBHaTJidGxfdDgyNWxQLXBLdWxGVEJyMjlMWWNyblRUclRtYVQzOEFZOHUyWWRrVm5EYm9DNVpNRkpBdUxYZldzUE5FS2x0VmEtaml3aXRoVV9sbUEtbzlydDRFRk9GUDltNFFpcElRalVvU1BtRE9OazV2cmhFZ0JPckJIOUZXX0VRUlhtZmNCYUJJdGJtUXQ0aGRmcFhTSks5X1NsX2NPTHBFSHRtUzlKMEhOV1RrYjVjbU1tWXlDU3AwWld1LTFFNE1NaGxv?oc=5)
+
+---
+
+### [Sédation en réanimation, la clonidine testée par paliers](https://news.google.com/rss/articles/CBMipwFBVV95cUxOMDltLXd4RG5CWnRCWkpCNVpiMEd1SEdpbW9xMGNtbUh6TzZJY3M4dGhKaElyT0VkeVk1cG9EZVBUY05BQ2ZWRENZNjYxM1pDTXFmNjczaC1fMkRMdm5LS0hoQzcwZnJmb1FHcWFqVmk4X2hOR1EtWjZ1V2tFSnREX3h0S01uS0EwdnNUaFNYX2YtSHN1YjFZYmZSQ25qWVh1QXZmRExVMA?oc=5)
+
+2026-12-07 <span class="news-drug-tag">Clonidine</span>
+
+<span class="news-basis">Lien: “clonidine” → l'article mentionne ce médicament</span>
+
+Source: [JIM.fr](https://news.google.com/rss/articles/CBMipwFBVV95cUxOMDltLXd4RG5CWnRCWkpCNVpiMEd1SEdpbW9xMGNtbUh6TzZJY3M4dGhKaElyT0VkeVk1cG9EZVBUY05BQ2ZWRENZNjYxM1pDTXFmNjczaC1fMkRMdm5LS0hoQzcwZnJmb1FHcWFqVmk4X2hOR1EtWjZ1V2tFSnREX3h0S01uS0EwdnNUaFNYX2YtSHN1YjFZYmZSQ25qWVh1QXZmRExVMA?oc=5)
 
 ---
 

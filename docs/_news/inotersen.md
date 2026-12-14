@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Inotersen. 10 indications prédites."
 permalink: /news/inotersen/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-14
 ---
 
 # Actualités sur Inotersen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Inotersen ?">
-<strong>Inotersen</strong> compte actuellement <strong>22 articles d’actualité</strong> et 10 indications prédites.
+<strong>Inotersen</strong> compte actuellement <strong>23 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Cette page associe les indications prédites par l’IA pour Inotersen aux derni
 <p><a href="{{ '/drugs/inotersen/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (22)
+## Actualités associées (23)
+
+### [Østigård, deux hospitalisations et méningite écartée - Tu Futbolero](https://news.google.com/rss/articles/CBMioAFBVV95cUxPMWxZM3JSNjc3YUwwTnl1czFNZmtZbDJYQ3V1M29MTTFDd1JMTzB3dEZndEw3d0FaRW9TRFI3T2FjQVoxXzNHbk1VbThKbHBVeEZMcTNqUjVyYmpsN0RTS3VYQzB6R0dYUEhtMnB4RUJ0N3ZCR00xMHdfU3BRTmNQd0ZDanRpbFFwYXRURVc3SFREYW9fVTVMa3Y0eHplR21J?oc=5)
+
+2026-12-09 <span class="news-indication-tag">méningite</span>
+
+<span class="news-basis">Lien: “méningite” → indication prédite «&nbsp;infectious meningitis&nbsp;» (L5)</span>
+
+Source: [Tu Futbolero](https://news.google.com/rss/articles/CBMioAFBVV95cUxPMWxZM3JSNjc3YUwwTnl1czFNZmtZbDJYQ3V1M29MTTFDd1JMTzB3dEZndEw3d0FaRW9TRFI3T2FjQVoxXzNHbk1VbThKbHBVeEZMcTNqUjVyYmpsN0RTS3VYQzB6R0dYUEhtMnB4RUJ0N3ZCR00xMHdfU3BRTmNQd0ZDanRpbFFwYXRURVc3SFREYW9fVTVMa3Y0eHplR21J?oc=5)
+
+---
 
 ### [Bac Ninh : Une intervention chirurgicale d'urgence réalisée à temps pour une appendicite révèle une malformation congénitale rare.](https://news.google.com/rss/articles/CBMivgFBVV95cUxOU1VlMFl3OEdWalpIWk51VlBWbXJSWXJaWEItbGNBQVMzclFzMkNodXpHeE44a3VORUg2MURkVW1YeE1lRjZoN2NVUmtsMlkxM1pnYlp2OW1KN2IzX3BhMWRHRGJ0VXBVeTlTSnREUGxvTURjWFV2UjZlN3ZRbVp4OVpqelAxNEJ1WUFfcDFOLXZqVXlraTk0elZzazF0bTRnY2k1b0daWjNORW1OMWZBOGd3NFhFMTlfWmRIbTRR?oc=5)
 
