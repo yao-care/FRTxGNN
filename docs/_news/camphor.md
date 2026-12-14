@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Camphor ?">
-<strong>Camphor</strong> compte actuellement <strong>43 articles d’actualité</strong> et 9 indications prédites.
+<strong>Camphor</strong> compte actuellement <strong>44 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Cette page associe les indications prédites par l’IA pour Camphor aux derniè
 <p><a href="{{ '/drugs/camphor/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (43)
+## Actualités associées (44)
+
+### [Migraine : ces injections de toxine botulique pourraient faire gagner plusieurs jours sans crise par mois](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOQTZzSEFhNjZ4UU1uMWxxT3RtOU8zcmktQUJrVEVEOFdzUXcxSC1MajVWRE9VandFWUlJTDF6VmR0S2o2cWNfV1QyRk5wUXJjZ1N2OFgxdk9WczFMdkFlN3RNcHBmc2JwZnc5bUtDMnc3M04zVWNlZDBJamR0b1Z3bHdudWhWcUl4RDlDc1VWWXFHeTlsTGxsRVJ4TUszYVEtV0MxcnlRdEM4UXkyTTVEeTJSTko0NGF1Xy1mTHVDZTVEUlV0X3hJWmJRa09nMjB3WHpqVS1uakl3Q1JwcG9fTFh2amhmcXJBcHNWWHJB?oc=5)
+
+2026-12-14 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [Doctissimo](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOQTZzSEFhNjZ4UU1uMWxxT3RtOU8zcmktQUJrVEVEOFdzUXcxSC1MajVWRE9VandFWUlJTDF6VmR0S2o2cWNfV1QyRk5wUXJjZ1N2OFgxdk9WczFMdkFlN3RNcHBmc2JwZnc5bUtDMnc3M04zVWNlZDBJamR0b1Z3bHdudWhWcUl4RDlDc1VWWXFHeTlsTGxsRVJ4TUszYVEtV0MxcnlRdEM4UXkyTTVEeTJSTko0NGF1Xy1mTHVDZTVEUlV0X3hJWmJRa09nMjB3WHpqVS1uakl3Q1JwcG9fTFh2amhmcXJBcHNWWHJB?oc=5)
+
+---
 
 ### [Une impuissance qui devient très préoccupante pour l’OL ! - Foot Mercato](https://news.google.com/rss/articles/CBMipgFBVV95cUxQS29wekFzNHBKdXdiN2JOXzEzamQ0R0JwNlBCemVlTmFKRndNNFRWYVJRbWNWWDJzR1hiR2dnbkNhWkFrT3Ixa3U3bHVCUGQydE5lbVUxV1kwSHVrOE1qUk9jRTJ5M1dJVHlTN1BxY3R1cVUtNUJ1SkNkTk1PbWJlQjU0U1RiMTN2QUNYUXBsT25FeUN4NzB4NHAwNDk4c0drQ2Vaa3Z3?oc=5)
 

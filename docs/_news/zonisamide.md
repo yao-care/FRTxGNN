@@ -1,16 +1,140 @@
 ---
-layout: id_redirect
-permalink: /news/zonisamide/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Actualités sur Zonisamide"
+parent: Actualités santé
 nav_exclude: true
+description: "Actualités santé concernant Zonisamide. 9 indications prédites."
+permalink: /news/zonisamide/
+last_modified_at: 2026-12-14
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/zonisamide/">
-<meta http-equiv="refresh" content="0; url=/drugs/zonisamide/">
-<script>location="/drugs/zonisamide/"</script>
-<a href="/drugs/zonisamide/">/drugs/zonisamide/</a>
-</html>
+
+# Actualités sur Zonisamide
+
+[← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Quelles actualités concernent Zonisamide ?">
+<strong>Zonisamide</strong> compte actuellement <strong>5 articles d’actualité</strong> et 9 indications prédites.
+</p>
+
+<div class="key-takeaway">
+Cette page associe les indications prédites par l’IA pour Zonisamide aux dernières actualités santé. Les indications surlignées en orange ont fait l’objet d’une couverture médiatique récente.
+</div>
+
+<div class="drug-info-card">
+<strong>Informations sur le médicament</strong>
+<ul>
+<li><strong>Niveau de preuve</strong>: L5</li>
+<li><strong>Indications prédites (9)</strong>:<ul>
+<li>Syndrome de Gilles de la Tourette (Tourette syndrome)</li>
+<li>Trichotillomanie (trichotillomania)</li>
+<li>methemoglobinemia, alpha type</li>
+<li>methemoglobinemia</li>
+<li>Angor de Prinzmetal (Prinzmetal angina)</li>
+<li>methemoglobin reductase deficiency</li>
+<li>Trouble bipolaire de type maniaque (manic bipolar affective disorder)</li>
+<li class="indication-matched">fibromyalgia<span class="indication-tag">📰 fibromyalgie</span></li>
+<li>Conjonctivite (conjunctivitis)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/zonisamide/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
+</div>
+
+## Actualités associées (5)
+
+### [Témoignage. Fabienne soulage sa fibromyalgie grâce aux cures thermales depuis plus de 20 ans : « Il n'y a que ça qui a fonctionné sur moi » - L'Officiel du Thermalisme](https://news.google.com/rss/articles/CBMijAJBVV95cUxNZUIyWjE4cy1XLVJJak1WckN0TUZsaXEtajV5QUVwUnRkUmdUVk54NTZmQVYzazF2Ykx4YkdrdWNJaFdXbmFZOURFcloyN2hEdUhYTWpTQlJVN0NEZkFVVmZQV3BOLW0yY3QyN2lnMDlERGFSSjctSS14eWd6cXRVaFpNVExBU0UxOTcxNmQ2LUdtZTRTa3FhMVdDMGc3LW4xbUNnNkZmZkhUZnBoVEU3RnhScFFoQWpMMmNHZUhkUGJzdko4Y1I3bmxJOVBzSzJDSkZfS214VmVpSFpXRDVFRDI0RW5URldSUi0yR1FBU3RKbnIxWHgxT04weHR2OUhxZFRhelZGTWRMN1J4?oc=5)
+
+2026-12-14 <span class="news-indication-tag">fibromyalgie</span>
+
+<span class="news-basis">Lien: “fibromyalgie” → indication prédite «&nbsp;fibromyalgia&nbsp;» (L5)</span>
+
+Source: [L'Officiel du Thermalisme](https://news.google.com/rss/articles/CBMijAJBVV95cUxNZUIyWjE4cy1XLVJJak1WckN0TUZsaXEtajV5QUVwUnRkUmdUVk54NTZmQVYzazF2Ykx4YkdrdWNJaFdXbmFZOURFcloyN2hEdUhYTWpTQlJVN0NEZkFVVmZQV3BOLW0yY3QyN2lnMDlERGFSSjctSS14eWd6cXRVaFpNVExBU0UxOTcxNmQ2LUdtZTRTa3FhMVdDMGc3LW4xbUNnNkZmZkhUZnBoVEU3RnhScFFoQWpMMmNHZUhkUGJzdko4Y1I3bmxJOVBzSzJDSkZfS214VmVpSFpXRDVFRDI0RW5URldSUi0yR1FBU3RKbnIxWHgxT04weHR2OUhxZFRhelZGTWRMN1J4?oc=5)
+
+---
+
+### [Le Havre. Face à la fibromyalgie, une pause douceur pour souffler - Paris Normandie](https://news.google.com/rss/articles/CBMivAFBVV95cUxOSGE5b2JtMjJkYXRhNnFSdElYN2FMQzI0Q3Y1Q2FKRXN2eGNEOGVmazFXQ2kyVWhFajBBUy1xUXNheGRBbngwcGp5cEFlc2RVMUlzWVgxSEY3N1ZmaDc0LXBPTjZkcjJlTHdhdlhXVmpSOXpEYjk0WDY5bWszSnVseWxLc0hSOTBBcE96Mm9LVE0yb0ZXVjE2ZERuN2dxXzB0WHlLS3BiTkJfWWRPbER1MFFESjRMMWU0NmVkeA?oc=5)
+
+2026-12-11 <span class="news-indication-tag">fibromyalgie</span>
+
+<span class="news-basis">Lien: “fibromyalgie” → indication prédite «&nbsp;fibromyalgia&nbsp;» (L5)</span>
+
+Source: [Paris Normandie](https://news.google.com/rss/articles/CBMivAFBVV95cUxOSGE5b2JtMjJkYXRhNnFSdElYN2FMQzI0Q3Y1Q2FKRXN2eGNEOGVmazFXQ2kyVWhFajBBUy1xUXNheGRBbngwcGp5cEFlc2RVMUlzWVgxSEY3N1ZmaDc0LXBPTjZkcjJlTHdhdlhXVmpSOXpEYjk0WDY5bWszSnVseWxLc0hSOTBBcE96Mm9LVE0yb0ZXVjE2ZERuN2dxXzB0WHlLS3BiTkJfWWRPbER1MFFESjRMMWU0NmVkeA?oc=5)
+
+---
+
+### [Atelier sur le sommeil à Avord : l'association les Maux de la fibromyalgie partage des conseils - Le Berry Républicain](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUmVrNmJ0cjB3WHFjZ19RelZUejZxMkJiYmEyZUpvOFBhMFBWZTdYZ09vYjBtNWNNWmdRSVI3bkdtNXUxWUdtU21JLW0zVHFIR29wS2VMTnE1R3pPcVJJMTA3Y2dzNlhHd18zRF9QSWZOXzRkRFZ6QmJqSVIxZXVkaFZqNzdGMTE3Q3hJUHZmQ0ZhLVo4Z2tRRVJqTktyOVVCLUx4SjYwSFFweU00ZVFfZ0lpYVJmWUNJbkF5QUQ4RXprSVdwU1BSMm5lN3NidEdkb29veVZsUHpyRXNBbWxfVndIMA?oc=5)
+
+2026-12-10 <span class="news-indication-tag">fibromyalgie</span>
+
+<span class="news-basis">Lien: “fibromyalgie” → indication prédite «&nbsp;fibromyalgia&nbsp;» (L5)</span>
+
+Source: [Le Berry Républicain](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUmVrNmJ0cjB3WHFjZ19RelZUejZxMkJiYmEyZUpvOFBhMFBWZTdYZ09vYjBtNWNNWmdRSVI3bkdtNXUxWUdtU21JLW0zVHFIR29wS2VMTnE1R3pPcVJJMTA3Y2dzNlhHd18zRF9QSWZOXzRkRFZ6QmJqSVIxZXVkaFZqNzdGMTE3Q3hJUHZmQ0ZhLVo4Z2tRRVJqTktyOVVCLUx4SjYwSFFweU00ZVFfZ0lpYVJmWUNJbkF5QUQ4RXprSVdwU1BSMm5lN3NidEdkb29veVZsUHpyRXNBbWxfVndIMA?oc=5)
+
+---
+
+### [Fibromyalgie : un journaliste espagnol réalise un documentaire sur le sujet avec des témoignages belges](https://news.google.com/rss/articles/CBMiywFBVV95cUxQbEpKSlhrd1lNQzdMSWNJekZvR0tJV1dIemxpOFAyQmxFLU14REJwYTBOWnVROUhzVWhCbnEtYzNqUkw3dVA3Y3p5VmdSTUp2UHJGSG1kUTYyWEkxWE1sZEI0ZklXZmlXZzlVRkt5NlBVdnUxZzcyaXN0UXhuRmtxdkFMcERUOG5ncEljZkc2bFpfUU9kNU1mNDVreWtqZ0I3NklCMlpUT3EzV1N6MkstaGdtVjJoUDNnZmwwWXRGMWlDT2V1TTFQSlZqYw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">fibromyalgie</span>
+
+<span class="news-basis">Lien: “fibromyalgie” → indication prédite «&nbsp;fibromyalgia&nbsp;» (L5)</span>
+
+Source: [Télésambre](https://news.google.com/rss/articles/CBMiywFBVV95cUxQbEpKSlhrd1lNQzdMSWNJekZvR0tJV1dIemxpOFAyQmxFLU14REJwYTBOWnVROUhzVWhCbnEtYzNqUkw3dVA3Y3p5VmdSTUp2UHJGSG1kUTYyWEkxWE1sZEI0ZklXZmlXZzlVRkt5NlBVdnUxZzcyaXN0UXhuRmtxdkFMcERUOG5ncEljZkc2bFpfUU9kNU1mNDVreWtqZ0I3NklCMlpUT3EzV1N6MkstaGdtVjJoUDNnZmwwWXRGMWlDT2V1TTFQSlZqYw?oc=5)
+
+---
+
+### [Fibromyalgie : un nouvel espoir pour les patients - Midi Libre](https://news.google.com/rss/articles/CBMinAFBVV95cUxNa3oxbHlnZHFPcXV3d29sYWJyXzc1cmo3ZXNUbXJ1SjFTSXJHTE15TUZwRk4xYlFKRVBlbU0yaE00WFBtTi1abm1BbDlJWDFLQ2cyTkNMNERTbGppbS1DdldNWEdSWTVoZW5WM1ZNYjFzTnR0ZXI1RUdsNHNyUnRrVUQyX01IQUxSM2F0RHhtSHNiQ2RsdjB6Y2tpOW0?oc=5)
+
+2026-12-08 <span class="news-indication-tag">fibromyalgie</span>
+
+<span class="news-basis">Lien: “fibromyalgie” → indication prédite «&nbsp;fibromyalgia&nbsp;» (L5)</span>
+
+Source: [Midi Libre](https://news.google.com/rss/articles/CBMinAFBVV95cUxNa3oxbHlnZHFPcXV3d29sYWJyXzc1cmo3ZXNUbXJ1SjFTSXJHTE15TUZwRk4xYlFKRVBlbU0yaE00WFBtTi1abm1BbDlJWDFLQ2cyTkNMNERTbGppbS1DdldNWEdSWTVoZW5WM1ZNYjFzTnR0ZXI1RUdsNHNyUnRrVUQyX01IQUxSM2F0RHhtSHNiQ2RsdjB6Y2tpOW0?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Avertissement</strong>: Les actualités de cette page sont collectées automatiquement et servent uniquement de référence pour la recherche ; elles ne constituent pas un avis médical.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

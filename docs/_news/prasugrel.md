@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Prasugrel ?">
-<strong>Prasugrel</strong> compte actuellement <strong>34 articles d’actualité</strong> et 9 indications prédites.
+<strong>Prasugrel</strong> compte actuellement <strong>35 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Cette page associe les indications prédites par l’IA pour Prasugrel aux derni
 <p><a href="{{ '/drugs/prasugrel/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (34)
+## Actualités associées (35)
+
+### [Migraine : ces injections de toxine botulique pourraient faire gagner plusieurs jours sans crise par mois](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOQTZzSEFhNjZ4UU1uMWxxT3RtOU8zcmktQUJrVEVEOFdzUXcxSC1MajVWRE9VandFWUlJTDF6VmR0S2o2cWNfV1QyRk5wUXJjZ1N2OFgxdk9WczFMdkFlN3RNcHBmc2JwZnc5bUtDMnc3M04zVWNlZDBJamR0b1Z3bHdudWhWcUl4RDlDc1VWWXFHeTlsTGxsRVJ4TUszYVEtV0MxcnlRdEM4UXkyTTVEeTJSTko0NGF1Xy1mTHVDZTVEUlV0X3hJWmJRa09nMjB3WHpqVS1uakl3Q1JwcG9fTFh2amhmcXJBcHNWWHJB?oc=5)
+
+2026-12-14 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [Doctissimo](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOQTZzSEFhNjZ4UU1uMWxxT3RtOU8zcmktQUJrVEVEOFdzUXcxSC1MajVWRE9VandFWUlJTDF6VmR0S2o2cWNfV1QyRk5wUXJjZ1N2OFgxdk9WczFMdkFlN3RNcHBmc2JwZnc5bUtDMnc3M04zVWNlZDBJamR0b1Z3bHdudWhWcUl4RDlDc1VWWXFHeTlsTGxsRVJ4TUszYVEtV0MxcnlRdEM4UXkyTTVEeTJSTko0NGF1Xy1mTHVDZTVEUlV0X3hJWmJRa09nMjB3WHpqVS1uakl3Q1JwcG9fTFh2amhmcXJBcHNWWHJB?oc=5)
+
+---
 
 ### [Migraine : ces injections pourraient faire gagner plusieurs jours sans douleur chaque mois - Top Santé](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUm1aTVdUT01vdjNMSjhvLW1tNzJWQXoxMjBhQWtNRlZ6elNQYU1sRnplTGpXNGgtTUEwOG0zbDZVazNpTlpUXzQzZTd5ZWlzem92YzVHa0VvXzBVOURXSGhRa3BFT1lVZ1RscW9RN0E1SGQyX2NVWDJndFgySmh2NkVTcV92WV9Ba0Y3Y0ozVkNPNGdyaVJYS3U5Y0lIbDBvQmVvellYSGhjWUp4c19iS1lEZ1hnX2s4dkdQTVhEMVFYOGRvZ0w3Vm43emtKcERuNzFZOTJDcl9JUjVhWTJuaVFTT2dneXlDSVdnNDFTVUI4b0RO?oc=5)
 

@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Sevoflurane. 10 indications prédites."
 permalink: /news/sevoflurane/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-14
 ---
 
 # Actualités sur Sevoflurane
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Sevoflurane ?">
-<strong>Sevoflurane</strong> compte actuellement <strong>30 articles d’actualité</strong> et 10 indications prédites.
+<strong>Sevoflurane</strong> compte actuellement <strong>36 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ Cette page associe les indications prédites par l’IA pour Sevoflurane aux der
 <li><strong>Indications prédites (10)</strong>:<ul>
 <li>Angor de Prinzmetal (Prinzmetal angina)</li>
 <li>Syndrome de Gilles de la Tourette (Tourette syndrome)</li>
-<li>fibromyalgia</li>
+<li class="indication-matched">fibromyalgia<span class="indication-tag">📰 fibromyalgie</span></li>
 <li class="indication-matched">tendinitis<span class="indication-tag">📰 tendinite</span></li>
 <li>myositis fibrosa</li>
 <li>idiopathic granulomatous myositis</li>
@@ -42,7 +42,27 @@ Cette page associe les indications prédites par l’IA pour Sevoflurane aux der
 <p><a href="{{ '/drugs/sevoflurane/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (30)
+## Actualités associées (36)
+
+### [Migraine : ces injections de toxine botulique pourraient faire gagner plusieurs jours sans crise par mois](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOQTZzSEFhNjZ4UU1uMWxxT3RtOU8zcmktQUJrVEVEOFdzUXcxSC1MajVWRE9VandFWUlJTDF6VmR0S2o2cWNfV1QyRk5wUXJjZ1N2OFgxdk9WczFMdkFlN3RNcHBmc2JwZnc5bUtDMnc3M04zVWNlZDBJamR0b1Z3bHdudWhWcUl4RDlDc1VWWXFHeTlsTGxsRVJ4TUszYVEtV0MxcnlRdEM4UXkyTTVEeTJSTko0NGF1Xy1mTHVDZTVEUlV0X3hJWmJRa09nMjB3WHpqVS1uakl3Q1JwcG9fTFh2amhmcXJBcHNWWHJB?oc=5)
+
+2026-12-14 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [Doctissimo](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOQTZzSEFhNjZ4UU1uMWxxT3RtOU8zcmktQUJrVEVEOFdzUXcxSC1MajVWRE9VandFWUlJTDF6VmR0S2o2cWNfV1QyRk5wUXJjZ1N2OFgxdk9WczFMdkFlN3RNcHBmc2JwZnc5bUtDMnc3M04zVWNlZDBJamR0b1Z3bHdudWhWcUl4RDlDc1VWWXFHeTlsTGxsRVJ4TUszYVEtV0MxcnlRdEM4UXkyTTVEeTJSTko0NGF1Xy1mTHVDZTVEUlV0X3hJWmJRa09nMjB3WHpqVS1uakl3Q1JwcG9fTFh2amhmcXJBcHNWWHJB?oc=5)
+
+---
+
+### [Témoignage. Fabienne soulage sa fibromyalgie grâce aux cures thermales depuis plus de 20 ans : « Il n'y a que ça qui a fonctionné sur moi » - L'Officiel du Thermalisme](https://news.google.com/rss/articles/CBMijAJBVV95cUxNZUIyWjE4cy1XLVJJak1WckN0TUZsaXEtajV5QUVwUnRkUmdUVk54NTZmQVYzazF2Ykx4YkdrdWNJaFdXbmFZOURFcloyN2hEdUhYTWpTQlJVN0NEZkFVVmZQV3BOLW0yY3QyN2lnMDlERGFSSjctSS14eWd6cXRVaFpNVExBU0UxOTcxNmQ2LUdtZTRTa3FhMVdDMGc3LW4xbUNnNkZmZkhUZnBoVEU3RnhScFFoQWpMMmNHZUhkUGJzdko4Y1I3bmxJOVBzSzJDSkZfS214VmVpSFpXRDVFRDI0RW5URldSUi0yR1FBU3RKbnIxWHgxT04weHR2OUhxZFRhelZGTWRMN1J4?oc=5)
+
+2026-12-14 <span class="news-indication-tag">fibromyalgie</span>
+
+<span class="news-basis">Lien: “fibromyalgie” → indication prédite «&nbsp;fibromyalgia&nbsp;» (L5)</span>
+
+Source: [L'Officiel du Thermalisme](https://news.google.com/rss/articles/CBMijAJBVV95cUxNZUIyWjE4cy1XLVJJak1WckN0TUZsaXEtajV5QUVwUnRkUmdUVk54NTZmQVYzazF2Ykx4YkdrdWNJaFdXbmFZOURFcloyN2hEdUhYTWpTQlJVN0NEZkFVVmZQV3BOLW0yY3QyN2lnMDlERGFSSjctSS14eWd6cXRVaFpNVExBU0UxOTcxNmQ2LUdtZTRTa3FhMVdDMGc3LW4xbUNnNkZmZkhUZnBoVEU3RnhScFFoQWpMMmNHZUhkUGJzdko4Y1I3bmxJOVBzSzJDSkZfS214VmVpSFpXRDVFRDI0RW5URldSUi0yR1FBU3RKbnIxWHgxT04weHR2OUhxZFRhelZGTWRMN1J4?oc=5)
+
+---
 
 ### [Migraine : ces injections pourraient faire gagner plusieurs jours sans douleur chaque mois - Top Santé](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUm1aTVdUT01vdjNMSjhvLW1tNzJWQXoxMjBhQWtNRlZ6elNQYU1sRnplTGpXNGgtTUEwOG0zbDZVazNpTlpUXzQzZTd5ZWlzem92YzVHa0VvXzBVOURXSGhRa3BFT1lVZ1RscW9RN0E1SGQyX2NVWDJndFgySmh2NkVTcV92WV9Ba0Y3Y0ozVkNPNGdyaVJYS3U5Y0lIbDBvQmVvellYSGhjWUp4c19iS1lEZ1hnX2s4dkdQTVhEMVFYOGRvZ0w3Vm43emtKcERuNzFZOTJDcl9JUjVhWTJuaVFTT2dneXlDSVdnNDFTVUI4b0RO?oc=5)
 
@@ -74,6 +94,16 @@ Source: [Doctissimo](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPUU9xcn
 
 ---
 
+### [Le Havre. Face à la fibromyalgie, une pause douceur pour souffler - Paris Normandie](https://news.google.com/rss/articles/CBMivAFBVV95cUxOSGE5b2JtMjJkYXRhNnFSdElYN2FMQzI0Q3Y1Q2FKRXN2eGNEOGVmazFXQ2kyVWhFajBBUy1xUXNheGRBbngwcGp5cEFlc2RVMUlzWVgxSEY3N1ZmaDc0LXBPTjZkcjJlTHdhdlhXVmpSOXpEYjk0WDY5bWszSnVseWxLc0hSOTBBcE96Mm9LVE0yb0ZXVjE2ZERuN2dxXzB0WHlLS3BiTkJfWWRPbER1MFFESjRMMWU0NmVkeA?oc=5)
+
+2026-12-11 <span class="news-indication-tag">fibromyalgie</span>
+
+<span class="news-basis">Lien: “fibromyalgie” → indication prédite «&nbsp;fibromyalgia&nbsp;» (L5)</span>
+
+Source: [Paris Normandie](https://news.google.com/rss/articles/CBMivAFBVV95cUxOSGE5b2JtMjJkYXRhNnFSdElYN2FMQzI0Q3Y1Q2FKRXN2eGNEOGVmazFXQ2kyVWhFajBBUy1xUXNheGRBbngwcGp5cEFlc2RVMUlzWVgxSEY3N1ZmaDc0LXBPTjZkcjJlTHdhdlhXVmpSOXpEYjk0WDY5bWszSnVseWxLc0hSOTBBcE96Mm9LVE0yb0ZXVjE2ZERuN2dxXzB0WHlLS3BiTkJfWWRPbER1MFFESjRMMWU0NmVkeA?oc=5)
+
+---
+
 ### [Pourquoi les migraines peuvent-elles s’intensifier en hiver ? - Femmes du Maroc](https://news.google.com/rss/articles/CBMipgFBVV95cUxNN011ZWVnT0JCaWdNbGlWRDNQVTFjeWgwMVhQcGpmQ2xETjJRVFdxSWszUmVrOVNlMHhhV01sU0lZdVdJYjctaDFmTHBzRXBkVTVfbFBiRGJqcE9jNGFnUVRGeEdkUWtOZ3NaWldObzlobGt6RFhwTE92T3puR3NKUTdIRG8tcmE0Zkl3ZG5FOGZ6TU96X3B5aDBRV0ZWNllzOElUYTBR?oc=5)
 
 2026-12-10 <span class="news-indication-tag">migraines</span>
@@ -84,6 +114,16 @@ Source: [Femmes du Maroc](https://news.google.com/rss/articles/CBMipgFBVV95cUxNN
 
 ---
 
+### [Atelier sur le sommeil à Avord : l'association les Maux de la fibromyalgie partage des conseils - Le Berry Républicain](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUmVrNmJ0cjB3WHFjZ19RelZUejZxMkJiYmEyZUpvOFBhMFBWZTdYZ09vYjBtNWNNWmdRSVI3bkdtNXUxWUdtU21JLW0zVHFIR29wS2VMTnE1R3pPcVJJMTA3Y2dzNlhHd18zRF9QSWZOXzRkRFZ6QmJqSVIxZXVkaFZqNzdGMTE3Q3hJUHZmQ0ZhLVo4Z2tRRVJqTktyOVVCLUx4SjYwSFFweU00ZVFfZ0lpYVJmWUNJbkF5QUQ4RXprSVdwU1BSMm5lN3NidEdkb29veVZsUHpyRXNBbWxfVndIMA?oc=5)
+
+2026-12-10 <span class="news-indication-tag">fibromyalgie</span>
+
+<span class="news-basis">Lien: “fibromyalgie” → indication prédite «&nbsp;fibromyalgia&nbsp;» (L5)</span>
+
+Source: [Le Berry Républicain](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUmVrNmJ0cjB3WHFjZ19RelZUejZxMkJiYmEyZUpvOFBhMFBWZTdYZ09vYjBtNWNNWmdRSVI3bkdtNXUxWUdtU21JLW0zVHFIR29wS2VMTnE1R3pPcVJJMTA3Y2dzNlhHd18zRF9QSWZOXzRkRFZ6QmJqSVIxZXVkaFZqNzdGMTE3Q3hJUHZmQ0ZhLVo4Z2tRRVJqTktyOVVCLUx4SjYwSFFweU00ZVFfZ0lpYVJmWUNJbkF5QUQ4RXprSVdwU1BSMm5lN3NidEdkb29veVZsUHpyRXNBbWxfVndIMA?oc=5)
+
+---
+
 ### [Migraine et tabac : le risque d’AVC serait plus élevé chez les femmes qui cumulent les deux](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNYnA5ZjB4aTVqTGROWUxJaThDbHpWcXNRTFZ3M1o1YXZfVmVCSERYd2l5bVNKSjVEWEtDM1NFWDZPSUl1Nm1VVTVDRF9fcGtwMGtJVGhleGtmOVZqQW9xcHVfS1E0cUJyUjNoZWZQZmNYWVhURUxMOUYzcUVTTGpiRVNlVVBWMnhaUmVEZVNhVUF1QVowd2g2SlJQZFpQaTV0T2V5MTlUWE5oQWV4V25OQzF0V29yUG83NWxscmFQUFVCa2c5UHpZZVlQUGtOamdkYTFuRWp6ZTc1QQ?oc=5)
 
 2026-12-09 <span class="news-indication-tag">migraine</span>
@@ -91,6 +131,16 @@ Source: [Femmes du Maroc](https://news.google.com/rss/articles/CBMipgFBVV95cUxNN
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [Doctissimo](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNYnA5ZjB4aTVqTGROWUxJaThDbHpWcXNRTFZ3M1o1YXZfVmVCSERYd2l5bVNKSjVEWEtDM1NFWDZPSUl1Nm1VVTVDRF9fcGtwMGtJVGhleGtmOVZqQW9xcHVfS1E0cUJyUjNoZWZQZmNYWVhURUxMOUYzcUVTTGpiRVNlVVBWMnhaUmVEZVNhVUF1QVowd2g2SlJQZFpQaTV0T2V5MTlUWE5oQWV4V25OQzF0V29yUG83NWxscmFQUFVCa2c5UHpZZVlQUGtOamdkYTFuRWp6ZTc1QQ?oc=5)
+
+---
+
+### [Fibromyalgie : un journaliste espagnol réalise un documentaire sur le sujet avec des témoignages belges](https://news.google.com/rss/articles/CBMiywFBVV95cUxQbEpKSlhrd1lNQzdMSWNJekZvR0tJV1dIemxpOFAyQmxFLU14REJwYTBOWnVROUhzVWhCbnEtYzNqUkw3dVA3Y3p5VmdSTUp2UHJGSG1kUTYyWEkxWE1sZEI0ZklXZmlXZzlVRkt5NlBVdnUxZzcyaXN0UXhuRmtxdkFMcERUOG5ncEljZkc2bFpfUU9kNU1mNDVreWtqZ0I3NklCMlpUT3EzV1N6MkstaGdtVjJoUDNnZmwwWXRGMWlDT2V1TTFQSlZqYw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">fibromyalgie</span>
+
+<span class="news-basis">Lien: “fibromyalgie” → indication prédite «&nbsp;fibromyalgia&nbsp;» (L5)</span>
+
+Source: [Télésambre](https://news.google.com/rss/articles/CBMiywFBVV95cUxQbEpKSlhrd1lNQzdMSWNJekZvR0tJV1dIemxpOFAyQmxFLU14REJwYTBOWnVROUhzVWhCbnEtYzNqUkw3dVA3Y3p5VmdSTUp2UHJGSG1kUTYyWEkxWE1sZEI0ZklXZmlXZzlVRkt5NlBVdnUxZzcyaXN0UXhuRmtxdkFMcERUOG5ncEljZkc2bFpfUU9kNU1mNDVreWtqZ0I3NklCMlpUT3EzV1N6MkstaGdtVjJoUDNnZmwwWXRGMWlDT2V1TTFQSlZqYw?oc=5)
 
 ---
 
@@ -161,6 +211,16 @@ Source: [Frandroid](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbVhmbFd
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [Zonebourse Suisse](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQTmU5NlVRakFxZW03UXJEaF9qa0pGUVcyUWwxaVYzZXNCSWJGTWIzaXh1QnU0Xy1uWGxkeGwtM0V6QjdhX2NjZzc2OXZYMlVSWnFqemQ3TDJzdWlMQU45WTNHV25oRGhEWHRjbmxfXzU4YmNIWkNURGJwT1NueTJQUWs5ZXluQW85V1J4bE8xY0I0ZGptSTY5MXdzQWNQTW5Jd2ZaRVp0djVpR0t0VEpXSjlwWlU3YlJCYXVlZVE5Rzh4TXFkai1JdVJVY1JLT1h1ZldHN2tKTG1qeXVpek10aHJXdVZGZi1zN0VMT0U5WE9EUQ?oc=5)
+
+---
+
+### [Fibromyalgie : un nouvel espoir pour les patients - Midi Libre](https://news.google.com/rss/articles/CBMinAFBVV95cUxNa3oxbHlnZHFPcXV3d29sYWJyXzc1cmo3ZXNUbXJ1SjFTSXJHTE15TUZwRk4xYlFKRVBlbU0yaE00WFBtTi1abm1BbDlJWDFLQ2cyTkNMNERTbGppbS1DdldNWEdSWTVoZW5WM1ZNYjFzTnR0ZXI1RUdsNHNyUnRrVUQyX01IQUxSM2F0RHhtSHNiQ2RsdjB6Y2tpOW0?oc=5)
+
+2026-12-08 <span class="news-indication-tag">fibromyalgie</span>
+
+<span class="news-basis">Lien: “fibromyalgie” → indication prédite «&nbsp;fibromyalgia&nbsp;» (L5)</span>
+
+Source: [Midi Libre](https://news.google.com/rss/articles/CBMinAFBVV95cUxNa3oxbHlnZHFPcXV3d29sYWJyXzc1cmo3ZXNUbXJ1SjFTSXJHTE15TUZwRk4xYlFKRVBlbU0yaE00WFBtTi1abm1BbDlJWDFLQ2cyTkNMNERTbGppbS1DdldNWEdSWTVoZW5WM1ZNYjFzTnR0ZXI1RUdsNHNyUnRrVUQyX01IQUxSM2F0RHhtSHNiQ2RsdjB6Y2tpOW0?oc=5)
 
 ---
 

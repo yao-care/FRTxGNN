@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Vancomycin. 10 indications prédites."
 permalink: /news/vancomycin/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-14
 ---
 
 # Actualités sur Vancomycin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Vancomycin ?">
-<strong>Vancomycin</strong> compte actuellement <strong>8 articles d’actualité</strong> et 10 indications prédites.
+<strong>Vancomycin</strong> compte actuellement <strong>9 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Cette page associe les indications prédites par l’IA pour Vancomycin aux dern
 <p><a href="{{ '/drugs/vancomycin/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (8)
+## Actualités associées (9)
 
 ### [La salmonelle présente dans les œufs reste l’une des principales causes des foyers d’infection d’origine alimentaire dans l’UE](https://news.google.com/rss/articles/CBMimwFBVV95cUxOM0tUSjRSUEtmM1FrTUIyaVU2bEgySUNNczJ2NTl2RnlCQi05OTFpR1l1RUdBUXlKMi10LU1FRW5aNUt5a2VabG84MWhkMDM5M2xaQ19BemFPd3pIZFlUMHlZZlZYdHZSYTM5cWZDdjdBUkxjMU9hZ2xmT09TaXZzOGN3OFh1dDhVVkdZSkxXQ1d3RGlvZFBTZ3BTVQ?oc=5)
 
@@ -71,6 +71,16 @@ Source: [Demócrata](https://news.google.com/rss/articles/CBMixAFBVV95cUxObHdJSW
 <span class="news-basis">Lien: “salmonelle” → indication prédite «&nbsp;salmonellosis&nbsp;» (L5)</span>
 
 Source: [재경일보](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlakVPU3FWNk5sUi1QN0pSSEZOSV93SC16QUFGTGx4OW9JZXNyNTBsRmN3Yzl3bWl4ajFZa0NkY3liMDZuU1RKNFdSZmZ6NEJOMHVkZ0xrWV8xajdWajc2NA?oc=5)
+
+---
+
+### [La fièvre typhoïde fait des victimes au Tchad](https://news.google.com/rss/articles/CBMiowFBVV95cUxPTUZBbi1UWkE4ZVVqelltU2tTMnhoMzluQlNwMGlnNWxOQlRGTklkeTc3bThiQ3BCMThiSVhHS3BwZkdIcFBpeXNYdWhFWU9TcGFjMEVMVkV0MmptcEFUY0xibG41c0N2V0hmal9ERDhDblZNQTlnNzMzWWJEVTlrVGI1VEdURkxjZ2poYjVqM1pOcjN3Q01ITkMzWGRSNXZ0OTVZ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">fièvre typhoïde</span>
+
+<span class="news-basis">Lien: “fièvre typhoïde” → indication prédite «&nbsp;typhoid fever&nbsp;» (L5)</span>
+
+Source: [DW.com](https://news.google.com/rss/articles/CBMiowFBVV95cUxPTUZBbi1UWkE4ZVVqelltU2tTMnhoMzluQlNwMGlnNWxOQlRGTklkeTc3bThiQ3BCMThiSVhHS3BwZkdIcFBpeXNYdWhFWU9TcGFjMEVMVkV0MmptcEFUY0xibG41c0N2V0hmal9ERDhDblZNQTlnNzMzWWJEVTlrVGI1VEdURkxjZ2poYjVqM1pOcjN3Q01ITkMzWGRSNXZ0OTVZ?oc=5)
 
 ---
 

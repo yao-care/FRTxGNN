@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Yohimbine. 9 indications prédites."
 permalink: /news/yohimbine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Actualités sur Yohimbine
@@ -42,6 +42,16 @@ Cette page associe les indications prédites par l’IA pour Yohimbine aux derni
 </div>
 
 ## Actualités associées (50)
+
+### [Migraine : ces injections de toxine botulique pourraient faire gagner plusieurs jours sans crise par mois](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOQTZzSEFhNjZ4UU1uMWxxT3RtOU8zcmktQUJrVEVEOFdzUXcxSC1MajVWRE9VandFWUlJTDF6VmR0S2o2cWNfV1QyRk5wUXJjZ1N2OFgxdk9WczFMdkFlN3RNcHBmc2JwZnc5bUtDMnc3M04zVWNlZDBJamR0b1Z3bHdudWhWcUl4RDlDc1VWWXFHeTlsTGxsRVJ4TUszYVEtV0MxcnlRdEM4UXkyTTVEeTJSTko0NGF1Xy1mTHVDZTVEUlV0X3hJWmJRa09nMjB3WHpqVS1uakl3Q1JwcG9fTFh2amhmcXJBcHNWWHJB?oc=5)
+
+2026-12-14 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [Doctissimo](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOQTZzSEFhNjZ4UU1uMWxxT3RtOU8zcmktQUJrVEVEOFdzUXcxSC1MajVWRE9VandFWUlJTDF6VmR0S2o2cWNfV1QyRk5wUXJjZ1N2OFgxdk9WczFMdkFlN3RNcHBmc2JwZnc5bUtDMnc3M04zVWNlZDBJamR0b1Z3bHdudWhWcUl4RDlDc1VWWXFHeTlsTGxsRVJ4TUszYVEtV0MxcnlRdEM4UXkyTTVEeTJSTko0NGF1Xy1mTHVDZTVEUlV0X3hJWmJRa09nMjB3WHpqVS1uakl3Q1JwcG9fTFh2amhmcXJBcHNWWHJB?oc=5)
+
+---
 
 ### [Migraine : ces injections pourraient faire gagner plusieurs jours sans douleur chaque mois - Top Santé](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUm1aTVdUT01vdjNMSjhvLW1tNzJWQXoxMjBhQWtNRlZ6elNQYU1sRnplTGpXNGgtTUEwOG0zbDZVazNpTlpUXzQzZTd5ZWlzem92YzVHa0VvXzBVOURXSGhRa3BFT1lVZ1RscW9RN0E1SGQyX2NVWDJndFgySmh2NkVTcV92WV9Ba0Y3Y0ozVkNPNGdyaVJYS3U5Y0lIbDBvQmVvellYSGhjWUp4c19iS1lEZ1hnX2s4dkdQTVhEMVFYOGRvZ0w3Vm43emtKcERuNzFZOTJDcl9JUjVhWTJuaVFTT2dneXlDSVdnNDFTVUI4b0RO?oc=5)
 
@@ -530,16 +540,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxOUkx4dH
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [IMDb](https://news.google.com/rss/articles/CBMidEFVX3lxTE51ZlNmTE1iYW5NYVJudDI5MTAzaW9QQmpjRkpZZ2dMQ25qQWhLYWFMVm9ERkF3VjFoUjlaWWUxeDF6anA5cFY2SGhSOTBXaTdvUHhSUklNdlZpZV8wU0pUQkU3dGFtN25zRG1tYS1XN3R3QWhS?oc=5)
-
----
-
-### [Grippe, rhume, angine… les aliments d’hiver qui soutiennent les défenses immunitaires - Top Santé](https://news.google.com/rss/articles/CBMinAFBVV95cUxOVnFDRDNScWVFcGZYbHc2RlFDXy1RZVJSUkk1WkIzUlNMdkZ2cW9VZVp6VjdWWmxqSkxvQWRYZmktRU5iMGFaMDVYdk9QcTM0R21YUmYySXRYSm9LNlpOSFdjTmZweWFob2hZSVFsdW12TU1VT09VRkJaRWdrQ0s5ai1Vb29HME80cGNnNTl5MXQzcURhaHpiMElCTzY?oc=5)
-
-2026-12-03 <span class="news-indication-tag">rhume</span>
-
-<span class="news-basis">Lien: “rhume” → indication prédite «&nbsp;common cold&nbsp;» (L5)</span>
-
-Source: [Top Santé](https://news.google.com/rss/articles/CBMinAFBVV95cUxOVnFDRDNScWVFcGZYbHc2RlFDXy1RZVJSUkk1WkIzUlNMdkZ2cW9VZVp6VjdWWmxqSkxvQWRYZmktRU5iMGFaMDVYdk9QcTM0R21YUmYySXRYSm9LNlpOSFdjTmZweWFob2hZSVFsdW12TU1VT09VRkJaRWdrQ0s5ai1Vb29HME80cGNnNTl5MXQzcURhaHpiMElCTzY?oc=5)
 
 ---
 

@@ -43,6 +43,16 @@ Cette page associe les indications prédites par l’IA pour Chlorobutanol aux d
 
 ## Actualités associées (50)
 
+### [Migraine : ces injections de toxine botulique pourraient faire gagner plusieurs jours sans crise par mois](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOQTZzSEFhNjZ4UU1uMWxxT3RtOU8zcmktQUJrVEVEOFdzUXcxSC1MajVWRE9VandFWUlJTDF6VmR0S2o2cWNfV1QyRk5wUXJjZ1N2OFgxdk9WczFMdkFlN3RNcHBmc2JwZnc5bUtDMnc3M04zVWNlZDBJamR0b1Z3bHdudWhWcUl4RDlDc1VWWXFHeTlsTGxsRVJ4TUszYVEtV0MxcnlRdEM4UXkyTTVEeTJSTko0NGF1Xy1mTHVDZTVEUlV0X3hJWmJRa09nMjB3WHpqVS1uakl3Q1JwcG9fTFh2amhmcXJBcHNWWHJB?oc=5)
+
+2026-12-14 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [Doctissimo](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOQTZzSEFhNjZ4UU1uMWxxT3RtOU8zcmktQUJrVEVEOFdzUXcxSC1MajVWRE9VandFWUlJTDF6VmR0S2o2cWNfV1QyRk5wUXJjZ1N2OFgxdk9WczFMdkFlN3RNcHBmc2JwZnc5bUtDMnc3M04zVWNlZDBJamR0b1Z3bHdudWhWcUl4RDlDc1VWWXFHeTlsTGxsRVJ4TUszYVEtV0MxcnlRdEM4UXkyTTVEeTJSTko0NGF1Xy1mTHVDZTVEUlV0X3hJWmJRa09nMjB3WHpqVS1uakl3Q1JwcG9fTFh2amhmcXJBcHNWWHJB?oc=5)
+
+---
+
 ### [Une impuissance qui devient très préoccupante pour l’OL ! - Foot Mercato](https://news.google.com/rss/articles/CBMipgFBVV95cUxQS29wekFzNHBKdXdiN2JOXzEzamQ0R0JwNlBCemVlTmFKRndNNFRWYVJRbWNWWDJzR1hiR2dnbkNhWkFrT3Ixa3U3bHVCUGQydE5lbVUxV1kwSHVrOE1qUk9jRTJ5M1dJVHlTN1BxY3R1cVUtNUJ1SkNkTk1PbWJlQjU0U1RiMTN2QUNYUXBsT25FeUN4NzB4NHAwNDk4c0drQ2Vaa3Z3?oc=5)
 
 2026-12-13 <span class="news-indication-tag">impuissance</span>
@@ -530,16 +540,6 @@ Source: [Mutualité Française Occitanie](https://news.google.com/rss/articles/C
 <span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxOUkx4dHgwUFpMNFhiSkVQZDhKTFNmVG90YkNsVzEyV0FxV2NIV095OF9hRE9DYUdzNVlZRTh1Wml4S2NBZmp5aEhnXzdjczFiWWEzQS11UUt2N2ZoNVZfRFRxUHFhd0tkMElnN0RIUEQ3Qkx3LVVTbnYwd2lCODBkdg?oc=5)
-
----
-
-### [Ocular Migraine (2023)](https://news.google.com/rss/articles/CBMidEFVX3lxTE51ZlNmTE1iYW5NYVJudDI5MTAzaW9QQmpjRkpZZ2dMQ25qQWhLYWFMVm9ERkF3VjFoUjlaWWUxeDF6anA5cFY2SGhSOTBXaTdvUHhSUklNdlZpZV8wU0pUQkU3dGFtN25zRG1tYS1XN3R3QWhS?oc=5)
-
-2026-12-04 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [IMDb](https://news.google.com/rss/articles/CBMidEFVX3lxTE51ZlNmTE1iYW5NYVJudDI5MTAzaW9QQmpjRkpZZ2dMQ25qQWhLYWFMVm9ERkF3VjFoUjlaWWUxeDF6anA5cFY2SGhSOTBXaTdvUHhSUklNdlZpZV8wU0pUQkU3dGFtN25zRG1tYS1XN3R3QWhS?oc=5)
 
 ---
 
