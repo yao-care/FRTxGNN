@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Lormetazepam. 8 indications prédites."
 permalink: /news/lormetazepam/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-15
 ---
 
 # Actualités sur Lormetazepam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Lormetazepam ?">
-<strong>Lormetazepam</strong> compte actuellement <strong>7 articles d’actualité</strong> et 8 indications prédites.
+<strong>Lormetazepam</strong> compte actuellement <strong>8 articles d’actualité</strong> et 8 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Cette page associe les indications prédites par l’IA pour Lormetazepam aux de
 <p><a href="{{ '/drugs/lormetazepam/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (7)
+## Actualités associées (8)
+
+### [TÉMOIGNAGE. Candidate à une élection de miss, Maëlle veut sensibiliser aux troubles du comportement alimentaire et aux troubles anxieux](https://news.google.com/rss/articles/CBMirAJBVV95cUxOSnlHWHBSRVA5ZG9IUGlQN3BHNlVZNFMwR2k1TmsyTWd3LVdWTXppV2kwQkhDNGZZS2d0UVZNWS1xSWRiMUxTY1REZ2NhTVk5MDRRUG1jYzlzUlZZUmVsak1CWmt1akszcVdoSUZJaWVzbTYwWl9la2F5T18wclhicEtORUZBb3gwM2pqdkhNOE9YSnRqQ19HbVlhbmg2NkJ5eTJUUW1KYkF6azVaaFlCNEtGSnE5ZnUyWmUzci1vQ3dzOVFORjJvdFJVUDg4dEV2ZjZtT2lxSElTeEFzTzZJX3R5ZUJuMHV2cHZkSWRIOFk1Vk53QXlzNHNsem5pSURSajRRYmV4UVduUnl6VjJtaEp6UGRCOGJxV0FwcGVHZXMxYnR0eVJQNmp5Wl8?oc=5)
+
+2026-12-09 <span class="news-indication-tag">troubles anxieux</span>
+
+<span class="news-basis">Lien: “troubles anxieux” → indication prédite «&nbsp;Trouble anxieux (anxiety disorder)&nbsp;» (L5)</span>
+
+Source: [Ouest-France](https://news.google.com/rss/articles/CBMirAJBVV95cUxOSnlHWHBSRVA5ZG9IUGlQN3BHNlVZNFMwR2k1TmsyTWd3LVdWTXppV2kwQkhDNGZZS2d0UVZNWS1xSWRiMUxTY1REZ2NhTVk5MDRRUG1jYzlzUlZZUmVsak1CWmt1akszcVdoSUZJaWVzbTYwWl9la2F5T18wclhicEtORUZBb3gwM2pqdkhNOE9YSnRqQ19HbVlhbmg2NkJ5eTJUUW1KYkF6azVaaFlCNEtGSnE5ZnUyWmUzci1vQ3dzOVFORjJvdFJVUDg4dEV2ZjZtT2lxSElTeEFzTzZJX3R5ZUJuMHV2cHZkSWRIOFk1Vk53QXlzNHNsem5pSURSajRRYmV4UVduUnl6VjJtaEp6UGRCOGJxV0FwcGVHZXMxYnR0eVJQNmp5Wl8?oc=5)
+
+---
 
 ### [Douleurs, névralgies, anxiété: la stimulation du nerf vague ouvre une nouvelle piste - Notre Temps](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNy1EQjNPbEJXTTJRZ3kxeV9od0dlaU05T1I4NEFubTUteW9yNTczaEhKWnFRNXdHNXZ4cnQ4YkFpS0FqTVJSdElXS2xLWVZpTHZDTlNjYnUzVXJzYXY5Vkd3M3JfZUk0SDdmOGlrS0tPNGlhUmg2dUJUWktOZ2dzTG5yb2o2YW1DZm9kcUF6Z215TmZxZWRGbHEzclFSd3ZRa3Z5TVc5RGtMRnI4cXN4SEdtZXdRRlZKMDVCNjJDWGNKamJ3alNQSDZRYjc4WGo5MExHLVNEaw?oc=5)
 

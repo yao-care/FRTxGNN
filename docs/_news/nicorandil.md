@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Nicorandil ?">
-<strong>Nicorandil</strong> compte actuellement <strong>5 articles d’actualité</strong> et 6 indications prédites.
+<strong>Nicorandil</strong> compte actuellement <strong>6 articles d’actualité</strong> et 6 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ Cette page associe les indications prédites par l’IA pour Nicorandil aux dern
 <p><a href="{{ '/drugs/nicorandil/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (5)
+## Actualités associées (6)
 
 ### [Longtemps taboue, l’alopécie féminine est devenue une préoccupation esthétique majeure - Le Temps](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWFdUbWROWEZmclhUdmpWbzVTVGFIc09HcTdNZ2lrVjdueW5hSWhPZ1JLckRoOTUwZ2tiajBSYUlMbzN6cE5PYjZuWUkxUzQwUy1FWS1CeHRaanRVdTRhMUdxNkdNWFJBMEc0aVdJU09GQmxBRlV1ZFQ1aHpVN2xYcE9PUmFxQWxZYW5hTWNqVmpGTEVxZVJDUE9SR3JIQlZ3NDA1Vy1EVHd6TGY1V1BlVlkzX25UZ1JDZFFoOVNVRkw?oc=5)
 
@@ -47,6 +47,16 @@ Cette page associe les indications prédites par l’IA pour Nicorandil aux dern
 <span class="news-basis">Lien: “Alopécie” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L5)</span>
 
 Source: [Le Temps](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWFdUbWROWEZmclhUdmpWbzVTVGFIc09HcTdNZ2lrVjdueW5hSWhPZ1JLckRoOTUwZ2tiajBSYUlMbzN6cE5PYjZuWUkxUzQwUy1FWS1CeHRaanRVdTRhMUdxNkdNWFJBMEc0aVdJU09GQmxBRlV1ZFQ1aHpVN2xYcE9PUmFxQWxZYW5hTWNqVmpGTEVxZVJDUE9SR3JIQlZ3NDA1Vy1EVHd6TGY1V1BlVlkzX25UZ1JDZFFoOVNVRkw?oc=5)
+
+---
+
+### [« On est très satisfaits » : l’hôpital de Château-Gontier dans le top 40 français sur la prise en charge de l’adénome de la prostate](https://news.google.com/rss/articles/CBMimwJBVV95cUxOcDhRODlhUnlZeVhSeXZFby1PMElWbk5mNjg3TUdLQmE0aUJ2aGZNMTZ0MUJxajBDYXVVR25SaG40UkZLZkFPak94eUo3Nk1FWDhzeUxLYnlzckpDamtRbE1JN2x0N05KaTU5aFlTSXk2RXh4cFFRVnpIeFE2VmJtWmgxelgwSnd4V19DYXpWZ2RjZ1Q2REI3U0VOcW03ZWNONkVJN0t1UnVQSmtRUDNTS2lIOXJtNGlLbzcxQVAxc081d2dlRjJNdHR4ZHdheUxJYXBNSS0tLVhQOWRLdF9OdzgtdmdiQkt3VndJbllDRV82YjRjLUJjLWNESUd5WUtlN2huZmZPMkVaS2FoVXRtTGxCTkNoeTlyVW5J?oc=5)
+
+2026-12-10 <span class="news-indication-tag">adénome de la prostate</span>
+
+<span class="news-basis">Lien: “adénome de la prostate” → indication prédite «&nbsp;Hyperplasie bénigne de la prostate (benign prostatic hyperplasia (disease))&nbsp;» (L4)</span>
+
+Source: [maville.com](https://news.google.com/rss/articles/CBMimwJBVV95cUxOcDhRODlhUnlZeVhSeXZFby1PMElWbk5mNjg3TUdLQmE0aUJ2aGZNMTZ0MUJxajBDYXVVR25SaG40UkZLZkFPak94eUo3Nk1FWDhzeUxLYnlzckpDamtRbE1JN2x0N05KaTU5aFlTSXk2RXh4cFFRVnpIeFE2VmJtWmgxelgwSnd4V19DYXpWZ2RjZ1Q2REI3U0VOcW03ZWNONkVJN0t1UnVQSmtRUDNTS2lIOXJtNGlLbzcxQVAxc081d2dlRjJNdHR4ZHdheUxJYXBNSS0tLVhQOWRLdF9OdzgtdmdiQkt3VndJbllDRV82YjRjLUJjLWNESUd5WUtlN2huZmZPMkVaS2FoVXRtTGxCTkNoeTlyVW5J?oc=5) · [maville.com](https://news.google.com/rss/articles/CBMilgJBVV95cUxNOVRRbVhOV2QyM01sa01rSjFyTk5yS21XZ1JGdXdDalFoM0pud1h4WWxpckhjTFBwQmJORG5IQWNBSkpnOS0zTDZXc2ZmaTEzbExHS2xITGFzM0lvTUhwVG5aX2tPN2JJVFBneTY5VlNSMkxVSmxzLXY3NGZ0TmlvQnBlWXlJSmJqR3pxZzFxUHJReEtkeGRmdXhzazNTc21WTUNmeGQzT2RrSGJrdUtJRmM4NnpJRFJqTFRSalZwX0ZYaGxESDh1ZjYtSFVuc0NmNElnX3F5T3U4RGF6XzVyam9sLTd1Wk51SnFaOEtmakdZVUlIalJQaF9mUHhrcnlTSEZubUxSalRuMWpjUC1oSWo5Yks1QQ?oc=5) · [Ouest-France](https://news.google.com/rss/articles/CBMirwJBVV95cUxPSDEzak50ZWpFODhyRU1iZjBHem1NdHdkbFhfZ1E0bVM1TzN0cUhkM1Ezb19id2tFNmhFdUNOUV9hZEVDcmtCcUhTTmNfVlVpVHlRQ1ZRV1ZHU2xVazlBSHBEMVR3bFRVYklsS01FTEYybUhXaGgxaDItblptTGhsM1hfQnlXbmlSb3o1S2VsVTd1LVBGd0d0TDYzbFR3WGRBd2NySVRnNUlFNlBjdWR2UDZEcldlN2hPeGVrUEtSWThDUlpobkdMbGNzRXNfdHlWUGpVcTIzWGZqU1hMdTd4RVhpdUd4NS1KME9sal9vZlMxQmI4c1UxemdmVjZoMEpXSF9wa1R2MnhOTzRoYnVOTHduZ3BFaFFERWNSekRKZzNOVm1mVlYzNkpwM2xpXzg?oc=5)
 
 ---
 

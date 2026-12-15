@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Serotonin ?">
-<strong>Serotonin</strong> compte actuellement <strong>45 articles d’actualité</strong> et 9 indications prédites.
+<strong>Serotonin</strong> compte actuellement <strong>46 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Cette page associe les indications prédites par l’IA pour Serotonin aux derni
 <p><a href="{{ '/drugs/serotonin/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (45)
+## Actualités associées (46)
 
 ### [José Miguel Láinez recommande de maintenir les routines de repas et de sommeil pour éviter les migraines à Noël](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUGdFQ3V6YmNxUy1sM1NBY1FkNzZ4UkU5ODBZdTBnOE1xc2pFcGdCSkhOdHI1TkphYml0a1JyaEZoM1V3RU4xd2ppcVFhSU9ReHphVDRiUjNmYmpmWW96VzQ3YzkzaFpZd1JYUlo1NTVDd3hUT1hocFBrZXRLNlhNaFpWcS1XeHpyZXdJUkFoN09nc0FPU0pUUUY0Qjc5Y0Z3X2lGOGVyaWVRSWh4UlBvZWZPekFseTZHRHc1ZTRJcGF5cC1ESWROYzUxZFRSd2dsZnlscFBObURXVDZPZldR0gHkAUFVX3lxTFBNVEx4aTlvd09FdkdiTkx5Wk5CMTZ3OHViRE50NEgxbFhmTHhzNGhHM0hSaTRxTDUxRnp6ZkczNURqVldINHUzZ1h0M3ItTzNPZUtUYWtBRWpxeGVvZ1Jwdzg0VDhPekpBM25zdUhYQldkRktkbERFVnhJTXNhMHpLUkJveF9VRHNuUXpUbVZEMEdZM2dGcGRVeXdhMG5CclRqTEhxRzFRRWZSTmRReG9tSUljbmdTYXZvalRvMEFfTjFZNHZUcTQwMUZ2UDlBRDI4cU5WS3BNNE14QzRPeHJXcnAyUA?oc=5)
 
@@ -170,6 +170,16 @@ Source: [Doctissimo](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPUU9xcn
 <span class="news-basis">Lien: “migraines” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [Femmes du Maroc](https://news.google.com/rss/articles/CBMipgFBVV95cUxNN011ZWVnT0JCaWdNbGlWRDNQVTFjeWgwMVhQcGpmQ2xETjJRVFdxSWszUmVrOVNlMHhhV01sU0lZdVdJYjctaDFmTHBzRXBkVTVfbFBiRGJqcE9jNGFnUVRGeEdkUWtOZ3NaWldObzlobGt6RFhwTE92T3puR3NKUTdIRG8tcmE0Zkl3ZG5FOGZ6TU96X3B5aDBRV0ZWNllzOElUYTBR?oc=5)
+
+---
+
+### [TÉMOIGNAGE. Candidate à une élection de miss, Maëlle veut sensibiliser aux troubles du comportement alimentaire et aux troubles anxieux](https://news.google.com/rss/articles/CBMirAJBVV95cUxOSnlHWHBSRVA5ZG9IUGlQN3BHNlVZNFMwR2k1TmsyTWd3LVdWTXppV2kwQkhDNGZZS2d0UVZNWS1xSWRiMUxTY1REZ2NhTVk5MDRRUG1jYzlzUlZZUmVsak1CWmt1akszcVdoSUZJaWVzbTYwWl9la2F5T18wclhicEtORUZBb3gwM2pqdkhNOE9YSnRqQ19HbVlhbmg2NkJ5eTJUUW1KYkF6azVaaFlCNEtGSnE5ZnUyWmUzci1vQ3dzOVFORjJvdFJVUDg4dEV2ZjZtT2lxSElTeEFzTzZJX3R5ZUJuMHV2cHZkSWRIOFk1Vk53QXlzNHNsem5pSURSajRRYmV4UVduUnl6VjJtaEp6UGRCOGJxV0FwcGVHZXMxYnR0eVJQNmp5Wl8?oc=5)
+
+2026-12-09 <span class="news-indication-tag">troubles anxieux</span>
+
+<span class="news-basis">Lien: “troubles anxieux” → indication prédite «&nbsp;Trouble anxieux (anxiety disorder)&nbsp;» (L5)</span>
+
+Source: [Ouest-France](https://news.google.com/rss/articles/CBMirAJBVV95cUxOSnlHWHBSRVA5ZG9IUGlQN3BHNlVZNFMwR2k1TmsyTWd3LVdWTXppV2kwQkhDNGZZS2d0UVZNWS1xSWRiMUxTY1REZ2NhTVk5MDRRUG1jYzlzUlZZUmVsak1CWmt1akszcVdoSUZJaWVzbTYwWl9la2F5T18wclhicEtORUZBb3gwM2pqdkhNOE9YSnRqQ19HbVlhbmg2NkJ5eTJUUW1KYkF6azVaaFlCNEtGSnE5ZnUyWmUzci1vQ3dzOVFORjJvdFJVUDg4dEV2ZjZtT2lxSElTeEFzTzZJX3R5ZUJuMHV2cHZkSWRIOFk1Vk53QXlzNHNsem5pSURSajRRYmV4UVduUnl6VjJtaEp6UGRCOGJxV0FwcGVHZXMxYnR0eVJQNmp5Wl8?oc=5)
 
 ---
 

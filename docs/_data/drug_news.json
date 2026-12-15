@@ -138,19 +138,24 @@
     {
       "url": "/news/alprazolam/",
       "title": "Actualités sur Alprazolam",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/anxiety/",
       "title": "Actualités sur anxiété (anxiety)",
       "count": 7
+    },
+    {
+      "url": "/news/anxiety-disorder/",
+      "title": "Actualités sur troubles anxieux (anxiety disorder)",
+      "count": 1
     }
   ],
   "/drugs/alverine/": [
     {
       "url": "/news/alverine/",
       "title": "Actualités sur Alverine",
-      "count": 42
+      "count": 43
     },
     {
       "url": "/news/migraine-disorder/",
@@ -161,6 +166,11 @@
       "url": "/news/melancholia/",
       "title": "Actualités sur mélancolie (melancholia)",
       "count": 4
+    },
+    {
+      "url": "/news/anxiety-disorder/",
+      "title": "Actualités sur troubles anxieux (anxiety disorder)",
+      "count": 1
     },
     {
       "url": "/news/agoraphobia/",
@@ -368,6 +378,18 @@
     {
       "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
       "title": "Actualités sur leucémie myéloïde chronique (chronic myelogenous leukemia, bcr-abl1 positive)",
+      "count": 1
+    }
+  ],
+  "/drugs/benzydamine/": [
+    {
+      "url": "/news/benzydamine/",
+      "title": "Actualités sur Benzydamine",
+      "count": 1
+    },
+    {
+      "url": "/news/benign-prostatic-hyperplasia/",
+      "title": "Actualités sur adénome de la prostate (benign prostatic hyperplasia)",
       "count": 1
     }
   ],
@@ -740,12 +762,17 @@
     {
       "url": "/news/clomipramine/",
       "title": "Actualités sur Clomipramine",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
       "count": 14
+    },
+    {
+      "url": "/news/anxiety-disorder/",
+      "title": "Actualités sur troubles anxieux (anxiety disorder)",
+      "count": 1
     },
     {
       "url": "/news/agoraphobia/",
@@ -1128,12 +1155,12 @@
     {
       "url": "/news/dronedarone/",
       "title": "Actualités sur Dronedarone",
-      "count": 2
+      "count": 6
     },
     {
       "url": "/news/stroke/",
       "title": "Actualités sur accident vasculaire cérébral (stroke)",
-      "count": 2
+      "count": 6
     }
   ],
   "/drugs/droperidol/": [
@@ -1186,6 +1213,18 @@
     {
       "url": "/news/durvalumab/",
       "title": "Actualités sur Durvalumab",
+      "count": 1
+    }
+  ],
+  "/drugs/dutasteride/": [
+    {
+      "url": "/news/dutasteride/",
+      "title": "Actualités sur Dutasteride",
+      "count": 1
+    },
+    {
+      "url": "/news/benign-prostatic-hyperplasia/",
+      "title": "Actualités sur adénome de la prostate (benign prostatic hyperplasia)",
       "count": 1
     }
   ],
@@ -1323,7 +1362,7 @@
     {
       "url": "/news/etoricoxib/",
       "title": "Actualités sur Etoricoxib",
-      "count": 47
+      "count": 48
     },
     {
       "url": "/news/migraine-disorder/",
@@ -1334,6 +1373,11 @@
       "url": "/news/headache-disorder/",
       "title": "Actualités sur maux de tête (headache disorder)",
       "count": 9
+    },
+    {
+      "url": "/news/benign-prostatic-hyperplasia/",
+      "title": "Actualités sur adénome de la prostate (benign prostatic hyperplasia)",
+      "count": 1
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -1456,12 +1500,12 @@
     {
       "url": "/news/flecainide/",
       "title": "Actualités sur Flecainide",
-      "count": 2
+      "count": 6
     },
     {
       "url": "/news/stroke/",
       "title": "Actualités sur accident vasculaire cérébral (stroke)",
-      "count": 2
+      "count": 6
     }
   ],
   "/drugs/fludarabine/": [
@@ -1497,7 +1541,12 @@
     {
       "url": "/news/fluvoxamine/",
       "title": "Actualités sur Fluvoxamine",
-      "count": 2
+      "count": 3
+    },
+    {
+      "url": "/news/anxiety-disorder/",
+      "title": "Actualités sur troubles anxieux (anxiety disorder)",
+      "count": 1
     },
     {
       "url": "/news/agoraphobia/",
@@ -2098,12 +2147,17 @@
     {
       "url": "/news/lormetazepam/",
       "title": "Actualités sur Lormetazepam",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/anxiety/",
       "title": "Actualités sur anxiété (anxiety)",
       "count": 7
+    },
+    {
+      "url": "/news/anxiety-disorder/",
+      "title": "Actualités sur troubles anxieux (anxiety disorder)",
+      "count": 1
     }
   ],
   "/drugs/lumacaftor/": [
@@ -2122,12 +2176,17 @@
     {
       "url": "/news/manidipine/",
       "title": "Actualités sur Manidipine",
-      "count": 38
+      "count": 39
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Actualités sur migraines (migraine disorder)",
       "count": 37
+    },
+    {
+      "url": "/news/benign-prostatic-hyperplasia/",
+      "title": "Actualités sur adénome de la prostate (benign prostatic hyperplasia)",
+      "count": 1
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -2419,12 +2478,12 @@
     {
       "url": "/news/naftidrofuryl/",
       "title": "Actualités sur Naftidrofuryl",
-      "count": 2
+      "count": 6
     },
     {
       "url": "/news/stroke/",
       "title": "Actualités sur accident vasculaire cérébral (stroke)",
-      "count": 2
+      "count": 6
     }
   ],
   "/drugs/naphazoline/": [
@@ -2472,12 +2531,17 @@
     {
       "url": "/news/nicorandil/",
       "title": "Actualités sur Nicorandil",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/alopecia/",
       "title": "Actualités sur Alopécie (alopecia)",
       "count": 5
+    },
+    {
+      "url": "/news/benign-prostatic-hyperplasia/",
+      "title": "Actualités sur adénome de la prostate (benign prostatic hyperplasia)",
+      "count": 1
     }
   ],
   "/drugs/nitrendipine/": [
@@ -2793,6 +2857,18 @@
     {
       "url": "/news/agoraphobia/",
       "title": "Actualités sur Agoraphobie (agoraphobia)",
+      "count": 1
+    }
+  ],
+  "/drugs/pinaverium/": [
+    {
+      "url": "/news/pinaverium/",
+      "title": "Actualités sur Pinaverium",
+      "count": 1
+    },
+    {
+      "url": "/news/benign-prostatic-hyperplasia/",
+      "title": "Actualités sur adénome de la prostate (benign prostatic hyperplasia)",
       "count": 1
     }
   ],
@@ -3305,7 +3381,7 @@
     {
       "url": "/news/serotonin/",
       "title": "Actualités sur Serotonin",
-      "count": 45
+      "count": 46
     },
     {
       "url": "/news/migraine-disorder/",
@@ -3316,6 +3392,11 @@
       "url": "/news/anxiety/",
       "title": "Actualités sur anxiété (anxiety)",
       "count": 7
+    },
+    {
+      "url": "/news/anxiety-disorder/",
+      "title": "Actualités sur troubles anxieux (anxiety disorder)",
+      "count": 1
     },
     {
       "url": "/news/agoraphobia/",
