@@ -1,16 +1,93 @@
 ---
-layout: id_redirect
-permalink: /news/moclobemide/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Actualités sur Moclobemide"
+parent: Actualités santé
 nav_exclude: true
+description: "Actualités santé concernant Moclobemide. 2 indications prédites."
+permalink: /news/moclobemide/
+last_modified_at: 2026-12-15
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/moclobemide/">
-<meta http-equiv="refresh" content="0; url=/drugs/moclobemide/">
-<script>location="/drugs/moclobemide/"</script>
-<a href="/drugs/moclobemide/">/drugs/moclobemide/</a>
-</html>
+
+# Actualités sur Moclobemide
+
+[← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Quelles actualités concernent Moclobemide ?">
+<strong>Moclobemide</strong> compte actuellement <strong>1 articles d’actualité</strong> et 2 indications prédites.
+</p>
+
+<div class="key-takeaway">
+Cette page associe les indications prédites par l’IA pour Moclobemide aux dernières actualités santé. Les indications surlignées en orange ont fait l’objet d’une couverture médiatique récente.
+</div>
+
+<div class="drug-info-card">
+<strong>Informations sur le médicament</strong>
+<ul>
+<li><strong>Niveau de preuve</strong>: L2</li>
+<li><strong>Indications prédites (2)</strong>:<ul>
+<li>Agoraphobie (agoraphobia)</li>
+<li>torticolis paroxystique bénin du nourrisson (benign paroxysmal torticollis of infancy)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/moclobemide/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
+</div>
+
+## Actualités associées (1)
+
+### [Feurs. 800 chalets miniatures réunis dans une expo montée par des personnes souffrant d'agoraphobie - Le Progrès](https://news.google.com/rss/articles/CBMiwgFBVV95cUxONE5DalhhTnhTWjh6TFN6Q2FBY3ZuTXpucXNIMUFPdUkteUhSSGtnNVV5TXVoWWxjUFRiZ0ZoMTN4cVNHaDItS2FJX0tyUnNLUUJQNXdNZUl6TDV0MkNzUmY0U1g3LUgycGgtSHJ5WEh0Y2czQWxHWjd4UlcyVm9MRkN0ZWppMkhBa2JZeFhROER1RkNtcDNwSTFadUY5djBvM1hySGZrWmoyS0VOeHVaay00MllZQ0Z6YW1sMkEzVC1wdw?oc=5)
+
+2026-12-13 <span class="news-indication-tag">Agoraphobie</span>
+
+<span class="news-basis">Lien: “Agoraphobie” → indication prédite «&nbsp;Agoraphobie (agoraphobia)&nbsp;» (L2)</span>
+
+Source: [Le Progrès](https://news.google.com/rss/articles/CBMiwgFBVV95cUxONE5DalhhTnhTWjh6TFN6Q2FBY3ZuTXpucXNIMUFPdUkteUhSSGtnNVV5TXVoWWxjUFRiZ0ZoMTN4cVNHaDItS2FJX0tyUnNLUUJQNXdNZUl6TDV0MkNzUmY0U1g3LUgycGgtSHJ5WEh0Y2czQWxHWjd4UlcyVm9MRkN0ZWppMkhBa2JZeFhROER1RkNtcDNwSTFadUY5djBvM1hySGZrWmoyS0VOeHVaay00MllZQ0Z6YW1sMkEzVC1wdw?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Avertissement</strong>: Les actualités de cette page sont collectées automatiquement et servent uniquement de référence pour la recherche ; elles ne constituent pas un avis médical.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

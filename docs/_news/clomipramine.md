@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Clomipramine. 8 indications prédites."
 permalink: /news/clomipramine/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-15
 ---
 
 # Actualités sur Clomipramine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Clomipramine ?">
-<strong>Clomipramine</strong> compte actuellement <strong>14 articles d’actualité</strong> et 8 indications prédites.
+<strong>Clomipramine</strong> compte actuellement <strong>15 articles d’actualité</strong> et 8 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Cette page associe les indications prédites par l’IA pour Clomipramine aux de
 <p><a href="{{ '/drugs/clomipramine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (14)
+## Actualités associées (15)
+
+### [Feurs. 800 chalets miniatures réunis dans une expo montée par des personnes souffrant d'agoraphobie - Le Progrès](https://news.google.com/rss/articles/CBMiwgFBVV95cUxONE5DalhhTnhTWjh6TFN6Q2FBY3ZuTXpucXNIMUFPdUkteUhSSGtnNVV5TXVoWWxjUFRiZ0ZoMTN4cVNHaDItS2FJX0tyUnNLUUJQNXdNZUl6TDV0MkNzUmY0U1g3LUgycGgtSHJ5WEh0Y2czQWxHWjd4UlcyVm9MRkN0ZWppMkhBa2JZeFhROER1RkNtcDNwSTFadUY5djBvM1hySGZrWmoyS0VOeHVaay00MllZQ0Z6YW1sMkEzVC1wdw?oc=5)
+
+2026-12-13 <span class="news-indication-tag">Agoraphobie</span>
+
+<span class="news-basis">Lien: “Agoraphobie” → indication prédite «&nbsp;Agoraphobie (agoraphobia)&nbsp;» (L5)</span>
+
+Source: [Le Progrès](https://news.google.com/rss/articles/CBMiwgFBVV95cUxONE5DalhhTnhTWjh6TFN6Q2FBY3ZuTXpucXNIMUFPdUkteUhSSGtnNVV5TXVoWWxjUFRiZ0ZoMTN4cVNHaDItS2FJX0tyUnNLUUJQNXdNZUl6TDV0MkNzUmY0U1g3LUgycGgtSHJ5WEh0Y2czQWxHWjd4UlcyVm9MRkN0ZWppMkhBa2JZeFhROER1RkNtcDNwSTFadUY5djBvM1hySGZrWmoyS0VOeHVaay00MllZQ0Z6YW1sMkEzVC1wdw?oc=5)
+
+---
 
 ### [Smecta, Toplexil, traitements contre Alzheimer ou le TDAH : plus d’une centaine de médicaments à éviter selon la revue « Prescrire » - Sud Ouest](https://news.google.com/rss/articles/CBMiiwJBVV95cUxPVmxtNHB3Z0hUUGdBWkpsSUJ1Q2JGc3oxa0dOaHZWODQ0RGJ2ZTJJQkhUNnNfRk9vb3VxSGRzb1RUOFktVDYzSkZUS2QtOEc5cUFMVEtJdEg5OEFYUjdkdHNSU1hRM29fQ3FFT2hOY2swUG92YnlIeGZ1M2NMN1hxV2NXeXBzekNsUW9Pc3BpQkhxeTNaYjdUeDBQR2pvY1VPN3VaTVVJWXNmUHdmNl9laV82QzhtZUlOei1jQTZHM1Zzd295QUhJLUlqTkdaa05SWU56cUx1Z2ZjOGpSNDVJUDgxMzhBMGZaQnc5MWRqbThKcFE2NTI1Q3ZkNlNYbHF2WUxXVjNjZ1laOVk?oc=5)
 

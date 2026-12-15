@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Tenoxicam. 8 indications prédites."
 permalink: /news/tenoxicam/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # Actualités sur Tenoxicam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Tenoxicam ?">
-<strong>Tenoxicam</strong> compte actuellement <strong>13 articles d’actualité</strong> et 8 indications prédites.
+<strong>Tenoxicam</strong> compte actuellement <strong>14 articles d’actualité</strong> et 8 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Cette page associe les indications prédites par l’IA pour Tenoxicam aux derni
 <p><a href="{{ '/drugs/tenoxicam/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (13)
+## Actualités associées (14)
+
+### [Longtemps taboue, l’alopécie féminine est devenue une préoccupation esthétique majeure - Le Temps](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWFdUbWROWEZmclhUdmpWbzVTVGFIc09HcTdNZ2lrVjdueW5hSWhPZ1JLckRoOTUwZ2tiajBSYUlMbzN6cE5PYjZuWUkxUzQwUy1FWS1CeHRaanRVdTRhMUdxNkdNWFJBMEc0aVdJU09GQmxBRlV1ZFQ1aHpVN2xYcE9PUmFxQWxZYW5hTWNqVmpGTEVxZVJDUE9SR3JIQlZ3NDA1Vy1EVHd6TGY1V1BlVlkzX25UZ1JDZFFoOVNVRkw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Alopécie</span>
+
+<span class="news-basis">Lien: “Alopécie” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L5)</span>
+
+Source: [Le Temps](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWFdUbWROWEZmclhUdmpWbzVTVGFIc09HcTdNZ2lrVjdueW5hSWhPZ1JLckRoOTUwZ2tiajBSYUlMbzN6cE5PYjZuWUkxUzQwUy1FWS1CeHRaanRVdTRhMUdxNkdNWFJBMEc0aVdJU09GQmxBRlV1ZFQ1aHpVN2xYcE9PUmFxQWxZYW5hTWNqVmpGTEVxZVJDUE9SR3JIQlZ3NDA1Vy1EVHd6TGY1V1BlVlkzX25UZ1JDZFFoOVNVRkw?oc=5)
+
+---
 
 ### [FNB Momentum : profiter des rendements sans maux de tête - Les Affaires](https://news.google.com/rss/articles/CBMilAFBVV95cUxQaWVfLXo5RV95aE9jUFNLZUwxaHdFVW5ZNUdRM2dzRjkzdXlmTFdEX1JzUC1VUF9VSkU1MUFrcWZTa0tsYUZXazVpQXFlMUd4RC1rWHhISGNHRzd3ODZZQ1ZLNER5eEgxeHV0UmNDbUFObzQyMlczNnFkbGVYNjduTTJVb25sc2k4dWpVYTBkYl96cGgz?oc=5)
 

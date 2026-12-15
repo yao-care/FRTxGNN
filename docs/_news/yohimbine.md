@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Yohimbine. 9 indications prédites."
 permalink: /news/yohimbine/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Actualités sur Yohimbine
@@ -60,6 +60,16 @@ Source: [Doctissimo](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOQTZzSE
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [Top Santé](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUm1aTVdUT01vdjNMSjhvLW1tNzJWQXoxMjBhQWtNRlZ6elNQYU1sRnplTGpXNGgtTUEwOG0zbDZVazNpTlpUXzQzZTd5ZWlzem92YzVHa0VvXzBVOURXSGhRa3BFT1lVZ1RscW9RN0E1SGQyX2NVWDJndFgySmh2NkVTcV92WV9Ba0Y3Y0ozVkNPNGdyaVJYS3U5Y0lIbDBvQmVvellYSGhjWUp4c19iS1lEZ1hnX2s4dkdQTVhEMVFYOGRvZ0w3Vm43emtKcERuNzFZOTJDcl9JUjVhWTJuaVFTT2dneXlDSVdnNDFTVUI4b0RO?oc=5)
+
+---
+
+### [Médicaments contre le rhume : vraiment sans danger ? en replay - Pharmacheck - France TV](https://news.google.com/rss/articles/CBMiowFBVV95cUxPUzJuWWtHenU3ZGkyOWt1RFNNOGdTWksxNEFHbEtHdWRFR1hQMWo2VWgzeEtlUUwwcVRyY19mUTRqYkkxdE9TdlByRDVBNHVCejBFcVJTYndKUmRxcjVfNWoydWNLRGxpenQ1VE5JTmd1ODNIQzZWd2o2enlwZEx4d3pwbWNVZkR0RFRNeDFRZVlWNlZnS0pkdFlDOVJKalZLQUdV?oc=5)
+
+2026-12-11 <span class="news-indication-tag">rhume</span>
+
+<span class="news-basis">Lien: “rhume” → indication prédite «&nbsp;common cold&nbsp;» (L5)</span>
+
+Source: [France TV](https://news.google.com/rss/articles/CBMiowFBVV95cUxPUzJuWWtHenU3ZGkyOWt1RFNNOGdTWksxNEFHbEtHdWRFR1hQMWo2VWgzeEtlUUwwcVRyY19mUTRqYkkxdE9TdlByRDVBNHVCejBFcVJTYndKUmRxcjVfNWoydWNLRGxpenQ1VE5JTmd1ODNIQzZWd2o2enlwZEx4d3pwbWNVZkR0RFRNeDFRZVlWNlZnS0pkdFlDOVJKalZLQUdV?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [Mutualité Française Occitanie](https://news.google.com/rss/articles/C
 <span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L4)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxOUkx4dHgwUFpMNFhiSkVQZDhKTFNmVG90YkNsVzEyV0FxV2NIV095OF9hRE9DYUdzNVlZRTh1Wml4S2NBZmp5aEhnXzdjczFiWWEzQS11UUt2N2ZoNVZfRFRxUHFhd0tkMElnN0RIUEQ3Qkx3LVVTbnYwd2lCODBkdg?oc=5)
-
----
-
-### [Ocular Migraine (2023)](https://news.google.com/rss/articles/CBMidEFVX3lxTE51ZlNmTE1iYW5NYVJudDI5MTAzaW9QQmpjRkpZZ2dMQ25qQWhLYWFMVm9ERkF3VjFoUjlaWWUxeDF6anA5cFY2SGhSOTBXaTdvUHhSUklNdlZpZV8wU0pUQkU3dGFtN25zRG1tYS1XN3R3QWhS?oc=5)
-
-2026-12-04 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [IMDb](https://news.google.com/rss/articles/CBMidEFVX3lxTE51ZlNmTE1iYW5NYVJudDI5MTAzaW9QQmpjRkpZZ2dMQ25qQWhLYWFMVm9ERkF3VjFoUjlaWWUxeDF6anA5cFY2SGhSOTBXaTdvUHhSUklNdlZpZV8wU0pUQkU3dGFtN25zRG1tYS1XN3R3QWhS?oc=5)
 
 ---
 

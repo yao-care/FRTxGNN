@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Clozapine. 9 indications prédites."
 permalink: /news/clozapine/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-15
 ---
 
 # Actualités sur Clozapine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Clozapine ?">
-<strong>Clozapine</strong> compte actuellement <strong>14 articles d’actualité</strong> et 9 indications prédites.
+<strong>Clozapine</strong> compte actuellement <strong>15 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Cette page associe les indications prédites par l’IA pour Clozapine aux derni
 <li>Syndrome de Gilles de la Tourette (Tourette syndrome)</li>
 <li>Trichotillomanie (trichotillomania)</li>
 <li>schizophreniform disorder</li>
-<li>bipolar disorder</li>
+<li class="indication-matched">bipolar disorder<span class="indication-tag">📰 trouble bipolaire</span></li>
 <li>Trouble affectif majeur (major affective disorder)</li>
 <li>Trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)</li>
 <li>attention deficit hyperactivity disorder, inattentive type</li>
@@ -41,7 +41,17 @@ Cette page associe les indications prédites par l’IA pour Clozapine aux derni
 <p><a href="{{ '/drugs/clozapine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (14)
+## Actualités associées (15)
+
+### [Trouble bipolaire et contraception efficace](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOeTlodzB5aWJpZ296WE1kMUY5VkJpeTRIcHgxc1J0UnVld18xNXhNdGRGVmhxWDhhdHQxY0VUQ3ViSWMzcl9ndHpqUGpyWFhPUHhxdVNGc0EweERINFdqZ0lLRy1ldVRZaGphLTZRdFFEUVVieDFhYXUwcDVCQkZhdFpjU1l3WUVsOWdMc0tBOEpsaVVGRWtUcnhzeHZ0cGM1dzRveXN6bC01YTlQV2RWRUg5clNQM0JMVkhTNkVSMWF5ZGk5NWFCQnkwR3ZVM1p2bThxZ3dCQVYwamc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">trouble bipolaire</span>
+
+<span class="news-basis">Lien: “trouble bipolaire” → indication prédite «&nbsp;bipolar disorder&nbsp;» (L5)</span>
+
+Source: [Univadis](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOeTlodzB5aWJpZ296WE1kMUY5VkJpeTRIcHgxc1J0UnVld18xNXhNdGRGVmhxWDhhdHQxY0VUQ3ViSWMzcl9ndHpqUGpyWFhPUHhxdVNGc0EweERINFdqZ0lLRy1ldVRZaGphLTZRdFFEUVVieDFhYXUwcDVCQkZhdFpjU1l3WUVsOWdMc0tBOEpsaVVGRWtUcnhzeHZ0cGM1dzRveXN6bC01YTlQV2RWRUg5clNQM0JMVkhTNkVSMWF5ZGk5NWFCQnkwR3ZVM1p2bThxZ3dCQVYwamc?oc=5)
+
+---
 
 ### [Smecta, Toplexil, traitements contre Alzheimer ou le TDAH : plus d’une centaine de médicaments à éviter selon la revue « Prescrire » - Sud Ouest](https://news.google.com/rss/articles/CBMiiwJBVV95cUxPVmxtNHB3Z0hUUGdBWkpsSUJ1Q2JGc3oxa0dOaHZWODQ0RGJ2ZTJJQkhUNnNfRk9vb3VxSGRzb1RUOFktVDYzSkZUS2QtOEc5cUFMVEtJdEg5OEFYUjdkdHNSU1hRM29fQ3FFT2hOY2swUG92YnlIeGZ1M2NMN1hxV2NXeXBzekNsUW9Pc3BpQkhxeTNaYjdUeDBQR2pvY1VPN3VaTVVJWXNmUHdmNl9laV82QzhtZUlOei1jQTZHM1Zzd295QUhJLUlqTkdaa05SWU56cUx1Z2ZjOGpSNDVJUDgxMzhBMGZaQnc5MWRqbThKcFE2NTI1Q3ZkNlNYbHF2WUxXVjNjZ1laOVk?oc=5)
 

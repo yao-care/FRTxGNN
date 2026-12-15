@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur Acné (acne)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur Acné (acne). 5 articles, 17 médicaments associés."
+description: "Actualités santé sur Acné (acne). 6 articles, 17 médicaments associés."
 permalink: /news/acne/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-15
 ---
 
 # Actualités sur Acné (acne)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Acné (acne) ?">
-<strong>Acné (acne)</strong> compte actuellement <strong>5 articles d’actualité</strong> et 17 médicaments associés.
+<strong>Acné (acne)</strong> compte actuellement <strong>6 articles d’actualité</strong> et 17 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -53,7 +53,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;Acné&nbsp;»
 </ul>
 </div>
 
-## Actualités associées (5)
+## Actualités associées (6)
+
+### [Spironolactone pour l'acné ou les cheveux : sans ordonnance, hors AMM, danger et vidéos des réseaux sociaux, ce que dit la loi (2026) - Hassan KOHEN](https://news.google.com/rss/articles/CBMirwFBVV95cUxPR3J0RW5zMjBNdUxVMVNvTjl4MkhLZUVPX1oybmU1NkpWNUE2dVpsd0poa1drbXFDa1R0WnhoZWxlWnJDV0FZb1RiMUJET25WVmY4MDg1YU5pV3piWjlyY3BVYUpMU1BCNGdJOVZLVVJabl9rSy1QQmJLZ05UR2NCeVNmTjI3d2lmellJTEVJRzRHeExDQjFhLWZRRTlubVNKN1owUGY1d1p5T2liUW9J?oc=5)
+
+2026-12-14
+
+Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMirwFBVV95cUxPR3J0RW5zMjBNdUxVMVNvTjl4MkhLZUVPX1oybmU1NkpWNUE2dVpsd0poa1drbXFDa1R0WnhoZWxlWnJDV0FZb1RiMUJET25WVmY4MDg1YU5pV3piWjlyY3BVYUpMU1BCNGdJOVZLVVJabl9rSy1QQmJLZ05UR2NCeVNmTjI3d2lmellJTEVJRzRHeExDQjFhLWZRRTlubVNKN1owUGY1d1p5T2liUW9J?oc=5)
+
+---
 
 ### [Musculation et acné : et si votre programme d'entraînement avait un impact négatif sur votre peau](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNcFFoTDZPeENQcE5laGJGNnVKdUd5YmZQLXZfdnVEenhDU25wMWRvRzA1ejN2QXctbHFwbE1yOUJ2ZjRXTHlZb3J2MF9hOHBVYmVlcTM1Q1FlV2Z2YWpKWWJZSy1EbWl5NHE0UW91eU5Pd1BZNzV5cldudDluQ3FtbjNMd1RubEFUWHczbTc3a3UzM01uQkszS1NjOC1Id3hNcFFLVzNwdTNjME00dGswQUkzazgxQWNHVEZVLUpvZW80RjNZZ09YSy1Gc3lxUy05QXlGWUd4bjZKdjVJSXFj?oc=5)
 
@@ -63,11 +71,11 @@ Source: [ELLE](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNcFFoTDZPeENQ
 
 ---
 
-### [Peut-on vraiment traiter ses boutons d’acné avec du dentifrice ?](https://news.google.com/rss/articles/CBMixwFBVV95cUxPOVdMWmVTdXhMd3FvSkgteHN2aEhweVc4SGxDbGNGWXdCQmtIWUtOOW9DQ2tzWnd1dWZqbjRDU1h0cWpRVmxqWm41bFBmTUMxSnlIQmVSQnVVYVhlRGphSi1TNVk0cm1seEcyU0RjOEtFN2N6S2JUZmcyZ0FhY19UaGZrQ2tuUGdrdnVwMm1qVHdaSWFLc1NMYXJoTnloamJkYlpKaS1VTURXdWlYM1pGM0Z6UllKbDZ5Y3RCbXZuNHR0Wndkdm1F?oc=5)
+### [Peut-on vraiment traiter ses boutons d’acné avec du dentifrice ?](https://news.google.com/rss/articles/CBMixAFBVV95cUxOVXM4QnR2UGNrUS1nWm0yZmx0SlhvWjBNc1F4VHB0aVBUMkllT1dwYkdjdjV4YThtakppLU01REtWMnNNdXlGelJQRl9hdktTb2d1NTdiS2hzaUNjQ1Q5a2RzeDBfT1k4WGJTNTR6WEFnNHNYa0dxbUdSV2Q0eGcybS1lX0FPMUNKRVQwLXhjQS1icndrWHNHUi0xaGhvVWFtendlSDRyYmVOR3RUR3hENDJ0TFN1aEJHR0doSzRyanFlaGFq?oc=5)
 
 2026-12-08
 
-Source: [maville.com](https://news.google.com/rss/articles/CBMixwFBVV95cUxPOVdMWmVTdXhMd3FvSkgteHN2aEhweVc4SGxDbGNGWXdCQmtIWUtOOW9DQ2tzWnd1dWZqbjRDU1h0cWpRVmxqWm41bFBmTUMxSnlIQmVSQnVVYVhlRGphSi1TNVk0cm1seEcyU0RjOEtFN2N6S2JUZmcyZ0FhY19UaGZrQ2tuUGdrdnVwMm1qVHdaSWFLc1NMYXJoTnloamJkYlpKaS1VTURXdWlYM1pGM0Z6UllKbDZ5Y3RCbXZuNHR0Wndkdm1F?oc=5) · [Ouest-France](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQWFlsXzFqRGVKdDZxVThYdU9wMjl1SlZRMEprVTZ6dHotV1hWY3ctWjJtekpmM3lLekpBUVV5NzJPb1hqeWtrZmRCOFdmbWMzSzN4dUVONmlKSUtwQ2R3NHZLcnJnNnhQa0w0dEdwSzNwNWMyUGxBTUs1NWVjQ2JTZ0lrckwwcnNqMkwtaENDVFNtdl90QkhrMFY4SDgwVERXcHBjUHR3RWFyZVlBS0d6Y2lxbXZpU0x1M3JZTUlYb1FvX0d3YnBHUUhDNHNtRFV6dlJXZEota0hHT0RuLXZ2Y3RGU3FtOUZL?oc=5)
+Source: [maville.com](https://news.google.com/rss/articles/CBMixAFBVV95cUxOVXM4QnR2UGNrUS1nWm0yZmx0SlhvWjBNc1F4VHB0aVBUMkllT1dwYkdjdjV4YThtakppLU01REtWMnNNdXlGelJQRl9hdktTb2d1NTdiS2hzaUNjQ1Q5a2RzeDBfT1k4WGJTNTR6WEFnNHNYa0dxbUdSV2Q0eGcybS1lX0FPMUNKRVQwLXhjQS1icndrWHNHUi0xaGhvVWFtendlSDRyYmVOR3RUR3hENDJ0TFN1aEJHR0doSzRyanFlaGFq?oc=5) · [Ouest-France](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQWFlsXzFqRGVKdDZxVThYdU9wMjl1SlZRMEprVTZ6dHotV1hWY3ctWjJtekpmM3lLekpBUVV5NzJPb1hqeWtrZmRCOFdmbWMzSzN4dUVONmlKSUtwQ2R3NHZLcnJnNnhQa0w0dEdwSzNwNWMyUGxBTUs1NWVjQ2JTZ0lrckwwcnNqMkwtaENDVFNtdl90QkhrMFY4SDgwVERXcHBjUHR3RWFyZVlBS0d6Y2lxbXZpU0x1M3JZTUlYb1FvX0d3YnBHUUhDNHNtRFV6dlJXZEota0hHT0RuLXZ2Y3RGU3FtOUZL?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Salbutamol. 8 indications prédites."
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-15
 ---
 
 # Actualités sur Salbutamol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Salbutamol ?">
-<strong>Salbutamol</strong> compte actuellement <strong>9 articles d’actualité</strong> et 8 indications prédites.
+<strong>Salbutamol</strong> compte actuellement <strong>10 articles d’actualité</strong> et 8 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Cette page associe les indications prédites par l’IA pour Salbutamol aux dern
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (9)
+## Actualités associées (10)
+
+### [Médicaments contre le rhume : vraiment sans danger ? en replay - Pharmacheck - France TV](https://news.google.com/rss/articles/CBMiowFBVV95cUxPUzJuWWtHenU3ZGkyOWt1RFNNOGdTWksxNEFHbEtHdWRFR1hQMWo2VWgzeEtlUUwwcVRyY19mUTRqYkkxdE9TdlByRDVBNHVCejBFcVJTYndKUmRxcjVfNWoydWNLRGxpenQ1VE5JTmd1ODNIQzZWd2o2enlwZEx4d3pwbWNVZkR0RFRNeDFRZVlWNlZnS0pkdFlDOVJKalZLQUdV?oc=5)
+
+2026-12-11 <span class="news-indication-tag">rhume</span>
+
+<span class="news-basis">Lien: “rhume” → indication prédite «&nbsp;common cold&nbsp;» (L5)</span>
+
+Source: [France TV](https://news.google.com/rss/articles/CBMiowFBVV95cUxPUzJuWWtHenU3ZGkyOWt1RFNNOGdTWksxNEFHbEtHdWRFR1hQMWo2VWgzeEtlUUwwcVRyY19mUTRqYkkxdE9TdlByRDVBNHVCejBFcVJTYndKUmRxcjVfNWoydWNLRGxpenQ1VE5JTmd1ODNIQzZWd2o2enlwZEx4d3pwbWNVZkR0RFRNeDFRZVlWNlZnS0pkdFlDOVJKalZLQUdV?oc=5)
+
+---
 
 ### [La reine Sonja absente des cérémonies du Nobel de la paix pour cause de rhume, le roi Haakon la représentera](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQTJNOFFCdEtpNWlpM2JhVUNxcFVEZmxGM0RfMEEtMm43N0RQQWVET0FDSG95X29XODR2cWMxV2pWQUxHTkFySWEyUlJCNmRLQkRjMVZ4dzZuSFV6MkZKZUZJZnYzWDNqR3JRamx2eHFnQ1dXYXVieGVPd0tKUGJMQzJQcWJfSHpLQXR2VS1FTVVhbXZ4TTNPUUZsei1ZY1BSamJTdUdoRkdkTEtFQzB3XzVQeUZEeDB6bFdRbGFTektwdU0?oc=5)
 

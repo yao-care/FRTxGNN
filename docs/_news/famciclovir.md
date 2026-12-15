@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Famciclovir. 9 indications prédites."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-15
 ---
 
 # Actualités sur Famciclovir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Famciclovir ?">
-<strong>Famciclovir</strong> compte actuellement <strong>12 articles d’actualité</strong> et 9 indications prédites.
+<strong>Famciclovir</strong> compte actuellement <strong>13 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Cette page associe les indications prédites par l’IA pour Famciclovir aux der
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (12)
+## Actualités associées (13)
 
 ### [Novo Nordisk et les NIH lancent un essai de l'ingrédient de médicament pour la perte de poids pour le Covid long. - Quartz en Français](https://news.google.com/rss/articles/CBMiekFVX3lxTE5mU2puVXNFaFNfTDNpeE1yaFJTdTRzemxkYmNaYnlPV0ZZaEYxM0F1enhRM1c4NG1Dc2dnaHBVQzNjWG9ZY0tCc1RBdGtGU1Zad1pXLUh2aFFaM1pIcnA2Qm9wdVppOS1LOFkyb1Z4TnF4bkVwajkyRDd3?oc=5)
 
@@ -50,6 +50,16 @@ Cette page associe les indications prédites par l’IA pour Famciclovir aux der
 <span class="news-basis">Lien: “covid long” → indication prédite «&nbsp;sequela of COVID-19&nbsp;» (L5)</span>
 
 Source: [Quartz en Français](https://news.google.com/rss/articles/CBMiekFVX3lxTE5mU2puVXNFaFNfTDNpeE1yaFJTdTRzemxkYmNaYnlPV0ZZaEYxM0F1enhRM1c4NG1Dc2dnaHBVQzNjWG9ZY0tCc1RBdGtGU1Zad1pXLUh2aFFaM1pIcnA2Qm9wdVppOS1LOFkyb1Z4TnF4bkVwajkyRDd3?oc=5)
+
+---
+
+### [Varicelle, scarlatine, grippe : le casse-tête des enfants malades à l'école - Imaz Press](https://news.google.com/rss/articles/CBMimgFBVV95cUxPMTZybms5UFh4VHE2VWpRbDJDNXhtc09VTkNveUVualVESnFLSl9YeDlKR251UUIzRW55eTR4RVNjQ1V4bTNScE9PTlMtUGw3VWZDZGdqTElEMWZtSEhYbWY1eVk3VlRjVnpoYzk5SHZneWdpMmVid1dxMzVTUHBDVkMyMUFrTTNVaFRSNDZvckxwcWZYa0NsNHVn?oc=5)
+
+2026-12-10 <span class="news-indication-tag">varicelle</span>
+
+<span class="news-basis">Lien: “varicelle” → indication prédite «&nbsp;chickenpox&nbsp;» (L5)</span>
+
+Source: [Imaz Press](https://news.google.com/rss/articles/CBMimgFBVV95cUxPMTZybms5UFh4VHE2VWpRbDJDNXhtc09VTkNveUVualVESnFLSl9YeDlKR251UUIzRW55eTR4RVNjQ1V4bTNScE9PTlMtUGw3VWZDZGdqTElEMWZtSEhYbWY1eVk3VlRjVnpoYzk5SHZneWdpMmVid1dxMzVTUHBDVkMyMUFrTTNVaFRSNDZvckxwcWZYa0NsNHVn?oc=5)
 
 ---
 

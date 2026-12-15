@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur varicelle (chickenpox)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur varicelle (chickenpox). 1 articles, 1 médicaments associés."
+description: "Actualités santé sur varicelle (chickenpox). 2 articles, 1 médicaments associés."
 permalink: /news/chickenpox/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-15
 ---
 
 # Actualités sur varicelle (chickenpox)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent varicelle (chickenpox) ?">
-<strong>varicelle (chickenpox)</strong> compte actuellement <strong>1 articles d’actualité</strong> et 1 médicaments associés.
+<strong>varicelle (chickenpox)</strong> compte actuellement <strong>2 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;varicelle&nbs
 </ul>
 </div>
 
-## Actualités associées (1)
+## Actualités associées (2)
+
+### [Varicelle, scarlatine, grippe : le casse-tête des enfants malades à l'école - Imaz Press](https://news.google.com/rss/articles/CBMimgFBVV95cUxPMTZybms5UFh4VHE2VWpRbDJDNXhtc09VTkNveUVualVESnFLSl9YeDlKR251UUIzRW55eTR4RVNjQ1V4bTNScE9PTlMtUGw3VWZDZGdqTElEMWZtSEhYbWY1eVk3VlRjVnpoYzk5SHZneWdpMmVid1dxMzVTUHBDVkMyMUFrTTNVaFRSNDZvckxwcWZYa0NsNHVn?oc=5)
+
+2026-12-10
+
+Source: [Imaz Press](https://news.google.com/rss/articles/CBMimgFBVV95cUxPMTZybms5UFh4VHE2VWpRbDJDNXhtc09VTkNveUVualVESnFLSl9YeDlKR251UUIzRW55eTR4RVNjQ1V4bTNScE9PTlMtUGw3VWZDZGdqTElEMWZtSEhYbWY1eVk3VlRjVnpoYzk5SHZneWdpMmVid1dxMzVTUHBDVkMyMUFrTTNVaFRSNDZvckxwcWZYa0NsNHVn?oc=5)
+
+---
 
 ### [Les boutons ressemblant à la varicelle ou à l'herpès pourraient être un signe de variole du singe.](https://news.google.com/rss/articles/CBMilwFBVV95cUxNanBpTVNhZGt0MG1MeFdfeXRJeUhicENwcnVfWm1yY3lLWkNYcnZOUExpcUg5UGRrYkF4ZE82N2d1ck9xOWhDZ1djTDRBVDk4RUtFb1Z5X2RvTFp2OU90NC1lWEF6dWxjNW03REtjV1BrMkJTUlBiaWpEUE5MNHk4TU01S3BldkNJbjBSRTlTZzlDTGRoN1lz?oc=5)
 

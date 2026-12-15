@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Fluvoxamine. 9 indications prédites."
 permalink: /news/fluvoxamine/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-15
 ---
 
 # Actualités sur Fluvoxamine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Fluvoxamine ?">
-<strong>Fluvoxamine</strong> compte actuellement <strong>1 articles d’actualité</strong> et 9 indications prédites.
+<strong>Fluvoxamine</strong> compte actuellement <strong>2 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Cette page associe les indications prédites par l’IA pour Fluvoxamine aux der
 <p><a href="{{ '/drugs/fluvoxamine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (1)
+## Actualités associées (2)
+
+### [Feurs. 800 chalets miniatures réunis dans une expo montée par des personnes souffrant d'agoraphobie - Le Progrès](https://news.google.com/rss/articles/CBMiwgFBVV95cUxONE5DalhhTnhTWjh6TFN6Q2FBY3ZuTXpucXNIMUFPdUkteUhSSGtnNVV5TXVoWWxjUFRiZ0ZoMTN4cVNHaDItS2FJX0tyUnNLUUJQNXdNZUl6TDV0MkNzUmY0U1g3LUgycGgtSHJ5WEh0Y2czQWxHWjd4UlcyVm9MRkN0ZWppMkhBa2JZeFhROER1RkNtcDNwSTFadUY5djBvM1hySGZrWmoyS0VOeHVaay00MllZQ0Z6YW1sMkEzVC1wdw?oc=5)
+
+2026-12-13 <span class="news-indication-tag">Agoraphobie</span>
+
+<span class="news-basis">Lien: “Agoraphobie” → indication prédite «&nbsp;Agoraphobie (agoraphobia)&nbsp;» (L5)</span>
+
+Source: [Le Progrès](https://news.google.com/rss/articles/CBMiwgFBVV95cUxONE5DalhhTnhTWjh6TFN6Q2FBY3ZuTXpucXNIMUFPdUkteUhSSGtnNVV5TXVoWWxjUFRiZ0ZoMTN4cVNHaDItS2FJX0tyUnNLUUJQNXdNZUl6TDV0MkNzUmY0U1g3LUgycGgtSHJ5WEh0Y2czQWxHWjd4UlcyVm9MRkN0ZWppMkhBa2JZeFhROER1RkNtcDNwSTFadUY5djBvM1hySGZrWmoyS0VOeHVaay00MllZQ0Z6YW1sMkEzVC1wdw?oc=5)
+
+---
 
 ### [«Il y a des rôles qui nous traversent le corps» : Monia Chokri incarne une femme sous l’emprise d’un pervers narcissique dans «Si tu penses bien» - Le Journal de Montréal](https://news.google.com/rss/articles/CBMikAJBVV95cUxQMVg4bkVsZWUxdEpsMVBhNVF1MU5LMWlxSFZ0NU13WnllM0Y2SHBlWXJNUmU4LV9jNHRnUF9yWjNqNGxTTVRDOS1vdU1wUXVGcXFwcTdkN2l0Y0xvbE5ISHBBMS11dzBKV2JxSVNnU2JzdTRZX1FlSlljdERkNXJPeGs2cWhTekl6ZnpMcEY3R3hJbTQ4aXY0dl8xT09Xei1MZlp3aV9XeDJQVjlkSDlkaXNLc3hOV0hzSU05ZEhKZEcxcmtieDdXcG94YWlYUHVJbUhvVFpGWGpPY3pWOHd0eDdSeDlYZ2p0VTZYSml4czBFejRoVzJTMDZiUlAtcjdxRHo2emc1UmdvRW1fYmFQRQ?oc=5)
 

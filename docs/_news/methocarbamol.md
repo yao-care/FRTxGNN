@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Methocarbamol. 10 indications prédites."
 permalink: /news/methocarbamol/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-15
 ---
 
 # Actualités sur Methocarbamol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Methocarbamol ?">
-<strong>Methocarbamol</strong> compte actuellement <strong>3 articles d’actualité</strong> et 10 indications prédites.
+<strong>Methocarbamol</strong> compte actuellement <strong>4 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Cette page associe les indications prédites par l’IA pour Methocarbamol aux d
 <li>panuveitis (disease)</li>
 <li>Anaphylaxie (anaphylaxis)</li>
 <li>iris disease</li>
-<li>uveitis</li>
+<li class="indication-matched">uveitis<span class="indication-tag">📰 uvéite</span></li>
 <li>ventricular tachycardia</li>
 <li>food-dependent exercise-induced anaphylaxis</li>
 <li>Conjonctivite (conjunctivitis)</li>
@@ -42,7 +42,17 @@ Cette page associe les indications prédites par l’IA pour Methocarbamol aux d
 <p><a href="{{ '/drugs/methocarbamol/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (3)
+## Actualités associées (4)
+
+### [Bilan sanguin de l'uvéite : ce qu'une deuxième poussée change - Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMijgFBVV95cUxOSk1LMVk5UzNyTmlwc203cTJVNF9tY0gxNkRJekVzUlVmRi04ZXhjM3Fka3QzMHRXaXhuM1hMU1AwODJ2MlFOWm5BSFJESl9GLVh1QzRTVTE5Szk3aVpMZHFkY3kyT0JJc0VxOW5KUlh3ZFA4QjFsdnl6RDE5OExtRl81NEpmMHVHX0JfN2NR?oc=5)
+
+2026-12-14 <span class="news-indication-tag">uvéite</span>
+
+<span class="news-basis">Lien: “uvéite” → indication prédite «&nbsp;uveitis&nbsp;» (L5)</span>
+
+Source: [Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMijgFBVV95cUxOSk1LMVk5UzNyTmlwc203cTJVNF9tY0gxNkRJekVzUlVmRi04ZXhjM3Fka3QzMHRXaXhuM1hMU1AwODJ2MlFOWm5BSFJESl9GLVh1QzRTVTE5Szk3aVpMZHFkY3kyT0JJc0VxOW5KUlh3ZFA4QjFsdnl6RDE5OExtRl81NEpmMHVHX0JfN2NR?oc=5)
+
+---
 
 ### [Clinique sur la nourriture et la digestion | Le syndrome du côlon irritable plus répandu qu’on ne le pense - 98.5 Montréal](https://news.google.com/rss/articles/CBMimwFBVV95cUxNWTZEWDdPVDM2aU9Dcklhd2lyUmtSYmVuT2MxOGduUElXM0lrQ0FiWG02NUZlQUg3bUlCTWNHcEtfWW9UWXpGTkdKVnVDTTR6M2xmS08zT0RLUFp4dy02dDB1ZnRFblpiRmNqLUdWRkZZNHY2c1ZoWXdGdWZXZ2tSc2dIS2RXY3FsZHhhbmR6bEJYTUJEaUVhTElDYw?oc=5)
 
