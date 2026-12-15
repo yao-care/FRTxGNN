@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur mélanome (melanoma)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur mélanome (melanoma). 7 articles, 2 médicaments associés."
+description: "Actualités santé sur mélanome (melanoma). 9 articles, 2 médicaments associés."
 permalink: /news/melanoma/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-15
 ---
 
 # Actualités sur mélanome (melanoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent mélanome (melanoma) ?">
-<strong>mélanome (melanoma)</strong> compte actuellement <strong>7 articles d’actualité</strong> et 2 médicaments associés.
+<strong>mélanome (melanoma)</strong> compte actuellement <strong>9 articles d’actualité</strong> et 2 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,23 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;mélanome&nbs
 </ul>
 </div>
 
-## Actualités associées (7)
+## Actualités associées (9)
+
+### [Dépistage du mélanome : l'IA en pharmacie face à ses limites - Dosya Haber](https://news.google.com/rss/articles/CBMiowFBVV95cUxPWnZzRDJPbk5SUjEwcmh5NVd5eFNLd0w1bDJJbDBEdThHUlVLR3hLZ2k5NGFGTWIxWFloczZvWEU2RWRibG96SU1oSVQ2TWFPQ0trTjJtelp5eHpESlR5OUVwZ2c1UTRRa05ZQnFETnJwVjE3NFRWdFZkS2NVR29lQWd0VlEtcFhlRGhIRnRhdDBTQm1ScUl2WU93ZU5YNDc2emhR?oc=5)
+
+2026-12-13
+
+Source: [Dosya Haber](https://news.google.com/rss/articles/CBMiowFBVV95cUxPWnZzRDJPbk5SUjEwcmh5NVd5eFNLd0w1bDJJbDBEdThHUlVLR3hLZ2k5NGFGTWIxWFloczZvWEU2RWRibG96SU1oSVQ2TWFPQ0trTjJtelp5eHpESlR5OUVwZ2c1UTRRa05ZQnFETnJwVjE3NFRWdFZkS2NVR29lQWd0VlEtcFhlRGhIRnRhdDBTQm1ScUl2WU93ZU5YNDc2emhR?oc=5)
+
+---
+
+### [«Votre grain de beauté est bénin»: peut-on vraiment faire confiance à l’intelligence artificielle pour détecter un mélanome ? - Le Figaro Santé](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPSG5zTnJyaVJDLThUU1EyU3hVcm9oOG5NX1ZpOExmOVhRZFB6dkFncXllTl90V3ZQTjJqRTg4dUtrdnk3Nm9qblFpaFkwZF9YbFVxV1g4Vk01Qk1xWkxJbThhczVEbHBNUFFLRXRmTE1ucUdPWFpKNHFHWE1jVWdldE5CYWZqcEJvSGVSZElnbXk0d0RWdk1xNmNuaWtBeE9pYmt3SXNBdTYtdklMczQtYnM3UnFselZmU0UtcE1NTlBVZHRRS0J6TTNYa3FFYkVhMWNJT1lTMFZMaFM4cDZoQnJjV0ZjNTdrYkZXNElOcnYzU2xPRWlRNEpQQndKRmNzRWp2b194VVA?oc=5)
+
+2026-12-13
+
+Source: [Le Figaro Santé](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPSG5zTnJyaVJDLThUU1EyU3hVcm9oOG5NX1ZpOExmOVhRZFB6dkFncXllTl90V3ZQTjJqRTg4dUtrdnk3Nm9qblFpaFkwZF9YbFVxV1g4Vk01Qk1xWkxJbThhczVEbHBNUFFLRXRmTE1ucUdPWFpKNHFHWE1jVWdldE5CYWZqcEJvSGVSZElnbXk0d0RWdk1xNmNuaWtBeE9pYmt3SXNBdTYtdklMczQtYnM3UnFselZmU0UtcE1NTlBVZHRRS0J6TTNYa3FFYkVhMWNJT1lTMFZMaFM4cDZoQnJjV0ZjNTdrYkZXNElOcnYzU2xPRWlRNEpQQndKRmNzRWp2b194VVA?oc=5)
+
+---
 
 ### [Mélanome : la VUB précise le mode d’action d’un virus oncolytique](https://news.google.com/rss/articles/CBMivgFBVV95cUxQZVdSVEpvY3RPY3U0NzFDOUJPLUZOYTFBcE93UElxeHFpYXlpNDZGQk1PbkhXaG9XTTRQZGRST2ZfajBVWjVvNW1CbHBHWk9OdUVoS2piOWg5SlhjYnc4ZjlaakRQSk9Zd2JSdTVDMWh4QVJnbTUtNFRoWGJZd05uMEVMRkNYZEs3S3dHWWhvcWdHSWE0b1MwMVphZ3dRMlNBVl9XMzc1NEFyT2VvMzBJNURHamtZWTRjWW51NGtn?oc=5)
 

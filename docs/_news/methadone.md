@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Methadone ?">
-<strong>Methadone</strong> compte actuellement <strong>17 articles d’actualité</strong> et 7 indications prédites.
+<strong>Methadone</strong> compte actuellement <strong>18 articles d’actualité</strong> et 7 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Cette page associe les indications prédites par l’IA pour Methadone aux derni
 <p><a href="{{ '/drugs/methadone/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (17)
+## Actualités associées (18)
+
+### [Rhume ou grippe : pourquoi réclamer un antibiotique est une erreur selon le Dr Gérald Kierzek](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVFdUc1kxdEpEbzNVV05XR1hlWERLTTlfRFE0cFp0Q0JPNElnTTFBa1BEcGhnWm1zSkpqUWlYYUVvdE9NcDJfbVZ5d2hRXzdreXptVExVa0JSN2JBbkQ4UnZ0bkg3Y0xhLWY5VWY1LW1yNFZIV1FNek9TNmxyUWpSWXpGX1hQaVNvUHg2alpKSG9FRVkyY1otTjVCSU4zS0FMVzJzVFRYUUYtN2pPVzZUZVBialdZRV82Um1YdHNrTmxSYnV5YUxqODFjVF9OclFMLTduMGFOcWQxeHdzd3c?oc=5)
+
+2026-12-15 <span class="news-indication-tag">rhume</span>
+
+<span class="news-basis">Lien: “rhume” → indication prédite «&nbsp;common cold&nbsp;» (L5)</span>
+
+Source: [Doctissimo](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVFdUc1kxdEpEbzNVV05XR1hlWERLTTlfRFE0cFp0Q0JPNElnTTFBa1BEcGhnWm1zSkpqUWlYYUVvdE9NcDJfbVZ5d2hRXzdreXptVExVa0JSN2JBbkQ4UnZ0bkg3Y0xhLWY5VWY1LW1yNFZIV1FNek9TNmxyUWpSWXpGX1hQaVNvUHg2alpKSG9FRVkyY1otTjVCSU4zS0FMVzJzVFRYUUYtN2pPVzZUZVBialdZRV82Um1YdHNrTmxSYnV5YUxqODFjVF9OclFMLTduMGFOcWQxeHdzd3c?oc=5)
+
+---
 
 ### [Médicaments contre le rhume : vraiment sans danger ? en replay - Pharmacheck - France TV](https://news.google.com/rss/articles/CBMiowFBVV95cUxPUzJuWWtHenU3ZGkyOWt1RFNNOGdTWksxNEFHbEtHdWRFR1hQMWo2VWgzeEtlUUwwcVRyY19mUTRqYkkxdE9TdlByRDVBNHVCejBFcVJTYndKUmRxcjVfNWoydWNLRGxpenQ1VE5JTmd1ODNIQzZWd2o2enlwZEx4d3pwbWNVZkR0RFRNeDFRZVlWNlZnS0pkdFlDOVJKalZLQUdV?oc=5)
 

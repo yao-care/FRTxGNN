@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Urofollitropin. 9 indications prédites."
 permalink: /news/urofollitropin/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Actualités sur Urofollitropin
@@ -43,6 +43,16 @@ Cette page associe les indications prédites par l’IA pour Urofollitropin aux 
 
 ## Actualités associées (50)
 
+### [José Miguel Láinez recommande de maintenir les routines de repas et de sommeil pour éviter les migraines à Noël](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUGdFQ3V6YmNxUy1sM1NBY1FkNzZ4UkU5ODBZdTBnOE1xc2pFcGdCSkhOdHI1TkphYml0a1JyaEZoM1V3RU4xd2ppcVFhSU9ReHphVDRiUjNmYmpmWW96VzQ3YzkzaFpZd1JYUlo1NTVDd3hUT1hocFBrZXRLNlhNaFpWcS1XeHpyZXdJUkFoN09nc0FPU0pUUUY0Qjc5Y0Z3X2lGOGVyaWVRSWh4UlBvZWZPekFseTZHRHc1ZTRJcGF5cC1ESWROYzUxZFRSd2dsZnlscFBObURXVDZPZldR0gHkAUFVX3lxTFBNVEx4aTlvd09FdkdiTkx5Wk5CMTZ3OHViRE50NEgxbFhmTHhzNGhHM0hSaTRxTDUxRnp6ZkczNURqVldINHUzZ1h0M3ItTzNPZUtUYWtBRWpxeGVvZ1Jwdzg0VDhPekpBM25zdUhYQldkRktkbERFVnhJTXNhMHpLUkJveF9VRHNuUXpUbVZEMEdZM2dGcGRVeXdhMG5CclRqTEhxRzFRRWZSTmRReG9tSUljbmdTYXZvalRvMEFfTjFZNHZUcTQwMUZ2UDlBRDI4cU5WS3BNNE14QzRPeHJXcnAyUA?oc=5)
+
+2026-12-14 <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Lien: “migraines” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUGdFQ3V6YmNxUy1sM1NBY1FkNzZ4UkU5ODBZdTBnOE1xc2pFcGdCSkhOdHI1TkphYml0a1JyaEZoM1V3RU4xd2ppcVFhSU9ReHphVDRiUjNmYmpmWW96VzQ3YzkzaFpZd1JYUlo1NTVDd3hUT1hocFBrZXRLNlhNaFpWcS1XeHpyZXdJUkFoN09nc0FPU0pUUUY0Qjc5Y0Z3X2lGOGVyaWVRSWh4UlBvZWZPekFseTZHRHc1ZTRJcGF5cC1ESWROYzUxZFRSd2dsZnlscFBObURXVDZPZldR0gHkAUFVX3lxTFBNVEx4aTlvd09FdkdiTkx5Wk5CMTZ3OHViRE50NEgxbFhmTHhzNGhHM0hSaTRxTDUxRnp6ZkczNURqVldINHUzZ1h0M3ItTzNPZUtUYWtBRWpxeGVvZ1Jwdzg0VDhPekpBM25zdUhYQldkRktkbERFVnhJTXNhMHpLUkJveF9VRHNuUXpUbVZEMEdZM2dGcGRVeXdhMG5CclRqTEhxRzFRRWZSTmRReG9tSUljbmdTYXZvalRvMEFfTjFZNHZUcTQwMUZ2UDlBRDI4cU5WS3BNNE14QzRPeHJXcnAyUA?oc=5)
+
+---
+
 ### [Migraine : ces injections de toxine botulique pourraient faire gagner plusieurs jours sans crise par mois](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOQTZzSEFhNjZ4UU1uMWxxT3RtOU8zcmktQUJrVEVEOFdzUXcxSC1MajVWRE9VandFWUlJTDF6VmR0S2o2cWNfV1QyRk5wUXJjZ1N2OFgxdk9WczFMdkFlN3RNcHBmc2JwZnc5bUtDMnc3M04zVWNlZDBJamR0b1Z3bHdudWhWcUl4RDlDc1VWWXFHeTlsTGxsRVJ4TUszYVEtV0MxcnlRdEM4UXkyTTVEeTJSTko0NGF1Xy1mTHVDZTVEUlV0X3hJWmJRa09nMjB3WHpqVS1uakl3Q1JwcG9fTFh2amhmcXJBcHNWWHJB?oc=5)
 
 2026-12-14 <span class="news-indication-tag">migraine</span>
@@ -53,6 +63,46 @@ Source: [Doctissimo](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOQTZzSE
 
 ---
 
+### [Allô le doc : Migraine, l'espoir d'un nouveau traitement - TF1 Info](https://news.google.com/rss/articles/CBMitAFBVV95cUxPRWEwMDlJbmxNZUNYREF5Sm0xaGxBWlQtdzZjSEJjbWhtbE0tWVg2UjNkOXFRaWJORXlPQVltOXZCSERDNUhEdU9PbG54N1VBSVFHZlNBRHhoSGtzSmIwaWhqWFlDbmRSTzB5TU1aWWh5bi0xdWJ0emt3a0JVRGtxczBvLWFjQm9GN29fVU9RdmZpSVNwOFNxazBhMUUtemFZNm14bkJkdTNCMXd5VS11eEdjS3M?oc=5)
+
+2026-12-14 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [TF1 Info](https://news.google.com/rss/articles/CBMitAFBVV95cUxPRWEwMDlJbmxNZUNYREF5Sm0xaGxBWlQtdzZjSEJjbWhtbE0tWVg2UjNkOXFRaWJORXlPQVltOXZCSERDNUhEdU9PbG54N1VBSVFHZlNBRHhoSGtzSmIwaWhqWFlDbmRSTzB5TU1aWWh5bi0xdWJ0emt3a0JVRGtxczBvLWFjQm9GN29fVU9RdmZpSVNwOFNxazBhMUUtemFZNm14bkJkdTNCMXd5VS11eEdjS3M?oc=5)
+
+---
+
+### [La consultation gratuite : Un dérivé du Botox pour soulager les migraines, est-ce efficace ? - 14/12](https://news.google.com/rss/articles/CBMiigJBVV95cUxPT2RNdmZ5eTVZZDMtUHdxSWE3S0hUZ3JtckpfUVFucVpKZGNHMDM5UGxYWlRmQ0dWYnNPSkhoWmUxaUNyYWo5dFhtRGkzWXlXX1p0N01FQkItMXRIRk40S2FQeWFqNkY1aDhza0p0ZmRWSmlFMlFjcjFvM3h0ZTUyekZuQWJFRGdId09WTlJobWdRV1B3c002Mnp1dFltMmYtbVhfX1dZZk9URkJjMEZ3ZllLaWhfRVlvM1V3Um1hWXNSN3pyZXQ2a3lUa18zZnhGcUJXSHZvYkQ2dW9CSm01OXZBVDZRdS1zX3QwRVJGdDBWdmdNWEd1T2xKeDlwLTlDNnRYNnFsYnV1UQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Lien: “migraines” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [RMC](https://news.google.com/rss/articles/CBMiigJBVV95cUxPT2RNdmZ5eTVZZDMtUHdxSWE3S0hUZ3JtckpfUVFucVpKZGNHMDM5UGxYWlRmQ0dWYnNPSkhoWmUxaUNyYWo5dFhtRGkzWXlXX1p0N01FQkItMXRIRk40S2FQeWFqNkY1aDhza0p0ZmRWSmlFMlFjcjFvM3h0ZTUyekZuQWJFRGdId09WTlJobWdRV1B3c002Mnp1dFltMmYtbVhfX1dZZk9URkJjMEZ3ZllLaWhfRVlvM1V3Um1hWXNSN3pyZXQ2a3lUa18zZnhGcUJXSHZvYkQ2dW9CSm01OXZBVDZRdS1zX3QwRVJGdDBWdmdNWEd1T2xKeDlwLTlDNnRYNnFsYnV1UQ?oc=5)
+
+---
+
+### ["Cet espoir est porté par un laboratoire français" : ce nouveau traitement à base de toxine botulique pourrait soulager tous les types de migraines - TF1 Info](https://news.google.com/rss/articles/CBMikwJBVV95cUxPR1NieFRhcEl2d2NrbWM3SDRnV1liNG9rOTRsOHpxd2hYMHpGVEdiNDNZWFZJcFVUSHhDVG9LNlFHQ1BaajRMVHJUMHhtdDNCVXpHV1k3LTZwZE8wWjRna19MLWFwczN5dUR3Vms4eTRPc0F3RjB2Z2swR0NZazJLblY2ZHZfaWgtTThQVklINHI0OG5NNlBaVXVXRV8yTjBHdWJFRW5pX240cTM2YXBIWm9wWDcwN3JvSnR6NUJEWF83MWwwTXl1TzNPODRSbjdpRmF0amZuX2NwWE5YZG0tdVJnQnA3SlNBQThWSFhkUVA5c21sTFhsQWdfRk9Rc0dsUTd3RWpubWEzejNtTkUwVk4ySQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Lien: “migraines” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [TF1 Info](https://news.google.com/rss/articles/CBMikwJBVV95cUxPR1NieFRhcEl2d2NrbWM3SDRnV1liNG9rOTRsOHpxd2hYMHpGVEdiNDNZWFZJcFVUSHhDVG9LNlFHQ1BaajRMVHJUMHhtdDNCVXpHV1k3LTZwZE8wWjRna19MLWFwczN5dUR3Vms4eTRPc0F3RjB2Z2swR0NZazJLblY2ZHZfaWgtTThQVklINHI0OG5NNlBaVXVXRV8yTjBHdWJFRW5pX240cTM2YXBIWm9wWDcwN3JvSnR6NUJEWF83MWwwTXl1TzNPODRSbjdpRmF0amZuX2NwWE5YZG0tdVJnQnA3SlNBQThWSFhkUVA5c21sTFhsQWdfRk9Rc0dsUTd3RWpubWEzejNtTkUwVk4ySQ?oc=5)
+
+---
+
+### [Ipsen évalue Dysport pour prévenir les migraines](https://news.google.com/rss/articles/CBMimgFBVV95cUxQN3RKdXlpTmtONUhNSHVlMGJkM0R0UTQySjZ4ekFreUZmdURMMG11UXVRcjlJZG5xVXlvOUoxNDhCUWRmeWpwQnVhNUpYWERFRjhQWlNjd19DSks3a2V4Sk5rQlFlb3VfVGVUc1VuY3RuMURac3ViLVhmZi10cEsxZzNxMUhEdktMblEteWthcXZjeFctLXg0cXVR?oc=5)
+
+2026-12-12 <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Lien: “migraines” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [www.prudencia.media](https://news.google.com/rss/articles/CBMimgFBVV95cUxQN3RKdXlpTmtONUhNSHVlMGJkM0R0UTQySjZ4ekFreUZmdURMMG11UXVRcjlJZG5xVXlvOUoxNDhCUWRmeWpwQnVhNUpYWERFRjhQWlNjd19DSks3a2V4Sk5rQlFlb3VfVGVUc1VuY3RuMURac3ViLVhmZi10cEsxZzNxMUhEdktMblEteWthcXZjeFctLXg0cXVR?oc=5)
+
+---
+
 ### [Migraine : ces injections pourraient faire gagner plusieurs jours sans douleur chaque mois - Top Santé](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUm1aTVdUT01vdjNMSjhvLW1tNzJWQXoxMjBhQWtNRlZ6elNQYU1sRnplTGpXNGgtTUEwOG0zbDZVazNpTlpUXzQzZTd5ZWlzem92YzVHa0VvXzBVOURXSGhRa3BFT1lVZ1RscW9RN0E1SGQyX2NVWDJndFgySmh2NkVTcV92WV9Ba0Y3Y0ozVkNPNGdyaVJYS3U5Y0lIbDBvQmVvellYSGhjWUp4c19iS1lEZ1hnX2s4dkdQTVhEMVFYOGRvZ0w3Vm43emtKcERuNzFZOTJDcl9JUjVhWTJuaVFTT2dneXlDSVdnNDFTVUI4b0RO?oc=5)
 
 2026-12-11 <span class="news-indication-tag">migraine</span>
@@ -60,6 +110,26 @@ Source: [Doctissimo](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOQTZzSE
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [Top Santé](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUm1aTVdUT01vdjNMSjhvLW1tNzJWQXoxMjBhQWtNRlZ6elNQYU1sRnplTGpXNGgtTUEwOG0zbDZVazNpTlpUXzQzZTd5ZWlzem92YzVHa0VvXzBVOURXSGhRa3BFT1lVZ1RscW9RN0E1SGQyX2NVWDJndFgySmh2NkVTcV92WV9Ba0Y3Y0ozVkNPNGdyaVJYS3U5Y0lIbDBvQmVvellYSGhjWUp4c19iS1lEZ1hnX2s4dkdQTVhEMVFYOGRvZ0w3Vm43emtKcERuNzFZOTJDcl9JUjVhWTJuaVFTT2dneXlDSVdnNDFTVUI4b0RO?oc=5)
+
+---
+
+### [Migraine chronique : le CHU de Clermont-Ferrand teste une nouvelle piste thérapeutique](https://news.google.com/rss/articles/CBMizgFBVV95cUxObG9CMXFBbktFWFNIdGo3c1RGX25QcU50WmMzNi1BVlN5NzRNYW5Oc25nd1FLWGc4OWc1MHd6Q2l0NGFNeG45SXk1ZWVjQXEtLU9oQWpQSXRtMXd2V1VkNkxiOUtLT0FKSEtfNHhUX1FVMUxwTDdBZ3FyY280bXNrTk9qNkM3Rk9CRXRGaFFnS0pRczhmR3BodmNpTVEtYUYtbUVsV2hZaUVPZERLZTB6c1JoWUYyZFJ5djRSMGN4aDhRcXBvelNnYVkxQ1VjZw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [ladepeche.fr](https://news.google.com/rss/articles/CBMizgFBVV95cUxObG9CMXFBbktFWFNIdGo3c1RGX25QcU50WmMzNi1BVlN5NzRNYW5Oc25nd1FLWGc4OWc1MHd6Q2l0NGFNeG45SXk1ZWVjQXEtLU9oQWpQSXRtMXd2V1VkNkxiOUtLT0FKSEtfNHhUX1FVMUxwTDdBZ3FyY280bXNrTk9qNkM3Rk9CRXRGaFFnS0pRczhmR3BodmNpTVEtYUYtbUVsV2hZaUVPZERLZTB6c1JoWUYyZFJ5djRSMGN4aDhRcXBvelNnYVkxQ1VjZw?oc=5)
+
+---
+
+### [« C’est un mécanisme très original » : le Botox et ses dérivés, des traitements miracles pour apaiser les différentes migraines ? - Paris Match](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUDA2Mk04NlB1TDZwTHZQeUZlVHh2ZXl1MTU5RkowMkplcG5oRk1oQ1paMk80SS1GdVg2ZWgxTlBnVGNkRVUyVVRMNnBrOG93dUZEelRMUTVDRmNxVVZLakNhYW9DbzFoQUpGbHlJTE0wb3BaakQ5Rl9VZFpLTEdmM19LWnJ5c2FXcTRpVnFKNW1rQklOd2hqc2x2TVFpOTRNTVU2Y1BnSEZDZDU3NTd0YzR6azNCbVhNcVhEakp2cXRnODdqQm9ObFNUVFJrcnJMRjZ5em9UOGYxQkpacFFXUjhTb1J4WTA?oc=5)
+
+2026-12-11 <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Lien: “migraines” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [Paris Match](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUDA2Mk04NlB1TDZwTHZQeUZlVHh2ZXl1MTU5RkowMkplcG5oRk1oQ1paMk80SS1GdVg2ZWgxTlBnVGNkRVUyVVRMNnBrOG93dUZEelRMUTVDRmNxVVZLakNhYW9DbzFoQUpGbHlJTE0wb3BaakQ5Rl9VZFpLTEdmM19LWnJ5c2FXcTRpVnFKNW1rQklOd2hqc2x2TVFpOTRNTVU2Y1BnSEZDZDU3NTd0YzR6azNCbVhNcVhEakp2cXRnODdqQm9ObFNUVFJrcnJMRjZ5em9UOGYxQkpacFFXUjhTb1J4WTA?oc=5)
 
 ---
 
@@ -470,76 +540,6 @@ Source: [Demócrata](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNZzdGSE
 <span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
 
 Source: [Nord Littoral](https://news.google.com/rss/articles/CBMizgFBVV95cUxOZ0ZGaVdoMzFqc054cjZDdFpSQmNpN3ZyWUw0Y3FqdUpLNGszbElfblJ5RjRMNXNXaDRXcXV0VVNReS1EUmJIeUZqWERmdmNJUzhEaU8wbmhXalM2d0NOZ2RzTXhvZGlQZEJ5S1djVE5rQUxid3E4S0Fic19ISGtFQnpWZXRZVVVkTFhJamdYWEMxMDYxR0pYcDhocFRqMDJRRUt4SkJ4dk1IVmZjc1lqbmV0ZWhxaFBtaWRRS08zQTNVYklXRi1rOTYxMWw0UQ?oc=5)
-
----
-
-### [En décembre, ces 7 gestes rapides au jardin protègent vos plantes, vos pots et la petite faune… mais peu les font - Mon Jardin ma maison](https://news.google.com/rss/articles/CBMirwJBVV95cUxQeE5IbzNIclF5cFRFakkySmRhZ3ZYSjRjcV8wUWMtaWxSaGtMQkZmOEptaEh0RFJkUDA1blJvdDRBZXRaQmdlcjI2R3d6M1pvS1JrN09oZUktLWtycVhrSFBheVF2emJpYWNrY3l4TE5wZG5fSURGOUpoLW5yOU1CQUpMZkRQejh2WF93RTV5RXd2UU9OT3pmcnJrQ2xDWk5GeXV4elc1bm9lM212a3RhR2hpa3dsUXR5VnU3T3BvUDBjbnJMTkhWaVRjWkRDUC1YMmZPbTZaZGkzclhTZlVGMFdDcVhBR3YwVkczQlRYS1lYYUVFbzhiMkdLY1lFQ2tSUnlaWF82cWVIeU5zc1d5Yzltb20yYllCMHdYUjlsaHJpRlBnYWdVNldhYVcyRDA?oc=5)
-
-2026-12-03 <span class="news-indication-tag">POTS</span>
-
-<span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
-
-Source: [Mon Jardin ma maison](https://news.google.com/rss/articles/CBMirwJBVV95cUxQeE5IbzNIclF5cFRFakkySmRhZ3ZYSjRjcV8wUWMtaWxSaGtMQkZmOEptaEh0RFJkUDA1blJvdDRBZXRaQmdlcjI2R3d6M1pvS1JrN09oZUktLWtycVhrSFBheVF2emJpYWNrY3l4TE5wZG5fSURGOUpoLW5yOU1CQUpMZkRQejh2WF93RTV5RXd2UU9OT3pmcnJrQ2xDWk5GeXV4elc1bm9lM212a3RhR2hpa3dsUXR5VnU3T3BvUDBjbnJMTkhWaVRjWkRDUC1YMmZPbTZaZGkzclhTZlVGMFdDcVhBR3YwVkczQlRYS1lYYUVFbzhiMkdLY1lFQ2tSUnlaWF82cWVIeU5zc1d5Yzltb20yYllCMHdYUjlsaHJpRlBnYWdVNldhYVcyRDA?oc=5)
-
----
-
-### [Un automobiliste contrôlé avec 480 pots de tabac dans son véhicule à Arques - La Voix du Nord](https://news.google.com/rss/articles/CBMixwFBVV95cUxPZGZiMTZxSkhZMmxOZUtLUElsejJWbWhNdlo4MUE5LTlBamRUQTdFdkJLbzRnRXFTX0MtcWZWQjlWb2M2TU9kcE9ONGlyVzFQNlJGX1NDOEhyUlpwaHRiemdMX2M0VkVJTDNLYjNSYU5UcDBZeVlPMmpsdWxEaFJBZDh6Y0NMZ2F3c2wzZXl5QklrNGJPM0JXUmlUemo4VEtmQWNyR1lRbE1zc2FiVkk3a1owbmdSbE9neVNyMTJid0xKVmVjV0lV?oc=5)
-
-2026-12-03 <span class="news-indication-tag">POTS</span>
-
-<span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
-
-Source: [La Voix du Nord](https://news.google.com/rss/articles/CBMixwFBVV95cUxPZGZiMTZxSkhZMmxOZUtLUElsejJWbWhNdlo4MUE5LTlBamRUQTdFdkJLbzRnRXFTX0MtcWZWQjlWb2M2TU9kcE9ONGlyVzFQNlJGX1NDOEhyUlpwaHRiemdMX2M0VkVJTDNLYjNSYU5UcDBZeVlPMmpsdWxEaFJBZDh6Y0NMZ2F3c2wzZXl5QklrNGJPM0JXUmlUemo4VEtmQWNyR1lRbE1zc2FiVkk3a1owbmdSbE9neVNyMTJid0xKVmVjV0lV?oc=5)
-
----
-
-### [Corée du Sud : l’ex-première dame définitivement condamnée à cinq ans de prison pour des pots-de-vin luxueux - Le Figaro](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbVk4Z19YcTZNNHkyT29xMUtXcEFpQ1hrUlJ4LUFWSW1VaU44MnoxVDE5cXR3T29JQWZYNmhvNUU5OEZTQjB0Wl9Gd3hzWkJwR0JIUlVQOU41U05lM2J0SFZNMHhzZThVN2RpQUVCb3M2Y1ZjcGhPcWdkZmlqWDZuR2pMdVVPeXN6a1NSWlgzRzJWTTA1R2wwVTBhRXI4d096MDVVbXJyTkhYSWhiRkFkNmhrT3lkRHVTS09ISTk4NmtPbVB4N3o5YTRKZzFuWmNEX2dGQjVKMEcydmxi?oc=5)
-
-2026-12-03 <span class="news-indication-tag">POTS</span>
-
-<span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
-
-Source: [Le Figaro](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbVk4Z19YcTZNNHkyT29xMUtXcEFpQ1hrUlJ4LUFWSW1VaU44MnoxVDE5cXR3T29JQWZYNmhvNUU5OEZTQjB0Wl9Gd3hzWkJwR0JIUlVQOU41U05lM2J0SFZNMHhzZThVN2RpQUVCb3M2Y1ZjcGhPcWdkZmlqWDZuR2pMdVVPeXN6a1NSWlgzRzJWTTA1R2wwVTBhRXI4d096MDVVbXJyTkhYSWhiRkFkNmhrT3lkRHVTS09ISTk4NmtPbVB4N3o5YTRKZzFuWmNEX2dGQjVKMEcydmxi?oc=5)
-
----
-
-### [Kim Keon-hee reconnue coupable de "sollicitation de nominations officielles" contre pots-de-vin : la Cour suprême confirme une peine de 5 ans de prison](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1oSDdMQm1lSDdTMk9nbXNpTXE0V253bl9TQzdGazRrU2NjUVFHcW1HWE1rZkc3b2hydU9oMFVoZGVjVWpiYTAzTWJaVDVCQ2RVNjg4dnM0eDZYWlJTcG5ScQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">POTS</span>
-
-<span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
-
-Source: [재경일보](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1oSDdMQm1lSDdTMk9nbXNpTXE0V253bl9TQzdGazRrU2NjUVFHcW1HWE1rZkc3b2hydU9oMFVoZGVjVWpiYTAzTWJaVDVCQ2RVNjg4dnM0eDZYWlJTcG5ScQ?oc=5)
-
----
-
-### [Région de Saverne. Le duo qui a volé une quinzaine de pots catalytiques condamné](https://news.google.com/rss/articles/CBMingFBVV95cUxOdzZYcUNfdmROdzRnMFZ2UVFQcGY2QWtkRThNZmdBT25MaXhBSDRCZnNsOFBseHM0ZGNWSU9BdzVGUjhOR3FzVW1fTUhGcy0zWGxHdTRGQ3lFeWhCS2RCWkZuN0RyV3lLbHJQaE56eS1iTS0yZXlZZlYtT180c0tWOFEyVjBrZHhtc0xqOFdsejJ6LVJkRUZRbnhqMkVvUQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">POTS</span>
-
-<span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
-
-Source: [dna.fr](https://news.google.com/rss/articles/CBMingFBVV95cUxOdzZYcUNfdmROdzRnMFZ2UVFQcGY2QWtkRThNZmdBT25MaXhBSDRCZnNsOFBseHM0ZGNWSU9BdzVGUjhOR3FzVW1fTUhGcy0zWGxHdTRGQ3lFeWhCS2RCWkZuN0RyV3lLbHJQaE56eS1iTS0yZXlZZlYtT180c0tWOFEyVjBrZHhtc0xqOFdsejJ6LVJkRUZRbnhqMkVvUQ?oc=5)
-
----
-
-### [À 84 ans, Philippe est passionné par la confiture, « j’en consomme deux pots par semaine », et y ajoute parfois du camembert](https://news.google.com/rss/articles/CBMiqAJBVV95cUxNREtjT0Z3Nmx4Z1BjbmNSa0RlMVBPeGFBdV9nbmV3ZjBHeFY2dkdRRjBOY1U2TGFub2ktLU9zS0pwb2VqWlQyOVlHbnA4dVd2b1dDUEg3MTZzblBxd1FNcnNTSW1sOVo0akkyN3c2cl9ZaWhOUG1NSFJtT0RiRm5GZ2J5VDBrb2VwQ25yOHNHLUZVai1paFNPd1pCdjZkTG93amU2TVF6Zjl2NjNWZ2k5a09wVE1TYWhnLU93YThuQWI3ZEQyd1RESnU4M0RLQnQ2UXhxZUtlUlhQR3hMbWFHRUpxZ2ZLR0ROUXVJSE5UbWh6SDUwV28xamxTV3cyaHcwazFfamp1YmFBanVMLWJhUEtCcG9EM1JWMEQyakxPZWphcTN2TEloYQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">POTS</span>
-
-<span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
-
-Source: [Ouest-France](https://news.google.com/rss/articles/CBMiqAJBVV95cUxNREtjT0Z3Nmx4Z1BjbmNSa0RlMVBPeGFBdV9nbmV3ZjBHeFY2dkdRRjBOY1U2TGFub2ktLU9zS0pwb2VqWlQyOVlHbnA4dVd2b1dDUEg3MTZzblBxd1FNcnNTSW1sOVo0akkyN3c2cl9ZaWhOUG1NSFJtT0RiRm5GZ2J5VDBrb2VwQ25yOHNHLUZVai1paFNPd1pCdjZkTG93amU2TVF6Zjl2NjNWZ2k5a09wVE1TYWhnLU93YThuQWI3ZEQyd1RESnU4M0RLQnQ2UXhxZUtlUlhQR3hMbWFHRUpxZ2ZLR0ROUXVJSE5UbWh6SDUwV28xamxTV3cyaHcwazFfamp1YmFBanVMLWJhUEtCcG9EM1JWMEQyakxPZWphcTN2TEloYQ?oc=5)
-
----
-
-### [Les élèves de 5e primaire à l'école communale de Tihange lancent leur micro-entreprise autour du miel: "Nous avons déjà vendu 200 pots"](https://news.google.com/rss/articles/CBMivwJBVV95cUxORGxFR0NCdlpIRVFEZlkwdUZPUUhkeC1WeEdKZXhsNDc0cDl4U0ZHSDVpTDRKV09Cd0t3UmRhRDdzYUR3NHExQWpSVl9vVjNZanR1MHkwTTcxWkVwVXROMmFsYmJKRGJzOWQwWF9LanNuVVJuay14enp6RnBwZGZJX0w5TE1wUGcxWlNtWDJxYkFKRFpFdDRPMGZRblBhZ2pDTnRBZVNZM2tGUVN2YnYyNF9UTGNmdkFTekhLTHpGM3l1RjU2N1haZ2t4ZjZERERqa21CNWlkWDdHcjctMWtwNUhxbUM0X3k4UTVwSzZpOVRRZ1h1VUp4cGNLXzNjdGEwamFYZzUwaC1tWFN2QjB2TFlrTUMtbE14YWZJYlFEUzBvR1ZwakdHY21GdWgxY2xiT2JNbFhUcGtma0tieXJz?oc=5)
-
-2026-12-02 <span class="news-indication-tag">POTS</span>
-
-<span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
-
-Source: [L'Avenir](https://news.google.com/rss/articles/CBMivwJBVV95cUxORGxFR0NCdlpIRVFEZlkwdUZPUUhkeC1WeEdKZXhsNDc0cDl4U0ZHSDVpTDRKV09Cd0t3UmRhRDdzYUR3NHExQWpSVl9vVjNZanR1MHkwTTcxWkVwVXROMmFsYmJKRGJzOWQwWF9LanNuVVJuay14enp6RnBwZGZJX0w5TE1wUGcxWlNtWDJxYkFKRFpFdDRPMGZRblBhZ2pDTnRBZVNZM2tGUVN2YnYyNF9UTGNmdkFTekhLTHpGM3l1RjU2N1haZ2t4ZjZERERqa21CNWlkWDdHcjctMWtwNUhxbUM0X3k4UTVwSzZpOVRRZ1h1VUp4cGNLXzNjdGEwamFYZzUwaC1tWFN2QjB2TFlrTUMtbE14YWZJYlFEUzBvR1ZwakdHY21GdWgxY2xiT2JNbFhUcGtma0tieXJz?oc=5)
 
 ---
 

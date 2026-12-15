@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur mélancolie (melancholia)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur mélancolie (melancholia). 3 articles, 1 médicaments associés."
+description: "Actualités santé sur mélancolie (melancholia). 4 articles, 1 médicaments associés."
 permalink: /news/melancholia/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-15
 ---
 
 # Actualités sur mélancolie (melancholia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent mélancolie (melancholia) ?">
-<strong>mélancolie (melancholia)</strong> compte actuellement <strong>3 articles d’actualité</strong> et 1 médicaments associés.
+<strong>mélancolie (melancholia)</strong> compte actuellement <strong>4 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;mélancolie&n
 </ul>
 </div>
 
-## Actualités associées (3)
+## Actualités associées (4)
+
+### [Carbonne dévoile Café Mundo, un premier album entre soleil du sud et mélancolie - Wit Fm](https://news.google.com/rss/articles/CBMioAFBVV95cUxQX0dEZTNFM2FMdmZCb1lKVUtqckE1QVVxc1NZUnVMNUtETzhFWFhVNHlURF9nRU1TXzVRYXZsQ1pvSW1NWG1CS3A2Zk14bUVZLWhEMXQzRnY0WFpkX0l6RWJKSlhBVVFKTmNiN0R4V1Q3dDBsT2YtcHlqZEl6R2Mwa3pObjFUemdkZmtCd0l6QTZJSTd1aHNBbmwyMDZEQUFQ?oc=5)
+
+2026-12-14
+
+Source: [Wit Fm](https://news.google.com/rss/articles/CBMioAFBVV95cUxQX0dEZTNFM2FMdmZCb1lKVUtqckE1QVVxc1NZUnVMNUtETzhFWFhVNHlURF9nRU1TXzVRYXZsQ1pvSW1NWG1CS3A2Zk14bUVZLWhEMXQzRnY0WFpkX0l6RWJKSlhBVVFKTmNiN0R4V1Q3dDBsT2YtcHlqZEl6R2Mwa3pObjFUemdkZmtCd0l6QTZJSTd1aHNBbmwyMDZEQUFQ?oc=5)
+
+---
 
 ### [« Faire du mot mélancolie un verbe m’a plu » : Souchon commente 60 de ses textes édités par Seghers - Sud Ouest](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQRmJKYkFrQmFieWVORWJQU1ZBZmFjeEl1aUZQSzVoanhLUlZNSzRhNXFQOTdfX0FCUV96TTZ6UXRWS1FOQWNoc2dscXdKNlNKcTdHQ1YzUFU3MlBuQ2ZwZ2dyV3lLcGVTVndMYk5WWXNfMXZvX2Q5dS1PN3JLdXBMN0ZyczUxT3ppeG53dU1IR1d0UmtLc2pfVlBfa1ZqbUJEVjJDdV8tYVZ3SmxzX2VsX0pXREMzSl80LUNXNTFna083MVBpVjdjTm1XOXZhdWRmd3o2Wi12LU9LeGNJZVEzOFJQbXhMT0lJSE9zVjR1cjhxSG9wNHVv?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur méningite à méningocoque (meningococcal infection)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur méningite à méningocoque (meningococcal infection). 11 articles, 1 médicaments associés."
+description: "Actualités santé sur méningite à méningocoque (meningococcal infection). 18 articles, 1 médicaments associés."
 permalink: /news/meningococcal-infection/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-15
 ---
 
 # Actualités sur méningite à méningocoque (meningococcal infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent méningite à méningocoque (meningococcal infection) ?">
-<strong>méningite à méningocoque (meningococcal infection)</strong> compte actuellement <strong>11 articles d’actualité</strong> et 1 médicaments associés.
+<strong>méningite à méningocoque (meningococcal infection)</strong> compte actuellement <strong>18 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,63 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;méningite à
 </ul>
 </div>
 
-## Actualités associées (11)
+## Actualités associées (18)
+
+### [Prenez des mesures proactives pour prévenir et protéger les enfants contre la méningite à méningocoque.](https://news.google.com/rss/articles/CBMinwFBVV95cUxNajZwNFkxb2FtRXZzVHFyX0JYZ0w0ejBNd1pJTTFCbEtjWVRTaHAtTjh2a1NlZk9QWFlpQmtQV2RLN3k4ZlRac0ZBd2Z2Qjg1cXBrTTZOM2xjLTdDR2dzN0JZUkNtUHk5MXF3Q01hZnlrOVNNNGN5R0Mtd0RSMHNUbWZmZlU0VjJvOElraG9FYzdtVUpEQUxRalFQWkFhME0?oc=5)
+
+2026-12-15
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNajZwNFkxb2FtRXZzVHFyX0JYZ0w0ejBNd1pJTTFCbEtjWVRTaHAtTjh2a1NlZk9QWFlpQmtQV2RLN3k4ZlRac0ZBd2Z2Qjg1cXBrTTZOM2xjLTdDR2dzN0JZUkNtUHk5MXF3Q01hZnlrOVNNNGN5R0Mtd0RSMHNUbWZmZlU0VjJvOElraG9FYzdtVUpEQUxRalFQWkFhME0?oc=5)
+
+---
+
+### [Pourquoi les experts avertissent-ils que « même un seul cas de méningite à méningocoque est un cas de trop » ?](https://news.google.com/rss/articles/CBMimgFBVV95cUxQMklvVnRSakhIdHRXUXl6ZDN5SXJzYy1XQTkwSUtETjdRcFFUcTZ5SGs0UkpnOFpIVjJkZ0ZKa3JQSmFWZGJHTldfZmZjNUhOWk9QNmtPUGl5UF94dUFrZjBIWUxuZy1EcmdWUXNuaHBaUzBnaXdrY016Vzdvb1NoX3k5LW1UOTVQMEdQSFJGV0QzZlVGa3hjV2hB?oc=5)
+
+2026-12-15
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxQMklvVnRSakhIdHRXUXl6ZDN5SXJzYy1XQTkwSUtETjdRcFFUcTZ5SGs0UkpnOFpIVjJkZ0ZKa3JQSmFWZGJHTldfZmZjNUhOWk9QNmtPUGl5UF94dUFrZjBIWUxuZy1EcmdWUXNuaHBaUzBnaXdrY016Vzdvb1NoX3k5LW1UOTVQMEdQSFJGV0QzZlVGa3hjV2hB?oc=5)
+
+---
+
+### [Plus de 400 personnes ayant été en contact avec un cas de méningite à méningocoque à Ca Mau seront bientôt libérées de la surveillance.](https://news.google.com/rss/articles/CBMingFBVV95cUxPbF9FbE9PTEJXZnRzYm5FZUVwTmZBUlk0TTVoeHJ1TzRKVzYtSlplVXc0QldfZW5YSm5iYWVPU0xvLUFzZmZKbkJyNmtHZXg3QndPZW8wMXMtZkQ4ekp6bXd4ZlR5dlV1eHV2WjNZXzhhZWs4dXU2RS1LS1QxZ19YNTlQNm5ScXF3X09uLUdobkhTUUlRTFhtWkx2WlVkQQ?oc=5)
+
+2026-12-13
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPbF9FbE9PTEJXZnRzYm5FZUVwTmZBUlk0TTVoeHJ1TzRKVzYtSlplVXc0QldfZW5YSm5iYWVPU0xvLUFzZmZKbkJyNmtHZXg3QndPZW8wMXMtZkQ4ekp6bXd4ZlR5dlV1eHV2WjNZXzhhZWs4dXU2RS1LS1QxZ19YNTlQNm5ScXF3X09uLUdobkhTUUlRTFhtWkx2WlVkQQ?oc=5)
+
+---
+
+### [Lâm Đồng contrôle les cas de méningite à méningocoque dans la commune de Hiệp Thạnh](https://news.google.com/rss/articles/CBMingFBVV95cUxOVUNvVFZpaDlVa0Ita2d4cWlxV3JTVXhFMmVNMUd6NlRxbmxTZHlPdnAwWEpYamVDQzlZX1hSZlBTV1ZpWk9pcFd1Z2g2T01BODhqRXg1Q3RibEV6bGc5ekZtVlpoaVpTaXFnS2hwNFhMTGowTlNQelc0ZjR0RGhtSlF3NGhWN1p6NUtxVTBoaFdoZFNnZXFCcmRNTjNodw?oc=5)
+
+2026-12-12
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxOVUNvVFZpaDlVa0Ita2d4cWlxV3JTVXhFMmVNMUd6NlRxbmxTZHlPdnAwWEpYamVDQzlZX1hSZlBTV1ZpWk9pcFd1Z2g2T01BODhqRXg1Q3RibEV6bGc5ekZtVlpoaVpTaXFnS2hwNFhMTGowTlNQelc0ZjR0RGhtSlF3NGhWN1p6NUtxVTBoaFdoZFNnZXFCcmRNTjNodw?oc=5)
+
+---
+
+### [Lam Dong : Les personnes ayant été en contact étroit avec un cas de méningite à méningocoque sont en bonne santé.](https://news.google.com/rss/articles/CBMirgFBVV95cUxQeTZ2YzVqeTdiTHBSUjhqTEhpN0NDLUVlLVFwdFVRNmRpbi1UYWhwZVk3MnYzdXgya05DY1hVSU1pRVBjYUtUV3RJTGtueU94TnMzNU9mbmRqTDFHREpYWjE1dUM5cFFOTUtjRWhEaWF3a3Y3QldiNDRZWGF6NlllVVluSlloNENPUUZzUks3UG9qdHJ6b2FLVU9lZ055dzIyR2d1bmZ4WXhyNjNUTnc?oc=5)
+
+2026-12-11
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxQeTZ2YzVqeTdiTHBSUjhqTEhpN0NDLUVlLVFwdFVRNmRpbi1UYWhwZVk3MnYzdXgya05DY1hVSU1pRVBjYUtUV3RJTGtueU94TnMzNU9mbmRqTDFHREpYWjE1dUM5cFFOTUtjRWhEaWF3a3Y3QldiNDRZWGF6NlllVVluSlloNENPUUZzUks3UG9qdHJ6b2FLVU9lZ055dzIyR2d1bmZ4WXhyNjNUTnc?oc=5)
+
+---
+
+### [La province de Lam Dong met en œuvre d'urgence des mesures pour prévenir et contrôler la méningite à méningocoque.](https://news.google.com/rss/articles/CBMimwFBVV95cUxPWU5lNzdtTTVRY0pKYXB5RDZJQlZYenkyQ0ZrYkJXNnJPNjBHNnpVaWpZRlBXUkF0QV9YcHhUcks3cDMtQ2duNmQ5d2dCLWdPbVZWOE96YmU0NjhQbEU4bjktb1Z5Z3J2RDk1eFRsY2xZRG5fc3pka3MyMlMyQ1JmSEp2QzhDSHhwam9OZ2tVLWtVX0diS0k5N3Q1Yw?oc=5)
+
+2026-12-11
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxPWU5lNzdtTTVRY0pKYXB5RDZJQlZYenkyQ0ZrYkJXNnJPNjBHNnpVaWpZRlBXUkF0QV9YcHhUcks3cDMtQ2duNmQ5d2dCLWdPbVZWOE96YmU0NjhQbEU4bjktb1Z5Z3J2RDk1eFRsY2xZRG5fc3pka3MyMlMyQ1JmSEp2QzhDSHhwam9OZ2tVLWtVX0diS0k5N3Q1Yw?oc=5)
+
+---
+
+### [La province de Lam Dong a totalement maîtrisé l'épidémie de méningite à méningocoque.](https://news.google.com/rss/articles/CBMifkFVX3lxTFBGaXYxekh2aEdyXzc1bVYzR0dYT2FXZVA1REc5ZzNRLUlhM0w5bTh5WUpIb29jSFFmd21QSlF6ZmFLZzRKcUIyaTc0WWt6V3B4MmFQM2tuX3RRYjBzeDA5MHJNeThoNlVhUTZ4MUFzN0M5OVZGNmQya0Vmc2Vzdw?oc=5)
+
+2026-12-11
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTFBGaXYxekh2aEdyXzc1bVYzR0dYT2FXZVA1REc5ZzNRLUlhM0w5bTh5WUpIb29jSFFmd21QSlF6ZmFLZzRKcUIyaTc0WWt6V3B4MmFQM2tuX3RRYjBzeDA5MHJNeThoNlVhUTZ4MUFzN0M5OVZGNmQya0Vmc2Vzdw?oc=5)
+
+---
 
 ### [Prévenir de manière proactive la propagation de la méningite à méningocoque dans la communauté.](https://news.google.com/rss/articles/CBMilAFBVV95cUxOY0dheXFnb3pRQTZEMzgyT3oyWEctR05QSEMwVFljVXFiX1Q0T2Q5dkpXSjZFaHBZQ2NMOGJYNU0tMDl6eDQwR0MzdEV1bFI1cWd3R2ZvNVR3emRoeW9LbzZVUy1MSXlrMGVpbjFrN1FYelJkazl4R2lMOTM3RGc1Qkl3UVFDeTJtbVhXcGxaZlFzUFZh?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur muguet (oral candidiasis)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur muguet (oral candidiasis). 3 articles, 2 médicaments associés."
+description: "Actualités santé sur muguet (oral candidiasis). 5 articles, 2 médicaments associés."
 permalink: /news/oral-candidiasis/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-15
 ---
 
 # Actualités sur muguet (oral candidiasis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent muguet (oral candidiasis) ?">
-<strong>muguet (oral candidiasis)</strong> compte actuellement <strong>3 articles d’actualité</strong> et 2 médicaments associés.
+<strong>muguet (oral candidiasis)</strong> compte actuellement <strong>5 articles d’actualité</strong> et 2 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;muguet&nbsp;�
 </ul>
 </div>
 
-## Actualités associées (3)
+## Actualités associées (5)
+
+### [Le Gâvre. La Fête des lumières illuminera la place du Muguet vendredi](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQXzJhSnJPaHJIZ2NjVDlydkRuMzhwdkJvZjhzMTFzUy1PakFRVVZJV3pxemg5S19yMWFxU3ZfYmE3OVJUNFZSWXlGWmV4VmRObWp5bkRlQnFWQjV6VlhQdll1M0NJYURCMUJ2dVFmZHF6bUZySURfUzRtMFpfOUN3WU9lYWRSQlJ0NEVNdmNvZXczT1pPeXhpNEdxYV81MzlGZFNMbVdyNHB1SWQxMk56aHhYWVRoMWsxU3BoSWt5NVRrZUxkZDV4ckRUUDJfczBqWlFN?oc=5)
+
+2026-12-15
+
+Source: [maville.com](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQXzJhSnJPaHJIZ2NjVDlydkRuMzhwdkJvZjhzMTFzUy1PakFRVVZJV3pxemg5S19yMWFxU3ZfYmE3OVJUNFZSWXlGWmV4VmRObWp5bkRlQnFWQjV6VlhQdll1M0NJYURCMUJ2dVFmZHF6bUZySURfUzRtMFpfOUN3WU9lYWRSQlJ0NEVNdmNvZXczT1pPeXhpNEdxYV81MzlGZFNMbVdyNHB1SWQxMk56aHhYWVRoMWsxU3BoSWt5NVRrZUxkZDV4ckRUUDJfczBqWlFN?oc=5)
+
+---
+
+### [Parti de presque rien, devenu l’un des poids lourds du muguet en France et à la tête de deux pépinières (à Hyères et à Ollioules), Tanneguy de Valbray passe la main](https://news.google.com/rss/articles/CBMivwJBVV95cUxNQXJabHBONW9wOWE0bHVwT3gtRmcwZDlrazBFQ3FnNnlWX2hBTkpUODl4QmQtU1ptUlhld1I3cW9QTXhXQXVnOUIxTE1OSEtLRGxfU2ZHN05GVVZ1RFVQUjltdEwwY0RhLUE4eXgxTGZQb3pTRGZVa2dyVVkzX2FPdGVzdldrV3Zya2hMWFJZTjZBb1JfN3F5TXBqcHZLRUhuU3VMcWZyZmdOYnNoQXFBQTNsVjc4dEk3VWllWnd4M1lwb3JfVU5tZTZ2QS1yRHRRRnlXSThac1YxNlM5WmtqMEhZNkZiRDUwU3p5RXBIWlo0ZHpBdjh4VkdPVWwzMkIwWGJucEh5aGxCSEEwYWtNaExTUWU5S09vUlZoalFvNU04cGdoMDA1dnVVWWdvdWhaSEtmWm0xM0ZKT2g0dGow?oc=5)
+
+2026-12-13
+
+Source: [Nice-Matin](https://news.google.com/rss/articles/CBMivwJBVV95cUxNQXJabHBONW9wOWE0bHVwT3gtRmcwZDlrazBFQ3FnNnlWX2hBTkpUODl4QmQtU1ptUlhld1I3cW9QTXhXQXVnOUIxTE1OSEtLRGxfU2ZHN05GVVZ1RFVQUjltdEwwY0RhLUE4eXgxTGZQb3pTRGZVa2dyVVkzX2FPdGVzdldrV3Zya2hMWFJZTjZBb1JfN3F5TXBqcHZLRUhuU3VMcWZyZmdOYnNoQXFBQTNsVjc4dEk3VWllWnd4M1lwb3JfVU5tZTZ2QS1yRHRRRnlXSThac1YxNlM5WmtqMEhZNkZiRDUwU3p5RXBIWlo0ZHpBdjh4VkdPVWwzMkIwWGJucEh5aGxCSEEwYWtNaExTUWU5S09vUlZoalFvNU04cGdoMDA1dnVVWWdvdWhaSEtmWm0xM0ZKT2g0dGow?oc=5)
+
+---
 
 ### [Muguet des Bois : palmarès et performances](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5aaVE1bFBENTd1RjhfUldIVDNHQUwySElta3dtRUR2bnhiS0xQYmdOQjhWRWpseVJFVDc1ZkpLaU9ZM05HXzlNZUpFOHBWNzZBekZtblh3QUMzUGp5ejRCOXdNSVVYZw?oc=5)
 

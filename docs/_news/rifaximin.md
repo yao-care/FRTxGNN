@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Rifaximin. 6 indications prédites."
 permalink: /news/rifaximin/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-15
 ---
 
 # Actualités sur Rifaximin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Rifaximin ?">
-<strong>Rifaximin</strong> compte actuellement <strong>3 articles d’actualité</strong> et 6 indications prédites.
+<strong>Rifaximin</strong> compte actuellement <strong>5 articles d’actualité</strong> et 6 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,27 @@ Cette page associe les indications prédites par l’IA pour Rifaximin aux derni
 <p><a href="{{ '/drugs/rifaximin/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (3)
+## Actualités associées (5)
+
+### [Le Gâvre. La Fête des lumières illuminera la place du Muguet vendredi](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQXzJhSnJPaHJIZ2NjVDlydkRuMzhwdkJvZjhzMTFzUy1PakFRVVZJV3pxemg5S19yMWFxU3ZfYmE3OVJUNFZSWXlGWmV4VmRObWp5bkRlQnFWQjV6VlhQdll1M0NJYURCMUJ2dVFmZHF6bUZySURfUzRtMFpfOUN3WU9lYWRSQlJ0NEVNdmNvZXczT1pPeXhpNEdxYV81MzlGZFNMbVdyNHB1SWQxMk56aHhYWVRoMWsxU3BoSWt5NVRrZUxkZDV4ckRUUDJfczBqWlFN?oc=5)
+
+2026-12-15 <span class="news-indication-tag">muguet</span>
+
+<span class="news-basis">Lien: “muguet” → indication prédite «&nbsp;Candidose buccale (oral candidiasis)&nbsp;» (L5)</span>
+
+Source: [maville.com](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQXzJhSnJPaHJIZ2NjVDlydkRuMzhwdkJvZjhzMTFzUy1PakFRVVZJV3pxemg5S19yMWFxU3ZfYmE3OVJUNFZSWXlGWmV4VmRObWp5bkRlQnFWQjV6VlhQdll1M0NJYURCMUJ2dVFmZHF6bUZySURfUzRtMFpfOUN3WU9lYWRSQlJ0NEVNdmNvZXczT1pPeXhpNEdxYV81MzlGZFNMbVdyNHB1SWQxMk56aHhYWVRoMWsxU3BoSWt5NVRrZUxkZDV4ckRUUDJfczBqWlFN?oc=5)
+
+---
+
+### [Parti de presque rien, devenu l’un des poids lourds du muguet en France et à la tête de deux pépinières (à Hyères et à Ollioules), Tanneguy de Valbray passe la main](https://news.google.com/rss/articles/CBMivwJBVV95cUxNQXJabHBONW9wOWE0bHVwT3gtRmcwZDlrazBFQ3FnNnlWX2hBTkpUODl4QmQtU1ptUlhld1I3cW9QTXhXQXVnOUIxTE1OSEtLRGxfU2ZHN05GVVZ1RFVQUjltdEwwY0RhLUE4eXgxTGZQb3pTRGZVa2dyVVkzX2FPdGVzdldrV3Zya2hMWFJZTjZBb1JfN3F5TXBqcHZLRUhuU3VMcWZyZmdOYnNoQXFBQTNsVjc4dEk3VWllWnd4M1lwb3JfVU5tZTZ2QS1yRHRRRnlXSThac1YxNlM5WmtqMEhZNkZiRDUwU3p5RXBIWlo0ZHpBdjh4VkdPVWwzMkIwWGJucEh5aGxCSEEwYWtNaExTUWU5S09vUlZoalFvNU04cGdoMDA1dnVVWWdvdWhaSEtmWm0xM0ZKT2g0dGow?oc=5)
+
+2026-12-13 <span class="news-indication-tag">muguet</span>
+
+<span class="news-basis">Lien: “muguet” → indication prédite «&nbsp;Candidose buccale (oral candidiasis)&nbsp;» (L5)</span>
+
+Source: [Nice-Matin](https://news.google.com/rss/articles/CBMivwJBVV95cUxNQXJabHBONW9wOWE0bHVwT3gtRmcwZDlrazBFQ3FnNnlWX2hBTkpUODl4QmQtU1ptUlhld1I3cW9QTXhXQXVnOUIxTE1OSEtLRGxfU2ZHN05GVVZ1RFVQUjltdEwwY0RhLUE4eXgxTGZQb3pTRGZVa2dyVVkzX2FPdGVzdldrV3Zya2hMWFJZTjZBb1JfN3F5TXBqcHZLRUhuU3VMcWZyZmdOYnNoQXFBQTNsVjc4dEk3VWllWnd4M1lwb3JfVU5tZTZ2QS1yRHRRRnlXSThac1YxNlM5WmtqMEhZNkZiRDUwU3p5RXBIWlo0ZHpBdjh4VkdPVWwzMkIwWGJucEh5aGxCSEEwYWtNaExTUWU5S09vUlZoalFvNU04cGdoMDA1dnVVWWdvdWhaSEtmWm0xM0ZKT2g0dGow?oc=5)
+
+---
 
 ### [Muguet des Bois : palmarès et performances](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5aaVE1bFBENTd1RjhfUldIVDNHQUwySElta3dtRUR2bnhiS0xQYmdOQjhWRWpseVJFVDc1ZkpLaU9ZM05HXzlNZUpFOHBWNzZBekZtblh3QUMzUGp5ejRCOXdNSVVYZw?oc=5)
 
