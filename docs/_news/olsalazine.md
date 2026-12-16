@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Olsalazine. 10 indications prédites."
 permalink: /news/olsalazine/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Actualités sur Olsalazine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Olsalazine ?">
-<strong>Olsalazine</strong> compte actuellement <strong>5 articles d’actualité</strong> et 10 indications prédites.
+<strong>Olsalazine</strong> compte actuellement <strong>7 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Cette page associe les indications prédites par l’IA pour Olsalazine aux dern
 <p><a href="{{ '/drugs/olsalazine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (5)
+## Actualités associées (7)
+
+### [Photo : L'huile d'olive pourrait également agir sur certains mécanismes impliqués dans l'alopécie androgénétique. Certains de ses composants pourraient inhiber la 5-alpha réductase, une enzyme impliquée dans la chute de cheveux. Pexels](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RN3hJNElkTzRYdWpZR0Qxby1ia1pmMXZVNTA2cW1QZ3lQTnJtM3FoWTZEd1I0TExFTDhMbURhMTdsTFNGWjhQNnVYRFFqWE9WN2MzMVdKQnFhV3RI?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Alopécie</span>
+
+<span class="news-basis">Lien: “Alopécie” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L5)</span>
+
+Source: [Purepeople](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RN3hJNElkTzRYdWpZR0Qxby1ia1pmMXZVNTA2cW1QZ3lQTnJtM3FoWTZEd1I0TExFTDhMbURhMTdsTFNGWjhQNnVYRFFqWE9WN2MzMVdKQnFhV3RI?oc=5)
+
+---
+
+### [Qu'est-ce que la pelade, cette maladie qui provoque une chute de cheveux massive ? - Marie Claire](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbHF4UE45N19lWkZqR0NhLVRRMkh1TzFuWHI3T2txZGRvN2NLTzFYMU1hMWlacjhQMVVtdVpVblNNT2tDWk56Y3NTNWlRVS1BMlFZU2dGazI0NTQxcDh3aWNQUXJ0ZWRiSlpRRWp5T2MtamU3RkdKVDFkOWVKQVdocjJYUG9CUHRVbUFka0JZSC1zUGJtN055N3pmc0FpWkJVRGliZF9ITC0xX1BveV9KUmpwX3Q3dzVzaXVZdmI4WDk?oc=5)
+
+2026-12-15 <span class="news-indication-tag">chute de cheveux</span> <span class="news-indication-tag">pelade</span>
+
+<span class="news-basis">Lien: “chute de cheveux” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L5)</span>
+
+Source: [Marie Claire](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbHF4UE45N19lWkZqR0NhLVRRMkh1TzFuWHI3T2txZGRvN2NLTzFYMU1hMWlacjhQMVVtdVpVblNNT2tDWk56Y3NTNWlRVS1BMlFZU2dGazI0NTQxcDh3aWNQUXJ0ZWRiSlpRRWp5T2MtamU3RkdKVDFkOWVKQVdocjJYUG9CUHRVbUFka0JZSC1zUGJtN055N3pmc0FpWkJVRGliZF9ITC0xX1BveV9KUmpwX3Q3dzVzaXVZdmI4WDk?oc=5)
+
+---
 
 ### [Longtemps taboue, l’alopécie féminine est devenue une préoccupation esthétique majeure - Le Temps](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWFdUbWROWEZmclhUdmpWbzVTVGFIc09HcTdNZ2lrVjdueW5hSWhPZ1JLckRoOTUwZ2tiajBSYUlMbzN6cE5PYjZuWUkxUzQwUy1FWS1CeHRaanRVdTRhMUdxNkdNWFJBMEc0aVdJU09GQmxBRlV1ZFQ1aHpVN2xYcE9PUmFxQWxZYW5hTWNqVmpGTEVxZVJDUE9SR3JIQlZ3NDA1Vy1EVHd6TGY1V1BlVlkzX25UZ1JDZFFoOVNVRkw?oc=5)
 

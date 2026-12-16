@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Framycetin. 7 indications prédites."
 permalink: /news/framycetin/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Actualités sur Framycetin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Framycetin ?">
-<strong>Framycetin</strong> compte actuellement <strong>4 articles d’actualité</strong> et 7 indications prédites.
+<strong>Framycetin</strong> compte actuellement <strong>5 articles d’actualité</strong> et 7 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Cette page associe les indications prédites par l’IA pour Framycetin aux dern
 <p><a href="{{ '/drugs/framycetin/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (4)
+## Actualités associées (5)
+
+### [Au secours, j'ai une infection urinaire ! - Marie Claire](https://news.google.com/rss/articles/CBMizgFBVV95cUxOVHJxdUs4dmFQcnBxY2FRbjhSY21FSUtDZWc0bVJ5cWVOTUtsYk1yRU5HeUtYdWJWVkRDUDZxSmxXNWNITWtBNklaR1JsWWU1REt6cEVYUlRzU1pfckQtdUN0Mk1uRm5wVl9UMVNqdmZ4UVhOUnB1bm54UDNfOFdLQ182R0huQ2NhcDU0ZmRHbVdHa0g4SlRrTmtlRkNaMzZyNElUdGtKNTBkSkdYTGt3QWxrWmNmQnJkVl9aRTNLejQ2NWpPVEVvbFBudWJiZw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">infection urinaire</span>
+
+<span class="news-basis">Lien: “infection urinaire” → indication prédite «&nbsp;Infection des voies urinaires (urinary tract infection (disease))&nbsp;» (L5)</span>
+
+Source: [Marie Claire](https://news.google.com/rss/articles/CBMizgFBVV95cUxOVHJxdUs4dmFQcnBxY2FRbjhSY21FSUtDZWc0bVJ5cWVOTUtsYk1yRU5HeUtYdWJWVkRDUDZxSmxXNWNITWtBNklaR1JsWWU1REt6cEVYUlRzU1pfckQtdUN0Mk1uRm5wVl9UMVNqdmZ4UVhOUnB1bm54UDNfOFdLQ182R0huQ2NhcDU0ZmRHbVdHa0g4SlRrTmtlRkNaMzZyNElUdGtKNTBkSkdYTGt3QWxrWmNmQnJkVl9aRTNLejQ2NWpPVEVvbFBudWJiZw?oc=5)
+
+---
 
 ### [Maladie rare du foie : l’espoir renaît avec le feu vert européen pour le Yorlivi contre la cholangite sclérosante](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPZWFyalZ5NVJOMFU0czNxazZTM3RFRVpXRlFkaWlSTXZqdXY5eEI2RzJhUWhBN0VOQlBMcjhZeUNXUjBYWFVXOVdHdmNTRmdNTmhRQUNGRUFxZkxmNG0yM3NKRFJQMTk5eG92SWpLMlU3b2xCVlBET09OcVM2eURHa1hqZHk2SVVzUkZOYUkzdUNNTldyRHhmTUJzSENXcUhMVXBDOHE2ZWV1bUt3SGpMR3o1cng5VjlSd1hnM1dXMGpEUFJiYmpsQ1dIWG4zamItblBSSk5NUXIyX0prYUpXdnNoWmg1QjlZd3lRTC14T1FhLXlPZDJr?oc=5)
 

@@ -41,6 +41,26 @@ Cette page associe les indications prédites par l’IA pour Docetaxel aux derni
 
 ## Actualités associées (50)
 
+### [«Nos jours sont comptés» : l’appel de Valérie Paecht pour accéder au daraxonrasib, nouveau traitement prometteur contre le cancer du pancréas](https://news.google.com/rss/articles/CBMitwJBVV95cUxPeGRySGI2UXNnd2NfcFM2S1BNMUREdjdEVGltS3VvMUp3UkFYVUhOSlBGWWJCWl9MbFNrMWtXMnNCTlNTNGR2d2NPU0FwSlAzcHFVSjBKUlJmM0xqdFYxQjVpT2pld3U2RUZBVVRzU28ydlh5dE1VZVl2TFl2ajJ4X2Y5VTRic3lMcnBTYnRKQ1NjWjh0NWV0SEd3dlQ5RV9BTkJDVkk5cWJFNTBISTZWTGlISV9LcHFJemx2TFVJbEFhcXJacjcyczhlUkxwZDFham5tZW1YX3BoaXVEemlILWktRElyTEF5enItQ3hjMng4a0hCUmpiMm8ycmlubXBCZXJYd01ZNUpCaXBFc21wWEVleGVvbXRKdG1LUUZIR3pFMU5yS2lISi1ZeVBTVV93a25Hc2h4VQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L2)</span>
+
+Source: [Libération](https://news.google.com/rss/articles/CBMitwJBVV95cUxPeGRySGI2UXNnd2NfcFM2S1BNMUREdjdEVGltS3VvMUp3UkFYVUhOSlBGWWJCWl9MbFNrMWtXMnNCTlNTNGR2d2NPU0FwSlAzcHFVSjBKUlJmM0xqdFYxQjVpT2pld3U2RUZBVVRzU28ydlh5dE1VZVl2TFl2ajJ4X2Y5VTRic3lMcnBTYnRKQ1NjWjh0NWV0SEd3dlQ5RV9BTkJDVkk5cWJFNTBISTZWTGlISV9LcHFJemx2TFVJbEFhcXJacjcyczhlUkxwZDFham5tZW1YX3BoaXVEemlILWktRElyTEF5enItQ3hjMng4a0hCUmpiMm8ycmlubXBCZXJYd01ZNUpCaXBFc21wWEVleGVvbXRKdG1LUUZIR3pFMU5yS2lISi1ZeVBTVV93a25Hc2h4VQ?oc=5)
+
+---
+
+### [Elle demande l’autorisation de ce traitement contre le cancer du pancréas - 20 Minutes](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTU9IYnd3TXJUZGFXQzZ3MnBOOUdOdGI3S2hMTjFpV0RwZnR3a0w1c2NoZ19oMGY2T0Jvb1BBVVF1OFJna2pTckxfRDVvWUpybndzYlUtMUlud0lUNmVPcHQ1MWFWdHJyZ2xodE5ZNXFPMXhITkhhRGhwcmZlYVQ0ZWktWG03eERXZ1VLRGRUUXpJVlNkU1UyaWZvMGxMVVJxTm5oVHlYNWFieERVaDd5Rmx6Q0NTVGJWZWo3bXk5Z0x0QQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L2)</span>
+
+Source: [20 Minutes](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTU9IYnd3TXJUZGFXQzZ3MnBOOUdOdGI3S2hMTjFpV0RwZnR3a0w1c2NoZ19oMGY2T0Jvb1BBVVF1OFJna2pTckxfRDVvWUpybndzYlUtMUlud0lUNmVPcHQ1MWFWdHJyZ2xodE5ZNXFPMXhITkhhRGhwcmZlYVQ0ZWktWG03eERXZ1VLRGRUUXpJVlNkU1UyaWZvMGxMVVJxTm5oVHlYNWFieERVaDd5Rmx6Q0NTVGJWZWo3bXk5Z0x0QQ?oc=5)
+
+---
+
 ### [« Je soulageais les pieds de ma maman à l’hôpital » : Carole change de vie pour prendre soin des autres et se spécialise dans le cancer](https://news.google.com/rss/articles/CBMiqgJBVV95cUxQbkVwamRMRFNWRS1rRmR4M0xEOHpfYnQ2Z1g2U1BtVTBmeEhyb2RzU1lEMTJsdGNPcTJmVGpNTW0wODRLaUhFbEd5Nmt3MkpxQktWN2tvcXpfMmtnUjg4YmsxZ2tGSHpzS1doZjVOZ2lrdHBRNjVNeW1YWjAtTFV1MUFMUzVCNUVNWmF5ZTJkLUR4U3BnNHIwMndkSDEycjZmUGR6V1k1Wmk4V3YyTlgyaTU5ZHU3b19zcmdWYXRHMUdMbkUxZlZNUmZLTWVMSWtfalVFNkJhVkZNQ0JoZ3JDOFJSYlczdm5BcnlhQjB1Zlh6dnV1VVk4bTNlUW9Ed2lZcDd4bThZQkd6MEZoM195SE90bHJncERWS3lyQi12QTRpMWdobUxtYnlR?oc=5)
 
 2026-12-16 <span class="news-indication-tag">cancer</span>
@@ -61,13 +81,33 @@ Source: [Ouest-France](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPS2FQ
 
 ---
 
+### [Vitamine D : corriger une carence réduirait d’environ 13 % les décès par cancer - La Nouvelle Tribune](https://news.google.com/rss/articles/CBMitAFBVV95cUxQUzVOSlA0VlFFVmpkNEJzVnJJQzlrWl9zd2ZEb1hLaEtIQXlrRWVsaVFDMHlUZWZhbDRWUFpZUFRKYWhhZzJyWlkwdHQxWXYtN29IdmtEMjVDWHdYSnFRaFNkSkJNSTRSbk9PdFgwTlppLXg3ZFJoZWtzOVY3SEg4VEhoenU3b2ZyS3B1VmlxRDhDLXhkUUI3aWhoWkgyNXFqcFkwbUYxN05uWG9YSGptSWdoRzE?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L2)</span>
+
+Source: [La Nouvelle Tribune](https://news.google.com/rss/articles/CBMitAFBVV95cUxQUzVOSlA0VlFFVmpkNEJzVnJJQzlrWl9zd2ZEb1hLaEtIQXlrRWVsaVFDMHlUZWZhbDRWUFpZUFRKYWhhZzJyWlkwdHQxWXYtN29IdmtEMjVDWHdYSnFRaFNkSkJNSTRSbk9PdFgwTlppLXg3ZFJoZWtzOVY3SEg4VEhoenU3b2ZyS3B1VmlxRDhDLXhkUUI3aWhoWkgyNXFqcFkwbUYxN05uWG9YSGptSWdoRzE?oc=5)
+
+---
+
 ### ["C'est un traitement qu'on peut qualifier de vital" : des patients désemparés face au déremboursement d'un médicament contre le cancer du sein](https://news.google.com/rss/articles/CBMikAJBVV95cUxNMW9wTHFuLUxnX1VmZlN0SUMxSUNvTEFQRVphckM1V19KbjUta3d2WU4xdFhfOGlPUDRiMnZ2UFh2TEN3N3VoRHJsQXE3Z095V1duNkY5c1NKQlJpcjVFSEtINjVKb0ZEZzlCb0xacXhCallfQXc3M1ZOenN1aHBxWk9OZTlhaHZiWlpNbUlNVy0yNHkwalVuZ0V0aTJHM2JHUDdMajBEcEFMZkktaC16ajh2cVRna3NZOGNMZGRqb01TQXlEcjZzRy1DWTB2YThVdTBoSXhkVDRIckxaU2lBaDlWYTQ1VGg3RHVIa0lxaUVfdWZoMWJROWhuQ2dVWTNjaURZVENvRUYyd0VEQWhlMQ?oc=5)
 
 2026-12-15 <span class="news-indication-tag">cancer</span>
 
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L2)</span>
 
-Source: [franceinfo](https://news.google.com/rss/articles/CBMikAJBVV95cUxNMW9wTHFuLUxnX1VmZlN0SUMxSUNvTEFQRVphckM1V19KbjUta3d2WU4xdFhfOGlPUDRiMnZ2UFh2TEN3N3VoRHJsQXE3Z095V1duNkY5c1NKQlJpcjVFSEtINjVKb0ZEZzlCb0xacXhCallfQXc3M1ZOenN1aHBxWk9OZTlhaHZiWlpNbUlNVy0yNHkwalVuZ0V0aTJHM2JHUDdMajBEcEFMZkktaC16ajh2cVRna3NZOGNMZGRqb01TQXlEcjZzRy1DWTB2YThVdTBoSXhkVDRIckxaU2lBaDlWYTQ1VGg3RHVIa0lxaUVfdWZoMWJROWhuQ2dVWTNjaURZVENvRUYyd0VEQWhlMQ?oc=5)
+Source: [Franceinfo](https://news.google.com/rss/articles/CBMikAJBVV95cUxNMW9wTHFuLUxnX1VmZlN0SUMxSUNvTEFQRVphckM1V19KbjUta3d2WU4xdFhfOGlPUDRiMnZ2UFh2TEN3N3VoRHJsQXE3Z095V1duNkY5c1NKQlJpcjVFSEtINjVKb0ZEZzlCb0xacXhCallfQXc3M1ZOenN1aHBxWk9OZTlhaHZiWlpNbUlNVy0yNHkwalVuZ0V0aTJHM2JHUDdMajBEcEFMZkktaC16ajh2cVRna3NZOGNMZGRqb01TQXlEcjZzRy1DWTB2YThVdTBoSXhkVDRIckxaU2lBaDlWYTQ1VGg3RHVIa0lxaUVfdWZoMWJROWhuQ2dVWTNjaURZVENvRUYyd0VEQWhlMQ?oc=5)
+
+---
+
+### [Cancer de l’œsophage : ces signes avant-coureurs qui doivent alerter - Marie Claire](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYzBMVDJ4b0Vsbko4RnZRaFNaODUwazR4STNfRFVjVnJ0Zk9jZTllWFktQzE1MGprX3ByTnlyRlVSQnluM0JIT3RxRTI3Z1oyTXJIYnVMUFdISTVQcVZ5c2s0M0NRWUJQcGp6dGpwQVA5bW9EU0F0SjV0dmR5eFdldHNHTGZBTXJwY0ZmZURzSTVWVlJFdnpPUGd4a0Y5RXNPMEx6aGF4Nzg4LVAyMFN0TUdOVDdiQ0xCWEEyTkpyNWs?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L2)</span>
+
+Source: [Marie Claire](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYzBMVDJ4b0Vsbko4RnZRaFNaODUwazR4STNfRFVjVnJ0Zk9jZTllWFktQzE1MGprX3ByTnlyRlVSQnluM0JIT3RxRTI3Z1oyTXJIYnVMUFdISTVQcVZ5c2s0M0NRWUJQcGp6dGpwQVA5bW9EU0F0SjV0dmR5eFdldHNHTGZBTXJwY0ZmZURzSTVWVlJFdnpPUGd4a0Y5RXNPMEx6aGF4Nzg4LVAyMFN0TUdOVDdiQ0xCWEEyTkpyNWs?oc=5)
 
 ---
 
@@ -171,6 +211,16 @@ Source: [Libération](https://news.google.com/rss/articles/CBMimgJBVV95cUxOOFo1U
 
 ---
 
+### [Boire votre café à une température trop élevée pourrait multiplier par trois le risque d'avoir un cancer de l'oesophage, selon une étude menée par l'université d'Oxford](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPajZ0bVZleGVzSl9TNnVGYWZYVElua0NfTDlmNkR4X2VIRThITUVGRExOUEhocUNDSmFBLUlhOUdGb0VLWlpFZXVXVWF4aGk3N0hZaDVlcnoybEpIaWkwbW5KV3M1OTNLRTBPaERybTVuZVdERll3ZVhWV3ZWa0diMzdFT3RPa2k1TDBKOW1BOWJxTkdmenlHR3NRZ3JRVjE0dk1DTG15eGV6THU0bjltSXR0bnFPQVd6MnFLY2FVVE51NFFkUXQ4dF9jY3o3UEowck1JWU95ZGdiUnA1UzJHVHAxeEM2RG94QURFb0pFSUFacGhnY3h3?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L2)</span>
+
+Source: [Cosmopolitan.fr](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPajZ0bVZleGVzSl9TNnVGYWZYVElua0NfTDlmNkR4X2VIRThITUVGRExOUEhocUNDSmFBLUlhOUdGb0VLWlpFZXVXVWF4aGk3N0hZaDVlcnoybEpIaWkwbW5KV3M1OTNLRTBPaERybTVuZVdERll3ZVhWV3ZWa0diMzdFT3RPa2k1TDBKOW1BOWJxTkdmenlHR3NRZ3JRVjE0dk1DTG15eGV6THU0bjltSXR0bnFPQVd6MnFLY2FVVE51NFFkUXQ4dF9jY3o3UEowck1JWU95ZGdiUnA1UzJHVHAxeEM2RG94QURFb0pFSUFacGhnY3h3?oc=5)
+
+---
+
 ### [« Une mobilisation au-delà des espérances » : au Tour du Parc, des bonnets solidaires pour les femmes touchées par le cancer - Le Télégramme](https://news.google.com/rss/articles/CBMilwJBVV95cUxNNXNCenltT3Mzd2tJcllPbU96V2Q2X0sycUtlME9BMWUtbzBTWDlYLVFabTh4UE9Pd2Z0elE5RjNXM0pneGNkRThkaWFtcl9yQ295eUdWNlZhSFVRYVRTcFRwdVpxaFpBWVRjRkJmdHM0Wl8wSURfTl9Xay1ZNnd0NVh6MlNta2FBbEc2RHBjWE9oN29JVFVrMzg3ODR3Z3R1V3p4R1d4S0c1WVViRnpUZVQyZHdVOHZRelhmdzI1bWtMaFhOVTZValpMQ0VYRXlQZ25LRndkRGo4aFNya0Y4Y3k0NURjX3hyeEN1eWRtSVJZUV9zMGl6dlIyc0hkUndoRTRnSjZHUEw2OEtZM2RpaHdJcG9IMEE?oc=5)
 
 2026-12-14 <span class="news-indication-tag">cancer</span>
@@ -188,6 +238,16 @@ Source: [Le Télégramme](https://news.google.com/rss/articles/CBMilwJBVV95cUxNN
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L2)</span>
 
 Source: [Actu.fr](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQb0ZYNzhTOVpwNmNDRnlTTmJzUUFVamxMSDVMNnB5ck5GVTdsWUE2dTZUTk1MQW96cTVtVnRLMHAyTjJ3MVN0X0trVEQzSkFQZmlfZ3lJaUtPOThNazJwVkNOaEFWYUZCQUFvekpJSXhORnNFWG9GdW9ockVBT0FSYVlPVmZQWllhNkt5TTNMUXl5YXE2eTZMajFCSDBpdV9iREhoQzZfMFJUd2lRLWFJMmZoaGVkUHRRNjhuN1UtdGlJUlpkWkJHN1l6eWFRTEZBM09UanBIY1AtRlR4QUZXTzJHUQ?oc=5)
+
+---
+
+### [Vitamine D : corriger une carence pourrait réduire la mortalité par cancer - Pourquoi Docteur](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNVpXb2pLRUQ2OE0zR0R6aVlHbmtPckthWUc0R2xRQUJ0N1dXR3RnR3JBX0N2RHVOYmI4VjE1b2JFZ3ZyMEd5STRYTDlRcEtMTmduNHdXVkx0UVNOeFZud3ozeVVRSEY2djhEd1dwS3d1WlR4M0R6Tm9BVFM2alBHWEcyV3Y5QWx4SVpnRzIxXzVqQ3hEUlNEXy1uNEJ4WXJlQzhuTC1Sd1VCVEd3UFl1a2RsTGhhMHpkNmx1ek5aX3U?oc=5)
+
+2026-12-14 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L2)</span>
+
+Source: [Pourquoi Docteur](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNVpXb2pLRUQ2OE0zR0R6aVlHbmtPckthWUc0R2xRQUJ0N1dXR3RnR3JBX0N2RHVOYmI4VjE1b2JFZ3ZyMEd5STRYTDlRcEtMTmduNHdXVkx0UVNOeFZud3ozeVVRSEY2djhEd1dwS3d1WlR4M0R6Tm9BVFM2alBHWEcyV3Y5QWx4SVpnRzIxXzVqQ3hEUlNEXy1uNEJ4WXJlQzhuTC1Sd1VCVEd3UFl1a2RsTGhhMHpkNmx1ek5aX3U?oc=5)
 
 ---
 
@@ -228,6 +288,16 @@ Source: [RMC](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNdUtEMnZXaDE3a
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L2)</span>
 
 Source: [E-Sante.fr](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRmItYmhqTVZia0ZIQ2dmR3U4enM1ajhjVkhsWW1HOF9pMXg1Vl9EY3BBMjNKU3RKaklBRlZUZUNWZXRLb3lhanpLS3paU0RHbUNrc01maDhNZTJ5eFVPUnlNZTJPSEgtX2xUSncxTGt5NHJMSjVocGZYYllsWnhOSXVWNTJEaDA0VHItWWY2NmpmU0VqMkxBbmhINWJtNnUxTjdQa1BWajQxeTJ6VHJ4dVlRSVA2cTd2VVVrZWRVMm5sTl9FVDlXaVM5c203MXlTaU5iOQ?oc=5)
+
+---
+
+### [Manquer de cette vitamine peut augmenter le risque de mourir d'un cancer](https://news.google.com/rss/articles/CBMisgFBVV95cUxONkQxY1hmTlN0THBTUzZYMUU1bTU0TTJydlNMa05ZTEwzWkZFTXBmWE9Rd3RjQkhza3R4Uzk3UHp2ck8xb1AyUzBpVTRSSS05SldyTUY3VmYza0NaZndmbi0yMXpJbm0tSDhyS2k4QTVYblNMZ29KRXVSX3VCcjFldzdmVWNMU21VTkM3VVN4X1d4QnhHU0xyRjZyeGNRMjJnVm5BREVRM1NMa1hPME1ha05B?oc=5)
+
+2026-12-12 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L2)</span>
+
+Source: [Cosmopolitan.fr](https://news.google.com/rss/articles/CBMisgFBVV95cUxONkQxY1hmTlN0THBTUzZYMUU1bTU0TTJydlNMa05ZTEwzWkZFTXBmWE9Rd3RjQkhza3R4Uzk3UHp2ck8xb1AyUzBpVTRSSS05SldyTUY3VmYza0NaZndmbi0yMXpJbm0tSDhyS2k4QTVYblNMZ29KRXVSX3VCcjFldzdmVWNMU21VTkM3VVN4X1d4QnhHU0xyRjZyeGNRMjJnVm5BREVRM1NMa1hPME1ha05B?oc=5)
 
 ---
 
@@ -468,76 +538,6 @@ Source: [France TV](https://news.google.com/rss/articles/CBMitAFBVV95cUxNOVRnTHl
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L2)</span>
 
 Source: [France TV](https://news.google.com/rss/articles/CBMisgFBVV95cUxPUXNCUFo4M3RzYzdVaU9ENTBnaTVvT1pqeG9SeC11UFdhYVBFYkpzSkFjeEExY2JOVVliek1vSkpoNXdaSFFRTHduTUh3MVZLMF9QaGhYTUt6N2hyZzlSNEJaNkJtRGIxbFVFVWptZ0NEbmdfYzhLbHJlMnRtVF9ia1pRV0o1SWZ2eGtfd1gwZjU5dm50aDJIUHpFTmxodnJNZDc2Tm1lNmJHdlA2NHpZRXdB?oc=5)
-
----
-
-### [Isabelle Matuidi est en rémission d’un cancer : « J’avais cette intime conviction que j’allais y arriver - La Voix du Nord](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMTN2T21CbDVTWW02azloSFI5TC1KaXpaeTlOX3VMNEtscXVvT196dzJDNzlVX0NrdjVSTUFUMnJZbjA0YjREYU9RTS1CY2tpMjZ4THNJalZLaTdlWlVzM3lUU21MMU1leXhRMFU5cXU0NGR5MmszSFp5VHY0dVZNdm95R0hWa2sxUEVlVHJnYVRadVpxVXJ4ajhHYndCNjdTOHd1MENlNmFkTXIyRW9GclhnLVR6VnFPXzdSeGlZdU5lT2haSFF4cmNqcUJ6ODJkZEQzSg?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L2)</span>
-
-Source: [La Voix du Nord](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMTN2T21CbDVTWW02azloSFI5TC1KaXpaeTlOX3VMNEtscXVvT196dzJDNzlVX0NrdjVSTUFUMnJZbjA0YjREYU9RTS1CY2tpMjZ4THNJalZLaTdlWlVzM3lUU21MMU1leXhRMFU5cXU0NGR5MmszSFp5VHY0dVZNdm95R0hWa2sxUEVlVHJnYVRadVpxVXJ4ajhHYndCNjdTOHd1MENlNmFkTXIyRW9GclhnLVR6VnFPXzdSeGlZdU5lT2haSFF4cmNqcUJ6ODJkZEQzSg?oc=5)
-
----
-
-### [Journée mondiale contre le cancer 2027 : les cancers chez les jeunes adultes - HUG - Hôpitaux universitaires de Genève](https://news.google.com/rss/articles/CBMilwFBVV95cUxPRG8wNGlFT0hnMFJKcFpCMjlXN0Y2LWFWMl9QT0VqT0ZTOTZ6RUw4THdwSW4zNFJYRzJJWEJlcC1GRm1nMlM3MjJxc1RPM0dES0hzYkVMYnk2NkVjZTFYQ3Z1X1JFcVgyc0tlVXctUkVRVG9IQjdOQ2xsZGJYRUROb1dSczFhZU1JSGRUNXRQYW1qSnJnWTlj?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L2)</span>
-
-Source: [HUG - Hôpitaux universitaires de Genève](https://news.google.com/rss/articles/CBMilwFBVV95cUxPRG8wNGlFT0hnMFJKcFpCMjlXN0Y2LWFWMl9QT0VqT0ZTOTZ6RUw4THdwSW4zNFJYRzJJWEJlcC1GRm1nMlM3MjJxc1RPM0dES0hzYkVMYnk2NkVjZTFYQ3Z1X1JFcVgyc0tlVXctUkVRVG9IQjdOQ2xsZGJYRUROb1dSczFhZU1JSGRUNXRQYW1qSnJnWTlj?oc=5)
-
----
-
-### ["Comme une seconde naissance": la femme de Blaise Matuidi annonce être en rémission après son cancer - RMC Sport](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOa0M2MnJtUVZKMXNkajZYYnF4QW1NN1hlVkRLOUlhY2R1TGhuSWNvRFpzbXBxbkJvNlRLTzljMEd3djA3a0cydVk0RFpvc1FkWDFrMWNIcl9Pb05BZGUzRGV2b2JRZ0R4YWFkY0E0YlBFV0twVnNFZFNfeXlrenk0YVQ0Y193cVg5aDdzYU9XNjNjLXRiWVlKcHRKckhMejh2VW9Mbk5TWGNIaEVkcVZWNmVYelRfZV9WYVJzcEdiN0ZZTElzYmw2LWdSYlNJNGtyanVYY0U0YWFVekNlMGdPVWNrYkdVbDd2T2c?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L2)</span>
-
-Source: [RMC Sport](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOa0M2MnJtUVZKMXNkajZYYnF4QW1NN1hlVkRLOUlhY2R1TGhuSWNvRFpzbXBxbkJvNlRLTzljMEd3djA3a0cydVk0RFpvc1FkWDFrMWNIcl9Pb05BZGUzRGV2b2JRZ0R4YWFkY0E0YlBFV0twVnNFZFNfeXlrenk0YVQ0Y193cVg5aDdzYU9XNjNjLXRiWVlKcHRKckhMejh2VW9Mbk5TWGNIaEVkcVZWNmVYelRfZV9WYVJzcEdiN0ZZTElzYmw2LWdSYlNJNGtyanVYY0U0YWFVekNlMGdPVWNrYkdVbDd2T2c?oc=5)
-
----
-
-### [Travail et cancer du sein : que révèlent les études scientifiques ? - Pourquoi Docteur](https://news.google.com/rss/articles/CBMisAFBVV95cUxNUEkyN2JYZDZON0pqWF9rWkJVTmxTSkVkaFpWV1pPZ0kyU2pHbF92R3hZckZwQ3hvYmkwdjdaOUtpeEM5WmRvbk1mWUM5RDNlUzRSX2QzcHlEMWtseGt1Snp5MEVaSVlmVzJFNkQ2enJCLXFLVVNtaVd0TmVYX0Z1YzZ2emU4ZDNKOXRUVHVEYVMwZ1RKS05MN0R6ekxrRmItanhBdVA1YTB5T1lVUEF5dg?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L2)</span>
-
-Source: [Pourquoi Docteur](https://news.google.com/rss/articles/CBMisAFBVV95cUxNUEkyN2JYZDZON0pqWF9rWkJVTmxTSkVkaFpWV1pPZ0kyU2pHbF92R3hZckZwQ3hvYmkwdjdaOUtpeEM5WmRvbk1mWUM5RDNlUzRSX2QzcHlEMWtseGt1Snp5MEVaSVlmVzJFNkQ2enJCLXFLVVNtaVd0TmVYX0Z1YzZ2emU4ZDNKOXRUVHVEYVMwZ1RKS05MN0R6ekxrRmItanhBdVA1YTB5T1lVUEF5dg?oc=5)
-
----
-
-### [Un homme de 57 ans souffre d'un cancer des tissus mous rechu dans le bras](https://news.google.com/rss/articles/CBMiswFBVV95cUxQTE96LUJTT2pCc1hYLUpDQ0ZzZ3hyMWp1WVdLQV9xNGU4bjl1UHBJUWNjYlVmWGdCZTc1SWdCQXhDVGs4cUNIMld2d2NmLVNMd2lHY1ZuWDZBM3dmTHc0aUllN3hrUmczOVl5Z3J0eExUSWlCdmpOc2JjemZoaFlQR2poU3ktM0RNWUVZSldha3FfdXl3MFRoNkp6aC0xRnpMdlM4UHMtRmN2Yk10M1BxLXRjZw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L2)</span>
-
-Source: [Laodong.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxQTE96LUJTT2pCc1hYLUpDQ0ZzZ3hyMWp1WVdLQV9xNGU4bjl1UHBJUWNjYlVmWGdCZTc1SWdCQXhDVGs4cUNIMld2d2NmLVNMd2lHY1ZuWDZBM3dmTHc0aUllN3hrUmczOVl5Z3J0eExUSWlCdmpOc2JjemZoaFlQR2poU3ktM0RNWUVZSldha3FfdXl3MFRoNkp6aC0xRnpMdlM4UHMtRmN2Yk10M1BxLXRjZw?oc=5)
-
----
-
-### [Collaboration pour améliorer la qualité des traitements contre le cancer à l'hôpital d'oncologie de Hô Chi Minh-Ville](https://news.google.com/rss/articles/CBMitgFBVV95cUxPOFZtMVE4QzF0Zy1LQ29pTThiQWRKc01NME0zRGpKWkVxMXAycGEyNk9EQzNlNHNrR0FURjAya0xXMjdhb1VmWDY5ODBLaVpvVnJMcGxGZUlPcEVaaFFxb3lNZHBPZGZxcGpxR2tlYkFlUEU2S1JlUUV5azZNYl9WQy1EcnpDZ2NXcjdlNEFIQ25reTVMcFl0QmpnU1lNNTZiUGN0VFZKcmJKeWZXYTFuaXFDWVlvZw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L2)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMitgFBVV95cUxPOFZtMVE4QzF0Zy1LQ29pTThiQWRKc01NME0zRGpKWkVxMXAycGEyNk9EQzNlNHNrR0FURjAya0xXMjdhb1VmWDY5ODBLaVpvVnJMcGxGZUlPcEVaaFFxb3lNZHBPZGZxcGpxR2tlYkFlUEU2S1JlUUV5azZNYl9WQy1EcnpDZ2NXcjdlNEFIQ25reTVMcFl0QmpnU1lNNTZiUGN0VFZKcmJKeWZXYTFuaXFDWVlvZw?oc=5)
-
----
-
-### [Le gala Arts with Purpose est de retour pour soutenir les patients atteints de cancer en Algarve. - Portugal Resident](https://news.google.com/rss/articles/CBMisgFBVV95cUxNVlhGeE1ZV0RjR0lSSlliS3JrX0tLTldSMlpocmEwM1p1dzRSeEhNNGZpRG1vTTRwZWhJemtEVjdMb21jdk1nRzRrdzAwcHNnLXhtY1ZDeGs4cXF0TEFPcDRZRFNmTWV0Zl91UTZ4TlZGT2lwYWt0UUFJLUQ0OUo5V1Nyd003THdILTRNODdHU3NkX29Sc2ZtTTd2QVBXbVJJVnB3a1lxUnZ2b3BQUUkxZlpB?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L2)</span>
-
-Source: [Portugal Resident](https://news.google.com/rss/articles/CBMisgFBVV95cUxNVlhGeE1ZV0RjR0lSSlliS3JrX0tLTldSMlpocmEwM1p1dzRSeEhNNGZpRG1vTTRwZWhJemtEVjdMb21jdk1nRzRrdzAwcHNnLXhtY1ZDeGs4cXF0TEFPcDRZRFNmTWV0Zl91UTZ4TlZGT2lwYWt0UUFJLUQ0OUo5V1Nyd003THdILTRNODdHU3NkX29Sc2ZtTTd2QVBXbVJJVnB3a1lxUnZ2b3BQUUkxZlpB?oc=5)
 
 ---
 

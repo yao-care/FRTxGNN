@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Milrinone. 9 indications prédites."
 permalink: /news/milrinone/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Actualités sur Milrinone
@@ -42,6 +42,26 @@ Cette page associe les indications prédites par l’IA pour Milrinone aux derni
 </div>
 
 ## Actualités associées (50)
+
+### [Photo : L'huile d'olive pourrait également agir sur certains mécanismes impliqués dans l'alopécie androgénétique. Certains de ses composants pourraient inhiber la 5-alpha réductase, une enzyme impliquée dans la chute de cheveux. Pexels](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RN3hJNElkTzRYdWpZR0Qxby1ia1pmMXZVNTA2cW1QZ3lQTnJtM3FoWTZEd1I0TExFTDhMbURhMTdsTFNGWjhQNnVYRFFqWE9WN2MzMVdKQnFhV3RI?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Alopécie</span>
+
+<span class="news-basis">Lien: “Alopécie” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L5)</span>
+
+Source: [Purepeople](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RN3hJNElkTzRYdWpZR0Qxby1ia1pmMXZVNTA2cW1QZ3lQTnJtM3FoWTZEd1I0TExFTDhMbURhMTdsTFNGWjhQNnVYRFFqWE9WN2MzMVdKQnFhV3RI?oc=5)
+
+---
+
+### [Qu'est-ce que la pelade, cette maladie qui provoque une chute de cheveux massive ? - Marie Claire](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbHF4UE45N19lWkZqR0NhLVRRMkh1TzFuWHI3T2txZGRvN2NLTzFYMU1hMWlacjhQMVVtdVpVblNNT2tDWk56Y3NTNWlRVS1BMlFZU2dGazI0NTQxcDh3aWNQUXJ0ZWRiSlpRRWp5T2MtamU3RkdKVDFkOWVKQVdocjJYUG9CUHRVbUFka0JZSC1zUGJtN055N3pmc0FpWkJVRGliZF9ITC0xX1BveV9KUmpwX3Q3dzVzaXVZdmI4WDk?oc=5)
+
+2026-12-15 <span class="news-indication-tag">chute de cheveux</span> <span class="news-indication-tag">pelade</span>
+
+<span class="news-basis">Lien: “chute de cheveux” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L5)</span>
+
+Source: [Marie Claire](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbHF4UE45N19lWkZqR0NhLVRRMkh1TzFuWHI3T2txZGRvN2NLTzFYMU1hMWlacjhQMVVtdVpVblNNT2tDWk56Y3NTNWlRVS1BMlFZU2dGazI0NTQxcDh3aWNQUXJ0ZWRiSlpRRWp5T2MtamU3RkdKVDFkOWVKQVdocjJYUG9CUHRVbUFka0JZSC1zUGJtN055N3pmc0FpWkJVRGliZF9ITC0xX1BveV9KUmpwX3Q3dzVzaXVZdmI4WDk?oc=5)
+
+---
 
 ### [Longtemps taboue, l’alopécie féminine est devenue une préoccupation esthétique majeure - Le Temps](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWFdUbWROWEZmclhUdmpWbzVTVGFIc09HcTdNZ2lrVjdueW5hSWhPZ1JLckRoOTUwZ2tiajBSYUlMbzN6cE5PYjZuWUkxUzQwUy1FWS1CeHRaanRVdTRhMUdxNkdNWFJBMEc0aVdJU09GQmxBRlV1ZFQ1aHpVN2xYcE9PUmFxQWxZYW5hTWNqVmpGTEVxZVJDUE9SR3JIQlZ3NDA1Vy1EVHd6TGY1V1BlVlkzX25UZ1JDZFFoOVNVRkw?oc=5)
 
@@ -520,26 +540,6 @@ Source: [Demócrata](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNZzdGSE
 <span class="news-basis">Lien: “maux de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L5)</span>
 
 Source: [Laodong.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxOREQ3bUxfZzF0aWlIZENfRE5GMXhESERyYi1aZkgxOVV6OHoyVUlUbS1UaTd3VFVuc25td2g3dXY4Z0RKLVlJOU5MQ0RfRERJb1UyS1BUYnNFcVdDUlVUalVpWWpVLTRmcWFQS0tCQllGN2pOZjNPT3AwY1JBS3FJQmtpYlJ0RGVGcGdGZDV0NkVycERpZVNaQXRfVUs?oc=5)
-
----
-
-### [AbbVie Reports Rapid Symptom Relief For Depression Candidate Bretisilocin And Positive Migraine Data](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNTk5tVUZ0ek16eERfTjNIZUFiNF84ZjhXc3RfOWtWNUp2alp4SV9JZEg0cWtDcG5mNnBGYkwzT3ZUNTJmS0NuLUFPSThRd2d2UmRKSWI4RUstc2NheGphYnZtTkI4WU0zR1dCM00zcmtVWk5aM1Q2MXFCeUh6OVJYbDJQd2tyQk9UbGFfTGtSTkhraUw3N2ttX01RMFUtdklFNzFTVUtjYzdMNmpIUUJGMGdrdXBfTTZCaUZGZ1lHak9pQnI5MG1NQ1ZtRm9WVW5xajJxQUhQU3dCMllPamFwa1l0aS1kOXpWN0hZZmdMUQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [TradingView](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNTk5tVUZ0ek16eERfTjNIZUFiNF84ZjhXc3RfOWtWNUp2alp4SV9JZEg0cWtDcG5mNnBGYkwzT3ZUNTJmS0NuLUFPSThRd2d2UmRKSWI4RUstc2NheGphYnZtTkI4WU0zR1dCM00zcmtVWk5aM1Q2MXFCeUh6OVJYbDJQd2tyQk9UbGFfTGtSTkhraUw3N2ttX01RMFUtdklFNzFTVUtjYzdMNmpIUUJGMGdrdXBfTTZCaUZGZ1lHak9pQnI5MG1NQ1ZtRm9WVW5xajJxQUhQU3dCMllPamFwa1l0aS1kOXpWN0hZZmdMUQ?oc=5)
-
----
-
-### [Maux de tête et irritations… 40 enfants et adolescents pris en charge après un dégagement de chlore dans une piscine de Montpellier](https://news.google.com/rss/articles/CBMizwJBVV95cUxQcjYwQnhWcVJhTWFXSnB4aFVsY1NSbS1sdlpHY1Jscnlhd1o1VHhaUmtBb052SGJSZWV4V09uMWhEQmNQaFFvd0oybVNMdnVrcGxPM01ZUTdDbHZFNlhsWkFZTURlYmd2MUh0dlBOZHJ4clJNcVc1ZW5pT3pGR2JRV19NdmY5Z0k2SVdlZWc0NXFHRmZJWHdUc2tTdlZwc3FfT1A1U1BjRFBHMkg4NUNaRTBFWDVmanBkelBnYzJQMGVEVlBVUDI5bzlRcGR6OTFXSDhLMzAyMXJpMjAzRkg3eFNjbVB0X1dxdDc0SmNpLTlXOFpTYkVVN2x2UG9VUzl1UTBsemRXMDhSWlVtcGFDcmUtMU9FQ05kb1pYeGxVNF9vdkVoenVpX2Q3YXVMVkFRZ1l1RU9uaUFGRi05ZzdIeU5iQU8xeFBSNkNxeHJhOA?oc=5)
-
-2026-11-30 <span class="news-indication-tag">maux de tête</span>
-
-<span class="news-basis">Lien: “maux de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L5)</span>
-
-Source: [Ouest-France](https://news.google.com/rss/articles/CBMizwJBVV95cUxQcjYwQnhWcVJhTWFXSnB4aFVsY1NSbS1sdlpHY1Jscnlhd1o1VHhaUmtBb052SGJSZWV4V09uMWhEQmNQaFFvd0oybVNMdnVrcGxPM01ZUTdDbHZFNlhsWkFZTURlYmd2MUh0dlBOZHJ4clJNcVc1ZW5pT3pGR2JRV19NdmY5Z0k2SVdlZWc0NXFHRmZJWHdUc2tTdlZwc3FfT1A1U1BjRFBHMkg4NUNaRTBFWDVmanBkelBnYzJQMGVEVlBVUDI5bzlRcGR6OTFXSDhLMzAyMXJpMjAzRkg3eFNjbVB0X1dxdDc0SmNpLTlXOFpTYkVVN2x2UG9VUzl1UTBsemRXMDhSWlVtcGFDcmUtMU9FQ05kb1pYeGxVNF9vdkVoenVpX2Q3YXVMVkFRZ1l1RU9uaUFGRi05ZzdIeU5iQU8xeFBSNkNxeHJhOA?oc=5)
 
 ---
 

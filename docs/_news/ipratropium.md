@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Ipratropium. 9 indications prédites."
 permalink: /news/ipratropium/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-16
 ---
 
 # Actualités sur Ipratropium
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Ipratropium ?">
-<strong>Ipratropium</strong> compte actuellement <strong>2 articles d’actualité</strong> et 9 indications prédites.
+<strong>Ipratropium</strong> compte actuellement <strong>4 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Cette page associe les indications prédites par l’IA pour Ipratropium aux der
 <p><a href="{{ '/drugs/ipratropium/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (2)
+## Actualités associées (4)
+
+### [Une piqûre d'abeille a provoqué un choc anaphylactique chez un homme de 91 ans.](https://news.google.com/rss/articles/CBMif0FVX3lxTE1VWHFJX1BRRHFwLXVhUFBYQ1p1cWRXUHRyTEY1T1hfN3VZcWc0SjJhUFBJT1ZWT3o5azhpeGl4UkpHVTV3MGxqeW13SFc1QUlsR3BwMkc0V1F3WG1BMFZsWFphbFV6bHNuZnVEd3VfRWpaLVdoSDFJTFpHVWVvbTQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">choc anaphylactique</span>
+
+<span class="news-basis">Lien: “choc anaphylactique” → indication prédite «&nbsp;Anaphylaxie (anaphylaxis)&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE1VWHFJX1BRRHFwLXVhUFBYQ1p1cWRXUHRyTEY1T1hfN3VZcWc0SjJhUFBJT1ZWT3o5azhpeGl4UkpHVTV3MGxqeW13SFc1QUlsR3BwMkc0V1F3WG1BMFZsWFphbFV6bHNuZnVEd3VfRWpaLVdoSDFJTFpHVWVvbTQ?oc=5)
+
+---
+
+### [Un homme âgé souffre d'un grave choc anaphylactique après avoir été piqué par une abeille.](https://news.google.com/rss/articles/CBMid0FVX3lxTE00MlpZRGJobnloSWdrQWk5dzExYlVpQlR0WGQ5Q0pIWlBQWlZ0SkVhMFQ5U3JjT1M5TllCU09rOEU5Q3NSbngxeFRBNEJmemhoMGtHVDJzeWdpemVnaVRIYmVFa3RFTHVzeG1qZ3d0LTdSaXlfWk1Z?oc=5)
+
+2026-12-15 <span class="news-indication-tag">choc anaphylactique</span>
+
+<span class="news-basis">Lien: “choc anaphylactique” → indication prédite «&nbsp;Anaphylaxie (anaphylaxis)&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE00MlpZRGJobnloSWdrQWk5dzExYlVpQlR0WGQ5Q0pIWlBQWlZ0SkVhMFQ5U3JjT1M5TllCU09rOEU5Q3NSbngxeFRBNEJmemhoMGtHVDJzeWdpemVnaVRIYmVFa3RFTHVzeG1qZ3d0LTdSaXlfWk1Z?oc=5)
+
+---
 
 ### [Se sachant allergique, une adolescente de 14 ans se laisse tout de même tenter par une part de pizza et succombe à un choc anaphylactique](https://news.google.com/rss/articles/CBMixAJBVV95cUxOdjlvczZxZ1lCa3ZSeFV5VHJWdlZNWW1WSWJ2MndSekJ1SlN1ampuVUxCS1pZYm50UFllUFRHTDAyRXJsN1JYQ1Q0MTNsRUdIV1oxTVNZT2U5NEMwU0JqdTNxYVJmNTVfRWZTTDduUmlBYkFGc1owS0xLamk2ZEhwS0M5RURLQXNIYjl5bXRhdDBkVHR0SWhBSWRYaW5XOExPQjY2X0p6S3NSRnZrRXFlSVVkVnZjQUZSWkJEX0lVQXkxSjFaaW9BYlo3ci1uQldHNDA1ZmFWQnRtN2hvMUh0bXhCRUZnSHRyVng4U0h4RnZEbzBrRjMxUEtydmEwVmZHZk1fUm5nMXZhYnJBZl9wYk5ubnpzTlpFWllOWTBMWVhzN3BsUnBVc2Nsd1RvZ0R0d1FUb2lXbVJJbmN4c05pWEdGU0Y?oc=5)
 

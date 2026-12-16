@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur covid long (sequela of covid-19)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur covid long (sequela of covid-19). 11 articles, 2 médicaments associés."
+description: "Actualités santé sur covid long (sequela of covid-19). 13 articles, 2 médicaments associés."
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-16
 ---
 
 # Actualités sur covid long (sequela of covid-19)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent covid long (sequela of covid-19) ?">
-<strong>covid long (sequela of covid-19)</strong> compte actuellement <strong>11 articles d’actualité</strong> et 2 médicaments associés.
+<strong>covid long (sequela of covid-19)</strong> compte actuellement <strong>13 articles d’actualité</strong> et 2 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;covid long&nb
 </ul>
 </div>
 
-## Actualités associées (11)
+## Actualités associées (13)
+
+### [Covid long : comprendre les symptômes et la prise en charge - Harmonie Santé](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdzRlWTlieFZoUzE1cjdIWFVjVXhwbVAyaDdmZm0wd0l4ZERnZEFiOUR5WmlvU1JmVEEwcTFQdVlnd0J5OVlXaWZkX29CX3ZxUUVJSFdWdVJOcWRlUHVCMXQ3Y2tPX2FBaHJQb1czM1l1OGJ5eDdBbjlNTWhMU3lkNmtJSS1SamFDUWlhRTRhSWNLZ0s0dHo4QzFXVlhtQUJBeDMzYlNhTzBVdlU?oc=5)
+
+2026-12-16
+
+Source: [Harmonie Santé](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdzRlWTlieFZoUzE1cjdIWFVjVXhwbVAyaDdmZm0wd0l4ZERnZEFiOUR5WmlvU1JmVEEwcTFQdVlnd0J5OVlXaWZkX29CX3ZxUUVJSFdWdVJOcWRlUHVCMXQ3Y2tPX2FBaHJQb1czM1l1OGJ5eDdBbjlNTWhMU3lkNmtJSS1SamFDUWlhRTRhSWNLZ0s0dHo4QzFXVlhtQUJBeDMzYlNhTzBVdlU?oc=5)
+
+---
+
+### [Le sémaglutide sera testé contre le Covid long dans l’essai Tame LC](https://news.google.com/rss/articles/CBMijAFBVV95cUxQMlZqY2ZSQ3pYd2dOMDdHX3NQYlVKWWRTUHBGRVJjWGJGSlhVc0dabk5TMFo3VnQ3dEhEUDZ5VWtmTkJCeF9qb2xxTDZ0LTJzSEVXTEdpV0ZSME51bVh2ZThpSmRwdW9FM0RhSHRqdnlXMzV1OEFfTmZHV3ZpOTVteTFxdVljTVFUc1l0Mg?oc=5)
+
+2026-12-16
+
+Source: [Kosovarja](https://news.google.com/rss/articles/CBMijAFBVV95cUxQMlZqY2ZSQ3pYd2dOMDdHX3NQYlVKWWRTUHBGRVJjWGJGSlhVc0dabk5TMFo3VnQ3dEhEUDZ5VWtmTkJCeF9qb2xxTDZ0LTJzSEVXTEdpV0ZSME51bVh2ZThpSmRwdW9FM0RhSHRqdnlXMzV1OEFfTmZHV3ZpOTVteTFxdVljTVFUc1l0Mg?oc=5)
+
+---
 
 ### [Novo Nordisk et les NIH lancent un essai de l'ingrédient de médicament pour la perte de poids pour le Covid long. - Quartz en Français](https://news.google.com/rss/articles/CBMiekFVX3lxTE5mU2puVXNFaFNfTDNpeE1yaFJTdTRzemxkYmNaYnlPV0ZZaEYxM0F1enhRM1c4NG1Dc2dnaHBVQzNjWG9ZY0tCc1RBdGtGU1Zad1pXLUh2aFFaM1pIcnA2Qm9wdVppOS1LOFkyb1Z4TnF4bkVwajkyRDd3?oc=5)
 

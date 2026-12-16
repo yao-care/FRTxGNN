@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Triamterene. 5 indications prédites."
 permalink: /news/triamterene/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # Actualités sur Triamterene
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Triamterene ?">
-<strong>Triamterene</strong> compte actuellement <strong>16 articles d’actualité</strong> et 5 indications prédites.
+<strong>Triamterene</strong> compte actuellement <strong>17 articles d’actualité</strong> et 5 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Cette page associe les indications prédites par l’IA pour Triamterene aux der
 <p><a href="{{ '/drugs/triamterene/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (16)
+## Actualités associées (17)
+
+### [13 000 enfants atteints de cardiopathie congénitale ont bénéficié d'un soutien pour une intervention chirurgicale.](https://news.google.com/rss/articles/CBMijAFBVV95cUxOSW9SWVoyWEprTEZZS0FUUFhBUk1qMW84QTJkMnUzcWdBRWVtOFRQSHlDOVRCQWE2WlBhVzNOWmhic083R3BwQU0zWUEwQmJtTlBQNkgtdG9zV05QYkVrZVhTRWZMb1VBdGQyLVdyLU16Y19ZT2ZEaWE0MkxuYk5tbHdqZWV4djR6WWQ4Qg?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cardiopathie</span>
+
+<span class="news-basis">Lien: “cardiopathie” → indication prédite «&nbsp;chronic pulmonary heart disease&nbsp;» (L4)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxOSW9SWVoyWEprTEZZS0FUUFhBUk1qMW84QTJkMnUzcWdBRWVtOFRQSHlDOVRCQWE2WlBhVzNOWmhic083R3BwQU0zWUEwQmJtTlBQNkgtdG9zV05QYkVrZVhTRWZMb1VBdGQyLVdyLU16Y19ZT2ZEaWE0MkxuYk5tbHdqZWV4djR6WWQ4Qg?oc=5)
+
+---
 
 ### [Après seulement deux jours de fièvre et de toux, la femme a développé une insuffisance cardiaque sévère, avec un pronostic défavorable.](https://news.google.com/rss/articles/CBMilwFBVV95cUxNUE9HcmZDYng0WEM1TTkwcVNYMTVlX1haeFRybjh1MkozYlExcElDNldZNUxlQi1NYkQyeXNTbnJfS3RXVVJCeTNrd3NEXzhqQ2E5LWhVanU5N1IxZjZhaVdxd3F4bTAwbW1lTjVFQXlWY2dhS2Q2aFpjWmVMcnQybng5TmhEQkJzdXlkaFM5TTZPNTVldlVN?oc=5)
 

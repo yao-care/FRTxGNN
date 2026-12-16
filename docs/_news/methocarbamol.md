@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Methocarbamol. 10 indications prédites."
 permalink: /news/methocarbamol/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Actualités sur Methocarbamol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Methocarbamol ?">
-<strong>Methocarbamol</strong> compte actuellement <strong>4 articles d’actualité</strong> et 10 indications prédites.
+<strong>Methocarbamol</strong> compte actuellement <strong>6 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Cette page associe les indications prédites par l’IA pour Methocarbamol aux d
 <p><a href="{{ '/drugs/methocarbamol/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (4)
+## Actualités associées (6)
+
+### [Une piqûre d'abeille a provoqué un choc anaphylactique chez un homme de 91 ans.](https://news.google.com/rss/articles/CBMif0FVX3lxTE1VWHFJX1BRRHFwLXVhUFBYQ1p1cWRXUHRyTEY1T1hfN3VZcWc0SjJhUFBJT1ZWT3o5azhpeGl4UkpHVTV3MGxqeW13SFc1QUlsR3BwMkc0V1F3WG1BMFZsWFphbFV6bHNuZnVEd3VfRWpaLVdoSDFJTFpHVWVvbTQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">choc anaphylactique</span>
+
+<span class="news-basis">Lien: “choc anaphylactique” → indication prédite «&nbsp;Anaphylaxie (anaphylaxis)&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE1VWHFJX1BRRHFwLXVhUFBYQ1p1cWRXUHRyTEY1T1hfN3VZcWc0SjJhUFBJT1ZWT3o5azhpeGl4UkpHVTV3MGxqeW13SFc1QUlsR3BwMkc0V1F3WG1BMFZsWFphbFV6bHNuZnVEd3VfRWpaLVdoSDFJTFpHVWVvbTQ?oc=5)
+
+---
+
+### [Un homme âgé souffre d'un grave choc anaphylactique après avoir été piqué par une abeille.](https://news.google.com/rss/articles/CBMid0FVX3lxTE00MlpZRGJobnloSWdrQWk5dzExYlVpQlR0WGQ5Q0pIWlBQWlZ0SkVhMFQ5U3JjT1M5TllCU09rOEU5Q3NSbngxeFRBNEJmemhoMGtHVDJzeWdpemVnaVRIYmVFa3RFTHVzeG1qZ3d0LTdSaXlfWk1Z?oc=5)
+
+2026-12-15 <span class="news-indication-tag">choc anaphylactique</span>
+
+<span class="news-basis">Lien: “choc anaphylactique” → indication prédite «&nbsp;Anaphylaxie (anaphylaxis)&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE00MlpZRGJobnloSWdrQWk5dzExYlVpQlR0WGQ5Q0pIWlBQWlZ0SkVhMFQ5U3JjT1M5TllCU09rOEU5Q3NSbngxeFRBNEJmemhoMGtHVDJzeWdpemVnaVRIYmVFa3RFTHVzeG1qZ3d0LTdSaXlfWk1Z?oc=5)
+
+---
 
 ### [Bilan sanguin de l'uvéite : ce qu'une deuxième poussée change - Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMijgFBVV95cUxOSk1LMVk5UzNyTmlwc203cTJVNF9tY0gxNkRJekVzUlVmRi04ZXhjM3Fka3QzMHRXaXhuM1hMU1AwODJ2MlFOWm5BSFJESl9GLVh1QzRTVTE5Szk3aVpMZHFkY3kyT0JJc0VxOW5KUlh3ZFA4QjFsdnl6RDE5OExtRl81NEpmMHVHX0JfN2NR?oc=5)
 
