@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur méningite (infectious meningitis)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur méningite (infectious meningitis). 31 articles, 1 médicaments associés."
+description: "Actualités santé sur méningite (infectious meningitis). 34 articles, 1 médicaments associés."
 permalink: /news/infectious-meningitis/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Actualités sur méningite (infectious meningitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent méningite (infectious meningitis) ?">
-<strong>méningite (infectious meningitis)</strong> compte actuellement <strong>31 articles d’actualité</strong> et 1 médicaments associés.
+<strong>méningite (infectious meningitis)</strong> compte actuellement <strong>34 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;méningite&nb
 </ul>
 </div>
 
-## Actualités associées (31)
+## Actualités associées (34)
+
+### [Un homme de 65 ans est atteint de méningite tuberculeuse ; les médecins mettent en garde contre les signes à ne pas ignorer.](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQkZGS0ctU25FUE5DT1RNanlnSExWME85OW5QOS1KVDVJWkgyQzFweW5zU0tTRTJCenJIYTEyUHp2UkJaNHgxR0ZlTlBHOFU4R3c4M3d4aFFiV0VXMVlEVDZhaTJaRmlUOThnTjdranh6bG1HR1AzcXZYdVhZVzZKaEhjaG56aXZlUWs3ZklCZkVpRENWZWpqaUpjS0lXRkphU21QbER6M2d1QQ?oc=5)
+
+2026-12-16
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQkZGS0ctU25FUE5DT1RNanlnSExWME85OW5QOS1KVDVJWkgyQzFweW5zU0tTRTJCenJIYTEyUHp2UkJaNHgxR0ZlTlBHOFU4R3c4M3d4aFFiV0VXMVlEVDZhaTJaRmlUOThnTjdranh6bG1HR1AzcXZYdVhZVzZKaEhjaG56aXZlUWs3ZklCZkVpRENWZWpqaUpjS0lXRkphU21QbER6M2d1QQ?oc=5)
+
+---
+
+### [Protéger proactivement les enfants contre le risque de méningite à méningocoque.](https://news.google.com/rss/articles/CBMihgFBVV95cUxOLVJPaHpHMHFEYU92ZWdFb1RPSTBwX0JTNEpVVnJMdW5uSGQwX0U5YVB5VVZKdzMzcVh6THZtVTh3Y1RaRzNQOTd5clI5THpqMHhCMUt2cDZsUUlXZWpEQWZzU0p6UDl1REFlNjVaZXRUN3hDbV9uVnkyZU1MSXJZc2JyWUtpQQ?oc=5)
+
+2026-12-15
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxOLVJPaHpHMHFEYU92ZWdFb1RPSTBwX0JTNEpVVnJMdW5uSGQwX0U5YVB5VVZKdzMzcVh6THZtVTh3Y1RaRzNQOTd5clI5THpqMHhCMUt2cDZsUUlXZWpEQWZzU0p6UDl1REFlNjVaZXRUN3hDbV9uVnkyZU1MSXJZc2JyWUtpQQ?oc=5)
+
+---
+
+### [Méningite : pourquoi la saison sèche est une période à risque](https://news.google.com/rss/articles/CBMihwFBVV95cUxPOEplTVRMSVFsdlpJT0t1Tl82SkxyeXJzSjFuWlQ3RExza09QZG1KSXhWN0hSMERqOVhuQ3dscGN6Y3lvYUdaSWFEZE9Jb0hVNmxiUm9ubG5pbjU2RXFrQUZzNUFoVkg1a3FVN05WWFVSRzM0Nnk5c24zaTFnS0FVTUx5YmZ5V28?oc=5)
+
+2026-12-15
+
+Source: [Gnatepe](https://news.google.com/rss/articles/CBMihwFBVV95cUxPOEplTVRMSVFsdlpJT0t1Tl82SkxyeXJzSjFuWlQ3RExza09QZG1KSXhWN0hSMERqOVhuQ3dscGN6Y3lvYUdaSWFEZE9Jb0hVNmxiUm9ubG5pbjU2RXFrQUZzNUFoVkg1a3FVN05WWFVSRzM0Nnk5c24zaTFnS0FVTUx5YmZ5V28?oc=5)
+
+---
 
 ### [Prenez des mesures proactives pour prévenir et protéger les enfants contre la méningite à méningocoque.](https://news.google.com/rss/articles/CBMinwFBVV95cUxNajZwNFkxb2FtRXZzVHFyX0JYZ0w0ejBNd1pJTTFCbEtjWVRTaHAtTjh2a1NlZk9QWFlpQmtQV2RLN3k4ZlRac0ZBd2Z2Qjg1cXBrTTZOM2xjLTdDR2dzN0JZUkNtUHk5MXF3Q01hZnlrOVNNNGN5R0Mtd0RSMHNUbWZmZlU0VjJvOElraG9FYzdtVUpEQUxRalFQWkFhME0?oc=5)
 

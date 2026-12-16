@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Volanesorsen. 10 indications prédites."
 permalink: /news/volanesorsen/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Actualités sur Volanesorsen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Volanesorsen ?">
-<strong>Volanesorsen</strong> compte actuellement <strong>24 articles d’actualité</strong> et 10 indications prédites.
+<strong>Volanesorsen</strong> compte actuellement <strong>25 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Cette page associe les indications prédites par l’IA pour Volanesorsen aux de
 <p><a href="{{ '/drugs/volanesorsen/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (24)
+## Actualités associées (25)
+
+### [Protéger proactivement les enfants contre le risque de méningite à méningocoque.](https://news.google.com/rss/articles/CBMihgFBVV95cUxOLVJPaHpHMHFEYU92ZWdFb1RPSTBwX0JTNEpVVnJMdW5uSGQwX0U5YVB5VVZKdzMzcVh6THZtVTh3Y1RaRzNQOTd5clI5THpqMHhCMUt2cDZsUUlXZWpEQWZzU0p6UDl1REFlNjVaZXRUN3hDbV9uVnkyZU1MSXJZc2JyWUtpQQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">méningite</span> <span class="news-indication-tag">méningite à méningocoque</span>
+
+<span class="news-basis">Lien: “méningite à méningocoque” → indication prédite «&nbsp;meningococcal infection&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxOLVJPaHpHMHFEYU92ZWdFb1RPSTBwX0JTNEpVVnJMdW5uSGQwX0U5YVB5VVZKdzMzcVh6THZtVTh3Y1RaRzNQOTd5clI5THpqMHhCMUt2cDZsUUlXZWpEQWZzU0p6UDl1REFlNjVaZXRUN3hDbV9uVnkyZU1MSXJZc2JyWUtpQQ?oc=5)
+
+---
 
 ### [Maladie rare du foie : l’espoir renaît avec le feu vert européen pour le Yorlivi contre la cholangite sclérosante](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPZWFyalZ5NVJOMFU0czNxazZTM3RFRVpXRlFkaWlSTXZqdXY5eEI2RzJhUWhBN0VOQlBMcjhZeUNXUjBYWFVXOVdHdmNTRmdNTmhRQUNGRUFxZkxmNG0yM3NKRFJQMTk5eG92SWpLMlU3b2xCVlBET09OcVM2eURHa1hqZHk2SVVzUkZOYUkzdUNNTldyRHhmTUJzSENXcUhMVXBDOHE2ZWV1bUt3SGpMR3o1cng5VjlSd1hnM1dXMGpEUFJiYmpsQ1dIWG4zamItblBSSk5NUXIyX0prYUpXdnNoWmg1QjlZd3lRTC14T1FhLXlPZDJr?oc=5)
 

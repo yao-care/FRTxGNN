@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Oxaliplatin. 4 indications prédites."
 permalink: /news/oxaliplatin/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Actualités sur Oxaliplatin
@@ -38,6 +38,26 @@ Cette page associe les indications prédites par l’IA pour Oxaliplatin aux der
 
 ## Actualités associées (50)
 
+### [« Je soulageais les pieds de ma maman à l’hôpital » : Carole change de vie pour prendre soin des autres et se spécialise dans le cancer](https://news.google.com/rss/articles/CBMiqgJBVV95cUxQbkVwamRMRFNWRS1rRmR4M0xEOHpfYnQ2Z1g2U1BtVTBmeEhyb2RzU1lEMTJsdGNPcTJmVGpNTW0wODRLaUhFbEd5Nmt3MkpxQktWN2tvcXpfMmtnUjg4YmsxZ2tGSHpzS1doZjVOZ2lrdHBRNjVNeW1YWjAtTFV1MUFMUzVCNUVNWmF5ZTJkLUR4U3BnNHIwMndkSDEycjZmUGR6V1k1Wmk4V3YyTlgyaTU5ZHU3b19zcmdWYXRHMUdMbkUxZlZNUmZLTWVMSWtfalVFNkJhVkZNQ0JoZ3JDOFJSYlczdm5BcnlhQjB1Zlh6dnV1VVk4bTNlUW9Ed2lZcDd4bThZQkd6MEZoM195SE90bHJncERWS3lyQi12QTRpMWdobUxtYnlR?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Mésothéliome pleural malin (malignant pleural mesothelioma)&nbsp;» (L2)</span>
+
+Source: [Ouest-France](https://news.google.com/rss/articles/CBMiqgJBVV95cUxQbkVwamRMRFNWRS1rRmR4M0xEOHpfYnQ2Z1g2U1BtVTBmeEhyb2RzU1lEMTJsdGNPcTJmVGpNTW0wODRLaUhFbEd5Nmt3MkpxQktWN2tvcXpfMmtnUjg4YmsxZ2tGSHpzS1doZjVOZ2lrdHBRNjVNeW1YWjAtTFV1MUFMUzVCNUVNWmF5ZTJkLUR4U3BnNHIwMndkSDEycjZmUGR6V1k1Wmk4V3YyTlgyaTU5ZHU3b19zcmdWYXRHMUdMbkUxZlZNUmZLTWVMSWtfalVFNkJhVkZNQ0JoZ3JDOFJSYlczdm5BcnlhQjB1Zlh6dnV1VVk4bTNlUW9Ed2lZcDd4bThZQkd6MEZoM195SE90bHJncERWS3lyQi12QTRpMWdobUxtYnlR?oc=5)
+
+---
+
+### [Massérac. L’association Doudou lutte contre le cancer reste mobilisée](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPS2FQVTFpZ3ktUXhMeG5kd1N6cDdwaDNtQ08wMW53dGpyTTVfVzBSYm40SGNkd0tsU2RGck03ak9KQnNJSUdKUXZEWmNla2YzeFVoRGhTR25FVXhLTndobkZjZ0VSazRIOG5SbmNiVlBEZlM4U2MwbkJNRzJxalFMc2MzdkI0ZEZWSThwdlFjWl9ZNmlLalFHUGgxWDNVU211cERHVmtLZ2ZZSXlBVTIwNWNsVkd2c3RjVXlwb0lHbW1UMVBkeERKdHFxcWZ3b01heXhFWHJ6WUp3Qno2ZWNJWmtyTEJGcHZZTHZRSThlQnNkbzhiVEg4?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Mésothéliome pleural malin (malignant pleural mesothelioma)&nbsp;» (L2)</span>
+
+Source: [Ouest-France](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPS2FQVTFpZ3ktUXhMeG5kd1N6cDdwaDNtQ08wMW53dGpyTTVfVzBSYm40SGNkd0tsU2RGck03ak9KQnNJSUdKUXZEWmNla2YzeFVoRGhTR25FVXhLTndobkZjZ0VSazRIOG5SbmNiVlBEZlM4U2MwbkJNRzJxalFMc2MzdkI0ZEZWSThwdlFjWl9ZNmlLalFHUGgxWDNVU211cERHVmtLZ2ZZSXlBVTIwNWNsVkd2c3RjVXlwb0lHbW1UMVBkeERKdHFxcWZ3b01heXhFWHJ6WUp3Qno2ZWNJWmtyTEJGcHZZTHZRSThlQnNkbzhiVEg4?oc=5)
+
+---
+
 ### ["C'est un traitement qu'on peut qualifier de vital" : des patients désemparés face au déremboursement d'un médicament contre le cancer du sein](https://news.google.com/rss/articles/CBMikAJBVV95cUxNMW9wTHFuLUxnX1VmZlN0SUMxSUNvTEFQRVphckM1V19KbjUta3d2WU4xdFhfOGlPUDRiMnZ2UFh2TEN3N3VoRHJsQXE3Z095V1duNkY5c1NKQlJpcjVFSEtINjVKb0ZEZzlCb0xacXhCallfQXc3M1ZOenN1aHBxWk9OZTlhaHZiWlpNbUlNVy0yNHkwalVuZ0V0aTJHM2JHUDdMajBEcEFMZkktaC16ajh2cVRna3NZOGNMZGRqb01TQXlEcjZzRy1DWTB2YThVdTBoSXhkVDRIckxaU2lBaDlWYTQ1VGg3RHVIa0lxaUVfdWZoMWJROWhuQ2dVWTNjaURZVENvRUYyd0VEQWhlMQ?oc=5)
 
 2026-12-15 <span class="news-indication-tag">cancer</span>
@@ -64,7 +84,37 @@ Source: [Doctissimo](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPWGkwUn
 
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Mésothéliome pleural malin (malignant pleural mesothelioma)&nbsp;» (L2)</span>
 
-Source: [horizonactu.fr](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNUkFhU1lrQzJmZlRsNGpKdFVhZjFnRnhMQThyaHh0NEpfWmF4LWNzcXk3dDVOYUNacHhkVHhKYjBiLUVuR2FlTW1sV2F3RlE2R3d6OWp0R19Vb2NyMFZTbWp0XzFHRVp2X2l0U3JjVi16WkxDVHZGNXpwRzlWMjI2MFFjWWNaSXFyNlNLTnllQmpkdXdRekUyUU5kSUJnOHlveHNXZXhobDQ1eHBfQlhXY1dRdHExeVI4ZjhTZlU3V0pPS0s2d2lTbUlWNXFnVWxQaVYxd0ZQRWcxc1FSRV9XaHZ6VE52dGtmRm0yYm9vX0l6b3d4?oc=5)
+Source: [HorizonActu.fr](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNUkFhU1lrQzJmZlRsNGpKdFVhZjFnRnhMQThyaHh0NEpfWmF4LWNzcXk3dDVOYUNacHhkVHhKYjBiLUVuR2FlTW1sV2F3RlE2R3d6OWp0R19Vb2NyMFZTbWp0XzFHRVp2X2l0U3JjVi16WkxDVHZGNXpwRzlWMjI2MFFjWWNaSXFyNlNLTnllQmpkdXdRekUyUU5kSUJnOHlveHNXZXhobDQ1eHBfQlhXY1dRdHExeVI4ZjhTZlU3V0pPS0s2d2lTbUlWNXFnVWxQaVYxd0ZQRWcxc1FSRV9XaHZ6VE52dGtmRm0yYm9vX0l6b3d4?oc=5)
+
+---
+
+### [Cancer de la peau : ce qu'il faut savoir sur le mélanome et les carcinomes - Marie Claire](https://news.google.com/rss/articles/CBMilAFBVV95cUxONDlWajY4QlNlbksxaGpRLVctc2U2QlNyMFVFODIzUm9qM0dyTWRqcGdHUTFVSkxOcjY2RVFpMzNyQl84c2dZU0pzRXJiaHU4MVZqdmZEVFZ3MlZ2VUZhWVRSeXdVRUN0VXVSMVRUc3Q5Z0gtdG92aTdkVldnaGZUU1QwNXVoQ2VqNl9UU3RwMEo2ZXpS?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">mélanome</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Mésothéliome pleural malin (malignant pleural mesothelioma)&nbsp;» (L2)</span>
+
+Source: [Marie Claire](https://news.google.com/rss/articles/CBMilAFBVV95cUxONDlWajY4QlNlbksxaGpRLVctc2U2QlNyMFVFODIzUm9qM0dyTWRqcGdHUTFVSkxOcjY2RVFpMzNyQl84c2dZU0pzRXJiaHU4MVZqdmZEVFZ3MlZ2VUZhWVRSeXdVRUN0VXVSMVRUc3Q5Z0gtdG92aTdkVldnaGZUU1QwNXVoQ2VqNl9UU3RwMEo2ZXpS?oc=5)
+
+---
+
+### [Oncologie pédiatrique : l’arrêté royal sur la centralisation annulé](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdGZoc0QtNDBTZGVpM29kWjBFLXNBYzVudzNFM21JdHRQVk85YTBQU2pvWnlhYUQ0QzlHR1liY081T0k3aGI3cDJXWmR5dUdxVjBKaXNMWkhSQmlyVlRLZ1RhM01LdUVDU2hNaDFFNTBTdnJvV09EMW8za1dmcmliaE52dXhHSnRyb19nN1VhRnM0NnJFdVpxblZVc1B6cks5bHpyNk8tUHNLLXJMbjU5NXMtRFM0czJu?oc=5)
+
+2026-12-15 <span class="news-indication-tag">oncologie</span>
+
+<span class="news-basis">Lien: “oncologie” → indication prédite «&nbsp;Mésothéliome pleural malin (malignant pleural mesothelioma)&nbsp;» (L2)</span>
+
+Source: [Medi-Sphere](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdGZoc0QtNDBTZGVpM29kWjBFLXNBYzVudzNFM21JdHRQVk85YTBQU2pvWnlhYUQ0QzlHR1liY081T0k3aGI3cDJXWmR5dUdxVjBKaXNMWkhSQmlyVlRLZ1RhM01LdUVDU2hNaDFFNTBTdnJvV09EMW8za1dmcmliaE52dXhHSnRyb19nN1VhRnM0NnJFdVpxblZVc1B6cks5bHpyNk8tUHNLLXJMbjU5NXMtRFM0czJu?oc=5)
+
+---
+
+### [All.Can demande de se connecter à l’Europe et aux autonomies pour appliquer les politiques contre le cancer](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNUZQNURiWnMxVVBXUnNlSWxBdUtJdlotVThyVzk2MlBWTHBFT2NHbGJvZlBYa0hfa01yeXBQQnZ3WmprRHEybVVRczZrMGxxd2ZETzljM25ySUFhRHBkOWVZVEk4UVFFOTVpcThlMUlwN2RWREs2Y2JucFNNajc4VWtncWVzeHdBY1F2R2owSGpvVE5uVC1jQWhuU2V4VE94SVRpeDJCdFBSRTA2Z0ZxdEhqcFdmT3NyckR1RlhLUmZJM1BadUhwZk5xcFpBMmFmSnFNT193c1p3QdIB3wFBVV95cUxQajFJZS1qVTFLRkc4aVUwcGtWemlUdlFON2FKOVkxTGlQUVpQNE5TbXFTZE5tcFQ3Sk5iOXh2VEJ6WHZaTE85WEUxUkEtVEV2X3ItcFIzdTRCZ0dYc3Z4SjJ6dXZwbHMwM3liLTMxdmFlNEYybHlTMkx3ZnZUTEIzV0lLUkw1bnN3ZlVuRlFjWE1NWUlqWWZZQ0VBUGtGeEJqa0xhWnc5elNWczNMcXBmZDU0bWNrRUQ1UTlqMXZkbFEyZW40aXk2SHc5cnBPU0Fsa2NTZ1lBX25hb3BzU3Mw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Mésothéliome pleural malin (malignant pleural mesothelioma)&nbsp;» (L2)</span>
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNUZQNURiWnMxVVBXUnNlSWxBdUtJdlotVThyVzk2MlBWTHBFT2NHbGJvZlBYa0hfa01yeXBQQnZ3WmprRHEybVVRczZrMGxxd2ZETzljM25ySUFhRHBkOWVZVEk4UVFFOTVpcThlMUlwN2RWREs2Y2JucFNNajc4VWtncWVzeHdBY1F2R2owSGpvVE5uVC1jQWhuU2V4VE94SVRpeDJCdFBSRTA2Z0ZxdEhqcFdmT3NyckR1RlhLUmZJM1BadUhwZk5xcFpBMmFmSnFNT193c1p3QdIB3wFBVV95cUxQajFJZS1qVTFLRkc4aVUwcGtWemlUdlFON2FKOVkxTGlQUVpQNE5TbXFTZE5tcFQ3Sk5iOXh2VEJ6WHZaTE85WEUxUkEtVEV2X3ItcFIzdTRCZ0dYc3Z4SjJ6dXZwbHMwM3liLTMxdmFlNEYybHlTMkx3ZnZUTEIzV0lLUkw1bnN3ZlVuRlFjWE1NWUlqWWZZQ0VBUGtGeEJqa0xhWnc5elNWczNMcXBmZDU0bWNrRUQ1UTlqMXZkbFEyZW40aXk2SHc5cnBPU0Fsa2NTZ1lBX25hb3BzU3Mw?oc=5)
 
 ---
 
@@ -205,6 +255,16 @@ Source: [Nice-Matin](https://news.google.com/rss/articles/CBMimAJBVV95cUxNa29paE
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Mésothéliome pleural malin (malignant pleural mesothelioma)&nbsp;» (L2)</span>
 
 Source: [Monde de Stars](https://news.google.com/rss/articles/CBMizwFBVV95cUxQUVIxX2FiSDQxZ2k0REJobURiZWpmX280N3RSSGRWQ0s2dFZxWjN4eUNmeVhyeUR5dHhBNmdiUnpEbFdzbWNjZ0t2STBELTE5dWNXbUd4Tkd0dTRVX1d3b1J0cXJ6ZmtvMnpXVU5razF2U01ubjVORGtwYnJOdXNNaGVXdGJ2dzlBdUZfQ2twRU02RGp5NXhzNER6Nm9jWDc2Q1E3UVRpSG9URUtqbDN6eC1SUXpJZnBIcmVKS1ZtUXdsbUctRk8yNV92XzNVRm8?oc=5)
+
+---
+
+### [Cancer colorectal : N’attendez pas l’apparition des symptômes pour vous faire dépister.](https://news.google.com/rss/articles/CBMijAFBVV95cUxNSURhTXJhbWFVYVZSMzU1VVJBWmxSNWpWWlhWMm8xcmlqYWJBRDIyUDN4T3p2Qnd0WnhjbDl3a2l3UDlUT29NelNmNEd2RzNwU3pOQV95N00xemh0V0VlNUVkbUhOT3VHT19tWGZSRUpnSTVmYVYyYU1CbkNJM0RydE4wT2tScjBrei0wQQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Mésothéliome pleural malin (malignant pleural mesothelioma)&nbsp;» (L2)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxNSURhTXJhbWFVYVZSMzU1VVJBWmxSNWpWWlhWMm8xcmlqYWJBRDIyUDN4T3p2Qnd0WnhjbDl3a2l3UDlUT29NelNmNEd2RzNwU3pOQV95N00xemh0V0VlNUVkbUhOT3VHT19tWGZSRUpnSTVmYVYyYU1CbkNJM0RydE4wT2tScjBrei0wQQ?oc=5)
 
 ---
 
@@ -475,66 +535,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMitgFBVV95cUxPOFZtMV
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Mésothéliome pleural malin (malignant pleural mesothelioma)&nbsp;» (L2)</span>
 
 Source: [Portugal Resident](https://news.google.com/rss/articles/CBMisgFBVV95cUxNVlhGeE1ZV0RjR0lSSlliS3JrX0tLTldSMlpocmEwM1p1dzRSeEhNNGZpRG1vTTRwZWhJemtEVjdMb21jdk1nRzRrdzAwcHNnLXhtY1ZDeGs4cXF0TEFPcDRZRFNmTWV0Zl91UTZ4TlZGT2lwYWt0UUFJLUQ0OUo5V1Nyd003THdILTRNODdHU3NkX29Sc2ZtTTd2QVBXbVJJVnB3a1lxUnZ2b3BQUUkxZlpB?oc=5)
-
----
-
-### [Blocus des États-Unis : le Brésil livre 300 kg de médicaments à Cuba pour soigner les patients atteints de cancer](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQTUw5QVA1ZUFIbjJnbDlkaTBUeVJhSVhraWxSZFB1RXRhSGl2QmhsckhnVW03dTN6dXVLV05GTjk1SkNjb1F0SzZ1T05JcXBwdnNqWm9kUnhkejJPc0hIWFQ1dUR6bVVCM0hIdXNkcmR4WEY3MEg2Q0huN2ItTGd6WENYMkVnWTRpMy1vemFaaGJzOVllejBRN2dkMndpZEQ5Q04xcWxqREo2d0habzlqSlEtQ0pBNS1kZDQ4VEpNenBNT1VOLWtXZVV2bmFQcFhwdzRUZjJ3Mm5ZZzROVUZUZnMyYnk3YWVTb2k4cw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Mésothéliome pleural malin (malignant pleural mesothelioma)&nbsp;» (L2)</span>
-
-Source: [L'Humanité](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQTUw5QVA1ZUFIbjJnbDlkaTBUeVJhSVhraWxSZFB1RXRhSGl2QmhsckhnVW03dTN6dXVLV05GTjk1SkNjb1F0SzZ1T05JcXBwdnNqWm9kUnhkejJPc0hIWFQ1dUR6bVVCM0hIdXNkcmR4WEY3MEg2Q0huN2ItTGd6WENYMkVnWTRpMy1vemFaaGJzOVllejBRN2dkMndpZEQ5Q04xcWxqREo2d0habzlqSlEtQ0pBNS1kZDQ4VEpNenBNT1VOLWtXZVV2bmFQcFhwdzRUZjJ3Mm5ZZzROVUZUZnMyYnk3YWVTb2k4cw?oc=5)
-
----
-
-### [Lula opéré d’une lésion basocellulaire : découvrez les signes d’alerte de ce cancer de la peau fréquent.](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdl92QUFvMXJmMHVHVGFwQ2tjRGEzOXl2VU45SzMzZTJpc0o3Z3hvV0tzRlFwcE03WEM4Q2VBRk1JSXgtSWUzclNpT3lwV2xDcE9EVUJiNG1nNWxiUlAyTVIwNHdJeWdpbTFhcHFfT1Q2MFYwZDRJdlZwdndjSlB0TGcyN1Y3bTY5Smp5cFpna0xTUFE5S1ByN2ZkTExaMUEzQV85Q3UtdUttVVJRcEFaRFlBSlROa0RBd2RLN2hHWlBwZk5BTzhNYThoVm9aS2FsT3Y5NFlVODhKWGlySmZFeGdDcmhhTVF5?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Mésothéliome pleural malin (malignant pleural mesothelioma)&nbsp;» (L2)</span>
-
-Source: [Doctissimo](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdl92QUFvMXJmMHVHVGFwQ2tjRGEzOXl2VU45SzMzZTJpc0o3Z3hvV0tzRlFwcE03WEM4Q2VBRk1JSXgtSWUzclNpT3lwV2xDcE9EVUJiNG1nNWxiUlAyTVIwNHdJeWdpbTFhcHFfT1Q2MFYwZDRJdlZwdndjSlB0TGcyN1Y3bTY5Smp5cFpna0xTUFE5S1ByN2ZkTExaMUEzQV85Q3UtdUttVVJRcEFaRFlBSlROa0RBd2RLN2hHWlBwZk5BTzhNYThoVm9aS2FsT3Y5NFlVODhKWGlySmZFeGdDcmhhTVF5?oc=5)
-
----
-
-### [Après avoir interrompu son traitement antiviral contre l'hépatite B il y a plus de 20 ans et avoir commencé à consommer régulièrement de l'alcool, cet homme a découvert qu'il avait un cancer du foie.](https://news.google.com/rss/articles/CBMixgFBVV95cUxNTC1ZY0tYVE9HNW96Y1Zqb1NMazhIUV9EY3BMUVNUZVFKYzQ3UF80MWpXOWpmcnFVYmJ4azNiZ05vUTVmazF0cGJleE5TTlNLaGFHN3NERVJ6SGRRWkpVcndSOGF6OFBKN2JMMXl0OTUya0h5d0hFdWYtcUpYVkhXWF96SU5hYm5VYlE2RTRfbDFnNmhsODMyUTQwSjJNUEJFQllkQkRBa19iVnBmOUR2emZYOUlWSHVlWjJHbVF4YUJrbDdlc0E?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">hépatite B</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Mésothéliome pleural malin (malignant pleural mesothelioma)&nbsp;» (L2)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMixgFBVV95cUxNTC1ZY0tYVE9HNW96Y1Zqb1NMazhIUV9EY3BMUVNUZVFKYzQ3UF80MWpXOWpmcnFVYmJ4azNiZ05vUTVmazF0cGJleE5TTlNLaGFHN3NERVJ6SGRRWkpVcndSOGF6OFBKN2JMMXl0OTUya0h5d0hFdWYtcUpYVkhXWF96SU5hYm5VYlE2RTRfbDFnNmhsODMyUTQwSjJNUEJFQllkQkRBa19iVnBmOUR2emZYOUlWSHVlWjJHbVF4YUJrbDdlc0E?oc=5)
-
----
-
-### [Traitement du cancer colorectal, une femme continue de contracter un cancer de l'utérus](https://news.google.com/rss/articles/CBMisgFBVV95cUxNSnB3VlVyS3RxWVN3N2ZjZWZZSGpiTm92Tld1SjFXZzRSYWdwWHhRQjZoS1ZYbk1DX1NqQ0NFUEEySnU5QS1rWnJjVnRwWEVDQ2UxY2VmZWdSMnktSTI2Qk5RUmJLT29yMTEwR3pKMk5nb3h2RmZrcXN1VWdzYkVOMDRBUk5PWUdna3VjOE9ZSmI3anpZOHRuWmFCR3VFZE9GS3ZGM0JvakhqUDY0a2JwVDZn?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Mésothéliome pleural malin (malignant pleural mesothelioma)&nbsp;» (L2)</span>
-
-Source: [Laodong.vn](https://news.google.com/rss/articles/CBMisgFBVV95cUxNSnB3VlVyS3RxWVN3N2ZjZWZZSGpiTm92Tld1SjFXZzRSYWdwWHhRQjZoS1ZYbk1DX1NqQ0NFUEEySnU5QS1rWnJjVnRwWEVDQ2UxY2VmZWdSMnktSTI2Qk5RUmJLT29yMTEwR3pKMk5nb3h2RmZrcXN1VWdzYkVOMDRBUk5PWUdna3VjOE9ZSmI3anpZOHRuWmFCR3VFZE9GS3ZGM0JvakhqUDY0a2JwVDZn?oc=5)
-
----
-
-### [Genfit lance la phase 2a de son essai contre un cancer des voies biliaires après des résultats positifs - Idéal Investisseur](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNMHhaWllJUnM1d2U4dFR1UXF6eEZRVTRMbnJTOUkzbkhiMHlvSmVBWWNWQ3dJRG1FczIzSEF5S0xhWUw3MUM2cjl2d2JVbEZ4NDhtVnExZ2ZjSWpDSlZ5WTJZUkF4REp4dVZQeXd2a1FRNXJNeVZQak9abktNcXlJV1h1WlItMGF1RUsyWDdvTUxJQVJXckk4QzEteTI5cnN5MHVrOUhIQnB6b0N6OHVNZlNMYkZhdFNfOHJzdFN0cTZhdXBPVVZJVWVaeUE3cllwM2wxb3M4dUFVX01jZmdwOUFoY0dUSW1TS25pOTNrRQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">cancer des voies biliaires</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Mésothéliome pleural malin (malignant pleural mesothelioma)&nbsp;» (L2)</span>
-
-Source: [Idéal Investisseur](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNMHhaWllJUnM1d2U4dFR1UXF6eEZRVTRMbnJTOUkzbkhiMHlvSmVBWWNWQ3dJRG1FczIzSEF5S0xhWUw3MUM2cjl2d2JVbEZ4NDhtVnExZ2ZjSWpDSlZ5WTJZUkF4REp4dVZQeXd2a1FRNXJNeVZQak9abktNcXlJV1h1WlItMGF1RUsyWDdvTUxJQVJXckk4QzEteTI5cnN5MHVrOUhIQnB6b0N6OHVNZlNMYkZhdFNfOHJzdFN0cTZhdXBPVVZJVWVaeUE3cllwM2wxb3M4dUFVX01jZmdwOUFoY0dUSW1TS25pOTNrRQ?oc=5)
-
----
-
-### [Cancer de la peau détecté à partir d'une lésion indolore et non démangeante sur le doigt.](https://news.google.com/rss/articles/CBMilwFBVV95cUxPc1p5dUFEYmVkSVJLa2t2VnJlYlNYRHZYNm41ejM4SHc0OWg4eXYwdTgyajBvWW4zR1ZvczRVN0M5MkFQRVlWYTBWak5BM3FLXzhnTldCcnl5NzBMMk93blB0SlhKMUVwLXkzNUhWQkVNbFNTOG8wdDE5WkJXd2k5Y1lQNmFwY011VWhZZFFKUlVrMXBDOXlZ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Mésothéliome pleural malin (malignant pleural mesothelioma)&nbsp;» (L2)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxPc1p5dUFEYmVkSVJLa2t2VnJlYlNYRHZYNm41ejM4SHc0OWg4eXYwdTgyajBvWW4zR1ZvczRVN0M5MkFQRVlWYTBWak5BM3FLXzhnTldCcnl5NzBMMk93blB0SlhKMUVwLXkzNUhWQkVNbFNTOG8wdDE5WkJXd2k5Y1lQNmFwY011VWhZZFFKUlVrMXBDOXlZ?oc=5)
 
 ---
 

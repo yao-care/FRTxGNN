@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur mélancolie (melancholia)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur mélancolie (melancholia). 4 articles, 1 médicaments associés."
+description: "Actualités santé sur mélancolie (melancholia). 6 articles, 1 médicaments associés."
 permalink: /news/melancholia/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Actualités sur mélancolie (melancholia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent mélancolie (melancholia) ?">
-<strong>mélancolie (melancholia)</strong> compte actuellement <strong>4 articles d’actualité</strong> et 1 médicaments associés.
+<strong>mélancolie (melancholia)</strong> compte actuellement <strong>6 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;mélancolie&n
 </ul>
 </div>
 
-## Actualités associées (4)
+## Actualités associées (6)
+
+### [Quelle mélancolie ces publicités Mediaset réalisées avec l’intelligence artificielle](https://news.google.com/rss/articles/CBMirwFBVV95cUxNMDNlQ2F5aktBOVJhZ3JVbGNRQkF0cmNqN1pDY1pQQ282MDZKTXMzZkNDU0I2enFGTFRNMGlmMlJ0bXpQaURtclVPQ2xTR1JpWEJScWJtYVh4TldtM2VfYXRlQWhWTy1LbVBTVmZVT0FiVzJKU0lwRDgxM0xsdmZxTVhPNHhuOC1KcTUzSmNfN01xWWx4Z21BM2djelVaUHNGNlFvYV9DUFQxdlh6cWF3?oc=5)
+
+2026-12-16
+
+Source: [www.libremedia.ca](https://news.google.com/rss/articles/CBMirwFBVV95cUxNMDNlQ2F5aktBOVJhZ3JVbGNRQkF0cmNqN1pDY1pQQ282MDZKTXMzZkNDU0I2enFGTFRNMGlmMlJ0bXpQaURtclVPQ2xTR1JpWEJScWJtYVh4TldtM2VfYXRlQWhWTy1LbVBTVmZVT0FiVzJKU0lwRDgxM0xsdmZxTVhPNHhuOC1KcTUzSmNfN01xWWx4Z21BM2djelVaUHNGNlFvYV9DUFQxdlh6cWF3?oc=5)
+
+---
+
+### [Le nouvel album "Vessyl" d'Allison Lorenzen et le single "Half Life" entre musique électronique et mélancolie](https://news.google.com/rss/articles/CBMiugFBVV95cUxOWjlnN3V6NzE5MVB4YTR1YmVhVlBadFdkbmt3MnN5aV9jdXZfU1gxMVFleE11LVA3TndfemZyYkJSZnVFS0ZZcUJZUkY5cnJmLVFYN2k3M092dXBWSTBudnZ6ZFZrMHZuMW9WYVdod0JvSDZGN0FzYnpoMTU5WmFOQm4xdndINDNPeXFaa2FydDBJSHp3YkpVWnUwajZLQmF4NHpFRmlQS0p0dElfTjh5cUlfenpybTVjQlE?oc=5)
+
+2026-12-15
+
+Source: [KarloBag.eu](https://news.google.com/rss/articles/CBMiugFBVV95cUxOWjlnN3V6NzE5MVB4YTR1YmVhVlBadFdkbmt3MnN5aV9jdXZfU1gxMVFleE11LVA3TndfemZyYkJSZnVFS0ZZcUJZUkY5cnJmLVFYN2k3M092dXBWSTBudnZ6ZFZrMHZuMW9WYVdod0JvSDZGN0FzYnpoMTU5WmFOQm4xdndINDNPeXFaa2FydDBJSHp3YkpVWnUwajZLQmF4NHpFRmlQS0p0dElfTjh5cUlfenpybTVjQlE?oc=5)
+
+---
 
 ### [Carbonne dévoile Café Mundo, un premier album entre soleil du sud et mélancolie - Wit Fm](https://news.google.com/rss/articles/CBMioAFBVV95cUxQX0dEZTNFM2FMdmZCb1lKVUtqckE1QVVxc1NZUnVMNUtETzhFWFhVNHlURF9nRU1TXzVRYXZsQ1pvSW1NWG1CS3A2Zk14bUVZLWhEMXQzRnY0WFpkX0l6RWJKSlhBVVFKTmNiN0R4V1Q3dDBsT2YtcHlqZEl6R2Mwa3pObjFUemdkZmtCd0l6QTZJSTd1aHNBbmwyMDZEQUFQ?oc=5)
 

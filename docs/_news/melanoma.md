@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur mélanome (melanoma)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur mélanome (melanoma). 9 articles, 2 médicaments associés."
+description: "Actualités santé sur mélanome (melanoma). 11 articles, 2 médicaments associés."
 permalink: /news/melanoma/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Actualités sur mélanome (melanoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent mélanome (melanoma) ?">
-<strong>mélanome (melanoma)</strong> compte actuellement <strong>9 articles d’actualité</strong> et 2 médicaments associés.
+<strong>mélanome (melanoma)</strong> compte actuellement <strong>11 articles d’actualité</strong> et 2 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;mélanome&nbs
 </ul>
 </div>
 
-## Actualités associées (9)
+## Actualités associées (11)
+
+### [Cancer de la peau : ce qu'il faut savoir sur le mélanome et les carcinomes - Marie Claire](https://news.google.com/rss/articles/CBMilAFBVV95cUxONDlWajY4QlNlbksxaGpRLVctc2U2QlNyMFVFODIzUm9qM0dyTWRqcGdHUTFVSkxOcjY2RVFpMzNyQl84c2dZU0pzRXJiaHU4MVZqdmZEVFZ3MlZ2VUZhWVRSeXdVRUN0VXVSMVRUc3Q5Z0gtdG92aTdkVldnaGZUU1QwNXVoQ2VqNl9UU3RwMEo2ZXpS?oc=5)
+
+2026-12-15
+
+Source: [Marie Claire](https://news.google.com/rss/articles/CBMilAFBVV95cUxONDlWajY4QlNlbksxaGpRLVctc2U2QlNyMFVFODIzUm9qM0dyTWRqcGdHUTFVSkxOcjY2RVFpMzNyQl84c2dZU0pzRXJiaHU4MVZqdmZEVFZ3MlZ2VUZhWVRSeXdVRUN0VXVSMVRUc3Q5Z0gtdG92aTdkVldnaGZUU1QwNXVoQ2VqNl9UU3RwMEo2ZXpS?oc=5)
+
+---
 
 ### [Dépistage du mélanome : l'IA en pharmacie face à ses limites - Dosya Haber](https://news.google.com/rss/articles/CBMiowFBVV95cUxPWnZzRDJPbk5SUjEwcmh5NVd5eFNLd0w1bDJJbDBEdThHUlVLR3hLZ2k5NGFGTWIxWFloczZvWEU2RWRibG96SU1oSVQ2TWFPQ0trTjJtelp5eHpESlR5OUVwZ2c1UTRRa05ZQnFETnJwVjE3NFRWdFZkS2NVR29lQWd0VlEtcFhlRGhIRnRhdDBTQm1ScUl2WU93ZU5YNDc2emhR?oc=5)
 
@@ -53,6 +61,14 @@ Source: [Dosya Haber](https://news.google.com/rss/articles/CBMiowFBVV95cUxPWnZzR
 2026-12-13
 
 Source: [Le Figaro Santé](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPSG5zTnJyaVJDLThUU1EyU3hVcm9oOG5NX1ZpOExmOVhRZFB6dkFncXllTl90V3ZQTjJqRTg4dUtrdnk3Nm9qblFpaFkwZF9YbFVxV1g4Vk01Qk1xWkxJbThhczVEbHBNUFFLRXRmTE1ucUdPWFpKNHFHWE1jVWdldE5CYWZqcEJvSGVSZElnbXk0d0RWdk1xNmNuaWtBeE9pYmt3SXNBdTYtdklMczQtYnM3UnFselZmU0UtcE1NTlBVZHRRS0J6TTNYa3FFYkVhMWNJT1lTMFZMaFM4cDZoQnJjV0ZjNTdrYkZXNElOcnYzU2xPRWlRNEpQQndKRmNzRWp2b194VVA?oc=5)
+
+---
+
+### [“We Might Be Actually the Last Drug Approved for Melanoma”, Says Moderna’s CEO](https://news.google.com/rss/articles/CBMipwFBVV95cUxPMnExd2M2RjhDb3FVb09sQTVMeVFibFJVR3oxdERFZXVhS2VEa0gzNndvUkdOREFOV2hILV9odGVsQzFEVjFMOW0xUUlBRlJnZ3p2NEVqeldVdEVSVzJyNjdsczNJNkZ2aml4dmJGWTM2RUY4eVJNOENoOFUyeFhQbTBxVHVPbFo4YjRzV1pBdXdoREFFV242dG9GZmMza0U5X1gtWXFzWQ?oc=5)
+
+2026-12-12
+
+Source: [TIKR.com](https://news.google.com/rss/articles/CBMipwFBVV95cUxPMnExd2M2RjhDb3FVb09sQTVMeVFibFJVR3oxdERFZXVhS2VEa0gzNndvUkdOREFOV2hILV9odGVsQzFEVjFMOW0xUUlBRlJnZ3p2NEVqeldVdEVSVzJyNjdsczNJNkZ2aml4dmJGWTM2RUY4eVJNOENoOFUyeFhQbTBxVHVPbFo4YjRzV1pBdXdoREFFV242dG9GZmMza0U5X1gtWXFzWQ?oc=5)
 
 ---
 

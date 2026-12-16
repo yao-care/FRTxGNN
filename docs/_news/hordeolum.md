@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur orgelet (hordeolum)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur orgelet (hordeolum). 3 articles, 1 médicaments associés."
+description: "Actualités santé sur orgelet (hordeolum). 7 articles, 1 médicaments associés."
 permalink: /news/hordeolum/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-16
 ---
 
 # Actualités sur orgelet (hordeolum)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent orgelet (hordeolum) ?">
-<strong>orgelet (hordeolum)</strong> compte actuellement <strong>3 articles d’actualité</strong> et 1 médicaments associés.
+<strong>orgelet (hordeolum)</strong> compte actuellement <strong>7 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,39 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;orgelet&nbsp;
 </ul>
 </div>
 
-## Actualités associées (3)
+## Actualités associées (7)
+
+### [Orgelet. Le Séquanie Brass Band recrute des musiciens : « Tout le monde est le bienvenu » - Le Progrès](https://news.google.com/rss/articles/CBMixAFBVV95cUxNcUhxeGpjTkwyRURJaUx2TDJPUENsRFQtSkIwbEZ6bi1kNDY2QUFaSlo1TktzYlk5NUVYdmNCbHlHbktCTkdBMkcwaktfSUdUVWpOcm95VWhHXzFZOTB4Zk1LWGtlM29veDBLU1c4SGdWZldRMWlNQWNmclZaZnY2aExfZnhvVkNuR3dXcmhnclYxVGgzMi15LXRwaWlpaEVWZ180azRFM3M0OGJYNHQxeGYwQkNhaC1uTWo3ZWdpVjJyRkhS?oc=5)
+
+2026-12-15
+
+Source: [Le Progrès](https://news.google.com/rss/articles/CBMixAFBVV95cUxNcUhxeGpjTkwyRURJaUx2TDJPUENsRFQtSkIwbEZ6bi1kNDY2QUFaSlo1TktzYlk5NUVYdmNCbHlHbktCTkdBMkcwaktfSUdUVWpOcm95VWhHXzFZOTB4Zk1LWGtlM29veDBLU1c4SGdWZldRMWlNQWNmclZaZnY2aExfZnhvVkNuR3dXcmhnclYxVGgzMi15LXRwaWlpaEVWZ180azRFM3M0OGJYNHQxeGYwQkNhaC1uTWo3ZWdpVjJyRkhS?oc=5)
+
+---
+
+### [Orgelet. Les animations vont rapporter près de 2 000 euros au Téléthon - Le Progrès](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT0Rpb1ZqZ2s5aTF4ampQdGprSkRpei01Z1Z0SUVqRUtSUHpBaWpxejYtWVJVMEY1ekIwLXI2aXlqQ05ZdEhweGtrcFBTTm1KV0pSYkRPejRNbHJ1dkZWQlZ6ZldFeEFIZkN4cHVhYkpMekdvYTgyNktwUE00RlZwckpyN194RmN4WlROdHhHMEZwMlhLS0VqZTVJRnRCblc2WkYtTUxINnI?oc=5)
+
+2026-12-15
+
+Source: [Le Progrès](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT0Rpb1ZqZ2s5aTF4ampQdGprSkRpei01Z1Z0SUVqRUtSUHpBaWpxejYtWVJVMEY1ekIwLXI2aXlqQ05ZdEhweGtrcFBTTm1KV0pSYkRPejRNbHJ1dkZWQlZ6ZldFeEFIZkN4cHVhYkpMekdvYTgyNktwUE00RlZwckpyN194RmN4WlROdHhHMEZwMlhLS0VqZTVJRnRCblc2WkYtTUxINnI?oc=5)
+
+---
+
+### [Orgelet. Sainte-Barbe : 31 volontaires honorés au centre de secours](https://news.google.com/rss/articles/CBMilwFBVV95cUxNclZBODVJdkJ5YWZoZ2tvWHhPT1Jkb0ZoWFZLOWRiaWdnS0x2WEU1dVYtd01tVlg5YVR5TmdpOGl3bFNuOTNOZW5zanR2SGtsdUhsRU5YYVc2bktlN1VnUDVPTmVlRXlDSXh2VTN0S0JRNnRURWlUcWtLUFhNQ09TQjl2N2NHVTRKekw0MkkxQ280Q3Y5YXJZ?oc=5)
+
+2026-12-14
+
+Source: [Hebdo39](https://news.google.com/rss/articles/CBMilwFBVV95cUxNclZBODVJdkJ5YWZoZ2tvWHhPT1Jkb0ZoWFZLOWRiaWdnS0x2WEU1dVYtd01tVlg5YVR5TmdpOGl3bFNuOTNOZW5zanR2SGtsdUhsRU5YYVc2bktlN1VnUDVPTmVlRXlDSXh2VTN0S0JRNnRURWlUcWtLUFhNQ09TQjl2N2NHVTRKekw0MkkxQ280Q3Y5YXJZ?oc=5)
+
+---
+
+### [Orgelet. La qualité opérationnelle de la caserne mise en avant - Le Progrès](https://news.google.com/rss/articles/CBMingFBVV95cUxNYVltdVQ5SDZkV2F4d0hMLVlPNU1HX2xTNXRjSkNmOWpWSzVyTlE2d1BzNkxTZ2otU1g3LWRuZkRQU1NUZ3BzVllXeVNPX2paa1Vxemg5UU8zakxMRm5YR1phN3E4UlZ5Y0RhRjNxQzQ4RUVBcTZHMnRNQU1UeDFsb0czckdzZHg3STVqZUlnZFo5QWpGV29BTFA0Zl9WQQ?oc=5)
+
+2026-12-09
+
+Source: [Le Progrès](https://news.google.com/rss/articles/CBMingFBVV95cUxNYVltdVQ5SDZkV2F4d0hMLVlPNU1HX2xTNXRjSkNmOWpWSzVyTlE2d1BzNkxTZ2otU1g3LWRuZkRQU1NUZ3BzVllXeVNPX2paa1Vxemg5UU8zakxMRm5YR1phN3E4UlZ5Y0RhRjNxQzQ4RUVBcTZHMnRNQU1UeDFsb0czckdzZHg3STVqZUlnZFo5QWpGV29BTFA0Zl9WQQ?oc=5)
+
+---
 
 ### [Orgelet. Solidarité, animations et musique au rendez-vous du Téléthon - Le Progrès](https://news.google.com/rss/articles/CBMipgFBVV95cUxPTW45cVJwcTB4ZlZOTW9IalJISmJVdTFiN1RnWG9YNXlTYXdEcUhVYUZFMmRUMkxjeGo4M3FIc0ZJQnE4ZHZVNk9LOFl0T3FxV2Zsbmk4U0EtdExlSzhTNXVjMEcyUWU0YTlYZjhiT1c4UFIwN2ZXZGJWNTJ0V0dTOXF5UFBGdE5UUHB1ZjNtUDlkWnJLNnNvUWEtQ1ZCcDYyYkxPM3Bn?oc=5)
 

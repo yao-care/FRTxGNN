@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur méningite à méningocoque (meningococcal infection)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur méningite à méningocoque (meningococcal infection). 18 articles, 1 médicaments associés."
+description: "Actualités santé sur méningite à méningocoque (meningococcal infection). 19 articles, 1 médicaments associés."
 permalink: /news/meningococcal-infection/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Actualités sur méningite à méningocoque (meningococcal infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent méningite à méningocoque (meningococcal infection) ?">
-<strong>méningite à méningocoque (meningococcal infection)</strong> compte actuellement <strong>18 articles d’actualité</strong> et 1 médicaments associés.
+<strong>méningite à méningocoque (meningococcal infection)</strong> compte actuellement <strong>19 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;méningite à
 </ul>
 </div>
 
-## Actualités associées (18)
+## Actualités associées (19)
+
+### [Protéger proactivement les enfants contre le risque de méningite à méningocoque.](https://news.google.com/rss/articles/CBMihgFBVV95cUxOLVJPaHpHMHFEYU92ZWdFb1RPSTBwX0JTNEpVVnJMdW5uSGQwX0U5YVB5VVZKdzMzcVh6THZtVTh3Y1RaRzNQOTd5clI5THpqMHhCMUt2cDZsUUlXZWpEQWZzU0p6UDl1REFlNjVaZXRUN3hDbV9uVnkyZU1MSXJZc2JyWUtpQQ?oc=5)
+
+2026-12-15
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxOLVJPaHpHMHFEYU92ZWdFb1RPSTBwX0JTNEpVVnJMdW5uSGQwX0U5YVB5VVZKdzMzcVh6THZtVTh3Y1RaRzNQOTd5clI5THpqMHhCMUt2cDZsUUlXZWpEQWZzU0p6UDl1REFlNjVaZXRUN3hDbV9uVnkyZU1MSXJZc2JyWUtpQQ?oc=5)
+
+---
 
 ### [Prenez des mesures proactives pour prévenir et protéger les enfants contre la méningite à méningocoque.](https://news.google.com/rss/articles/CBMinwFBVV95cUxNajZwNFkxb2FtRXZzVHFyX0JYZ0w0ejBNd1pJTTFCbEtjWVRTaHAtTjh2a1NlZk9QWFlpQmtQV2RLN3k4ZlRac0ZBd2Z2Qjg1cXBrTTZOM2xjLTdDR2dzN0JZUkNtUHk5MXF3Q01hZnlrOVNNNGN5R0Mtd0RSMHNUbWZmZlU0VjJvOElraG9FYzdtVUpEQUxRalFQWkFhME0?oc=5)
 
