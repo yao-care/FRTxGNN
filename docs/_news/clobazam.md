@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Clobazam ?">
-<strong>Clobazam</strong> compte actuellement <strong>16 articles d’actualité</strong> et 10 indications prédites.
+<strong>Clobazam</strong> compte actuellement <strong>19 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Cette page associe les indications prédites par l’IA pour Clobazam aux derni�
 <p><a href="{{ '/drugs/clobazam/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (16)
+## Actualités associées (19)
+
+### [FRIENDLY FIRES, La Maroquinerie, PARIS – 29 janvier 2027](https://news.google.com/rss/articles/CBMijwFBVV95cUxOdldYU2cySXJXTHFVUVRCOGtjdEhvenZCcVpIVXVHUTQ4NkpWNDlCRGpxV1U1bzVnRzhwNW56d2dlOVNvbzR5R3ljWWM0bEZsLTRJQXdCa1VrVVJFZThQRnA0anotc1dtejMyUlNlc3gyYTNHTmtWcXdYcmdocm5TZnJzakF6cVZ2ajZ4c0xlZw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Lien: “FIRES” → indication prédite «&nbsp;Syndrome d'épilepsie lié à une infection fébrile (FIRES) (febrile infection-related epilepsy syndrome)&nbsp;» (L5)</span>
+
+Source: [Unidivers](https://news.google.com/rss/articles/CBMijwFBVV95cUxOdldYU2cySXJXTHFVUVRCOGtjdEhvenZCcVpIVXVHUTQ4NkpWNDlCRGpxV1U1bzVnRzhwNW56d2dlOVNvbzR5R3ljWWM0bEZsLTRJQXdCa1VrVVJFZThQRnA0anotc1dtejMyUlNlc3gyYTNHTmtWcXdYcmdocm5TZnJzakF6cVZ2ajZ4c0xlZw?oc=5)
+
+---
 
 ### [‘South Park’ Fires ‘America,’ Reverts to Original Name as “Part of Skydance’s $6B Cuts”](https://news.google.com/rss/articles/CBMiakFVX3lxTE9mOThKTkxFOVFjUkZVbUJTc3VuMXBOS25wMTRoa1ZhSy1OX2hSV2Q5VmhIR0pueGFpeDRka1Rfajc3c0NlVFBPLXJLaktYZVplMDhBZFQybEdBRHdWSVhCTjMtbV9WTTlVYmc?oc=5)
 
@@ -94,6 +104,16 @@ Source: [TradingView](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNaW1TR
 
 ---
 
+### [Lowest global fire emissions on record in 2026 despite intense fires, EU climate ​service says](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPamUweVdqa1AtQVFFRVpjd3dmanhyVWZTd0FPbzY4Q1o3TzRJNXpwdlVDZ0JCWWdOSEJ0Qkh4eHdnVzhNcGltYzRKTmxSVGhQbXY0WGVJWHlpMHVHTXpBcFJRVTdIazR0cXJYbTA2THR6RTBYN1ZqNU9teEptSm45OFpNbmF1RmkxRjhFc0J3WkFHZ0U0TTREN09qVDQyaDhnWmFTeFVEQXlzVDUwbHpXNlg2OGUtblBMMXlqSzJ3WC1JSHB2Y2lTY081U1g3U2d6VDhIU0tBWV9uWFJYVDEtSmR0R1FyMXd3cDd1MF9qNC1kN2c?oc=5)
+
+2026-12-15 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Lien: “FIRES” → indication prédite «&nbsp;Syndrome d'épilepsie lié à une infection fébrile (FIRES) (febrile infection-related epilepsy syndrome)&nbsp;» (L5)</span>
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPamUweVdqa1AtQVFFRVpjd3dmanhyVWZTd0FPbzY4Q1o3TzRJNXpwdlVDZ0JCWWdOSEJ0Qkh4eHdnVzhNcGltYzRKTmxSVGhQbXY0WGVJWHlpMHVHTXpBcFJRVTdIazR0cXJYbTA2THR6RTBYN1ZqNU9teEptSm45OFpNbmF1RmkxRjhFc0J3WkFHZ0U0TTREN09qVDQyaDhnWmFTeFVEQXlzVDUwbHpXNlg2OGUtblBMMXlqSzJ3WC1JSHB2Y2lTY081U1g3U2d6VDhIU0tBWV9uWFJYVDEtSmR0R1FyMXd3cDd1MF9qNC1kN2c?oc=5)
+
+---
+
 ### [Jeremie Boga fires in fourth goal against Udinese](https://news.google.com/rss/articles/CBMilgFBVV95cUxPeThfMkxvR1hxUHdSZ2lxSHRCZ0REaVJ6aVZ0SWRhQmNJSEw0ck1FcTVuaUZaUGNhbl9qRTI4NlVnTUhieW9MRGJ5QnJlNWdoczZaVkRnMlR3OW5JenJ5WFF0aGJjdWlLMmZrM3pUR3lWSE40Y0dNMm1sMU1YZTlJaEIwRU9CZDFjNFZfblA0VkRBR1V4V0E?oc=5)
 
 2026-12-14 <span class="news-indication-tag">FIRES</span>
@@ -101,6 +121,16 @@ Source: [TradingView](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNaW1TR
 <span class="news-basis">Lien: “FIRES” → indication prédite «&nbsp;Syndrome d'épilepsie lié à une infection fébrile (FIRES) (febrile infection-related epilepsy syndrome)&nbsp;» (L5)</span>
 
 Source: [OneFootball](https://news.google.com/rss/articles/CBMilgFBVV95cUxPeThfMkxvR1hxUHdSZ2lxSHRCZ0REaVJ6aVZ0SWRhQmNJSEw0ck1FcTVuaUZaUGNhbl9qRTI4NlVnTUhieW9MRGJ5QnJlNWdoczZaVkRnMlR3OW5JenJ5WFF0aGJjdWlLMmZrM3pUR3lWSE40Y0dNMm1sMU1YZTlJaEIwRU9CZDFjNFZfblA0VkRBR1V4V0E?oc=5)
+
+---
+
+### [Sullivan fires on the rebound in Jamaica friendly](https://news.google.com/rss/articles/CBMilgFBVV95cUxPTHhNYUc1a0lwdjV4NFFmWmNhX01GQnREZHRvR0h5ZnJHZnMxVG1tQzRhZFU4Szd4SzFFSFRURF9xdFRjWVVVWWVKQTZ4T1ZSLVc4WnRaRS1pS21EMHJZM3ZFVWRSMXBoc1FaWG5DN0JCaFotTXUyczZzUW1nQllGdEEtRVZNUFJwYXRBbXFrUUZlM1UxdGc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Lien: “FIRES” → indication prédite «&nbsp;Syndrome d'épilepsie lié à une infection fébrile (FIRES) (febrile infection-related epilepsy syndrome)&nbsp;» (L5)</span>
+
+Source: [OneFootball](https://news.google.com/rss/articles/CBMilgFBVV95cUxPTHhNYUc1a0lwdjV4NFFmWmNhX01GQnREZHRvR0h5ZnJHZnMxVG1tQzRhZFU4Szd4SzFFSFRURF9xdFRjWVVVWWVKQTZ4T1ZSLVc4WnRaRS1pS21EMHJZM3ZFVWRSMXBoc1FaWG5DN0JCaFotTXUyczZzUW1nQllGdEEtRVZNUFJwYXRBbXFrUUZlM1UxdGc?oc=5)
 
 ---
 

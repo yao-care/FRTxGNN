@@ -1,47 +1,7 @@
 {
-  "generated": "2026-12-17T18:24:10.450230+00:00",
-  "count": 601,
+  "generated": "2026-12-17T22:48:56.491739+00:00",
+  "count": 607,
   "news": [
-    {
-      "id": "5f8d32bf44bd",
-      "title": "\"Une schizophrénie de l'État\": le carburant E85 permet d'économiser jusqu'à 942 euros par an mais la France voudrait l'écarter après 2035",
-      "published": "2026-12-17T15:52:46+00:00",
-      "sources": [
-        {
-          "name": "BFM",
-          "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQQklpY2tSUS1nVU9YNFZGaGJGUmFtUnUxdDhnaGxjYndjTl9GRHJKNlFVX05GcnRyMFZxZWx2Y3dqbkVKdlVlNkE2REg3MlMxV1otLWhYYTFwY2FWUkhpQXNEOVJtT0tpNGhJNkQwU3pQU0V5ZGlsSHZrRUx4dEdWWnlCQ3RVWE96T2ZnWWZoRXlpSUIxTnBxRjlPZ3FwTGhJREIyOEhJWHNwR1JjUnl4MVU1bzhzUmE3Y0tjeHhzVmpid2txa25PSGZuZTNEVFhKSTJiaWpUMjB1NjJoWHlWNmRiSlVBWjJpUko2VXJjaVVLLVh3ZEd5OHBCbEN0Q2U0djJlX1VzRHVwU2VhTFdKX0UxYjFKckxDUVR4bG5UTUJyT2RTSW03RTRNTDVFS2lIZXBz?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "schizophrenia",
-          "keyword": "schizophrénie",
-          "related_drugs": [
-            {
-              "slug": "bromocriptine",
-              "name": "Bromocriptine",
-              "url": "/drugs/bromocriptine/"
-            },
-            {
-              "slug": "pramipexole",
-              "name": "Pramipexole",
-              "url": "/drugs/pramipexole/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            }
-          ]
-        }
-      ]
-    },
     {
       "id": "d2bdf024167b",
       "title": "TDAH et Alzheimer : ces médicaments sur une liste noire",
@@ -132,6 +92,58 @@
               "slug": "yohimbine",
               "name": "Yohimbine",
               "url": "/drugs/yohimbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8e451e6e476a",
+      "title": "Médicament et conduite : codéine, tramadol ou morphine, que risquez-vous en cas de test salivaire positif - Hassan KOHEN",
+      "published": "2026-12-17T15:02:00+00:00",
+      "sources": [
+        {
+          "name": "Hassan KOHEN",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeUk4Z3FSQmlkVXJKYXliR3dnR2I4bFk0U01yWjBuQUxTODBfbTI1UkdvTm5YODZNR3FVZ2JVbmlBaFBIZ0dXa0Z4c19OcVVfZGtTbDd4eDV1R3BHck9sMWE0UUd5ekNnRzBFbVJTNGgtWlhLZmhTYTQxWlR0Z2R4YTJtN1lJOG9wellOQTlobjktLThoOHM1aUM3bEJxZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "morphine",
+          "name": "Morphine",
+          "slug": "morphine",
+          "url": "/drugs/morphine/"
+        },
+        {
+          "type": "drug",
+          "keyword": "tramadol",
+          "name": "Tramadol",
+          "slug": "tramadol",
+          "url": "/drugs/tramadol/"
+        }
+      ]
+    },
+    {
+      "id": "57deb700795a",
+      "title": "FRIENDLY FIRES, La Maroquinerie, PARIS – 29 janvier 2027",
+      "published": "2026-12-17T11:07:20+00:00",
+      "sources": [
+        {
+          "name": "Unidivers",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdldYU2cySXJXTHFVUVRCOGtjdEhvenZCcVpIVXVHUTQ4NkpWNDlCRGpxV1U1bzVnRzhwNW56d2dlOVNvbzR5R3ljWWM0bEZsLTRJQXdCa1VrVVJFZThQRnA0anotc1dtejMyUlNlc3gyYTNHTmtWcXdYcmdocm5TZnJzakF6cVZ2ajZ4c0xlZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
             }
           ]
         }
@@ -398,13 +410,13 @@
       ]
     },
     {
-      "id": "47ab6de7e5cb",
-      "title": "Cancer au Liban : les assureurs envisagent de couvrir les traitements à domicile - L'Orient-Le Jour",
-      "published": "2026-12-16T22:00:00+00:00",
+      "id": "462e2fafc596",
+      "title": "Une jeune fille de 17 ans s'est rendue chez le médecin à cause de sang dans ses urines et a été choquée de découvrir qu'elle était atteinte d'une forme rare de cancer du rein.",
+      "published": "2026-12-17T05:38:53+00:00",
       "sources": [
         {
-          "name": "L'Orient-Le Jour",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeFhETHFBSXVCdXdoc2hmbTU3UUtndGFFSzdyV3RSRTQtLVZ0NGx6VmdzOVZFcW9DN210dW15SURnQTNyem1NTkExdndvOU92S3o4ekZKS1V6UGc1d3hMcGxMNmUteWpTVEFVM0VSTE1RMG0yVVhfY2dNN21LX2hJd0trT09xTm1CNWphOU16RldxMjV3QmZrU1dUN083b05uTElLRDdIZTRVLU8wT0pYdGlqTnNBV3JwZ21BNy1GVUZqa3hvYVppMA?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdWx6NTN1YS1jRjBxcWhCRE00SEt4VTJtYkdMdVVmOExsTjdSQXhoUXBROVFKX1VZZk5zSGdpMzlYeVVISE5QemUyVVlnYzNfVjF5VVFRZXZaYzNtcE1kcml2TFIwbGNBYUdNNnlOTWNNYTNlTnlLdzRNMUJEX005eTd5RHlnLW4xckRGQnpwZVZuUzB5QjNUWjFfNDdKczlYWjAtLXFxQzlmdzA?oc=5"
         }
       ],
       "keywords": [
@@ -522,6 +534,18 @@
               "slug": "vinorelbine",
               "name": "Vinorelbine",
               "url": "/drugs/vinorelbine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "renal carcinoma",
+          "keyword": "cancer du rein",
+          "related_drugs": [
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
             }
           ]
         }
@@ -788,6 +812,76 @@
       ]
     },
     {
+      "id": "e5b9f5ad026c",
+      "title": "Dermatite atopique : quel impact sur les patients et leur entourage ?",
+      "published": "2026-12-16T16:37:31+00:00",
+      "sources": [
+        {
+          "name": "Univadis",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNmV3RHlINlIzSk5BdUJqZWtyS2F3cDFLd3lhS0ptWDFXME9TRDhEWm4wQnZwNzktUHpWR2kyN0R4Q2JOT0lyQlZFRU5ULThpME9wLTdTLVJBQWQ2b2c5ZEdySjVlNFZmTDV6VjRYY0E3cWNCY0NGVmYxVFMyNHFXZXR6NjhRT3l2VGNwanFDUnhUUUozTWd0d2o5R1JNdWdueHhaVGtsTWVzSFQ1VERaMDVndGw1VmFrT1NYSHVGR1VVMkpLb1dYN0hCajU2Mi1sdEZYOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dermatitis",
+          "keyword": "Dermatite",
+          "related_drugs": [
+            {
+              "slug": "benralizumab",
+              "name": "Benralizumab",
+              "url": "/drugs/benralizumab/"
+            },
+            {
+              "slug": "omalizumab",
+              "name": "Omalizumab",
+              "url": "/drugs/omalizumab/"
+            },
+            {
+              "slug": "risankizumab",
+              "name": "Risankizumab",
+              "url": "/drugs/risankizumab/"
+            },
+            {
+              "slug": "ustekinumab",
+              "name": "Ustekinumab",
+              "url": "/drugs/ustekinumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bf0fa5a4d23e",
+      "title": "La dysfonction érectile et une faible production de spermatozoïdes peuvent être des signes de problèmes de santé graves - Noovo Info",
+      "published": "2026-12-16T15:21:08+00:00",
+      "sources": [
+        {
+          "name": "Noovo Info",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPOUtJdDlBTFRsempKRmFPSG1XUEdENXNoR1FSOGxZQ1RtRkpqX01wVnl0UVFXd1c2NXVpNWxoWkdSQkNudmJfa3gxc2tGdjFETTl1QUxSZUZfZVd1NmxMU1k2QUFWT0pLaE9QMWhsMUlVbGtndHhDamZTQ0ZDVmR2SzVwSXlwQ0llckFhb2gtU2pPOVZVXzZ6Z2tiTWVodGdjd1BuaS0xeHNIQjl5d0hoZ0FHUkdmMmNzbGZZQXo2YTFJc3B2djdYS0lYWUR2YmQ3c014dUJLLWxlVFJyYVlHclVDaXI4SHA3VWRCeExvaFg5R09rbVFDSWJ6RQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "erectile dysfunction",
+          "keyword": "Dysfonction érectile",
+          "related_drugs": [
+            {
+              "slug": "camphor",
+              "name": "Camphor",
+              "url": "/drugs/camphor/"
+            },
+            {
+              "slug": "chlorobutanol",
+              "name": "Chlorobutanol",
+              "url": "/drugs/chlorobutanol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "6a54aec62c75",
       "title": "Elle demande l’autorisation de ce traitement contre le cancer du pancréas - 20 Minutes",
       "published": "2026-12-16T10:32:00+00:00",
@@ -918,52 +1012,77 @@
       ]
     },
     {
-      "id": "8c2062906d0c",
-      "title": "8 idées reçues sur la schizophrénie - Marie Claire",
-      "published": "2026-12-15T21:38:32+00:00",
+      "id": "4e835dbc4e27",
+      "title": "Fires: Decline in seasonal blazes in Africa reduces global emissions in 2026 - Bénin Web TV",
+      "published": "2026-12-16T10:09:11+00:00",
       "sources": [
         {
-          "name": "Marie Claire",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQX29QdU5VNlh4anJrSWFOcGhmWlBBbndCNHhhS2NmRWtkbFVFU3VYakR0dmxWWGpuYnhlVDIyTVhQZUtLWXZVeExpcWhiRXA2cFE2QzJxNE9KSVhGNUlwazZCOXphYWxXZG84SjIzbVIyNTJxUEo3dVkzeDAyeFZyZm4tS21oTUpMQmJNWFk1LVZfT01ONVlUaGpleHZqcFBxNHlJRGpQd21BcHFGVjJB?oc=5"
+          "name": "Bénin Web TV",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdm9GVWhKUFhTUkl1anJLLWJBZWR4czdxd1FDVG93X2NYMXc1U25HRTN0UUpDd1BJbG5HWjZpTjBVVmpucHRvUWgwa1IwM2tGX2pDUjdfaWYzOWZiWXNBV0pELVcxYjlXa29LNWV3OV9VZHpRWklYNTRydUhOd3hlZU8wUElWQkMtaHBPZm5ibnJNcjlYdlZqMnkxcEI5d2ZndERF?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "schizophrenia",
-          "keyword": "schizophrénie",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
           "related_drugs": [
             {
-              "slug": "bromocriptine",
-              "name": "Bromocriptine",
-              "url": "/drugs/bromocriptine/"
-            },
-            {
-              "slug": "pramipexole",
-              "name": "Pramipexole",
-              "url": "/drugs/pramipexole/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
             }
           ]
         }
       ]
     },
     {
-      "id": "7079e343dcbc",
+      "id": "2993f603cecd",
+      "title": "La dermatite atopique trouve une place dans le calendrier politique : PSOE, PP et Vox sont d’accord pour réclamer une stratégie nationale",
+      "published": "2026-12-16T09:46:49+00:00",
+      "sources": [
+        {
+          "name": "Demócrata",
+          "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNU2lhMVRXS0F0MzI1OWRReW8zcjh6ek1md2QtVDAtUGRFQzNWTkRGV1c1RjgwaC1lNlA4QlhibU1GNVlJTVZDU1RaYWY1NXlaNUxrUWYtUzBUVy1KOXV5dEFKS3ZQS1dHRFY5bnkwYVc5TGJmQ19HZGFiZUY5ZEVHMzk5NTMzR18xVlg3eXNhUEwwOFdTa0ZFaTB3d0dlSnhocEcxeEk5ZnhfNFJGMTFlU3Z4MlpTWDNTQjRjaXdYbS02cEpMLXBsZGtYSURFdmFVZUp0MjF3TEJKTklTLXFWNWVwbjVDQkJMZVNJUUhvZHVUUGZpYVo5Zlp4YjE2R3pHcVIyTU5yX25HenVpYXhud2FQdlVYaDBvZEUwcVVldzZHZ3V5aU9MUzhhNFRRMTdRYjBV0gG4AkFVX3lxTE0tTy1TdGFwVG9VVWFjUmRJYnpjOVZXSkdnLW9QbnE4eXowaHI5NlRQVVJjOUV4alc4UllLZjRWRUg5UEtKWnRwakRrdmNGNGloNmxoYU9Ka3JWelRLYThVYUVpck5Ta29zXzNnajE3VDlhanR3WXZxV1o3VHZSeTZ2MUpaN0g2d3ByOGZOT3R6LS1DcUNEMEQyUGs0aU8xTGNUazBMbnhaWUs4MF93b1FTQ0ZiQkc3RFZRNzF5U2NQOVROd3F3c1RmYndXRWJFal9oYnNkZ19VaHJ6bFVVQ1FIOG5Wc3BmNjdpdllUU3E4S1hlb3hLUXZHaFNaZHo2aTJyUzZSSENuN1lxMFNqLW1XWUhRc1I2bTNpaDF6VDBfVGFSRFUwWjVBcFJwVGhFZTk2UjJVM1g3Tw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dermatitis",
+          "keyword": "Dermatite",
+          "related_drugs": [
+            {
+              "slug": "benralizumab",
+              "name": "Benralizumab",
+              "url": "/drugs/benralizumab/"
+            },
+            {
+              "slug": "omalizumab",
+              "name": "Omalizumab",
+              "url": "/drugs/omalizumab/"
+            },
+            {
+              "slug": "risankizumab",
+              "name": "Risankizumab",
+              "url": "/drugs/risankizumab/"
+            },
+            {
+              "slug": "ustekinumab",
+              "name": "Ustekinumab",
+              "url": "/drugs/ustekinumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "afd6a3be611b",
       "title": "\"C'est un traitement qu'on peut qualifier de vital\" : des patients désemparés face au déremboursement d'un médicament contre le cancer du sein",
       "published": "2026-12-15T21:18:39+00:00",
       "sources": [
         {
-          "name": "Franceinfo",
+          "name": "franceinfo",
           "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNMW9wTHFuLUxnX1VmZlN0SUMxSUNvTEFQRVphckM1V19KbjUta3d2WU4xdFhfOGlPUDRiMnZ2UFh2TEN3N3VoRHJsQXE3Z095V1duNkY5c1NKQlJpcjVFSEtINjVKb0ZEZzlCb0xacXhCallfQXc3M1ZOenN1aHBxWk9OZTlhaHZiWlpNbUlNVy0yNHkwalVuZ0V0aTJHM2JHUDdMajBEcEFMZkktaC16ajh2cVRna3NZOGNMZGRqb01TQXlEcjZzRy1DWTB2YThVdTBoSXhkVDRIckxaU2lBaDlWYTQ1VGg3RHVIa0lxaUVfdWZoMWJROWhuQ2dVWTNjaURZVENvRUYyd0VEQWhlMQ?oc=5"
         }
       ],
@@ -1082,6 +1201,81 @@
               "slug": "vinorelbine",
               "name": "Vinorelbine",
               "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "495c7dfbd2d6",
+      "title": "‘It’s Fake News and False:’ Howard Lutnick Fires Back Over Nvidia Chip Scandal, Defends Megaspeed Probe Ahead of Senate Hearing",
+      "published": "2026-12-15T21:12:00+00:00",
+      "sources": [
+        {
+          "name": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPSWdxdEFsWC1QMHNESmJ4bS0xbzRtSThDdWlrWnBzRTlNZFJmX3doZFJxaHN2dkhXQXhUM2lQanV0SzVYODA5bkx6QTZVeGJhTkp0SkE5YXBMd1F4TDJHQmpHRnZNczJxQnVxRWk2MFZrSzJXS1lfYV8ySmltWkoyOG13eXNsMlRyWWJDT2lnanQ4Yl9TMVJoOEVVbUk0Vmp3NE1JTzdOdVp5a2V1Y0FkUWpHY3dycHQ0Q1JTdFU3cnJGSmh4NmpQX256UWkzdjJ4SFBEUWFCd29KRi1hSkNyaDlVOVZwN0FSX1d6X0tmbHN3dWRMa3JaRzNNRXBWcWVjamRwc3F1aXlYZXFZTFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "59497ae10a08",
+      "title": "Amazon Fires Back at Mamdani-Backed Delivery Bill, Warns of 5,000 Job Losses and $5 Fees Per Order",
+      "published": "2026-12-15T20:47:00+00:00",
+      "sources": [
+        {
+          "name": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNaW1TRlR1bkIycjl1bS10WjRqcXQ1Vi1CREdGVktlZFJvLV80a09Rb2tMQnVVT3A5YnUwUDlJdkJ4aDlVaHR2T2Qyb2hHQzhRbTgtQ2FSUHBISVBNSDdFcEtpeWtoRi1PQkZVWXk0WHRTaGdaVW15cFJOVks5NUp1M2lFa0pXc1RSSk5uRnQtS0s5SDQ0Rmt6LWxHa1lBNEVPdkJjMFBqSGk2dXp6UGJTMVBKTzV2S2g5ektBbGtZMkpBbDhwT2h1TkdiWnRxY05VT2NKbi1ER2VONUl1WnZVM3RIX2pLRVRfUnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7968e36218d3",
+      "title": "Lowest global fire emissions on record in 2026 despite intense fires, EU climate ​service says",
+      "published": "2026-12-15T19:00:00+00:00",
+      "sources": [
+        {
+          "name": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPamUweVdqa1AtQVFFRVpjd3dmanhyVWZTd0FPbzY4Q1o3TzRJNXpwdlVDZ0JCWWdOSEJ0Qkh4eHdnVzhNcGltYzRKTmxSVGhQbXY0WGVJWHlpMHVHTXpBcFJRVTdIazR0cXJYbTA2THR6RTBYN1ZqNU9teEptSm45OFpNbmF1RmkxRjhFc0J3WkFHZ0U0TTREN09qVDQyaDhnWmFTeFVEQXlzVDUwbHpXNlg2OGUtblBMMXlqSzJ3WC1JSHB2Y2lTY081U1g3U2d6VDhIU0tBWV9uWFJYVDEtSmR0R1FyMXd3cDd1MF9qNC1kN2c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
             }
           ]
         }
@@ -1218,204 +1412,90 @@
       ]
     },
     {
-      "id": "497957b3b8f8",
-      "title": "Tolérance des apparences et schizophrénie du quotidien",
-      "published": "2026-12-15T14:34:00+00:00",
+      "id": "105402e81344",
+      "title": "Maladie rare du foie : l’espoir renaît avec le feu vert européen pour le Yorlivi contre la cholangite sclérosante",
+      "published": "2026-12-15T10:33:50+00:00",
       "sources": [
         {
-          "name": "Medias24",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRFZoMHcwVmk1V0FudlFzX01nckFYVEl5aUhxZWotSnB6dVB0emRPRnVrUGFNMmkySjZWVjh0SkNDRDFiVU5Yd05wSkFWREJ1QmpuNmVmQzZ6ZTlrVTYtcjh1U1pYOVdjUFNXT2wycWxweThXTGZ5dEFGcmJDbGhTZlpIVkM5c01VR1Z2SlBfTQ?oc=5"
+          "name": "Doctissimo",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPZWFyalZ5NVJOMFU0czNxazZTM3RFRVpXRlFkaWlSTXZqdXY5eEI2RzJhUWhBN0VOQlBMcjhZeUNXUjBYWFVXOVdHdmNTRmdNTmhRQUNGRUFxZkxmNG0yM3NKRFJQMTk5eG92SWpLMlU3b2xCVlBET09OcVM2eURHa1hqZHk2SVVzUkZOYUkzdUNNTldyRHhmTUJzSENXcUhMVXBDOHE2ZWV1bUt3SGpMR3o1cng5VjlSd1hnM1dXMGpEUFJiYmpsQ1dIWG4zamItblBSSk5NUXIyX0prYUpXdnNoWmg1QjlZd3lRTC14T1FhLXlPZDJr?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "schizophrenia",
-          "keyword": "schizophrénie",
+          "name": "sclerosing cholangitis",
+          "keyword": "Cholangite sclérosante",
           "related_drugs": [
             {
-              "slug": "bromocriptine",
-              "name": "Bromocriptine",
-              "url": "/drugs/bromocriptine/"
+              "slug": "cabotegravir",
+              "name": "Cabotegravir",
+              "url": "/drugs/cabotegravir/"
             },
             {
-              "slug": "pramipexole",
-              "name": "Pramipexole",
-              "url": "/drugs/pramipexole/"
+              "slug": "cidofovir",
+              "name": "Cidofovir",
+              "url": "/drugs/cidofovir/"
             },
             {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
+              "slug": "fomepizole",
+              "name": "Fomepizole",
+              "url": "/drugs/fomepizole/"
             },
             {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "28633ce66f51",
-      "title": "Salmonellose : ne consommez pas cette viande vendue partout en France par Auchan, Leclerc, Intermarché et Système U",
-      "published": "2026-12-15T10:18:29+00:00",
-      "sources": [
-        {
-          "name": "maville.com",
-          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOaVUzQWh2V292Zy05S2VtMjZoWm50Nno3ckdxNWxxQjZVT2hCZXdWOGdNZTU5V19UNFBHSEttTkdsTFVDa3BBcWVFT1dTd1JJSXROajRnTnRXZWRta3VuNWwzT0hhWWYtMU14RTFKeFBGd3RrUm0wRmNsUXpjLWxwMl9aRkdSc0tIamllZFEwM2txWEpXaFV4a0pHZkdQc0VkbUJFUmpfOEFmd3NqT21aTXlYbkpKQ2tJNHVCaHZURkQxX3RSdlBHMU9pLTh2U2lGcGlIaGN1dC1KYmM1LUVtUDRteUd4U0xEQU9wdkQwd25GczBBWUVRT1c4YUZwN1ZCRXkwMWFqaDI?oc=5"
-        },
-        {
-          "name": "Ouest-France",
-          "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNRVo5ZkdnOW00SW40b2YtamFsQXdNdDljVjFXMEc5UC1zWm5McmhGNUNXWXFIXzRKM1VId0xWaS1ncS1QTGNHaWppRE03empjN29vUjUwZmhYMElaLTk1ZG9YSHhBWFk3Y0p3TklINnBzeUtwcnhUZllrYjEwT2lwa1RQRkowOGlaZWltOU1XLXZzeVp5aGtQdklrSGN5ek9WMjAyYnotN2tDN011dm9NMi1TR01pb1NPbFFTUW5yYnAzZE1RX2JwT0ZVaDdBLW9TOHJISTdMWVZEc240R0ZHY2ZzcXpZajJNSlZ0V2NCRndzUm5wQnRZNUMwZ1hMcERaZEJ0djhoSE5BSWRvajhOOGFxM2xRVFc4NXVrbw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonellose",
-          "related_drugs": [
-            {
-              "slug": "amikacin",
-              "name": "Amikacin",
-              "url": "/drugs/amikacin/"
+              "slug": "framycetin",
+              "name": "Framycetin",
+              "url": "/drugs/framycetin/"
             },
             {
-              "slug": "cilastatin",
-              "name": "Cilastatin",
-              "url": "/drugs/cilastatin/"
+              "slug": "gemfibrozil",
+              "name": "Gemfibrozil",
+              "url": "/drugs/gemfibrozil/"
             },
             {
-              "slug": "imipenem",
-              "name": "Imipenem",
-              "url": "/drugs/imipenem/"
+              "slug": "histidine",
+              "name": "Histidine",
+              "url": "/drugs/histidine/"
             },
             {
-              "slug": "vancomycin",
-              "name": "Vancomycin",
-              "url": "/drugs/vancomycin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "9ce3e5506fe5",
-      "title": "Risque de contamination à la salmonelle : attention à ces barquettes de viande hachée rappelées dans toute la France",
-      "published": "2026-12-15T10:42:36+00:00",
-      "sources": [
-        {
-          "name": "Nice-Matin",
-          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPZjlSTUVvZVplMVYtRGhTYmp3ZE5VM0JNSWx0ajFNb1VrbTc1Y1JDdFM3czE5VnBybkM5VWlLX0lCelZ1ZThnd3lyNHFMVXpRMkdxcEJqcU5SQVdjMFMxdEQzU3Y1RXpCSm9MemRCajlvaGtvWm1naUhpVlBvQ1NMeHVNNlBrd19Mc21BSGpLc3dmM1NRdkttLTBUY3JPNjRCaUJDYTlXdlhYOGd4czNsaE1HWmVkTWtxZTdXUEF6aFdDQVA2T0hpR0VGWGhWdmdEdjI1RXM3UXdDRXZJWE5pWkZCQzlVSUZycFBDUlB0ZXhRMUZRN0UzcmJsVlpZQTJvZW9CdQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonelle",
-          "related_drugs": [
-            {
-              "slug": "amikacin",
-              "name": "Amikacin",
-              "url": "/drugs/amikacin/"
+              "slug": "levocarnitine",
+              "name": "Levocarnitine",
+              "url": "/drugs/levocarnitine/"
             },
             {
-              "slug": "cilastatin",
-              "name": "Cilastatin",
-              "url": "/drugs/cilastatin/"
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
             },
             {
-              "slug": "imipenem",
-              "name": "Imipenem",
-              "url": "/drugs/imipenem/"
+              "slug": "phenylalanine",
+              "name": "Phenylalanine",
+              "url": "/drugs/phenylalanine/"
             },
             {
-              "slug": "vancomycin",
-              "name": "Vancomycin",
-              "url": "/drugs/vancomycin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b26a2ba051a6",
-      "title": "Attention si vous avez acheté de la viande hachée, plusieurs lots rappelés dans toute la France pour un risque de contamination à la salmonelle - Femme Actuelle",
-      "published": "2026-12-15T10:33:38+00:00",
-      "sources": [
-        {
-          "name": "Femme Actuelle",
-          "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNZXRHaTlwZF94SWg3THdFb3Z6N25RYldXX0hxemNWNHNISTd0YWg5QUxqLVd1VFNVMjM3Y1JtVTkzN2E0ZHB6c2p5Ym1CTFlfRk84M3dnbjkwYVVka3J6b3ZZNWt4VHowSXZXeExLY0g1UE5JRDIwZzhOUHEyZXVkampoNGkzTWotbUlUS2M4WXNKcE1DbG9VVlIwWEI5dmItZUhyLVhxUjRNcHJaVnR2VC1ReU1DODdjMGwzVUFyOHpxTy0tek12TVBFR1ZHcUo2VV9COUFNek9BQXFGY1BMeUNQZ1dmdFdEN0Itb05JNEZ3RlVIRGk3T3o5UjBaTHhiSVFzTENkaldTRkVwZVdjVFBnZVFiZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonelle",
-          "related_drugs": [
-            {
-              "slug": "amikacin",
-              "name": "Amikacin",
-              "url": "/drugs/amikacin/"
+              "slug": "piperacillin",
+              "name": "Piperacillin",
+              "url": "/drugs/piperacillin/"
             },
             {
-              "slug": "cilastatin",
-              "name": "Cilastatin",
-              "url": "/drugs/cilastatin/"
+              "slug": "raltitrexed",
+              "name": "Raltitrexed",
+              "url": "/drugs/raltitrexed/"
             },
             {
-              "slug": "imipenem",
-              "name": "Imipenem",
-              "url": "/drugs/imipenem/"
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
             },
             {
-              "slug": "vancomycin",
-              "name": "Vancomycin",
-              "url": "/drugs/vancomycin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ff5efe0aad46",
-      "title": "Des lots de viande hachée, contaminée par la salmonelle, vendus par plusieurs enseignes sont rappelés",
-      "published": "2026-12-15T10:01:00+00:00",
-      "sources": [
-        {
-          "name": "Magicmaman",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdkkzSEF5Q082bzJWbFRkTXB1Ml9XUTN3SDVHdHc0WkcyQVQyNzltWGp0UWY5aFplcVhCLTBEUzl3azJWaWxCUnFVb05kd2FoYlpkZ2ozM0pfSWlLWVRCRWgzMXVNUERYN1RFaHdzcDZwMUstSmRLOWVYam42bGoyMGs2MnFZWEFpT0FxeW45ZFpaWENyN08wWVlDT1BiNS0zX0V5X1NMNEFMeC1URTZSVnMyY2hUREd5TVc4UTJkWnNIZG93d1EzLWF0NVNqVGppd1hqVA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonelle",
-          "related_drugs": [
-            {
-              "slug": "amikacin",
-              "name": "Amikacin",
-              "url": "/drugs/amikacin/"
+              "slug": "valine",
+              "name": "Valine",
+              "url": "/drugs/valine/"
             },
             {
-              "slug": "cilastatin",
-              "name": "Cilastatin",
-              "url": "/drugs/cilastatin/"
-            },
-            {
-              "slug": "imipenem",
-              "name": "Imipenem",
-              "url": "/drugs/imipenem/"
-            },
-            {
-              "slug": "vancomycin",
-              "name": "Vancomycin",
-              "url": "/drugs/vancomycin/"
+              "slug": "volanesorsen",
+              "name": "Volanesorsen",
+              "url": "/drugs/volanesorsen/"
             }
           ]
         }
@@ -1682,80 +1762,142 @@
       ]
     },
     {
-      "id": "1df674bb6d3e",
-      "title": "Rappel produit : haché de dinde Volandrie 350 g pour risque de salmonellose - Cuisine AZ",
-      "published": "2026-12-15T08:19:09+00:00",
+      "id": "ad7d813b264b",
+      "title": "Il était en parfaite santé lorsqu'il a soudainement ressenti un mal de tête, des vomissements, puis s'est effondré suite à la rupture d'un anévrisme cérébral.",
+      "published": "2026-12-15T08:00:00+00:00",
       "sources": [
         {
-          "name": "Cuisine AZ",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdWt2SWVkLXlmeExsRXIyaXdhamtUVi14enQ2YmhJU1ZQclgyekZlNVJzUlF1NC1WUlNRbllRdHhVUV9kR0hVeGoyTkU0MW5MdWV6azFaZzFaRjAydDZLY1BjN010NHhEYUx6cDVSOG9BU0tzY1RJWXE1b3BXcFVmdkFGaHhzaVVsMHdfVC0yODBRZVpaZE10YUVBc0dhVVhEekllcmtMaS1Rd19fc3BYdzZCUmFkdXRidHh3?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMjdZeGtvY19hUVZDOEdMTVUwQkphY3ZfZkpvWW1TX2dPNzJhZ1htUVk3UFFudzdhRlg1VHVkOVdoZlg0aEg4Wk1XUDBWZHNXOXlmNmItQmxhX0tiOVdiWFBHNzIwSFBmbUJBYWo0dmRiUDFTNEhMZEtOazBmV0RkMjhVTllpWTU4dVYyRWVUSGJLaW5sTkp3ZUhUY3RHUQ?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonellose",
+          "name": "brain aneurysm",
+          "keyword": "anévrisme cérébral",
           "related_drugs": [
             {
-              "slug": "amikacin",
-              "name": "Amikacin",
-              "url": "/drugs/amikacin/"
+              "slug": "cyclosporine",
+              "name": "Cyclosporine",
+              "url": "/drugs/cyclosporine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "headache disorder",
+          "keyword": "mal de tête",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
             },
             {
-              "slug": "cilastatin",
-              "name": "Cilastatin",
-              "url": "/drugs/cilastatin/"
+              "slug": "dihydrocodeine",
+              "name": "Dihydrocodeine",
+              "url": "/drugs/dihydrocodeine/"
             },
             {
-              "slug": "imipenem",
-              "name": "Imipenem",
-              "url": "/drugs/imipenem/"
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
             },
             {
-              "slug": "vancomycin",
-              "name": "Vancomycin",
-              "url": "/drugs/vancomycin/"
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "ketamine",
+              "name": "Ketamine",
+              "url": "/drugs/ketamine/"
+            },
+            {
+              "slug": "ketorolac",
+              "name": "Ketorolac",
+              "url": "/drugs/ketorolac/"
+            },
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "rocuronium",
+              "name": "Rocuronium",
+              "url": "/drugs/rocuronium/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            },
+            {
+              "slug": "terlipressin",
+              "name": "Terlipressin",
+              "url": "/drugs/terlipressin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            },
+            {
+              "slug": "yohimbine",
+              "name": "Yohimbine",
+              "url": "/drugs/yohimbine/"
             }
           ]
         }
       ]
     },
     {
-      "id": "f5fcb22348d8",
-      "title": "Contamination à la salmonelle : un rappel massif de viande hachée dans toute la France",
-      "published": "2026-12-15T07:51:48+00:00",
+      "id": "fdc0726fb460",
+      "title": "Existe-t-il un risque accru de lymphome cutané au cours de la dermatite atopique? - Le Spécialiste",
+      "published": "2026-12-15T08:00:00+00:00",
       "sources": [
         {
-          "name": "Linternaute.com",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOeTBHb0RXOFkxLTlpQ3N2OWw1RGdzNjJJNnRlcnJaanhQVENJWjZTZ0txY1BMQngybXFHRjg0ZC05QjZzWmtpZ0VnM3lMdmxLRVdXZ1NTNEpiSzRwVkVWMUNqNFVTcmRwelM5bThxUnhvbnpXLXMxbVZHWVp6dy04eTMxeFAzQnU2ZGN1VUR6dGdhZmJnb3NpQXVoVS01S2g4VlpqUEpZVUhPTy1ONlR6b3Q4MkhickhMZkU4QUt5Q3dIc3VGSDRIeVRUei1uZUxIa01UbmpzZw?oc=5"
+          "name": "Le Spécialiste",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQjVnSkFwa01tbzY5cUFrQWdtY0p1bzZkaWNBNkZiRlU3X2pRRVhLRWRKZFZJNEJHZ0lpME15LUx6YjJJcURnN0dMZmxFal95OFdsMEFEVGw5akdpTUdpM3JkZXJaOUJKV0NWYWdIc1pLVjFhRmNheHlqUmh3T1lGMGRGLUMtN3p6OHFoZmlMbjJCdjlCclVTbEs3YndPOGFYdFE4WW0xaFcyVDMtNEZ4eUl6TE0xRkJ3RTNMMEVKem8zR0tmRDlUcVF1WTZMTEpCTV9kZWFteGQ?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonelle",
+          "name": "dermatitis",
+          "keyword": "Dermatite",
           "related_drugs": [
             {
-              "slug": "amikacin",
-              "name": "Amikacin",
-              "url": "/drugs/amikacin/"
+              "slug": "benralizumab",
+              "name": "Benralizumab",
+              "url": "/drugs/benralizumab/"
             },
             {
-              "slug": "cilastatin",
-              "name": "Cilastatin",
-              "url": "/drugs/cilastatin/"
+              "slug": "omalizumab",
+              "name": "Omalizumab",
+              "url": "/drugs/omalizumab/"
             },
             {
-              "slug": "imipenem",
-              "name": "Imipenem",
-              "url": "/drugs/imipenem/"
+              "slug": "risankizumab",
+              "name": "Risankizumab",
+              "url": "/drugs/risankizumab/"
             },
             {
-              "slug": "vancomycin",
-              "name": "Vancomycin",
-              "url": "/drugs/vancomycin/"
+              "slug": "ustekinumab",
+              "name": "Ustekinumab",
+              "url": "/drugs/ustekinumab/"
             }
           ]
         }
@@ -1886,6 +2028,868 @@
               "slug": "vinorelbine",
               "name": "Vinorelbine",
               "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9ff59c4022d0",
+      "title": "Jeremie Boga fires in fourth goal against Udinese",
+      "published": "2026-12-14T13:40:39+00:00",
+      "sources": [
+        {
+          "name": "OneFootball",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeThfMkxvR1hxUHdSZ2lxSHRCZ0REaVJ6aVZ0SWRhQmNJSEw0ck1FcTVuaUZaUGNhbl9qRTI4NlVnTUhieW9MRGJ5QnJlNWdoczZaVkRnMlR3OW5JenJ5WFF0aGJjdWlLMmZrM3pUR3lWSE40Y0dNMm1sMU1YZTlJaEIwRU9CZDFjNFZfblA0VkRBR1V4V0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9625b4d94117",
+      "title": "Des experts réclament au Sénat de donner la priorité à la dermatite atopique modérée non maîtrisée",
+      "published": "2026-12-14T12:34:36+00:00",
+      "sources": [
+        {
+          "name": "Demócrata",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPY1ljRHo1Zy1IdmFEMWdEUzFwdUtlQW1fdlJUMmpTakdNTkFXTmFmZDRaSUdCUVlzZkduQTNkQmp1aDZ3MG1iNEthbENDaWFYMTVaSXRwdVFCdE5YOXE1dTFNWDVOcGtrbkYwUUpla05KOEZSWE1BYVNSdHNHd2Z6emk5dDVCaEFhRS1qdFN3Tms2bzJtTGc5Z3d3SVFGWEpILWJlSDFUZlBDRTUxTkEzOEpEWS1jVE1jbXJIWThFLWNoRW9DMmdWRm5pZ3VXZ9IB0wFBVV95cUxOOGU1cUQ5UTJCMEg2aUg4RlBFRmtjMnM3YTNLa0tQRTVIWVJycXlDR1p3QnQzWjZIM1hRa2lkcHMzTGFnanJ0VUhEZkxRemhDellnTGJ2VGotdlN1bVZqVnlSMkl0ZkJMeUY4RENFNWUzTFYxby1jc3Y0TlVwZUFHd1RfdVQ1S0Z3YnhSQTJXTnQtOWRuVm9tOUp3WmRsT2VFUll6SmNDRE83YWNwRG5rc0hXd0wxVG5pOS1Jc3hnb0NRY0UtSkl1WElxLUZCWXA4WnR3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dermatitis",
+          "keyword": "Dermatite",
+          "related_drugs": [
+            {
+              "slug": "benralizumab",
+              "name": "Benralizumab",
+              "url": "/drugs/benralizumab/"
+            },
+            {
+              "slug": "omalizumab",
+              "name": "Omalizumab",
+              "url": "/drugs/omalizumab/"
+            },
+            {
+              "slug": "risankizumab",
+              "name": "Risankizumab",
+              "url": "/drugs/risankizumab/"
+            },
+            {
+              "slug": "ustekinumab",
+              "name": "Ustekinumab",
+              "url": "/drugs/ustekinumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6ef383cd0fde",
+      "title": "Sullivan fires on the rebound in Jamaica friendly",
+      "published": "2026-12-14T12:01:42+00:00",
+      "sources": [
+        {
+          "name": "OneFootball",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTHhNYUc1a0lwdjV4NFFmWmNhX01GQnREZHRvR0h5ZnJHZnMxVG1tQzRhZFU4Szd4SzFFSFRURF9xdFRjWVVVWWVKQTZ4T1ZSLVc4WnRaRS1pS21EMHJZM3ZFVWRSMXBoc1FaWG5DN0JCaFotTXUyczZzUW1nQllGdEEtRVZNUFJwYXRBbXFrUUZlM1UxdGc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6ae626cfb529",
+      "title": "Endométriose, prééclampsie, ménopause précoce : ces antécédents féminins qui peuvent alerter sur le risque d'infarctus - Top Santé",
+      "published": "2026-12-13T10:18:20+00:00",
+      "sources": [
+        {
+          "name": "Top Santé",
+          "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQYXhkcFQtN0JMOGQ0NVZRd2hUSkZpeWRuR0hXbTFnMURnWmRlcHpleDhVcWlvMGtObmNHTThXczdDX1Y0SldaZ1gzeThZXzA1Zk02XzRxdE9udDNwVS0weWR1dFhxaXB4M3E5QW5vaDJvUGJpVzEzbDA4UTFobVlDUmlrNkRKX3lXQTYyNE9ORzc1ZVRqRjY0X0l3R1JKSGFZd1NHcEVoMk9MTnpYckdOZldnTlFLRkRJZzV1M1FtQ0gzcThQdlBmZlRDQkI0UGlRcDRGTlZtOFhpaHMta3MxSFgtQ1pESjh1MDNNWUtMeUZEMmVzTjdISUc2akh1Y0htVktKdHJFRmdtUzdsYkRv?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "preeclampsia",
+          "keyword": "prééclampsie",
+          "related_drugs": [
+            {
+              "slug": "cisatracurium",
+              "name": "Cisatracurium",
+              "url": "/drugs/cisatracurium/"
+            },
+            {
+              "slug": "ziconotide",
+              "name": "Ziconotide",
+              "url": "/drugs/ziconotide/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "primary ovarian failure",
+          "keyword": "ménopause précoce",
+          "related_drugs": [
+            {
+              "slug": "desogestrel",
+              "name": "Desogestrel",
+              "url": "/drugs/desogestrel/"
+            },
+            {
+              "slug": "dienogest",
+              "name": "Dienogest",
+              "url": "/drugs/dienogest/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f18a4cda73d1",
+      "title": "FRIENDLY FIRES - La Maroquinerie - Paris, 75020 - Sortir à Paris - Le Parisien Etudiant - Le Parisien",
+      "published": "2026-12-13T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Le Parisien",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQc05NbXNsY0pQYU92emR0X19vcGZyQlFyellIVDBxTlFaQ1huOUpWSzAta25vU0o1ZE1lZW12RXE2WUVNQXZhdG1yUURSNTFaUlFsaHFwbDF1cmxzVDlEdmlaX19CZmpMNURHT2JUTDRGZ0NXWXNES0R5X2s3QVJMVFpRemt2Sjg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0b0e45737724",
+      "title": "Michael Saylor Fires Back At Bitcoin Quantum Alarmists: ‘Panic’ Will Make BTC Stronger",
+      "published": "2026-12-12T20:22:00+00:00",
+      "sources": [
+        {
+          "name": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZEJtVWVHZDA4cDIyRElKTG9VTElCTUYydXI4TTBVRjhOaGppUUZfOFZucmc3NmlsaHIwdk9SeFZzd1c5TndaS1JTZmp5TjhrUWMybm9MQUlpb1V3b0VYUFhyV252eEVyM1dGRWgzVkJxTTNlNFRoVjBoVUxFQkZyNHc1SWQ5SU1Id29fS0oyV2VzVDhKTDRXNnBpMGpsVlR4SG1XeWtKN2xIR0Q1RFMzRWRVTDF4QTJteFJMMldrWXRmT1RZTzl6SnNoN2xjN1FqNEt6R2xOb2xIOHM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "285ddde573a3",
+      "title": "L'animatrice Evelyne Audet fait un cri du coeur après avoir passé 17 heures à l’urgence pour une conjonctivite - Petit Petit Gamin",
+      "published": "2026-12-12T14:01:28+00:00",
+      "sources": [
+        {
+          "name": "Petit Petit Gamin",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZ2k0MnNtem9fSHJDZmNRSm0xRTZ5Y3FMUVRraG92b1luWk5kTnNQQV90XzNSdE43V1piMk8zcWhCQjJnY2ZXNGhTaFIxMmlVZU14UHZZUDdGRFo5VTJyOXhCbUZZTUVna1R1UnpXYnU0SjB1TzhvYXY4bXR0WnE1LUltT0xBRHlRWjA2eTZxVEFqWjZLR3pBVjZZdXVqQ05qNmZEVnZvR3hna2xGTlEwWm9jQTNNaGpySGs1a2pQR2otb2ZaOF9hVGZfSUtSaXNDYi1hLTlSY3dTUzZmV290ZkZVQ3c4SFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "conjunctivitis",
+          "keyword": "Conjonctivite",
+          "related_drugs": [
+            {
+              "slug": "ampicillin",
+              "name": "Ampicillin",
+              "url": "/drugs/ampicillin/"
+            },
+            {
+              "slug": "artemether",
+              "name": "Artemether",
+              "url": "/drugs/artemether/"
+            },
+            {
+              "slug": "isoniazid",
+              "name": "Isoniazid",
+              "url": "/drugs/isoniazid/"
+            },
+            {
+              "slug": "loperamide",
+              "name": "Loperamide",
+              "url": "/drugs/loperamide/"
+            },
+            {
+              "slug": "methocarbamol",
+              "name": "Methocarbamol",
+              "url": "/drugs/methocarbamol/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "streptomycin",
+              "name": "Streptomycin",
+              "url": "/drugs/streptomycin/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fe5b6d45ab55",
+      "title": "La Fondation contre l’Hypertension Pulmonaire augmente le financement de PASION-HP et d’EMPATHY",
+      "published": "2026-12-11T11:06:39+00:00",
+      "sources": [
+        {
+          "name": "Demócrata",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcXIwWWRzSWMyYXdXV0xGX3VLWm5uekFDYnhXV2EtQ04zNk1xRkhMSHJrZEJsdElmQnNCNG95TXVtUk1ubDhDeThtcGc5UDhCb0t6cGVyZEhEdXVOR0R3alNqU25RNko1bFNQcnpCanBTMl9HMjd1ZU9jODl2Z19QQ3FYbWtKQUo1TjlDemprY19maUtxTjBQcjh3aDJEbjZBZ2V0elAyZ2o2LUZpSXBES1V3ZlMzS1hESEJFejhaOTZ5Z1p4aVozckx30gHPAUFVX3lxTFBrNHFyVGpwOEZwZWY0ZUJXel9GRVpsVWd2QUg5NTY2ck5iUVM2aXZrdXdrVjZ2Y0pjbnlWMHdoNXJ2OHV4WTA4SDVfek5OenVjTThsQjFNSDI3QXk2YUVBU2RhRTE5MUhiQkxFUmhzcVJqSDdkVkR1YVB4U3NJUkNScHdyekhwN2JGRGYxcnRPbjNaN2Q2Wjh0dDFObmZ6NHVZeG41WDZwSHRWSmVzSWVHb25vbEVFbk1jS3ZyVEJZbE5jUmNyNHJ4ZXYtUUJJbw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "pulmonary hypertension",
+          "keyword": "Hypertension pulmonaire",
+          "related_drugs": [
+            {
+              "slug": "alpelisib",
+              "name": "Alpelisib",
+              "url": "/drugs/alpelisib/"
+            },
+            {
+              "slug": "aminophylline",
+              "name": "Aminophylline",
+              "url": "/drugs/aminophylline/"
+            },
+            {
+              "slug": "aprepitant",
+              "name": "Aprepitant",
+              "url": "/drugs/aprepitant/"
+            },
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "camphor",
+              "name": "Camphor",
+              "url": "/drugs/camphor/"
+            },
+            {
+              "slug": "erdafitinib",
+              "name": "Erdafitinib",
+              "url": "/drugs/erdafitinib/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "gemeprost",
+              "name": "Gemeprost",
+              "url": "/drugs/gemeprost/"
+            },
+            {
+              "slug": "manidipine",
+              "name": "Manidipine",
+              "url": "/drugs/manidipine/"
+            },
+            {
+              "slug": "methylergometrine",
+              "name": "Methylergometrine",
+              "url": "/drugs/methylergometrine/"
+            },
+            {
+              "slug": "nitrendipine",
+              "name": "Nitrendipine",
+              "url": "/drugs/nitrendipine/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "parecoxib",
+              "name": "Parecoxib",
+              "url": "/drugs/parecoxib/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "roxithromycin",
+              "name": "Roxithromycin",
+              "url": "/drugs/roxithromycin/"
+            },
+            {
+              "slug": "selpercatinib",
+              "name": "Selpercatinib",
+              "url": "/drugs/selpercatinib/"
+            },
+            {
+              "slug": "terlipressin",
+              "name": "Terlipressin",
+              "url": "/drugs/terlipressin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5f8d32bf44bd",
+      "title": "\"Une schizophrénie de l'État\": le carburant E85 permet d'économiser jusqu'à 942 euros par an mais la France voudrait l'écarter après 2035",
+      "published": "2026-12-17T15:52:46+00:00",
+      "sources": [
+        {
+          "name": "BFM",
+          "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQQklpY2tSUS1nVU9YNFZGaGJGUmFtUnUxdDhnaGxjYndjTl9GRHJKNlFVX05GcnRyMFZxZWx2Y3dqbkVKdlVlNkE2REg3MlMxV1otLWhYYTFwY2FWUkhpQXNEOVJtT0tpNGhJNkQwU3pQU0V5ZGlsSHZrRUx4dEdWWnlCQ3RVWE96T2ZnWWZoRXlpSUIxTnBxRjlPZ3FwTGhJREIyOEhJWHNwR1JjUnl4MVU1bzhzUmE3Y0tjeHhzVmpid2txa25PSGZuZTNEVFhKSTJiaWpUMjB1NjJoWHlWNmRiSlVBWjJpUko2VXJjaVVLLVh3ZEd5OHBCbEN0Q2U0djJlX1VzRHVwU2VhTFdKX0UxYjFKckxDUVR4bG5UTUJyT2RTSW03RTRNTDVFS2lIZXBz?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizophrénie",
+          "related_drugs": [
+            {
+              "slug": "bromocriptine",
+              "name": "Bromocriptine",
+              "url": "/drugs/bromocriptine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "47ab6de7e5cb",
+      "title": "Cancer au Liban : les assureurs envisagent de couvrir les traitements à domicile - L'Orient-Le Jour",
+      "published": "2026-12-16T22:00:00+00:00",
+      "sources": [
+        {
+          "name": "L'Orient-Le Jour",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeFhETHFBSXVCdXdoc2hmbTU3UUtndGFFSzdyV3RSRTQtLVZ0NGx6VmdzOVZFcW9DN210dW15SURnQTNyem1NTkExdndvOU92S3o4ekZKS1V6UGc1d3hMcGxMNmUteWpTVEFVM0VSTE1RMG0yVVhfY2dNN21LX2hJd0trT09xTm1CNWphOU16RldxMjV3QmZrU1dUN083b05uTElLRDdIZTRVLU8wT0pYdGlqTnNBV3JwZ21BNy1GVUZqa3hvYVppMA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lomustine",
+              "name": "Lomustine",
+              "url": "/drugs/lomustine/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8c2062906d0c",
+      "title": "8 idées reçues sur la schizophrénie - Marie Claire",
+      "published": "2026-12-15T21:38:32+00:00",
+      "sources": [
+        {
+          "name": "Marie Claire",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQX29QdU5VNlh4anJrSWFOcGhmWlBBbndCNHhhS2NmRWtkbFVFU3VYakR0dmxWWGpuYnhlVDIyTVhQZUtLWXZVeExpcWhiRXA2cFE2QzJxNE9KSVhGNUlwazZCOXphYWxXZG84SjIzbVIyNTJxUEo3dVkzeDAyeFZyZm4tS21oTUpMQmJNWFk1LVZfT01ONVlUaGpleHZqcFBxNHlJRGpQd21BcHFGVjJB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizophrénie",
+          "related_drugs": [
+            {
+              "slug": "bromocriptine",
+              "name": "Bromocriptine",
+              "url": "/drugs/bromocriptine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "497957b3b8f8",
+      "title": "Tolérance des apparences et schizophrénie du quotidien",
+      "published": "2026-12-15T14:34:00+00:00",
+      "sources": [
+        {
+          "name": "Medias24",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRFZoMHcwVmk1V0FudlFzX01nckFYVEl5aUhxZWotSnB6dVB0emRPRnVrUGFNMmkySjZWVjh0SkNDRDFiVU5Yd05wSkFWREJ1QmpuNmVmQzZ6ZTlrVTYtcjh1U1pYOVdjUFNXT2wycWxweThXTGZ5dEFGcmJDbGhTZlpIVkM5c01VR1Z2SlBfTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizophrénie",
+          "related_drugs": [
+            {
+              "slug": "bromocriptine",
+              "name": "Bromocriptine",
+              "url": "/drugs/bromocriptine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "28633ce66f51",
+      "title": "Salmonellose : ne consommez pas cette viande vendue partout en France par Auchan, Leclerc, Intermarché et Système U",
+      "published": "2026-12-15T10:18:29+00:00",
+      "sources": [
+        {
+          "name": "maville.com",
+          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOaVUzQWh2V292Zy05S2VtMjZoWm50Nno3ckdxNWxxQjZVT2hCZXdWOGdNZTU5V19UNFBHSEttTkdsTFVDa3BBcWVFT1dTd1JJSXROajRnTnRXZWRta3VuNWwzT0hhWWYtMU14RTFKeFBGd3RrUm0wRmNsUXpjLWxwMl9aRkdSc0tIamllZFEwM2txWEpXaFV4a0pHZkdQc0VkbUJFUmpfOEFmd3NqT21aTXlYbkpKQ2tJNHVCaHZURkQxX3RSdlBHMU9pLTh2U2lGcGlIaGN1dC1KYmM1LUVtUDRteUd4U0xEQU9wdkQwd25GczBBWUVRT1c4YUZwN1ZCRXkwMWFqaDI?oc=5"
+        },
+        {
+          "name": "Ouest-France",
+          "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNRVo5ZkdnOW00SW40b2YtamFsQXdNdDljVjFXMEc5UC1zWm5McmhGNUNXWXFIXzRKM1VId0xWaS1ncS1QTGNHaWppRE03empjN29vUjUwZmhYMElaLTk1ZG9YSHhBWFk3Y0p3TklINnBzeUtwcnhUZllrYjEwT2lwa1RQRkowOGlaZWltOU1XLXZzeVp5aGtQdklrSGN5ek9WMjAyYnotN2tDN011dm9NMi1TR01pb1NPbFFTUW5yYnAzZE1RX2JwT0ZVaDdBLW9TOHJISTdMWVZEc240R0ZHY2ZzcXpZajJNSlZ0V2NCRndzUm5wQnRZNUMwZ1hMcERaZEJ0djhoSE5BSWRvajhOOGFxM2xRVFc4NXVrbw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonellose",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            },
+            {
+              "slug": "vancomycin",
+              "name": "Vancomycin",
+              "url": "/drugs/vancomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9ce3e5506fe5",
+      "title": "Risque de contamination à la salmonelle : attention à ces barquettes de viande hachée rappelées dans toute la France",
+      "published": "2026-12-15T10:42:36+00:00",
+      "sources": [
+        {
+          "name": "Nice-Matin",
+          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPZjlSTUVvZVplMVYtRGhTYmp3ZE5VM0JNSWx0ajFNb1VrbTc1Y1JDdFM3czE5VnBybkM5VWlLX0lCelZ1ZThnd3lyNHFMVXpRMkdxcEJqcU5SQVdjMFMxdEQzU3Y1RXpCSm9MemRCajlvaGtvWm1naUhpVlBvQ1NMeHVNNlBrd19Mc21BSGpLc3dmM1NRdkttLTBUY3JPNjRCaUJDYTlXdlhYOGd4czNsaE1HWmVkTWtxZTdXUEF6aFdDQVA2T0hpR0VGWGhWdmdEdjI1RXM3UXdDRXZJWE5pWkZCQzlVSUZycFBDUlB0ZXhRMUZRN0UzcmJsVlpZQTJvZW9CdQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonelle",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            },
+            {
+              "slug": "vancomycin",
+              "name": "Vancomycin",
+              "url": "/drugs/vancomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b26a2ba051a6",
+      "title": "Attention si vous avez acheté de la viande hachée, plusieurs lots rappelés dans toute la France pour un risque de contamination à la salmonelle - Femme Actuelle",
+      "published": "2026-12-15T10:33:38+00:00",
+      "sources": [
+        {
+          "name": "Femme Actuelle",
+          "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNZXRHaTlwZF94SWg3THdFb3Z6N25RYldXX0hxemNWNHNISTd0YWg5QUxqLVd1VFNVMjM3Y1JtVTkzN2E0ZHB6c2p5Ym1CTFlfRk84M3dnbjkwYVVka3J6b3ZZNWt4VHowSXZXeExLY0g1UE5JRDIwZzhOUHEyZXVkampoNGkzTWotbUlUS2M4WXNKcE1DbG9VVlIwWEI5dmItZUhyLVhxUjRNcHJaVnR2VC1ReU1DODdjMGwzVUFyOHpxTy0tek12TVBFR1ZHcUo2VV9COUFNek9BQXFGY1BMeUNQZ1dmdFdEN0Itb05JNEZ3RlVIRGk3T3o5UjBaTHhiSVFzTENkaldTRkVwZVdjVFBnZVFiZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonelle",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            },
+            {
+              "slug": "vancomycin",
+              "name": "Vancomycin",
+              "url": "/drugs/vancomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ff5efe0aad46",
+      "title": "Des lots de viande hachée, contaminée par la salmonelle, vendus par plusieurs enseignes sont rappelés",
+      "published": "2026-12-15T10:01:00+00:00",
+      "sources": [
+        {
+          "name": "Magicmaman",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdkkzSEF5Q082bzJWbFRkTXB1Ml9XUTN3SDVHdHc0WkcyQVQyNzltWGp0UWY5aFplcVhCLTBEUzl3azJWaWxCUnFVb05kd2FoYlpkZ2ozM0pfSWlLWVRCRWgzMXVNUERYN1RFaHdzcDZwMUstSmRLOWVYam42bGoyMGs2MnFZWEFpT0FxeW45ZFpaWENyN08wWVlDT1BiNS0zX0V5X1NMNEFMeC1URTZSVnMyY2hUREd5TVc4UTJkWnNIZG93d1EzLWF0NVNqVGppd1hqVA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonelle",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            },
+            {
+              "slug": "vancomycin",
+              "name": "Vancomycin",
+              "url": "/drugs/vancomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1df674bb6d3e",
+      "title": "Rappel produit : haché de dinde Volandrie 350 g pour risque de salmonellose - Cuisine AZ",
+      "published": "2026-12-15T08:19:09+00:00",
+      "sources": [
+        {
+          "name": "Cuisine AZ",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdWt2SWVkLXlmeExsRXIyaXdhamtUVi14enQ2YmhJU1ZQclgyekZlNVJzUlF1NC1WUlNRbllRdHhVUV9kR0hVeGoyTkU0MW5MdWV6azFaZzFaRjAydDZLY1BjN010NHhEYUx6cDVSOG9BU0tzY1RJWXE1b3BXcFVmdkFGaHhzaVVsMHdfVC0yODBRZVpaZE10YUVBc0dhVVhEekllcmtMaS1Rd19fc3BYdzZCUmFkdXRidHh3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonellose",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            },
+            {
+              "slug": "vancomycin",
+              "name": "Vancomycin",
+              "url": "/drugs/vancomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f5fcb22348d8",
+      "title": "Contamination à la salmonelle : un rappel massif de viande hachée dans toute la France",
+      "published": "2026-12-15T07:51:48+00:00",
+      "sources": [
+        {
+          "name": "Linternaute.com",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOeTBHb0RXOFkxLTlpQ3N2OWw1RGdzNjJJNnRlcnJaanhQVENJWjZTZ0txY1BMQngybXFHRjg0ZC05QjZzWmtpZ0VnM3lMdmxLRVdXZ1NTNEpiSzRwVkVWMUNqNFVTcmRwelM5bThxUnhvbnpXLXMxbVZHWVp6dy04eTMxeFAzQnU2ZGN1VUR6dGdhZmJnb3NpQXVoVS01S2g4VlpqUEpZVUhPTy1ONlR6b3Q4MkhickhMZkU4QUt5Q3dIc3VGSDRIeVRUei1uZUxIa01UbmpzZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonelle",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            },
+            {
+              "slug": "vancomycin",
+              "name": "Vancomycin",
+              "url": "/drugs/vancomycin/"
             }
           ]
         }
@@ -2377,122 +3381,6 @@
       ]
     },
     {
-      "id": "fe5b6d45ab55",
-      "title": "La Fondation contre l’Hypertension Pulmonaire augmente le financement de PASION-HP et d’EMPATHY",
-      "published": "2026-12-11T11:06:39+00:00",
-      "sources": [
-        {
-          "name": "Demócrata",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcXIwWWRzSWMyYXdXV0xGX3VLWm5uekFDYnhXV2EtQ04zNk1xRkhMSHJrZEJsdElmQnNCNG95TXVtUk1ubDhDeThtcGc5UDhCb0t6cGVyZEhEdXVOR0R3alNqU25RNko1bFNQcnpCanBTMl9HMjd1ZU9jODl2Z19QQ3FYbWtKQUo1TjlDemprY19maUtxTjBQcjh3aDJEbjZBZ2V0elAyZ2o2LUZpSXBES1V3ZlMzS1hESEJFejhaOTZ5Z1p4aVozckx30gHPAUFVX3lxTFBrNHFyVGpwOEZwZWY0ZUJXel9GRVpsVWd2QUg5NTY2ck5iUVM2aXZrdXdrVjZ2Y0pjbnlWMHdoNXJ2OHV4WTA4SDVfek5OenVjTThsQjFNSDI3QXk2YUVBU2RhRTE5MUhiQkxFUmhzcVJqSDdkVkR1YVB4U3NJUkNScHdyekhwN2JGRGYxcnRPbjNaN2Q2Wjh0dDFObmZ6NHVZeG41WDZwSHRWSmVzSWVHb25vbEVFbk1jS3ZyVEJZbE5jUmNyNHJ4ZXYtUUJJbw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "hypertension",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "pulmonary hypertension",
-          "keyword": "Hypertension pulmonaire",
-          "related_drugs": [
-            {
-              "slug": "alpelisib",
-              "name": "Alpelisib",
-              "url": "/drugs/alpelisib/"
-            },
-            {
-              "slug": "aminophylline",
-              "name": "Aminophylline",
-              "url": "/drugs/aminophylline/"
-            },
-            {
-              "slug": "aprepitant",
-              "name": "Aprepitant",
-              "url": "/drugs/aprepitant/"
-            },
-            {
-              "slug": "bicalutamide",
-              "name": "Bicalutamide",
-              "url": "/drugs/bicalutamide/"
-            },
-            {
-              "slug": "camphor",
-              "name": "Camphor",
-              "url": "/drugs/camphor/"
-            },
-            {
-              "slug": "erdafitinib",
-              "name": "Erdafitinib",
-              "url": "/drugs/erdafitinib/"
-            },
-            {
-              "slug": "etoricoxib",
-              "name": "Etoricoxib",
-              "url": "/drugs/etoricoxib/"
-            },
-            {
-              "slug": "gemeprost",
-              "name": "Gemeprost",
-              "url": "/drugs/gemeprost/"
-            },
-            {
-              "slug": "manidipine",
-              "name": "Manidipine",
-              "url": "/drugs/manidipine/"
-            },
-            {
-              "slug": "methylergometrine",
-              "name": "Methylergometrine",
-              "url": "/drugs/methylergometrine/"
-            },
-            {
-              "slug": "nitrendipine",
-              "name": "Nitrendipine",
-              "url": "/drugs/nitrendipine/"
-            },
-            {
-              "slug": "olmesartan",
-              "name": "Olmesartan",
-              "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "parecoxib",
-              "name": "Parecoxib",
-              "url": "/drugs/parecoxib/"
-            },
-            {
-              "slug": "prasugrel",
-              "name": "Prasugrel",
-              "url": "/drugs/prasugrel/"
-            },
-            {
-              "slug": "roxithromycin",
-              "name": "Roxithromycin",
-              "url": "/drugs/roxithromycin/"
-            },
-            {
-              "slug": "selpercatinib",
-              "name": "Selpercatinib",
-              "url": "/drugs/selpercatinib/"
-            },
-            {
-              "slug": "terlipressin",
-              "name": "Terlipressin",
-              "url": "/drugs/terlipressin/"
-            },
-            {
-              "slug": "varenicline",
-              "name": "Varenicline",
-              "url": "/drugs/varenicline/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "d4b27409d256",
       "title": "Miss Pook et les enfants de la lune",
       "published": "2026-12-11T11:00:00+00:00",
@@ -2794,141 +3682,6 @@
       ]
     },
     {
-      "id": "e5b9f5ad026c",
-      "title": "Dermatite atopique : quel impact sur les patients et leur entourage ?",
-      "published": "2026-12-16T16:37:31+00:00",
-      "sources": [
-        {
-          "name": "Univadis",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNmV3RHlINlIzSk5BdUJqZWtyS2F3cDFLd3lhS0ptWDFXME9TRDhEWm4wQnZwNzktUHpWR2kyN0R4Q2JOT0lyQlZFRU5ULThpME9wLTdTLVJBQWQ2b2c5ZEdySjVlNFZmTDV6VjRYY0E3cWNCY0NGVmYxVFMyNHFXZXR6NjhRT3l2VGNwanFDUnhUUUozTWd0d2o5R1JNdWdueHhaVGtsTWVzSFQ1VERaMDVndGw1VmFrT1NYSHVGR1VVMkpLb1dYN0hCajU2Mi1sdEZYOA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dermatitis",
-          "keyword": "Dermatite",
-          "related_drugs": [
-            {
-              "slug": "benralizumab",
-              "name": "Benralizumab",
-              "url": "/drugs/benralizumab/"
-            },
-            {
-              "slug": "omalizumab",
-              "name": "Omalizumab",
-              "url": "/drugs/omalizumab/"
-            },
-            {
-              "slug": "risankizumab",
-              "name": "Risankizumab",
-              "url": "/drugs/risankizumab/"
-            },
-            {
-              "slug": "ustekinumab",
-              "name": "Ustekinumab",
-              "url": "/drugs/ustekinumab/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "bf0fa5a4d23e",
-      "title": "La dysfonction érectile et une faible production de spermatozoïdes peuvent être des signes de problèmes de santé graves - Noovo Info",
-      "published": "2026-12-16T15:21:08+00:00",
-      "sources": [
-        {
-          "name": "Noovo Info",
-          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPOUtJdDlBTFRsempKRmFPSG1XUEdENXNoR1FSOGxZQ1RtRkpqX01wVnl0UVFXd1c2NXVpNWxoWkdSQkNudmJfa3gxc2tGdjFETTl1QUxSZUZfZVd1NmxMU1k2QUFWT0pLaE9QMWhsMUlVbGtndHhDamZTQ0ZDVmR2SzVwSXlwQ0llckFhb2gtU2pPOVZVXzZ6Z2tiTWVodGdjd1BuaS0xeHNIQjl5d0hoZ0FHUkdmMmNzbGZZQXo2YTFJc3B2djdYS0lYWUR2YmQ3c014dUJLLWxlVFJyYVlHclVDaXI4SHA3VWRCeExvaFg5R09rbVFDSWJ6RQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "erectile dysfunction",
-          "keyword": "Dysfonction érectile",
-          "related_drugs": [
-            {
-              "slug": "camphor",
-              "name": "Camphor",
-              "url": "/drugs/camphor/"
-            },
-            {
-              "slug": "chlorobutanol",
-              "name": "Chlorobutanol",
-              "url": "/drugs/chlorobutanol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4e835dbc4e27",
-      "title": "Fires: Decline in seasonal blazes in Africa reduces global emissions in 2026 - Bénin Web TV",
-      "published": "2026-12-16T10:09:11+00:00",
-      "sources": [
-        {
-          "name": "Bénin Web TV",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdm9GVWhKUFhTUkl1anJLLWJBZWR4czdxd1FDVG93X2NYMXc1U25HRTN0UUpDd1BJbG5HWjZpTjBVVmpucHRvUWgwa1IwM2tGX2pDUjdfaWYzOWZiWXNBV0pELVcxYjlXa29LNWV3OV9VZHpRWklYNTRydUhOd3hlZU8wUElWQkMtaHBPZm5ibnJNcjlYdlZqMnkxcEI5d2ZndERF?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "febrile infection-related epilepsy syndrome",
-          "keyword": "FIRES",
-          "related_drugs": [
-            {
-              "slug": "clobazam",
-              "name": "Clobazam",
-              "url": "/drugs/clobazam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2993f603cecd",
-      "title": "La dermatite atopique trouve une place dans le calendrier politique : PSOE, PP et Vox sont d’accord pour réclamer une stratégie nationale",
-      "published": "2026-12-16T09:46:49+00:00",
-      "sources": [
-        {
-          "name": "Demócrata",
-          "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNU2lhMVRXS0F0MzI1OWRReW8zcjh6ek1md2QtVDAtUGRFQzNWTkRGV1c1RjgwaC1lNlA4QlhibU1GNVlJTVZDU1RaYWY1NXlaNUxrUWYtUzBUVy1KOXV5dEFKS3ZQS1dHRFY5bnkwYVc5TGJmQ19HZGFiZUY5ZEVHMzk5NTMzR18xVlg3eXNhUEwwOFdTa0ZFaTB3d0dlSnhocEcxeEk5ZnhfNFJGMTFlU3Z4MlpTWDNTQjRjaXdYbS02cEpMLXBsZGtYSURFdmFVZUp0MjF3TEJKTklTLXFWNWVwbjVDQkJMZVNJUUhvZHVUUGZpYVo5Zlp4YjE2R3pHcVIyTU5yX25HenVpYXhud2FQdlVYaDBvZEUwcVVldzZHZ3V5aU9MUzhhNFRRMTdRYjBV0gG4AkFVX3lxTE0tTy1TdGFwVG9VVWFjUmRJYnpjOVZXSkdnLW9QbnE4eXowaHI5NlRQVVJjOUV4alc4UllLZjRWRUg5UEtKWnRwakRrdmNGNGloNmxoYU9Ka3JWelRLYThVYUVpck5Ta29zXzNnajE3VDlhanR3WXZxV1o3VHZSeTZ2MUpaN0g2d3ByOGZOT3R6LS1DcUNEMEQyUGs0aU8xTGNUazBMbnhaWUs4MF93b1FTQ0ZiQkc3RFZRNzF5U2NQOVROd3F3c1RmYndXRWJFal9oYnNkZ19VaHJ6bFVVQ1FIOG5Wc3BmNjdpdllUU3E4S1hlb3hLUXZHaFNaZHo2aTJyUzZSSENuN1lxMFNqLW1XWUhRc1I2bTNpaDF6VDBfVGFSRFUwWjVBcFJwVGhFZTk2UjJVM1g3Tw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dermatitis",
-          "keyword": "Dermatite",
-          "related_drugs": [
-            {
-              "slug": "benralizumab",
-              "name": "Benralizumab",
-              "url": "/drugs/benralizumab/"
-            },
-            {
-              "slug": "omalizumab",
-              "name": "Omalizumab",
-              "url": "/drugs/omalizumab/"
-            },
-            {
-              "slug": "risankizumab",
-              "name": "Risankizumab",
-              "url": "/drugs/risankizumab/"
-            },
-            {
-              "slug": "ustekinumab",
-              "name": "Ustekinumab",
-              "url": "/drugs/ustekinumab/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "4564d31c5a82",
       "title": "US fires six air traffic controllers for timecard fraud, including two in New York after deadly crash",
       "published": "2026-12-15T22:31:21+00:00",
@@ -2978,146 +3731,6 @@
               "slug": "norepinephrine",
               "name": "Norepinephrine",
               "url": "/drugs/norepinephrine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "495c7dfbd2d6",
-      "title": "‘It’s Fake News and False:’ Howard Lutnick Fires Back Over Nvidia Chip Scandal, Defends Megaspeed Probe Ahead of Senate Hearing",
-      "published": "2026-12-15T21:12:00+00:00",
-      "sources": [
-        {
-          "name": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPSWdxdEFsWC1QMHNESmJ4bS0xbzRtSThDdWlrWnBzRTlNZFJmX3doZFJxaHN2dkhXQXhUM2lQanV0SzVYODA5bkx6QTZVeGJhTkp0SkE5YXBMd1F4TDJHQmpHRnZNczJxQnVxRWk2MFZrSzJXS1lfYV8ySmltWkoyOG13eXNsMlRyWWJDT2lnanQ4Yl9TMVJoOEVVbUk0Vmp3NE1JTzdOdVp5a2V1Y0FkUWpHY3dycHQ0Q1JTdFU3cnJGSmh4NmpQX256UWkzdjJ4SFBEUWFCd29KRi1hSkNyaDlVOVZwN0FSX1d6X0tmbHN3dWRMa3JaRzNNRXBWcWVjamRwc3F1aXlYZXFZTFE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "febrile infection-related epilepsy syndrome",
-          "keyword": "FIRES",
-          "related_drugs": [
-            {
-              "slug": "clobazam",
-              "name": "Clobazam",
-              "url": "/drugs/clobazam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "59497ae10a08",
-      "title": "Amazon Fires Back at Mamdani-Backed Delivery Bill, Warns of 5,000 Job Losses and $5 Fees Per Order",
-      "published": "2026-12-15T20:47:00+00:00",
-      "sources": [
-        {
-          "name": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNaW1TRlR1bkIycjl1bS10WjRqcXQ1Vi1CREdGVktlZFJvLV80a09Rb2tMQnVVT3A5YnUwUDlJdkJ4aDlVaHR2T2Qyb2hHQzhRbTgtQ2FSUHBISVBNSDdFcEtpeWtoRi1PQkZVWXk0WHRTaGdaVW15cFJOVks5NUp1M2lFa0pXc1RSSk5uRnQtS0s5SDQ0Rmt6LWxHa1lBNEVPdkJjMFBqSGk2dXp6UGJTMVBKTzV2S2g5ektBbGtZMkpBbDhwT2h1TkdiWnRxY05VT2NKbi1ER2VONUl1WnZVM3RIX2pLRVRfUnc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "febrile infection-related epilepsy syndrome",
-          "keyword": "FIRES",
-          "related_drugs": [
-            {
-              "slug": "clobazam",
-              "name": "Clobazam",
-              "url": "/drugs/clobazam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "105402e81344",
-      "title": "Maladie rare du foie : l’espoir renaît avec le feu vert européen pour le Yorlivi contre la cholangite sclérosante",
-      "published": "2026-12-15T10:33:50+00:00",
-      "sources": [
-        {
-          "name": "Doctissimo",
-          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPZWFyalZ5NVJOMFU0czNxazZTM3RFRVpXRlFkaWlSTXZqdXY5eEI2RzJhUWhBN0VOQlBMcjhZeUNXUjBYWFVXOVdHdmNTRmdNTmhRQUNGRUFxZkxmNG0yM3NKRFJQMTk5eG92SWpLMlU3b2xCVlBET09OcVM2eURHa1hqZHk2SVVzUkZOYUkzdUNNTldyRHhmTUJzSENXcUhMVXBDOHE2ZWV1bUt3SGpMR3o1cng5VjlSd1hnM1dXMGpEUFJiYmpsQ1dIWG4zamItblBSSk5NUXIyX0prYUpXdnNoWmg1QjlZd3lRTC14T1FhLXlPZDJr?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "sclerosing cholangitis",
-          "keyword": "Cholangite sclérosante",
-          "related_drugs": [
-            {
-              "slug": "cabotegravir",
-              "name": "Cabotegravir",
-              "url": "/drugs/cabotegravir/"
-            },
-            {
-              "slug": "cidofovir",
-              "name": "Cidofovir",
-              "url": "/drugs/cidofovir/"
-            },
-            {
-              "slug": "fomepizole",
-              "name": "Fomepizole",
-              "url": "/drugs/fomepizole/"
-            },
-            {
-              "slug": "framycetin",
-              "name": "Framycetin",
-              "url": "/drugs/framycetin/"
-            },
-            {
-              "slug": "gemfibrozil",
-              "name": "Gemfibrozil",
-              "url": "/drugs/gemfibrozil/"
-            },
-            {
-              "slug": "histidine",
-              "name": "Histidine",
-              "url": "/drugs/histidine/"
-            },
-            {
-              "slug": "levocarnitine",
-              "name": "Levocarnitine",
-              "url": "/drugs/levocarnitine/"
-            },
-            {
-              "slug": "nitrofurantoin",
-              "name": "Nitrofurantoin",
-              "url": "/drugs/nitrofurantoin/"
-            },
-            {
-              "slug": "phenylalanine",
-              "name": "Phenylalanine",
-              "url": "/drugs/phenylalanine/"
-            },
-            {
-              "slug": "piperacillin",
-              "name": "Piperacillin",
-              "url": "/drugs/piperacillin/"
-            },
-            {
-              "slug": "raltitrexed",
-              "name": "Raltitrexed",
-              "url": "/drugs/raltitrexed/"
-            },
-            {
-              "slug": "rifabutin",
-              "name": "Rifabutin",
-              "url": "/drugs/rifabutin/"
-            },
-            {
-              "slug": "valine",
-              "name": "Valine",
-              "url": "/drugs/valine/"
-            },
-            {
-              "slug": "volanesorsen",
-              "name": "Volanesorsen",
-              "url": "/drugs/volanesorsen/"
             }
           ]
         }
@@ -3271,108 +3884,6 @@
       ]
     },
     {
-      "id": "ad7d813b264b",
-      "title": "Il était en parfaite santé lorsqu'il a soudainement ressenti un mal de tête, des vomissements, puis s'est effondré suite à la rupture d'un anévrisme cérébral.",
-      "published": "2026-12-15T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMjdZeGtvY19hUVZDOEdMTVUwQkphY3ZfZkpvWW1TX2dPNzJhZ1htUVk3UFFudzdhRlg1VHVkOVdoZlg0aEg4Wk1XUDBWZHNXOXlmNmItQmxhX0tiOVdiWFBHNzIwSFBmbUJBYWo0dmRiUDFTNEhMZEtOazBmV0RkMjhVTllpWTU4dVYyRWVUSGJLaW5sTkp3ZUhUY3RHUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "brain aneurysm",
-          "keyword": "anévrisme cérébral",
-          "related_drugs": [
-            {
-              "slug": "cyclosporine",
-              "name": "Cyclosporine",
-              "url": "/drugs/cyclosporine/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "headache disorder",
-          "keyword": "mal de tête",
-          "related_drugs": [
-            {
-              "slug": "dexketoprofen",
-              "name": "Dexketoprofen",
-              "url": "/drugs/dexketoprofen/"
-            },
-            {
-              "slug": "dihydrocodeine",
-              "name": "Dihydrocodeine",
-              "url": "/drugs/dihydrocodeine/"
-            },
-            {
-              "slug": "droperidol",
-              "name": "Droperidol",
-              "url": "/drugs/droperidol/"
-            },
-            {
-              "slug": "etoricoxib",
-              "name": "Etoricoxib",
-              "url": "/drugs/etoricoxib/"
-            },
-            {
-              "slug": "indacaterol",
-              "name": "Indacaterol",
-              "url": "/drugs/indacaterol/"
-            },
-            {
-              "slug": "ketamine",
-              "name": "Ketamine",
-              "url": "/drugs/ketamine/"
-            },
-            {
-              "slug": "ketorolac",
-              "name": "Ketorolac",
-              "url": "/drugs/ketorolac/"
-            },
-            {
-              "slug": "methadone",
-              "name": "Methadone",
-              "url": "/drugs/methadone/"
-            },
-            {
-              "slug": "milrinone",
-              "name": "Milrinone",
-              "url": "/drugs/milrinone/"
-            },
-            {
-              "slug": "rocuronium",
-              "name": "Rocuronium",
-              "url": "/drugs/rocuronium/"
-            },
-            {
-              "slug": "tenoxicam",
-              "name": "Tenoxicam",
-              "url": "/drugs/tenoxicam/"
-            },
-            {
-              "slug": "terlipressin",
-              "name": "Terlipressin",
-              "url": "/drugs/terlipressin/"
-            },
-            {
-              "slug": "varenicline",
-              "name": "Varenicline",
-              "url": "/drugs/varenicline/"
-            },
-            {
-              "slug": "yohimbine",
-              "name": "Yohimbine",
-              "url": "/drugs/yohimbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "1c39a9293cc3",
       "title": "Broncho-pneumopathie chronique obstructive (BPCO) en Algérie : le poids économique d’une maladie sous-estimée - El Moudjahid",
       "published": "2026-12-14T19:50:31+00:00",
@@ -3462,71 +3973,6 @@
               "slug": "zonisamide",
               "name": "Zonisamide",
               "url": "/drugs/zonisamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "9ff59c4022d0",
-      "title": "Jeremie Boga fires in fourth goal against Udinese",
-      "published": "2026-12-14T13:40:39+00:00",
-      "sources": [
-        {
-          "name": "OneFootball",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeThfMkxvR1hxUHdSZ2lxSHRCZ0REaVJ6aVZ0SWRhQmNJSEw0ck1FcTVuaUZaUGNhbl9qRTI4NlVnTUhieW9MRGJ5QnJlNWdoczZaVkRnMlR3OW5JenJ5WFF0aGJjdWlLMmZrM3pUR3lWSE40Y0dNMm1sMU1YZTlJaEIwRU9CZDFjNFZfblA0VkRBR1V4V0E?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "febrile infection-related epilepsy syndrome",
-          "keyword": "FIRES",
-          "related_drugs": [
-            {
-              "slug": "clobazam",
-              "name": "Clobazam",
-              "url": "/drugs/clobazam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "9625b4d94117",
-      "title": "Des experts réclament au Sénat de donner la priorité à la dermatite atopique modérée non maîtrisée",
-      "published": "2026-12-14T12:34:36+00:00",
-      "sources": [
-        {
-          "name": "Demócrata",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPY1ljRHo1Zy1IdmFEMWdEUzFwdUtlQW1fdlJUMmpTakdNTkFXTmFmZDRaSUdCUVlzZkduQTNkQmp1aDZ3MG1iNEthbENDaWFYMTVaSXRwdVFCdE5YOXE1dTFNWDVOcGtrbkYwUUpla05KOEZSWE1BYVNSdHNHd2Z6emk5dDVCaEFhRS1qdFN3Tms2bzJtTGc5Z3d3SVFGWEpILWJlSDFUZlBDRTUxTkEzOEpEWS1jVE1jbXJIWThFLWNoRW9DMmdWRm5pZ3VXZ9IB0wFBVV95cUxOOGU1cUQ5UTJCMEg2aUg4RlBFRmtjMnM3YTNLa0tQRTVIWVJycXlDR1p3QnQzWjZIM1hRa2lkcHMzTGFnanJ0VUhEZkxRemhDellnTGJ2VGotdlN1bVZqVnlSMkl0ZkJMeUY4RENFNWUzTFYxby1jc3Y0TlVwZUFHd1RfdVQ1S0Z3YnhSQTJXTnQtOWRuVm9tOUp3WmRsT2VFUll6SmNDRE83YWNwRG5rc0hXd0wxVG5pOS1Jc3hnb0NRY0UtSkl1WElxLUZCWXA4WnR3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dermatitis",
-          "keyword": "Dermatite",
-          "related_drugs": [
-            {
-              "slug": "benralizumab",
-              "name": "Benralizumab",
-              "url": "/drugs/benralizumab/"
-            },
-            {
-              "slug": "omalizumab",
-              "name": "Omalizumab",
-              "url": "/drugs/omalizumab/"
-            },
-            {
-              "slug": "risankizumab",
-              "name": "Risankizumab",
-              "url": "/drugs/risankizumab/"
-            },
-            {
-              "slug": "ustekinumab",
-              "name": "Ustekinumab",
-              "url": "/drugs/ustekinumab/"
             }
           ]
         }
@@ -3628,103 +4074,6 @@
       ]
     },
     {
-      "id": "6ae626cfb529",
-      "title": "Endométriose, prééclampsie, ménopause précoce : ces antécédents féminins qui peuvent alerter sur le risque d'infarctus - Top Santé",
-      "published": "2026-12-13T10:18:20+00:00",
-      "sources": [
-        {
-          "name": "Top Santé",
-          "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQYXhkcFQtN0JMOGQ0NVZRd2hUSkZpeWRuR0hXbTFnMURnWmRlcHpleDhVcWlvMGtObmNHTThXczdDX1Y0SldaZ1gzeThZXzA1Zk02XzRxdE9udDNwVS0weWR1dFhxaXB4M3E5QW5vaDJvUGJpVzEzbDA4UTFobVlDUmlrNkRKX3lXQTYyNE9ORzc1ZVRqRjY0X0l3R1JKSGFZd1NHcEVoMk9MTnpYckdOZldnTlFLRkRJZzV1M1FtQ0gzcThQdlBmZlRDQkI0UGlRcDRGTlZtOFhpaHMta3MxSFgtQ1pESjh1MDNNWUtMeUZEMmVzTjdISUc2akh1Y0htVktKdHJFRmdtUzdsYkRv?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "preeclampsia",
-          "keyword": "prééclampsie",
-          "related_drugs": [
-            {
-              "slug": "cisatracurium",
-              "name": "Cisatracurium",
-              "url": "/drugs/cisatracurium/"
-            },
-            {
-              "slug": "ziconotide",
-              "name": "Ziconotide",
-              "url": "/drugs/ziconotide/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "primary ovarian failure",
-          "keyword": "ménopause précoce",
-          "related_drugs": [
-            {
-              "slug": "desogestrel",
-              "name": "Desogestrel",
-              "url": "/drugs/desogestrel/"
-            },
-            {
-              "slug": "dienogest",
-              "name": "Dienogest",
-              "url": "/drugs/dienogest/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f18a4cda73d1",
-      "title": "FRIENDLY FIRES - La Maroquinerie - Paris, 75020 - Sortir à Paris - Le Parisien Etudiant - Le Parisien",
-      "published": "2026-12-13T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Le Parisien",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQc05NbXNsY0pQYU92emR0X19vcGZyQlFyellIVDBxTlFaQ1huOUpWSzAta25vU0o1ZE1lZW12RXE2WUVNQXZhdG1yUURSNTFaUlFsaHFwbDF1cmxzVDlEdmlaX19CZmpMNURHT2JUTDRGZ0NXWXNES0R5X2s3QVJMVFpRemt2Sjg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "febrile infection-related epilepsy syndrome",
-          "keyword": "FIRES",
-          "related_drugs": [
-            {
-              "slug": "clobazam",
-              "name": "Clobazam",
-              "url": "/drugs/clobazam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "0b0e45737724",
-      "title": "Michael Saylor Fires Back At Bitcoin Quantum Alarmists: ‘Panic’ Will Make BTC Stronger",
-      "published": "2026-12-12T20:22:00+00:00",
-      "sources": [
-        {
-          "name": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZEJtVWVHZDA4cDIyRElKTG9VTElCTUYydXI4TTBVRjhOaGppUUZfOFZucmc3NmlsaHIwdk9SeFZzd1c5TndaS1JTZmp5TjhrUWMybm9MQUlpb1V3b0VYUFhyV252eEVyM1dGRWgzVkJxTTNlNFRoVjBoVUxFQkZyNHc1SWQ5SU1Id29fS0oyV2VzVDhKTDRXNnBpMGpsVlR4SG1XeWtKN2xIR0Q1RFMzRWRVTDF4QTJteFJMMldrWXRmT1RZTzl6SnNoN2xjN1FqNEt6R2xOb2xIOHM?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "febrile infection-related epilepsy syndrome",
-          "keyword": "FIRES",
-          "related_drugs": [
-            {
-              "slug": "clobazam",
-              "name": "Clobazam",
-              "url": "/drugs/clobazam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "34e5d449f548",
       "title": "NuScale Fires Back at Romania Over “Substantial Risk.” Its Stock Is Down 83% in 2026",
       "published": "2026-12-12T16:29:03+00:00",
@@ -3744,71 +4093,6 @@
               "slug": "clobazam",
               "name": "Clobazam",
               "url": "/drugs/clobazam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "285ddde573a3",
-      "title": "L'animatrice Evelyne Audet fait un cri du coeur après avoir passé 17 heures à l’urgence pour une conjonctivite - Petit Petit Gamin",
-      "published": "2026-12-12T14:01:28+00:00",
-      "sources": [
-        {
-          "name": "Petit Petit Gamin",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZ2k0MnNtem9fSHJDZmNRSm0xRTZ5Y3FMUVRraG92b1luWk5kTnNQQV90XzNSdE43V1piMk8zcWhCQjJnY2ZXNGhTaFIxMmlVZU14UHZZUDdGRFo5VTJyOXhCbUZZTUVna1R1UnpXYnU0SjB1TzhvYXY4bXR0WnE1LUltT0xBRHlRWjA2eTZxVEFqWjZLR3pBVjZZdXVqQ05qNmZEVnZvR3hna2xGTlEwWm9jQTNNaGpySGs1a2pQR2otb2ZaOF9hVGZfSUtSaXNDYi1hLTlSY3dTUzZmV290ZkZVQ3c4SFE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "conjunctivitis",
-          "keyword": "Conjonctivite",
-          "related_drugs": [
-            {
-              "slug": "ampicillin",
-              "name": "Ampicillin",
-              "url": "/drugs/ampicillin/"
-            },
-            {
-              "slug": "artemether",
-              "name": "Artemether",
-              "url": "/drugs/artemether/"
-            },
-            {
-              "slug": "isoniazid",
-              "name": "Isoniazid",
-              "url": "/drugs/isoniazid/"
-            },
-            {
-              "slug": "loperamide",
-              "name": "Loperamide",
-              "url": "/drugs/loperamide/"
-            },
-            {
-              "slug": "methocarbamol",
-              "name": "Methocarbamol",
-              "url": "/drugs/methocarbamol/"
-            },
-            {
-              "slug": "rifabutin",
-              "name": "Rifabutin",
-              "url": "/drugs/rifabutin/"
-            },
-            {
-              "slug": "rifampicin",
-              "name": "Rifampicin",
-              "url": "/drugs/rifampicin/"
-            },
-            {
-              "slug": "streptomycin",
-              "name": "Streptomycin",
-              "url": "/drugs/streptomycin/"
-            },
-            {
-              "slug": "zonisamide",
-              "name": "Zonisamide",
-              "url": "/drugs/zonisamide/"
             }
           ]
         }

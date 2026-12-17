@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Temsirolimus. 3 indications prédites."
 permalink: /news/temsirolimus/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-17
 ---
 
 # Actualités sur Temsirolimus
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Temsirolimus ?">
-<strong>Temsirolimus</strong> compte actuellement <strong>1 articles d’actualité</strong> et 3 indications prédites.
+<strong>Temsirolimus</strong> compte actuellement <strong>2 articles d’actualité</strong> et 3 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ Cette page associe les indications prédites par l’IA pour Temsirolimus aux de
 <p><a href="{{ '/drugs/temsirolimus/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (1)
+## Actualités associées (2)
+
+### [Une jeune fille de 17 ans s'est rendue chez le médecin à cause de sang dans ses urines et a été choquée de découvrir qu'elle était atteinte d'une forme rare de cancer du rein.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdWx6NTN1YS1jRjBxcWhCRE00SEt4VTJtYkdMdVVmOExsTjdSQXhoUXBROVFKX1VZZk5zSGdpMzlYeVVISE5QemUyVVlnYzNfVjF5VVFRZXZaYzNtcE1kcml2TFIwbGNBYUdNNnlOTWNNYTNlTnlLdzRNMUJEX005eTd5RHlnLW4xckRGQnpwZVZuUzB5QjNUWjFfNDdKczlYWjAtLXFxQzlmdzA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">cancer du rein</span>
+
+<span class="news-basis">Lien: “cancer du rein” → indication d'origine</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdWx6NTN1YS1jRjBxcWhCRE00SEt4VTJtYkdMdVVmOExsTjdSQXhoUXBROVFKX1VZZk5zSGdpMzlYeVVISE5QemUyVVlnYzNfVjF5VVFRZXZaYzNtcE1kcml2TFIwbGNBYUdNNnlOTWNNYTNlTnlLdzRNMUJEX005eTd5RHlnLW4xckRGQnpwZVZuUzB5QjNUWjFfNDdKczlYWjAtLXFxQzlmdzA?oc=5)
+
+---
 
 ### [Cancer du rein : une immunothérapie administrée plus tôt dans la journée associée à une meilleure survie](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPeWgtM2t6TVBvbUswRmpsaDRtTGQyX3pTVkRZM2d4XzFlY1VFWWJLeGlJM2JHYW50NzE5MXB4R1pINUlKdlZ6U2hRSloxWGFBX0ctWndJOFVtU0JIR2xxMVdDQUNkUUZOTWZud2I2OG9UQU1lelJfVFhHMGtQWjFRRHp4SnZoUlRRNF9hXzFDdTVGb2VCa2dUajA5cC1hSkkzYTQxOG8xRkhONWxpNGNtd1RrUDZ3aDgxNS1kWkxRd2Y1Zm9oY3FURW1wakliUnBabEtOby1nN3Y0di1sclJESnF3?oc=5)
 

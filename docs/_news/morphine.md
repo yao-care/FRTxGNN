@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Morphine. 10 indications prédites."
 permalink: /news/morphine/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # Actualités sur Morphine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Morphine ?">
-<strong>Morphine</strong> compte actuellement <strong>39 articles d’actualité</strong> et 10 indications prédites.
+<strong>Morphine</strong> compte actuellement <strong>40 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Cette page associe les indications prédites par l’IA pour Morphine aux derni�
 <p><a href="{{ '/drugs/morphine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (39)
+## Actualités associées (40)
+
+### [Médicament et conduite : codéine, tramadol ou morphine, que risquez-vous en cas de test salivaire positif - Hassan KOHEN](https://news.google.com/rss/articles/CBMingFBVV95cUxOeUk4Z3FSQmlkVXJKYXliR3dnR2I4bFk0U01yWjBuQUxTODBfbTI1UkdvTm5YODZNR3FVZ2JVbmlBaFBIZ0dXa0Z4c19OcVVfZGtTbDd4eDV1R3BHck9sMWE0UUd5ekNnRzBFbVJTNGgtWlhLZmhTYTQxWlR0Z2R4YTJtN1lJOG9wellOQTlobjktLThoOHM1aUM3bEJxZw?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Morphine</span> <span class="news-drug-tag">Tramadol</span>
+
+<span class="news-basis">Lien: “morphine” → l'article mentionne ce médicament</span>
+
+Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMingFBVV95cUxOeUk4Z3FSQmlkVXJKYXliR3dnR2I4bFk0U01yWjBuQUxTODBfbTI1UkdvTm5YODZNR3FVZ2JVbmlBaFBIZ0dXa0Z4c19OcVVfZGtTbDd4eDV1R3BHck9sMWE0UUd5ekNnRzBFbVJTNGgtWlhLZmhTYTQxWlR0Z2R4YTJtN1lJOG9wellOQTlobjktLThoOHM1aUM3bEJxZw?oc=5)
+
+---
 
 ### [José Miguel Láinez recommande de maintenir les routines de repas et de sommeil pour éviter les migraines à Noël](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUGdFQ3V6YmNxUy1sM1NBY1FkNzZ4UkU5ODBZdTBnOE1xc2pFcGdCSkhOdHI1TkphYml0a1JyaEZoM1V3RU4xd2ppcVFhSU9ReHphVDRiUjNmYmpmWW96VzQ3YzkzaFpZd1JYUlo1NTVDd3hUT1hocFBrZXRLNlhNaFpWcS1XeHpyZXdJUkFoN09nc0FPU0pUUUY0Qjc5Y0Z3X2lGOGVyaWVRSWh4UlBvZWZPekFseTZHRHc1ZTRJcGF5cC1ESWROYzUxZFRSd2dsZnlscFBObURXVDZPZldR0gHkAUFVX3lxTFBNVEx4aTlvd09FdkdiTkx5Wk5CMTZ3OHViRE50NEgxbFhmTHhzNGhHM0hSaTRxTDUxRnp6ZkczNURqVldINHUzZ1h0M3ItTzNPZUtUYWtBRWpxeGVvZ1Jwdzg0VDhPekpBM25zdUhYQldkRktkbERFVnhJTXNhMHpLUkJveF9VRHNuUXpUbVZEMEdZM2dGcGRVeXdhMG5CclRqTEhxRzFRRWZSTmRReG9tSUljbmdTYXZvalRvMEFfTjFZNHZUcTQwMUZ2UDlBRDI4cU5WS3BNNE14QzRPeHJXcnAyUA?oc=5)
 

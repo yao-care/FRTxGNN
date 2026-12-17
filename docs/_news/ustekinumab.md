@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Ustekinumab ?">
-<strong>Ustekinumab</strong> compte actuellement <strong>3 articles d’actualité</strong> et 10 indications prédites.
+<strong>Ustekinumab</strong> compte actuellement <strong>4 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Cette page associe les indications prédites par l’IA pour Ustekinumab aux der
 <p><a href="{{ '/drugs/ustekinumab/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (3)
+## Actualités associées (4)
 
 ### [Dermatite atopique : quel impact sur les patients et leur entourage ?](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNmV3RHlINlIzSk5BdUJqZWtyS2F3cDFLd3lhS0ptWDFXME9TRDhEWm4wQnZwNzktUHpWR2kyN0R4Q2JOT0lyQlZFRU5ULThpME9wLTdTLVJBQWQ2b2c5ZEdySjVlNFZmTDV6VjRYY0E3cWNCY0NGVmYxVFMyNHFXZXR6NjhRT3l2VGNwanFDUnhUUUozTWd0d2o5R1JNdWdueHhaVGtsTWVzSFQ1VERaMDVndGw1VmFrT1NYSHVGR1VVMkpLb1dYN0hCajU2Mi1sdEZYOA?oc=5)
 
@@ -61,6 +61,16 @@ Source: [Univadis](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNmV3RHlI
 <span class="news-basis">Lien: “Dermatite” → indication prédite «&nbsp;Dermatite (dermatitis)&nbsp;» (L2)</span>
 
 Source: [Demócrata](https://news.google.com/rss/articles/CBMiswJBVV95cUxNU2lhMVRXS0F0MzI1OWRReW8zcjh6ek1md2QtVDAtUGRFQzNWTkRGV1c1RjgwaC1lNlA4QlhibU1GNVlJTVZDU1RaYWY1NXlaNUxrUWYtUzBUVy1KOXV5dEFKS3ZQS1dHRFY5bnkwYVc5TGJmQ19HZGFiZUY5ZEVHMzk5NTMzR18xVlg3eXNhUEwwOFdTa0ZFaTB3d0dlSnhocEcxeEk5ZnhfNFJGMTFlU3Z4MlpTWDNTQjRjaXdYbS02cEpMLXBsZGtYSURFdmFVZUp0MjF3TEJKTklTLXFWNWVwbjVDQkJMZVNJUUhvZHVUUGZpYVo5Zlp4YjE2R3pHcVIyTU5yX25HenVpYXhud2FQdlVYaDBvZEUwcVVldzZHZ3V5aU9MUzhhNFRRMTdRYjBV0gG4AkFVX3lxTE0tTy1TdGFwVG9VVWFjUmRJYnpjOVZXSkdnLW9QbnE4eXowaHI5NlRQVVJjOUV4alc4UllLZjRWRUg5UEtKWnRwakRrdmNGNGloNmxoYU9Ka3JWelRLYThVYUVpck5Ta29zXzNnajE3VDlhanR3WXZxV1o3VHZSeTZ2MUpaN0g2d3ByOGZOT3R6LS1DcUNEMEQyUGs0aU8xTGNUazBMbnhaWUs4MF93b1FTQ0ZiQkc3RFZRNzF5U2NQOVROd3F3c1RmYndXRWJFal9oYnNkZ19VaHJ6bFVVQ1FIOG5Wc3BmNjdpdllUU3E4S1hlb3hLUXZHaFNaZHo2aTJyUzZSSENuN1lxMFNqLW1XWUhRc1I2bTNpaDF6VDBfVGFSRFUwWjVBcFJwVGhFZTk2UjJVM1g3Tw?oc=5)
+
+---
+
+### [Existe-t-il un risque accru de lymphome cutané au cours de la dermatite atopique? - Le Spécialiste](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQjVnSkFwa01tbzY5cUFrQWdtY0p1bzZkaWNBNkZiRlU3X2pRRVhLRWRKZFZJNEJHZ0lpME15LUx6YjJJcURnN0dMZmxFal95OFdsMEFEVGw5akdpTUdpM3JkZXJaOUJKV0NWYWdIc1pLVjFhRmNheHlqUmh3T1lGMGRGLUMtN3p6OHFoZmlMbjJCdjlCclVTbEs3YndPOGFYdFE4WW0xaFcyVDMtNEZ4eUl6TE0xRkJ3RTNMMEVKem8zR0tmRDlUcVF1WTZMTEpCTV9kZWFteGQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Dermatite</span>
+
+<span class="news-basis">Lien: “Dermatite” → indication prédite «&nbsp;Dermatite (dermatitis)&nbsp;» (L2)</span>
+
+Source: [Le Spécialiste](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQjVnSkFwa01tbzY5cUFrQWdtY0p1bzZkaWNBNkZiRlU3X2pRRVhLRWRKZFZJNEJHZ0lpME15LUx6YjJJcURnN0dMZmxFal95OFdsMEFEVGw5akdpTUdpM3JkZXJaOUJKV0NWYWdIc1pLVjFhRmNheHlqUmh3T1lGMGRGLUMtN3p6OHFoZmlMbjJCdjlCclVTbEs3YndPOGFYdFE4WW0xaFcyVDMtNEZ4eUl6TE0xRkJ3RTNMMEVKem8zR0tmRDlUcVF1WTZMTEpCTV9kZWFteGQ?oc=5)
 
 ---
 

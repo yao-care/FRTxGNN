@@ -409,12 +409,12 @@
     {
       "url": "/news/benralizumab/",
       "title": "Actualités sur Benralizumab",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/dermatitis/",
       "title": "Actualités sur Dermatite (dermatitis)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/benzydamine/": [
@@ -522,12 +522,12 @@
     {
       "url": "/news/bupivacaine/",
       "title": "Actualités sur Bupivacaine",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/dermatitis/",
       "title": "Actualités sur Dermatite (dermatitis)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/cabergoline/": [
@@ -752,12 +752,12 @@
     {
       "url": "/news/clobazam/",
       "title": "Actualités sur Clobazam",
-      "count": 16
+      "count": 19
     },
     {
       "url": "/news/febrile-infection-related-epilepsy-syndrome/",
       "title": "Actualités sur FIRES (febrile infection-related epilepsy syndrome)",
-      "count": 14
+      "count": 17
     },
     {
       "url": "/news/restless-legs-syndrome/",
@@ -2579,7 +2579,7 @@
     {
       "url": "/news/morphine/",
       "title": "Actualités sur Morphine",
-      "count": 39
+      "count": 40
     },
     {
       "url": "/news/migraine-disorder/",
@@ -2794,12 +2794,12 @@
     {
       "url": "/news/omalizumab/",
       "title": "Actualités sur Omalizumab",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/dermatitis/",
       "title": "Actualités sur Dermatite (dermatitis)",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/bronchitis/",
@@ -3371,12 +3371,12 @@
     {
       "url": "/news/risankizumab/",
       "title": "Actualités sur Risankizumab",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/dermatitis/",
       "title": "Actualités sur Dermatite (dermatitis)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/risdiplam/": [
@@ -3731,12 +3731,12 @@
     {
       "url": "/news/temsirolimus/",
       "title": "Actualités sur Temsirolimus",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/renal-carcinoma/",
       "title": "Actualités sur cancer du rein (renal carcinoma)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/tenoxicam/": [
@@ -3935,6 +3935,13 @@
       "count": 1
     }
   ],
+  "/drugs/tramadol/": [
+    {
+      "url": "/news/tramadol/",
+      "title": "Actualités sur Tramadol",
+      "count": 1
+    }
+  ],
   "/drugs/triamterene/": [
     {
       "url": "/news/triamterene/",
@@ -4045,12 +4052,12 @@
     {
       "url": "/news/ustekinumab/",
       "title": "Actualités sur Ustekinumab",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/dermatitis/",
       "title": "Actualités sur Dermatite (dermatitis)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/valine/": [
@@ -4096,7 +4103,7 @@
     {
       "url": "/news/renal-carcinoma/",
       "title": "Actualités sur cancer du rein (renal carcinoma)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/varenicline/": [
