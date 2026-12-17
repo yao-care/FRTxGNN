@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Clomipramine. 8 indications prédites."
 permalink: /news/clomipramine/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # Actualités sur Clomipramine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Clomipramine ?">
-<strong>Clomipramine</strong> compte actuellement <strong>16 articles d’actualité</strong> et 8 indications prédites.
+<strong>Clomipramine</strong> compte actuellement <strong>17 articles d’actualité</strong> et 8 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Cette page associe les indications prédites par l’IA pour Clomipramine aux de
 <p><a href="{{ '/drugs/clomipramine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (16)
+## Actualités associées (17)
+
+### [TDAH et Alzheimer : ces médicaments sur une liste noire](https://news.google.com/rss/articles/CBMinwFBVV95cUxPMUloeFpxak0wdkR5akluMFJQQWd2X2NyUWcwdnRjdzJoMFVaU3NqU2dBdUV2SXYtbHFRWWpMalphTjdnSlBtTkw4Z2dOUTJFMmJsbVY2MGVyMzRiRmo2aWExeS1US2Q3ZEVYM2k4OFFXa1I5ZnhFT0prMkdhM25wUHU2UU44UGw5dks4UlpHanQwM0RPVDduN1NxLXd1cjA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
+
+Source: [Handicap.fr](https://news.google.com/rss/articles/CBMinwFBVV95cUxPMUloeFpxak0wdkR5akluMFJQQWd2X2NyUWcwdnRjdzJoMFVaU3NqU2dBdUV2SXYtbHFRWWpMalphTjdnSlBtTkw4Z2dOUTJFMmJsbVY2MGVyMzRiRmo2aWExeS1US2Q3ZEVYM2k4OFFXa1I5ZnhFT0prMkdhM25wUHU2UU44UGw5dks4UlpHanQwM0RPVDduN1NxLXd1cjA?oc=5)
+
+---
 
 ### [Feurs. 800 chalets miniatures réunis dans une expo montée par des personnes souffrant d'agoraphobie - Le Progrès](https://news.google.com/rss/articles/CBMiwgFBVV95cUxONE5DalhhTnhTWjh6TFN6Q2FBY3ZuTXpucXNIMUFPdUkteUhSSGtnNVV5TXVoWWxjUFRiZ0ZoMTN4cVNHaDItS2FJX0tyUnNLUUJQNXdNZUl6TDV0MkNzUmY0U1g3LUgycGgtSHJ5WEh0Y2czQWxHWjd4UlcyVm9MRkN0ZWppMkhBa2JZeFhROER1RkNtcDNwSTFadUY5djBvM1hySGZrWmoyS0VOeHVaay00MllZQ0Z6YW1sMkEzVC1wdw?oc=5)
 

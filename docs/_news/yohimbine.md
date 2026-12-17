@@ -43,6 +43,16 @@ Cette page associe les indications prédites par l’IA pour Yohimbine aux derni
 
 ## Actualités associées (50)
 
+### [TDAH et Alzheimer : ces médicaments sur une liste noire](https://news.google.com/rss/articles/CBMinwFBVV95cUxPMUloeFpxak0wdkR5akluMFJQQWd2X2NyUWcwdnRjdzJoMFVaU3NqU2dBdUV2SXYtbHFRWWpMalphTjdnSlBtTkw4Z2dOUTJFMmJsbVY2MGVyMzRiRmo2aWExeS1US2Q3ZEVYM2k4OFFXa1I5ZnhFT0prMkdhM25wUHU2UU44UGw5dks4UlpHanQwM0RPVDduN1NxLXd1cjA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L4)</span>
+
+Source: [Handicap.fr](https://news.google.com/rss/articles/CBMinwFBVV95cUxPMUloeFpxak0wdkR5akluMFJQQWd2X2NyUWcwdnRjdzJoMFVaU3NqU2dBdUV2SXYtbHFRWWpMalphTjdnSlBtTkw4Z2dOUTJFMmJsbVY2MGVyMzRiRmo2aWExeS1US2Q3ZEVYM2k4OFFXa1I5ZnhFT0prMkdhM25wUHU2UU44UGw5dks4UlpHanQwM0RPVDduN1NxLXd1cjA?oc=5)
+
+---
+
 ### [Rhume ou grippe : pourquoi réclamer un antibiotique est une erreur selon le Dr Gérald Kierzek](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVFdUc1kxdEpEbzNVV05XR1hlWERLTTlfRFE0cFp0Q0JPNElnTTFBa1BEcGhnWm1zSkpqUWlYYUVvdE9NcDJfbVZ5d2hRXzdreXptVExVa0JSN2JBbkQ4UnZ0bkg3Y0xhLWY5VWY1LW1yNFZIV1FNek9TNmxyUWpSWXpGX1hQaVNvUHg2alpKSG9FRVkyY1otTjVCSU4zS0FMVzJzVFRYUUYtN2pPVzZUZVBialdZRV82Um1YdHNrTmxSYnV5YUxqODFjVF9OclFMLTduMGFOcWQxeHdzd3c?oc=5)
 
 2026-12-15 <span class="news-indication-tag">rhume</span>
@@ -530,16 +540,6 @@ Source: [Gala](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPcXVBLXdlT3VE
 <span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L4)</span>
 
 Source: [Actu.fr](https://news.google.com/rss/articles/CBMiygFBVV95cUxNQWxHVkIxZjRBNDRORG1HODdyQ0oteWVIYVB2QkwwNFhGOTc5WEdMT3RySVdCUU9vTXhra0c3V2h1R0x3cDc3VGFWdXMwNnNxSnpGdTktdFYya1Q1TWRaY2tVRFUzWk1CSkY4SzdCYnBtdHhtVEljUk9jaE9jNkVDSHA3b0pKd1RJQVRtRjQzOXdXNGlUUWZPLWFBTmd1OVhWeDVBMU8xcG95dXc1N2lBRERIWG9vSHIxVjVGcTBfTm42LUVGdDJ3MWt3?oc=5) · [Actu.fr](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMXR4cnFIb3U3YWlELXpoTGtNQXo1X2FWVmJlQlo4ZHZrdGh4bnFBRFpwRnhlSmhnRFZfQzZJb1gzb0JxbG5mUDdhNndsZlF1X25EUTVzd0lTQUQ4dDJEN2ZrYjVDQjhzQzI4anN4WENLNGlJVlJjV1pQTHZXajVfeThlSFJKQk9rcWM2NzNhcDVFRUpTWkkyZXJuZ0lIQmJvRkI3OFpGN0xOVGJ0Qm1WODcwSVprQ0J0QmxETmphQzN6VWlZYjgya3dCc2ZWX25FNlRqd29CcVhwVmJxbEdBZ05PU2llSkFlMXZjOUlCVQ?oc=5)
-
----
-
-### [Rhume, reflux, douleurs : quels sont ces médicaments dangereux ou inefficaces à éviter en 2027 - Centre Presse Aveyron](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQclpIdGNzRGptLVpwWEJfbVJIX3ZJUTJBdUV5NHcxVmhtVWplWWpCQzItWWlsN3VKZW1lazQ4M1lSV2IxaGRqbTVmenBCZHgtRjQ1TThaS2tiajlaU0xabXlJeGNuYVoxdDIwWHhtZzI5TGRlbUpZdWhfcTJVRU13QUJ3WUtfT19aUHVpdWhSTlFkRWowcEJ2RjNkdlFlM0o5dzBhYkhPeE90RWNIVnRKZVpXMlNrNzgtdmxYNmJub25YS0hoNV84SGhBcVFuaVpjQnJFYUdVMlpDRFlrc25vRWFNQQ?oc=5)
-
-2026-12-06 <span class="news-indication-tag">rhume</span>
-
-<span class="news-basis">Lien: “rhume” → indication prédite «&nbsp;common cold&nbsp;» (L5)</span>
-
-Source: [Centre Presse Aveyron](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQclpIdGNzRGptLVpwWEJfbVJIX3ZJUTJBdUV5NHcxVmhtVWplWWpCQzItWWlsN3VKZW1lazQ4M1lSV2IxaGRqbTVmenBCZHgtRjQ1TThaS2tiajlaU0xabXlJeGNuYVoxdDIwWHhtZzI5TGRlbUpZdWhfcTJVRU13QUJ3WUtfT19aUHVpdWhSTlFkRWowcEJ2RjNkdlFlM0o5dzBhYkhPeE90RWNIVnRKZVpXMlNrNzgtdmxYNmJub25YS0hoNV84SGhBcVFuaVpjQnJFYUdVMlpDRFlrc25vRWFNQQ?oc=5)
 
 ---
 

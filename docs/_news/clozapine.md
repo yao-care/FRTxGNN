@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Clozapine. 9 indications prédites."
 permalink: /news/clozapine/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # Actualités sur Clozapine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Clozapine ?">
-<strong>Clozapine</strong> compte actuellement <strong>15 articles d’actualité</strong> et 9 indications prédites.
+<strong>Clozapine</strong> compte actuellement <strong>16 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Cette page associe les indications prédites par l’IA pour Clozapine aux derni
 <p><a href="{{ '/drugs/clozapine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (15)
+## Actualités associées (16)
+
+### [TDAH et Alzheimer : ces médicaments sur une liste noire](https://news.google.com/rss/articles/CBMinwFBVV95cUxPMUloeFpxak0wdkR5akluMFJQQWd2X2NyUWcwdnRjdzJoMFVaU3NqU2dBdUV2SXYtbHFRWWpMalphTjdnSlBtTkw4Z2dOUTJFMmJsbVY2MGVyMzRiRmo2aWExeS1US2Q3ZEVYM2k4OFFXa1I5ZnhFT0prMkdhM25wUHU2UU44UGw5dks4UlpHanQwM0RPVDduN1NxLXd1cjA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;Trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
+
+Source: [Handicap.fr](https://news.google.com/rss/articles/CBMinwFBVV95cUxPMUloeFpxak0wdkR5akluMFJQQWd2X2NyUWcwdnRjdzJoMFVaU3NqU2dBdUV2SXYtbHFRWWpMalphTjdnSlBtTkw4Z2dOUTJFMmJsbVY2MGVyMzRiRmo2aWExeS1US2Q3ZEVYM2k4OFFXa1I5ZnhFT0prMkdhM25wUHU2UU44UGw5dks4UlpHanQwM0RPVDduN1NxLXd1cjA?oc=5)
+
+---
 
 ### [Trouble bipolaire et contraception efficace](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOeTlodzB5aWJpZ296WE1kMUY5VkJpeTRIcHgxc1J0UnVld18xNXhNdGRGVmhxWDhhdHQxY0VUQ3ViSWMzcl9ndHpqUGpyWFhPUHhxdVNGc0EweERINFdqZ0lLRy1ldVRZaGphLTZRdFFEUVVieDFhYXUwcDVCQkZhdFpjU1l3WUVsOWdMc0tBOEpsaVVGRWtUcnhzeHZ0cGM1dzRveXN6bC01YTlQV2RWRUg5clNQM0JMVkhTNkVSMWF5ZGk5NWFCQnkwR3ZVM1p2bThxZ3dCQVYwamc?oc=5)
 

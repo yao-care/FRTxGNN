@@ -194,12 +194,12 @@
     {
       "url": "/news/amikacin/",
       "title": "Actualités sur Amikacin",
-      "count": 9
+      "count": 17
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Actualités sur salmonelle (salmonellosis)",
-      "count": 7
+      "count": 15
     },
     {
       "url": "/news/typhoid-fever/",
@@ -375,12 +375,12 @@
     {
       "url": "/news/baclofen/",
       "title": "Actualités sur Baclofen",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/nicotine-dependence/",
@@ -498,12 +498,12 @@
     {
       "url": "/news/bromocriptine/",
       "title": "Actualités sur Bromocriptine",
-      "count": 5
+      "count": 8
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Actualités sur schizophrénie (schizophrenia)",
-      "count": 5
+      "count": 8
     }
   ],
   "/drugs/budesonide/": [
@@ -629,13 +629,13 @@
       "count": 37
     },
     {
-      "url": "/news/erectile-dysfunction/",
-      "title": "Actualités sur Dysfonction érectile (erectile dysfunction)",
-      "count": 14
-    },
-    {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
+      "count": 15
+    },
+    {
+      "url": "/news/erectile-dysfunction/",
+      "title": "Actualités sur Dysfonction érectile (erectile dysfunction)",
       "count": 14
     }
   ],
@@ -679,12 +679,12 @@
     {
       "url": "/news/cilastatin/",
       "title": "Actualités sur Cilastatin",
-      "count": 10
+      "count": 18
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Actualités sur salmonelle (salmonellosis)",
-      "count": 7
+      "count": 15
     },
     {
       "url": "/news/staphylococcus-aureus-infection/",
@@ -810,12 +810,12 @@
     {
       "url": "/news/clomipramine/",
       "title": "Actualités sur Clomipramine",
-      "count": 16
+      "count": 17
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/anxiety-disorder/",
@@ -885,12 +885,12 @@
     {
       "url": "/news/clozapine/",
       "title": "Actualités sur Clozapine",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/bipolar-disorder/",
@@ -1001,6 +1001,18 @@
       "count": 1
     }
   ],
+  "/drugs/denosumab/": [
+    {
+      "url": "/news/denosumab/",
+      "title": "Actualités sur Denosumab",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "Actualités sur rétinopathie diabétique (diabetic retinopathy)",
+      "count": 1
+    }
+  ],
   "/drugs/desogestrel/": [
     {
       "url": "/news/desogestrel/",
@@ -1054,12 +1066,12 @@
     {
       "url": "/news/diazepam/",
       "title": "Actualités sur Diazepam",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
-      "count": 14
+      "count": 15
     }
   ],
   "/drugs/diazoxide/": [
@@ -1155,12 +1167,12 @@
     {
       "url": "/news/disopyramide/",
       "title": "Actualités sur Disopyramide",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
-      "count": 14
+      "count": 15
     }
   ],
   "/drugs/docetaxel/": [
@@ -1215,12 +1227,12 @@
     {
       "url": "/news/droperidol/",
       "title": "Actualités sur Droperidol",
-      "count": 33
+      "count": 34
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/headache-disorder/",
@@ -1531,12 +1543,12 @@
     {
       "url": "/news/flavoxate/",
       "title": "Actualités sur Flavoxate",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
@@ -1693,12 +1705,17 @@
     {
       "url": "/news/ginseng/",
       "title": "Actualités sur Ginseng",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/acne/",
       "title": "Actualités sur Acné (acne)",
       "count": 6
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "Actualités sur rétinopathie diabétique (diabetic retinopathy)",
+      "count": 1
     },
     {
       "url": "/news/amenorrhea/",
@@ -1727,6 +1744,18 @@
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "Actualités sur syndrome du côlon irritable (irritable bowel syndrome)",
+      "count": 1
+    }
+  ],
+  "/drugs/glucarpidase/": [
+    {
+      "url": "/news/glucarpidase/",
+      "title": "Actualités sur Glucarpidase",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "Actualités sur rétinopathie diabétique (diabetic retinopathy)",
       "count": 1
     }
   ],
@@ -1786,6 +1815,18 @@
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Actualités sur hépatite B (hepatitis b virus infection)",
       "count": 5
+    }
+  ],
+  "/drugs/guselkumab/": [
+    {
+      "url": "/news/guselkumab/",
+      "title": "Actualités sur Guselkumab",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "Actualités sur rétinopathie diabétique (diabetic retinopathy)",
+      "count": 1
     }
   ],
   "/drugs/hemin/": [
@@ -1872,12 +1913,12 @@
     {
       "url": "/news/imipenem/",
       "title": "Actualités sur Imipenem",
-      "count": 10
+      "count": 18
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Actualités sur salmonelle (salmonellosis)",
-      "count": 7
+      "count": 15
     },
     {
       "url": "/news/typhoid-fever/",
@@ -1894,12 +1935,12 @@
     {
       "url": "/news/imipramine/",
       "title": "Actualités sur Imipramine",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
-      "count": 14
+      "count": 15
     }
   ],
   "/drugs/indacaterol/": [
@@ -2165,6 +2206,18 @@
       "url": "/news/acne/",
       "title": "Actualités sur Acné (acne)",
       "count": 6
+    }
+  ],
+  "/drugs/lipegfilgrastim/": [
+    {
+      "url": "/news/lipegfilgrastim/",
+      "title": "Actualités sur Lipegfilgrastim",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "Actualités sur rétinopathie diabétique (diabetic retinopathy)",
+      "count": 1
     }
   ],
   "/drugs/lomitapide/": [
@@ -2872,6 +2925,18 @@
       "count": 1
     }
   ],
+  "/drugs/pegfilgrastim/": [
+    {
+      "url": "/news/pegfilgrastim/",
+      "title": "Actualités sur Pegfilgrastim",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "Actualités sur rétinopathie diabétique (diabetic retinopathy)",
+      "count": 1
+    }
+  ],
   "/drugs/pemigatinib/": [
     {
       "url": "/news/pemigatinib/",
@@ -2929,12 +2994,12 @@
     {
       "url": "/news/pimozide/",
       "title": "Actualités sur Pimozide",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/agoraphobia/",
@@ -2994,17 +3059,17 @@
     {
       "url": "/news/pramipexole/",
       "title": "Actualités sur Pramipexole",
-      "count": 19
+      "count": 23
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Actualités sur schizophrénie (schizophrenia)",
-      "count": 5
+      "count": 8
     }
   ],
   "/drugs/prasugrel/": [
@@ -3364,17 +3429,17 @@
     {
       "url": "/news/ropinirole/",
       "title": "Actualités sur Ropinirole",
-      "count": 19
+      "count": 23
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Actualités sur schizophrénie (schizophrenia)",
-      "count": 5
+      "count": 8
     }
   ],
   "/drugs/ropivacaine/": [
@@ -3393,17 +3458,17 @@
     {
       "url": "/news/rotigotine/",
       "title": "Actualités sur Rotigotine",
-      "count": 19
+      "count": 23
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Actualités sur schizophrénie (schizophrenia)",
-      "count": 5
+      "count": 8
     }
   ],
   "/drugs/roxadustat/": [
@@ -3566,6 +3631,18 @@
       "count": 1
     }
   ],
+  "/drugs/sotatercept/": [
+    {
+      "url": "/news/sotatercept/",
+      "title": "Actualités sur Sotatercept",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "Actualités sur rétinopathie diabétique (diabetic retinopathy)",
+      "count": 1
+    }
+  ],
   "/drugs/spironolactone/": [
     {
       "url": "/news/spironolactone/",
@@ -3587,6 +3664,18 @@
     {
       "url": "/news/lyme-disease/",
       "title": "Actualités sur maladie de Lyme (lyme disease)",
+      "count": 1
+    }
+  ],
+  "/drugs/sulprostone/": [
+    {
+      "url": "/news/sulprostone/",
+      "title": "Actualités sur Sulprostone",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "Actualités sur rétinopathie diabétique (diabetic retinopathy)",
       "count": 1
     }
   ],
@@ -3800,6 +3889,18 @@
       "count": 37
     }
   ],
+  "/drugs/tildrakizumab/": [
+    {
+      "url": "/news/tildrakizumab/",
+      "title": "Actualités sur Tildrakizumab",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "Actualités sur rétinopathie diabétique (diabetic retinopathy)",
+      "count": 1
+    }
+  ],
   "/drugs/tocilizumab/": [
     {
       "url": "/news/tocilizumab/",
@@ -3862,12 +3963,12 @@
     {
       "url": "/news/trihexyphenidyl/",
       "title": "Actualités sur Trihexyphenidyl",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
-      "count": 14
+      "count": 15
     }
   ],
   "/drugs/trimebutine/": [
@@ -3968,12 +4069,12 @@
     {
       "url": "/news/vancomycin/",
       "title": "Actualités sur Vancomycin",
-      "count": 9
+      "count": 17
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Actualités sur salmonelle (salmonellosis)",
-      "count": 7
+      "count": 15
     },
     {
       "url": "/news/typhoid-fever/",
@@ -4143,7 +4244,7 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/headache-disorder/",

@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Baclofen. 2 indications prédites."
 permalink: /news/baclofen/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-17
 ---
 
 # Actualités sur Baclofen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Baclofen ?">
-<strong>Baclofen</strong> compte actuellement <strong>24 articles d’actualité</strong> et 2 indications prédites.
+<strong>Baclofen</strong> compte actuellement <strong>25 articles d’actualité</strong> et 2 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Cette page associe les indications prédites par l’IA pour Baclofen aux derni�
 <p><a href="{{ '/drugs/baclofen/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (24)
+## Actualités associées (25)
+
+### [TDAH et Alzheimer : ces médicaments sur une liste noire](https://news.google.com/rss/articles/CBMinwFBVV95cUxPMUloeFpxak0wdkR5akluMFJQQWd2X2NyUWcwdnRjdzJoMFVaU3NqU2dBdUV2SXYtbHFRWWpMalphTjdnSlBtTkw4Z2dOUTJFMmJsbVY2MGVyMzRiRmo2aWExeS1US2Q3ZEVYM2k4OFFXa1I5ZnhFT0prMkdhM25wUHU2UU44UGw5dks4UlpHanQwM0RPVDduN1NxLXd1cjA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
+
+Source: [Handicap.fr](https://news.google.com/rss/articles/CBMinwFBVV95cUxPMUloeFpxak0wdkR5akluMFJQQWd2X2NyUWcwdnRjdzJoMFVaU3NqU2dBdUV2SXYtbHFRWWpMalphTjdnSlBtTkw4Z2dOUTJFMmJsbVY2MGVyMzRiRmo2aWExeS1US2Q3ZEVYM2k4OFFXa1I5ZnhFT0prMkdhM25wUHU2UU44UGw5dks4UlpHanQwM0RPVDduN1NxLXd1cjA?oc=5)
+
+---
 
 ### [La taxe sur les produits de vapotage dans l'UE jugée "décevante" par une association de lutte contre le tabagisme](https://news.google.com/rss/articles/CBMiowJBVV95cUxOVHpJU2d4T0lzTC13R3Z0SzF2bHdtU1h3NU4wLW5SQ3FfSTEybHF4SFR0WnhzSGFndHBiQ05HRXRiYzJHQXU0UmY5TUFpT3RyYTZXUEhUZjh4OUtMOXF2UFRSamVxZW1mcjI5VHp4SFFEbm1hZ0VJM1Z2RWpJS1F0RUlIN3RVVGY1bGFINXVRb3RyU2ZkRnN4VHlYM3FxQkw3VHh5Z0FPZ2JVNl92Nm1aOFBrWlBUMXNLZXFJTUo5UWFqOURNOE5fOUEzbXkxOW1RTG9EU0xzMDdnclNmSHN4bjU5eFljaGJ1OWotRE5uckxubHdGZGE2M29BM3FEbjMzbmRVVE1LT1g3NEJnOEo3VGNwbTZnUWxyWnRZUHZwUXJNWk0?oc=5)
 

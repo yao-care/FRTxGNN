@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Ginseng. 10 indications prédites."
 permalink: /news/ginseng/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # Actualités sur Ginseng
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Ginseng ?">
-<strong>Ginseng</strong> compte actuellement <strong>7 articles d’actualité</strong> et 10 indications prédites.
+<strong>Ginseng</strong> compte actuellement <strong>8 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ Cette page associe les indications prédites par l’IA pour Ginseng aux derniè
 <li>hemorrhagic disease of newborn</li>
 <li>cortical cataract</li>
 <li>nuclear senile cataract</li>
-<li>diabetic retinopathy</li>
+<li class="indication-matched">diabetic retinopathy<span class="indication-tag">📰 rétinopathie diabétique</span></li>
 <li>Aménorrhée (amenorrhea (disease))</li>
 <li>immature cataract</li>
 <li>craniostenosis cataract</li>
@@ -42,7 +42,7 @@ Cette page associe les indications prédites par l’IA pour Ginseng aux derniè
 <p><a href="{{ '/drugs/ginseng/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (7)
+## Actualités associées (8)
 
 ### [Spironolactone pour l'acné ou les cheveux : sans ordonnance, hors AMM, danger et vidéos des réseaux sociaux, ce que dit la loi (2026) - Hassan KOHEN](https://news.google.com/rss/articles/CBMirwFBVV95cUxPR3J0RW5zMjBNdUxVMVNvTjl4MkhLZUVPX1oybmU1NkpWNUE2dVpsd0poa1drbXFDa1R0WnhoZWxlWnJDV0FZb1RiMUJET25WVmY4MDg1YU5pV3piWjlyY3BVYUpMU1BCNGdJOVZLVVJabl9rSy1QQmJLZ05UR2NCeVNmTjI3d2lmellJTEVJRzRHeExDQjFhLWZRRTlubVNKN1owUGY1d1p5T2liUW9J?oc=5)
 
@@ -51,6 +51,16 @@ Cette page associe les indications prédites par l’IA pour Ginseng aux derniè
 <span class="news-basis">Lien: “Acné” → indication prédite «&nbsp;Acné (acne (disease))&nbsp;» (L5)</span>
 
 Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMirwFBVV95cUxPR3J0RW5zMjBNdUxVMVNvTjl4MkhLZUVPX1oybmU1NkpWNUE2dVpsd0poa1drbXFDa1R0WnhoZWxlWnJDV0FZb1RiMUJET25WVmY4MDg1YU5pV3piWjlyY3BVYUpMU1BCNGdJOVZLVVJabl9rSy1QQmJLZ05UR2NCeVNmTjI3d2lmellJTEVJRzRHeExDQjFhLWZRRTlubVNKN1owUGY1d1p5T2liUW9J?oc=5)
+
+---
+
+### [Vosges : le dépistage de la rétinopathie diabétique au plus près des patients en 2027 - Vosges Info](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSzhxc1FObzdLaGdGcU9XcU81SHE5UnpUWFhqWDFMOENTOFJtTGlSajdBdXlCZGdZLVFVMUhVZk1tU1I4c3Vjb09pQVl2OUZZZ3ZrQU9xSjQtVTBTVDM0YnBhc0FESkhGdVJiUk1zc3BOZVJZUUxxeTF6VkFjcW1Eam5VS0IyYk9qTmdsUUhid19fOGJOc0t0MXdNRVlkN0dMVlRORy1BLTlDbldvMlRYcWdDRVZNaV9SVE9WZWl0SnpVeHM?oc=5)
+
+2026-12-14 <span class="news-indication-tag">rétinopathie diabétique</span>
+
+<span class="news-basis">Lien: “rétinopathie diabétique” → indication prédite «&nbsp;diabetic retinopathy&nbsp;» (L5)</span>
+
+Source: [Vosges Info](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSzhxc1FObzdLaGdGcU9XcU81SHE5UnpUWFhqWDFMOENTOFJtTGlSajdBdXlCZGdZLVFVMUhVZk1tU1I4c3Vjb09pQVl2OUZZZ3ZrQU9xSjQtVTBTVDM0YnBhc0FESkhGdVJiUk1zc3BOZVJZUUxxeTF6VkFjcW1Eam5VS0IyYk9qTmdsUUhid19fOGJOc0t0MXdNRVlkN0dMVlRORy1BLTlDbldvMlRYcWdDRVZNaV9SVE9WZWl0SnpVeHM?oc=5)
 
 ---
 
