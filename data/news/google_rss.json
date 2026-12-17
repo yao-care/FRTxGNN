@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16T17:55:12.669919+00:00",
+  "fetched_at": "2026-12-16T23:58:16.558431+00:00",
   "source": "Google News Health RSS",
   "count": 100,
   "articles": [
@@ -21,6 +21,26 @@
       "source": {
         "name": "Libération",
         "url": "https://www.liberation.fr"
+      }
+    },
+    {
+      "id": "e94db1987ab2",
+      "title": "«Un traitement qu'on peut qualifier de vital» : ce médicament anticancer n'est plus remboursé depuis mardi - Capital.fr",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMEpFeG9OYllZX0VOck43Q1FvVkFTV2dqVVI0UXFiTkk1elY5dEJrSExYc2hibHgyQ25yY3ZfV1g3MlRYbFFkazFMa05WZDU0d3N5MkZpT0ZCa0FyQXB1M3N4b050S3BDMEowTmxsb1diaDFoZTE0STdQcVJJWk1ZR1FMZ251T1JoUG1UMnN4V1U2MFhQcWN4b0ZnYzNqcUJvcjdWX3ZuY1phMXpOZWo5QlRsQjc3ajNiNDl4VGxrZTRiUThZaGVaeGtWajdFTDNFVURXdlJRVXd6Ql92Q0owWGVGX1hWMFU?oc=5",
+      "published": "2026-12-16T15:31:32+00:00",
+      "source": {
+        "name": "Capital.fr",
+        "url": "https://www.capital.fr"
+      }
+    },
+    {
+      "id": "bfea1cdc1dba",
+      "title": "- Pénuries de médicaments à Noël : ce que redoute l’ANSM - ma-sante.news",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hR3dTNkxHY0lTb3AwUFh3bXJCTzdya1JIVWtHSlRwRDQtbTUtYW5GYWJwajNXdkR3bFBMaTl1cEYyQ0MzVUVXekZ4ZWNvTi1lWjRQTTd5M1pBRk1SaEJELVJ5NTBxX0Q3WnNvTlZXUldiUQ?oc=5",
+      "published": "2026-12-16T13:15:00+00:00",
+      "source": {
+        "name": "ma-sante.news",
+        "url": "https://ma-sante.news"
       }
     },
     {
@@ -54,16 +74,6 @@
       }
     },
     {
-      "id": "c8c851af6f59",
-      "title": "Diarrhée, nausées : ces médicaments très prescrits qui ne seraient plus du tout remboursés au 1er janvier - Capital.fr",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNRmtzTXVSYVVTMVhFQXhMamtRUjd4X29EUlJkQ08zUHNBVHpHcGpBSzNoX1NtTlBwRXduSDVzdDcwQnJLU19BM29LbElmNkpkSUVnbm5wZFd0ZWxRUXpWZTg0VkoxdDk2cGxIdUh4QVJ6MndZaEdRQUxnSjY3a2NLNXhHMWFobmd4ektKMzJmalZiSlExSU5nSFJ4SkpZbVc1ZkRkWEJDaXI2NktaYzlfdHl0a0p5MGFOeUxMMkRVMi1fX21SajRBblg3dWdnZFlHUXdyeGdPRVliRUt3RVBEVW9vQmdIcHc?oc=5",
-      "published": "2026-12-15T17:45:27+00:00",
-      "source": {
-        "name": "Capital.fr",
-        "url": "https://www.capital.fr"
-      }
-    },
-    {
       "id": "a349866da6cd",
       "title": "Statines : Un cardiologue se prononce clairement sur leurs effets à long terme - Science et vie",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQX0s3U0RyTm52SHNpQVd6alpMSVdQLXlTdXl5aGowUkZybURNaTF0VURRdnlfd1pqeWhZbTlmNjdWMUdJS3BCUkhmV0RRVFZiaUc0cjV3aTRWMmhvWHpQYWhXSks0b0pvaHdlaDdvX25takU4THM5SmluS21ndXBFeVVOa1NLVkZUNFdhZUs3a2YyUHEtZWx4akNCeEthUXhrRzNHSDMtNlowdDNyc093VmthY1ZyS0kzZ2hsVklZS3hFeVFBNmVtTmRxV2JaMGc?oc=5",
@@ -74,133 +84,13 @@
       }
     },
     {
-      "id": "1dece29bf11e",
-      "title": "Fibrillation atriale : certains médicaments courants pourraient augmenter le risque de trouble du rythme cardiaque - Sud Ouest",
-      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPZHA4Nm1ZNGtNUHp3dW5INWctSnM5Qm1OU0sxZXBjbGtiTGhZQTZ6d2sxYUhHdjVxLU9Eb2VGanpBYXhUTVZpNEFEUDUzTTFLbGNZOTloQXhlZV9MWThmeXZicXZreWZEa0JUSUl1Z2lWcVNnYXZXdG1vUW5lV1d2V3pTYThDYjBBbFpZSG93S1pXZDNieXlMbU1Cb1RFME1uN3VpMzhzdVZXLVp0dnEwUXlocmpSSmV4OEFFUkRZeGEwaHRVOG91X09mUUtZcGVwYnhqOHA4andlQWdyaUZ0eG0tdW53WnZnOVY4NVlJVHIzVUVFTVBVNUw4NExRZ3hnX2d3?oc=5",
-      "published": "2026-12-14T15:45:24+00:00",
+      "id": "18c8fd7f1ce0",
+      "title": "Spasfon, Tiorfan, Vogalen : ces médicaments très populaires ne seront plus remboursés dès le 1er janvier 2027 - Presse-citron",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORG5VZVJ6dnNQdWRTRTBLSlhBMG1HUHhzOTk5NUFFeVhJNE1MZ19COFVlRDItTXZaZGpjaGZka0x4RWxkSk1Rbm9zMnp3dGFmaGhYWGl2M0JHYXJnRlhOTmpyMG9FSW9VeTItVnJaUjVLaGpQaHBxX0RmVElpU0syUlVXcjNZbm1BMWM4TWhhXzJBcnpSQjEzSGVNOHU4WERkUUJSN2RZRnpNQlhuUkhIQl9fT1cweWx3S0JEbVRHNHNyN1lCM2FMSU5wQ08xSUFkakE?oc=5",
+      "published": "2026-12-16T18:00:37+00:00",
       "source": {
-        "name": "Sud Ouest",
-        "url": "https://www.sudouest.fr"
-      }
-    },
-    {
-      "id": "f309657c1ec1",
-      "title": "Des médicaments contre la tension dans la mauvaise boîte - 20 Minuten",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcmZSZ0V1QXpEdlhZMEc0TUZwbm9GYTVNWDNTeGwzeWFEbV9YaFc2WGJ2eUlrUGlOejhzNXVpdFl4a00xRVFUXzhRdnI2MUxIMXpoeW9KYnA5NS1oVjBXX2U2RXhyMWlvb25jQmxDTk1FaEUtY2FMV1prZDNEUlo1S2VOc01rblo0TDZxWGtvR2NuWURlbGdGTzJyQU1wc2ZmMkE0dUxHZmxPNk4ycjZFTFV2RUczUQ?oc=5",
-      "published": "2026-12-16T14:49:37+00:00",
-      "source": {
-        "name": "20 Minuten",
-        "url": "https://www.20min.ch"
-      }
-    },
-    {
-      "id": "bfea1cdc1dba",
-      "title": "- Pénuries de médicaments à Noël : ce que redoute l’ANSM - ma-sante.news",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hR3dTNkxHY0lTb3AwUFh3bXJCTzdya1JIVWtHSlRwRDQtbTUtYW5GYWJwajNXdkR3bFBMaTl1cEYyQ0MzVUVXekZ4ZWNvTi1lWjRQTTd5M1pBRk1SaEJELVJ5NTBxX0Q3WnNvTlZXUldiUQ?oc=5",
-      "published": "2026-12-16T13:15:00+00:00",
-      "source": {
-        "name": "ma-sante.news",
-        "url": "https://ma-sante.news"
-      }
-    },
-    {
-      "id": "4c5f3758a8ce",
-      "title": "Accès aux médicaments innovants : l’angle mort des comparaisons internationales - France Assos Santé",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOWU4X2VCZzhaY1U5OFJoNmc1aVNiMGxieUxGcFJaekhFaEViMXA1LVV5ZG9LN1p0TDVlY3pSbjR4TjljV2J1NUtJaDNfVXpoRkJ2dnVoLXFDTmVralA3ME1ESnJiSmN4WnBZQTZRaHNlZUx1SzVDMnZaSnBxYzN0MVlvZjBIYlotQVowWUsybHR3cksxLUNZWnV5R3FzbThMY1BKdi0zTEpuZk5CN2ZlMlpuS2tsems0?oc=5",
-      "published": "2026-12-15T11:06:36+00:00",
-      "source": {
-        "name": "France Assos Santé",
-        "url": "https://france-assos-sante.org"
-      }
-    },
-    {
-      "id": "e65ff446a939",
-      "title": "Actualité - Infections respiratoires en hausse, la couverture des besoins en produits de santé hivernaux reste assurée - ANSM",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQc3Zta1laZWNsMzh2NWUtNmFna0FWWElxSDdHVUVZbG9IVFhTbm0wekE2OXFlREVCbUhPRkNXdGR3SUVYbjdVcmdaeUpLMnoyWGNTeUotSmlnb21SZVM1TTZiWk1BQVAxSlNiNGtHaHkwSWwwQXpPbkpaMGJ4UTU1ZjJCU3lVVFVOZ1dmb0IzX1JmaUhONEZHLUE4bnlmQWpoN000dUwzeWJEb2F2WFN6b1pYcU9hdkRDNWFpZk54VHlaMm0tSmExeFV6Mi11SW1jVFkybQ?oc=5",
-      "published": "2026-12-14T15:04:24+00:00",
-      "source": {
-        "name": "ANSM",
-        "url": "https://ansm.sante.fr"
-      }
-    },
-    {
-      "id": "3942e30d3503",
-      "title": "Disponibilité des médicaments en ville et à l’hôpital (semaines 50 et 51) - VIDAL",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMkRDR2kxQV9EU2tLVjVyQ0dqLVVHSG11alp6cUFucENWd085eGp6UTlYSmprUWJiN05MWkphNVZVZ3lvMjhKY21HNkgzQUFqM1I3NUVSVzhRbW55TC1hX0pSVEFMMmc0bGl3aHJvbUN4Z1AxMTBZZm92Ym96d2c2NlQtRmtNc3hVNEtsQVFaN1RaT2JkQjhqaUNUdXYwT1BkLTdOdllkSlU1RHQ4VnN2ZXg0SXA?oc=5",
-      "published": "2026-12-15T15:51:47+00:00",
-      "source": {
-        "name": "VIDAL",
-        "url": "https://www.vidal.fr"
-      }
-    },
-    {
-      "id": "f3bc80202620",
-      "title": "Face à la douleur, la médecine déploie des stratégies sur mesure pour soulager - Ouest-France",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZENWdTBSb0ZhSS01eXJWNzd5UDVrWVJ4VktDR1N1Y1ZQMjZra2l1a3Q4Q1E2WnMzVnhSSkZDLXU0UXJkbWx1RWc4VXc0RUhkUnN1QjkteVdFQnNHM2ZqMHBMYnJtV3daRmpQWTBmdWxWeXQwXzFibzZBcEt4eUdDamYzLTVKZVVBN0lPeDlObHdZQXRpZHVqM2cwSWxNS3dLOGtvQWs2cmNmVVVzY0VfTFpfS05SRmIyS0FOM2owWlBKbEtIUDJ0NjRvTzkwNHZLVm16UHdFQUEzUEMxWnU1SFFB?oc=5",
-      "published": "2026-12-16T09:00:13+00:00",
-      "source": {
-        "name": "Ouest-France",
-        "url": "https://www.ouest-france.fr"
-      }
-    },
-    {
-      "id": "67d8134efac7",
-      "title": "Le parcours insoupçonné de nos médicaments - TF1 Info",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTk5JNzFzeWZPNXpycEFPdWlQZ21HZEx4YVhwckJGaGlnc25pY3VWTUJNd3E5QWdIRHNEX2R6MjNPUUZhMFVRcUdXZUdVMVF2cFFhX2xYak5GM1J5NEpKZzlVcjRuSDhkOFN6WXFaN2pnTkFvNFF4WFBTcFBBbm5uWWU0SkprOUZOVzBET3BvM1NXbnpmWVVLM2lBZTFQdy1SdHFiNExB?oc=5",
-      "published": "2026-12-16T13:50:18+00:00",
-      "source": {
-        "name": "TF1 Info",
-        "url": "https://www.tf1info.fr"
-      }
-    },
-    {
-      "id": "cbd011c22293",
-      "title": "Médicaments : bénéfices versus risques chez les personnes âgées - Medscape",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeUxHYmdhaVlOVmQ3cnJuQXgxN0RUaE5vS0lpeVU1OUpLZk1KdjdjdEt3RFJnRm5mWjlFS2pWZE1wM3hHUkEybzVJbXBENmZOaGVPS1FCQWJhbjJnYnE0aXlzOGptLVg0SWhRbTFqZ0MtSjBuUjZlalBlYVFmWnFpREVQbDluU0hYRzZmQk56eGJnY0Q2NEowcEpBTlh4cDAtOFZzeWFHdGVlYTNtSE5PdVVjNVJEV3Np?oc=5",
-      "published": "2026-12-16T10:17:55+00:00",
-      "source": {
-        "name": "Medscape",
-        "url": "https://francais.medscape.com"
-      }
-    },
-    {
-      "id": "e472bc854ff9",
-      "title": "Présidentielle 2027 : Éric Zemmour veut élargir les compétences des pharmaciens - Le Moniteur des pharmacies",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNV1ZnbHZlUVltS1ExbGZfMTFVUHhFVFJvSVpkd0tyRjRtX2wyUlRER1BxemNXUkdmNXRlV285aHROeHNBa3VYbjZGYTdNMm8xYlBrOGRWaktPZXNMZ3dtWTRfbWJzeWpDSW9IQm52VWhuVk1SVXlfOE5rME5tZV9qU2hsQzVhbk9ncl9YV1pHbmtwOGRpTWtOcE9adUhvVkwtWlpqU1R5SWVrXzVPSlpLZExRSi1rdncxRDRZOHhfZjFMeU55UW51NWpqcEtvU2VKa2k3VF85eG0yX05ZdldyNw?oc=5",
-      "published": "2026-12-16T10:17:32+00:00",
-      "source": {
-        "name": "Le Moniteur des pharmacies",
-        "url": "https://www.lemoniteurdespharmacies.fr"
-      }
-    },
-    {
-      "id": "cc691f7c897e",
-      "title": "191 médicaments retirés de la liste des … - Fédération Française des Diabétiques",
-      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQNm9hTUNERkZUaXFsVmRWQUJjaXdSWFJuUnp6MHk2b3RYUGZLMDRGdVl0amp3QkRqVl9Ya0J6ZUdZNmdkc0l0cFc3b013aXR0MDN4OXQ2ZUE3X1JYb3J4UnhfczgyNWV5a1hMUGU2NnJkd2ZQc1FSeV9GWEdfOUZhNV9hYVBkLVl2SEZnNjZObkFEWVV5WUIwMHN4bnotUVVHOGZzRnBSR2Znbzd0TXdqX3VjWjlDQ2xlZmFnZThyY2hPZzV4UDBxSXJhZ3BqZDhPX2ZaNkFySFNzZmY5YktSWG5fc0pLZTZPLVRNVEdQSF9LcU56VTJBSjM3YTlsWjdFZm9FZEVQNnpKTk0?oc=5",
-      "published": "2026-12-16T08:21:36+00:00",
-      "source": {
-        "name": "Fédération Française des Diabétiques",
-        "url": "https://www.federationdesdiabetiques.org"
-      }
-    },
-    {
-      "id": "78b4974268b9",
-      "title": "Détecter plusieurs dizaines de cancers avec une seule prise de sang : un test approuvé aux États-Unis - Whatsupdoc",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTFZTcUhwS21zUzlyNkM5MEprVGIxbWlqYndaVzJhSXVyd1ZoSm10OElRTGRsOEpvbks0SHotTFo0VkZFQmN1bkdwcFF1eFdfLUtCWlhnbGJlUGYyU1h0S0tqaHBBVWZONVZNc2hJUGtJUm1JWGdGNmJmZC1lc1gtY1hUS01hNVNma2stUl9sRkNWVkwtVjE1Ul9yQm5rSVNpN3BKQUZWbXFrY2tObUJRaXVPMWdtYUdUQk5ELUhBZzVpeTA0YjJJ?oc=5",
-      "published": "2026-12-16T09:43:00+00:00",
-      "source": {
-        "name": "Whatsupdoc",
-        "url": "https://www.whatsupdoc-lemag.fr"
-      }
-    },
-    {
-      "id": "e94db1987ab2",
-      "title": "«Un traitement qu'on peut qualifier de vital» : ce médicament anticancer n'est plus remboursé depuis mardi - Capital.fr",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMEpFeG9OYllZX0VOck43Q1FvVkFTV2dqVVI0UXFiTkk1elY5dEJrSExYc2hibHgyQ25yY3ZfV1g3MlRYbFFkazFMa05WZDU0d3N5MkZpT0ZCa0FyQXB1M3N4b050S3BDMEowTmxsb1diaDFoZTE0STdQcVJJWk1ZR1FMZ251T1JoUG1UMnN4V1U2MFhQcWN4b0ZnYzNqcUJvcjdWX3ZuY1phMXpOZWo5QlRsQjc3ajNiNDl4VGxrZTRiUThZaGVaeGtWajdFTDNFVURXdlJRVXd6Ql92Q0owWGVGX1hWMFU?oc=5",
-      "published": "2026-12-16T15:31:32+00:00",
-      "source": {
-        "name": "Capital.fr",
-        "url": "https://www.capital.fr"
+        "name": "Presse-citron",
+        "url": "https://www.presse-citron.net"
       }
     },
     {
@@ -214,13 +104,83 @@
       }
     },
     {
-      "id": "698117248c92",
-      "title": "«Nos jours sont comptés» : l’appel de Valérie Paecht pour accéder au daraxonrasib, nouveau traitement prometteur contre le cancer du pancréas - Libération",
-      "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPeGRySGI2UXNnd2NfcFM2S1BNMUREdjdEVGltS3VvMUp3UkFYVUhOSlBGWWJCWl9MbFNrMWtXMnNCTlNTNGR2d2NPU0FwSlAzcHFVSjBKUlJmM0xqdFYxQjVpT2pld3U2RUZBVVRzU28ydlh5dE1VZVl2TFl2ajJ4X2Y5VTRic3lMcnBTYnRKQ1NjWjh0NWV0SEd3dlQ5RV9BTkJDVkk5cWJFNTBISTZWTGlISV9LcHFJemx2TFVJbEFhcXJacjcyczhlUkxwZDFham5tZW1YX3BoaXVEemlILWktRElyTEF5enItQ3hjMng4a0hCUmpiMm8ycmlubXBCZXJYd01ZNUpCaXBFc21wWEVleGVvbXRKdG1LUUZIR3pFMU5yS2lISi1ZeVBTVV93a25Hc2h4VQ?oc=5",
-      "published": "2026-12-16T16:52:00+00:00",
+      "id": "e65ff446a939",
+      "title": "Actualité - Infections respiratoires en hausse, la couverture des besoins en produits de santé hivernaux reste assurée - ANSM",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQc3Zta1laZWNsMzh2NWUtNmFna0FWWElxSDdHVUVZbG9IVFhTbm0wekE2OXFlREVCbUhPRkNXdGR3SUVYbjdVcmdaeUpLMnoyWGNTeUotSmlnb21SZVM1TTZiWk1BQVAxSlNiNGtHaHkwSWwwQXpPbkpaMGJ4UTU1ZjJCU3lVVFVOZ1dmb0IzX1JmaUhONEZHLUE4bnlmQWpoN000dUwzeWJEb2F2WFN6b1pYcU9hdkRDNWFpZk54VHlaMm0tSmExeFV6Mi11SW1jVFkybQ?oc=5",
+      "published": "2026-12-14T15:04:24+00:00",
       "source": {
-        "name": "Libération",
-        "url": "https://www.liberation.fr"
+        "name": "ANSM",
+        "url": "https://ansm.sante.fr"
+      }
+    },
+    {
+      "id": "4c5f3758a8ce",
+      "title": "Accès aux médicaments innovants : l’angle mort des comparaisons internationales - France Assos Santé",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOWU4X2VCZzhaY1U5OFJoNmc1aVNiMGxieUxGcFJaekhFaEViMXA1LVV5ZG9LN1p0TDVlY3pSbjR4TjljV2J1NUtJaDNfVXpoRkJ2dnVoLXFDTmVralA3ME1ESnJiSmN4WnBZQTZRaHNlZUx1SzVDMnZaSnBxYzN0MVlvZjBIYlotQVowWUsybHR3cksxLUNZWnV5R3FzbThMY1BKdi0zTEpuZk5CN2ZlMlpuS2tsems0?oc=5",
+      "published": "2026-12-15T11:06:36+00:00",
+      "source": {
+        "name": "France Assos Santé",
+        "url": "https://france-assos-sante.org"
+      }
+    },
+    {
+      "id": "f3bc80202620",
+      "title": "Face à la douleur, la médecine déploie des stratégies sur mesure pour soulager - Ouest-France",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZENWdTBSb0ZhSS01eXJWNzd5UDVrWVJ4VktDR1N1Y1ZQMjZra2l1a3Q4Q1E2WnMzVnhSSkZDLXU0UXJkbWx1RWc4VXc0RUhkUnN1QjkteVdFQnNHM2ZqMHBMYnJtV3daRmpQWTBmdWxWeXQwXzFibzZBcEt4eUdDamYzLTVKZVVBN0lPeDlObHdZQXRpZHVqM2cwSWxNS3dLOGtvQWs2cmNmVVVzY0VfTFpfS05SRmIyS0FOM2owWlBKbEtIUDJ0NjRvTzkwNHZLVm16UHdFQUEzUEMxWnU1SFFB?oc=5",
+      "published": "2026-12-16T09:00:13+00:00",
+      "source": {
+        "name": "Ouest-France",
+        "url": "https://www.ouest-france.fr"
+      }
+    },
+    {
+      "id": "78b4974268b9",
+      "title": "Détecter plusieurs dizaines de cancers avec une seule prise de sang : un test approuvé aux États-Unis - Whatsupdoc",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTFZTcUhwS21zUzlyNkM5MEprVGIxbWlqYndaVzJhSXVyd1ZoSm10OElRTGRsOEpvbks0SHotTFo0VkZFQmN1bkdwcFF1eFdfLUtCWlhnbGJlUGYyU1h0S0tqaHBBVWZONVZNc2hJUGtJUm1JWGdGNmJmZC1lc1gtY1hUS01hNVNma2stUl9sRkNWVkwtVjE1Ul9yQm5rSVNpN3BKQUZWbXFrY2tObUJRaXVPMWdtYUdUQk5ELUhBZzVpeTA0YjJJ?oc=5",
+      "published": "2026-12-16T09:43:00+00:00",
+      "source": {
+        "name": "Whatsupdoc",
+        "url": "https://www.whatsupdoc-lemag.fr"
+      }
+    },
+    {
+      "id": "e472bc854ff9",
+      "title": "Présidentielle 2027 : Éric Zemmour veut élargir les compétences des pharmaciens - Le Moniteur des pharmacies",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNV1ZnbHZlUVltS1ExbGZfMTFVUHhFVFJvSVpkd0tyRjRtX2wyUlRER1BxemNXUkdmNXRlV285aHROeHNBa3VYbjZGYTdNMm8xYlBrOGRWaktPZXNMZ3dtWTRfbWJzeWpDSW9IQm52VWhuVk1SVXlfOE5rME5tZV9qU2hsQzVhbk9ncl9YV1pHbmtwOGRpTWtOcE9adUhvVkwtWlpqU1R5SWVrXzVPSlpLZExRSi1rdncxRDRZOHhfZjFMeU55UW51NWpqcEtvU2VKa2k3VF85eG0yX05ZdldyNw?oc=5",
+      "published": "2026-12-16T10:17:32+00:00",
+      "source": {
+        "name": "Le Moniteur des pharmacies",
+        "url": "https://www.lemoniteurdespharmacies.fr"
+      }
+    },
+    {
+      "id": "cbd011c22293",
+      "title": "Médicaments : bénéfices versus risques chez les personnes âgées - Medscape",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeUxHYmdhaVlOVmQ3cnJuQXgxN0RUaE5vS0lpeVU1OUpLZk1KdjdjdEt3RFJnRm5mWjlFS2pWZE1wM3hHUkEybzVJbXBENmZOaGVPS1FCQWJhbjJnYnE0aXlzOGptLVg0SWhRbTFqZ0MtSjBuUjZlalBlYVFmWnFpREVQbDluU0hYRzZmQk56eGJnY0Q2NEowcEpBTlh4cDAtOFZzeWFHdGVlYTNtSE5PdVVjNVJEV3Np?oc=5",
+      "published": "2026-12-16T10:17:55+00:00",
+      "source": {
+        "name": "Medscape",
+        "url": "https://francais.medscape.com"
+      }
+    },
+    {
+      "id": "67d8134efac7",
+      "title": "Le parcours insoupçonné de nos médicaments - TF1 Info",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTk5JNzFzeWZPNXpycEFPdWlQZ21HZEx4YVhwckJGaGlnc25pY3VWTUJNd3E5QWdIRHNEX2R6MjNPUUZhMFVRcUdXZUdVMVF2cFFhX2xYak5GM1J5NEpKZzlVcjRuSDhkOFN6WXFaN2pnTkFvNFF4WFBTcFBBbm5uWWU0SkprOUZOVzBET3BvM1NXbnpmWVVLM2lBZTFQdy1SdHFiNExB?oc=5",
+      "published": "2026-12-16T13:50:18+00:00",
+      "source": {
+        "name": "TF1 Info",
+        "url": "https://www.tf1info.fr"
+      }
+    },
+    {
+      "id": "cc691f7c897e",
+      "title": "191 médicaments retirés de la liste des … - Fédération Française des Diabétiques",
+      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQNm9hTUNERkZUaXFsVmRWQUJjaXdSWFJuUnp6MHk2b3RYUGZLMDRGdVl0amp3QkRqVl9Ya0J6ZUdZNmdkc0l0cFc3b013aXR0MDN4OXQ2ZUE3X1JYb3J4UnhfczgyNWV5a1hMUGU2NnJkd2ZQc1FSeV9GWEdfOUZhNV9hYVBkLVl2SEZnNjZObkFEWVV5WUIwMHN4bnotUVVHOGZzRnBSR2Znbzd0TXdqX3VjWjlDQ2xlZmFnZThyY2hPZzV4UDBxSXJhZ3BqZDhPX2ZaNkFySFNzZmY5YktSWG5fc0pLZTZPLVRNVEdQSF9LcU56VTJBSjM3YTlsWjdFZm9FZEVQNnpKTk0?oc=5",
+      "published": "2026-12-16T08:21:36+00:00",
+      "source": {
+        "name": "Fédération Française des Diabétiques",
+        "url": "https://www.federationdesdiabetiques.org"
       }
     },
     {
@@ -244,16 +204,6 @@
       }
     },
     {
-      "id": "621b2241ec99",
-      "title": "Elle était fermée depuis deux ans : la pharmacie de La Trimouille rouvre le 21 décembre - lanouvellerepublique.fr",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUzZiUW14SWN0WHk2MTRtUGFhd1V1OUg3MFZlX1daWXVjanlqOGNNYnFLSUhJZWlGY054ZVNXSjNzUFB2YTl3N3p6TmtLd25CbkVIYzVwenhrVnIyRmZ0TzBqTEQ3NEYyOXV3dXlxSjVwNThiQkVHOGVndnlWT1hKSlY3NUpVSk9YeTQzUDdkU09VVXdocWRyOTFCdWg3YVM5SmJlQjI5SEVxNF90ZlhUSzJ3aFRJeW5CVDhmckp2LTdZNEoyc3Jyd2xsbUppQWo2OWFMUmRYWHF3eFRSZ1Vr?oc=5",
-      "published": "2026-12-16T14:30:00+00:00",
-      "source": {
-        "name": "lanouvellerepublique.fr",
-        "url": "https://www.lanouvellerepublique.fr"
-      }
-    },
-    {
       "id": "996f09cdcfa1",
       "title": "Plan hivernal 2026 : l’ANSM garantit l’approvisionnement en médicaments respiratoires - Revue économique de France",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWmE4S0lRUFhtdWNKNmFpRnFDclVfSThZWkMxQVhoWmM3NU9hUVdvejBsd0tjNXp6b2J1T25YR1dqbHdXb3RHLUJTSTBueTI1ZExxWkRIV1hVVmlzWXBweW52X0lvbDlKbGVkeFlDbFRNeWw4T054ZC1obFpRYWd0THBNb1VHTE0td09vb0FoTzROVWdSZWl6U0J4TGh2YXJFUmFNaA?oc=5",
@@ -264,10 +214,20 @@
       }
     },
     {
+      "id": "aec13800ec9c",
+      "title": "Du développement à la mise sur le marché des médicaments - Université de Montpellier",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZmxvLUN0eFlQTnE3R3M4VmNhbHEwMFFJSU5hRDZkZXhqeFdVaVdDb0Etb1ZSeDFmbzZTal9NYWxhMC1ZRzVGYjNlVk9xZnRhcnZpUzNuR2dYamJLNmJzWmtobUdpb2Z1azQ3NC1oal9fa0I3VU9vQ2xoZnVhU2F2NEIxVzVadUtNVzZoRl9uc1FRWmFWVGc?oc=5",
+      "published": "2026-12-03T08:00:00+00:00",
+      "source": {
+        "name": "Université de Montpellier",
+        "url": "https://www.umontpellier.fr"
+      }
+    },
+    {
       "id": "719489739f07",
       "title": "PLFSS 2027 : taxe sur les groupements, DAU, biosimilaires… 12 mesures qui vont bousculer l’officine - Le Moniteur des pharmacies",
       "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNOFZaNFdYSU5yQXlsQUNqeWdHSnZFU1hwZUVtVGlQbzBHc3lFUldWeUZyU0hWZzdxcTBCaW5vaWRFQkVxZ18tWU1jZEFfNWtNb1kyVFdQTF9JZWlsWElrRHpuaktuQktJbTZXeVhuRHY1MnQtUUlhQVduV0ZQMkNDcnk3dHdhdUNBNzgxMDhMcWJaSHMzVmpRc0hiVkMwbWk4QzhBZUFyb2p2VW1mOTNmdjZrcnhtQmJlZmU4Zk1oeEV5c1hpdlEzS0ctY0ROREpNbENNcUhZc3dSWUFJVm9BOUMxSGpHb2JkSEFFcGszMjRNaUxxdWc?oc=5",
-      "published": "2026-12-16T16:53:08+00:00",
+      "published": "2026-12-16T16:55:03+00:00",
       "source": {
         "name": "Le Moniteur des pharmacies",
         "url": "https://www.lemoniteurdespharmacies.fr"
@@ -284,36 +244,6 @@
       }
     },
     {
-      "id": "571776c19ed4",
-      "title": "Hôpital : état de disponibilité de plusieurs spécialités hospitalières (semaines 50 et 51) - VIDAL",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVm05b0tDczlPQmgyWGZwblhCTDZfVHgtUl9kTGtHV2I0RmNPb29GRzF2dGE4bm15Q0RDRk91OTVRSUluUnVNbXNkQk1PMW11bndteks2cUN4bG9ENlZQWUR2ZUNkclZ0SEJMMlFVU0xZWmhVYnVaR0UzeU1oTktlRU1nVDdZWTF4MVl0XzkwMjNwUThITFpEWHZGOGtkMkd4Qkx2bmh5aHIzQms3dmlEcVR4VmtsMUdINGdnR3ZKdzg0RzR2enlRZQ?oc=5",
-      "published": "2026-12-15T15:46:47+00:00",
-      "source": {
-        "name": "VIDAL",
-        "url": "https://www.vidal.fr"
-      }
-    },
-    {
-      "id": "f8cb291a0365",
-      "title": "Douleur chronique : les médecins pourront déléguer de nouveaux actes aux infirmiers - Whatsupdoc",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNc19LM21JR2I1U0ttaExaTktHVFVSc3RBSWc5aVJXdnRFOFN4RW05TFE4dTJPM3BsbGphMjNvZnNDekpOX3ZEOFNZZG4wUWhHeVJZM3Bxb0FnakpjUmJ1WjNkSDByRkc0Z1A3dDR4QWRyX2Zxb3h3R2d1b1EwU2JGLW1Mb25XdmRSeFVRbUNsQkJ2a0U5MHJfZUNCTHZsZVFNVU9EbkdqZFYtcHQzWUNaNDV1Y0E5VG1sX3RrZlZB?oc=5",
-      "published": "2026-12-16T14:57:00+00:00",
-      "source": {
-        "name": "Whatsupdoc",
-        "url": "https://www.whatsupdoc-lemag.fr"
-      }
-    },
-    {
-      "id": "aec13800ec9c",
-      "title": "Du développement à la mise sur le marché des médicaments - Université de Montpellier",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZmxvLUN0eFlQTnE3R3M4VmNhbHEwMFFJSU5hRDZkZXhqeFdVaVdDb0Etb1ZSeDFmbzZTal9NYWxhMC1ZRzVGYjNlVk9xZnRhcnZpUzNuR2dYamJLNmJzWmtobUdpb2Z1azQ3NC1oal9fa0I3VU9vQ2xoZnVhU2F2NEIxVzVadUtNVzZoRl9uc1FRWmFWVGc?oc=5",
-      "published": "2026-12-03T08:00:00+00:00",
-      "source": {
-        "name": "Université de Montpellier",
-        "url": "https://www.umontpellier.fr"
-      }
-    },
-    {
       "id": "3f89cc954e1d",
       "title": "Prix des médicaments : l’Europe s’attaque au « chantage à l’accès » des laboratoires - Le Moniteur des pharmacies",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMndQVUd0OUdDUFVMcGpWZ2FjUXN5MC0zTGMzR2cxekg3aWQwQlZvbFplVElZNFZzRU5vZi1laGpnQVlkSFZqeFJ6VW9ERTFBeU1CZ2Z2aEdpVmtDMmVtZTFYSE9mcW9JSERrWmtZa3hqc3FvX0d1eXZEenNpcGc2bDVoRHplZXhTamh3LXJoUTZkUlAxek9UWDV0TVZfNzl3X0ttc29iNUJQeTBVNTE3ME9BQVJ0WkJ3ZFhhVTJ3SVFBQW1zZEgxUjdQWlZKUUtVbVZSVTZQRWZUSi1XcWc?oc=5",
@@ -324,33 +254,43 @@
       }
     },
     {
-      "id": "7079e343dcbc",
-      "title": "\"C'est un traitement qu'on peut qualifier de vital\" : des patients désemparés face au déremboursement d'un médicament contre le cancer du sein - Franceinfo",
-      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNMW9wTHFuLUxnX1VmZlN0SUMxSUNvTEFQRVphckM1V19KbjUta3d2WU4xdFhfOGlPUDRiMnZ2UFh2TEN3N3VoRHJsQXE3Z095V1duNkY5c1NKQlJpcjVFSEtINjVKb0ZEZzlCb0xacXhCallfQXc3M1ZOenN1aHBxWk9OZTlhaHZiWlpNbUlNVy0yNHkwalVuZ0V0aTJHM2JHUDdMajBEcEFMZkktaC16ajh2cVRna3NZOGNMZGRqb01TQXlEcjZzRy1DWTB2YThVdTBoSXhkVDRIckxaU2lBaDlWYTQ1VGg3RHVIa0lxaUVfdWZoMWJROWhuQ2dVWTNjaURZVENvRUYyd0VEQWhlMQ?oc=5",
-      "published": "2026-12-15T21:18:39+00:00",
+      "id": "698117248c92",
+      "title": "«Nos jours sont comptés» : l’appel de Valérie Paecht pour accéder au daraxonrasib, nouveau traitement prometteur contre le cancer du pancréas - Libération",
+      "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPeGRySGI2UXNnd2NfcFM2S1BNMUREdjdEVGltS3VvMUp3UkFYVUhOSlBGWWJCWl9MbFNrMWtXMnNCTlNTNGR2d2NPU0FwSlAzcHFVSjBKUlJmM0xqdFYxQjVpT2pld3U2RUZBVVRzU28ydlh5dE1VZVl2TFl2ajJ4X2Y5VTRic3lMcnBTYnRKQ1NjWjh0NWV0SEd3dlQ5RV9BTkJDVkk5cWJFNTBISTZWTGlISV9LcHFJemx2TFVJbEFhcXJacjcyczhlUkxwZDFham5tZW1YX3BoaXVEemlILWktRElyTEF5enItQ3hjMng4a0hCUmpiMm8ycmlubXBCZXJYd01ZNUpCaXBFc21wWEVleGVvbXRKdG1LUUZIR3pFMU5yS2lISi1ZeVBTVV93a25Hc2h4VQ?oc=5",
+      "published": "2026-12-16T13:41:00+00:00",
       "source": {
-        "name": "Franceinfo",
-        "url": "https://www.franceinfo.fr"
+        "name": "Libération",
+        "url": "https://www.liberation.fr"
       }
     },
     {
-      "id": "6a54aec62c75",
-      "title": "Elle demande l’autorisation de ce traitement contre le cancer du pancréas - 20 Minutes",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTU9IYnd3TXJUZGFXQzZ3MnBOOUdOdGI3S2hMTjFpV0RwZnR3a0w1c2NoZ19oMGY2T0Jvb1BBVVF1OFJna2pTckxfRDVvWUpybndzYlUtMUlud0lUNmVPcHQ1MWFWdHJyZ2xodE5ZNXFPMXhITkhhRGhwcmZlYVQ0ZWktWG03eERXZ1VLRGRUUXpJVlNkU1UyaWZvMGxMVVJxTm5oVHlYNWFieERVaDd5Rmx6Q0NTVGJWZWo3bXk5Z0x0QQ?oc=5",
-      "published": "2026-12-16T10:32:00+00:00",
+      "id": "14c1a62af3d2",
+      "title": "\"L’irresponsabilité du gouvernement est totale\" : la France dérembourse le Zoladex, un traitement contre le cancer - Marianne",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWldZVEFEb24yYWRDVFlGZHZNcHpiMnlyNm4zV0dTT1F6dWxmWVdkbC1XUDB3TkRLMGMxUmtUV2pSWlZZRG1VWE9SdXVVSDE0MEM5VU9EYzkwMUdyMDQ3SnVJTmZqQXFvczI5X0RJaGZpSHpMYjZkWXhtbUFKaWt1UzRvRTVYSEo3aHEzOTFVa0dFMVZtYTVBdlRxZFJYbXRlNENhLWFhV2hicFMyTDR4Qzd3QThkRTN4MzFVSEpORG9RNGxNb0NUMkc4Si11dXVDUEFZckQ3eE02djNsbFVEWWhn?oc=5",
+      "published": "2026-12-16T18:00:11+00:00",
       "source": {
-        "name": "20 Minutes",
-        "url": "https://www.20minutes.fr"
+        "name": "Marianne",
+        "url": "https://www.marianne.net"
       }
     },
     {
-      "id": "2aec9ce0f429",
-      "title": "L’Agence européenne des médicaments mettra les notices de vaccins en ligne dès 2027 - Yahoo Actualités",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObnBMcHFXVlMxcktUMDdGWE5UcDlZMnFDTjNxZFh4Zy1zbFI4RjV2YWVsNVNuU0RESE1XaGJqaUJJd1BVcTFPYjZ1aGVNbDBUUnhyZTNCaWNJdXZjdDlMb3dZVlN3dFlqSUs2QVVYWXNiNnZBVzFEdWZNaks3VHF0VVY3SFhEUll1Y0ZtQ044c3REMUE?oc=5",
-      "published": "2026-12-15T21:24:00+00:00",
+      "id": "621b2241ec99",
+      "title": "Elle était fermée depuis deux ans : la pharmacie de La Trimouille rouvre le 21 décembre - lanouvellerepublique.fr",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUzZiUW14SWN0WHk2MTRtUGFhd1V1OUg3MFZlX1daWXVjanlqOGNNYnFLSUhJZWlGY054ZVNXSjNzUFB2YTl3N3p6TmtLd25CbkVIYzVwenhrVnIyRmZ0TzBqTEQ3NEYyOXV3dXlxSjVwNThiQkVHOGVndnlWT1hKSlY3NUpVSk9YeTQzUDdkU09VVXdocWRyOTFCdWg3YVM5SmJlQjI5SEVxNF90ZlhUSzJ3aFRJeW5CVDhmckp2LTdZNEoyc3Jyd2xsbUppQWo2OWFMUmRYWHF3eFRSZ1Vr?oc=5",
+      "published": "2026-12-16T14:30:00+00:00",
       "source": {
-        "name": "Yahoo Actualités",
-        "url": "https://fr.news.yahoo.com"
+        "name": "lanouvellerepublique.fr",
+        "url": "https://www.lanouvellerepublique.fr"
+      }
+    },
+    {
+      "id": "e6cea5e841d9",
+      "title": "Ces médicaments du quotidien ne seront bientôt plus remboursés en 2027 - Planet.fr",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYWhkaERUWDdMQ1hvZkN5ZVQwWk5SRVRSV21BUUlMOEg2UWl3UFpnaktwVmlsaVlhdktWRENTVEVHLUtEeXljREJaaTl6aXBLQ2lKenBYcGRSSTlxU1hCbXFENlV6SXBGMUJXeTJ0SE8yc2JaWDdTQU5kSkl4T25ia2RncUhHcDJsaXdWSjVfYnh0ZEhWVmhLWmVNRG93OFNsSVBKWjh1WDdHMlpZd2VhZlln?oc=5",
+      "published": "2026-12-16T13:31:07+00:00",
+      "source": {
+        "name": "Planet.fr",
+        "url": "https://www.planet.fr"
       }
     },
     {
@@ -364,46 +304,6 @@
       }
     },
     {
-      "id": "d70a9d7d7584",
-      "title": "[SANTÉ] Un médicament prometteur pour le traitement des cancers du pancréas - Boulevard Voltaire",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOT0F4T2QxT2Q4VmhUTVcwUkNJYW5TQ29rRTVUZmFlb1RqdWVTZnFtc3pGc1dSb3BqbkdRb1NmUFRSejAzZ011dHRJdldZcE9CMDJ2ODJZNDRmZnhod0xuMmJWYzVBTFZTcnVPWDJoOXc0Q3AwWmdzaURUeXYwMGJqSVk3UzJYakFZM3hPVlNYcUlQRzEzREdyYmZFX1lsNHZz?oc=5",
-      "published": "2026-12-16T12:00:00+00:00",
-      "source": {
-        "name": "Boulevard Voltaire",
-        "url": "https://www.bvoltaire.fr"
-      }
-    },
-    {
-      "id": "963aa5c2fb39",
-      "title": "Liban : 20 M$ demandés pour les médicaments - Libnanews",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5lVWkxakRXZXhwNnlMU3ZrOVk2dUNfa3h0OXFZSFpvZktwUUNpWHV3RTFQYVp5WmwzU0FMcnBkODBma3V2bF9XY2dKZTBneU95dzh6WDZtR2xhbXZPWDNvTGtSWDYzSnF5eVMzaU1yY3U?oc=5",
-      "published": "2026-12-16T12:16:23+00:00",
-      "source": {
-        "name": "Libnanews",
-        "url": "https://libnanews.com"
-      }
-    },
-    {
-      "id": "70f983b14175",
-      "title": "Certains anti-diabétiques, vomitifs ou diarrhée ne seront plus du tout remboursés: le gouvernement baisse la prise en charge des médicaments jugés peu efficaces (et aussi des soins dentaires et transports sanitaires) - BFM",
-      "link": "https://news.google.com/rss/articles/CBMikgNBVV95cUxQM3RLVW1NUXNIbk56N3RnTGJQV2E4YjVscE1POXd5VGhaV1hhRkxiUEFPRGJXTWVERFpHejZ6WVZVZG1wdDM0NnJmUE90NUEwN3BpdzQyZkRCOTVmd1JydmRsbTloNy1HRnptUGJ6SHZ4SEk0ZksyRExRTEh0UmVIU2V4ZGZoMGFTc1J3OGpwOHZ5aVdEV2VpRkdYZ2JOLUhxNGFINUpKM1UtcXQ5WG1QdnRMSk1RMXJTeTVlTjY3Rl80T1BqSEJnc256QXQ3eXZuNHJVN0NmeVZoUWt5WEVYZm53LUlYVjJTZ2xVenlrLVRLN09ISEJhcmFrcWhTQmVzbmZpMGJKT0NYbWdtVGxpaXd6WVRHby12RG9JZW5RbWdSWkp2Q3BPWXJwdTRWaEJ2elExUFVuTXhtRHBuY0ZyYmdYZG5hM04tMUJudUpLUFN2RTRfNzBrdF9nT0Y4cDY0Q3NHSUZDaThzLVNyUFFCUzBnRW4zNlpyMUlqMk5FQm5obFViN2NkOEpVOUVLcXpaekE?oc=5",
-      "published": "2026-12-15T15:27:47+00:00",
-      "source": {
-        "name": "BFM",
-        "url": "https://www.bfmtv.com"
-      }
-    },
-    {
-      "id": "d70479b631d7",
-      "title": "Statines et reins : ces médicaments présentent-ils un risque ? - Santé sur le Net",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWDM0RlR5MTRHaU5oeXpfSll3YTUwY1o1VS1xYm55Y29kR3REZzlzLUx0SXllZUhGVzNKSWZ0RmFSUFB2bHNRMlBpUF9JY1U1MmZlM3ljTWxJeHRROTRfSUI5d081b0VNQjZDTHhIU1BSRExCYThMX1FfUDBYNTNTOEFWNzNlYjg?oc=5",
-      "published": "2026-12-15T09:17:20+00:00",
-      "source": {
-        "name": "Santé sur le Net",
-        "url": "https://www.sante-sur-le-net.com"
-      }
-    },
-    {
       "id": "101f2137e398",
       "title": "Produits de santé, soins dentaires, transport : baisse des taux de remboursement en 2027 - VIDAL",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdWc1ZUhWc084cEswNXFoUzBCbVg0dlg4UHdFMC1waUF6UFBqVDVVSE9nemRGeTdHa2dBRFJCaWx2QWs3Wm9xYUh2ZjZtR0pFSE5CS3lTd1hHM1UycS02YU8yNFBQMXNrMmRsSXRqUlh1OEhzZ3NiZjB6Z0pkTGQ4NG9XWGI2NVlUZWc3SllGQXg2Um5QdTk0UjJfa1NMek9teF8zM0pBSmcwX0FwSkpVRVhRZjdQb3hPMWt3ak1ORmJSQTNsYUE?oc=5",
@@ -411,106 +311,6 @@
       "source": {
         "name": "VIDAL",
         "url": "https://www.vidal.fr"
-      }
-    },
-    {
-      "id": "33e3d5627e6a",
-      "title": "\"J'ai construit mon quotidien autour du Zoladex\" : un médicament contre les cancers du sein et de la prostate déremboursé à partir de mardi - franceinfo",
-      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNaFFObjJoOU9xWDZFZjdlbF91aXNuRU1sQ1lVcDgybjNSaF9KektEMjI5MEQ1dDlLaHBKVHNUSVY1ZlN3Vk5Qc0lnVEFIOVZva3UxNnpqSzRTUm9XM1hMcXhsRmFEUGFQMjg4T1Z3dGx1Nm9PWEQtQ0NBNTA3eEVJNTl3bGhkdXNEbnpJOHhZc3ZWRnZaR3F4bEhRUEhLdnNzbjVQU0swNG1obUFNZzJTQV9UV0NiZWdzbTJ2d2VVaWdwdXhiRXFmcUwyV0VIZF9FNkp1ZC1JZ2xuWThUaFExNTFYXzdVcWZkYzFqVDhGZWM4b1FUYl9jeG5PRWZ3UG1qZzBhU0tod09kX2ctWlR3MEFhaTRmUQ?oc=5",
-      "published": "2026-12-14T16:48:53+00:00",
-      "source": {
-        "name": "franceinfo",
-        "url": "https://www.franceinfo.fr"
-      }
-    },
-    {
-      "id": "1ae8484b2de5",
-      "title": "Déremboursement du Zoladex, un traitement contre le cancer : pour certains patients, «le sentiment de repartir de zéro - Libération",
-      "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOOFo1UFpJbGRLZXJETUlsYjh4MXplLU5JUTJwSXZQOVpZdW12azlwa0pBa2tZYWI0YXJWeWcxUEFST1E0SHlwYlhqYUlLVFN5d2NRMENvQ2NWdnFZVl9YUVoyU0NwQlVuQzVncHZaMGVlQUtNQnI3NEFWOG9lSzZFRjhueHlYcnBfdGNYc2JkZ0JQcTN0andkbEtoNUIzLU1LRGsyRTNSTHI4U3JvZ0xrN05yM1Z3OW0zdG12Q3dYRjNRNjc3OVlJUnpFUmhFYWs4ZTgwMFlCUkZSNlZRb182RjdWbGNROUY1a29XV2N6eWlkckRpc2ZyR3BMN25PT1l1Zi1tX2p4Wmg1ak5ldm1aY2hxOURaOVNvR2c?oc=5",
-      "published": "2026-12-15T05:42:24+00:00",
-      "source": {
-        "name": "Libération",
-        "url": "https://www.liberation.fr"
-      }
-    },
-    {
-      "id": "162ef3145ef9",
-      "title": "Fibrillation atriale : des médicaments courants pris pendant des années sont liés à ce trouble du rythme cardiaque, et vos boîtes en font peut-être partie - SeniorActu",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOVk1mVldQR3NJdkdxSXdXSm5Kdm80bFZZMDBqU21SbDBYQkJKcjBnbmZ6TC02YjVjM0ZqeGxQbC1CWHRZV1hYVnZQMDdIeDU2SElSQXQ0ZEV6dDM1Unczdm1uM0xWaUtGOTVPTEFXdlVxRDJoV3lPRVp2b3BkYzFpYVBDdjBzd01jcmhDLWRRS3lucktHZ3B5R0ZwcXJ4N1JHTEhyMGdfRW9lSl9DSGpMZnFkSlNIVTVqTTl5WEY1clQ4V2ZJV1FWTm5oWkFZVU85UG95eUJodVdFV0pjbm95akVTaEZBUDl2R2hUTWFDUQ?oc=5",
-      "published": "2026-12-15T07:37:00+00:00",
-      "source": {
-        "name": "SeniorActu",
-        "url": "https://www.senioractu.com"
-      }
-    },
-    {
-      "id": "6951c9d594a0",
-      "title": "Aziz Mrabti. Un pharmacien à la direction du régulateur national du médicament | L'observateur - L'observateur",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYVN0clc2a1BHMlhjb2ZyXzJtNHhNbGVMSS1fOVQwcXdPSjhzUjNMZHJzTHpqNklLNmJWQmJPTVh2bENKQTBLcW9ZWE9IRzNHbUVsbmNCWWFzOU1WLVg0dWUyYV9qMm90R1UtY3lheWZzTDFWQ2lrVGNJQWxObEY0RnVtYkFoSHFvZmN3QXkwdWdKU3M3TWJDS0hFX3F4eHY3WjlqTkNLQVdRWWRHbWlxQUVDWnU3Wnlxcl9IZW1KZWpfdnlhSXfSAVZBVV95cUxOZmdLdW9tYjVldDlWb0tWSktiMEpxNnNtTDV2bm1hNHdtX0dxZVItdXp4NjJpcUU1V3drbGNRZEd5UENQMmpSMmYxcXprdURGMnduQ1BoZw?oc=5",
-      "published": "2026-12-15T22:01:00+00:00",
-      "source": {
-        "name": "L'observateur",
-        "url": "https://lobservateur.info"
-      }
-    },
-    {
-      "id": "a7e7d6660241",
-      "title": "\"Je n'ai pas demandé à être malade\": le Zoladex, médicament anti-cancer, n'est plus remboursé, et ça inquiète - RMC",
-      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOMVp0Y0ZVTjhSazVNdWQwUXdoVDcxSXo2NGlXMTREMWJoT3haNUhNeUJqLTB5Z2xzeFdWVE1EVWVkNGo4cmdOZ25YSUhLOFIyeDJvdXlCT2REYzNpSkp1amtuaUt2MGtxTm9WeWQwdVRldDdMNlFpRXRBSmdkS0Z5a0toYWE5eFpuVktlSGtSQkV2RWNzaUFxUU94cVM0NG1ud3RKWkJCUGIyNjNRRUlTUVd3Z2FvNnVZcHdlbFpOMjJqaERvU0luSU5ZdWFvMVBjQkpXYllkWmJHVDhWc1k3dUlfVGhHaVVpWGpUek1QMXZZSGtSVnBaYm1VblE2Z2tQ?oc=5",
-      "published": "2026-12-15T09:37:14+00:00",
-      "source": {
-        "name": "RMC",
-        "url": "https://rmc.bfmtv.com"
-      }
-    },
-    {
-      "id": "cc4ef0439fdc",
-      "title": "Alzheimer : la nouvelle piste thérapeutique qui pourrait changer la donne - Le Point",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbXJOLUhxeUhFNFdKWDFWM0hpaFI5RE1kRUJFM0JRNElxbVVLNUhYV05wLVFXQlhyLUVRODFhMEFHLVNpdXNXbWZFUG9VYVdXeV9WSnozVEVJcUhJUzZjMnAxd004bUhPODNGQzI0em1rU21YSmVpZWMwNFRWR3hIYUZFU2ROc09BRXRUOFlsQzdEcFpneHRtbw?oc=5",
-      "published": "2026-12-16T06:30:00+00:00",
-      "source": {
-        "name": "Le Point",
-        "url": "https://www.lepoint.fr"
-      }
-    },
-    {
-      "id": "a3746a025421",
-      "title": "Actualité - Furosémide 20 mg et 40 mg : nouveau point de situation - ANSM",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRXlXVExDRG9ucFhQbjc5WmR1ckt3NzNhWEh2aUlPUDBmUUdVT0tLemNPU0xtNWFHSFYtc1FJNkd5WV9kUzZrZ2lFUHRuVThvTnp6Mm5udVdFdDRsUGQ4NEo3T2k1OXhXTDAxT0xSZ3pNRDZya0dJaXZhTE04d2p2dHpSUmdkMHdCdE5pUm53?oc=5",
-      "published": "2026-12-03T08:00:00+00:00",
-      "source": {
-        "name": "ANSM",
-        "url": "https://ansm.sante.fr"
-      }
-    },
-    {
-      "id": "a7586bad50db",
-      "title": "Fibrillation atriale : certains médicaments courants pourraient augmenter le risque de trouble du rythme cardiaque - ladepeche.fr",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNVThfY1E1VHBIOWhsMEMzcUVzQXZjUnloTVQ5RHp1MW1jU1Y5TUdBamVFNjYtZ2tHZHctczF3MTBMcmJuOW8tRW1vUmFfeEZ5b0c5elVKUm5nTWpkNDc3RFdaNUxaQzFpZ0FvN3VBTjRxa3VmUTl0S3lHQ19rM1h1bnFJQ0c5RFkyRzV3Ym9TUFVBVHlvZmlGLWpIOThnVjJ6bHlnemxCaTVQOUplRF9oeFl0c1duRGpFUFREeGp2bFlVdnV0aFJpcEpmSklHY05tT3dtdkhkYWozMUhOZWxwaFhaelpKaFIybXNDejk3Um8yeXM?oc=5",
-      "published": "2026-12-14T15:36:00+00:00",
-      "source": {
-        "name": "ladepeche.fr",
-        "url": "https://www.ladepeche.fr"
-      }
-    },
-    {
-      "id": "f6706ead5a40",
-      "title": "Un faible taux de sodium dans le sang modifie l'activité électrique du cœur chez les patients prenant du flécaïnide - ma-clinique.fr",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVy05czVYb3o2YkR5T3RWNDhCS2dOV085UXNQNUF0MDI3Q2RiNi1CYk1kLXpJZTM2ajJiUkpaVVp6RmpQLVJCN3U4QVdhdy1iMTZ5blFUVVY4aTB2MEgzTTF6NmFJRUFPRXE5WHdPaklXYmxjYVNlQVgtd2FabVBieUhYdk9peWc3RmhyeGNUbzdFTjlMUmFrNXc3UHpUVE9sSFdDOEdFTGljRFdTZ1Rqdnp1Q0x0UWg3SDlSLURuZnV5TDZzbkRQMWpMVnpTSGR4OXlIbA?oc=5",
-      "published": "2026-12-16T13:20:23+00:00",
-      "source": {
-        "name": "ma-clinique.fr",
-        "url": "https://ma-clinique.fr"
-      }
-    },
-    {
-      "id": "82fee8f852f7",
-      "title": "Pharmacie : Les dossiers en suspens au cœur des échanges entre la CSPM et le ministère - SNRTnews",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT0NjdlRMR0M2ZWZUY0F0b3dOeUtuODROdkZnUEw1U2dWVVFmNHdqSjc2RC1fdmdqZnM4djhmYks1QnpTMjJrckJfdFJnbktJUk1GQnVVTHZDYjhQQkNtaHpaOWRmTHhuVFdxY0RubmloNkktamwtN1BpX2RfajNxYXFVQzVIVHlDVEo3SXl6QkRLOGU4T2x6WmxsWlRJVEpiNkRGdjUzTHkxMm1sbWh1cEt6WllESW9q?oc=5",
-      "published": "2026-12-15T22:30:00+00:00",
-      "source": {
-        "name": "SNRTnews",
-        "url": "https://snrtnews.com"
       }
     },
     {
@@ -524,13 +324,213 @@
       }
     },
     {
-      "id": "86cf9681d8c6",
-      "title": "Somnifères, allergies : ces médicaments du quotidien pourraient menacer votre cœur selon le Dr Gérald Kierzek - Doctissimo",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOd04yd0czZlliakVVNllBQmdEN2RYTnRDLURTYkVOYWlpZFVIZjgzR2tUd0JpQjBlckxnVFMwY29HVkkwNzlRam9zTUwxbHBZVEt0Qkp4cGhadUxiMjdZMU5ESVh5NG1hREN4WUxuVjF4SkVjSVFlcmZmalJhd284d1pVaHR3UDhwV0pxbVQ3NWR6NkxIMU1qS2FEbi1DbEEzQ0FockJSbF9uQ2tVclQ0ajRJZkRIQUYtQXZUQzl1RVJlalV3c3NLVXBlUWY1MXMzcGJiemN5LVNLcVF1Q3Y5RXI1S0ZoOUtPUnVxTEs5UUtMOTg?oc=5",
-      "published": "2026-12-16T06:01:17+00:00",
+      "id": "55e4985b6ed0",
+      "title": "Un traitement contre les cancers du sein et de la prostate n'est plus remboursé - guadeloupe.franceantilles.fr",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdTVsQzNnOWtpbEJtYzJmTDVjQW5pRms2R3FWbVpraFFMSmtHVVdib3RUbEt3TFp5VEFtZ1BCd1F2QVNvRzl1U1RwUER2OS1Rd04yempEVEJqNkIyOXNLMGZrOW9aMllmZ296aGNQbWFyWDQ1RXExaHBjQl9WWWQ3S2NZUjRHSlZabFM1QWh1LUQzSzF2UUlscDdCTktPd0hSUDNQM0Y0SWtaTmRSTUItR2xVNVJwXzdHSFhuNEFzeENacjUxYk84WnFYYUpUNldROWVnenRId2p1TkthcERfNw?oc=5",
+      "published": "2026-12-16T19:09:31+00:00",
       "source": {
-        "name": "Doctissimo",
-        "url": "https://www.doctissimo.fr"
+        "name": "guadeloupe.franceantilles.fr",
+        "url": "https://www.guadeloupe.franceantilles.fr"
+      }
+    },
+    {
+      "id": "777735e51abf",
+      "title": "Votre médecin n'est pas conventionné ? Ses ordonnances ne seraient plus remboursées dès le 1er janvier - Capital.fr",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxON2dhaUxpU1VBLWJlSHhHWGQ1UjRBendLMHk1cXRjSVdncmUydmlLaWRHZWRza2JQMWExVHQxSGVaVnZ5YWZob0U0REVzSF9DYjRzS3NUSFEwQ3RaUVJqdW5vd0NlV043djRsNUFRZ1V2Vzl0MWFwcVdFVVZSU1BEWUFfTWtVV1VNUkdRSktBbmhPcmNyMTM0blcxTnNGMmVCaVg1LXVCYXUtU0k1a0R2dGllQWkyNTljWUxUYzZ3bFcwS05vclNhb2NLN050dzZocjdTbENqaVVNckRCOTRwd3M3THI?oc=5",
+      "published": "2026-12-16T12:17:54+00:00",
+      "source": {
+        "name": "Capital.fr",
+        "url": "https://www.capital.fr"
+      }
+    },
+    {
+      "id": "70f983b14175",
+      "title": "Certains anti-diabétiques, vomitifs ou diarrhée ne seront plus du tout remboursés: le gouvernement baisse la prise en charge des médicaments jugés peu efficaces (et aussi des soins dentaires et transports sanitaires) - BFM",
+      "link": "https://news.google.com/rss/articles/CBMikgNBVV95cUxQM3RLVW1NUXNIbk56N3RnTGJQV2E4YjVscE1POXd5VGhaV1hhRkxiUEFPRGJXTWVERFpHejZ6WVZVZG1wdDM0NnJmUE90NUEwN3BpdzQyZkRCOTVmd1JydmRsbTloNy1HRnptUGJ6SHZ4SEk0ZksyRExRTEh0UmVIU2V4ZGZoMGFTc1J3OGpwOHZ5aVdEV2VpRkdYZ2JOLUhxNGFINUpKM1UtcXQ5WG1QdnRMSk1RMXJTeTVlTjY3Rl80T1BqSEJnc256QXQ3eXZuNHJVN0NmeVZoUWt5WEVYZm53LUlYVjJTZ2xVenlrLVRLN09ISEJhcmFrcWhTQmVzbmZpMGJKT0NYbWdtVGxpaXd6WVRHby12RG9JZW5RbWdSWkp2Q3BPWXJwdTRWaEJ2elExUFVuTXhtRHBuY0ZyYmdYZG5hM04tMUJudUpLUFN2RTRfNzBrdF9nT0Y4cDY0Q3NHSUZDaThzLVNyUFFCUzBnRW4zNlpyMUlqMk5FQm5obFViN2NkOEpVOUVLcXpaekE?oc=5",
+      "published": "2026-12-15T15:27:47+00:00",
+      "source": {
+        "name": "BFM",
+        "url": "https://www.bfmtv.com"
+      }
+    },
+    {
+      "id": "33e3d5627e6a",
+      "title": "\"J'ai construit mon quotidien autour du Zoladex\" : un médicament contre les cancers du sein et de la prostate déremboursé à partir de mardi - franceinfo",
+      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNaFFObjJoOU9xWDZFZjdlbF91aXNuRU1sQ1lVcDgybjNSaF9KektEMjI5MEQ1dDlLaHBKVHNUSVY1ZlN3Vk5Qc0lnVEFIOVZva3UxNnpqSzRTUm9XM1hMcXhsRmFEUGFQMjg4T1Z3dGx1Nm9PWEQtQ0NBNTA3eEVJNTl3bGhkdXNEbnpJOHhZc3ZWRnZaR3F4bEhRUEhLdnNzbjVQU0swNG1obUFNZzJTQV9UV0NiZWdzbTJ2d2VVaWdwdXhiRXFmcUwyV0VIZF9FNkp1ZC1JZ2xuWThUaFExNTFYXzdVcWZkYzFqVDhGZWM4b1FUYl9jeG5PRWZ3UG1qZzBhU0tod09kX2ctWlR3MEFhaTRmUQ?oc=5",
+      "published": "2026-12-14T16:48:53+00:00",
+      "source": {
+        "name": "franceinfo",
+        "url": "https://www.franceinfo.fr"
+      }
+    },
+    {
+      "id": "6cc31a6a1177",
+      "title": "Sécurité sociale : ces médicaments exclus de la prise en charge à 100%, votre mutuelle pourrait désormais ne rien rembourser - NextPlz",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNUXJxN21JR0V4blV3NU9YVmRrNUpnQmJFNl80bkVPbW9lUnRUOENJa3FadXBDTDY3OS14NTcxQjZyWFZocFI3cHNLVU54dUVaSW1uSWx0Nm5zQk5CUS1iNENNT29hVlZWWTFEenVPcUh3U19HaEZiTkFlQVY2VTVIeDFmd1ZOc0hoV1o5TU14ZnJHczBidFFoQlIxUm5TLTMteV9VdEg4Nmo2ZnlYMklrSWhWVmt6YThOb1A2MzVxQUZXQUt6Vkl6YzRZdGFMVTUwSFJQZk9Jb0JhcXlJc0VUejg3YnpXLXVWb0xmZ3FxUHpwaXc?oc=5",
+      "published": "2026-12-16T11:35:29+00:00",
+      "source": {
+        "name": "NextPlz",
+        "url": "https://www.nextplz.fr"
+      }
+    },
+    {
+      "id": "d70479b631d7",
+      "title": "Statines et reins : ces médicaments présentent-ils un risque ? - Santé sur le Net",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWDM0RlR5MTRHaU5oeXpfSll3YTUwY1o1VS1xYm55Y29kR3REZzlzLUx0SXllZUhGVzNKSWZ0RmFSUFB2bHNRMlBpUF9JY1U1MmZlM3ljTWxJeHRROTRfSUI5d081b0VNQjZDTHhIU1BSRExCYThMX1FfUDBYNTNTOEFWNzNlYjg?oc=5",
+      "published": "2026-12-15T09:17:20+00:00",
+      "source": {
+        "name": "Santé sur le Net",
+        "url": "https://www.sante-sur-le-net.com"
+      }
+    },
+    {
+      "id": "6a54aec62c75",
+      "title": "Elle demande l’autorisation de ce traitement contre le cancer du pancréas - 20 Minutes",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTU9IYnd3TXJUZGFXQzZ3MnBOOUdOdGI3S2hMTjFpV0RwZnR3a0w1c2NoZ19oMGY2T0Jvb1BBVVF1OFJna2pTckxfRDVvWUpybndzYlUtMUlud0lUNmVPcHQ1MWFWdHJyZ2xodE5ZNXFPMXhITkhhRGhwcmZlYVQ0ZWktWG03eERXZ1VLRGRUUXpJVlNkU1UyaWZvMGxMVVJxTm5oVHlYNWFieERVaDd5Rmx6Q0NTVGJWZWo3bXk5Z0x0QQ?oc=5",
+      "published": "2026-12-16T10:32:00+00:00",
+      "source": {
+        "name": "20 Minutes",
+        "url": "https://www.20minutes.fr"
+      }
+    },
+    {
+      "id": "c8c851af6f59",
+      "title": "Diarrhée, nausées : ces médicaments très prescrits qui ne seraient plus du tout remboursés au 1er janvier - Capital.fr",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNRmtzTXVSYVVTMVhFQXhMamtRUjd4X29EUlJkQ08zUHNBVHpHcGpBSzNoX1NtTlBwRXduSDVzdDcwQnJLU19BM29LbElmNkpkSUVnbm5wZFd0ZWxRUXpWZTg0VkoxdDk2cGxIdUh4QVJ6MndZaEdRQUxnSjY3a2NLNXhHMWFobmd4ektKMzJmalZiSlExSU5nSFJ4SkpZbVc1ZkRkWEJDaXI2NktaYzlfdHl0a0p5MGFOeUxMMkRVMi1fX21SajRBblg3dWdnZFlHUXdyeGdPRVliRUt3RVBEVW9vQmdIcHc?oc=5",
+      "published": "2026-12-15T17:45:27+00:00",
+      "source": {
+        "name": "Capital.fr",
+        "url": "https://www.capital.fr"
+      }
+    },
+    {
+      "id": "1ae8484b2de5",
+      "title": "Déremboursement du Zoladex, un traitement contre le cancer : pour certains patients, «le sentiment de repartir de zéro - Libération",
+      "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOOFo1UFpJbGRLZXJETUlsYjh4MXplLU5JUTJwSXZQOVpZdW12azlwa0pBa2tZYWI0YXJWeWcxUEFST1E0SHlwYlhqYUlLVFN5d2NRMENvQ2NWdnFZVl9YUVoyU0NwQlVuQzVncHZaMGVlQUtNQnI3NEFWOG9lSzZFRjhueHlYcnBfdGNYc2JkZ0JQcTN0andkbEtoNUIzLU1LRGsyRTNSTHI4U3JvZ0xrN05yM1Z3OW0zdG12Q3dYRjNRNjc3OVlJUnpFUmhFYWs4ZTgwMFlCUkZSNlZRb182RjdWbGNROUY1a29XV2N6eWlkckRpc2ZyR3BMN25PT1l1Zi1tX2p4Wmg1ak5ldm1aY2hxOURaOVNvR2c?oc=5",
+      "published": "2026-12-15T05:42:24+00:00",
+      "source": {
+        "name": "Libération",
+        "url": "https://www.liberation.fr"
+      }
+    },
+    {
+      "id": "afd6a3be611b",
+      "title": "\"C'est un traitement qu'on peut qualifier de vital\" : des patients désemparés face au déremboursement d'un médicament contre le cancer du sein - franceinfo",
+      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNMW9wTHFuLUxnX1VmZlN0SUMxSUNvTEFQRVphckM1V19KbjUta3d2WU4xdFhfOGlPUDRiMnZ2UFh2TEN3N3VoRHJsQXE3Z095V1duNkY5c1NKQlJpcjVFSEtINjVKb0ZEZzlCb0xacXhCallfQXc3M1ZOenN1aHBxWk9OZTlhaHZiWlpNbUlNVy0yNHkwalVuZ0V0aTJHM2JHUDdMajBEcEFMZkktaC16ajh2cVRna3NZOGNMZGRqb01TQXlEcjZzRy1DWTB2YThVdTBoSXhkVDRIckxaU2lBaDlWYTQ1VGg3RHVIa0lxaUVfdWZoMWJROWhuQ2dVWTNjaURZVENvRUYyd0VEQWhlMQ?oc=5",
+      "published": "2026-12-15T21:18:39+00:00",
+      "source": {
+        "name": "franceinfo",
+        "url": "https://www.franceinfo.fr"
+      }
+    },
+    {
+      "id": "a7e7d6660241",
+      "title": "\"Je n'ai pas demandé à être malade\": le Zoladex, médicament anti-cancer, n'est plus remboursé, et ça inquiète - RMC",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOMVp0Y0ZVTjhSazVNdWQwUXdoVDcxSXo2NGlXMTREMWJoT3haNUhNeUJqLTB5Z2xzeFdWVE1EVWVkNGo4cmdOZ25YSUhLOFIyeDJvdXlCT2REYzNpSkp1amtuaUt2MGtxTm9WeWQwdVRldDdMNlFpRXRBSmdkS0Z5a0toYWE5eFpuVktlSGtSQkV2RWNzaUFxUU94cVM0NG1ud3RKWkJCUGIyNjNRRUlTUVd3Z2FvNnVZcHdlbFpOMjJqaERvU0luSU5ZdWFvMVBjQkpXYllkWmJHVDhWc1k3dUlfVGhHaVVpWGpUek1QMXZZSGtSVnBaYm1VblE2Z2tQ?oc=5",
+      "published": "2026-12-15T09:37:14+00:00",
+      "source": {
+        "name": "RMC",
+        "url": "https://rmc.bfmtv.com"
+      }
+    },
+    {
+      "id": "963aa5c2fb39",
+      "title": "Liban : 20 M$ demandés pour les médicaments - Libnanews",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5lVWkxakRXZXhwNnlMU3ZrOVk2dUNfa3h0OXFZSFpvZktwUUNpWHV3RTFQYVp5WmwzU0FMcnBkODBma3V2bF9XY2dKZTBneU95dzh6WDZtR2xhbXZPWDNvTGtSWDYzSnF5eVMzaU1yY3U?oc=5",
+      "published": "2026-12-16T12:16:23+00:00",
+      "source": {
+        "name": "Libnanews",
+        "url": "https://libnanews.com"
+      }
+    },
+    {
+      "id": "162ef3145ef9",
+      "title": "Fibrillation atriale : des médicaments courants pris pendant des années sont liés à ce trouble du rythme cardiaque, et vos boîtes en font peut-être partie - SeniorActu",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOVk1mVldQR3NJdkdxSXdXSm5Kdm80bFZZMDBqU21SbDBYQkJKcjBnbmZ6TC02YjVjM0ZqeGxQbC1CWHRZV1hYVnZQMDdIeDU2SElSQXQ0ZEV6dDM1Unczdm1uM0xWaUtGOTVPTEFXdlVxRDJoV3lPRVp2b3BkYzFpYVBDdjBzd01jcmhDLWRRS3lucktHZ3B5R0ZwcXJ4N1JHTEhyMGdfRW9lSl9DSGpMZnFkSlNIVTVqTTl5WEY1clQ4V2ZJV1FWTm5oWkFZVU85UG95eUJodVdFV0pjbm95akVTaEZBUDl2R2hUTWFDUQ?oc=5",
+      "published": "2026-12-15T07:37:00+00:00",
+      "source": {
+        "name": "SeniorActu",
+        "url": "https://www.senioractu.com"
+      }
+    },
+    {
+      "id": "a3746a025421",
+      "title": "Actualité - Furosémide 20 mg et 40 mg : nouveau point de situation - ANSM",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRXlXVExDRG9ucFhQbjc5WmR1ckt3NzNhWEh2aUlPUDBmUUdVT0tLemNPU0xtNWFHSFYtc1FJNkd5WV9kUzZrZ2lFUHRuVThvTnp6Mm5udVdFdDRsUGQ4NEo3T2k1OXhXTDAxT0xSZ3pNRDZya0dJaXZhTE04d2p2dHpSUmdkMHdCdE5pUm53?oc=5",
+      "published": "2026-12-03T08:00:00+00:00",
+      "source": {
+        "name": "ANSM",
+        "url": "https://ansm.sante.fr"
+      }
+    },
+    {
+      "id": "0310077f9344",
+      "title": "Repenser la santé de demain - allnews.ch",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE91SHRkUjR6Vm56ZEZjX2FRNUVDaTFzclNfZkQzR2o2UjBmZ0dfMnNKMlBYMi00SVlVaFJaNFdDQ0tPRWtoXzh0RDhPLXNaS05sWnM0MXVBVHFQOFM0VzJwdVhmMTdjSU9xaFY3ZjF5Nk1Hd1J0TzBESmdHcy0?oc=5",
+      "published": "2026-12-15T06:00:00+00:00",
+      "source": {
+        "name": "allnews.ch",
+        "url": "https://www.allnews.ch"
+      }
+    },
+    {
+      "id": "2aec9ce0f429",
+      "title": "L’Agence européenne des médicaments mettra les notices de vaccins en ligne dès 2027 - Yahoo Actualités",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObnBMcHFXVlMxcktUMDdGWE5UcDlZMnFDTjNxZFh4Zy1zbFI4RjV2YWVsNVNuU0RESE1XaGJqaUJJd1BVcTFPYjZ1aGVNbDBUUnhyZTNCaWNJdXZjdDlMb3dZVlN3dFlqSUs2QVVYWXNiNnZBVzFEdWZNaks3VHF0VVY3SFhEUll1Y0ZtQ044c3REMUE?oc=5",
+      "published": "2026-12-15T21:24:00+00:00",
+      "source": {
+        "name": "Yahoo Actualités",
+        "url": "https://fr.news.yahoo.com"
+      }
+    },
+    {
+      "id": "a7586bad50db",
+      "title": "Fibrillation atriale : certains médicaments courants pourraient augmenter le risque de trouble du rythme cardiaque - ladepeche.fr",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNVThfY1E1VHBIOWhsMEMzcUVzQXZjUnloTVQ5RHp1MW1jU1Y5TUdBamVFNjYtZ2tHZHctczF3MTBMcmJuOW8tRW1vUmFfeEZ5b0c5elVKUm5nTWpkNDc3RFdaNUxaQzFpZ0FvN3VBTjRxa3VmUTl0S3lHQ19rM1h1bnFJQ0c5RFkyRzV3Ym9TUFVBVHlvZmlGLWpIOThnVjJ6bHlnemxCaTVQOUplRF9oeFl0c1duRGpFUFREeGp2bFlVdnV0aFJpcEpmSklHY05tT3dtdkhkYWozMUhOZWxwaFhaelpKaFIybXNDejk3Um8yeXM?oc=5",
+      "published": "2026-12-14T15:36:00+00:00",
+      "source": {
+        "name": "ladepeche.fr",
+        "url": "https://www.ladepeche.fr"
+      }
+    },
+    {
+      "id": "1dece29bf11e",
+      "title": "Fibrillation atriale : certains médicaments courants pourraient augmenter le risque de trouble du rythme cardiaque - Sud Ouest",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPZHA4Nm1ZNGtNUHp3dW5INWctSnM5Qm1OU0sxZXBjbGtiTGhZQTZ6d2sxYUhHdjVxLU9Eb2VGanpBYXhUTVZpNEFEUDUzTTFLbGNZOTloQXhlZV9MWThmeXZicXZreWZEa0JUSUl1Z2lWcVNnYXZXdG1vUW5lV1d2V3pTYThDYjBBbFpZSG93S1pXZDNieXlMbU1Cb1RFME1uN3VpMzhzdVZXLVp0dnEwUXlocmpSSmV4OEFFUkRZeGEwaHRVOG91X09mUUtZcGVwYnhqOHA4andlQWdyaUZ0eG0tdW53WnZnOVY4NVlJVHIzVUVFTVBVNUw4NExRZ3hnX2d3?oc=5",
+      "published": "2026-12-14T15:45:24+00:00",
+      "source": {
+        "name": "Sud Ouest",
+        "url": "https://www.sudouest.fr"
+      }
+    },
+    {
+      "id": "d70a9d7d7584",
+      "title": "[SANTÉ] Un médicament prometteur pour le traitement des cancers du pancréas - Boulevard Voltaire",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOT0F4T2QxT2Q4VmhUTVcwUkNJYW5TQ29rRTVUZmFlb1RqdWVTZnFtc3pGc1dSb3BqbkdRb1NmUFRSejAzZ011dHRJdldZcE9CMDJ2ODJZNDRmZnhod0xuMmJWYzVBTFZTcnVPWDJoOXc0Q3AwWmdzaURUeXYwMGJqSVk3UzJYakFZM3hPVlNYcUlQRzEzREdyYmZFX1lsNHZz?oc=5",
+      "published": "2026-12-16T12:00:00+00:00",
+      "source": {
+        "name": "Boulevard Voltaire",
+        "url": "https://www.bvoltaire.fr"
+      }
+    },
+    {
+      "id": "fa02dafb4f28",
+      "title": "Santé. Traitement contre le cancer : le Zoladex n’est plus remboursé, une sénatrice du Pas-de-Calais interpelle AstraZeneca - HorizonActu.fr",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNUkFhU1lrQzJmZlRsNGpKdFVhZjFnRnhMQThyaHh0NEpfWmF4LWNzcXk3dDVOYUNacHhkVHhKYjBiLUVuR2FlTW1sV2F3RlE2R3d6OWp0R19Vb2NyMFZTbWp0XzFHRVp2X2l0U3JjVi16WkxDVHZGNXpwRzlWMjI2MFFjWWNaSXFyNlNLTnllQmpkdXdRekUyUU5kSUJnOHlveHNXZXhobDQ1eHBfQlhXY1dRdHExeVI4ZjhTZlU3V0pPS0s2d2lTbUlWNXFnVWxQaVYxd0ZQRWcxc1FSRV9XaHZ6VE52dGtmRm0yYm9vX0l6b3d4?oc=5",
+      "published": "2026-12-15T16:52:00+00:00",
+      "source": {
+        "name": "HorizonActu.fr",
+        "url": "https://www.horizonactu.fr"
+      }
+    },
+    {
+      "id": "0ad6aec9a1d5",
+      "title": "Assurance médicaments: le défi de la gestion des coûts - Avantages",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQXYtWmlEZVpjNExseHdNMEFEaTIxNmJSMDY5UHBYMG5rQXpoQTUwZ3lsdl9GakVUekcxa2JtT0ExTzJLTnFhcklwS09rS05hbUY0Y3JWLTRTa0dBSmUwZE1vMElremN5cHVHcVhkMkhWcUxMWGZlSEtQSGd5S3Jfa2Zxa3FrbzZiUkZwdzNn?oc=5",
+      "published": "2026-12-16T18:32:01+00:00",
+      "source": {
+        "name": "Avantages",
+        "url": "https://www.avantages.ca"
       }
     },
     {
@@ -544,13 +544,13 @@
       }
     },
     {
-      "id": "fa02dafb4f28",
-      "title": "Santé. Traitement contre le cancer : le Zoladex n’est plus remboursé, une sénatrice du Pas-de-Calais interpelle AstraZeneca - HorizonActu.fr",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNUkFhU1lrQzJmZlRsNGpKdFVhZjFnRnhMQThyaHh0NEpfWmF4LWNzcXk3dDVOYUNacHhkVHhKYjBiLUVuR2FlTW1sV2F3RlE2R3d6OWp0R19Vb2NyMFZTbWp0XzFHRVp2X2l0U3JjVi16WkxDVHZGNXpwRzlWMjI2MFFjWWNaSXFyNlNLTnllQmpkdXdRekUyUU5kSUJnOHlveHNXZXhobDQ1eHBfQlhXY1dRdHExeVI4ZjhTZlU3V0pPS0s2d2lTbUlWNXFnVWxQaVYxd0ZQRWcxc1FSRV9XaHZ6VE52dGtmRm0yYm9vX0l6b3d4?oc=5",
-      "published": "2026-12-15T16:52:00+00:00",
+      "id": "cc4ef0439fdc",
+      "title": "Alzheimer : la nouvelle piste thérapeutique qui pourrait changer la donne - Le Point",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbXJOLUhxeUhFNFdKWDFWM0hpaFI5RE1kRUJFM0JRNElxbVVLNUhYV05wLVFXQlhyLUVRODFhMEFHLVNpdXNXbWZFUG9VYVdXeV9WSnozVEVJcUhJUzZjMnAxd004bUhPODNGQzI0em1rU21YSmVpZWMwNFRWR3hIYUZFU2ROc09BRXRUOFlsQzdEcFpneHRtbw?oc=5",
+      "published": "2026-12-16T06:30:00+00:00",
       "source": {
-        "name": "HorizonActu.fr",
-        "url": "https://www.horizonactu.fr"
+        "name": "Le Point",
+        "url": "https://www.lepoint.fr"
       }
     },
     {
@@ -574,13 +574,13 @@
       }
     },
     {
-      "id": "e1f3149b8511",
-      "title": "Santé : ces quatre médicaments sont inscrits dans la nouvelle liste noire de la revue médicale Prescrire qui les juge plus dangereux qu'utiles - ladepeche.fr",
-      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNWVBWZ19UY1JQRGVqYWJHNmVFQ0VFSk5IR1FITDVqSWFtMU5iRWhZLWJPaERqTHlMTFRXY05BbFhkb0I3c3pFQ0xjc2VQUmdhVXdYcVVCVjVMNVQ5S3laZ2pkbTZwVlN5MWpFWWFQS0Y4SGprV0ZxanJ4ajc2b01sb1hvcmdrSXlCUEhZY3pDMy01ejFZbGpmMDBNM1hJSWxFVDBDdDFacDk3bGdFZEN4dVZsMkhnNkU2QzdOeGlHejlIR09scmI3SFFlRnBCNWNkRkc0Y3dRTF9VM09hOWprXzdsa2pPWG1TX1Q5T1BtbGE5ZnFESWRBTU5HekVtYVdpZmR6dWE2TkNlRHhZMnJTSS1vbTBQZTQ?oc=5",
-      "published": "2026-12-03T08:00:00+00:00",
+      "id": "86cf9681d8c6",
+      "title": "Somnifères, allergies : ces médicaments du quotidien pourraient menacer votre cœur selon le Dr Gérald Kierzek - Doctissimo",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOd04yd0czZlliakVVNllBQmdEN2RYTnRDLURTYkVOYWlpZFVIZjgzR2tUd0JpQjBlckxnVFMwY29HVkkwNzlRam9zTUwxbHBZVEt0Qkp4cGhadUxiMjdZMU5ESVh5NG1hREN4WUxuVjF4SkVjSVFlcmZmalJhd284d1pVaHR3UDhwV0pxbVQ3NWR6NkxIMU1qS2FEbi1DbEEzQ0FockJSbF9uQ2tVclQ0ajRJZkRIQUYtQXZUQzl1RVJlalV3c3NLVXBlUWY1MXMzcGJiemN5LVNLcVF1Q3Y5RXI1S0ZoOUtPUnVxTEs5UUtMOTg?oc=5",
+      "published": "2026-12-16T06:01:17+00:00",
       "source": {
-        "name": "ladepeche.fr",
-        "url": "https://www.ladepeche.fr"
+        "name": "Doctissimo",
+        "url": "https://www.doctissimo.fr"
       }
     },
     {
@@ -594,13 +594,43 @@
       }
     },
     {
-      "id": "78e65d2fa090",
-      "title": "Ces médicaments qui ne sont plus remboursés depuis le 2 décembre - Santé Magazine",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNc1F5ck1adkZEZ2tIUkRmeXBpejJIRjF5NTMzd2JqU2REWHdRVHNlWkszQzJvOXdXTmdaQ3JPVGF1X3BpZnFPa0dUcVpGYi0ycngwNGxJNlhSRDFYMmo5cUdkdDNRQV9NeG1xNG5NUVYySGowZ3RTc0huQzhSX0JjT0lnd0JpY2ZMczh3QjhUVHE5c2lhRzJoQW5lRThrNDVHQ3dFTHdyd3RLSWpfWFdkRDlRaw?oc=5",
-      "published": "2026-12-04T08:00:00+00:00",
+      "id": "6951c9d594a0",
+      "title": "Aziz Mrabti. Un pharmacien à la direction du régulateur national du médicament | L'observateur - L'observateur",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYVN0clc2a1BHMlhjb2ZyXzJtNHhNbGVMSS1fOVQwcXdPSjhzUjNMZHJzTHpqNklLNmJWQmJPTVh2bENKQTBLcW9ZWE9IRzNHbUVsbmNCWWFzOU1WLVg0dWUyYV9qMm90R1UtY3lheWZzTDFWQ2lrVGNJQWxObEY0RnVtYkFoSHFvZmN3QXkwdWdKU3M3TWJDS0hFX3F4eHY3WjlqTkNLQVdRWWRHbWlxQUVDWnU3Wnlxcl9IZW1KZWpfdnlhSXfSAVZBVV95cUxOZmdLdW9tYjVldDlWb0tWSktiMEpxNnNtTDV2bm1hNHdtX0dxZVItdXp4NjJpcUU1V3drbGNRZEd5UENQMmpSMmYxcXprdURGMnduQ1BoZw?oc=5",
+      "published": "2026-12-15T22:01:00+00:00",
       "source": {
-        "name": "Santé Magazine",
-        "url": "https://www.santemagazine.fr"
+        "name": "L'observateur",
+        "url": "https://lobservateur.info"
+      }
+    },
+    {
+      "id": "82fee8f852f7",
+      "title": "Pharmacie : Les dossiers en suspens au cœur des échanges entre la CSPM et le ministère - SNRTnews",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT0NjdlRMR0M2ZWZUY0F0b3dOeUtuODROdkZnUEw1U2dWVVFmNHdqSjc2RC1fdmdqZnM4djhmYks1QnpTMjJrckJfdFJnbktJUk1GQnVVTHZDYjhQQkNtaHpaOWRmTHhuVFdxY0RubmloNkktamwtN1BpX2RfajNxYXFVQzVIVHlDVEo3SXl6QkRLOGU4T2x6WmxsWlRJVEpiNkRGdjUzTHkxMm1sbWh1cEt6WllESW9q?oc=5",
+      "published": "2026-12-15T22:30:00+00:00",
+      "source": {
+        "name": "SNRTnews",
+        "url": "https://snrtnews.com"
+      }
+    },
+    {
+      "id": "6fb15e9ec9aa",
+      "title": "[Exclusif] AMMPS : pourquoi Ahid a été écarté de la direction générale - Telquel.ma",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRjVrdThOSmRCSWJFemYxcVRYaDRBOTdTSVMxRFlaN2pnTnBvNjFqU2tnaEExdHdVcEtoMzktWEYxelctWVRrOXJUVEt4WXNuZnF2NnRpTjh6clA2T3NnMDVWUWlDZVZSRGJMYXVVSi1WQWdMc3ptYUszeVFKdlVYWDN4M0VhOEdLLXNBc0tzbThXenVRZW42RGFMal9LaGNZQUk1d2diV0FBMkFWWDg5MA?oc=5",
+      "published": "2026-12-16T19:03:53+00:00",
+      "source": {
+        "name": "Telquel.ma",
+        "url": "https://mobile.telquel.ma"
+      }
+    },
+    {
+      "id": "4315a9036580",
+      "title": "Advocate Health rapproche les essais cliniques sur le cancer des patients ruraux en Géorgie - Ma Clinique",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZjhpSDRRRm00aGJ5ZVljVjNMTUxfNFdHcTN2aHoycDdESUkzbHFrVk9EU1hkSG0zUEw0VXduZVoxbWlxZlB5RlJtOGlvWHAyZjlHbnlLekR0ZnI3eGQ4aUNrdlVuaUptNF9MQXBDMlpnWkJLRzIzLUJ2cndVTjBvX2phOWZfMndZNHpUUWZ4RlBGZWtzQU5uNTZoeVpaRDBiRmFJVEFYNGFNdEctbnYySGhTVDg?oc=5",
+      "published": "2026-12-16T19:20:20+00:00",
+      "source": {
+        "name": "Ma Clinique",
+        "url": "https://ma-clinique.fr"
       }
     },
     {
@@ -614,23 +644,13 @@
       }
     },
     {
-      "id": "5fdd82ad8078",
-      "title": "Erreur d'emballage: attention à ce médicament suisse - Watson",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNb0k4SXUtdVdYQThBUXdTQ3R5RHhNZ2ZObm5ENjljZEdCMXA3bjRHVWk4ZFJkcGVleWhtNGg1TWtRb3dLelpyZHFVUUFwWFdvRDVENVVkX3E2OXp3R0NaTmtMb2FXckV2QUtMV1ViU2xjMTFGM1lMQXNPUWhFWV9BUTFueFFqcGdEaXFaRFhOYUxCd0NhM2Z2RkVaWmMyYXYwUVNNVUlvbzAzVVU2Y1hF?oc=5",
-      "published": "2026-12-16T14:50:17+00:00",
+      "id": "4ff87282b777",
+      "title": "Des médicaments anti obésité pourraient changer le système alimentaire mondial - Tameteo.com",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQ0RKcklJQTRpQ1Y4NkdMTVhlV29fdHQzZkE0ekNwbnFNRy1XY0N5M2VCTC1XcUpqcG52Skx6Q2V0QjVaTVVvOWhaYXktUTdRNkM5RzdyMEtXUWRFN0JYWXBOMnlQOThlQVUzUjl4dWdQYkd3emZDSlFnR1NDQzJRWWxFdDM2bnlVV0FWMU1GeURPdVZLRkJuT0RlYzhfMWpvSTBHTURIekNMSUE?oc=5",
+      "published": "2026-12-15T17:03:00+00:00",
       "source": {
-        "name": "Watson",
-        "url": "https://www.watson.ch"
-      }
-    },
-    {
-      "id": "9faa56a5bbf0",
-      "title": "Des patients atteints d'une maladie rénale sautent des rendez-vous de dialyse et rognent sur leurs achats de nourriture et de médicaments pour payer leurs frais de santé : un nouveau rapport - Les Affaires",
-      "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNV3pTNTctcGZFS2RSaHU1VnBKWF83R0toUmxodEd2dy1ua0FIUXV1VFhORmpjMXBaNXl0V2RHbzRldEN1dnFFUkgxMWFzb2lHMHdwN1JVTlo4Y2N2QVdVNEJfWFNGck9neG5RUWlmRDdZc2ZldUJUVTROSmpYOTNPT3hjS09iN1FBOHFscVZ5VkxuWGdHUmZMd1F5OXl2UnFaTEEwLVZ1b0NmbFpTanVOb3J1T0JTM09TbV9QeEc1QUgtaUhlbmZOZ3FrdzV0ZmFFWTF1R3VSV1FiMTZEQ2g2cXVQVkh2ZTVpSnZCU3VmSklWTXVPMVg5ZlFRR0ZtSHZ2MFQ0SDJ4bjVYTURzb21VYk1pSjZyOHpfOW5IWXAxczdpcnJCQ2VtLXJ0dTF4YWtrZG1QVzUzN0ZkT1JoMXN4OVpMSXpoWXB4bG9lQ01LNnZBamxUQ18xVw?oc=5",
-      "published": "2026-12-16T13:15:50+00:00",
-      "source": {
-        "name": "Les Affaires",
-        "url": "https://www.lesaffaires.com"
+        "name": "Tameteo.com",
+        "url": "https://www.tameteo.com"
       }
     },
     {
@@ -644,16 +664,6 @@
       }
     },
     {
-      "id": "4ff87282b777",
-      "title": "Des médicaments anti obésité pourraient changer le système alimentaire mondial - Tameteo.com",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQ0RKcklJQTRpQ1Y4NkdMTVhlV29fdHQzZkE0ekNwbnFNRy1XY0N5M2VCTC1XcUpqcG52Skx6Q2V0QjVaTVVvOWhaYXktUTdRNkM5RzdyMEtXUWRFN0JYWXBOMnlQOThlQVUzUjl4dWdQYkd3emZDSlFnR1NDQzJRWWxFdDM2bnlVV0FWMU1GeURPdVZLRkJuT0RlYzhfMWpvSTBHTURIekNMSUE?oc=5",
-      "published": "2026-12-15T17:03:00+00:00",
-      "source": {
-        "name": "Tameteo.com",
-        "url": "https://www.tameteo.com"
-      }
-    },
-    {
       "id": "bc305efd2f94",
       "title": "4 médicaments à éviter après 65 ans : ils peuvent nuire au cerveau et à la santé mentale - Journal des Femmes Santé",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZzAyVHFMUENibFhsa2JvQlhJWWJtMXh2U0NiOTNzY29aeExscWtVTGhRX0tVSjExdlhXMzNlQ2VwdVhJRTBwRXlJZlFMRlNZQnhFVE05THY1N1RudGVWaV90ekd6ZmlsdENjWEZMT0dfOWVIek5BX3B5bzk0d1NiR1BRa21EVzg3cnVWbEgxbktaYjI5QUhyTkpKcmc?oc=5",
@@ -664,13 +674,13 @@
       }
     },
     {
-      "id": "77070e318193",
-      "title": "Rabais dans la santé: Pierre Maudet met Berne sous pression - Le Temps",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdEVUQVJVSHlLNEhfbHBGYlo1eGZYMEdLamtBRko4T0hmQnQxQnhpMDFEZGZEdnFkak92UF9HZmJOOFVoMjlLVDl4OWVMd0V2WDU5WmI3bUc3U1VIY242VkhIN0VXLUxwRFlTVHhCblNFbldHYnZUM0gzODhoVEw4bDZ2eFE0VzBnbGptX2RIeExLYjFyR0J3eWFvbw?oc=5",
-      "published": "2026-12-15T17:23:39+00:00",
+      "id": "5fdd82ad8078",
+      "title": "Erreur d'emballage: attention à ce médicament suisse - Watson",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNb0k4SXUtdVdYQThBUXdTQ3R5RHhNZ2ZObm5ENjljZEdCMXA3bjRHVWk4ZFJkcGVleWhtNGg1TWtRb3dLelpyZHFVUUFwWFdvRDVENVVkX3E2OXp3R0NaTmtMb2FXckV2QUtMV1ViU2xjMTFGM1lMQXNPUWhFWV9BUTFueFFqcGdEaXFaRFhOYUxCd0NhM2Z2RkVaWmMyYXYwUVNNVUlvbzAzVVU2Y1hF?oc=5",
+      "published": "2026-12-16T14:50:17+00:00",
       "source": {
-        "name": "Le Temps",
-        "url": "https://www.letemps.ch"
+        "name": "Watson",
+        "url": "https://www.watson.ch"
       }
     },
     {
@@ -684,26 +694,6 @@
       }
     },
     {
-      "id": "9abdc47ff8cc",
-      "title": "La délicate évaluation des régimes d’assurance médicaments - Avantages",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMVhWdDYwQl9YZjF2NDBuem9PTmotVmtPNkhJZjVUMGd5WFZjSU1aa2pVTTFYTkYxajdqQnlJcUdSTE5PWUw4U3gwaE5KTmpkS2VhajJFRnVNek0tUFlQT0kxRExOYzBCVjN3Q1RqMXE1NFpOZV9yNXU3OFluQmVueUE2bWQ1RjlfV0ZBMF9MN25Sdms?oc=5",
-      "published": "2026-12-14T14:25:29+00:00",
-      "source": {
-        "name": "Avantages",
-        "url": "https://www.avantages.ca"
-      }
-    },
-    {
-      "id": "12da3ddff0be",
-      "title": "Ces 4 familles de médicaments courants peuvent nuire à votre santé - Notre Temps",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZFk4UFlFbmZ3UHUzMWJ4ZEhZSGNSZlBfOElva09NRGE2MkppN0FldjBhZFp0bllxV0NRZ0c5VmZvX3NqVnFlRkd4eWNTejdxcEhjRXdZblExSE1YYzM1SE13NWx6TW9MVTVzc2otcDJGdEdjZGhZV2w3X01YTEo1QkF0bnVjajVmaVJMbEVEdnU4X0U1cDVEQ0wwUlR6UU9QX0NPNjR0eGtSbV9CWDVBYUJHbk9HWE9kNXpTSWM4bzVZcG5DUWI5SG5aTkpsRzEyRmc?oc=5",
-      "published": "2026-12-03T08:00:00+00:00",
-      "source": {
-        "name": "Notre Temps",
-        "url": "https://www.notretemps.com"
-      }
-    },
-    {
       "id": "694d046c8409",
       "title": "Actualité - Tensions en furosémide 20 et 40 mg : l’ANSM met en place de nouvelles mesures pour permettre la continuité de traitement des patients - ANSM",
       "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOT2d4LUMxdjY0ZFBHd3FsNnNneFd6UkxwWjdDR1I5Smk5V1llNEhFelJwTzNVOGNtdDl6MGdxd3hDVGM4WEoyX1IwY0J5Mkxfb1VxTGZMMUFvbHIwVVpIbnhNYjVIb1RRci1BV2tURmpFZVVGQVF0WVl3amxNR1VzdE5iRUNhNHJpSG90SFplbEhGRXpXTTNkZzNteFFFVWkybEwwaVdGSkdDSEVxZVJYMGkwLVhVdjBUc1BtZFhVdG5Sdi1Sc2hvVW1WVGRtRlFnT0NsT3JObFM3aXdhQ2ExWW92WWdfY2NSVXp6VFpKMXJ6OGtTX2c?oc=5",
@@ -714,223 +704,13 @@
       }
     },
     {
-      "id": "df83b5c0fca5",
-      "title": "Prix des médicaments : France Assos Santé salue le vote du Sénat et appelle le gouvernement à préserver cette avancée - France Assos Santé",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNQkxRMkZHSno5ajg5S1NaNFN2WXRBeUxMSzY4X2prQ2txM2s4VHlCb2lFLWRfUUN2TXZoS3ZxaWZpS2RFVmRHZlhycTZVUEFNMkcwUVNDNEx5VXRtUjBYMEZoRU1fN3NQZVJ3Qk1RVWNDWkc4TnN0am5zdXpzenlWYnBzNV9kZTBmUGJNY1ZBcnNackNReFg5ZzZJLUY4WGpSWFRUc0JrMTNmNlJMd2taY21WajhHU0JXaW90ejMzSHJkYmVhSHZXaHJ3SGhCal9kX3RaS0NXV0M2RGg3d3VUd3BNdldHUnlCVXV2dQ?oc=5",
-      "published": "2026-11-17T08:00:00+00:00",
+      "id": "9abdc47ff8cc",
+      "title": "La délicate évaluation des régimes d’assurance médicaments - Avantages",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMVhWdDYwQl9YZjF2NDBuem9PTmotVmtPNkhJZjVUMGd5WFZjSU1aa2pVTTFYTkYxajdqQnlJcUdSTE5PWUw4U3gwaE5KTmpkS2VhajJFRnVNek0tUFlQT0kxRExOYzBCVjN3Q1RqMXE1NFpOZV9yNXU3OFluQmVueUE2bWQ1RjlfV0ZBMF9MN25Sdms?oc=5",
+      "published": "2026-12-14T14:25:29+00:00",
       "source": {
-        "name": "France Assos Santé",
-        "url": "https://france-assos-sante.org"
-      }
-    },
-    {
-      "id": "86fde7175924",
-      "title": "Rym vous répond : peut-on rapporter les vieilles boîtes de médicaments dans n'importe quelle pharmacie ? - France TV",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOd290RVRiY1dPNW81bmpaNVV0QmlaSWIxalNRby0xZnQtaUJGOGY2R1RJb3Jsd3lHRURTQnFlMzZqOVVSb1U4RTE3dXR2ODRxb0hnNGlITUFJNm1JQUx5d1VDZS01OE1QRDZNMEpDRHplUUR2aGdFOEVQdUZIRlBqVjJuRjNyNlJGUjIweFgtd1JLd1cxcU00WDJGTkNUaEZlOEViZ1J3TXVBTmZfazlKRkEwYlhuUlZyRmtOLWRVRUxISldrWGZ2VmpLX0FOZ21UaWI4T190UDZlUHNBMDMwQkRvZUQ1M3VGSm9vbGZnczNiNE5f?oc=5",
-      "published": "2026-11-24T08:00:00+00:00",
-      "source": {
-        "name": "France TV",
-        "url": "https://www.france.tv"
-      }
-    },
-    {
-      "id": "0b46cf2c072b",
-      "title": "Les médicaments anti-obésité bousculent l’industrie de la restauration rapide - Les Affaires",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaGZwYWVwSnV4bGFVRGtKbUJpVmhlcDB5eEs2a1NfeFlvcUNiVV95NWh4NTJrTXluYnBpV1RkaTlyZGtYNmY3bGQ0ZHllenRCRjdTcWs5X0RaMXRLVXZQYmZUZ05WNW1rYmRPWlhucnNLOVpJUE5VYUpZemo1WFBYYmowcGFNYzZxbWNxMmJMa2VHYVhOamIzeTZEYk5PczZMVi0tUEo5LWVuRGxiUEoxcDJsb3BFSXVvV1NuZWd3?oc=5",
-      "published": "2026-12-15T00:25:50+00:00",
-      "source": {
-        "name": "Les Affaires",
-        "url": "https://www.lesaffaires.com"
-      }
-    },
-    {
-      "id": "1f205b6bfb0a",
-      "title": "Pénurie de furosémide : France Assos Santé veut faire payer la facture aux labos - Whatsupdoc",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQXNWRk1QMVlzQnhvRHhKUnlaVjc0RjRMc0NBanNBX3hJVlA5QnZUdkx5QjdCM3RvX29FUGZEYzFSUGl5NHEyZV96aEhYTkhxZUVLZ0JjMkVnUHgwMUFCZVBzVHNKdHgzUWppS0Nja2k0WFdyRU43eW9wU1NTakhuYmVZVllNendGU1RtWU5XVWpwYWdubmNWMUtHZmIxRDk3Z2g0YnYweVhpTG02NElRRm9ndWZCUjJMVGc?oc=5",
-      "published": "2026-12-04T11:28:00+00:00",
-      "source": {
-        "name": "Whatsupdoc",
-        "url": "https://www.whatsupdoc-lemag.fr"
-      }
-    },
-    {
-      "id": "66bb384e0ac0",
-      "title": "Système de santé : des insuffisances identifiées, des réformes encore attendues - SNRTnews",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWEFUUkRQcmdnRVNScGZvUUFpcGxHV0prZGE4VU85X0ZqaFdMMkthaUNIX1JEV0FkMFhYVXFMR3QwV1RkMmppZ3pqdUdxUXRieF9DTVh0Snc0VFJLM3FzV3NtQjA5Q1ZQQU00VEszeE14VlNVMFd3STJxYWw4aUxOU0RETFdLM3RIdGI5RlNJQlhaa0ljZjk4MXl6LVB0c3lIMVpSQ1Vka1NPWVcwNTBVc3pmWE1iQQ?oc=5",
-      "published": "2026-12-15T19:02:00+00:00",
-      "source": {
-        "name": "SNRTnews",
-        "url": "https://snrtnews.com"
-      }
-    },
-    {
-      "id": "c8a17d0ce1b8",
-      "title": "Cancers féminins : de nouvelles avancées prometteuses - Marie Claire",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQb3dEUXBQRVVMLTJHUkZ2cUJBNHdjYW85Y0xGTFNnbjlEeGVxeEN5TzlqaGdSRkZhYmJub0lFbGlMZTF1eU1SUVJxaTFPYkNoUnFUZzJpdWZnUHVaOXI3RjBsNUYybllDM05HdGgzeDhaTXpWQ0dSSi1FT0NJeWpBODZHTXVfTlJGaFVFWnpldHhUdm0zUmc?oc=5",
-      "published": "2026-12-15T18:38:13+00:00",
-      "source": {
-        "name": "Marie Claire",
-        "url": "https://www.marieclaire.fr"
-      }
-    },
-    {
-      "id": "2a5a90d96eb9",
-      "title": "Actualité - L’ANSM active le plan 2026-2027 de suivi des médicaments et des dispositifs médicaux de l’hiver - ANSM",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUHRxVWwyQUk5OTNwVVRSZ2JTcWVfSjdQUFk1TmxGOU5WNHhHZnVVRDJFQng1ZTVYc1hjV2ZCaFo3NkxRVG1Oemw1dm54OW50SHNlZ0lkMklFSkFKZ0tIbjdQUmk2Rmp4cG9nd1ItdWotNncyWUNJQUJ0SjQ2MnVMVDRjNExTU3czUmxYdGdKMWNNakNPd2dhR190N3lfVlFDd1pwOExIdzBKZHRaM3BRUlJNdE5VdDNWNm5QTTZIaVljQzdU?oc=5",
-      "published": "2026-10-13T07:00:00+00:00",
-      "source": {
-        "name": "ANSM",
-        "url": "https://ansm.sante.fr"
-      }
-    },
-    {
-      "id": "0d4254c065dd",
-      "title": "\"On n'a pas la notion du vrai prix des médicaments\": voici de combien va augmenter le paracétamol en pharmacie - RMC",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNVTN3Y2pxY08xX05oemstZGtuOHlReXNuUktvd0JNUmpJRFJyTjdSS3UxMUFYYnJxYXNtYnZiREtFNmQ5c2FWNFVVWGZhc0JLWVdST3ozZE40T2ItSlZZSndDZFc5aEVGX19UdDZHck41aElWQXR0Z1Z0dmZ4QXl0SHUxUjd1RXAybmtGWjhuQnV0T2FnVFEyQ0tKUlhockdnd0R6dVNYUC0xLV9XclJQeW5PVC16UzllNXJscEE3X3lyLWdhSlJuNGRjT0hFMlVVTDdZQXZrWUpQek1TSnpDNXBVVXY4RjFDUnpWbWF3RTZiVFZUMmhGQ1IyQ3BHOU5wZVJ3T1JB?oc=5",
-      "published": "2026-11-27T08:00:00+00:00",
-      "source": {
-        "name": "RMC",
-        "url": "https://rmc.bfmtv.com"
-      }
-    },
-    {
-      "id": "977310f61b5a",
-      "title": "Test sanguin Alzheimer à 100 euros : une fausse bonne idée pour se rassurer ? Les conseils du Dr Kierzek - Doctissimo",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPYXpEZU9BclpTVHZnaVdURzQydHQyLVlJNURjbjRZTGxjQ1hVdXhsRnlsd3pQZXgxbVNVVy1NWENJZlRtQXgzZW5ORHMwMi01NTZMdDJiWWpiVGhCVVBIdVRLSVhBZVFiYUxkc1NiR2w1WHhacDl4eTJTX0Y0d2NWUWNRMGt2VFVQajJ2Y0M5Q0tHd0NOUjBLX05vYzhBYlNHQTJDZmprU1pKVnJpNHQyN2h5M1VmOVMzdmJaSXJzRkJNR1NFVmtXZ3lOQlB0ZXFvQXp6SHJwRFd5ZEQ1VktEUVhHbm5SUENNcmc?oc=5",
-      "published": "2026-12-16T12:33:30+00:00",
-      "source": {
-        "name": "Doctissimo",
-        "url": "https://www.doctissimo.fr"
-      }
-    },
-    {
-      "id": "69f2bee9cd28",
-      "title": "Amélioration de l’accès aux traitements contre les infections résistantes aux médicaments au Canada - Canada.ca",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPQWVYUXF5am4waURRUU1idE5vR2E1UmJLMXlGbDFkeUgtcUJCSjhaZ1N4UF9jSWVMYUpzT1VwZE41d1E2cFhrb2VGN0xuSjNuaDlVYmdiS3NHenF3UEZkLWNaWHZpbVd0Vi1RQzJMX0hTSndHcjlKcFAycVVhOXRaUWt3UmprNVQzTTlXYXhuM2hTdmE0YVVyNTRXMno2SllkYnYwRmtNVmx4dTlIaXUwWm8xd0czaWVjMnptanA1Zm91LXNGZm92WHpGZU5KSllCS1hhVzNYcUoyVFVKQm9Gelpjb2xXWURKQ3p6SHFTOXJTbWc?oc=5",
-      "published": "2026-12-04T08:00:00+00:00",
-      "source": {
-        "name": "Canada.ca",
-        "url": "https://www.canada.ca"
-      }
-    },
-    {
-      "id": "7ac9bff54745",
-      "title": "L’Europe modifie les règles d’achat et de fabrication des médicaments pour lutter contre la pénurie de médicaments - Demócrata",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNeVI1dUh5REh3cXl5dFpVOFZLSnNaTEU2SC1YS3dJVkxYTUNfaENaakpscjZ0ZmJRY0JnUk90NXEzOGRxdDU0NHVjUHNDaTRpZ1VSd2NjdjBCSXdWcXgycjIwLTgzOW1DZmFqRzJ3c19vT1pmQy1EMnRMUHl6Ym5VTnlCeVZLMDBzMU1ocG8xNi10Q2NQUDIyMnBDWmxzMVNCYU5nUzMyb0JCdW9UQzVXYndCZnNOazlrRk5YVVMySUlYc1dkRjl0Y1dWWkg4VEEzTkFkZTRZekZ5d0ZEaWxaQmszNNIB6AFBVV95cUxNY0hlNTJva1pJZTk0dEV2RFJDSEhNbExKNDhFVmUwYUtHU1FGTkEtbWZoWW4xMlY5V2R5ZXczTFFIODlfUFRuTHplcDQwbHVPU3FCc0xwQXJabklFb21udEdhZm94YUNWaktCaG1pWTY1b1plMzgyM2dtT0VyLUNFZmxUUG9fNW53Rlgxdzg1MjFXU1lUVUhIWERnUHdmUmZuc25OZk1tSTBVSm5NVGlUQWV2YVc3eXVwNEJwQUE5Z0twam5BSmxDZWQyemNseFVCUGV4bFlQUjFfT0FLTHlkMzFCY3dmanNl?oc=5",
-      "published": "2026-12-16T12:30:25+00:00",
-      "source": {
-        "name": "Demócrata",
-        "url": "https://www.democrata.es"
-      }
-    },
-    {
-      "id": "02d42de5fc2a",
-      "title": "Table ronde : L’Europe est-elle plus que jamais le bon échelon en matière de politique du médicament ? - Sciences Po",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZi1SMW5LdXlveGZHamp2UVVhTEdWYkJHQmM5VHNpX2o4NFB6Ui13RkZzVHRtb0pIMEpYTzBrQTh4aDJMZ0UwMVFBeGswMENVNDY4S2xsSGpPV2N4LVlGcHJubjlIbzFtdURDQVlaMzJWOElaS2N2WDFWMFQ3N1FJVDBNb1hFRGRhd2hJWU1ZeW5Ud1pYVzZMRGdyX3NMeGhwdW53dGJtT1hjUkc3Q3g4OThaRjF5dG9Yb1NnN0Q0Qm9LeS1YSjlBOEJvYTE0cUJER1Nrd1hYamhsVllfNXlYejZ2dw?oc=5",
-      "published": "2026-10-09T00:20:22+00:00",
-      "source": {
-        "name": "Sciences Po",
-        "url": "https://www.sciencespo.fr"
-      }
-    },
-    {
-      "id": "f537a1bbbfd5",
-      "title": "Médicaments suspects : une soignante renvoyée à Kpémé - République Togolaise",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZTJIYlVFRFZGclNTSmJEWXo4b2RGRU5FZTZFQkhTM1FKeFNnWFVuVjdiZkl3cXZLcUlKTXdSbGZHU2c3TnZfNE5vbFBGdHplazh5MzRsNDU5cnJ5QVJIb2pfdEJyamMxM0FwZlc3UlF5WU1PU1JlamZ3RHFIUm1UNWVQTURIRWtDM1h2ZHFZT2hDVkdTaWFZRXI5NFRBUzdhemNjT0lWS3JwUVVEbTRr?oc=5",
-      "published": "2026-12-16T11:56:57+00:00",
-      "source": {
-        "name": "République Togolaise",
-        "url": "https://www.republicoftogo.com"
-      }
-    },
-    {
-      "id": "d4d4db461af1",
-      "title": "Pourquoi Bayer retire un médicament vedette du marché allemand - Les Echos",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaWg1bVowRTgtckE4cjViVmFhT1hNRU9wNFhSdlpQSW9HQXdGaVA0M1d3aXIxY08tbTgtYWRPdFdWN2RPdWVVNV9KazVOTExQLUZsZjdmajAwUEdfczFVU2pZWkZhSFJ6WnMxd2VkajJQWTJ0UWtkai00QVduN3lGaktDT3JwZW5OSkV5VUMtZVRNekl2QUk4ZkxRV0FWb2Q3UFFFYWc1ek10cjlDaGN5RUxNak00QjE2OUlsOVJRQ0xLOXh2cXRlUw?oc=5",
-      "published": "2026-11-25T08:00:00+00:00",
-      "source": {
-        "name": "Les Echos",
-        "url": "https://www.lesechos.fr"
-      }
-    },
-    {
-      "id": "74ae1c1bdd7a",
-      "title": "Déremboursement du Zoladex, un traitement contre le cancer : des patients inquiets des effets secondaires - RCI",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxON3FlOWZxV01uM0lobVVvY3Q0QXNCcmpRR2lMWGhpQkhlOFY2VFFNUzN4U01QczFRR0t6NEs3NnppNjQ1cEtfNWF3TUU5anhuZ0p3UGM5RlI5S2M0ZmNNWHdMLWQ2dUlSY2k2dDNFTE5NOFgtRzJ0VVpsbzE4eW1LNTI3UmRYSXY5ODVUNjE4OGRjX2NrYzl0Q0dXTGNLVFp4bUUzX2laR3F4ZHZ1ZjNfS2hQcEtSeVJGbEpN?oc=5",
-      "published": "2026-12-15T11:54:35+00:00",
-      "source": {
-        "name": "RCI",
-        "url": "https://rci.fm"
-      }
-    },
-    {
-      "id": "f977e394d056",
-      "title": "La liste des médicaments stratégiques d'un point de vue industriel et sanitaire (MSIS) vient d'être actualisée - Direction générale des Entreprises",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNb1JlZ0hLSGVqQ1d3UDh3RUtUZEZNX3hDLUdmUFU1dUZIN0NNZHhiaUJaV20weGk4dHpJX2hPQ3pMV1hWWXQyNUdFbWRyalhycmtxNEp4Y2pIYkdiTDJzb0JneXQzZ3Q0dWhiM1RNOG5YSmtjb29YODF2WDRhR0hodG1mYlBueElOM0t6bS14NHpFejRNUHNVQ2MtZ09YOWFQM3JLQ0k1eE1IVVZhSTN4a3R3QmZhQmQ5R1EwcURwZ2M2SzhtNWsw?oc=5",
-      "published": "2026-09-21T07:00:00+00:00",
-      "source": {
-        "name": "Direction générale des Entreprises",
-        "url": "https://www.entreprises.gouv.fr"
-      }
-    },
-    {
-      "id": "1d63a24cc421",
-      "title": "Médicaments innovants : pourquoi les laboratoires snobent les malades français - Les Echos",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPci0wdTRXU09ySXMyOGt4R05SRFVxRE9SQ0V1WUdoS0NWMXlpdktyMmtvUjFvSkVoRHF5NFJLYWt3WWZPRUVQZFFHZGlacEdSaHhuV3RoZEFjblN1NlVCSU8zc2p6Q0xSX2tIU2xMdHM0dVc1UVFFZ3dCRFhuLXlZd3p1MTlXN2ZLajZqbVl2bHY2MmE5UE5lcDIwV2FIWFNoV3ZIZGNiZDJUcE9lbFRFSDh6Uzd6VzlIdHhySmVKdUgyVktWNlpkWFBQOFlMX0Q5ZUg5MG1QdkdicGd5MjBYWDhodnNJRzhjdzIxVlhKQTZrTy11YklLVA?oc=5",
-      "published": "2026-10-13T07:00:00+00:00",
-      "source": {
-        "name": "Les Echos",
-        "url": "https://www.lesechos.fr"
-      }
-    },
-    {
-      "id": "cf310fcbab03",
-      "title": "Médicaments innovants : « L'écart de prix entre la France et les Etats-Unis ne prouve pas nécessairement que la France doit payer plus cher - Les Echos",
-      "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPOGp3Nkx5aF9fTm1ERHMyUF9sd3ZrcU5VcW5uVUNyaElBai13dmlYUm85dmlGZk95cl8wd1ZRMmlhQ3UwcmRablNhR2NvRkpsUDRyd19KN1VhV1JlRnVOTFdudThNczFWcTV1ZlpoM0lrSTNZUEtYSVFXMDh6VjNORV9leGFsVU8tSWVyby13Q3pScXNSdTY0TmpEdFBVanA5eUpfU25ZV21wMUZidXIyM3VnSXE4ZVJQWlY4NkNhZTE2UmY5eXc3QlpPNDV6MUtNNnpzWWpZRjlFNVhibWxCbHEzRzJNWGY3Tnd4OUlpSGhZLUx1cUxoRHp2SjlfSEJHMkl5SHlGOVB0Q3dFUmljOVF2RGw?oc=5",
-      "published": "2026-11-17T08:00:00+00:00",
-      "source": {
-        "name": "Les Echos",
-        "url": "https://www.lesechos.fr"
-      }
-    },
-    {
-      "id": "df84d8e9108a",
-      "title": "Les déserts médicaux ne se soignent pas avec davantage de médicaments sans ordonnance - France Assos Santé",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTFRzNVI3YmpIUkFlS0xxOU1GRWpmVGJ2VzdLRXExT2tPSk9wRWxRMnhJNktDRDM2WGFFeVdudUFJY1ZwdjVlOXY5TlVQZ3M2QnJKVDg2M0NtSktXZTh0bTVzWVpYWHEwVy1KakVUNHM1T01ucXFuRHpZZENWSUpYMWNQVzZaN2NWdXR0OG1iNElGQWFIajltNVFlVzFVUnFuVFlIY0xjX2FqV3RyQS14d0llbkM3WHZnV05JWkRwNGk2LUhV?oc=5",
-      "published": "2026-09-24T07:00:00+00:00",
-      "source": {
-        "name": "France Assos Santé",
-        "url": "https://france-assos-sante.org"
-      }
-    },
-    {
-      "id": "105402e81344",
-      "title": "Maladie rare du foie : l’espoir renaît avec le feu vert européen pour le Yorlivi contre la cholangite sclérosante - Doctissimo",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPZWFyalZ5NVJOMFU0czNxazZTM3RFRVpXRlFkaWlSTXZqdXY5eEI2RzJhUWhBN0VOQlBMcjhZeUNXUjBYWFVXOVdHdmNTRmdNTmhRQUNGRUFxZkxmNG0yM3NKRFJQMTk5eG92SWpLMlU3b2xCVlBET09OcVM2eURHa1hqZHk2SVVzUkZOYUkzdUNNTldyRHhmTUJzSENXcUhMVXBDOHE2ZWV1bUt3SGpMR3o1cng5VjlSd1hnM1dXMGpEUFJiYmpsQ1dIWG4zamItblBSSk5NUXIyX0prYUpXdnNoWmg1QjlZd3lRTC14T1FhLXlPZDJr?oc=5",
-      "published": "2026-12-15T10:33:50+00:00",
-      "source": {
-        "name": "Doctissimo",
-        "url": "https://www.doctissimo.fr"
-      }
-    },
-    {
-      "id": "65e7bcbda94e",
-      "title": "Étude: il peut être risqué de ne pas traiter la dépression pendant la grossesse - L'Écho de Laval",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPM2ZubHI3eHQ1b2FBR2luYm1MQTVPa29ZdFFpZVpmMzg5QXU1Wll6bjVLV1RwejhtQkl3elZvaVQzd0p5dXJhQ0F1MVRsNEhFT2FZNGsxanVoV0VuZ0JWTWtOMjRrVGYzU0l6LVAwRjAyUzdGdUNmd00zWEdCX1lYVk9TRkthb2lkUk9hSEZmdWFnUW52THBHN3NYeno2aXU5cGQ5Y2EzUnFnLUFrdl9QZmpKaGxPb3RiVHJpemRZOF9Idl9ITDJJSUlCRHlnZw?oc=5",
-      "published": "2026-12-16T15:56:36+00:00",
-      "source": {
-        "name": "L'Écho de Laval",
-        "url": "https://www.lechodelaval.ca"
-      }
-    },
-    {
-      "id": "c39f906fd270",
-      "title": "Stocks de sécurité des médicaments et pénurie : une proposition de loi - santementale.fr",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWXE3NkN2T29tdXV6RWl0SjhDeDJKamt6V2NXTUd6MXVqR3NXX3EyeHpuWjJnanJNUXg3TmxzUEttaGx3RXB0bVMtV1M4d0k0bXZ6dWYzNmxPVFhTMERsY21kMVhKbFFFLUtDQUZuSURDR2tLZmdNRWl4SlAwcWxabTBlRnZrbVVPRW5UZ1Q2UnNfZWhPUEl6dkZJTjZTczI0UHhmMWVYTnQ?oc=5",
-      "published": "2026-10-16T07:00:00+00:00",
-      "source": {
-        "name": "santementale.fr",
-        "url": "https://www.santementale.fr"
+        "name": "Avantages",
+        "url": "https://www.avantages.ca"
       }
     },
     {
@@ -944,6 +724,166 @@
       }
     },
     {
+      "id": "86fde7175924",
+      "title": "Rym vous répond : peut-on rapporter les vieilles boîtes de médicaments dans n'importe quelle pharmacie ? - France TV",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOd290RVRiY1dPNW81bmpaNVV0QmlaSWIxalNRby0xZnQtaUJGOGY2R1RJb3Jsd3lHRURTQnFlMzZqOVVSb1U4RTE3dXR2ODRxb0hnNGlITUFJNm1JQUx5d1VDZS01OE1QRDZNMEpDRHplUUR2aGdFOEVQdUZIRlBqVjJuRjNyNlJGUjIweFgtd1JLd1cxcU00WDJGTkNUaEZlOEViZ1J3TXVBTmZfazlKRkEwYlhuUlZyRmtOLWRVRUxISldrWGZ2VmpLX0FOZ21UaWI4T190UDZlUHNBMDMwQkRvZUQ1M3VGSm9vbGZnczNiNE5f?oc=5",
+      "published": "2026-11-24T08:00:00+00:00",
+      "source": {
+        "name": "France TV",
+        "url": "https://www.france.tv"
+      }
+    },
+    {
+      "id": "df83b5c0fca5",
+      "title": "Prix des médicaments : France Assos Santé salue le vote du Sénat et appelle le gouvernement à préserver cette avancée - France Assos Santé",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNQkxRMkZHSno5ajg5S1NaNFN2WXRBeUxMSzY4X2prQ2txM2s4VHlCb2lFLWRfUUN2TXZoS3ZxaWZpS2RFVmRHZlhycTZVUEFNMkcwUVNDNEx5VXRtUjBYMEZoRU1fN3NQZVJ3Qk1RVWNDWkc4TnN0am5zdXpzenlWYnBzNV9kZTBmUGJNY1ZBcnNackNReFg5ZzZJLUY4WGpSWFRUc0JrMTNmNlJMd2taY21WajhHU0JXaW90ejMzSHJkYmVhSHZXaHJ3SGhCal9kX3RaS0NXV0M2RGg3d3VUd3BNdldHUnlCVXV2dQ?oc=5",
+      "published": "2026-11-17T08:00:00+00:00",
+      "source": {
+        "name": "France Assos Santé",
+        "url": "https://france-assos-sante.org"
+      }
+    },
+    {
+      "id": "2a5a90d96eb9",
+      "title": "Actualité - L’ANSM active le plan 2026-2027 de suivi des médicaments et des dispositifs médicaux de l’hiver - ANSM",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUHRxVWwyQUk5OTNwVVRSZ2JTcWVfSjdQUFk1TmxGOU5WNHhHZnVVRDJFQng1ZTVYc1hjV2ZCaFo3NkxRVG1Oemw1dm54OW50SHNlZ0lkMklFSkFKZ0tIbjdQUmk2Rmp4cG9nd1ItdWotNncyWUNJQUJ0SjQ2MnVMVDRjNExTU3czUmxYdGdKMWNNakNPd2dhR190N3lfVlFDd1pwOExIdzBKZHRaM3BRUlJNdE5VdDNWNm5QTTZIaVljQzdU?oc=5",
+      "published": "2026-10-13T07:00:00+00:00",
+      "source": {
+        "name": "ANSM",
+        "url": "https://ansm.sante.fr"
+      }
+    },
+    {
+      "id": "66bb384e0ac0",
+      "title": "Système de santé : des insuffisances identifiées, des réformes encore attendues - SNRTnews",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWEFUUkRQcmdnRVNScGZvUUFpcGxHV0prZGE4VU85X0ZqaFdMMkthaUNIX1JEV0FkMFhYVXFMR3QwV1RkMmppZ3pqdUdxUXRieF9DTVh0Snc0VFJLM3FzV3NtQjA5Q1ZQQU00VEszeE14VlNVMFd3STJxYWw4aUxOU0RETFdLM3RIdGI5RlNJQlhaa0ljZjk4MXl6LVB0c3lIMVpSQ1Vka1NPWVcwNTBVc3pmWE1iQQ?oc=5",
+      "published": "2026-12-15T19:02:00+00:00",
+      "source": {
+        "name": "SNRTnews",
+        "url": "https://snrtnews.com"
+      }
+    },
+    {
+      "id": "69f2bee9cd28",
+      "title": "Amélioration de l’accès aux traitements contre les infections résistantes aux médicaments au Canada - Canada.ca",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPQWVYUXF5am4waURRUU1idE5vR2E1UmJLMXlGbDFkeUgtcUJCSjhaZ1N4UF9jSWVMYUpzT1VwZE41d1E2cFhrb2VGN0xuSjNuaDlVYmdiS3NHenF3UEZkLWNaWHZpbVd0Vi1RQzJMX0hTSndHcjlKcFAycVVhOXRaUWt3UmprNVQzTTlXYXhuM2hTdmE0YVVyNTRXMno2SllkYnYwRmtNVmx4dTlIaXUwWm8xd0czaWVjMnptanA1Zm91LXNGZm92WHpGZU5KSllCS1hhVzNYcUoyVFVKQm9Gelpjb2xXWURKQ3p6SHFTOXJTbWc?oc=5",
+      "published": "2026-12-04T08:00:00+00:00",
+      "source": {
+        "name": "Canada.ca",
+        "url": "https://www.canada.ca"
+      }
+    },
+    {
+      "id": "74ae1c1bdd7a",
+      "title": "Déremboursement du Zoladex, un traitement contre le cancer : des patients inquiets des effets secondaires - RCI",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxON3FlOWZxV01uM0lobVVvY3Q0QXNCcmpRR2lMWGhpQkhlOFY2VFFNUzN4U01QczFRR0t6NEs3NnppNjQ1cEtfNWF3TUU5anhuZ0p3UGM5RlI5S2M0ZmNNWHdMLWQ2dUlSY2k2dDNFTE5NOFgtRzJ0VVpsbzE4eW1LNTI3UmRYSXY5ODVUNjE4OGRjX2NrYzl0Q0dXTGNLVFp4bUUzX2laR3F4ZHZ1ZjNfS2hQcEtSeVJGbEpN?oc=5",
+      "published": "2026-12-15T11:54:35+00:00",
+      "source": {
+        "name": "RCI",
+        "url": "https://rci.fm"
+      }
+    },
+    {
+      "id": "c8a17d0ce1b8",
+      "title": "Cancers féminins : de nouvelles avancées prometteuses - Marie Claire",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQb3dEUXBQRVVMLTJHUkZ2cUJBNHdjYW85Y0xGTFNnbjlEeGVxeEN5TzlqaGdSRkZhYmJub0lFbGlMZTF1eU1SUVJxaTFPYkNoUnFUZzJpdWZnUHVaOXI3RjBsNUYybllDM05HdGgzeDhaTXpWQ0dSSi1FT0NJeWpBODZHTXVfTlJGaFVFWnpldHhUdm0zUmc?oc=5",
+      "published": "2026-12-15T18:38:13+00:00",
+      "source": {
+        "name": "Marie Claire",
+        "url": "https://www.marieclaire.fr"
+      }
+    },
+    {
+      "id": "02d42de5fc2a",
+      "title": "Table ronde : L’Europe est-elle plus que jamais le bon échelon en matière de politique du médicament ? - Sciences Po",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZi1SMW5LdXlveGZHamp2UVVhTEdWYkJHQmM5VHNpX2o4NFB6Ui13RkZzVHRtb0pIMEpYTzBrQTh4aDJMZ0UwMVFBeGswMENVNDY4S2xsSGpPV2N4LVlGcHJubjlIbzFtdURDQVlaMzJWOElaS2N2WDFWMFQ3N1FJVDBNb1hFRGRhd2hJWU1ZeW5Ud1pYVzZMRGdyX3NMeGhwdW53dGJtT1hjUkc3Q3g4OThaRjF5dG9Yb1NnN0Q0Qm9LeS1YSjlBOEJvYTE0cUJER1Nrd1hYamhsVllfNXlYejZ2dw?oc=5",
+      "published": "2026-10-09T00:20:22+00:00",
+      "source": {
+        "name": "Sciences Po",
+        "url": "https://www.sciencespo.fr"
+      }
+    },
+    {
+      "id": "7ac9bff54745",
+      "title": "L’Europe modifie les règles d’achat et de fabrication des médicaments pour lutter contre la pénurie de médicaments - Demócrata",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNeVI1dUh5REh3cXl5dFpVOFZLSnNaTEU2SC1YS3dJVkxYTUNfaENaakpscjZ0ZmJRY0JnUk90NXEzOGRxdDU0NHVjUHNDaTRpZ1VSd2NjdjBCSXdWcXgycjIwLTgzOW1DZmFqRzJ3c19vT1pmQy1EMnRMUHl6Ym5VTnlCeVZLMDBzMU1ocG8xNi10Q2NQUDIyMnBDWmxzMVNCYU5nUzMyb0JCdW9UQzVXYndCZnNOazlrRk5YVVMySUlYc1dkRjl0Y1dWWkg4VEEzTkFkZTRZekZ5d0ZEaWxaQmszNNIB6AFBVV95cUxNY0hlNTJva1pJZTk0dEV2RFJDSEhNbExKNDhFVmUwYUtHU1FGTkEtbWZoWW4xMlY5V2R5ZXczTFFIODlfUFRuTHplcDQwbHVPU3FCc0xwQXJabklFb21udEdhZm94YUNWaktCaG1pWTY1b1plMzgyM2dtT0VyLUNFZmxUUG9fNW53Rlgxdzg1MjFXU1lUVUhIWERnUHdmUmZuc25OZk1tSTBVSm5NVGlUQWV2YVc3eXVwNEJwQUE5Z0twam5BSmxDZWQyemNseFVCUGV4bFlQUjFfT0FLTHlkMzFCY3dmanNl?oc=5",
+      "published": "2026-12-16T12:30:25+00:00",
+      "source": {
+        "name": "Demócrata",
+        "url": "https://www.democrata.es"
+      }
+    },
+    {
+      "id": "0b46cf2c072b",
+      "title": "Les médicaments anti-obésité bousculent l’industrie de la restauration rapide - Les Affaires",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaGZwYWVwSnV4bGFVRGtKbUJpVmhlcDB5eEs2a1NfeFlvcUNiVV95NWh4NTJrTXluYnBpV1RkaTlyZGtYNmY3bGQ0ZHllenRCRjdTcWs5X0RaMXRLVXZQYmZUZ05WNW1rYmRPWlhucnNLOVpJUE5VYUpZemo1WFBYYmowcGFNYzZxbWNxMmJMa2VHYVhOamIzeTZEYk5PczZMVi0tUEo5LWVuRGxiUEoxcDJsb3BFSXVvV1NuZWd3?oc=5",
+      "published": "2026-12-14T08:00:00+00:00",
+      "source": {
+        "name": "Les Affaires",
+        "url": "https://www.lesaffaires.com"
+      }
+    },
+    {
+      "id": "f977e394d056",
+      "title": "La liste des médicaments stratégiques d'un point de vue industriel et sanitaire (MSIS) vient d'être actualisée - Direction générale des Entreprises",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNb1JlZ0hLSGVqQ1d3UDh3RUtUZEZNX3hDLUdmUFU1dUZIN0NNZHhiaUJaV20weGk4dHpJX2hPQ3pMV1hWWXQyNUdFbWRyalhycmtxNEp4Y2pIYkdiTDJzb0JneXQzZ3Q0dWhiM1RNOG5YSmtjb29YODF2WDRhR0hodG1mYlBueElOM0t6bS14NHpFejRNUHNVQ2MtZ09YOWFQM3JLQ0k1eE1IVVZhSTN4a3R3QmZhQmQ5R1EwcURwZ2M2SzhtNWsw?oc=5",
+      "published": "2026-09-21T07:00:00+00:00",
+      "source": {
+        "name": "Direction générale des Entreprises",
+        "url": "https://www.entreprises.gouv.fr"
+      }
+    },
+    {
+      "id": "977310f61b5a",
+      "title": "Test sanguin Alzheimer à 100 euros : une fausse bonne idée pour se rassurer ? Les conseils du Dr Kierzek - Doctissimo",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPYXpEZU9BclpTVHZnaVdURzQydHQyLVlJNURjbjRZTGxjQ1hVdXhsRnlsd3pQZXgxbVNVVy1NWENJZlRtQXgzZW5ORHMwMi01NTZMdDJiWWpiVGhCVVBIdVRLSVhBZVFiYUxkc1NiR2w1WHhacDl4eTJTX0Y0d2NWUWNRMGt2VFVQajJ2Y0M5Q0tHd0NOUjBLX05vYzhBYlNHQTJDZmprU1pKVnJpNHQyN2h5M1VmOVMzdmJaSXJzRkJNR1NFVmtXZ3lOQlB0ZXFvQXp6SHJwRFd5ZEQ1VktEUVhHbm5SUENNcmc?oc=5",
+      "published": "2026-12-16T12:33:30+00:00",
+      "source": {
+        "name": "Doctissimo",
+        "url": "https://www.doctissimo.fr"
+      }
+    },
+    {
+      "id": "105402e81344",
+      "title": "Maladie rare du foie : l’espoir renaît avec le feu vert européen pour le Yorlivi contre la cholangite sclérosante - Doctissimo",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPZWFyalZ5NVJOMFU0czNxazZTM3RFRVpXRlFkaWlSTXZqdXY5eEI2RzJhUWhBN0VOQlBMcjhZeUNXUjBYWFVXOVdHdmNTRmdNTmhRQUNGRUFxZkxmNG0yM3NKRFJQMTk5eG92SWpLMlU3b2xCVlBET09OcVM2eURHa1hqZHk2SVVzUkZOYUkzdUNNTldyRHhmTUJzSENXcUhMVXBDOHE2ZWV1bUt3SGpMR3o1cng5VjlSd1hnM1dXMGpEUFJiYmpsQ1dIWG4zamItblBSSk5NUXIyX0prYUpXdnNoWmg1QjlZd3lRTC14T1FhLXlPZDJr?oc=5",
+      "published": "2026-12-15T10:33:50+00:00",
+      "source": {
+        "name": "Doctissimo",
+        "url": "https://www.doctissimo.fr"
+      }
+    },
+    {
+      "id": "df84d8e9108a",
+      "title": "Les déserts médicaux ne se soignent pas avec davantage de médicaments sans ordonnance - France Assos Santé",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTFRzNVI3YmpIUkFlS0xxOU1GRWpmVGJ2VzdLRXExT2tPSk9wRWxRMnhJNktDRDM2WGFFeVdudUFJY1ZwdjVlOXY5TlVQZ3M2QnJKVDg2M0NtSktXZTh0bTVzWVpYWHEwVy1KakVUNHM1T01ucXFuRHpZZENWSUpYMWNQVzZaN2NWdXR0OG1iNElGQWFIajltNVFlVzFVUnFuVFlIY0xjX2FqV3RyQS14d0llbkM3WHZnV05JWkRwNGk2LUhV?oc=5",
+      "published": "2026-09-24T07:00:00+00:00",
+      "source": {
+        "name": "France Assos Santé",
+        "url": "https://france-assos-sante.org"
+      }
+    },
+    {
+      "id": "cf310fcbab03",
+      "title": "Médicaments innovants : « L'écart de prix entre la France et les Etats-Unis ne prouve pas nécessairement que la France doit payer plus cher - Les Echos",
+      "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPOGp3Nkx5aF9fTm1ERHMyUF9sd3ZrcU5VcW5uVUNyaElBai13dmlYUm85dmlGZk95cl8wd1ZRMmlhQ3UwcmRablNhR2NvRkpsUDRyd19KN1VhV1JlRnVOTFdudThNczFWcTV1ZlpoM0lrSTNZUEtYSVFXMDh6VjNORV9leGFsVU8tSWVyby13Q3pScXNSdTY0TmpEdFBVanA5eUpfU25ZV21wMUZidXIyM3VnSXE4ZVJQWlY4NkNhZTE2UmY5eXc3QlpPNDV6MUtNNnpzWWpZRjlFNVhibWxCbHEzRzJNWGY3Tnd4OUlpSGhZLUx1cUxoRHp2SjlfSEJHMkl5SHlGOVB0Q3dFUmljOVF2RGw?oc=5",
+      "published": "2026-11-17T08:00:00+00:00",
+      "source": {
+        "name": "Les Echos",
+        "url": "https://www.lesechos.fr"
+      }
+    },
+    {
+      "id": "4c5fa9ca584a",
+      "title": "Fin du remboursement du Zoladex : ce qui change concrètement pour les 8 000 patients traités pour un cancer en France - Doctissimo",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPWGkwUnlYOEhKbUFPYlNXb0hVQkJXRUNYMi1aODNmNHJqejNLUEpGNXR3UkQyNDJyS1V6YWJOVV91MlUwNG02dnk5dTdTdnhIb2lnZkpTc2pPRzNHSWI4dGo0dzhrUm91UkJPMGdfbW9aaUZmaG1qOU1jMDhJMEVmbGpuSmtvZjdVd2k5QU94azBHLV96TWNkdjRoNU5acVZGYzZ2QWZvb0xEVER0UlVzNjZzdFc3NElfb1NJZUgwM1lPdlZ1UzNxcjZHUTRkR21fUGF4cmMwNXFacWphZlEydHpnMVZnenBVdzFBem9XblJHQUhzYnBzQi1VWmtLZw?oc=5",
+      "published": "2026-12-15T16:55:41+00:00",
+      "source": {
+        "name": "Doctissimo",
+        "url": "https://www.doctissimo.fr"
+      }
+    },
+    {
       "id": "23ed1157cc85",
       "title": "Sécurisation de la prise en charge médicamenteuse et des dispositifs médicaux– Signaler - ars centre",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUF9mcGlhRWFQcjBhVEMxbzRfRWZkSE5FYkpOVEZ1QllPWURHMXVBUWhJVmtLWFotTWhvV0k0SWJtVC1lNnVJMHczQjhSOTdLaVNSYkNnY2FxZU5JRExtRFV2T3RzMzNNS2JhV0JlVUVwOXEtM1hnRXB0QmFCUU9DdVF5RWh3OE4tOE5SajR4Qi1IeW9nY3ZodktPaG9DUmI4WlJwWkwyZ1BucFRrVGk5aUtRODY5UXQxTmhFcTBnbzNlRGhNdFZRTHp1UQ?oc=5",
@@ -954,33 +894,13 @@
       }
     },
     {
-      "id": "9543accaa6d2",
-      "title": "Les médicaments anti-obésité pourraient bouleverser l’alimentation mondiale - L'Echo d'Algérie",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORnVnOHpTbVd3eVlCV3A4ZXhFT1k1V085TXVZRVVGTnRyXzhlcENRLVFCeDFlMjdqNnc0a1JuRFpoRzVpenNRWkkzRzd1VzhGdHlvLVVsRElhdVd2UnQta1BXUG1oMHN0bDVvdDNRNm9SaXc1Y24yT0ZmWWRpeDZzUUk2eE9hNTh3NFUzQ2UyN0lqYmljalB1aks1aHBsQVg2RHc?oc=5",
-      "published": "2026-12-16T13:38:15+00:00",
+      "id": "1d63a24cc421",
+      "title": "Médicaments innovants : pourquoi les laboratoires snobent les malades français - Les Echos",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPci0wdTRXU09ySXMyOGt4R05SRFVxRE9SQ0V1WUdoS0NWMXlpdktyMmtvUjFvSkVoRHF5NFJLYWt3WWZPRUVQZFFHZGlacEdSaHhuV3RoZEFjblN1NlVCSU8zc2p6Q0xSX2tIU2xMdHM0dVc1UVFFZ3dCRFhuLXlZd3p1MTlXN2ZLajZqbVl2bHY2MmE5UE5lcDIwV2FIWFNoV3ZIZGNiZDJUcE9lbFRFSDh6Uzd6VzlIdHhySmVKdUgyVktWNlpkWFBQOFlMX0Q5ZUg5MG1QdkdicGd5MjBYWDhodnNJRzhjdzIxVlhKQTZrTy11YklLVA?oc=5",
+      "published": "2026-10-13T07:00:00+00:00",
       "source": {
-        "name": "L'Echo d'Algérie",
-        "url": "https://lechodalgerie.dz"
-      }
-    },
-    {
-      "id": "5b300ef7fecd",
-      "title": "Santé : pourquoi plusieurs pastilles pour la gorge ne seront bientôt plus vendues en pharmacie ? - Sud Ouest",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVTNHZFZQNWpGaE5FaGFBa2JYaE5kcUxSOFdiM3JRY3lQakRvUmdrVHhjUnREWXk1c0lVdk93MHFzME92OFBreHFNM2syQWQyVTVsLXBNLWl5bHVTRkZ0WUU1UHdjTWtHemJpV2NhLWpwclRTV29LTVptVTRVNzE0SktTeHUtSnhfSmRvdnp4dURRYWoxeFFjMm1iWEhmcmowWHdIVUFXMUVDOTVMVlRiYWd0dmRMVW93ZWNJaUtoSVlWWTV3Q3VOTWhLU0hyY1hV?oc=5",
-      "published": "2026-11-27T08:00:00+00:00",
-      "source": {
-        "name": "Sud Ouest",
-        "url": "https://www.sudouest.fr"
-      }
-    },
-    {
-      "id": "8d51740aa241",
-      "title": "Pénuries de médicaments : le Sénat choisit d’affaiblir les stocks de sécurité - France Assos Santé",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNb3gxRVZCRm5aaHBxd1plUzBSUnBxMGxnaEZxRldFbmhOMUI4SElVY2trNTdJdVJtUVFWTmFTUDZFMThVcGhVQ3NNd0JEVHBWcFVjSERWX1ZGb0oxOElYNE8zeGxza0dIQXlCckpnbVZhMHJyQm0zZzZxNzc0MHVmbEV5RzM4LVFJZEJkRlgtRWRicnJhbXJGb0VPNVRjd2ZJYkp5NGlEdGJfZnh5MHZ4ZmdpNEprQQ?oc=5",
-      "published": "2026-10-16T07:00:00+00:00",
-      "source": {
-        "name": "France Assos Santé",
-        "url": "https://france-assos-sante.org"
+        "name": "Les Echos",
+        "url": "https://www.lesechos.fr"
       }
     },
     {
@@ -994,6 +914,26 @@
       }
     },
     {
+      "id": "8d51740aa241",
+      "title": "Pénuries de médicaments : le Sénat choisit d’affaiblir les stocks de sécurité - France Assos Santé",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNb3gxRVZCRm5aaHBxd1plUzBSUnBxMGxnaEZxRldFbmhOMUI4SElVY2trNTdJdVJtUVFWTmFTUDZFMThVcGhVQ3NNd0JEVHBWcFVjSERWX1ZGb0oxOElYNE8zeGxza0dIQXlCckpnbVZhMHJyQm0zZzZxNzc0MHVmbEV5RzM4LVFJZEJkRlgtRWRicnJhbXJGb0VPNVRjd2ZJYkp5NGlEdGJfZnh5MHZ4ZmdpNEprQQ?oc=5",
+      "published": "2026-10-16T07:00:00+00:00",
+      "source": {
+        "name": "France Assos Santé",
+        "url": "https://france-assos-sante.org"
+      }
+    },
+    {
+      "id": "f537a1bbbfd5",
+      "title": "Médicaments suspects : une soignante renvoyée à Kpémé - République Togolaise",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZTJIYlVFRFZGclNTSmJEWXo4b2RGRU5FZTZFQkhTM1FKeFNnWFVuVjdiZkl3cXZLcUlKTXdSbGZHU2c3TnZfNE5vbFBGdHplazh5MzRsNDU5cnJ5QVJIb2pfdEJyamMxM0FwZlc3UlF5WU1PU1JlamZ3RHFIUm1UNWVQTURIRWtDM1h2ZHFZT2hDVkdTaWFZRXI5NFRBUzdhemNjT0lWS3JwUVVEbTRr?oc=5",
+      "published": "2026-12-16T11:56:59+00:00",
+      "source": {
+        "name": "République Togolaise",
+        "url": "https://www.republicoftogo.com"
+      }
+    },
+    {
       "id": "8175b89ee44f",
       "title": "Quand la rue devient pharmacie : le marché parallèle des médicaments en Afrique centrale - UN News",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBRNEJBcGI4b3lLbzdtT211aTVuZFBWdWswU0VOaWZldDBnWGlTZno1S1RVLXVWMVJ4LXRKY290SVZmQmR6ZFNoQlBiQWEzSFhSVXZEc0c3bw?oc=5",
@@ -1001,6 +941,66 @@
       "source": {
         "name": "UN News",
         "url": "https://news.un.org"
+      }
+    },
+    {
+      "id": "9faa56a5bbf0",
+      "title": "Des patients atteints d'une maladie rénale sautent des rendez-vous de dialyse et rognent sur leurs achats de nourriture et de médicaments pour payer leurs frais de santé : un nouveau rapport - Les Affaires",
+      "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNV3pTNTctcGZFS2RSaHU1VnBKWF83R0toUmxodEd2dy1ua0FIUXV1VFhORmpjMXBaNXl0V2RHbzRldEN1dnFFUkgxMWFzb2lHMHdwN1JVTlo4Y2N2QVdVNEJfWFNGck9neG5RUWlmRDdZc2ZldUJUVTROSmpYOTNPT3hjS09iN1FBOHFscVZ5VkxuWGdHUmZMd1F5OXl2UnFaTEEwLVZ1b0NmbFpTanVOb3J1T0JTM09TbV9QeEc1QUgtaUhlbmZOZ3FrdzV0ZmFFWTF1R3VSV1FiMTZEQ2g2cXVQVkh2ZTVpSnZCU3VmSklWTXVPMVg5ZlFRR0ZtSHZ2MFQ0SDJ4bjVYTURzb21VYk1pSjZyOHpfOW5IWXAxczdpcnJCQ2VtLXJ0dTF4YWtrZG1QVzUzN0ZkT1JoMXN4OVpMSXpoWXB4bG9lQ01LNnZBamxUQ18xVw?oc=5",
+      "published": "2026-12-14T08:00:00+00:00",
+      "source": {
+        "name": "Les Affaires",
+        "url": "https://www.lesaffaires.com"
+      }
+    },
+    {
+      "id": "7889bbbf4d09",
+      "title": "Santé. Médicaments anti-obésité : près d’un Français sur cinq serait tenté, même sans être obèse - Le Progrès",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSXcyY285U0UwcEFDclpJZzZIOHNtUllhUTZfeVFMSUhTMEw3Zld1UXhXcGo0LXJKekFHaTRLZXFhd2Nhb3FYeXNPUlAtZ2pibEVJNjZ2MnRFWjlybG03cUtRMjA1QTBPbDVVd2lBS1BvN2w0OGN1MWZxd2loZkE2ZlJ0YndzU3l5UGZJYmJrbV9VSFdLX0VqVDVJczNtbW5pbTVMMWpXX2tyUEx6NURvZ1VnZjhLXzhSVHZfM1FJeTI0aThlNlpwU3hwcXNBa2NSTXkw?oc=5",
+      "published": "2026-11-11T08:00:00+00:00",
+      "source": {
+        "name": "Le Progrès",
+        "url": "https://www.leprogres.fr"
+      }
+    },
+    {
+      "id": "5b300ef7fecd",
+      "title": "Santé : pourquoi plusieurs pastilles pour la gorge ne seront bientôt plus vendues en pharmacie ? - Sud Ouest",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVTNHZFZQNWpGaE5FaGFBa2JYaE5kcUxSOFdiM3JRY3lQakRvUmdrVHhjUnREWXk1c0lVdk93MHFzME92OFBreHFNM2syQWQyVTVsLXBNLWl5bHVTRkZ0WUU1UHdjTWtHemJpV2NhLWpwclRTV29LTVptVTRVNzE0SktTeHUtSnhfSmRvdnp4dURRYWoxeFFjMm1iWEhmcmowWHdIVUFXMUVDOTVMVlRiYWd0dmRMVW93ZWNJaUtoSVlWWTV3Q3VOTWhLU0hyY1hV?oc=5",
+      "published": "2026-11-27T08:00:00+00:00",
+      "source": {
+        "name": "Sud Ouest",
+        "url": "https://www.sudouest.fr"
+      }
+    },
+    {
+      "id": "097ab92968b0",
+      "title": "Santé : des pharmaciens plaident pour augmenter l'offre de médicaments en vente libre, avec 33 nouvelles références - franceinfo",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQN2R1S0VYRXVLcElzb1FjRjVmdHlYdmlYS0FEaTR6aGJXVE1xb2NPTUM0dGZqbXVLTVdFRUgxUk4wX0hBLU8zWllUbWF2R250RF9QODdmQWNjeHlaS2FVYjRUeWN2ZkZCb1d2MkhpcklsUkZPOTliS1JGRGVXdlN1S0pWYUEtX0tXTnprb05RQjJHR000VUp0MXZqVWE2YUZhbC13RWk4aHpST3NYQTBLY0RjVG9reGE2SzFYNk5tblI1eGk5MEM5WGREVVpReTRCcDJqVHNfNk04YTBXVFgw?oc=5",
+      "published": "2026-09-24T07:00:00+00:00",
+      "source": {
+        "name": "franceinfo",
+        "url": "https://www.franceinfo.fr"
+      }
+    },
+    {
+      "id": "45ce352ce83b",
+      "title": "Médicaments anti-obésité : une révolution ? - Extrait vidéo Le Mag de la santé - France TV",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNVRONUZ2am4xWW5Ka2F6cHh3cHNiQ3NtV2FZajlPUldBdHZWYUhEOFZPNXBkQUtEVmo0NzJlbDhLcHJkT0NxUnFKeG5DLU5INVp6cDgxVVFiZjBfeERocjI5N0tjY3M3Q2FKbGl2UFozT0RVTUFWOWtxUFJ1aktZaHdRbnN0M05pdFhSYnNsdXNqdGFkaXNuckNXYjBCdEhBNHA0?oc=5",
+      "published": "2026-09-08T07:00:00+00:00",
+      "source": {
+        "name": "France TV",
+        "url": "https://www.france.tv"
+      }
+    },
+    {
+      "id": "453b92cfeac5",
+      "title": "Refus de délivrance en pharmacie : aidez-nous à documenter les difficultés d’accès aux médicaments - France Assos Santé",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMWozTmRCSWdSU29xT0hMajBESlNmaTl4ZTA2enQtaHQ2U3k4Vk5EbzZMZTNwUHBhd0IxZnUtb3NRRkVESTBabkZ4MXRjMlI1X2VxUVRmT1FSSjdxVXVVdXVmdHEzaXE1MldrcnNhLWRvZjFpUmxsTmVJVGhjN2ItN0VzbUJ6RkFGU0pMcV9lM2FmbllNYUxqS2QzZUJiWXZjWUdEV2kyYllka0tTUXhpTEwxODduNkp5c0J6OXdIZjVhY19pWmJ6eXdxOGgtX1h3TzF3?oc=5",
+      "published": "2026-09-30T07:00:00+00:00",
+      "source": {
+        "name": "France Assos Santé",
+        "url": "https://france-assos-sante.org"
       }
     }
   ]

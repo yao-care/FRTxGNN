@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur mélancolie (melancholia)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur mélancolie (melancholia). 6 articles, 1 médicaments associés."
+description: "Actualités santé sur mélancolie (melancholia). 7 articles, 1 médicaments associés."
 permalink: /news/melancholia/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Actualités sur mélancolie (melancholia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent mélancolie (melancholia) ?">
-<strong>mélancolie (melancholia)</strong> compte actuellement <strong>6 articles d’actualité</strong> et 1 médicaments associés.
+<strong>mélancolie (melancholia)</strong> compte actuellement <strong>7 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;mélancolie&n
 </ul>
 </div>
 
-## Actualités associées (6)
+## Actualités associées (7)
 
-### [Quelle mélancolie ces publicités Mediaset réalisées avec l’intelligence artificielle](https://news.google.com/rss/articles/CBMirwFBVV95cUxNMDNlQ2F5aktBOVJhZ3JVbGNRQkF0cmNqN1pDY1pQQ282MDZKTXMzZkNDU0I2enFGTFRNMGlmMlJ0bXpQaURtclVPQ2xTR1JpWEJScWJtYVh4TldtM2VfYXRlQWhWTy1LbVBTVmZVT0FiVzJKU0lwRDgxM0xsdmZxTVhPNHhuOC1KcTUzSmNfN01xWWx4Z21BM2djelVaUHNGNlFvYV9DUFQxdlh6cWF3?oc=5)
+### [Mikaîl Aslan, la mélancolie combative du chant d'Anatolie](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPekhyRXRiRTBRcXd6aC1tcGhiTHFEZ3hBU0lnOXhTemtGVGJjUF9BQ01LNG11VlVRV3ZOT3RqQWZia2FwZUZuZXo0cW84QWo3NHROeGRJVWEzLS12WnBqTGVQODFIWGlEeWhEaWVlVjZ1cm9ORkdoOGM0SW90b1o5R3hpYjlCLUlJN3pHdzZNYkZzNFlHSkFTMHd5ZERkUmJPSkJacEJ4Vl9QSHFnNkhUamVNT0Jid1dRSnlHa1c2VnBteVk?oc=5)
 
 2026-12-16
 
-Source: [www.libremedia.ca](https://news.google.com/rss/articles/CBMirwFBVV95cUxNMDNlQ2F5aktBOVJhZ3JVbGNRQkF0cmNqN1pDY1pQQ282MDZKTXMzZkNDU0I2enFGTFRNMGlmMlJ0bXpQaURtclVPQ2xTR1JpWEJScWJtYVh4TldtM2VfYXRlQWhWTy1LbVBTVmZVT0FiVzJKU0lwRDgxM0xsdmZxTVhPNHhuOC1KcTUzSmNfN01xWWx4Z21BM2djelVaUHNGNlFvYV9DUFQxdlh6cWF3?oc=5)
+Source: [rts.ch](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPekhyRXRiRTBRcXd6aC1tcGhiTHFEZ3hBU0lnOXhTemtGVGJjUF9BQ01LNG11VlVRV3ZOT3RqQWZia2FwZUZuZXo0cW84QWo3NHROeGRJVWEzLS12WnBqTGVQODFIWGlEeWhEaWVlVjZ1cm9ORkdoOGM0SW90b1o5R3hpYjlCLUlJN3pHdzZNYkZzNFlHSkFTMHd5ZERkUmJPSkJacEJ4Vl9QSHFnNkhUamVNT0Jid1dRSnlHa1c2VnBteVk?oc=5)
+
+---
+
+### [Quelle mélancolie ces publicités Mediaset réalisées avec l’intelligence artificielle - Libre Média](https://news.google.com/rss/articles/CBMirwFBVV95cUxNMDNlQ2F5aktBOVJhZ3JVbGNRQkF0cmNqN1pDY1pQQ282MDZKTXMzZkNDU0I2enFGTFRNMGlmMlJ0bXpQaURtclVPQ2xTR1JpWEJScWJtYVh4TldtM2VfYXRlQWhWTy1LbVBTVmZVT0FiVzJKU0lwRDgxM0xsdmZxTVhPNHhuOC1KcTUzSmNfN01xWWx4Z21BM2djelVaUHNGNlFvYV9DUFQxdlh6cWF3?oc=5)
+
+2026-12-16
+
+Source: [Libre Média](https://news.google.com/rss/articles/CBMirwFBVV95cUxNMDNlQ2F5aktBOVJhZ3JVbGNRQkF0cmNqN1pDY1pQQ282MDZKTXMzZkNDU0I2enFGTFRNMGlmMlJ0bXpQaURtclVPQ2xTR1JpWEJScWJtYVh4TldtM2VfYXRlQWhWTy1LbVBTVmZVT0FiVzJKU0lwRDgxM0xsdmZxTVhPNHhuOC1KcTUzSmNfN01xWWx4Z21BM2djelVaUHNGNlFvYV9DUFQxdlh6cWF3?oc=5)
 
 ---
 

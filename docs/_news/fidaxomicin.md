@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Fidaxomicin. 9 indications prédites."
 permalink: /news/fidaxomicin/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Actualités sur Fidaxomicin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Fidaxomicin ?">
-<strong>Fidaxomicin</strong> compte actuellement <strong>7 articles d’actualité</strong> et 9 indications prédites.
+<strong>Fidaxomicin</strong> compte actuellement <strong>8 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Cette page associe les indications prédites par l’IA pour Fidaxomicin aux der
 <p><a href="{{ '/drugs/fidaxomicin/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (7)
+## Actualités associées (8)
+
+### [Noël à Orgelet 2026 : un après-midi festif en famille](https://news.google.com/rss/articles/CBMihgFBVV95cUxPcDFYSm9uVWhqRmdidk5LTHlwaFVrc0tKRFpUZWU2RXBJc0wyREQ1M0NMN3JUbG5PXy1tb3pvaUVrc0NVNmROTEhpcVNVLWJsWXBlZkF3M2NxZkd6dW9fbWJVYU5PMGtyQ0phT1l3MmR0RUs0cW8ycUZhS3JrSEF3M3Bxd0Rxdw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">orgelet</span>
+
+<span class="news-basis">Lien: “orgelet” → indication prédite «&nbsp;hordeolum&nbsp;» (L5)</span>
+
+Source: [Hebdo39](https://news.google.com/rss/articles/CBMihgFBVV95cUxPcDFYSm9uVWhqRmdidk5LTHlwaFVrc0tKRFpUZWU2RXBJc0wyREQ1M0NMN3JUbG5PXy1tb3pvaUVrc0NVNmROTEhpcVNVLWJsWXBlZkF3M2NxZkd6dW9fbWJVYU5PMGtyQ0phT1l3MmR0RUs0cW8ycUZhS3JrSEF3M3Bxd0Rxdw?oc=5)
+
+---
 
 ### [Orgelet. Le Séquanie Brass Band recrute des musiciens : « Tout le monde est le bienvenu » - Le Progrès](https://news.google.com/rss/articles/CBMixAFBVV95cUxNcUhxeGpjTkwyRURJaUx2TDJPUENsRFQtSkIwbEZ6bi1kNDY2QUFaSlo1TktzYlk5NUVYdmNCbHlHbktCTkdBMkcwaktfSUdUVWpOcm95VWhHXzFZOTB4Zk1LWGtlM29veDBLU1c4SGdWZldRMWlNQWNmclZaZnY2aExfZnhvVkNuR3dXcmhnclYxVGgzMi15LXRwaWlpaEVWZ180azRFM3M0OGJYNHQxeGYwQkNhaC1uTWo3ZWdpVjJyRkhS?oc=5)
 

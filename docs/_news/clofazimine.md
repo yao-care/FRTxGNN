@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Clofazimine. 3 indications prédites."
 permalink: /news/clofazimine/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-17
 ---
 
 # Actualités sur Clofazimine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Clofazimine ?">
-<strong>Clofazimine</strong> compte actuellement <strong>22 articles d’actualité</strong> et 3 indications prédites.
+<strong>Clofazimine</strong> compte actuellement <strong>31 articles d’actualité</strong> et 3 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,97 @@ Cette page associe les indications prédites par l’IA pour Clofazimine aux der
 <p><a href="{{ '/drugs/clofazimine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (22)
+## Actualités associées (31)
+
+### [Cameroun : Malachie Manaouda sollicite les entreprises pour financer la lutte contre le VIH, le paludisme et la tuberculose - Cameroun Actuel](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPYndIZEpSZktadVRTQzlRZzBob0tVSXMxekhXSGVERjJRTG93YVhBMnBqeGNJeDVhWmg3OVQwdERQRzZLZHBlVFFuYUNnSVQ4eXR3QWNaQWFXbFJGUDlvRUlwQzZnZXBMZHZGQ3NlMS1KWEk4bnVtcGNsZzRHd2x5OERqR2JLdGVfNlItV1V1dFVBWHlMYTFwRW9pUHZmel9CVndoY2JFZFloMDdmM3pRM09Ja015WURoV0tpc2M0aE1nUXo1LWNiNU9tNjRFVDhoejZwcE4zbFRORU9pY29VcmNB?oc=5)
+
+2026-12-16 <span class="news-indication-tag">paludisme</span>
+
+<span class="news-basis">Lien: “paludisme” → indication prédite «&nbsp;malaria&nbsp;» (L5)</span>
+
+Source: [Cameroun Actuel](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPYndIZEpSZktadVRTQzlRZzBob0tVSXMxekhXSGVERjJRTG93YVhBMnBqeGNJeDVhWmg3OVQwdERQRzZLZHBlVFFuYUNnSVQ4eXR3QWNaQWFXbFJGUDlvRUlwQzZnZXBMZHZGQ3NlMS1KWEk4bnVtcGNsZzRHd2x5OERqR2JLdGVfNlItV1V1dFVBWHlMYTFwRW9pUHZmel9CVndoY2JFZFloMDdmM3pRM09Ja015WURoV0tpc2M0aE1nUXo1LWNiNU9tNjRFVDhoejZwcE4zbFRORU9pY29VcmNB?oc=5)
+
+---
+
+### [Burkina Faso : le chercheur Halidou Tinto primé pour ses travaux sur le paludisme](https://news.google.com/rss/articles/CBMipwFBVV95cUxOQlJTSnBzRHEybzlBOG1tTTBBZ1RrOVA0OVBsTm80alpteU5vS3k1XzItZUdYVUduRHd0NUhkcWRkTzJVdm9xMTAtdjlkbk1XbnVFdkNteFRRMTZoMUZjbWhaZzRtc2VhdXltTWJWX3BQUnZPME1nMWxHR2dTNXpfNEVkOXNFdWRNMm9RTkYwOTFEcUlHNUFoVU5ZUGNfV2NOLS1TQnNBdw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">paludisme</span>
+
+<span class="news-basis">Lien: “paludisme” → indication prédite «&nbsp;malaria&nbsp;» (L5)</span>
+
+Source: [Ouestaf.com](https://news.google.com/rss/articles/CBMipwFBVV95cUxOQlJTSnBzRHEybzlBOG1tTTBBZ1RrOVA0OVBsTm80alpteU5vS3k1XzItZUdYVUduRHd0NUhkcWRkTzJVdm9xMTAtdjlkbk1XbnVFdkNteFRRMTZoMUZjbWhaZzRtc2VhdXltTWJWX3BQUnZPME1nMWxHR2dTNXpfNEVkOXNFdWRNMm9RTkYwOTFEcUlHNUFoVU5ZUGNfV2NOLS1TQnNBdw?oc=5)
+
+---
+
+### [L'OMS confirme l'éradication du paludisme au Bhoutan](https://news.google.com/rss/articles/CBMigwFBVV95cUxPbWpURUxFa0Y2eG9uMkJUU211T3FKWVd2WlE4aEZTYVlKNlROeWpoWkZLLVg5cWRzcEtQNkJ3S3RacHdvZkRQSDNCSTBKZ2dQY2xySC00WV9ZRUp1bjdRSnJhWk1Lc19NcU5ja0RmSGx5akhwOHNrVzdFQzVqMnBuMVhaVQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">paludisme</span>
+
+<span class="news-basis">Lien: “paludisme” → indication prédite «&nbsp;malaria&nbsp;» (L5)</span>
+
+Source: [Ouragan.cd](https://news.google.com/rss/articles/CBMigwFBVV95cUxPbWpURUxFa0Y2eG9uMkJUU211T3FKWVd2WlE4aEZTYVlKNlROeWpoWkZLLVg5cWRzcEtQNkJ3S3RacHdvZkRQSDNCSTBKZ2dQY2xySC00WV9ZRUp1bjdRSnJhWk1Lc19NcU5ja0RmSGx5akhwOHNrVzdFQzVqMnBuMVhaVQ?oc=5) · [DHnet](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOS1N2WEdCcTVpc2ZhcTBHU1BMSTNFR0xVVldmV0NvYmVWdDg0OVlPaEczLTlHYUJBXzRjZlI3cHpkdVBHMk9tVGkyQ1BQZGQydmpGYmRCa2N3WF84bTNrdFh2YzFaSkJiZ3U3ZFpqaTJpbFh2MTJXUDM2ZUxuZ2YwcDV0cDBFX0tSMEtLTVEtSDNwOHVoUExyb1N5eDZYblhQLVJpS1dCVjFQM2NnMEswVjFyV1UwbUw5bGdwX1hHY05XcFQ0MF95Yw?oc=5)
+
+---
+
+### [Meheba (Zambie) : face à la recrudescence du paludisme, le HCR distribue des moustiquaires aux réfugiés - SOS Médias Burundi](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPeVNZQ2pMTmZUNkJsS05qMjYyUmdqeXpGekJLSEFLWlFOcndkZll5UlhwV3FQUFdOcTc0cnlWYms4MjNPUndJNzNDSHZXUTBlanlYMnQ2V3liR0pDS25zeWx3STh6SDUxb1pSM25IM2tJYWRUbjBBTVd0MmhmNDNmQVg2VnVVeTBZdnJNa0llbFNfNFhFNmhjSUFUOUxncUhTTkJlWXREVG52amVfT1JBUDYtYzVPNHUtUXJPLTRONHU1VGVUZkZmaXhxcFE2Z3lkNWtUSVNZbTQ5Z0E?oc=5)
+
+2026-12-15 <span class="news-indication-tag">paludisme</span>
+
+<span class="news-basis">Lien: “paludisme” → indication prédite «&nbsp;malaria&nbsp;» (L5)</span>
+
+Source: [SOS Médias Burundi](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPeVNZQ2pMTmZUNkJsS05qMjYyUmdqeXpGekJLSEFLWlFOcndkZll5UlhwV3FQUFdOcTc0cnlWYms4MjNPUndJNzNDSHZXUTBlanlYMnQ2V3liR0pDS25zeWx3STh6SDUxb1pSM25IM2tJYWRUbjBBTVd0MmhmNDNmQVg2VnVVeTBZdnJNa0llbFNfNFhFNmhjSUFUOUxncUhTTkJlWXREVG52amVfT1JBUDYtYzVPNHUtUXJPLTRONHU1VGVUZkZmaXhxcFE2Z3lkNWtUSVNZbTQ5Z0E?oc=5)
+
+---
+
+### [Paludisme : les femmes enceintes et les nouveau-nés au cœur d'une campagne de sensibilisation - Gabon Media Time](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQVdGblZNbnNhZ3lGY3pCMU1za1ljeFJXblZrdnJLYjYySjFHVGVZU3Z0RkxFdFFiTkNubXZzTWhLeXkwbUNNa3hlUzJaNzV1amsxOE1OUUJCMjhpRGktb1ZpbGFTbmM1VDFuRExrLWNMcVU3ZzVoUjA5Y0pxM1F6S3NyS0R3VDFHNzdMQjdiUmQzdFZ3UzJUUnR2R0U4anpmcWR5U0NIN1JzeXdmUVgxaG5IVXVFQ2twaFg4?oc=5)
+
+2026-12-15 <span class="news-indication-tag">paludisme</span>
+
+<span class="news-basis">Lien: “paludisme” → indication prédite «&nbsp;malaria&nbsp;» (L5)</span>
+
+Source: [Gabon Media Time](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQVdGblZNbnNhZ3lGY3pCMU1za1ljeFJXblZrdnJLYjYySjFHVGVZU3Z0RkxFdFFiTkNubXZzTWhLeXkwbUNNa3hlUzJaNzV1amsxOE1OUUJCMjhpRGktb1ZpbGFTbmM1VDFuRExrLWNMcVU3ZzVoUjA5Y0pxM1F6S3NyS0R3VDFHNzdMQjdiUmQzdFZ3UzJUUnR2R0U4anpmcWR5U0NIN1JzeXdmUVgxaG5IVXVFQ2twaFg4?oc=5)
+
+---
+
+### [Burkina Faso : la prévention saisonnière du paludisme élargie à titre pilote aux 5-9 ans - Bénin Web TV](https://news.google.com/rss/articles/CBMirgFBVV95cUxOdVdHWEsxQVVEUmFORUxBNkZtY2F1RjBKZklZMTVsOHI2eU01bnYyZllRbzlxWmFFamNlaUtkU1Y2V2xxeW9Hdm5GR0EycmZBbE1HZUhhQTBUVC1pTEIyWUM0eTBNb2RNUS1XTFFtSU1keFc4dGlEUU1oYk9FUm5uX2ZHOXFJQmZHWWZMN0dYbXEtYm5yYlB1OUFRcHRoV2UzejlVTkZHcTg2eDh3MXc?oc=5)
+
+2026-12-15 <span class="news-indication-tag">paludisme</span>
+
+<span class="news-basis">Lien: “paludisme” → indication prédite «&nbsp;malaria&nbsp;» (L5)</span>
+
+Source: [Bénin Web TV](https://news.google.com/rss/articles/CBMirgFBVV95cUxOdVdHWEsxQVVEUmFORUxBNkZtY2F1RjBKZklZMTVsOHI2eU01bnYyZllRbzlxWmFFamNlaUtkU1Y2V2xxeW9Hdm5GR0EycmZBbE1HZUhhQTBUVC1pTEIyWUM0eTBNb2RNUS1XTFFtSU1keFc4dGlEUU1oYk9FUm5uX2ZHOXFJQmZHWWZMN0dYbXEtYm5yYlB1OUFRcHRoV2UzejlVTkZHcTg2eDh3MXc?oc=5)
+
+---
+
+### [Lutte contre le paludisme au Bénin : pourquoi dormir sous moustiquaires imprégnées ne donne pas le cancer selon le gouvernement](https://news.google.com/rss/articles/CBMihgJBVV95cUxNMmp5akI3TmxUNDAxUGRyMXZWZWZSaTcwWU9HOU5VRUdjaUlqcW9Md2J5U05wTGN1WFhJWW1qeFItMEVmUVAwR3NqU3pPMmN4SXlZaVJ4aGFEMkdTZ1Y3SXk2NGJydmtjdWRyOVE4V1B5RS1KMkM5STBTR1YxeUpsanFzb1ZBeXVXUXVxamdGN1dmUXc1ZGpDUUVXejVVUGpkb1BXVEZ1akdZRi1kWWRIUHUtWmV6ZldISjdGa0hCMTREdlVabGptTkQtbDdiN19tTjVFZlhMdHB6TUM2Z1JJTnVJLS1ac2diNFR5cXBERXdQeU9PNW9kMl8ydTVacEdTRUZVOFR3?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">paludisme</span>
+
+<span class="news-basis">Lien: “paludisme” → indication prédite «&nbsp;malaria&nbsp;» (L5)</span>
+
+Source: [Banouto.bj](https://news.google.com/rss/articles/CBMihgJBVV95cUxNMmp5akI3TmxUNDAxUGRyMXZWZWZSaTcwWU9HOU5VRUdjaUlqcW9Md2J5U05wTGN1WFhJWW1qeFItMEVmUVAwR3NqU3pPMmN4SXlZaVJ4aGFEMkdTZ1Y3SXk2NGJydmtjdWRyOVE4V1B5RS1KMkM5STBTR1YxeUpsanFzb1ZBeXVXUXVxamdGN1dmUXc1ZGpDUUVXejVVUGpkb1BXVEZ1akdZRi1kWWRIUHUtWmV6ZldISjdGa0hCMTREdlVabGptTkQtbDdiN19tTjVFZlhMdHB6TUM2Z1JJTnVJLS1ac2diNFR5cXBERXdQeU9PNW9kMl8ydTVacEdTRUZVOFR3?oc=5)
+
+---
+
+### [Évolution : comment le paludisme a façonné les premières populations humaines - The Conversation](https://news.google.com/rss/articles/CBMirwFBVV95cUxQcTRUeGMyY05IR3NYM1hrb1J3RW1XMG40MENTa1Y4REVONjI2OGlQLXBWS1VTSm03UVdVdWxxNzBySFh0MC1sOXBxeDJ0WklROHhPWFpNMFRwb2g1Tl9JRjM1ZnVaVkFQRXhXZTFOUXRWUk01ZFcxb0hCd0ZWTmVuUTdvdENDZkphTHVkc0JQY0RDN3lUVEZEQ0tKdmFUTG5yNmp3eE4xdjNjZExIZGFB?oc=5)
+
+2026-12-15 <span class="news-indication-tag">paludisme</span>
+
+<span class="news-basis">Lien: “paludisme” → indication prédite «&nbsp;malaria&nbsp;» (L5)</span>
+
+Source: [The Conversation](https://news.google.com/rss/articles/CBMirwFBVV95cUxQcTRUeGMyY05IR3NYM1hrb1J3RW1XMG40MENTa1Y4REVONjI2OGlQLXBWS1VTSm03UVdVdWxxNzBySFh0MC1sOXBxeDJ0WklROHhPWFpNMFRwb2g1Tl9JRjM1ZnVaVkFQRXhXZTFOUXRWUk01ZFcxb0hCd0ZWTmVuUTdvdENDZkphTHVkc0JQY0RDN3lUVEZEQ0tKdmFUTG5yNmp3eE4xdjNjZExIZGFB?oc=5)
+
+---
+
+### [Paludisme : 634 000 morts en 2025, l’OMS s’inquiète de la résistance du parasite aux traitements](https://news.google.com/rss/articles/CBMi3gFBVV95cUxObzJLMG5SQXNxdmJ0OVlVWDRvd0pPbFhMVnhWeHlVOFlPNUNDRkw0OUlrMHNjQnNZZ3hlZm5vQlVsdll2VWEwdnYxVTJyR0hqa0ZDclFGZURvQ210QlhaaEhnNXFlMXkxb0tZbkVyNHJPNkx2NjdqN2g4ZUVpSkQwc2luZnRkNXRxU3pSODA1Qkw4RE1XMWYtVl9Xa05EN2pJNG1OZVhUNDBGMDVMQTFiVmNBVTBqTUVQRUNlcHp2VEw0MEQ4dVB0T2JneU9kaGRFakpyYzUyOEZxMUFFNUE?oc=5)
+
+2026-12-13 <span class="news-indication-tag">paludisme</span>
+
+<span class="news-basis">Lien: “paludisme” → indication prédite «&nbsp;malaria&nbsp;» (L5)</span>
+
+Source: [Doctissimo](https://news.google.com/rss/articles/CBMi3gFBVV95cUxObzJLMG5SQXNxdmJ0OVlVWDRvd0pPbFhMVnhWeHlVOFlPNUNDRkw0OUlrMHNjQnNZZ3hlZm5vQlVsdll2VWEwdnYxVTJyR0hqa0ZDclFGZURvQ210QlhaaEhnNXFlMXkxb0tZbkVyNHJPNkx2NjdqN2g4ZUVpSkQwc2luZnRkNXRxU3pSODA1Qkw4RE1XMWYtVl9Xa05EN2pJNG1OZVhUNDBGMDVMQTFiVmNBVTBqTUVQRUNlcHp2VEw0MEQ4dVB0T2JneU9kaGRFakpyYzUyOEZxMUFFNUE?oc=5)
+
+---
 
 ### [Paludisme : comment les parasites résistants échappent-ils au filtre de la rate ? - Salle de presse de l'Inserm](https://news.google.com/rss/articles/CBMirgFBVV95cUxQaGVWVUFXUHRjRmZLN2RTeGJhdFVMYTRwbFo1YThMZmUxaVpGSVhOeF9LZUMzYV9PRjdJdWhKMXpWcEpyc0dUU2daRVRlWFRlZG5wa3Q3VUpNNkZrM2VmSnk3MTF6cHB6YzlrRHlRNkRGcVczVkN5c0lvRlJQVG5WdWQyTlJRVnllWndJY3d4bk1fcDdkLXNVYV9MNWpqNDc5UDJKMXZYc0dUdHQteVE?oc=5)
 
