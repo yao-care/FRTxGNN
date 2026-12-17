@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Chlorobutanol. 9 indications prédites."
 permalink: /news/chlorobutanol/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # Actualités sur Chlorobutanol
@@ -42,6 +42,16 @@ Cette page associe les indications prédites par l’IA pour Chlorobutanol aux d
 </div>
 
 ## Actualités associées (50)
+
+### [La dysfonction érectile et une faible production de spermatozoïdes peuvent être des signes de problèmes de santé graves - Noovo Info](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPOUtJdDlBTFRsempKRmFPSG1XUEdENXNoR1FSOGxZQ1RtRkpqX01wVnl0UVFXd1c2NXVpNWxoWkdSQkNudmJfa3gxc2tGdjFETTl1QUxSZUZfZVd1NmxMU1k2QUFWT0pLaE9QMWhsMUlVbGtndHhDamZTQ0ZDVmR2SzVwSXlwQ0llckFhb2gtU2pPOVZVXzZ6Z2tiTWVodGdjd1BuaS0xeHNIQjl5d0hoZ0FHUkdmMmNzbGZZQXo2YTFJc3B2djdYS0lYWUR2YmQ3c014dUJLLWxlVFJyYVlHclVDaXI4SHA3VWRCeExvaFg5R09rbVFDSWJ6RQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Dysfonction érectile</span>
+
+<span class="news-basis">Lien: “Dysfonction érectile” → indication prédite «&nbsp;Dysfonction érectile (erectile dysfunction (disease))&nbsp;» (L5)</span>
+
+Source: [Noovo Info](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPOUtJdDlBTFRsempKRmFPSG1XUEdENXNoR1FSOGxZQ1RtRkpqX01wVnl0UVFXd1c2NXVpNWxoWkdSQkNudmJfa3gxc2tGdjFETTl1QUxSZUZfZVd1NmxMU1k2QUFWT0pLaE9QMWhsMUlVbGtndHhDamZTQ0ZDVmR2SzVwSXlwQ0llckFhb2gtU2pPOVZVXzZ6Z2tiTWVodGdjd1BuaS0xeHNIQjl5d0hoZ0FHUkdmMmNzbGZZQXo2YTFJc3B2djdYS0lYWUR2YmQ3c014dUJLLWxlVFJyYVlHclVDaXI4SHA3VWRCeExvaFg5R09rbVFDSWJ6RQ?oc=5)
+
+---
 
 ### [José Miguel Láinez recommande de maintenir les routines de repas et de sommeil pour éviter les migraines à Noël](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUGdFQ3V6YmNxUy1sM1NBY1FkNzZ4UkU5ODBZdTBnOE1xc2pFcGdCSkhOdHI1TkphYml0a1JyaEZoM1V3RU4xd2ppcVFhSU9ReHphVDRiUjNmYmpmWW96VzQ3YzkzaFpZd1JYUlo1NTVDd3hUT1hocFBrZXRLNlhNaFpWcS1XeHpyZXdJUkFoN09nc0FPU0pUUUY0Qjc5Y0Z3X2lGOGVyaWVRSWh4UlBvZWZPekFseTZHRHc1ZTRJcGF5cC1ESWROYzUxZFRSd2dsZnlscFBObURXVDZPZldR0gHkAUFVX3lxTFBNVEx4aTlvd09FdkdiTkx5Wk5CMTZ3OHViRE50NEgxbFhmTHhzNGhHM0hSaTRxTDUxRnp6ZkczNURqVldINHUzZ1h0M3ItTzNPZUtUYWtBRWpxeGVvZ1Jwdzg0VDhPekpBM25zdUhYQldkRktkbERFVnhJTXNhMHpLUkJveF9VRHNuUXpUbVZEMEdZM2dGcGRVeXdhMG5CclRqTEhxRzFRRWZSTmRReG9tSUljbmdTYXZvalRvMEFfTjFZNHZUcTQwMUZ2UDlBRDI4cU5WS3BNNE14QzRPeHJXcnAyUA?oc=5)
 
@@ -530,16 +540,6 @@ Source: [Actu.fr](https://news.google.com/rss/articles/CBMiygFBVV95cUxNQWxHVkIxZ
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbmJxemJtQ3BfZ1JkMTNWSERWMlJYTnM5bmUwcnE3RGhzYTFoWVdmQ0xEMTA3OS1OS2o3N2tlLW5nRVNQOEZpWEo1SUN3SnhGQkE0b0FRbHNpTk9tWi1lVHFBMEg5cFV3YnVhT2pYemk0SUtsVGE4T2dJemFEbngzakQzY2RFZHdkNzFYeGdSUDZlUQ?oc=5)
-
----
-
-### [Face aux divagations d’animaux, la maire de Boutenac entre impuissance et sentiment d’abandon](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVm5qck1scjAwX2ZLLXEtWTEyZUtGMlpKM0toME9yLVVJZHhtZElTUGVxX0FaOXBnT096enN5ei1Pa0RucUtkNkZIU0lpMHVRZThJaUlZemx6N0F1TC1OdDI1bEZKZzJpSjBaemNNay13RVRLWWhySEJFQVJ3Ym9rd1hiUEpBODBkOWhQWE9xaG5kYjVlTUtfR0hRSkVnNlJKVW1NeFpVSGt0MTczMUpuR3lpZzJwOEw4Y3MyNGl6QmRsLWJqQVpUa1hYMDgxX21FZ3JzQ2Utc3NuZw?oc=5)
-
-2026-12-05 <span class="news-indication-tag">impuissance</span>
-
-<span class="news-basis">Lien: “impuissance” → indication prédite «&nbsp;Dysfonction érectile (erectile dysfunction (disease))&nbsp;» (L5)</span>
-
-Source: [L'Indépendant](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVm5qck1scjAwX2ZLLXEtWTEyZUtGMlpKM0toME9yLVVJZHhtZElTUGVxX0FaOXBnT096enN5ei1Pa0RucUtkNkZIU0lpMHVRZThJaUlZemx6N0F1TC1OdDI1bEZKZzJpSjBaemNNay13RVRLWWhySEJFQVJ3Ym9rd1hiUEpBODBkOWhQWE9xaG5kYjVlTUtfR0hRSkVnNlJKVW1NeFpVSGt0MTczMUpuR3lpZzJwOEw4Y3MyNGl6QmRsLWJqQVpUa1hYMDgxX21FZ3JzQ2Utc3NuZw?oc=5)
 
 ---
 

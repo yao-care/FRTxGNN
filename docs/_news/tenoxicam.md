@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Tenoxicam. 8 indications prédites."
 permalink: /news/tenoxicam/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Actualités sur Tenoxicam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Tenoxicam ?">
-<strong>Tenoxicam</strong> compte actuellement <strong>16 articles d’actualité</strong> et 8 indications prédites.
+<strong>Tenoxicam</strong> compte actuellement <strong>17 articles d’actualité</strong> et 8 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Cette page associe les indications prédites par l’IA pour Tenoxicam aux derni
 <p><a href="{{ '/drugs/tenoxicam/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (16)
+## Actualités associées (17)
 
 ### [Photo : L'huile d'olive pourrait également agir sur certains mécanismes impliqués dans l'alopécie androgénétique. Certains de ses composants pourraient inhiber la 5-alpha réductase, une enzyme impliquée dans la chute de cheveux. Pexels](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RN3hJNElkTzRYdWpZR0Qxby1ia1pmMXZVNTA2cW1QZ3lQTnJtM3FoWTZEd1I0TExFTDhMbURhMTdsTFNGWjhQNnVYRFFqWE9WN2MzMVdKQnFhV3RI?oc=5)
 
@@ -59,6 +59,16 @@ Source: [Purepeople](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RN3hJNE
 <span class="news-basis">Lien: “chute de cheveux” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L5)</span>
 
 Source: [Marie Claire](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbHF4UE45N19lWkZqR0NhLVRRMkh1TzFuWHI3T2txZGRvN2NLTzFYMU1hMWlacjhQMVVtdVpVblNNT2tDWk56Y3NTNWlRVS1BMlFZU2dGazI0NTQxcDh3aWNQUXJ0ZWRiSlpRRWp5T2MtamU3RkdKVDFkOWVKQVdocjJYUG9CUHRVbUFka0JZSC1zUGJtN055N3pmc0FpWkJVRGliZF9ITC0xX1BveV9KUmpwX3Q3dzVzaXVZdmI4WDk?oc=5)
+
+---
+
+### [Il était en parfaite santé lorsqu'il a soudainement ressenti un mal de tête, des vomissements, puis s'est effondré suite à la rupture d'un anévrisme cérébral.](https://news.google.com/rss/articles/CBMingFBVV95cUxNMjdZeGtvY19hUVZDOEdMTVUwQkphY3ZfZkpvWW1TX2dPNzJhZ1htUVk3UFFudzdhRlg1VHVkOVdoZlg0aEg4Wk1XUDBWZHNXOXlmNmItQmxhX0tiOVdiWFBHNzIwSFBmbUJBYWo0dmRiUDFTNEhMZEtOazBmV0RkMjhVTllpWTU4dVYyRWVUSGJLaW5sTkp3ZUhUY3RHUQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">anévrisme cérébral</span> <span class="news-indication-tag">mal de tête</span>
+
+<span class="news-basis">Lien: “mal de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxNMjdZeGtvY19hUVZDOEdMTVUwQkphY3ZfZkpvWW1TX2dPNzJhZ1htUVk3UFFudzdhRlg1VHVkOVdoZlg0aEg4Wk1XUDBWZHNXOXlmNmItQmxhX0tiOVdiWFBHNzIwSFBmbUJBYWo0dmRiUDFTNEhMZEtOazBmV0RkMjhVTllpWTU4dVYyRWVUSGJLaW5sTkp3ZUhUY3RHUQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Dihydrocodeine. 8 indications prédites."
 permalink: /news/dihydrocodeine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
 # Actualités sur Dihydrocodeine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Dihydrocodeine ?">
-<strong>Dihydrocodeine</strong> compte actuellement <strong>9 articles d’actualité</strong> et 8 indications prédites.
+<strong>Dihydrocodeine</strong> compte actuellement <strong>10 articles d’actualité</strong> et 8 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Cette page associe les indications prédites par l’IA pour Dihydrocodeine aux 
 <p><a href="{{ '/drugs/dihydrocodeine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (9)
+## Actualités associées (10)
+
+### [Il était en parfaite santé lorsqu'il a soudainement ressenti un mal de tête, des vomissements, puis s'est effondré suite à la rupture d'un anévrisme cérébral.](https://news.google.com/rss/articles/CBMingFBVV95cUxNMjdZeGtvY19hUVZDOEdMTVUwQkphY3ZfZkpvWW1TX2dPNzJhZ1htUVk3UFFudzdhRlg1VHVkOVdoZlg0aEg4Wk1XUDBWZHNXOXlmNmItQmxhX0tiOVdiWFBHNzIwSFBmbUJBYWo0dmRiUDFTNEhMZEtOazBmV0RkMjhVTllpWTU4dVYyRWVUSGJLaW5sTkp3ZUhUY3RHUQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">anévrisme cérébral</span> <span class="news-indication-tag">mal de tête</span>
+
+<span class="news-basis">Lien: “mal de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxNMjdZeGtvY19hUVZDOEdMTVUwQkphY3ZfZkpvWW1TX2dPNzJhZ1htUVk3UFFudzdhRlg1VHVkOVdoZlg0aEg4Wk1XUDBWZHNXOXlmNmItQmxhX0tiOVdiWFBHNzIwSFBmbUJBYWo0dmRiUDFTNEhMZEtOazBmV0RkMjhVTllpWTU4dVYyRWVUSGJLaW5sTkp3ZUhUY3RHUQ?oc=5)
+
+---
 
 ### [FNB Momentum : profiter des rendements sans maux de tête - Les Affaires](https://news.google.com/rss/articles/CBMilAFBVV95cUxQaWVfLXo5RV95aE9jUFNLZUwxaHdFVW5ZNUdRM2dzRjkzdXlmTFdEX1JzUC1VUF9VSkU1MUFrcWZTa0tsYUZXazVpQXFlMUd4RC1rWHhISGNHRzd3ODZZQ1ZLNER5eEgxeHV0UmNDbUFObzQyMlczNnFkbGVYNjduTTJVb25sc2k4dWpVYTBkYl96cGgz?oc=5)
 

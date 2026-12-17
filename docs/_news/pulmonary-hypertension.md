@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur Hypertension pulmonaire (pulmonary hypertension)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur Hypertension pulmonaire (pulmonary hypertension). 1 articles, 20 médicaments associés."
+description: "Actualités santé sur Hypertension pulmonaire (pulmonary hypertension). 2 articles, 20 médicaments associés."
 permalink: /news/pulmonary-hypertension/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-17
 ---
 
 # Actualités sur Hypertension pulmonaire (pulmonary hypertension)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Hypertension pulmonaire (pulmonary hypertension) ?">
-<strong>Hypertension pulmonaire (pulmonary hypertension)</strong> compte actuellement <strong>1 articles d’actualité</strong> et 20 médicaments associés.
+<strong>Hypertension pulmonaire (pulmonary hypertension)</strong> compte actuellement <strong>2 articles d’actualité</strong> et 20 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -47,7 +47,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;Hypertension 
 </ul>
 </div>
 
-## Actualités associées (1)
+## Actualités associées (2)
+
+### [La Fondation contre l’Hypertension Pulmonaire augmente le financement de PASION-HP et d’EMPATHY](https://news.google.com/rss/articles/CBMiygFBVV95cUxOcXIwWWRzSWMyYXdXV0xGX3VLWm5uekFDYnhXV2EtQ04zNk1xRkhMSHJrZEJsdElmQnNCNG95TXVtUk1ubDhDeThtcGc5UDhCb0t6cGVyZEhEdXVOR0R3alNqU25RNko1bFNQcnpCanBTMl9HMjd1ZU9jODl2Z19QQ3FYbWtKQUo1TjlDemprY19maUtxTjBQcjh3aDJEbjZBZ2V0elAyZ2o2LUZpSXBES1V3ZlMzS1hESEJFejhaOTZ5Z1p4aVozckx30gHPAUFVX3lxTFBrNHFyVGpwOEZwZWY0ZUJXel9GRVpsVWd2QUg5NTY2ck5iUVM2aXZrdXdrVjZ2Y0pjbnlWMHdoNXJ2OHV4WTA4SDVfek5OenVjTThsQjFNSDI3QXk2YUVBU2RhRTE5MUhiQkxFUmhzcVJqSDdkVkR1YVB4U3NJUkNScHdyekhwN2JGRGYxcnRPbjNaN2Q2Wjh0dDFObmZ6NHVZeG41WDZwSHRWSmVzSWVHb25vbEVFbk1jS3ZyVEJZbE5jUmNyNHJ4ZXYtUUJJbw?oc=5)
+
+2026-12-11
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMiygFBVV95cUxOcXIwWWRzSWMyYXdXV0xGX3VLWm5uekFDYnhXV2EtQ04zNk1xRkhMSHJrZEJsdElmQnNCNG95TXVtUk1ubDhDeThtcGc5UDhCb0t6cGVyZEhEdXVOR0R3alNqU25RNko1bFNQcnpCanBTMl9HMjd1ZU9jODl2Z19QQ3FYbWtKQUo1TjlDemprY19maUtxTjBQcjh3aDJEbjZBZ2V0elAyZ2o2LUZpSXBES1V3ZlMzS1hESEJFejhaOTZ5Z1p4aVozckx30gHPAUFVX3lxTFBrNHFyVGpwOEZwZWY0ZUJXel9GRVpsVWd2QUg5NTY2ck5iUVM2aXZrdXdrVjZ2Y0pjbnlWMHdoNXJ2OHV4WTA4SDVfek5OenVjTThsQjFNSDI3QXk2YUVBU2RhRTE5MUhiQkxFUmhzcVJqSDdkVkR1YVB4U3NJUkNScHdyekhwN2JGRGYxcnRPbjNaN2Q2Wjh0dDFObmZ6NHVZeG41WDZwSHRWSmVzSWVHb25vbEVFbk1jS3ZyVEJZbE5jUmNyNHJ4ZXYtUUJJbw?oc=5)
+
+---
 
 ### [La Fondation contre l’Hypertension Pulmonaire augmente le financement de PASION-HP et d’EMPATHY](https://news.google.com/rss/articles/CBMizwFBVV95cUxQazRxclRqcDhGcGVmNGVCV3pfRkVabFVndkFIOTU2NnJOYlFTNml2a3V3a1Y2dmNKY255VjB3aDVydjh1eFkwOEg1X3pOTnp1Y004bEIxTUgyN0F5NmFFQVNkYUUxOTFIYkJMRVJoc3FSakg3ZFZEdWFQeFNzSVJDUnB3cnpIcDdiRkRmMXJ0T24zWjdkNlo4dHQxTm5mejR1WXhuNVg2cEh0Vkplc0llR29ub2xFRW5NY0t2clRCWWxOY1JjcjRyeGV2LVFCSW_SAc8BQVVfeXFMUGs0cXJUanA4RnBlZjRlQld6X0ZFWmxVZ3ZBSDk1NjZyTmJRUzZpdmt1d2tWNnZjSmNueVYwd2g1cnY4dXhZMDhINV96Tk56dWNNOGxCMU1IMjdBeTZhRUFTZGFFMTkxSGJCTEVSaHNxUmpIN2RWRHVhUHhTc0lSQ1Jwd3J6SHA3YkZEZjFydE9uM1o3ZDZaOHR0MU5uZno0dVl4bjVYNnBIdFZKZXNJZUdvbm9sRUVuTWNLdnJUQllsTmNSY3I0cnhldi1RQklv?oc=5)
 

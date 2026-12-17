@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Cyclosporine. 7 indications prédites."
 permalink: /news/cyclosporine/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-17
 ---
 
 # Actualités sur Cyclosporine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Cyclosporine ?">
-<strong>Cyclosporine</strong> compte actuellement <strong>3 articles d’actualité</strong> et 7 indications prédites.
+<strong>Cyclosporine</strong> compte actuellement <strong>4 articles d’actualité</strong> et 7 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Cette page associe les indications prédites par l’IA pour Cyclosporine aux de
 <p><a href="{{ '/drugs/cyclosporine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (3)
+## Actualités associées (4)
+
+### [Il était en parfaite santé lorsqu'il a soudainement ressenti un mal de tête, des vomissements, puis s'est effondré suite à la rupture d'un anévrisme cérébral.](https://news.google.com/rss/articles/CBMingFBVV95cUxNMjdZeGtvY19hUVZDOEdMTVUwQkphY3ZfZkpvWW1TX2dPNzJhZ1htUVk3UFFudzdhRlg1VHVkOVdoZlg0aEg4Wk1XUDBWZHNXOXlmNmItQmxhX0tiOVdiWFBHNzIwSFBmbUJBYWo0dmRiUDFTNEhMZEtOazBmV0RkMjhVTllpWTU4dVYyRWVUSGJLaW5sTkp3ZUhUY3RHUQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">anévrisme cérébral</span> <span class="news-indication-tag">mal de tête</span>
+
+<span class="news-basis">Lien: “anévrisme cérébral” → indication prédite «&nbsp;brain aneurysm&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxNMjdZeGtvY19hUVZDOEdMTVUwQkphY3ZfZkpvWW1TX2dPNzJhZ1htUVk3UFFudzdhRlg1VHVkOVdoZlg0aEg4Wk1XUDBWZHNXOXlmNmItQmxhX0tiOVdiWFBHNzIwSFBmbUJBYWo0dmRiUDFTNEhMZEtOazBmV0RkMjhVTllpWTU4dVYyRWVUSGJLaW5sTkp3ZUhUY3RHUQ?oc=5)
+
+---
 
 ### [Victime d'une rupture d'anévrisme à 65 ans, ce musicien emblémati ... - Télé Star](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZmd1bXlQcWNwMkMxVkdNdmxWYlpnalJWNHVGdXduemtlY0JhQlpDTkF0dmcyZ21nOVUxM0ZJUzBsWm9KSDRHd2ZwSTJJcnJZcFFtOVhydC0xMU1xd1d6Y3lFcXY3OUdyRUpkbDAwMkhFa1BjLWdmTUJQT2t0SllWejhPRjRuMDRwbE1xQ3V2SU5YWEFfQUJpNXZpa0FRbGszTmpvSDdiVVNXQk1PeGViVmZaT3ZJT3dENkZSYWxlbkoxTzNtdzNoOFpOVTNxYXFmRHd5OS05U0trSldyRUZiV2VsYXhyLVN6WFFF?oc=5)
 

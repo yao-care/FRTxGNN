@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Methocarbamol. 10 indications prédites."
 permalink: /news/methocarbamol/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Actualités sur Methocarbamol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Methocarbamol ?">
-<strong>Methocarbamol</strong> compte actuellement <strong>6 articles d’actualité</strong> et 10 indications prédites.
+<strong>Methocarbamol</strong> compte actuellement <strong>8 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Cette page associe les indications prédites par l’IA pour Methocarbamol aux d
 <p><a href="{{ '/drugs/methocarbamol/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (6)
+## Actualités associées (8)
 
 ### [Une piqûre d'abeille a provoqué un choc anaphylactique chez un homme de 91 ans.](https://news.google.com/rss/articles/CBMif0FVX3lxTE1VWHFJX1BRRHFwLXVhUFBYQ1p1cWRXUHRyTEY1T1hfN3VZcWc0SjJhUFBJT1ZWT3o5azhpeGl4UkpHVTV3MGxqeW13SFc1QUlsR3BwMkc0V1F3WG1BMFZsWFphbFV6bHNuZnVEd3VfRWpaLVdoSDFJTFpHVWVvbTQ?oc=5)
 
@@ -64,6 +64,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE00MlpZRG
 
 ---
 
+### [Chroniqueuse sportive Évelyne Audet | 17 heures à l’urgence pour une conjonctivite - 107.7 Estrie](https://news.google.com/rss/articles/CBMihgFBVV95cUxQVWRGZmhaVmxxOEx4NDVDQjRlWVhiN2JuRmJ5RWV3SXBpZzZNWHNrS2lobUdEVldVMHQyNExORkJrRExYY09ONmhVQVhkYnlUNk1ONGZPdXNmS0paamoxNk1hM3U5c0xhU01qR2pRMXJxR3FoeExkTmhUcmpiS0hhU1ZoaTJJdw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Conjonctivite</span>
+
+<span class="news-basis">Lien: “Conjonctivite” → indication prédite «&nbsp;Conjonctivite (conjunctivitis)&nbsp;» (L5)</span>
+
+Source: [107.7 Estrie](https://news.google.com/rss/articles/CBMihgFBVV95cUxQVWRGZmhaVmxxOEx4NDVDQjRlWVhiN2JuRmJ5RWV3SXBpZzZNWHNrS2lobUdEVldVMHQyNExORkJrRExYY09ONmhVQVhkYnlUNk1ONGZPdXNmS0paamoxNk1hM3U5c0xhU01qR2pRMXJxR3FoeExkTmhUcmpiS0hhU1ZoaTJJdw?oc=5)
+
+---
+
 ### [Bilan sanguin de l'uvéite : ce qu'une deuxième poussée change - Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMijgFBVV95cUxOSk1LMVk5UzNyTmlwc203cTJVNF9tY0gxNkRJekVzUlVmRi04ZXhjM3Fka3QzMHRXaXhuM1hMU1AwODJ2MlFOWm5BSFJESl9GLVh1QzRTVTE5Szk3aVpMZHFkY3kyT0JJc0VxOW5KUlh3ZFA4QjFsdnl6RDE5OExtRl81NEpmMHVHX0JfN2NR?oc=5)
 
 2026-12-14 <span class="news-indication-tag">uvéite</span>
@@ -71,6 +81,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE00MlpZRG
 <span class="news-basis">Lien: “uvéite” → indication prédite «&nbsp;uveitis&nbsp;» (L5)</span>
 
 Source: [Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMijgFBVV95cUxOSk1LMVk5UzNyTmlwc203cTJVNF9tY0gxNkRJekVzUlVmRi04ZXhjM3Fka3QzMHRXaXhuM1hMU1AwODJ2MlFOWm5BSFJESl9GLVh1QzRTVTE5Szk3aVpMZHFkY3kyT0JJc0VxOW5KUlh3ZFA4QjFsdnl6RDE5OExtRl81NEpmMHVHX0JfN2NR?oc=5)
+
+---
+
+### [L'animatrice Evelyne Audet fait un cri du coeur après avoir passé 17 heures à l’urgence pour une conjonctivite - Petit Petit Gamin](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZ2k0MnNtem9fSHJDZmNRSm0xRTZ5Y3FMUVRraG92b1luWk5kTnNQQV90XzNSdE43V1piMk8zcWhCQjJnY2ZXNGhTaFIxMmlVZU14UHZZUDdGRFo5VTJyOXhCbUZZTUVna1R1UnpXYnU0SjB1TzhvYXY4bXR0WnE1LUltT0xBRHlRWjA2eTZxVEFqWjZLR3pBVjZZdXVqQ05qNmZEVnZvR3hna2xGTlEwWm9jQTNNaGpySGs1a2pQR2otb2ZaOF9hVGZfSUtSaXNDYi1hLTlSY3dTUzZmV290ZkZVQ3c4SFE?oc=5)
+
+2026-12-12 <span class="news-indication-tag">Conjonctivite</span>
+
+<span class="news-basis">Lien: “Conjonctivite” → indication prédite «&nbsp;Conjonctivite (conjunctivitis)&nbsp;» (L5)</span>
+
+Source: [Petit Petit Gamin](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZ2k0MnNtem9fSHJDZmNRSm0xRTZ5Y3FMUVRraG92b1luWk5kTnNQQV90XzNSdE43V1piMk8zcWhCQjJnY2ZXNGhTaFIxMmlVZU14UHZZUDdGRFo5VTJyOXhCbUZZTUVna1R1UnpXYnU0SjB1TzhvYXY4bXR0WnE1LUltT0xBRHlRWjA2eTZxVEFqWjZLR3pBVjZZdXVqQ05qNmZEVnZvR3hna2xGTlEwWm9jQTNNaGpySGs1a2pQR2otb2ZaOF9hVGZfSUtSaXNDYi1hLTlSY3dTUzZmV290ZkZVQ3c4SFE?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Streptomycin. 10 indications prédites."
 permalink: /news/streptomycin/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-17
 ---
 
 # Actualités sur Streptomycin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Streptomycin ?">
-<strong>Streptomycin</strong> compte actuellement <strong>1 articles d’actualité</strong> et 10 indications prédites.
+<strong>Streptomycin</strong> compte actuellement <strong>3 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Cette page associe les indications prédites par l’IA pour Streptomycin aux de
 <p><a href="{{ '/drugs/streptomycin/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (1)
+## Actualités associées (3)
+
+### [Chroniqueuse sportive Évelyne Audet | 17 heures à l’urgence pour une conjonctivite - 107.7 Estrie](https://news.google.com/rss/articles/CBMihgFBVV95cUxQVWRGZmhaVmxxOEx4NDVDQjRlWVhiN2JuRmJ5RWV3SXBpZzZNWHNrS2lobUdEVldVMHQyNExORkJrRExYY09ONmhVQVhkYnlUNk1ONGZPdXNmS0paamoxNk1hM3U5c0xhU01qR2pRMXJxR3FoeExkTmhUcmpiS0hhU1ZoaTJJdw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Conjonctivite</span>
+
+<span class="news-basis">Lien: “Conjonctivite” → indication prédite «&nbsp;Conjonctivite (conjunctivitis)&nbsp;» (L4)</span>
+
+Source: [107.7 Estrie](https://news.google.com/rss/articles/CBMihgFBVV95cUxQVWRGZmhaVmxxOEx4NDVDQjRlWVhiN2JuRmJ5RWV3SXBpZzZNWHNrS2lobUdEVldVMHQyNExORkJrRExYY09ONmhVQVhkYnlUNk1ONGZPdXNmS0paamoxNk1hM3U5c0xhU01qR2pRMXJxR3FoeExkTmhUcmpiS0hhU1ZoaTJJdw?oc=5)
+
+---
+
+### [L'animatrice Evelyne Audet fait un cri du coeur après avoir passé 17 heures à l’urgence pour une conjonctivite - Petit Petit Gamin](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZ2k0MnNtem9fSHJDZmNRSm0xRTZ5Y3FMUVRraG92b1luWk5kTnNQQV90XzNSdE43V1piMk8zcWhCQjJnY2ZXNGhTaFIxMmlVZU14UHZZUDdGRFo5VTJyOXhCbUZZTUVna1R1UnpXYnU0SjB1TzhvYXY4bXR0WnE1LUltT0xBRHlRWjA2eTZxVEFqWjZLR3pBVjZZdXVqQ05qNmZEVnZvR3hna2xGTlEwWm9jQTNNaGpySGs1a2pQR2otb2ZaOF9hVGZfSUtSaXNDYi1hLTlSY3dTUzZmV290ZkZVQ3c4SFE?oc=5)
+
+2026-12-12 <span class="news-indication-tag">Conjonctivite</span>
+
+<span class="news-basis">Lien: “Conjonctivite” → indication prédite «&nbsp;Conjonctivite (conjunctivitis)&nbsp;» (L4)</span>
+
+Source: [Petit Petit Gamin](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZ2k0MnNtem9fSHJDZmNRSm0xRTZ5Y3FMUVRraG92b1luWk5kTnNQQV90XzNSdE43V1piMk8zcWhCQjJnY2ZXNGhTaFIxMmlVZU14UHZZUDdGRFo5VTJyOXhCbUZZTUVna1R1UnpXYnU0SjB1TzhvYXY4bXR0WnE1LUltT0xBRHlRWjA2eTZxVEFqWjZLR3pBVjZZdXVqQ05qNmZEVnZvR3hna2xGTlEwWm9jQTNNaGpySGs1a2pQR2otb2ZaOF9hVGZfSUtSaXNDYi1hLTlSY3dTUzZmV290ZkZVQ3c4SFE?oc=5)
+
+---
 
 ### [Vaccin contre la maladie de Lyme : 73 % d'efficacité sur 9 437 volontaires, l'Europe examine le dossier](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZ3l0QWNfR0xCTXk0aENPTjNGUXd0d1dCaWhTbUlTNHU2Z2NMcExMZm91dk1SRzJ5Vm5TYXhRSGlLc1N4SXRPYW1TOGkxMFl2SDBHUlM4aUU1MlFvMlZDUExmYTlsSDUwN3ppNXpLNXo4Y0VGUXRXRkJzSTN6MDJCejM4UlNGcTVpNjVJbE1jM0Nad0Z2b09ZTWRHYVFlZlNNRUNaVjJWWFVhdlhJSmxQd0c5enV4a3NZNXVOM2N6bWx5dTFEMFlUcmE1SDdpZTZ5MWc?oc=5)
 

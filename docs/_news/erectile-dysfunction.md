@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Actualités sur impuissance (erectile dysfunction)"
+title: "Actualités sur Dysfonction érectile (erectile dysfunction)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur impuissance (erectile dysfunction). 13 articles, 2 médicaments associés."
+description: "Actualités santé sur Dysfonction érectile (erectile dysfunction). 14 articles, 2 médicaments associés."
 permalink: /news/erectile-dysfunction/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-17
 ---
 
-# Actualités sur impuissance (erectile dysfunction)
+# Actualités sur Dysfonction érectile (erectile dysfunction)
 
 [← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Quelles actualités concernent impuissance (erectile dysfunction) ?">
-<strong>impuissance (erectile dysfunction)</strong> compte actuellement <strong>13 articles d’actualité</strong> et 2 médicaments associés.
+<p class="key-answer" data-question="Quelles actualités concernent Dysfonction érectile (erectile dysfunction) ?">
+<strong>Dysfonction érectile (erectile dysfunction)</strong> compte actuellement <strong>14 articles d’actualité</strong> et 2 médicaments associés.
 </p>
 
 <div class="key-takeaway">
-Cette page rassemble les dernières actualités santé sur «&nbsp;impuissance&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
+Cette page rassemble les dernières actualités santé sur «&nbsp;Dysfonction érectile&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;impuissance&n
 </ul>
 </div>
 
-## Actualités associées (13)
+## Actualités associées (14)
+
+### [La dysfonction érectile et une faible production de spermatozoïdes peuvent être des signes de problèmes de santé graves - Noovo Info](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPOUtJdDlBTFRsempKRmFPSG1XUEdENXNoR1FSOGxZQ1RtRkpqX01wVnl0UVFXd1c2NXVpNWxoWkdSQkNudmJfa3gxc2tGdjFETTl1QUxSZUZfZVd1NmxMU1k2QUFWT0pLaE9QMWhsMUlVbGtndHhDamZTQ0ZDVmR2SzVwSXlwQ0llckFhb2gtU2pPOVZVXzZ6Z2tiTWVodGdjd1BuaS0xeHNIQjl5d0hoZ0FHUkdmMmNzbGZZQXo2YTFJc3B2djdYS0lYWUR2YmQ3c014dUJLLWxlVFJyYVlHclVDaXI4SHA3VWRCeExvaFg5R09rbVFDSWJ6RQ?oc=5)
+
+2026-12-16
+
+Source: [Noovo Info](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPOUtJdDlBTFRsempKRmFPSG1XUEdENXNoR1FSOGxZQ1RtRkpqX01wVnl0UVFXd1c2NXVpNWxoWkdSQkNudmJfa3gxc2tGdjFETTl1QUxSZUZfZVd1NmxMU1k2QUFWT0pLaE9QMWhsMUlVbGtndHhDamZTQ0ZDVmR2SzVwSXlwQ0llckFhb2gtU2pPOVZVXzZ6Z2tiTWVodGdjd1BuaS0xeHNIQjl5d0hoZ0FHUkdmMmNzbGZZQXo2YTFJc3B2djdYS0lYWUR2YmQ3c014dUJLLWxlVFJyYVlHclVDaXI4SHA3VWRCeExvaFg5R09rbVFDSWJ6RQ?oc=5)
+
+---
 
 ### [Une impuissance qui devient très préoccupante pour l’OL ! - Foot Mercato](https://news.google.com/rss/articles/CBMipgFBVV95cUxQS29wekFzNHBKdXdiN2JOXzEzamQ0R0JwNlBCemVlTmFKRndNNFRWYVJRbWNWWDJzR1hiR2dnbkNhWkFrT3Ixa3U3bHVCUGQydE5lbVUxV1kwSHVrOE1qUk9jRTJ5M1dJVHlTN1BxY3R1cVUtNUJ1SkNkTk1PbWJlQjU0U1RiMTN2QUNYUXBsT25FeUN4NzB4NHAwNDk4c0drQ2Vaa3Z3?oc=5)
 

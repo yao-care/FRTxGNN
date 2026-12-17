@@ -58,16 +58,6 @@ Source: [Marianne](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWldZVEFE
 
 ---
 
-### [« Pour l’estime de soi » : l’hôpital de Saint-Brieuc reçoit un nouveau casque réfrigéré pour limiter la chute des cheveux pendant le cancer](https://news.google.com/rss/articles/CBMirgJBVV95cUxNSlRIYURrb0cyQ2piMHpoSTVpQmZ4d0I0b2ZIU1FjMG5uSUVoOENNZFBKbWhBQ19SZEF6bEpwMGk1X3BERElMOFlMSTdqdW1MdUFfZkphOWpBU245cXlHbFZEdTZkZ0tDN1Z5djJaVFJHMzZPRTl4OGlkYU1lWDZrSUh1b0IzVUtCQkgtNkc0OXk5ZnNxMk1TSVVkVVZDbkp2WWxSXzluNFFXVHc2aGRKLUhKVDYtN241NGlRczlkUUZNOHpUZmZWdElCVGZYMEstYm5qMmJGenFsRHBGRklSdkRlODZLS0E1Qm9qM245WEp6UmJHVU5VSFJQNXNUS1lISWtoU3FfclUtZTkxNGZ6ZGJSYkxwVTNHMjQzV0lCVmNvREJ4U1h6d2NidEZQQQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
-
-Source: [Ouest-France](https://news.google.com/rss/articles/CBMirgJBVV95cUxNSlRIYURrb0cyQ2piMHpoSTVpQmZ4d0I0b2ZIU1FjMG5uSUVoOENNZFBKbWhBQ19SZEF6bEpwMGk1X3BERElMOFlMSTdqdW1MdUFfZkphOWpBU245cXlHbFZEdTZkZ0tDN1Z5djJaVFJHMzZPRTl4OGlkYU1lWDZrSUh1b0IzVUtCQkgtNkc0OXk5ZnNxMk1TSVVkVVZDbkp2WWxSXzluNFFXVHc2aGRKLUhKVDYtN241NGlRczlkUUZNOHpUZmZWdElCVGZYMEstYm5qMmJGenFsRHBGRklSdkRlODZLS0E1Qm9qM245WEp6UmJHVU5VSFJQNXNUS1lISWtoU3FfclUtZTkxNGZ6ZGJSYkxwVTNHMjQzV0lCVmNvREJ4U1h6d2NidEZQQQ?oc=5)
-
----
-
 ### [«Nos jours sont comptés» : l’appel de Valérie Paecht pour accéder au daraxonrasib, nouveau traitement prometteur contre le cancer du pancréas](https://news.google.com/rss/articles/CBMitwJBVV95cUxPeGRySGI2UXNnd2NfcFM2S1BNMUREdjdEVGltS3VvMUp3UkFYVUhOSlBGWWJCWl9MbFNrMWtXMnNCTlNTNGR2d2NPU0FwSlAzcHFVSjBKUlJmM0xqdFYxQjVpT2pld3U2RUZBVVRzU28ydlh5dE1VZVl2TFl2ajJ4X2Y5VTRic3lMcnBTYnRKQ1NjWjh0NWV0SEd3dlQ5RV9BTkJDVkk5cWJFNTBISTZWTGlISV9LcHFJemx2TFVJbEFhcXJacjcyczhlUkxwZDFham5tZW1YX3BoaXVEemlILWktRElyTEF5enItQ3hjMng4a0hCUmpiMm8ycmlubXBCZXJYd01ZNUpCaXBFc21wWEVleGVvbXRKdG1LUUZIR3pFMU5yS2lISi1ZeVBTVV93a25Hc2h4VQ?oc=5)
 
 2026-12-16 <span class="news-indication-tag">cancer</span>
@@ -75,6 +65,16 @@ Source: [Ouest-France](https://news.google.com/rss/articles/CBMirgJBVV95cUxNSlRI
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
 
 Source: [Libération](https://news.google.com/rss/articles/CBMitwJBVV95cUxPeGRySGI2UXNnd2NfcFM2S1BNMUREdjdEVGltS3VvMUp3UkFYVUhOSlBGWWJCWl9MbFNrMWtXMnNCTlNTNGR2d2NPU0FwSlAzcHFVSjBKUlJmM0xqdFYxQjVpT2pld3U2RUZBVVRzU28ydlh5dE1VZVl2TFl2ajJ4X2Y5VTRic3lMcnBTYnRKQ1NjWjh0NWV0SEd3dlQ5RV9BTkJDVkk5cWJFNTBISTZWTGlISV9LcHFJemx2TFVJbEFhcXJacjcyczhlUkxwZDFham5tZW1YX3BoaXVEemlILWktRElyTEF5enItQ3hjMng4a0hCUmpiMm8ycmlubXBCZXJYd01ZNUpCaXBFc21wWEVleGVvbXRKdG1LUUZIR3pFMU5yS2lISi1ZeVBTVV93a25Hc2h4VQ?oc=5)
+
+---
+
+### [« Pour l’estime de soi » : l’hôpital de Saint-Brieuc reçoit un nouveau casque réfrigéré pour limiter la chute des cheveux pendant le cancer](https://news.google.com/rss/articles/CBMirgJBVV95cUxNSlRIYURrb0cyQ2piMHpoSTVpQmZ4d0I0b2ZIU1FjMG5uSUVoOENNZFBKbWhBQ19SZEF6bEpwMGk1X3BERElMOFlMSTdqdW1MdUFfZkphOWpBU245cXlHbFZEdTZkZ0tDN1Z5djJaVFJHMzZPRTl4OGlkYU1lWDZrSUh1b0IzVUtCQkgtNkc0OXk5ZnNxMk1TSVVkVVZDbkp2WWxSXzluNFFXVHc2aGRKLUhKVDYtN241NGlRczlkUUZNOHpUZmZWdElCVGZYMEstYm5qMmJGenFsRHBGRklSdkRlODZLS0E1Qm9qM245WEp6UmJHVU5VSFJQNXNUS1lISWtoU3FfclUtZTkxNGZ6ZGJSYkxwVTNHMjQzV0lCVmNvREJ4U1h6d2NidEZQQQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
+
+Source: [Ouest-France](https://news.google.com/rss/articles/CBMirgJBVV95cUxNSlRIYURrb0cyQ2piMHpoSTVpQmZ4d0I0b2ZIU1FjMG5uSUVoOENNZFBKbWhBQ19SZEF6bEpwMGk1X3BERElMOFlMSTdqdW1MdUFfZkphOWpBU245cXlHbFZEdTZkZ0tDN1Z5djJaVFJHMzZPRTl4OGlkYU1lWDZrSUh1b0IzVUtCQkgtNkc0OXk5ZnNxMk1TSVVkVVZDbkp2WWxSXzluNFFXVHc2aGRKLUhKVDYtN241NGlRczlkUUZNOHpUZmZWdElCVGZYMEstYm5qMmJGenFsRHBGRklSdkRlODZLS0E1Qm9qM245WEp6UmJHVU5VSFJQNXNUS1lISWtoU3FfclUtZTkxNGZ6ZGJSYkxwVTNHMjQzV0lCVmNvREJ4U1h6d2NidEZQQQ?oc=5)
 
 ---
 
@@ -265,6 +265,16 @@ Source: [RMC](https://news.google.com/rss/articles/CBMigAJBVV95cUxOMVp0Y0ZVTjhSa
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
 
 Source: [Les Echos](https://news.google.com/rss/articles/CBMihwJBVV95cUxNWXlRNVh0STdreVhKX08zd3RDdWFzcDFjYi1saGVkZnA2WjM3amZxTENtbnNLeXlNYWJYMTUtbTY2cnkwVVNQNDVCNUlCT29LSGYxejVBVERrRk1RaExna0ZIbDI3M0cyV2x3SHl6UXlZemhQWWJVd1NVTXV2REpyNmlzWFJxcUFVLUNBZVpqVUhMczUwS2tia1ZaZ0dMR2o3d2p0ZUZIT2hEd1MwT093aURwY2lSQUM1YmI1U3o3NVFlZC1mQ3hiOVoyWWxPV2FheEF2TFpRVEdMZHNlaEgwa1Zzai1XaUlBVjhOdDRrMkZzSWlFdzRCNHFoT1VkaTNRSUJyU3hrYw?oc=5)
+
+---
+
+### [ALIMENTATION : Équilibrée, elle prévient aussi, la BPCO le cancer, l'Alzheimer, - Santé log](https://news.google.com/rss/articles/CBMirAFBVV95cUxOWlZlVFFTNTYzdDItZ3oyaFRuemJ4bTRxTnd5Wm1ldjJEd3NCQmVNVHZYTUhIODBOMHh5dEdJM3hVdFV0OHBWZkxQSWdwNlJMeTNiZFp3SndLZ1BTbUxMeUFfSzIzSzJXaGJpVHJjbmhhVWVIXzNzWjFXODJ3TzRzdjhFc1JGdS1oenZEMkpxSEpVS0NrWXZ3YlFqY2dVQ2pUallTQllPY0pjX0hz?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">BPCO</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
+
+Source: [Santé log](https://news.google.com/rss/articles/CBMirAFBVV95cUxOWlZlVFFTNTYzdDItZ3oyaFRuemJ4bTRxTnd5Wm1ldjJEd3NCQmVNVHZYTUhIODBOMHh5dEdJM3hVdFV0OHBWZkxQSWdwNlJMeTNiZFp3SndLZ1BTbUxMeUFfSzIzSzJXaGJpVHJjbmhhVWVIXzNzWjFXODJ3TzRzdjhFc1JGdS1oenZEMkpxSEpVS0NrWXZ3YlFqY2dVQ2pUallTQllPY0pjX0hz?oc=5)
 
 ---
 
@@ -525,16 +535,6 @@ Source: [Pourquoi Docteur](https://news.google.com/rss/articles/CBMivwFBVV95cUxP
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdkRGcmdVNHBkd05xRVJYZEpnd2xRTHNNQzZQalRvdnlhRTVsMjQxUkV1VldaMjd2cndZcm0yNmFGMFBnOERRdTNlbXBUa1FJMlJDRTBfclA4azZKcGloVkdRa2IxNkRvWnM2cUxhZjRRa1BxZkdkMGttYjdNbW5HWlgzX2hYdmtl?oc=5)
-
----
-
-### [TÉMOIGNAGE. "Une grande victoire pour moi" : malade du cancer et sous immunothérapie, Emmanuelle a bouclé son semi-marathon et récolté des fonds pour la Ligue](https://news.google.com/rss/articles/CBMiogJBVV95cUxON2xNRjBlR05yTVdsMTlTZnZXWkdiV1NqVVBQeVZzM1YyTURYNk8ydEJpTlloa1owYTM4T2kwUVZnb2p2dHZHZllMeVNiU1NvOVZFbjVwNWJfLXkwTGhEWldWaERpLWpSLUZOTEZ0aU9CekZaWkowNTM5Z2VibTRoci1fTlRwaldlOHh2eTVYNXFwNlpuR1plOExGTkl0VE42ZmZHQVo0aHI0UmR5M0RJWTdKaWZwYXhSWHBtMUFIb2N0QlJxRnp5LW0xdTdsMENYX0xMRC1ueEVfR2I3allNZ19ITEx0a2x5NW9teG5RamF4LWdIRGs2dGwwLVhNVmIxczJnZmtpdDNuZHlVNlFRbGF6aU5UZjJkdTM3U2tYWnRJQQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
-
-Source: [NRPyrenees.fr](https://news.google.com/rss/articles/CBMiogJBVV95cUxON2xNRjBlR05yTVdsMTlTZnZXWkdiV1NqVVBQeVZzM1YyTURYNk8ydEJpTlloa1owYTM4T2kwUVZnb2p2dHZHZllMeVNiU1NvOVZFbjVwNWJfLXkwTGhEWldWaERpLWpSLUZOTEZ0aU9CekZaWkowNTM5Z2VibTRoci1fTlRwaldlOHh2eTVYNXFwNlpuR1plOExGTkl0VE42ZmZHQVo0aHI0UmR5M0RJWTdKaWZwYXhSWHBtMUFIb2N0QlJxRnp5LW0xdTdsMENYX0xMRC1ueEVfR2I3allNZ19ITEx0a2x5NW9teG5RamF4LWdIRGs2dGwwLVhNVmIxczJnZmtpdDNuZHlVNlFRbGF6aU5UZjJkdTM3U2tYWnRJQQ?oc=5)
 
 ---
 

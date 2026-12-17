@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur hypertension"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur hypertension. 10 articles, 1 médicaments associés."
+description: "Actualités santé sur hypertension. 11 articles, 1 médicaments associés."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-17
 ---
 
 # Actualités sur hypertension
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent hypertension ?">
-<strong>hypertension</strong> compte actuellement <strong>10 articles d’actualité</strong> et 1 médicaments associés.
+<strong>hypertension</strong> compte actuellement <strong>11 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;hypertension&
 </ul>
 </div>
 
-## Actualités associées (10)
+## Actualités associées (11)
 
 ### [Les chercheurs identifient un mécanisme vasculaire reliant l’arthrose et l’hypertension - Ma Clinique](https://news.google.com/rss/articles/CBMirAFBVV95cUxPbzEwSDRwbkdDTXppeFFhSnFvYU56eWt2dUlFMEwxR1BGV0drUzhLbHZLa1hJNkNYblFWZDFlTzhQZHNPbV9QbW9IbG5hb1RIR05NMDkzNzBzSXQ2Z0E4UzAtTXFBQU1tYks2UDV4U0Q4cTJVaEQtVWFoRmI3bDlZMERrYU9VS0ZUOXdBVHNuWFdNQ2RhSklLam5KT19Mam52bE5OVEtacDFhckVJ?oc=5)
 
 2026-12-12
 
 Source: [Ma Clinique](https://news.google.com/rss/articles/CBMirAFBVV95cUxPbzEwSDRwbkdDTXppeFFhSnFvYU56eWt2dUlFMEwxR1BGV0drUzhLbHZLa1hJNkNYblFWZDFlTzhQZHNPbV9QbW9IbG5hb1RIR05NMDkzNzBzSXQ2Z0E4UzAtTXFBQU1tYks2UDV4U0Q4cTJVaEQtVWFoRmI3bDlZMERrYU9VS0ZUOXdBVHNuWFdNQ2RhSklLam5KT19Mam52bE5OVEtacDFhckVJ?oc=5)
+
+---
+
+### [La Fondation contre l’Hypertension Pulmonaire augmente le financement de PASION-HP et d’EMPATHY](https://news.google.com/rss/articles/CBMiygFBVV95cUxOcXIwWWRzSWMyYXdXV0xGX3VLWm5uekFDYnhXV2EtQ04zNk1xRkhMSHJrZEJsdElmQnNCNG95TXVtUk1ubDhDeThtcGc5UDhCb0t6cGVyZEhEdXVOR0R3alNqU25RNko1bFNQcnpCanBTMl9HMjd1ZU9jODl2Z19QQ3FYbWtKQUo1TjlDemprY19maUtxTjBQcjh3aDJEbjZBZ2V0elAyZ2o2LUZpSXBES1V3ZlMzS1hESEJFejhaOTZ5Z1p4aVozckx30gHPAUFVX3lxTFBrNHFyVGpwOEZwZWY0ZUJXel9GRVpsVWd2QUg5NTY2ck5iUVM2aXZrdXdrVjZ2Y0pjbnlWMHdoNXJ2OHV4WTA4SDVfek5OenVjTThsQjFNSDI3QXk2YUVBU2RhRTE5MUhiQkxFUmhzcVJqSDdkVkR1YVB4U3NJUkNScHdyekhwN2JGRGYxcnRPbjNaN2Q2Wjh0dDFObmZ6NHVZeG41WDZwSHRWSmVzSWVHb25vbEVFbk1jS3ZyVEJZbE5jUmNyNHJ4ZXYtUUJJbw?oc=5)
+
+2026-12-11
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMiygFBVV95cUxOcXIwWWRzSWMyYXdXV0xGX3VLWm5uekFDYnhXV2EtQ04zNk1xRkhMSHJrZEJsdElmQnNCNG95TXVtUk1ubDhDeThtcGc5UDhCb0t6cGVyZEhEdXVOR0R3alNqU25RNko1bFNQcnpCanBTMl9HMjd1ZU9jODl2Z19QQ3FYbWtKQUo1TjlDemprY19maUtxTjBQcjh3aDJEbjZBZ2V0elAyZ2o2LUZpSXBES1V3ZlMzS1hESEJFejhaOTZ5Z1p4aVozckx30gHPAUFVX3lxTFBrNHFyVGpwOEZwZWY0ZUJXel9GRVpsVWd2QUg5NTY2ck5iUVM2aXZrdXdrVjZ2Y0pjbnlWMHdoNXJ2OHV4WTA4SDVfek5OenVjTThsQjFNSDI3QXk2YUVBU2RhRTE5MUhiQkxFUmhzcVJqSDdkVkR1YVB4U3NJUkNScHdyekhwN2JGRGYxcnRPbjNaN2Q2Wjh0dDFObmZ6NHVZeG41WDZwSHRWSmVzSWVHb25vbEVFbk1jS3ZyVEJZbE5jUmNyNHJ4ZXYtUUJJbw?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Actualités sur rupture d'anévrisme (brain aneurysm)"
+title: "Actualités sur anévrisme cérébral (brain aneurysm)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur rupture d'anévrisme (brain aneurysm). 3 articles, 1 médicaments associés."
+description: "Actualités santé sur anévrisme cérébral (brain aneurysm). 4 articles, 1 médicaments associés."
 permalink: /news/brain-aneurysm/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-17
 ---
 
-# Actualités sur rupture d'anévrisme (brain aneurysm)
+# Actualités sur anévrisme cérébral (brain aneurysm)
 
 [← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Quelles actualités concernent rupture d'anévrisme (brain aneurysm) ?">
-<strong>rupture d'anévrisme (brain aneurysm)</strong> compte actuellement <strong>3 articles d’actualité</strong> et 1 médicaments associés.
+<p class="key-answer" data-question="Quelles actualités concernent anévrisme cérébral (brain aneurysm) ?">
+<strong>anévrisme cérébral (brain aneurysm)</strong> compte actuellement <strong>4 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
-Cette page rassemble les dernières actualités santé sur «&nbsp;rupture d'anévrisme&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
+Cette page rassemble les dernières actualités santé sur «&nbsp;anévrisme cérébral&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;rupture d'an�
 </ul>
 </div>
 
-## Actualités associées (3)
+## Actualités associées (4)
+
+### [Il était en parfaite santé lorsqu'il a soudainement ressenti un mal de tête, des vomissements, puis s'est effondré suite à la rupture d'un anévrisme cérébral.](https://news.google.com/rss/articles/CBMingFBVV95cUxNMjdZeGtvY19hUVZDOEdMTVUwQkphY3ZfZkpvWW1TX2dPNzJhZ1htUVk3UFFudzdhRlg1VHVkOVdoZlg0aEg4Wk1XUDBWZHNXOXlmNmItQmxhX0tiOVdiWFBHNzIwSFBmbUJBYWo0dmRiUDFTNEhMZEtOazBmV0RkMjhVTllpWTU4dVYyRWVUSGJLaW5sTkp3ZUhUY3RHUQ?oc=5)
+
+2026-12-15
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxNMjdZeGtvY19hUVZDOEdMTVUwQkphY3ZfZkpvWW1TX2dPNzJhZ1htUVk3UFFudzdhRlg1VHVkOVdoZlg0aEg4Wk1XUDBWZHNXOXlmNmItQmxhX0tiOVdiWFBHNzIwSFBmbUJBYWo0dmRiUDFTNEhMZEtOazBmV0RkMjhVTllpWTU4dVYyRWVUSGJLaW5sTkp3ZUhUY3RHUQ?oc=5)
+
+---
 
 ### [Victime d'une rupture d'anévrisme à 65 ans, ce musicien emblémati ... - Télé Star](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZmd1bXlQcWNwMkMxVkdNdmxWYlpnalJWNHVGdXduemtlY0JhQlpDTkF0dmcyZ21nOVUxM0ZJUzBsWm9KSDRHd2ZwSTJJcnJZcFFtOVhydC0xMU1xd1d6Y3lFcXY3OUdyRUpkbDAwMkhFa1BjLWdmTUJQT2t0SllWejhPRjRuMDRwbE1xQ3V2SU5YWEFfQUJpNXZpa0FRbGszTmpvSDdiVVNXQk1PeGViVmZaT3ZJT3dENkZSYWxlbkoxTzNtdzNoOFpOVTNxYXFmRHd5OS05U0trSldyRUZiV2VsYXhyLVN6WFFF?oc=5)
 

@@ -126,12 +126,12 @@
     {
       "url": "/news/alpelisib/",
       "title": "Actualités sur Alpelisib",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/pulmonary-hypertension/",
       "title": "Actualités sur Hypertension pulmonaire (pulmonary hypertension)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/alprazolam/": [
@@ -182,12 +182,12 @@
     {
       "url": "/news/amifampridine/",
       "title": "Actualités sur Amifampridine",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/glaucoma/",
       "title": "Actualités sur Glaucome (glaucoma)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/amikacin/": [
@@ -211,7 +211,7 @@
     {
       "url": "/news/aminophylline/",
       "title": "Actualités sur Aminophylline",
-      "count": 38
+      "count": 39
     },
     {
       "url": "/news/migraine-disorder/",
@@ -221,7 +221,7 @@
     {
       "url": "/news/pulmonary-hypertension/",
       "title": "Actualités sur Hypertension pulmonaire (pulmonary hypertension)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/amlodipine/": [
@@ -234,6 +234,18 @@
       "url": "/news/intracerebral-hemorrhage/",
       "title": "Actualités sur hémorragie cérébrale (intracerebral hemorrhage)",
       "count": 1
+    }
+  ],
+  "/drugs/ampicillin/": [
+    {
+      "url": "/news/ampicillin/",
+      "title": "Actualités sur Ampicillin",
+      "count": 2
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "Actualités sur Conjonctivite (conjunctivitis)",
+      "count": 2
     }
   ],
   "/drugs/amsacrine/": [
@@ -286,7 +298,7 @@
     {
       "url": "/news/aprepitant/",
       "title": "Actualités sur Aprepitant",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/leprosy/",
@@ -296,7 +308,19 @@
     {
       "url": "/news/pulmonary-hypertension/",
       "title": "Actualités sur Hypertension pulmonaire (pulmonary hypertension)",
-      "count": 1
+      "count": 2
+    }
+  ],
+  "/drugs/artemether/": [
+    {
+      "url": "/news/artemether/",
+      "title": "Actualités sur Artemether",
+      "count": 2
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "Actualités sur Conjonctivite (conjunctivitis)",
+      "count": 2
     }
   ],
   "/drugs/atosiban/": [
@@ -381,6 +405,18 @@
       "count": 1
     }
   ],
+  "/drugs/benralizumab/": [
+    {
+      "url": "/news/benralizumab/",
+      "title": "Actualités sur Benralizumab",
+      "count": 3
+    },
+    {
+      "url": "/news/dermatitis/",
+      "title": "Actualités sur Dermatite (dermatitis)",
+      "count": 3
+    }
+  ],
   "/drugs/benzydamine/": [
     {
       "url": "/news/benzydamine/",
@@ -397,7 +433,7 @@
     {
       "url": "/news/bicalutamide/",
       "title": "Actualités sur Bicalutamide",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/leprosy/",
@@ -407,7 +443,7 @@
     {
       "url": "/news/pulmonary-hypertension/",
       "title": "Actualités sur Hypertension pulmonaire (pulmonary hypertension)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/bimatoprost/": [
@@ -482,16 +518,28 @@
       "count": 1
     }
   ],
+  "/drugs/bupivacaine/": [
+    {
+      "url": "/news/bupivacaine/",
+      "title": "Actualités sur Bupivacaine",
+      "count": 3
+    },
+    {
+      "url": "/news/dermatitis/",
+      "title": "Actualités sur Dermatite (dermatitis)",
+      "count": 3
+    }
+  ],
   "/drugs/cabergoline/": [
     {
       "url": "/news/cabergoline/",
       "title": "Actualités sur Cabergoline",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/glaucoma/",
       "title": "Actualités sur Glaucome (glaucoma)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/cabotegravir/": [
@@ -524,13 +572,13 @@
     },
     {
       "url": "/news/erectile-dysfunction/",
-      "title": "Actualités sur impuissance (erectile dysfunction)",
-      "count": 13
+      "title": "Actualités sur Dysfonction érectile (erectile dysfunction)",
+      "count": 14
     },
     {
       "url": "/news/pulmonary-hypertension/",
       "title": "Actualités sur Hypertension pulmonaire (pulmonary hypertension)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/caplacizumab/": [
@@ -581,14 +629,14 @@
       "count": 37
     },
     {
-      "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
+      "url": "/news/erectile-dysfunction/",
+      "title": "Actualités sur Dysfonction érectile (erectile dysfunction)",
       "count": 14
     },
     {
-      "url": "/news/erectile-dysfunction/",
-      "title": "Actualités sur impuissance (erectile dysfunction)",
-      "count": 13
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
+      "count": 14
     }
   ],
   "/drugs/chloroquine/": [
@@ -704,12 +752,12 @@
     {
       "url": "/news/clobazam/",
       "title": "Actualités sur Clobazam",
-      "count": 7
+      "count": 16
     },
     {
       "url": "/news/febrile-infection-related-epilepsy-syndrome/",
       "title": "Actualités sur FIRES (febrile infection-related epilepsy syndrome)",
-      "count": 5
+      "count": 14
     },
     {
       "url": "/news/restless-legs-syndrome/",
@@ -897,12 +945,12 @@
     {
       "url": "/news/cyclosporine/",
       "title": "Actualités sur Cyclosporine",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/brain-aneurysm/",
-      "title": "Actualités sur rupture d'anévrisme (brain aneurysm)",
-      "count": 3
+      "title": "Actualités sur anévrisme cérébral (brain aneurysm)",
+      "count": 4
     }
   ],
   "/drugs/cysteine/": [
@@ -988,8 +1036,8 @@
     },
     {
       "url": "/news/headache-disorder/",
-      "title": "Actualités sur maux de tête (headache disorder)",
-      "count": 9
+      "title": "Actualités sur mal de tête (headache disorder)",
+      "count": 10
     },
     {
       "url": "/news/fibromyalgia/",
@@ -1047,12 +1095,12 @@
     {
       "url": "/news/difluprednate/",
       "title": "Actualités sur Difluprednate",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/adrenocortical-insufficiency/",
       "title": "Actualités sur insuffisance surrénalienne (adrenocortical insufficiency)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/dihydralazine/": [
@@ -1071,12 +1119,12 @@
     {
       "url": "/news/dihydrocodeine/",
       "title": "Actualités sur Dihydrocodeine",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/headache-disorder/",
-      "title": "Actualités sur maux de tête (headache disorder)",
-      "count": 9
+      "title": "Actualités sur mal de tête (headache disorder)",
+      "count": 10
     }
   ],
   "/drugs/dimercaprol/": [
@@ -1167,7 +1215,7 @@
     {
       "url": "/news/droperidol/",
       "title": "Actualités sur Droperidol",
-      "count": 32
+      "count": 33
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -1175,13 +1223,13 @@
       "count": 14
     },
     {
-      "url": "/news/common-cold/",
-      "title": "Actualités sur rhume (common cold)",
-      "count": 9
+      "url": "/news/headache-disorder/",
+      "title": "Actualités sur mal de tête (headache disorder)",
+      "count": 10
     },
     {
-      "url": "/news/headache-disorder/",
-      "title": "Actualités sur maux de tête (headache disorder)",
+      "url": "/news/common-cold/",
+      "title": "Actualités sur rhume (common cold)",
       "count": 9
     }
   ],
@@ -1268,12 +1316,12 @@
     {
       "url": "/news/epinephrine/",
       "title": "Actualités sur Epinephrine",
-      "count": 9
+      "count": 12
     },
     {
       "url": "/news/obstructive-lung-disease/",
-      "title": "Actualités sur bronchopneumopathie chronique obstructive (obstructive lung disease)",
-      "count": 9
+      "title": "Actualités sur BPCO (obstructive lung disease)",
+      "count": 12
     }
   ],
   "/drugs/epirubicin/": [
@@ -1292,7 +1340,7 @@
     {
       "url": "/news/erdafitinib/",
       "title": "Actualités sur Erdafitinib",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/amyotrophic-lateral-sclerosis/",
@@ -1302,7 +1350,7 @@
     {
       "url": "/news/pulmonary-hypertension/",
       "title": "Actualités sur Hypertension pulmonaire (pulmonary hypertension)",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/amenorrhea/",
@@ -1362,7 +1410,7 @@
     {
       "url": "/news/etoricoxib/",
       "title": "Actualités sur Etoricoxib",
-      "count": 48
+      "count": 50
     },
     {
       "url": "/news/migraine-disorder/",
@@ -1371,17 +1419,17 @@
     },
     {
       "url": "/news/headache-disorder/",
-      "title": "Actualités sur maux de tête (headache disorder)",
-      "count": 9
-    },
-    {
-      "url": "/news/benign-prostatic-hyperplasia/",
-      "title": "Actualités sur adénome de la prostate (benign prostatic hyperplasia)",
-      "count": 1
+      "title": "Actualités sur mal de tête (headache disorder)",
+      "count": 10
     },
     {
       "url": "/news/pulmonary-hypertension/",
       "title": "Actualités sur Hypertension pulmonaire (pulmonary hypertension)",
+      "count": 2
+    },
+    {
+      "url": "/news/benign-prostatic-hyperplasia/",
+      "title": "Actualités sur adénome de la prostate (benign prostatic hyperplasia)",
       "count": 1
     }
   ],
@@ -1616,12 +1664,12 @@
     {
       "url": "/news/gemeprost/",
       "title": "Actualités sur Gemeprost",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/pulmonary-hypertension/",
       "title": "Actualités sur Hypertension pulmonaire (pulmonary hypertension)",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/amenorrhea/",
@@ -1858,12 +1906,12 @@
     {
       "url": "/news/indacaterol/",
       "title": "Actualités sur Indacaterol",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/headache-disorder/",
-      "title": "Actualités sur maux de tête (headache disorder)",
-      "count": 9
+      "title": "Actualités sur mal de tête (headache disorder)",
+      "count": 10
     },
     {
       "url": "/news/anaphylaxis/",
@@ -1977,16 +2025,28 @@
       "count": 37
     }
   ],
+  "/drugs/isoniazid/": [
+    {
+      "url": "/news/isoniazid/",
+      "title": "Actualités sur Isoniazid",
+      "count": 2
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "Actualités sur Conjonctivite (conjunctivitis)",
+      "count": 2
+    }
+  ],
   "/drugs/ketamine/": [
     {
       "url": "/news/ketamine/",
       "title": "Actualités sur Ketamine",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/headache-disorder/",
-      "title": "Actualités sur maux de tête (headache disorder)",
-      "count": 9
+      "title": "Actualités sur mal de tête (headache disorder)",
+      "count": 10
     }
   ],
   "/drugs/ketoconazole/": [
@@ -2005,12 +2065,12 @@
     {
       "url": "/news/ketorolac/",
       "title": "Actualités sur Ketorolac",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/headache-disorder/",
-      "title": "Actualités sur maux de tête (headache disorder)",
-      "count": 9
+      "title": "Actualités sur mal de tête (headache disorder)",
+      "count": 10
     }
   ],
   "/drugs/lacosamide/": [
@@ -2143,6 +2203,18 @@
       "count": 4
     }
   ],
+  "/drugs/loperamide/": [
+    {
+      "url": "/news/loperamide/",
+      "title": "Actualités sur Loperamide",
+      "count": 2
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "Actualités sur Conjonctivite (conjunctivitis)",
+      "count": 2
+    }
+  ],
   "/drugs/lormetazepam/": [
     {
       "url": "/news/lormetazepam/",
@@ -2176,7 +2248,7 @@
     {
       "url": "/news/manidipine/",
       "title": "Actualités sur Manidipine",
-      "count": 39
+      "count": 40
     },
     {
       "url": "/news/migraine-disorder/",
@@ -2184,13 +2256,13 @@
       "count": 37
     },
     {
-      "url": "/news/benign-prostatic-hyperplasia/",
-      "title": "Actualités sur adénome de la prostate (benign prostatic hyperplasia)",
-      "count": 1
-    },
-    {
       "url": "/news/pulmonary-hypertension/",
       "title": "Actualités sur Hypertension pulmonaire (pulmonary hypertension)",
+      "count": 2
+    },
+    {
+      "url": "/news/benign-prostatic-hyperplasia/",
+      "title": "Actualités sur adénome de la prostate (benign prostatic hyperplasia)",
       "count": 1
     }
   ],
@@ -2251,16 +2323,16 @@
     {
       "url": "/news/methadone/",
       "title": "Actualités sur Methadone",
-      "count": 18
+      "count": 19
+    },
+    {
+      "url": "/news/headache-disorder/",
+      "title": "Actualités sur mal de tête (headache disorder)",
+      "count": 10
     },
     {
       "url": "/news/common-cold/",
       "title": "Actualités sur rhume (common cold)",
-      "count": 9
-    },
-    {
-      "url": "/news/headache-disorder/",
-      "title": "Actualités sur maux de tête (headache disorder)",
       "count": 9
     }
   ],
@@ -2280,12 +2352,17 @@
     {
       "url": "/news/methocarbamol/",
       "title": "Actualités sur Methocarbamol",
-      "count": 6
+      "count": 8
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "Actualités sur choc anaphylactique (anaphylaxis)",
       "count": 4
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "Actualités sur Conjonctivite (conjunctivitis)",
+      "count": 2
     },
     {
       "url": "/news/uveitis/",
@@ -2302,7 +2379,7 @@
     {
       "url": "/news/methylergometrine/",
       "title": "Actualités sur Methylergometrine",
-      "count": 38
+      "count": 39
     },
     {
       "url": "/news/migraine-disorder/",
@@ -2312,7 +2389,7 @@
     {
       "url": "/news/pulmonary-hypertension/",
       "title": "Actualités sur Hypertension pulmonaire (pulmonary hypertension)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/metyrapone/": [
@@ -2376,8 +2453,8 @@
     },
     {
       "url": "/news/headache-disorder/",
-      "title": "Actualités sur maux de tête (headache disorder)",
-      "count": 9
+      "title": "Actualités sur mal de tête (headache disorder)",
+      "count": 10
     },
     {
       "url": "/news/alopecia/",
@@ -2548,7 +2625,7 @@
     {
       "url": "/news/nitrendipine/",
       "title": "Actualités sur Nitrendipine",
-      "count": 38
+      "count": 39
     },
     {
       "url": "/news/migraine-disorder/",
@@ -2558,7 +2635,7 @@
     {
       "url": "/news/pulmonary-hypertension/",
       "title": "Actualités sur Hypertension pulmonaire (pulmonary hypertension)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/nitrofurantoin/": [
@@ -2589,12 +2666,12 @@
     {
       "url": "/news/norepinephrine/",
       "title": "Actualités sur Norepinephrine",
-      "count": 9
+      "count": 12
     },
     {
       "url": "/news/obstructive-lung-disease/",
-      "title": "Actualités sur bronchopneumopathie chronique obstructive (obstructive lung disease)",
-      "count": 9
+      "title": "Actualités sur BPCO (obstructive lung disease)",
+      "count": 12
     }
   ],
   "/drugs/ofatumumab/": [
@@ -2630,7 +2707,7 @@
     {
       "url": "/news/olmesartan/",
       "title": "Actualités sur Olmesartan",
-      "count": 45
+      "count": 46
     },
     {
       "url": "/news/migraine-disorder/",
@@ -2645,7 +2722,7 @@
     {
       "url": "/news/pulmonary-hypertension/",
       "title": "Actualités sur Hypertension pulmonaire (pulmonary hypertension)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/olsalazine/": [
@@ -2664,7 +2741,12 @@
     {
       "url": "/news/omalizumab/",
       "title": "Actualités sur Omalizumab",
-      "count": 1
+      "count": 4
+    },
+    {
+      "url": "/news/dermatitis/",
+      "title": "Actualités sur Dermatite (dermatitis)",
+      "count": 3
     },
     {
       "url": "/news/bronchitis/",
@@ -2753,7 +2835,7 @@
     {
       "url": "/news/parecoxib/",
       "title": "Actualités sur Parecoxib",
-      "count": 38
+      "count": 39
     },
     {
       "url": "/news/migraine-disorder/",
@@ -2763,7 +2845,7 @@
     {
       "url": "/news/pulmonary-hypertension/",
       "title": "Actualités sur Hypertension pulmonaire (pulmonary hypertension)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/pazopanib/": [
@@ -2929,7 +3011,7 @@
     {
       "url": "/news/prasugrel/",
       "title": "Actualités sur Prasugrel",
-      "count": 42
+      "count": 43
     },
     {
       "url": "/news/migraine-disorder/",
@@ -2944,7 +3026,7 @@
     {
       "url": "/news/pulmonary-hypertension/",
       "title": "Actualités sur Hypertension pulmonaire (pulmonary hypertension)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/prednisolone/": [
@@ -3173,12 +3255,17 @@
     {
       "url": "/news/rifabutin/",
       "title": "Actualités sur Rifabutin",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/leprosy/",
       "title": "Actualités sur Lèpre (leprosy)",
       "count": 4
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "Actualités sur Conjonctivite (conjunctivitis)",
+      "count": 2
     },
     {
       "url": "/news/sclerosing-cholangitis/",
@@ -3190,12 +3277,17 @@
     {
       "url": "/news/rifampicin/",
       "title": "Actualités sur Rifampicin",
-      "count": 6
+      "count": 8
     },
     {
       "url": "/news/acne/",
       "title": "Actualités sur Acné (acne)",
       "count": 6
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "Actualités sur Conjonctivite (conjunctivitis)",
+      "count": 2
     }
   ],
   "/drugs/rifaximin/": [
@@ -3208,6 +3300,18 @@
       "url": "/news/oral-candidiasis/",
       "title": "Actualités sur muguet (oral candidiasis)",
       "count": 5
+    }
+  ],
+  "/drugs/risankizumab/": [
+    {
+      "url": "/news/risankizumab/",
+      "title": "Actualités sur Risankizumab",
+      "count": 3
+    },
+    {
+      "url": "/news/dermatitis/",
+      "title": "Actualités sur Dermatite (dermatitis)",
+      "count": 3
     }
   ],
   "/drugs/risdiplam/": [
@@ -3226,19 +3330,19 @@
     {
       "url": "/news/rivastigmine/",
       "title": "Actualités sur Rivastigmine",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/glaucoma/",
       "title": "Actualités sur Glaucome (glaucoma)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/rocuronium/": [
     {
       "url": "/news/rocuronium/",
       "title": "Actualités sur Rocuronium",
-      "count": 47
+      "count": 48
     },
     {
       "url": "/news/migraine-disorder/",
@@ -3247,8 +3351,8 @@
     },
     {
       "url": "/news/headache-disorder/",
-      "title": "Actualités sur maux de tête (headache disorder)",
-      "count": 9
+      "title": "Actualités sur mal de tête (headache disorder)",
+      "count": 10
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
@@ -3318,7 +3422,7 @@
     {
       "url": "/news/roxithromycin/",
       "title": "Actualités sur Roxithromycin",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/leprosy/",
@@ -3328,7 +3432,7 @@
     {
       "url": "/news/pulmonary-hypertension/",
       "title": "Actualités sur Hypertension pulmonaire (pulmonary hypertension)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/salbutamol/": [
@@ -3352,7 +3456,7 @@
     {
       "url": "/news/selpercatinib/",
       "title": "Actualités sur Selpercatinib",
-      "count": 38
+      "count": 39
     },
     {
       "url": "/news/migraine-disorder/",
@@ -3362,7 +3466,7 @@
     {
       "url": "/news/pulmonary-hypertension/",
       "title": "Actualités sur Hypertension pulmonaire (pulmonary hypertension)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/sennosides/": [
@@ -3473,7 +3577,12 @@
     {
       "url": "/news/streptomycin/",
       "title": "Actualités sur Streptomycin",
-      "count": 1
+      "count": 3
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "Actualités sur Conjonctivite (conjunctivitis)",
+      "count": 2
     },
     {
       "url": "/news/lyme-disease/",
@@ -3545,12 +3654,12 @@
     {
       "url": "/news/tenoxicam/",
       "title": "Actualités sur Tenoxicam",
-      "count": 16
+      "count": 17
     },
     {
       "url": "/news/headache-disorder/",
-      "title": "Actualités sur maux de tête (headache disorder)",
-      "count": 9
+      "title": "Actualités sur mal de tête (headache disorder)",
+      "count": 10
     },
     {
       "url": "/news/alopecia/",
@@ -3584,7 +3693,7 @@
     {
       "url": "/news/hypertension/",
       "title": "Actualités sur hypertension",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/alopecia/",
@@ -3608,17 +3717,17 @@
     {
       "url": "/news/terlipressin/",
       "title": "Actualités sur Terlipressin",
-      "count": 10
+      "count": 12
     },
     {
       "url": "/news/headache-disorder/",
-      "title": "Actualités sur maux de tête (headache disorder)",
-      "count": 9
+      "title": "Actualités sur mal de tête (headache disorder)",
+      "count": 10
     },
     {
       "url": "/news/pulmonary-hypertension/",
       "title": "Actualités sur Hypertension pulmonaire (pulmonary hypertension)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/tetracaine/": [
@@ -3831,6 +3940,18 @@
       "count": 2
     }
   ],
+  "/drugs/ustekinumab/": [
+    {
+      "url": "/news/ustekinumab/",
+      "title": "Actualités sur Ustekinumab",
+      "count": 3
+    },
+    {
+      "url": "/news/dermatitis/",
+      "title": "Actualités sur Dermatite (dermatitis)",
+      "count": 3
+    }
+  ],
   "/drugs/valine/": [
     {
       "url": "/news/valine/",
@@ -3890,8 +4011,8 @@
     },
     {
       "url": "/news/headache-disorder/",
-      "title": "Actualités sur maux de tête (headache disorder)",
-      "count": 9
+      "title": "Actualités sur mal de tête (headache disorder)",
+      "count": 10
     },
     {
       "url": "/news/alopecia/",
@@ -3901,7 +4022,7 @@
     {
       "url": "/news/pulmonary-hypertension/",
       "title": "Actualités sur Hypertension pulmonaire (pulmonary hypertension)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/velpatasvir/": [
@@ -4025,13 +4146,13 @@
       "count": 14
     },
     {
-      "url": "/news/common-cold/",
-      "title": "Actualités sur rhume (common cold)",
-      "count": 9
+      "url": "/news/headache-disorder/",
+      "title": "Actualités sur mal de tête (headache disorder)",
+      "count": 10
     },
     {
-      "url": "/news/headache-disorder/",
-      "title": "Actualités sur maux de tête (headache disorder)",
+      "url": "/news/common-cold/",
+      "title": "Actualités sur rhume (common cold)",
       "count": 9
     }
   ],
@@ -4092,12 +4213,17 @@
     {
       "url": "/news/zonisamide/",
       "title": "Actualités sur Zonisamide",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/fibromyalgia/",
       "title": "Actualités sur fibromyalgie (fibromyalgia)",
       "count": 5
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "Actualités sur Conjonctivite (conjunctivitis)",
+      "count": 2
     }
   ]
 }

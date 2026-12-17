@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Actualités sur maux de tête (headache disorder)"
+title: "Actualités sur mal de tête (headache disorder)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur maux de tête (headache disorder). 9 articles, 14 médicaments associés."
+description: "Actualités santé sur mal de tête (headache disorder). 10 articles, 14 médicaments associés."
 permalink: /news/headache-disorder/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
-# Actualités sur maux de tête (headache disorder)
+# Actualités sur mal de tête (headache disorder)
 
 [← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Quelles actualités concernent maux de tête (headache disorder) ?">
-<strong>maux de tête (headache disorder)</strong> compte actuellement <strong>9 articles d’actualité</strong> et 14 médicaments associés.
+<p class="key-answer" data-question="Quelles actualités concernent mal de tête (headache disorder) ?">
+<strong>mal de tête (headache disorder)</strong> compte actuellement <strong>10 articles d’actualité</strong> et 14 médicaments associés.
 </p>
 
 <div class="key-takeaway">
-Cette page rassemble les dernières actualités santé sur «&nbsp;maux de tête&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
+Cette page rassemble les dernières actualités santé sur «&nbsp;mal de tête&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
 </div>
 
 <div class="related-drugs-card">
@@ -43,7 +43,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;maux de tête
 </ul>
 </div>
 
-## Actualités associées (9)
+## Actualités associées (10)
+
+### [Il était en parfaite santé lorsqu'il a soudainement ressenti un mal de tête, des vomissements, puis s'est effondré suite à la rupture d'un anévrisme cérébral.](https://news.google.com/rss/articles/CBMingFBVV95cUxNMjdZeGtvY19hUVZDOEdMTVUwQkphY3ZfZkpvWW1TX2dPNzJhZ1htUVk3UFFudzdhRlg1VHVkOVdoZlg0aEg4Wk1XUDBWZHNXOXlmNmItQmxhX0tiOVdiWFBHNzIwSFBmbUJBYWo0dmRiUDFTNEhMZEtOazBmV0RkMjhVTllpWTU4dVYyRWVUSGJLaW5sTkp3ZUhUY3RHUQ?oc=5)
+
+2026-12-15
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxNMjdZeGtvY19hUVZDOEdMTVUwQkphY3ZfZkpvWW1TX2dPNzJhZ1htUVk3UFFudzdhRlg1VHVkOVdoZlg0aEg4Wk1XUDBWZHNXOXlmNmItQmxhX0tiOVdiWFBHNzIwSFBmbUJBYWo0dmRiUDFTNEhMZEtOazBmV0RkMjhVTllpWTU4dVYyRWVUSGJLaW5sTkp3ZUhUY3RHUQ?oc=5)
+
+---
 
 ### [FNB Momentum : profiter des rendements sans maux de tête - Les Affaires](https://news.google.com/rss/articles/CBMilAFBVV95cUxQaWVfLXo5RV95aE9jUFNLZUwxaHdFVW5ZNUdRM2dzRjkzdXlmTFdEX1JzUC1VUF9VSkU1MUFrcWZTa0tsYUZXazVpQXFlMUd4RC1rWHhISGNHRzd3ODZZQ1ZLNER5eEgxeHV0UmNDbUFObzQyMlczNnFkbGVYNjduTTJVb25sc2k4dWpVYTBkYl96cGgz?oc=5)
 

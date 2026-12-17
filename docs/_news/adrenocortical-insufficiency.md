@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur insuffisance surrénalienne (adrenocortical insufficiency)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur insuffisance surrénalienne (adrenocortical insufficiency). 1 articles, 1 médicaments associés."
+description: "Actualités santé sur insuffisance surrénalienne (adrenocortical insufficiency). 2 articles, 1 médicaments associés."
 permalink: /news/adrenocortical-insufficiency/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
 # Actualités sur insuffisance surrénalienne (adrenocortical insufficiency)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent insuffisance surrénalienne (adrenocortical insufficiency) ?">
-<strong>insuffisance surrénalienne (adrenocortical insufficiency)</strong> compte actuellement <strong>1 articles d’actualité</strong> et 1 médicaments associés.
+<strong>insuffisance surrénalienne (adrenocortical insufficiency)</strong> compte actuellement <strong>2 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;insuffisance 
 </ul>
 </div>
 
-## Actualités associées (1)
+## Actualités associées (2)
+
+### [Les patients atteints de goutte développent des déformations articulaires et une insuffisance surrénalienne en raison de l'utilisation de médicaments non réglementés.](https://news.google.com/rss/articles/CBMikwFBVV95cUxQWE5RUnlWYXZVYU5ZdzFtUDJFMXV5ZWNVb0tQd19vcHVLOExRVTN0OENqTnBtdzB3eUJkdC1icFJaV1RlUnRVV1NkSnJ1cU9SdTNkZTY3ZDd1RTk0UlhrSGZwY2JxVXVfaFdEZEdwQUpDaWJhNVhEd3cydEJHd29zYXFGUW14WDFPUExZUU9QM1pyV2c?oc=5)
+
+2026-12-17
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQWE5RUnlWYXZVYU5ZdzFtUDJFMXV5ZWNVb0tQd19vcHVLOExRVTN0OENqTnBtdzB3eUJkdC1icFJaV1RlUnRVV1NkSnJ1cU9SdTNkZTY3ZDd1RTk0UlhrSGZwY2JxVXVfaFdEZEdwQUpDaWJhNVhEd3cydEJHd29zYXFGUW14WDFPUExZUU9QM1pyV2c?oc=5)
+
+---
 
 ### [Les patients atteints de goutte développent des déformations articulaires et une insuffisance surrénalienne en raison de l'automédication.](https://news.google.com/rss/articles/CBMimwFBVV95cUxOSDV0V1pHWXVTdWVjSmVBbXUzcHZiamVyY0szUkUxVjRNSEQ0bmJ3RGpGOTV2REFxUDNvRzZIdUI4YWRrcm5sa3Vva0RMLTB3X1lBMkhxLUZZZ3BjMnZkdzJZaGpHdUdFdmt5N0FmR3c2YlFHbVZabEpESDUwakZqX3hvUllHZ2Q4ZExUVFYtdDlDdmwwUHBxSldncw?oc=5)
 

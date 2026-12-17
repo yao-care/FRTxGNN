@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur Glaucome (glaucoma)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur Glaucome (glaucoma). 1 articles, 3 médicaments associés."
+description: "Actualités santé sur Glaucome (glaucoma). 2 articles, 3 médicaments associés."
 permalink: /news/glaucoma/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-17
 ---
 
 # Actualités sur Glaucome (glaucoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Glaucome (glaucoma) ?">
-<strong>Glaucome (glaucoma)</strong> compte actuellement <strong>1 articles d’actualité</strong> et 3 médicaments associés.
+<strong>Glaucome (glaucoma)</strong> compte actuellement <strong>2 articles d’actualité</strong> et 3 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;Glaucome&nbsp
 </ul>
 </div>
 
-## Actualités associées (1)
+## Actualités associées (2)
+
+### [Glaucome : cartéolol et timolol ont-ils le même profil cardiovasculaire ?](https://news.google.com/rss/articles/CBMibEFVX3lxTE9STHJHakVrdTJtQ2loNjFaUXVOc2FyRWp2Slp2TkxCWTZ6clY4QTJRaWdhWUdReThsT3FzSVdqdXlMaG5vTDZyRVVZaE44MUd5aC1HTzAtT0NBcGdLYUZZSmJVaTBPMEszYkI5WA?oc=5)
+
+2026-12-14
+
+Source: [Artsenkrant](https://news.google.com/rss/articles/CBMibEFVX3lxTE9STHJHakVrdTJtQ2loNjFaUXVOc2FyRWp2Slp2TkxCWTZ6clY4QTJRaWdhWUdReThsT3FzSVdqdXlMaG5vTDZyRVVZaE44MUd5aC1HTzAtT0NBcGdLYUZZSmJVaTBPMEszYkI5WA?oc=5)
+
+---
 
 ### [Glaucome en Algérie : Une pathologie cécitante exclue de la liste des maladies chroniques - El Watan](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQW1fY2FYZ1ZfUlVwMWZJVjJ6bmI1VkthVDNQN2d1R1ZpcVFBY2t0MGxWcjRsOWdIVWhod3lZV2RuNmRETFB4MnBXakVzRFRzRlAwV3ZTR1ZjUTFEN3hOZ2F6Mk53VkE3QVlxOVlYZTFmRzd1bWJoSXVmUVVQZEt2YklHVU13czFGLXRBN3lqNnBRQkd0UzdfTUtfMUxKYmt2VXlyUjNQTWd5RkE?oc=5)
 

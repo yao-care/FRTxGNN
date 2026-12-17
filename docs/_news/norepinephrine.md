@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Norepinephrine. 3 indications prédites."
 permalink: /news/norepinephrine/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # Actualités sur Norepinephrine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Norepinephrine ?">
-<strong>Norepinephrine</strong> compte actuellement <strong>9 articles d’actualité</strong> et 3 indications prédites.
+<strong>Norepinephrine</strong> compte actuellement <strong>12 articles d’actualité</strong> et 3 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,37 @@ Cette page associe les indications prédites par l’IA pour Norepinephrine aux 
 <p><a href="{{ '/drugs/norepinephrine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (9)
+## Actualités associées (12)
+
+### [La BPCO, une maladie sournoise qui asphyxie ses victimes - Marie Claire](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeVlMbjdMNzlnWE1wdXRKM1B2NWNla082bzgtSXRzRXRXa1EyS05zOUlXUmk2UHFycU05cl9aX0o0LUt4bV91RmFYdlZnWFRYcDdUaldybzlyZ1Zya0ZHUk8ya3pfTmdVdDFsNFpaWURqY1pYNkRGUWFRNDJpck03X3F0ZF9KOEFSVVhmZTYxOTlkT3laUkdncEZGVnBCQ1hpMTRPdmhrYThvNHFXRW5mbzFzc0hkem85SVhlamtIRnVjSms?oc=5)
+
+2026-12-15 <span class="news-indication-tag">BPCO</span>
+
+<span class="news-basis">Lien: “BPCO” → indication prédite «&nbsp;Maladie pulmonaire obstructive (obstructive lung disease)&nbsp;» (L4)</span>
+
+Source: [Marie Claire](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeVlMbjdMNzlnWE1wdXRKM1B2NWNla082bzgtSXRzRXRXa1EyS05zOUlXUmk2UHFycU05cl9aX0o0LUt4bV91RmFYdlZnWFRYcDdUaldybzlyZ1Zya0ZHUk8ya3pfTmdVdDFsNFpaWURqY1pYNkRGUWFRNDJpck03X3F0ZF9KOEFSVVhmZTYxOTlkT3laUkdncEZGVnBCQ1hpMTRPdmhrYThvNHFXRW5mbzFzc0hkem85SVhlamtIRnVjSms?oc=5)
+
+---
+
+### [ALIMENTATION : Équilibrée, elle prévient aussi, la BPCO le cancer, l'Alzheimer, - Santé log](https://news.google.com/rss/articles/CBMirAFBVV95cUxOWlZlVFFTNTYzdDItZ3oyaFRuemJ4bTRxTnd5Wm1ldjJEd3NCQmVNVHZYTUhIODBOMHh5dEdJM3hVdFV0OHBWZkxQSWdwNlJMeTNiZFp3SndLZ1BTbUxMeUFfSzIzSzJXaGJpVHJjbmhhVWVIXzNzWjFXODJ3TzRzdjhFc1JGdS1oenZEMkpxSEpVS0NrWXZ3YlFqY2dVQ2pUallTQllPY0pjX0hz?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">BPCO</span>
+
+<span class="news-basis">Lien: “BPCO” → indication prédite «&nbsp;Maladie pulmonaire obstructive (obstructive lung disease)&nbsp;» (L4)</span>
+
+Source: [Santé log](https://news.google.com/rss/articles/CBMirAFBVV95cUxOWlZlVFFTNTYzdDItZ3oyaFRuemJ4bTRxTnd5Wm1ldjJEd3NCQmVNVHZYTUhIODBOMHh5dEdJM3hVdFV0OHBWZkxQSWdwNlJMeTNiZFp3SndLZ1BTbUxMeUFfSzIzSzJXaGJpVHJjbmhhVWVIXzNzWjFXODJ3TzRzdjhFc1JGdS1oenZEMkpxSEpVS0NrWXZ3YlFqY2dVQ2pUallTQllPY0pjX0hz?oc=5)
+
+---
+
+### [Broncho-pneumopathie chronique obstructive (BPCO) en Algérie : le poids économique d’une maladie sous-estimée - El Moudjahid](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOakttQTViZm5JZExzX1N4dEh1S0FCY1A5TVhEaHRYTlZ6N1RQNFBtZmJNTy1OWU1QUlN6S0syT0dpT0lHZjUtemJkTG5OdTdHUDhnVXJSQkdUaFYxX0MwZGhNeGMzV1hKNmhzM2xrTGVDbzlyeUNlU0JaTHo5V3QwUVJWNThpOEZ1QWJHY3ZMUG9hMGdxaUdkeVEwOURSenRpRGUxTzg5NXcxYWVndVlPRWhxRW5DejhtX2dJM2RPWG5EX3lHX29TeVRxMFA1UFFvRDlIMnd5eU9tNUg5NklCNEFRNWZwQjQy?oc=5)
+
+2026-12-14 <span class="news-indication-tag">BPCO</span>
+
+<span class="news-basis">Lien: “BPCO” → indication prédite «&nbsp;Maladie pulmonaire obstructive (obstructive lung disease)&nbsp;» (L4)</span>
+
+Source: [El Moudjahid](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOakttQTViZm5JZExzX1N4dEh1S0FCY1A5TVhEaHRYTlZ6N1RQNFBtZmJNTy1OWU1QUlN6S0syT0dpT0lHZjUtemJkTG5OdTdHUDhnVXJSQkdUaFYxX0MwZGhNeGMzV1hKNmhzM2xrTGVDbzlyeUNlU0JaTHo5V3QwUVJWNThpOEZ1QWJHY3ZMUG9hMGdxaUdkeVEwOURSenRpRGUxTzg5NXcxYWVndVlPRWhxRW5DejhtX2dJM2RPWG5EX3lHX29TeVRxMFA1UFFvRDlIMnd5eU9tNUg5NklCNEFRNWZwQjQy?oc=5)
+
+---
 
 ### [Le Vietnam compte actuellement environ 2,2 millions de personnes atteintes de bronchopneumopathie chronique obstructive (BPCO).](https://news.google.com/rss/articles/CBMirgFBVV95cUxNMnNJUkQzazRRd2I2SzVhcGJHakcxRmQxaUlCcS1OZjJHLTgySzNIZUVxTzFLSDdFZGYxMmNYd3ZIYUhyb1Q3c1NNdVc2Q3N5aThsY0t5VFRpaHBRN1ItTW9XWk5uSDFRU0pxM2dlQTAxV0l3ZGlVNFNBWEdib1R1VHlRT05rR0V3TDB5dkpOZnVsREFTamZhaEE1cy1EZjNlYWN1WFRVT3Y0cDB1SFE?oc=5)
 
