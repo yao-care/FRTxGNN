@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Talc. 10 indications prédites."
 permalink: /news/talc/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-17
 ---
 
 # Actualités sur Talc
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Talc ?">
-<strong>Talc</strong> compte actuellement <strong>6 articles d’actualité</strong> et 10 indications prédites.
+<strong>Talc</strong> compte actuellement <strong>7 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Cette page associe les indications prédites par l’IA pour Talc aux dernières
 <p><a href="{{ '/drugs/talc/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (6)
+## Actualités associées (7)
+
+### [Fibromyalgie, ô ma douleur - Marie Claire](https://news.google.com/rss/articles/CBMivgFBVV95cUxQMkFpNGRRaGxadHlqeHZMSEwzaFYtQWo4Mk1EaXAzYkxkWVdxSHhWaS1pVkRlREpKdzdrOVZSNmhvbmdTVGI3aWVhM1djUDIya3luWmM4eW5YQkRLRUYxZ2piRER6Y2xNWlRMdGl1LWZBc3VtMFlxV2s4WmR5YWl4MGpPemY4X2tpaTh1dWFDWGMtM1diaXBmZ1puQVdnemVRSUpaWkxucjBrYTVTVk9tTGlnMEVySXozbmpRdTFn?oc=5)
+
+2026-12-15 <span class="news-indication-tag">fibromyalgie</span>
+
+<span class="news-basis">Lien: “fibromyalgie” → indication prédite «&nbsp;fibromyalgia&nbsp;» (L5)</span>
+
+Source: [Marie Claire](https://news.google.com/rss/articles/CBMivgFBVV95cUxQMkFpNGRRaGxadHlqeHZMSEwzaFYtQWo4Mk1EaXAzYkxkWVdxSHhWaS1pVkRlREpKdzdrOVZSNmhvbmdTVGI3aWVhM1djUDIya3luWmM4eW5YQkRLRUYxZ2piRER6Y2xNWlRMdGl1LWZBc3VtMFlxV2s4WmR5YWl4MGpPemY4X2tpaTh1dWFDWGMtM1diaXBmZ1puQVdnemVRSUpaWkxucjBrYTVTVk9tTGlnMEVySXozbmpRdTFn?oc=5)
+
+---
 
 ### [Témoignage. Fabienne soulage sa fibromyalgie grâce aux cures thermales depuis plus de 20 ans : « Il n'y a que ça qui a fonctionné sur moi » - L'Officiel du Thermalisme](https://news.google.com/rss/articles/CBMijAJBVV95cUxNZUIyWjE4cy1XLVJJak1WckN0TUZsaXEtajV5QUVwUnRkUmdUVk54NTZmQVYzazF2Ykx4YkdrdWNJaFdXbmFZOURFcloyN2hEdUhYTWpTQlJVN0NEZkFVVmZQV3BOLW0yY3QyN2lnMDlERGFSSjctSS14eWd6cXRVaFpNVExBU0UxOTcxNmQ2LUdtZTRTa3FhMVdDMGc3LW4xbUNnNkZmZkhUZnBoVEU3RnhScFFoQWpMMmNHZUhkUGJzdko4Y1I3bmxJOVBzSzJDSkZfS214VmVpSFpXRDVFRDI0RW5URldSUi0yR1FBU3RKbnIxWHgxT04weHR2OUhxZFRhelZGTWRMN1J4?oc=5)
 

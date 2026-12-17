@@ -3,7 +3,7 @@ layout: default
 title: "Actualités sur paludisme (malaria)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur paludisme (malaria). 31 articles, 2 médicaments associés."
+description: "Actualités santé sur paludisme (malaria). 32 articles, 2 médicaments associés."
 permalink: /news/malaria/
 last_modified_at: 2026-12-17
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent paludisme (malaria) ?">
-<strong>paludisme (malaria)</strong> compte actuellement <strong>31 articles d’actualité</strong> et 2 médicaments associés.
+<strong>paludisme (malaria)</strong> compte actuellement <strong>32 articles d’actualité</strong> et 2 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;paludisme&nbs
 </ul>
 </div>
 
-## Actualités associées (31)
+## Actualités associées (32)
+
+### [La région Sud n'a enregistré aucun cas de paludisme de transmission locale et a renforcé le contrôle des cas importés.](https://news.google.com/rss/articles/CBMisgFBVV95cUxNcXJJUjFBMFA3U0xNdkdoT21QZXRRbGtkQjZ1NDdtdHBIb0pBRHZENmhJcHJmVy0zcEJvQ2I4Vk5UdzdRSzhRTy1YVXFOa0ItWS1sMlY1UXVycWlRbVVOZElhQ3J3STFfNGNmWk5tYlE5dUhfbUhkVi00NFFHalhVblhERXhqREhVMkdvVzRLeVlTekRrTzFBQmZ4M1Blc0FxX3RoOGEtdnB0X2psVWdxTXB3?oc=5)
+
+2026-12-17
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMisgFBVV95cUxNcXJJUjFBMFA3U0xNdkdoT21QZXRRbGtkQjZ1NDdtdHBIb0pBRHZENmhJcHJmVy0zcEJvQ2I4Vk5UdzdRSzhRTy1YVXFOa0ItWS1sMlY1UXVycWlRbVVOZElhQ3J3STFfNGNmWk5tYlE5dUhfbUhkVi00NFFHalhVblhERXhqREhVMkdvVzRLeVlTekRrTzFBQmZ4M1Blc0FxX3RoOGEtdnB0X2psVWdxTXB3?oc=5)
+
+---
 
 ### [Cameroun : Malachie Manaouda sollicite les entreprises pour financer la lutte contre le VIH, le paludisme et la tuberculose - Cameroun Actuel](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPYndIZEpSZktadVRTQzlRZzBob0tVSXMxekhXSGVERjJRTG93YVhBMnBqeGNJeDVhWmg3OVQwdERQRzZLZHBlVFFuYUNnSVQ4eXR3QWNaQWFXbFJGUDlvRUlwQzZnZXBMZHZGQ3NlMS1KWEk4bnVtcGNsZzRHd2x5OERqR2JLdGVfNlItV1V1dFVBWHlMYTFwRW9pUHZmel9CVndoY2JFZFloMDdmM3pRM09Ja015WURoV0tpc2M0aE1nUXo1LWNiNU9tNjRFVDhoejZwcE4zbFRORU9pY29VcmNB?oc=5)
 

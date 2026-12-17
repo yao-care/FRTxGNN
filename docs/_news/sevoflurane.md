@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Sevoflurane. 10 indications prédites."
 permalink: /news/sevoflurane/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # Actualités sur Sevoflurane
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Sevoflurane ?">
-<strong>Sevoflurane</strong> compte actuellement <strong>43 articles d’actualité</strong> et 10 indications prédites.
+<strong>Sevoflurane</strong> compte actuellement <strong>44 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Cette page associe les indications prédites par l’IA pour Sevoflurane aux der
 <p><a href="{{ '/drugs/sevoflurane/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (43)
+## Actualités associées (44)
+
+### [Fibromyalgie, ô ma douleur - Marie Claire](https://news.google.com/rss/articles/CBMivgFBVV95cUxQMkFpNGRRaGxadHlqeHZMSEwzaFYtQWo4Mk1EaXAzYkxkWVdxSHhWaS1pVkRlREpKdzdrOVZSNmhvbmdTVGI3aWVhM1djUDIya3luWmM4eW5YQkRLRUYxZ2piRER6Y2xNWlRMdGl1LWZBc3VtMFlxV2s4WmR5YWl4MGpPemY4X2tpaTh1dWFDWGMtM1diaXBmZ1puQVdnemVRSUpaWkxucjBrYTVTVk9tTGlnMEVySXozbmpRdTFn?oc=5)
+
+2026-12-15 <span class="news-indication-tag">fibromyalgie</span>
+
+<span class="news-basis">Lien: “fibromyalgie” → indication prédite «&nbsp;fibromyalgia&nbsp;» (L5)</span>
+
+Source: [Marie Claire](https://news.google.com/rss/articles/CBMivgFBVV95cUxQMkFpNGRRaGxadHlqeHZMSEwzaFYtQWo4Mk1EaXAzYkxkWVdxSHhWaS1pVkRlREpKdzdrOVZSNmhvbmdTVGI3aWVhM1djUDIya3luWmM4eW5YQkRLRUYxZ2piRER6Y2xNWlRMdGl1LWZBc3VtMFlxV2s4WmR5YWl4MGpPemY4X2tpaTh1dWFDWGMtM1diaXBmZ1puQVdnemVRSUpaWkxucjBrYTVTVk9tTGlnMEVySXozbmpRdTFn?oc=5)
+
+---
 
 ### [José Miguel Láinez recommande de maintenir les routines de repas et de sommeil pour éviter les migraines à Noël](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUGdFQ3V6YmNxUy1sM1NBY1FkNzZ4UkU5ODBZdTBnOE1xc2pFcGdCSkhOdHI1TkphYml0a1JyaEZoM1V3RU4xd2ppcVFhSU9ReHphVDRiUjNmYmpmWW96VzQ3YzkzaFpZd1JYUlo1NTVDd3hUT1hocFBrZXRLNlhNaFpWcS1XeHpyZXdJUkFoN09nc0FPU0pUUUY0Qjc5Y0Z3X2lGOGVyaWVRSWh4UlBvZWZPekFseTZHRHc1ZTRJcGF5cC1ESWROYzUxZFRSd2dsZnlscFBObURXVDZPZldR0gHkAUFVX3lxTFBNVEx4aTlvd09FdkdiTkx5Wk5CMTZ3OHViRE50NEgxbFhmTHhzNGhHM0hSaTRxTDUxRnp6ZkczNURqVldINHUzZ1h0M3ItTzNPZUtUYWtBRWpxeGVvZ1Jwdzg0VDhPekpBM25zdUhYQldkRktkbERFVnhJTXNhMHpLUkJveF9VRHNuUXpUbVZEMEdZM2dGcGRVeXdhMG5CclRqTEhxRzFRRWZSTmRReG9tSUljbmdTYXZvalRvMEFfTjFZNHZUcTQwMUZ2UDlBRDI4cU5WS3BNNE14QzRPeHJXcnAyUA?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Zonisamide ?">
-<strong>Zonisamide</strong> compte actuellement <strong>7 articles d’actualité</strong> et 9 indications prédites.
+<strong>Zonisamide</strong> compte actuellement <strong>8 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Cette page associe les indications prédites par l’IA pour Zonisamide aux dern
 <p><a href="{{ '/drugs/zonisamide/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (7)
+## Actualités associées (8)
+
+### [Fibromyalgie, ô ma douleur - Marie Claire](https://news.google.com/rss/articles/CBMivgFBVV95cUxQMkFpNGRRaGxadHlqeHZMSEwzaFYtQWo4Mk1EaXAzYkxkWVdxSHhWaS1pVkRlREpKdzdrOVZSNmhvbmdTVGI3aWVhM1djUDIya3luWmM4eW5YQkRLRUYxZ2piRER6Y2xNWlRMdGl1LWZBc3VtMFlxV2s4WmR5YWl4MGpPemY4X2tpaTh1dWFDWGMtM1diaXBmZ1puQVdnemVRSUpaWkxucjBrYTVTVk9tTGlnMEVySXozbmpRdTFn?oc=5)
+
+2026-12-15 <span class="news-indication-tag">fibromyalgie</span>
+
+<span class="news-basis">Lien: “fibromyalgie” → indication prédite «&nbsp;fibromyalgia&nbsp;» (L5)</span>
+
+Source: [Marie Claire](https://news.google.com/rss/articles/CBMivgFBVV95cUxQMkFpNGRRaGxadHlqeHZMSEwzaFYtQWo4Mk1EaXAzYkxkWVdxSHhWaS1pVkRlREpKdzdrOVZSNmhvbmdTVGI3aWVhM1djUDIya3luWmM4eW5YQkRLRUYxZ2piRER6Y2xNWlRMdGl1LWZBc3VtMFlxV2s4WmR5YWl4MGpPemY4X2tpaTh1dWFDWGMtM1diaXBmZ1puQVdnemVRSUpaWkxucjBrYTVTVk9tTGlnMEVySXozbmpRdTFn?oc=5)
+
+---
 
 ### [Chroniqueuse sportive Évelyne Audet | 17 heures à l’urgence pour une conjonctivite - 107.7 Estrie](https://news.google.com/rss/articles/CBMihgFBVV95cUxQVWRGZmhaVmxxOEx4NDVDQjRlWVhiN2JuRmJ5RWV3SXBpZzZNWHNrS2lobUdEVldVMHQyNExORkJrRExYY09ONmhVQVhkYnlUNk1ONGZPdXNmS0paamoxNk1hM3U5c0xhU01qR2pRMXJxR3FoeExkTmhUcmpiS0hhU1ZoaTJJdw?oc=5)
 
