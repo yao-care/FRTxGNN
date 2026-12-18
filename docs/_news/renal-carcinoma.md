@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur cancer du rein (renal carcinoma)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur cancer du rein (renal carcinoma). 2 articles, 2 médicaments associés."
+description: "Actualités santé sur cancer du rein (renal carcinoma). 5 articles, 2 médicaments associés."
 permalink: /news/renal-carcinoma/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Actualités sur cancer du rein (renal carcinoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent cancer du rein (renal carcinoma) ?">
-<strong>cancer du rein (renal carcinoma)</strong> compte actuellement <strong>2 articles d’actualité</strong> et 2 médicaments associés.
+<strong>cancer du rein (renal carcinoma)</strong> compte actuellement <strong>5 articles d’actualité</strong> et 2 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -38,13 +38,37 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;cancer du rei
 </ul>
 </div>
 
-## Actualités associées (2)
+## Actualités associées (5)
 
 ### [Une jeune fille de 17 ans s'est rendue chez le médecin à cause de sang dans ses urines et a été choquée de découvrir qu'elle était atteinte d'une forme rare de cancer du rein.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdWx6NTN1YS1jRjBxcWhCRE00SEt4VTJtYkdMdVVmOExsTjdSQXhoUXBROVFKX1VZZk5zSGdpMzlYeVVISE5QemUyVVlnYzNfVjF5VVFRZXZaYzNtcE1kcml2TFIwbGNBYUdNNnlOTWNNYTNlTnlLdzRNMUJEX005eTd5RHlnLW4xckRGQnpwZVZuUzB5QjNUWjFfNDdKczlYWjAtLXFxQzlmdzA?oc=5)
 
 2026-12-17
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdWx6NTN1YS1jRjBxcWhCRE00SEt4VTJtYkdMdVVmOExsTjdSQXhoUXBROVFKX1VZZk5zSGdpMzlYeVVISE5QemUyVVlnYzNfVjF5VVFRZXZaYzNtcE1kcml2TFIwbGNBYUdNNnlOTWNNYTNlTnlLdzRNMUJEX005eTd5RHlnLW4xckRGQnpwZVZuUzB5QjNUWjFfNDdKczlYWjAtLXFxQzlmdzA?oc=5)
+
+---
+
+### [Cancer du rein : RADAR apprend à lire les scanners sans injection](https://news.google.com/rss/articles/CBMib0FVX3lxTE9zMzVyb3pJUkRSTE01b3hsSDd4djB0QUtXRHZxNnh3eDNhY3hCSi1Ua3Vrai1MdVVYaVdKd2IwS2dUeWJZUlhOQUpjS2IwVG85cWpqaVZkNnJCTWZqVFhtSVJvM3plWUpSS044cGk1TQ?oc=5)
+
+2026-12-16
+
+Source: [Unidivers](https://news.google.com/rss/articles/CBMib0FVX3lxTE9zMzVyb3pJUkRSTE01b3hsSDd4djB0QUtXRHZxNnh3eDNhY3hCSi1Ua3Vrai1MdVVYaVdKd2IwS2dUeWJZUlhOQUpjS2IwVG85cWpqaVZkNnJCTWZqVFhtSVJvM3plWUpSS044cGk1TQ?oc=5)
+
+---
+
+### [Vincent, 6 ans, est atteint d’un cancer du rein de stade 4 : comment un ballon de football reçu dans le ventre lui a sauvé la vie en Australie - Midi Libre](https://news.google.com/rss/articles/CBMigwJBVV95cUxQZXl0aUtOd000UmZoZXNyd3AwMnBQZHBPYUw4Q1pNdTVnMU9COFdYa2E5ZG9Fb3U0ZEY3QzM1M2RiRWE3QUxHdzRqclZzRUZ6bktua2pSdW16NGxQYXZlZ3hYZkJoNW1VMGxsOXdBVzdCX0xCQVNWU1lROGZ0dHB5YWVWZ2I3Y19zRERzYm4yMXc5TnFBMGhyV1ZxTG8wM3hMVkIxWU1jdWZfaXdadUtlWVdsUlB2RlVpZDZPSGV3ZlZrdEZDVEVQZ0ZiZWxNVS1pM1dTaGppVHk5c0NtV0hRLXFnejdSMF9wejBDb1lzNlBUVjI2V2huMkZKSnNaVzlHSkNB?oc=5)
+
+2026-12-16
+
+Source: [Midi Libre](https://news.google.com/rss/articles/CBMigwJBVV95cUxQZXl0aUtOd000UmZoZXNyd3AwMnBQZHBPYUw4Q1pNdTVnMU9COFdYa2E5ZG9Fb3U0ZEY3QzM1M2RiRWE3QUxHdzRqclZzRUZ6bktua2pSdW16NGxQYXZlZ3hYZkJoNW1VMGxsOXdBVzdCX0xCQVNWU1lROGZ0dHB5YWVWZ2I3Y19zRERzYm4yMXc5TnFBMGhyV1ZxTG8wM3hMVkIxWU1jdWZfaXdadUtlWVdsUlB2RlVpZDZPSGV3ZlZrdEZDVEVQZ0ZiZWxNVS1pM1dTaGppVHk5c0NtV0hRLXFnejdSMF9wejBDb1lzNlBUVjI2V2huMkZKSnNaVzlHSkNB?oc=5)
+
+---
+
+### [Recherche : Un nouvel outil d'IA aide à détecter le cancer du rein grâce aux scanners CT.](https://news.google.com/rss/articles/CBMingFBVV95cUxPV2lFUnVJd29mcnR2NDB6T210Z0Q4QXh2MHNJMVZQOEs1X0R2TTV6d0FoNElBV1lCYjIxVVZtVVIxRnhZTGVBeEZlRm52SnZENEptVHZJTV9QbTVmczVkdmd6dGw4V01FVlpvOTRjbGJ3S21YWHgyclZyVE5Way1QalpxQWxkcHJyM2VQMW5lYnBOeGlmRDJWS3JRVnVJUQ?oc=5)
+
+2026-12-14
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPV2lFUnVJd29mcnR2NDB6T210Z0Q4QXh2MHNJMVZQOEs1X0R2TTV6d0FoNElBV1lCYjIxVVZtVVIxRnhZTGVBeEZlRm52SnZENEptVHZJTV9QbTVmczVkdmd6dGw4V01FVlpvOTRjbGJ3S21YWHgyclZyVE5Way1QalpxQWxkcHJyM2VQMW5lYnBOeGlmRDJWS3JRVnVJUQ?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Actualités sur cardiopathie (heart disease)"
+title: "Actualités sur insuffisance cardiaque (heart disease)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur cardiopathie (heart disease). 17 articles, 3 médicaments associés."
+description: "Actualités santé sur insuffisance cardiaque (heart disease). 18 articles, 3 médicaments associés."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
-# Actualités sur cardiopathie (heart disease)
+# Actualités sur insuffisance cardiaque (heart disease)
 
 [← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Quelles actualités concernent cardiopathie (heart disease) ?">
-<strong>cardiopathie (heart disease)</strong> compte actuellement <strong>17 articles d’actualité</strong> et 3 médicaments associés.
+<p class="key-answer" data-question="Quelles actualités concernent insuffisance cardiaque (heart disease) ?">
+<strong>insuffisance cardiaque (heart disease)</strong> compte actuellement <strong>18 articles d’actualité</strong> et 3 médicaments associés.
 </p>
 
 <div class="key-takeaway">
-Cette page rassemble les dernières actualités santé sur «&nbsp;cardiopathie&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
+Cette page rassemble les dernières actualités santé sur «&nbsp;insuffisance cardiaque&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;cardiopathie&
 </ul>
 </div>
 
-## Actualités associées (17)
+## Actualités associées (18)
+
+### [Cardiopathies congénitales : le virage de l'insuffisance cardiaque](https://news.google.com/rss/articles/CBMinAFBVV95cUxQNEk3NF95TldtN2drc0xGbGN1RU5QcHkwZXZGSDJWc2xKbnlzeGhCVXZsRWRYZXEzQm9HaTB5eFh1YkpGRXBMZGpsN3dfcDNLUnVQZ1Qzeldhb0ZPNk5hRElaRmhpY0NmaXpldUJ1cDViajQ2MTVMdFE5VHlsaGsxR0R6dWZVX0ZtbkdtaDI4WWFxQ0xKeHhPd1RJZ00?oc=5)
+
+2026-12-17
+
+Source: [JIM.fr](https://news.google.com/rss/articles/CBMinAFBVV95cUxQNEk3NF95TldtN2drc0xGbGN1RU5QcHkwZXZGSDJWc2xKbnlzeGhCVXZsRWRYZXEzQm9HaTB5eFh1YkpGRXBMZGpsN3dfcDNLUnVQZ1Qzeldhb0ZPNk5hRElaRmhpY0NmaXpldUJ1cDViajQ2MTVMdFE5VHlsaGsxR0R6dWZVX0ZtbkdtaDI4WWFxQ0xKeHhPd1RJZ00?oc=5)
+
+---
 
 ### [13 000 enfants atteints de cardiopathie congénitale ont bénéficié d'un soutien pour une intervention chirurgicale.](https://news.google.com/rss/articles/CBMijAFBVV95cUxOSW9SWVoyWEprTEZZS0FUUFhBUk1qMW84QTJkMnUzcWdBRWVtOFRQSHlDOVRCQWE2WlBhVzNOWmhic083R3BwQU0zWUEwQmJtTlBQNkgtdG9zV05QYkVrZVhTRWZMb1VBdGQyLVdyLU16Y19ZT2ZEaWE0MkxuYk5tbHdqZWV4djR6WWQ4Qg?oc=5)
 

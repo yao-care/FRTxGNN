@@ -20,17 +20,17 @@
     {
       "url": "/news/acetazolamide/",
       "title": "Actualités sur Acetazolamide",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/hypertrophic-cardiomyopathy/",
       "title": "Actualités sur cardiomyopathie hypertrophique (hypertrophic cardiomyopathy)",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/cardiomyopathy/",
       "title": "Actualités sur cardiomyopathie (cardiomyopathy)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/acetylcysteine/": [
@@ -392,12 +392,12 @@
     {
       "url": "/news/bendamustine/",
       "title": "Actualités sur Bendamustine",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/mantle-cell-lymphoma/",
       "title": "Actualités sur lymphome à cellules du manteau (mantle cell lymphoma)",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
@@ -773,7 +773,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Actualités sur oncologie (cancer)",
+      "title": "Actualités sur carcinome (cancer)",
       "count": 50
     }
   ],
@@ -785,7 +785,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Actualités sur oncologie (cancer)",
+      "title": "Actualités sur carcinome (cancer)",
       "count": 50
     },
     {
@@ -973,7 +973,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Actualités sur oncologie (cancer)",
+      "title": "Actualités sur carcinome (cancer)",
       "count": 50
     }
   ],
@@ -1119,12 +1119,12 @@
     {
       "url": "/news/dihydralazine/",
       "title": "Actualités sur Dihydralazine",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/heart-disease/",
-      "title": "Actualités sur cardiopathie (heart disease)",
-      "count": 17
+      "title": "Actualités sur insuffisance cardiaque (heart disease)",
+      "count": 18
     }
   ],
   "/drugs/dihydrocodeine/": [
@@ -1183,7 +1183,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Actualités sur oncologie (cancer)",
+      "title": "Actualités sur carcinome (cancer)",
       "count": 50
     }
   ],
@@ -1207,7 +1207,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Actualités sur oncologie (cancer)",
+      "title": "Actualités sur carcinome (cancer)",
       "count": 50
     }
   ],
@@ -1453,7 +1453,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Actualités sur oncologie (cancer)",
+      "title": "Actualités sur carcinome (cancer)",
       "count": 50
     }
   ],
@@ -1576,7 +1576,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Actualités sur oncologie (cancer)",
+      "title": "Actualités sur carcinome (cancer)",
       "count": 50
     },
     {
@@ -1890,13 +1890,13 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Actualités sur oncologie (cancer)",
+      "title": "Actualités sur carcinome (cancer)",
       "count": 50
     },
     {
       "url": "/news/mantle-cell-lymphoma/",
       "title": "Actualités sur lymphome à cellules du manteau (mantle cell lymphoma)",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
@@ -2163,7 +2163,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Actualités sur oncologie (cancer)",
+      "title": "Actualités sur carcinome (cancer)",
       "count": 50
     },
     {
@@ -2180,7 +2180,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Actualités sur oncologie (cancer)",
+      "title": "Actualités sur carcinome (cancer)",
       "count": 50
     }
   ],
@@ -2240,7 +2240,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Actualités sur oncologie (cancer)",
+      "title": "Actualités sur carcinome (cancer)",
       "count": 50
     }
   ],
@@ -2351,7 +2351,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Actualités sur oncologie (cancer)",
+      "title": "Actualités sur carcinome (cancer)",
       "count": 50
     },
     {
@@ -2735,7 +2735,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Actualités sur oncologie (cancer)",
+      "title": "Actualités sur carcinome (cancer)",
       "count": 50
     },
     {
@@ -2827,7 +2827,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Actualités sur oncologie (cancer)",
+      "title": "Actualités sur carcinome (cancer)",
       "count": 50
     }
   ],
@@ -2875,7 +2875,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Actualités sur oncologie (cancer)",
+      "title": "Actualités sur carcinome (cancer)",
       "count": 50
     },
     {
@@ -2909,7 +2909,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Actualités sur oncologie (cancer)",
+      "title": "Actualités sur carcinome (cancer)",
       "count": 50
     }
   ],
@@ -2951,6 +2951,13 @@
     {
       "url": "/news/amenorrhea/",
       "title": "Actualités sur aménorrhée (amenorrhea)",
+      "count": 1
+    }
+  ],
+  "/drugs/pertuzumab/": [
+    {
+      "url": "/news/pertuzumab/",
+      "title": "Actualités sur Pertuzumab",
       "count": 1
     }
   ],
@@ -3202,12 +3209,12 @@
     {
       "url": "/news/propafenone/",
       "title": "Actualités sur Propafenone",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/heart-disease/",
-      "title": "Actualités sur cardiopathie (heart disease)",
-      "count": 17
+      "title": "Actualités sur insuffisance cardiaque (heart disease)",
+      "count": 18
     }
   ],
   "/drugs/propofol/": [
@@ -3290,7 +3297,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Actualités sur oncologie (cancer)",
+      "title": "Actualités sur carcinome (cancer)",
       "count": 50
     }
   ],
@@ -3302,7 +3309,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Actualités sur oncologie (cancer)",
+      "title": "Actualités sur carcinome (cancer)",
       "count": 50
     },
     {
@@ -3687,7 +3694,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Actualités sur oncologie (cancer)",
+      "title": "Actualités sur carcinome (cancer)",
       "count": 50
     }
   ],
@@ -3731,12 +3738,12 @@
     {
       "url": "/news/temsirolimus/",
       "title": "Actualités sur Temsirolimus",
-      "count": 2
+      "count": 5
     },
     {
       "url": "/news/renal-carcinoma/",
       "title": "Actualités sur cancer du rein (renal carcinoma)",
-      "count": 2
+      "count": 5
     }
   ],
   "/drugs/tenoxicam/": [
@@ -3942,16 +3949,23 @@
       "count": 1
     }
   ],
+  "/drugs/trastuzumab/": [
+    {
+      "url": "/news/trastuzumab/",
+      "title": "Actualités sur Trastuzumab",
+      "count": 1
+    }
+  ],
   "/drugs/triamterene/": [
     {
       "url": "/news/triamterene/",
       "title": "Actualités sur Triamterene",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/heart-disease/",
-      "title": "Actualités sur cardiopathie (heart disease)",
-      "count": 17
+      "title": "Actualités sur insuffisance cardiaque (heart disease)",
+      "count": 18
     }
   ],
   "/drugs/trifarotene/": [
@@ -4097,13 +4111,13 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Actualités sur oncologie (cancer)",
+      "title": "Actualités sur carcinome (cancer)",
       "count": 50
     },
     {
       "url": "/news/renal-carcinoma/",
       "title": "Actualités sur cancer du rein (renal carcinoma)",
-      "count": 2
+      "count": 5
     }
   ],
   "/drugs/varenicline/": [
@@ -4153,7 +4167,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Actualités sur oncologie (cancer)",
+      "title": "Actualités sur carcinome (cancer)",
       "count": 50
     },
     {
@@ -4175,7 +4189,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Actualités sur oncologie (cancer)",
+      "title": "Actualités sur carcinome (cancer)",
       "count": 50
     }
   ],

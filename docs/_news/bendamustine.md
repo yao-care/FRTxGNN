@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Bendamustine. 10 indications prédites."
 permalink: /news/bendamustine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-18
 ---
 
 # Actualités sur Bendamustine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Bendamustine ?">
-<strong>Bendamustine</strong> compte actuellement <strong>2 articles d’actualité</strong> et 10 indications prédites.
+<strong>Bendamustine</strong> compte actuellement <strong>3 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Cette page associe les indications prédites par l’IA pour Bendamustine aux de
 <p><a href="{{ '/drugs/bendamustine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (2)
+## Actualités associées (3)
+
+### [Hématologie : l’efficacité de traitements inédits sans chimiothérapie confirmée dans le lymphome à cellules du manteau - Institut Curie](https://news.google.com/rss/articles/CBMisAFBVV95cUxPc2p6NG83cVVnbzlHTFVmR05DRFRLaGtlTl9xRTk1NzhiSm95N1JReFhnRzNmZE44ZTM2eUlmZkQ1UjVjaUJwcXhVZ1VkV1Iya1FhYnF5c0d6N0toTjFlcU84LS04R2RaTlREVnpCRjc2Y2V2ZVJseVpZeFo2NzJvUTNvVTFBVXRCTzNHRE1OTFIyNXdYaWtlOUZxMUx2ODlBU2hvempfOUdGNDhGVHYyTw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">lymphome à cellules du manteau</span>
+
+<span class="news-basis">Lien: “lymphome à cellules du manteau” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L5)</span>
+
+Source: [Institut Curie](https://news.google.com/rss/articles/CBMisAFBVV95cUxPc2p6NG83cVVnbzlHTFVmR05DRFRLaGtlTl9xRTk1NzhiSm95N1JReFhnRzNmZE44ZTM2eUlmZkQ1UjVjaUJwcXhVZ1VkV1Iya1FhYnF5c0d6N0toTjFlcU84LS04R2RaTlREVnpCRjc2Y2V2ZVJseVpZeFo2NzJvUTNvVTFBVXRCTzNHRE1OTFIyNXdYaWtlOUZxMUx2ODlBU2hvempfOUdGNDhGVHYyTw?oc=5)
+
+---
 
 ### [Les données de l'étude MANGROVE de phase 3 sur BRUKINSA de BeOne présentées à l'ASH montrent une survie sans progression sans précédent chez les patients atteints d'un lymphome à cellules du manteau non traité auparavant](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNFNJZUZ0Z0gwOEFMUHMxLWFCR1JjVi01Q2hiY1I4MExUaHVLY1ZvMnBLZVZURzVCSjlGeU13UkdZemVublIxWE9wODdHcm8xZ013MjBoaDdZTjBWZjA4OHh3bUl3VDNJbzlVX1Z5LTdrY3JFLVpjQXlkdWRhelgyVElkMU1Yb2xlNWNoUXZ5dXVnTENJYjFBZ1Jfcm11X01UVVVJNGQtRlBvUlNia3Y1d0U1dXQxUVpKVWZrcGNhdXl4MW8zdWVaTG02OXhCRzRDQ0x5MHlMRTVfVl9feVhR?oc=5)
 

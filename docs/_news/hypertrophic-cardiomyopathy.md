@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur cardiomyopathie hypertrophique (hypertrophic cardiomyopathy)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur cardiomyopathie hypertrophique (hypertrophic cardiomyopathy). 4 articles, 1 médicaments associés."
+description: "Actualités santé sur cardiomyopathie hypertrophique (hypertrophic cardiomyopathy). 5 articles, 1 médicaments associés."
 permalink: /news/hypertrophic-cardiomyopathy/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # Actualités sur cardiomyopathie hypertrophique (hypertrophic cardiomyopathy)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent cardiomyopathie hypertrophique (hypertrophic cardiomyopathy) ?">
-<strong>cardiomyopathie hypertrophique (hypertrophic cardiomyopathy)</strong> compte actuellement <strong>4 articles d’actualité</strong> et 1 médicaments associés.
+<strong>cardiomyopathie hypertrophique (hypertrophic cardiomyopathy)</strong> compte actuellement <strong>5 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,13 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;cardiomyopath
 </ul>
 </div>
 
-## Actualités associées (4)
+## Actualités associées (5)
 
-### [HAYA Therapeutics achève la partie 1 de l'essai de phase 1 de HTX-001 avec un profil d'innocuité favorable et administre une première dose à un patient atteint de cardiomyopathie hypertrophique non obstructive (nHCM) - Business Wire](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5nSGlSZ201alBJZXNIcHJuTjBMdGpYNFIyMktKYnVDVzJfNXRDdHhpSzdaM201OGVMLUhfcktIWGxCdFJKR2ZQOEhnclN6V3BGNVNoVVhSbWNQODViSXBMalMxVy1tMlU?oc=5)
+### [Aidons Pasha à se rétablir de sa cardiomyopathie hypertrophique !](https://news.google.com/rss/articles/CBMiowFBVV95cUxNaGc5UUpUcFVYOVBFLW5hbDFGMTZ2c1ZxREwtOUVwOGZRWjRHRkJxblhPcjU4YkctQXBQWU1FV3QtTzk5WUwwdF9LTVNNX2g1RDlXeWtxQVNNd1o0cms4bVFVSEFvWE9jUTZfRGJHWjZaUnFrVFprT1hRa0w5UXpQZ05vU3RpRS1RelRjZkczS2NEQndOYWJoZzhITEVmU1lpaGRV?oc=5)
 
-2026-12-16
+2026-12-17
 
-Source: [Business Wire](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5nSGlSZ201alBJZXNIcHJuTjBMdGpYNFIyMktKYnVDVzJfNXRDdHhpSzdaM201OGVMLUhfcktIWGxCdFJKR2ZQOEhnclN6V3BGNVNoVVhSbWNQODViSXBMalMxVy1tMlU?oc=5)
+Source: [CotizUp](https://news.google.com/rss/articles/CBMiowFBVV95cUxNaGc5UUpUcFVYOVBFLW5hbDFGMTZ2c1ZxREwtOUVwOGZRWjRHRkJxblhPcjU4YkctQXBQWU1FV3QtTzk5WUwwdF9LTVNNX2g1RDlXeWtxQVNNd1o0cms4bVFVSEFvWE9jUTZfRGJHWjZaUnFrVFprT1hRa0w5UXpQZ05vU3RpRS1RelRjZkczS2NEQndOYWJoZzhITEVmU1lpaGRV?oc=5)
 
 ---
 
@@ -45,6 +45,14 @@ Source: [Business Wire](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5nSGl
 2026-12-15
 
 Source: [Cardio-online](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMnR5M1FQUnExc0Y3aXFiZVpOR2h6RlE5WTJlRzBHSWF6VjZtM1k4MWZHMFYxVUhIUDZsbTZlMGRJWjFXTnFac3JqSHJmOFdKWW1xZlFjcnVSX2hHQnNVQy1kOU1QMWZBTk5yMTZDZzFJeHdwSUFXTEdPMUFVMVR0QUNNWXYzVFBKY0N6VFg5dnViYzQwODNGNklTM0FDeHhlREdxMFRGN2JLSkQzaXlPaktDVDBVYkZDb1otc0VIMTRsS1FnTHJRM041cy1fQ05lVWQ3dG1xc3JfVUY1SGpQS1BySjBsZHFR?oc=5)
+
+---
+
+### [HAYA Therapeutics achève la partie 1 de l'essai de phase 1 de HTX-001 avec un profil d'innocuité favorable et administre une première dose à un patient atteint de cardiomyopathie hypertrophique non obstructive (nHCM) - Business Wire](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5nSGlSZ201alBJZXNIcHJuTjBMdGpYNFIyMktKYnVDVzJfNXRDdHhpSzdaM201OGVMLUhfcktIWGxCdFJKR2ZQOEhnclN6V3BGNVNoVVhSbWNQODViSXBMalMxVy1tMlU?oc=5)
+
+2026-12-15
+
+Source: [Business Wire](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5nSGlSZ201alBJZXNIcHJuTjBMdGpYNFIyMktKYnVDVzJfNXRDdHhpSzdaM201OGVMLUhfcktIWGxCdFJKR2ZQOEhnclN6V3BGNVNoVVhSbWNQODViSXBMalMxVy1tMlU?oc=5)
 
 ---
 
