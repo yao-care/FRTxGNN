@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Actualités sur Alopécie (alopecia)"
+title: "Actualités sur chute de cheveux (alopecia)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur Alopécie (alopecia). 7 articles, 17 médicaments associés."
+description: "Actualités santé sur chute de cheveux (alopecia). 8 articles, 17 médicaments associés."
 permalink: /news/alopecia/
 last_modified_at: 2026-12-18
 ---
 
-# Actualités sur Alopécie (alopecia)
+# Actualités sur chute de cheveux (alopecia)
 
 [← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Quelles actualités concernent Alopécie (alopecia) ?">
-<strong>Alopécie (alopecia)</strong> compte actuellement <strong>7 articles d’actualité</strong> et 17 médicaments associés.
+<p class="key-answer" data-question="Quelles actualités concernent chute de cheveux (alopecia) ?">
+<strong>chute de cheveux (alopecia)</strong> compte actuellement <strong>8 articles d’actualité</strong> et 17 médicaments associés.
 </p>
 
 <div class="key-takeaway">
-Cette page rassemble les dernières actualités santé sur «&nbsp;Alopécie&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
+Cette page rassemble les dernières actualités santé sur «&nbsp;chute de cheveux&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
 </div>
 
 <div class="related-drugs-card">
@@ -46,7 +46,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;Alopécie&nbs
 </ul>
 </div>
 
-## Actualités associées (7)
+## Actualités associées (8)
+
+### [À Saint-Brieuc, le centre hospitalier fait l’acquisition d’un nouveau casque pour réduire la chute de cheveux des patients en chimiothérapie - Le Télégramme](https://news.google.com/rss/articles/CBMitAJBVV95cUxPN21haUZmOWxNdVlBNmNueHc4ZTUweXVxU1JnYzVESGRfa3dXVE9GemlnUHRYR3loWjVYbjRlWU50SGpzb1FldEo3UFNDTlNLRTlPZldKc0JVZWttZDJJdUVhZ1NzOHpWSllhX0d4ckVORVhDN3JacFJZRGM1MndCUWZyelB5X19EOW1hdTZaX09FWFl2T0xzQ09BdFlQQ1VLOWFmRW5zVHp4NEpXb21wUXJpaVZFQkpDSXFtZGtKM2xRRFVWTUZ3QVpEdnFkc0dqbml3Q1JFcEJ1ZXpScXIwT3A1SVRJVUZoRjdBREhEVUdXT2xtMG91bTVMdDFtOWNiRzlMeXNRV1FTVGMzRS03NVItZUFHWUJQaEFqTXMtb083dktrQjRiWWRrVmtCT0tYLTJPSw?oc=5)
+
+2026-12-16
+
+Source: [Le Télégramme](https://news.google.com/rss/articles/CBMitAJBVV95cUxPN21haUZmOWxNdVlBNmNueHc4ZTUweXVxU1JnYzVESGRfa3dXVE9GemlnUHRYR3loWjVYbjRlWU50SGpzb1FldEo3UFNDTlNLRTlPZldKc0JVZWttZDJJdUVhZ1NzOHpWSllhX0d4ckVORVhDN3JacFJZRGM1MndCUWZyelB5X19EOW1hdTZaX09FWFl2T0xzQ09BdFlQQ1VLOWFmRW5zVHp4NEpXb21wUXJpaVZFQkpDSXFtZGtKM2xRRFVWTUZ3QVpEdnFkc0dqbml3Q1JFcEJ1ZXpScXIwT3A1SVRJVUZoRjdBREhEVUdXT2xtMG91bTVMdDFtOWNiRzlMeXNRV1FTVGMzRS03NVItZUFHWUJQaEFqTXMtb083dktrQjRiWWRrVmtCT0tYLTJPSw?oc=5)
+
+---
 
 ### [Photo : L'huile d'olive pourrait également agir sur certains mécanismes impliqués dans l'alopécie androgénétique. Certains de ses composants pourraient inhiber la 5-alpha réductase, une enzyme impliquée dans la chute de cheveux. Pexels](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RN3hJNElkTzRYdWpZR0Qxby1ia1pmMXZVNTA2cW1QZ3lQTnJtM3FoWTZEd1I0TExFTDhMbURhMTdsTFNGWjhQNnVYRFFqWE9WN2MzMVdKQnFhV3RI?oc=5)
 

@@ -43,6 +43,36 @@ Cette page associe les indications prédites par l’IA pour Cytarabine aux dern
 
 ## Actualités associées (50)
 
+### [Cancer du pancréas : la HAS appelle le laboratoire à solliciter sans délai un accès précoce au Rasonque - Haute Autorité de Santé](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQanpjTWM5ejZtRERxTnh5NzNqd1ViMkl3Q3Z1TUNBSEhha1JnTXJETGNCU2ZSRlBrSVJnVndocXNHSXZ1dThNcUZmZk1kMXllMkZoYS12QnNpNGJncGwtem45Q0Fla0VkbXZsM0J2Q1JrMUtPU2h5R2ZTUE5VRWREZy0zcnpVZzI1Q2VZN2djVEpLMVZNVVVza3VSalpFSG5mSG03U2JmbzBYZFlxRTFucWhKbFZDU0U3Ylh2MHdKYnZaRXhEQjBwVGV6clBlX1NoUUs2aEhLa3YteDdn?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;small cell lung carcinoma&nbsp;» (L4)</span>
+
+Source: [Haute Autorité de Santé](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQanpjTWM5ejZtRERxTnh5NzNqd1ViMkl3Q3Z1TUNBSEhha1JnTXJETGNCU2ZSRlBrSVJnVndocXNHSXZ1dThNcUZmZk1kMXllMkZoYS12QnNpNGJncGwtem45Q0Fla0VkbXZsM0J2Q1JrMUtPU2h5R2ZTUE5VRWREZy0zcnpVZzI1Q2VZN2djVEpLMVZNVVVza3VSalpFSG5mSG03U2JmbzBYZFlxRTFucWhKbFZDU0U3Ylh2MHdKYnZaRXhEQjBwVGV6clBlX1NoUUs2aEhLa3YteDdn?oc=5)
+
+---
+
+### [Cancer de la vessie : ce vaccin personnalisé pourrait aider à prévenir les récidives après une opération](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPa0ZxTHd5Rnd0RFdONW96WFAzSUZkZzl1VXhZSzZGY1RtY3ozczRWaEtkR2NpVGd4ZVlKZVd3TEdyMUFMTkdXSG9ZNFhPX1BoZklmX2Y1TndxbC1jalRxeVBTUy0zSjNQZFhhSDkxdDJkcGhMZ3FHakk3X2NLQ3JTNnV1X0lZaU1aOVZKUFgyVG4tWmlaa29obHR0R0thVTlSN2FYU1gtWnlpbjM0aG54MUJQTFY0SEhKcXM3UkdyQnF3MXRxU09BUC16MVJiWlRPN3ZSaGR5dTd6TFlzcjN0YkVmNWNZZTJvRVZHQw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;small cell lung carcinoma&nbsp;» (L4)</span>
+
+Source: [Doctissimo](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPa0ZxTHd5Rnd0RFdONW96WFAzSUZkZzl1VXhZSzZGY1RtY3ozczRWaEtkR2NpVGd4ZVlKZVd3TEdyMUFMTkdXSG9ZNFhPX1BoZklmX2Y1TndxbC1jalRxeVBTUy0zSjNQZFhhSDkxdDJkcGhMZ3FHakk3X2NLQ3JTNnV1X0lZaU1aOVZKUFgyVG4tWmlaa29obHR0R0thVTlSN2FYU1gtWnlpbjM0aG54MUJQTFY0SEhKcXM3UkdyQnF3MXRxU09BUC16MVJiWlRPN3ZSaGR5dTd6TFlzcjN0YkVmNWNZZTJvRVZHQw?oc=5)
+
+---
+
+### [Cancer du pancréas : Une Varoise lance une pétition pour qu’un médicament prometteur soit autorisé en France](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZHVZWlN1UU9KelRYd1FoZTJRX09UbXEtYW9tT0Y0b2Y3TFpudVVMMWw5TTRQejA4WHhTVF9qZzFCa2xmY1hiMkplMkc4NU8xWE11cnNVNWNLWjctaTZ3VVpqVjc3TnVycUJteE5UVXdsX05PMW14aDFiU255dXQyYVR4ZjBGTjVKMVJqMl9BRGZJX1FOc2pJOVg3TjU3S0ZRcDBLcm5LUVdSaW13Xzh4NDZRX3Zva1RQMVJMODVkMlFyM2pwenBTWDJKUjYweU1CZUNVTzd1V0xYdm1qeU9faVhpSVd6Y3BGdnpvdVJvRHc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;small cell lung carcinoma&nbsp;» (L4)</span>
+
+Source: [Doctissimo](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZHVZWlN1UU9KelRYd1FoZTJRX09UbXEtYW9tT0Y0b2Y3TFpudVVMMWw5TTRQejA4WHhTVF9qZzFCa2xmY1hiMkplMkc4NU8xWE11cnNVNWNLWjctaTZ3VVpqVjc3TnVycUJteE5UVXdsX05PMW14aDFiU255dXQyYVR4ZjBGTjVKMVJqMl9BRGZJX1FOc2pJOVg3TjU3S0ZRcDBLcm5LUVdSaW13Xzh4NDZRX3Zva1RQMVJMODVkMlFyM2pwenBTWDJKUjYweU1CZUNVTzd1V0xYdm1qeU9faVhpSVd6Y3BGdnpvdVJvRHc?oc=5)
+
+---
+
 ### [Cancer du pancréas : les patients réclament l’accès à ce médicament qui double la survie](https://news.google.com/rss/articles/CBMijgFBVV95cUxOOERUMHJnc2ZjQ29YdUJFalhLQ01iNjg4OW9yVjVuRW1jcnJMbnIzRUFuaXN3V1NuUG5mM1ROTGg3aVNaUk40eExvV2w4RExkQWFNR2E4bHNnUnAzRy00d2lzSVkyMFFwdVFCeGZMSUhyckJONUlrbUZyR1dTSExZYVN2NzRhOGJmS0Rvb2hB?oc=5)
 
 2026-12-18 <span class="news-indication-tag">cancer</span>
@@ -50,6 +80,36 @@ Cette page associe les indications prédites par l’IA pour Cytarabine aux dern
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;small cell lung carcinoma&nbsp;» (L4)</span>
 
 Source: [ma-sante.news](https://news.google.com/rss/articles/CBMijgFBVV95cUxOOERUMHJnc2ZjQ29YdUJFalhLQ01iNjg4OW9yVjVuRW1jcnJMbnIzRUFuaXN3V1NuUG5mM1ROTGg3aVNaUk40eExvV2w4RExkQWFNR2E4bHNnUnAzRy00d2lzSVkyMFFwdVFCeGZMSUhyckJONUlrbUZyR1dTSExZYVN2NzRhOGJmS0Rvb2hB?oc=5)
+
+---
+
+### [Le Japon approuve PADCEV en combinaison pour les patients atteints de cancer de la vessie - Investing.com France](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUVotT3l2WDFsS3otN242Qk5IdWE1LWsyejhnQ2h4eUFFSHJzZFQ4VHRCSVZKOFhfX21QR2E3SVEtU3F2eXRyMWZzN1FweFRIVlRlNUN4UlZ6dUJacGJRVldUQnpLdXpvWXpDV2FWY2w2cGpJaGxVa3BJRGh0d1Y5aWtCRHZ6QXZmSmtwa1o1amo0SHRRZ0t5eU90UlJtdWw5WFpUTGxaQkVzaVF1Mk9RU1dncDJfU3lfLXZJeFVfQ1V4aURoT3VuWVdtMzRQY0ZZM2xNam10c24zai03eUE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;small cell lung carcinoma&nbsp;» (L4)</span>
+
+Source: [Investing.com France](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUVotT3l2WDFsS3otN242Qk5IdWE1LWsyejhnQ2h4eUFFSHJzZFQ4VHRCSVZKOFhfX21QR2E3SVEtU3F2eXRyMWZzN1FweFRIVlRlNUN4UlZ6dUJacGJRVldUQnpLdXpvWXpDV2FWY2w2cGpJaGxVa3BJRGh0d1Y5aWtCRHZ6QXZmSmtwa1o1amo0SHRRZ0t5eU90UlJtdWw5WFpUTGxaQkVzaVF1Mk9RU1dncDJfU3lfLXZJeFVfQ1V4aURoT3VuWVdtMzRQY0ZZM2xNam10c24zai03eUE?oc=5)
+
+---
+
+### [Lindsey Vonn se fait retirer des cellules cancéreuses de la paupière : «Terminé le cancer pour moi - Lente Desportiva](https://news.google.com/rss/articles/CBMixgFBVV95cUxNZkszR2tFQ05PTV8ySE0wV3VEckU1M1RRV1ZpbEg2OTM3YWRUS2dCTXRLcE1WaGFFU1RUazRDYTB4M3FpOFdCTWw2TVR2ZGM1cDI0Q0RoTFJzU2FSdlBMYjNRRk9Zb1ppQUNPd05FdFhxTEx1NUJXNENWbHpDcXA3MkxIcEZSVGR3SUI2b1FMSnJ2dG9RV0ZVRjJKVFllbFNHRjdVWUlOY05ZV2M4bDBmNEVLb0hCWTRPcXRzNGVSdHNpRGtVNmc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;small cell lung carcinoma&nbsp;» (L4)</span>
+
+Source: [Lente Desportiva](https://news.google.com/rss/articles/CBMixgFBVV95cUxNZkszR2tFQ05PTV8ySE0wV3VEckU1M1RRV1ZpbEg2OTM3YWRUS2dCTXRLcE1WaGFFU1RUazRDYTB4M3FpOFdCTWw2TVR2ZGM1cDI0Q0RoTFJzU2FSdlBMYjNRRk9Zb1ppQUNPd05FdFhxTEx1NUJXNENWbHpDcXA3MkxIcEZSVGR3SUI2b1FMSnJ2dG9RV0ZVRjJKVFllbFNHRjdVWUlOY05ZV2M4bDBmNEVLb0hCWTRPcXRzNGVSdHNpRGtVNmc?oc=5)
+
+---
+
+### [Cancer de la vessie : premier feu vert pour l’ARNm de MSD et Moderna](https://news.google.com/rss/articles/CBMipgFBVV95cUxNTkVKSGNUZHFsMm8tYzc2Vnhhd3Y3MmV2VkVfY1VOUTNodk1BZ2VtR0R2RjVEU0lTNHNMWVJkSFpULU1CYzJOd3IxT0kyQ21MaEVwMEFCUnZFRlhnUnkwOHREa2l5MG04eEpuVGhON0szTE4tS3lUc05UMGtRaDJ5UUpzVDNLMjNqTy1ranpSellTNXl0bVM2cXZxbGNsYjVRT2h1TGF3?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;small cell lung carcinoma&nbsp;» (L4)</span>
+
+Source: [Telquel.ma](https://news.google.com/rss/articles/CBMipgFBVV95cUxNTkVKSGNUZHFsMm8tYzc2Vnhhd3Y3MmV2VkVfY1VOUTNodk1BZ2VtR0R2RjVEU0lTNHNMWVJkSFpULU1CYzJOd3IxT0kyQ21MaEVwMEFCUnZFRlhnUnkwOHREa2l5MG04eEpuVGhON0szTE4tS3lUc05UMGtRaDJ5UUpzVDNLMjNqTy1ranpSellTNXl0bVM2cXZxbGNsYjVRT2h1TGF3?oc=5) · [Telquel.ma](https://news.google.com/rss/articles/CBMirwFBVV95cUxNUlNfWTNuNW9pcUd5bjFtNnJwVENiYldlRUQ5N2dZSld1X1FVZEdIRU5wU3dEVDFQUGdiUmNoUFQyektCZ0gxUXM4bE42TE81VDBPUmlrZXJ6UTl1MzVRWnlPTDRpNmVkNjdtZ0tEeEc0SVVpZFZRVFBLU3BOT1l4RHJCYWFja2RVREZmTnpERVNqc3VvakY1dzR6cjkzTm4wVmNwS0RKbUJyWmZyTE5F?oc=5)
 
 ---
 
@@ -63,6 +123,16 @@ Source: [VIDAL](https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ2hZUzlmY25
 
 ---
 
+### [Même après avoir reçu tous les vaccins contre le VPH, des dépistages réguliers du cancer du col de l'utérus restent nécessaires.](https://news.google.com/rss/articles/CBMikwFBVV95cUxOdGdLaE5KU3Nic2o4ejlKLXdYRFFFQWpJaTBCWEJ0cDhDVndhY21ISlphazZ2emhZUXlLVjlRV2VuT2tSQVJ5Y3F3clJpUzB4M2RHR296SXI1YllMemlxSVJGYUZaU0hqQWhGdnpKUmdnWTd0WjRsYnphN3d6R2VwRldkbW9PNF9ndlVGZ1BEZ3ZWNjg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;small cell lung carcinoma&nbsp;» (L4)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOdGdLaE5KU3Nic2o4ejlKLXdYRFFFQWpJaTBCWEJ0cDhDVndhY21ISlphazZ2emhZUXlLVjlRV2VuT2tSQVJ5Y3F3clJpUzB4M2RHR296SXI1YllMemlxSVJGYUZaU0hqQWhGdnpKUmdnWTd0WjRsYnphN3d6R2VwRldkbW9PNF9ndlVGZ1BEZ3ZWNjg?oc=5)
+
+---
+
 ### [Cancer du pancréas : pourquoi l’accès au traitement « miracle » se fait attendre en France - Pourquoi Docteur](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcHR5YlBrOGJIWlIyU0xlUHBBZlNpRUVoTVpRSmFKSVBMaWFUQ1VWdzhuWTdLZ25Ya3RmSmVvTlFKeE9hck9VMWdFaTdaZjNLNmlra3FPS0syUEFfNmRUbTY2QlJBZUluTDRrdHVxTnFYMzg0YTRCNVhqTmQ4WEl3NXp3ZElBcHFVQWx6ZVM2aldfbGF4aFNLQ2d4OWNXTV9KcEhNSElGZmczVWM?oc=5)
 
 2026-12-18 <span class="news-indication-tag">cancer</span>
@@ -70,6 +140,16 @@ Source: [VIDAL](https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ2hZUzlmY25
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;small cell lung carcinoma&nbsp;» (L4)</span>
 
 Source: [Pourquoi Docteur](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcHR5YlBrOGJIWlIyU0xlUHBBZlNpRUVoTVpRSmFKSVBMaWFUQ1VWdzhuWTdLZ25Ya3RmSmVvTlFKeE9hck9VMWdFaTdaZjNLNmlra3FPS0syUEFfNmRUbTY2QlJBZUluTDRrdHVxTnFYMzg0YTRCNVhqTmQ4WEl3NXp3ZElBcHFVQWx6ZVM2aldfbGF4aFNLQ2d4OWNXTV9KcEhNSElGZmczVWM?oc=5)
+
+---
+
+### [Nanobiotix met à jour les délais de l’essai JNJ-1900 dans plusieurs études sur le cancer - Investing.com France](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQ2l0NXYtV1UzQUxKX3JZUXE3X1JqNTJmNDQ3TEYwTnlxUkdNWTJRMnpWMDhPTXMzeVVpaGkyazV4WU1ubE9sY2JiaHlnM20wR0FJMXFaMDh3eHpPZlZiRmZuTjJZQlJtNVdrcFMzOGdEZkNvYW5hVnNzeGx5LVpVU3RSMkMwT1N3YU5ZMHhxamQ4bldrWl9fNE5Ld0pIRDUybFlsTDZWZ3M4UWljQjJzSTF5TC0zZmxIS0hOM2otZEt0M01ILXR0MngwX0tELXdRQlB2cGpqcEJ3UQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;small cell lung carcinoma&nbsp;» (L4)</span>
+
+Source: [Investing.com France](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQ2l0NXYtV1UzQUxKX3JZUXE3X1JqNTJmNDQ3TEYwTnlxUkdNWTJRMnpWMDhPTXMzeVVpaGkyazV4WU1ubE9sY2JiaHlnM20wR0FJMXFaMDh3eHpPZlZiRmZuTjJZQlJtNVdrcFMzOGdEZkNvYW5hVnNzeGx5LVpVU3RSMkMwT1N3YU5ZMHhxamQ4bldrWl9fNE5Ld0pIRDUybFlsTDZWZ3M4UWljQjJzSTF5TC0zZmxIS0hOM2otZEt0M01ILXR0MngwX0tELXdRQlB2cGpqcEJ3UQ?oc=5)
 
 ---
 
@@ -83,13 +163,13 @@ Source: [Boursorama](https://news.google.com/rss/articles/CBMiwgJBVV95cUxOMDNaNH
 
 ---
 
-### [Un projet de vaccin personnalisé contre le cancer jugé "prometteur"](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVEFvYWZCc1ZGbi1TRFVSYjNjVldmVF9MeU5JZ0I3eWtoWDUtUHA2WkxBdWw1TUxnZlJEUjFtOHJ2Y1hBNGowZFM2SjlTbFRBQlZMTDRJelc5SFdLT1ppTmJWa3lKQUJPZVRWX09BejdCYVdBRW4xcTNVUTZpRTlYd0pRZW56TkhuUUV0WUY5NFdvVnM5TGJhd2RyNXRxUXoxX2JNOVBONl8zZ1JRdlpEcVp5UWo0S3MzOF85WThZM2loY2dlc0pXOGRWaEZPaFo3VDM2UEFCTEhxejJC?oc=5)
+### [Un projet de vaccin personnalisé contre le cancer jugé "prometteur"](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQamYtbVp3Q05XTnRmYXg5NndTVFc2RFYwZVoybHRKcXpaUjdDWFFmWmpYMkhzcllGT3RpSzhZVGZXbkM2TGNjc3hhTG16eXQwcUxxY3FEZmZYWkFNSFRQNjE0dFItcVhoSi1MdG81NFpTLXhqVHhDdWF4azB0UmVZMENrd0tfN1lablFWRG5EZFZGNml4ZEN6RHF5c0VMRkJsbVFiclNFb2ZJS2s?oc=5)
 
 2026-12-17 <span class="news-indication-tag">cancer</span>
 
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;small cell lung carcinoma&nbsp;» (L4)</span>
 
-Source: [DHnet](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVEFvYWZCc1ZGbi1TRFVSYjNjVldmVF9MeU5JZ0I3eWtoWDUtUHA2WkxBdWw1TUxnZlJEUjFtOHJ2Y1hBNGowZFM2SjlTbFRBQlZMTDRJelc5SFdLT1ppTmJWa3lKQUJPZVRWX09BejdCYVdBRW4xcTNVUTZpRTlYd0pRZW56TkhuUUV0WUY5NFdvVnM5TGJhd2RyNXRxUXoxX2JNOVBONl8zZ1JRdlpEcVp5UWo0S3MzOF85WThZM2loY2dlc0pXOGRWaEZPaFo3VDM2UEFCTEhxejJC?oc=5) · [7sur7.be](https://news.google.com/rss/articles/CBMipgFBVV95cUxOdGc4ckc2T3hVaVdHTWNyLS1EeFB0X0pZREZnOEtQbDVyYXZib1Fwa1VUaE04aXZ2VmZrX2RjcWdvWFMxRFJySEpPeThHRmcyT2xYR3RKSkZIejJ5UmtGd3VURmdieW1vYkdULWtVbDBOc1VoT1dUV1JEVlhjUnRXdXpsTGhVbFBTZXkwanVoZWpWZm9KdDlVcVlzdk9WM01uUWVDdHR3?oc=5)
+Source: [Medi-Sphere](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQamYtbVp3Q05XTnRmYXg5NndTVFc2RFYwZVoybHRKcXpaUjdDWFFmWmpYMkhzcllGT3RpSzhZVGZXbkM2TGNjc3hhTG16eXQwcUxxY3FEZmZYWkFNSFRQNjE0dFItcVhoSi1MdG81NFpTLXhqVHhDdWF4azB0UmVZMENrd0tfN1lablFWRG5EZFZGNml4ZEN6RHF5c0VMRkJsbVFiclNFb2ZJS2s?oc=5) · [7sur7.be](https://news.google.com/rss/articles/CBMipgFBVV95cUxOdGc4ckc2T3hVaVdHTWNyLS1EeFB0X0pZREZnOEtQbDVyYXZib1Fwa1VUaE04aXZ2VmZrX2RjcWdvWFMxRFJySEpPeThHRmcyT2xYR3RKSkZIejJ5UmtGd3VURmdieW1vYkdULWtVbDBOc1VoT1dUV1JEVlhjUnRXdXpsTGhVbFBTZXkwanVoZWpWZm9KdDlVcVlzdk9WM01uUWVDdHR3?oc=5)
 
 ---
 
@@ -123,16 +203,6 @@ Source: [ABC Bourse](https://news.google.com/rss/articles/CBMivgFBVV95cUxQUUxCSF
 
 ---
 
-### [Merck et Moderna valident une étape clé pour leur thérapie ARNm contre le cancer de la vessie - Bourse Direct](https://news.google.com/rss/articles/CBMiugJBVV95cUxPeFh4SzR3ZzdlRW81TVVZZ2F0RnNxMHNyWHhmNVJFQ09qaHltTHEwbWVXUkdEX0YtakhLdjJCTHFJcUdEaTRDRGp0S2poZk5ZaXJsMnQ5cUpBZ1pWeFRPSURIbDMxSDNwRmdTM1Ria0Q3ZVEzRGdTTW9ZeVpodlM3dEdBaC1uako3U0U1eUZpX2l5RU1DNmZDLWFBRUV5cUhESG9JRExVQzYtaUVZeGtmLTFzdlZTQl9OY1JFYzFFMXJzc1Q3SjNmQkZ5c2k0S25ZZWRvMVYzWHBLVGZCalRfVEg5UUs1amdNWU96ZklFMkZRUFRGbHN1SVRDSE1zbmt2VXFuWWtmZmV1OXpTSjgyODJSZkgtdzBMbFE2bFYzc1R1ZmptUEhWR2UyLWpmNHJsWmpEQk15LTByQQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;small cell lung carcinoma&nbsp;» (L4)</span>
-
-Source: [Bourse Direct](https://news.google.com/rss/articles/CBMiugJBVV95cUxPeFh4SzR3ZzdlRW81TVVZZ2F0RnNxMHNyWHhmNVJFQ09qaHltTHEwbWVXUkdEX0YtakhLdjJCTHFJcUdEaTRDRGp0S2poZk5ZaXJsMnQ5cUpBZ1pWeFRPSURIbDMxSDNwRmdTM1Ria0Q3ZVEzRGdTTW9ZeVpodlM3dEdBaC1uako3U0U1eUZpX2l5RU1DNmZDLWFBRUV5cUhESG9JRExVQzYtaUVZeGtmLTFzdlZTQl9OY1JFYzFFMXJzc1Q3SjNmQkZ5c2k0S25ZZWRvMVYzWHBLVGZCalRfVEg5UUs1amdNWU96ZklFMkZRUFRGbHN1SVRDSE1zbmt2VXFuWWtmZmV1OXpTSjgyODJSZkgtdzBMbFE2bFYzc1R1ZmptUEhWR2UyLWpmNHJsWmpEQk15LTByQQ?oc=5) · [Boursorama](https://news.google.com/rss/articles/CBMigAJBVV95cUxNV2hiYTF3SGRFZFhZZnFfUmJLWXFrOWlIdW5Nem9fWUY3TDRsY2lnektsNFVoQTFqWkIzbmk2cC1WTmc1LXRyOVhabFlyMGFyZllkNkhadDBCdGVmd0ZKek1Ga1dWbjZoT0s0djBmY3ByOFdJckRfQ09wOEI2VWpvM0t5UlpPRTBpU3h0YW15cFFmcFQ1WEZTb2QzU2FCMTVvNmRCZFBPUUxONVAzWl9JRzRad3BkZmd3eXBWaXJGWXFPck91MEZyZWZsVS01X2dDaktLQVZTTzFrZUdaQmt1cGs2WFdyMmRfaTJCd3R0VTlfQ3NDUUt0NDBfcjJhOWpE0gGGAkFVX3lxTFBucTE1S1dVNjlFUXJZMUE5UGowQnVWQks3aXlNbmY3SDYxWUNzamFFRDUxQUZ4WXliUXVXYzByX2g4SkZEdkZ0Tnl5YUY0T1ZoOGR4YlZlTnlBcm9nOWtOVkJpX3IxcWdHM0pvTWctZ2hhRHBlR3FKYTRXQ3dJV2FOdU1XYU9tMzZlWkQ0OGJaQXlmZ0lRV0NlTXBCNnJ3OXRwMUNJa0hCNEdKcENIaEk3ZFBVaThVRlNNOUtzTE1SSVNMMWxzRzJPc29QT0w5RG5zZHB1aFpPTmd6bnhfU212VWVzYjZjWXFxaHZhLXd1am8wM0FDcUJsSWJuMWZ6VGhyU21nUmc?oc=5)
-
----
-
 ### [TEVIMBRA(MD) est maintenant remboursé par le régime public en Ontario pour le traitement de première intention du carcinome nasopharyngé récurrent ou métastatique - PR Newswire Canada](https://news.google.com/rss/articles/CBMiugJBVV95cUxOVGJiRHgwRFM3V2c5RjhKWWtaVkh2dEE2UnZXcUVpTFcwWEtDRExKNExLQjh4clVYSUhWT1hvMEV2RHNVNmplbGhQNl96Q0ZLUXBSeXB1TFJjR0lGYlZ4VC1UOXhxcnd4T2ZEZjB1WV9kT0JYZ2x2MXQ2Z2w4QTlTRlVnOVMzWWhDb3A1ZlFHVkdDU2hROExqOUJ5RnYtN2xoLVNxWjNjMmFSRzc0dXVVLXlHcE5famVfeUJKS2RON19vTWlvWXBHWjdlTGtsUGF0S2ZySTd5N1NubndwT19GWVB5N01tOHY3SXd3dlFaWXJneGhqZnJ1TmkxREItdGJDenpYX3c0cDgwMThISlRUR2ZBalozcjdzWExQZjhPUnBlbnlmaDVMeHNtVlBMdnhVTGQtRmNScWJwQQ?oc=5)
 
 2026-12-17 <span class="news-indication-tag">carcinome</span>
@@ -140,6 +210,16 @@ Source: [Bourse Direct](https://news.google.com/rss/articles/CBMiugJBVV95cUxPeFh
 <span class="news-basis">Lien: “carcinome” → indication prédite «&nbsp;small cell lung carcinoma&nbsp;» (L4)</span>
 
 Source: [PR Newswire Canada](https://news.google.com/rss/articles/CBMiugJBVV95cUxOVGJiRHgwRFM3V2c5RjhKWWtaVkh2dEE2UnZXcUVpTFcwWEtDRExKNExLQjh4clVYSUhWT1hvMEV2RHNVNmplbGhQNl96Q0ZLUXBSeXB1TFJjR0lGYlZ4VC1UOXhxcnd4T2ZEZjB1WV9kT0JYZ2x2MXQ2Z2w4QTlTRlVnOVMzWWhDb3A1ZlFHVkdDU2hROExqOUJ5RnYtN2xoLVNxWjNjMmFSRzc0dXVVLXlHcE5famVfeUJKS2RON19vTWlvWXBHWjdlTGtsUGF0S2ZySTd5N1NubndwT19GWVB5N01tOHY3SXd3dlFaWXJneGhqZnJ1TmkxREItdGJDenpYX3c0cDgwMThISlRUR2ZBalozcjdzWExQZjhPUnBlbnlmaDVMeHNtVlBMdnhVTGQtRmNScWJwQQ?oc=5)
+
+---
+
+### [Merck et Moderna valident une étape clé pour leur thérapie ARNm contre le cancer de la vessie - Bourse Direct](https://news.google.com/rss/articles/CBMiugJBVV95cUxPeFh4SzR3ZzdlRW81TVVZZ2F0RnNxMHNyWHhmNVJFQ09qaHltTHEwbWVXUkdEX0YtakhLdjJCTHFJcUdEaTRDRGp0S2poZk5ZaXJsMnQ5cUpBZ1pWeFRPSURIbDMxSDNwRmdTM1Ria0Q3ZVEzRGdTTW9ZeVpodlM3dEdBaC1uako3U0U1eUZpX2l5RU1DNmZDLWFBRUV5cUhESG9JRExVQzYtaUVZeGtmLTFzdlZTQl9OY1JFYzFFMXJzc1Q3SjNmQkZ5c2k0S25ZZWRvMVYzWHBLVGZCalRfVEg5UUs1amdNWU96ZklFMkZRUFRGbHN1SVRDSE1zbmt2VXFuWWtmZmV1OXpTSjgyODJSZkgtdzBMbFE2bFYzc1R1ZmptUEhWR2UyLWpmNHJsWmpEQk15LTByQQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;small cell lung carcinoma&nbsp;» (L4)</span>
+
+Source: [Bourse Direct](https://news.google.com/rss/articles/CBMiugJBVV95cUxPeFh4SzR3ZzdlRW81TVVZZ2F0RnNxMHNyWHhmNVJFQ09qaHltTHEwbWVXUkdEX0YtakhLdjJCTHFJcUdEaTRDRGp0S2poZk5ZaXJsMnQ5cUpBZ1pWeFRPSURIbDMxSDNwRmdTM1Ria0Q3ZVEzRGdTTW9ZeVpodlM3dEdBaC1uako3U0U1eUZpX2l5RU1DNmZDLWFBRUV5cUhESG9JRExVQzYtaUVZeGtmLTFzdlZTQl9OY1JFYzFFMXJzc1Q3SjNmQkZ5c2k0S25ZZWRvMVYzWHBLVGZCalRfVEg5UUs1amdNWU96ZklFMkZRUFRGbHN1SVRDSE1zbmt2VXFuWWtmZmV1OXpTSjgyODJSZkgtdzBMbFE2bFYzc1R1ZmptUEhWR2UyLWpmNHJsWmpEQk15LTByQQ?oc=5) · [Boursorama](https://news.google.com/rss/articles/CBMigAJBVV95cUxNV2hiYTF3SGRFZFhZZnFfUmJLWXFrOWlIdW5Nem9fWUY3TDRsY2lnektsNFVoQTFqWkIzbmk2cC1WTmc1LXRyOVhabFlyMGFyZllkNkhadDBCdGVmd0ZKek1Ga1dWbjZoT0s0djBmY3ByOFdJckRfQ09wOEI2VWpvM0t5UlpPRTBpU3h0YW15cFFmcFQ1WEZTb2QzU2FCMTVvNmRCZFBPUUxONVAzWl9JRzRad3BkZmd3eXBWaXJGWXFPck91MEZyZWZsVS01X2dDaktLQVZTTzFrZUdaQmt1cGs2WFdyMmRfaTJCd3R0VTlfQ3NDUUt0NDBfcjJhOWpE0gGGAkFVX3lxTFBucTE1S1dVNjlFUXJZMUE5UGowQnVWQks3aXlNbmY3SDYxWUNzamFFRDUxQUZ4WXliUXVXYzByX2g4SkZEdkZ0Tnl5YUY0T1ZoOGR4YlZlTnlBcm9nOWtOVkJpX3IxcWdHM0pvTWctZ2hhRHBlR3FKYTRXQ3dJV2FOdU1XYU9tMzZlWkQ0OGJaQXlmZ0lRV0NlTXBCNnJ3OXRwMUNJa0hCNEdKcENIaEk3ZFBVaThVRlNNOUtzTE1SSVNMMWxzRzJPc29QT0w5RG5zZHB1aFpPTmd6bnhfU212VWVzYjZjWXFxaHZhLXd1am8wM0FDcUJsSWJuMWZ6VGhyU21nUmc?oc=5)
 
 ---
 
@@ -233,6 +313,16 @@ Source: [Ma Clinique](https://news.google.com/rss/articles/CBMitAFBVV95cUxQZjhpS
 
 ---
 
+### [Cancer de la peau : Lindsey Vonn opérée en urgence de la paupière, son message de prévention indispensable.](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOS2pESGVVNmxHRzBYaTA2ZEdUdkx3TXZKNkxrUVFVT2tHMDVJMDRYWDY1V0luS3FkOEg3NlJJeFlYWHk5ZWNHblBnd0x2aTB3UzlZZmcwWjVDdzQ2RG4tNFllTXM2QnpSWWRVX0VVZXAtNWRKc09tVlpzODlOTHBFeUthOUtUOWxVYjlfa0RFTHBoaXhXOXE1UHBPYzVLaGFlMDdwSThYZkhSOFRLa3pNLWlHN0tqWmQ3dDgxUjBnRGRWa1RUT0pFdnZ6cHBiYllVa3VUeFlMRGN1UEEtcTdNM2tyMWRjSi11Mm1hUWlR?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;small cell lung carcinoma&nbsp;» (L4)</span>
+
+Source: [Doctissimo](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOS2pESGVVNmxHRzBYaTA2ZEdUdkx3TXZKNkxrUVFVT2tHMDVJMDRYWDY1V0luS3FkOEg3NlJJeFlYWHk5ZWNHblBnd0x2aTB3UzlZZmcwWjVDdzQ2RG4tNFllTXM2QnpSWWRVX0VVZXAtNWRKc09tVlpzODlOTHBFeUthOUtUOWxVYjlfa0RFTHBoaXhXOXE1UHBPYzVLaGFlMDdwSThYZkhSOFRLa3pNLWlHN0tqWmQ3dDgxUjBnRGRWa1RUT0pFdnZ6cHBiYllVa3VUeFlMRGN1UEEtcTdNM2tyMWRjSi11Mm1hUWlR?oc=5)
+
+---
+
 ### ["L’irresponsabilité du gouvernement est totale" : la France dérembourse le Zoladex, un traitement contre le cancer](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWldZVEFEb24yYWRDVFlGZHZNcHpiMnlyNm4zV0dTT1F6dWxmWVdkbC1XUDB3TkRLMGMxUmtUV2pSWlZZRG1VWE9SdXVVSDE0MEM5VU9EYzkwMUdyMDQ3SnVJTmZqQXFvczI5X0RJaGZpSHpMYjZkWXhtbUFKaWt1UzRvRTVYSEo3aHEzOTFVa0dFMVZtYTVBdlRxZFJYbXRlNENhLWFhV2hicFMyTDR4Qzd3QThkRTN4MzFVSEpORG9RNGxNb0NUMkc4Si11dXVDUEFZckQ3eE02djNsbFVEWWhn?oc=5)
 
 2026-12-16 <span class="news-indication-tag">cancer</span>
@@ -280,6 +370,16 @@ Source: [Le Figaro Santé](https://news.google.com/rss/articles/CBMi9wFBVV95cUxP
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;small cell lung carcinoma&nbsp;» (L4)</span>
 
 Source: [Zonebourse](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNQ1duLXRXcWk0ekJMa2p3Y3dIOTFoTXE3UU1QX0NBcGt0QUl5ZFRfNzJ3Y2RoM2J3RW81WFBQME5PUnpFMGJINnR3eWFzeXdPMDVGdlFnN0M4RmRMYnJ1WF9CWjNzdG9EWU1nbmk2UDZaN2kweHJjczVPR0s4WUh5NjcxamlTR3lTVTRzTk1JdVRkWklpb085WXVsaHhUdjVpM3I0QjJaV0lwT24waGh0UmtLM1loMDh6RG1odHQtQzhTbVd2bUhxb2M5WDc3RXpYRWNucTZBLWFVTjc0dDVJWDFwcWJCVFVRWnZhaTNNaXE?oc=5)
+
+---
+
+### [Cancer du foie : ces premiers signes discrets que les médecins conseillent de ne pas ignorer - Science et vie](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPQXc2bHlLVGhERmJsU1FtdXVRY3FYa0dTRHJfMC14dm5yWG9TNXFwSGJGVUhzVldCaUJmc1Q5cTVGNGxaeUd1bDlRNnRyS24wQ2dVZUE1czdzRFBfaDRvLW16ZVJZaEZSblJPLXktaW93T1ZBdG9NaUUwb3ZwUFRhZ0tDTWxhRGw3QjRqb2RtbGNKZmVNMEFvcFRDMVhVQzJnd0dmYVNEc296Vy15NG9lY2lBV0lTMkx1LTJyOUR0UGFkUDBOVjdjaWlteDA2eDZIRmpIZjNaUzBtY1lrTzBoeWptWEZxNDRiaGwzOU1mUQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;small cell lung carcinoma&nbsp;» (L4)</span>
+
+Source: [Science et vie](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPQXc2bHlLVGhERmJsU1FtdXVRY3FYa0dTRHJfMC14dm5yWG9TNXFwSGJGVUhzVldCaUJmc1Q5cTVGNGxaeUd1bDlRNnRyS24wQ2dVZUE1czdzRFBfaDRvLW16ZVJZaEZSblJPLXktaW93T1ZBdG9NaUUwb3ZwUFRhZ0tDTWxhRGw3QjRqb2RtbGNKZmVNMEFvcFRDMVhVQzJnd0dmYVNEc296Vy15NG9lY2lBV0lTMkx1LTJyOUR0UGFkUDBOVjdjaWlteDA2eDZIRmpIZjNaUzBtY1lrTzBoeWptWEZxNDRiaGwzOU1mUQ?oc=5)
 
 ---
 
@@ -440,106 +540,6 @@ Source: [La Nouvelle Tribune](https://news.google.com/rss/articles/CBMitAFBVV95c
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;small cell lung carcinoma&nbsp;» (L4)</span>
 
 Source: [franceinfo](https://news.google.com/rss/articles/CBMikAJBVV95cUxNMW9wTHFuLUxnX1VmZlN0SUMxSUNvTEFQRVphckM1V19KbjUta3d2WU4xdFhfOGlPUDRiMnZ2UFh2TEN3N3VoRHJsQXE3Z095V1duNkY5c1NKQlJpcjVFSEtINjVKb0ZEZzlCb0xacXhCallfQXc3M1ZOenN1aHBxWk9OZTlhaHZiWlpNbUlNVy0yNHkwalVuZ0V0aTJHM2JHUDdMajBEcEFMZkktaC16ajh2cVRna3NZOGNMZGRqb01TQXlEcjZzRy1DWTB2YThVdTBoSXhkVDRIckxaU2lBaDlWYTQ1VGg3RHVIa0lxaUVfdWZoMWJROWhuQ2dVWTNjaURZVENvRUYyd0VEQWhlMQ?oc=5)
-
----
-
-### [Cancer de l’œsophage : ces signes avant-coureurs qui doivent alerter - Marie Claire](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYzBMVDJ4b0Vsbko4RnZRaFNaODUwazR4STNfRFVjVnJ0Zk9jZTllWFktQzE1MGprX3ByTnlyRlVSQnluM0JIT3RxRTI3Z1oyTXJIYnVMUFdISTVQcVZ5c2s0M0NRWUJQcGp6dGpwQVA5bW9EU0F0SjV0dmR5eFdldHNHTGZBTXJwY0ZmZURzSTVWVlJFdnpPUGd4a0Y5RXNPMEx6aGF4Nzg4LVAyMFN0TUdOVDdiQ0xCWEEyTkpyNWs?oc=5)
-
-2026-12-15 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;small cell lung carcinoma&nbsp;» (L4)</span>
-
-Source: [Marie Claire](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYzBMVDJ4b0Vsbko4RnZRaFNaODUwazR4STNfRFVjVnJ0Zk9jZTllWFktQzE1MGprX3ByTnlyRlVSQnluM0JIT3RxRTI3Z1oyTXJIYnVMUFdISTVQcVZ5c2s0M0NRWUJQcGp6dGpwQVA5bW9EU0F0SjV0dmR5eFdldHNHTGZBTXJwY0ZmZURzSTVWVlJFdnpPUGd4a0Y5RXNPMEx6aGF4Nzg4LVAyMFN0TUdOVDdiQ0xCWEEyTkpyNWs?oc=5)
-
----
-
-### [Fin du remboursement du Zoladex : ce qui change concrètement pour les 8 000 patients traités pour un cancer en France](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPWGkwUnlYOEhKbUFPYlNXb0hVQkJXRUNYMi1aODNmNHJqejNLUEpGNXR3UkQyNDJyS1V6YWJOVV91MlUwNG02dnk5dTdTdnhIb2lnZkpTc2pPRzNHSWI4dGo0dzhrUm91UkJPMGdfbW9aaUZmaG1qOU1jMDhJMEVmbGpuSmtvZjdVd2k5QU94azBHLV96TWNkdjRoNU5acVZGYzZ2QWZvb0xEVER0UlVzNjZzdFc3NElfb1NJZUgwM1lPdlZ1UzNxcjZHUTRkR21fUGF4cmMwNXFacWphZlEydHpnMVZnenBVdzFBem9XblJHQUhzYnBzQi1VWmtLZw?oc=5)
-
-2026-12-15 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;small cell lung carcinoma&nbsp;» (L4)</span>
-
-Source: [Doctissimo](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPWGkwUnlYOEhKbUFPYlNXb0hVQkJXRUNYMi1aODNmNHJqejNLUEpGNXR3UkQyNDJyS1V6YWJOVV91MlUwNG02dnk5dTdTdnhIb2lnZkpTc2pPRzNHSWI4dGo0dzhrUm91UkJPMGdfbW9aaUZmaG1qOU1jMDhJMEVmbGpuSmtvZjdVd2k5QU94azBHLV96TWNkdjRoNU5acVZGYzZ2QWZvb0xEVER0UlVzNjZzdFc3NElfb1NJZUgwM1lPdlZ1UzNxcjZHUTRkR21fUGF4cmMwNXFacWphZlEydHpnMVZnenBVdzFBem9XblJHQUhzYnBzQi1VWmtLZw?oc=5)
-
----
-
-### [Santé. Traitement contre le cancer : le Zoladex n’est plus remboursé, une sénatrice du Pas-de-Calais interpelle AstraZeneca](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNUkFhU1lrQzJmZlRsNGpKdFVhZjFnRnhMQThyaHh0NEpfWmF4LWNzcXk3dDVOYUNacHhkVHhKYjBiLUVuR2FlTW1sV2F3RlE2R3d6OWp0R19Vb2NyMFZTbWp0XzFHRVp2X2l0U3JjVi16WkxDVHZGNXpwRzlWMjI2MFFjWWNaSXFyNlNLTnllQmpkdXdRekUyUU5kSUJnOHlveHNXZXhobDQ1eHBfQlhXY1dRdHExeVI4ZjhTZlU3V0pPS0s2d2lTbUlWNXFnVWxQaVYxd0ZQRWcxc1FSRV9XaHZ6VE52dGtmRm0yYm9vX0l6b3d4?oc=5)
-
-2026-12-15 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;small cell lung carcinoma&nbsp;» (L4)</span>
-
-Source: [HorizonActu.fr](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNUkFhU1lrQzJmZlRsNGpKdFVhZjFnRnhMQThyaHh0NEpfWmF4LWNzcXk3dDVOYUNacHhkVHhKYjBiLUVuR2FlTW1sV2F3RlE2R3d6OWp0R19Vb2NyMFZTbWp0XzFHRVp2X2l0U3JjVi16WkxDVHZGNXpwRzlWMjI2MFFjWWNaSXFyNlNLTnllQmpkdXdRekUyUU5kSUJnOHlveHNXZXhobDQ1eHBfQlhXY1dRdHExeVI4ZjhTZlU3V0pPS0s2d2lTbUlWNXFnVWxQaVYxd0ZQRWcxc1FSRV9XaHZ6VE52dGtmRm0yYm9vX0l6b3d4?oc=5)
-
----
-
-### [Cancer de la peau : ce qu'il faut savoir sur le mélanome et les carcinomes - Marie Claire](https://news.google.com/rss/articles/CBMilAFBVV95cUxONDlWajY4QlNlbksxaGpRLVctc2U2QlNyMFVFODIzUm9qM0dyTWRqcGdHUTFVSkxOcjY2RVFpMzNyQl84c2dZU0pzRXJiaHU4MVZqdmZEVFZ3MlZ2VUZhWVRSeXdVRUN0VXVSMVRUc3Q5Z0gtdG92aTdkVldnaGZUU1QwNXVoQ2VqNl9UU3RwMEo2ZXpS?oc=5)
-
-2026-12-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">mélanome</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;small cell lung carcinoma&nbsp;» (L4)</span>
-
-Source: [Marie Claire](https://news.google.com/rss/articles/CBMilAFBVV95cUxONDlWajY4QlNlbksxaGpRLVctc2U2QlNyMFVFODIzUm9qM0dyTWRqcGdHUTFVSkxOcjY2RVFpMzNyQl84c2dZU0pzRXJiaHU4MVZqdmZEVFZ3MlZ2VUZhWVRSeXdVRUN0VXVSMVRUc3Q5Z0gtdG92aTdkVldnaGZUU1QwNXVoQ2VqNl9UU3RwMEo2ZXpS?oc=5)
-
----
-
-### [Oncologie pédiatrique : l’arrêté royal sur la centralisation annulé](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdGZoc0QtNDBTZGVpM29kWjBFLXNBYzVudzNFM21JdHRQVk85YTBQU2pvWnlhYUQ0QzlHR1liY081T0k3aGI3cDJXWmR5dUdxVjBKaXNMWkhSQmlyVlRLZ1RhM01LdUVDU2hNaDFFNTBTdnJvV09EMW8za1dmcmliaE52dXhHSnRyb19nN1VhRnM0NnJFdVpxblZVc1B6cks5bHpyNk8tUHNLLXJMbjU5NXMtRFM0czJu?oc=5)
-
-2026-12-15 <span class="news-indication-tag">oncologie</span>
-
-<span class="news-basis">Lien: “oncologie” → indication prédite «&nbsp;small cell lung carcinoma&nbsp;» (L4)</span>
-
-Source: [Medi-Sphere](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdGZoc0QtNDBTZGVpM29kWjBFLXNBYzVudzNFM21JdHRQVk85YTBQU2pvWnlhYUQ0QzlHR1liY081T0k3aGI3cDJXWmR5dUdxVjBKaXNMWkhSQmlyVlRLZ1RhM01LdUVDU2hNaDFFNTBTdnJvV09EMW8za1dmcmliaE52dXhHSnRyb19nN1VhRnM0NnJFdVpxblZVc1B6cks5bHpyNk8tUHNLLXJMbjU5NXMtRFM0czJu?oc=5)
-
----
-
-### [Lutte contre le paludisme au Bénin : pourquoi dormir sous moustiquaires imprégnées ne donne pas le cancer selon le gouvernement](https://news.google.com/rss/articles/CBMihgJBVV95cUxNMmp5akI3TmxUNDAxUGRyMXZWZWZSaTcwWU9HOU5VRUdjaUlqcW9Md2J5U05wTGN1WFhJWW1qeFItMEVmUVAwR3NqU3pPMmN4SXlZaVJ4aGFEMkdTZ1Y3SXk2NGJydmtjdWRyOVE4V1B5RS1KMkM5STBTR1YxeUpsanFzb1ZBeXVXUXVxamdGN1dmUXc1ZGpDUUVXejVVUGpkb1BXVEZ1akdZRi1kWWRIUHUtWmV6ZldISjdGa0hCMTREdlVabGptTkQtbDdiN19tTjVFZlhMdHB6TUM2Z1JJTnVJLS1ac2diNFR5cXBERXdQeU9PNW9kMl8ydTVacEdTRUZVOFR3?oc=5)
-
-2026-12-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">paludisme</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;small cell lung carcinoma&nbsp;» (L4)</span>
-
-Source: [Banouto.bj](https://news.google.com/rss/articles/CBMihgJBVV95cUxNMmp5akI3TmxUNDAxUGRyMXZWZWZSaTcwWU9HOU5VRUdjaUlqcW9Md2J5U05wTGN1WFhJWW1qeFItMEVmUVAwR3NqU3pPMmN4SXlZaVJ4aGFEMkdTZ1Y3SXk2NGJydmtjdWRyOVE4V1B5RS1KMkM5STBTR1YxeUpsanFzb1ZBeXVXUXVxamdGN1dmUXc1ZGpDUUVXejVVUGpkb1BXVEZ1akdZRi1kWWRIUHUtWmV6ZldISjdGa0hCMTREdlVabGptTkQtbDdiN19tTjVFZlhMdHB6TUM2Z1JJTnVJLS1ac2diNFR5cXBERXdQeU9PNW9kMl8ydTVacEdTRUZVOFR3?oc=5)
-
----
-
-### [All.Can demande de se connecter à l’Europe et aux autonomies pour appliquer les politiques contre le cancer](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNUZQNURiWnMxVVBXUnNlSWxBdUtJdlotVThyVzk2MlBWTHBFT2NHbGJvZlBYa0hfa01yeXBQQnZ3WmprRHEybVVRczZrMGxxd2ZETzljM25ySUFhRHBkOWVZVEk4UVFFOTVpcThlMUlwN2RWREs2Y2JucFNNajc4VWtncWVzeHdBY1F2R2owSGpvVE5uVC1jQWhuU2V4VE94SVRpeDJCdFBSRTA2Z0ZxdEhqcFdmT3NyckR1RlhLUmZJM1BadUhwZk5xcFpBMmFmSnFNT193c1p3QdIB3wFBVV95cUxQajFJZS1qVTFLRkc4aVUwcGtWemlUdlFON2FKOVkxTGlQUVpQNE5TbXFTZE5tcFQ3Sk5iOXh2VEJ6WHZaTE85WEUxUkEtVEV2X3ItcFIzdTRCZ0dYc3Z4SjJ6dXZwbHMwM3liLTMxdmFlNEYybHlTMkx3ZnZUTEIzV0lLUkw1bnN3ZlVuRlFjWE1NWUlqWWZZQ0VBUGtGeEJqa0xhWnc5elNWczNMcXBmZDU0bWNrRUQ1UTlqMXZkbFEyZW40aXk2SHc5cnBPU0Fsa2NTZ1lBX25hb3BzU3Mw?oc=5)
-
-2026-12-15 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;small cell lung carcinoma&nbsp;» (L4)</span>
-
-Source: [Demócrata](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNUZQNURiWnMxVVBXUnNlSWxBdUtJdlotVThyVzk2MlBWTHBFT2NHbGJvZlBYa0hfa01yeXBQQnZ3WmprRHEybVVRczZrMGxxd2ZETzljM25ySUFhRHBkOWVZVEk4UVFFOTVpcThlMUlwN2RWREs2Y2JucFNNajc4VWtncWVzeHdBY1F2R2owSGpvVE5uVC1jQWhuU2V4VE94SVRpeDJCdFBSRTA2Z0ZxdEhqcFdmT3NyckR1RlhLUmZJM1BadUhwZk5xcFpBMmFmSnFNT193c1p3QdIB3wFBVV95cUxQajFJZS1qVTFLRkc4aVUwcGtWemlUdlFON2FKOVkxTGlQUVpQNE5TbXFTZE5tcFQ3Sk5iOXh2VEJ6WHZaTE85WEUxUkEtVEV2X3ItcFIzdTRCZ0dYc3Z4SjJ6dXZwbHMwM3liLTMxdmFlNEYybHlTMkx3ZnZUTEIzV0lLUkw1bnN3ZlVuRlFjWE1NWUlqWWZZQ0VBUGtGeEJqa0xhWnc5elNWczNMcXBmZDU0bWNrRUQ1UTlqMXZkbFEyZW40aXk2SHc5cnBPU0Fsa2NTZ1lBX25hb3BzU3Mw?oc=5)
-
----
-
-### [Cancer du sein : dans quels cas pourrait-on se passer de chirurgie ? - Pourquoi Docteur](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVWlSajBGRDUxTV9tQTFGQ0RHam56c2N3aW82bTAyeFFfenZDQVRTcjBhcGhMTmFFcDZGQ0xpaVhXcERvZ1E4SmtYUDBGQU9BTzhZYzMtSG1oM28wZ3FER2U2dkdmdnZXUmlvUm9zT1RlSk5qbWNaVEZRUjQ5ZmZtZjlWMGktR1E3Sjcxa080eWVpNDNUMzg5SVFNaTJxTnBYTlJqZ05GWWRSQQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;small cell lung carcinoma&nbsp;» (L4)</span>
-
-Source: [Pourquoi Docteur](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVWlSajBGRDUxTV9tQTFGQ0RHam56c2N3aW82bTAyeFFfenZDQVRTcjBhcGhMTmFFcDZGQ0xpaVhXcERvZ1E4SmtYUDBGQU9BTzhZYzMtSG1oM28wZ3FER2U2dkdmdnZXUmlvUm9zT1RlSk5qbWNaVEZRUjQ5ZmZtZjlWMGktR1E3Sjcxa080eWVpNDNUMzg5SVFNaTJxTnBYTlJqZ05GWWRSQQ?oc=5)
-
----
-
-### [Déremboursement du Zoladex, un traitement contre le cancer : des patients inquiets des effets secondaires](https://news.google.com/rss/articles/CBMiuwFBVV95cUxON3FlOWZxV01uM0lobVVvY3Q0QXNCcmpRR2lMWGhpQkhlOFY2VFFNUzN4U01QczFRR0t6NEs3NnppNjQ1cEtfNWF3TUU5anhuZ0p3UGM5RlI5S2M0ZmNNWHdMLWQ2dUlSY2k2dDNFTE5NOFgtRzJ0VVpsbzE4eW1LNTI3UmRYSXY5ODVUNjE4OGRjX2NrYzl0Q0dXTGNLVFp4bUUzX2laR3F4ZHZ1ZjNfS2hQcEtSeVJGbEpN?oc=5)
-
-2026-12-15 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;small cell lung carcinoma&nbsp;» (L4)</span>
-
-Source: [RCI](https://news.google.com/rss/articles/CBMiuwFBVV95cUxON3FlOWZxV01uM0lobVVvY3Q0QXNCcmpRR2lMWGhpQkhlOFY2VFFNUzN4U01QczFRR0t6NEs3NnppNjQ1cEtfNWF3TUU5anhuZ0p3UGM5RlI5S2M0ZmNNWHdMLWQ2dUlSY2k2dDNFTE5NOFgtRzJ0VVpsbzE4eW1LNTI3UmRYSXY5ODVUNjE4OGRjX2NrYzl0Q0dXTGNLVFp4bUUzX2laR3F4ZHZ1ZjNfS2hQcEtSeVJGbEpN?oc=5)
-
----
-
-### [Vaccins anticancer à ARNm : pourquoi ce n’est pas une injection préventive et comment ils agissent sur la tumeur](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQVjZqTFg1RXNtYzVhS1lVUlFmamN5MW9JM3RHMUZpQVJNSWt5d1I5cHNVLWJfcGd0c2JXeE42Q2RianBmRktCN1Bzejh5Y0NLS254RFNRLUlTR3IyYVZOQlNEWWJBaGtwaEpFSjNfc3cwdG5sTDhBeWpCS2NfVW9rSW03RzdWeFZlYUdfQ0V5bmNSM0hacVBmTy1fLV9DSHVJUDJJS3JRcFBKeUJxTVJwVXFPOTNBZmoyTTg3YUZkT0FCR0xkQ3Budm9LSU84ZVU2NGZEeWt5emhWOFY2M29yRzdIejhNVGFXN3RvZTUtaTAwZ3Y4b1E?oc=5)
-
-2026-12-15 <span class="news-indication-tag">tumeur</span>
-
-<span class="news-basis">Lien: “tumeur” → indication prédite «&nbsp;small cell lung carcinoma&nbsp;» (L4)</span>
-
-Source: [Doctissimo](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQVjZqTFg1RXNtYzVhS1lVUlFmamN5MW9JM3RHMUZpQVJNSWt5d1I5cHNVLWJfcGd0c2JXeE42Q2RianBmRktCN1Bzejh5Y0NLS254RFNRLUlTR3IyYVZOQlNEWWJBaGtwaEpFSjNfc3cwdG5sTDhBeWpCS2NfVW9rSW03RzdWeFZlYUdfQ0V5bmNSM0hacVBmTy1fLV9DSHVJUDJJS3JRcFBKeUJxTVJwVXFPOTNBZmoyTTg3YUZkT0FCR0xkQ3Budm9LSU84ZVU2NGZEeWt5emhWOFY2M29yRzdIejhNVGFXN3RvZTUtaTAwZ3Y4b1E?oc=5)
 
 ---
 

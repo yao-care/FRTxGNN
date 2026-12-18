@@ -54,6 +54,16 @@ Source: [GQ France](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNN1c2YXJ
 
 ---
 
+### [À Saint-Brieuc, le centre hospitalier fait l’acquisition d’un nouveau casque pour réduire la chute de cheveux des patients en chimiothérapie - Le Télégramme](https://news.google.com/rss/articles/CBMitAJBVV95cUxPN21haUZmOWxNdVlBNmNueHc4ZTUweXVxU1JnYzVESGRfa3dXVE9GemlnUHRYR3loWjVYbjRlWU50SGpzb1FldEo3UFNDTlNLRTlPZldKc0JVZWttZDJJdUVhZ1NzOHpWSllhX0d4ckVORVhDN3JacFJZRGM1MndCUWZyelB5X19EOW1hdTZaX09FWFl2T0xzQ09BdFlQQ1VLOWFmRW5zVHp4NEpXb21wUXJpaVZFQkpDSXFtZGtKM2xRRFVWTUZ3QVpEdnFkc0dqbml3Q1JFcEJ1ZXpScXIwT3A1SVRJVUZoRjdBREhEVUdXT2xtMG91bTVMdDFtOWNiRzlMeXNRV1FTVGMzRS03NVItZUFHWUJQaEFqTXMtb083dktrQjRiWWRrVmtCT0tYLTJPSw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">chute de cheveux</span>
+
+<span class="news-basis">Lien: “chute de cheveux” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L5)</span>
+
+Source: [Le Télégramme](https://news.google.com/rss/articles/CBMitAJBVV95cUxPN21haUZmOWxNdVlBNmNueHc4ZTUweXVxU1JnYzVESGRfa3dXVE9GemlnUHRYR3loWjVYbjRlWU50SGpzb1FldEo3UFNDTlNLRTlPZldKc0JVZWttZDJJdUVhZ1NzOHpWSllhX0d4ckVORVhDN3JacFJZRGM1MndCUWZyelB5X19EOW1hdTZaX09FWFl2T0xzQ09BdFlQQ1VLOWFmRW5zVHp4NEpXb21wUXJpaVZFQkpDSXFtZGtKM2xRRFVWTUZ3QVpEdnFkc0dqbml3Q1JFcEJ1ZXpScXIwT3A1SVRJVUZoRjdBREhEVUdXT2xtMG91bTVMdDFtOWNiRzlMeXNRV1FTVGMzRS03NVItZUFHWUJQaEFqTXMtb083dktrQjRiWWRrVmtCT0tYLTJPSw?oc=5)
+
+---
+
 ### [Photo : L'huile d'olive pourrait également agir sur certains mécanismes impliqués dans l'alopécie androgénétique. Certains de ses composants pourraient inhiber la 5-alpha réductase, une enzyme impliquée dans la chute de cheveux. Pexels](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RN3hJNElkTzRYdWpZR0Qxby1ia1pmMXZVNTA2cW1QZ3lQTnJtM3FoWTZEd1I0TExFTDhMbURhMTdsTFNGWjhQNnVYRFFqWE9WN2MzMVdKQnFhV3RI?oc=5)
 
 2026-12-15 <span class="news-indication-tag">Alopécie</span>
@@ -531,16 +541,6 @@ Source: [Charente Libre](https://news.google.com/rss/articles/CBMilwJBVV95cUxOYW
 <span class="news-basis">Lien: “migraines” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [Mutualité Française Occitanie](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRk1mNU9KVXlOQURsOWNjX2d0X0ZVS3IzWTd1WHQtZ2gtZEcwZjBhdDlqWHdzV0xnNmo0OENGc2ZrUmFTWVl6Q3Z1X29QV2wtYXF4X2FTc3FOcDgta01feEhYM0EzMTBwU2NHWTZqRkVQcHY2YXQzMXR0Y1VxRFNVMmkzTzd4YUxqZnVyMC01UG9QMkplMHJwRUp4ZmJnQlZVWWJkRVpBNkVUa0Z0WDl1RFNCVmlRSnBMTHJjeXVTNWhPcEFKamR2ZWNDTXhaR2JNYXg4Qk1EdmRlcEFPekE?oc=5)
-
----
-
-### [Ocular Migraine (2023)](https://news.google.com/rss/articles/CBMidEFVX3lxTE51ZlNmTE1iYW5NYVJudDI5MTAzaW9QQmpjRkpZZ2dMQ25qQWhLYWFMVm9ERkF3VjFoUjlaWWUxeDF6anA5cFY2SGhSOTBXaTdvUHhSUklNdlZpZV8wU0pUQkU3dGFtN25zRG1tYS1XN3R3QWhS?oc=5)
-
-2026-12-04 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [IMDb](https://news.google.com/rss/articles/CBMidEFVX3lxTE51ZlNmTE1iYW5NYVJudDI5MTAzaW9QQmpjRkpZZ2dMQ25qQWhLYWFMVm9ERkF3VjFoUjlaWWUxeDF6anA5cFY2SGhSOTBXaTdvUHhSUklNdlZpZV8wU0pUQkU3dGFtN25zRG1tYS1XN3R3QWhS?oc=5)
 
 ---
 

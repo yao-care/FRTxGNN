@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Olmesartan ?">
-<strong>Olmesartan</strong> compte actuellement <strong>49 articles d’actualité</strong> et 10 indications prédites.
+<strong>Olmesartan</strong> compte actuellement <strong>50 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Cette page associe les indications prédites par l’IA pour Olmesartan aux dern
 <p><a href="{{ '/drugs/olmesartan/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (49)
+## Actualités associées (50)
 
 ### [Biofeedback : tout savoir sur cette nouvelle technologie qui pourrait prévenir les migraines et aussi les soulager - GQ France](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNN1c2YXJvZXp5c1VkWlptUmxQYmFIRU1DSU5BTksxM3pwQk1ocExXdWV5QlRRNVBIOFNTZXRMOFdUR05lcUM4Yjg5cDFmMjk2X01qQ0M5dXJmNzMwRUZhS0x1REVvTTBtQkJPRTJXTFRYUnE0U2FxeUNrU3pyN3VXTzhDTFZlRi1BbWx0MElydnoybTc5MGtqSUpuRmQ5Y1lJZVF6bm1WcU1WNGJhOEFrLVpiai1EUGk5dDU3bXNZSUMxVFhIV0xfNm9sM1IwVFVra0NWV2JNbw?oc=5)
 
@@ -51,6 +51,16 @@ Cette page associe les indications prédites par l’IA pour Olmesartan aux dern
 <span class="news-basis">Lien: “migraines” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L3)</span>
 
 Source: [GQ France](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNN1c2YXJvZXp5c1VkWlptUmxQYmFIRU1DSU5BTksxM3pwQk1ocExXdWV5QlRRNVBIOFNTZXRMOFdUR05lcUM4Yjg5cDFmMjk2X01qQ0M5dXJmNzMwRUZhS0x1REVvTTBtQkJPRTJXTFRYUnE0U2FxeUNrU3pyN3VXTzhDTFZlRi1BbWx0MElydnoybTc5MGtqSUpuRmQ5Y1lJZVF6bm1WcU1WNGJhOEFrLVpiai1EUGk5dDU3bXNZSUMxVFhIV0xfNm9sM1IwVFVra0NWV2JNbw?oc=5)
+
+---
+
+### [À Saint-Brieuc, le centre hospitalier fait l’acquisition d’un nouveau casque pour réduire la chute de cheveux des patients en chimiothérapie - Le Télégramme](https://news.google.com/rss/articles/CBMitAJBVV95cUxPN21haUZmOWxNdVlBNmNueHc4ZTUweXVxU1JnYzVESGRfa3dXVE9GemlnUHRYR3loWjVYbjRlWU50SGpzb1FldEo3UFNDTlNLRTlPZldKc0JVZWttZDJJdUVhZ1NzOHpWSllhX0d4ckVORVhDN3JacFJZRGM1MndCUWZyelB5X19EOW1hdTZaX09FWFl2T0xzQ09BdFlQQ1VLOWFmRW5zVHp4NEpXb21wUXJpaVZFQkpDSXFtZGtKM2xRRFVWTUZ3QVpEdnFkc0dqbml3Q1JFcEJ1ZXpScXIwT3A1SVRJVUZoRjdBREhEVUdXT2xtMG91bTVMdDFtOWNiRzlMeXNRV1FTVGMzRS03NVItZUFHWUJQaEFqTXMtb083dktrQjRiWWRrVmtCT0tYLTJPSw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">chute de cheveux</span>
+
+<span class="news-basis">Lien: “chute de cheveux” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L3)</span>
+
+Source: [Le Télégramme](https://news.google.com/rss/articles/CBMitAJBVV95cUxPN21haUZmOWxNdVlBNmNueHc4ZTUweXVxU1JnYzVESGRfa3dXVE9GemlnUHRYR3loWjVYbjRlWU50SGpzb1FldEo3UFNDTlNLRTlPZldKc0JVZWttZDJJdUVhZ1NzOHpWSllhX0d4ckVORVhDN3JacFJZRGM1MndCUWZyelB5X19EOW1hdTZaX09FWFl2T0xzQ09BdFlQQ1VLOWFmRW5zVHp4NEpXb21wUXJpaVZFQkpDSXFtZGtKM2xRRFVWTUZ3QVpEdnFkc0dqbml3Q1JFcEJ1ZXpScXIwT3A1SVRJVUZoRjdBREhEVUdXT2xtMG91bTVMdDFtOWNiRzlMeXNRV1FTVGMzRS03NVItZUFHWUJQaEFqTXMtb083dktrQjRiWWRrVmtCT0tYLTJPSw?oc=5)
 
 ---
 

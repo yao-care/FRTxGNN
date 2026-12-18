@@ -327,12 +327,12 @@
     {
       "url": "/news/atosiban/",
       "title": "Actualités sur Atosiban",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/alopecia/",
-      "title": "Actualités sur Alopécie (alopecia)",
-      "count": 7
+      "title": "Actualités sur chute de cheveux (alopecia)",
+      "count": 8
     }
   ],
   "/drugs/atropine/": [
@@ -450,12 +450,12 @@
     {
       "url": "/news/bimatoprost/",
       "title": "Actualités sur Bimatoprost",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/alopecia/",
-      "title": "Actualités sur Alopécie (alopecia)",
-      "count": 7
+      "title": "Actualités sur chute de cheveux (alopecia)",
+      "count": 8
     }
   ],
   "/drugs/biotin/": [
@@ -977,6 +977,18 @@
       "count": 50
     }
   ],
+  "/drugs/dactinomycin/": [
+    {
+      "url": "/news/dactinomycin/",
+      "title": "Actualités sur Dactinomycin",
+      "count": 2
+    },
+    {
+      "url": "/news/head-and-neck-cancer/",
+      "title": "Actualités sur cancers ORL (head and neck cancer)",
+      "count": 2
+    }
+  ],
   "/drugs/danazol/": [
     {
       "url": "/news/danazol/",
@@ -1078,12 +1090,12 @@
     {
       "url": "/news/diazoxide/",
       "title": "Actualités sur Diazoxide",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/alopecia/",
-      "title": "Actualités sur Alopécie (alopecia)",
-      "count": 7
+      "title": "Actualités sur chute de cheveux (alopecia)",
+      "count": 8
     }
   ],
   "/drugs/dienogest/": [
@@ -1763,7 +1775,7 @@
     {
       "url": "/news/glycerin/",
       "title": "Actualités sur Glycerin",
-      "count": 48
+      "count": 49
     },
     {
       "url": "/news/migraine-disorder/",
@@ -1772,8 +1784,8 @@
     },
     {
       "url": "/news/alopecia/",
-      "title": "Actualités sur Alopécie (alopecia)",
-      "count": 7
+      "title": "Actualités sur chute de cheveux (alopecia)",
+      "count": 8
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
@@ -1947,7 +1959,7 @@
     {
       "url": "/news/indacaterol/",
       "title": "Actualités sur Indacaterol",
-      "count": 16
+      "count": 17
     },
     {
       "url": "/news/headache-disorder/",
@@ -1956,8 +1968,8 @@
     },
     {
       "url": "/news/anaphylaxis/",
-      "title": "Actualités sur Anaphylaxie (anaphylaxis)",
-      "count": 5
+      "title": "Actualités sur choc anaphylactique (anaphylaxis)",
+      "count": 6
     },
     {
       "url": "/news/myositis/",
@@ -2010,24 +2022,24 @@
     {
       "url": "/news/iopromide/",
       "title": "Actualités sur Iopromide",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/alopecia/",
-      "title": "Actualités sur Alopécie (alopecia)",
-      "count": 7
+      "title": "Actualités sur chute de cheveux (alopecia)",
+      "count": 8
     }
   ],
   "/drugs/ioversol/": [
     {
       "url": "/news/ioversol/",
       "title": "Actualités sur Ioversol",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/alopecia/",
-      "title": "Actualités sur Alopécie (alopecia)",
-      "count": 7
+      "title": "Actualités sur chute de cheveux (alopecia)",
+      "count": 8
     }
   ],
   "/drugs/ipilimumab/": [
@@ -2046,12 +2058,12 @@
     {
       "url": "/news/ipratropium/",
       "title": "Actualités sur Ipratropium",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/anaphylaxis/",
-      "title": "Actualités sur Anaphylaxie (anaphylaxis)",
-      "count": 5
+      "title": "Actualités sur choc anaphylactique (anaphylaxis)",
+      "count": 6
     }
   ],
   "/drugs/isoflurane/": [
@@ -2405,12 +2417,12 @@
     {
       "url": "/news/methocarbamol/",
       "title": "Actualités sur Methocarbamol",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/anaphylaxis/",
-      "title": "Actualités sur Anaphylaxie (anaphylaxis)",
-      "count": 5
+      "title": "Actualités sur choc anaphylactique (anaphylaxis)",
+      "count": 6
     },
     {
       "url": "/news/conjunctivitis/",
@@ -2511,8 +2523,8 @@
     },
     {
       "url": "/news/alopecia/",
-      "title": "Actualités sur Alopécie (alopecia)",
-      "count": 7
+      "title": "Actualités sur chute de cheveux (alopecia)",
+      "count": 8
     }
   ],
   "/drugs/minoxidil/": [
@@ -2555,12 +2567,12 @@
     {
       "url": "/news/molsidomine/",
       "title": "Actualités sur Molsidomine",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/alopecia/",
-      "title": "Actualités sur Alopécie (alopecia)",
-      "count": 7
+      "title": "Actualités sur chute de cheveux (alopecia)",
+      "count": 8
     }
   ],
   "/drugs/montelukast/": [
@@ -2596,12 +2608,12 @@
     {
       "url": "/news/moxonidine/",
       "title": "Actualités sur Moxonidine",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/alopecia/",
-      "title": "Actualités sur Alopécie (alopecia)",
-      "count": 7
+      "title": "Actualités sur chute de cheveux (alopecia)",
+      "count": 8
     }
   ],
   "/drugs/naftidrofuryl/": [
@@ -2620,12 +2632,12 @@
     {
       "url": "/news/naphazoline/",
       "title": "Actualités sur Naphazoline",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/alopecia/",
-      "title": "Actualités sur Alopécie (alopecia)",
-      "count": 7
+      "title": "Actualités sur chute de cheveux (alopecia)",
+      "count": 8
     }
   ],
   "/drugs/natalizumab/": [
@@ -2661,12 +2673,12 @@
     {
       "url": "/news/nicorandil/",
       "title": "Actualités sur Nicorandil",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/alopecia/",
-      "title": "Actualités sur Alopécie (alopecia)",
-      "count": 7
+      "title": "Actualités sur chute de cheveux (alopecia)",
+      "count": 8
     },
     {
       "url": "/news/benign-prostatic-hyperplasia/",
@@ -2760,7 +2772,7 @@
     {
       "url": "/news/olmesartan/",
       "title": "Actualités sur Olmesartan",
-      "count": 49
+      "count": 50
     },
     {
       "url": "/news/migraine-disorder/",
@@ -2769,8 +2781,8 @@
     },
     {
       "url": "/news/alopecia/",
-      "title": "Actualités sur Alopécie (alopecia)",
-      "count": 7
+      "title": "Actualités sur chute de cheveux (alopecia)",
+      "count": 8
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -2782,12 +2794,12 @@
     {
       "url": "/news/olsalazine/",
       "title": "Actualités sur Olsalazine",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/alopecia/",
-      "title": "Actualités sur Alopécie (alopecia)",
-      "count": 7
+      "title": "Actualités sur chute de cheveux (alopecia)",
+      "count": 8
     }
   ],
   "/drugs/omalizumab/": [
@@ -3281,12 +3293,12 @@
     {
       "url": "/news/regadenoson/",
       "title": "Actualités sur Regadenoson",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/anaphylaxis/",
-      "title": "Actualités sur Anaphylaxie (anaphylaxis)",
-      "count": 5
+      "title": "Actualités sur choc anaphylactique (anaphylaxis)",
+      "count": 6
     }
   ],
   "/drugs/regorafenib/": [
@@ -3511,7 +3523,7 @@
     {
       "url": "/news/salbutamol/",
       "title": "Actualités sur Salbutamol",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/common-cold/",
@@ -3520,8 +3532,8 @@
     },
     {
       "url": "/news/anaphylaxis/",
-      "title": "Actualités sur Anaphylaxie (anaphylaxis)",
-      "count": 5
+      "title": "Actualités sur choc anaphylactique (anaphylaxis)",
+      "count": 6
     }
   ],
   "/drugs/selpercatinib/": [
@@ -3545,12 +3557,12 @@
     {
       "url": "/news/sennosides/",
       "title": "Actualités sur Sennosides",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/alopecia/",
-      "title": "Actualités sur Alopécie (alopecia)",
-      "count": 7
+      "title": "Actualités sur chute de cheveux (alopecia)",
+      "count": 8
     }
   ],
   "/drugs/serotonin/": [
@@ -3750,7 +3762,7 @@
     {
       "url": "/news/tenoxicam/",
       "title": "Actualités sur Tenoxicam",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/headache-disorder/",
@@ -3759,8 +3771,8 @@
     },
     {
       "url": "/news/alopecia/",
-      "title": "Actualités sur Alopécie (alopecia)",
-      "count": 7
+      "title": "Actualités sur chute de cheveux (alopecia)",
+      "count": 8
     }
   ],
   "/drugs/teprotumumab/": [
@@ -3793,8 +3805,8 @@
     },
     {
       "url": "/news/alopecia/",
-      "title": "Actualités sur Alopécie (alopecia)",
-      "count": 7
+      "title": "Actualités sur chute de cheveux (alopecia)",
+      "count": 8
     }
   ],
   "/drugs/teriparatide/": [
@@ -4138,8 +4150,8 @@
     },
     {
       "url": "/news/alopecia/",
-      "title": "Actualités sur Alopécie (alopecia)",
-      "count": 7
+      "title": "Actualités sur chute de cheveux (alopecia)",
+      "count": 8
     },
     {
       "url": "/news/pulmonary-hypertension/",
