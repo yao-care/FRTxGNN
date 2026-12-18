@@ -43,6 +43,16 @@ Cette page associe les indications prédites par l’IA pour Alverine aux derni�
 
 ## Actualités associées (50)
 
+### [Traité pour une migraine pendant 18 mois, ce pilote avait un problème bien plus simple : voici la véritable cause - Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOG9RdHV0WV9FX1c4VGcySnVHaV9VZVFJVURiUVQ2ZE9mVDEydm9JSXppUWdhTi1Fbm5ZR3prWHVsR01kWGlBNTkwVkp3LXd6UUpubjV6NjFQQUdJZUs2cTQ2SXQxLXo5d09BcXBMQm4xN1l2MzdxX0xJY2RJUGtlVFlJTTFyMHRnT0k1eVcxTF9pd25sV2tXdzBxWFRUb19IWUZ1UVFMb0VfT3BOWHlJNUFhcGlZNTV0SlFYTy1mTVY3UkNsNHhfV18taUM5YmtCSEFYZzlBbkVCMlQ4Wmd5TmZlMU5uMkNqRHZPS2JRbWxmb1ZoUkJSRzNn?oc=5)
+
+2026-12-18 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOG9RdHV0WV9FX1c4VGcySnVHaV9VZVFJVURiUVQ2ZE9mVDEydm9JSXppUWdhTi1Fbm5ZR3prWHVsR01kWGlBNTkwVkp3LXd6UUpubjV6NjFQQUdJZUs2cTQ2SXQxLXo5d09BcXBMQm4xN1l2MzdxX0xJY2RJUGtlVFlJTTFyMHRnT0k1eVcxTF9pd25sV2tXdzBxWFRUb19IWUZ1UVFMb0VfT3BOWHlJNUFhcGlZNTV0SlFYTy1mTVY3UkNsNHhfV18taUM5YmtCSEFYZzlBbkVCMlQ4Wmd5TmZlMU5uMkNqRHZPS2JRbWxmb1ZoUkJSRzNn?oc=5)
+
+---
+
 ### [«Sabr»: Zamdane, la mélancolie en héritage](https://news.google.com/rss/articles/CBMijwFBVV95cUxNeUlDbHloU2c1R2ZhQzRxbUVQOW0zdGc0QWRibnBBZkxkcEVmLVFyMDYzUjJEOHNTZDY3U3VzT0lNWFBlNG14dWZfN3U4TkZZR2dXQVpXVi1fSzd6cWVzTndxbWIzVW9SZDRQMlphaS16NGo0VGdGWTRpYzV1VzlBTEk4OC1memdYUy1hNmMwVQ?oc=5)
 
 2026-12-18 <span class="news-indication-tag">mélancolie</span>
@@ -530,16 +540,6 @@ Source: [IMDb](https://news.google.com/rss/articles/CBMidEFVX3lxTE51ZlNmTE1iYW5N
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [Demócrata](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNZzdGSEtqajRXanZkTktheFMzUGl0ckNfNmsyV2V2U0RLSlEwV3BCOEM5QllLa2hRXzFpUVhmZk1FRlp2dlNueklUV1FXUTB2SWtWWFhxUXp6LUtlM0ZSTDRnWktjcnZIRXJIRW41b25oWE1wc05MU0g1NHNVSnJTXzBIS2Zkb1JST24wa1FmaDBlOG5yUGpDUm0zZm9IRThpdUo2SVYzdE82T05kR21fWW5nWjhhREdvTVUwa0lFaWlWVVl1RmVrZ0Z6d05ENlZXZFRfdlZDRXA4UWJnLVJuSVRzT2NINVFKdG50UEF6YWZjWldYV2kw0gH3AUFVX3lxTE1nN0ZIS2pqNFdqdmROS2F4UzNQaXRyQ182azJXZXZTREtKUTBXcEI4QzlCWUtraFFfMWlRWGZmTUVGWnZ2U256SVRXUVdRMHZJa1ZYWHFRenotS2UzRlJMNGdaS2NydkhFckhFbjVvbmhYTXBzTkxTSDU0c1VKclNfMEhLZmRvUlJPbjBrUWZoMGU4bnJQakNSbTNmb0hFOGl1SjZJVjN0TzZPTmRHbV9ZbmdaOGFER29NVTBrSUVpaVZVWXVGZWtnRnp3TkQ2VldkVF92VkNFcDhRYmctUm5JVHNPY0g1UUp0bnRQQXphZmNaV1hXaTA?oc=5)
-
----
-
-### [AbbVie Reports Rapid Symptom Relief For Depression Candidate Bretisilocin And Positive Migraine Data](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNTk5tVUZ0ek16eERfTjNIZUFiNF84ZjhXc3RfOWtWNUp2alp4SV9JZEg0cWtDcG5mNnBGYkwzT3ZUNTJmS0NuLUFPSThRd2d2UmRKSWI4RUstc2NheGphYnZtTkI4WU0zR1dCM00zcmtVWk5aM1Q2MXFCeUh6OVJYbDJQd2tyQk9UbGFfTGtSTkhraUw3N2ttX01RMFUtdklFNzFTVUtjYzdMNmpIUUJGMGdrdXBfTTZCaUZGZ1lHak9pQnI5MG1NQ1ZtRm9WVW5xajJxQUhQU3dCMllPamFwa1l0aS1kOXpWN0hZZmdMUQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [TradingView](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNTk5tVUZ0ek16eERfTjNIZUFiNF84ZjhXc3RfOWtWNUp2alp4SV9JZEg0cWtDcG5mNnBGYkwzT3ZUNTJmS0NuLUFPSThRd2d2UmRKSWI4RUstc2NheGphYnZtTkI4WU0zR1dCM00zcmtVWk5aM1Q2MXFCeUh6OVJYbDJQd2tyQk9UbGFfTGtSTkhraUw3N2ttX01RMFUtdklFNzFTVUtjYzdMNmpIUUJGMGdrdXBfTTZCaUZGZ1lHak9pQnI5MG1NQ1ZtRm9WVW5xajJxQUhQU3dCMllPamFwa1l0aS1kOXpWN0hZZmdMUQ?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Morphine ?">
-<strong>Morphine</strong> compte actuellement <strong>43 articles d’actualité</strong> et 10 indications prédites.
+<strong>Morphine</strong> compte actuellement <strong>44 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Cette page associe les indications prédites par l’IA pour Morphine aux derni�
 <p><a href="{{ '/drugs/morphine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (43)
+## Actualités associées (44)
+
+### [Traité pour une migraine pendant 18 mois, ce pilote avait un problème bien plus simple : voici la véritable cause - Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOG9RdHV0WV9FX1c4VGcySnVHaV9VZVFJVURiUVQ2ZE9mVDEydm9JSXppUWdhTi1Fbm5ZR3prWHVsR01kWGlBNTkwVkp3LXd6UUpubjV6NjFQQUdJZUs2cTQ2SXQxLXo5d09BcXBMQm4xN1l2MzdxX0xJY2RJUGtlVFlJTTFyMHRnT0k1eVcxTF9pd25sV2tXdzBxWFRUb19IWUZ1UVFMb0VfT3BOWHlJNUFhcGlZNTV0SlFYTy1mTVY3UkNsNHhfV18taUM5YmtCSEFYZzlBbkVCMlQ4Wmd5TmZlMU5uMkNqRHZPS2JRbWxmb1ZoUkJSRzNn?oc=5)
+
+2026-12-18 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;Migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOG9RdHV0WV9FX1c4VGcySnVHaV9VZVFJVURiUVQ2ZE9mVDEydm9JSXppUWdhTi1Fbm5ZR3prWHVsR01kWGlBNTkwVkp3LXd6UUpubjV6NjFQQUdJZUs2cTQ2SXQxLXo5d09BcXBMQm4xN1l2MzdxX0xJY2RJUGtlVFlJTTFyMHRnT0k1eVcxTF9pd25sV2tXdzBxWFRUb19IWUZ1UVFMb0VfT3BOWHlJNUFhcGlZNTV0SlFYTy1mTVY3UkNsNHhfV18taUM5YmtCSEFYZzlBbkVCMlQ4Wmd5TmZlMU5uMkNqRHZPS2JRbWxmb1ZoUkJSRzNn?oc=5)
+
+---
 
 ### [Médicament et conduite : codéine, tramadol ou morphine, que risquez-vous en cas de test salivaire positif - Hassan KOHEN](https://news.google.com/rss/articles/CBMingFBVV95cUxOeUk4Z3FSQmlkVXJKYXliR3dnR2I4bFk0U01yWjBuQUxTODBfbTI1UkdvTm5YODZNR3FVZ2JVbmlBaFBIZ0dXa0Z4c19OcVVfZGtTbDd4eDV1R3BHck9sMWE0UUd5ekNnRzBFbVJTNGgtWlhLZmhTYTQxWlR0Z2R4YTJtN1lJOG9wellOQTlobjktLThoOHM1aUM3bEJxZw?oc=5)
 

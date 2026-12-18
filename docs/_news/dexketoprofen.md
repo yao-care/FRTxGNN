@@ -44,6 +44,26 @@ Cette page associe les indications prédites par l’IA pour Dexketoprofen aux d
 
 ## Actualités associées (50)
 
+### [Traité pour une migraine pendant 18 mois, ce pilote avait un problème bien plus simple : voici la véritable cause - Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOG9RdHV0WV9FX1c4VGcySnVHaV9VZVFJVURiUVQ2ZE9mVDEydm9JSXppUWdhTi1Fbm5ZR3prWHVsR01kWGlBNTkwVkp3LXd6UUpubjV6NjFQQUdJZUs2cTQ2SXQxLXo5d09BcXBMQm4xN1l2MzdxX0xJY2RJUGtlVFlJTTFyMHRnT0k1eVcxTF9pd25sV2tXdzBxWFRUb19IWUZ1UVFMb0VfT3BOWHlJNUFhcGlZNTV0SlFYTy1mTVY3UkNsNHhfV18taUM5YmtCSEFYZzlBbkVCMlQ4Wmd5TmZlMU5uMkNqRHZPS2JRbWxmb1ZoUkJSRzNn?oc=5)
+
+2026-12-18 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOG9RdHV0WV9FX1c4VGcySnVHaV9VZVFJVURiUVQ2ZE9mVDEydm9JSXppUWdhTi1Fbm5ZR3prWHVsR01kWGlBNTkwVkp3LXd6UUpubjV6NjFQQUdJZUs2cTQ2SXQxLXo5d09BcXBMQm4xN1l2MzdxX0xJY2RJUGtlVFlJTTFyMHRnT0k1eVcxTF9pd25sV2tXdzBxWFRUb19IWUZ1UVFMb0VfT3BOWHlJNUFhcGlZNTV0SlFYTy1mTVY3UkNsNHhfV18taUM5YmtCSEFYZzlBbkVCMlQ4Wmd5TmZlMU5uMkNqRHZPS2JRbWxmb1ZoUkJSRzNn?oc=5)
+
+---
+
+### [FNB Momentum: profiter des rendements sans maux de tête - Les Affaires](https://news.google.com/rss/articles/CBMilAFBVV95cUxQaWVfLXo5RV95aE9jUFNLZUwxaHdFVW5ZNUdRM2dzRjkzdXlmTFdEX1JzUC1VUF9VSkU1MUFrcWZTa0tsYUZXazVpQXFlMUd4RC1rWHhISGNHRzd3ODZZQ1ZLNER5eEgxeHV0UmNDbUFObzQyMlczNnFkbGVYNjduTTJVb25sc2k4dWpVYTBkYl96cGgz?oc=5)
+
+2026-12-18 <span class="news-indication-tag">maux de tête</span>
+
+<span class="news-basis">Lien: “maux de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L5)</span>
+
+Source: [Les Affaires](https://news.google.com/rss/articles/CBMilAFBVV95cUxQaWVfLXo5RV95aE9jUFNLZUwxaHdFVW5ZNUdRM2dzRjkzdXlmTFdEX1JzUC1VUF9VSkU1MUFrcWZTa0tsYUZXazVpQXFlMUd4RC1rWHhISGNHRzd3ODZZQ1ZLNER5eEgxeHV0UmNDbUFObzQyMlczNnFkbGVYNjduTTJVb25sc2k4dWpVYTBkYl96cGgz?oc=5)
+
+---
+
 ### [Biofeedback : tout savoir sur cette nouvelle technologie qui pourrait prévenir les migraines et aussi les soulager - GQ France](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNN1c2YXJvZXp5c1VkWlptUmxQYmFIRU1DSU5BTksxM3pwQk1ocExXdWV5QlRRNVBIOFNTZXRMOFdUR05lcUM4Yjg5cDFmMjk2X01qQ0M5dXJmNzMwRUZhS0x1REVvTTBtQkJPRTJXTFRYUnE0U2FxeUNrU3pyN3VXTzhDTFZlRi1BbWx0MElydnoybTc5MGtqSUpuRmQ5Y1lJZVF6bm1WcU1WNGJhOEFrLVpiai1EUGk5dDU3bXNZSUMxVFhIV0xfNm9sM1IwVFVra0NWV2JNbw?oc=5)
 
 2026-12-17 <span class="news-indication-tag">migraines</span>
@@ -51,6 +71,26 @@ Cette page associe les indications prédites par l’IA pour Dexketoprofen aux d
 <span class="news-basis">Lien: “migraines” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [GQ France](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNN1c2YXJvZXp5c1VkWlptUmxQYmFIRU1DSU5BTksxM3pwQk1ocExXdWV5QlRRNVBIOFNTZXRMOFdUR05lcUM4Yjg5cDFmMjk2X01qQ0M5dXJmNzMwRUZhS0x1REVvTTBtQkJPRTJXTFRYUnE0U2FxeUNrU3pyN3VXTzhDTFZlRi1BbWx0MElydnoybTc5MGtqSUpuRmQ5Y1lJZVF6bm1WcU1WNGJhOEFrLVpiai1EUGk5dDU3bXNZSUMxVFhIV0xfNm9sM1IwVFVra0NWV2JNbw?oc=5)
+
+---
+
+### [L’IA prédit les maux de tête et la fatigue post-commotion cérébrale un jour à l’avance - Ma Clinique](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMDQ1aGc2T3BQcmpILVAydk9BdXNSTl90OE5sRTJweUo5aTRMLUhDekFiZXhvTFJwWExiOEtRRVVlV08yYTRUVzlJZmotSW03bjJIT180UF90M3d2T21nYVdqd0MwMm91ekZQQ2pta0VVSG1FOV91bXBpd1E4aEZqUkpyTkdPTXdUb2JuZEF3eU5ac0diN2RJTUJkYThIX1NUbXpLYlotdVVseE0?oc=5)
+
+2026-12-17 <span class="news-indication-tag">maux de tête</span>
+
+<span class="news-basis">Lien: “maux de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L5)</span>
+
+Source: [Ma Clinique](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMDQ1aGc2T3BQcmpILVAydk9BdXNSTl90OE5sRTJweUo5aTRMLUhDekFiZXhvTFJwWExiOEtRRVVlV08yYTRUVzlJZmotSW03bjJIT180UF90M3d2T21nYVdqd0MwMm91ekZQQ2pta0VVSG1FOV91bXBpd1E4aEZqUkpyTkdPTXdUb2JuZEF3eU5ac0diN2RJTUJkYThIX1NUbXpLYlotdVVseE0?oc=5)
+
+---
+
+### [Fernando Llovet signale le mal de tête et la fatigue oculaire comme alertes d’hypermétropie](https://news.google.com/rss/articles/CBMixAFBVV95cUxQa2V3ajNhcG84cHdoNHdUNGh2SkJQVk00ZzhGNklQdl9LRHpMUW1GRVVRS0FmZUk0djcyZkl0TkhfZXo5N1EtQnpfR25BVzc0c2tpSTdTZHBWLTQ5MGtwM0V4ZGt4dVZkT09lLXRkekNwQ0U0TDJBeGM3UnhKSnB0d0ltWGtQSEJ6RFAzS2tsRzI5aXExLVBWWnlWSE5CczBrM3M2UllDa1piV0tfRTdnQnY0a2dCX1gtUHdGR1FGc3hUd05M0gHKAUFVX3lxTE02MWJQMDl0U25fUUJEemRQcGJfNXhHWTJTSlRoWDFaVHVIRWREWUxXZ0lmY184dlhWdjFrLTd5RXNTTmVDcU1qMzRVWkFXVXpUZF9NV2dsZEdNRFUtVGkxbGJhMi1ob3l2anpINGptNU52QUtYOHBwT1ZIczFrbW9jRWVLZnlHeC1lYjdKV3kySjBGa3U0VmdEaTZrSlZkb0pCdGtra2tudUFwdnZrRFN4dy1iVzRUZVBzeUVDdlhVdVlQeEVhN21qVVE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">mal de tête</span>
+
+<span class="news-basis">Lien: “mal de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L5)</span>
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMixAFBVV95cUxQa2V3ajNhcG84cHdoNHdUNGh2SkJQVk00ZzhGNklQdl9LRHpMUW1GRVVRS0FmZUk0djcyZkl0TkhfZXo5N1EtQnpfR25BVzc0c2tpSTdTZHBWLTQ5MGtwM0V4ZGt4dVZkT09lLXRkekNwQ0U0TDJBeGM3UnhKSnB0d0ltWGtQSEJ6RFAzS2tsRzI5aXExLVBWWnlWSE5CczBrM3M2UllDa1piV0tfRTdnQnY0a2dCX1gtUHdGR1FGc3hUd05M0gHKAUFVX3lxTE02MWJQMDl0U25fUUJEemRQcGJfNXhHWTJTSlRoWDFaVHVIRWREWUxXZ0lmY184dlhWdjFrLTd5RXNTTmVDcU1qMzRVWkFXVXpUZF9NV2dsZEdNRFUtVGkxbGJhMi1ob3l2anpINGptNU52QUtYOHBwT1ZIczFrbW9jRWVLZnlHeC1lYjdKV3kySjBGa3U0VmdEaTZrSlZkb0pCdGtra2tudUFwdnZrRFN4dy1iVzRUZVBzeUVDdlhVdVlQeEVhN21qVVE?oc=5)
 
 ---
 
@@ -71,6 +111,16 @@ Source: [Marie Claire](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZ2NN
 <span class="news-basis">Lien: “fibromyalgie” → indication prédite «&nbsp;fibromyalgia&nbsp;» (L5)</span>
 
 Source: [Marie Claire](https://news.google.com/rss/articles/CBMivgFBVV95cUxQMkFpNGRRaGxadHlqeHZMSEwzaFYtQWo4Mk1EaXAzYkxkWVdxSHhWaS1pVkRlREpKdzdrOVZSNmhvbmdTVGI3aWVhM1djUDIya3luWmM4eW5YQkRLRUYxZ2piRER6Y2xNWlRMdGl1LWZBc3VtMFlxV2s4WmR5YWl4MGpPemY4X2tpaTh1dWFDWGMtM1diaXBmZ1puQVdnemVRSUpaWkxucjBrYTVTVk9tTGlnMEVySXozbmpRdTFn?oc=5)
+
+---
+
+### [Syndrome post-ponction lombaire : que faire si les maux de tête persistent après un blood patch - Hassan KOHEN](https://news.google.com/rss/articles/CBMinwFBVV95cUxQQjVmWUxIek1ZSm0tSlJWa3Q2Ui1sWkVIWnBZYmZxZldGeGppaEJxVU52NTdzYzY3bWZBbzgwV3dib0pDUDJtWTdZV1U5YkdyX1ZtWVp6STVVTXlMRmlSQ1BXenc1VmdfNS1TYktFdnhfNkZSTHRFN3JHaHBZeXBVU2VJOGtyTlA5anZxVXAyZUhSdG5tcDktMl84Q1VoMDg?oc=5)
+
+2026-12-15 <span class="news-indication-tag">maux de tête</span>
+
+<span class="news-basis">Lien: “maux de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L5)</span>
+
+Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMinwFBVV95cUxQQjVmWUxIek1ZSm0tSlJWa3Q2Ui1sWkVIWnBZYmZxZldGeGppaEJxVU52NTdzYzY3bWZBbzgwV3dib0pDUDJtWTdZV1U5YkdyX1ZtWVp6STVVTXlMRmlSQ1BXenc1VmdfNS1TYktFdnhfNkZSTHRFN3JHaHBZeXBVU2VJOGtyTlA5anZxVXAyZUhSdG5tcDktMl84Q1VoMDg?oc=5)
 
 ---
 
@@ -151,6 +201,16 @@ Source: [L'Officiel du Thermalisme](https://news.google.com/rss/articles/CBMijAJ
 <span class="news-basis">Lien: “migraines” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [RMC](https://news.google.com/rss/articles/CBMiigJBVV95cUxPT2RNdmZ5eTVZZDMtUHdxSWE3S0hUZ3JtckpfUVFucVpKZGNHMDM5UGxYWlRmQ0dWYnNPSkhoWmUxaUNyYWo5dFhtRGkzWXlXX1p0N01FQkItMXRIRk40S2FQeWFqNkY1aDhza0p0ZmRWSmlFMlFjcjFvM3h0ZTUyekZuQWJFRGdId09WTlJobWdRV1B3c002Mnp1dFltMmYtbVhfX1dZZk9URkJjMEZ3ZllLaWhfRVlvM1V3Um1hWXNSN3pyZXQ2a3lUa18zZnhGcUJXSHZvYkQ2dW9CSm01OXZBVDZRdS1zX3QwRVJGdDBWdmdNWEd1T2xKeDlwLTlDNnRYNnFsYnV1UQ?oc=5)
+
+---
+
+### [Rugby - Fédérale 2 : Morlaàs se rend chez le leader avec un gros mal de tête - La République des Pyrénées](https://news.google.com/rss/articles/CBMi4AFBVV95cUxObmkxQzc0VkdicHFiXzhMQkZESFFYM2xRUnFvakM4Q19TTEJFZ0NkRnhUMWg0NFBlZUtWSUJXWFdGaVVHNXVqdkFRMEN1M1Y5OGp6MkRPekd5MGJwSjhjbk91Q2hPY1phdUE0bWc1cGNETGxqcXkxQjBudzM5LXdlcEk3S0IxZ2NPLUNsUHZobkhMV0xCNlM4TlZsOHFRUXh4T0x6eFNNdUxnWm14SWRiamJmRkFvMTd2dWcxOElGby11TEJlclN5TzNWNHFoNkJYYzhLVjNPRU9uSThmMHBGMg?oc=5)
+
+2026-12-13 <span class="news-indication-tag">mal de tête</span>
+
+<span class="news-basis">Lien: “mal de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L5)</span>
+
+Source: [La République des Pyrénées](https://news.google.com/rss/articles/CBMi4AFBVV95cUxObmkxQzc0VkdicHFiXzhMQkZESFFYM2xRUnFvakM4Q19TTEJFZ0NkRnhUMWg0NFBlZUtWSUJXWFdGaVVHNXVqdkFRMEN1M1Y5OGp6MkRPekd5MGJwSjhjbk91Q2hPY1phdUE0bWc1cGNETGxqcXkxQjBudzM5LXdlcEk3S0IxZ2NPLUNsUHZobkhMV0xCNlM4TlZsOHFRUXh4T0x6eFNNdUxnWm14SWRiamJmRkFvMTd2dWcxOElGby11TEJlclN5TzNWNHFoNkJYYzhLVjNPRU9uSThmMHBGMg?oc=5)
 
 ---
 
@@ -241,16 +301,6 @@ Source: [Femmes du Maroc](https://news.google.com/rss/articles/CBMipgFBVV95cUxNN
 <span class="news-basis">Lien: “fibromyalgie” → indication prédite «&nbsp;fibromyalgia&nbsp;» (L5)</span>
 
 Source: [Le Berry Républicain](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUmVrNmJ0cjB3WHFjZ19RelZUejZxMkJiYmEyZUpvOFBhMFBWZTdYZ09vYjBtNWNNWmdRSVI3bkdtNXUxWUdtU21JLW0zVHFIR29wS2VMTnE1R3pPcVJJMTA3Y2dzNlhHd18zRF9QSWZOXzRkRFZ6QmJqSVIxZXVkaFZqNzdGMTE3Q3hJUHZmQ0ZhLVo4Z2tRRVJqTktyOVVCLUx4SjYwSFFweU00ZVFfZ0lpYVJmWUNJbkF5QUQ4RXprSVdwU1BSMm5lN3NidEdkb29veVZsUHpyRXNBbWxfVndIMA?oc=5)
-
----
-
-### [FNB Momentum : profiter des rendements sans maux de tête - Les Affaires](https://news.google.com/rss/articles/CBMilAFBVV95cUxQaWVfLXo5RV95aE9jUFNLZUwxaHdFVW5ZNUdRM2dzRjkzdXlmTFdEX1JzUC1VUF9VSkU1MUFrcWZTa0tsYUZXazVpQXFlMUd4RC1rWHhISGNHRzd3ODZZQ1ZLNER5eEgxeHV0UmNDbUFObzQyMlczNnFkbGVYNjduTTJVb25sc2k4dWpVYTBkYl96cGgz?oc=5)
-
-2026-12-09 <span class="news-indication-tag">maux de tête</span>
-
-<span class="news-basis">Lien: “maux de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L5)</span>
-
-Source: [Les Affaires](https://news.google.com/rss/articles/CBMilAFBVV95cUxQaWVfLXo5RV95aE9jUFNLZUwxaHdFVW5ZNUdRM2dzRjkzdXlmTFdEX1JzUC1VUF9VSkU1MUFrcWZTa0tsYUZXazVpQXFlMUd4RC1rWHhISGNHRzd3ODZZQ1ZLNER5eEgxeHV0UmNDbUFObzQyMlczNnFkbGVYNjduTTJVb25sc2k4dWpVYTBkYl96cGgz?oc=5)
 
 ---
 
@@ -491,56 +541,6 @@ Source: [Gala](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPcXVBLXdlT3VE
 <span class="news-basis">Lien: “maux de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMno1X1pMdTBlWmhhS3ZzQkxCZHNqanNOci1SemQzUGR4QUlRVXhmc1ZFZ1JJOWdTRjIwUnRWX2hZZldnaE5seTlBTEE1VHJQdVVsMjZ1blRzdnJzUzRlQldPczdJZVNaUE9FYW1QcFA3Q2x5UXBxdGdfRHlidG10R2Jrb0JrVFNtdkpmcTR0cGlFVjg?oc=5)
-
----
-
-### [Migraine chronique et MDPH : quel taux d’incapacité, quelle AAH, quelle RQTH et quel recours en cas de refus - Hassan KOHEN](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbmJxemJtQ3BfZ1JkMTNWSERWMlJYTnM5bmUwcnE3RGhzYTFoWVdmQ0xEMTA3OS1OS2o3N2tlLW5nRVNQOEZpWEo1SUN3SnhGQkE0b0FRbHNpTk9tWi1lVHFBMEg5cFV3YnVhT2pYemk0SUtsVGE4T2dJemFEbngzakQzY2RFZHdkNzFYeGdSUDZlUQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbmJxemJtQ3BfZ1JkMTNWSERWMlJYTnM5bmUwcnE3RGhzYTFoWVdmQ0xEMTA3OS1OS2o3N2tlLW5nRVNQOEZpWEo1SUN3SnhGQkE0b0FRbHNpTk9tWi1lVHFBMEg5cFV3YnVhT2pYemk0SUtsVGE4T2dJemFEbngzakQzY2RFZHdkNzFYeGdSUDZlUQ?oc=5)
-
----
-
-### [Le biofeedback sur application réduit les jours de migraine, selon un essai norvégien - Actualités et statistiques](https://news.google.com/rss/articles/CBMiowFBVV95cUxNUjVjRXNUVjlHZ1hsaFBPOGx1cHVHMDVuekFiQklNY3NtYW5GNWl3UnR1SHRUZEsxQ2IwZi1zLWpUcm5FQ3B5MWdyNzdfVndyVXVTa2prRm5SYTI2TkYwcEwyVlJGNDM0N2tQN3F1YU1sYmtEMU5yQlVWZ0k3OGpYV2dLV19EbzVWTXp0Zzk2N1c1R25vSEtjY1hCNmpubW5LMVFZ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [IndexBox](https://news.google.com/rss/articles/CBMiowFBVV95cUxNUjVjRXNUVjlHZ1hsaFBPOGx1cHVHMDVuekFiQklNY3NtYW5GNWl3UnR1SHRUZEsxQ2IwZi1zLWpUcm5FQ3B5MWdyNzdfVndyVXVTa2prRm5SYTI2TkYwcEwyVlJGNDM0N2tQN3F1YU1sYmtEMU5yQlVWZ0k3OGpYV2dLV19EbzVWTXp0Zzk2N1c1R25vSEtjY1hCNmpubW5LMVFZ?oc=5)
-
----
-
-### [Une appli norvégienne de biofeedback réduit les jours de migraine - Yahoo Actualités](https://news.google.com/rss/articles/CBMimAFBVV95cUxNWktOOHY1OVltWUxKVFY2cnkxczRHSGI0VE9ZRXhPa3UxNExodko5NEdjTllqanFWTjBxUWNsQ2VWYzlXa3VkUXhKMmwtZ3Z0WXM5aDhYd21Ta3M0QUt6czFWVURva1BQM2tDVHM5US1RMVpzdjJVbldLM092dHZtRExFbE42OFNQZjNxbXRVdUphSFE0TGlLSQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Yahoo Actualités](https://news.google.com/rss/articles/CBMimAFBVV95cUxNWktOOHY1OVltWUxKVFY2cnkxczRHSGI0VE9ZRXhPa3UxNExodko5NEdjTllqanFWTjBxUWNsQ2VWYzlXa3VkUXhKMmwtZ3Z0WXM5aDhYd21Ta3M0QUt6czFWVURva1BQM2tDVHM5US1RMVpzdjJVbldLM092dHZtRExFbE42OFNQZjNxbXRVdUphSFE0TGlLSQ?oc=5)
-
----
-
-### [Les médecins déconseillent de prendre à la légère les maux de tête persistants.](https://news.google.com/rss/articles/CBMikgFBVV95cUxPckl1cjdhR2tLRHdIbzNxa1pqT3pHckN0eW9hZGNLSlpSMzhwbjc4MjVCT1VqOGN4ejhfd281alNRZEdEd29GYzU5OS1fV3ZvSkVBeDYtcWxZOHdSUGdyb2xLcTZiRDRuNzMyaDRtc3pOMW9rYm5ndHJfRmVKUURZT0VEcW83VV9Ga0FXTVNDUjEzdw?oc=5)
-
-2026-12-05 <span class="news-indication-tag">maux de tête</span>
-
-<span class="news-basis">Lien: “maux de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxPckl1cjdhR2tLRHdIbzNxa1pqT3pHckN0eW9hZGNLSlpSMzhwbjc4MjVCT1VqOGN4ejhfd281alNRZEdEd29GYzU5OS1fV3ZvSkVBeDYtcWxZOHdSUGdyb2xLcTZiRDRuNzMyaDRtc3pOMW9rYm5ndHJfRmVKUURZT0VEcW83VV9Ga0FXTVNDUjEzdw?oc=5)
-
----
-
-### [Migraine : un nouvel espoir de guérison pour les patients qui ne répondent à aucun traitement](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVUZWOXd1QlRBeFJibW1rZmdzaHEwLVJGdS1DQU9haUpJUU1EQVk1Rm5GcmpxcGpodk9XRzI0Q0t3MkJ3YU1QcVB6Y1l4clYwWlczeVA3c0tJemdfdTBPVXlOMWdNdmdMeDRFLVlJWllLSmZ0ME40VW9UUzBocVQ3eFhMY042NF9fZW5jU0szZTdSbDFUMWRqYWtrWDBkNFdyMG1GblNmMUYwVk92MVRFVVZRbFE2Zkw5Y2l4b1R6WkdqcEtvVFdVY2VHSlRLdkl4WFE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [franceinfo](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVUZWOXd1QlRBeFJibW1rZmdzaHEwLVJGdS1DQU9haUpJUU1EQVk1Rm5GcmpxcGpodk9XRzI0Q0t3MkJ3YU1QcVB6Y1l4clYwWlczeVA3c0tJemdfdTBPVXlOMWdNdmdMeDRFLVlJWllLSmZ0ME40VW9UUzBocVQ3eFhMY042NF9fZW5jU0szZTdSbDFUMWRqYWtrWDBkNFdyMG1GblNmMUYwVk92MVRFVVZRbFE2Zkw5Y2l4b1R6WkdqcEtvVFdVY2VHSlRLdkl4WFE?oc=5)
 
 ---
 

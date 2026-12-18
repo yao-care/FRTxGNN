@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Zanubrutinib. 6 indications prédites."
 permalink: /news/zanubrutinib/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-18
 ---
 
 # Actualités sur Zanubrutinib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Zanubrutinib ?">
-<strong>Zanubrutinib</strong> compte actuellement <strong>1 articles d’actualité</strong> et 6 indications prédites.
+<strong>Zanubrutinib</strong> compte actuellement <strong>2 articles d’actualité</strong> et 6 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ Cette page associe les indications prédites par l’IA pour Zanubrutinib aux de
 <p><a href="{{ '/drugs/zanubrutinib/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (1)
+## Actualités associées (2)
+
+### [Lymphome du manteau chez les patients âgés — le zanubrutinib–rituximab prolonge la survie sans progression](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVF9xLU9vblJfZHlwNnFnR3llNkpmVjQxZHFyQXkzMXRONGJjVTlPWTAzUmxreTYyNXczd3Vta1lzQ0Q5SFhKTlZ2bUs0bHg1a2RYbWVCTUJ2anUxZ1NaQXZVaUl0Q3ZYcnVkRVJVUmltenJ2MlNmNEktQm51MXIwZW4yVkw5LUVjZ1NFR0dGc1FiQXNmcXJVWjRhMTFjYWxaaVlEekRjWXRxRHZKdUY4ZE1yMmR4NlRwYTlZelNPRDdZM3N0NV9GOU0zc3Bic3p5TDBoQWVuMTBTODZqdXFGSHJGVkJXYWdSWW95cmstaw?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Zanubrutinib</span> <span class="news-indication-tag">lymphome du manteau</span>
+
+<span class="news-basis">Lien: “zanubrutinib” → l'article mentionne ce médicament</span>
+
+Source: [Caducée.net](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVF9xLU9vblJfZHlwNnFnR3llNkpmVjQxZHFyQXkzMXRONGJjVTlPWTAzUmxreTYyNXczd3Vta1lzQ0Q5SFhKTlZ2bUs0bHg1a2RYbWVCTUJ2anUxZ1NaQXZVaUl0Q3ZYcnVkRVJVUmltenJ2MlNmNEktQm51MXIwZW4yVkw5LUVjZ1NFR0dGc1FiQXNmcXJVWjRhMTFjYWxaaVlEekRjWXRxRHZKdUY4ZE1yMmR4NlRwYTlZelNPRDdZM3N0NV9GOU0zc3Bic3p5TDBoQWVuMTBTODZqdXFGSHJGVkJXYWdSWW95cmstaw?oc=5)
+
+---
 
 ### [Impulser le traitement dès le début, défi clé dans la leucémie myéloïde chronique](https://news.google.com/rss/articles/CBMitgFBVV95cUxQck8xbDJiNEczQXBwVWxhUmU2VjFtcE5HVnFHcVQ0enppZVZtTDczTUNIbi1CNzVORlJLeTRaa0hYVWlSRXI2Sm96OFZTYlBtZDl0ejVoTzRVdGNjNFZfY2dFcFQ5d1RSY2dsN3dpUnlXU3N5MlFQX1U5LUZoSUlGQ2pUanFZRncxMFQ5Q1dkbTVFa3lRdTNISGgzMmV3Yzd0Y2Fqc0pPLXM5NVBXT1JPT2NSSmpSd9IBuwFBVV95cUxNbWhPeVdTdFBvZThuVVAzWWVaUDB3bjZfT3dRUC1kUkxYZE83bDhqSnp5RlE1WHRmWmh4OUR1N1JNZ2szbkJKM2xWRFJUczZpcGF3dEc5djJSb1gyVUFWR1JfcEZvbXlLakIxc2JyREQyRzJtU3k5Um1ETW1vZ0ViRGpvWlZBcGc1TXk2UlRwS1N1bnVVT09Vd3F2S00xMF9NWTNfSGZPTUNfMWtZekFJSXhSQnAwRGRhbk5F?oc=5)
 

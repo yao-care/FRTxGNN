@@ -1,16 +1,100 @@
 ---
-layout: id_redirect
-permalink: /news/lanadelumab/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Actualités sur Lanadelumab"
+parent: Actualités santé
 nav_exclude: true
+description: "Actualités santé concernant Lanadelumab. 9 indications prédites."
+permalink: /news/lanadelumab/
+last_modified_at: 2026-12-18
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/lanadelumab/">
-<meta http-equiv="refresh" content="0; url=/drugs/lanadelumab/">
-<script>location="/drugs/lanadelumab/"</script>
-<a href="/drugs/lanadelumab/">/drugs/lanadelumab/</a>
-</html>
+
+# Actualités sur Lanadelumab
+
+[← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Quelles actualités concernent Lanadelumab ?">
+<strong>Lanadelumab</strong> compte actuellement <strong>1 articles d’actualité</strong> et 9 indications prédites.
+</p>
+
+<div class="key-takeaway">
+Cette page associe les indications prédites par l’IA pour Lanadelumab aux dernières actualités santé. Les indications surlignées en orange ont fait l’objet d’une couverture médiatique récente.
+</div>
+
+<div class="drug-info-card">
+<strong>Informations sur le médicament</strong>
+<ul>
+<li><strong>Niveau de preuve</strong>: L5</li>
+<li><strong>Indications prédites (9)</strong>:<ul>
+<li>Serpinopathie avec polymérisation toxique des serpines (serpinopathy with toxic serpin polymerization)</li>
+<li class="indication-matched">pancreatitis<span class="indication-tag">📰 pancréatite</span></li>
+<li>Pseudo-maladie de von Willebrand (pseudo-von Willebrand disease)</li>
+<li>Défaut primaire de sécrétion plaquettaire (primary release disorder of platelets)</li>
+<li>immune-mediated necrotizing myopathy</li>
+<li>Glanzmann thrombasthenia</li>
+<li>antisynthetase syndrome</li>
+<li>focal myositis</li>
+<li>Scott syndrome</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/lanadelumab/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
+</div>
+
+## Actualités associées (1)
+
+### [Pancréatite aiguë causée par des calculs biliaires ; découverte d'un kyste ovarien supplémentaire chez une jeune fille.](https://news.google.com/rss/articles/CBMimgFBVV95cUxPMDc0bHpnaFMtTDA4bFNFV0RUdUFIMjBhanl2VXFkREYwNVlmVUxTUlFkNkxEY3Y5SFZ0MVdJRUhCbkpqLUlRR3htQ04tMXIyTmtXMm1LYmhsR25YWUpFazVoQXlnX05uWVBCU3RIV0NCcHd4cU9tcUdZdnZJNnBqZzdKSUswR1gyN09ldVk3ME9sVkdyWUozaWtB?oc=5)
+
+2026-12-14 <span class="news-indication-tag">pancréatite</span>
+
+<span class="news-basis">Lien: “pancréatite” → indication prédite «&nbsp;pancreatitis&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxPMDc0bHpnaFMtTDA4bFNFV0RUdUFIMjBhanl2VXFkREYwNVlmVUxTUlFkNkxEY3Y5SFZ0MVdJRUhCbkpqLUlRR3htQ04tMXIyTmtXMm1LYmhsR25YWUpFazVoQXlnX05uWVBCU3RIV0NCcHd4cU9tcUdZdnZJNnBqZzdKSUswR1gyN09ldVk3ME9sVkdyWUozaWtB?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Avertissement</strong>: Les actualités de cette page sont collectées automatiquement et servent uniquement de référence pour la recherche ; elles ne constituent pas un avis médical.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

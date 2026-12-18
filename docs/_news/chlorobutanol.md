@@ -43,6 +43,16 @@ Cette page associe les indications prédites par l’IA pour Chlorobutanol aux d
 
 ## Actualités associées (50)
 
+### [Traité pour une migraine pendant 18 mois, ce pilote avait un problème bien plus simple : voici la véritable cause - Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOG9RdHV0WV9FX1c4VGcySnVHaV9VZVFJVURiUVQ2ZE9mVDEydm9JSXppUWdhTi1Fbm5ZR3prWHVsR01kWGlBNTkwVkp3LXd6UUpubjV6NjFQQUdJZUs2cTQ2SXQxLXo5d09BcXBMQm4xN1l2MzdxX0xJY2RJUGtlVFlJTTFyMHRnT0k1eVcxTF9pd25sV2tXdzBxWFRUb19IWUZ1UVFMb0VfT3BOWHlJNUFhcGlZNTV0SlFYTy1mTVY3UkNsNHhfV18taUM5YmtCSEFYZzlBbkVCMlQ4Wmd5TmZlMU5uMkNqRHZPS2JRbWxmb1ZoUkJSRzNn?oc=5)
+
+2026-12-18 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOG9RdHV0WV9FX1c4VGcySnVHaV9VZVFJVURiUVQ2ZE9mVDEydm9JSXppUWdhTi1Fbm5ZR3prWHVsR01kWGlBNTkwVkp3LXd6UUpubjV6NjFQQUdJZUs2cTQ2SXQxLXo5d09BcXBMQm4xN1l2MzdxX0xJY2RJUGtlVFlJTTFyMHRnT0k1eVcxTF9pd25sV2tXdzBxWFRUb19IWUZ1UVFMb0VfT3BOWHlJNUFhcGlZNTV0SlFYTy1mTVY3UkNsNHhfV18taUM5YmtCSEFYZzlBbkVCMlQ4Wmd5TmZlMU5uMkNqRHZPS2JRbWxmb1ZoUkJSRzNn?oc=5)
+
+---
+
 ### [TDAH et Alzheimer : ces médicaments sur une liste noire](https://news.google.com/rss/articles/CBMinwFBVV95cUxPMUloeFpxak0wdkR5akluMFJQQWd2X2NyUWcwdnRjdzJoMFVaU3NqU2dBdUV2SXYtbHFRWWpMalphTjdnSlBtTkw4Z2dOUTJFMmJsbVY2MGVyMzRiRmo2aWExeS1US2Q3ZEVYM2k4OFFXa1I5ZnhFT0prMkdhM25wUHU2UU44UGw5dks4UlpHanQwM0RPVDduN1NxLXd1cjA?oc=5)
 
 2026-12-17 <span class="news-indication-tag">TDAH</span>
@@ -530,16 +540,6 @@ Source: [Le Journal du Centre](https://news.google.com/rss/articles/CBMi-wFBVV95
 <span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
 
 Source: [Doctissimo](https://news.google.com/rss/articles/CBMizAFBVV95cUxNRjlLUGxETTJMTUFJYnFrbVRUVUxBdHJONnNrWDdzc0lCY2xKUldNMG1paVJkc1JweTZISkxJMW1RbmdGUV9OeERzLVRRemlFMUotQWU0QTdySzFJQkRTMmxpYUF3MUpqeWlyRDJiZVo0cWFwWWo0VGlWTlVyQXQ1eVR1TXNWTU5tcDNpdWxjVGVsSkZLbmtEendJdHhSck9qaG8tWEtLSGQ4VVBwUWl6SGVESS04T2pydEhJNDdoN0otM1BmV25SSm0ybUs?oc=5)
-
----
-
-### [Troubles de l’érection : pourquoi l’évolution n’a-t-elle pas éliminé l’impuissance ? - Le Point](https://news.google.com/rss/articles/CBMirAFBVV95cUxOWUt2WVh1OXZWOGQwQjBpUTh1VFBPdG1nY3FTenZxcEYxMmNjN2tNV3UwMXU3NVZ2SWpQVS1Sbkx6dVFOR05pZjNCWjAycjZjdkt5bFVUbVJwY2ZxbXFIbF8yb1dpOVhPeGpTbDVuQzVXZ1B2XzcxWTlFbkZ1V3Z4SThHZExoUGZGd050TXd6NGxpVDg0cE5DYzVSb3BFTy1ncWQyUUtXakQ0VElM?oc=5)
-
-2026-12-06 <span class="news-indication-tag">impuissance</span>
-
-<span class="news-basis">Lien: “impuissance” → indication prédite «&nbsp;Dysfonction érectile (erectile dysfunction (disease))&nbsp;» (L5)</span>
-
-Source: [Le Point](https://news.google.com/rss/articles/CBMirAFBVV95cUxOWUt2WVh1OXZWOGQwQjBpUTh1VFBPdG1nY3FTenZxcEYxMmNjN2tNV3UwMXU3NVZ2SWpQVS1Sbkx6dVFOR05pZjNCWjAycjZjdkt5bFVUbVJwY2ZxbXFIbF8yb1dpOVhPeGpTbDVuQzVXZ1B2XzcxWTlFbkZ1V3Z4SThHZExoUGZGd050TXd6NGxpVDg0cE5DYzVSb3BFTy1ncWQyUUtXakQ0VElM?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Denosumab. 2 indications prédites."
 permalink: /news/denosumab/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Actualités sur Denosumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Denosumab ?">
-<strong>Denosumab</strong> compte actuellement <strong>1 articles d’actualité</strong> et 2 indications prédites.
+<strong>Denosumab</strong> compte actuellement <strong>2 articles d’actualité</strong> et 2 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Cette page associe les indications prédites par l’IA pour Denosumab aux derni
 <p><a href="{{ '/drugs/denosumab/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (1)
+## Actualités associées (2)
+
+### [Denosumab : réduction du risque d'ostéonécrose de la machoire au moins 5 mois après l'arrêt du traitement en cas d'extraction dentaire. - Fréquence médicale](https://news.google.com/rss/articles/CBMiogJBVV95cUxQWFV4NnA2MEtPYVF2b1l6VzlRR1phcmFmNEJ6cmdTdGYtVWktRkJjUFRQcnlrVFZEUDRUWGdramp1ZWhqelNHM0VBd3ZaYzZGSXVzVFVmYnItM1hmcmVYdzZ5NnN5bldqWTVHYm1xNE5xYml2akNORmdRQnE1STdGLTljWWxkWElUQ0NsbzdZeC12R2ZiLUlrZ0Z5eFI4RnJ3QlhQMVVOaEplUHd3a2J4RFFlUjlSWkgwcWhFVGRoWW9aY2k3Mlc0ZkRJTi0taUc3N2RPeEdtaDY1aDlXLWxmUnMxMmF5V2I0bWVySjF6cjZqREhkRWJTWWNtOUcwaEQ4WGYzUGtMQjUzSXRtZDdHdFBPQm45Y2oxLXlUcWlWNDU0UQ?oc=5)
+
+2026-12-16 <span class="news-drug-tag">Denosumab</span>
+
+<span class="news-basis">Lien: “denosumab” → l'article mentionne ce médicament</span>
+
+Source: [Fréquence médicale](https://news.google.com/rss/articles/CBMiogJBVV95cUxQWFV4NnA2MEtPYVF2b1l6VzlRR1phcmFmNEJ6cmdTdGYtVWktRkJjUFRQcnlrVFZEUDRUWGdramp1ZWhqelNHM0VBd3ZaYzZGSXVzVFVmYnItM1hmcmVYdzZ5NnN5bldqWTVHYm1xNE5xYml2akNORmdRQnE1STdGLTljWWxkWElUQ0NsbzdZeC12R2ZiLUlrZ0Z5eFI4RnJ3QlhQMVVOaEplUHd3a2J4RFFlUjlSWkgwcWhFVGRoWW9aY2k3Mlc0ZkRJTi0taUc3N2RPeEdtaDY1aDlXLWxmUnMxMmF5V2I0bWVySjF6cjZqREhkRWJTWWNtOUcwaEQ4WGYzUGtMQjUzSXRtZDdHdFBPQm45Y2oxLXlUcWlWNDU0UQ?oc=5)
+
+---
 
 ### [Vosges : le dépistage de la rétinopathie diabétique au plus près des patients en 2027 - Vosges Info](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSzhxc1FObzdLaGdGcU9XcU81SHE5UnpUWFhqWDFMOENTOFJtTGlSajdBdXlCZGdZLVFVMUhVZk1tU1I4c3Vjb09pQVl2OUZZZ3ZrQU9xSjQtVTBTVDM0YnBhc0FESkhGdVJiUk1zc3BOZVJZUUxxeTF6VkFjcW1Eam5VS0IyYk9qTmdsUUhid19fOGJOc0t0MXdNRVlkN0dMVlRORy1BLTlDbldvMlRYcWdDRVZNaV9SVE9WZWl0SnpVeHM?oc=5)
 

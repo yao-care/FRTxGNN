@@ -105,7 +105,7 @@ Source: [Telquel.ma](https://news.google.com/rss/articles/CBMipgFBVV95cUxNTkVKSG
 
 ---
 
-### [Cancer du sein : des soutiensgorge adaptés bientôt remboursés](https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ2hZUzlmY251elMtOEE5VGFGWmRBXzlfWkw3NE9SUlFYNmt4WkNrNEF0UWhBTnN5dE5iaDE2alhDc3FIdVNoSEJoYlBZVFJxMmNYQk5aNDhYUmRTX2pXMTNrVGRnek1GU1ZFZnhncXlCaEtSeHgxVFg5WVQxRExjR2ItazJ3WjlWczEtUUJDeVVHS25LQnJzN1JSTC1CTHdjdmtmamFR?oc=5)
+### [Cancer du sein : des soutiens-gorge adaptés bientôt remboursés](https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ2hZUzlmY251elMtOEE5VGFGWmRBXzlfWkw3NE9SUlFYNmt4WkNrNEF0UWhBTnN5dE5iaDE2alhDc3FIdVNoSEJoYlBZVFJxMmNYQk5aNDhYUmRTX2pXMTNrVGRnek1GU1ZFZnhncXlCaEtSeHgxVFg5WVQxRExjR2ItazJ3WjlWczEtUUJDeVVHS25LQnJzN1JSTC1CTHdjdmtmamFR?oc=5)
 
 2026-12-18 <span class="news-indication-tag">cancer</span>
 
@@ -135,6 +135,16 @@ Source: [Pourquoi Docteur](https://news.google.com/rss/articles/CBMiqwFBVV95cUxO
 
 ---
 
+### [Le cancer du sang peut progresser rapidement, alors pourquoi est-il souvent détecté tardivement ?](https://news.google.com/rss/articles/CBMikgFBVV95cUxQYVphbFhZQk13ekMzY3VzN1l4ZnZlWUFrc3NfYVZuc0FKMVJNR1E1RTBabE14RjB5NzU5MHZZSjFlUFpFVy1sVlM1NjU3UjZ0dS1XMTFpZkhhZzFJRmRJN0hoSE9EZFVsSjlTdW56eVRGemlKUE9Eb19od2JycF9jSlpZQnlWSzZkd0VhVXg0WldCdw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Leucémie myéloïde (myeloid leukemia)&nbsp;» (L2)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxQYVphbFhZQk13ekMzY3VzN1l4ZnZlWUFrc3NfYVZuc0FKMVJNR1E1RTBabE14RjB5NzU5MHZZSjFlUFpFVy1sVlM1NjU3UjZ0dS1XMTFpZkhhZzFJRmRJN0hoSE9EZFVsSjlTdW56eVRGemlKUE9Eb19od2JycF9jSlpZQnlWSzZkd0VhVXg0WldCdw?oc=5)
+
+---
+
 ### [Nanobiotix met à jour les délais de l’essai JNJ-1900 dans plusieurs études sur le cancer - Investing.com France](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQ2l0NXYtV1UzQUxKX3JZUXE3X1JqNTJmNDQ3TEYwTnlxUkdNWTJRMnpWMDhPTXMzeVVpaGkyazV4WU1ubE9sY2JiaHlnM20wR0FJMXFaMDh3eHpPZlZiRmZuTjJZQlJtNVdrcFMzOGdEZkNvYW5hVnNzeGx5LVpVU3RSMkMwT1N3YU5ZMHhxamQ4bldrWl9fNE5Ld0pIRDUybFlsTDZWZ3M4UWljQjJzSTF5TC0zZmxIS0hOM2otZEt0M01ILXR0MngwX0tELXdRQlB2cGpqcEJ3UQ?oc=5)
 
 2026-12-17 <span class="news-indication-tag">cancer</span>
@@ -142,6 +152,16 @@ Source: [Pourquoi Docteur](https://news.google.com/rss/articles/CBMiqwFBVV95cUxO
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Leucémie myéloïde (myeloid leukemia)&nbsp;» (L2)</span>
 
 Source: [Investing.com France](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQ2l0NXYtV1UzQUxKX3JZUXE3X1JqNTJmNDQ3TEYwTnlxUkdNWTJRMnpWMDhPTXMzeVVpaGkyazV4WU1ubE9sY2JiaHlnM20wR0FJMXFaMDh3eHpPZlZiRmZuTjJZQlJtNVdrcFMzOGdEZkNvYW5hVnNzeGx5LVpVU3RSMkMwT1N3YU5ZMHhxamQ4bldrWl9fNE5Ld0pIRDUybFlsTDZWZ3M4UWljQjJzSTF5TC0zZmxIS0hOM2otZEt0M01ILXR0MngwX0tELXdRQlB2cGpqcEJ3UQ?oc=5)
+
+---
+
+### [Cuban survivant du cancer tué par balle par un agent de sécurité à Phoenix](https://news.google.com/rss/articles/CBMiugFBVV95cUxQM3dQUzFSMWVyMlNhZ1pjRWhSbmhLQ0lzUHI0NzFEdF9HX0VVZFVYSHdQbUZMMU9vMlBsZVQ4b2RNVVJhNF9nZ28zcnExMmdhdEw2SF9uMEE1YXlJNkFOeGdQWnFMbi1tZ3p2VENTZFNiQTBIcGdrTmdMeU1rVG1pZmRBbm13U2F1dnd5cjBWMHVKMUxvLWVvTDczU2VCWEZvNnhWZDN0WFhYc3kyMVg2b3c3WkVKZk44R2c?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Leucémie myéloïde (myeloid leukemia)&nbsp;» (L2)</span>
+
+Source: [CiberCuba](https://news.google.com/rss/articles/CBMiugFBVV95cUxQM3dQUzFSMWVyMlNhZ1pjRWhSbmhLQ0lzUHI0NzFEdF9HX0VVZFVYSHdQbUZMMU9vMlBsZVQ4b2RNVVJhNF9nZ28zcnExMmdhdEw2SF9uMEE1YXlJNkFOeGdQWnFMbi1tZ3p2VENTZFNiQTBIcGdrTmdMeU1rVG1pZmRBbm13U2F1dnd5cjBWMHVKMUxvLWVvTDczU2VCWEZvNnhWZDN0WFhYc3kyMVg2b3c3WkVKZk44R2c?oc=5)
 
 ---
 
@@ -512,26 +532,6 @@ Source: [Le Télégramme](https://news.google.com/rss/articles/CBMimAJBVV95cUxNc
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Leucémie myéloïde (myeloid leukemia)&nbsp;» (L2)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxPR015RzJTNFJXaGZIMVlDOHVkZHpCaG9CV0ZZd1JwM3g3SUJVVkQ1VUZfelpsNWpDMW1TZjc1aXRnak1zX2xUM2JKbmxicTBKNUdDTHBSRnUtSy11NTk2U2E0Q1RYTmxMbkQxeTVjQVphQW5LS0hyMjFtQjUwNUYzSF8wM25RVzl1SXVBYzhWVHdBYWZtQ0JKb3Nn?oc=5)
-
----
-
-### [Vitamine D : corriger une carence réduirait d’environ 13 % les décès par cancer - La Nouvelle Tribune](https://news.google.com/rss/articles/CBMitAFBVV95cUxQUzVOSlA0VlFFVmpkNEJzVnJJQzlrWl9zd2ZEb1hLaEtIQXlrRWVsaVFDMHlUZWZhbDRWUFpZUFRKYWhhZzJyWlkwdHQxWXYtN29IdmtEMjVDWHdYSnFRaFNkSkJNSTRSbk9PdFgwTlppLXg3ZFJoZWtzOVY3SEg4VEhoenU3b2ZyS3B1VmlxRDhDLXhkUUI3aWhoWkgyNXFqcFkwbUYxN05uWG9YSGptSWdoRzE?oc=5)
-
-2026-12-15 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Leucémie myéloïde (myeloid leukemia)&nbsp;» (L2)</span>
-
-Source: [La Nouvelle Tribune](https://news.google.com/rss/articles/CBMitAFBVV95cUxQUzVOSlA0VlFFVmpkNEJzVnJJQzlrWl9zd2ZEb1hLaEtIQXlrRWVsaVFDMHlUZWZhbDRWUFpZUFRKYWhhZzJyWlkwdHQxWXYtN29IdmtEMjVDWHdYSnFRaFNkSkJNSTRSbk9PdFgwTlppLXg3ZFJoZWtzOVY3SEg4VEhoenU3b2ZyS3B1VmlxRDhDLXhkUUI3aWhoWkgyNXFqcFkwbUYxN05uWG9YSGptSWdoRzE?oc=5)
-
----
-
-### ["C'est un traitement qu'on peut qualifier de vital" : des patients désemparés face au déremboursement d'un médicament contre le cancer du sein](https://news.google.com/rss/articles/CBMikAJBVV95cUxNMW9wTHFuLUxnX1VmZlN0SUMxSUNvTEFQRVphckM1V19KbjUta3d2WU4xdFhfOGlPUDRiMnZ2UFh2TEN3N3VoRHJsQXE3Z095V1duNkY5c1NKQlJpcjVFSEtINjVKb0ZEZzlCb0xacXhCallfQXc3M1ZOenN1aHBxWk9OZTlhaHZiWlpNbUlNVy0yNHkwalVuZ0V0aTJHM2JHUDdMajBEcEFMZkktaC16ajh2cVRna3NZOGNMZGRqb01TQXlEcjZzRy1DWTB2YThVdTBoSXhkVDRIckxaU2lBaDlWYTQ1VGg3RHVIa0lxaUVfdWZoMWJROWhuQ2dVWTNjaURZVENvRUYyd0VEQWhlMQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Leucémie myéloïde (myeloid leukemia)&nbsp;» (L2)</span>
-
-Source: [franceinfo](https://news.google.com/rss/articles/CBMikAJBVV95cUxNMW9wTHFuLUxnX1VmZlN0SUMxSUNvTEFQRVphckM1V19KbjUta3d2WU4xdFhfOGlPUDRiMnZ2UFh2TEN3N3VoRHJsQXE3Z095V1duNkY5c1NKQlJpcjVFSEtINjVKb0ZEZzlCb0xacXhCallfQXc3M1ZOenN1aHBxWk9OZTlhaHZiWlpNbUlNVy0yNHkwalVuZ0V0aTJHM2JHUDdMajBEcEFMZkktaC16ajh2cVRna3NZOGNMZGRqb01TQXlEcjZzRy1DWTB2YThVdTBoSXhkVDRIckxaU2lBaDlWYTQ1VGg3RHVIa0lxaUVfdWZoMWJROWhuQ2dVWTNjaURZVENvRUYyd0VEQWhlMQ?oc=5)
 
 ---
 

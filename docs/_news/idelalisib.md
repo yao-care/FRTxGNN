@@ -110,7 +110,7 @@ Source: [Telquel.ma](https://news.google.com/rss/articles/CBMipgFBVV95cUxNTkVKSG
 
 ---
 
-### [Cancer du sein : des soutiensgorge adaptés bientôt remboursés](https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ2hZUzlmY251elMtOEE5VGFGWmRBXzlfWkw3NE9SUlFYNmt4WkNrNEF0UWhBTnN5dE5iaDE2alhDc3FIdVNoSEJoYlBZVFJxMmNYQk5aNDhYUmRTX2pXMTNrVGRnek1GU1ZFZnhncXlCaEtSeHgxVFg5WVQxRExjR2ItazJ3WjlWczEtUUJDeVVHS25LQnJzN1JSTC1CTHdjdmtmamFR?oc=5)
+### [Cancer du sein : des soutiens-gorge adaptés bientôt remboursés](https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ2hZUzlmY251elMtOEE5VGFGWmRBXzlfWkw3NE9SUlFYNmt4WkNrNEF0UWhBTnN5dE5iaDE2alhDc3FIdVNoSEJoYlBZVFJxMmNYQk5aNDhYUmRTX2pXMTNrVGRnek1GU1ZFZnhncXlCaEtSeHgxVFg5WVQxRExjR2ItazJ3WjlWczEtUUJDeVVHS25LQnJzN1JSTC1CTHdjdmtmamFR?oc=5)
 
 2026-12-18 <span class="news-indication-tag">cancer</span>
 
@@ -140,6 +140,16 @@ Source: [Pourquoi Docteur](https://news.google.com/rss/articles/CBMiqwFBVV95cUxO
 
 ---
 
+### [Le cancer du sang peut progresser rapidement, alors pourquoi est-il souvent détecté tardivement ?](https://news.google.com/rss/articles/CBMikgFBVV95cUxQYVphbFhZQk13ekMzY3VzN1l4ZnZlWUFrc3NfYVZuc0FKMVJNR1E1RTBabE14RjB5NzU5MHZZSjFlUFpFVy1sVlM1NjU3UjZ0dS1XMTFpZkhhZzFJRmRJN0hoSE9EZFVsSjlTdW56eVRGemlKUE9Eb19od2JycF9jSlpZQnlWSzZkd0VhVXg0WldCdw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxQYVphbFhZQk13ekMzY3VzN1l4ZnZlWUFrc3NfYVZuc0FKMVJNR1E1RTBabE14RjB5NzU5MHZZSjFlUFpFVy1sVlM1NjU3UjZ0dS1XMTFpZkhhZzFJRmRJN0hoSE9EZFVsSjlTdW56eVRGemlKUE9Eb19od2JycF9jSlpZQnlWSzZkd0VhVXg0WldCdw?oc=5)
+
+---
+
 ### [Nanobiotix met à jour les délais de l’essai JNJ-1900 dans plusieurs études sur le cancer - Investing.com France](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQ2l0NXYtV1UzQUxKX3JZUXE3X1JqNTJmNDQ3TEYwTnlxUkdNWTJRMnpWMDhPTXMzeVVpaGkyazV4WU1ubE9sY2JiaHlnM20wR0FJMXFaMDh3eHpPZlZiRmZuTjJZQlJtNVdrcFMzOGdEZkNvYW5hVnNzeGx5LVpVU3RSMkMwT1N3YU5ZMHhxamQ4bldrWl9fNE5Ld0pIRDUybFlsTDZWZ3M4UWljQjJzSTF5TC0zZmxIS0hOM2otZEt0M01ILXR0MngwX0tELXdRQlB2cGpqcEJ3UQ?oc=5)
 
 2026-12-17 <span class="news-indication-tag">cancer</span>
@@ -147,6 +157,16 @@ Source: [Pourquoi Docteur](https://news.google.com/rss/articles/CBMiqwFBVV95cUxO
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
 
 Source: [Investing.com France](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQ2l0NXYtV1UzQUxKX3JZUXE3X1JqNTJmNDQ3TEYwTnlxUkdNWTJRMnpWMDhPTXMzeVVpaGkyazV4WU1ubE9sY2JiaHlnM20wR0FJMXFaMDh3eHpPZlZiRmZuTjJZQlJtNVdrcFMzOGdEZkNvYW5hVnNzeGx5LVpVU3RSMkMwT1N3YU5ZMHhxamQ4bldrWl9fNE5Ld0pIRDUybFlsTDZWZ3M4UWljQjJzSTF5TC0zZmxIS0hOM2otZEt0M01ILXR0MngwX0tELXdRQlB2cGpqcEJ3UQ?oc=5)
+
+---
+
+### [Cuban survivant du cancer tué par balle par un agent de sécurité à Phoenix](https://news.google.com/rss/articles/CBMiugFBVV95cUxQM3dQUzFSMWVyMlNhZ1pjRWhSbmhLQ0lzUHI0NzFEdF9HX0VVZFVYSHdQbUZMMU9vMlBsZVQ4b2RNVVJhNF9nZ28zcnExMmdhdEw2SF9uMEE1YXlJNkFOeGdQWnFMbi1tZ3p2VENTZFNiQTBIcGdrTmdMeU1rVG1pZmRBbm13U2F1dnd5cjBWMHVKMUxvLWVvTDczU2VCWEZvNnhWZDN0WFhYc3kyMVg2b3c3WkVKZk44R2c?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
+
+Source: [CiberCuba](https://news.google.com/rss/articles/CBMiugFBVV95cUxQM3dQUzFSMWVyMlNhZ1pjRWhSbmhLQ0lzUHI0NzFEdF9HX0VVZFVYSHdQbUZMMU9vMlBsZVQ4b2RNVVJhNF9nZ28zcnExMmdhdEw2SF9uMEE1YXlJNkFOeGdQWnFMbi1tZ3p2VENTZFNiQTBIcGdrTmdMeU1rVG1pZmRBbm13U2F1dnd5cjBWMHVKMUxvLWVvTDczU2VCWEZvNnhWZDN0WFhYc3kyMVg2b3c3WkVKZk44R2c?oc=5)
 
 ---
 
@@ -257,6 +277,16 @@ Source: [Zonebourse Suisse](https://news.google.com/rss/articles/CBMi8AFBVV95cUx
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
 
 Source: [Whatsupdoc](https://news.google.com/rss/articles/CBMixwFBVV95cUxQd1VKNDNMN2Juakc4T2hnQkRqcjlGaC00cmdvSG85a1BTa2ROX1UycUt0eWFaOU9kN1RXSVhiTGVhdVJ5ci1iNDYtVGlrTExMUHBmZTFWNDVVblA2NDBhTUNlTFJ0NWJCUmxwYUlrN0ZiRmRERmsxdVZzWUVMTUJkQ3BCb240dUN5VGp6Y1pPODRjNnFZX3RnLXlCelZKUGxVUGNLblVsMFVaNXhjLVFkMk1rNlFFZ0JGcmNzRVZ6cF9rbGhETXgw?oc=5)
+
+---
+
+### [Lymphome du manteau chez les patients âgés — le zanubrutinib–rituximab prolonge la survie sans progression](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVF9xLU9vblJfZHlwNnFnR3llNkpmVjQxZHFyQXkzMXRONGJjVTlPWTAzUmxreTYyNXczd3Vta1lzQ0Q5SFhKTlZ2bUs0bHg1a2RYbWVCTUJ2anUxZ1NaQXZVaUl0Q3ZYcnVkRVJVUmltenJ2MlNmNEktQm51MXIwZW4yVkw5LUVjZ1NFR0dGc1FiQXNmcXJVWjRhMTFjYWxaaVlEekRjWXRxRHZKdUY4ZE1yMmR4NlRwYTlZelNPRDdZM3N0NV9GOU0zc3Bic3p5TDBoQWVuMTBTODZqdXFGSHJGVkJXYWdSWW95cmstaw?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Zanubrutinib</span> <span class="news-indication-tag">lymphome du manteau</span>
+
+<span class="news-basis">Lien: “lymphome du manteau” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
+
+Source: [Caducée.net](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVF9xLU9vblJfZHlwNnFnR3llNkpmVjQxZHFyQXkzMXRONGJjVTlPWTAzUmxreTYyNXczd3Vta1lzQ0Q5SFhKTlZ2bUs0bHg1a2RYbWVCTUJ2anUxZ1NaQXZVaUl0Q3ZYcnVkRVJVUmltenJ2MlNmNEktQm51MXIwZW4yVkw5LUVjZ1NFR0dGc1FiQXNmcXJVWjRhMTFjYWxaaVlEekRjWXRxRHZKdUY4ZE1yMmR4NlRwYTlZelNPRDdZM3N0NV9GOU0zc3Bic3p5TDBoQWVuMTBTODZqdXFGSHJGVkJXYWdSWW95cmstaw?oc=5)
 
 ---
 
@@ -440,6 +470,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxOYk0xZn
 
 ---
 
+### [Lymphome du manteau : un inhibiteur de BTK optimise la survie sans progression - Fréquence médicale](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVG8wbE1SZ0d0VE9rSThwZG5TMjhRdlgycVMxQ1czaXM2dmkwY1ROcFhPbTdEdkZlMWp5R01nUm9SMkdzMGxLZC1wRGRwOG11VVVBMlExTXNmR1R2ZGxKLUJrNHBFODRoUk5fRWhSTFN5czFlQWNuNzNaZ2dTZDFTNzEyY1NHeU9iREtMY19jWVBiOGJIRGhrdVg4Z1QtLTZBY2dDRzJxMmNYQW1udk14Qkx3ejNZOUtDWGdOSGZxWjUwOTBJTlQyYmZRX1NYUlJkSzhDNVh3?oc=5)
+
+2026-12-16 <span class="news-indication-tag">lymphome du manteau</span>
+
+<span class="news-basis">Lien: “lymphome du manteau” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
+
+Source: [Fréquence médicale](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVG8wbE1SZ0d0VE9rSThwZG5TMjhRdlgycVMxQ1czaXM2dmkwY1ROcFhPbTdEdkZlMWp5R01nUm9SMkdzMGxLZC1wRGRwOG11VVVBMlExTXNmR1R2ZGxKLUJrNHBFODRoUk5fRWhSTFN5czFlQWNuNzNaZ2dTZDFTNzEyY1NHeU9iREtMY19jWVBiOGJIRGhrdVg4Z1QtLTZBY2dDRzJxMmNYQW1udk14Qkx3ejNZOUtDWGdOSGZxWjUwOTBJTlQyYmZRX1NYUlJkSzhDNVh3?oc=5)
+
+---
+
 ### [« Je soulageais les pieds de ma maman à l’hôpital » : Carole change de vie pour prendre soin des autres et se spécialise dans le cancer](https://news.google.com/rss/articles/CBMiqgJBVV95cUxQbkVwamRMRFNWRS1rRmR4M0xEOHpfYnQ2Z1g2U1BtVTBmeEhyb2RzU1lEMTJsdGNPcTJmVGpNTW0wODRLaUhFbEd5Nmt3MkpxQktWN2tvcXpfMmtnUjg4YmsxZ2tGSHpzS1doZjVOZ2lrdHBRNjVNeW1YWjAtTFV1MUFMUzVCNUVNWmF5ZTJkLUR4U3BnNHIwMndkSDEycjZmUGR6V1k1Wmk4V3YyTlgyaTU5ZHU3b19zcmdWYXRHMUdMbkUxZlZNUmZLTWVMSWtfalVFNkJhVkZNQ0JoZ3JDOFJSYlczdm5BcnlhQjB1Zlh6dnV1VVk4bTNlUW9Ed2lZcDd4bThZQkd6MEZoM195SE90bHJncERWS3lyQi12QTRpMWdobUxtYnlR?oc=5)
 
 2026-12-16 <span class="news-indication-tag">cancer</span>
@@ -497,46 +537,6 @@ Source: [Ouest-France](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPS2FQ
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
 
 Source: [Midi Libre](https://news.google.com/rss/articles/CBMigwJBVV95cUxQZXl0aUtOd000UmZoZXNyd3AwMnBQZHBPYUw4Q1pNdTVnMU9COFdYa2E5ZG9Fb3U0ZEY3QzM1M2RiRWE3QUxHdzRqclZzRUZ6bktua2pSdW16NGxQYXZlZ3hYZkJoNW1VMGxsOXdBVzdCX0xCQVNWU1lROGZ0dHB5YWVWZ2I3Y19zRERzYm4yMXc5TnFBMGhyV1ZxTG8wM3hMVkIxWU1jdWZfaXdadUtlWVdsUlB2RlVpZDZPSGV3ZlZrdEZDVEVQZ0ZiZWxNVS1pM1dTaGppVHk5c0NtV0hRLXFnejdSMF9wejBDb1lzNlBUVjI2V2huMkZKSnNaVzlHSkNB?oc=5)
-
----
-
-### [« Il a fêté ses 9 ans à l’hôpital et sera en chimio pour Noël » : le combat de cette famille de Cast face au cancer de Théo [Vidéo] - Le Télégramme](https://news.google.com/rss/articles/CBMimAJBVV95cUxNc0NsVVlsSWpxTE1kQ3ZkSk1MVU4wTjRwdDFtMDFmZUY4Sm56ckpxTlRqS29kWDF2Z2NaelEtYVpBQUlUT1N1SkpRUTV0VnR5aW9LLTNjN2RoamYzZS1UOWRmU01NWUxLX1B0LXVlcEZYaWhoOUZEWlJRLU1GLWhVXy02OGF0SE9OUTBuSHF2LTE2eEZRTFFZRDlPZEVEblY2WHA3SE9xVVFXV0NrajVIc3E4cnREOHJlcDdBQ09TUU1FYUYzY2F2ZjFaRnNoTi1XUXhtLTlxMV9LN0VEdWJROVl6bjNzWHZibGVjdU9QSlFueHRWdXR6X2lIZko1Y1FZREtycHhHSHpHdkxhXzYtSTVRbGM1LU5W?oc=5)
-
-2026-12-16 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
-
-Source: [Le Télégramme](https://news.google.com/rss/articles/CBMimAJBVV95cUxNc0NsVVlsSWpxTE1kQ3ZkSk1MVU4wTjRwdDFtMDFmZUY4Sm56ckpxTlRqS29kWDF2Z2NaelEtYVpBQUlUT1N1SkpRUTV0VnR5aW9LLTNjN2RoamYzZS1UOWRmU01NWUxLX1B0LXVlcEZYaWhoOUZEWlJRLU1GLWhVXy02OGF0SE9OUTBuSHF2LTE2eEZRTFFZRDlPZEVEblY2WHA3SE9xVVFXV0NrajVIc3E4cnREOHJlcDdBQ09TUU1FYUYzY2F2ZjFaRnNoTi1XUXhtLTlxMV9LN0VEdWJROVl6bjNzWHZibGVjdU9QSlFueHRWdXR6X2lIZko1Y1FZREtycHhHSHpHdkxhXzYtSTVRbGM1LU5W?oc=5)
-
----
-
-### [L’excès de poids ou l’obésité augmentent-ils le risque de cancer ? Un médecin nous l’explique.](https://news.google.com/rss/articles/CBMimgFBVV95cUxPR015RzJTNFJXaGZIMVlDOHVkZHpCaG9CV0ZZd1JwM3g3SUJVVkQ1VUZfelpsNWpDMW1TZjc1aXRnak1zX2xUM2JKbmxicTBKNUdDTHBSRnUtSy11NTk2U2E0Q1RYTmxMbkQxeTVjQVphQW5LS0hyMjFtQjUwNUYzSF8wM25RVzl1SXVBYzhWVHdBYWZtQ0JKb3Nn?oc=5)
-
-2026-12-16 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxPR015RzJTNFJXaGZIMVlDOHVkZHpCaG9CV0ZZd1JwM3g3SUJVVkQ1VUZfelpsNWpDMW1TZjc1aXRnak1zX2xUM2JKbmxicTBKNUdDTHBSRnUtSy11NTk2U2E0Q1RYTmxMbkQxeTVjQVphQW5LS0hyMjFtQjUwNUYzSF8wM25RVzl1SXVBYzhWVHdBYWZtQ0JKb3Nn?oc=5)
-
----
-
-### [Hématologie : l’efficacité de traitements inédits sans chimiothérapie confirmée dans le lymphome à cellules du manteau - Institut Curie](https://news.google.com/rss/articles/CBMisAFBVV95cUxPc2p6NG83cVVnbzlHTFVmR05DRFRLaGtlTl9xRTk1NzhiSm95N1JReFhnRzNmZE44ZTM2eUlmZkQ1UjVjaUJwcXhVZ1VkV1Iya1FhYnF5c0d6N0toTjFlcU84LS04R2RaTlREVnpCRjc2Y2V2ZVJseVpZeFo2NzJvUTNvVTFBVXRCTzNHRE1OTFIyNXdYaWtlOUZxMUx2ODlBU2hvempfOUdGNDhGVHYyTw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">lymphome à cellules du manteau</span>
-
-<span class="news-basis">Lien: “lymphome à cellules du manteau” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
-
-Source: [Institut Curie](https://news.google.com/rss/articles/CBMisAFBVV95cUxPc2p6NG83cVVnbzlHTFVmR05DRFRLaGtlTl9xRTk1NzhiSm95N1JReFhnRzNmZE44ZTM2eUlmZkQ1UjVjaUJwcXhVZ1VkV1Iya1FhYnF5c0d6N0toTjFlcU84LS04R2RaTlREVnpCRjc2Y2V2ZVJseVpZeFo2NzJvUTNvVTFBVXRCTzNHRE1OTFIyNXdYaWtlOUZxMUx2ODlBU2hvempfOUdGNDhGVHYyTw?oc=5)
-
----
-
-### [Vitamine D : corriger une carence réduirait d’environ 13 % les décès par cancer - La Nouvelle Tribune](https://news.google.com/rss/articles/CBMitAFBVV95cUxQUzVOSlA0VlFFVmpkNEJzVnJJQzlrWl9zd2ZEb1hLaEtIQXlrRWVsaVFDMHlUZWZhbDRWUFpZUFRKYWhhZzJyWlkwdHQxWXYtN29IdmtEMjVDWHdYSnFRaFNkSkJNSTRSbk9PdFgwTlppLXg3ZFJoZWtzOVY3SEg4VEhoenU3b2ZyS3B1VmlxRDhDLXhkUUI3aWhoWkgyNXFqcFkwbUYxN05uWG9YSGptSWdoRzE?oc=5)
-
-2026-12-15 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
-
-Source: [La Nouvelle Tribune](https://news.google.com/rss/articles/CBMitAFBVV95cUxQUzVOSlA0VlFFVmpkNEJzVnJJQzlrWl9zd2ZEb1hLaEtIQXlrRWVsaVFDMHlUZWZhbDRWUFpZUFRKYWhhZzJyWlkwdHQxWXYtN29IdmtEMjVDWHdYSnFRaFNkSkJNSTRSbk9PdFgwTlppLXg3ZFJoZWtzOVY3SEg4VEhoenU3b2ZyS3B1VmlxRDhDLXhkUUI3aWhoWkgyNXFqcFkwbUYxN05uWG9YSGptSWdoRzE?oc=5)
 
 ---
 

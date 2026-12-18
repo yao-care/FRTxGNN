@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Dihydralazine ?">
-<strong>Dihydralazine</strong> compte actuellement <strong>18 articles d’actualité</strong> et 10 indications prédites.
+<strong>Dihydralazine</strong> compte actuellement <strong>24 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ Cette page associe les indications prédites par l’IA pour Dihydralazine aux d
 <p><a href="{{ '/drugs/dihydralazine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (18)
+## Actualités associées (24)
+
+### [Dormir plus de 10 heures est associé à un risque accru de maladie cardiaque et d'AVC](https://news.google.com/rss/articles/CBMiS0FVX3lxTE91TEJZOGlxQVQyb0ZrZEpkenVYRDRFbzA1enZVNHlnTzV1b0twMlItSEdSazd0QllhQjNmcnNDNDVnVDlOV2hKZTRXQQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">maladie cardiaque</span>
+
+<span class="news-basis">Lien: “maladie cardiaque” → indication prédite «&nbsp;maladie cardiaque (heart disease)&nbsp;» (L3)</span>
+
+Source: [VOI.ID](https://news.google.com/rss/articles/CBMiS0FVX3lxTE91TEJZOGlxQVQyb0ZrZEpkenVYRDRFbzA1enZVNHlnTzV1b0twMlItSEdSazd0QllhQjNmcnNDNDVnVDlOV2hKZTRXQQ?oc=5)
+
+---
+
+### [Cette piste prometteuse a permis d’inverser une forme fréquente d’insuffisance cardiaque](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcWZYeHppRlZxaldIWmN1cnJKUmI1MVNtb0RSZjNjMEx4UnZ2NnBYb0ZubXRtakgzdFl4ZHdaMkdnOXJaNWNKTGtYRkdGQlE4OTBGQlRxYzAwUVhPNTRZbG4za0tlZHZtSWtFTF94OURST0hGMkotQWFtbmpDS3JuZFQ4UmdjNnM4Z0g0WmdMRVZBU0UwYWE2SHpHWE9Fbmh3UlQ4bE5IVDVmMmVFX21WM0xFemhuMHQ0SlZjeGZBY04?oc=5)
+
+2026-12-18 <span class="news-indication-tag">insuffisance cardiaque</span>
+
+<span class="news-basis">Lien: “insuffisance cardiaque” → indication prédite «&nbsp;maladie cardiaque (heart disease)&nbsp;» (L3)</span>
+
+Source: [Actusante.net](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcWZYeHppRlZxaldIWmN1cnJKUmI1MVNtb0RSZjNjMEx4UnZ2NnBYb0ZubXRtakgzdFl4ZHdaMkdnOXJaNWNKTGtYRkdGQlE4OTBGQlRxYzAwUVhPNTRZbG4za0tlZHZtSWtFTF94OURST0hGMkotQWFtbmpDS3JuZFQ4UmdjNnM4Z0g0WmdMRVZBU0UwYWE2SHpHWE9Fbmh3UlQ4bE5IVDVmMmVFX21WM0xFemhuMHQ0SlZjeGZBY04?oc=5)
+
+---
+
+### [Marta Cobo, cardiologue : "Le gonflement des chevilles peut être un signe d'insuffisance cardiaque s'il s'accompagne d'un essoufflement ou de difficultés à respirer en position allongée"](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMnM2OVVrTjdGbVp4cm5lY0RXamJWdXJ5MlN3OHhWLXlHcGtNRnpoM2dqTDBQNC05LVlkZ24tOG4zcjBmNWhKNGlWSTAydVZtQTVfVmE3d3VndE1PUUxWbXBEWnZzbGVQWUlzMk5JdHJFOS0zQnRfVHRIM1VKVnFXWUF6MkJBTGVnU0psMmVYRkh4dHM?oc=5)
+
+2026-12-18 <span class="news-indication-tag">insuffisance cardiaque</span>
+
+<span class="news-basis">Lien: “insuffisance cardiaque” → indication prédite «&nbsp;maladie cardiaque (heart disease)&nbsp;» (L3)</span>
+
+Source: [Linternaute.com](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMnM2OVVrTjdGbVp4cm5lY0RXamJWdXJ5MlN3OHhWLXlHcGtNRnpoM2dqTDBQNC05LVlkZ24tOG4zcjBmNWhKNGlWSTAydVZtQTVfVmE3d3VndE1PUUxWbXBEWnZzbGVQWUlzMk5JdHJFOS0zQnRfVHRIM1VKVnFXWUF6MkJBTGVnU0psMmVYRkh4dHM?oc=5)
+
+---
 
 ### [Cardiopathies congénitales : le virage de l'insuffisance cardiaque](https://news.google.com/rss/articles/CBMinAFBVV95cUxQNEk3NF95TldtN2drc0xGbGN1RU5QcHkwZXZGSDJWc2xKbnlzeGhCVXZsRWRYZXEzQm9HaTB5eFh1YkpGRXBMZGpsN3dfcDNLUnVQZ1Qzeldhb0ZPNk5hRElaRmhpY0NmaXpldUJ1cDViajQ2MTVMdFE5VHlsaGsxR0R6dWZVX0ZtbkdtaDI4WWFxQ0xKeHhPd1RJZ00?oc=5)
 
@@ -54,6 +84,26 @@ Source: [JIM.fr](https://news.google.com/rss/articles/CBMinAFBVV95cUxQNEk3NF95Tl
 
 ---
 
+### [Jay Cohn, pionnier de l’insuffisance cardiaque moderne, s’est éteint à 96 ans - Il Messaggero](https://news.google.com/rss/articles/CBMiuwFBVV95cUxON1lJTDFKTjFFckV0WXFWaDZLTlotTUhPR1JSU09WVkRLcmVRMmpheng2RG9LWTlMNmxjQmVQZ0tYeEhkdVdpUlZrb2gwY3M2emdWQko4YmdlVE5RR01JcjNUYkx5aDI2V3JJU0gyMktvWXN5akRkdEptVzluNDJIM2h6QmJQb19weEJuM3RVUThlcUZkLVZ4YW1tWGN2Mk4zVU9ZdVd1RVpPSkRMR19jVlhTSHlkdXRZQ0p30gHAAUFVX3lxTFA2dWdDQVZkZjJHZFYzTkxhWnBNcExsNmJ4aTVqdVFZYzloQTZjUzFKaEozT1NrSlJwVUVTLVlSYV9RSXVRdGpweDl6VDh6andqV282eGRDdU9OR2FSQ2JPTlljbTMtZjlaZnRXRU4xajBGQnNMUHRzX195aW5PTktGVHU0OHkxS21sdzQ4NmhhMVY4VHFLell6TG0zYzh5QV9UWE9sVWJZcUlXd2JiQ1VrOEhTZ3NpUEg4ZWdpUWwzQg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">insuffisance cardiaque</span>
+
+<span class="news-basis">Lien: “insuffisance cardiaque” → indication prédite «&nbsp;maladie cardiaque (heart disease)&nbsp;» (L3)</span>
+
+Source: [Il Messaggero](https://news.google.com/rss/articles/CBMiuwFBVV95cUxON1lJTDFKTjFFckV0WXFWaDZLTlotTUhPR1JSU09WVkRLcmVRMmpheng2RG9LWTlMNmxjQmVQZ0tYeEhkdVdpUlZrb2gwY3M2emdWQko4YmdlVE5RR01JcjNUYkx5aDI2V3JJU0gyMktvWXN5akRkdEptVzluNDJIM2h6QmJQb19weEJuM3RVUThlcUZkLVZ4YW1tWGN2Mk4zVU9ZdVd1RVpPSkRMR19jVlhTSHlkdXRZQ0p30gHAAUFVX3lxTFA2dWdDQVZkZjJHZFYzTkxhWnBNcExsNmJ4aTVqdVFZYzloQTZjUzFKaEozT1NrSlJwVUVTLVlSYV9RSXVRdGpweDl6VDh6andqV282eGRDdU9OR2FSQ2JPTlljbTMtZjlaZnRXRU4xajBGQnNMUHRzX195aW5PTktGVHU0OHkxS21sdzQ4NmhhMVY4VHFLell6TG0zYzh5QV9UWE9sVWJZcUlXd2JiQ1VrOEhTZ3NpUEg4ZWdpUWwzQg?oc=5) · [Il Mattino](https://news.google.com/rss/articles/CBMixwFBVV95cUxOaDVtY1k3OGlWY2Y2clUxX2ZGc3lTVXMyeFZyZFo4cHJ3aThsZDVBSjVsajl6cXVrSUN4NjdhMndnVExEOUc4by1iOTFRSlZxdnpPbUZhN21WZUxfZDdRdzZzbWNkbzNYN1lFT3Brdk9ZQkVFNWhGWjdHekY5OE8yY2lSQ2F4SHd0VXlSN0w5OXlvbkk2Sno1d09mZW9qUU9IM3hJTVp4VTJOdVR0TzlaSTN3WkZ6V2hQd21lbnhQUVNUVkgzdjVB0gHMAUFVX3lxTE9tdHgzaDI0NnE0SE1xQ3RaZ2ttZTA5WTNEV1NrelFrNnlGSTEzUVBkYW9TVFJ0b2EzR0t6cjVpV0g5cjh3UC1WTTVqNmRXdjVjTmxBeXBYeVhTbWJna0xURGVScGpkdkxSblg3eWliUHpvZjdEZmQ4YnVKSnp5UTQzcDVja2NvNXE4T3FzcklHa2JJenZUME84cDExM1Z4eXJfT1pjbFgtVmJIUnFZRmdkcnoxQWRaLTlxZ1YwZlB4LWJFLUUyenJxNWFlWQ?oc=5)
+
+---
+
+### [La malbouffe pourrait doubler le risque d’insuffisance cardiaque - Pourquoi Docteur](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZGZwYm9YcDVfNnNNZVJqUS12SVRXcDlKMzA5YkFhSW1ERFE2WnZYUFVpWHdPVU1rb05SVlB1amprTV9HWDJTTkUwTG1QM0IxYXp6cmNGWGtjdjd4UElabVd2SjdxbUFRR1pvb1pDeVAzYi1sTWdBOW5qTjBtTE9uT3V6M2NJX2tXRU1QSEhVTWZvMTBNNjlsbDBVbG95c1h1SFNiY3hxUDR3aktmcDlaUDFQZjgzVFUzOXpDZDJyazc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">insuffisance cardiaque</span>
+
+<span class="news-basis">Lien: “insuffisance cardiaque” → indication prédite «&nbsp;maladie cardiaque (heart disease)&nbsp;» (L3)</span>
+
+Source: [Pourquoi Docteur](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZGZwYm9YcDVfNnNNZVJqUS12SVRXcDlKMzA5YkFhSW1ERFE2WnZYUFVpWHdPVU1rb05SVlB1amprTV9HWDJTTkUwTG1QM0IxYXp6cmNGWGtjdjd4UElabVd2SjdxbUFRR1pvb1pDeVAzYi1sTWdBOW5qTjBtTE9uT3V6M2NJX2tXRU1QSEhVTWZvMTBNNjlsbDBVbG95c1h1SFNiY3hxUDR3aktmcDlaUDFQZjgzVFUzOXpDZDJyazc?oc=5)
+
+---
+
 ### [13 000 enfants atteints de cardiopathie congénitale ont bénéficié d'un soutien pour une intervention chirurgicale.](https://news.google.com/rss/articles/CBMijAFBVV95cUxOSW9SWVoyWEprTEZZS0FUUFhBUk1qMW84QTJkMnUzcWdBRWVtOFRQSHlDOVRCQWE2WlBhVzNOWmhic083R3BwQU0zWUEwQmJtTlBQNkgtdG9zV05QYkVrZVhTRWZMb1VBdGQyLVdyLU16Y19ZT2ZEaWE0MkxuYk5tbHdqZWV4djR6WWQ4Qg?oc=5)
 
 2026-12-15 <span class="news-indication-tag">cardiopathie</span>
@@ -61,6 +111,16 @@ Source: [JIM.fr](https://news.google.com/rss/articles/CBMinAFBVV95cUxQNEk3NF95Tl
 <span class="news-basis">Lien: “cardiopathie” → indication prédite «&nbsp;maladie cardiaque (heart disease)&nbsp;» (L3)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxOSW9SWVoyWEprTEZZS0FUUFhBUk1qMW84QTJkMnUzcWdBRWVtOFRQSHlDOVRCQWE2WlBhVzNOWmhic083R3BwQU0zWUEwQmJtTlBQNkgtdG9zV05QYkVrZVhTRWZMb1VBdGQyLVdyLU16Y19ZT2ZEaWE0MkxuYk5tbHdqZWV4djR6WWQ4Qg?oc=5)
+
+---
+
+### [Un remplacement valvulaire cardiaque par voie transcathéter sauve un homme de 73 ans atteint d'une grave maladie cardiaque.](https://news.google.com/rss/articles/CBMiigFBVV95cUxPSm5qcVA5Z3hjZTR2eTVEWXVwZUtYWndBclVaOU8tNms0d2xDN09PdnVibEZ4YUtqaWV6cnoxRHhUNDNfVW5yVFB3TXQwTmZoQ3NQZlJtcGxVV2U4d0tpZm10ZEs4MmJ1eWh2aDkzZTNuTmJLOEJrQnFwZTRyNjVCbEl5S1JyY3A0eHc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">maladie cardiaque</span>
+
+<span class="news-basis">Lien: “maladie cardiaque” → indication prédite «&nbsp;maladie cardiaque (heart disease)&nbsp;» (L3)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxPSm5qcVA5Z3hjZTR2eTVEWXVwZUtYWndBclVaOU8tNms0d2xDN09PdnVibEZ4YUtqaWV6cnoxRHhUNDNfVW5yVFB3TXQwTmZoQ3NQZlJtcGxVV2U4d0tpZm10ZEs4MmJ1eWh2aDkzZTNuTmJLOEJrQnFwZTRyNjVCbEl5S1JyY3A0eHc?oc=5)
 
 ---
 
