@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Carfilzomib. 5 indications prédites."
 permalink: /news/carfilzomib/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # Actualités sur Carfilzomib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Carfilzomib ?">
-<strong>Carfilzomib</strong> compte actuellement <strong>11 articles d’actualité</strong> et 5 indications prédites.
+<strong>Carfilzomib</strong> compte actuellement <strong>13 articles d’actualité</strong> et 5 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ Cette page associe les indications prédites par l’IA pour Carfilzomib aux der
 <p><a href="{{ '/drugs/carfilzomib/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (11)
+## Actualités associées (13)
+
+### [IDEAYA Biosciences annonce l'acceptation par la FDA de sa demande d'autorisation de mise sur le marché pour le darovasertib en association avec le crizotinib chez les patients atteints de mélanome uvéal métastatique - AIM at Melanoma Foundation](https://news.google.com/rss/articles/CBMiigNBVV95cUxNc1dqSnFOY0xaMWJZMnJueGpmeENBX1VBWkFPTkt1eWhpREtsMzdldFNNTUJUSy1hUUswRnFLMnpMZEZpYm9vbVU4cTdZMzU5U1pqV3FxTHpEalZENXBzSGhETjk0MDBGU3NRYTV0ajJOTmc0UnE3Q2tmdENQeENybGF5UHFsM2lrVFhmQThOWkl5SzlOdWtOb2V5REE5dnNQRFhxWm9od1RaTVRqOXhqQV9QQl9lclRmd2VwU0ZHc04zczhwLVZiNFAyM2h3WkhTN3F0MW1jcmxWM0p3ZEY1ZE9IMS1ja1pTOHlycnZoTzhFbFBzNS1NbEJ2dkVnUkcyT0V2dEI3SUNyQ3Z2MVE1MV9uUktMV3pTSV95eDZ6bkcwUHRGQUh6YVVKQW5BT0w1a2YwcGdBSW9odHNxNnAyc1p6MDJMQk9xU052SkZpOFJPbDgxNzV1cnlxSUlyV1p0Ql91b1Frdl9JdDB1NUtHT2llMUpmM1gyX3plWUtTQ3JXWHpyWmprVnpn?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Crizotinib</span> <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Lien: “melanoma” → indication prédite «&nbsp;melanoma&nbsp;» (L5)</span>
+
+Source: [AIM at Melanoma Foundation](https://news.google.com/rss/articles/CBMiigNBVV95cUxNc1dqSnFOY0xaMWJZMnJueGpmeENBX1VBWkFPTkt1eWhpREtsMzdldFNNTUJUSy1hUUswRnFLMnpMZEZpYm9vbVU4cTdZMzU5U1pqV3FxTHpEalZENXBzSGhETjk0MDBGU3NRYTV0ajJOTmc0UnE3Q2tmdENQeENybGF5UHFsM2lrVFhmQThOWkl5SzlOdWtOb2V5REE5dnNQRFhxWm9od1RaTVRqOXhqQV9QQl9lclRmd2VwU0ZHc04zczhwLVZiNFAyM2h3WkhTN3F0MW1jcmxWM0p3ZEY1ZE9IMS1ja1pTOHlycnZoTzhFbFBzNS1NbEJ2dkVnUkcyT0V2dEI3SUNyQ3Z2MVE1MV9uUktMV3pTSV95eDZ6bkcwUHRGQUh6YVVKQW5BT0w1a2YwcGdBSW9odHNxNnAyc1p6MDJMQk9xU052SkZpOFJPbDgxNzV1cnlxSUlyV1p0Ql91b1Frdl9JdDB1NUtHT2llMUpmM1gyX3plWUtTQ3JXWHpyWmprVnpn?oc=5)
+
+---
+
+### [Mélanome : comment contrôler ses grains de beauté ? - Marie Claire](https://news.google.com/rss/articles/CBMizAFBVV95cUxQLVVOVGlHbVJQN25FNFgxOEZJb0Q1V3c3TlhQd2VBX21hMVpTdVNwTjh4YzV0M2c2akxjZlJHREduQXF4OW96eWhsbzYwbzRUYVdBVFlSMFdhSWJwM1RqY0t5TWJ4bm1jX0RwellxTEQtTm8xMHdVQXoyLU1qTkpWN1RWX0hSUWRLV1NBMmlqemNuOWNvSExOaXI5eHpWRXFQSTVHMEtKTlJGU1BjNlhRdUU3eEJDc3dGRldCTzVjS0lFemJwczdIZXp5TU0?oc=5)
+
+2026-12-15 <span class="news-indication-tag">mélanome</span>
+
+<span class="news-basis">Lien: “mélanome” → indication prédite «&nbsp;melanoma&nbsp;» (L5)</span>
+
+Source: [Marie Claire](https://news.google.com/rss/articles/CBMizAFBVV95cUxQLVVOVGlHbVJQN25FNFgxOEZJb0Q1V3c3TlhQd2VBX21hMVpTdVNwTjh4YzV0M2c2akxjZlJHREduQXF4OW96eWhsbzYwbzRUYVdBVFlSMFdhSWJwM1RqY0t5TWJ4bm1jX0RwellxTEQtTm8xMHdVQXoyLU1qTkpWN1RWX0hSUWRLV1NBMmlqemNuOWNvSExOaXI5eHpWRXFQSTVHMEtKTlJGU1BjNlhRdUU3eEJDc3dGRldCTzVjS0lFemJwczdIZXp5TU0?oc=5)
+
+---
 
 ### [Cancer de la peau : ce qu'il faut savoir sur le mélanome et les carcinomes - Marie Claire](https://news.google.com/rss/articles/CBMilAFBVV95cUxONDlWajY4QlNlbksxaGpRLVctc2U2QlNyMFVFODIzUm9qM0dyTWRqcGdHUTFVSkxOcjY2RVFpMzNyQl84c2dZU0pzRXJiaHU4MVZqdmZEVFZ3MlZ2VUZhWVRSeXdVRUN0VXVSMVRUc3Q5Z0gtdG92aTdkVldnaGZUU1QwNXVoQ2VqNl9UU3RwMEo2ZXpS?oc=5)
 
@@ -46,6 +66,16 @@ Cette page associe les indications prédites par l’IA pour Carfilzomib aux der
 <span class="news-basis">Lien: “mélanome” → indication prédite «&nbsp;melanoma&nbsp;» (L5)</span>
 
 Source: [Marie Claire](https://news.google.com/rss/articles/CBMilAFBVV95cUxONDlWajY4QlNlbksxaGpRLVctc2U2QlNyMFVFODIzUm9qM0dyTWRqcGdHUTFVSkxOcjY2RVFpMzNyQl84c2dZU0pzRXJiaHU4MVZqdmZEVFZ3MlZ2VUZhWVRSeXdVRUN0VXVSMVRUc3Q5Z0gtdG92aTdkVldnaGZUU1QwNXVoQ2VqNl9UU3RwMEo2ZXpS?oc=5)
+
+---
+
+### [Mélanome: déplacer le traitement vaut mieux qu’en ajouter: quatre messages pour la pratique - Le Spécialiste](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcTk2NXh0SnZwWXBMZnBzSGYtMGVXMzZ1ekNFRGxNVHRkT0piMHpOM0xvVkd6Y0xtLTR0aUFxU1dTRHNEaTQteWZDaWZ5M212WVZtMzNVdDIzTk9vd05TdmZaZTlRdGlNZG1vLVhSekQyV1FrcFVFYTlkYm5rUTBVTHZHakhpT1FxV2RmTlFjT2xscGlWUDAxTFFCNVdRSWtLcER1cThZQUZESm8tUG1aeXl6QTJvdERQYnFpcGNHMlhtWG9fUkUzOUZaQUp0RTJkUHVyc0xiVC1SX0lPTl9FTUNYM2N6c0gzSkdSRw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">mélanome</span>
+
+<span class="news-basis">Lien: “mélanome” → indication prédite «&nbsp;melanoma&nbsp;» (L5)</span>
+
+Source: [Le Spécialiste](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcTk2NXh0SnZwWXBMZnBzSGYtMGVXMzZ1ekNFRGxNVHRkT0piMHpOM0xvVkd6Y0xtLTR0aUFxU1dTRHNEaTQteWZDaWZ5M212WVZtMzNVdDIzTk9vd05TdmZaZTlRdGlNZG1vLVhSekQyV1FrcFVFYTlkYm5rUTBVTHZHakhpT1FxV2RmTlFjT2xscGlWUDAxTFFCNVdRSWtLcER1cThZQUZESm8tUG1aeXl6QTJvdERQYnFpcGNHMlhtWG9fUkUzOUZaQUp0RTJkUHVyc0xiVC1SX0lPTl9FTUNYM2N6c0gzSkdSRw?oc=5)
 
 ---
 
@@ -106,16 +136,6 @@ Source: [TIKR.com](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX0sxUXJn
 <span class="news-basis">Lien: “mélanome” → indication prédite «&nbsp;melanoma&nbsp;» (L5)</span>
 
 Source: [Le Tribunal du Net](https://news.google.com/rss/articles/CBMijwFBVV95cUxNVnh1QVgxblEzTWlwb0Q0MUN2bFpvb3BBYkM0Y1dGMXVQTng1QW1TckZjdTBRX0xJNmdwbERGS3Q2SFNLMmdZbkNpVFFNNktuRkM0WTBmSUw1TlczQVByVDh0NXNINW1jRFFxeVBYVEtRak85dU9KNTFvY3Y2NlZlVHVsNXFFTHVlWkVUVFl1Zw?oc=5)
-
----
-
-### [IDEAYA Biosciences annonce l'acceptation par la FDA de sa demande d'autorisation de mise sur le marché pour le darovasertib en association avec le crizotinib chez les patients atteints de mélanome uvéal métastatique - AIM at Melanoma Foundation](https://news.google.com/rss/articles/CBMiigNBVV95cUxNc1dqSnFOY0xaMWJZMnJueGpmeENBX1VBWkFPTkt1eWhpREtsMzdldFNNTUJUSy1hUUswRnFLMnpMZEZpYm9vbVU4cTdZMzU5U1pqV3FxTHpEalZENXBzSGhETjk0MDBGU3NRYTV0ajJOTmc0UnE3Q2tmdENQeENybGF5UHFsM2lrVFhmQThOWkl5SzlOdWtOb2V5REE5dnNQRFhxWm9od1RaTVRqOXhqQV9QQl9lclRmd2VwU0ZHc04zczhwLVZiNFAyM2h3WkhTN3F0MW1jcmxWM0p3ZEY1ZE9IMS1ja1pTOHlycnZoTzhFbFBzNS1NbEJ2dkVnUkcyT0V2dEI3SUNyQ3Z2MVE1MV9uUktMV3pTSV95eDZ6bkcwUHRGQUh6YVVKQW5BT0w1a2YwcGdBSW9odHNxNnAyc1p6MDJMQk9xU052SkZpOFJPbDgxNzV1cnlxSUlyV1p0Ql91b1Frdl9JdDB1NUtHT2llMUpmM1gyX3plWUtTQ3JXWHpyWmprVnpn?oc=5)
-
-2026-12-04 <span class="news-drug-tag">Crizotinib</span> <span class="news-indication-tag">melanoma</span>
-
-<span class="news-basis">Lien: “melanoma” → indication prédite «&nbsp;melanoma&nbsp;» (L5)</span>
-
-Source: [AIM at Melanoma Foundation](https://news.google.com/rss/articles/CBMiigNBVV95cUxNc1dqSnFOY0xaMWJZMnJueGpmeENBX1VBWkFPTkt1eWhpREtsMzdldFNNTUJUSy1hUUswRnFLMnpMZEZpYm9vbVU4cTdZMzU5U1pqV3FxTHpEalZENXBzSGhETjk0MDBGU3NRYTV0ajJOTmc0UnE3Q2tmdENQeENybGF5UHFsM2lrVFhmQThOWkl5SzlOdWtOb2V5REE5dnNQRFhxWm9od1RaTVRqOXhqQV9QQl9lclRmd2VwU0ZHc04zczhwLVZiNFAyM2h3WkhTN3F0MW1jcmxWM0p3ZEY1ZE9IMS1ja1pTOHlycnZoTzhFbFBzNS1NbEJ2dkVnUkcyT0V2dEI3SUNyQ3Z2MVE1MV9uUktMV3pTSV95eDZ6bkcwUHRGQUh6YVVKQW5BT0w1a2YwcGdBSW9odHNxNnAyc1p6MDJMQk9xU052SkZpOFJPbDgxNzV1cnlxSUlyV1p0Ql91b1Frdl9JdDB1NUtHT2llMUpmM1gyX3plWUtTQ3JXWHpyWmprVnpn?oc=5)
 
 ---
 

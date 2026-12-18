@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Eslicarbazepine. 5 indications prédites."
 permalink: /news/eslicarbazepine/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-18
 ---
 
 # Actualités sur Eslicarbazepine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Eslicarbazepine ?">
-<strong>Eslicarbazepine</strong> compte actuellement <strong>37 articles d’actualité</strong> et 5 indications prédites.
+<strong>Eslicarbazepine</strong> compte actuellement <strong>40 articles d’actualité</strong> et 5 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,47 @@ Cette page associe les indications prédites par l’IA pour Eslicarbazepine aux
 <p><a href="{{ '/drugs/eslicarbazepine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (37)
+## Actualités associées (40)
+
+### [Biofeedback : tout savoir sur cette nouvelle technologie qui pourrait prévenir les migraines et aussi les soulager - GQ France](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNN1c2YXJvZXp5c1VkWlptUmxQYmFIRU1DSU5BTksxM3pwQk1ocExXdWV5QlRRNVBIOFNTZXRMOFdUR05lcUM4Yjg5cDFmMjk2X01qQ0M5dXJmNzMwRUZhS0x1REVvTTBtQkJPRTJXTFRYUnE0U2FxeUNrU3pyN3VXTzhDTFZlRi1BbWx0MElydnoybTc5MGtqSUpuRmQ5Y1lJZVF6bm1WcU1WNGJhOEFrLVpiai1EUGk5dDU3bXNZSUMxVFhIV0xfNm9sM1IwVFVra0NWV2JNbw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Lien: “migraines” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L2)</span>
+
+Source: [GQ France](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNN1c2YXJvZXp5c1VkWlptUmxQYmFIRU1DSU5BTksxM3pwQk1ocExXdWV5QlRRNVBIOFNTZXRMOFdUR05lcUM4Yjg5cDFmMjk2X01qQ0M5dXJmNzMwRUZhS0x1REVvTTBtQkJPRTJXTFRYUnE0U2FxeUNrU3pyN3VXTzhDTFZlRi1BbWx0MElydnoybTc5MGtqSUpuRmQ5Y1lJZVF6bm1WcU1WNGJhOEFrLVpiai1EUGk5dDU3bXNZSUMxVFhIV0xfNm9sM1IwVFVra0NWV2JNbw?oc=5)
+
+---
+
+### [Pourquoi vos migraines surviennent-elles souvent au même moment de la journée ? - Marie Claire](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZ2NNUk00Q3ZORlMtYnc4NjZHYm02NFFTRDAzeW5veGVlQThPWEtOUC1VbXVRRFNoUU52WlhYOHpTajFSQnZ4YkJaeXh1N1RqOFVHNk1fT2tmd0ZkdDUzRW84VU9BVERoUDhTV2ZXNzdmVUFpWlUxQjJVZ0lzN2NDN2p0RXdFZWFNbDVSNy12aHl3dGZvS0VpWVk4MVQ3U3JDNDZ4NXNWZkZYVUs0WkhHM3dBejFwSlpGZS1kOFpGX19aOG5ZZ3J6X3BzTXVPeWFORkFxZV9OYjl5cGZLTXdXekp3?oc=5)
+
+2026-12-15 <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Lien: “migraines” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L2)</span>
+
+Source: [Marie Claire](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZ2NNUk00Q3ZORlMtYnc4NjZHYm02NFFTRDAzeW5veGVlQThPWEtOUC1VbXVRRFNoUU52WlhYOHpTajFSQnZ4YkJaeXh1N1RqOFVHNk1fT2tmd0ZkdDUzRW84VU9BVERoUDhTV2ZXNzdmVUFpWlUxQjJVZ0lzN2NDN2p0RXdFZWFNbDVSNy12aHl3dGZvS0VpWVk4MVQ3U3JDNDZ4NXNWZkZYVUs0WkhHM3dBejFwSlpGZS1kOFpGX19aOG5ZZ3J6X3BzTXVPeWFORkFxZV9OYjl5cGZLTXdXekp3?oc=5)
+
+---
+
+### ["Cet espoir est porté par un laboratoire français" : ce nouveau traitement à base de toxine botulique pourrait soulager tous les types de migraines - TF1 Info](https://news.google.com/rss/articles/CBMikwJBVV95cUxPR1NieFRhcEl2d2NrbWM3SDRnV1liNG9rOTRsOHpxd2hYMHpGVEdiNDNZWFZJcFVUSHhDVG9LNlFHQ1BaajRMVHJUMHhtdDNCVXpHV1k3LTZwZE8wWjRna19MLWFwczN5dUR3Vms4eTRPc0F3RjB2Z2swR0NZazJLblY2ZHZfaWgtTThQVklINHI0OG5NNlBaVXVXRV8yTjBHdWJFRW5pX240cTM2YXBIWm9wWDcwN3JvSnR6NUJEWF83MWwwTXl1TzNPODRSbjdpRmF0amZuX2NwWE5YZG0tdVJnQnA3SlNBQThWSFhkUVA5c21sTFhsQWdfRk9Rc0dsUTd3RWpubWEzejNtTkUwVk4ySQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Lien: “migraines” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L2)</span>
+
+Source: [TF1 Info](https://news.google.com/rss/articles/CBMikwJBVV95cUxPR1NieFRhcEl2d2NrbWM3SDRnV1liNG9rOTRsOHpxd2hYMHpGVEdiNDNZWFZJcFVUSHhDVG9LNlFHQ1BaajRMVHJUMHhtdDNCVXpHV1k3LTZwZE8wWjRna19MLWFwczN5dUR3Vms4eTRPc0F3RjB2Z2swR0NZazJLblY2ZHZfaWgtTThQVklINHI0OG5NNlBaVXVXRV8yTjBHdWJFRW5pX240cTM2YXBIWm9wWDcwN3JvSnR6NUJEWF83MWwwTXl1TzNPODRSbjdpRmF0amZuX2NwWE5YZG0tdVJnQnA3SlNBQThWSFhkUVA5c21sTFhsQWdfRk9Rc0dsUTd3RWpubWEzejNtTkUwVk4ySQ?oc=5)
+
+---
+
+### [José Miguel Láinez recommande de maintenir les routines de repas et de sommeil pour éviter les migraines à Noël](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTVRMeGk5b3dPRXZHYk5MeVpOQjE2dzh1YkROdDRIMWxYZkx4czRoRzNIUmk0cUw1MUZ6emZHMzVEalZXSDR1M2dYdDNyLU8zT2VLVGFrQUVqcXhlb2dScHc4NFQ4T3pKQTNuc3VIWEJXZEZLZGxERVZ4SU1zYTB6S1JCb3hfVURzblF6VG1WRDBHWTNnRnBkVXl3YTBuQnJUakxIcUcxUUVmUk5kUXhvbUlJY25nU2F2b2pUbzBBX04xWTR2VHE0MDFGdlA5QUQyOHFOVktwTTRNeEM0T3hyV3JwMlDSAeQBQVVfeXFMUE1UTHhpOW93T0V2R2JOTHlaTkIxNnc4dWJETnQ0SDFsWGZMeHM0aEczSFJpNHFMNTFGenpmRzM1RGpWV0g0dTNnWHQzci1PM09lS1Rha0FFanF4ZW9nUnB3ODRUOE96SkEzbnN1SFhCV2RGS2RsREVWeElNc2EwektSQm94X1VEc25RelRtVkQwR1kzZ0ZwZFV5d2EwbkJyVGpMSHFHMVFFZlJOZFF4b21JSWNuZ1Nhdm9qVG8wQV9OMVk0dlRxNDAxRnZQOUFEMjhxTlZLcE00TXhDNE94cldycDJQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Lien: “migraines” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L2)</span>
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTVRMeGk5b3dPRXZHYk5MeVpOQjE2dzh1YkROdDRIMWxYZkx4czRoRzNIUmk0cUw1MUZ6emZHMzVEalZXSDR1M2dYdDNyLU8zT2VLVGFrQUVqcXhlb2dScHc4NFQ4T3pKQTNuc3VIWEJXZEZLZGxERVZ4SU1zYTB6S1JCb3hfVURzblF6VG1WRDBHWTNnRnBkVXl3YTBuQnJUakxIcUcxUUVmUk5kUXhvbUlJY25nU2F2b2pUbzBBX04xWTR2VHE0MDFGdlA5QUQyOHFOVktwTTRNeEM0T3hyV3JwMlDSAeQBQVVfeXFMUE1UTHhpOW93T0V2R2JOTHlaTkIxNnc4dWJETnQ0SDFsWGZMeHM0aEczSFJpNHFMNTFGenpmRzM1RGpWV0g0dTNnWHQzci1PM09lS1Rha0FFanF4ZW9nUnB3ODRUOE96SkEzbnN1SFhCV2RGS2RsREVWeElNc2EwektSQm94X1VEc25RelRtVkQwR1kzZ0ZwZFV5d2EwbkJyVGpMSHFHMVFFZlJOZFF4b21JSWNuZ1Nhdm9qVG8wQV9OMVk0dlRxNDAxRnZQOUFEMjhxTlZLcE00TXhDNE94cldycDJQ?oc=5)
+
+---
 
 ### [José Miguel Láinez recommande de maintenir les routines de repas et de sommeil pour éviter les migraines à Noël](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUGdFQ3V6YmNxUy1sM1NBY1FkNzZ4UkU5ODBZdTBnOE1xc2pFcGdCSkhOdHI1TkphYml0a1JyaEZoM1V3RU4xd2ppcVFhSU9ReHphVDRiUjNmYmpmWW96VzQ3YzkzaFpZd1JYUlo1NTVDd3hUT1hocFBrZXRLNlhNaFpWcS1XeHpyZXdJUkFoN09nc0FPU0pUUUY0Qjc5Y0Z3X2lGOGVyaWVRSWh4UlBvZWZPekFseTZHRHc1ZTRJcGF5cC1ESWROYzUxZFRSd2dsZnlscFBObURXVDZPZldR0gHkAUFVX3lxTFBNVEx4aTlvd09FdkdiTkx5Wk5CMTZ3OHViRE50NEgxbFhmTHhzNGhHM0hSaTRxTDUxRnp6ZkczNURqVldINHUzZ1h0M3ItTzNPZUtUYWtBRWpxeGVvZ1Jwdzg0VDhPekpBM25zdUhYQldkRktkbERFVnhJTXNhMHpLUkJveF9VRHNuUXpUbVZEMEdZM2dGcGRVeXdhMG5CclRqTEhxRzFRRWZSTmRReG9tSUljbmdTYXZvalRvMEFfTjFZNHZUcTQwMUZ2UDlBRDI4cU5WS3BNNE14QzRPeHJXcnAyUA?oc=5)
 
@@ -76,16 +116,6 @@ Source: [TF1 Info](https://news.google.com/rss/articles/CBMitAFBVV95cUxPRWEwMDlJ
 <span class="news-basis">Lien: “migraines” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L2)</span>
 
 Source: [RMC](https://news.google.com/rss/articles/CBMiigJBVV95cUxPT2RNdmZ5eTVZZDMtUHdxSWE3S0hUZ3JtckpfUVFucVpKZGNHMDM5UGxYWlRmQ0dWYnNPSkhoWmUxaUNyYWo5dFhtRGkzWXlXX1p0N01FQkItMXRIRk40S2FQeWFqNkY1aDhza0p0ZmRWSmlFMlFjcjFvM3h0ZTUyekZuQWJFRGdId09WTlJobWdRV1B3c002Mnp1dFltMmYtbVhfX1dZZk9URkJjMEZ3ZllLaWhfRVlvM1V3Um1hWXNSN3pyZXQ2a3lUa18zZnhGcUJXSHZvYkQ2dW9CSm01OXZBVDZRdS1zX3QwRVJGdDBWdmdNWEd1T2xKeDlwLTlDNnRYNnFsYnV1UQ?oc=5)
-
----
-
-### ["Cet espoir est porté par un laboratoire français" : ce nouveau traitement à base de toxine botulique pourrait soulager tous les types de migraines - TF1 Info](https://news.google.com/rss/articles/CBMikwJBVV95cUxPR1NieFRhcEl2d2NrbWM3SDRnV1liNG9rOTRsOHpxd2hYMHpGVEdiNDNZWFZJcFVUSHhDVG9LNlFHQ1BaajRMVHJUMHhtdDNCVXpHV1k3LTZwZE8wWjRna19MLWFwczN5dUR3Vms4eTRPc0F3RjB2Z2swR0NZazJLblY2ZHZfaWgtTThQVklINHI0OG5NNlBaVXVXRV8yTjBHdWJFRW5pX240cTM2YXBIWm9wWDcwN3JvSnR6NUJEWF83MWwwTXl1TzNPODRSbjdpRmF0amZuX2NwWE5YZG0tdVJnQnA3SlNBQThWSFhkUVA5c21sTFhsQWdfRk9Rc0dsUTd3RWpubWEzejNtTkUwVk4ySQ?oc=5)
-
-2026-12-13 <span class="news-indication-tag">migraines</span>
-
-<span class="news-basis">Lien: “migraines” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L2)</span>
-
-Source: [TF1 Info](https://news.google.com/rss/articles/CBMikwJBVV95cUxPR1NieFRhcEl2d2NrbWM3SDRnV1liNG9rOTRsOHpxd2hYMHpGVEdiNDNZWFZJcFVUSHhDVG9LNlFHQ1BaajRMVHJUMHhtdDNCVXpHV1k3LTZwZE8wWjRna19MLWFwczN5dUR3Vms4eTRPc0F3RjB2Z2swR0NZazJLblY2ZHZfaWgtTThQVklINHI0OG5NNlBaVXVXRV8yTjBHdWJFRW5pX240cTM2YXBIWm9wWDcwN3JvSnR6NUJEWF83MWwwTXl1TzNPODRSbjdpRmF0amZuX2NwWE5YZG0tdVJnQnA3SlNBQThWSFhkUVA5c21sTFhsQWdfRk9Rc0dsUTd3RWpubWEzejNtTkUwVk4ySQ?oc=5)
 
 ---
 

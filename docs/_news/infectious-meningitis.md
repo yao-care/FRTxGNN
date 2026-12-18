@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur méningite (infectious meningitis)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur méningite (infectious meningitis). 34 articles, 1 médicaments associés."
+description: "Actualités santé sur méningite (infectious meningitis). 35 articles, 1 médicaments associés."
 permalink: /news/infectious-meningitis/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # Actualités sur méningite (infectious meningitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent méningite (infectious meningitis) ?">
-<strong>méningite (infectious meningitis)</strong> compte actuellement <strong>34 articles d’actualité</strong> et 1 médicaments associés.
+<strong>méningite (infectious meningitis)</strong> compte actuellement <strong>35 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;méningite&nb
 </ul>
 </div>
 
-## Actualités associées (34)
+## Actualités associées (35)
+
+### [Infections nosocomiales au CHU de Nantes : un troisième cas de méningite déclaré chez un nouveau-né, la direction aux abonnés absents](https://news.google.com/rss/articles/CBMiqAJBVV95cUxNTUI5cFh0ZGhKOHhGV256RlNuLWtFYl9TOXZBYVdyTVZmSVBUNUpRUGdEN3E1aFhhcHphWFVlZ1JpbUp2SWYzSmpQbkJFR0s4djhmYWRmM21XSmFiRUIzNXd2bmVEeGQ5TlBUWFBGYUl0SDVhSjJHeVFDYzFJeHRfdU5fX3pvVE9EY3pISFB3Sk5JdV9ERXFabEh5a08zSTBBTUo4M2I0VEZqdXRiYUxaSlRyM0JpOUhxX3BRbzRxRkZaUXdOOE9Td2NnclhQVWlNU3M3UUpVTTZ2aEdSZ3Y5dmFoTlBobXV3VncwQWFMZ1Z2VkVXbE5sOEpEWWpkUTdjMlN2bmNpNXZCTW1KMFNCemhJMmoxLWV2dnJ3NGludXZBdl9OMTU5TA?oc=5)
+
+2026-12-18
+
+Source: [Ouest-France](https://news.google.com/rss/articles/CBMiqAJBVV95cUxNTUI5cFh0ZGhKOHhGV256RlNuLWtFYl9TOXZBYVdyTVZmSVBUNUpRUGdEN3E1aFhhcHphWFVlZ1JpbUp2SWYzSmpQbkJFR0s4djhmYWRmM21XSmFiRUIzNXd2bmVEeGQ5TlBUWFBGYUl0SDVhSjJHeVFDYzFJeHRfdU5fX3pvVE9EY3pISFB3Sk5JdV9ERXFabEh5a08zSTBBTUo4M2I0VEZqdXRiYUxaSlRyM0JpOUhxX3BRbzRxRkZaUXdOOE9Td2NnclhQVWlNU3M3UUpVTTZ2aEdSZ3Y5dmFoTlBobXV3VncwQWFMZ1Z2VkVXbE5sOEpEWWpkUTdjMlN2bmNpNXZCTW1KMFNCemhJMmoxLWV2dnJ3NGludXZBdl9OMTU5TA?oc=5)
+
+---
+
+### [L'OMS met en garde contre la propagation de la méningite à Gaza, sur fond de pénurie d'équipements de laboratoire - وكالة سبأ](https://news.google.com/rss/articles/CBMiT0FVX3lxTE94c3R0cGZVUXJCSThSY09OMTY1V0w3ekgwN3NFUF9zNFpaaFRaTFV0R3F1enlMYnh5VFl0RV9yWU5DRVFhX1psX09HQ3haYVE?oc=5)
+
+2026-12-17
+
+Source: [وكالة سبأ](https://news.google.com/rss/articles/CBMiT0FVX3lxTE94c3R0cGZVUXJCSThSY09OMTY1V0w3ekgwN3NFUF9zNFpaaFRaTFV0R3F1enlMYnh5VFl0RV9yWU5DRVFhX1psX09HQ3haYVE?oc=5)
+
+---
 
 ### [Un homme de 65 ans est atteint de méningite tuberculeuse ; les médecins mettent en garde contre les signes à ne pas ignorer.](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQkZGS0ctU25FUE5DT1RNanlnSExWME85OW5QOS1KVDVJWkgyQzFweW5zU0tTRTJCenJIYTEyUHp2UkJaNHgxR0ZlTlBHOFU4R3c4M3d4aFFiV0VXMVlEVDZhaTJaRmlUOThnTjdranh6bG1HR1AzcXZYdVhZVzZKaEhjaG56aXZlUWs3ZklCZkVpRENWZWpqaUpjS0lXRkphU21QbER6M2d1QQ?oc=5)
 
@@ -181,14 +197,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxNQU5IeU
 2026-12-06
 
 Source: [Foro3D](https://news.google.com/rss/articles/CBMisAFBVV95cUxPRk5HWXFUcFk0OGttNjFsLVlhR3hQTU9kVUxyaDhvRGlmbE9jenMyd3dlSnRYc2RpMnNWQ0xTaVYzOHROOTh5RzF6RUFKWkJEdVkxVUdtWGZiZlpBZjFqMElRRVUtLWJ1U3BPOFdjOWFOQ3g2T1pWOWNWYVRSSFVPR0VCc3p2NnJMMUR1SWtzN2d6U0FmbFBFNFI3bF9hbkpTY2RDWTdUVjFVa09HNDN1UQ?oc=5)
-
----
-
-### [L'OMS met en garde contre la propagation de la méningite à Gaza, sur fond de pénurie d'équipements de laboratoire - وكالة سبأ](https://news.google.com/rss/articles/CBMiT0FVX3lxTE94c3R0cGZVUXJCSThSY09OMTY1V0w3ekgwN3NFUF9zNFpaaFRaTFV0R3F1enlMYnh5VFl0RV9yWU5DRVFhX1psX09HQ3haYVE?oc=5)
-
-2026-12-05
-
-Source: [وكالة سبأ](https://news.google.com/rss/articles/CBMiT0FVX3lxTE94c3R0cGZVUXJCSThSY09OMTY1V0w3ekgwN3NFUF9zNFpaaFRaTFV0R3F1enlMYnh5VFl0RV9yWU5DRVFhX1psX09HQ3haYVE?oc=5)
 
 ---
 

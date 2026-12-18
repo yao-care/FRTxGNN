@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur mélancolie (melancholia)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur mélancolie (melancholia). 7 articles, 1 médicaments associés."
+description: "Actualités santé sur mélancolie (melancholia). 8 articles, 1 médicaments associés."
 permalink: /news/melancholia/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Actualités sur mélancolie (melancholia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent mélancolie (melancholia) ?">
-<strong>mélancolie (melancholia)</strong> compte actuellement <strong>7 articles d’actualité</strong> et 1 médicaments associés.
+<strong>mélancolie (melancholia)</strong> compte actuellement <strong>8 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;mélancolie&n
 </ul>
 </div>
 
-## Actualités associées (7)
+## Actualités associées (8)
+
+### [«Sabr»: Zamdane, la mélancolie en héritage](https://news.google.com/rss/articles/CBMijwFBVV95cUxNeUlDbHloU2c1R2ZhQzRxbUVQOW0zdGc0QWRibnBBZkxkcEVmLVFyMDYzUjJEOHNTZDY3U3VzT0lNWFBlNG14dWZfN3U4TkZZR2dXQVpXVi1fSzd6cWVzTndxbWIzVW9SZDRQMlphaS16NGo0VGdGWTRpYzV1VzlBTEk4OC1memdYUy1hNmMwVQ?oc=5)
+
+2026-12-18
+
+Source: [RFI](https://news.google.com/rss/articles/CBMijwFBVV95cUxNeUlDbHloU2c1R2ZhQzRxbUVQOW0zdGc0QWRibnBBZkxkcEVmLVFyMDYzUjJEOHNTZDY3U3VzT0lNWFBlNG14dWZfN3U4TkZZR2dXQVpXVi1fSzd6cWVzTndxbWIzVW9SZDRQMlphaS16NGo0VGdGWTRpYzV1VzlBTEk4OC1memdYUy1hNmMwVQ?oc=5)
+
+---
 
 ### [Mikaîl Aslan, la mélancolie combative du chant d'Anatolie](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPekhyRXRiRTBRcXd6aC1tcGhiTHFEZ3hBU0lnOXhTemtGVGJjUF9BQ01LNG11VlVRV3ZOT3RqQWZia2FwZUZuZXo0cW84QWo3NHROeGRJVWEzLS12WnBqTGVQODFIWGlEeWhEaWVlVjZ1cm9ORkdoOGM0SW90b1o5R3hpYjlCLUlJN3pHdzZNYkZzNFlHSkFTMHd5ZERkUmJPSkJacEJ4Vl9QSHFnNkhUamVNT0Jid1dRSnlHa1c2VnBteVk?oc=5)
 

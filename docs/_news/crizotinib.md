@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Crizotinib. 9 indications prédites."
 permalink: /news/crizotinib/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-18
 ---
 
 # Actualités sur Crizotinib
@@ -45,7 +45,7 @@ Cette page associe les indications prédites par l’IA pour Crizotinib aux dern
 
 ### [IDEAYA Biosciences annonce l'acceptation par la FDA de sa demande d'autorisation de mise sur le marché pour le darovasertib en association avec le crizotinib chez les patients atteints de mélanome uvéal métastatique - AIM at Melanoma Foundation](https://news.google.com/rss/articles/CBMiigNBVV95cUxNc1dqSnFOY0xaMWJZMnJueGpmeENBX1VBWkFPTkt1eWhpREtsMzdldFNNTUJUSy1hUUswRnFLMnpMZEZpYm9vbVU4cTdZMzU5U1pqV3FxTHpEalZENXBzSGhETjk0MDBGU3NRYTV0ajJOTmc0UnE3Q2tmdENQeENybGF5UHFsM2lrVFhmQThOWkl5SzlOdWtOb2V5REE5dnNQRFhxWm9od1RaTVRqOXhqQV9QQl9lclRmd2VwU0ZHc04zczhwLVZiNFAyM2h3WkhTN3F0MW1jcmxWM0p3ZEY1ZE9IMS1ja1pTOHlycnZoTzhFbFBzNS1NbEJ2dkVnUkcyT0V2dEI3SUNyQ3Z2MVE1MV9uUktMV3pTSV95eDZ6bkcwUHRGQUh6YVVKQW5BT0w1a2YwcGdBSW9odHNxNnAyc1p6MDJMQk9xU052SkZpOFJPbDgxNzV1cnlxSUlyV1p0Ql91b1Frdl9JdDB1NUtHT2llMUpmM1gyX3plWUtTQ3JXWHpyWmprVnpn?oc=5)
 
-2026-12-04 <span class="news-drug-tag">Crizotinib</span> <span class="news-indication-tag">melanoma</span>
+2026-12-17 <span class="news-drug-tag">Crizotinib</span> <span class="news-indication-tag">melanoma</span>
 
 <span class="news-basis">Lien: “crizotinib” → l'article mentionne ce médicament</span>
 
