@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Maraviroc. 10 indications prédites."
 permalink: /news/maraviroc/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-18
 ---
 
 # Actualités sur Maraviroc
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Maraviroc ?">
-<strong>Maraviroc</strong> compte actuellement <strong>6 articles d’actualité</strong> et 10 indications prédites.
+<strong>Maraviroc</strong> compte actuellement <strong>12 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,67 @@ Cette page associe les indications prédites par l’IA pour Maraviroc aux derni
 <p><a href="{{ '/drugs/maraviroc/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (6)
+## Actualités associées (12)
+
+### [Rides, acné, bonne mine: les masques LED sont en vogue, mais sont-ils vraiment efficaces?](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPazJEeXppTy13aXJJNkNqQ3EydmxwYVdIX3Z2akdLNWE1SlNXMnBGZHZpSUhxOTlaNldpS0JPZ25TR3FQTjBTMHZudGxrbnd6MWsxTGIwWlJzMzdnU1M3TFJXQU96U0swSWNNbnlac0I0OG9DZzliVWFmeXFxLVNfenp0a243ZnBaazNoaWQxckRGT2ZhbEM0amNiakV5M0o0WVNvNlZLM2U5TVFZZHFnTlZOcVZRakVmSnotSVRWUVlBdUhESzR5b1lQUjNLT2k5TEowWFlReUp5Y2hnUHpodHVwclU4TGNlUGdSeVRSamEzRVI2WkE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Acné</span>
+
+<span class="news-basis">Lien: “Acné” → indication prédite «&nbsp;Acné (acne (disease))&nbsp;» (L5)</span>
+
+Source: [BFM](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPazJEeXppTy13aXJJNkNqQ3EydmxwYVdIX3Z2akdLNWE1SlNXMnBGZHZpSUhxOTlaNldpS0JPZ25TR3FQTjBTMHZudGxrbnd6MWsxTGIwWlJzMzdnU1M3TFJXQU96U0swSWNNbnlac0I0OG9DZzliVWFmeXFxLVNfenp0a243ZnBaazNoaWQxckRGT2ZhbEM0amNiakV5M0o0WVNvNlZLM2U5TVFZZHFnTlZOcVZRakVmSnotSVRWUVlBdUhESzR5b1lQUjNLT2k5TEowWFlReUp5Y2hnUHpodHVwclU4TGNlUGdSeVRSamEzRVI2WkE?oc=5)
+
+---
+
+### [«Pimple patches», ces pansements qui mettent des étoiles plein la tête et «romantisent» l’acné](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQT29FZ0tTVjczYWQ3c0lYWldnWlZNa1o3dl9INC1SU2w0eUphNGdVcVpZbEVXZHU4UDZkM1cxeE5iUXJ5c3E5c1pRWjRfc3I5Vl96V2hJQmx0VTZ1N2p2cm44QlAwVzNPSm9kNF9NYWE2UW82Qm94dWRtTk1rT1NrRnpidHlvSDZpcUktWEV1Z3pPWG1TU2Itb29uaWFOcThuSHZUQno4QVJMZk1pQm9vTFN5ci1PY0lObjhUSFFDNGJqaERjSUhTYjA4cURqQ1l4WGt4c2U0TWZBX19wU1doVmtOWW90VE8wSnd2QkdrQWNDa2E4c3BZLXR1dllnZw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Acné</span>
+
+<span class="news-basis">Lien: “Acné” → indication prédite «&nbsp;Acné (acne (disease))&nbsp;» (L5)</span>
+
+Source: [Libération](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQT29FZ0tTVjczYWQ3c0lYWldnWlZNa1o3dl9INC1SU2w0eUphNGdVcVpZbEVXZHU4UDZkM1cxeE5iUXJ5c3E5c1pRWjRfc3I5Vl96V2hJQmx0VTZ1N2p2cm44QlAwVzNPSm9kNF9NYWE2UW82Qm94dWRtTk1rT1NrRnpidHlvSDZpcUktWEV1Z3pPWG1TU2Itb29uaWFOcThuSHZUQno4QVJMZk1pQm9vTFN5ci1PY0lObjhUSFFDNGJqaERjSUhTYjA4cURqQ1l4WGt4c2U0TWZBX19wU1doVmtOWW90VE8wSnd2QkdrQWNDa2E4c3BZLXR1dllnZw?oc=5)
+
+---
+
+### [Croyant aux publicités pour des crèmes anti-acné à action rapide, la femme a dû consulter un médecin.](https://news.google.com/rss/articles/CBMingFBVV95cUxOZmZlZHlVdWtjdG9PQWk4eVliNGZtdGRrMFJSem1BaldVSmo0UVd5aWZtSGxoaGEtZWJzM05vZ3VLWWJmWW1mMGJDd2E0VnM2aVktakZxRmVQM29VbFFLMkp2NTlzYVdHNEY4ZzN4SVNwZTIyODg4Zl9scEtZZGZqTWFNMnIxdWlHYmF0OFN2WWRwS3UzRzUzZ05wb1BJdw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Acné</span>
+
+<span class="news-basis">Lien: “Acné” → indication prédite «&nbsp;Acné (acne (disease))&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxOZmZlZHlVdWtjdG9PQWk4eVliNGZtdGRrMFJSem1BaldVSmo0UVd5aWZtSGxoaGEtZWJzM05vZ3VLWWJmWW1mMGJDd2E0VnM2aVktakZxRmVQM29VbFFLMkp2NTlzYVdHNEY4ZzN4SVNwZTIyODg4Zl9scEtZZGZqTWFNMnIxdWlHYmF0OFN2WWRwS3UzRzUzZ05wb1BJdw?oc=5)
+
+---
+
+### [Acné : quand les influenceuses skin positive dédramatisent la situation - Marie Claire](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdmEtMmhuLVIxcURxcWd0SFloOXpQSHZmSzFlaXVxSlc1OHVJZkgzNzNWY0tpcWhCN0I0T0pRai1YUVZFMS1tWEhPWnFuZWdRMnlIdlJsVk9NZGRmcC1HX1ZCZC1WVEIxeWJHcHFlWG9qd1I3XzFDMnVPSWNUUWkzOURIUGw4R0RUVzVfNDVTWVRrOWhWbm5CSkhJMjBidkNUMXNHVmZpVm15dHg5Vm1CU2pkdzN1MHUyekpB?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Acné</span>
+
+<span class="news-basis">Lien: “Acné” → indication prédite «&nbsp;Acné (acne (disease))&nbsp;» (L5)</span>
+
+Source: [Marie Claire](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdmEtMmhuLVIxcURxcWd0SFloOXpQSHZmSzFlaXVxSlc1OHVJZkgzNzNWY0tpcWhCN0I0T0pRai1YUVZFMS1tWEhPWnFuZWdRMnlIdlJsVk9NZGRmcC1HX1ZCZC1WVEIxeWJHcHFlWG9qd1I3XzFDMnVPSWNUUWkzOURIUGw4R0RUVzVfNDVTWVRrOWhWbm5CSkhJMjBidkNUMXNHVmZpVm15dHg5Vm1CU2pkdzN1MHUyekpB?oc=5)
+
+---
+
+### [Acné et soleil : comment éviter les boutons après l'été ? - Marie Claire](https://news.google.com/rss/articles/CBMizwFBVV95cUxQdWg1dVNRVS1IbV9pckVzTW1aOFY4WG1iNV9QcG9FRXdvZ1pjcW9KeDdrUERxb0xVaUpxM3JoeUtHRDJPVHFTSC1ySm1TTnljakRoNG9ZUkNEU3J3TnJyb1VMZ203c3VHWXNqYUJPQkFWMUxXVmM0dnp0ZGFRa1IwMnpNX0ZEa1N6YVNxX3dPX0lZM1BvU1FWUFZlMnotcGI3bXlpY1BhSEhaZG1JdjdGMmRXVkdUZWFvQ3FiamNsRGpwcEtISkVhRjBSYThYX2c?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Acné</span>
+
+<span class="news-basis">Lien: “Acné” → indication prédite «&nbsp;Acné (acne (disease))&nbsp;» (L5)</span>
+
+Source: [Marie Claire](https://news.google.com/rss/articles/CBMizwFBVV95cUxQdWg1dVNRVS1IbV9pckVzTW1aOFY4WG1iNV9QcG9FRXdvZ1pjcW9KeDdrUERxb0xVaUpxM3JoeUtHRDJPVHFTSC1ySm1TTnljakRoNG9ZUkNEU3J3TnJyb1VMZ203c3VHWXNqYUJPQkFWMUxXVmM0dnp0ZGFRa1IwMnpNX0ZEa1N6YVNxX3dPX0lZM1BvU1FWUFZlMnotcGI3bXlpY1BhSEhaZG1JdjdGMmRXVkdUZWFvQ3FiamNsRGpwcEtISkVhRjBSYThYX2c?oc=5)
+
+---
+
+### [Il réduit les rougeurs et l’acné en quelques semaines : ce masque LED CryoGlow Shark est viral sur les réseaux en décembre - Le Parisien](https://news.google.com/rss/articles/CBMiwgJBVV95cUxNdF9EUmpMSlJjcXRPWmxYWmtVR2VMZ2JsNUZCczVCT3E0T1c1bzZ5aVZzYWp4Ni1venE2UkNWdndoenpmY3cycWtqV0libnZOeFhJMWd4Z2o4NVJ3RzJsOTFRcG1RZkRxUFVzZEZyMkhkZWV4eE4zVmtfYlRyR3cyZFM4cVFYck1oNW1iX1ZjYUYwQkFqMzZLRUlyTjFKX2tXdDBiZVYwY0NxZEVkQ0V0ZGl1cGhmS3hLeTd2WVYzMVBNRXZ6X19NQ0hzY0x2WDRXdVh4bGhPTnZMWnNXOWVaQ3pGSFExNUdwUl9lUVVkRU8zVDBSeWNURkJvdFNnc2tHT0NBeklLeWttZmJoUHJPV2dHRkpVTjUxUVRkUnpDVzlDSXFWNkg4Q1M2NWIyb2VWbXQ0cHA3SUJiYkdBSzJIWnhR?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Acné</span>
+
+<span class="news-basis">Lien: “Acné” → indication prédite «&nbsp;Acné (acne (disease))&nbsp;» (L5)</span>
+
+Source: [Le Parisien](https://news.google.com/rss/articles/CBMiwgJBVV95cUxNdF9EUmpMSlJjcXRPWmxYWmtVR2VMZ2JsNUZCczVCT3E0T1c1bzZ5aVZzYWp4Ni1venE2UkNWdndoenpmY3cycWtqV0libnZOeFhJMWd4Z2o4NVJ3RzJsOTFRcG1RZkRxUFVzZEZyMkhkZWV4eE4zVmtfYlRyR3cyZFM4cVFYck1oNW1iX1ZjYUYwQkFqMzZLRUlyTjFKX2tXdDBiZVYwY0NxZEVkQ0V0ZGl1cGhmS3hLeTd2WVYzMVBNRXZ6X19NQ0hzY0x2WDRXdVh4bGhPTnZMWnNXOWVaQ3pGSFExNUdwUl9lUVVkRU8zVDBSeWNURkJvdFNnc2tHT0NBeklLeWttZmJoUHJPV2dHRkpVTjUxUVRkUnpDVzlDSXFWNkg4Q1M2NWIyb2VWbXQ0cHA3SUJiYkdBSzJIWnhR?oc=5)
+
+---
 
 ### [Spironolactone pour l'acné ou les cheveux : sans ordonnance, hors AMM, danger et vidéos des réseaux sociaux, ce que dit la loi (2026) - Hassan KOHEN](https://news.google.com/rss/articles/CBMirwFBVV95cUxPR3J0RW5zMjBNdUxVMVNvTjl4MkhLZUVPX1oybmU1NkpWNUE2dVpsd0poa1drbXFDa1R0WnhoZWxlWnJDV0FZb1RiMUJET25WVmY4MDg1YU5pV3piWjlyY3BVYUpMU1BCNGdJOVZLVVJabl9rSy1QQmJLZ05UR2NCeVNmTjI3d2lmellJTEVJRzRHeExDQjFhLWZRRTlubVNKN1owUGY1d1p5T2liUW9J?oc=5)
 

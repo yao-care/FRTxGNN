@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Salbutamol. 8 indications prédites."
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # Actualités sur Salbutamol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Salbutamol ?">
-<strong>Salbutamol</strong> compte actuellement <strong>13 articles d’actualité</strong> et 8 indications prédites.
+<strong>Salbutamol</strong> compte actuellement <strong>14 articles d’actualité</strong> et 8 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Cette page associe les indications prédites par l’IA pour Salbutamol aux dern
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (13)
+## Actualités associées (14)
+
+### [Le dommage dans la couche protectrice des vaisseaux sanguins ouvre des voies face à l’anaphylaxie](https://news.google.com/rss/articles/CBMizAFBVV95cUxPWnRZWnlhWlU5ay1iXzUzVWFPUUxvcUV0ei1iU1VLaTlwSVdJR1BBT29BOTk2V0FPNTJfVkJXWElJRDBvUDJzVjhtVU5DTmFjOS1RMDNFVlNVNHM4UTc5OE5vV0ozS3hUQWtoejg2TW1FZW9kNnFlMFFDXzJOQ0YxV1Z3cDc5SjcyekhZQ0tDUjFySWhmQVJ2WTkwUG1wS0RVM1pDbm5xR1BZZGJodzluNFg2RFRxcTlmTU5GdTVtOWZ5WTFDbzc3dkhfWU3SAdIBQVVfeXFMTlJHSjZGYkZDbWMyZFA5Nl93WEVpaHhyTWlVVmptQUI3M3BjVmdINUdCOGtnaUkyUERlNGdGNVd3bXpZRW15OUZmOG84ZDVxZ3RCWXFhNTllTEU2dk84Tk9DVmR3SGJFYk8zQWdFUm41WjloQzBOWGE4S2ZKVzdZTDk0c1NTeUZlZkNUTjZoakxpQm1XVUJrNEZXYTh1OW9VSzhES0JsREk0cVQ5X3JqYjR0TkY0dXU1cGdRQ2tlU1BOYmd1Umt3eWtQQmFDTW5GN3lB?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Anaphylaxie</span>
+
+<span class="news-basis">Lien: “Anaphylaxie” → indication prédite «&nbsp;Anaphylaxie (anaphylaxis)&nbsp;» (L5)</span>
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMizAFBVV95cUxPWnRZWnlhWlU5ay1iXzUzVWFPUUxvcUV0ei1iU1VLaTlwSVdJR1BBT29BOTk2V0FPNTJfVkJXWElJRDBvUDJzVjhtVU5DTmFjOS1RMDNFVlNVNHM4UTc5OE5vV0ozS3hUQWtoejg2TW1FZW9kNnFlMFFDXzJOQ0YxV1Z3cDc5SjcyekhZQ0tDUjFySWhmQVJ2WTkwUG1wS0RVM1pDbm5xR1BZZGJodzluNFg2RFRxcTlmTU5GdTVtOWZ5WTFDbzc3dkhfWU3SAdIBQVVfeXFMTlJHSjZGYkZDbWMyZFA5Nl93WEVpaHhyTWlVVmptQUI3M3BjVmdINUdCOGtnaUkyUERlNGdGNVd3bXpZRW15OUZmOG84ZDVxZ3RCWXFhNTllTEU2dk84Tk9DVmR3SGJFYk8zQWdFUm41WjloQzBOWGE4S2ZKVzdZTDk0c1NTeUZlZkNUTjZoakxpQm1XVUJrNEZXYTh1OW9VSzhES0JsREk0cVQ5X3JqYjR0TkY0dXU1cGdRQ2tlU1BOYmd1Umt3eWtQQmFDTW5GN3lB?oc=5)
+
+---
 
 ### [Une piqûre d'abeille a provoqué un choc anaphylactique chez un homme de 91 ans.](https://news.google.com/rss/articles/CBMif0FVX3lxTE1VWHFJX1BRRHFwLXVhUFBYQ1p1cWRXUHRyTEY1T1hfN3VZcWc0SjJhUFBJT1ZWT3o5azhpeGl4UkpHVTV3MGxqeW13SFc1QUlsR3BwMkc0V1F3WG1BMFZsWFphbFV6bHNuZnVEd3VfRWpaLVdoSDFJTFpHVWVvbTQ?oc=5)
 

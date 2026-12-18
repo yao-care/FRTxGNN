@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Actualités sur choc anaphylactique (anaphylaxis)"
+title: "Actualités sur Anaphylaxie (anaphylaxis)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur choc anaphylactique (anaphylaxis). 4 articles, 5 médicaments associés."
+description: "Actualités santé sur Anaphylaxie (anaphylaxis). 5 articles, 5 médicaments associés."
 permalink: /news/anaphylaxis/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
-# Actualités sur choc anaphylactique (anaphylaxis)
+# Actualités sur Anaphylaxie (anaphylaxis)
 
 [← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Quelles actualités concernent choc anaphylactique (anaphylaxis) ?">
-<strong>choc anaphylactique (anaphylaxis)</strong> compte actuellement <strong>4 articles d’actualité</strong> et 5 médicaments associés.
+<p class="key-answer" data-question="Quelles actualités concernent Anaphylaxie (anaphylaxis) ?">
+<strong>Anaphylaxie (anaphylaxis)</strong> compte actuellement <strong>5 articles d’actualité</strong> et 5 médicaments associés.
 </p>
 
 <div class="key-takeaway">
-Cette page rassemble les dernières actualités santé sur «&nbsp;choc anaphylactique&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
+Cette page rassemble les dernières actualités santé sur «&nbsp;Anaphylaxie&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
 </div>
 
 <div class="related-drugs-card">
@@ -34,7 +34,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;choc anaphyla
 </ul>
 </div>
 
-## Actualités associées (4)
+## Actualités associées (5)
+
+### [Le dommage dans la couche protectrice des vaisseaux sanguins ouvre des voies face à l’anaphylaxie](https://news.google.com/rss/articles/CBMizAFBVV95cUxPWnRZWnlhWlU5ay1iXzUzVWFPUUxvcUV0ei1iU1VLaTlwSVdJR1BBT29BOTk2V0FPNTJfVkJXWElJRDBvUDJzVjhtVU5DTmFjOS1RMDNFVlNVNHM4UTc5OE5vV0ozS3hUQWtoejg2TW1FZW9kNnFlMFFDXzJOQ0YxV1Z3cDc5SjcyekhZQ0tDUjFySWhmQVJ2WTkwUG1wS0RVM1pDbm5xR1BZZGJodzluNFg2RFRxcTlmTU5GdTVtOWZ5WTFDbzc3dkhfWU3SAdIBQVVfeXFMTlJHSjZGYkZDbWMyZFA5Nl93WEVpaHhyTWlVVmptQUI3M3BjVmdINUdCOGtnaUkyUERlNGdGNVd3bXpZRW15OUZmOG84ZDVxZ3RCWXFhNTllTEU2dk84Tk9DVmR3SGJFYk8zQWdFUm41WjloQzBOWGE4S2ZKVzdZTDk0c1NTeUZlZkNUTjZoakxpQm1XVUJrNEZXYTh1OW9VSzhES0JsREk0cVQ5X3JqYjR0TkY0dXU1cGdRQ2tlU1BOYmd1Umt3eWtQQmFDTW5GN3lB?oc=5)
+
+2026-12-17
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMizAFBVV95cUxPWnRZWnlhWlU5ay1iXzUzVWFPUUxvcUV0ei1iU1VLaTlwSVdJR1BBT29BOTk2V0FPNTJfVkJXWElJRDBvUDJzVjhtVU5DTmFjOS1RMDNFVlNVNHM4UTc5OE5vV0ozS3hUQWtoejg2TW1FZW9kNnFlMFFDXzJOQ0YxV1Z3cDc5SjcyekhZQ0tDUjFySWhmQVJ2WTkwUG1wS0RVM1pDbm5xR1BZZGJodzluNFg2RFRxcTlmTU5GdTVtOWZ5WTFDbzc3dkhfWU3SAdIBQVVfeXFMTlJHSjZGYkZDbWMyZFA5Nl93WEVpaHhyTWlVVmptQUI3M3BjVmdINUdCOGtnaUkyUERlNGdGNVd3bXpZRW15OUZmOG84ZDVxZ3RCWXFhNTllTEU2dk84Tk9DVmR3SGJFYk8zQWdFUm41WjloQzBOWGE4S2ZKVzdZTDk0c1NTeUZlZkNUTjZoakxpQm1XVUJrNEZXYTh1OW9VSzhES0JsREk0cVQ5X3JqYjR0TkY0dXU1cGdRQ2tlU1BOYmd1Umt3eWtQQmFDTW5GN3lB?oc=5)
+
+---
 
 ### [Une piqûre d'abeille a provoqué un choc anaphylactique chez un homme de 91 ans.](https://news.google.com/rss/articles/CBMif0FVX3lxTE1VWHFJX1BRRHFwLXVhUFBYQ1p1cWRXUHRyTEY1T1hfN3VZcWc0SjJhUFBJT1ZWT3o5azhpeGl4UkpHVTV3MGxqeW13SFc1QUlsR3BwMkc0V1F3WG1BMFZsWFphbFV6bHNuZnVEd3VfRWpaLVdoSDFJTFpHVWVvbTQ?oc=5)
 

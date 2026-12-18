@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Norepinephrine. 3 indications prédites."
 permalink: /news/norepinephrine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Actualités sur Norepinephrine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Norepinephrine ?">
-<strong>Norepinephrine</strong> compte actuellement <strong>12 articles d’actualité</strong> et 3 indications prédites.
+<strong>Norepinephrine</strong> compte actuellement <strong>13 articles d’actualité</strong> et 3 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ Cette page associe les indications prédites par l’IA pour Norepinephrine aux 
 <p><a href="{{ '/drugs/norepinephrine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (12)
+## Actualités associées (13)
 
 ### [La BPCO, une maladie sournoise qui asphyxie ses victimes - Marie Claire](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeVlMbjdMNzlnWE1wdXRKM1B2NWNla082bzgtSXRzRXRXa1EyS05zOUlXUmk2UHFycU05cl9aX0o0LUt4bV91RmFYdlZnWFRYcDdUaldybzlyZ1Zya0ZHUk8ya3pfTmdVdDFsNFpaWURqY1pYNkRGUWFRNDJpck03X3F0ZF9KOEFSVVhmZTYxOTlkT3laUkdncEZGVnBCQ1hpMTRPdmhrYThvNHFXRW5mbzFzc0hkem85SVhlamtIRnVjSms?oc=5)
 
@@ -44,6 +44,16 @@ Cette page associe les indications prédites par l’IA pour Norepinephrine aux 
 <span class="news-basis">Lien: “BPCO” → indication prédite «&nbsp;Maladie pulmonaire obstructive (obstructive lung disease)&nbsp;» (L4)</span>
 
 Source: [Marie Claire](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeVlMbjdMNzlnWE1wdXRKM1B2NWNla082bzgtSXRzRXRXa1EyS05zOUlXUmk2UHFycU05cl9aX0o0LUt4bV91RmFYdlZnWFRYcDdUaldybzlyZ1Zya0ZHUk8ya3pfTmdVdDFsNFpaWURqY1pYNkRGUWFRNDJpck03X3F0ZF9KOEFSVVhmZTYxOTlkT3laUkdncEZGVnBCQ1hpMTRPdmhrYThvNHFXRW5mbzFzc0hkem85SVhlamtIRnVjSms?oc=5)
+
+---
+
+### [Bronchopneumopathie chronique obstructive : un fardeau pour le système de santé et la société.](https://news.google.com/rss/articles/CBMimAFBVV95cUxPbjBLaXNoeXdxWl9wdmhtU3BZWVFwLXVaZ193SnAzOFlBNW9Od0NDTWZNLTRBb1RSZTlTaXUyOU5FbE9iUUEzVS1CYkpZWkkyUkZGcFhWZ1N6WmtGUkZjV2dQMzYtYUtLVDBULUpsWVZ0LVBodXpSaUtrQ3JBWVdzMnBiMWV6OWpqVllnVVdEUFhwMVB6TUhXLQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">bronchopneumopathie chronique obstructive</span>
+
+<span class="news-basis">Lien: “bronchopneumopathie chronique obstructive” → indication prédite «&nbsp;Maladie pulmonaire obstructive (obstructive lung disease)&nbsp;» (L4)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxPbjBLaXNoeXdxWl9wdmhtU3BZWVFwLXVaZ193SnAzOFlBNW9Od0NDTWZNLTRBb1RSZTlTaXUyOU5FbE9iUUEzVS1CYkpZWkkyUkZGcFhWZ1N6WmtGUkZjV2dQMzYtYUtLVDBULUpsWVZ0LVBodXpSaUtrQ3JBWVdzMnBiMWV6OWpqVllnVVdEUFhwMVB6TUhXLQ?oc=5)
 
 ---
 

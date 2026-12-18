@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur BPCO (obstructive lung disease)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur BPCO (obstructive lung disease). 12 articles, 2 médicaments associés."
+description: "Actualités santé sur BPCO (obstructive lung disease). 13 articles, 2 médicaments associés."
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Actualités sur BPCO (obstructive lung disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent BPCO (obstructive lung disease) ?">
-<strong>BPCO (obstructive lung disease)</strong> compte actuellement <strong>12 articles d’actualité</strong> et 2 médicaments associés.
+<strong>BPCO (obstructive lung disease)</strong> compte actuellement <strong>13 articles d’actualité</strong> et 2 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,21 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;BPCO&nbsp;» 
 </ul>
 </div>
 
-## Actualités associées (12)
+## Actualités associées (13)
 
 ### [La BPCO, une maladie sournoise qui asphyxie ses victimes - Marie Claire](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeVlMbjdMNzlnWE1wdXRKM1B2NWNla082bzgtSXRzRXRXa1EyS05zOUlXUmk2UHFycU05cl9aX0o0LUt4bV91RmFYdlZnWFRYcDdUaldybzlyZ1Zya0ZHUk8ya3pfTmdVdDFsNFpaWURqY1pYNkRGUWFRNDJpck03X3F0ZF9KOEFSVVhmZTYxOTlkT3laUkdncEZGVnBCQ1hpMTRPdmhrYThvNHFXRW5mbzFzc0hkem85SVhlamtIRnVjSms?oc=5)
 
 2026-12-15
 
 Source: [Marie Claire](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeVlMbjdMNzlnWE1wdXRKM1B2NWNla082bzgtSXRzRXRXa1EyS05zOUlXUmk2UHFycU05cl9aX0o0LUt4bV91RmFYdlZnWFRYcDdUaldybzlyZ1Zya0ZHUk8ya3pfTmdVdDFsNFpaWURqY1pYNkRGUWFRNDJpck03X3F0ZF9KOEFSVVhmZTYxOTlkT3laUkdncEZGVnBCQ1hpMTRPdmhrYThvNHFXRW5mbzFzc0hkem85SVhlamtIRnVjSms?oc=5)
+
+---
+
+### [Bronchopneumopathie chronique obstructive : un fardeau pour le système de santé et la société.](https://news.google.com/rss/articles/CBMimAFBVV95cUxPbjBLaXNoeXdxWl9wdmhtU3BZWVFwLXVaZ193SnAzOFlBNW9Od0NDTWZNLTRBb1RSZTlTaXUyOU5FbE9iUUEzVS1CYkpZWkkyUkZGcFhWZ1N6WmtGUkZjV2dQMzYtYUtLVDBULUpsWVZ0LVBodXpSaUtrQ3JBWVdzMnBiMWV6OWpqVllnVVdEUFhwMVB6TUhXLQ?oc=5)
+
+2026-12-15
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxPbjBLaXNoeXdxWl9wdmhtU3BZWVFwLXVaZ193SnAzOFlBNW9Od0NDTWZNLTRBb1RSZTlTaXUyOU5FbE9iUUEzVS1CYkpZWkkyUkZGcFhWZ1N6WmtGUkZjV2dQMzYtYUtLVDBULUpsWVZ0LVBodXpSaUtrQ3JBWVdzMnBiMWV6OWpqVllnVVdEUFhwMVB6TUhXLQ?oc=5)
 
 ---
 
