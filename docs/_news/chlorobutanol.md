@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Chlorobutanol. 9 indications prédites."
 permalink: /news/chlorobutanol/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Actualités sur Chlorobutanol
@@ -43,6 +43,36 @@ Cette page associe les indications prédites par l’IA pour Chlorobutanol aux d
 
 ## Actualités associées (50)
 
+### [Actualité | Risques radiologiques des enfants dans les mines : l’alerte de Félix Tshisekedi face à l’impuissance des projets sur le terrain](https://news.google.com/rss/articles/CBMijwJBVV95cUxPT2Q3R1lzM0lwaV95VTlYTk9SU2JVZGZzS2ZHQnNtQjZlV2NGZTdtbWxZZEZZNVpJQTVYZEhkaEk3UGNDWGFadm9Sc3dGVnV4T2JvV2F3RV93MXdUd2p1TTQzclRWMl9JTXd5dzl0RGFickttMkJiOWFsYmFZTFpaUmllb1B6bk1TM29mUUlGdmpkT3RERi1Vdk94RWd4MVdCSFVNX096R0k4eGxRU2xPTElKRU1LYUhEeUZhWWotN0ZTX2phRmtBb3JzdVloeDZuN2hCQi14NVV1eVJZamQ0WUx2OTZ3VjVtLXFDZ1pudGhHOUNFcm04alRCMjZFX3dTTFp2WTc2bndCODRJU21R?oc=5)
+
+2026-12-19 <span class="news-indication-tag">impuissance</span>
+
+<span class="news-basis">Lien: “impuissance” → indication prédite «&nbsp;Dysfonction érectile (erectile dysfunction (disease))&nbsp;» (L5)</span>
+
+Source: [mediacongo.net](https://news.google.com/rss/articles/CBMijwJBVV95cUxPT2Q3R1lzM0lwaV95VTlYTk9SU2JVZGZzS2ZHQnNtQjZlV2NGZTdtbWxZZEZZNVpJQTVYZEhkaEk3UGNDWGFadm9Sc3dGVnV4T2JvV2F3RV93MXdUd2p1TTQzclRWMl9JTXd5dzl0RGFickttMkJiOWFsYmFZTFpaUmllb1B6bk1TM29mUUlGdmpkT3RERi1Vdk94RWd4MVdCSFVNX096R0k4eGxRU2xPTElKRU1LYUhEeUZhWWotN0ZTX2phRmtBb3JzdVloeDZuN2hCQi14NVV1eVJZamQ0WUx2OTZ3VjVtLXFDZ1pudGhHOUNFcm04alRCMjZFX3dTTFp2WTc2bndCODRJU21R?oc=5)
+
+---
+
+### [Rapport Rodwell : les chiffres de l’impuissance](https://news.google.com/rss/articles/CBMimAFBVV95cUxQeTdVQ0thNjRUZ1U4RXlPMWttLWJST3A0elFuYjZKZHNqOTl6VUxhMzhBZVRmemRDSFFMbkZyRWh0Yl9WUUhDNmtKTnRhNDkwNjBhMmZTQ1UxNDFFRmt3QlFpRENURGxycHFKNG9XM2JiMVpNNTROWEhXWkZYUHllWXRSTlF4NUFLN1RadjV3TnVMWEtXcFI3Mw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">impuissance</span>
+
+<span class="news-basis">Lien: “impuissance” → indication prédite «&nbsp;Dysfonction érectile (erectile dysfunction (disease))&nbsp;» (L5)</span>
+
+Source: [Frontières](https://news.google.com/rss/articles/CBMimAFBVV95cUxQeTdVQ0thNjRUZ1U4RXlPMWttLWJST3A0elFuYjZKZHNqOTl6VUxhMzhBZVRmemRDSFFMbkZyRWh0Yl9WUUhDNmtKTnRhNDkwNjBhMmZTQ1UxNDFFRmt3QlFpRENURGxycHFKNG9XM2JiMVpNNTROWEhXWkZYUHllWXRSTlF4NUFLN1RadjV3TnVMWEtXcFI3Mw?oc=5)
+
+---
+
+### [Après l’échec de son veto sur l’affaire Epstein, Trump face à son impuissance - Le Devoir](https://news.google.com/rss/articles/CBMiqAFBVV95cUxObE5OYXFVQ2dkdmdnejhxRG1aSWFoeU41azFqT2RNODVlSmhySVVOUVJSVFkwMzBPQ2dHOVRVajhEdTExYzVqTmhLalctbFBpQ05LOTJRTWpIUW5JSk1UZVhPdDFaeTJaUWd2ZGJNTk92bkFFX1doWWktdGZ6Y1JwOW1IUzlZZzdmeGN0dzVpWEJqUDJaX2JhaGphWnNxNHZHY2gzUFhIQ2g?oc=5)
+
+2026-12-19 <span class="news-indication-tag">impuissance</span>
+
+<span class="news-basis">Lien: “impuissance” → indication prédite «&nbsp;Dysfonction érectile (erectile dysfunction (disease))&nbsp;» (L5)</span>
+
+Source: [Le Devoir](https://news.google.com/rss/articles/CBMiqAFBVV95cUxObE5OYXFVQ2dkdmdnejhxRG1aSWFoeU41azFqT2RNODVlSmhySVVOUVJSVFkwMzBPQ2dHOVRVajhEdTExYzVqTmhLalctbFBpQ05LOTJRTWpIUW5JSk1UZVhPdDFaeTJaUWd2ZGJNTk92bkFFX1doWWktdGZ6Y1JwOW1IUzlZZzdmeGN0dzVpWEJqUDJaX2JhaGphWnNxNHZHY2gzUFhIQ2g?oc=5)
+
+---
+
 ### [Traité pour une migraine pendant 18 mois, ce pilote avait un problème bien plus simple : voici la véritable cause - Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOG9RdHV0WV9FX1c4VGcySnVHaV9VZVFJVURiUVQ2ZE9mVDEydm9JSXppUWdhTi1Fbm5ZR3prWHVsR01kWGlBNTkwVkp3LXd6UUpubjV6NjFQQUdJZUs2cTQ2SXQxLXo5d09BcXBMQm4xN1l2MzdxX0xJY2RJUGtlVFlJTTFyMHRnT0k1eVcxTF9pd25sV2tXdzBxWFRUb19IWUZ1UVFMb0VfT3BOWHlJNUFhcGlZNTV0SlFYTy1mTVY3UkNsNHhfV18taUM5YmtCSEFYZzlBbkVCMlQ4Wmd5TmZlMU5uMkNqRHZPS2JRbWxmb1ZoUkJSRzNn?oc=5)
 
 2026-12-18 <span class="news-indication-tag">migraine</span>
@@ -50,6 +80,26 @@ Cette page associe les indications prédites par l’IA pour Chlorobutanol aux d
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOG9RdHV0WV9FX1c4VGcySnVHaV9VZVFJVURiUVQ2ZE9mVDEydm9JSXppUWdhTi1Fbm5ZR3prWHVsR01kWGlBNTkwVkp3LXd6UUpubjV6NjFQQUdJZUs2cTQ2SXQxLXo5d09BcXBMQm4xN1l2MzdxX0xJY2RJUGtlVFlJTTFyMHRnT0k1eVcxTF9pd25sV2tXdzBxWFRUb19IWUZ1UVFMb0VfT3BOWHlJNUFhcGlZNTV0SlFYTy1mTVY3UkNsNHhfV18taUM5YmtCSEFYZzlBbkVCMlQ4Wmd5TmZlMU5uMkNqRHZPS2JRbWxmb1ZoUkJSRzNn?oc=5)
+
+---
+
+### ["Du producteur au consommateur" : l'anatomie d'une supercherie économique et d'une impuissance de classe - Actualités Tunisie Focus](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMmVBVmdMWURDNTFoYmZqNVVKWDBmY0M3VTMxTHZCaGVnZDhOeUs5bjBpeEFxaWJqSGZjcU5BU0FyUFpwNllnZW51US1BVHh4VWJyczBXN0tia3o2ZUtRX0dKcjNXWDFPVnJhMXg3ZFFmVDA3Q01mXzVvakR1RTZHUnFPM0RYLW5ucndndks1SnhrYlZtOExaVFJacnJINHViLTRMaVV6Q0pOMDhxQ2FrcUJqcFFOUDdUWmFFOWZPY3VXYzJVWmhiSGRNTl9rTU51NkxkeE1RMy1iZlE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">impuissance</span>
+
+<span class="news-basis">Lien: “impuissance” → indication prédite «&nbsp;Dysfonction érectile (erectile dysfunction (disease))&nbsp;» (L5)</span>
+
+Source: [Actualités Tunisie Focus](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMmVBVmdMWURDNTFoYmZqNVVKWDBmY0M3VTMxTHZCaGVnZDhOeUs5bjBpeEFxaWJqSGZjcU5BU0FyUFpwNllnZW51US1BVHh4VWJyczBXN0tia3o2ZUtRX0dKcjNXWDFPVnJhMXg3ZFFmVDA3Q01mXzVvakR1RTZHUnFPM0RYLW5ucndndks1SnhrYlZtOExaVFJacnJINHViLTRMaVV6Q0pOMDhxQ2FrcUJqcFFOUDdUWmFFOWZPY3VXYzJVWmhiSGRNTl9rTU51NkxkeE1RMy1iZlE?oc=5)
+
+---
+
+### [« Organisations de défense des prisonniers » : Environ 350 enfants dans les prisons de l'ennemi sioniste ; l'impuissance du système international équivaut à une complicité silencieuse dans ce crime - وكالة سبأ](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCMGxRZC1IUGlSdEt6TGxBLVFaeWZMTk53SXZMM3pZUTlxUkZGNm1oMTU1cUNaY3ZrRU5vdzlxUWJzdmp4X2I3X3lpWUxncWV5bHBWQWJzaTgwdzQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">impuissance</span>
+
+<span class="news-basis">Lien: “impuissance” → indication prédite «&nbsp;Dysfonction érectile (erectile dysfunction (disease))&nbsp;» (L5)</span>
+
+Source: [وكالة سبأ](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCMGxRZC1IUGlSdEt6TGxBLVFaeWZMTk53SXZMM3pZUTlxUkZGNm1oMTU1cUNaY3ZrRU5vdzlxUWJzdmp4X2I3X3lpWUxncWV5bHBWQWJzaTgwdzQ?oc=5)
 
 ---
 
@@ -490,56 +540,6 @@ Source: [Bourse Direct](https://news.google.com/rss/articles/CBMikAJBVV95cUxOXzd
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [Boursier.com](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQc0QyLTBHaTJidGxfdDgyNWxQLXBLdWxGVEJyMjlMWWNyblRUclRtYVQzOEFZOHUyWWRrVm5EYm9DNVpNRkpBdUxYZldzUE5FS2x0VmEtaml3aXRoVV9sbUEtbzlydDRFRk9GUDltNFFpcElRalVvU1BtRE9OazV2cmhFZ0JPckJIOUZXX0VRUlhtZmNCYUJJdGJtUXQ0aGRmcFhTSks5X1NsX2NPTHBFSHRtUzlKMEhOV1RrYjVjbU1tWXlDU3AwWld1LTFFNE1NaGxv?oc=5)
-
----
-
-### [Santé : 4 médicaments contre Alzheimer et le TDAH jugés trop dangereux par Prescrire](https://news.google.com/rss/articles/CBMivwFBVV95cUxQaEwwdGRFYW5YdXVkMVIyWGl6M0loMkQzTExqQ1NQV19saDBQTHF2MW45ZlpEOFRBUzdxVGJ3eUEzWHhVbFRaaUxFMGRjYXk5WFFFTkp4ZW1MdzE1czVMcjhCQXNabFNhVnlvVjBuYUw5Z2tQLWJkYzA0TkphQ0QwV0ZsTGRSckpwWG1FMXhmOGY3eHlJMVBFUEhkS1VMekVaU0dqWlB3N2xfVHZwVmdnNG93ajdJRVU3NnBkQWV3VQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
-
-Source: [E-Sante.fr](https://news.google.com/rss/articles/CBMivwFBVV95cUxQaEwwdGRFYW5YdXVkMVIyWGl6M0loMkQzTExqQ1NQV19saDBQTHF2MW45ZlpEOFRBUzdxVGJ3eUEzWHhVbFRaaUxFMGRjYXk5WFFFTkp4ZW1MdzE1czVMcjhCQXNabFNhVnlvVjBuYUw5Z2tQLWJkYzA0TkphQ0QwV0ZsTGRSckpwWG1FMXhmOGY3eHlJMVBFUEhkS1VMekVaU0dqWlB3N2xfVHZwVmdnNG93ajdJRVU3NnBkQWV3VQ?oc=5)
-
----
-
-### [Hyloris bondit après le feu vert américain à son traitement contre le TDAH](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQUpZWHBULWQ5UGVIckczMVFJeFRqQ3o0YXVWYkxTYVlIcGRMTlV0ckg1MERZb3NnNktZVExmc0ZDZ2RvdjRSVXAyZ2RCUnVaX3l1UGV3MXRBTmUxWmtIU0tSRERCX0xPdW9vNTZsaS10VjIzeG5ucmFkWldVN3hXbXlzc3EySlJPRm9wQWw5V0xDb1RYZHBYM3QwRTd3REk4M2U3VVlmOVA5SERLWTJqZmx5MDVWNUhQRnZwc1p4LWxyc1JLREVKbTh3dUpRbGxMR0VrSnVsNjRPaDYz?oc=5)
-
-2026-12-07 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
-
-Source: [L'Echo](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQUpZWHBULWQ5UGVIckczMVFJeFRqQ3o0YXVWYkxTYVlIcGRMTlV0ckg1MERZb3NnNktZVExmc0ZDZ2RvdjRSVXAyZ2RCUnVaX3l1UGV3MXRBTmUxWmtIU0tSRERCX0xPdW9vNTZsaS10VjIzeG5ucmFkWldVN3hXbXlzc3EySlJPRm9wQWw5V0xDb1RYZHBYM3QwRTd3REk4M2U3VVlmOVA5SERLWTJqZmx5MDVWNUhQRnZwc1p4LWxyc1JLREVKbTh3dUpRbGxMR0VrSnVsNjRPaDYz?oc=5)
-
----
-
-### [TDAH, quand la performance au travail conduit à l'épuisement](https://news.google.com/rss/articles/CBMipwFBVV95cUxOQWRCR2pMbUM1QXRpM2l0TE9qWVRCYmVHdGxBbDFhUlNVQmJNMnd3cEFQMURPMHF3V3dSYnpnYjVUWFZPZ25tUmlhNldEcEhGOWVyOExTVDNKNy1rdHJjVmlpZDZaUERSaHdkdGprdGRVSTVjSkpJb1c1TlJWR0lIcVNONjBxYkY2RGtBNTVWdlZBQ2syWGk0d1BJWEdmVzdELWI0TmdEYw?oc=5)
-
-2026-12-07 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
-
-Source: [Handicap.fr](https://news.google.com/rss/articles/CBMipwFBVV95cUxOQWRCR2pMbUM1QXRpM2l0TE9qWVRCYmVHdGxBbDFhUlNVQmJNMnd3cEFQMURPMHF3V3dSYnpnYjVUWFZPZ25tUmlhNldEcEhGOWVyOExTVDNKNy1rdHJjVmlpZDZaUERSaHdkdGprdGRVSTVjSkpJb1c1TlJWR0lIcVNONjBxYkY2RGtBNTVWdlZBQ2syWGk0d1BJWEdmVzdELWI0TmdEYw?oc=5)
-
----
-
-### [L’impuissance d’une mère, action contre la vie chère, victoire de l’USON… L’actu de la semaine dans la Nièvre en images - Le Journal du Centre](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOUFdpOE40RjVYazI2X2tMUXh6TGxUMWJtSFVYZUxwcG1MdzVFdndMcnJNMjdWMmtTdTBTaUhPZUlIZFVnXzNCLTgwMVpnLXJ5LWlYRFVORU1aU0Y2YXgxSkw1NjJJVDVFTk1xZ2lDNlZTR1Y2MWlUS3FiU2FpN2lBa0pXa0VremUwUGQ2emFuYkdGbG9EYzM5WDZEMmIxSkU4cHl6OG9YWXhMOUZ4c3lyMWk5ZXZHTWxRbmxPMldiZE02ZEo5YWFLQzh1MGtkU01reUkyQ1p4OUdlbG9WNFIyQVpYTVdJTGJSOTl2TFJvWWZYYlRFZzhVRkFxWQ?oc=5)
-
-2026-12-06 <span class="news-indication-tag">impuissance</span>
-
-<span class="news-basis">Lien: “impuissance” → indication prédite «&nbsp;Dysfonction érectile (erectile dysfunction (disease))&nbsp;» (L5)</span>
-
-Source: [Le Journal du Centre](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOUFdpOE40RjVYazI2X2tMUXh6TGxUMWJtSFVYZUxwcG1MdzVFdndMcnJNMjdWMmtTdTBTaUhPZUlIZFVnXzNCLTgwMVpnLXJ5LWlYRFVORU1aU0Y2YXgxSkw1NjJJVDVFTk1xZ2lDNlZTR1Y2MWlUS3FiU2FpN2lBa0pXa0VremUwUGQ2emFuYkdGbG9EYzM5WDZEMmIxSkU4cHl6OG9YWXhMOUZ4c3lyMWk5ZXZHTWxRbmxPMldiZE02ZEo5YWFLQzh1MGtkU01reUkyQ1p4OUdlbG9WNFIyQVpYTVdJTGJSOTl2TFJvWWZYYlRFZzhVRkFxWQ?oc=5)
-
----
-
-### [Grossesse et TDAH : faut-il arrêter son traitement après un test positif ?](https://news.google.com/rss/articles/CBMizAFBVV95cUxNRjlLUGxETTJMTUFJYnFrbVRUVUxBdHJONnNrWDdzc0lCY2xKUldNMG1paVJkc1JweTZISkxJMW1RbmdGUV9OeERzLVRRemlFMUotQWU0QTdySzFJQkRTMmxpYUF3MUpqeWlyRDJiZVo0cWFwWWo0VGlWTlVyQXQ1eVR1TXNWTU5tcDNpdWxjVGVsSkZLbmtEendJdHhSck9qaG8tWEtLSGQ4VVBwUWl6SGVESS04T2pydEhJNDdoN0otM1BmV25SSm0ybUs?oc=5)
-
-2026-12-06 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
-
-Source: [Doctissimo](https://news.google.com/rss/articles/CBMizAFBVV95cUxNRjlLUGxETTJMTUFJYnFrbVRUVUxBdHJONnNrWDdzc0lCY2xKUldNMG1paVJkc1JweTZISkxJMW1RbmdGUV9OeERzLVRRemlFMUotQWU0QTdySzFJQkRTMmxpYUF3MUpqeWlyRDJiZVo0cWFwWWo0VGlWTlVyQXQ1eVR1TXNWTU5tcDNpdWxjVGVsSkZLbmtEendJdHhSck9qaG8tWEtLSGQ4VVBwUWl6SGVESS04T2pydEhJNDdoN0otM1BmV25SSm0ybUs?oc=5)
 
 ---
 

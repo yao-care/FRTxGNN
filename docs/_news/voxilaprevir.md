@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Voxilaprevir. 10 indications prédites."
 permalink: /news/voxilaprevir/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-19
 ---
 
 # Actualités sur Voxilaprevir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Voxilaprevir ?">
-<strong>Voxilaprevir</strong> compte actuellement <strong>5 articles d’actualité</strong> et 10 indications prédites.
+<strong>Voxilaprevir</strong> compte actuellement <strong>9 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,47 @@ Cette page associe les indications prédites par l’IA pour Voxilaprevir aux de
 <p><a href="{{ '/drugs/voxilaprevir/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (5)
+## Actualités associées (9)
+
+### [De nombreuses personnes ont besoin d'une transplantation hépatique car elles sous-estiment les risques liés à l'hépatite B.](https://news.google.com/rss/articles/CBMihAFBVV95cUxOeUtHUUtJaXZyZnRkTjU5RjRSR2hTaENhaFQwRmdJTERXOU8zb01BdDNKUEYzSnl4ZEdua1dGS3VtY0J5b3d3M09taHlUQmdKaTdpNndhTXNEUXNtRnVLcENHZGxaUERZNV9ILUR5ZVBxMmJLeE5jdDkxWlhDVkxNd2ZSNmY?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hépatite B</span>
+
+<span class="news-basis">Lien: “hépatite B” → indication prédite «&nbsp;Infection par le virus de l'hépatite B (hepatitis B virus infection)&nbsp;» (L4)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxOeUtHUUtJaXZyZnRkTjU5RjRSR2hTaENhaFQwRmdJTERXOU8zb01BdDNKUEYzSnl4ZEdua1dGS3VtY0J5b3d3M09taHlUQmdKaTdpNndhTXNEUXNtRnVLcENHZGxaUERZNV9ILUR5ZVBxMmJLeE5jdDkxWlhDVkxNd2ZSNmY?oc=5)
+
+---
+
+### [Le cancer du foie peut se développer même sans cirrhose ; ne soyez pas négligent si vous êtes porteur du virus de l'hépatite B.](https://news.google.com/rss/articles/CBMinwFBVV95cUxNQTJib1BJX19ld3RTZmpOekpxek55b0p2dGtpdE9xOVo1MWMzWnlWRWt2X3FxNjl1VVc4RUZ3dXN4Wm9VLUtCZENNY3lSZ3Frcnp0NlR6UG00bmNIc2gzNDJXUndvN3NZUXdnamZHTDIwc0tTaFk3U1QwYzYzbUJkNFNtNVZSSUNkS3VDaFlSZXBEQTlfaURuVG03OUdkTmM?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">hépatite B</span>
+
+<span class="news-basis">Lien: “hépatite B” → indication prédite «&nbsp;Infection par le virus de l'hépatite B (hepatitis B virus infection)&nbsp;» (L4)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNQTJib1BJX19ld3RTZmpOekpxek55b0p2dGtpdE9xOVo1MWMzWnlWRWt2X3FxNjl1VVc4RUZ3dXN4Wm9VLUtCZENNY3lSZ3Frcnp0NlR6UG00bmNIc2gzNDJXUndvN3NZUXdnamZHTDIwc0tTaFk3U1QwYzYzbUJkNFNtNVZSSUNkS3VDaFlSZXBEQTlfaURuVG03OUdkTmM?oc=5)
+
+---
+
+### [Plus de 500 000 personnes seraient porteuses du virus de l’hépatite B en Mauritanie](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9WMFhWUWk5MHF2alJpUTJSUlJNQW5zdXA5WHBmNEVESTFaNkJmRjlRcXUzZEE2NkswMmxDcnFrZGF1R2VxN2labnliM24zWm9tOF91MVdoNA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hépatite B</span>
+
+<span class="news-basis">Lien: “hépatite B” → indication prédite «&nbsp;Infection par le virus de l'hépatite B (hepatitis B virus infection)&nbsp;» (L4)</span>
+
+Source: [Cridem](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9WMFhWUWk5MHF2alJpUTJSUlJNQW5zdXA5WHBmNEVESTFaNkJmRjlRcXUzZEE2NkswMmxDcnFrZGF1R2VxN2labnliM24zWm9tOF91MVdoNA?oc=5)
+
+---
+
+### [Le bepirovirsen, une révolution dans le traitement de l’hépatite B chronique ? - ANRS Maladies infectieuses émergentes](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbDM3ZUxXb2JMUWZsOHBWR0JITGhqRTU4ajdiYmtCc2VvN3k0a2RzcTBua3JQUkJTYWZUTlNKR1BQQ2Q2V1E4NFVYUFZhTk00MHJEWm5DMTNEb1NwNHRrX3JpakJvVDJocXY1cFpEVVdhZlYwcXlXcG05eGFBamE3UnFvVmxNd3ptMzc4?oc=5)
+
+2026-12-15 <span class="news-indication-tag">hépatite B</span> <span class="news-indication-tag">hépatite B chronique</span>
+
+<span class="news-basis">Lien: “hépatite B” → indication prédite «&nbsp;Infection par le virus de l'hépatite B (hepatitis B virus infection)&nbsp;» (L4); “hépatite B chronique” → indication prédite «&nbsp;Infection chronique par le virus de l'hépatite B (chronic hepatitis B virus infection)&nbsp;» (L5)</span>
+
+Source: [ANRS Maladies infectieuses émergentes](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbDM3ZUxXb2JMUWZsOHBWR0JITGhqRTU4ajdiYmtCc2VvN3k0a2RzcTBua3JQUkJTYWZUTlNKR1BQQ2Q2V1E4NFVYUFZhTk00MHJEWm5DMTNEb1NwNHRrX3JpakJvVDJocXY1cFpEVVdhZlYwcXlXcG05eGFBamE3UnFvVmxNd3ptMzc4?oc=5)
+
+---
 
 ### [Aligos réduit ses effectifs de 60% pour se concentrer sur l’hépatite B - Investing.com France](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMy1sRHpwZ1BrRVFLV1VIS0FDSUo2aHZTeTNwa0ZQQ1IwQ2NicWhNdGp1ZU5oc2w2SmdmMmxQQVFIdmZoQ0Zmem1VNTltTkpyV0pqdmxFeldIWGxtbzhrVG5Hd2dOTUc5cUh3OTAzSlBkWHBJTmw4cGd3bkhzYlI2dk0zWEVuUlJVOFZua0xfQXkzQVk0Snk2WjRFRXkzeXBkdUk5Z0dZZUlaVzh2eG1PSTdpakxiaW5XMkxtSGtfbGhsdw?oc=5)
 

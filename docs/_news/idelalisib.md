@@ -40,6 +40,26 @@ Cette page associe les indications prédites par l’IA pour Idelalisib aux dern
 
 ## Actualités associées (50)
 
+### [L'ablation d'une tumeur omentale a résolu l'hypoglycémie chez une femme de 83 ans](https://news.google.com/rss/articles/CBMingFBVV95cUxOTHhFMUxuOWcyZ3VWUWVVa1diQkZLYkhqWVV3eHcyYl9BemRVNV80U21oOUR3RnNOUlZQWHQ4RnYxbHR4SU1WUzQzeHRhWWxUS1BJVzdpbVEwNWF3dGhLMzFEMWpHNVRvM01PSUp4YXA4UkNNdDJRQ3V0aC0tckNSMXFkUElXbzh2RjMyc19VREFRVTZ5SFFVdHlpNUxMQQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">tumeur</span>
+
+<span class="news-basis">Lien: “tumeur” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
+
+Source: [Issues.fr](https://news.google.com/rss/articles/CBMingFBVV95cUxOTHhFMUxuOWcyZ3VWUWVVa1diQkZLYkhqWVV3eHcyYl9BemRVNV80U21oOUR3RnNOUlZQWHQ4RnYxbHR4SU1WUzQzeHRhWWxUS1BJVzdpbVEwNWF3dGhLMzFEMWpHNVRvM01PSUp4YXA4UkNNdDJRQ3V0aC0tckNSMXFkUElXbzh2RjMyc19VREFRVTZ5SFFVdHlpNUxMQQ?oc=5)
+
+---
+
+### [Cancer du pancréas : ce médicament a presque doublé la survie des malades, pourquoi les Français n’y ont-ils toujours pas accès](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPNUlvVlBqZzBkZmtBNGpZTDEwZmhrbjA1a21MQ3pkaUFsTVNfM2lCN294dW00bU5sYjNYOXRyZ0cwWUdILWVsMmxRODJmVUR3YndmcVhkRmxsNWgxTlZOdTVPa1Y4OG9pYUkyXzJnUWpvM3BVZExzbzA2b0JTUDE0c2Z6M2JQNjNPV0s5SEI4NFhJZzlXaTM0QnhZcUxETmVYeHdwSmRHN2FTMFNoM19jajFGd1NlMzVud0FZMHBzWDE5QjZBWksxYjJZelM3YmRHcmgzVUU3SVJrUk0wV3V2ZDNRSzZFNGVkTV9OUE1zR1NJSGhGdWc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
+
+Source: [E-Sante.fr](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPNUlvVlBqZzBkZmtBNGpZTDEwZmhrbjA1a21MQ3pkaUFsTVNfM2lCN294dW00bU5sYjNYOXRyZ0cwWUdILWVsMmxRODJmVUR3YndmcVhkRmxsNWgxTlZOdTVPa1Y4OG9pYUkyXzJnUWpvM3BVZExzbzA2b0JTUDE0c2Z6M2JQNjNPV0s5SEI4NFhJZzlXaTM0QnhZcUxETmVYeHdwSmRHN2FTMFNoM19jajFGd1NlMzVud0FZMHBzWDE5QjZBWksxYjJZelM3YmRHcmgzVUU3SVJrUk0wV3V2ZDNRSzZFNGVkTV9OUE1zR1NJSGhGdWc?oc=5)
+
+---
+
 ### ["Elle fait reculer la maladie" : le CHU de Lille au cœur d'une avancée thérapeutique majeure contre le cancer](https://news.google.com/rss/articles/CBMi9gFBVV95cUxObVgyNENxVHQ5czN3VWZHbGlxaWJZVDkxV3VxNFJZdTVtRmw4SmtUNDVWVnI3TXBEWmZPZGVrNV92bmxuVnkyaW5obHQ1THlEcE5KRkZ2OFBsZF9DclZGTVd0SGU2OUdRaW9PVDA3dVJzSnFTTGtZbDBhUjR6LXN2OUVibTBfUGJKM0dVa0JVWkROUkxETERWYjRrOGVSQ2xzdlNDTkJyTlpLbXl5d1lvZlZiaHJBSGp3YndMck1KOWVHcmVBMWFKR0hXcUg4eHpRN21rUUxZenc1US1oSVBWTTUwSUFxR1k1VUFkRFZZU216d1VBTkE?oc=5)
 
 2026-12-19 <span class="news-indication-tag">cancer</span>
@@ -157,6 +177,26 @@ Source: [Pourquoi Docteur](https://news.google.com/rss/articles/CBMiqwFBVV95cUxO
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxQYVphbFhZQk13ekMzY3VzN1l4ZnZlWUFrc3NfYVZuc0FKMVJNR1E1RTBabE14RjB5NzU5MHZZSjFlUFpFVy1sVlM1NjU3UjZ0dS1XMTFpZkhhZzFJRmRJN0hoSE9EZFVsSjlTdW56eVRGemlKUE9Eb19od2JycF9jSlpZQnlWSzZkd0VhVXg0WldCdw?oc=5)
+
+---
+
+### [Le chef du service d'oncologie de l'hôpital Bach Mai décrit les groupes de personnes qui ont besoin d'un dépistage du cancer du foie.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbVhObEduRGU0N2pic21LQmJVc0JTMDY5R2RvOF9HOVRsc1NHODNqNHYwWkZacmgtSXhFT2QyVkZBQVk2UGg0VGhzXzFnU2cyOXpuaExaVm5LS3hYWi1sWWlSUFNjOHA2eFBURGhrRkRPVnJNRHBJRkdUbXJya3BQVGRWbDM5bHNoejM2Njhra0dvaTI2V18xbU9CN3c1UWhualFpS1FrR1E1OTA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbVhObEduRGU0N2pic21LQmJVc0JTMDY5R2RvOF9HOVRsc1NHODNqNHYwWkZacmgtSXhFT2QyVkZBQVk2UGg0VGhzXzFnU2cyOXpuaExaVm5LS3hYWi1sWWlSUFNjOHA2eFBURGhrRkRPVnJNRHBJRkdUbXJya3BQVGRWbDM5bHNoejM2Njhra0dvaTI2V18xbU9CN3c1UWhualFpS1FrR1E1OTA?oc=5)
+
+---
+
+### [Le cancer du foie peut se développer même sans cirrhose ; ne soyez pas négligent si vous êtes porteur du virus de l'hépatite B.](https://news.google.com/rss/articles/CBMinwFBVV95cUxNQTJib1BJX19ld3RTZmpOekpxek55b0p2dGtpdE9xOVo1MWMzWnlWRWt2X3FxNjl1VVc4RUZ3dXN4Wm9VLUtCZENNY3lSZ3Frcnp0NlR6UG00bmNIc2gzNDJXUndvN3NZUXdnamZHTDIwc0tTaFk3U1QwYzYzbUJkNFNtNVZSSUNkS3VDaFlSZXBEQTlfaURuVG03OUdkTmM?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">hépatite B</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNQTJib1BJX19ld3RTZmpOekpxek55b0p2dGtpdE9xOVo1MWMzWnlWRWt2X3FxNjl1VVc4RUZ3dXN4Wm9VLUtCZENNY3lSZ3Frcnp0NlR6UG00bmNIc2gzNDJXUndvN3NZUXdnamZHTDIwc0tTaFk3U1QwYzYzbUJkNFNtNVZSSUNkS3VDaFlSZXBEQTlfaURuVG03OUdkTmM?oc=5)
 
 ---
 
@@ -497,46 +537,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxOYk0xZn
 <span class="news-basis">Lien: “lymphome du manteau” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
 
 Source: [Fréquence médicale](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVG8wbE1SZ0d0VE9rSThwZG5TMjhRdlgycVMxQ1czaXM2dmkwY1ROcFhPbTdEdkZlMWp5R01nUm9SMkdzMGxLZC1wRGRwOG11VVVBMlExTXNmR1R2ZGxKLUJrNHBFODRoUk5fRWhSTFN5czFlQWNuNzNaZ2dTZDFTNzEyY1NHeU9iREtMY19jWVBiOGJIRGhrdVg4Z1QtLTZBY2dDRzJxMmNYQW1udk14Qkx3ejNZOUtDWGdOSGZxWjUwOTBJTlQyYmZRX1NYUlJkSzhDNVh3?oc=5)
-
----
-
-### [« Je soulageais les pieds de ma maman à l’hôpital » : Carole change de vie pour prendre soin des autres et se spécialise dans le cancer](https://news.google.com/rss/articles/CBMiqgJBVV95cUxQbkVwamRMRFNWRS1rRmR4M0xEOHpfYnQ2Z1g2U1BtVTBmeEhyb2RzU1lEMTJsdGNPcTJmVGpNTW0wODRLaUhFbEd5Nmt3MkpxQktWN2tvcXpfMmtnUjg4YmsxZ2tGSHpzS1doZjVOZ2lrdHBRNjVNeW1YWjAtTFV1MUFMUzVCNUVNWmF5ZTJkLUR4U3BnNHIwMndkSDEycjZmUGR6V1k1Wmk4V3YyTlgyaTU5ZHU3b19zcmdWYXRHMUdMbkUxZlZNUmZLTWVMSWtfalVFNkJhVkZNQ0JoZ3JDOFJSYlczdm5BcnlhQjB1Zlh6dnV1VVk4bTNlUW9Ed2lZcDd4bThZQkd6MEZoM195SE90bHJncERWS3lyQi12QTRpMWdobUxtYnlR?oc=5)
-
-2026-12-16 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
-
-Source: [Ouest-France](https://news.google.com/rss/articles/CBMiqgJBVV95cUxQbkVwamRMRFNWRS1rRmR4M0xEOHpfYnQ2Z1g2U1BtVTBmeEhyb2RzU1lEMTJsdGNPcTJmVGpNTW0wODRLaUhFbEd5Nmt3MkpxQktWN2tvcXpfMmtnUjg4YmsxZ2tGSHpzS1doZjVOZ2lrdHBRNjVNeW1YWjAtTFV1MUFMUzVCNUVNWmF5ZTJkLUR4U3BnNHIwMndkSDEycjZmUGR6V1k1Wmk4V3YyTlgyaTU5ZHU3b19zcmdWYXRHMUdMbkUxZlZNUmZLTWVMSWtfalVFNkJhVkZNQ0JoZ3JDOFJSYlczdm5BcnlhQjB1Zlh6dnV1VVk4bTNlUW9Ed2lZcDd4bThZQkd6MEZoM195SE90bHJncERWS3lyQi12QTRpMWdobUxtYnlR?oc=5)
-
----
-
-### [« En diminuant l’accès aux soins, on va augmenter la mortalité par cancer » : le terrible constat du Docteur Forget, oncologue à Libramont](https://news.google.com/rss/articles/CBMiygFBVV95cUxOSTdqaWFweklGcjZsRHVMSk1LdGl0QkhYekFNRkg0alZidTZLRFhiU2ZfRUJZX0p6dmxTSHVqcjhhS05RSFZORDNFeVl1R1lnNEdaRVNoRkU0R2s3bWZFVEtHTWRBQURpV0FfVnVWa3NUb25mYktNZWY2V3ZwWFZpM043QTYwcWdYTVYzeTZDcTMyakNwRW5Xb2VfUDkyOWVPNGdsVnJEZWI5NmpiZzZXV09YOHloWHVUVUl2cHRabkdRc1lwMFQ3QXpR?oc=5)
-
-2026-12-16 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
-
-Source: [Sudinfo](https://news.google.com/rss/articles/CBMiygFBVV95cUxOSTdqaWFweklGcjZsRHVMSk1LdGl0QkhYekFNRkg0alZidTZLRFhiU2ZfRUJZX0p6dmxTSHVqcjhhS05RSFZORDNFeVl1R1lnNEdaRVNoRkU0R2s3bWZFVEtHTWRBQURpV0FfVnVWa3NUb25mYktNZWY2V3ZwWFZpM043QTYwcWdYTVYzeTZDcTMyakNwRW5Xb2VfUDkyOWVPNGdsVnJEZWI5NmpiZzZXV09YOHloWHVUVUl2cHRabkdRc1lwMFQ3QXpR?oc=5)
-
----
-
-### [Flemme d’aller jeter votre sapin ? Confiez-le aux Ladies’Circle d’Orléans qui le récupèrent et lèvent des fonds contre le cancer - La République du Centre](https://news.google.com/rss/articles/CBMihwJBVV95cUxNNnZwVG43Wmx4RTQ3aGJFX01FY21pQXpWcWFlSnNydzcxTU13Qlk3OWduRm1FbU9vQTEwU25JV3JMb1hvSS1aY0VkWWJKaU5jSFZxQmRTRkJ4M0NYazgya3VzM1hNUUJrU3RqQS1tWG1jYmc0UG9hVjc4dHlvSHFLTTJ3ZkFJSS03aU9jSTBEQzNiR0l6bXBwUW4yTVhWQnh6VklQLXhGS283UkM0d0xWcDExME12NGlwUFRHQXVVYkswVkRrNWJjSGlRNDBtQm0zSHUzWEJ2VUpiWUFkTDNHQ2VSaGRxb0Y1QmlubkNyX1BuMjNhdUJjMUtyVzh1eFpBN09vNUFFOA?oc=5)
-
-2026-12-16 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
-
-Source: [La République du Centre](https://news.google.com/rss/articles/CBMihwJBVV95cUxNNnZwVG43Wmx4RTQ3aGJFX01FY21pQXpWcWFlSnNydzcxTU13Qlk3OWduRm1FbU9vQTEwU25JV3JMb1hvSS1aY0VkWWJKaU5jSFZxQmRTRkJ4M0NYazgya3VzM1hNUUJrU3RqQS1tWG1jYmc0UG9hVjc4dHlvSHFLTTJ3ZkFJSS03aU9jSTBEQzNiR0l6bXBwUW4yTVhWQnh6VklQLXhGS283UkM0d0xWcDExME12NGlwUFRHQXVVYkswVkRrNWJjSGlRNDBtQm0zSHUzWEJ2VUpiWUFkTDNHQ2VSaGRxb0Y1QmlubkNyX1BuMjNhdUJjMUtyVzh1eFpBN09vNUFFOA?oc=5)
-
----
-
-### [Les États-Unis approuvent un test sanguin permettant de détecter les signes de nombreux types de cancer.](https://news.google.com/rss/articles/CBMilgFBVV95cUxPNFdzZjZ4Y3p0U0tEY2xLT1o5NWR3a3ZjMlpGVUhEYW9XY2R2NTg3WnZqSHBOQUNpVmoyMVJ3SDRZZzE2R3dWZHRFaU5uVjRZVkdpWUtDb1MySEFHSExEUEU0Sy1nbmJQOHd4TjVQTWZNUm01aVV6bnR6SjN1ZUtuM0I4bDlkRzBzdk9PdTdJbC1JWktwcnc?oc=5)
-
-2026-12-16 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxPNFdzZjZ4Y3p0U0tEY2xLT1o5NWR3a3ZjMlpGVUhEYW9XY2R2NTg3WnZqSHBOQUNpVmoyMVJ3SDRZZzE2R3dWZHRFaU5uVjRZVkdpWUtDb1MySEFHSExEUEU0Sy1nbmJQOHd4TjVQTWZNUm01aVV6bnR6SjN1ZUtuM0I4bDlkRzBzdk9PdTdJbC1JWktwcnc?oc=5)
 
 ---
 

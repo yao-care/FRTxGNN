@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Morphine. 10 indications prédites."
 permalink: /news/morphine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Actualités sur Morphine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Morphine ?">
-<strong>Morphine</strong> compte actuellement <strong>44 articles d’actualité</strong> et 10 indications prédites.
+<strong>Morphine</strong> compte actuellement <strong>46 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Cette page associe les indications prédites par l’IA pour Morphine aux derni�
 <p><a href="{{ '/drugs/morphine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (44)
+## Actualités associées (46)
 
 ### [Traité pour une migraine pendant 18 mois, ce pilote avait un problème bien plus simple : voici la véritable cause - Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOG9RdHV0WV9FX1c4VGcySnVHaV9VZVFJVURiUVQ2ZE9mVDEydm9JSXppUWdhTi1Fbm5ZR3prWHVsR01kWGlBNTkwVkp3LXd6UUpubjV6NjFQQUdJZUs2cTQ2SXQxLXo5d09BcXBMQm4xN1l2MzdxX0xJY2RJUGtlVFlJTTFyMHRnT0k1eVcxTF9pd25sV2tXdzBxWFRUb19IWUZ1UVFMb0VfT3BOWHlJNUFhcGlZNTV0SlFYTy1mTVY3UkNsNHhfV18taUM5YmtCSEFYZzlBbkVCMlQ4Wmd5TmZlMU5uMkNqRHZPS2JRbWxmb1ZoUkJSRzNn?oc=5)
 
@@ -64,6 +64,16 @@ Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMingFBVV95cUxOeUk4
 
 ---
 
+### ["Ma vie est un calvaire" : atteint du syndrome des jambes sans repos depuis des années, Laurent Tirrier prépare un livre pour témoigner - Midi Libre](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQR3RzWnVSV0NqUnZrQzU4X1FvXzZXbVhwMk5manBXRHlBNW5hcDRqY1hpYlUxOVJKbzdTUEx3YkYwbDhzOC1xRklRTENGTHN6MXktWldETm9wd2F1X0MxOFhwdjhwVWxNaXB6VG80bUY3T3BRa0Iyb0dINEdYYjk3N21vY3VtaC12R1VDQzhvZjY3d3BLeC1qYzZLRXQ5V0JycUx1NGpvRkNGWmdZa2ZPU2Z0WDd1NVozMS12b2hrby1MV256REVteXNqNm1YLWNQV0RILXlBQkdGYlJUczc2SWxCNGIxVTdNb29YZGtRQmRCakRmTmpDQjhvY2FJNFQ0eEtSS0NnVElZVUU?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Syndrome des jambes sans repos</span>
+
+<span class="news-basis">Lien: “Syndrome des jambes sans repos” → indication prédite «&nbsp;Syndrome des jambes sans repos (restless legs syndrome)&nbsp;» (L5)</span>
+
+Source: [Midi Libre](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQR3RzWnVSV0NqUnZrQzU4X1FvXzZXbVhwMk5manBXRHlBNW5hcDRqY1hpYlUxOVJKbzdTUEx3YkYwbDhzOC1xRklRTENGTHN6MXktWldETm9wd2F1X0MxOFhwdjhwVWxNaXB6VG80bUY3T3BRa0Iyb0dINEdYYjk3N21vY3VtaC12R1VDQzhvZjY3d3BLeC1qYzZLRXQ5V0JycUx1NGpvRkNGWmdZa2ZPU2Z0WDd1NVozMS12b2hrby1MV256REVteXNqNm1YLWNQV0RILXlBQkdGYlJUczc2SWxCNGIxVTdNb29YZGtRQmRCakRmTmpDQjhvY2FJNFQ0eEtSS0NnVElZVUU?oc=5)
+
+---
+
 ### [Biofeedback : tout savoir sur cette nouvelle technologie qui pourrait prévenir les migraines et aussi les soulager - GQ France](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNN1c2YXJvZXp5c1VkWlptUmxQYmFIRU1DSU5BTksxM3pwQk1ocExXdWV5QlRRNVBIOFNTZXRMOFdUR05lcUM4Yjg5cDFmMjk2X01qQ0M5dXJmNzMwRUZhS0x1REVvTTBtQkJPRTJXTFRYUnE0U2FxeUNrU3pyN3VXTzhDTFZlRi1BbWx0MElydnoybTc5MGtqSUpuRmQ5Y1lJZVF6bm1WcU1WNGJhOEFrLVpiai1EUGk5dDU3bXNZSUMxVFhIV0xfNm9sM1IwVFVra0NWV2JNbw?oc=5)
 
 2026-12-17 <span class="news-indication-tag">migraines</span>
@@ -71,6 +81,16 @@ Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMingFBVV95cUxOeUk4
 <span class="news-basis">Lien: “migraines” → indication prédite «&nbsp;Migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [GQ France](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNN1c2YXJvZXp5c1VkWlptUmxQYmFIRU1DSU5BTksxM3pwQk1ocExXdWV5QlRRNVBIOFNTZXRMOFdUR05lcUM4Yjg5cDFmMjk2X01qQ0M5dXJmNzMwRUZhS0x1REVvTTBtQkJPRTJXTFRYUnE0U2FxeUNrU3pyN3VXTzhDTFZlRi1BbWx0MElydnoybTc5MGtqSUpuRmQ5Y1lJZVF6bm1WcU1WNGJhOEFrLVpiai1EUGk5dDU3bXNZSUMxVFhIV0xfNm9sM1IwVFVra0NWV2JNbw?oc=5)
+
+---
+
+### [Politique monétaire: Jouahri, à contre-courant des impatiences](https://news.google.com/rss/articles/CBMipAFBVV95cUxOYXF2X0xNYmpoZ05xamZaN09OOEVWRndkVHlmQ3VsZVZoYVozMkFuYm5sNHNrQ2lCNVlMMWJKNUpueV9UcEI0WWEwMHBvUk1IY0lBeENKTkRIdFVSSm53TG9nYTZOWWp1QnRrQXJfRU9YM29YT3dBbTRHQUVlaUZoVGJGRTdwemdoVlRGZzVOYndSQlVFMjM3VXVnalREb1NWZ1h1RQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">impatiences</span>
+
+<span class="news-basis">Lien: “impatiences” → indication prédite «&nbsp;Syndrome des jambes sans repos (restless legs syndrome)&nbsp;» (L5)</span>
+
+Source: [Boursenews.ma](https://news.google.com/rss/articles/CBMipAFBVV95cUxOYXF2X0xNYmpoZ05xamZaN09OOEVWRndkVHlmQ3VsZVZoYVozMkFuYm5sNHNrQ2lCNVlMMWJKNUpueV9UcEI0WWEwMHBvUk1IY0lBeENKTkRIdFVSSm53TG9nYTZOWWp1QnRrQXJfRU9YM29YT3dBbTRHQUVlaUZoVGJGRTdwemdoVlRGZzVOYndSQlVFMjM3VXVnalREb1NWZ1h1RQ?oc=5)
 
 ---
 

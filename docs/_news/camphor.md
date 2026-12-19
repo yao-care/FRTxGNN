@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Camphor. 9 indications prédites."
 permalink: /news/camphor/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Actualités sur Camphor
@@ -43,6 +43,36 @@ Cette page associe les indications prédites par l’IA pour Camphor aux derniè
 
 ## Actualités associées (50)
 
+### [Actualité | Risques radiologiques des enfants dans les mines : l’alerte de Félix Tshisekedi face à l’impuissance des projets sur le terrain](https://news.google.com/rss/articles/CBMijwJBVV95cUxPT2Q3R1lzM0lwaV95VTlYTk9SU2JVZGZzS2ZHQnNtQjZlV2NGZTdtbWxZZEZZNVpJQTVYZEhkaEk3UGNDWGFadm9Sc3dGVnV4T2JvV2F3RV93MXdUd2p1TTQzclRWMl9JTXd5dzl0RGFickttMkJiOWFsYmFZTFpaUmllb1B6bk1TM29mUUlGdmpkT3RERi1Vdk94RWd4MVdCSFVNX096R0k4eGxRU2xPTElKRU1LYUhEeUZhWWotN0ZTX2phRmtBb3JzdVloeDZuN2hCQi14NVV1eVJZamQ0WUx2OTZ3VjVtLXFDZ1pudGhHOUNFcm04alRCMjZFX3dTTFp2WTc2bndCODRJU21R?oc=5)
+
+2026-12-19 <span class="news-indication-tag">impuissance</span>
+
+<span class="news-basis">Lien: “impuissance” → indication prédite «&nbsp;Dysfonction érectile (erectile dysfunction (disease))&nbsp;» (L5)</span>
+
+Source: [mediacongo.net](https://news.google.com/rss/articles/CBMijwJBVV95cUxPT2Q3R1lzM0lwaV95VTlYTk9SU2JVZGZzS2ZHQnNtQjZlV2NGZTdtbWxZZEZZNVpJQTVYZEhkaEk3UGNDWGFadm9Sc3dGVnV4T2JvV2F3RV93MXdUd2p1TTQzclRWMl9JTXd5dzl0RGFickttMkJiOWFsYmFZTFpaUmllb1B6bk1TM29mUUlGdmpkT3RERi1Vdk94RWd4MVdCSFVNX096R0k4eGxRU2xPTElKRU1LYUhEeUZhWWotN0ZTX2phRmtBb3JzdVloeDZuN2hCQi14NVV1eVJZamQ0WUx2OTZ3VjVtLXFDZ1pudGhHOUNFcm04alRCMjZFX3dTTFp2WTc2bndCODRJU21R?oc=5)
+
+---
+
+### [Rapport Rodwell : les chiffres de l’impuissance](https://news.google.com/rss/articles/CBMimAFBVV95cUxQeTdVQ0thNjRUZ1U4RXlPMWttLWJST3A0elFuYjZKZHNqOTl6VUxhMzhBZVRmemRDSFFMbkZyRWh0Yl9WUUhDNmtKTnRhNDkwNjBhMmZTQ1UxNDFFRmt3QlFpRENURGxycHFKNG9XM2JiMVpNNTROWEhXWkZYUHllWXRSTlF4NUFLN1RadjV3TnVMWEtXcFI3Mw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">impuissance</span>
+
+<span class="news-basis">Lien: “impuissance” → indication prédite «&nbsp;Dysfonction érectile (erectile dysfunction (disease))&nbsp;» (L5)</span>
+
+Source: [Frontières](https://news.google.com/rss/articles/CBMimAFBVV95cUxQeTdVQ0thNjRUZ1U4RXlPMWttLWJST3A0elFuYjZKZHNqOTl6VUxhMzhBZVRmemRDSFFMbkZyRWh0Yl9WUUhDNmtKTnRhNDkwNjBhMmZTQ1UxNDFFRmt3QlFpRENURGxycHFKNG9XM2JiMVpNNTROWEhXWkZYUHllWXRSTlF4NUFLN1RadjV3TnVMWEtXcFI3Mw?oc=5)
+
+---
+
+### [Après l’échec de son veto sur l’affaire Epstein, Trump face à son impuissance - Le Devoir](https://news.google.com/rss/articles/CBMiqAFBVV95cUxObE5OYXFVQ2dkdmdnejhxRG1aSWFoeU41azFqT2RNODVlSmhySVVOUVJSVFkwMzBPQ2dHOVRVajhEdTExYzVqTmhLalctbFBpQ05LOTJRTWpIUW5JSk1UZVhPdDFaeTJaUWd2ZGJNTk92bkFFX1doWWktdGZ6Y1JwOW1IUzlZZzdmeGN0dzVpWEJqUDJaX2JhaGphWnNxNHZHY2gzUFhIQ2g?oc=5)
+
+2026-12-19 <span class="news-indication-tag">impuissance</span>
+
+<span class="news-basis">Lien: “impuissance” → indication prédite «&nbsp;Dysfonction érectile (erectile dysfunction (disease))&nbsp;» (L5)</span>
+
+Source: [Le Devoir](https://news.google.com/rss/articles/CBMiqAFBVV95cUxObE5OYXFVQ2dkdmdnejhxRG1aSWFoeU41azFqT2RNODVlSmhySVVOUVJSVFkwMzBPQ2dHOVRVajhEdTExYzVqTmhLalctbFBpQ05LOTJRTWpIUW5JSk1UZVhPdDFaeTJaUWd2ZGJNTk92bkFFX1doWWktdGZ6Y1JwOW1IUzlZZzdmeGN0dzVpWEJqUDJaX2JhaGphWnNxNHZHY2gzUFhIQ2g?oc=5)
+
+---
+
 ### [Traité pour une migraine pendant 18 mois, ce pilote avait un problème bien plus simple : voici la véritable cause - Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOG9RdHV0WV9FX1c4VGcySnVHaV9VZVFJVURiUVQ2ZE9mVDEydm9JSXppUWdhTi1Fbm5ZR3prWHVsR01kWGlBNTkwVkp3LXd6UUpubjV6NjFQQUdJZUs2cTQ2SXQxLXo5d09BcXBMQm4xN1l2MzdxX0xJY2RJUGtlVFlJTTFyMHRnT0k1eVcxTF9pd25sV2tXdzBxWFRUb19IWUZ1UVFMb0VfT3BOWHlJNUFhcGlZNTV0SlFYTy1mTVY3UkNsNHhfV18taUM5YmtCSEFYZzlBbkVCMlQ4Wmd5TmZlMU5uMkNqRHZPS2JRbWxmb1ZoUkJSRzNn?oc=5)
 
 2026-12-18 <span class="news-indication-tag">migraine</span>
@@ -50,6 +80,26 @@ Cette page associe les indications prédites par l’IA pour Camphor aux derniè
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOG9RdHV0WV9FX1c4VGcySnVHaV9VZVFJVURiUVQ2ZE9mVDEydm9JSXppUWdhTi1Fbm5ZR3prWHVsR01kWGlBNTkwVkp3LXd6UUpubjV6NjFQQUdJZUs2cTQ2SXQxLXo5d09BcXBMQm4xN1l2MzdxX0xJY2RJUGtlVFlJTTFyMHRnT0k1eVcxTF9pd25sV2tXdzBxWFRUb19IWUZ1UVFMb0VfT3BOWHlJNUFhcGlZNTV0SlFYTy1mTVY3UkNsNHhfV18taUM5YmtCSEFYZzlBbkVCMlQ4Wmd5TmZlMU5uMkNqRHZPS2JRbWxmb1ZoUkJSRzNn?oc=5)
+
+---
+
+### ["Du producteur au consommateur" : l'anatomie d'une supercherie économique et d'une impuissance de classe - Actualités Tunisie Focus](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMmVBVmdMWURDNTFoYmZqNVVKWDBmY0M3VTMxTHZCaGVnZDhOeUs5bjBpeEFxaWJqSGZjcU5BU0FyUFpwNllnZW51US1BVHh4VWJyczBXN0tia3o2ZUtRX0dKcjNXWDFPVnJhMXg3ZFFmVDA3Q01mXzVvakR1RTZHUnFPM0RYLW5ucndndks1SnhrYlZtOExaVFJacnJINHViLTRMaVV6Q0pOMDhxQ2FrcUJqcFFOUDdUWmFFOWZPY3VXYzJVWmhiSGRNTl9rTU51NkxkeE1RMy1iZlE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">impuissance</span>
+
+<span class="news-basis">Lien: “impuissance” → indication prédite «&nbsp;Dysfonction érectile (erectile dysfunction (disease))&nbsp;» (L5)</span>
+
+Source: [Actualités Tunisie Focus](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMmVBVmdMWURDNTFoYmZqNVVKWDBmY0M3VTMxTHZCaGVnZDhOeUs5bjBpeEFxaWJqSGZjcU5BU0FyUFpwNllnZW51US1BVHh4VWJyczBXN0tia3o2ZUtRX0dKcjNXWDFPVnJhMXg3ZFFmVDA3Q01mXzVvakR1RTZHUnFPM0RYLW5ucndndks1SnhrYlZtOExaVFJacnJINHViLTRMaVV6Q0pOMDhxQ2FrcUJqcFFOUDdUWmFFOWZPY3VXYzJVWmhiSGRNTl9rTU51NkxkeE1RMy1iZlE?oc=5)
+
+---
+
+### [« Organisations de défense des prisonniers » : Environ 350 enfants dans les prisons de l'ennemi sioniste ; l'impuissance du système international équivaut à une complicité silencieuse dans ce crime - وكالة سبأ](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCMGxRZC1IUGlSdEt6TGxBLVFaeWZMTk53SXZMM3pZUTlxUkZGNm1oMTU1cUNaY3ZrRU5vdzlxUWJzdmp4X2I3X3lpWUxncWV5bHBWQWJzaTgwdzQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">impuissance</span>
+
+<span class="news-basis">Lien: “impuissance” → indication prédite «&nbsp;Dysfonction érectile (erectile dysfunction (disease))&nbsp;» (L5)</span>
+
+Source: [وكالة سبأ](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCMGxRZC1IUGlSdEt6TGxBLVFaeWZMTk53SXZMM3pZUTlxUkZGNm1oMTU1cUNaY3ZrRU5vdzlxUWJzdmp4X2I3X3lpWUxncWV5bHBWQWJzaTgwdzQ?oc=5)
 
 ---
 
@@ -490,56 +540,6 @@ Source: [Le Journal du Centre](https://news.google.com/rss/articles/CBMi-wFBVV95
 <span class="news-basis">Lien: “impuissance” → indication prédite «&nbsp;Dysfonction érectile (erectile dysfunction (disease))&nbsp;» (L5)</span>
 
 Source: [Le Point](https://news.google.com/rss/articles/CBMirAFBVV95cUxOWUt2WVh1OXZWOGQwQjBpUTh1VFBPdG1nY3FTenZxcEYxMmNjN2tNV3UwMXU3NVZ2SWpQVS1Sbkx6dVFOR05pZjNCWjAycjZjdkt5bFVUbVJwY2ZxbXFIbF8yb1dpOVhPeGpTbDVuQzVXZ1B2XzcxWTlFbkZ1V3Z4SThHZExoUGZGd050TXd6NGxpVDg0cE5DYzVSb3BFTy1ncWQyUUtXakQ0VElM?oc=5)
-
----
-
-### [En proie aux migraines ? Ce neurologue révèle la règle d’or pour éviter les crises et retrouver un quotidien plus serein](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPcXVBLXdlT3VERmJqY0cxY01uc3pQendYZXM3VlRGdVRuWWlDdG40YmRfM3FDdjlYd2JTclhjVWJhQ2V5U0xpR3dUSTZhYmFfaE5VWGFvd3NlY3NEMG8xcEFvZEt5MU0xLWYzcktTZl94YWdWYU9UNnVReVdnVEZfbHdNeUdiak94MFN0VE1iMHNXRTEtZzNJUExuQVpVVmVrMUFmT09TeUF4MzN6Tm9MTEJDclJmNFU2ajdvUENnVnFqazFlbE1rZGVSbWZ0Y21oZjJfUUdjV2gzczF1OVVFWC1tZGdsYlRsVVNyZFBVTl91bC1tdEE?oc=5)
-
-2026-12-06 <span class="news-indication-tag">migraines</span>
-
-<span class="news-basis">Lien: “migraines” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Gala](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPcXVBLXdlT3VERmJqY0cxY01uc3pQendYZXM3VlRGdVRuWWlDdG40YmRfM3FDdjlYd2JTclhjVWJhQ2V5U0xpR3dUSTZhYmFfaE5VWGFvd3NlY3NEMG8xcEFvZEt5MU0xLWYzcktTZl94YWdWYU9UNnVReVdnVEZfbHdNeUdiak94MFN0VE1iMHNXRTEtZzNJUExuQVpVVmVrMUFmT09TeUF4MzN6Tm9MTEJDclJmNFU2ajdvUENnVnFqazFlbE1rZGVSbWZ0Y21oZjJfUUdjV2gzczF1OVVFWC1tZGdsYlRsVVNyZFBVTl91bC1tdEE?oc=5)
-
----
-
-### [Migraine chronique et MDPH : quel taux d’incapacité, quelle AAH, quelle RQTH et quel recours en cas de refus - Hassan KOHEN](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbmJxemJtQ3BfZ1JkMTNWSERWMlJYTnM5bmUwcnE3RGhzYTFoWVdmQ0xEMTA3OS1OS2o3N2tlLW5nRVNQOEZpWEo1SUN3SnhGQkE0b0FRbHNpTk9tWi1lVHFBMEg5cFV3YnVhT2pYemk0SUtsVGE4T2dJemFEbngzakQzY2RFZHdkNzFYeGdSUDZlUQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbmJxemJtQ3BfZ1JkMTNWSERWMlJYTnM5bmUwcnE3RGhzYTFoWVdmQ0xEMTA3OS1OS2o3N2tlLW5nRVNQOEZpWEo1SUN3SnhGQkE0b0FRbHNpTk9tWi1lVHFBMEg5cFV3YnVhT2pYemk0SUtsVGE4T2dJemFEbngzakQzY2RFZHdkNzFYeGdSUDZlUQ?oc=5)
-
----
-
-### [Face aux divagations d’animaux, la maire de Boutenac entre impuissance et sentiment d’abandon](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVm5qck1scjAwX2ZLLXEtWTEyZUtGMlpKM0toME9yLVVJZHhtZElTUGVxX0FaOXBnT096enN5ei1Pa0RucUtkNkZIU0lpMHVRZThJaUlZemx6N0F1TC1OdDI1bEZKZzJpSjBaemNNay13RVRLWWhySEJFQVJ3Ym9rd1hiUEpBODBkOWhQWE9xaG5kYjVlTUtfR0hRSkVnNlJKVW1NeFpVSGt0MTczMUpuR3lpZzJwOEw4Y3MyNGl6QmRsLWJqQVpUa1hYMDgxX21FZ3JzQ2Utc3NuZw?oc=5)
-
-2026-12-05 <span class="news-indication-tag">impuissance</span>
-
-<span class="news-basis">Lien: “impuissance” → indication prédite «&nbsp;Dysfonction érectile (erectile dysfunction (disease))&nbsp;» (L5)</span>
-
-Source: [L'Indépendant](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVm5qck1scjAwX2ZLLXEtWTEyZUtGMlpKM0toME9yLVVJZHhtZElTUGVxX0FaOXBnT096enN5ei1Pa0RucUtkNkZIU0lpMHVRZThJaUlZemx6N0F1TC1OdDI1bEZKZzJpSjBaemNNay13RVRLWWhySEJFQVJ3Ym9rd1hiUEpBODBkOWhQWE9xaG5kYjVlTUtfR0hRSkVnNlJKVW1NeFpVSGt0MTczMUpuR3lpZzJwOEw4Y3MyNGl6QmRsLWJqQVpUa1hYMDgxX21FZ3JzQ2Utc3NuZw?oc=5)
-
----
-
-### [Étrangers radicalisés : l'impuissance du politique](https://news.google.com/rss/articles/CBMikgFBVV95cUxQUjJqN2ZhUmI1VTRWRGp2Z2FuNG80clJGemtkblRNVmE5Ul91VU5PRjVqbGJNdXRXbEZtOVUxVVh3YTFaWTgtWDY1MHMzY0FhU180M2d2SzlpNWU2N2lJbDdwbkdaZ3o2c1ZpeF9YLXJKSkh0MGZlZFU5UmNBU002OXhTRExtQl9WWEprUUUyM0lvdw?oc=5)
-
-2026-12-05 <span class="news-indication-tag">impuissance</span>
-
-<span class="news-basis">Lien: “impuissance” → indication prédite «&nbsp;Dysfonction érectile (erectile dysfunction (disease))&nbsp;» (L5)</span>
-
-Source: [Frontières](https://news.google.com/rss/articles/CBMikgFBVV95cUxQUjJqN2ZhUmI1VTRWRGp2Z2FuNG80clJGemtkblRNVmE5Ul91VU5PRjVqbGJNdXRXbEZtOVUxVVh3YTFaWTgtWDY1MHMzY0FhU180M2d2SzlpNWU2N2lJbDdwbkdaZ3o2c1ZpeF9YLXJKSkh0MGZlZFU5UmNBU002OXhTRExtQl9WWEprUUUyM0lvdw?oc=5)
-
----
-
-### [Affaire Ménard : quand l’État organise sa propre impuissance](https://news.google.com/rss/articles/CBMimwFBVV95cUxQUWxtY3hxb3ZPb1RHRmZLU0RoalhoZC1BUDFnSE5wa1ZHaGRJZTVramUtVFlEckFGLVFlaW4yaFl4Z0xRME43Y2hCYm91UHl1Q0pCSGVnYU5DTk4yOUoxMllMWFVPbGY3V1pYbk14VHJwWFpFUnduZ1liaWtucVc1U1dtSjhaZHU4QlV0VHd5TzRuRTZvRmdZcnMwRQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">impuissance</span>
-
-<span class="news-basis">Lien: “impuissance” → indication prédite «&nbsp;Dysfonction érectile (erectile dysfunction (disease))&nbsp;» (L5)</span>
-
-Source: [lejdd.fr](https://news.google.com/rss/articles/CBMimwFBVV95cUxQUWxtY3hxb3ZPb1RHRmZLU0RoalhoZC1BUDFnSE5wa1ZHaGRJZTVramUtVFlEckFGLVFlaW4yaFl4Z0xRME43Y2hCYm91UHl1Q0pCSGVnYU5DTk4yOUoxMllMWFVPbGY3V1pYbk14VHJwWFpFUnduZ1liaWtucVc1U1dtSjhaZHU4QlV0VHd5TzRuRTZvRmdZcnMwRQ?oc=5)
 
 ---
 

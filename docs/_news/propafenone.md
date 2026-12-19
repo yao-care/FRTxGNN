@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Propafenone. 6 indications prédites."
 permalink: /news/propafenone/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Actualités sur Propafenone
@@ -96,7 +96,7 @@ Source: [Il Messaggero](https://news.google.com/rss/articles/CBMiuwFBVV95cUxON1l
 
 <span class="news-basis">Lien: “insuffisance cardiaque” → indication prédite «&nbsp;arrhythmogenic right ventricular cardiomyopathy&nbsp;» (L4)</span>
 
-Source: [Pourquoi Docteur](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZGZwYm9YcDVfNnNNZVJqUS12SVRXcDlKMzA5YkFhSW1ERFE2WnZYUFVpWHdPVU1rb05SVlB1amprTV9HWDJTTkUwTG1QM0IxYXp6cmNGWGtjdjd4UElabVd2SjdxbUFRR1pvb1pDeVAzYi1sTWdBOW5qTjBtTE9uT3V6M2NJX2tXRU1QSEhVTWZvMTBNNjlsbDBVbG95c1h1SFNiY3hxUDR3aktmcDlaUDFQZjgzVFUzOXpDZDJyazc?oc=5)
+Source: [Pourquoi Docteur](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZGZwYm9YcDVfNnNNZVJqUS12SVRXcDlKMzA5YkFhSW1ERFE2WnZYUFVpWHdPVU1rb05SVlB1amprTV9HWDJTTkUwTG1QM0IxYXp6cmNGWGtjdjd4UElabVd2SjdxbUFRR1pvb1pDeVAzYi1sTWdBOW5qTjBtTE9uT3V6M2NJX2tXRU1QSEhVTWZvMTBNNjlsbDBVbG95c1h1SFNiY3hxUDR3aktmcDlaUDFQZjgzVFUzOXpDZDJyazc?oc=5) · [Yahoo Actualités](https://news.google.com/rss/articles/CBMiggFBVV95cUxNNGJQZUhvdjJGWVQyNDR3aFczWkpQZDNNVHBQMjN3ZHVtT3FIVXY1bjJneC1McHJEQWRHYnpMb2huVjhzV0tvLWo0cTdvRENTY0E4dXUwOUJza3kzTk1tYzNWcldTbjVFRTNwODRVcF9GYUNWRS14UHhmNVVVbUFpVWJB?oc=5)
 
 ---
 
