@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Terazosin. 10 indications prédites."
 permalink: /news/terazosin/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Actualités sur Terazosin
@@ -51,6 +51,16 @@ Cette page associe les indications prédites par l’IA pour Terazosin aux derni
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOG9RdHV0WV9FX1c4VGcySnVHaV9VZVFJVURiUVQ2ZE9mVDEydm9JSXppUWdhTi1Fbm5ZR3prWHVsR01kWGlBNTkwVkp3LXd6UUpubjV6NjFQQUdJZUs2cTQ2SXQxLXo5d09BcXBMQm4xN1l2MzdxX0xJY2RJUGtlVFlJTTFyMHRnT0k1eVcxTF9pd25sV2tXdzBxWFRUb19IWUZ1UVFMb0VfT3BOWHlJNUFhcGlZNTV0SlFYTy1mTVY3UkNsNHhfV18taUM5YmtCSEFYZzlBbkVCMlQ4Wmd5TmZlMU5uMkNqRHZPS2JRbWxmb1ZoUkJSRzNn?oc=5)
+
+---
+
+### [Hypertension artérielle au Sénégal : 2 millions de personnes touchées, 1,8 million sans tension maîtrisée, l’AVC comme premier signal d’alarme](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOOFhHTFl0MlBCZHNUQVMzT3FzZGZPUVZhX1ZBQkVIWEtWTVJvMnZ5SmFsdjhiTGp2OGpoNmI5T0VmTTdXOXpxSTF6VTFudjllMUFOcXRwTUg0bzRrdmNnMHBNUHU0cDVFT3dvLU1oMDNRek1xbzVjcTVta0E2cTFnVVZIYTk1bUl5Qm1DdFhPc1NzdG1VVFJoamJOR25yM3dqLWRnTzZxNVVvbC1JejRrbnVlTGR3YWpYTFYtZDlJZnFSbDhyc1d2YmRyM3hsNE52Rm1ocHZPMjhwa0dKZjIxN3pTUU9HVmM?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Lien: “hypertension” → indication d'origine</span>
+
+Source: [DAKARACTU.COM](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOOFhHTFl0MlBCZHNUQVMzT3FzZGZPUVZhX1ZBQkVIWEtWTVJvMnZ5SmFsdjhiTGp2OGpoNmI5T0VmTTdXOXpxSTF6VTFudjllMUFOcXRwTUg0bzRrdmNnMHBNUHU0cDVFT3dvLU1oMDNRek1xbzVjcTVta0E2cTFnVVZIYTk1bUl5Qm1DdFhPc1NzdG1VVFJoamJOR25yM3dqLWRnTzZxNVVvbC1JejRrbnVlTGR3YWpYTFYtZDlJZnFSbDhyc1d2YmRyM3hsNE52Rm1ocHZPMjhwa0dKZjIxN3pTUU9HVmM?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [Yahoo Actualités](https://news.google.com/rss/articles/CBMimAFBVV95cUx
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [franceinfo](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVUZWOXd1QlRBeFJibW1rZmdzaHEwLVJGdS1DQU9haUpJUU1EQVk1Rm5GcmpxcGpodk9XRzI0Q0t3MkJ3YU1QcVB6Y1l4clYwWlczeVA3c0tJemdfdTBPVXlOMWdNdmdMeDRFLVlJWllLSmZ0ME40VW9UUzBocVQ3eFhMY042NF9fZW5jU0szZTdSbDFUMWRqYWtrWDBkNFdyMG1GblNmMUYwVk92MVRFVVZRbFE2Zkw5Y2l4b1R6WkdqcEtvVFdVY2VHSlRLdkl4WFE?oc=5)
-
----
-
-### [Calvitie : ce peigne électrique fait presque repousser tous les poils en 28 jours chez la souris, une piste très prometteuse pour les cheveux - Charente Libre](https://news.google.com/rss/articles/CBMilwJBVV95cUxOYWRjMktLZ18xQ2ZNWlRWekNWX25DQV8ySDNRY0ZacUFhT29QaGlBbmM4dEN2cWpsQmV6aWpWQVNCLWI2UTVDblkycFgweUZyeHQzQ25zMnZYd0FGSWxwVTVfRTlSY0prRGhPRGJBWE5BVlF4TlJ3NVM4Q0x1dC02bjRkM0dRdlVmSEEtT1YzY1FmSGFmZjNDeHA2elVQMHZObDZJR3U3TXNoWjBEb0R1bHpkamhFa2o5ZkwtakZzMjY0R1lnWU1UdzNqWXRQbkU5dkt4Qk5FckIyR2pvbmRiM212c1FZMVRBSG9fTXU5ZDNDSjRENzQ2Zm1oUk1hbkRWS3V5dzdreWMzNzN2V1ZnZ1hFN0lQQzQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">calvitie</span>
-
-<span class="news-basis">Lien: “calvitie” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L5)</span>
-
-Source: [Charente Libre](https://news.google.com/rss/articles/CBMilwJBVV95cUxOYWRjMktLZ18xQ2ZNWlRWekNWX25DQV8ySDNRY0ZacUFhT29QaGlBbmM4dEN2cWpsQmV6aWpWQVNCLWI2UTVDblkycFgweUZyeHQzQ25zMnZYd0FGSWxwVTVfRTlSY0prRGhPRGJBWE5BVlF4TlJ3NVM4Q0x1dC02bjRkM0dRdlVmSEEtT1YzY1FmSGFmZjNDeHA2elVQMHZObDZJR3U3TXNoWjBEb0R1bHpkamhFa2o5ZkwtakZzMjY0R1lnWU1UdzNqWXRQbkU5dkt4Qk5FckIyR2pvbmRiM212c1FZMVRBSG9fTXU5ZDNDSjRENzQ2Zm1oUk1hbkRWS3V5dzdreWMzNzN2V1ZnZ1hFN0lQQzQ?oc=5)
 
 ---
 

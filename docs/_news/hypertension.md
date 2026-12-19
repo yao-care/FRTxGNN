@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur hypertension"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur hypertension. 11 articles, 1 médicaments associés."
+description: "Actualités santé sur hypertension. 12 articles, 1 médicaments associés."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Actualités sur hypertension
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent hypertension ?">
-<strong>hypertension</strong> compte actuellement <strong>11 articles d’actualité</strong> et 1 médicaments associés.
+<strong>hypertension</strong> compte actuellement <strong>12 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;hypertension&
 </ul>
 </div>
 
-## Actualités associées (11)
+## Actualités associées (12)
+
+### [Hypertension artérielle au Sénégal : 2 millions de personnes touchées, 1,8 million sans tension maîtrisée, l’AVC comme premier signal d’alarme](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOOFhHTFl0MlBCZHNUQVMzT3FzZGZPUVZhX1ZBQkVIWEtWTVJvMnZ5SmFsdjhiTGp2OGpoNmI5T0VmTTdXOXpxSTF6VTFudjllMUFOcXRwTUg0bzRrdmNnMHBNUHU0cDVFT3dvLU1oMDNRek1xbzVjcTVta0E2cTFnVVZIYTk1bUl5Qm1DdFhPc1NzdG1VVFJoamJOR25yM3dqLWRnTzZxNVVvbC1JejRrbnVlTGR3YWpYTFYtZDlJZnFSbDhyc1d2YmRyM3hsNE52Rm1ocHZPMjhwa0dKZjIxN3pTUU9HVmM?oc=5)
+
+2026-12-18
+
+Source: [DAKARACTU.COM](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOOFhHTFl0MlBCZHNUQVMzT3FzZGZPUVZhX1ZBQkVIWEtWTVJvMnZ5SmFsdjhiTGp2OGpoNmI5T0VmTTdXOXpxSTF6VTFudjllMUFOcXRwTUg0bzRrdmNnMHBNUHU0cDVFT3dvLU1oMDNRek1xbzVjcTVta0E2cTFnVVZIYTk1bUl5Qm1DdFhPc1NzdG1VVFJoamJOR25yM3dqLWRnTzZxNVVvbC1JejRrbnVlTGR3YWpYTFYtZDlJZnFSbDhyc1d2YmRyM3hsNE52Rm1ocHZPMjhwa0dKZjIxN3pTUU9HVmM?oc=5)
+
+---
 
 ### [Les chercheurs identifient un mécanisme vasculaire reliant l’arthrose et l’hypertension - Ma Clinique](https://news.google.com/rss/articles/CBMirAFBVV95cUxPbzEwSDRwbkdDTXppeFFhSnFvYU56eWt2dUlFMEwxR1BGV0drUzhLbHZLa1hJNkNYblFWZDFlTzhQZHNPbV9QbW9IbG5hb1RIR05NMDkzNzBzSXQ2Z0E4UzAtTXFBQU1tYks2UDV4U0Q4cTJVaEQtVWFoRmI3bDlZMERrYU9VS0ZUOXdBVHNuWFdNQ2RhSklLam5KT19Mam52bE5OVEtacDFhckVJ?oc=5)
 

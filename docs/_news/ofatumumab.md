@@ -38,6 +38,16 @@ Cette page associe les indications prédites par l’IA pour Ofatumumab aux dern
 
 ## Actualités associées (50)
 
+### ["Elle fait reculer la maladie" : le CHU de Lille au cœur d'une avancée thérapeutique majeure contre le cancer](https://news.google.com/rss/articles/CBMi9gFBVV95cUxObVgyNENxVHQ5czN3VWZHbGlxaWJZVDkxV3VxNFJZdTVtRmw4SmtUNDVWVnI3TXBEWmZPZGVrNV92bmxuVnkyaW5obHQ1THlEcE5KRkZ2OFBsZF9DclZGTVd0SGU2OUdRaW9PVDA3dVJzSnFTTGtZbDBhUjR6LXN2OUVibTBfUGJKM0dVa0JVWkROUkxETERWYjRrOGVSQ2xzdlNDTkJyTlpLbXl5d1lvZlZiaHJBSGp3YndMck1KOWVHcmVBMWFKR0hXcUg4eHpRN21rUUxZenc1US1oSVBWTTUwSUFxR1k1VUFkRFZZU216d1VBTkE?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
+
+Source: [Actu.fr](https://news.google.com/rss/articles/CBMi9gFBVV95cUxObVgyNENxVHQ5czN3VWZHbGlxaWJZVDkxV3VxNFJZdTVtRmw4SmtUNDVWVnI3TXBEWmZPZGVrNV92bmxuVnkyaW5obHQ1THlEcE5KRkZ2OFBsZF9DclZGTVd0SGU2OUdRaW9PVDA3dVJzSnFTTGtZbDBhUjR6LXN2OUVibTBfUGJKM0dVa0JVWkROUkxETERWYjRrOGVSQ2xzdlNDTkJyTlpLbXl5d1lvZlZiaHJBSGp3YndMck1KOWVHcmVBMWFKR0hXcUg4eHpRN21rUUxZenc1US1oSVBWTTUwSUFxR1k1VUFkRFZZU216d1VBTkE?oc=5)
+
+---
+
 ### [Cancer du pancréas : la HAS appelle le laboratoire à solliciter sans délai un accès précoce au Rasonque - Haute Autorité de Santé](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQanpjTWM5ejZtRERxTnh5NzNqd1ViMkl3Q3Z1TUNBSEhha1JnTXJETGNCU2ZSRlBrSVJnVndocXNHSXZ1dThNcUZmZk1kMXllMkZoYS12QnNpNGJncGwtem45Q0Fla0VkbXZsM0J2Q1JrMUtPU2h5R2ZTUE5VRWREZy0zcnpVZzI1Q2VZN2djVEpLMVZNVVVza3VSalpFSG5mSG03U2JmbzBYZFlxRTFucWhKbFZDU0U3Ylh2MHdKYnZaRXhEQjBwVGV6clBlX1NoUUs2aEhLa3YteDdn?oc=5)
 
 2026-12-18 <span class="news-indication-tag">cancer</span>
@@ -278,6 +288,16 @@ Source: [Whatsupdoc](https://news.google.com/rss/articles/CBMixwFBVV95cUxQd1VKND
 
 ---
 
+### [Microchirurgie pour reconstruire la langue d'un patient atteint de cancer âgé de 36 ans.](https://news.google.com/rss/articles/CBMihgFBVV95cUxNRGs4enI3Z1JTN0tPcTFLNExsOFE3UzU4VUQ2MDVPcG5FNEkxclhsaUdrVWxiR3lJdUNtazEzcE1jbmxiVWtNdS1HbnpkTzJueXhvYVhDVnd0UEdvX2lsdXBNRExDMUhfeGNHXzZVZ29qTzNQRkZMdVBOZzlDclpHSDRmSUpzdw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxNRGs4enI3Z1JTN0tPcTFLNExsOFE3UzU4VUQ2MDVPcG5FNEkxclhsaUdrVWxiR3lJdUNtazEzcE1jbmxiVWtNdS1HbnpkTzJueXhvYVhDVnd0UEdvX2lsdXBNRExDMUhfeGNHXzZVZ29qTzNQRkZMdVBOZzlDclpHSDRmSUpzdw?oc=5)
+
+---
+
 ### [Atteinte d'un cancer du pancréas, Valérie Paecht se bat pour avoir accès à un traitement indisponible en France - Santé Magazine](https://news.google.com/rss/articles/CBMiiwJBVV95cUxOVDV6SENXSHBtTzd3WlJRbGxUbk9ZUjhDS095bTJvXzVlMUgwTlNCRU5EYWd2ZUZ6V2d6XzlienU5ZXJfWXBDdTB6UFFJblVOTmdtMU5mR1JqUUtqQ3ZSeFVfeFBCZzNPcFd4U0t3N0NTSXhJT2k1X1k1alNUSkZGTmJVejFUbmFzLVJib0R1YWxCNng2ZElWdWxnNDhrTVNneDRIU045N3h4YXc2YjZuRDdPRXk4UnVRX0VURUlXb2tFVnppOXNNbEsyM2ZxOUtHYXcxLTBVWkVGYlBFc1J6V1JjNVRSMExfSkE5ZzBRd3g1Y2dyV2hhSGtsOEwxQ0xHUE9aWkR6SnlaNVU?oc=5)
 
 2026-12-17 <span class="news-indication-tag">cancer</span>
@@ -515,26 +535,6 @@ Source: [Ouest-France](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPS2FQ
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
 
 Source: [Midi Libre](https://news.google.com/rss/articles/CBMigwJBVV95cUxQZXl0aUtOd000UmZoZXNyd3AwMnBQZHBPYUw4Q1pNdTVnMU9COFdYa2E5ZG9Fb3U0ZEY3QzM1M2RiRWE3QUxHdzRqclZzRUZ6bktua2pSdW16NGxQYXZlZ3hYZkJoNW1VMGxsOXdBVzdCX0xCQVNWU1lROGZ0dHB5YWVWZ2I3Y19zRERzYm4yMXc5TnFBMGhyV1ZxTG8wM3hMVkIxWU1jdWZfaXdadUtlWVdsUlB2RlVpZDZPSGV3ZlZrdEZDVEVQZ0ZiZWxNVS1pM1dTaGppVHk5c0NtV0hRLXFnejdSMF9wejBDb1lzNlBUVjI2V2huMkZKSnNaVzlHSkNB?oc=5)
-
----
-
-### [« Il a fêté ses 9 ans à l’hôpital et sera en chimio pour Noël » : le combat de cette famille de Cast face au cancer de Théo [Vidéo] - Le Télégramme](https://news.google.com/rss/articles/CBMimAJBVV95cUxNc0NsVVlsSWpxTE1kQ3ZkSk1MVU4wTjRwdDFtMDFmZUY4Sm56ckpxTlRqS29kWDF2Z2NaelEtYVpBQUlUT1N1SkpRUTV0VnR5aW9LLTNjN2RoamYzZS1UOWRmU01NWUxLX1B0LXVlcEZYaWhoOUZEWlJRLU1GLWhVXy02OGF0SE9OUTBuSHF2LTE2eEZRTFFZRDlPZEVEblY2WHA3SE9xVVFXV0NrajVIc3E4cnREOHJlcDdBQ09TUU1FYUYzY2F2ZjFaRnNoTi1XUXhtLTlxMV9LN0VEdWJROVl6bjNzWHZibGVjdU9QSlFueHRWdXR6X2lIZko1Y1FZREtycHhHSHpHdkxhXzYtSTVRbGM1LU5W?oc=5)
-
-2026-12-16 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
-
-Source: [Le Télégramme](https://news.google.com/rss/articles/CBMimAJBVV95cUxNc0NsVVlsSWpxTE1kQ3ZkSk1MVU4wTjRwdDFtMDFmZUY4Sm56ckpxTlRqS29kWDF2Z2NaelEtYVpBQUlUT1N1SkpRUTV0VnR5aW9LLTNjN2RoamYzZS1UOWRmU01NWUxLX1B0LXVlcEZYaWhoOUZEWlJRLU1GLWhVXy02OGF0SE9OUTBuSHF2LTE2eEZRTFFZRDlPZEVEblY2WHA3SE9xVVFXV0NrajVIc3E4cnREOHJlcDdBQ09TUU1FYUYzY2F2ZjFaRnNoTi1XUXhtLTlxMV9LN0VEdWJROVl6bjNzWHZibGVjdU9QSlFueHRWdXR6X2lIZko1Y1FZREtycHhHSHpHdkxhXzYtSTVRbGM1LU5W?oc=5)
-
----
-
-### [Cancer du côlon : une consommation importante de viande rouge et de sucre expliquerait l'apparition précoce de la maladie - Marie Claire](https://news.google.com/rss/articles/CBMihwJBVV95cUxNSWF4dkhiYXBfTWtGOGZ1ZW5oZjdNeEE4WTByclRQQmQzTXQ3eWgxLXRUMWFOcXZ3NXNKUW90TGdydGlpdG1fQkF2S1YxdG4tcXZFLXlsUktjOGJSaUl4NjJ4MGJlc1laRFpETnViTTZuTVE5OE5ON0tFaExaRG1PLWFVVlB3N3piVUZ1d0FCMGFZTWZhVTVXTmswTlRkdDFYWEprc3VneEJ0Rnc1LWZ2RHF6R2xJUDZXTXNROEZNOTRKOGg0MWtPa2JNY3FKdElmM0pRSU9rYnM5c3pDQUxCdnJJZXZHS05LNmxKeXEyMEpiRGFQcFNScUN5QV9rU2h2QTcyNDJfRQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
-
-Source: [Marie Claire](https://news.google.com/rss/articles/CBMihwJBVV95cUxNSWF4dkhiYXBfTWtGOGZ1ZW5oZjdNeEE4WTByclRQQmQzTXQ3eWgxLXRUMWFOcXZ3NXNKUW90TGdydGlpdG1fQkF2S1YxdG4tcXZFLXlsUktjOGJSaUl4NjJ4MGJlc1laRFpETnViTTZuTVE5OE5ON0tFaExaRG1PLWFVVlB3N3piVUZ1d0FCMGFZTWZhVTVXTmswTlRkdDFYWEprc3VneEJ0Rnc1LWZ2RHF6R2xJUDZXTXNROEZNOTRKOGg0MWtPa2JNY3FKdElmM0pRSU9rYnM5c3pDQUxCdnJJZXZHS05LNmxKeXEyMEpiRGFQcFNScUN5QV9rU2h2QTcyNDJfRQ?oc=5)
 
 ---
 

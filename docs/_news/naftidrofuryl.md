@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Naftidrofuryl. 1 indications prédites."
 permalink: /news/naftidrofuryl/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-19
 ---
 
 # Actualités sur Naftidrofuryl
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Naftidrofuryl ?">
-<strong>Naftidrofuryl</strong> compte actuellement <strong>6 articles d’actualité</strong> et 1 indications prédites.
+<strong>Naftidrofuryl</strong> compte actuellement <strong>8 articles d’actualité</strong> et 1 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,27 @@ Cette page associe les indications prédites par l’IA pour Naftidrofuryl aux d
 <p><a href="{{ '/drugs/naftidrofuryl/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (6)
+## Actualités associées (8)
+
+### [Comment se baigner en toute sécurité, limiter le risque d'accident vasculaire cérébral en hiver](https://news.google.com/rss/articles/CBMingFBVV95cUxNbndEOWdRb0EwYlBRVzkzazQtMUxKeHdfM2hFcFhkMjhnNjMzR043ampnS0FEU1JKeFNuYndPUkpoVHhPU0FPeDFaa0tVSjZ1d2xpMHIxZURqaWpmQzBBdDlBeHNYb3ItNy1yN3NVOHVVVGVBYXlYWHpsbkVmc3hfS0dHQ2VTVlczaXlrVUlveG9lNVM5ZFFFVFA2aDJOQQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">accident vasculaire cérébral</span>
+
+<span class="news-basis">Lien: “accident vasculaire cérébral” → indication prédite «&nbsp;Accident vasculaire cérébral (stroke disorder)&nbsp;» (L2)</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxNbndEOWdRb0EwYlBRVzkzazQtMUxKeHdfM2hFcFhkMjhnNjMzR043ampnS0FEU1JKeFNuYndPUkpoVHhPU0FPeDFaa0tVSjZ1d2xpMHIxZURqaWpmQzBBdDlBeHNYb3ItNy1yN3NVOHVVVGVBYXlYWHpsbkVmc3hfS0dHQ2VTVlczaXlrVUlveG9lNVM5ZFFFVFA2aDJOQQ?oc=5)
+
+---
+
+### [Huit Espagnols sur dix ignorent le lien entre la grippe et le risque d’infarctus ou d’accident vasculaire cérébral](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQLTdFaURkZThNMlhhREloekUzM3VVd2taenpuMHZQWlpNeENsREpscGExTnZ0d0pFMFM0THNMWXZRQlZqbTF2Z01OaDh5NWtSeGtITTEtckMwYkpNTjNjT0JkS3ZnR2Z2UTVGa0dSZWxZOTZ3Ul82Nk10cjJXMU1FTWttdTRFNmgycFFCUUs3UzNQUEJIVlhnNWZQYnQxendtQnEweEpENTBoN2xIM3QtVlFQTGVTQmltQTA5OFk1OGhOaUcwbVB0MnhwR3FqYnZCU0lLcmdOUE9mcHZXV3BnTnFIUdIB6AFBVV95cUxORmstaFh2RE9pbWNWUzhNUHB2N2hrMExGYmFpaGNqZ09uZlAyM3M3azYwTkFJVDBpYzFqTXdSZmlJSk1iallnRTlBaVhPZmdsT25IQXh4WDg1eFpFd1lIMGlzUWNJTlUtVE8tR1pxbkpVcWFyUzFNSE43UG5XZFZoZlp0MVp0ZG11bHJFLTZWUUJRUjZHNFdnUmphbWh0YklEalRQMFZtTUxTbThKdjBqTmlHUC03WnJSaWR2cXZIMExlV2xtUmFNaDI4VDVmWDdaUjlWRmEydWtZUlNDb1FYeHlmTDRsRm1Z?oc=5)
+
+2026-12-16 <span class="news-indication-tag">accident vasculaire cérébral</span>
+
+<span class="news-basis">Lien: “accident vasculaire cérébral” → indication prédite «&nbsp;Accident vasculaire cérébral (stroke disorder)&nbsp;» (L2)</span>
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQLTdFaURkZThNMlhhREloekUzM3VVd2taenpuMHZQWlpNeENsREpscGExTnZ0d0pFMFM0THNMWXZRQlZqbTF2Z01OaDh5NWtSeGtITTEtckMwYkpNTjNjT0JkS3ZnR2Z2UTVGa0dSZWxZOTZ3Ul82Nk10cjJXMU1FTWttdTRFNmgycFFCUUs3UzNQUEJIVlhnNWZQYnQxendtQnEweEpENTBoN2xIM3QtVlFQTGVTQmltQTA5OFk1OGhOaUcwbVB0MnhwR3FqYnZCU0lLcmdOUE9mcHZXV3BnTnFIUdIB6AFBVV95cUxORmstaFh2RE9pbWNWUzhNUHB2N2hrMExGYmFpaGNqZ09uZlAyM3M3azYwTkFJVDBpYzFqTXdSZmlJSk1iallnRTlBaVhPZmdsT25IQXh4WDg1eFpFd1lIMGlzUWNJTlUtVE8tR1pxbkpVcWFyUzFNSE43UG5XZFZoZlp0MVp0ZG11bHJFLTZWUUJRUjZHNFdnUmphbWh0YklEalRQMFZtTUxTbThKdjBqTmlHUC03WnJSaWR2cXZIMExlV2xtUmFNaDI4VDVmWDdaUjlWRmEydWtZUlNDb1FYeHlmTDRsRm1Z?oc=5)
+
+---
 
 ### [Le président de la Stroke Association propose une explication surprenante au doublement des décès.](https://news.google.com/rss/articles/CBMinAFBVV95cUxQblNCdWlVa2wtSnAyYzdwNEJ6V3NVR3hRV3RLWlExRHZuYkhlQ245bW1sMm5JUjRBbTFJV3dfSjUwTTh4RFNIaVpWT1J5UTVJU0hnM0RzTWFfVzEwS3pjTnNmdXFlUjdVaWg0Y2RxMzVPaDdqai1lZkpsb0VZQk0tbkdwNmxaemU5SlJmanBLV3VPZU9Gb05ueUI0QVc?oc=5)
 

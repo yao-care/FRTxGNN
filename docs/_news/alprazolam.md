@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Alprazolam. 2 indications prédites."
 permalink: /news/alprazolam/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-19
 ---
 
 # Actualités sur Alprazolam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Alprazolam ?">
-<strong>Alprazolam</strong> compte actuellement <strong>8 articles d’actualité</strong> et 2 indications prédites.
+<strong>Alprazolam</strong> compte actuellement <strong>10 articles d’actualité</strong> et 2 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,27 @@ Cette page associe les indications prédites par l’IA pour Alprazolam aux dern
 <p><a href="{{ '/drugs/alprazolam/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (8)
+## Actualités associées (10)
+
+### [Toucher l’herbe pendant 5 minutes pourrait réduire l’anxiété et faire baisser la tension](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNm9zcmpyeUJXRlllMWhZWkhYNS1aWm0xZHR2bmJZSkFRWE5NTW9OQldpZDNxemNRdVAwSTdUdGtySFhkT080TGRMcG9aR09fRXZkdDZTQ3hkZFRLdWJYRGhnNGF4Tjc1emdFV3BqZHFyZHJiWHhPUHNmcFpHNEs3TnZXUWltMl9UaFVneUxLWVFlSVVDZTg4cVlMV1dnVDBqM3ZLSlNDXzZ3bkJNU3otaTlmeVFfdE1fVWRqNVh0amprRzJBN0dzRkNCYjdNb095cXd1UHFFV3lKNUR3dDByY1EwcGxPZUk?oc=5)
+
+2026-12-18 <span class="news-indication-tag">anxiété</span>
+
+<span class="news-basis">Lien: “anxiété” → indication d'origine</span>
+
+Source: [Doctissimo](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNm9zcmpyeUJXRlllMWhZWkhYNS1aWm0xZHR2bmJZSkFRWE5NTW9OQldpZDNxemNRdVAwSTdUdGtySFhkT080TGRMcG9aR09fRXZkdDZTQ3hkZFRLdWJYRGhnNGF4Tjc1emdFV3BqZHFyZHJiWHhPUHNmcFpHNEs3TnZXUWltMl9UaFVneUxLWVFlSVVDZTg4cVlMV1dnVDBqM3ZLSlNDXzZ3bkJNU3otaTlmeVFfdE1fVWRqNVh0amprRzJBN0dzRkNCYjdNb095cXd1UHFFV3lKNUR3dDByY1EwcGxPZUk?oc=5)
+
+---
+
+### [De l’euphorie à l’anxiété autour de l’IA : l’année 2026 mouvementée de Nvidia en cinq graphiques - Zonebourse Suisse](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPbmFrcVMtX0ozcUcta1UzTXYxUF9sRUlDSHZOU0V3UGR5aFZXSmpueGdCS3pjekw5MG9EYkpPZzFuenFnZHIyNm1zU29acWFwWjM4aHgzNi10OGNub1N0TjB0Z2twbm9BbS10RDJWeE5fTHVJV1h0VlgtTmRhT2lMQURlTTVQMktmVHdPemU5RmxKVVdnUlVid19rb0VHZUpVTW9QTUJBUXY3NllIb1VmR2pSRVZibndXajAtTkdrcmRRTjdNdzNDS1FPQU1oTUIwMzNOdzZxakVhcjlKZ2V4am1fTTZyVmpXT0E?oc=5)
+
+2026-12-18 <span class="news-indication-tag">anxiété</span>
+
+<span class="news-basis">Lien: “anxiété” → indication d'origine</span>
+
+Source: [Zonebourse Suisse](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPbmFrcVMtX0ozcUcta1UzTXYxUF9sRUlDSHZOU0V3UGR5aFZXSmpueGdCS3pjekw5MG9EYkpPZzFuenFnZHIyNm1zU29acWFwWjM4aHgzNi10OGNub1N0TjB0Z2twbm9BbS10RDJWeE5fTHVJV1h0VlgtTmRhT2lMQURlTTVQMktmVHdPemU5RmxKVVdnUlVid19rb0VHZUpVTW9QTUJBUXY3NllIb1VmR2pSRVZibndXajAtTkdrcmRRTjdNdzNDS1FPQU1oTUIwMzNOdzZxakVhcjlKZ2V4am1fTTZyVmpXT0E?oc=5)
+
+---
 
 ### [TÉMOIGNAGE. Candidate à une élection de miss, Maëlle veut sensibiliser aux troubles du comportement alimentaire et aux troubles anxieux](https://news.google.com/rss/articles/CBMirAJBVV95cUxOSnlHWHBSRVA5ZG9IUGlQN3BHNlVZNFMwR2k1TmsyTWd3LVdWTXppV2kwQkhDNGZZS2d0UVZNWS1xSWRiMUxTY1REZ2NhTVk5MDRRUG1jYzlzUlZZUmVsak1CWmt1akszcVdoSUZJaWVzbTYwWl9la2F5T18wclhicEtORUZBb3gwM2pqdkhNOE9YSnRqQ19HbVlhbmg2NkJ5eTJUUW1KYkF6azVaaFlCNEtGSnE5ZnUyWmUzci1vQ3dzOVFORjJvdFJVUDg4dEV2ZjZtT2lxSElTeEFzTzZJX3R5ZUJuMHV2cHZkSWRIOFk1Vk53QXlzNHNsem5pSURSajRRYmV4UVduUnl6VjJtaEp6UGRCOGJxV0FwcGVHZXMxYnR0eVJQNmp5Wl8?oc=5)
 

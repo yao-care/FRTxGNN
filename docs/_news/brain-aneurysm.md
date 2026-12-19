@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur anévrisme cérébral (brain aneurysm)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur anévrisme cérébral (brain aneurysm). 4 articles, 1 médicaments associés."
+description: "Actualités santé sur anévrisme cérébral (brain aneurysm). 5 articles, 1 médicaments associés."
 permalink: /news/brain-aneurysm/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Actualités sur anévrisme cérébral (brain aneurysm)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent anévrisme cérébral (brain aneurysm) ?">
-<strong>anévrisme cérébral (brain aneurysm)</strong> compte actuellement <strong>4 articles d’actualité</strong> et 1 médicaments associés.
+<strong>anévrisme cérébral (brain aneurysm)</strong> compte actuellement <strong>5 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;anévrisme c�
 </ul>
 </div>
 
-## Actualités associées (4)
+## Actualités associées (5)
 
 ### [Il était en parfaite santé lorsqu'il a soudainement ressenti un mal de tête, des vomissements, puis s'est effondré suite à la rupture d'un anévrisme cérébral.](https://news.google.com/rss/articles/CBMingFBVV95cUxNMjdZeGtvY19hUVZDOEdMTVUwQkphY3ZfZkpvWW1TX2dPNzJhZ1htUVk3UFFudzdhRlg1VHVkOVdoZlg0aEg4Wk1XUDBWZHNXOXlmNmItQmxhX0tiOVdiWFBHNzIwSFBmbUJBYWo0dmRiUDFTNEhMZEtOazBmV0RkMjhVTllpWTU4dVYyRWVUSGJLaW5sTkp3ZUhUY3RHUQ?oc=5)
 
 2026-12-15
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxNMjdZeGtvY19hUVZDOEdMTVUwQkphY3ZfZkpvWW1TX2dPNzJhZ1htUVk3UFFudzdhRlg1VHVkOVdoZlg0aEg4Wk1XUDBWZHNXOXlmNmItQmxhX0tiOVdiWFBHNzIwSFBmbUJBYWo0dmRiUDFTNEhMZEtOazBmV0RkMjhVTllpWTU4dVYyRWVUSGJLaW5sTkp3ZUhUY3RHUQ?oc=5)
+
+---
+
+### [Anévrisme cérébral traité par embolisation ou stent : AVC ou paralysie après l’intervention, erreur médicale ou aléa, que faire - Hassan KOHEN](https://news.google.com/rss/articles/CBMirAFBVV95cUxOZTNYVnY1cGlKOUlidFlyLWdYZWpTZjQ1UjFlM1A5dzlrQkRVelZfLV9jcjBieVhaLWdoOGtDZEwwSEd0blVhMlR0dHZZSmxVZFlVN3NORm1SS3VxZURzTjk1NkU1c2l6cnNiX0czSHB5azB3Z1l3cXhmX2NxOExua0NnT1BnaGQxcFhQM283c0F5V1JPMGlFUlBkYm9ITUc4MmtPdmJvRS1EQWtO?oc=5)
+
+2026-12-15
+
+Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMirAFBVV95cUxOZTNYVnY1cGlKOUlidFlyLWdYZWpTZjQ1UjFlM1A5dzlrQkRVelZfLV9jcjBieVhaLWdoOGtDZEwwSEd0blVhMlR0dHZZSmxVZFlVN3NORm1SS3VxZURzTjk1NkU1c2l6cnNiX0czSHB5azB3Z1l3cXhmX2NxOExua0NnT1BnaGQxcFhQM283c0F5V1JPMGlFUlBkYm9ITUc4MmtPdmJvRS1EQWtO?oc=5)
 
 ---
 

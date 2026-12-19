@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Idelalisib. 6 indications prédites."
 permalink: /news/idelalisib/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Actualités sur Idelalisib
@@ -39,6 +39,16 @@ Cette page associe les indications prédites par l’IA pour Idelalisib aux dern
 </div>
 
 ## Actualités associées (50)
+
+### ["Elle fait reculer la maladie" : le CHU de Lille au cœur d'une avancée thérapeutique majeure contre le cancer](https://news.google.com/rss/articles/CBMi9gFBVV95cUxObVgyNENxVHQ5czN3VWZHbGlxaWJZVDkxV3VxNFJZdTVtRmw4SmtUNDVWVnI3TXBEWmZPZGVrNV92bmxuVnkyaW5obHQ1THlEcE5KRkZ2OFBsZF9DclZGTVd0SGU2OUdRaW9PVDA3dVJzSnFTTGtZbDBhUjR6LXN2OUVibTBfUGJKM0dVa0JVWkROUkxETERWYjRrOGVSQ2xzdlNDTkJyTlpLbXl5d1lvZlZiaHJBSGp3YndMck1KOWVHcmVBMWFKR0hXcUg4eHpRN21rUUxZenc1US1oSVBWTTUwSUFxR1k1VUFkRFZZU216d1VBTkE?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
+
+Source: [Actu.fr](https://news.google.com/rss/articles/CBMi9gFBVV95cUxObVgyNENxVHQ5czN3VWZHbGlxaWJZVDkxV3VxNFJZdTVtRmw4SmtUNDVWVnI3TXBEWmZPZGVrNV92bmxuVnkyaW5obHQ1THlEcE5KRkZ2OFBsZF9DclZGTVd0SGU2OUdRaW9PVDA3dVJzSnFTTGtZbDBhUjR6LXN2OUVibTBfUGJKM0dVa0JVWkROUkxETERWYjRrOGVSQ2xzdlNDTkJyTlpLbXl5d1lvZlZiaHJBSGp3YndMck1KOWVHcmVBMWFKR0hXcUg4eHpRN21rUUxZenc1US1oSVBWTTUwSUFxR1k1VUFkRFZZU216d1VBTkE?oc=5)
+
+---
 
 ### [Cancer du pancréas : la HAS appelle le laboratoire à solliciter sans délai un accès précoce au Rasonque - Haute Autorité de Santé](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQanpjTWM5ejZtRERxTnh5NzNqd1ViMkl3Q3Z1TUNBSEhha1JnTXJETGNCU2ZSRlBrSVJnVndocXNHSXZ1dThNcUZmZk1kMXllMkZoYS12QnNpNGJncGwtem45Q0Fla0VkbXZsM0J2Q1JrMUtPU2h5R2ZTUE5VRWREZy0zcnpVZzI1Q2VZN2djVEpLMVZNVVVza3VSalpFSG5mSG03U2JmbzBYZFlxRTFucWhKbFZDU0U3Ylh2MHdKYnZaRXhEQjBwVGV6clBlX1NoUUs2aEhLa3YteDdn?oc=5)
 
@@ -280,6 +290,16 @@ Source: [Whatsupdoc](https://news.google.com/rss/articles/CBMixwFBVV95cUxQd1VKND
 
 ---
 
+### [Microchirurgie pour reconstruire la langue d'un patient atteint de cancer âgé de 36 ans.](https://news.google.com/rss/articles/CBMihgFBVV95cUxNRGs4enI3Z1JTN0tPcTFLNExsOFE3UzU4VUQ2MDVPcG5FNEkxclhsaUdrVWxiR3lJdUNtazEzcE1jbmxiVWtNdS1HbnpkTzJueXhvYVhDVnd0UEdvX2lsdXBNRExDMUhfeGNHXzZVZ29qTzNQRkZMdVBOZzlDclpHSDRmSUpzdw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxNRGs4enI3Z1JTN0tPcTFLNExsOFE3UzU4VUQ2MDVPcG5FNEkxclhsaUdrVWxiR3lJdUNtazEzcE1jbmxiVWtNdS1HbnpkTzJueXhvYVhDVnd0UEdvX2lsdXBNRExDMUhfeGNHXzZVZ29qTzNQRkZMdVBOZzlDclpHSDRmSUpzdw?oc=5)
+
+---
+
 ### [Lymphome du manteau chez les patients âgés — le zanubrutinib–rituximab prolonge la survie sans progression](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVF9xLU9vblJfZHlwNnFnR3llNkpmVjQxZHFyQXkzMXRONGJjVTlPWTAzUmxreTYyNXczd3Vta1lzQ0Q5SFhKTlZ2bUs0bHg1a2RYbWVCTUJ2anUxZ1NaQXZVaUl0Q3ZYcnVkRVJVUmltenJ2MlNmNEktQm51MXIwZW4yVkw5LUVjZ1NFR0dGc1FiQXNmcXJVWjRhMTFjYWxaaVlEekRjWXRxRHZKdUY4ZE1yMmR4NlRwYTlZelNPRDdZM3N0NV9GOU0zc3Bic3p5TDBoQWVuMTBTODZqdXFGSHJGVkJXYWdSWW95cmstaw?oc=5)
 
 2026-12-17 <span class="news-drug-tag">Zanubrutinib</span> <span class="news-indication-tag">lymphome du manteau</span>
@@ -517,26 +537,6 @@ Source: [La République du Centre](https://news.google.com/rss/articles/CBMihwJB
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxPNFdzZjZ4Y3p0U0tEY2xLT1o5NWR3a3ZjMlpGVUhEYW9XY2R2NTg3WnZqSHBOQUNpVmoyMVJ3SDRZZzE2R3dWZHRFaU5uVjRZVkdpWUtDb1MySEFHSExEUEU0Sy1nbmJQOHd4TjVQTWZNUm01aVV6bnR6SjN1ZUtuM0I4bDlkRzBzdk9PdTdJbC1JWktwcnc?oc=5)
-
----
-
-### [Massérac. L’association Doudou lutte contre le cancer reste mobilisée](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPS2FQVTFpZ3ktUXhMeG5kd1N6cDdwaDNtQ08wMW53dGpyTTVfVzBSYm40SGNkd0tsU2RGck03ak9KQnNJSUdKUXZEWmNla2YzeFVoRGhTR25FVXhLTndobkZjZ0VSazRIOG5SbmNiVlBEZlM4U2MwbkJNRzJxalFMc2MzdkI0ZEZWSThwdlFjWl9ZNmlLalFHUGgxWDNVU211cERHVmtLZ2ZZSXlBVTIwNWNsVkd2c3RjVXlwb0lHbW1UMVBkeERKdHFxcWZ3b01heXhFWHJ6WUp3Qno2ZWNJWmtyTEJGcHZZTHZRSThlQnNkbzhiVEg4?oc=5)
-
-2026-12-16 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
-
-Source: [Ouest-France](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPS2FQVTFpZ3ktUXhMeG5kd1N6cDdwaDNtQ08wMW53dGpyTTVfVzBSYm40SGNkd0tsU2RGck03ak9KQnNJSUdKUXZEWmNla2YzeFVoRGhTR25FVXhLTndobkZjZ0VSazRIOG5SbmNiVlBEZlM4U2MwbkJNRzJxalFMc2MzdkI0ZEZWSThwdlFjWl9ZNmlLalFHUGgxWDNVU211cERHVmtLZ2ZZSXlBVTIwNWNsVkd2c3RjVXlwb0lHbW1UMVBkeERKdHFxcWZ3b01heXhFWHJ6WUp3Qno2ZWNJWmtyTEJGcHZZTHZRSThlQnNkbzhiVEg4?oc=5)
-
----
-
-### [Vincent, 6 ans, est atteint d’un cancer du rein de stade 4 : comment un ballon de football reçu dans le ventre lui a sauvé la vie en Australie - Midi Libre](https://news.google.com/rss/articles/CBMigwJBVV95cUxQZXl0aUtOd000UmZoZXNyd3AwMnBQZHBPYUw4Q1pNdTVnMU9COFdYa2E5ZG9Fb3U0ZEY3QzM1M2RiRWE3QUxHdzRqclZzRUZ6bktua2pSdW16NGxQYXZlZ3hYZkJoNW1VMGxsOXdBVzdCX0xCQVNWU1lROGZ0dHB5YWVWZ2I3Y19zRERzYm4yMXc5TnFBMGhyV1ZxTG8wM3hMVkIxWU1jdWZfaXdadUtlWVdsUlB2RlVpZDZPSGV3ZlZrdEZDVEVQZ0ZiZWxNVS1pM1dTaGppVHk5c0NtV0hRLXFnejdSMF9wejBDb1lzNlBUVjI2V2huMkZKSnNaVzlHSkNB?oc=5)
-
-2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">cancer du rein</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
-
-Source: [Midi Libre](https://news.google.com/rss/articles/CBMigwJBVV95cUxQZXl0aUtOd000UmZoZXNyd3AwMnBQZHBPYUw4Q1pNdTVnMU9COFdYa2E5ZG9Fb3U0ZEY3QzM1M2RiRWE3QUxHdzRqclZzRUZ6bktua2pSdW16NGxQYXZlZ3hYZkJoNW1VMGxsOXdBVzdCX0xCQVNWU1lROGZ0dHB5YWVWZ2I3Y19zRERzYm4yMXc5TnFBMGhyV1ZxTG8wM3hMVkIxWU1jdWZfaXdadUtlWVdsUlB2RlVpZDZPSGV3ZlZrdEZDVEVQZ0ZiZWxNVS1pM1dTaGppVHk5c0NtV0hRLXFnejdSMF9wejBDb1lzNlBUVjI2V2huMkZKSnNaVzlHSkNB?oc=5)
 
 ---
 

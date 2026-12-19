@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Cyclosporine. 7 indications prédites."
 permalink: /news/cyclosporine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Actualités sur Cyclosporine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Cyclosporine ?">
-<strong>Cyclosporine</strong> compte actuellement <strong>4 articles d’actualité</strong> et 7 indications prédites.
+<strong>Cyclosporine</strong> compte actuellement <strong>5 articles d’actualité</strong> et 7 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ Cette page associe les indications prédites par l’IA pour Cyclosporine aux de
 <p><a href="{{ '/drugs/cyclosporine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (4)
+## Actualités associées (5)
 
 ### [Il était en parfaite santé lorsqu'il a soudainement ressenti un mal de tête, des vomissements, puis s'est effondré suite à la rupture d'un anévrisme cérébral.](https://news.google.com/rss/articles/CBMingFBVV95cUxNMjdZeGtvY19hUVZDOEdMTVUwQkphY3ZfZkpvWW1TX2dPNzJhZ1htUVk3UFFudzdhRlg1VHVkOVdoZlg0aEg4Wk1XUDBWZHNXOXlmNmItQmxhX0tiOVdiWFBHNzIwSFBmbUJBYWo0dmRiUDFTNEhMZEtOazBmV0RkMjhVTllpWTU4dVYyRWVUSGJLaW5sTkp3ZUhUY3RHUQ?oc=5)
 
@@ -48,6 +48,16 @@ Cette page associe les indications prédites par l’IA pour Cyclosporine aux de
 <span class="news-basis">Lien: “anévrisme cérébral” → indication prédite «&nbsp;brain aneurysm&nbsp;» (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxNMjdZeGtvY19hUVZDOEdMTVUwQkphY3ZfZkpvWW1TX2dPNzJhZ1htUVk3UFFudzdhRlg1VHVkOVdoZlg0aEg4Wk1XUDBWZHNXOXlmNmItQmxhX0tiOVdiWFBHNzIwSFBmbUJBYWo0dmRiUDFTNEhMZEtOazBmV0RkMjhVTllpWTU4dVYyRWVUSGJLaW5sTkp3ZUhUY3RHUQ?oc=5)
+
+---
+
+### [Anévrisme cérébral traité par embolisation ou stent : AVC ou paralysie après l’intervention, erreur médicale ou aléa, que faire - Hassan KOHEN](https://news.google.com/rss/articles/CBMirAFBVV95cUxOZTNYVnY1cGlKOUlidFlyLWdYZWpTZjQ1UjFlM1A5dzlrQkRVelZfLV9jcjBieVhaLWdoOGtDZEwwSEd0blVhMlR0dHZZSmxVZFlVN3NORm1SS3VxZURzTjk1NkU1c2l6cnNiX0czSHB5azB3Z1l3cXhmX2NxOExua0NnT1BnaGQxcFhQM283c0F5V1JPMGlFUlBkYm9ITUc4MmtPdmJvRS1EQWtO?oc=5)
+
+2026-12-15 <span class="news-indication-tag">anévrisme cérébral</span>
+
+<span class="news-basis">Lien: “anévrisme cérébral” → indication prédite «&nbsp;brain aneurysm&nbsp;» (L5)</span>
+
+Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMirAFBVV95cUxOZTNYVnY1cGlKOUlidFlyLWdYZWpTZjQ1UjFlM1A5dzlrQkRVelZfLV9jcjBieVhaLWdoOGtDZEwwSEd0blVhMlR0dHZZSmxVZFlVN3NORm1SS3VxZURzTjk1NkU1c2l6cnNiX0czSHB5azB3Z1l3cXhmX2NxOExua0NnT1BnaGQxcFhQM283c0F5V1JPMGlFUlBkYm9ITUc4MmtPdmJvRS1EQWtO?oc=5)
 
 ---
 
