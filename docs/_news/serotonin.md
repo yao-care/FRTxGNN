@@ -83,6 +83,26 @@ Source: [GQ France](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNN1c2YXJ
 
 ---
 
+### [Avertissement moderne en matière de santé mentale - Partie 2 : Troubles anxieux causés par les imperfections de soi et l’auto-infliction des émotions](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdVl4a0pha2hiYXFSNFQ1WTNtRjdBWEpkYnZvaU9mdzlnZXVjeGRTTS1OTlR0YWdMUmR5SFJYQXZYdHdma2g1aDJDTHkxNllFeUw5MnhxMjZHX2tBSkpQRzk1Z0Vxd0NfWnctdGl2bTJHdm5XczBoYmI2NG9SVmlwdGM0bzJ0dHJCbnR4VWlrWVlBVEp2U1d4SDVFSGROVHFqZFZjbGJDSm9ES3loRDV5cFFuUUdzTnByVDhNVlpRSTBma3BZWGhyT2tfYnhDaUxPLU84anU1Wl9iaDdTLWc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">troubles anxieux</span>
+
+<span class="news-basis">Lien: “troubles anxieux” → indication prédite «&nbsp;Trouble anxieux (anxiety disorder)&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdVl4a0pha2hiYXFSNFQ1WTNtRjdBWEpkYnZvaU9mdzlnZXVjeGRTTS1OTlR0YWdMUmR5SFJYQXZYdHdma2g1aDJDTHkxNllFeUw5MnhxMjZHX2tBSkpQRzk1Z0Vxd0NfWnctdGl2bTJHdm5XczBoYmI2NG9SVmlwdGM0bzJ0dHJCbnR4VWlrWVlBVEp2U1d4SDVFSGROVHFqZFZjbGJDSm9ES3loRDV5cFFuUUdzTnByVDhNVlpRSTBma3BZWGhyT2tfYnhDaUxPLU84anU1Wl9iaDdTLWc?oc=5)
+
+---
+
+### [L’anxiété liée à l’intelligence artificielle gagne du terrain, des craintes de licenciement aux peurs existentielles - Zonebourse Suisse](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUGtFdW00U1VsZVlyNHlhVU1fM05VeThWZHFRYTVVeWo5bzZHV3ZLT29nR3lLcENzLVRQYUVpaDdPLTFXZTQwTUlTb1dVWnZXR3lwTEQyZnNENVpib002TVl5WnEwY1F5Y2JBTzV5NG9Jci1XNDlEc1B2aU1lUDJqSlJVTWY0ZnhkU1g3bkZzU3VpaUZDVGkzNFp1NWk3eXJvSGNZdzhLYWRKTms1RXpEQ3lfR3daSDlFWmhnSGppSXQ0ZElRSW9EcFJvWkQzbVdCOEdvcWFfR3dBTzA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">anxiété</span>
+
+<span class="news-basis">Lien: “anxiété” → indication prédite «&nbsp;anxiety&nbsp;» (L5)</span>
+
+Source: [Zonebourse Suisse](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUGtFdW00U1VsZVlyNHlhVU1fM05VeThWZHFRYTVVeWo5bzZHV3ZLT29nR3lLcENzLVRQYUVpaDdPLTFXZTQwTUlTb1dVWnZXR3lwTEQyZnNENVpib002TVl5WnEwY1F5Y2JBTzV5NG9Jci1XNDlEc1B2aU1lUDJqSlJVTWY0ZnhkU1g3bkZzU3VpaUZDVGkzNFp1NWk3eXJvSGNZdzhLYWRKTms1RXpEQ3lfR3daSDlFWmhnSGppSXQ0ZElRSW9EcFJvWkQzbVdCOEdvcWFfR3dBTzA?oc=5)
+
+---
+
 ### [Pourquoi vos migraines surviennent-elles souvent au même moment de la journée ? - Marie Claire](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZ2NNUk00Q3ZORlMtYnc4NjZHYm02NFFTRDAzeW5veGVlQThPWEtOUC1VbXVRRFNoUU52WlhYOHpTajFSQnZ4YkJaeXh1N1RqOFVHNk1fT2tmd0ZkdDUzRW84VU9BVERoUDhTV2ZXNzdmVUFpWlUxQjJVZ0lzN2NDN2p0RXdFZWFNbDVSNy12aHl3dGZvS0VpWVk4MVQ3U3JDNDZ4NXNWZkZYVUs0WkhHM3dBejFwSlpGZS1kOFpGX19aOG5ZZ3J6X3BzTXVPeWFORkFxZV9OYjl5cGZLTXdXekp3?oc=5)
 
 2026-12-15 <span class="news-indication-tag">migraines</span>
@@ -520,26 +540,6 @@ Source: [IMDb](https://news.google.com/rss/articles/CBMidEFVX3lxTE51ZlNmTE1iYW5N
 <span class="news-basis">Lien: “anxiété” → indication prédite «&nbsp;anxiety&nbsp;» (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxPM293b3ZSQXVYMk5PbHNqMHRDbnAwTXRmYkRHcHU1aWw3SkJ5UklYelFST2VVLUdyZ0gwRTNtRVUxak9MV1dfaDgzQ0Ria21GbTFZZkFULWVCNktuUEsyaVc1dTB0cU1Cb2VnYkd3TmZuUjVJeU1jNzBhSGJWd0FHSg?oc=5)
-
----
-
-### [L’experte souligne le rôle essentiel des soins infirmiers dans la migraine, avec un soutien technique et émotionnel au patient](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNZzdGSEtqajRXanZkTktheFMzUGl0ckNfNmsyV2V2U0RLSlEwV3BCOEM5QllLa2hRXzFpUVhmZk1FRlp2dlNueklUV1FXUTB2SWtWWFhxUXp6LUtlM0ZSTDRnWktjcnZIRXJIRW41b25oWE1wc05MU0g1NHNVSnJTXzBIS2Zkb1JST24wa1FmaDBlOG5yUGpDUm0zZm9IRThpdUo2SVYzdE82T05kR21fWW5nWjhhREdvTVUwa0lFaWlWVVl1RmVrZ0Z6d05ENlZXZFRfdlZDRXA4UWJnLVJuSVRzT2NINVFKdG50UEF6YWZjWldYV2kw0gH3AUFVX3lxTE1nN0ZIS2pqNFdqdmROS2F4UzNQaXRyQ182azJXZXZTREtKUTBXcEI4QzlCWUtraFFfMWlRWGZmTUVGWnZ2U256SVRXUVdRMHZJa1ZYWHFRenotS2UzRlJMNGdaS2NydkhFckhFbjVvbmhYTXBzTkxTSDU0c1VKclNfMEhLZmRvUlJPbjBrUWZoMGU4bnJQakNSbTNmb0hFOGl1SjZJVjN0TzZPTmRHbV9ZbmdaOGFER29NVTBrSUVpaVZVWXVGZWtnRnp3TkQ2VldkVF92VkNFcDhRYmctUm5JVHNPY0g1UUp0bnRQQXphZmNaV1hXaTA?oc=5)
-
-2026-12-03 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Demócrata](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNZzdGSEtqajRXanZkTktheFMzUGl0ckNfNmsyV2V2U0RLSlEwV3BCOEM5QllLa2hRXzFpUVhmZk1FRlp2dlNueklUV1FXUTB2SWtWWFhxUXp6LUtlM0ZSTDRnWktjcnZIRXJIRW41b25oWE1wc05MU0g1NHNVSnJTXzBIS2Zkb1JST24wa1FmaDBlOG5yUGpDUm0zZm9IRThpdUo2SVYzdE82T05kR21fWW5nWjhhREdvTVUwa0lFaWlWVVl1RmVrZ0Z6d05ENlZXZFRfdlZDRXA4UWJnLVJuSVRzT2NINVFKdG50UEF6YWZjWldYV2kw0gH3AUFVX3lxTE1nN0ZIS2pqNFdqdmROS2F4UzNQaXRyQ182azJXZXZTREtKUTBXcEI4QzlCWUtraFFfMWlRWGZmTUVGWnZ2U256SVRXUVdRMHZJa1ZYWHFRenotS2UzRlJMNGdaS2NydkhFckhFbjVvbmhYTXBzTkxTSDU0c1VKclNfMEhLZmRvUlJPbjBrUWZoMGU4bnJQakNSbTNmb0hFOGl1SjZJVjN0TzZPTmRHbV9ZbmdaOGFER29NVTBrSUVpaVZVWXVGZWtnRnp3TkQ2VldkVF92VkNFcDhRYmctUm5JVHNPY0g1UUp0bnRQQXphZmNaV1hXaTA?oc=5)
-
----
-
-### [L’anxiété augmente le risque d’AVC de 71 % : les patients cardiaques ne doivent pas se montrer négligents.](https://news.google.com/rss/articles/CBMikAFBVV95cUxPZXhIZmpPa3lLajUzNmhxVXpaR1E5QU1FSU9LSUdGX210TG5VWC1oRWFaSEdSQ2sxd0dfV09kYllwamxaOTAySlliNkVjWnJBMkN0SmJnNzlzX2FtYW43UFJHYTc0UEJIM3kwYVB5a3ZHRV9kSU92SlJZTE90MnYzM0E5MDhfQ0NfYjNfRm5ydEM?oc=5)
-
-2026-12-02 <span class="news-indication-tag">anxiété</span>
-
-<span class="news-basis">Lien: “anxiété” → indication prédite «&nbsp;anxiety&nbsp;» (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxPZXhIZmpPa3lLajUzNmhxVXpaR1E5QU1FSU9LSUdGX210TG5VWC1oRWFaSEdSQ2sxd0dfV09kYllwamxaOTAySlliNkVjWnJBMkN0SmJnNzlzX2FtYW43UFJHYTc0UEJIM3kwYVB5a3ZHRV9kSU92SlJZTE90MnYzM0E5MDhfQ0NfYjNfRm5ydEM?oc=5)
 
 ---
 

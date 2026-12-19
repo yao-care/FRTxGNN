@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Alverine. 9 indications prédites."
 permalink: /news/alverine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Actualités sur Alverine
@@ -70,6 +70,16 @@ Source: [RFI](https://news.google.com/rss/articles/CBMijwFBVV95cUxNeUlDbHloU2c1R
 <span class="news-basis">Lien: “migraines” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [GQ France](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNN1c2YXJvZXp5c1VkWlptUmxQYmFIRU1DSU5BTksxM3pwQk1ocExXdWV5QlRRNVBIOFNTZXRMOFdUR05lcUM4Yjg5cDFmMjk2X01qQ0M5dXJmNzMwRUZhS0x1REVvTTBtQkJPRTJXTFRYUnE0U2FxeUNrU3pyN3VXTzhDTFZlRi1BbWx0MElydnoybTc5MGtqSUpuRmQ5Y1lJZVF6bm1WcU1WNGJhOEFrLVpiai1EUGk5dDU3bXNZSUMxVFhIV0xfNm9sM1IwVFVra0NWV2JNbw?oc=5)
+
+---
+
+### [Avertissement moderne en matière de santé mentale - Partie 2 : Troubles anxieux causés par les imperfections de soi et l’auto-infliction des émotions](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdVl4a0pha2hiYXFSNFQ1WTNtRjdBWEpkYnZvaU9mdzlnZXVjeGRTTS1OTlR0YWdMUmR5SFJYQXZYdHdma2g1aDJDTHkxNllFeUw5MnhxMjZHX2tBSkpQRzk1Z0Vxd0NfWnctdGl2bTJHdm5XczBoYmI2NG9SVmlwdGM0bzJ0dHJCbnR4VWlrWVlBVEp2U1d4SDVFSGROVHFqZFZjbGJDSm9ES3loRDV5cFFuUUdzTnByVDhNVlpRSTBma3BZWGhyT2tfYnhDaUxPLU84anU1Wl9iaDdTLWc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">troubles anxieux</span>
+
+<span class="news-basis">Lien: “troubles anxieux” → indication prédite «&nbsp;Trouble anxieux (anxiety disorder)&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdVl4a0pha2hiYXFSNFQ1WTNtRjdBWEpkYnZvaU9mdzlnZXVjeGRTTS1OTlR0YWdMUmR5SFJYQXZYdHdma2g1aDJDTHkxNllFeUw5MnhxMjZHX2tBSkpQRzk1Z0Vxd0NfWnctdGl2bTJHdm5XczBoYmI2NG9SVmlwdGM0bzJ0dHJCbnR4VWlrWVlBVEp2U1d4SDVFSGROVHFqZFZjbGJDSm9ES3loRDV5cFFuUUdzTnByVDhNVlpRSTBma3BZWGhyT2tfYnhDaUxPLU84anU1Wl9iaDdTLWc?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [IGGY Magazine](https://news.google.com/rss/articles/CBMilgFBVV95cUxNN0t
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [IMDb](https://news.google.com/rss/articles/CBMidEFVX3lxTE51ZlNmTE1iYW5NYVJudDI5MTAzaW9QQmpjRkpZZ2dMQ25qQWhLYWFMVm9ERkF3VjFoUjlaWWUxeDF6anA5cFY2SGhSOTBXaTdvUHhSUklNdlZpZV8wU0pUQkU3dGFtN25zRG1tYS1XN3R3QWhS?oc=5)
-
----
-
-### [L’experte souligne le rôle essentiel des soins infirmiers dans la migraine, avec un soutien technique et émotionnel au patient](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNZzdGSEtqajRXanZkTktheFMzUGl0ckNfNmsyV2V2U0RLSlEwV3BCOEM5QllLa2hRXzFpUVhmZk1FRlp2dlNueklUV1FXUTB2SWtWWFhxUXp6LUtlM0ZSTDRnWktjcnZIRXJIRW41b25oWE1wc05MU0g1NHNVSnJTXzBIS2Zkb1JST24wa1FmaDBlOG5yUGpDUm0zZm9IRThpdUo2SVYzdE82T05kR21fWW5nWjhhREdvTVUwa0lFaWlWVVl1RmVrZ0Z6d05ENlZXZFRfdlZDRXA4UWJnLVJuSVRzT2NINVFKdG50UEF6YWZjWldYV2kw0gH3AUFVX3lxTE1nN0ZIS2pqNFdqdmROS2F4UzNQaXRyQ182azJXZXZTREtKUTBXcEI4QzlCWUtraFFfMWlRWGZmTUVGWnZ2U256SVRXUVdRMHZJa1ZYWHFRenotS2UzRlJMNGdaS2NydkhFckhFbjVvbmhYTXBzTkxTSDU0c1VKclNfMEhLZmRvUlJPbjBrUWZoMGU4bnJQakNSbTNmb0hFOGl1SjZJVjN0TzZPTmRHbV9ZbmdaOGFER29NVTBrSUVpaVZVWXVGZWtnRnp3TkQ2VldkVF92VkNFcDhRYmctUm5JVHNPY0g1UUp0bnRQQXphZmNaV1hXaTA?oc=5)
-
-2026-12-03 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Demócrata](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNZzdGSEtqajRXanZkTktheFMzUGl0ckNfNmsyV2V2U0RLSlEwV3BCOEM5QllLa2hRXzFpUVhmZk1FRlp2dlNueklUV1FXUTB2SWtWWFhxUXp6LUtlM0ZSTDRnWktjcnZIRXJIRW41b25oWE1wc05MU0g1NHNVSnJTXzBIS2Zkb1JST24wa1FmaDBlOG5yUGpDUm0zZm9IRThpdUo2SVYzdE82T05kR21fWW5nWjhhREdvTVUwa0lFaWlWVVl1RmVrZ0Z6d05ENlZXZFRfdlZDRXA4UWJnLVJuSVRzT2NINVFKdG50UEF6YWZjWldYV2kw0gH3AUFVX3lxTE1nN0ZIS2pqNFdqdmROS2F4UzNQaXRyQ182azJXZXZTREtKUTBXcEI4QzlCWUtraFFfMWlRWGZmTUVGWnZ2U256SVRXUVdRMHZJa1ZYWHFRenotS2UzRlJMNGdaS2NydkhFckhFbjVvbmhYTXBzTkxTSDU0c1VKclNfMEhLZmRvUlJPbjBrUWZoMGU4bnJQakNSbTNmb0hFOGl1SjZJVjN0TzZPTmRHbV9ZbmdaOGFER29NVTBrSUVpaVZVWXVGZWtnRnp3TkQ2VldkVF92VkNFcDhRYmctUm5JVHNPY0g1UUp0bnRQQXphZmNaV1hXaTA?oc=5)
 
 ---
 

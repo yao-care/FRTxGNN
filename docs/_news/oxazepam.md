@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Oxazepam ?">
-<strong>Oxazepam</strong> compte actuellement <strong>9 articles d’actualité</strong> et 1 indications prédites.
+<strong>Oxazepam</strong> compte actuellement <strong>10 articles d’actualité</strong> et 1 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ Cette page associe les indications prédites par l’IA pour Oxazepam aux derni�
 <p><a href="{{ '/drugs/oxazepam/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (9)
+## Actualités associées (10)
 
 ### [Toucher l’herbe pendant 5 minutes pourrait réduire l’anxiété et faire baisser la tension](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNm9zcmpyeUJXRlllMWhZWkhYNS1aWm0xZHR2bmJZSkFRWE5NTW9OQldpZDNxemNRdVAwSTdUdGtySFhkT080TGRMcG9aR09fRXZkdDZTQ3hkZFRLdWJYRGhnNGF4Tjc1emdFV3BqZHFyZHJiWHhPUHNmcFpHNEs3TnZXUWltMl9UaFVneUxLWVFlSVVDZTg4cVlMV1dnVDBqM3ZLSlNDXzZ3bkJNU3otaTlmeVFfdE1fVWRqNVh0amprRzJBN0dzRkNCYjdNb095cXd1UHFFV3lKNUR3dDByY1EwcGxPZUk?oc=5)
 
@@ -52,6 +52,16 @@ Source: [Doctissimo](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNm9zcm
 <span class="news-basis">Lien: “anxiété” → indication d'origine</span>
 
 Source: [Zonebourse Suisse](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPbmFrcVMtX0ozcUcta1UzTXYxUF9sRUlDSHZOU0V3UGR5aFZXSmpueGdCS3pjekw5MG9EYkpPZzFuenFnZHIyNm1zU29acWFwWjM4aHgzNi10OGNub1N0TjB0Z2twbm9BbS10RDJWeE5fTHVJV1h0VlgtTmRhT2lMQURlTTVQMktmVHdPemU5RmxKVVdnUlVid19rb0VHZUpVTW9QTUJBUXY3NllIb1VmR2pSRVZibndXajAtTkdrcmRRTjdNdzNDS1FPQU1oTUIwMzNOdzZxakVhcjlKZ2V4am1fTTZyVmpXT0E?oc=5)
+
+---
+
+### [L’anxiété liée à l’intelligence artificielle gagne du terrain, des craintes de licenciement aux peurs existentielles - Zonebourse Suisse](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUGtFdW00U1VsZVlyNHlhVU1fM05VeThWZHFRYTVVeWo5bzZHV3ZLT29nR3lLcENzLVRQYUVpaDdPLTFXZTQwTUlTb1dVWnZXR3lwTEQyZnNENVpib002TVl5WnEwY1F5Y2JBTzV5NG9Jci1XNDlEc1B2aU1lUDJqSlJVTWY0ZnhkU1g3bkZzU3VpaUZDVGkzNFp1NWk3eXJvSGNZdzhLYWRKTms1RXpEQ3lfR3daSDlFWmhnSGppSXQ0ZElRSW9EcFJvWkQzbVdCOEdvcWFfR3dBTzA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">anxiété</span>
+
+<span class="news-basis">Lien: “anxiété” → indication d'origine</span>
+
+Source: [Zonebourse Suisse](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUGtFdW00U1VsZVlyNHlhVU1fM05VeThWZHFRYTVVeWo5bzZHV3ZLT29nR3lLcENzLVRQYUVpaDdPLTFXZTQwTUlTb1dVWnZXR3lwTEQyZnNENVpib002TVl5WnEwY1F5Y2JBTzV5NG9Jci1XNDlEc1B2aU1lUDJqSlJVTWY0ZnhkU1g3bkZzU3VpaUZDVGkzNFp1NWk3eXJvSGNZdzhLYWRKTms1RXpEQ3lfR3daSDlFWmhnSGppSXQ0ZElRSW9EcFJvWkQzbVdCOEdvcWFfR3dBTzA?oc=5)
 
 ---
 

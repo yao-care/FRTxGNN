@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Fluvoxamine. 9 indications prédites."
 permalink: /news/fluvoxamine/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-19
 ---
 
 # Actualités sur Fluvoxamine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Fluvoxamine ?">
-<strong>Fluvoxamine</strong> compte actuellement <strong>3 articles d’actualité</strong> et 9 indications prédites.
+<strong>Fluvoxamine</strong> compte actuellement <strong>4 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Cette page associe les indications prédites par l’IA pour Fluvoxamine aux der
 <p><a href="{{ '/drugs/fluvoxamine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (3)
+## Actualités associées (4)
+
+### [Avertissement moderne en matière de santé mentale - Partie 2 : Troubles anxieux causés par les imperfections de soi et l’auto-infliction des émotions](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdVl4a0pha2hiYXFSNFQ1WTNtRjdBWEpkYnZvaU9mdzlnZXVjeGRTTS1OTlR0YWdMUmR5SFJYQXZYdHdma2g1aDJDTHkxNllFeUw5MnhxMjZHX2tBSkpQRzk1Z0Vxd0NfWnctdGl2bTJHdm5XczBoYmI2NG9SVmlwdGM0bzJ0dHJCbnR4VWlrWVlBVEp2U1d4SDVFSGROVHFqZFZjbGJDSm9ES3loRDV5cFFuUUdzTnByVDhNVlpRSTBma3BZWGhyT2tfYnhDaUxPLU84anU1Wl9iaDdTLWc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">troubles anxieux</span>
+
+<span class="news-basis">Lien: “troubles anxieux” → indication prédite «&nbsp;Trouble anxieux (anxiety disorder)&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdVl4a0pha2hiYXFSNFQ1WTNtRjdBWEpkYnZvaU9mdzlnZXVjeGRTTS1OTlR0YWdMUmR5SFJYQXZYdHdma2g1aDJDTHkxNllFeUw5MnhxMjZHX2tBSkpQRzk1Z0Vxd0NfWnctdGl2bTJHdm5XczBoYmI2NG9SVmlwdGM0bzJ0dHJCbnR4VWlrWVlBVEp2U1d4SDVFSGROVHFqZFZjbGJDSm9ES3loRDV5cFFuUUdzTnByVDhNVlpRSTBma3BZWGhyT2tfYnhDaUxPLU84anU1Wl9iaDdTLWc?oc=5)
+
+---
 
 ### [Feurs. 800 chalets miniatures réunis dans une expo montée par des personnes souffrant d'agoraphobie - Le Progrès](https://news.google.com/rss/articles/CBMiwgFBVV95cUxONE5DalhhTnhTWjh6TFN6Q2FBY3ZuTXpucXNIMUFPdUkteUhSSGtnNVV5TXVoWWxjUFRiZ0ZoMTN4cVNHaDItS2FJX0tyUnNLUUJQNXdNZUl6TDV0MkNzUmY0U1g3LUgycGgtSHJ5WEh0Y2czQWxHWjd4UlcyVm9MRkN0ZWppMkhBa2JZeFhROER1RkNtcDNwSTFadUY5djBvM1hySGZrWmoyS0VOeHVaay00MllZQ0Z6YW1sMkEzVC1wdw?oc=5)
 

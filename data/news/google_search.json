@@ -1,421 +1,122 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-19T19:46:58.880423+00:00",
-  "count": 28,
+  "fetched_at": "2026-12-19T22:58:14.681957+00:00",
+  "count": 74,
   "queries": [
-    "pancréatite",
-    "papillome inversé",
-    "paralysie périodique familiale",
-    "paralysie périodique hypokaliémique",
-    "paraténonite",
-    "pelade",
-    "pelvipéritonite",
-    "perforation d'ulcère",
-    "persistance de la circulation fœtale",
-    "personnalité dépendante",
-    "personnalité paranoïaque",
-    "personnalité schizotypique",
-    "personnalité schizoïde",
-    "pertes vaginales",
-    "pervers narcissique",
-    "peste septicémique",
-    "pharyngite",
-    "phénomène de Raynaud",
-    "pied de Madura",
-    "pityriasis lichénoïde",
-    "pityriasis lichénoïde aigu",
-    "pleurésie purulente",
-    "pneumonie pneumococcique",
-    "pneumonie à Pneumocystis",
-    "pneumonie à pneumocoque",
-    "pneumonie à staphylocoque doré",
-    "pneumothorax spontané familial",
-    "polyarthrite chronique juvénile",
-    "polymicrogyrie parasagittale pariéto-occipitale bilatérale",
-    "polype adénomateux",
-    "polype anal",
-    "polype de l'endomètre",
-    "polype de la corde vocale",
-    "polype des cordes vocales",
-    "polype endométrial",
-    "polype fibroépithélial",
-    "polype utérin",
-    "porphyrie hépatique",
-    "priapisme",
-    "proctite",
-    "prolapsus de la glande lacrymale",
-    "prolapsus génital",
-    "prolapsus pelvien",
-    "prurigo strophulus",
-    "pré-éclampsie",
-    "pré-éclampsie sévère",
-    "prééclampsie",
-    "prééclampsie sévère",
-    "pseudo-allergie",
-    "pseudoachondroplasie",
-    "pseudopelade de Brocq",
-    "psychose maniaco-dépressive",
-    "purpura fulminans",
-    "purpura thrombopénique immunologique",
-    "purpura thrombotique thrombocytopénique",
-    "purpura thrombotique thrombopénique",
-    "pyropoïkilocytose héréditaire",
-    "pyélite",
-    "pyélonéphrite xanthogranulomateuse",
-    "péliose hépatique"
+    "tachycardie jonctionnelle",
+    "tachycardie ventriculaire",
+    "tendinite",
+    "tendinite calcifiante",
+    "tendinopathie calcifiante",
+    "testotoxicose",
+    "thrombasthénie de Glanzmann",
+    "thrombocytopénie",
+    "thrombocytose secondaire",
+    "thromboembolie veineuse",
+    "thrombophilie",
+    "thrombophilie constitutionnelle",
+    "thrombophilie héréditaire",
+    "thrombopénie",
+    "thrombopénie fœtale et néonatale allo-immune",
+    "thrombopénie néonatale allo-immune",
+    "thrombopénie par destruction immunitaire",
+    "thrombose de la veine porte",
+    "thrombose du sinus caverneux",
+    "thrombose du sinus latéral",
+    "thrombose porte",
+    "tic chronique",
+    "toxicomanie",
+    "toxocarose",
+    "toxoplasmose",
+    "toxémie gravidique",
+    "tremblement orthostatique",
+    "tremblement orthostatique primaire",
+    "trichomonase",
+    "trou dans le cœur",
+    "trouble bipolaire",
+    "trouble de la personnalité dépendante",
+    "trouble de la personnalité narcissique",
+    "trouble de la personnalité paranoïaque",
+    "trouble de la personnalité schizotypique",
+    "trouble de la personnalité schizoïde",
+    "trouble du cycle de l'urée",
+    "trouble dysthymique",
+    "trouble déficitaire de l'attention sans hyperactivité",
+    "trouble hypotensif",
+    "trouble obsessionnel compulsif",
+    "trouble post-bactérien",
+    "trouble schizophréniforme",
+    "trouble tic chronique",
+    "troubles anxieux",
+    "troubles de l'érection",
+    "troubles du mouvement",
+    "troubles moteurs fonctionnels",
+    "troubles obsessionnels compulsifs",
+    "tuberculose génitale féminine",
+    "tuberculose génito-urinaire",
+    "tuberculose urogénitale",
+    "tuberculose urétérale",
+    "tumeur",
+    "tumeur d'Ewing",
+    "tumeur de Brenner",
+    "tumeur de Pancoast",
+    "tumeur de l'épiglotte",
+    "tumeur de la moelle épinière",
+    "tumeur de la vessie"
   ],
   "failed": 0,
   "news": [
     {
-      "id": "e933390bbfb2",
-      "title": "Il a été opéré d’un cancer du pancréas qu’il n’avait pas : à 57 ans, un homme déclaré invalide à vie réclame 245 000 euros à l'hôpital - Midi Libre",
-      "published": "2026-12-19T10:49:00+00:00",
-      "summary": "Il a été opéré d’un cancer du pancréas qu’il n’avait pas : à 57 ans, un homme déclaré invalide à vie réclame 245 000 euros à l'hôpital&nbsp;&nbsp;Midi Libre",
+      "id": "b4134a9f5162",
+      "title": "Victime d’un arrêt cardiaque: les employés d’un hôtel de Laval lui ont sauvé la vie - Noovo Info",
+      "published": "2026-12-15T20:13:00+00:00",
+      "summary": "Victime d’un arrêt cardiaque: les employés d’un hôtel de Laval lui ont sauvé la vie&nbsp;&nbsp;Noovo Info",
       "sources": [
         {
-          "name": "Midi Libre",
-          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNMzVFZzJFN1FfWEQyRXlyNnNFYThrTVpLeHc0UGM4RVNuSm5mNWd0ZHFLNnNmWHhvMkxYMHJKdG5MZXBWU01nRy1uRnVpR3JOblpCNVU0YVNxWnFxazMwUnBLMklHOHRfNW9CQXZDTUVQNUVLaXNWZ01Wem9WTUdqMlc5SU92dGtQcmp3UGFaZkJ3Q2FxcFJjMHIyNDM3a0tGOVFqdUU5azEtX1RxaWRZcmh1cDBVVE1JM2JJZUlSZ2x6dHN2YlAxYkVTTmx4ZnFsb2d5MDV5amZka2lHUURxM3o0SVFpNFMta0dOR0F2eVlWUFpidVJTUEYtankwMzltNlBPQ2NTTQ?oc=5"
+          "name": "Noovo Info",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQLXNIMHpFeU1PaHFpUkQ0Y2pZaHZ3RWpyX0RuZjd6ZmE0Z21ualJUTFIyaVRKTFI1OHJQR01vbW5mcXA2UE5Jc0N5MUpONlJia1lqUXZsM1Q1N2R1S2V4ZVd1N2czUkpvNVl1bk5YZ1Y1aTBISUZ4dkh6YXpjRnh6RDFCQmJSX21xLTBsV2QzRHNGU3ZGTU1qQ0NoM0xDcG5WSllmVEg5RVRyRHNHRzRNS0gzQW5yaHVxTUZpSVZXbW5OdTBZaUs0?oc=5"
         }
       ],
-      "query": "pancréatite"
+      "query": "tachycardie ventriculaire"
     },
     {
-      "id": "b23b14bfbe1c",
-      "title": "Opéré d’un cancer du pancréas inexistant : reconnu invalide à vie après la chirurgie, il réclame 245 000 euros - L'Indépendant",
-      "published": "2026-12-19T05:04:00+00:00",
-      "summary": "Opéré d’un cancer du pancréas inexistant : reconnu invalide à vie après la chirurgie, il réclame 245 000 euros&nbsp;&nbsp;L'Indépendant",
-      "sources": [
-        {
-          "name": "L'Indépendant",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxObGtmZlNrMWZZTXc0U0ZFby1PdS1EZ2JNZUVCc0ZaNjZ1VjNDcHB5NEhrdTNuN1gxVWQ3TEZCNW5FcTNhZWdGaHB3RTRBMGl4U0Jvb2REb2x3VW1CM1BFRnVzWkRVMWxLLXR4VHhHbzVWOHNrVnR4ejdwSGZrb3JlSVBEakdMb21EbmdqNm1pSERrWU5meEJmd0RZNnVUaDNOZ3Fla3h2Z2M4UmtFUEI4RHlvY3ZMUUhEaDdpUEFtRkxmYm9NakpJMEV4SGdEdmdUaERVamdqamNlN1ZBd2lOZU5EanljR1Jna2JwS3dqNA?oc=5"
-        }
-      ],
-      "query": "pancréatite"
-    },
-    {
-      "id": "3659a9b05f28",
-      "title": "Cas clinique – Cancer du sein, immunothérapie et lésions pancréatiques - JIM.fr",
-      "published": "2026-12-18T14:58:30+00:00",
-      "summary": "Cas clinique – Cancer du sein, immunothérapie et lésions pancréatiques&nbsp;&nbsp;JIM.fr",
-      "sources": [
-        {
-          "name": "JIM.fr",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSGM0aWExejVadDdGNHJXYk5Vb2s2dGxUT0hJZWJ1SlRQUzFhT1RKTVhScFNPSVBpdUEtMWdFWlBLTmdnWU9BT3BIU1pDLXdTbzhKUXFIR255dHZDWlRZTlo1YU4zdDU4RDhCdi1HZ3hTUjhuWExjRTJOWlRvVUdsS1VhY1Mzb2R3OWZSZ3BKWlBsMV9xZ21QRHJ3?oc=5"
-        }
-      ],
-      "query": "pancréatite"
-    },
-    {
-      "id": "803f81137c11",
-      "title": "La FDA approuve Glemway, le nouveau traitement de Novo Nordisk contre l’obésité - Informat.ro",
-      "published": "2026-12-18T10:40:50+00:00",
-      "summary": "La FDA approuve Glemway, le nouveau traitement de Novo Nordisk contre l’obésité&nbsp;&nbsp;Informat.ro",
-      "sources": [
-        {
-          "name": "Informat.ro",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc3FJUjc4QlFfSWFJaE95YmFVNWszaFFHQkZESWNNUDhnbjlIUnZNeURIWWQ5RENnQ0w2Wk05Smh0SzdLZHZqR2hUbndWWENuSV95SzdHMDg4ODZnWVlQaFRkRWtob3RjMGZ1d0NKRzRqcEliaUdic213TU5XXy0zdS1HQkg4bUtTZXVxRW9Xd2gzbE51XzJ4NW4ydHl6QlAyc2VURnc5Z3dncTh5MXpYSVlhTQ?oc=5"
-        }
-      ],
-      "query": "pancréatite"
-    },
-    {
-      "id": "dcca7909e901",
-      "title": "Ce que le cardiologue doit savoir des hypertriglycéridémies - Cardio-online",
-      "published": "2026-12-17T06:35:06+00:00",
-      "summary": "Ce que le cardiologue doit savoir des hypertriglycéridémies&nbsp;&nbsp;Cardio-online",
-      "sources": [
-        {
-          "name": "Cardio-online",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxObDhyMlFYZ3NFeTI4NDBLeXFZN2ptbWdLMng2TEtaTTByY1pzZDRuTlFfX25aRWVqN2h4aFZ3Z2hEcUtnZUNmWDFKUWcyOHE1Q0RtQzRaejIzUmxrUjUwSVZCMDl0MFRYVThOYV9abHZnSTdHUjVxNmVqbzAyajJnNEVlMVJsOXNfa29JX0MzYzBHNmt1RHJTclFXbEpILUtkZTVtSDhYT3RGaGxIYWJvdExIeXlKaURJTkF0R2pNVG9oTnMwSmRSQmR0WXdYaUtQT19jWDRJNy1qVEEwNkZldUdxdHNsQQ?oc=5"
-        }
-      ],
-      "query": "pancréatite"
-    },
-    {
-      "id": "5cce727e1e71",
-      "title": "Cette femme au « sang blanc laiteux » et aux habitudes alimentaires qui ont choqué beaucoup de gens. - Vietnam.vn",
-      "published": "2026-12-15T21:16:21+00:00",
-      "summary": "Cette femme au « sang blanc laiteux » et aux habitudes alimentaires qui ont choqué beaucoup de gens.&nbsp;&nbsp;Vietnam.vn",
+      "id": "aeed78b3b17f",
+      "title": "4 postures courantes au pickleball qui pourraient vous envoyer directement du terrain à l'hôpital. - Vietnam.vn",
+      "published": "2026-12-15T03:59:57+00:00",
+      "summary": "4 postures courantes au pickleball qui pourraient vous envoyer directement du terrain à l'hôpital.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRllvSTE1TXNfTkNsR0JaMjh6QXZISFlqaW1fVmRxRGkyNGwzdTRia2JZMjlYWU1SdldfUDRSQ3Fwb3lmWmpEcFZDM0J6TEQwZzVEQ3V2bTBkWmt6cEp0M1hFaXJyUDlzMVU2V192YWIwN2FtSFNtWnoxYjdFYnppd2RpYThxRkhNclc5UFJCa2JRRVBEYnV6MGxGRzdiUjRaT2RRYXVHYTlKUQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbXg2dS00cW9ncVNicTJTR1lEN0gtbXkzNjZoS2tfaXI1X1FBRzI1R0tTNVVsV1BZSWd1SldYVHo1SlJBRVo5azBzb2FNbTlMMFRKMk0xd3F5a19yd3gwUFg4cUc5UmF3LTBaNDd6dUVRVkRpU2lOSzhiSnZUQU9QaEg0LVBWMWZONHY3di1vU25qMWZsemw4VmEtRnJucUNkZjRKRmY5VGpOM0k0RXh0Zg?oc=5"
         }
       ],
-      "query": "pancréatite"
+      "query": "tendinite"
     },
     {
-      "id": "fbf0ac3f11dc",
-      "title": "Pancréatite : faits sur la maladie qui a emporté la légende de la musique ougandaise Chameleone - TRT Afrika",
-      "published": "2026-12-15T09:32:11+00:00",
-      "summary": "Pancréatite : faits sur la maladie qui a emporté la légende de la musique ougandaise Chameleone&nbsp;&nbsp;TRT Afrika",
+      "id": "7d54ce0f6d0b",
+      "title": "Arthrose et froid : pourquoi l'humidité réveille les douleurs ? - Journal des Femmes Santé",
+      "published": "2026-12-13T19:00:16+00:00",
+      "summary": "Arthrose et froid : pourquoi l'humidité réveille les douleurs ?&nbsp;&nbsp;Journal des Femmes Santé",
       "sources": [
         {
-          "name": "TRT Afrika",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTVMteVFiT3dJQUx5UWhteGduemxXV3hQTS0wZjZyMXhsRmNyMU5YejZ0SnVXSkUwNFBJM1RfbGdoNEx5V2FTOHJzNFdrekFxa0s1Q21aMWZybkhzRmxuMlp3ODNPNlBWOUNqcWNSR2xXVm80RWRyZjlQV2MxWlo5RUN1dnFMSHhDaG00Ul96WHA1S2pwTzZ1Zl9Wam5zYkE1Tmd0eEdmNFZHdDhrN1ZrTTVNVnRHTG1YeXVNZFVQVnd1T1R1RFl2b3EwZ04yRmgxMjZTOTFoR0lnRkE?oc=5"
+          "name": "Journal des Femmes Santé",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQeGc2SWpEZ0EwSGJXNExLbFhTWVU5RlVST0dqX3owMTR6UHJZMDRPUk1uTTFBblRZNmlrNnlla0ZSSXQzTmNQZ2lWRVFQRUNGYURwQUxkQndIMDZKNGxjeV9MQkMyaFFIUGczRnFManp5ZmxtVk56ZUVxb0o2VUhqX1ZTODF0NzZOcEtzZEZKUEhJNndhbHZzRXR0ZEVpT2I3bXlabDRaVEZsNnFVWDUwVDZ3c3lieUVqY1VGWXBfejRFN3pJSkJramJaMA?oc=5"
         }
       ],
-      "query": "pancréatite"
+      "query": "tendinite"
     },
     {
-      "id": "2c2235f361e6",
-      "title": "Pancréatite aiguë causée par des calculs biliaires ; découverte d'un kyste ovarien supplémentaire chez une jeune fille. - Vietnam.vn",
-      "published": "2026-12-14T10:13:06+00:00",
-      "summary": "Pancréatite aiguë causée par des calculs biliaires ; découverte d'un kyste ovarien supplémentaire chez une jeune fille.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMDc0bHpnaFMtTDA4bFNFV0RUdUFIMjBhanl2VXFkREYwNVlmVUxTUlFkNkxEY3Y5SFZ0MVdJRUhCbkpqLUlRR3htQ04tMXIyTmtXMm1LYmhsR25YWUpFazVoQXlnX05uWVBCU3RIV0NCcHd4cU9tcUdZdnZJNnBqZzdKSUswR1gyN09ldVk3ME9sVkdyWUozaWtB?oc=5"
-        }
-      ],
-      "query": "pancréatite"
-    },
-    {
-      "id": "d828b504bcd9",
-      "title": "La nutrition des 3 derniers mois de grossesse aide le fœtus à prendre du poids et à se développer sainement - Laodong.vn",
-      "published": "2026-12-17T03:00:00+00:00",
-      "summary": "La nutrition des 3 derniers mois de grossesse aide le fœtus à prendre du poids et à se développer sainement&nbsp;&nbsp;Laodong.vn",
-      "sources": [
-        {
-          "name": "Laodong.vn",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTlNKU3lIVk1YcHlZSEdJdzdzNDR4RWFjejZSOUh2X2xjYmJxM1VqWENvMVNtRU1YTEx3dUtsaVdUc2xaYlVnaDVpRzg1dGlkRVBJN3RHbmxZR05VTV9yNzBaTWNlVkFBenYxMUpBMVQ3aUJuckgxVzFVOFJfaTFSWWtvcVpNbjhSbUgyYVRpWnpUTUpqUWNiX21TZU93T241enNUR2c4THB6dWgzbVFDbldXRkdPcW1fQUE?oc=5"
-        }
-      ],
-      "query": "pertes vaginales"
-    },
-    {
-      "id": "0bef810c8749",
-      "title": "Mentalist - Saison 7 - Episode 13 - Jusqu'à la fin - TF1+",
-      "published": "2026-12-18T16:22:23+00:00",
-      "summary": "Mentalist - Saison 7 - Episode 13 - Jusqu'à la fin&nbsp;&nbsp;TF1+",
-      "sources": [
-        {
-          "name": "TF1+",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLTdGUHZnM3pwNXBWRFdqTnhvclRJbjZOT1czS0VZdFhabUlHTnRkU0Rva21rWjVic0NOVkxDUGVFRXQxc1F0UXhqU0UxVkZnS1p6U2h6bWFWbHpOSFczSlAyRWxRcmtBaW5NSnlERjBzSXZpbEx5RmY2LW4wdEFXSW5xcUE0S1FhVVQ0dDA5Sms0cWFsc0Ridw?oc=5"
-        }
-      ],
-      "query": "pervers narcissique"
-    },
-    {
-      "id": "dd2f9d0dda68",
-      "title": "“J’ai refoulé une grande souffrance” : Justin Timberlake brise le silence sur les abus sexuels qu’il a subis enfant - Femme Actuelle",
-      "published": "2026-12-18T06:58:12+00:00",
-      "summary": "“J’ai refoulé une grande souffrance” : Justin Timberlake brise le silence sur les abus sexuels qu’il a subis enfant&nbsp;&nbsp;Femme Actuelle",
-      "sources": [
-        {
-          "name": "Femme Actuelle",
-          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOUWloY0Z1SUtldzA3dzc3YzBVemRsaTl1TXgyYmIyMVNRZzc0bFY3ZXNabUJZQm14TURxM2JWTTZoSGpzYzY2Rk5adTdXaU04c253OWxJT3NNU1lmSEZnU0hDNE1NSV9zMDVlN2RqUXNRdm1xejNkc2E0RlZUb2VQU3dycFhpRjcxUjE1aFR6bVFfRi12ZWhWN1JTQ1J3NFBQZjdJZGNQbzMwVEVKYkJ4TWlVVFh3RW1TZ1BlbmJzdFNJU1psam5kX1RWUzhQVDhjRkFiMnhtN1lOUEdZQVRmODU3TjNyVDBhV2Y3YnRtdkV0Qlk?oc=5"
-        }
-      ],
-      "query": "pervers narcissique"
-    },
-    {
-      "id": "51fbc2bfd863",
-      "title": "Mentalist - Saison 7 - Episode 12 - ... avec le feu - TF1+",
-      "published": "2026-12-17T16:22:01+00:00",
-      "summary": "Mentalist - Saison 7 - Episode 12 - ... avec le feu&nbsp;&nbsp;TF1+",
-      "sources": [
-        {
-          "name": "TF1+",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbmI1djNmZUh4Xy03akJicGhlNC1RYm5ZZm1NVkgtZXZjdzkwWkppaFRHUm9LVTZOMjBkZUVTU1FPMWtkSkZqdzRPS2c0RlUyNFJCX1l5LVBqWjdLTXR2c1NhankxNEd2NzNTSlF4eTd0QXFremtmSDlST1VyamJnMl9NalFwT1RCNlhxcEpDV1FMa1dOcFE?oc=5"
-        }
-      ],
-      "query": "pervers narcissique"
-    },
-    {
-      "id": "36be91e0755c",
-      "title": "\"Je ne veux plus porter son nom, il nous a fait trop de mal\", lance sa fille aînée à la barre - Le Pays Roannais",
-      "published": "2026-12-16T18:23:00+00:00",
-      "summary": "\"Je ne veux plus porter son nom, il nous a fait trop de mal\", lance sa fille aînée à la barre&nbsp;&nbsp;Le Pays Roannais",
-      "sources": [
-        {
-          "name": "Le Pays Roannais",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQOHJlUl9xY0RRbzJ6VUdNUklnWmpmcDV4aTdQQW5senduZDMzMTdkeDRqV0dPRTQwNGd1MHBkZW1DTTBoOTNWUXQ2R2tJSFhtc3RBWHFwaUtXOS1KT0NrRmFhaWh3WDJzUUd2WVlBU2FHVVo1LVI5NXloN2hBeTBDTll2U3pvN0V0QzllTWhvdVFJazMzVGxnOXQ0UTUyVFpEZmpHTS1Ldjh2dlIwQWFDUDhiQlFHV2JHWjBZejF3blZyaEdEdzJaWTVKZFNuVEdTMFVlZjM0dXlpSEhmRW9Z?oc=5"
-        }
-      ],
-      "query": "pervers narcissique"
-    },
-    {
-      "id": "3b2d3ffb8dcb",
-      "title": "Mentalist - Saison 7 - Episode 11 - Il ne faut pas jouer... - TF1+",
-      "published": "2026-12-15T16:24:26+00:00",
-      "summary": "Mentalist - Saison 7 - Episode 11 - Il ne faut pas jouer...&nbsp;&nbsp;TF1+",
-      "sources": [
-        {
-          "name": "TF1+",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWmd5aTJZb25sTnFJZzYtc1NrcXZDb3BHcGpZcTZGUU5FdENLVWJFR1pzcGtmWVh3R3AtcnAtYkZDMG5sZkdvTVB1b1ZzYW5QcW02SGJTdGYtMjJiODB4SkhKWl9sSWtaazNBVzQ0T3JodkNoakZ5X0F2NjdzUFhZTk1MRTE0MUVSLWdKT3FydVhCOGRacUROdFRIN09EUG44ZGc?oc=5"
-        }
-      ],
-      "query": "pervers narcissique"
-    },
-    {
-      "id": "be13d46b66a7",
-      "title": "Un médecin jugé à Bordeaux pour une série de viols : une manipulatrice radio de l’hôpital de Cognac témoigne - Charente Libre",
-      "published": "2026-12-14T13:38:58+00:00",
-      "summary": "Un médecin jugé à Bordeaux pour une série de viols : une manipulatrice radio de l’hôpital de Cognac témoigne&nbsp;&nbsp;Charente Libre",
-      "sources": [
-        {
-          "name": "Charente Libre",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOUE9tbWsycjJ1cG1QdjRQbmtxc1JoN3hhUkJHb0J3eGd0dFhPN3BWZmpuTzNXU1BaYWdnQmE4c3lBM2d2dDFfdy14bkZRYVQ0eGo2R00ycFJmS0dhemJ5ejNOcTRkRWFyby1VQ3p4SzlCYU4xV0RkUklMa2MyMVdwMVM1anZpd09kdjlMMWhsMDJRUF9GYnJUeTQwSUItdkFiUmY1Y043SE9uT29uSlVMNEl1YVVMdTdyMmRySVRRTnBWMlF1M1BuNUI5TENnTm53N0FsSjNSYjZTU25vZlF6aXhBNUROT2Z0NURmUg?oc=5"
-        }
-      ],
-      "query": "pervers narcissique"
-    },
-    {
-      "id": "620b999d8c90",
-      "title": "Bras de fer à l’Assemblée nationale française : le gouvernement risque la démission - Algerie Patriotique",
-      "published": "2026-12-13T14:27:09+00:00",
-      "summary": "Bras de fer à l’Assemblée nationale française : le gouvernement risque la démission&nbsp;&nbsp;Algerie Patriotique",
-      "sources": [
-        {
-          "name": "Algerie Patriotique",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQV0ViS01hakFnMWx6T1l3aXdVaVc3UDdmRE5GQmRzTGJoWG9xV2hKcnZ0M212LS1BajJqdHJTaEU0Mnp1dVN1MnRkUjhNZ3lBWDhVTjNJOUwyUUhQYlFEMl9QNEZLMURVWDRuc1dmaU9OeHZwMjBpNTZkRXZQWFNMaEUxN2VyVElqWnhfMEoyTTRSNHdLd1lkUEtQdnR1TVVLdHlFclVYbVFBa3RPRUtzaE56bUU1R3RVYkU4U044aWs?oc=5"
-        }
-      ],
-      "query": "pervers narcissique"
-    },
-    {
-      "id": "094183fb66c8",
-      "title": "Les personnes qui ont du mal à se séparer de leurs objets ne sont pas forcément désordonnées : un psychologue nous éclaire sur leur rapport affectif aux possessions - Psychologies.com",
-      "published": "2026-12-12T20:02:33+00:00",
-      "summary": "Les personnes qui ont du mal à se séparer de leurs objets ne sont pas forcément désordonnées : un psychologue nous éclaire sur leur rapport affectif aux possessions&nbsp;&nbsp;Psychologies.com",
-      "sources": [
-        {
-          "name": "Psychologies.com",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNVWR5QkxtNW5oWVpNYUdXc0RRMEpQYzFwUFd4WWdFLW5hUUs3SmFHbHRfZndhWktrWDhXV2FlckYwQ1NES1JpeEVVQlhuRlBWRkRZbWJpdFktMFNlRGZSbUluaXhlRktreW1rWnlaUEdjd05wZmtWelFVVUNhaGdHbDhRQk1CaTBIZV9adno2RmtkcXR3NmZ1ZkhFeGNFdXA3ZjhnSXRzeWJHVl9CNWx5M0VIVUpGVXVIOXpSbE40VXZLN3BrNndpV1U0OGV5OGU1VXNYYnItdUl4aVdvQzRjZGg3aGJvLVp4bnI5cjRQMDk?oc=5"
-        }
-      ],
-      "query": "pervers narcissique"
-    },
-    {
-      "id": "dad277b38c5e",
-      "title": "La peste noire, l’une des pandémies les plus meurtrières de l’Histoire - National Geographic",
-      "published": "2026-12-17T15:09:00+00:00",
-      "summary": "La peste noire, l’une des pandémies les plus meurtrières de l’Histoire&nbsp;&nbsp;National Geographic",
-      "sources": [
-        {
-          "name": "National Geographic",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbEJ2bjNfLUZXM1d4YXdfbUNjTW16a1dUUl9GZTN2d056Nm1XekF0bGhPblk0R2tITlhEYWJhLVQxNC1OQlpVZDhmaHl3cXNrcU9ORzFBcXZtV180UFVtT0wwakxHbTRrVXRZaG1mMzRjc0JVYWh4X3JJU3BFcFpWVHdiNEtJUWJieXJHeHdNVjBNMDd3OVZPbFJJbE03cTBuenB4WExScUlmNXlkdlB0eXdFbGY3T0tNV0drbG5vejJUSWJkaXp1dm55NzRrZFA5ZWg0dk84TGd6UQ?oc=5"
-        }
-      ],
-      "query": "peste septicémique"
-    },
-    {
-      "id": "b32757969946",
-      "title": "Se réchauffer sans chauffage en télétravail : 12 astuces - ConsoGlobe",
-      "published": "2026-12-14T22:36:42+00:00",
-      "summary": "Se réchauffer sans chauffage en télétravail : 12 astuces&nbsp;&nbsp;ConsoGlobe",
-      "sources": [
-        {
-          "name": "ConsoGlobe",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeko4T21PcHg5Z2taRVdCSEFSNXEwVmVZSXZKVE9BZGpuVGtGLVRuUFlsTFU3UndTdXpsQ1VnMGVpbzl2VEIwcklFYW5FaFAybFNmbkJjWWt0TmNfaTZuZmVwa2tiODZiVjFzRy1oODRIbXJaTE1yVXVmRFl3LTNCZXdMQUZfaHNGRTJj?oc=5"
-        }
-      ],
-      "query": "phénomène de Raynaud"
-    },
-    {
-      "id": "631b9e5a8322",
-      "title": "Une grosseur inhabituelle dans la région génitale a conduit une femme de 73 ans à découvrir qu'elle souffrait d'un prolapsus du plancher pelvien de grade III. - Vietnam.vn",
-      "published": "2026-12-17T05:40:24+00:00",
-      "summary": "Une grosseur inhabituelle dans la région génitale a conduit une femme de 73 ans à découvrir qu'elle souffrait d'un prolapsus du plancher pelvien de grade III.&nbsp;&nbsp;Vietnam.vn",
+      "id": "0880fc4173bc",
+      "title": "Les experts signalent des signes avant-coureurs de la leucémie que beaucoup de gens négligent facilement. - Vietnam.vn",
+      "published": "2026-12-18T04:51:05+00:00",
+      "summary": "Les experts signalent des signes avant-coureurs de la leucémie que beaucoup de gens négligent facilement.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLTcwWnAzVW9fVXZoQXV4LUFfOEE5bWcySUFfYXFQcGJ3U2tBd3Zoa0t1cmNueVlVcUJqUHRSRVllbDNLRld3Vmgwa1h1M0dOS1JBRmxIVlNSczRBb29MOWR4YlROZFZZWk4wdnJvSHdsbFA5Vzl1NHVBN1pWM3dxdXgwNGJfN1NLaU0xemQtbUNaU3JmRzd4RmJaMzBXbmFR?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcXBiSzlsZXAzU1V3b1E4ZkJVc05sbHdJcnJhS18xa1g0UFRZb29YaEs5R0t2OE1EVDFzbGV0VjVsbExXZkhRVHhzb2ZvNlhzUXAwUm9Id3owd01md09tQmt4RnBDenAtdDhKSk95eENLQ2xYRmRqTldoTUdFeGo3YXhoR19jemRFQkVBWkw3ZmkxZ3I2QzRPUlFNM2oyRW9GMTFz?oc=5"
         }
       ],
-      "query": "prolapsus génital"
-    },
-    {
-      "id": "c701c4401b1a",
-      "title": "L'intelligence artificielle pourrait permettre de prédire ces complications de grossesse - Magicmaman",
-      "published": "2026-12-18T14:02:00+00:00",
-      "summary": "L'intelligence artificielle pourrait permettre de prédire ces complications de grossesse&nbsp;&nbsp;Magicmaman",
-      "sources": [
-        {
-          "name": "Magicmaman",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVHctNjFVN09mS2FBUWhjN1NYalVfWWRaRWNnZHBld0J5Q2VTbFdwQTh2bXBKM01ONjVmZEdHZlRQdTVCTC1QV3luaDJSdjVrWkk1WlhsLUVxd0xCRUlrRUdjSVl1R0szN0N4cHBYNUo5WHBQT2Z4Wks5ZWJ6V2xjNS1RaHFmTVZnUGpFNVZyc2stc190bkNhQ0JTdzRrMTZnb0NDdFQ5Y1lwMXFnbDhXN1gxOW1wTHZuU2U1dzU3cUdPUTFDV2c?oc=5"
-        }
-      ],
-      "query": "pré-éclampsie"
-    },
-    {
-      "id": "d94320c6c4e0",
-      "title": "La FIGO en 2026 : œuvrer ensemble pour la santé des femmes - figo.org",
-      "published": "2026-12-16T16:57:10+00:00",
-      "summary": "La FIGO en 2026 : œuvrer ensemble pour la santé des femmes&nbsp;&nbsp;figo.org",
-      "sources": [
-        {
-          "name": "figo.org",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYnpsZEtybUtkRUowZFVaTUxUYm93NU04SWRqbHlqSlpydkhxR3p1bnR4em5wZ0pCa21YblFfejJyZy00bkEwWV92THU3a3c3dUZlb0xpZGVFWm9TQkxma0VyZXBmdm9XNWdpRjVuQTNNZlZNNlRLSXZWN1p1djBrSGtqWS1YSEJ0NDFIUllIdw?oc=5"
-        }
-      ],
-      "query": "pré-éclampsie"
-    },
-    {
-      "id": "d8933c4152cb",
-      "title": "SOS Villages d’Enfants Togo recrute une sage-femme d’État à Kara (date limite : 18 décembre 2026) - Gnatepe",
-      "published": "2026-12-14T14:41:35+00:00",
-      "summary": "SOS Villages d’Enfants Togo recrute une sage-femme d’État à Kara (date limite : 18 décembre 2026)&nbsp;&nbsp;Gnatepe",
-      "sources": [
-        {
-          "name": "Gnatepe",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPd1gtVVhsR2ZleEJ6RUtoTlN5TG9uSXBMSTdIZFB5U2ZvRzBiN3ZIdlZCMmJscmpLeTZ3eGEzTm03dEh4SnJ3QUFZT0ZXelpmQm56bGNfeGlIbDlBU29BS09IS3YtOF9DbVo1SVhhVE5abWNoUjBleG1sQTdvS0N0YUFaQlAtb1E?oc=5"
-        }
-      ],
-      "query": "pré-éclampsie"
-    },
-    {
-      "id": "adaf47462742",
-      "title": "Grossesse : j’ai souffert d’une prééclampsie, quel suivi médical dois-je adopter par la suite ? - femina.fr",
-      "published": "2026-12-18T12:10:01+00:00",
-      "summary": "Grossesse : j’ai souffert d’une prééclampsie, quel suivi médical dois-je adopter par la suite ?&nbsp;&nbsp;femina.fr",
-      "sources": [
-        {
-          "name": "femina.fr",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRkJSWDgwem5kNjZBdXZZVXdHREt0dUZxbTVTZ1hlTHcxdldRS1FPc2ozOHl1RnlvRFdxekw2bEJQNEE4RG1VWEVVVndCS0VneHpfOVhOZnZPNE5rYnpCd3VhMnBTbU9SMlhMczZad2o2VkJCaVB6TkpNSjhEYnRxaFJyRVpUMmNoVHZFcG9lY3dXQkZPUlp0VFJhZ3hQM0U5dUMwaW5RWTR3eE9zcl9WODZNMDUxcDN0Yk9kX3JOOGxnOUw2c21kMUtB?oc=5"
-        }
-      ],
-      "query": "prééclampsie"
-    },
-    {
-      "id": "6099fbec2a92",
-      "title": "Une femme enceinte est victime de convulsions et tombe dans le coma à l'approche de son terme : les services d'urgence sauvent la vie de la mère et du bébé. - Vietnam.vn",
-      "published": "2026-12-18T05:23:55+00:00",
-      "summary": "Une femme enceinte est victime de convulsions et tombe dans le coma à l'approche de son terme : les services d'urgence sauvent la vie de la mère et du bébé.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOUdSY296UW54Uml4SWR0LUFsVUhuSHR5b2dEdGFpY21OX2JBWVRvV3hCWVgyX1FBbGRqaDZkaXFzTl9GUDE0REdOcmYyV1hLYmR3NEJONXR6Z240SFJDaFhIZDBsNDEtRDVUN2M0QjIzNExPSVkzVzNpa1diYUV0TzI2M3dfaGpwSl9DNVlJYWpMelhQS0ZJNWYwc0tCZU0?oc=5"
-        }
-      ],
-      "query": "prééclampsie"
-    },
-    {
-      "id": "f86ea7879370",
-      "title": "Grossesse : l’IA pourrait-elle prévenir certaines complications ? - Pourquoi Docteur",
-      "published": "2026-12-17T12:25:00+00:00",
-      "summary": "Grossesse : l’IA pourrait-elle prévenir certaines complications ?&nbsp;&nbsp;Pourquoi Docteur",
-      "sources": [
-        {
-          "name": "Pourquoi Docteur",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTk85bEkxU2s1Njg5SFg5ZFVfQk9PTXQwNXlCOU5EUXlhdXhFejBROC1JcTM5aENCdEhINElFYXhyem1GNzdXV3M2VTZiWmd0SHU5cDhuRlhzQVgybG5JdF9KcEhWUEJRU09kR05YUDRWYVM5aWpKWnFoM3dSWGN6TGt5akJ2T2Z3MzgyUHhZRDVGOHNMQ3cwVkZTaXN6ejM5U0dacVBYVGxNTFhLZzd5Rk53MA?oc=5"
-        }
-      ],
-      "query": "prééclampsie"
-    },
-    {
-      "id": "6ae626cfb529",
-      "title": "Endométriose, prééclampsie, ménopause précoce : ces antécédents féminins qui peuvent alerter sur le risque d'infarctus - Top Santé",
-      "published": "2026-12-13T10:18:20+00:00",
-      "summary": "Endométriose, prééclampsie, ménopause précoce : ces antécédents féminins qui peuvent alerter sur le risque d'infarctus&nbsp;&nbsp;Top Santé",
-      "sources": [
-        {
-          "name": "Top Santé",
-          "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQYXhkcFQtN0JMOGQ0NVZRd2hUSkZpeWRuR0hXbTFnMURnWmRlcHpleDhVcWlvMGtObmNHTThXczdDX1Y0SldaZ1gzeThZXzA1Zk02XzRxdE9udDNwVS0weWR1dFhxaXB4M3E5QW5vaDJvUGJpVzEzbDA4UTFobVlDUmlrNkRKX3lXQTYyNE9ORzc1ZVRqRjY0X0l3R1JKSGFZd1NHcEVoMk9MTnpYckdOZldnTlFLRkRJZzV1M1FtQ0gzcThQdlBmZlRDQkI0UGlRcDRGTlZtOFhpaHMta3MxSFgtQ1pESjh1MDNNWUtMeUZEMmVzTjdISUc2akh1Y0htVktKdHJFRmdtUzdsYkRv?oc=5"
-        }
-      ],
-      "query": "prééclampsie"
+      "query": "thrombocytopénie"
     },
     {
       "id": "d5bf1fd8af9c",
@@ -428,7 +129,904 @@
           "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNWWozd2w3ajYtWmg0RDN4YVNtUzlQcThJZGx1Y1ZMbE9neXVqQVdSWTVoWnk0OFlLVFd5cWtkbi1sdUtuOXhzRVNxUHFfY2hzVndWd2ZvVC03cGF6Zy1UT1MtQ2pTSDd5cTBSNWVaZWlDUWdhSVVqa29qY19UZGVoUzlMZDVZUnI5a1psZ3hFUFAwQ1pGRnl2clM1SDA0OThxQU5UWWNSMFA3SWcwc2Q0eFF2SFdGQ2dnamlTTEVKSFc1X0NQOG4yeF9CT002Y2IxS25GdTFGMFI4UHpSV0FKRW1RZW4xS3dYd0VRMFpR?oc=5"
         }
       ],
-      "query": "purpura thrombopénique immunologique"
+      "query": "thrombopénie"
+    },
+    {
+      "id": "cfcad35a5e8c",
+      "title": "Cancer colorectal : affiner l’indication d’une exploration endoscopique - Artsenkrant",
+      "published": "2026-12-18T09:16:42+00:00",
+      "summary": "Cancer colorectal : affiner l’indication d’une exploration endoscopique&nbsp;&nbsp;Artsenkrant",
+      "sources": [
+        {
+          "name": "Artsenkrant",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9yYkVVZ3ltNGo3Qy1MV1lZR2xhdm11SFY3WHdFRHNkejlINWhGSnNpc0dEY2dTYzJfOTU4SHdNNzE4Z0w5SXRueV9ZYW9HYnFXOXZZN21Zandnck9jMHdVbkxObw?oc=5"
+        }
+      ],
+      "query": "thrombose de la veine porte"
+    },
+    {
+      "id": "363ed88ef567",
+      "title": "La consommation du cannabis est l’une des formes les plus dangereuses de toxicomanie﻿ - Espacemanager",
+      "published": "2026-12-19T21:57:18+00:00",
+      "summary": "La consommation du cannabis est l’une des formes les plus dangereuses de toxicomanie﻿&nbsp;&nbsp;Espacemanager",
+      "sources": [
+        {
+          "name": "Espacemanager",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNjF0SEZJbmthNnpKVmU0Y0NmOUt1dHJ1TVVMNFNOYWZUeU1fRmI3M0hsZ2lpRXJoSGFob3lESmRUZC1kclRWRUttRzRiM04yNzBkMkpWajBSeF96MmdNRVdyNC1MWGlFYkQ2U29scHVxSXpJVGZjNmZORTYyVGJCYkszSlpseXNzdUdXVUVyQjRCdkRuTjVfZ2FKUVpfT2Z4VUlWWWtDb1E4ajk2Nm9F?oc=5"
+        }
+      ],
+      "query": "toxicomanie"
+    },
+    {
+      "id": "8c5a59489c0b",
+      "title": "La ville d'Hô-Chi-Minh-Ville ne délègue pas entièrement la responsabilité de la prévention et du contrôle des drogues à la police. - Vietnam.vn",
+      "published": "2026-12-19T18:40:51+00:00",
+      "summary": "La ville d'Hô-Chi-Minh-Ville ne délègue pas entièrement la responsabilité de la prévention et du contrôle des drogues à la police.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeFZxc3JlR2E5aXN1NFJ0S0JPb1NrWVM4X3d2R3RRTWJjdHJFRUI3bWFhelIzMmdxc0lrd3lBOWVTSEJYbUZpNXFaaUhwWDZtLW9ySDM0UlZmVDR2YmRPYTJ2NjhnM3VsYmU2ek56MFFDaVd4M0tJNEhyUEhhVUc2MXBWUDBGejVMT1dtMFhn?oc=5"
+        }
+      ],
+      "query": "toxicomanie"
+    },
+    {
+      "id": "4ffb93aa9ec2",
+      "title": "Púng Luông : 16 villages sur 16 répondent aux critères de « village sans drogue » - Vietnam.vn",
+      "published": "2026-12-19T18:35:32+00:00",
+      "summary": "Púng Luông : 16 villages sur 16 répondent aux critères de « village sans drogue »&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQb3hmT3NtOUpsS1JaQ0ItNDdQTml0RUlBWktWdjdLMmtURTZ3bXJBMWtxZ2RvZ3pXQ1huT0dLSGxtVWU5aGUyR3lWN1BIVHpOUzRBWmZZUmFaZXJqRHF1a1FIT2NvUzRaTDJqalNUSUxyWHdkSXVqeHBjcUJOQVhBaUd6QzM?oc=5"
+        }
+      ],
+      "query": "toxicomanie"
+    },
+    {
+      "id": "0c2124ff3575",
+      "title": "La ville d'Hô Chi Minh organisera une conférence sur la prévention et le contrôle des drogues en 2026. - Vietnam.vn",
+      "published": "2026-12-19T13:46:47+00:00",
+      "summary": "La ville d'Hô Chi Minh organisera une conférence sur la prévention et le contrôle des drogues en 2026.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbXRia3QzYXBXYk54ajFUSngtVTlLV0MwVDgtVHZ5bUZvUjlES2Q5djRaeW1vRFhjUFdUOUlsbnJzMzJEVW9tMzloeVRrM3VNcTVzRzR0YXJrQ3g3S0RFZDZjR0QtWUJReUNPd1dha0FBb1JIN19wV3VTbFB2TGRNVWdUZFc1dGRWbldzal9SUU1SZHZSeWVtVw?oc=5"
+        }
+      ],
+      "query": "toxicomanie"
+    },
+    {
+      "id": "da1a832484f3",
+      "title": "Mettre en relation les toxicomanes en voie de guérison avec des emplois avant leur retour à domicile. - Vietnam.vn",
+      "published": "2026-12-19T08:59:12+00:00",
+      "summary": "Mettre en relation les toxicomanes en voie de guérison avec des emplois avant leur retour à domicile.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQckl4YnQxNlV4MlB6dk5lbEc2eVc2RzVscGwyd1p5bzFPT0RaTFc4N0YxNTBVakUyOV9zY19PVjdDQlAtbVRFOXQ0bkJXRnBESUtJUmROMEY4SHZPckFlV3NKaDNLTkRhc3M3Q2MxVFVlY3VMNzBoMG0xbHNUcl9HMXZuOVJEZTJh?oc=5"
+        }
+      ],
+      "query": "toxicomanie"
+    },
+    {
+      "id": "86a3106cabdb",
+      "title": "La résurgence d'un homme qui a passé la moitié de sa vie accro à l'héroïne. - Vietnam.vn",
+      "published": "2026-12-19T05:52:58+00:00",
+      "summary": "La résurgence d'un homme qui a passé la moitié de sa vie accro à l'héroïne.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOM3Z4WnE2M1VJa0QyMGxxbldrazFCNFVHNDc3MmtlS2tULWR0MkdTZkhfeVFldmVFcEx4TmFGOU04WnB4aXZwN3pPT2RwcTBQMEstYjhOS1BfTHVIM29CT0twR3ZwV3JtSzJNS3FlQUlxXzJuWmxtZHdnaHNKNnlHSTVZVGhRZkdBYUJERW1jZHduQVU?oc=5"
+        }
+      ],
+      "query": "toxicomanie"
+    },
+    {
+      "id": "b66998c5b8e7",
+      "title": "La police du quartier de Ham Thang a organisé des tests de dépistage de drogue et a encouragé la signature d'engagements visant à prévenir et à combattre la toxicomanie dans les établissements de livraison express de la région. - Vietnam.vn",
+      "published": "2026-12-18T11:54:51+00:00",
+      "summary": "La police du quartier de Ham Thang a organisé des tests de dépistage de drogue et a encouragé la signature d'engagements visant à prévenir et à combattre la toxicomanie dans les établissements de livraison express de la région.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOcElXeWQxMThES1ZxTmtfUnF3cF9uZE5HZlQxVHE5Ym9HOGVGbG9KSm1DRDBTMzJsclRVV1BVX016djV6RC0tY1drakcyTjMxMnlEd0g1dGg4UHAxMzZQWHF5eUZlMlZ1Wm9KRjRpU0FmenVJdnAxRTBja2JSVTF4MzFRdC1IaTlEb1RSQ3gwOHlkOWFBdFpnc21Cd2oxSFJSek1DWU1ldGdnRlpMeU4yaWZXNU1kbWxTS0hpUDBjc0dHWFpscDJFdWNoUDE1Nmp2Y1U2UWpaaDlJeEJ2cC14b3BodEN5b1lCaDB6YzV4MzUxQ3RLdkE?oc=5"
+        }
+      ],
+      "query": "toxicomanie"
+    },
+    {
+      "id": "55f8300cd5d9",
+      "title": "Dans un internat situé à la frontière de la province de Nghệ An, enseignants et élèves mettent en œuvre des solutions créatives pour prévenir et combattre la toxicomanie. - Vietnam.vn",
+      "published": "2026-12-18T11:06:51+00:00",
+      "summary": "Dans un internat situé à la frontière de la province de Nghệ An, enseignants et élèves mettent en œuvre des solutions créatives pour prévenir et combattre la toxicomanie.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTzJxSTFzRjNpZUJocXJTcmZYSHRDY190TVJiblRsRVpRYkdlWVBxUGdZTDdfcE5mZ3REb0o4bFZLQWtOOG83eXNLSUpBOERybkh5VXJUZ2pEWnVaMmM2YWtsR1JqZGwyQXNSNmpjYUxlOEpFd2t3cFNwTDkzZlRxVmFNT2RacHNTczFDeUFhRzBKcHZpbFkyUS1zSEktMnF3YzVTczkyMjE?oc=5"
+        }
+      ],
+      "query": "toxicomanie"
+    },
+    {
+      "id": "dc7ac4c17fcc",
+      "title": "La police de la commune de Bảo Lâm 4 a déployé une équipe de gestion et de soutien social pour la réadaptation post-drogue et intensifie ses efforts pour fournir des conseils, une gestion et un soutien aux toxicomanes dans leurs familles et leurs communau - Vietnam.vn",
+      "published": "2026-12-18T11:05:45+00:00",
+      "summary": "La police de la commune de Bảo Lâm 4 a déployé une équipe de gestion et de soutien social pour la réadaptation post-drogue et intensifie ses efforts pour fournir des conseils, une gestion et un soutien aux toxicomanes dans leurs familles et leurs communau&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPRTZFd0FWX1ZVeTU0QzQ0aUJMbmxZX21uOUpTanliWDVhNmhDMzRpUGYtdVY0alFpWVdmTllQM0djQzh1UWp4Q0NzY0ZzajdhNVpzWXlNZTRhXzR1ampWTHVLUzNJR05SY3ZiQThBVU1taEhlTkF3dGx3Zjl0WkhwTU1RZnRSWjVhYnhuSFg2eWg4TEotZkQ4bFlYckpta1htQTE2V3dpZzhNdjM4LWU4QTRXdk5PS0Z5TEZRMlFHVlpHVF9DRGJXRTdaam5xNC1vNFhBcFNpRUotS3gzN3M3MVlkUFFub3ZUTzNqTVVaY2pZQVVsSmJoWjlBbTc5RThKOTZsRTJBUmlhek51NXljdmJNQkdzVmFDU0NNOVRwVQ?oc=5"
+        }
+      ],
+      "query": "toxicomanie"
+    },
+    {
+      "id": "87e1133bfff7",
+      "title": "Dernier article : Le chemin vers une mégapole sans drogue. - Vietnam.vn",
+      "published": "2026-12-18T09:04:33+00:00",
+      "summary": "Dernier article : Le chemin vers une mégapole sans drogue.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdVdKMmszUkNrTXZ2ZnJDMlNNdmxZY2JUTTVmRldTcnNLcGdmZUdFeWZGQkl5VXI4c29tQ3BHc2xhUEQyRWpzR0IzN0F6WWZPYlVSV1lVOExKcTY5WmlmTDhObkljVS1iS0JIeUdjaHAzN2t0YWZnUDhyZEgzaXpiUmI2cF9xSDktYjJ4eHJlQWZPZE5vYUE?oc=5"
+        }
+      ],
+      "query": "toxicomanie"
+    },
+    {
+      "id": "f5230a266996",
+      "title": "Témoignage : « c’était ma mère ou moi », la vie avec un parent bipolaire - Gael.be",
+      "published": "2026-12-19T20:56:00+00:00",
+      "summary": "Témoignage : « c’était ma mère ou moi », la vie avec un parent bipolaire&nbsp;&nbsp;Gael.be",
+      "sources": [
+        {
+          "name": "Gael.be",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNlZRSXZrNWVSUTB5aHBwRWdIcnNacXd3X0tKazdoNnJ2M2N3aWlHajQ4T3ZmdVVBWFRhdHFSWkItdkkwMXd5YzE1NldCR05wVjZKdnhLTEFTVHhWb3JqNGdpVVZhZHlZNUxkZzltTXotYWFRc3hwVVR5eXprTUtRLWpzTkhfanV0c3hDS3A4d2t5cHFsRU15RWN6a0xVNTBDc19XRw?oc=5"
+        }
+      ],
+      "query": "trouble bipolaire"
+    },
+    {
+      "id": "cd2f8aaef7eb",
+      "title": "\"Une façon de célébrer la présence\" : ce que les réinterprétations aux formes arrondies des chefs-d'œuvre classiques par Botero nous apprennent sur l'histoire de l'art - BBC",
+      "published": "2026-12-18T14:30:40+00:00",
+      "summary": "\"Une façon de célébrer la présence\" : ce que les réinterprétations aux formes arrondies des chefs-d'œuvre classiques par Botero nous apprennent sur l'histoire de l'art&nbsp;&nbsp;BBC",
+      "sources": [
+        {
+          "name": "BBC",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFByUm5KUGNIZG1IRlpobkRnbnplQkE4QVZfclJRUHhjNnE3MUFvNk9TUWRGVWR2WDFlZUdtRXM2N2lrNF9vcUhUZTUtbVdnOWVPcFJLdERsSXVpc1duWnpv0gFkQVVfeXFMUE1qT3RPZlZBam5jckJPUEFxbENzT0xWWFdrMk52YnBSWEpxN0tDOU5odDRJalplYmtvcHR2RjJJdU9RZ0M3R0JHR0NBcDVldi13Y2ZtV1NDN0E3cGlybzYxSTV4SA?oc=5"
+        }
+      ],
+      "query": "trouble bipolaire"
+    },
+    {
+      "id": "7323a10634a5",
+      "title": "Raoul Belzeaux, une bidisciplinarité sans trouble - Université de Montpellier",
+      "published": "2026-12-17T14:27:00+00:00",
+      "summary": "Raoul Belzeaux, une bidisciplinarité sans trouble&nbsp;&nbsp;Université de Montpellier",
+      "sources": [
+        {
+          "name": "Université de Montpellier",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONndmcEYwaEJEUjJsQjcxbnBXTWRKQUdrNDVlYUx0UUpxS1k1Wnc3UC03eVMwLXdEaE1lYXM4Znd1NzhpZWtqYXlxN2NFWk5vMEJUR1hTck5WSThZTS1xa3FWOTBNNFFKWHpfa1FkZlF4QXVCeGR3djJoWjQxTU9wV3hzUUgzWkdzOE5tcWEtNWtuM28?oc=5"
+        }
+      ],
+      "query": "trouble bipolaire"
+    },
+    {
+      "id": "f817ac9a3df4",
+      "title": "C’est une surdose qui a tué l’actrice Hayden Panettiere - Radio-Canada",
+      "published": "2026-12-17T08:00:00+00:00",
+      "summary": "C’est une surdose qui a tué l’actrice Hayden Panettiere&nbsp;&nbsp;Radio-Canada",
+      "sources": [
+        {
+          "name": "Radio-Canada",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUFRqbS1lSl92Z091WFZzVjJIN2Z3UGgtcFlNNlk1TUFmY0hCSFdTZ0o1NW9yYkZhR004VWtfTUczekpMNXlLV2J1LUttMXlEZHFETFJNLW1BU1JwMGV0WHFkNTc0V2JRMGM3TDZOeWtUckxQRjhKTkNjeGg5NjZ2N21vOTdJelJWWElQaF9mcW95YmtwQUplVlBGMzg5WERpRnE0?oc=5"
+        }
+      ],
+      "query": "trouble bipolaire"
+    },
+    {
+      "id": "1cb64e5c3556",
+      "title": "Vanda fragilisée mais déterminée à rester indépendante - ActuLabo",
+      "published": "2026-12-16T11:27:31+00:00",
+      "summary": "Vanda fragilisée mais déterminée à rester indépendante&nbsp;&nbsp;ActuLabo",
+      "sources": [
+        {
+          "name": "ActuLabo",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOV9FRktuTkszOFQxbzRuWGgyU19CXzNpQWhEYzlyWjgyS3Y3TF9TRFpLSU1KSElkd3NWZ041cTlCRHpZUTVOVS16ZXFrVG8wRGV0c3pUMlY5M3NBRk1Ba1Y0NDdJMGdEM1cySVdnN2JicU1xZkN1RW5od0JWalU5R2tyVllnNkVrWUl4WFJIRkRyWmRGWGx0bmtENA?oc=5"
+        }
+      ],
+      "query": "trouble bipolaire"
+    },
+    {
+      "id": "ec649b717601",
+      "title": "Rétrovirus HERV-W : un virus fossile réveillé dans notre génome - Fondation FondaMental",
+      "published": "2026-12-15T18:18:14+00:00",
+      "summary": "Rétrovirus HERV-W : un virus fossile réveillé dans notre génome&nbsp;&nbsp;Fondation FondaMental",
+      "sources": [
+        {
+          "name": "Fondation FondaMental",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBwelU0WUpINkxHMTdtT3FjTzNSNU8tak5yZm0xVmtQeGs4LWJMcnl0cEM5TmVIaGp1NUlNa2w2STd1X0RraTgxcTJGdVp5Znl2R0JnTzNWMHJQTGc5QlU3S3MwUTh0OHZXc0ZXQW5TcURBQkpY?oc=5"
+        }
+      ],
+      "query": "trouble bipolaire"
+    },
+    {
+      "id": "c508fc40776c",
+      "title": "Homeland : à quel âge regarder la série ? - TV-Programme.com",
+      "published": "2026-12-15T09:34:33+00:00",
+      "summary": "Homeland : à quel âge regarder la série ?&nbsp;&nbsp;TV-Programme.com",
+      "sources": [
+        {
+          "name": "TV-Programme.com",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeHFtMUl0Y3pGZTVMSkVjR3pGdFZPRkJQTEp1bHZWcDl5M3FoWVd0N2R2MF90M1BtSlZ3b3JxUktNSk5idnhjRjRwR0QwZVNyXzdRUVBjQllJZXZCM2VYelNHMm5nU3ZmbTZ2WkxtRk9MTXJtd1A1ZlkwVVNtdXZyRDE0Y2k5ZE5tZmNIS3YzZEE3YU1H?oc=5"
+        }
+      ],
+      "query": "trouble bipolaire"
+    },
+    {
+      "id": "388f8eb791d7",
+      "title": "Medincell : Information relative au nombre d’actions composant le capital social et au nombre total des droits de vote - Business Wire",
+      "published": "2026-12-14T17:00:00+00:00",
+      "summary": "Medincell : Information relative au nombre d’actions composant le capital social et au nombre total des droits de vote&nbsp;&nbsp;Business Wire",
+      "sources": [
+        {
+          "name": "Business Wire",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1SRGJWam9kNWxnRzlNd0JXX3lmNmdYclFiaXJuci16SGd4anhjQi0wWk1KeE5wd2FyX0VHdHQtbWN1VHg5Z19WWmFkS2FPOEdCbWJBT04taHFXdlZWb2RoYUJMNnBxdk0?oc=5"
+        }
+      ],
+      "query": "trouble bipolaire"
+    },
+    {
+      "id": "f531643109ad",
+      "title": "Trouble bipolaire et contraception efficace - Univadis",
+      "published": "2026-12-14T15:42:40+00:00",
+      "summary": "Trouble bipolaire et contraception efficace&nbsp;&nbsp;Univadis",
+      "sources": [
+        {
+          "name": "Univadis",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOODl5Zk1OT0w0ZlNod05NMjJGVjBUZ1dEbE1lWWZtamZ2emptS1hhZnU2M0ZjMy1neFA5OXdCQ055Rzg2RnJVOVpMbzFFMEY1VUZHTGdfdXNwdmx6WUhmN0NfT1pQT25HNWlYWFlGTEJGVDVPdlZiaWJrTUdMc1IxRXNPdVoxYlhpRFdPUjVodkhyakZVQlRveW1aMXVRS3FRQ09j?oc=5"
+        }
+      ],
+      "query": "trouble bipolaire"
+    },
+    {
+      "id": "e0be636fe13e",
+      "title": "Noah Kahan écarte tout Stick Season de son album live Live From The Great Divide - Martin Cid Magazine",
+      "published": "2026-12-19T00:00:00+00:00",
+      "summary": "Noah Kahan écarte tout Stick Season de son album live Live From The Great Divide&nbsp;&nbsp;Martin Cid Magazine",
+      "sources": [
+        {
+          "name": "Martin Cid Magazine",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaEZOc2hPUFpoSVQ2NExxSGZlU3RCaEhEMzMwd0FOZUVNcnBBZkNqa3dsQ2Y5bUFjRm5SZzZBT3VPTEVQa1dNb0R0V2FGUExoZy1uT3h5SXpOSHl0b1I2SjVXMmg2MmlWS2tFZEZBWld3TUVFT3g0VFZpUEl6RWxKdUJEdjN5YWg0NUdnMkJkRHpZNHFZNHJLN0RuZEVJUkVSTWdub1M2ck90WHlTak15ZDQxb1g?oc=5"
+        }
+      ],
+      "query": "trouble obsessionnel compulsif"
+    },
+    {
+      "id": "ab02d2190ab0",
+      "title": "L’anxiété liée à l’intelligence artificielle gagne du terrain, des craintes de licenciement aux peurs existentielles - Zonebourse Suisse",
+      "published": "2026-12-16T13:02:24+00:00",
+      "summary": "L’anxiété liée à l’intelligence artificielle gagne du terrain, des craintes de licenciement aux peurs existentielles&nbsp;&nbsp;Zonebourse Suisse",
+      "sources": [
+        {
+          "name": "Zonebourse Suisse",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUGtFdW00U1VsZVlyNHlhVU1fM05VeThWZHFRYTVVeWo5bzZHV3ZLT29nR3lLcENzLVRQYUVpaDdPLTFXZTQwTUlTb1dVWnZXR3lwTEQyZnNENVpib002TVl5WnEwY1F5Y2JBTzV5NG9Jci1XNDlEc1B2aU1lUDJqSlJVTWY0ZnhkU1g3bkZzU3VpaUZDVGkzNFp1NWk3eXJvSGNZdzhLYWRKTms1RXpEQ3lfR3daSDlFWmhnSGppSXQ0ZElRSW9EcFJvWkQzbVdCOEdvcWFfR3dBTzA?oc=5"
+        }
+      ],
+      "query": "trouble obsessionnel compulsif"
+    },
+    {
+      "id": "b0cbd34ed84c",
+      "title": "L'angoisse liée à l'IA passe des craintes de licenciement à des peurs existentielles - Boursorama",
+      "published": "2026-12-16T13:00:34+00:00",
+      "summary": "L'angoisse liée à l'IA passe des craintes de licenciement à des peurs existentielles&nbsp;&nbsp;Boursorama",
+      "sources": [
+        {
+          "name": "Boursorama",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPcmg3NENDZ3VnVzJ4SnE0TlFVY1JfWTd4TVBRc2ZMVDl6b090VDdsd1phZHU0YWZGalpGMWtVTGFCN3RPSm9fNF9URXhlWlpYYUZSRFpHNGlfRW9vMVhQWFZUREVod1JyeGY4UkRqZlNBSHktRTdPeEZyVzA5b05fdG0xVlRvTGMzVlkwNWR6eDJod1EteFFVdHg5emxtVEJFT3Y3N3RmMjBEV0pBby1CTEpSX1FOYm9iTWVVQmpJMmhfLXJMYk9FUG96bmstV3JsMFFpclNWNjRZWEU5UGRNbEZJZlR6LWdwWWVaY194SXBvUW9D0gH6AUFVX3lxTE9mN1ZNU21JVGdLSDg3NGtfSjd4SWpHdVVyQmdMU294YmEzN2Q1LU85MTJCbkhSZ3E0VF9FVmRTV2V5OS1SZGYzaUJzSHNmLXJDTGxsLXl1eVZDOFR4OFV4WmExOWMtNDdpNHBYN1pfeGVnSnByYVVqa2huMUhtaTM4dmM5WUdaU2xMams0N19iZmdLYVBmajRiZXFWd0dUMXk0cmE4Q3p3Y1NtUUo4UjBseGJJTU00SW8tU2NzbXpNR182aTA0Z1cyTjJfbHcwckhiVmZMYXc5STRNcVRST05heDdSVHVSQ2l3bkRaSjBqeGRkWHRYM3cwMnc?oc=5"
+        }
+      ],
+      "query": "trouble obsessionnel compulsif"
+    },
+    {
+      "id": "e3c4e317deb7",
+      "title": "« Une fessée n’a jamais tué personne » : un couple jugé des punitions violentes sur leurs filles - Actu.fr",
+      "published": "2026-12-14T05:00:03+00:00",
+      "summary": "« Une fessée n’a jamais tué personne » : un couple jugé des punitions violentes sur leurs filles&nbsp;&nbsp;Actu.fr",
+      "sources": [
+        {
+          "name": "Actu.fr",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZHY4cTRGcFRKV2U1U3RKMVZaLVFibDZrVGNfdWY4bGMyX243cGQtbXRmVGJpU3dfZDBJZEdOLW5TZWdYdDZiTDZrektzb1pyTG9HV0hXdm5qTGFaUUlGaTBvOFplUGZRV3FXUmdqdFlnWnRtVkZHaHRRMm9IQXVlQ3IzdHR5Zy1tR0NEcUZBa3M4TzF6OFNrRzB4bUVfcUItSVJSYXlzZS1vY1NpTTZYNVhvRnBvdzZuZXQxdXNIZnM1UVdCRC1HOFB0TjA4UUpIalEycGlONA?oc=5"
+        }
+      ],
+      "query": "trouble obsessionnel compulsif"
+    },
+    {
+      "id": "b85a23e5d8b1",
+      "title": "Université Genève : et si une onde cérébrale pouvait identifier les troubles psychiatriques ? - Le Pays Gessien",
+      "published": "2026-12-18T15:58:00+00:00",
+      "summary": "Université Genève : et si une onde cérébrale pouvait identifier les troubles psychiatriques ?&nbsp;&nbsp;Le Pays Gessien",
+      "sources": [
+        {
+          "name": "Le Pays Gessien",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRTRncF8wcERWSDFqeGU1VFBhcVJpMTlrQU8wTUNJMzE0ZXUxbW0yelNqcVpyQVJtNmI1ZjhHUjJwcTc0SXNiQjNjeFpTSGlrVUZhVzkteDQzWlBNRE9KbGo1UmxZa0k3OUhnSy1wZXNWLURhWHNDN09lQ1UwRWl5TURxOExYXy01b0NWcmFUa2RDVURzSDUzTGtNeGFIQ0QyX2s3ZGpvSUI0MHhMT3AyWFJMa1ctTEhoX0J0R2dNdUt2SjR5OEtseVZHQ1RzaXpwZkxjekxn?oc=5"
+        }
+      ],
+      "query": "troubles anxieux"
+    },
+    {
+      "id": "2efca43d0a55",
+      "title": "Dengue, leptospirose, chikungunya : Éric Fruteau appelle à repenser la prévention à La Réunion - Clicanoo",
+      "published": "2026-12-17T11:55:00+00:00",
+      "summary": "Dengue, leptospirose, chikungunya : Éric Fruteau appelle à repenser la prévention à La Réunion&nbsp;&nbsp;Clicanoo",
+      "sources": [
+        {
+          "name": "Clicanoo",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQkhoRk0zUENmRHFkVFpVQWdBQTc0UExTTG5PdWplcm1FSnhJMk50clUxc2RfQ3NMWnp5ME0yM2xUSmhKUkJIZFBRdlpDbkdrcUtfNmJaUlV5NldnVEdRSmc1dmdVbFlENVBOeDBMRjdmVWd3S2M2d0UzZjdPSDk4ZjJ0c0VPSUR3T1BqUmZvblptMm85UVpJc25UbFk2LUhING8yM09nYUhWckl6dERNWDBoNF92REZjcXBnaVI2NzRFZk9BcE5PXzJ6X0x4TXVjcWdPVTNzeXNvZ0U?oc=5"
+        }
+      ],
+      "query": "troubles anxieux"
+    },
+    {
+      "id": "b68871d48349",
+      "title": "Après le chikungunya, dengue et leptospirose : La Réunion face à un risque infectieux permanent - Imaz Press",
+      "published": "2026-12-17T06:19:20+00:00",
+      "summary": "Après le chikungunya, dengue et leptospirose : La Réunion face à un risque infectieux permanent&nbsp;&nbsp;Imaz Press",
+      "sources": [
+        {
+          "name": "Imaz Press",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPT3Y5ZHBwWExfMUFNd3pqMXRHNXlvNGlXODZiMzFxNUpya3BkRTZGenkwS3BTNk9WWmI0X3h5ekVpSzZ5ei1sY0NxWTlCZXdTRUI2UXhhR1RTOFY0aHBsMUhrdmJQTTdfcmpLN21PVVRaX1dxZUlzUVpfRnUxSDJFSTF4V3ZJYjdyZ2FfT05rLUNkTXZBX0pnRG5qZ2R1Z3ZCbG1ZTkprU1RCS0FhSjlQQXlTdTFSeHFzZXE0TE9BN0pSdURiX0VxRi1tUllYMWlBWlE?oc=5"
+        }
+      ],
+      "query": "troubles anxieux"
+    },
+    {
+      "id": "50d1176a19f6",
+      "title": "Avertissement moderne en matière de santé mentale - Partie 2 : Troubles anxieux causés par les imperfections de soi et l’auto-infliction des émotions - Vietnam.vn",
+      "published": "2026-12-17T05:13:07+00:00",
+      "summary": "Avertissement moderne en matière de santé mentale - Partie 2 : Troubles anxieux causés par les imperfections de soi et l’auto-infliction des émotions&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdVl4a0pha2hiYXFSNFQ1WTNtRjdBWEpkYnZvaU9mdzlnZXVjeGRTTS1OTlR0YWdMUmR5SFJYQXZYdHdma2g1aDJDTHkxNllFeUw5MnhxMjZHX2tBSkpQRzk1Z0Vxd0NfWnctdGl2bTJHdm5XczBoYmI2NG9SVmlwdGM0bzJ0dHJCbnR4VWlrWVlBVEp2U1d4SDVFSGROVHFqZFZjbGJDSm9ES3loRDV5cFFuUUdzTnByVDhNVlpRSTBma3BZWGhyT2tfYnhDaUxPLU84anU1Wl9iaDdTLWc?oc=5"
+        }
+      ],
+      "query": "troubles anxieux"
+    },
+    {
+      "id": "efe77b3d5626",
+      "title": "Assises de Liège : Laurence Leclercq présente un trouble de la personnalité borderline - DHnet",
+      "published": "2026-12-16T16:30:00+00:00",
+      "summary": "Assises de Liège : Laurence Leclercq présente un trouble de la personnalité borderline&nbsp;&nbsp;DHnet",
+      "sources": [
+        {
+          "name": "DHnet",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOMmJmMnNiNk1FdXZONlFULTNyVTBOTnRHcFhVZWZJd0x0dV9rSHlSTU5pZUVFQld3Y2JvRG5nVTREOW9iUnpDUlRTQnZ5NndxMnFCTmZxazJHUFMwUVdmRW5MUmxlMzl6MFg3TXhPRTNfdGUtVEQxYlBDdkd5U1NyTThULVRNV29VU1kyck1nWVZUOVJhNHpWM1YxWlFmN1Q0YlpLWVN0NjNJci1GeWFsSDFGMlRwb1pubWF6UzNVRmFFQ285OWhodkJWTzlzaG1RMUl2ZVNURmQwalgtM1p4aFNjTWlvSFgxQTdSM0o0VQ?oc=5"
+        }
+      ],
+      "query": "troubles anxieux"
+    },
+    {
+      "id": "0cbdbaa62e61",
+      "title": "Un cabinet d’art-thérapie ouvre ses portes en janvier - Midi Libre",
+      "published": "2026-12-16T04:06:00+00:00",
+      "summary": "Un cabinet d’art-thérapie ouvre ses portes en janvier&nbsp;&nbsp;Midi Libre",
+      "sources": [
+        {
+          "name": "Midi Libre",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWFA0ZUVSdEtuaTFTTWhHRnJkMENidTJ0eVV2aGNyd0RHQ3hJVU80eUdPcVptRmttM1U2LXVXSTJybE8tTzZEamk5VDEycDhRc1hzVTh1ZG1vR2hwUFY5cWFqNlUwc28ycjFDRkVKVVZMNjVnR0pGSERCdWhydVVLcFY5dHpKR0UtSkItaloxcmpBM1NNYnBiM05sQml4U0NtdzdJ?oc=5"
+        }
+      ],
+      "query": "troubles anxieux"
+    },
+    {
+      "id": "9e183e00ee56",
+      "title": "Une grenade lui explose dans la main : un policier de la BAC des Hauts-de-Seine obtient réparation neuf ans après - Actu.fr",
+      "published": "2026-12-14T18:22:02+00:00",
+      "summary": "Une grenade lui explose dans la main : un policier de la BAC des Hauts-de-Seine obtient réparation neuf ans après&nbsp;&nbsp;Actu.fr",
+      "sources": [
+        {
+          "name": "Actu.fr",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPMlVMa3Z2RjRYMW1jSkktWGR6OFF0WldnMG1HOTdQMGxDXzViWGVaMGhmQ1FNa1llUXlYNUZNbExMVWVldGhlTi16RFV4RVQ0TXpNeF9iYjdwVmZnMkxwQnJadjVCaEZkaldUd1pabG4xdFJMd3lnY18wc3MtNU1kT0NabjY1Z0xzMmNvTVk5ZC0wckFqQlg5M2hkMkVkcjFZaUVFUHRmMFozUHZNQWdoTS1ZQXAzX0t6Rm1HY0phX0FMUFZDSnJ3NXhyU0JlRXh2NXBJTlY0emVMdjRWaG1WNE83YU9hY1RLZWNZNzBOZV9NOEpaNWJtaHYwS2lnLVhB?oc=5"
+        }
+      ],
+      "query": "troubles anxieux"
+    },
+    {
+      "id": "6d25a5dc339c",
+      "title": "Mise en garde concernant les risques pour la santé liés aux troubles du sommeil. - Vietnam.vn",
+      "published": "2026-12-14T15:56:16+00:00",
+      "summary": "Mise en garde concernant les risques pour la santé liés aux troubles du sommeil.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYmQtWWRCZG1iejRxNzFzQXlRSkZuTm95X0tTY212VFBoT0ZobHNVZE9yWi0tV2tEYXBRdDZ2OWNqTDU3dW5QT25xaGhZcjJzSERsRVBQNnVaM1cwM1lhbEQ5MThHRFBxaUVONHRKTy1aX1NDcnVPSVd0OWhuZkM1c3ZONVU?oc=5"
+        }
+      ],
+      "query": "troubles anxieux"
+    },
+    {
+      "id": "de6c6211e186",
+      "title": "Stress, fatigue, grignotage : pourquoi le bureau nous donne-t-il autant envie de mal manger ? - RTBF",
+      "published": "2026-12-14T07:00:00+00:00",
+      "summary": "Stress, fatigue, grignotage : pourquoi le bureau nous donne-t-il autant envie de mal manger ?&nbsp;&nbsp;RTBF",
+      "sources": [
+        {
+          "name": "RTBF",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRGtmV1pyMWFoRjlBVzE1RVdzOFluSWdSNm0xbDkwNmNVUWpyaERMc1d4eUs0WEt0ZkZEQlA5ZUxOSERGbWgyMjNXaXNHUFNTb0JwT3QxSm51WUVybk1lNC1JQThVUGh4a3VzZkNFMWl4Nk1NZTJUTEhkVTR3UjVhN2RTQVhaZERTeWlGSm9WTUFmOVlJYmRNQUhia2tSbHFyVnFsZDcyMDBHZVc4eHA2anVjM0tuTFZFNmlnbEFGVXRoRGFBQ3hvRGpDZlF2VDZHUGh6dXR4UHdnMDExd09VR3RfclRMUGRKQ3pn?oc=5"
+        }
+      ],
+      "query": "troubles anxieux"
+    },
+    {
+      "id": "8d463bacc1d9",
+      "title": "L'obésité a des conséquences dévastatrices sur la santé reproductive masculine. - Vietnam.vn",
+      "published": "2026-12-19T18:55:43+00:00",
+      "summary": "L'obésité a des conséquences dévastatrices sur la santé reproductive masculine.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA5SmxXTTlQbVFseTEtQS1Sb2dPaUJDaWRySFhrcFVEOUE2cHRpVHA5NE1ZWjhmbWZoTGItVUFYV0tESjJoTkVhQXgtSF9weGlKNTQwWUhQdElIQW1GSmp1WmdEYi1QazVOZURpX2JWaGN6MlZyUGZHM0FpX2RDZw?oc=5"
+        }
+      ],
+      "query": "troubles de l'érection"
+    },
+    {
+      "id": "e0944e639877",
+      "title": "Automédication sexuelle au Cameroun : les dangers des aphrodisiaques vendus dans les rues et sur Internet - Cameroun Actuel",
+      "published": "2026-12-18T21:44:24+00:00",
+      "summary": "Automédication sexuelle au Cameroun : les dangers des aphrodisiaques vendus dans les rues et sur Internet&nbsp;&nbsp;Cameroun Actuel",
+      "sources": [
+        {
+          "name": "Cameroun Actuel",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQekJUR1JiOGNlY2NOR0E4NzZLQTVMdlVIZFAtQUM1OGF1LW9Pb0pCOXVrSnBzWE40VHJIUjN0RDRIY3JFUUZqRkEzRE4xZE5IMlU2R2Jra0NhdUxodkN1LWkwd3FKVGx4dHhLWUxOdGQ0bXFMOUhaenJfZWlJdzBZNXYzM3Bsb0t2Q2hxcTM0YU5HS0tqeDNhMVc0UkxybGNYMnFVZTRMSjR4SXg0YS1Jb0ZXSjRpTk13NE1MWmVvcVFpUVA2QnFvNlVuYw?oc=5"
+        }
+      ],
+      "query": "troubles de l'érection"
+    },
+    {
+      "id": "a0dbb6ec3f34",
+      "title": "Viagra, l'histoire de la petite pilule bleue le jeudi 24 décembre à 9h04 sur La Chaîne parlementaire - CesoirTV",
+      "published": "2026-12-17T23:55:42+00:00",
+      "summary": "Viagra, l'histoire de la petite pilule bleue le jeudi 24 décembre à 9h04 sur La Chaîne parlementaire&nbsp;&nbsp;CesoirTV",
+      "sources": [
+        {
+          "name": "CesoirTV",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTEdXX3RwZGFWYmtMS1ZhZjA0OWZHbjFuTjNVT2dES0R4LXJaaHFwVDNaV1JrVnF3dU56eXlBOEw2WlF1bWV2TU5fTHBwS1A0d1MzR0tPNTlCZnpnSjNfSHBiMU80ZkdHem9SbHltTzBvOWJNMzlqZldzZnZyZjBxLWJLM0ZDZnU5R055UWJURHRqVkZqTUF2SA?oc=5"
+        }
+      ],
+      "query": "troubles de l'érection"
+    },
+    {
+      "id": "e0ef35ff28ed",
+      "title": "Acquérir une meilleure compréhension de ce problème de santé délicat chez les hommes. - Vietnam.vn",
+      "published": "2026-12-17T15:46:55+00:00",
+      "summary": "Acquérir une meilleure compréhension de ce problème de santé délicat chez les hommes.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5teVhlUVI4bFNEaEpNNHBJYjN6bWR2MlZ6TU8waHpuemZtQXcxcms4RE5hZHRZYWs3WkltOU00dXVfNjVYTDh2Zlo2RzlfVlRKcHVvNFloRGJLUHBOUlpjQ1hRQjEyTDFCS09pS2VSR0M5TktKbmc?oc=5"
+        }
+      ],
+      "query": "troubles de l'érection"
+    },
+    {
+      "id": "40560b2081f1",
+      "title": "Urologue à Niort : le Dr Nicolas Gaunez rejoint la Polyclinique Inkermann - Elsan",
+      "published": "2026-12-17T11:33:07+00:00",
+      "summary": "Urologue à Niort : le Dr Nicolas Gaunez rejoint la Polyclinique Inkermann&nbsp;&nbsp;Elsan",
+      "sources": [
+        {
+          "name": "Elsan",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPck9qNktJMGVNUHlZV3VzWi1icXh2Y2ZPdEJab1NmNFVOVmp3SFlEU25PTG5SazNCVG9NNWJuUTVrdjhpZWVVeTRuY1FYektVWmprSHotQS1UNy12TEstVEs0bkg5NzJ0aHE3OWlWbW02T3BoeVUyTGo3OWprbFNKMFhvRHEyd0Zvdzl1bDlTSVZLVUlxNWcyWlExa2RoLXNpLVlUSlNlYXFRN0Fud0JuMmpWaDdWaUFENUMyVVBLSUY?oc=5"
+        }
+      ],
+      "query": "troubles de l'érection"
+    },
+    {
+      "id": "2ca30ea5ec78",
+      "title": "Testicules, prostate, érections : ce qui change chez les hommes après cinquante ans - De Standaard",
+      "published": "2026-12-15T23:59:00+00:00",
+      "summary": "Testicules, prostate, érections : ce qui change chez les hommes après cinquante ans&nbsp;&nbsp;De Standaard",
+      "sources": [
+        {
+          "name": "De Standaard",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbzhqMXZtcVlyOTdJQUc3Y0NfZU1DNC10QjJjeUFQTnp4dkY4cEpmaXB2Wm5pSUVCaGdqWFkwenYxaFpWOU1BdHdBS3lYQ1hxVXlkSmZxVjlTakNEWWxDWmFuUmlVTjVMYzJ2WGFzUzctRFI3VWJZQkh6NmlQVTllaXMwVDZtXzRhX0tiNGh6b2t5aUFuZUNnUzJ6cnZvc2x1OVFUNDNKSFZHWE5Qc3QwV3JQUHRHeXJ6SUpNUXZaMUV5R0U?oc=5"
+        }
+      ],
+      "query": "troubles de l'érection"
+    },
+    {
+      "id": "33765c163698",
+      "title": "Aphrodisiaques à Libreville, les hommes sont-ils devenus accros à ces produits ? - TV Plus Afrique",
+      "published": "2026-12-15T11:24:51+00:00",
+      "summary": "Aphrodisiaques à Libreville, les hommes sont-ils devenus accros à ces produits ?&nbsp;&nbsp;TV Plus Afrique",
+      "sources": [
+        {
+          "name": "TV Plus Afrique",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xVE1OdHFDdTM5ZnFXbjg5Z2dKcG13TU9tYW5aeklZTDRXOFY0enhlWF85cGdpdzdLdGdYOWtUSXR2blNPdlZnU0pHTG5objBtaGc?oc=5"
+        }
+      ],
+      "query": "troubles de l'érection"
+    },
+    {
+      "id": "397c05d8ce3a",
+      "title": "Santé : des ultrasons contre le cancer à la Polyclinique du Beaujolais - mesinfos",
+      "published": "2026-12-14T14:15:00+00:00",
+      "summary": "Santé : des ultrasons contre le cancer à la Polyclinique du Beaujolais&nbsp;&nbsp;mesinfos",
+      "sources": [
+        {
+          "name": "mesinfos",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZmhLY2pLUGhVOHUwZFlTRDhuSlpwZW4wUGtsZXlGa284MWIzRENGWXlLQUNkUEEtcHVBb3Y1N3NkNHh4Vkg5Mm4yRlJ1eU0zNk5fbm9Rc09LQktxVGI1eHNuMUJhdU9wM2xaMFhrcS1MN0U1UklVbkJsU3BPZ3p3SERSVUE4dFNCYjhndGRwWnRaWTlxUy1HTGZSY2JjTVJoNU5MN3lkZVlyZTh1MHU4NXZB?oc=5"
+        }
+      ],
+      "query": "troubles de l'érection"
+    },
+    {
+      "id": "a61fecd70140",
+      "title": "Faire l'amour après 70 ans : 8 idées reçues décryptées - Petits Frères des Pauvres",
+      "published": "2026-12-14T08:00:00+00:00",
+      "summary": "Faire l'amour après 70 ans : 8 idées reçues décryptées&nbsp;&nbsp;Petits Frères des Pauvres",
+      "sources": [
+        {
+          "name": "Petits Frères des Pauvres",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcm8zVlNoc21ja1kzSmgxb2g0NzR6eGRCbGF6VExXZTkyRlJ1TGpRRmR0V0x2U3YxZVdFZGpZZ1NIdi16RHRiTHlzLUdFY1NfQkstNGZmb0VIUC1TSmxUVE5HXzdVMHdHM29tdGNRUjJUTUtzTFFEbWw2QUQ0cThFeTZ3OVB0TVIzdnNnVzZxMy1rM1l6WlcyM0o3d1FuckVVSjdEQzZuNWNfTV9PZ1U1eWZKRHE?oc=5"
+        }
+      ],
+      "query": "troubles de l'érection"
+    },
+    {
+      "id": "4614ab276c63",
+      "title": "L'hôpital provincial de médecine traditionnelle de Lao Cai met à jour ses connaissances sur le diagnostic et le traitement de la maladie de Parkinson. - Vietnam.vn",
+      "published": "2026-12-18T00:41:04+00:00",
+      "summary": "L'hôpital provincial de médecine traditionnelle de Lao Cai met à jour ses connaissances sur le diagnostic et le traitement de la maladie de Parkinson.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQk81d1FmbnVpbmRTXzNzeEpRbFBGNUdQeUYweVFBd3kyQ25yY1FYM0laYnBKX1g5eUVBbWZSVk9ZYnVlY1hEVC1ONDZXaFZBQnVSa3poYWktNXBneF9HR3VOdlR5c21GLW1IQlkxbGtSMHhZTl9zVFpkZlFfWHEybEk0aXdxYmQxdXFpWFpfVi01R25EY01RZ1V3ZzI1UWpkbHg0cHhIcWhSU3lZOXNPVTNLZ1VRb1lS?oc=5"
+        }
+      ],
+      "query": "troubles du mouvement"
+    },
+    {
+      "id": "7fb459c5d136",
+      "title": "THX Pharma, le Centre médical de l'Université Rush et l'Université de Milan obtiennent le soutien de la… - ActusNews.com",
+      "published": "2026-12-17T17:00:00+00:00",
+      "summary": "THX Pharma, le Centre médical de l'Université Rush et l'Université de Milan obtiennent le soutien de la…&nbsp;&nbsp;ActusNews.com",
+      "sources": [
+        {
+          "name": "ActusNews.com",
+          "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNQTloeTNIa1lsRHBSc3dQY1hpN3I2ak5uaFlodHZ5OEUwUjlUZlJ5YkQ4ZHdfR25QRzdtYWI4X1FEb3Y1RkFJNkNRZ24yZFNkQUwtTVdCdURtb3pKY1dqRjRtZ1VTbEdSWWpjamN3X3Nuc1lZcVM2dGlrSmR1V0E4YUUxUm4zbE1aQmNTRGlxLXlCcWtWLXF1MU5tdWZjcnBqOFR4Wk56QnZBOFdGWFlZRVVwcEZ6UktrWVVaMllnM3h5LVgtNFBRdGY3Uk5QTVpMNXJNem5aYW03aElVM3ljcHhDTHBHUDRrVUVfMGVoVUprMlM0VHFWTUhXbXBLRlBPNzZGU3dseUQ4RUlaOWfSAZMCQVVfeXFMUE40WEJDUHZhOC1OaDhuTXFsZjFHaTI0M2tMeTNSak9fb1NLVFlsZThwdFc0Z1VYSlN5TnZqY1AycHJDVHFEMTliV0cwVV9Ka3BPNWVlTnliNUMtZTRTa28xSEhkTlN5SzZRRmRGMTRqcVlNNHdDY3ZMeWkzMG5uLTlnQ19wYkJHVUZLRVlxaGRFRjdLZkI3WGc1c00zMS13Sjgwdk5iNm5QS3FkVEZERGZTTlQwaWgwaFdfNmZnbklNTk55UzI3ck1SQ1hMVHRrQWowY2RVRUJKOUo1akNWOTZSeUFfLWExSHB3Y3NzakRzSFkzNlpwc2ZfVXBmaXlscUNFcG1SSWJPQk1PMnNkU3ZQLXM?oc=5"
+        }
+      ],
+      "query": "troubles du mouvement"
+    },
+    {
+      "id": "a2e6d306973d",
+      "title": "Un cofondateur de Neuralink veut traiter Parkinson avec un implant qui embarque des neurones vivants - Clubic.com",
+      "published": "2026-12-17T14:59:00+00:00",
+      "summary": "Un cofondateur de Neuralink veut traiter Parkinson avec un implant qui embarque des neurones vivants&nbsp;&nbsp;Clubic.com",
+      "sources": [
+        {
+          "name": "Clubic.com",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUm1NcjBUTTlmb3ROb3JUYkh1cEQ1Y0NITGVZbzRRajl5QjNUXzBvT3o5SzJlbzY3b2t0NUtSb1V5bTltY3BPM0ZPT0lXMnBBWHZwNDhOazBHVzBJbWo2Yk1PenZaSi1oUENtaDRDN2hrRG5FQTNnMERsOWpJazZtYXdqazBxbi1TTFp2dHItMVlMNDdQbm1jWTJhSUphdGpOWnVGR0lSN0JCc0RHUXZwbXA0Q2tYX0F5R21fSUxmVGZROXBVY0tDVkZoSlA0WDdHa3dYQTdKVlIwaExJdUE?oc=5"
+        }
+      ],
+      "query": "troubles du mouvement"
+    },
+    {
+      "id": "d400f6f05df4",
+      "title": "Déviation de la circulation en direction d'Alger à partir de vendredi pour cause de travaux - وكالة الأنباء الجزائرية",
+      "published": "2026-12-17T08:46:00+00:00",
+      "summary": "Déviation de la circulation en direction d'Alger à partir de vendredi pour cause de travaux&nbsp;&nbsp;وكالة الأنباء الجزائرية",
+      "sources": [
+        {
+          "name": "وكالة الأنباء الجزائرية",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTWE4SHlZT1l0M2ZtbHBRWXBmVS0xa1FPVnVXcmtqR0NmbFNMcmwzWTVITGMtSFV1cTNCcFhlaDkxNFRiR1piSFFOTVJUcV9YeEswMDlROVg0MWRJMm9Qd2lTVHJycktKS2VhQ0NPekd6amZ1MmtUc2dOMG9uV0lXeU5DTS02OU5NWnlLZ05rb3VQN3hUOGpCZXVPQUlGenBqMHVXU0dVQlRHM0ZFb3A4VmE4MEpZbzJuRjNpVjFJTVl2TEZRaDRFeWdTMDVZUDk4eFI0dA?oc=5"
+        }
+      ],
+      "query": "troubles du mouvement"
+    },
+    {
+      "id": "6da22e4da0a7",
+      "title": "Certains pigeons peuvent effectuer de véritables saltos arrière : l'origine de cette faculté risque de vous surprendre - Mon Jardin ma maison",
+      "published": "2026-12-16T16:10:56+00:00",
+      "summary": "Certains pigeons peuvent effectuer de véritables saltos arrière : l'origine de cette faculté risque de vous surprendre&nbsp;&nbsp;Mon Jardin ma maison",
+      "sources": [
+        {
+          "name": "Mon Jardin ma maison",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPOUJWRFBSQkNDWWowRkpqQU1kU1VjNnZ6V3hjRDhTY1l5VU0ySkZEM1NEQUlyb0E5c3NwQkRMd3BZd1c4WUxuZmdmMHhOT1g0SU9HWkRyMnZXUzNQTHN3TVdOeGIxeUdWWGNSVWpxRlFkY1h4MnlyMllqa1lZZnpCT3hNSU5xdHlxdlRZZFZYSi11QnBCUjc2eUdsc3NqZm41UjQzWHNWUW1iSUd6bTNqaWJ4aldzaFRlQkRWVXBKbEx2MjlYYmVfLVRWY2JwZ3B5aWQxek5nQVQ0LXctUVo3Z3NnUHlPQQ?oc=5"
+        }
+      ],
+      "query": "troubles du mouvement"
+    },
+    {
+      "id": "0d577f6def3e",
+      "title": "Parkinson: stimulation cérébrale adaptative à Calgary - Radio-Canada",
+      "published": "2026-12-16T12:22:17+00:00",
+      "summary": "Parkinson: stimulation cérébrale adaptative à Calgary&nbsp;&nbsp;Radio-Canada",
+      "sources": [
+        {
+          "name": "Radio-Canada",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeUQxSmpvR1pHT2RHWndJTHp6OGhJWGNKdkU2a2pDOXBGR2tubDJFRmNmQWZGY0Q0UlVHWDU4SHJCN0R1VnJ6dlJXZENELVh4b2RmZDdxWGJKa3d4SV93RlRqQkdwbW5UVnlDRmpvX2dKb2RCMFhoYVgtSm1mbHRfcnNyd0pnQnp3Rk4xTXR5WTJfNGhteGx0UzJySWRoYzZqZkcyTVpNX0FtVHNVVmc?oc=5"
+        }
+      ],
+      "query": "troubles du mouvement"
+    },
+    {
+      "id": "be24fd706586",
+      "title": "Certains pigeons sont capables de faire des saltos arrière, d'autres non. La question est \"pourquoi ?\" - magazine GEO",
+      "published": "2026-12-15T05:43:00+00:00",
+      "summary": "Certains pigeons sont capables de faire des saltos arrière, d'autres non. La question est \"pourquoi ?\"&nbsp;&nbsp;magazine GEO",
+      "sources": [
+        {
+          "name": "magazine GEO",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVEFNRU5YVGI4NnV0eVl4ei15djBYVEZWN0lINjE2T1dEN0RvMTdINnVZVTllOHpGa0pBSmw5UG9YMnVFcnZENmpUZVVyYkEzLVJLMkNuT2JRTEVjSnNQR1Z3RVNvbWM4VWNtektJbk0wODZDNElKTmtKbHJvR0NaTGt5c2RXZEN6T2tyZG4tcmFnLWFja2kzOWp1b19rR2tiMjZ4bXpTU3VQUHJBb3BUWDdwVUdmMWM?oc=5"
+        }
+      ],
+      "query": "troubles du mouvement"
+    },
+    {
+      "id": "f609bb052f3e",
+      "title": "Mise en garde contre les dangers du somnambulisme. - Vietnam.vn",
+      "published": "2026-12-14T11:49:29+00:00",
+      "summary": "Mise en garde contre les dangers du somnambulisme.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE11bFZiQkpSeVp4cWxZSFJWVXR3RGMzR29Ra015VnNLTlVfM0ppbXlhN2RvVWZqazAzRHNNTlUwbDZDSEJ6S29JY1JiNC1DTGJQRXViQ0doRFQ1ckpmUGhIYkVrQnR1eUZzOE9BWUU0ZVJPX3hh?oc=5"
+        }
+      ],
+      "query": "troubles du mouvement"
+    },
+    {
+      "id": "bfdc9b2b4039",
+      "title": "Pont-Aven. Une saison 100 % féminine à l’Aven en scène - maville.com",
+      "published": "2026-12-19T06:15:00+00:00",
+      "summary": "Pont-Aven. Une saison 100 % féminine à l’Aven en scène&nbsp;&nbsp;maville.com",
+      "sources": [
+        {
+          "name": "maville.com",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdTEwcjk1ZTdyX1JRcjBFRjd3SV9tRFF5RDBEeTlGREp4Z0kzak1Pd3FHTERyYmxQOEljbFJKbXlWUHVPTldKYkpuUmRSMHByaDJwczZ6ck45QUxxWldBLWlEcldFVXNHOHpnQzctNDJtVURKSE52dlllaFZ4U1BSN2Vsa1ZjUzdYYmVLWWNuV0EzTzhrTFVqem1Fd3NRWXllQzBabzRFbDl0Sm9scTNtRGJR?oc=5"
+        }
+      ],
+      "query": "troubles obsessionnels compulsifs"
+    },
+    {
+      "id": "ec44e3db1f70",
+      "title": "Toc Toc de Laurent Baffie à Lille 2027 | billetterie - jds.fr",
+      "published": "2026-12-19T01:53:54+00:00",
+      "summary": "Toc Toc de Laurent Baffie à Lille 2027 | billetterie&nbsp;&nbsp;jds.fr",
+      "sources": [
+        {
+          "name": "jds.fr",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aZ2VXVjdPajJyVjFja3ZhQWRHSHBTNzFiSGw2X2J5NExwbERJcFVtQUFidEF3YmtoRENzWnFaZGxyUzdGOGh5VW5EaGJ1Sk9TVHloVW5OeHBKclRqeVpyZVFEMWpaQU1QUUZyOQ?oc=5"
+        }
+      ],
+      "query": "troubles obsessionnels compulsifs"
+    },
+    {
+      "id": "b82206ae9606",
+      "title": "Groupe de parole dédié au TOC - Mairie d'Aix-en-Provence",
+      "published": "2026-12-18T10:50:42+00:00",
+      "summary": "Groupe de parole dédié au TOC&nbsp;&nbsp;Mairie d'Aix-en-Provence",
+      "sources": [
+        {
+          "name": "Mairie d'Aix-en-Provence",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9sbFlaSHR0RksxSlprNEZiNXpRM3VXYlF3VUxnRXJ2ZWNNcHZ6dFZCRHFvcjdHSGI5YnZCRXg4LUxYam1pT3czaWFfYWZWcDZVT25BcXpMTnZ5aXZTVlplSVpfcWk1RFdfNVJRajdzWWZ2Zw?oc=5"
+        }
+      ],
+      "query": "troubles obsessionnels compulsifs"
+    },
+    {
+      "id": "c782f5b7a5dd",
+      "title": "« Toc Toc », une pièce 100 % féminine jouée par la troupe d’Aven en scène à Pont-Aven - Le Télégramme",
+      "published": "2026-12-17T14:05:10+00:00",
+      "summary": "« Toc Toc », une pièce 100 % féminine jouée par la troupe d’Aven en scène à Pont-Aven&nbsp;&nbsp;Le Télégramme",
+      "sources": [
+        {
+          "name": "Le Télégramme",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPYWJnUmFZT2tWRkhZb01XdS1lYUI2Q2tlWDZlTC1oQjNocHZ6SVZ3eE9ReExTdlJfNkVoX0JlYmIybklReWJZYnowRWp3bmI3Q054d2JDM0xfMy1iSTJ6SHVLUmlxZ3JuTEhCQ09qWndpLWtVOV9lMW5xaEJkUlRnUHlyRHdRUkRBZG1mX1YwOWN3LUZGbjJnWHJJemJOUjBTRW9XYmdEelBVMGgwQ3IwZmQ2X25MQlVsZXVtME9PTDZrWWFad1ZfeDFiaTQ5NWFMTE53bXYySXFNNlE?oc=5"
+        }
+      ],
+      "query": "troubles obsessionnels compulsifs"
+    },
+    {
+      "id": "a6c85ec2cd0b",
+      "title": "Que faire à Nice, Antibes, Mougins (entre autres) du 21 au 28 décembre 2026 ? - ici.fr",
+      "published": "2026-12-17T10:31:45+00:00",
+      "summary": "Que faire à Nice, Antibes, Mougins (entre autres) du 21 au 28 décembre 2026 ?&nbsp;&nbsp;ici.fr",
+      "sources": [
+        {
+          "name": "ici.fr",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQallKS2lCYk5waDlyVHhwQ2p2SEVlUlpfVDZwb2YxYUc5UDc0Mm41bkVSYXFOZnhEbko5R2JwN1R0UVFYcjcxM3FzNjRFS2xISDBuS1RLZ3d2NUMydkNVMG01a1dqcHJYWVJUWm0wMHV4VXEyZ2o1NDQzbTBmWTJuOGoycC1aWmMwUGZxYUFQV1RTcXh5NVFkeVFGX2ZLcUZEV1YwcXBhS1Rpc1h4SHc?oc=5"
+        }
+      ],
+      "query": "troubles obsessionnels compulsifs"
+    },
+    {
+      "id": "daf9eb3867f4",
+      "title": "Théâtre | Toc Toc - Amiens Métropole",
+      "published": "2026-12-17T06:06:35+00:00",
+      "summary": "Théâtre | Toc Toc&nbsp;&nbsp;Amiens Métropole",
+      "sources": [
+        {
+          "name": "Amiens Métropole",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1qSlhjVTIzWmlVRy02b2pWd3BNRVFYMlFLcktNbzROYXZwTUpqbFppcVR1aUUyc0k2OFJoNURBVW9EYWwxNnlXT21pb1Fnakx3Y3B3UVk2RGxCTXQ3cmJPOVlB?oc=5"
+        }
+      ],
+      "query": "troubles obsessionnels compulsifs"
+    },
+    {
+      "id": "308aa8d1b77d",
+      "title": "“Waiting for the Out” : après “Utopia”, Denis Kelly revient en force avec cette série - Telerama",
+      "published": "2026-12-16T15:45:00+00:00",
+      "summary": "“Waiting for the Out” : après “Utopia”, Denis Kelly revient en force avec cette série&nbsp;&nbsp;Telerama",
+      "sources": [
+        {
+          "name": "Telerama",
+          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNVzMzd2FrVWtBc2JBcVl5Qm0xdnhCbl9abHdHN3BIR05hY0Y4NjhBRlBQcEJxVlJaN2ZjVXo3M3BzOFdsbktCWmRrcVJmYkJPbERfV21EUmJVUW5FY3ZyZDR6ZExYNC1HREVVNS1UNFFDdk83NHdwaVhFME5xams4X0xocHNRLWF6enBadjItYklsLW9CZEVPYnZ1VnItc3RhejQzZVUtRnV0LU5TWUJxTDFDd05EeFhKT3ViUXh2V1BtU2FOdmlCcnBENDFISGZ3Rno5SjNKSkRsMHFNeXo0YUdhLTY1d0tfcGxfdjZLakZGdnJJSW8wcA?oc=5"
+        }
+      ],
+      "query": "troubles obsessionnels compulsifs"
+    },
+    {
+      "id": "1896e1bf0875",
+      "title": "Pour leur nouvelle tournée, Les Thibautins reprennent Toc Toc ! la pièce d’anthologie de Laurent Baffie - Nord Littoral",
+      "published": "2026-12-15T16:55:00+00:00",
+      "summary": "Pour leur nouvelle tournée, Les Thibautins reprennent Toc Toc ! la pièce d’anthologie de Laurent Baffie&nbsp;&nbsp;Nord Littoral",
+      "sources": [
+        {
+          "name": "Nord Littoral",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcE5QMkpNOXpqWWVYaGJmaTlPbWhpTV9GT2lqZl8tdVNoc2tuWXdJNkxTeDlEbTJOT3NmVEoybHlELUl6R1NkLXU2ZGRuOVZ1UWE4VVVaa2hCSlNtS09LY1o3OUZQYmI2SEZpWGVSdnN5QVRRUU12QlNvSjhwcnVGTER3X0tZNDFtZWhBUi1vSmZ2Z1dZZjQyU21MMmZpWUdsQWFHQlktcW1MRG5yWms3N0tXNmVWVTdGc0R2dlhObndILWVzYy1CTFI4T0JEUQ?oc=5"
+        }
+      ],
+      "query": "troubles obsessionnels compulsifs"
+    },
+    {
+      "id": "789bc9b1da3d",
+      "title": "Face à la chimiothérapie, les cellules cancéreuses s’entraident : des chercheurs ont observé ce mécanisme en laboratoire - Science et vie",
+      "published": "2026-12-19T19:20:13+00:00",
+      "summary": "Face à la chimiothérapie, les cellules cancéreuses s’entraident : des chercheurs ont observé ce mécanisme en laboratoire&nbsp;&nbsp;Science et vie",
+      "sources": [
+        {
+          "name": "Science et vie",
+          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPWmU1bUNZV3MtOWtOQUVLQ0RvbllhYXJWc2Q3UDFsNktIazRJSkI2R0tvQ2hPa2hNWnJ2QzlXSFpOelVOelpLWlN5dE1qalhkYzR3czdxMm9zNGQ1d296R29PTnhfYWdoVHR1cVVWTmxpV0xDWUc2MmVPRm1EY3E4Z3lnVjVIQ0dWdjNIWHo3YlE5QzZCakRZZUdvRFh0aURZS1ZTQ2h2cS1HcnJDdGRjdlRROEJxaW9ra0FFZUw3QW56M0tXTzB3c0JIWE5kMVVJaUdTWkpUNzJpYnZfbjdXbUZRaDk5UWxlZW1XU0RnTjdvYjBranJvR3N6NkoxcWFUZ2FLUA?oc=5"
+        }
+      ],
+      "query": "tumeur"
+    },
+    {
+      "id": "5deeef7552bc",
+      "title": "L'ablation d'une tumeur omentale a résolu l'hypoglycémie chez une femme de 83 ans - Issues.fr",
+      "published": "2026-12-19T15:44:05+00:00",
+      "summary": "L'ablation d'une tumeur omentale a résolu l'hypoglycémie chez une femme de 83 ans&nbsp;&nbsp;Issues.fr",
+      "sources": [
+        {
+          "name": "Issues.fr",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTHhFMUxuOWcyZ3VWUWVVa1diQkZLYkhqWVV3eHcyYl9BemRVNV80U21oOUR3RnNOUlZQWHQ4RnYxbHR4SU1WUzQzeHRhWWxUS1BJVzdpbVEwNWF3dGhLMzFEMWpHNVRvM01PSUp4YXA4UkNNdDJRQ3V0aC0tckNSMXFkUElXbzh2RjMyc19VREFRVTZ5SFFVdHlpNUxMQQ?oc=5"
+        }
+      ],
+      "query": "tumeur"
+    },
+    {
+      "id": "70fbebb9399b",
+      "title": "Une nouvelle biographie de LeBron James révèle une alerte santé effrayante lors de sa première saison de MVP - Lente Desportiva",
+      "published": "2026-12-19T14:00:00+00:00",
+      "summary": "Une nouvelle biographie de LeBron James révèle une alerte santé effrayante lors de sa première saison de MVP&nbsp;&nbsp;Lente Desportiva",
+      "sources": [
+        {
+          "name": "Lente Desportiva",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcEc5aGpZNUR0OHNFOXhnM05RZW9OZHYxTERVTFFlS3NNaE53SE5lTHZBbHAtUWlNWkVmdFh1ZDdkYUJBam4wcVVnanJrTTBfOEgwTDc5RkRjTS1HVzNvY3ozcUJ4TG9XYk9nT0lMWUU4S0RhQ1RfdEN6c1owVHVMTm5wSmpEUVRCbHpOVnNZLVpfOHk1UHg0b3FpWVdqNmNiV1lGQnpzMzdlMGpwYzNNc2VzOXlMWWdZVVFmNDlDVGZPZ0RLb0drbWpvT2QxQURLVl9jNENlaw?oc=5"
+        }
+      ],
+      "query": "tumeur"
+    },
+    {
+      "id": "604ffeacf05c",
+      "title": "Livre à offrir : « Poèmes pour soigner ceux qu’on aime », de Philippine de Termont - Valeurs actuelles",
+      "published": "2026-12-19T12:00:00+00:00",
+      "summary": "Livre à offrir : « Poèmes pour soigner ceux qu’on aime », de Philippine de Termont&nbsp;&nbsp;Valeurs actuelles",
+      "sources": [
+        {
+          "name": "Valeurs actuelles",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbVJkQXpsZm9yWGhXdXd1eERBZ2Z2UzlvbzhscWEyZTdSSkZXUzl6bUNuVHBjejhiVUxCUnNEQ0RvdWhZMFd1b09Hd2g1UHhfZWZCd3hNbEFxYWxmVmxoNDR0M0FuZjNIbkZhZG5hMHRYT0NTTTVpQ09UZmtNV05lVTJZenVMem5uWUhfMThVMWtUaHpOMDRTQXQxczJBcm84Qzd3ZGh6eUsyVDlvRUNTS3lHc0F6YTZLWGVlT0JEM0xsUXZCRVE?oc=5"
+        }
+      ],
+      "query": "tumeur"
+    },
+    {
+      "id": "1527edd1fa50",
+      "title": "Cancer du pancréas : pourquoi les traitements peinent encore - Dosya Haber",
+      "published": "2026-12-19T11:32:12+00:00",
+      "summary": "Cancer du pancréas : pourquoi les traitements peinent encore&nbsp;&nbsp;Dosya Haber",
+      "sources": [
+        {
+          "name": "Dosya Haber",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUDA3YUU3aFRxQ29BTUN1MEJ0NGNyRFIzbWY5cmlOMDRNMU1NM2xVeWRJejBnVnhhS3ZvdFpCTVdFUDR0eFlpNHRQb0l1XzI4UGRNNl81TEJzWnUzb2R2TV9FLUoxLXRzaFUwZ3BYRUxmTjJXMWNoMDRCd0VwZFJFbUZ3SldQQ1lHX0F5NlJyYWMzank0Z19odWVDZW4weTRUM2ZN?oc=5"
+        }
+      ],
+      "query": "tumeur"
+    },
+    {
+      "id": "f046287b1d6b",
+      "title": "Je crois que mon injection contraceptive m'a laissé avec quatre tumeurs au cerveau - BBC",
+      "published": "2026-12-19T11:10:21+00:00",
+      "summary": "Je crois que mon injection contraceptive m'a laissé avec quatre tumeurs au cerveau&nbsp;&nbsp;BBC",
+      "sources": [
+        {
+          "name": "BBC",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5FYW43NFgxQ3lBS1Ztc3dsamhsYnQxZTdkUHZheVp1SnhnRnFDdWY5MjVCWEd3MDh2MGp1MF9qendUNDFrdF9kb0Y5MFpzUWlIWFBIYWVTOU5PLUdzd3Bz?oc=5"
+        }
+      ],
+      "query": "tumeur"
+    },
+    {
+      "id": "b23b14bfbe1c",
+      "title": "Opéré d’un cancer du pancréas inexistant : reconnu invalide à vie après la chirurgie, il réclame 245 000 euros - L'Indépendant",
+      "published": "2026-12-19T05:04:00+00:00",
+      "summary": "Opéré d’un cancer du pancréas inexistant : reconnu invalide à vie après la chirurgie, il réclame 245 000 euros&nbsp;&nbsp;L'Indépendant",
+      "sources": [
+        {
+          "name": "L'Indépendant",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxObGtmZlNrMWZZTXc0U0ZFby1PdS1EZ2JNZUVCc0ZaNjZ1VjNDcHB5NEhrdTNuN1gxVWQ3TEZCNW5FcTNhZWdGaHB3RTRBMGl4U0Jvb2REb2x3VW1CM1BFRnVzWkRVMWxLLXR4VHhHbzVWOHNrVnR4ejdwSGZrb3JlSVBEakdMb21EbmdqNm1pSERrWU5meEJmd0RZNnVUaDNOZ3Fla3h2Z2M4UmtFUEI4RHlvY3ZMUUhEaDdpUEFtRkxmYm9NakpJMEV4SGdEdmdUaERVamdqamNlN1ZBd2lOZU5EanljR1Jna2JwS3dqNA?oc=5"
+        }
+      ],
+      "query": "tumeur"
+    },
+    {
+      "id": "4231cc613aef",
+      "title": "Marie-Julia, réunionnaise de 6 ans, décédée d'une tumeur : « Elle s'est battue jusqu'au bout » - Linfo.re",
+      "published": "2026-12-19T02:31:00+00:00",
+      "summary": "Marie-Julia, réunionnaise de 6 ans, décédée d'une tumeur : « Elle s'est battue jusqu'au bout »&nbsp;&nbsp;Linfo.re",
+      "sources": [
+        {
+          "name": "Linfo.re",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaWRNQnRZdnBBck9mWVA4SUhaaDJRMUJod2ltdlJQc29aQzV6VGZnaXB6eXlOS1FIR3ROaDlSd2JIVFpTS045WE9hZ1RrTGJ6VDBDdVNNZ3B6MXlPQm9naV81clRYaGhhOW5Dcl9RVlRhRUVTUDgzaW5YbEZfYlRhSlk1Y2tOcm02Qm9TQWFjdEdXLXlFdElwWTk0V1NsLUFHdVVsRWJLdFVsQzVvRG45dHR4VW83Q3VaeEE?oc=5"
+        }
+      ],
+      "query": "tumeur"
+    },
+    {
+      "id": "0e890688a5d8",
+      "title": "Daniel Rossi, l'ex-petit ami de Madonna et mannequin pour Rain, est décédé à l'âge de 55 ans - Gayvox",
+      "published": "2026-12-18T20:31:44+00:00",
+      "summary": "Daniel Rossi, l'ex-petit ami de Madonna et mannequin pour Rain, est décédé à l'âge de 55 ans&nbsp;&nbsp;Gayvox",
+      "sources": [
+        {
+          "name": "Gayvox",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTkJPRFB4SnpESzBKaWNqcGl0a1BaMXloUFV0RGlxT014TFN0WFZ3SW9ia3FrM3JFYkd5NEZSLVNpVFhiQm54THFsaEZJTENjY3ZUb1BfVGVYbS1KZkhRRjJsLXRDcUhLM3NmZ2RsTVROUFpYcHhvMXJjakxOUWN4Q0Y4Q3ZsSEVzTTlJbTRIc2ZaemZZb1Z3TVpzbUZVZEZyQ2stZk52V1Q2aXl3NGZR?oc=5"
+        }
+      ],
+      "query": "tumeur"
+    },
+    {
+      "id": "b1ae4d8f9e99",
+      "title": "« Pour moi, j’allais mourir il y a deux mois » : diagnostiqué d’une tumeur, un joueur de D5 française va affronter le PSG en Coupe de France - Sudinfo",
+      "published": "2026-12-18T17:20:00+00:00",
+      "summary": "« Pour moi, j’allais mourir il y a deux mois » : diagnostiqué d’une tumeur, un joueur de D5 française va affronter le PSG en Coupe de France&nbsp;&nbsp;Sudinfo",
+      "sources": [
+        {
+          "name": "Sudinfo",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNlNyTGtMZnFyd0U5M2RReVctdGlXQkcxTURaZlo2LWpUYzlnNFVCNV9lUTRTb0tIOXZhbHZGaF9LNXQ5X2lWRUtTSzczU0E2aTFYaW10WTAyY0NrZ1BHRWQyRjFmUk1mVnNzNzdFRzB3dURBWk90T2VwOEc5clU3M2VVdHNHaW5NVzM4UlZLNDBfWUNPRVZMVlo3c2ZIamRFWFk3U1NWT0FoZXBXcldSekp6VU9GbjNnNE5VTmtYdkhpdk5XaERMV3FJNA?oc=5"
+        }
+      ],
+      "query": "tumeur"
+    },
+    {
+      "id": "8a26c1bc3ad7",
+      "title": "Un réseau neuronal prédit les tumeurs infiltrantes de manière non invasive - Docteur Imago",
+      "published": "2026-12-17T06:04:15+00:00",
+      "summary": "Un réseau neuronal prédit les tumeurs infiltrantes de manière non invasive&nbsp;&nbsp;Docteur Imago",
+      "sources": [
+        {
+          "name": "Docteur Imago",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ2hUX1NrTFBZTGxPa1JkLWxBci03Z19Vd2o3MVFKWGFDSldEMkVMaWwwclg0TnU0QkIyR25YV1RZZDdSZ3laTXZZMWJyQUg1R29FRnBONFh0ZGNmNXF4bFl5aF9WazM2UERocTAySHZpWEdmWWJwZFZiUUJiLThMMUhua2k5YXpZb24xSXp3d1VtQWV5amROOGtTaS1wMjM5NnFwMDRreVRCc0xLalNacHZHN29rbzZoT2xwV2h1LWswWGhOY2c?oc=5"
+        }
+      ],
+      "query": "tumeur de la vessie"
     }
   ]
 }

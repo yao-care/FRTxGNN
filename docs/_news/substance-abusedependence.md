@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur toxicomanie (substance abuse/dependence)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur toxicomanie (substance abuse/dependence). 2 articles, 1 médicaments associés."
+description: "Actualités santé sur toxicomanie (substance abuse/dependence). 5 articles, 1 médicaments associés."
 permalink: /news/substance-abusedependence/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-19
 ---
 
 # Actualités sur toxicomanie (substance abuse/dependence)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent toxicomanie (substance abuse/dependence) ?">
-<strong>toxicomanie (substance abuse/dependence)</strong> compte actuellement <strong>2 articles d’actualité</strong> et 1 médicaments associés.
+<strong>toxicomanie (substance abuse/dependence)</strong> compte actuellement <strong>5 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;toxicomanie&n
 </ul>
 </div>
 
-## Actualités associées (2)
+## Actualités associées (5)
+
+### [La consommation du cannabis est l’une des formes les plus dangereuses de toxicomanie﻿](https://news.google.com/rss/articles/CBMirwFBVV95cUxNNjF0SEZJbmthNnpKVmU0Y0NmOUt1dHJ1TVVMNFNOYWZUeU1fRmI3M0hsZ2lpRXJoSGFob3lESmRUZC1kclRWRUttRzRiM04yNzBkMkpWajBSeF96MmdNRVdyNC1MWGlFYkQ2U29scHVxSXpJVGZjNmZORTYyVGJCYkszSlpseXNzdUdXVUVyQjRCdkRuTjVfZ2FKUVpfT2Z4VUlWWWtDb1E4ajk2Nm9F?oc=5)
+
+2026-12-19
+
+Source: [Espacemanager](https://news.google.com/rss/articles/CBMirwFBVV95cUxNNjF0SEZJbmthNnpKVmU0Y0NmOUt1dHJ1TVVMNFNOYWZUeU1fRmI3M0hsZ2lpRXJoSGFob3lESmRUZC1kclRWRUttRzRiM04yNzBkMkpWajBSeF96MmdNRVdyNC1MWGlFYkQ2U29scHVxSXpJVGZjNmZORTYyVGJCYkszSlpseXNzdUdXVUVyQjRCdkRuTjVfZ2FKUVpfT2Z4VUlWWWtDb1E4ajk2Nm9F?oc=5)
+
+---
+
+### [La police du quartier de Ham Thang a organisé des tests de dépistage de drogue et a encouragé la signature d'engagements visant à prévenir et à combattre la toxicomanie dans les établissements de livraison express de la région.](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOcElXeWQxMThES1ZxTmtfUnF3cF9uZE5HZlQxVHE5Ym9HOGVGbG9KSm1DRDBTMzJsclRVV1BVX016djV6RC0tY1drakcyTjMxMnlEd0g1dGg4UHAxMzZQWHF5eUZlMlZ1Wm9KRjRpU0FmenVJdnAxRTBja2JSVTF4MzFRdC1IaTlEb1RSQ3gwOHlkOWFBdFpnc21Cd2oxSFJSek1DWU1ldGdnRlpMeU4yaWZXNU1kbWxTS0hpUDBjc0dHWFpscDJFdWNoUDE1Nmp2Y1U2UWpaaDlJeEJ2cC14b3BodEN5b1lCaDB6YzV4MzUxQ3RLdkE?oc=5)
+
+2026-12-18
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOcElXeWQxMThES1ZxTmtfUnF3cF9uZE5HZlQxVHE5Ym9HOGVGbG9KSm1DRDBTMzJsclRVV1BVX016djV6RC0tY1drakcyTjMxMnlEd0g1dGg4UHAxMzZQWHF5eUZlMlZ1Wm9KRjRpU0FmenVJdnAxRTBja2JSVTF4MzFRdC1IaTlEb1RSQ3gwOHlkOWFBdFpnc21Cd2oxSFJSek1DWU1ldGdnRlpMeU4yaWZXNU1kbWxTS0hpUDBjc0dHWFpscDJFdWNoUDE1Nmp2Y1U2UWpaaDlJeEJ2cC14b3BodEN5b1lCaDB6YzV4MzUxQ3RLdkE?oc=5)
+
+---
+
+### [Dans un internat situé à la frontière de la province de Nghệ An, enseignants et élèves mettent en œuvre des solutions créatives pour prévenir et combattre la toxicomanie.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTzJxSTFzRjNpZUJocXJTcmZYSHRDY190TVJiblRsRVpRYkdlWVBxUGdZTDdfcE5mZ3REb0o4bFZLQWtOOG83eXNLSUpBOERybkh5VXJUZ2pEWnVaMmM2YWtsR1JqZGwyQXNSNmpjYUxlOEpFd2t3cFNwTDkzZlRxVmFNT2RacHNTczFDeUFhRzBKcHZpbFkyUS1zSEktMnF3YzVTczkyMjE?oc=5)
+
+2026-12-18
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTzJxSTFzRjNpZUJocXJTcmZYSHRDY190TVJiblRsRVpRYkdlWVBxUGdZTDdfcE5mZ3REb0o4bFZLQWtOOG83eXNLSUpBOERybkh5VXJUZ2pEWnVaMmM2YWtsR1JqZGwyQXNSNmpjYUxlOEpFd2t3cFNwTDkzZlRxVmFNT2RacHNTczFDeUFhRzBKcHZpbFkyUS1zSEktMnF3YzVTczkyMjE?oc=5)
+
+---
 
 ### [Toxicomanie chez les jeunes : une absence criante de structures d'accueil et un manque de lits de soins](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1WZ0NDeWozNTZxcWstMTQtb2ctcXBfY21Fb3J3X2NjSHBKTF9XQmlkcEUwVTAyb2VVbHdHN1FTLVU3SGVpc2R2REtlRF9PekJ3ck8tNlo1ZE03YV81VmN0cg?oc=5)
 

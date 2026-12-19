@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Chloroquine. 4 indications prédites."
 permalink: /news/chloroquine/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-19
 ---
 
 # Actualités sur Chloroquine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Chloroquine ?">
-<strong>Chloroquine</strong> compte actuellement <strong>2 articles d’actualité</strong> et 4 indications prédites.
+<strong>Chloroquine</strong> compte actuellement <strong>3 articles d’actualité</strong> et 4 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ Cette page associe les indications prédites par l’IA pour Chloroquine aux der
 <p><a href="{{ '/drugs/chloroquine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (2)
+## Actualités associées (3)
+
+### [Arthrose et froid : pourquoi l'humidité réveille les douleurs ? - Journal des Femmes Santé](https://news.google.com/rss/articles/CBMiywFBVV95cUxQeGc2SWpEZ0EwSGJXNExLbFhTWVU5RlVST0dqX3owMTR6UHJZMDRPUk1uTTFBblRZNmlrNnlla0ZSSXQzTmNQZ2lWRVFQRUNGYURwQUxkQndIMDZKNGxjeV9MQkMyaFFIUGczRnFManp5ZmxtVk56ZUVxb0o2VUhqX1ZTODF0NzZOcEtzZEZKUEhJNndhbHZzRXR0ZEVpT2I3bXlabDRaVEZsNnFVWDUwVDZ3c3lieUVqY1VGWXBfejRFN3pJSkJramJaMA?oc=5)
+
+2026-12-13 <span class="news-indication-tag">arthrose</span>
+
+<span class="news-basis">Lien: “arthrose” → indication d'origine</span>
+
+Source: [Journal des Femmes Santé](https://news.google.com/rss/articles/CBMiywFBVV95cUxQeGc2SWpEZ0EwSGJXNExLbFhTWVU5RlVST0dqX3owMTR6UHJZMDRPUk1uTTFBblRZNmlrNnlla0ZSSXQzTmNQZ2lWRVFQRUNGYURwQUxkQndIMDZKNGxjeV9MQkMyaFFIUGczRnFManp5ZmxtVk56ZUVxb0o2VUhqX1ZTODF0NzZOcEtzZEZKUEhJNndhbHZzRXR0ZEVpT2I3bXlabDRaVEZsNnFVWDUwVDZ3c3lieUVqY1VGWXBfejRFN3pJSkJramJaMA?oc=5)
+
+---
 
 ### [Les chercheurs identifient un mécanisme vasculaire reliant l’arthrose et l’hypertension - Ma Clinique](https://news.google.com/rss/articles/CBMirAFBVV95cUxPbzEwSDRwbkdDTXppeFFhSnFvYU56eWt2dUlFMEwxR1BGV0drUzhLbHZLa1hJNkNYblFWZDFlTzhQZHNPbV9QbW9IbG5hb1RIR05NMDkzNzBzSXQ2Z0E4UzAtTXFBQU1tYks2UDV4U0Q4cTJVaEQtVWFoRmI3bDlZMERrYU9VS0ZUOXdBVHNuWFdNQ2RhSklLam5KT19Mam52bE5OVEtacDFhckVJ?oc=5)
 

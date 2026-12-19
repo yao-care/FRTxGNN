@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Thiopental. 8 indications prédites."
 permalink: /news/thiopental/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Actualités sur Thiopental
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Thiopental ?">
-<strong>Thiopental</strong> compte actuellement <strong>43 articles d’actualité</strong> et 8 indications prédites.
+<strong>Thiopental</strong> compte actuellement <strong>46 articles d’actualité</strong> et 8 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,37 @@ Cette page associe les indications prédites par l’IA pour Thiopental aux dern
 <p><a href="{{ '/drugs/thiopental/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (43)
+## Actualités associées (46)
+
+### [La consommation du cannabis est l’une des formes les plus dangereuses de toxicomanie﻿](https://news.google.com/rss/articles/CBMirwFBVV95cUxNNjF0SEZJbmthNnpKVmU0Y0NmOUt1dHJ1TVVMNFNOYWZUeU1fRmI3M0hsZ2lpRXJoSGFob3lESmRUZC1kclRWRUttRzRiM04yNzBkMkpWajBSeF96MmdNRVdyNC1MWGlFYkQ2U29scHVxSXpJVGZjNmZORTYyVGJCYkszSlpseXNzdUdXVUVyQjRCdkRuTjVfZ2FKUVpfT2Z4VUlWWWtDb1E4ajk2Nm9F?oc=5)
+
+2026-12-19 <span class="news-indication-tag">toxicomanie</span>
+
+<span class="news-basis">Lien: “toxicomanie” → indication prédite «&nbsp;substance abuse/dependence&nbsp;» (L5)</span>
+
+Source: [Espacemanager](https://news.google.com/rss/articles/CBMirwFBVV95cUxNNjF0SEZJbmthNnpKVmU0Y0NmOUt1dHJ1TVVMNFNOYWZUeU1fRmI3M0hsZ2lpRXJoSGFob3lESmRUZC1kclRWRUttRzRiM04yNzBkMkpWajBSeF96MmdNRVdyNC1MWGlFYkQ2U29scHVxSXpJVGZjNmZORTYyVGJCYkszSlpseXNzdUdXVUVyQjRCdkRuTjVfZ2FKUVpfT2Z4VUlWWWtDb1E4ajk2Nm9F?oc=5)
+
+---
+
+### [La police du quartier de Ham Thang a organisé des tests de dépistage de drogue et a encouragé la signature d'engagements visant à prévenir et à combattre la toxicomanie dans les établissements de livraison express de la région.](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOcElXeWQxMThES1ZxTmtfUnF3cF9uZE5HZlQxVHE5Ym9HOGVGbG9KSm1DRDBTMzJsclRVV1BVX016djV6RC0tY1drakcyTjMxMnlEd0g1dGg4UHAxMzZQWHF5eUZlMlZ1Wm9KRjRpU0FmenVJdnAxRTBja2JSVTF4MzFRdC1IaTlEb1RSQ3gwOHlkOWFBdFpnc21Cd2oxSFJSek1DWU1ldGdnRlpMeU4yaWZXNU1kbWxTS0hpUDBjc0dHWFpscDJFdWNoUDE1Nmp2Y1U2UWpaaDlJeEJ2cC14b3BodEN5b1lCaDB6YzV4MzUxQ3RLdkE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">toxicomanie</span>
+
+<span class="news-basis">Lien: “toxicomanie” → indication prédite «&nbsp;substance abuse/dependence&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOcElXeWQxMThES1ZxTmtfUnF3cF9uZE5HZlQxVHE5Ym9HOGVGbG9KSm1DRDBTMzJsclRVV1BVX016djV6RC0tY1drakcyTjMxMnlEd0g1dGg4UHAxMzZQWHF5eUZlMlZ1Wm9KRjRpU0FmenVJdnAxRTBja2JSVTF4MzFRdC1IaTlEb1RSQ3gwOHlkOWFBdFpnc21Cd2oxSFJSek1DWU1ldGdnRlpMeU4yaWZXNU1kbWxTS0hpUDBjc0dHWFpscDJFdWNoUDE1Nmp2Y1U2UWpaaDlJeEJ2cC14b3BodEN5b1lCaDB6YzV4MzUxQ3RLdkE?oc=5)
+
+---
+
+### [Dans un internat situé à la frontière de la province de Nghệ An, enseignants et élèves mettent en œuvre des solutions créatives pour prévenir et combattre la toxicomanie.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTzJxSTFzRjNpZUJocXJTcmZYSHRDY190TVJiblRsRVpRYkdlWVBxUGdZTDdfcE5mZ3REb0o4bFZLQWtOOG83eXNLSUpBOERybkh5VXJUZ2pEWnVaMmM2YWtsR1JqZGwyQXNSNmpjYUxlOEpFd2t3cFNwTDkzZlRxVmFNT2RacHNTczFDeUFhRzBKcHZpbFkyUS1zSEktMnF3YzVTczkyMjE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">toxicomanie</span>
+
+<span class="news-basis">Lien: “toxicomanie” → indication prédite «&nbsp;substance abuse/dependence&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTzJxSTFzRjNpZUJocXJTcmZYSHRDY190TVJiblRsRVpRYkdlWVBxUGdZTDdfcE5mZ3REb0o4bFZLQWtOOG83eXNLSUpBOERybkh5VXJUZ2pEWnVaMmM2YWtsR1JqZGwyQXNSNmpjYUxlOEpFd2t3cFNwTDkzZlRxVmFNT2RacHNTczFDeUFhRzBKcHZpbFkyUS1zSEktMnF3YzVTczkyMjE?oc=5)
+
+---
 
 ### [Traité pour une migraine pendant 18 mois, ce pilote avait un problème bien plus simple : voici la véritable cause - Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOG9RdHV0WV9FX1c4VGcySnVHaV9VZVFJVURiUVQ2ZE9mVDEydm9JSXppUWdhTi1Fbm5ZR3prWHVsR01kWGlBNTkwVkp3LXd6UUpubjV6NjFQQUdJZUs2cTQ2SXQxLXo5d09BcXBMQm4xN1l2MzdxX0xJY2RJUGtlVFlJTTFyMHRnT0k1eVcxTF9pd25sV2tXdzBxWFRUb19IWUZ1UVFMb0VfT3BOWHlJNUFhcGlZNTV0SlFYTy1mTVY3UkNsNHhfV18taUM5YmtCSEFYZzlBbkVCMlQ4Wmd5TmZlMU5uMkNqRHZPS2JRbWxmb1ZoUkJSRzNn?oc=5)
 
