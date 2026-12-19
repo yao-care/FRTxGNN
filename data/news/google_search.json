@@ -1,1162 +1,122 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-19T15:51:52.522592+00:00",
-  "count": 95,
+  "fetched_at": "2026-12-19T19:46:58.880423+00:00",
+  "count": 28,
   "queries": [
-    "hyperoxalurie primitive",
-    "hypertension artérielle pulmonaire",
-    "hypertension artérielle pulmonaire persistante du nouveau-né",
-    "hyperthermie maligne",
-    "hyperthermie maligne d'effort",
-    "hyperthermie maligne peranesthésique",
-    "hyperthyroxinémie",
-    "hyperthyroïdie",
-    "hypogonadisme hypogonadotrope congénital",
-    "hypoplasie rénale",
-    "hypoplasie rénale bilatérale",
-    "hypotension",
-    "hypotension artérielle",
-    "hémangioendothéliome",
-    "hémochromatose néonatale",
-    "hémoglobinopathies",
-    "hémoglobinose SC",
-    "hémoglobinurie paroxystique nocturne",
-    "hémophilie",
-    "hémorragie cérébrale",
-    "hémorragie intracérébrale",
-    "hémorragie par rupture de varices œsophagiennes",
-    "hémosidérose",
-    "hépatite A",
-    "hépatite B",
-    "hépatite B chronique",
-    "hépatite C",
-    "hépatite C chronique",
-    "hépatite E",
-    "ichtyose liée à l'X",
-    "ictère obstructif",
-    "iminoglycinurie",
-    "impatiences",
-    "imperforation anale",
-    "impuissance",
-    "impétigo",
-    "impétigo bulleux",
-    "incidentalome surrénalien",
-    "incompatibilité fœto-maternelle",
-    "incompatibilité rhésus",
-    "incompatibilité sanguine",
-    "infarctus cérébral",
-    "infarctus hépatique",
-    "infection invasive à méningocoque",
-    "infection urinaire",
-    "infection à CMV",
-    "infection à staphylocoque doré",
-    "insuffisance cardiaque",
-    "insuffisance cardiaque congestive",
-    "insuffisance coronarienne",
-    "insuffisance corticosurrénalienne",
-    "insuffisance ovarienne primitive",
-    "insuffisance ovarienne prématurée",
-    "insuffisance pancréatique exocrine",
-    "insuffisance surrénalienne",
-    "ischémie myocardique",
-    "jaunisse obstructive",
-    "kyste dermoïde de l'ovaire",
-    "kyste du tractus thyréoglosse",
-    "kyste odontogène"
+    "pancréatite",
+    "papillome inversé",
+    "paralysie périodique familiale",
+    "paralysie périodique hypokaliémique",
+    "paraténonite",
+    "pelade",
+    "pelvipéritonite",
+    "perforation d'ulcère",
+    "persistance de la circulation fœtale",
+    "personnalité dépendante",
+    "personnalité paranoïaque",
+    "personnalité schizotypique",
+    "personnalité schizoïde",
+    "pertes vaginales",
+    "pervers narcissique",
+    "peste septicémique",
+    "pharyngite",
+    "phénomène de Raynaud",
+    "pied de Madura",
+    "pityriasis lichénoïde",
+    "pityriasis lichénoïde aigu",
+    "pleurésie purulente",
+    "pneumonie pneumococcique",
+    "pneumonie à Pneumocystis",
+    "pneumonie à pneumocoque",
+    "pneumonie à staphylocoque doré",
+    "pneumothorax spontané familial",
+    "polyarthrite chronique juvénile",
+    "polymicrogyrie parasagittale pariéto-occipitale bilatérale",
+    "polype adénomateux",
+    "polype anal",
+    "polype de l'endomètre",
+    "polype de la corde vocale",
+    "polype des cordes vocales",
+    "polype endométrial",
+    "polype fibroépithélial",
+    "polype utérin",
+    "porphyrie hépatique",
+    "priapisme",
+    "proctite",
+    "prolapsus de la glande lacrymale",
+    "prolapsus génital",
+    "prolapsus pelvien",
+    "prurigo strophulus",
+    "pré-éclampsie",
+    "pré-éclampsie sévère",
+    "prééclampsie",
+    "prééclampsie sévère",
+    "pseudo-allergie",
+    "pseudoachondroplasie",
+    "pseudopelade de Brocq",
+    "psychose maniaco-dépressive",
+    "purpura fulminans",
+    "purpura thrombopénique immunologique",
+    "purpura thrombotique thrombocytopénique",
+    "purpura thrombotique thrombopénique",
+    "pyropoïkilocytose héréditaire",
+    "pyélite",
+    "pyélonéphrite xanthogranulomateuse",
+    "péliose hépatique"
   ],
-  "failed": 3,
+  "failed": 0,
   "news": [
     {
-      "id": "7ee1c06efc25",
-      "title": "Cœur droit : les pièges de l'évaluation de la PAPS et du couplage VD-AP - Cardio-online",
-      "published": "2026-12-16T21:10:19+00:00",
-      "summary": "Cœur droit : les pièges de l'évaluation de la PAPS et du couplage VD-AP&nbsp;&nbsp;Cardio-online",
-      "sources": [
-        {
-          "name": "Cardio-online",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWE9GZGpFcWthQkUzMEx6aWtNVTlFZGJCRzZfSmtMT2VWdmdwVzZhY1FmcVB0QnVrQURqcEVVeUgzb1p0NmxjX1lRY2gxb3ZHaVZyVkNabHdyQ2kwVFZDVk5EQVdkcDFQTXQ0S0dzQUJscFJYMS1QTFFRRkktbFNTdkFIbGZaTmsybWdDNVVVOUhOZkVmdmpFMXhMVnptR08yUXR3RldiNW1STnZmamlkb3AwdFR4ZUZUZ0pxWUtMa3llTExUclVpbThxZzhmeHIwdzFYUEZjamtvV0RRODR0cm83LWhENnVhSmpid0tqaUE?oc=5"
-        }
-      ],
-      "query": "hypertension artérielle pulmonaire"
-    },
-    {
-      "id": "4278ff86a7a7",
-      "title": "Benoît Champagne — Obituary in Victoriaville - necrologie.ca",
-      "published": "2026-12-15T08:00:00+00:00",
-      "summary": "Benoît Champagne — Obituary in Victoriaville&nbsp;&nbsp;necrologie.ca",
-      "sources": [
-        {
-          "name": "necrologie.ca",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zejROeTNXQkNBZGRyTlo1OVdNQnRvZFpGU0w1Nng2bnFRV3c4THlpNkZ2RUZvaF82eFZYMm84bEdSZjNvZjJ6b1RGeVhiSnVDc01qNWdRREJ1bkNqVFVPUlFjYVB3S01SNVdtUHdTNXV5elFEZGp0Wkc1eWxtWVk?oc=5"
-        }
-      ],
-      "query": "hypertension artérielle pulmonaire"
-    },
-    {
-      "id": "c3cfc5bd9dee",
-      "title": "Pr Benoît Rondelet: chirurgien, directeur médical et... ambassadeur des grands singes - Artsenkrant",
-      "published": "2026-12-14T08:00:00+00:00",
-      "summary": "Pr Benoît Rondelet: chirurgien, directeur médical et... ambassadeur des grands singes&nbsp;&nbsp;Artsenkrant",
-      "sources": [
-        {
-          "name": "Artsenkrant",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAtVS1Td0tHZEZHVndOVzZzbEE1ZkJGRG5henlMN1NjZ1hEVjdFOHJTd0xQZTdaRzJ1emdGVl9Gc2RfSXpSU1h5dm9OZ2FDVmhSWVhUbndPdzNsX2llX2VPZUpYMA?oc=5"
-        }
-      ],
-      "query": "hypertension artérielle pulmonaire"
-    },
-    {
-      "id": "40ee54d79f0f",
-      "title": "Une passagère d’un vol Nantes-Tunis fait un malaise peu après le décollage : une autre voyageuse, infirmière, lui porte secours - Ouest-France",
-      "published": "2026-12-18T11:31:48+00:00",
-      "summary": "Une passagère d’un vol Nantes-Tunis fait un malaise peu après le décollage : une autre voyageuse, infirmière, lui porte secours&nbsp;&nbsp;Ouest-France",
-      "sources": [
-        {
-          "name": "Ouest-France",
-          "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNT3kyVHBFMHRyLXNSMlBpSGwtQmo3X2Q1bWVYOEY5Ujh3T1RpcFByWXpiUFRzUlV6U2lhLWlUZkVsRjd4SDhvTWVyUnBvY2J4TzRUMk5vMmFoNkQ1eDJfTmlmVUFrLV8yc2JoZ1BVRThEZWM2N1VkVU1WbzJ2Q1pGTXhzazI2OGdJc0RHUWJLLWdHWGk5STU3ekNVUTFVb2l6LW1QbF8xblowczV4WUpxSWppZnNMTjF4MVZWSWdkTDRtZmJPckJ5aGR1V1ZaTHFVMFpxZ0lPOUQtamJNNkFGVDByMHJtRnhSQ2pYSGN6cEhvQUpmbDRBZnE0VUZHVUU2eEVvb1VERFpHZFdoQnpLVnlMMEZhRlRPNWd4NjVEZ3lMQlAxMndwYTRUbU9vWnhPejFzek9KWkU?oc=5"
-        }
-      ],
-      "query": "hypotension"
-    },
-    {
-      "id": "06a785f27db5",
-      "title": "Une piqûre d'abeille a provoqué un choc anaphylactique chez un homme de 91 ans. - Vietnam.vn",
-      "published": "2026-12-16T08:36:39+00:00",
-      "summary": "Une piqûre d'abeille a provoqué un choc anaphylactique chez un homme de 91 ans.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VWHFJX1BRRHFwLXVhUFBYQ1p1cWRXUHRyTEY1T1hfN3VZcWc0SjJhUFBJT1ZWT3o5azhpeGl4UkpHVTV3MGxqeW13SFc1QUlsR3BwMkc0V1F3WG1BMFZsWFphbFV6bHNuZnVEd3VfRWpaLVdoSDFJTFpHVWVvbTQ?oc=5"
-        }
-      ],
-      "query": "hypotension"
-    },
-    {
-      "id": "d36a968cd921",
-      "title": "Brésil : décès de Raoni Metuktire, chef autochtone de l’Amazonie - LaPresse News",
-      "published": "2026-12-14T19:16:59+00:00",
-      "summary": "Brésil : décès de Raoni Metuktire, chef autochtone de l’Amazonie&nbsp;&nbsp;LaPresse News",
-      "sources": [
-        {
-          "name": "LaPresse News",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUUpjYno5V1Jma1NOQnBlQXFaVlJwYUQtZENTMFVqWTI4RnFZXzA2VVJwQmQ0RU95SFZlTXljNXFJN1NmOHg4aGNad0tmM1ZsZEhRd0N5eGNHSnNKS1RiM0RZYW4wYUhlck1ldVA4TjBiV3pDNmNvMnNnYnZHaFh2OTdNTW5pR25aM1R4Y0RPSFUwOGRHX1BSZTNEZ2dvWFZQcjRta2kxbk9FMnc?oc=5"
-        }
-      ],
-      "query": "hypotension"
-    },
-    {
-      "id": "34b1ff55d0da",
-      "title": "Les oignons peuvent aider à améliorer la santé physiologique masculine - Laodong.vn",
-      "published": "2026-12-17T07:00:00+00:00",
-      "summary": "Les oignons peuvent aider à améliorer la santé physiologique masculine&nbsp;&nbsp;Laodong.vn",
-      "sources": [
-        {
-          "name": "Laodong.vn",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORkhqS2VGdFJNLWhDTEdiWkl0Z0lnbDdONm1GTF9TZF9lMGo3bzB3M2F4VkNHYmEzcTF1VVRzUXRJMmdpRm1QZGYxdFZBMlZxZXN1LUZnVE1YM00yUENiY004VVpXLXVEZVlnVDY3ZC12SFROYWJxWEZXNkc1bjhfcVJGOXY4aXo0MGVmTjJDRHdtdWF5bkEzbGdabGl4UU9TdEgw?oc=5"
-        }
-      ],
-      "query": "hypotension artérielle"
-    },
-    {
-      "id": "3f4a51d3b505",
-      "title": "Lucid Capital Markets initie une couverture de Jasper Therapeutics avec une recommandation d’achat - Investing.com France",
-      "published": "2026-12-16T11:16:00+00:00",
-      "summary": "Lucid Capital Markets initie une couverture de Jasper Therapeutics avec une recommandation d’achat&nbsp;&nbsp;Investing.com France",
-      "sources": [
-        {
-          "name": "Investing.com France",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxONW4td2JsQ19kR256SXhDVUNLOVRsZmhGR1dGdmtuRU1MdHRaejlGZUdySUFDcGM5TWZ4R1l4ZG1pVFpiZlVrT3V6TjE5aENVci1hYllZWHdtemdfMGU0LVQ5WC1nbzdMcFV1aEVlQV8zVm1HelF4d0FybDdmMHAxS1FLRXVqbk05bEp2SjZBR24zX3d2VUY1amlZSl9qTjZ1aURUTTlucEpDQ0VRRW0yMzlHb3l3SjlkTVV1Y042U1BTV3B4YWZpVDRMX3JGUTFCNHVQVFNlS1kwTS0ybV9VdzlRc0txamZiY0FjMw?oc=5"
-        }
-      ],
-      "query": "hémoglobinurie paroxystique nocturne"
-    },
-    {
-      "id": "9f7d6cbb04bc",
-      "title": "Mounjaro : contraceptifs oraux, la précaution se renforce - Le Moniteur des pharmacies",
-      "published": "2026-12-17T15:43:40+00:00",
-      "summary": "Mounjaro : contraceptifs oraux, la précaution se renforce&nbsp;&nbsp;Le Moniteur des pharmacies",
-      "sources": [
-        {
-          "name": "Le Moniteur des pharmacies",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUTk0OHBJLU5kb1FnZFI0dmw1Z285ODMzX1BvVnVfZnBudEx6MHhIU19TNkI5N05UOUh1a2RqS0lQQTNpcUF1ejZLX29UYjUyYUdmRjB1WVpaTjVVMG5iTGtrcEQwMmRLRHNzMXhVRGYyUVg2VHRiZGZxemp4VmdHUU56VWdqZzV3bTVwX3RpcVRqbXo4ZnkyU20yd1dWbkY4ZUNpS3ZvR3kyNDUxZTB1NVoxZF9VTjIxN1E?oc=5"
-        }
-      ],
-      "query": "hémophilie"
-    },
-    {
-      "id": "b1e495ba1f08",
-      "title": "Capvaxive : des vaccins italiens arrivent en officine - Le Moniteur des pharmacies",
-      "published": "2026-12-17T12:32:22+00:00",
-      "summary": "Capvaxive : des vaccins italiens arrivent en officine&nbsp;&nbsp;Le Moniteur des pharmacies",
-      "sources": [
-        {
-          "name": "Le Moniteur des pharmacies",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPajU4RUtiMU1rTVZWVFJnc1VIcU5OOE9qRXZTb0VYdFBFNmduUWExZEFBYkQ3dlVxMExaYVVHVklONTFTaW5oZV9ZWi1lUXBId3RSM2RjdHBqOHZLSjlRQnJxLWY4RS0wRWdxVDVRMEVoOXpRNWIxcXJxdmVJRjI1LU1Tb1BxSjJKVzNacElhcndOYk1rbGE1OXF4NU5UQ2E5a282TWJMb3lYTmRPZUR6SHlFX0VOeWF0UWZFZlhlbWtpcDR0bXh1MDBtVQ?oc=5"
-        }
-      ],
-      "query": "hémophilie"
-    },
-    {
-      "id": "94970980df26",
-      "title": "L’Assurance maladie s’invite sur Instagram avec « ameli et vous » - Le Moniteur des pharmacies",
-      "published": "2026-12-17T09:31:14+00:00",
-      "summary": "L’Assurance maladie s’invite sur Instagram avec « ameli et vous »&nbsp;&nbsp;Le Moniteur des pharmacies",
-      "sources": [
-        {
-          "name": "Le Moniteur des pharmacies",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOc0M1WWUycVU4R0hZRTlOR2RuVlJqVFJzYUdkalpFZXk2MDU5LVBTZXBPbm5waHBNWV9GMjB0QjZ4blpZeklkRzRPcF85TWJlcUVXVERJSUxETHlORnhlZHVMeTJiMUprdTRxOEJKelc2cVBkajlMWHJvLURCVm5yeXdELUNsdENWUjNvd3V6Q0dabW52eFZ6TmQ3WTJnOF9JLWZKMmc2Nk4zaTc4UExaTWxiRDVyRXBpMzFkMTJxMjFNbmc?oc=5"
-        }
-      ],
-      "query": "hémophilie"
-    },
-    {
-      "id": "945e01628d4e",
-      "title": "L’Académie de médecine veut rendre la vaccination anti-HPV obligatoire - Le Moniteur des pharmacies",
-      "published": "2026-12-16T16:50:07+00:00",
-      "summary": "L’Académie de médecine veut rendre la vaccination anti-HPV obligatoire&nbsp;&nbsp;Le Moniteur des pharmacies",
-      "sources": [
-        {
-          "name": "Le Moniteur des pharmacies",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaEd6OUxYbHlGTl9jRllFdXVZdFNGZmlQd2xKaEw3Y2txX18yMzFTR2ZhT3FlZzhfRExiWEpoU2Z0NFpnMjNJdTBaWHVyYVREaGZYZjB1Uzl1X1ZockdheTlEck1yRG1DNFVWNktENFBUQzF0S3BTMXJQYVNzcXVkSENjZVlxbVpTajRaV09sZWNMeWhaSk0wTVQtcE10VGwta194YWtSS0Vkd19OWGl1NnFtSWNJcExwY0RtSS1VaTE5Tnh1SmUzWTNZazIxclFJc2tTcnV3?oc=5"
-        }
-      ],
-      "query": "hémophilie"
-    },
-    {
-      "id": "2d9e827c0247",
-      "title": "GLP-1 : elle accuse ce médicament de l'avoir rendue presque aveugle - Pourquoi Docteur",
-      "published": "2026-12-19T12:55:00+00:00",
-      "summary": "GLP-1 : elle accuse ce médicament de l'avoir rendue presque aveugle&nbsp;&nbsp;Pourquoi Docteur",
-      "sources": [
-        {
-          "name": "Pourquoi Docteur",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeXM4VHphTURLRGczLVZsTWpFWE5ITmpQLUFMbWhDenBhOFI5MHlZX0lTWWUzUUQwUGNMbUROTUZYQVppN2psRU1pUUc4dXpPd196cldHeUpfWmkxbHN3b0NkVG9BMW1ub0ZGUFFMMkl3M0VWYWR2eURfdGNzMEVMbE9keWlpMW5rdThSNUloZzFjU2s4dmVIQUNib3V3WV9uYjhrR21mdmFmRWpNOThJcVJKajhMcFE?oc=5"
-        }
-      ],
-      "query": "hémorragie cérébrale"
-    },
-    {
-      "id": "939ca0716810",
-      "title": "Vì sao có bệnh nhân ung thư máu hôm trước tỉnh táo, hôm sau đã nguy kịch? - Vietnam.vn",
-      "published": "2026-12-19T07:10:41+00:00",
-      "summary": "Vì sao có bệnh nhân ung thư máu hôm trước tỉnh táo, hôm sau đã nguy kịch?&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcEZsTlQtbXN4T0tJOUNLV1FGNGItNEpWU1lBb2VKNXdJMnR3c0RJUGdiS2JDbWdvWVdJZHlZWEhWdGJJQ0MzSHZhWnplMjNkYkI1YUx3Tm5SdkREdnBUeW00SEMzOTdVSmFqcnZmbG1ZcmhmNFY3b0JUNFN3ZTJaUGRLVmd3NnRuLVE2RUNCeXVsREV2dFFrLVdJNGdyZw?oc=5"
-        }
-      ],
-      "query": "hémorragie cérébrale"
-    },
-    {
-      "id": "f1cbcab7e48d",
-      "title": "Testament de la mère donneuse d'organes - Laodong.vn",
-      "published": "2026-12-17T04:24:54+00:00",
-      "summary": "Testament de la mère donneuse d'organes&nbsp;&nbsp;Laodong.vn",
-      "sources": [
-        {
-          "name": "Laodong.vn",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPLVpiWndRbmlaZ1FtQzF2QXdXbVpNMEpsUlZ4cEdQaDh5XzNWdzdQZmRod0p5bTFhVTVNSVcwUWdjRUs1elNrOElYcFBWWWhjZWpUM2lQOVFZSExOWkxRTUpVQ2tIeGJEcGNYQk5VWmZYcUlaaEY2LWFKODV3UjNJYTQzNGxua00?oc=5"
-        }
-      ],
-      "query": "hémorragie cérébrale"
-    },
-    {
-      "id": "c67dbc5af343",
-      "title": "Un score génétique aiderait à identifier les personnes à haut risque de forme soutenue de fibrillation atriale - Cardio-online",
-      "published": "2026-12-16T15:52:23+00:00",
-      "summary": "Un score génétique aiderait à identifier les personnes à haut risque de forme soutenue de fibrillation atriale&nbsp;&nbsp;Cardio-online",
-      "sources": [
-        {
-          "name": "Cardio-online",
-          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNTG5BS3FpdXVVZWMtUVRDMENUS0ZtRWtOemVaNDBvdjJyY0FVNGxGSHdYTFVqRy1DWW13aDlzYWpnVEo5VWhLMy0xX3VWQWVFZ05HenRSaGxMQ0Fxc2h1WWNvME1JQjh4MG03ZTEyR0p2Nm42MmRNUk5XR2poSjFDSVE4R0pqOWd5ZlUwVGMtaURPb1hmVWxlSmtkZnRwUEVPYl92SGR5UE5kR2NIU29oa2VZX2djb0tOa2Z4bGRrME01QUEzZUFZZ0JaRzRmNHU1aXpvelF0X3JJenNUeW9seUZoUzdMOEhyT1ZXdUprRnU5dDhjMmc0aWhZZ1Voc2prakZsQzA1UENxX1U?oc=5"
-        }
-      ],
-      "query": "hémorragie cérébrale"
-    },
-    {
-      "id": "4aef44ce9ae3",
-      "title": "Une avocate décède d'épuisement après avoir été contrainte par un client de suivre les instructions d'une intelligence artificielle. - Vietnam.vn",
-      "published": "2026-12-16T06:51:12+00:00",
-      "summary": "Une avocate décède d'épuisement après avoir été contrainte par un client de suivre les instructions d'une intelligence artificielle.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRno1MllYQThZZWN3amZ2WTd2MnN6N1RxcWxocGIzc2toZnpuRS1GY2x5M0U5Q0JvMVRVZl9GRkJJZGs3NE5lZjZTaklNNF82NWNyOXdsVFFtN3BONjViSTNrMUJhQV9qYVlhRDZNeV9zZ2hMYnZBeFp0bUNCTW5aOWs2T2VzSzh0ZEZWWDNfc2szaWJmMHc?oc=5"
-        }
-      ],
-      "query": "hémorragie cérébrale"
-    },
-    {
-      "id": "6460c1685e37",
-      "title": "LD26285: Mari décédé, une mère souffrant d'insuffisance rénale terminale espère que son fils apprendra un métier - Laodong.vn",
-      "published": "2026-12-16T04:21:54+00:00",
-      "summary": "LD26285: Mari décédé, une mère souffrant d'insuffisance rénale terminale espère que son fils apprendra un métier&nbsp;&nbsp;Laodong.vn",
-      "sources": [
-        {
-          "name": "Laodong.vn",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOa0FZRjhOLXA3SU1DQ2FwUTU4WUJxdGJzSUtSTGVxYk1tcGFVWDEwTjFZbUMyaUFLVEJrUjQ0ZURLQjduUFV4SU80ZUdVd3dXUk9HXzBLaWpZeXUtRm1icjl6WU9NNDNYeDdSQmh0eDNKZTNMY3M2UnhvTEUwc1dmQWRsejh6eWVsV0F2S2Z1cFdEeDhrM3Yxc1JHNERGb1ctbVFmd0dqU2xDUFU2NTkzR2p1VTNVM0I1X29uelVMTTlTd28?oc=5"
-        }
-      ],
-      "query": "hémorragie cérébrale"
-    },
-    {
-      "id": "ad7d813b264b",
-      "title": "Il était en parfaite santé lorsqu'il a soudainement ressenti un mal de tête, des vomissements, puis s'est effondré suite à la rupture d'un anévrisme cérébral. - Vietnam.vn",
-      "published": "2026-12-15T08:00:00+00:00",
-      "summary": "Il était en parfaite santé lorsqu'il a soudainement ressenti un mal de tête, des vomissements, puis s'est effondré suite à la rupture d'un anévrisme cérébral.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMjdZeGtvY19hUVZDOEdMTVUwQkphY3ZfZkpvWW1TX2dPNzJhZ1htUVk3UFFudzdhRlg1VHVkOVdoZlg0aEg4Wk1XUDBWZHNXOXlmNmItQmxhX0tiOVdiWFBHNzIwSFBmbUJBYWo0dmRiUDFTNEhMZEtOazBmV0RkMjhVTllpWTU4dVYyRWVUSGJLaW5sTkp3ZUhUY3RHUQ?oc=5"
-        }
-      ],
-      "query": "hémorragie cérébrale"
-    },
-    {
-      "id": "d7c55497528f",
-      "title": "Enquête sur la mort tragique du petit Giuseppe - Il Mattino",
-      "published": "2026-12-15T05:43:19+00:00",
-      "summary": "Enquête sur la mort tragique du petit Giuseppe&nbsp;&nbsp;Il Mattino",
-      "sources": [
-        {
-          "name": "Il Mattino",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQS1JUT2ZaN1NwT2FRWDFueGJlaHlmV1RYSXZ0X0I3RExnLVg1Yno5ZVc4aWxsMUc5NjdjZXIzZWNtWHJXVTRVZ2lISmp5VTFPMERxWlVhQmZPQXVUc2g0UzNtMmNXZ3RYalpoVDRlQmhmMjZjd0t1YWsxUVhZQVdMSW1GS1pIWFVjU3pmWTRzbGzSAZYBQVVfeXFMTklONE9hM2VNWUdINUFGbXpZWWEtNTN1SGpNR1BSbC05VlVaS1dHTnlXNWM5eTlDVVlPWFVWVGwxZWxOMjhkZ28tWk5hcUQ0WlR3ZjY5ZUZjXy0yN1hleTNkYTlyc3prdUJvNld2U2kxOUJPNVFJZkNPbkJrblYwbHFvbmdwZFpPaktCWFNORUtGLUdUQVdB?oc=5"
-        }
-      ],
-      "query": "hémorragie cérébrale"
-    },
-    {
-      "id": "27a296bbe636",
-      "title": "Charlotte Gainsbourg (55 ans) : ni le yoga, ni la course, voici le sport de mamie qu’elle pratique depuis près de 20 ans pour garder la forme - Grazia",
-      "published": "2026-12-13T18:30:14+00:00",
-      "summary": "Charlotte Gainsbourg (55 ans) : ni le yoga, ni la course, voici le sport de mamie qu’elle pratique depuis près de 20 ans pour garder la forme&nbsp;&nbsp;Grazia",
-      "sources": [
-        {
-          "name": "Grazia",
-          "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQY2swbk5hNTJGaWdldHc4WktTZVpLRGdvVHVadDhoYkpqb1Z1NkRIelZfcDVQckxod25rcVZXS3g2RGZSaFNHak1ydWt6eVAzTFVlaktfcnRtUGxQNGRXR1RCTmlDMTk0ZWg1ZnlwTGowX0hqczFmY1FNUDI4bzhzU2JydTlEcVZsUFNuMnBsR0lEbThnYVJfS250TW9vMDZJaE9PeXJxcU41czVOZENFSTAtNEpoaTREUjRWWGNTZ1VNeDJLOF9SV2ZQVkJjcmFPVFk3b0xudGtRcklqWkM3MXNTQW4xVGtNUlhtOTMyX0NIcmtkUmNsSU02U3B2SW1rSUNwOWRoNFJmbUxoSWl6VldIX0ViVjFQbkE?oc=5"
-        }
-      ],
-      "query": "hémorragie cérébrale"
-    },
-    {
-      "id": "5ef854056628",
-      "title": "Allemagne : Les maladies respiratoires augmentent à l'approche des fêtes de Noël. - Vietnam.vn",
-      "published": "2026-12-19T09:16:25+00:00",
-      "summary": "Allemagne : Les maladies respiratoires augmentent à l'approche des fêtes de Noël.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOV2IzRjBEbXgwcUdVcG9PTlFRMExiNmFDRFJ3aU1vTzRMaHRTTGFEUWVkYXYxSDhxeDFiM2pzdnloNUZucHVqSWZqRW5Ic3pSSWdBSnV3ZUFjeGlHdXlmQUlqbFdOVTdTTG1JcHZGb1pNem9RclkzcnJvVTJCVUtnQi15M3laWE8xQVBEQw?oc=5"
-        }
-      ],
-      "query": "hépatite A"
-    },
-    {
-      "id": "fff31bedda7d",
-      "title": "Bulletin n°12 — Décembre 2026 - InfoVac",
-      "published": "2026-12-17T14:00:00+00:00",
-      "summary": "Bulletin n°12 — Décembre 2026&nbsp;&nbsp;InfoVac",
-      "sources": [
-        {
-          "name": "InfoVac",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBTUGxrUERzejFlQkNXcjYyRFhxeVFvaktUNEl4Qy02ZldjVU5HRnhzMzJzTTFILTdjd2ZFYTFGSTlOb2ZReUh2NE80aWQzaTNOZ1Z3ZUFTdkVZdWN1YXBNNjVJS0luSnY3VFFYR0pB?oc=5"
-        }
-      ],
-      "query": "hépatite A"
-    },
-    {
-      "id": "5d912756d87a",
-      "title": "Chlorothalonil interdit, mais ses traces persistent dans l’eau potable française - Entrevue.fr",
-      "published": "2026-12-16T11:10:00+00:00",
-      "summary": "Chlorothalonil interdit, mais ses traces persistent dans l’eau potable française&nbsp;&nbsp;Entrevue.fr",
-      "sources": [
-        {
-          "name": "Entrevue.fr",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORFlhN3JXYnkxWGNFWFhldHRNMF9MZWR3ZVd5alJ5TmZVeGdWMDE0M2dOYVdSMHk0TXNMYkVaZFU2OG8yUHV0S3VYWnItYXl6cGp5RTJKaTY4YlJBYVF1eWFYT1R4M1phaUxId2FLaGlNRTFrSHpwcmppOHYwTlpMVGs2WkNRalg2dmpJS0loam14YzV2elNBSl9sNXA5VFpYemc?oc=5"
-        }
-      ],
-      "query": "hépatite A"
-    },
-    {
-      "id": "2544ef13b0ca",
-      "title": "Covid-19 : oui, on peut attraper le virus même en étant vacciné - Marie Claire",
-      "published": "2026-12-15T18:56:10+00:00",
-      "summary": "Covid-19 : oui, on peut attraper le virus même en étant vacciné&nbsp;&nbsp;Marie Claire",
-      "sources": [
-        {
-          "name": "Marie Claire",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRkVQQVVscGItZ1JaRXZUUXV4SS0yY3RJa2loVnhNbkpPa0JrdDFWazB0N2ZnUEp3RDQycVE0STdxMGtnb1k4SDBYTUphWXlsYVRIcEc2SUREek03OEpfbGU4d3ZEa1BSaHJ1T2FfSVM0bGJ1R2Nwb3pBZWdWalBNc29sVWpCREFUWmRtazZzRGltNW1QcUlOdkowbnVURnNRU3RGbXBMMUdZYlowX0x1WmV2UQ?oc=5"
-        }
-      ],
-      "query": "hépatite A"
-    },
-    {
-      "id": "9304f0bae576",
-      "title": "Son eau gazeuse est très connue, mais l'eau au robinet est \"impropre à la consommation\" dans cette commune de Lozère - Actu.fr",
-      "published": "2026-12-15T14:02:01+00:00",
-      "summary": "Son eau gazeuse est très connue, mais l'eau au robinet est \"impropre à la consommation\" dans cette commune de Lozère&nbsp;&nbsp;Actu.fr",
-      "sources": [
-        {
-          "name": "Actu.fr",
-          "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNY1F6Z3BkMEk1aUdiVlBoQ2F4VVM4UXcxUk9yaW9QTEo2VWhva3pwa012QVA2b3lHd1d2cDJKZC1GNFZCM3c1RFNjVTdRQXBLdDB0UzdSQ2ZJN3pxQjROcUliMGNFaG5wbUpZVy02dGo4eWgtWHZxQnhldThkWllDTXNQeG1qLTB0ZktlbWNIMk5wNC1aRlphVFdUMTBlcU9OdFI3UWgwSWEzSXhvanZWUjhWUkFBNkFPTDc1bGpSaXd4bEhndzRDel9UVXJCQjdrZkxEazBWMXJXVS1HTVFnc2JpblhDOFhuSW8xeE1VcmlEVlN4OXBmZU92aWZmVm80c3JnQUw5Q24tOHpoWko4?oc=5"
-        }
-      ],
-      "query": "hépatite A"
-    },
-    {
-      "id": "15e344f16202",
-      "title": "Pénurie de médicaments: L’accès incertain au traitement ! - La Presse de Tunisie",
-      "published": "2026-12-14T17:24:05+00:00",
-      "summary": "Pénurie de médicaments: L’accès incertain au traitement !&nbsp;&nbsp;La Presse de Tunisie",
-      "sources": [
-        {
-          "name": "La Presse de Tunisie",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOS1EdkJ6NEF0cnVZaFFjNk1hQ0oyUEFQWUI1YVZ6Slo4NjlXYUFiSnZJb2hkcDhtaHdXYXpGRGp5V2gwdEN4d085clRDcmpwYTBlM1dmWE5yLUdod0paODVLdTBBa2VQYVFKNGFKSkhkUWpyaDNINEJ0cDlIZjFHbUxKRGJDc2FGOUctZnVhSE4zLU0?oc=5"
-        }
-      ],
-      "query": "hépatite A"
-    },
-    {
-      "id": "49ef9d107af2",
-      "title": "Principale cause de cancer du foie, les médecins soulignent les signes avant-coureurs. - Vietnam.vn",
-      "published": "2026-12-13T08:00:00+00:00",
-      "summary": "Principale cause de cancer du foie, les médecins soulignent les signes avant-coureurs.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZlVKbFdhTU1WdUJEZ05TNU05dEF0ZlA0b1pWODdqZ2VULXpybXA4QXNXWmNRYTM3Q2JIcEZ6WEpfcm5GUkNnZUtSY2Z1a3JkOGl0SUwwM0NfUkVwd1laQS11eTdhMlFNdFdCUTdYTks3WHF4ejJpSjg4SDN0SF9lOXByUHh6WVhnSFZNOEU1R2VuV2NGSllN?oc=5"
-        }
-      ],
-      "query": "hépatite A"
-    },
-    {
-      "id": "9398934f040a",
-      "title": "Magh Mela 2027 à Prayagraj : dates des bains, accès et hébergement - Pixidia",
-      "published": "2026-12-13T05:40:08+00:00",
-      "summary": "Magh Mela 2027 à Prayagraj : dates des bains, accès et hébergement&nbsp;&nbsp;Pixidia",
-      "sources": [
-        {
-          "name": "Pixidia",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE96aXMxeVdicjFMUGdlemVaQ0RyRjVXY3VBWTVwYndZUXJOTTBvNGVaMEl5SDA4bmxLNVlLNUNONlM1SndiN2xRN05hY3hDTl83MUxkcC0tWUg?oc=5"
-        }
-      ],
-      "query": "hépatite A"
-    },
-    {
-      "id": "854ee4db5d0e",
-      "title": "De nombreuses personnes ont besoin d'une transplantation hépatique car elles sous-estiment les risques liés à l'hépatite B. - Vietnam.vn",
-      "published": "2026-12-19T09:53:59+00:00",
-      "summary": "De nombreuses personnes ont besoin d'une transplantation hépatique car elles sous-estiment les risques liés à l'hépatite B.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeUtHUUtJaXZyZnRkTjU5RjRSR2hTaENhaFQwRmdJTERXOU8zb01BdDNKUEYzSnl4ZEdua1dGS3VtY0J5b3d3M09taHlUQmdKaTdpNndhTXNEUXNtRnVLcENHZGxaUERZNV9ILUR5ZVBxMmJLeE5jdDkxWlhDVkxNd2ZSNmY?oc=5"
-        }
-      ],
-      "query": "hépatite B"
-    },
-    {
-      "id": "192e3cb3389e",
-      "title": "Le chef du service d'oncologie de l'hôpital Bach Mai décrit les groupes de personnes qui ont besoin d'un dépistage du cancer du foie. - Vietnam.vn",
-      "published": "2026-12-18T02:25:11+00:00",
-      "summary": "Le chef du service d'oncologie de l'hôpital Bach Mai décrit les groupes de personnes qui ont besoin d'un dépistage du cancer du foie.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbVhObEduRGU0N2pic21LQmJVc0JTMDY5R2RvOF9HOVRsc1NHODNqNHYwWkZacmgtSXhFT2QyVkZBQVk2UGg0VGhzXzFnU2cyOXpuaExaVm5LS3hYWi1sWWlSUFNjOHA2eFBURGhrRkRPVnJNRHBJRkdUbXJya3BQVGRWbDM5bHNoejM2Njhra0dvaTI2V18xbU9CN3c1UWhualFpS1FrR1E1OTA?oc=5"
-        }
-      ],
-      "query": "hépatite B"
-    },
-    {
-      "id": "45c693096816",
-      "title": "Le cancer du foie peut se développer même sans cirrhose ; ne soyez pas négligent si vous êtes porteur du virus de l'hépatite B. - Vietnam.vn",
-      "published": "2026-12-18T00:53:27+00:00",
-      "summary": "Le cancer du foie peut se développer même sans cirrhose ; ne soyez pas négligent si vous êtes porteur du virus de l'hépatite B.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQTJib1BJX19ld3RTZmpOekpxek55b0p2dGtpdE9xOVo1MWMzWnlWRWt2X3FxNjl1VVc4RUZ3dXN4Wm9VLUtCZENNY3lSZ3Frcnp0NlR6UG00bmNIc2gzNDJXUndvN3NZUXdnamZHTDIwc0tTaFk3U1QwYzYzbUJkNFNtNVZSSUNkS3VDaFlSZXBEQTlfaURuVG03OUdkTmM?oc=5"
-        }
-      ],
-      "query": "hépatite B"
-    },
-    {
-      "id": "5704a006e93b",
-      "title": "Plus de 500 000 personnes seraient porteuses du virus de l’hépatite B en Mauritanie - Cridem",
-      "published": "2026-12-17T07:29:00+00:00",
-      "summary": "Plus de 500 000 personnes seraient porteuses du virus de l’hépatite B en Mauritanie&nbsp;&nbsp;Cridem",
-      "sources": [
-        {
-          "name": "Cridem",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9WMFhWUWk5MHF2alJpUTJSUlJNQW5zdXA5WHBmNEVESTFaNkJmRjlRcXUzZEE2NkswMmxDcnFrZGF1R2VxN2labnliM24zWm9tOF91MVdoNA?oc=5"
-        }
-      ],
-      "query": "hépatite B"
-    },
-    {
-      "id": "54805f854608",
-      "title": "La cirrhose liée à la MASH recule-t-elle devant la chirurgie bariatrique ? - JIM.fr",
-      "published": "2026-12-15T14:59:42+00:00",
-      "summary": "La cirrhose liée à la MASH recule-t-elle devant la chirurgie bariatrique ?&nbsp;&nbsp;JIM.fr",
-      "sources": [
-        {
-          "name": "JIM.fr",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNV3E5anI2U0tWNVJldEx0T3F0bXN1YkZuVnZPMXNiWVhweldtOWxka29ZRU9QWmR0NmNlNWJYaU1sUFZsa3hJZEtZa25LcS1sUk9OMXp2T1VyY3dhRGhJWVFGaFZRQW5ldklXdTBWUXpCdURyOFFaQ2VweDJJYkx1ekVwN0NwQldOS2Etak5yWFVKdllYU2VNTkNrTUVRM0k?oc=5"
-        }
-      ],
-      "query": "hépatite B"
-    },
-    {
-      "id": "23c8c3785ec8",
-      "title": "Le bepirovirsen, une révolution dans le traitement de l’hépatite B chronique ? - ANRS Maladies infectieuses émergentes",
-      "published": "2026-12-15T08:15:06+00:00",
-      "summary": "Le bepirovirsen, une révolution dans le traitement de l’hépatite B chronique ?&nbsp;&nbsp;ANRS Maladies infectieuses émergentes",
-      "sources": [
-        {
-          "name": "ANRS Maladies infectieuses émergentes",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbDM3ZUxXb2JMUWZsOHBWR0JITGhqRTU4ajdiYmtCc2VvN3k0a2RzcTBua3JQUkJTYWZUTlNKR1BQQ2Q2V1E4NFVYUFZhTk00MHJEWm5DMTNEb1NwNHRrX3JpakJvVDJocXY1cFpEVVdhZlYwcXlXcG05eGFBamE3UnFvVmxNd3ptMzc4?oc=5"
-        }
-      ],
-      "query": "hépatite B"
-    },
-    {
-      "id": "740ac5f97851",
-      "title": "Conférence scientifique internationale « Mises à jour sur les maladies digestives et hépatobiliaires en 2026 » - Vietnam.vn",
-      "published": "2026-12-12T23:14:57+00:00",
-      "summary": "Conférence scientifique internationale « Mises à jour sur les maladies digestives et hépatobiliaires en 2026 »&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPLVNsWjdHWnZYMlhiLXFYUTV2YXJab3BsOEE0d0x2dGlCZ0ljTmFuRFFRN1FUVjlSV3BsY1VOSHlYR1lLWFZaQ0RCRTZvTElUbWtZR2l0Q18yN1BuS0dEZThjNV9MQ1BZQVlkNWVIMklNc2pFc0doTHBMZGtyejFQUWlqZlk0VGdBb0RzUm1hanJuTHc?oc=5"
-        }
-      ],
-      "query": "hépatite B"
-    },
-    {
-      "id": "4dfd9840f0b3",
-      "title": "Assurance de prêt : les 2 conditions de la loi Lemoine pour échapper au questionnaire de santé - Actual Immo",
-      "published": "2026-12-18T08:08:00+00:00",
-      "summary": "Assurance de prêt : les 2 conditions de la loi Lemoine pour échapper au questionnaire de santé&nbsp;&nbsp;Actual Immo",
-      "sources": [
-        {
-          "name": "Actual Immo",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1PelEtOUZkQ3E5LWdrd08wREZzMDRtZlZubzZaUDZHNTZUMlh2SHdPU3pBdFdPTHVmZk9vTlNVUTBmaDlqUlItcEJuSnpKOEx0RzV0RlpidjR2SGkyZG5qeEVxT09hNWkzTWZZYlM0dw?oc=5"
-        }
-      ],
-      "query": "hépatite C"
-    },
-    {
-      "id": "300e11a69901",
-      "title": "Responsabilité du fait des produits défectueux et médicament : Un patient peut rechercher la responsabilité d'un industriel de la santé dans les dix ans de la consolidation du dommage - Legal 500",
-      "published": "2026-12-17T20:02:40+00:00",
-      "summary": "Responsabilité du fait des produits défectueux et médicament : Un patient peut rechercher la responsabilité d'un industriel de la santé dans les dix ans de la consolidation du dommage&nbsp;&nbsp;Legal 500",
-      "sources": [
-        {
-          "name": "Legal 500",
-          "link": "https://news.google.com/rss/articles/CBMimwNBVV95cUxOLWZoc3l4M1lHbXRPTlZnbUFiMTdMaG9KNERndUQyVDRWSUs3SkphbnpVdHQxY3Uwc0JvaGJpVXhRQ3JBRExpcDExYmlZcDJFVkFYN08zMXdINEVGVUxoNVdaaDFaLVVRc2Y2Xzc0S3BpZ2hEM09fQS1jaS1xdDdncldBakQ3aGhNRGpRVnZmb2pGUXZBNXJjQXpaaDlLajl2Y3dtYlJLMHdZLUlrQXdqS0ctOFZFUzR2WnhZT3VONXBqcXhLWktXY1RfZG1lM2NUd3RSUXRlTDZ5RC04c3UtdFJVakt3OEFFeU51Smlsc3FYYTRMV3dXYWNxX0NFREJzSHFMQVE4RW9heGo5Nm5qUlRoN1Ixa1VYNkhGVTN5WjZ1ZlAzRGlpcV83WUJnTDVDYXlBenBPdFNTYXlJbFdrZWhVZGxoODl6MGZDVG1SckFnS1hFV2pRSmdTN3E2RVFXRnVXbDVLaXdBRUhLMWxoc2ZBQV9BenFJUXJuVkZScVlUNzZMNTRnVVpUaldwa0pHZ09nZ1k4ZFNjNlE?oc=5"
-        }
-      ],
-      "query": "hépatite C"
-    },
-    {
-      "id": "56c0caa9c866",
-      "title": "TROD et autotests : nouvelles obligations de traçabilité dès le 1er janvier - Ordre National des Pharmaciens",
-      "published": "2026-12-17T13:39:03+00:00",
-      "summary": "TROD et autotests : nouvelles obligations de traçabilité dès le 1er janvier&nbsp;&nbsp;Ordre National des Pharmaciens",
-      "sources": [
-        {
-          "name": "Ordre National des Pharmaciens",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRU9oNzFnNVhkYzZtbW1oOHkyNS1pN2p2OU0zbkJWR2gzVmRYeEVfeUIxWWM3WjRDRTIyT2NGYTZFMWZFaHJEc004T0ZsZFFVRFBnREdGMnpfbkFmb0NkNXdETXRqaUZySHRWb3Q4NkRzaGViYVJwalVDWm5QT2Jyak1kTUE4NEtLejJNcXpZeFpnYzZ3cUJwRkZKN05kbWFIbmZyTWdyVkdTS1RNYlUzYy1Ycmlmd0o3UlhtSXZ2VjBCM2FzZ2Z2bEpPdnZGMVBKbjVHTmJKNmtab09HLVB3ck9YYw?oc=5"
-        }
-      ],
-      "query": "hépatite C"
-    },
-    {
-      "id": "7610a195a363",
-      "title": "Conférence régionale de l'INHSU pour l'Asie du Sud-Est 2027 - International Drug Policy Consortium (IDPC)",
-      "published": "2026-12-16T13:40:26+00:00",
-      "summary": "Conférence régionale de l'INHSU pour l'Asie du Sud-Est 2027&nbsp;&nbsp;International Drug Policy Consortium (IDPC)",
-      "sources": [
-        {
-          "name": "International Drug Policy Consortium (IDPC)",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc1l0b0lSSlItUm44ajhKczlQZjhqd1FnTjc3TXNZTkxDY3pZcW40eDlRYUZIVHFmTkZrNFlPY2w3dm9WUzl1aUt0cFNDQTFwNnY3a2N4ckJUSmV2aFJYbGJPQnJrVHp4bXRDRVpic2FpMUh3X203Q2JNbDAzYnFCeW9QUEQtT252ZjZveWMxRGFEOUFvcVQxOXRR?oc=5"
-        }
-      ],
-      "query": "hépatite C"
-    },
-    {
-      "id": "1b96cb1c6022",
-      "title": "Cirrhose du foie : 400 000 Français concernés, et si intervenir plus tôt sauvait des vies ? - Santé Cool",
-      "published": "2026-12-16T11:20:03+00:00",
-      "summary": "Cirrhose du foie : 400 000 Français concernés, et si intervenir plus tôt sauvait des vies ?&nbsp;&nbsp;Santé Cool",
-      "sources": [
-        {
-          "name": "Santé Cool",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBoOHRGMGFwNkszZ2tJRGpSSlVwN2xEeDRuUThSODZ4bFA4NC0zZmxYU2hjbmxrNk1IUWg0eWNfSFhQMzl3SzhBOWhGbmR1MjFkQVBSTW85NTBtUzJ5bUlXY2ppcWpLY1N0NG5FWXRLRQ?oc=5"
-        }
-      ],
-      "query": "hépatite C"
-    },
-    {
-      "id": "0b29b065a6c3",
-      "title": "Les centres de prévention des surdoses pourraient réduire les méfaits liés à la drogue jusqu'à 76 % - Ma Clinique",
-      "published": "2026-12-16T05:20:21+00:00",
-      "summary": "Les centres de prévention des surdoses pourraient réduire les méfaits liés à la drogue jusqu'à 76 %&nbsp;&nbsp;Ma Clinique",
-      "sources": [
-        {
-          "name": "Ma Clinique",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ2IwTHdHeENhdTVwVWo4MnRndTdNOFBxdkhpS3lEVHZYOHVXTkc1SkdkVDV3bWI5V3hLb1VJRW05OHFCcE80N19YRWNuOEMwZFFoTEV5NkUwR2IyZEpKRHdWM3Z1d3U5SjNZZmF0YmFpcm41dXpXV3U0SFV4azloRWlfakN4dTM0bHFXSHZJX1p3VTNnaGdzTUVyM0d5ZlZMWDQ4QVlIbE5wX3JBeXJNUE9PVTY4M1lqX2Y4?oc=5"
-        }
-      ],
-      "query": "hépatite C"
-    },
-    {
-      "id": "de1a17f06771",
-      "title": "Entretien avec Dario Amodei : Mon père n'a pas pu attendre ce nouveau médicament ; l'IA au service de la santé est la m… - 深潮TechFlow",
-      "published": "2026-12-14T03:55:08+00:00",
-      "summary": "Entretien avec Dario Amodei : Mon père n'a pas pu attendre ce nouveau médicament ; l'IA au service de la santé est la m…&nbsp;&nbsp;深潮TechFlow",
-      "sources": [
-        {
-          "name": "深潮TechFlow",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5vQlRDdGdTLWM2TkRaSm5BeXJKZ2dPdW9qUlVWUlVxWHBKc0tLTWlONUdvcXd2dnBENlVVTVRaT2NFcERCQUpmZFVmS2oza1RZS0VTc1k3RkFuNTBjMHhXSVlxQTlvSUt1OGpYaTVPTkM4OUJVbDJaV2JKaV83UQ?oc=5"
-        }
-      ],
-      "query": "hépatite C"
-    },
-    {
-      "id": "fc07a6faf0f1",
-      "title": "Transparence des prix des médicaments, avantages accrus pour les patients. - Vietnam.vn",
-      "published": "2026-12-13T16:00:36+00:00",
-      "summary": "Transparence des prix des médicaments, avantages accrus pour les patients.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9helZ4b3ZGSjBVVE5DTmtlMnRtLTJFWlc0REhwZUl6SjNhNXhvN1FHdi12TG4wY3BqTXo0SHBrNHZibmotWFFCTmZFbm9leXFHcXNpNzZrWF8xX1BWTTJzREpwQTQzSE5rOU1zd25fRVVacTl1dTFLdTFPOA?oc=5"
-        }
-      ],
-      "query": "hépatite C chronique"
-    },
-    {
-      "id": "01f869fb6e32",
-      "title": "Soudan : plus de 257 000 personnes déplacées dans l’État du Nil Bleu depuis le début de l’année, dont la moitié sont des enfants - UNICEF",
-      "published": "2026-12-15T10:03:55+00:00",
-      "summary": "Soudan : plus de 257 000 personnes déplacées dans l’État du Nil Bleu depuis le début de l’année, dont la moitié sont des enfants&nbsp;&nbsp;UNICEF",
-      "sources": [
-        {
-          "name": "UNICEF",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPM3V0OXZaekxtSXhkUGZ3UDlyUzhRNEFCUWdlUU9VdHJFS3NYWVRpSmdEeDVKMUtaUW1WVmFHLV90MnpoRTJYTnBBS3dNTEJPNWhQZ3ItU2laejBjRWx3N3JpVnROTXF4LUVVckUxdWx5SU0td2VYTGtKVU14dmN0QXB5Q3NFcnFyQWdkUURsTEtpUWpaN0FMZl9XZnpRUmxzMHlVSmFoMWYwZVhVM21JVGQ1X2ZYZHAyOXp5ZkZ5Ni1SbUt1aVZ0VXcweW4waTUtRllyODdUWnJ5SmlwN3QyWnJtZW9FdFA4OGc?oc=5"
-        }
-      ],
-      "query": "hépatite E"
-    },
-    {
-      "id": "ac110b47cc84",
-      "title": "Soudan : des milliers de déplacés dans le Nil Bleu, les enfants frappés par la malnutrition - UN News",
-      "published": "2026-12-14T15:32:34+00:00",
-      "summary": "Soudan : des milliers de déplacés dans le Nil Bleu, les enfants frappés par la malnutrition&nbsp;&nbsp;UN News",
-      "sources": [
-        {
-          "name": "UN News",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5fV28tai1aWGlrMVo3MEFIWVRVWnh4eW1XNmwwNHdZYVdSUDJuUE9PMHk1b0t4THNnN2dQcmp1anBTNmdzMWZseVJsLUQ3WkE2Mm5IaFVxdw?oc=5"
-        }
-      ],
-      "query": "hépatite E"
-    },
-    {
-      "id": "fba5ff391a42",
-      "title": "\"Ma vie est un calvaire\" : atteint du syndrome des jambes sans repos depuis des années, Laurent Tirrier prépare un livre pour témoigner - Midi Libre",
-      "published": "2026-12-17T10:42:00+00:00",
-      "summary": "\"Ma vie est un calvaire\" : atteint du syndrome des jambes sans repos depuis des années, Laurent Tirrier prépare un livre pour témoigner&nbsp;&nbsp;Midi Libre",
+      "id": "e933390bbfb2",
+      "title": "Il a été opéré d’un cancer du pancréas qu’il n’avait pas : à 57 ans, un homme déclaré invalide à vie réclame 245 000 euros à l'hôpital - Midi Libre",
+      "published": "2026-12-19T10:49:00+00:00",
+      "summary": "Il a été opéré d’un cancer du pancréas qu’il n’avait pas : à 57 ans, un homme déclaré invalide à vie réclame 245 000 euros à l'hôpital&nbsp;&nbsp;Midi Libre",
       "sources": [
         {
           "name": "Midi Libre",
-          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQR3RzWnVSV0NqUnZrQzU4X1FvXzZXbVhwMk5manBXRHlBNW5hcDRqY1hpYlUxOVJKbzdTUEx3YkYwbDhzOC1xRklRTENGTHN6MXktWldETm9wd2F1X0MxOFhwdjhwVWxNaXB6VG80bUY3T3BRa0Iyb0dINEdYYjk3N21vY3VtaC12R1VDQzhvZjY3d3BLeC1qYzZLRXQ5V0JycUx1NGpvRkNGWmdZa2ZPU2Z0WDd1NVozMS12b2hrby1MV256REVteXNqNm1YLWNQV0RILXlBQkdGYlJUczc2SWxCNGIxVTdNb29YZGtRQmRCakRmTmpDQjhvY2FJNFQ0eEtSS0NnVElZVUU?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNMzVFZzJFN1FfWEQyRXlyNnNFYThrTVpLeHc0UGM4RVNuSm5mNWd0ZHFLNnNmWHhvMkxYMHJKdG5MZXBWU01nRy1uRnVpR3JOblpCNVU0YVNxWnFxazMwUnBLMklHOHRfNW9CQXZDTUVQNUVLaXNWZ01Wem9WTUdqMlc5SU92dGtQcmp3UGFaZkJ3Q2FxcFJjMHIyNDM3a0tGOVFqdUU5azEtX1RxaWRZcmh1cDBVVE1JM2JJZUlSZ2x6dHN2YlAxYkVTTmx4ZnFsb2d5MDV5amZka2lHUURxM3o0SVFpNFMta0dOR0F2eVlWUFpidVJTUEYtankwMzltNlBPQ2NTTQ?oc=5"
         }
       ],
-      "query": "impatiences"
+      "query": "pancréatite"
     },
     {
-      "id": "1641dbaa9657",
-      "title": "Politique monétaire: Jouahri, à contre-courant des impatiences - Boursenews.ma",
-      "published": "2026-12-16T09:58:33+00:00",
-      "summary": "Politique monétaire: Jouahri, à contre-courant des impatiences&nbsp;&nbsp;Boursenews.ma",
+      "id": "b23b14bfbe1c",
+      "title": "Opéré d’un cancer du pancréas inexistant : reconnu invalide à vie après la chirurgie, il réclame 245 000 euros - L'Indépendant",
+      "published": "2026-12-19T05:04:00+00:00",
+      "summary": "Opéré d’un cancer du pancréas inexistant : reconnu invalide à vie après la chirurgie, il réclame 245 000 euros&nbsp;&nbsp;L'Indépendant",
       "sources": [
         {
-          "name": "Boursenews.ma",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYXF2X0xNYmpoZ05xamZaN09OOEVWRndkVHlmQ3VsZVZoYVozMkFuYm5sNHNrQ2lCNVlMMWJKNUpueV9UcEI0WWEwMHBvUk1IY0lBeENKTkRIdFVSSm53TG9nYTZOWWp1QnRrQXJfRU9YM29YT3dBbTRHQUVlaUZoVGJGRTdwemdoVlRGZzVOYndSQlVFMjM3VXVnalREb1NWZ1h1RQ?oc=5"
+          "name": "L'Indépendant",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxObGtmZlNrMWZZTXc0U0ZFby1PdS1EZ2JNZUVCc0ZaNjZ1VjNDcHB5NEhrdTNuN1gxVWQ3TEZCNW5FcTNhZWdGaHB3RTRBMGl4U0Jvb2REb2x3VW1CM1BFRnVzWkRVMWxLLXR4VHhHbzVWOHNrVnR4ejdwSGZrb3JlSVBEakdMb21EbmdqNm1pSERrWU5meEJmd0RZNnVUaDNOZ3Fla3h2Z2M4UmtFUEI4RHlvY3ZMUUhEaDdpUEFtRkxmYm9NakpJMEV4SGdEdmdUaERVamdqamNlN1ZBd2lOZU5EanljR1Jna2JwS3dqNA?oc=5"
         }
       ],
-      "query": "impatiences"
+      "query": "pancréatite"
     },
     {
-      "id": "06453d6b4ac6",
-      "title": "Terres des Confluences : dernier conseil sans remous, ou presque - ladepeche.fr",
-      "published": "2026-12-16T04:14:00+00:00",
-      "summary": "Terres des Confluences : dernier conseil sans remous, ou presque&nbsp;&nbsp;ladepeche.fr",
+      "id": "3659a9b05f28",
+      "title": "Cas clinique – Cancer du sein, immunothérapie et lésions pancréatiques - JIM.fr",
+      "published": "2026-12-18T14:58:30+00:00",
+      "summary": "Cas clinique – Cancer du sein, immunothérapie et lésions pancréatiques&nbsp;&nbsp;JIM.fr",
       "sources": [
         {
-          "name": "ladepeche.fr",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVi1PSUdHREFMQlZTdE80eExDM0dxVUs4ZDVxWjFDbUl4OExvbWxpWEpnMHA5QXJPUk9kcHpzekl2QUFVNmVXeldjb24taHEzQkRwZmhmdkI5MDVNMk1BR1VtdTJfWG9RX19fc3ZlSUh1aUt1ZXBhSFFxNUE3OWhNSWZPWE9HSG9xNFgxZVp1NWRpZkFxN2xuTXZETDh6YU1aRk1RZ1A5VVktcUNSd1Jv?oc=5"
+          "name": "JIM.fr",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSGM0aWExejVadDdGNHJXYk5Vb2s2dGxUT0hJZWJ1SlRQUzFhT1RKTVhScFNPSVBpdUEtMWdFWlBLTmdnWU9BT3BIU1pDLXdTbzhKUXFIR255dHZDWlRZTlo1YU4zdDU4RDhCdi1HZ3hTUjhuWExjRTJOWlRvVUdsS1VhY1Mzb2R3OWZSZ3BKWlBsMV9xZ21QRHJ3?oc=5"
         }
       ],
-      "query": "impatiences"
+      "query": "pancréatite"
     },
     {
-      "id": "79c973745163",
-      "title": "Actualité | Risques radiologiques des enfants dans les mines : l’alerte de Félix Tshisekedi face à l’impuissance des projets sur le terrain - mediacongo.net",
-      "published": "2026-12-19T14:04:14+00:00",
-      "summary": "Actualité | Risques radiologiques des enfants dans les mines : l’alerte de Félix Tshisekedi face à l’impuissance des projets sur le terrain&nbsp;&nbsp;mediacongo.net",
+      "id": "803f81137c11",
+      "title": "La FDA approuve Glemway, le nouveau traitement de Novo Nordisk contre l’obésité - Informat.ro",
+      "published": "2026-12-18T10:40:50+00:00",
+      "summary": "La FDA approuve Glemway, le nouveau traitement de Novo Nordisk contre l’obésité&nbsp;&nbsp;Informat.ro",
       "sources": [
         {
-          "name": "mediacongo.net",
-          "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPT2Q3R1lzM0lwaV95VTlYTk9SU2JVZGZzS2ZHQnNtQjZlV2NGZTdtbWxZZEZZNVpJQTVYZEhkaEk3UGNDWGFadm9Sc3dGVnV4T2JvV2F3RV93MXdUd2p1TTQzclRWMl9JTXd5dzl0RGFickttMkJiOWFsYmFZTFpaUmllb1B6bk1TM29mUUlGdmpkT3RERi1Vdk94RWd4MVdCSFVNX096R0k4eGxRU2xPTElKRU1LYUhEeUZhWWotN0ZTX2phRmtBb3JzdVloeDZuN2hCQi14NVV1eVJZamQ0WUx2OTZ3VjVtLXFDZ1pudGhHOUNFcm04alRCMjZFX3dTTFp2WTc2bndCODRJU21R?oc=5"
+          "name": "Informat.ro",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc3FJUjc4QlFfSWFJaE95YmFVNWszaFFHQkZESWNNUDhnbjlIUnZNeURIWWQ5RENnQ0w2Wk05Smh0SzdLZHZqR2hUbndWWENuSV95SzdHMDg4ODZnWVlQaFRkRWtob3RjMGZ1d0NKRzRqcEliaUdic213TU5XXy0zdS1HQkg4bUtTZXVxRW9Xd2gzbE51XzJ4NW4ydHl6QlAyc2VURnc5Z3dncTh5MXpYSVlhTQ?oc=5"
         }
       ],
-      "query": "impuissance"
-    },
-    {
-      "id": "88aa56ce1fac",
-      "title": "Rapport Rodwell : les chiffres de l’impuissance - Frontières",
-      "published": "2026-12-19T11:52:26+00:00",
-      "summary": "Rapport Rodwell : les chiffres de l’impuissance&nbsp;&nbsp;Frontières",
-      "sources": [
-        {
-          "name": "Frontières",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeTdVQ0thNjRUZ1U4RXlPMWttLWJST3A0elFuYjZKZHNqOTl6VUxhMzhBZVRmemRDSFFMbkZyRWh0Yl9WUUhDNmtKTnRhNDkwNjBhMmZTQ1UxNDFFRmt3QlFpRENURGxycHFKNG9XM2JiMVpNNTROWEhXWkZYUHllWXRSTlF4NUFLN1RadjV3TnVMWEtXcFI3Mw?oc=5"
-        }
-      ],
-      "query": "impuissance"
-    },
-    {
-      "id": "2b21add7525e",
-      "title": "Donald Trump perd son emprise : le Congrès contourne son veto sur l'affaire Epstein - 20 Minuten",
-      "published": "2026-12-19T11:08:21+00:00",
-      "summary": "Donald Trump perd son emprise : le Congrès contourne son veto sur l'affaire Epstein&nbsp;&nbsp;20 Minuten",
-      "sources": [
-        {
-          "name": "20 Minuten",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcWxHUnVYLXpJeGcyS3M3Q2JwaDdzODJGdk5EVWMzcTh1VzZwQ3lVSFRicVVlOHNhZFdhUW5GUXVzOUlIRTc3eGhTLXhZaXR5aktfSUJXYlJVOXBWTThHbV80X2JFQkwtcXg4RFg0aXhYVzNXa21lNC0teUJhNnF5amZGSXB1djRyN0RndFZCbmVKdXFVT1pNMXpuM0tNeXJwY1hVRWZxYWFLQUhGZnBZ?oc=5"
-        }
-      ],
-      "query": "impuissance"
-    },
-    {
-      "id": "8b45f769027d",
-      "title": "Après l’échec de son veto sur l’affaire Epstein, Trump face à son impuissance - Le Devoir",
-      "published": "2026-12-19T00:04:11+00:00",
-      "summary": "Après l’échec de son veto sur l’affaire Epstein, Trump face à son impuissance&nbsp;&nbsp;Le Devoir",
-      "sources": [
-        {
-          "name": "Le Devoir",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObE5OYXFVQ2dkdmdnejhxRG1aSWFoeU41azFqT2RNODVlSmhySVVOUVJSVFkwMzBPQ2dHOVRVajhEdTExYzVqTmhLalctbFBpQ05LOTJRTWpIUW5JSk1UZVhPdDFaeTJaUWd2ZGJNTk92bkFFX1doWWktdGZ6Y1JwOW1IUzlZZzdmeGN0dzVpWEJqUDJaX2JhaGphWnNxNHZHY2gzUFhIQ2g?oc=5"
-        }
-      ],
-      "query": "impuissance"
-    },
-    {
-      "id": "5b63c0c983b4",
-      "title": "Pro D2 : \"On a pris une fessée\"... Les premières réactions après la défaite du SU Agen contre Valence-Romans - PetitBleu.fr",
-      "published": "2026-12-18T20:57:00+00:00",
-      "summary": "Pro D2 : \"On a pris une fessée\"... Les premières réactions après la défaite du SU Agen contre Valence-Romans&nbsp;&nbsp;PetitBleu.fr",
-      "sources": [
-        {
-          "name": "PetitBleu.fr",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSl91UDFRcDN0U2VnXzMxYWd3Z2luVmZKUnVQM2NjYmhwcGJqU1JpZzVRT2g5UmxDT2Jlelkzc1MycER5VHIyQkhlU3Q0TTRkbjB3clQ0QXdJaGpob0FhOEJTSTJsZF8xZHdxcVh4OGZLOVBUMHpidkZEaEtpYjM4RDRWcnNWa1RucDlwZDFaRXdOb2lXRWdpbU9RazhVRW0tTDV2ZDk5RFdFWmxyVVZSX25Xb0hRSUhVdHpieTlXTjZLaFNma1VOVkZXUG9Ec0NhOV80T2dsaERRbGpwZThQZ2tMakpJUQ?oc=5"
-        }
-      ],
-      "query": "impuissance"
-    },
-    {
-      "id": "b0cfc997112d",
-      "title": "Une jeune femme décède après une chute du 10e étage à Tours - lanouvellerepublique.fr",
-      "published": "2026-12-18T18:46:18+00:00",
-      "summary": "Une jeune femme décède après une chute du 10e étage à Tours&nbsp;&nbsp;lanouvellerepublique.fr",
-      "sources": [
-        {
-          "name": "lanouvellerepublique.fr",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUGpHa0d5el93UFYtRGpwMWNFd3JxSGtMeGYwc1dTTHRobEx4cmFaWVh3TjBoZ20zRkVTQkJWdV81RkFOai00WUlEaTF1eEpJWkM2dDRudUdsYXZ4bGJhbFotazNKZTJwWWFuNjJUNDhpY0xURmNIeHhLc3dlXzA2T1hGbVRFbTVmOTFHeGxZTHRyZmJ6RmtBdnhWRFNpVEhUNF9VVlVGYU5ReVdqU25zOXZR?oc=5"
-        }
-      ],
-      "query": "impuissance"
-    },
-    {
-      "id": "2dfd453503ec",
-      "title": "RDC : un an après l’accord de Washington, la paix de Trump toujours hors de portée - Le Point",
-      "published": "2026-12-18T12:00:00+00:00",
-      "summary": "RDC : un an après l’accord de Washington, la paix de Trump toujours hors de portée&nbsp;&nbsp;Le Point",
-      "sources": [
-        {
-          "name": "Le Point",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOa1A5OGtjcEd3dk1FcG5IZ0lKZV9WVDBKZ1I0dDFBWjVidVg0UHhkZ0owa2FOZ2U1bUFrNlk2UnFfVkhnMDVTelZTUUQ5cXNUYVJGcTllLTBENWhvVVJuLUJna1J3VjdlN05KQ3lTZFlMWGItaVlRYjg4Q19FV1pLdGtzR0kwQmwwNFFUUG9kWTJSQ3dmV0FYYUVqVElSbHR0UlF3Ylg3N3kzVzV1SWF6SHdkeVBKVXhld0VLeHpFMXZqOXg4c3FLUkstZ3A5XzBkNlZB?oc=5"
-        }
-      ],
-      "query": "impuissance"
-    },
-    {
-      "id": "fbf52dcf8a0f",
-      "title": "\"Du producteur au consommateur\" : l'anatomie d'une supercherie économique et d'une impuissance de classe - Actualités Tunisie Focus",
-      "published": "2026-12-18T08:39:12+00:00",
-      "summary": "\"Du producteur au consommateur\" : l'anatomie d'une supercherie économique et d'une impuissance de classe&nbsp;&nbsp;Actualités Tunisie Focus",
-      "sources": [
-        {
-          "name": "Actualités Tunisie Focus",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMmVBVmdMWURDNTFoYmZqNVVKWDBmY0M3VTMxTHZCaGVnZDhOeUs5bjBpeEFxaWJqSGZjcU5BU0FyUFpwNllnZW51US1BVHh4VWJyczBXN0tia3o2ZUtRX0dKcjNXWDFPVnJhMXg3ZFFmVDA3Q01mXzVvakR1RTZHUnFPM0RYLW5ucndndks1SnhrYlZtOExaVFJacnJINHViLTRMaVV6Q0pOMDhxQ2FrcUJqcFFOUDdUWmFFOWZPY3VXYzJVWmhiSGRNTl9rTU51NkxkeE1RMy1iZlE?oc=5"
-        }
-      ],
-      "query": "impuissance"
-    },
-    {
-      "id": "86d4c4938ead",
-      "title": "« Organisations de défense des prisonniers » : Environ 350 enfants dans les prisons de l'ennemi sioniste ; l'impuissance du système international équivaut à une complicité silencieuse dans ce crime - وكالة سبأ",
-      "published": "2026-12-17T21:02:26+00:00",
-      "summary": "« Organisations de défense des prisonniers » : Environ 350 enfants dans les prisons de l'ennemi sioniste ; l'impuissance du système international équivaut à une complicité silencieuse dans ce crime&nbsp;&nbsp;وكالة سبأ",
-      "sources": [
-        {
-          "name": "وكالة سبأ",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCMGxRZC1IUGlSdEt6TGxBLVFaeWZMTk53SXZMM3pZUTlxUkZGNm1oMTU1cUNaY3ZrRU5vdzlxUWJzdmp4X2I3X3lpWUxncWV5bHBWQWJzaTgwdzQ?oc=5"
-        }
-      ],
-      "query": "impuissance"
-    },
-    {
-      "id": "ca9575f182c3",
-      "title": "Dette publique : comment Cheikh Diba désamorce la bombe sans tambour ni trompette - Dakarposte.com",
-      "published": "2026-12-17T19:22:00+00:00",
-      "summary": "Dette publique : comment Cheikh Diba désamorce la bombe sans tambour ni trompette&nbsp;&nbsp;Dakarposte.com",
-      "sources": [
-        {
-          "name": "Dakarposte.com",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNM1ZMcW5uX1NjZWhfVjN2U3l0QjJNYUNSU25QZ1l3LWNkOWtyWHM5MEg3X29aMV80Sk1FZjVVNF9pR3JVeFJrSzBnZEl2LU5RRGhFWkxfVlJkRzcxMG9rYTNyc0VUVlJwMFBnUmJTa1JtaXQ1UTlkcXdrQ05rdmxWT0hYWjByTFRNanllal9Yc0paNnpPcmtaTmtSTnppWVAzUmZiQ05lVHozanozbmJaQ25nbE9xaVdGdEE?oc=5"
-        }
-      ],
-      "query": "impuissance"
-    },
-    {
-      "id": "33c26687d6d3",
-      "title": "Fêtes de fin d'année et dangers des aliments préférés - Vietnam.vn",
-      "published": "2026-12-19T15:16:57+00:00",
-      "summary": "Fêtes de fin d'année et dangers des aliments préférés&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRmtFUW5GdTNOM1Q5c2JtcmNUVmlsWkRtMEFjd25oelVrWmlkS3ZNTFQxeE5IemVJYmt3aVRiMWNEYm1NTXYwMk42NXlsQ2RWbzRTenM2d285c0VMMDMwVWp5VUZhVHBlZF9wU2RXS0wtY0x5aDJoZXBycVZQUG1jS2Q3c3Y?oc=5"
-        }
-      ],
-      "query": "infarctus cérébral"
-    },
-    {
-      "id": "8b0eb8f70a59",
-      "title": "Pourquoi Kim Min n'a jamais pu vendre la moto héritée de son père : \"Mon ultime rébellion\" - 재경일보",
-      "published": "2026-12-19T08:35:11+00:00",
-      "summary": "Pourquoi Kim Min n'a jamais pu vendre la moto héritée de son père : \"Mon ultime rébellion\"&nbsp;&nbsp;재경일보",
-      "sources": [
-        {
-          "name": "재경일보",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tRkpacWp2X29uSXYxbjBKTUdYd1kzVGswZTB2bTNMaTV4Y0pzNnpBeU9mTVVPUC10Y2ZyZnkwR2xESFRoelJJNGJET25aQlNYRkJMRmVrZ1FBMjRDWDlNTA?oc=5"
-        }
-      ],
-      "query": "infarctus cérébral"
-    },
-    {
-      "id": "957f5e9dc164",
-      "title": "AVC : L'astragale protège le cerveau via le microbiote - Santé log",
-      "published": "2026-12-18T07:30:00+00:00",
-      "summary": "AVC : L'astragale protège le cerveau via le microbiote&nbsp;&nbsp;Santé log",
-      "sources": [
-        {
-          "name": "Santé log",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOUhBRjd4VlVmZzdJQnpISWd4ZXljYjhzM092eE5FSDNhb3U1VmNTR2otTXEwUDlQX0hGT3ZCRkdvZDJLMDVqTW0xVmdFWHliZTNST01lVVpZeS1FR3lfcmNZZ3BnYWhyQ0NuTXVWUXJtQk5PdVUzcWpGOU8xYTFwbWdseE55TmxRaV84?oc=5"
-        }
-      ],
-      "query": "infarctus cérébral"
-    },
-    {
-      "id": "e03a066be750",
-      "title": "L'association de la médecine traditionnelle et de la médecine moderne dans le traitement de la goutte et des accidents vasculaires cérébraux. - Vietnam.vn",
-      "published": "2026-12-17T10:49:44+00:00",
-      "summary": "L'association de la médecine traditionnelle et de la médecine moderne dans le traitement de la goutte et des accidents vasculaires cérébraux.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeEdDNkw4NnBRWU5VOFM1eENrTnlyU0JiM0ExODFTajU1WW5kbEo1NjEtYVREN2xwMVM2bklIRDZRUWhuZHQ4NnFUTXZIZm9zT1dxY0hBcVI1eWxnQXhJcmRYQlhuQ0Zvc2swajladXQxYzFaNTVQTTFnZkJITkZEQ0RtMzhHc293M0JTU2Yyak02eEE?oc=5"
-        }
-      ],
-      "query": "infarctus cérébral"
-    },
-    {
-      "id": "8dab9300fa43",
-      "title": "L'oncle de l'empereur du Japon, le prince Hitachi, victime d'un AVC - Point de Vue",
-      "published": "2026-12-15T11:33:00+00:00",
-      "summary": "L'oncle de l'empereur du Japon, le prince Hitachi, victime d'un AVC&nbsp;&nbsp;Point de Vue",
-      "sources": [
-        {
-          "name": "Point de Vue",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMmJET3JBSGlOcWdscVRXZEZuNnExYk9hN0FwYm5ETWlQZXc3Q3hjMHh2NUJaM3hMbmNoQ1J1d1AwWDJqMEtZVHdrX29KOGJITjRfcXA5Nk96NU1FTDQzUUJ5MndIVk1vOEZkdlI3RE5ZVE9NNzlQVkdmWVF5VkNhd2YyaFN4aGhpNDBmRHItX0FkenAxekwxZlRUZy12X2xLem9xSnpxcWJsZFBYWGNHcmV3NA?oc=5"
-        }
-      ],
-      "query": "infarctus cérébral"
-    },
-    {
-      "id": "826a8266295c",
-      "title": "Un garçon de 12 ans dans un état critique après une course à pied ; les médecins identifient une habitude souvent négligée. - Vietnam.vn",
-      "published": "2026-12-14T21:34:41+00:00",
-      "summary": "Un garçon de 12 ans dans un état critique après une course à pied ; les médecins identifient une habitude souvent négligée.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNR2JidGREX01xSmhwbGJVOThmbUdiTEVkaExnTm5FUmlqX1pNQzRNOUZhRWpBalFVWi1qekZrNFMyY0E5Sk9PWDU4dF9YMUpzOTEzVWlMU1NRN1poMEVJRzNVaUxtblhmMU1Uek1VTzBBcVNYYmVJVzFheUNfZTRFOXZ1NTB1Ulo4eWpGODI5R0FsSFJNZXpEdTFvUnVqSDVUY3poU0R6dEM3WTNHZVkwdHVGbjVWZzJvMzhyRA?oc=5"
-        }
-      ],
-      "query": "infarctus cérébral"
-    },
-    {
-      "id": "4c773022259c",
-      "title": "Masahito de Hitachi, oncle de l’empereur du Japon, entre à la suite d’un infarctus cérébral - Demócrata",
-      "published": "2026-12-14T13:59:21+00:00",
-      "summary": "Masahito de Hitachi, oncle de l’empereur du Japon, entre à la suite d’un infarctus cérébral&nbsp;&nbsp;Demócrata",
-      "sources": [
-        {
-          "name": "Demócrata",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYnNLQWxBR2xJT1hxdVZrR2tGOFBnczJRR3p1b2xING1WbmNkdXlybmFBd1k2amNnaDhiamR1a196RTRJeGpmX3B2ME9qZ3h3UEZPOEhhaHlOaGtoMFo0UWhGdnk1Yi13dzVMS2ZkdDZjWDhlamdYWjRCQUtFM25qZGllYnF5MGZ5UWtMeEV3NnpqcDU5Q1VSVXNqblRUOEdoVlJmMUpUOXJEMWg5dEhyc3pnRlJLOTd5QWNIY0ZuNzhkRjc5cndyYWZEdlfSAdIBQVVfeXFMTW5fZW1TLU10MzBySGtlMURKUGt5NFpJNnN1VHNUcWZFZkJPQ2JRSXMwdktKNHdMZlJQeGY0d3dPV1J6cWpNOXBCQ0RvYUlDUDVNYjFWdlF6ODI2SExhdUZSc3BoTHhURmFDcmJfdG1Bcm9vQlJmOXRONG5YQl90U21PNE5pWW13Mk1lczN4S0M2dHpqWFhVZ3VfakZyd0tLdnBqdmNRX0xlb1Ewem83aXI0R2RHR2FpNGdsRzdqQTN1dFRHaC0wVjd4SFU3R21LRWxB?oc=5"
-        }
-      ],
-      "query": "infarctus cérébral"
-    },
-    {
-      "id": "6d66bbf8c321",
-      "title": "Même après la « première heure » ​​cruciale pour la récupération après un AVC, les patients ont encore une chance de sauver leur cerveau. - Vietnam.vn",
-      "published": "2026-12-13T08:00:00+00:00",
-      "summary": "Même après la « première heure » ​​cruciale pour la récupération après un AVC, les patients ont encore une chance de sauver leur cerveau.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNREJBR2dGVXhSdXJXYkVJVWZCWTVwNVg5RG9LNzctZVhhQ3p0ZnFQemdJd3kwazBheXRSdkdmaTZ4Nks4bGRfTTg0SmJ3eHE4elBmcW9IZXR5RzljSUpLcjRCTzNUSTk4X2FkLVJUZDY2eUp4UWpQZFh3VjBWcG9jYi1Scktaekk3S2Mw?oc=5"
-        }
-      ],
-      "query": "infarctus cérébral"
-    },
-    {
-      "id": "80bfbb1dbc1a",
-      "title": "Décédée à l’hôpital : « Elle n’est jamais revenue… pour une cheville cassée » - Radio-Canada",
-      "published": "2026-12-19T15:23:05+00:00",
-      "summary": "Décédée à l’hôpital : « Elle n’est jamais revenue… pour une cheville cassée »&nbsp;&nbsp;Radio-Canada",
-      "sources": [
-        {
-          "name": "Radio-Canada",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcjZWOTNEa3VvQXN1ZHl2VFdVQmZMcHgwWWx0d1BEWmZfVzNsSWdtQkE4V0JfSExsa05EVDVMOVpUZ09jZWdWOUVLMl9iYlVZRW1nUkRWbU9ZVHc3VW9mMkhRbjR4SGgtWVpScTF2RWpCVGJVMzMyajN0SzJvdVJ4Q191MA?oc=5"
-        }
-      ],
-      "query": "infection urinaire"
-    },
-    {
-      "id": "607fc3508ecb",
-      "title": "Le changement d'heure n'est suivi d'aucune hausse des infarctus ni des AVC dans une étude sur 18 millions de patients - JeChange",
-      "published": "2026-12-16T14:33:00+00:00",
-      "summary": "Le changement d'heure n'est suivi d'aucune hausse des infarctus ni des AVC dans une étude sur 18 millions de patients&nbsp;&nbsp;JeChange",
-      "sources": [
-        {
-          "name": "JeChange",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOelNfZGxWbV9iYmpLbThleXB4VXlLdlBxVU8tV3ZYdUpWNFV3eDBSdWFXMkNDdmRBaWtaT2ZTQXJLNnBEWlhNQ0JxM2EtLThvRmF2RjVCTkxXSS1lMUtLdWZ6eERJVzlaeVZRWE95NFNSc2k5SFFvVUJCTVRLVFFxaDlvZFkxMXpkZWNsUS1mQ3AxbTFHWUNKZkZ4NXhZNWdGSURJSkV6emdfMGY4LVIzWGl3MExRdFBKUEFV?oc=5"
-        }
-      ],
-      "query": "infection urinaire"
-    },
-    {
-      "id": "e85436ea1227",
-      "title": "Une étudiante de 17 ans est atteinte d'un sarcome rénal rare avec thrombose généralisée. - Vietnam.vn",
-      "published": "2026-12-16T13:06:40+00:00",
-      "summary": "Une étudiante de 17 ans est atteinte d'un sarcome rénal rare avec thrombose généralisée.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOU3Fub3hzOV8zaEJZMVNoZUoxVEpmRDBxMHppZW9DTm5mSURPcmxoTnNZMkJiUkY4bFp4TkpsX1pHQWQ2YUdOa3lHLVo0S3NoZFN5dFRFQ2xPRmozRW9yNGVhQW9vQVRiMVJEcUZ4aDktS25ZOEVtQmpacXdveVo0Z3didmRpT0VtZEhF?oc=5"
-        }
-      ],
-      "query": "infection urinaire"
-    },
-    {
-      "id": "d09372e40af7",
-      "title": "Sepsis: quand une infection banale peut devenir mortelle, les signes qui doivent alerter - Le Nouvelliste",
-      "published": "2026-12-16T10:15:00+00:00",
-      "summary": "Sepsis: quand une infection banale peut devenir mortelle, les signes qui doivent alerter&nbsp;&nbsp;Le Nouvelliste",
-      "sources": [
-        {
-          "name": "Le Nouvelliste",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOF9BS0otWnRZSjFJZEFRNlBEd01rMWkyN2xiNkVQc2RYNkN1UXp4bVl2VkZscUhxbjNSdlJHRUhlTndEYUw1RENiNEUxNHhkMlBUeUNrLUJ1OTlQbmJXNy1MM3pLQ2cxUWJOcXRiM2tWS1F3eUV1TS1rY2F5bzRfYWF6NjBtTmhJWkViX0h5WVNpZEFWQUo4emo4QzhCamNBLVpMcE53UHVsNng3M0d5aEdMcXpmaS11anVsbEpqa2dGQklrU2l3SkNB?oc=5"
-        }
-      ],
-      "query": "infection urinaire"
-    },
-    {
-      "id": "bfda2090cee5",
-      "title": "Douleurs lombaires, frissons et fièvre : attention aux calculs urétéraux qui peuvent provoquer silencieusement une obstruction des voies urinaires. - Vietnam.vn",
-      "published": "2026-12-16T04:19:46+00:00",
-      "summary": "Douleurs lombaires, frissons et fièvre : attention aux calculs urétéraux qui peuvent provoquer silencieusement une obstruction des voies urinaires.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYnlsSHJ4QlFmaEw1Nm9yUm5hc2x1dDlsNnE2Sm9TTENKblZCYzMtSW1oVEpsbGUwdUl0aDZDWWpjdXFWejJ0T0RrbEpSR1FfYlU0Mmk4X3ZFMWc5djhMUHp4NHRLdDVLQVFhTTYwODB0MTluQUlFS0o0MmNXNkFyMzFsUmpSeE9lVGtiVDdyRmtfdFZXLS1xUUVSRzRIRnI2UnBsS1Y0SnMydzU3SjFxd3VmOThLeHVzLTZEckk0bHI?oc=5"
-        }
-      ],
-      "query": "infection urinaire"
-    },
-    {
-      "id": "4cc3b2ba4f47",
-      "title": "L'hôpital général central de Can Tho a réussi à sauver un enfant ayant subi trois arrêts cardiaques grâce à la technique ECMO. - Vietnam.vn",
-      "published": "2026-12-15T08:00:32+00:00",
-      "summary": "L'hôpital général central de Can Tho a réussi à sauver un enfant ayant subi trois arrêts cardiaques grâce à la technique ECMO.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSFRpbUZ1WkZ0MXBnNGRJN09LeHFPeUFFV0g4akVKdUFrdHZNRllISWVaMzhBZklhclNQa0lsZXlfMGFsUWlYWFRRRy04YWZfbVZBeEpiSmhGZThZb3FUN2l1cklRZHdtemwyQVBJSVdNaGdDdnFTZjMzU0tZaHpiaEJDNVo0TUozVWRBOWo5TXI5M2pKREdEd20teXktSEtKbUN3Q2YxWGN2bWw0RUVVSVAzWWY?oc=5"
-        }
-      ],
-      "query": "infection urinaire"
-    },
-    {
-      "id": "f8cc2a923117",
-      "title": "Can Tho passe 70 jours à tenter de sauver un garçon de 14 ans qui a subi trois arrêts cardiaques. - Vietnam.vn",
-      "published": "2026-12-14T17:33:08+00:00",
-      "summary": "Can Tho passe 70 jours à tenter de sauver un garçon de 14 ans qui a subi trois arrêts cardiaques.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYjZELUhmWXVBakdmdHRwQUF2N2dtcnh3YUVGNUg2QThES1JqRjZNN21jcnNTa2RzeTVFaEtxSWZvZlc2MzFMbDJJaXJESDFabmg1YzZOQ20yZ3JobVYwR2dzRmxDUy1JbEpwZzFCUWVWVm1Tc21lTlYtX2xHUzlqc1B3QTNZSF9vUklZSWRMYlpWTVdNQjRnU294UEY?oc=5"
-        }
-      ],
-      "query": "infection urinaire"
-    },
-    {
-      "id": "eb41dc60cd73",
-      "title": "Réanimation d'un enfant ayant subi trois arrêts cardiaques dus à une myocardite aiguë. - Vietnam.vn",
-      "published": "2026-12-14T13:31:44+00:00",
-      "summary": "Réanimation d'un enfant ayant subi trois arrêts cardiaques dus à une myocardite aiguë.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWmE4eDQ4WlhFS09QY0FFR1BKcFNXbVhhVkdTYmIzNWQ1WmtvSTAxQzUwcjcyQ3VXZFZCaXF6cWI0XzZoZWxPS2I1WVRONzNteGdBejhJVHhKSEhxWnhsbHRmWTFLbHJHQmhRTEpmdUU1bERNT2t0Y3dVZG9nOE9idFppWVVkUQ?oc=5"
-        }
-      ],
-      "query": "infection urinaire"
-    },
-    {
-      "id": "d333e07fa281",
-      "title": "Femme à vélo et vie sexuelle : ce que dit l'étude - ConsoGlobe",
-      "published": "2026-12-14T10:58:55+00:00",
-      "summary": "Femme à vélo et vie sexuelle : ce que dit l'étude&nbsp;&nbsp;ConsoGlobe",
-      "sources": [
-        {
-          "name": "ConsoGlobe",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1aa2U2ZWk5d1VDNHNGOE9IVG1McnpqVEJSejNyTEN3Z2NPM190SzBmU1l0Mkg3RjBxTHpsSElORlNhXzFXeldxYU1BYTh3TFM1T2wtUUdtQ0VKOTNfMTlxUGVmdUM?oc=5"
-        }
-      ],
-      "query": "infection urinaire"
-    },
-    {
-      "id": "49fe84d32338",
-      "title": "Le « potager » de maman dans le grenier - Vietnam.vn",
-      "published": "2026-12-13T07:25:55+00:00",
-      "summary": "Le « potager » de maman dans le grenier&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8xX3ZEU2J2NDhvNFh5dFU4YWdVTThSejFBVGhTVHNlVTAwM1RzWXZXakZ3TUtvQmNIVmN5WGxTN3hsa0pBTWFMZjA1OEhxNzViY2lHdEM5cm1lc1Z1YTJpRzVNYkY0bUFkaWc?oc=5"
-        }
-      ],
-      "query": "infection urinaire"
-    },
-    {
-      "id": "a1692b349067",
-      "title": "Inflammation : comment un avantage évolutif se retourne contre les femmes - LaNutrition.fr",
-      "published": "2026-12-17T15:17:58+00:00",
-      "summary": "Inflammation : comment un avantage évolutif se retourne contre les femmes&nbsp;&nbsp;LaNutrition.fr",
-      "sources": [
-        {
-          "name": "LaNutrition.fr",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaHI2RjZ0WDU3ZVlvSlA2VlhfMGx2NVN0V2NaWlNteE5LSXJuNng5VU5hak95SUpjb3oyeFFXOFBNa2l3cm8zMENMUFlib0NYck10LU5oTzktcTZPTHd6LXJMYmJ5OC1CaWJtZUlMd3dveHRlaWpzRUJ2eHE5UGtQTUo0bTB5UXBsdjR0alJ1N1FoYjgzb0N5UUV1ZllqWFk?oc=5"
-        }
-      ],
-      "query": "infection à staphylocoque doré"
-    },
-    {
-      "id": "ba5d2b27778c",
-      "title": "Cardiologue au Centre hospitalier de Polynésie, la Dr Elisabeth Orloff primée par l'Académie nationale de médecine - Outremers360",
-      "published": "2026-12-19T12:04:04+00:00",
-      "summary": "Cardiologue au Centre hospitalier de Polynésie, la Dr Elisabeth Orloff primée par l'Académie nationale de médecine&nbsp;&nbsp;Outremers360",
-      "sources": [
-        {
-          "name": "Outremers360",
-          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQRWxHQy02UFNENGcydDI1aS02dk1odlB1MGVFbUQ0OTlwQnljakdwN0NGLWZDbVF6OUVMNXpSMUxPQ2ZJQ1hLeGF2RzNfdUF3ZjY5MVZ2eXVEalBJNEMxWHJsX1BNTzRoUDM5OHl2UjlscXN4U285OXpjcnFkcW5vSndLcnFOeU8wTHoyQzZma3htMkpaVGlRb0MyWm5ReVlpZlhKV2JXSjZPVTQ3X2MzWEoyWmEwbDFaOEFTeUFCUGFXZi1xVnNRbnlpR3NLcXMxMkhjbFF3Z0NWLXhCb1RVZC1id25IcXJndW5FY0pSd0YtUQ?oc=5"
-        }
-      ],
-      "query": "insuffisance cardiaque"
-    },
-    {
-      "id": "8fdb868d09ad",
-      "title": "Dormir plus de 10 heures est associé à un risque accru de maladie cardiaque et d'AVC - VOI.ID",
-      "published": "2026-12-18T20:33:42+00:00",
-      "summary": "Dormir plus de 10 heures est associé à un risque accru de maladie cardiaque et d'AVC&nbsp;&nbsp;VOI.ID",
-      "sources": [
-        {
-          "name": "VOI.ID",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE91TEJZOGlxQVQyb0ZrZEpkenVYRDRFbzA1enZVNHlnTzV1b0twMlItSEdSazd0QllhQjNmcnNDNDVnVDlOV2hKZTRXQQ?oc=5"
-        }
-      ],
-      "query": "insuffisance cardiaque"
-    },
-    {
-      "id": "27b3ae6f2e22",
-      "title": "Cette piste prometteuse a permis d’inverser une forme fréquente d’insuffisance cardiaque - Actusante.net",
-      "published": "2026-12-18T07:00:57+00:00",
-      "summary": "Cette piste prometteuse a permis d’inverser une forme fréquente d’insuffisance cardiaque&nbsp;&nbsp;Actusante.net",
-      "sources": [
-        {
-          "name": "Actusante.net",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcWZYeHppRlZxaldIWmN1cnJKUmI1MVNtb0RSZjNjMEx4UnZ2NnBYb0ZubXRtakgzdFl4ZHdaMkdnOXJaNWNKTGtYRkdGQlE4OTBGQlRxYzAwUVhPNTRZbG4za0tlZHZtSWtFTF94OURST0hGMkotQWFtbmpDS3JuZFQ4UmdjNnM4Z0g0WmdMRVZBU0UwYWE2SHpHWE9Fbmh3UlQ4bE5IVDVmMmVFX21WM0xFemhuMHQ0SlZjeGZBY04?oc=5"
-        }
-      ],
-      "query": "insuffisance cardiaque"
-    },
-    {
-      "id": "339a3f2f49e6",
-      "title": "Marta Cobo, cardiologue : \"Le gonflement des chevilles peut être un signe d'insuffisance cardiaque s'il s'accompagne d'un essoufflement ou de difficultés à respirer en position allongée\" - Linternaute.com",
-      "published": "2026-12-18T06:04:00+00:00",
-      "summary": "Marta Cobo, cardiologue : \"Le gonflement des chevilles peut être un signe d'insuffisance cardiaque s'il s'accompagne d'un essoufflement ou de difficultés à respirer en position allongée\"&nbsp;&nbsp;Linternaute.com",
-      "sources": [
-        {
-          "name": "Linternaute.com",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMnM2OVVrTjdGbVp4cm5lY0RXamJWdXJ5MlN3OHhWLXlHcGtNRnpoM2dqTDBQNC05LVlkZ24tOG4zcjBmNWhKNGlWSTAydVZtQTVfVmE3d3VndE1PUUxWbXBEWnZzbGVQWUlzMk5JdHJFOS0zQnRfVHRIM1VKVnFXWUF6MkJBTGVnU0psMmVYRkh4dHM?oc=5"
-        }
-      ],
-      "query": "insuffisance cardiaque"
-    },
-    {
-      "id": "8595c5bbc11a",
-      "title": "Jay Cohn, pionnier de l’insuffisance cardiaque moderne, s’est éteint à 96 ans - Il Messaggero",
-      "published": "2026-12-17T15:54:09+00:00",
-      "summary": "Jay Cohn, pionnier de l’insuffisance cardiaque moderne, s’est éteint à 96 ans&nbsp;&nbsp;Il Messaggero",
-      "sources": [
-        {
-          "name": "Il Messaggero",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxON1lJTDFKTjFFckV0WXFWaDZLTlotTUhPR1JSU09WVkRLcmVRMmpheng2RG9LWTlMNmxjQmVQZ0tYeEhkdVdpUlZrb2gwY3M2emdWQko4YmdlVE5RR01JcjNUYkx5aDI2V3JJU0gyMktvWXN5akRkdEptVzluNDJIM2h6QmJQb19weEJuM3RVUThlcUZkLVZ4YW1tWGN2Mk4zVU9ZdVd1RVpPSkRMR19jVlhTSHlkdXRZQ0p30gHAAUFVX3lxTFA2dWdDQVZkZjJHZFYzTkxhWnBNcExsNmJ4aTVqdVFZYzloQTZjUzFKaEozT1NrSlJwVUVTLVlSYV9RSXVRdGpweDl6VDh6andqV282eGRDdU9OR2FSQ2JPTlljbTMtZjlaZnRXRU4xajBGQnNMUHRzX195aW5PTktGVHU0OHkxS21sdzQ4NmhhMVY4VHFLell6TG0zYzh5QV9UWE9sVWJZcUlXd2JiQ1VrOEhTZ3NpUEg4ZWdpUWwzQg?oc=5"
-        }
-      ],
-      "query": "insuffisance cardiaque"
-    },
-    {
-      "id": "9d4ce222dcab",
-      "title": "Jay N. Cohn, pionnier de la recherche sur l’insuffisance cardiaque, s’est éteint à 96 ans - Il Mattino",
-      "published": "2026-12-17T12:17:18+00:00",
-      "summary": "Jay N. Cohn, pionnier de la recherche sur l’insuffisance cardiaque, s’est éteint à 96 ans&nbsp;&nbsp;Il Mattino",
-      "sources": [
-        {
-          "name": "Il Mattino",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaDVtY1k3OGlWY2Y2clUxX2ZGc3lTVXMyeFZyZFo4cHJ3aThsZDVBSjVsajl6cXVrSUN4NjdhMndnVExEOUc4by1iOTFRSlZxdnpPbUZhN21WZUxfZDdRdzZzbWNkbzNYN1lFT3Brdk9ZQkVFNWhGWjdHekY5OE8yY2lSQ2F4SHd0VXlSN0w5OXlvbkk2Sno1d09mZW9qUU9IM3hJTVp4VTJOdVR0TzlaSTN3WkZ6V2hQd21lbnhQUVNUVkgzdjVB0gHMAUFVX3lxTE9tdHgzaDI0NnE0SE1xQ3RaZ2ttZTA5WTNEV1NrelFrNnlGSTEzUVBkYW9TVFJ0b2EzR0t6cjVpV0g5cjh3UC1WTTVqNmRXdjVjTmxBeXBYeVhTbWJna0xURGVScGpkdkxSblg3eWliUHpvZjdEZmQ4YnVKSnp5UTQzcDVja2NvNXE4T3FzcklHa2JJenZUME84cDExM1Z4eXJfT1pjbFgtVmJIUnFZRmdkcnoxQWRaLTlxZ1YwZlB4LWJFLUUyenJxNWFlWQ?oc=5"
-        }
-      ],
-      "query": "insuffisance cardiaque"
+      "query": "pancréatite"
     },
     {
       "id": "dcca7909e901",
@@ -1169,124 +129,33 @@
           "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxObDhyMlFYZ3NFeTI4NDBLeXFZN2ptbWdLMng2TEtaTTByY1pzZDRuTlFfX25aRWVqN2h4aFZ3Z2hEcUtnZUNmWDFKUWcyOHE1Q0RtQzRaejIzUmxrUjUwSVZCMDl0MFRYVThOYV9abHZnSTdHUjVxNmVqbzAyajJnNEVlMVJsOXNfa29JX0MzYzBHNmt1RHJTclFXbEpILUtkZTVtSDhYT3RGaGxIYWJvdExIeXlKaURJTkF0R2pNVG9oTnMwSmRSQmR0WXdYaUtQT19jWDRJNy1qVEEwNkZldUdxdHNsQQ?oc=5"
         }
       ],
-      "query": "insuffisance cardiaque"
+      "query": "pancréatite"
     },
     {
-      "id": "c6c6ad5117df",
-      "title": "La malbouffe pourrait doubler le risque d’insuffisance cardiaque - Pourquoi Docteur",
-      "published": "2026-12-16T16:25:00+00:00",
-      "summary": "La malbouffe pourrait doubler le risque d’insuffisance cardiaque&nbsp;&nbsp;Pourquoi Docteur",
-      "sources": [
-        {
-          "name": "Pourquoi Docteur",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZGZwYm9YcDVfNnNNZVJqUS12SVRXcDlKMzA5YkFhSW1ERFE2WnZYUFVpWHdPVU1rb05SVlB1amprTV9HWDJTTkUwTG1QM0IxYXp6cmNGWGtjdjd4UElabVd2SjdxbUFRR1pvb1pDeVAzYi1sTWdBOW5qTjBtTE9uT3V6M2NJX2tXRU1QSEhVTWZvMTBNNjlsbDBVbG95c1h1SFNiY3hxUDR3aktmcDlaUDFQZjgzVFUzOXpDZDJyazc?oc=5"
-        }
-      ],
-      "query": "insuffisance cardiaque"
-    },
-    {
-      "id": "2d53c40a6bf3",
-      "title": "La malbouffe pourrait doubler le risque d’insuffisance cardiaque - Yahoo Actualités",
-      "published": "2026-12-16T16:25:00+00:00",
-      "summary": "La malbouffe pourrait doubler le risque d’insuffisance cardiaque&nbsp;&nbsp;Yahoo Actualités",
-      "sources": [
-        {
-          "name": "Yahoo Actualités",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNGJQZUhvdjJGWVQyNDR3aFczWkpQZDNNVHBQMjN3ZHVtT3FIVXY1bjJneC1McHJEQWRHYnpMb2huVjhzV0tvLWo0cTdvRENTY0E4dXUwOUJza3kzTk1tYzNWcldTbjVFRTNwODRVcF9GYUNWRS14UHhmNVVVbUFpVWJB?oc=5"
-        }
-      ],
-      "query": "insuffisance cardiaque"
-    },
-    {
-      "id": "6ae626cfb529",
-      "title": "Endométriose, prééclampsie, ménopause précoce : ces antécédents féminins qui peuvent alerter sur le risque d'infarctus - Top Santé",
-      "published": "2026-12-13T10:18:20+00:00",
-      "summary": "Endométriose, prééclampsie, ménopause précoce : ces antécédents féminins qui peuvent alerter sur le risque d'infarctus&nbsp;&nbsp;Top Santé",
-      "sources": [
-        {
-          "name": "Top Santé",
-          "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQYXhkcFQtN0JMOGQ0NVZRd2hUSkZpeWRuR0hXbTFnMURnWmRlcHpleDhVcWlvMGtObmNHTThXczdDX1Y0SldaZ1gzeThZXzA1Zk02XzRxdE9udDNwVS0weWR1dFhxaXB4M3E5QW5vaDJvUGJpVzEzbDA4UTFobVlDUmlrNkRKX3lXQTYyNE9ORzc1ZVRqRjY0X0l3R1JKSGFZd1NHcEVoMk9MTnpYckdOZldnTlFLRkRJZzV1M1FtQ0gzcThQdlBmZlRDQkI0UGlRcDRGTlZtOFhpaHMta3MxSFgtQ1pESjh1MDNNWUtMeUZEMmVzTjdISUc2akh1Y0htVktKdHJFRmdtUzdsYkRv?oc=5"
-        }
-      ],
-      "query": "insuffisance ovarienne prématurée"
-    },
-    {
-      "id": "5deeef7552bc",
-      "title": "L'ablation d'une tumeur omentale a résolu l'hypoglycémie chez une femme de 83 ans - Issues.fr",
-      "published": "2026-12-19T15:44:05+00:00",
-      "summary": "L'ablation d'une tumeur omentale a résolu l'hypoglycémie chez une femme de 83 ans&nbsp;&nbsp;Issues.fr",
-      "sources": [
-        {
-          "name": "Issues.fr",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTHhFMUxuOWcyZ3VWUWVVa1diQkZLYkhqWVV3eHcyYl9BemRVNV80U21oOUR3RnNOUlZQWHQ4RnYxbHR4SU1WUzQzeHRhWWxUS1BJVzdpbVEwNWF3dGhLMzFEMWpHNVRvM01PSUp4YXA4UkNNdDJRQ3V0aC0tckNSMXFkUElXbzh2RjMyc19VREFRVTZ5SFFVdHlpNUxMQQ?oc=5"
-        }
-      ],
-      "query": "insuffisance surrénalienne"
-    },
-    {
-      "id": "07b832007fc0",
-      "title": "De nombreux symptômes inhabituels peuvent survenir lors de la prise régulière d'analgésiques pour les douleurs cervicales et des épaules. - Vietnam.vn",
-      "published": "2026-12-18T05:01:05+00:00",
-      "summary": "De nombreux symptômes inhabituels peuvent survenir lors de la prise régulière d'analgésiques pour les douleurs cervicales et des épaules.&nbsp;&nbsp;Vietnam.vn",
+      "id": "5cce727e1e71",
+      "title": "Cette femme au « sang blanc laiteux » et aux habitudes alimentaires qui ont choqué beaucoup de gens. - Vietnam.vn",
+      "published": "2026-12-15T21:16:21+00:00",
+      "summary": "Cette femme au « sang blanc laiteux » et aux habitudes alimentaires qui ont choqué beaucoup de gens.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYjJ6djlsQ0RKSFF2dHRKVVJ3X29Cb2R3TVI3LWdxaXFvamtLLVJzVHF3SjF0WW1XWkhxbENPdW5leW9UbnN3OUtNeEZIa1lnX2Y5ZlgyNjR3VlpUOVc5YjFXSUZJSm9JWWVyWTBUMlg4UHNhZUdsOF9oSFVQQ3BEQVZQNXQzZmpMWVdTVW1oMkk0ZllwUk5ERGpRT1k4SWZX?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRllvSTE1TXNfTkNsR0JaMjh6QXZISFlqaW1fVmRxRGkyNGwzdTRia2JZMjlYWU1SdldfUDRSQ3Fwb3lmWmpEcFZDM0J6TEQwZzVEQ3V2bTBkWmt6cEp0M1hFaXJyUDlzMVU2V192YWIwN2FtSFNtWnoxYjdFYnppd2RpYThxRkhNclc5UFJCa2JRRVBEYnV6MGxGRzdiUjRaT2RRYXVHYTlKUQ?oc=5"
         }
       ],
-      "query": "insuffisance surrénalienne"
+      "query": "pancréatite"
     },
     {
-      "id": "faf7a5ae3716",
-      "title": "TEVIMBRA(MD) est maintenant remboursé par le régime public en Ontario pour le traitement de première intention du carcinome nasopharyngé récurrent ou métastatique - PR Newswire Canada",
-      "published": "2026-12-17T13:00:00+00:00",
-      "summary": "TEVIMBRA(MD) est maintenant remboursé par le régime public en Ontario pour le traitement de première intention du carcinome nasopharyngé récurrent ou métastatique&nbsp;&nbsp;PR Newswire Canada",
+      "id": "fbf0ac3f11dc",
+      "title": "Pancréatite : faits sur la maladie qui a emporté la légende de la musique ougandaise Chameleone - TRT Afrika",
+      "published": "2026-12-15T09:32:11+00:00",
+      "summary": "Pancréatite : faits sur la maladie qui a emporté la légende de la musique ougandaise Chameleone&nbsp;&nbsp;TRT Afrika",
       "sources": [
         {
-          "name": "PR Newswire Canada",
-          "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOVGJiRHgwRFM3V2c5RjhKWWtaVkh2dEE2UnZXcUVpTFcwWEtDRExKNExLQjh4clVYSUhWT1hvMEV2RHNVNmplbGhQNl96Q0ZLUXBSeXB1TFJjR0lGYlZ4VC1UOXhxcnd4T2ZEZjB1WV9kT0JYZ2x2MXQ2Z2w4QTlTRlVnOVMzWWhDb3A1ZlFHVkdDU2hROExqOUJ5RnYtN2xoLVNxWjNjMmFSRzc0dXVVLXlHcE5famVfeUJKS2RON19vTWlvWXBHWjdlTGtsUGF0S2ZySTd5N1NubndwT19GWVB5N01tOHY3SXd3dlFaWXJneGhqZnJ1TmkxREItdGJDenpYX3c0cDgwMThISlRUR2ZBalozcjdzWExQZjhPUnBlbnlmaDVMeHNtVlBMdnhVTGQtRmNScWJwQQ?oc=5"
+          "name": "TRT Afrika",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTVMteVFiT3dJQUx5UWhteGduemxXV3hQTS0wZjZyMXhsRmNyMU5YejZ0SnVXSkUwNFBJM1RfbGdoNEx5V2FTOHJzNFdrekFxa0s1Q21aMWZybkhzRmxuMlp3ODNPNlBWOUNqcWNSR2xXVm80RWRyZjlQV2MxWlo5RUN1dnFMSHhDaG00Ul96WHA1S2pwTzZ1Zl9Wam5zYkE1Tmd0eEdmNFZHdDhrN1ZrTTVNVnRHTG1YeXVNZFVQVnd1T1R1RFl2b3EwZ04yRmgxMjZTOTFoR0lnRkE?oc=5"
         }
       ],
-      "query": "insuffisance surrénalienne"
-    },
-    {
-      "id": "b83a3a80691d",
-      "title": "Les patients atteints de goutte développent des déformations articulaires et une insuffisance surrénalienne en raison de l'utilisation de médicaments non réglementés. - Vietnam.vn",
-      "published": "2026-12-17T01:24:18+00:00",
-      "summary": "Les patients atteints de goutte développent des déformations articulaires et une insuffisance surrénalienne en raison de l'utilisation de médicaments non réglementés.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWE5RUnlWYXZVYU5ZdzFtUDJFMXV5ZWNVb0tQd19vcHVLOExRVTN0OENqTnBtdzB3eUJkdC1icFJaV1RlUnRVV1NkSnJ1cU9SdTNkZTY3ZDd1RTk0UlhrSGZwY2JxVXVfaFdEZEdwQUpDaWJhNVhEd3cydEJHd29zYXFGUW14WDFPUExZUU9QM1pyV2c?oc=5"
-        }
-      ],
-      "query": "insuffisance surrénalienne"
-    },
-    {
-      "id": "eb959e82c858",
-      "title": "Détection d’un shunt droit-gauche : et si le problème venait de la manœuvre de Valsalva ? - Cardiologie Pratique",
-      "published": "2026-12-15T12:00:00+00:00",
-      "summary": "Détection d’un shunt droit-gauche : et si le problème venait de la manœuvre de Valsalva ?&nbsp;&nbsp;Cardiologie Pratique",
-      "sources": [
-        {
-          "name": "Cardiologie Pratique",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNblN4QnludXhvWUxRVVFCQTUzVjFBOE1pdFRNQ1hGaUF3aFBWMUtDd1c3MDVnR2NsTERNanBTcThseWFmYk9lNUd6ajhBX3pqZnNWMlI1LVNIUEtsRnRLRkJuNzVHU1hWN21uVUxJOWlWNTl1Q2Znam44RzMxRUNKM1ZmZkFsaUtBWGY2dE02bEJpNS1MeDkwbkw5Y1lzcHRBaWdCVkFNNVdNdDFXNmVGREN5OG9rTjlFSTBILWx2OHpVazJRc1hlSHdHMA?oc=5"
-        }
-      ],
-      "query": "ischémie myocardique"
-    },
-    {
-      "id": "ece5677b9d1f",
-      "title": "Le personnel des urgences s'est précipité sur les lieux à minuit après avoir initialement diagnostiqué une douleur à l'estomac, pour découvrir que le patient avait subi une crise cardiaque. - Vietnam.vn",
-      "published": "2026-12-15T07:37:43+00:00",
-      "summary": "Le personnel des urgences s'est précipité sur les lieux à minuit après avoir initialement diagnostiqué une douleur à l'estomac, pour découvrir que le patient avait subi une crise cardiaque.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQR3ByQTh5ckR3bGxiWGk5QVc2Q3pkNVdFUTdOdTBJYUlZS2VQLUc2a1FqOUhyRHl4Mjl4akRGclZjQjJZajBTdVEtX21aN0FBTGVaMWhRVXpZeFBXTW4tbFUxeWNoTG1lemZPN2FGcV9iVnAyZ0oxdVVEWHhVZ20wendoUXpnZTBvSkJ6ajFxQUt6WWx4dVU5N3V5V1d6LXdK?oc=5"
-        }
-      ],
-      "query": "ischémie myocardique"
+      "query": "pancréatite"
     },
     {
       "id": "2c2235f361e6",
@@ -1299,7 +168,267 @@
           "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMDc0bHpnaFMtTDA4bFNFV0RUdUFIMjBhanl2VXFkREYwNVlmVUxTUlFkNkxEY3Y5SFZ0MVdJRUhCbkpqLUlRR3htQ04tMXIyTmtXMm1LYmhsR25YWUpFazVoQXlnX05uWVBCU3RIV0NCcHd4cU9tcUdZdnZJNnBqZzdKSUswR1gyN09ldVk3ME9sVkdyWUozaWtB?oc=5"
         }
       ],
-      "query": "kyste dermoïde de l'ovaire"
+      "query": "pancréatite"
+    },
+    {
+      "id": "d828b504bcd9",
+      "title": "La nutrition des 3 derniers mois de grossesse aide le fœtus à prendre du poids et à se développer sainement - Laodong.vn",
+      "published": "2026-12-17T03:00:00+00:00",
+      "summary": "La nutrition des 3 derniers mois de grossesse aide le fœtus à prendre du poids et à se développer sainement&nbsp;&nbsp;Laodong.vn",
+      "sources": [
+        {
+          "name": "Laodong.vn",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTlNKU3lIVk1YcHlZSEdJdzdzNDR4RWFjejZSOUh2X2xjYmJxM1VqWENvMVNtRU1YTEx3dUtsaVdUc2xaYlVnaDVpRzg1dGlkRVBJN3RHbmxZR05VTV9yNzBaTWNlVkFBenYxMUpBMVQ3aUJuckgxVzFVOFJfaTFSWWtvcVpNbjhSbUgyYVRpWnpUTUpqUWNiX21TZU93T241enNUR2c4THB6dWgzbVFDbldXRkdPcW1fQUE?oc=5"
+        }
+      ],
+      "query": "pertes vaginales"
+    },
+    {
+      "id": "0bef810c8749",
+      "title": "Mentalist - Saison 7 - Episode 13 - Jusqu'à la fin - TF1+",
+      "published": "2026-12-18T16:22:23+00:00",
+      "summary": "Mentalist - Saison 7 - Episode 13 - Jusqu'à la fin&nbsp;&nbsp;TF1+",
+      "sources": [
+        {
+          "name": "TF1+",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLTdGUHZnM3pwNXBWRFdqTnhvclRJbjZOT1czS0VZdFhabUlHTnRkU0Rva21rWjVic0NOVkxDUGVFRXQxc1F0UXhqU0UxVkZnS1p6U2h6bWFWbHpOSFczSlAyRWxRcmtBaW5NSnlERjBzSXZpbEx5RmY2LW4wdEFXSW5xcUE0S1FhVVQ0dDA5Sms0cWFsc0Ridw?oc=5"
+        }
+      ],
+      "query": "pervers narcissique"
+    },
+    {
+      "id": "dd2f9d0dda68",
+      "title": "“J’ai refoulé une grande souffrance” : Justin Timberlake brise le silence sur les abus sexuels qu’il a subis enfant - Femme Actuelle",
+      "published": "2026-12-18T06:58:12+00:00",
+      "summary": "“J’ai refoulé une grande souffrance” : Justin Timberlake brise le silence sur les abus sexuels qu’il a subis enfant&nbsp;&nbsp;Femme Actuelle",
+      "sources": [
+        {
+          "name": "Femme Actuelle",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOUWloY0Z1SUtldzA3dzc3YzBVemRsaTl1TXgyYmIyMVNRZzc0bFY3ZXNabUJZQm14TURxM2JWTTZoSGpzYzY2Rk5adTdXaU04c253OWxJT3NNU1lmSEZnU0hDNE1NSV9zMDVlN2RqUXNRdm1xejNkc2E0RlZUb2VQU3dycFhpRjcxUjE1aFR6bVFfRi12ZWhWN1JTQ1J3NFBQZjdJZGNQbzMwVEVKYkJ4TWlVVFh3RW1TZ1BlbmJzdFNJU1psam5kX1RWUzhQVDhjRkFiMnhtN1lOUEdZQVRmODU3TjNyVDBhV2Y3YnRtdkV0Qlk?oc=5"
+        }
+      ],
+      "query": "pervers narcissique"
+    },
+    {
+      "id": "51fbc2bfd863",
+      "title": "Mentalist - Saison 7 - Episode 12 - ... avec le feu - TF1+",
+      "published": "2026-12-17T16:22:01+00:00",
+      "summary": "Mentalist - Saison 7 - Episode 12 - ... avec le feu&nbsp;&nbsp;TF1+",
+      "sources": [
+        {
+          "name": "TF1+",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbmI1djNmZUh4Xy03akJicGhlNC1RYm5ZZm1NVkgtZXZjdzkwWkppaFRHUm9LVTZOMjBkZUVTU1FPMWtkSkZqdzRPS2c0RlUyNFJCX1l5LVBqWjdLTXR2c1NhankxNEd2NzNTSlF4eTd0QXFremtmSDlST1VyamJnMl9NalFwT1RCNlhxcEpDV1FMa1dOcFE?oc=5"
+        }
+      ],
+      "query": "pervers narcissique"
+    },
+    {
+      "id": "36be91e0755c",
+      "title": "\"Je ne veux plus porter son nom, il nous a fait trop de mal\", lance sa fille aînée à la barre - Le Pays Roannais",
+      "published": "2026-12-16T18:23:00+00:00",
+      "summary": "\"Je ne veux plus porter son nom, il nous a fait trop de mal\", lance sa fille aînée à la barre&nbsp;&nbsp;Le Pays Roannais",
+      "sources": [
+        {
+          "name": "Le Pays Roannais",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQOHJlUl9xY0RRbzJ6VUdNUklnWmpmcDV4aTdQQW5senduZDMzMTdkeDRqV0dPRTQwNGd1MHBkZW1DTTBoOTNWUXQ2R2tJSFhtc3RBWHFwaUtXOS1KT0NrRmFhaWh3WDJzUUd2WVlBU2FHVVo1LVI5NXloN2hBeTBDTll2U3pvN0V0QzllTWhvdVFJazMzVGxnOXQ0UTUyVFpEZmpHTS1Ldjh2dlIwQWFDUDhiQlFHV2JHWjBZejF3blZyaEdEdzJaWTVKZFNuVEdTMFVlZjM0dXlpSEhmRW9Z?oc=5"
+        }
+      ],
+      "query": "pervers narcissique"
+    },
+    {
+      "id": "3b2d3ffb8dcb",
+      "title": "Mentalist - Saison 7 - Episode 11 - Il ne faut pas jouer... - TF1+",
+      "published": "2026-12-15T16:24:26+00:00",
+      "summary": "Mentalist - Saison 7 - Episode 11 - Il ne faut pas jouer...&nbsp;&nbsp;TF1+",
+      "sources": [
+        {
+          "name": "TF1+",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWmd5aTJZb25sTnFJZzYtc1NrcXZDb3BHcGpZcTZGUU5FdENLVWJFR1pzcGtmWVh3R3AtcnAtYkZDMG5sZkdvTVB1b1ZzYW5QcW02SGJTdGYtMjJiODB4SkhKWl9sSWtaazNBVzQ0T3JodkNoakZ5X0F2NjdzUFhZTk1MRTE0MUVSLWdKT3FydVhCOGRacUROdFRIN09EUG44ZGc?oc=5"
+        }
+      ],
+      "query": "pervers narcissique"
+    },
+    {
+      "id": "be13d46b66a7",
+      "title": "Un médecin jugé à Bordeaux pour une série de viols : une manipulatrice radio de l’hôpital de Cognac témoigne - Charente Libre",
+      "published": "2026-12-14T13:38:58+00:00",
+      "summary": "Un médecin jugé à Bordeaux pour une série de viols : une manipulatrice radio de l’hôpital de Cognac témoigne&nbsp;&nbsp;Charente Libre",
+      "sources": [
+        {
+          "name": "Charente Libre",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOUE9tbWsycjJ1cG1QdjRQbmtxc1JoN3hhUkJHb0J3eGd0dFhPN3BWZmpuTzNXU1BaYWdnQmE4c3lBM2d2dDFfdy14bkZRYVQ0eGo2R00ycFJmS0dhemJ5ejNOcTRkRWFyby1VQ3p4SzlCYU4xV0RkUklMa2MyMVdwMVM1anZpd09kdjlMMWhsMDJRUF9GYnJUeTQwSUItdkFiUmY1Y043SE9uT29uSlVMNEl1YVVMdTdyMmRySVRRTnBWMlF1M1BuNUI5TENnTm53N0FsSjNSYjZTU25vZlF6aXhBNUROT2Z0NURmUg?oc=5"
+        }
+      ],
+      "query": "pervers narcissique"
+    },
+    {
+      "id": "620b999d8c90",
+      "title": "Bras de fer à l’Assemblée nationale française : le gouvernement risque la démission - Algerie Patriotique",
+      "published": "2026-12-13T14:27:09+00:00",
+      "summary": "Bras de fer à l’Assemblée nationale française : le gouvernement risque la démission&nbsp;&nbsp;Algerie Patriotique",
+      "sources": [
+        {
+          "name": "Algerie Patriotique",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQV0ViS01hakFnMWx6T1l3aXdVaVc3UDdmRE5GQmRzTGJoWG9xV2hKcnZ0M212LS1BajJqdHJTaEU0Mnp1dVN1MnRkUjhNZ3lBWDhVTjNJOUwyUUhQYlFEMl9QNEZLMURVWDRuc1dmaU9OeHZwMjBpNTZkRXZQWFNMaEUxN2VyVElqWnhfMEoyTTRSNHdLd1lkUEtQdnR1TVVLdHlFclVYbVFBa3RPRUtzaE56bUU1R3RVYkU4U044aWs?oc=5"
+        }
+      ],
+      "query": "pervers narcissique"
+    },
+    {
+      "id": "094183fb66c8",
+      "title": "Les personnes qui ont du mal à se séparer de leurs objets ne sont pas forcément désordonnées : un psychologue nous éclaire sur leur rapport affectif aux possessions - Psychologies.com",
+      "published": "2026-12-12T20:02:33+00:00",
+      "summary": "Les personnes qui ont du mal à se séparer de leurs objets ne sont pas forcément désordonnées : un psychologue nous éclaire sur leur rapport affectif aux possessions&nbsp;&nbsp;Psychologies.com",
+      "sources": [
+        {
+          "name": "Psychologies.com",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNVWR5QkxtNW5oWVpNYUdXc0RRMEpQYzFwUFd4WWdFLW5hUUs3SmFHbHRfZndhWktrWDhXV2FlckYwQ1NES1JpeEVVQlhuRlBWRkRZbWJpdFktMFNlRGZSbUluaXhlRktreW1rWnlaUEdjd05wZmtWelFVVUNhaGdHbDhRQk1CaTBIZV9adno2RmtkcXR3NmZ1ZkhFeGNFdXA3ZjhnSXRzeWJHVl9CNWx5M0VIVUpGVXVIOXpSbE40VXZLN3BrNndpV1U0OGV5OGU1VXNYYnItdUl4aVdvQzRjZGg3aGJvLVp4bnI5cjRQMDk?oc=5"
+        }
+      ],
+      "query": "pervers narcissique"
+    },
+    {
+      "id": "dad277b38c5e",
+      "title": "La peste noire, l’une des pandémies les plus meurtrières de l’Histoire - National Geographic",
+      "published": "2026-12-17T15:09:00+00:00",
+      "summary": "La peste noire, l’une des pandémies les plus meurtrières de l’Histoire&nbsp;&nbsp;National Geographic",
+      "sources": [
+        {
+          "name": "National Geographic",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbEJ2bjNfLUZXM1d4YXdfbUNjTW16a1dUUl9GZTN2d056Nm1XekF0bGhPblk0R2tITlhEYWJhLVQxNC1OQlpVZDhmaHl3cXNrcU9ORzFBcXZtV180UFVtT0wwakxHbTRrVXRZaG1mMzRjc0JVYWh4X3JJU3BFcFpWVHdiNEtJUWJieXJHeHdNVjBNMDd3OVZPbFJJbE03cTBuenB4WExScUlmNXlkdlB0eXdFbGY3T0tNV0drbG5vejJUSWJkaXp1dm55NzRrZFA5ZWg0dk84TGd6UQ?oc=5"
+        }
+      ],
+      "query": "peste septicémique"
+    },
+    {
+      "id": "b32757969946",
+      "title": "Se réchauffer sans chauffage en télétravail : 12 astuces - ConsoGlobe",
+      "published": "2026-12-14T22:36:42+00:00",
+      "summary": "Se réchauffer sans chauffage en télétravail : 12 astuces&nbsp;&nbsp;ConsoGlobe",
+      "sources": [
+        {
+          "name": "ConsoGlobe",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeko4T21PcHg5Z2taRVdCSEFSNXEwVmVZSXZKVE9BZGpuVGtGLVRuUFlsTFU3UndTdXpsQ1VnMGVpbzl2VEIwcklFYW5FaFAybFNmbkJjWWt0TmNfaTZuZmVwa2tiODZiVjFzRy1oODRIbXJaTE1yVXVmRFl3LTNCZXdMQUZfaHNGRTJj?oc=5"
+        }
+      ],
+      "query": "phénomène de Raynaud"
+    },
+    {
+      "id": "631b9e5a8322",
+      "title": "Une grosseur inhabituelle dans la région génitale a conduit une femme de 73 ans à découvrir qu'elle souffrait d'un prolapsus du plancher pelvien de grade III. - Vietnam.vn",
+      "published": "2026-12-17T05:40:24+00:00",
+      "summary": "Une grosseur inhabituelle dans la région génitale a conduit une femme de 73 ans à découvrir qu'elle souffrait d'un prolapsus du plancher pelvien de grade III.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLTcwWnAzVW9fVXZoQXV4LUFfOEE5bWcySUFfYXFQcGJ3U2tBd3Zoa0t1cmNueVlVcUJqUHRSRVllbDNLRld3Vmgwa1h1M0dOS1JBRmxIVlNSczRBb29MOWR4YlROZFZZWk4wdnJvSHdsbFA5Vzl1NHVBN1pWM3dxdXgwNGJfN1NLaU0xemQtbUNaU3JmRzd4RmJaMzBXbmFR?oc=5"
+        }
+      ],
+      "query": "prolapsus génital"
+    },
+    {
+      "id": "c701c4401b1a",
+      "title": "L'intelligence artificielle pourrait permettre de prédire ces complications de grossesse - Magicmaman",
+      "published": "2026-12-18T14:02:00+00:00",
+      "summary": "L'intelligence artificielle pourrait permettre de prédire ces complications de grossesse&nbsp;&nbsp;Magicmaman",
+      "sources": [
+        {
+          "name": "Magicmaman",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVHctNjFVN09mS2FBUWhjN1NYalVfWWRaRWNnZHBld0J5Q2VTbFdwQTh2bXBKM01ONjVmZEdHZlRQdTVCTC1QV3luaDJSdjVrWkk1WlhsLUVxd0xCRUlrRUdjSVl1R0szN0N4cHBYNUo5WHBQT2Z4Wks5ZWJ6V2xjNS1RaHFmTVZnUGpFNVZyc2stc190bkNhQ0JTdzRrMTZnb0NDdFQ5Y1lwMXFnbDhXN1gxOW1wTHZuU2U1dzU3cUdPUTFDV2c?oc=5"
+        }
+      ],
+      "query": "pré-éclampsie"
+    },
+    {
+      "id": "d94320c6c4e0",
+      "title": "La FIGO en 2026 : œuvrer ensemble pour la santé des femmes - figo.org",
+      "published": "2026-12-16T16:57:10+00:00",
+      "summary": "La FIGO en 2026 : œuvrer ensemble pour la santé des femmes&nbsp;&nbsp;figo.org",
+      "sources": [
+        {
+          "name": "figo.org",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYnpsZEtybUtkRUowZFVaTUxUYm93NU04SWRqbHlqSlpydkhxR3p1bnR4em5wZ0pCa21YblFfejJyZy00bkEwWV92THU3a3c3dUZlb0xpZGVFWm9TQkxma0VyZXBmdm9XNWdpRjVuQTNNZlZNNlRLSXZWN1p1djBrSGtqWS1YSEJ0NDFIUllIdw?oc=5"
+        }
+      ],
+      "query": "pré-éclampsie"
+    },
+    {
+      "id": "d8933c4152cb",
+      "title": "SOS Villages d’Enfants Togo recrute une sage-femme d’État à Kara (date limite : 18 décembre 2026) - Gnatepe",
+      "published": "2026-12-14T14:41:35+00:00",
+      "summary": "SOS Villages d’Enfants Togo recrute une sage-femme d’État à Kara (date limite : 18 décembre 2026)&nbsp;&nbsp;Gnatepe",
+      "sources": [
+        {
+          "name": "Gnatepe",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPd1gtVVhsR2ZleEJ6RUtoTlN5TG9uSXBMSTdIZFB5U2ZvRzBiN3ZIdlZCMmJscmpLeTZ3eGEzTm03dEh4SnJ3QUFZT0ZXelpmQm56bGNfeGlIbDlBU29BS09IS3YtOF9DbVo1SVhhVE5abWNoUjBleG1sQTdvS0N0YUFaQlAtb1E?oc=5"
+        }
+      ],
+      "query": "pré-éclampsie"
+    },
+    {
+      "id": "adaf47462742",
+      "title": "Grossesse : j’ai souffert d’une prééclampsie, quel suivi médical dois-je adopter par la suite ? - femina.fr",
+      "published": "2026-12-18T12:10:01+00:00",
+      "summary": "Grossesse : j’ai souffert d’une prééclampsie, quel suivi médical dois-je adopter par la suite ?&nbsp;&nbsp;femina.fr",
+      "sources": [
+        {
+          "name": "femina.fr",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRkJSWDgwem5kNjZBdXZZVXdHREt0dUZxbTVTZ1hlTHcxdldRS1FPc2ozOHl1RnlvRFdxekw2bEJQNEE4RG1VWEVVVndCS0VneHpfOVhOZnZPNE5rYnpCd3VhMnBTbU9SMlhMczZad2o2VkJCaVB6TkpNSjhEYnRxaFJyRVpUMmNoVHZFcG9lY3dXQkZPUlp0VFJhZ3hQM0U5dUMwaW5RWTR3eE9zcl9WODZNMDUxcDN0Yk9kX3JOOGxnOUw2c21kMUtB?oc=5"
+        }
+      ],
+      "query": "prééclampsie"
+    },
+    {
+      "id": "6099fbec2a92",
+      "title": "Une femme enceinte est victime de convulsions et tombe dans le coma à l'approche de son terme : les services d'urgence sauvent la vie de la mère et du bébé. - Vietnam.vn",
+      "published": "2026-12-18T05:23:55+00:00",
+      "summary": "Une femme enceinte est victime de convulsions et tombe dans le coma à l'approche de son terme : les services d'urgence sauvent la vie de la mère et du bébé.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOUdSY296UW54Uml4SWR0LUFsVUhuSHR5b2dEdGFpY21OX2JBWVRvV3hCWVgyX1FBbGRqaDZkaXFzTl9GUDE0REdOcmYyV1hLYmR3NEJONXR6Z240SFJDaFhIZDBsNDEtRDVUN2M0QjIzNExPSVkzVzNpa1diYUV0TzI2M3dfaGpwSl9DNVlJYWpMelhQS0ZJNWYwc0tCZU0?oc=5"
+        }
+      ],
+      "query": "prééclampsie"
+    },
+    {
+      "id": "f86ea7879370",
+      "title": "Grossesse : l’IA pourrait-elle prévenir certaines complications ? - Pourquoi Docteur",
+      "published": "2026-12-17T12:25:00+00:00",
+      "summary": "Grossesse : l’IA pourrait-elle prévenir certaines complications ?&nbsp;&nbsp;Pourquoi Docteur",
+      "sources": [
+        {
+          "name": "Pourquoi Docteur",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTk85bEkxU2s1Njg5SFg5ZFVfQk9PTXQwNXlCOU5EUXlhdXhFejBROC1JcTM5aENCdEhINElFYXhyem1GNzdXV3M2VTZiWmd0SHU5cDhuRlhzQVgybG5JdF9KcEhWUEJRU09kR05YUDRWYVM5aWpKWnFoM3dSWGN6TGt5akJ2T2Z3MzgyUHhZRDVGOHNMQ3cwVkZTaXN6ejM5U0dacVBYVGxNTFhLZzd5Rk53MA?oc=5"
+        }
+      ],
+      "query": "prééclampsie"
+    },
+    {
+      "id": "6ae626cfb529",
+      "title": "Endométriose, prééclampsie, ménopause précoce : ces antécédents féminins qui peuvent alerter sur le risque d'infarctus - Top Santé",
+      "published": "2026-12-13T10:18:20+00:00",
+      "summary": "Endométriose, prééclampsie, ménopause précoce : ces antécédents féminins qui peuvent alerter sur le risque d'infarctus&nbsp;&nbsp;Top Santé",
+      "sources": [
+        {
+          "name": "Top Santé",
+          "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQYXhkcFQtN0JMOGQ0NVZRd2hUSkZpeWRuR0hXbTFnMURnWmRlcHpleDhVcWlvMGtObmNHTThXczdDX1Y0SldaZ1gzeThZXzA1Zk02XzRxdE9udDNwVS0weWR1dFhxaXB4M3E5QW5vaDJvUGJpVzEzbDA4UTFobVlDUmlrNkRKX3lXQTYyNE9ORzc1ZVRqRjY0X0l3R1JKSGFZd1NHcEVoMk9MTnpYckdOZldnTlFLRkRJZzV1M1FtQ0gzcThQdlBmZlRDQkI0UGlRcDRGTlZtOFhpaHMta3MxSFgtQ1pESjh1MDNNWUtMeUZEMmVzTjdISUc2akh1Y0htVktKdHJFRmdtUzdsYkRv?oc=5"
+        }
+      ],
+      "query": "prééclampsie"
+    },
+    {
+      "id": "d5bf1fd8af9c",
+      "title": "Lakefront Biotherapeutics : 84 % des réponses au traitement de la thrombopénie immunitaire se maintiennent - Idéal Investisseur",
+      "published": "2026-12-14T07:56:00+00:00",
+      "summary": "Lakefront Biotherapeutics : 84 % des réponses au traitement de la thrombopénie immunitaire se maintiennent&nbsp;&nbsp;Idéal Investisseur",
+      "sources": [
+        {
+          "name": "Idéal Investisseur",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNWWozd2w3ajYtWmg0RDN4YVNtUzlQcThJZGx1Y1ZMbE9neXVqQVdSWTVoWnk0OFlLVFd5cWtkbi1sdUtuOXhzRVNxUHFfY2hzVndWd2ZvVC03cGF6Zy1UT1MtQ2pTSDd5cTBSNWVaZWlDUWdhSVVqa29qY19UZGVoUzlMZDVZUnI5a1psZ3hFUFAwQ1pGRnl2clM1SDA0OThxQU5UWWNSMFA3SWcwc2Q0eFF2SFdGQ2dnamlTTEVKSFc1X0NQOG4yeF9CT002Y2IxS25GdTFGMFI4UHpSV0FKRW1RZW4xS3dYd0VRMFpR?oc=5"
+        }
+      ],
+      "query": "purpura thrombopénique immunologique"
     }
   ]
 }

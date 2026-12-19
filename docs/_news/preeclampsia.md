@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur prééclampsie (preeclampsia)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur prééclampsie (preeclampsia). 1 articles, 2 médicaments associés."
+description: "Actualités santé sur prééclampsie (preeclampsia). 2 articles, 2 médicaments associés."
 permalink: /news/preeclampsia/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
 # Actualités sur prééclampsie (preeclampsia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent prééclampsie (preeclampsia) ?">
-<strong>prééclampsie (preeclampsia)</strong> compte actuellement <strong>1 articles d’actualité</strong> et 2 médicaments associés.
+<strong>prééclampsie (preeclampsia)</strong> compte actuellement <strong>2 articles d’actualité</strong> et 2 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;prééclampsi
 </ul>
 </div>
 
-## Actualités associées (1)
+## Actualités associées (2)
+
+### [Grossesse : j’ai souffert d’une prééclampsie, quel suivi médical dois-je adopter par la suite ?](https://news.google.com/rss/articles/CBMiygFBVV95cUxNRkJSWDgwem5kNjZBdXZZVXdHREt0dUZxbTVTZ1hlTHcxdldRS1FPc2ozOHl1RnlvRFdxekw2bEJQNEE4RG1VWEVVVndCS0VneHpfOVhOZnZPNE5rYnpCd3VhMnBTbU9SMlhMczZad2o2VkJCaVB6TkpNSjhEYnRxaFJyRVpUMmNoVHZFcG9lY3dXQkZPUlp0VFJhZ3hQM0U5dUMwaW5RWTR3eE9zcl9WODZNMDUxcDN0Yk9kX3JOOGxnOUw2c21kMUtB?oc=5)
+
+2026-12-18
+
+Source: [femina.fr](https://news.google.com/rss/articles/CBMiygFBVV95cUxNRkJSWDgwem5kNjZBdXZZVXdHREt0dUZxbTVTZ1hlTHcxdldRS1FPc2ozOHl1RnlvRFdxekw2bEJQNEE4RG1VWEVVVndCS0VneHpfOVhOZnZPNE5rYnpCd3VhMnBTbU9SMlhMczZad2o2VkJCaVB6TkpNSjhEYnRxaFJyRVpUMmNoVHZFcG9lY3dXQkZPUlp0VFJhZ3hQM0U5dUMwaW5RWTR3eE9zcl9WODZNMDUxcDN0Yk9kX3JOOGxnOUw2c21kMUtB?oc=5)
+
+---
 
 ### [Endométriose, prééclampsie, ménopause précoce : ces antécédents féminins qui peuvent alerter sur le risque d'infarctus - Top Santé](https://news.google.com/rss/articles/CBMijwJBVV95cUxQYXhkcFQtN0JMOGQ0NVZRd2hUSkZpeWRuR0hXbTFnMURnWmRlcHpleDhVcWlvMGtObmNHTThXczdDX1Y0SldaZ1gzeThZXzA1Zk02XzRxdE9udDNwVS0weWR1dFhxaXB4M3E5QW5vaDJvUGJpVzEzbDA4UTFobVlDUmlrNkRKX3lXQTYyNE9ORzc1ZVRqRjY0X0l3R1JKSGFZd1NHcEVoMk9MTnpYckdOZldnTlFLRkRJZzV1M1FtQ0gzcThQdlBmZlRDQkI0UGlRcDRGTlZtOFhpaHMta3MxSFgtQ1pESjh1MDNNWUtMeUZEMmVzTjdISUc2akh1Y0htVktKdHJFRmdtUzdsYkRv?oc=5)
 

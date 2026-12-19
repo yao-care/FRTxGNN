@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur maladie de Charcot (amyotrophic lateral sclerosis)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur maladie de Charcot (amyotrophic lateral sclerosis). 11 articles, 4 médicaments associés."
+description: "Actualités santé sur maladie de Charcot (amyotrophic lateral sclerosis). 12 articles, 4 médicaments associés."
 permalink: /news/amyotrophic-lateral-sclerosis/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Actualités sur maladie de Charcot (amyotrophic lateral sclerosis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent maladie de Charcot (amyotrophic lateral sclerosis) ?">
-<strong>maladie de Charcot (amyotrophic lateral sclerosis)</strong> compte actuellement <strong>11 articles d’actualité</strong> et 4 médicaments associés.
+<strong>maladie de Charcot (amyotrophic lateral sclerosis)</strong> compte actuellement <strong>12 articles d’actualité</strong> et 4 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;maladie de Ch
 </ul>
 </div>
 
-## Actualités associées (11)
+## Actualités associées (12)
+
+### [« Dès qu’un médicament sera validé, ça ne restera pas confidentiel » : le CHU de Bordeaux fait une mise au point sur les traitements expérimentaux de la maladie de Charcot - Sud Ouest](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNTFKUDFMNFlTREtFeUlCX1JqRldTQ0JYZ3FtcklIWmttVTJES0RNU002SFVLbXBBWDZSdDRrWVBmSG1iOVNFcVhUOTJCQ25vSm5lNVc2X1VmYS1rX2gtVVBONDhYUjFjSk5yRWdobXQ0LXQxeV9YNGxuQlRWWDU0N2k0ZVpKM3pENkNmS2tQOURmdS1VUGVXVERZQmlxMXA2cmZsWTZQN2JtU2s4RVR2NlVua0wwYUpsbk5HSXZJXzFTNV9qTXVCUjFkZ3JSVC1taGpR?oc=5)
+
+2026-12-19
+
+Source: [Sud Ouest](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNTFKUDFMNFlTREtFeUlCX1JqRldTQ0JYZ3FtcklIWmttVTJES0RNU002SFVLbXBBWDZSdDRrWVBmSG1iOVNFcVhUOTJCQ25vSm5lNVc2X1VmYS1rX2gtVVBONDhYUjFjSk5yRWdobXQ0LXQxeV9YNGxuQlRWWDU0N2k0ZVpKM3pENkNmS2tQOURmdS1VUGVXVERZQmlxMXA2cmZsWTZQN2JtU2s4RVR2NlVua0wwYUpsbk5HSXZJXzFTNV9qTXVCUjFkZ3JSVC1taGpR?oc=5)
+
+---
 
 ### [Un nouvel équipement de pointe au CHU d’Angers au service de la recherche sur la maladie de Charcot - Angers Villactu](https://news.google.com/rss/articles/CBMiygFBVV95cUxQcG00RkJlcHRTTDdraGU3bEVYRTFURlc4eEtWQjNqVHRCQklhWk1PbDBiYnpMNVl1U0xsRmpsUnprbDVwa0JYVk5tem9YVi1YTzc0dm5zbHd0X2EyUzhJaFY5UUVRVlBKbDVuSWlqUFVsZWxqcVVDTEIyYk9rSHZ6Y280MTZ1anBqSnlRRG1mdlQwWlN6RHI2dmJsdjJrY3pHYm9RNmNFb3QwLVJWek9NOFFTZDliREgxbERaUWR1RkVOMHJMa0pZUGpR?oc=5)
 
