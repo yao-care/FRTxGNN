@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Oxaliplatin. 4 indications prédites."
 permalink: /news/oxaliplatin/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Actualités sur Oxaliplatin
@@ -528,13 +528,13 @@ Source: [Le Télégramme](https://news.google.com/rss/articles/CBMimAJBVV95cUxNc
 
 ---
 
-### [L’excès de poids ou l’obésité augmentent-ils le risque de cancer ? Un médecin nous l’explique.](https://news.google.com/rss/articles/CBMimgFBVV95cUxPR015RzJTNFJXaGZIMVlDOHVkZHpCaG9CV0ZZd1JwM3g3SUJVVkQ1VUZfelpsNWpDMW1TZjc1aXRnak1zX2xUM2JKbmxicTBKNUdDTHBSRnUtSy11NTk2U2E0Q1RYTmxMbkQxeTVjQVphQW5LS0hyMjFtQjUwNUYzSF8wM25RVzl1SXVBYzhWVHdBYWZtQ0JKb3Nn?oc=5)
+### [Cancer du côlon : une consommation importante de viande rouge et de sucre expliquerait l'apparition précoce de la maladie - Marie Claire](https://news.google.com/rss/articles/CBMihwJBVV95cUxNSWF4dkhiYXBfTWtGOGZ1ZW5oZjdNeEE4WTByclRQQmQzTXQ3eWgxLXRUMWFOcXZ3NXNKUW90TGdydGlpdG1fQkF2S1YxdG4tcXZFLXlsUktjOGJSaUl4NjJ4MGJlc1laRFpETnViTTZuTVE5OE5ON0tFaExaRG1PLWFVVlB3N3piVUZ1d0FCMGFZTWZhVTVXTmswTlRkdDFYWEprc3VneEJ0Rnc1LWZ2RHF6R2xJUDZXTXNROEZNOTRKOGg0MWtPa2JNY3FKdElmM0pRSU9rYnM5c3pDQUxCdnJJZXZHS05LNmxKeXEyMEpiRGFQcFNScUN5QV9rU2h2QTcyNDJfRQ?oc=5)
 
 2026-12-16 <span class="news-indication-tag">cancer</span>
 
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Mésothéliome pleural malin (malignant pleural mesothelioma)&nbsp;» (L2)</span>
 
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxPR015RzJTNFJXaGZIMVlDOHVkZHpCaG9CV0ZZd1JwM3g3SUJVVkQ1VUZfelpsNWpDMW1TZjc1aXRnak1zX2xUM2JKbmxicTBKNUdDTHBSRnUtSy11NTk2U2E0Q1RYTmxMbkQxeTVjQVphQW5LS0hyMjFtQjUwNUYzSF8wM25RVzl1SXVBYzhWVHdBYWZtQ0JKb3Nn?oc=5)
+Source: [Marie Claire](https://news.google.com/rss/articles/CBMihwJBVV95cUxNSWF4dkhiYXBfTWtGOGZ1ZW5oZjdNeEE4WTByclRQQmQzTXQ3eWgxLXRUMWFOcXZ3NXNKUW90TGdydGlpdG1fQkF2S1YxdG4tcXZFLXlsUktjOGJSaUl4NjJ4MGJlc1laRFpETnViTTZuTVE5OE5ON0tFaExaRG1PLWFVVlB3N3piVUZ1d0FCMGFZTWZhVTVXTmswTlRkdDFYWEprc3VneEJ0Rnc1LWZ2RHF6R2xJUDZXTXNROEZNOTRKOGg0MWtPa2JNY3FKdElmM0pRSU9rYnM5c3pDQUxCdnJJZXZHS05LNmxKeXEyMEpiRGFQcFNScUN5QV9rU2h2QTcyNDJfRQ?oc=5)
 
 ---
 
