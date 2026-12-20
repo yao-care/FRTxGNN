@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur fibromyalgie (fibromyalgia)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur fibromyalgie (fibromyalgia). 6 articles, 4 médicaments associés."
+description: "Actualités santé sur fibromyalgie (fibromyalgia). 8 articles, 4 médicaments associés."
 permalink: /news/fibromyalgia/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-20
 ---
 
 # Actualités sur fibromyalgie (fibromyalgia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent fibromyalgie (fibromyalgia) ?">
-<strong>fibromyalgie (fibromyalgia)</strong> compte actuellement <strong>6 articles d’actualité</strong> et 4 médicaments associés.
+<strong>fibromyalgie (fibromyalgia)</strong> compte actuellement <strong>8 articles d’actualité</strong> et 4 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,23 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;fibromyalgie&
 </ul>
 </div>
 
-## Actualités associées (6)
+## Actualités associées (8)
+
+### [Conférence gratuite dans le cadre de la Journée internationale de la fibromyalgie](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNk9NLWcwSHh3Z1RqcEdtMmo1RWNJbnFHeXMxeTdTREwyeWdpeWtxd2FJb2tlWllLd2ZJQU9pUHEwWXIzWmZvYklfWm80X1dUdFJTYzJmTFl2UU03RzFRZkh6b3VCYmlWSUlYS3ZvdnFFb2lQUXBJVjRxdnk4bkpLMnRzQmRXRHAyVXJFZ1hOeW1hSnI0VTE5LUU1QjBCZUxKNlVxVGdBMUtJS1AzY1ZSQUFDSk8tNktabnRVSmh2N2YyZ2FsLXEzQjJIRmI3aTJydEo5NWJpWlE4SnYtU1E5SlhrSTJVXzQ?oc=5)
+
+2026-12-17
+
+Source: [Néomédia](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNk9NLWcwSHh3Z1RqcEdtMmo1RWNJbnFHeXMxeTdTREwyeWdpeWtxd2FJb2tlWllLd2ZJQU9pUHEwWXIzWmZvYklfWm80X1dUdFJTYzJmTFl2UU03RzFRZkh6b3VCYmlWSUlYS3ZvdnFFb2lQUXBJVjRxdnk4bkpLMnRzQmRXRHAyVXJFZ1hOeW1hSnI0VTE5LUU1QjBCZUxKNlVxVGdBMUtJS1AzY1ZSQUFDSk8tNktabnRVSmh2N2YyZ2FsLXEzQjJIRmI3aTJydEo5NWJpWlE4SnYtU1E5SlhrSTJVXzQ?oc=5)
+
+---
+
+### [Montchanin. Fibromyalgie « Quand on a 10 minutes de soulagement on est heureux » - Le JSL](https://news.google.com/rss/articles/CBMisgFBVV95cUxQYTVlOWdwc0ZxWThSYmtabVJjWU5CR053V09DeEpEYWlQaE9HNW9SNkNRRW16UVJyVC1KSDdjemNFNlF6bldpWFZXRWI4Vy1YY3RmUU5YWVRnUDh4OGlpd0RpMGZMcUt2UHBSYlEzWjExTnMyTVlHaU5zWS1MOUFUNWJzbzlxT0FYVnNJWXQ0YlVrb1NWQ3ZqTnJSRk5CQklsT0xSNlB2S2pBdzlhd3BvOVB3?oc=5)
+
+2026-12-17
+
+Source: [Le JSL](https://news.google.com/rss/articles/CBMisgFBVV95cUxQYTVlOWdwc0ZxWThSYmtabVJjWU5CR053V09DeEpEYWlQaE9HNW9SNkNRRW16UVJyVC1KSDdjemNFNlF6bldpWFZXRWI4Vy1YY3RmUU5YWVRnUDh4OGlpd0RpMGZMcUt2UHBSYlEzWjExTnMyTVlHaU5zWS1MOUFUNWJzbzlxT0FYVnNJWXQ0YlVrb1NWQ3ZqTnJSRk5CQklsT0xSNlB2S2pBdzlhd3BvOVB3?oc=5)
+
+---
 
 ### [Fibromyalgie, ô ma douleur - Marie Claire](https://news.google.com/rss/articles/CBMivgFBVV95cUxQMkFpNGRRaGxadHlqeHZMSEwzaFYtQWo4Mk1EaXAzYkxkWVdxSHhWaS1pVkRlREpKdzdrOVZSNmhvbmdTVGI3aWVhM1djUDIya3luWmM4eW5YQkRLRUYxZ2piRER6Y2xNWlRMdGl1LWZBc3VtMFlxV2s4WmR5YWl4MGpPemY4X2tpaTh1dWFDWGMtM1diaXBmZ1puQVdnemVRSUpaWkxucjBrYTVTVk9tTGlnMEVySXozbmpRdTFn?oc=5)
 

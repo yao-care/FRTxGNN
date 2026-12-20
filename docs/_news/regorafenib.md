@@ -42,6 +42,16 @@ Cette page associe les indications prédites par l’IA pour Regorafenib aux der
 
 ## Actualités associées (50)
 
+### [11 000 patients atteints de cancer à Gaza confrontés à un manque de traitements ; des milliers attendent une évacuation médicale sur fond de restrictions israéliennes persistantes - وكالة سبأ](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5HellwQ1M0MkItWnA0Vmg3R1JLeGYtZDk4NDlaMWU3SnNGTlhkb2ZldWZuTU90N1dRaFU3WkxFRFQ2Z3FZSmhlNGRyWDFucVk?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Liposarcome (liposarcoma)&nbsp;» (L2)</span>
+
+Source: [وكالة سبأ](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5HellwQ1M0MkItWnA0Vmg3R1JLeGYtZDk4NDlaMWU3SnNGTlhkb2ZldWZuTU90N1dRaFU3WkxFRFQ2Z3FZSmhlNGRyWDFucVk?oc=5)
+
+---
+
 ### [L'ablation d'une tumeur omentale a résolu l'hypoglycémie chez une femme de 83 ans](https://news.google.com/rss/articles/CBMingFBVV95cUxOTHhFMUxuOWcyZ3VWUWVVa1diQkZLYkhqWVV3eHcyYl9BemRVNV80U21oOUR3RnNOUlZQWHQ4RnYxbHR4SU1WUzQzeHRhWWxUS1BJVzdpbVEwNWF3dGhLMzFEMWpHNVRvM01PSUp4YXA4UkNNdDJRQ3V0aC0tckNSMXFkUElXbzh2RjMyc19VREFRVTZ5SFFVdHlpNUxMQQ?oc=5)
 
 2026-12-19 <span class="news-indication-tag">tumeur</span>
@@ -529,16 +539,6 @@ Source: [Ouest-France](https://news.google.com/rss/articles/CBMirgJBVV95cUxNSlRI
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Liposarcome (liposarcoma)&nbsp;» (L2)</span>
 
 Source: [Le Figaro Santé](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPU0pQaUhEbjJNRzZ3V25HYXotU1pXLUM5dTBiSFhzUlBZWlBGdUlhaDR4MDFzTjNfdS12U2JvR3hOV3p6ODA0a2U1cFVNOE5rY3FmVllvY1dadWxVd29OVUxlMGRHaE5PVjFhSlhvOEVEbTFsMHl1akJ6N3pRQTZ5MmN2X2lkT2NzOXR4RW1GRUx1TVNVdGhSWG9odEs0OURVcmZqc1BVald0MHJBaWJjaHVQcEswTHFVQ0NlRVdBUUlVVktzZDBlcm9waGFXZi1faHJSSG1XWGNQZVZGMGFhV0xWSk1qOHVIRms2Z0EySmx1RFR5RllZ?oc=5)
-
----
-
-### [10X Genomics, Inc. annonce une collaboration de recherche pluriannuelle avec le Moores Cancer Center de UC San Diego pour faire progresser la recherche sur les applications diagnostiques des technologies unicellulaires et spatiales dans les cancers du](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNQ1duLXRXcWk0ekJMa2p3Y3dIOTFoTXE3UU1QX0NBcGt0QUl5ZFRfNzJ3Y2RoM2J3RW81WFBQME5PUnpFMGJINnR3eWFzeXdPMDVGdlFnN0M4RmRMYnJ1WF9CWjNzdG9EWU1nbmk2UDZaN2kweHJjczVPR0s4WUh5NjcxamlTR3lTVTRzTk1JdVRkWklpb085WXVsaHhUdjVpM3I0QjJaV0lwT24waGh0UmtLM1loMDh6RG1odHQtQzhTbVd2bUhxb2M5WDc3RXpYRWNucTZBLWFVTjc0dDVJWDFwcWJCVFVRWnZhaTNNaXE?oc=5)
-
-2026-12-16 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Liposarcome (liposarcoma)&nbsp;» (L2)</span>
-
-Source: [Zonebourse](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNQ1duLXRXcWk0ekJMa2p3Y3dIOTFoTXE3UU1QX0NBcGt0QUl5ZFRfNzJ3Y2RoM2J3RW81WFBQME5PUnpFMGJINnR3eWFzeXdPMDVGdlFnN0M4RmRMYnJ1WF9CWjNzdG9EWU1nbmk2UDZaN2kweHJjczVPR0s4WUh5NjcxamlTR3lTVTRzTk1JdVRkWklpb085WXVsaHhUdjVpM3I0QjJaV0lwT24waGh0UmtLM1loMDh6RG1odHQtQzhTbVd2bUhxb2M5WDc3RXpYRWNucTZBLWFVTjc0dDVJWDFwcWJCVFVRWnZhaTNNaXE?oc=5)
 
 ---
 
