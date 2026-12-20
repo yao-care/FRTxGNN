@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur thrombopénie (thrombocytopenia)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur thrombopénie (thrombocytopenia). 2 articles, 3 médicaments associés."
+description: "Actualités santé sur thrombopénie (thrombocytopenia). 3 articles, 3 médicaments associés."
 permalink: /news/thrombocytopenia/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-19
 ---
 
 # Actualités sur thrombopénie (thrombocytopenia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent thrombopénie (thrombocytopenia) ?">
-<strong>thrombopénie (thrombocytopenia)</strong> compte actuellement <strong>2 articles d’actualité</strong> et 3 médicaments associés.
+<strong>thrombopénie (thrombocytopenia)</strong> compte actuellement <strong>3 articles d’actualité</strong> et 3 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;thrombopénie
 </ul>
 </div>
 
-## Actualités associées (2)
+## Actualités associées (3)
+
+### [Lakefront Biotherapeutics : 84 % des réponses au traitement de la thrombopénie immunitaire se maintiennent - Idéal Investisseur](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNWWozd2w3ajYtWmg0RDN4YVNtUzlQcThJZGx1Y1ZMbE9neXVqQVdSWTVoWnk0OFlLVFd5cWtkbi1sdUtuOXhzRVNxUHFfY2hzVndWd2ZvVC03cGF6Zy1UT1MtQ2pTSDd5cTBSNWVaZWlDUWdhSVVqa29qY19UZGVoUzlMZDVZUnI5a1psZ3hFUFAwQ1pGRnl2clM1SDA0OThxQU5UWWNSMFA3SWcwc2Q0eFF2SFdGQ2dnamlTTEVKSFc1X0NQOG4yeF9CT002Y2IxS25GdTFGMFI4UHpSV0FKRW1RZW4xS3dYd0VRMFpR?oc=5)
+
+2026-12-14
+
+Source: [Idéal Investisseur](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNWWozd2w3ajYtWmg0RDN4YVNtUzlQcThJZGx1Y1ZMbE9neXVqQVdSWTVoWnk0OFlLVFd5cWtkbi1sdUtuOXhzRVNxUHFfY2hzVndWd2ZvVC03cGF6Zy1UT1MtQ2pTSDd5cTBSNWVaZWlDUWdhSVVqa29qY19UZGVoUzlMZDVZUnI5a1psZ3hFUFAwQ1pGRnl2clM1SDA0OThxQU5UWWNSMFA3SWcwc2Q0eFF2SFdGQ2dnamlTTEVKSFc1X0NQOG4yeF9CT002Y2IxS25GdTFGMFI4UHpSV0FKRW1RZW4xS3dYd0VRMFpR?oc=5)
+
+---
 
 ### [Thrombopénie induite par la chimiothérapie : pertinence de rafutrombopag, un agoniste oral du récepteur de la thrombopoïétine. - Fréquence médicale](https://news.google.com/rss/articles/CBMikAJBVV95cUxNTTZtZUljM0h1ZVQ2ak5pNlJZTWFCcldVbjU5U19kQzVlNVZVMHRvTVp6OVZjWVdnbHl4YXdTOUszZFc2WEx3R01YanBWQld4eWM4S2hOSTZOS2l3RlN6eUVKT2g3NVdTRW1YOFowQW5UVXUzSUc1X245Vi1FZGVxeVdpOGJkVmNEZUJsMnk2NWRJV2pmWFdpbDVkQl9GeVI0MXA5Sm0xNlVMRmRyOUFFdVN6Rm5aWlZXSVZ1QURBR2cwMmJUTXNPWVJqd0Y5ci1kUktCQ2N1VXVwLXFiN2NPNXRSajI3OVRueXl4N19zRGZ2N3hwbDA0SlV1NlpfNGhPS0tTcFVUc3I5RnpfSVdOUg?oc=5)
 

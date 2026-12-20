@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Cabotegravir. 5 indications prédites."
 permalink: /news/cabotegravir/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-15
 ---
 
 # Actualités sur Cabotegravir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Cabotegravir ?">
-<strong>Cabotegravir</strong> compte actuellement <strong>1 articles d’actualité</strong> et 5 indications prédites.
+<strong>Cabotegravir</strong> compte actuellement <strong>2 articles d’actualité</strong> et 5 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Cette page associe les indications prédites par l’IA pour Cabotegravir aux de
 <p><a href="{{ '/drugs/cabotegravir/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (1)
+## Actualités associées (2)
+
+### [Maladie rare du foie : l’espoir renaît avec le feu vert européen pour le Yorlivi contre la cholangite sclérosante](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPZWFyalZ5NVJOMFU0czNxazZTM3RFRVpXRlFkaWlSTXZqdXY5eEI2RzJhUWhBN0VOQlBMcjhZeUNXUjBYWFVXOVdHdmNTRmdNTmhRQUNGRUFxZkxmNG0yM3NKRFJQMTk5eG92SWpLMlU3b2xCVlBET09OcVM2eURHa1hqZHk2SVVzUkZOYUkzdUNNTldyRHhmTUJzSENXcUhMVXBDOHE2ZWV1bUt3SGpMR3o1cng5VjlSd1hnM1dXMGpEUFJiYmpsQ1dIWG4zamItblBSSk5NUXIyX0prYUpXdnNoWmg1QjlZd3lRTC14T1FhLXlPZDJr?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Cholangite sclérosante</span>
+
+<span class="news-basis">Lien: “Cholangite sclérosante” → indication prédite «&nbsp;Cholangite sclérosante (sclerosing cholangitis)&nbsp;» (L5)</span>
+
+Source: [Doctissimo](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPZWFyalZ5NVJOMFU0czNxazZTM3RFRVpXRlFkaWlSTXZqdXY5eEI2RzJhUWhBN0VOQlBMcjhZeUNXUjBYWFVXOVdHdmNTRmdNTmhRQUNGRUFxZkxmNG0yM3NKRFJQMTk5eG92SWpLMlU3b2xCVlBET09OcVM2eURHa1hqZHk2SVVzUkZOYUkzdUNNTldyRHhmTUJzSENXcUhMVXBDOHE2ZWV1bUt3SGpMR3o1cng5VjlSd1hnM1dXMGpEUFJiYmpsQ1dIWG4zamItblBSSk5NUXIyX0prYUpXdnNoWmg1QjlZd3lRTC14T1FhLXlPZDJr?oc=5)
+
+---
 
 ### [Bronchite ou Covid : différences et symptômes](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1jNGVRYXJFWWNSQUF1OEJZM21TQ21ocUJEWV9vZGlyY2ZEcERONm13cVI4S3pNN0ZtM1VoejFzUWV1UkQxWi1WWFI3cU9nNUd1S0ZBQQ?oc=5)
 

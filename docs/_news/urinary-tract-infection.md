@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur infection urinaire (urinary tract infection)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur infection urinaire (urinary tract infection). 3 articles, 3 médicaments associés."
+description: "Actualités santé sur infection urinaire (urinary tract infection). 4 articles, 3 médicaments associés."
 permalink: /news/urinary-tract-infection/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # Actualités sur infection urinaire (urinary tract infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent infection urinaire (urinary tract infection) ?">
-<strong>infection urinaire (urinary tract infection)</strong> compte actuellement <strong>3 articles d’actualité</strong> et 3 médicaments associés.
+<strong>infection urinaire (urinary tract infection)</strong> compte actuellement <strong>4 articles d’actualité</strong> et 3 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;infection uri
 </ul>
 </div>
 
-## Actualités associées (3)
+## Actualités associées (4)
+
+### [Au secours, j'ai une infection urinaire ! - Marie Claire](https://news.google.com/rss/articles/CBMizgFBVV95cUxOVHJxdUs4dmFQcnBxY2FRbjhSY21FSUtDZWc0bVJ5cWVOTUtsYk1yRU5HeUtYdWJWVkRDUDZxSmxXNWNITWtBNklaR1JsWWU1REt6cEVYUlRzU1pfckQtdUN0Mk1uRm5wVl9UMVNqdmZ4UVhOUnB1bm54UDNfOFdLQ182R0huQ2NhcDU0ZmRHbVdHa0g4SlRrTmtlRkNaMzZyNElUdGtKNTBkSkdYTGt3QWxrWmNmQnJkVl9aRTNLejQ2NWpPVEVvbFBudWJiZw?oc=5)
+
+2026-12-15
+
+Source: [Marie Claire](https://news.google.com/rss/articles/CBMizgFBVV95cUxOVHJxdUs4dmFQcnBxY2FRbjhSY21FSUtDZWc0bVJ5cWVOTUtsYk1yRU5HeUtYdWJWVkRDUDZxSmxXNWNITWtBNklaR1JsWWU1REt6cEVYUlRzU1pfckQtdUN0Mk1uRm5wVl9UMVNqdmZ4UVhOUnB1bm54UDNfOFdLQ182R0huQ2NhcDU0ZmRHbVdHa0g4SlRrTmtlRkNaMzZyNElUdGtKNTBkSkdYTGt3QWxrWmNmQnJkVl9aRTNLejQ2NWpPVEVvbFBudWJiZw?oc=5)
+
+---
 
 ### [Effets secondaires après une cystoscopie : que faire si une infection urinaire est diagnostiquée - Hassan KOHEN](https://news.google.com/rss/articles/CBMijgFBVV95cUxPcjVEWEs5c2hFbWc5cFVKNjM3X2lCa09vY2twX1htaDdPM3FqY0ZHVEJIN1ZIbE1kTkV0clVpRmIxblNqc2Q4TVU0TEU3YzlVaUMzMWFva3RBbWF5Q0F4dkNnX09xRzF0QzJDNWR5SVpfcUdqcjRvUnByZkxSMzUxNm5TNDFoY0ZBQ3pnZVl3?oc=5)
 

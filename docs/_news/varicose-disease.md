@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur varices (varicose disease)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur varices (varicose disease). 1 articles, 1 médicaments associés."
+description: "Actualités santé sur varices (varicose disease). 2 articles, 1 médicaments associés."
 permalink: /news/varicose-disease/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-18
 ---
 
 # Actualités sur varices (varicose disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent varices (varicose disease) ?">
-<strong>varices (varicose disease)</strong> compte actuellement <strong>1 articles d’actualité</strong> et 1 médicaments associés.
+<strong>varices (varicose disease)</strong> compte actuellement <strong>2 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;varices&nbsp;
 </ul>
 </div>
 
-## Actualités associées (1)
+## Actualités associées (2)
+
+### [Cirrhose : nouvelles recommandations pour la prise en charge des varices](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPN1lpa3YyQkY4bU4zSGNMbk1MVTZaU0pJcWlScVRNY3FQd0d6ZXljVERYYlVZVXZXNjdWajVOUW9xY1E5VU8yWFFVZmZIbU9mZXV4SmYwdEJINlJNTDJuZkhURVhsbWdWdUZMLTR6VU81Yk15bHg1Ql9SRGQ1TE9MZnNLMWM3WlpfR29FUGtQVFUyaXZSbEFCUGE3NkZfR3c1MHhtZlRKVm0?oc=5)
+
+2026-12-18
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPN1lpa3YyQkY4bU4zSGNMbk1MVTZaU0pJcWlScVRNY3FQd0d6ZXljVERYYlVZVXZXNjdWajVOUW9xY1E5VU8yWFFVZmZIbU9mZXV4SmYwdEJINlJNTDJuZkhURVhsbWdWdUZMLTR6VU81Yk15bHg1Ql9SRGQ1TE9MZnNLMWM3WlpfR29FUGtQVFUyaXZSbEFCUGE3NkZfR3c1MHhtZlRKVm0?oc=5)
+
+---
 
 ### [Un nouveau traitement révolutionnaire contre les varices est proposé à l'Hôpital privé Pays de Savoie - Le Faucigny](https://news.google.com/rss/articles/CBMi0gFBVV95cUxORzVUOVZNSzZYMnZDQW5xYVk2NXctT256cE42Vk91TFNpNnVCYzJPRl9HT1BkREZtWVpWVW9tcUtMbjFxVEhJSmRPSUw0Vl8yUVJoM0hrSVduUlJPaW9sVHMtOVZyVERhRnc2YnFicE5tdXRDbEItajFNaUItM1FISXF5MFRlSjhBQjI3Q3pINEl1ek5odEZuRTRHOExZemt0aVd1NHRpTDFyb3R2eXE5SDlxVHN2THJzWEhmeVljY3hVcUI4VmxJRHRBWTZFNE1JRmc?oc=5)
 

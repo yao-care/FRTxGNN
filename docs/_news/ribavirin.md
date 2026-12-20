@@ -1,16 +1,100 @@
 ---
-layout: id_redirect
-permalink: /news/ribavirin/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Actualités sur Ribavirin"
+parent: Actualités santé
 nav_exclude: true
+description: "Actualités santé concernant Ribavirin. 9 indications prédites."
+permalink: /news/ribavirin/
+last_modified_at: 2026-12-19
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/ribavirin/">
-<meta http-equiv="refresh" content="0; url=/drugs/ribavirin/">
-<script>location="/drugs/ribavirin/"</script>
-<a href="/drugs/ribavirin/">/drugs/ribavirin/</a>
-</html>
+
+# Actualités sur Ribavirin
+
+[← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Quelles actualités concernent Ribavirin ?">
+<strong>Ribavirin</strong> compte actuellement <strong>1 articles d’actualité</strong> et 9 indications prédites.
+</p>
+
+<div class="key-takeaway">
+Cette page associe les indications prédites par l’IA pour Ribavirin aux dernières actualités santé. Les indications surlignées en orange ont fait l’objet d’une couverture médiatique récente.
+</div>
+
+<div class="drug-info-card">
+<strong>Informations sur le médicament</strong>
+<ul>
+<li><strong>Niveau de preuve</strong>: L2</li>
+<li><strong>Indications prédites (9)</strong>:<ul>
+<li>Infection chronique par le virus de l'hépatite B (chronic hepatitis B virus infection)</li>
+<li>hepatoportal sclerosis</li>
+<li>early-onset familial noncirrhotic portal hypertension</li>
+<li>hepatopulmonary syndrome</li>
+<li>primitive portal vein thrombosis</li>
+<li>porphyrie hépatique (hepatic porphyria)</li>
+<li>IgG4-related pachymeningitis</li>
+<li>IgG4-related aortitis</li>
+<li>IgG4-related mediastinitis</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/ribavirin/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
+</div>
+
+## Actualités associées (1)
+
+### [Le bepirovirsen, une révolution dans le traitement de l’hépatite B chronique ? - ANRS Maladies infectieuses émergentes](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbDM3ZUxXb2JMUWZsOHBWR0JITGhqRTU4ajdiYmtCc2VvN3k0a2RzcTBua3JQUkJTYWZUTlNKR1BQQ2Q2V1E4NFVYUFZhTk00MHJEWm5DMTNEb1NwNHRrX3JpakJvVDJocXY1cFpEVVdhZlYwcXlXcG05eGFBamE3UnFvVmxNd3ptMzc4?oc=5)
+
+2026-12-15 <span class="news-indication-tag">hépatite B</span> <span class="news-indication-tag">hépatite B chronique</span>
+
+<span class="news-basis">Lien: “hépatite B chronique” → indication prédite «&nbsp;Infection chronique par le virus de l'hépatite B (chronic hepatitis B virus infection)&nbsp;» (L2)</span>
+
+Source: [ANRS Maladies infectieuses émergentes](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbDM3ZUxXb2JMUWZsOHBWR0JITGhqRTU4ajdiYmtCc2VvN3k0a2RzcTBua3JQUkJTYWZUTlNKR1BQQ2Q2V1E4NFVYUFZhTk00MHJEWm5DMTNEb1NwNHRrX3JpakJvVDJocXY1cFpEVVdhZlYwcXlXcG05eGFBamE3UnFvVmxNd3ptMzc4?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Avertissement</strong>: Les actualités de cette page sont collectées automatiquement et servent uniquement de référence pour la recherche ; elles ne constituent pas un avis médical.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

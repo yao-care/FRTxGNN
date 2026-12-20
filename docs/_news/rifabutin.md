@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Rifabutin. 10 indications prédites."
 permalink: /news/rifabutin/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-20
 ---
 
 # Actualités sur Rifabutin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Rifabutin ?">
-<strong>Rifabutin</strong> compte actuellement <strong>4 articles d’actualité</strong> et 10 indications prédites.
+<strong>Rifabutin</strong> compte actuellement <strong>8 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,47 @@ Cette page associe les indications prédites par l’IA pour Rifabutin aux derni
 <p><a href="{{ '/drugs/rifabutin/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (4)
+## Actualités associées (8)
+
+### [Mohammed Al-Madani a perdu 40 kg et contracté la lèpre en prison - CAPJPO EuroPalestine](https://news.google.com/rss/articles/CBMipAFBVV95cUxNYzJrOTAyNU1EVGVQN3FSVjZXMmZpa2lGTGRnb0RwbmZ4SjUtMHYzTHV0SWp3REVpdXdMS2dlVTVNU1cyWWFQV21LV2lqRkVvZzREdWlROXBVbXJKbG1sTnQwcEZlV1JIS3ROWHZIa211UnRaTHd0Q3RkRll3ZmxJb0YyWVkxb09DcVZYbVVMOHhSSlZBSjAtdENHZUJJb3IydFdnRA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Lèpre</span>
+
+<span class="news-basis">Lien: “Lèpre” → indication prédite «&nbsp;Lèpre (leprosy)&nbsp;» (L5)</span>
+
+Source: [CAPJPO EuroPalestine](https://news.google.com/rss/articles/CBMipAFBVV95cUxNYzJrOTAyNU1EVGVQN3FSVjZXMmZpa2lGTGRnb0RwbmZ4SjUtMHYzTHV0SWp3REVpdXdMS2dlVTVNU1cyWWFQV21LV2lqRkVvZzREdWlROXBVbXJKbG1sTnQwcEZlV1JIS3ROWHZIa211UnRaTHd0Q3RkRll3ZmxJb0YyWVkxb09DcVZYbVVMOHhSSlZBSjAtdENHZUJJb3IydFdnRA?oc=5)
+
+---
+
+### [Maladie rare du foie : l’espoir renaît avec le feu vert européen pour le Yorlivi contre la cholangite sclérosante](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPZWFyalZ5NVJOMFU0czNxazZTM3RFRVpXRlFkaWlSTXZqdXY5eEI2RzJhUWhBN0VOQlBMcjhZeUNXUjBYWFVXOVdHdmNTRmdNTmhRQUNGRUFxZkxmNG0yM3NKRFJQMTk5eG92SWpLMlU3b2xCVlBET09OcVM2eURHa1hqZHk2SVVzUkZOYUkzdUNNTldyRHhmTUJzSENXcUhMVXBDOHE2ZWV1bUt3SGpMR3o1cng5VjlSd1hnM1dXMGpEUFJiYmpsQ1dIWG4zamItblBSSk5NUXIyX0prYUpXdnNoWmg1QjlZd3lRTC14T1FhLXlPZDJr?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Cholangite sclérosante</span>
+
+<span class="news-basis">Lien: “Cholangite sclérosante” → indication prédite «&nbsp;Cholangite sclérosante (sclerosing cholangitis)&nbsp;» (L5)</span>
+
+Source: [Doctissimo](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPZWFyalZ5NVJOMFU0czNxazZTM3RFRVpXRlFkaWlSTXZqdXY5eEI2RzJhUWhBN0VOQlBMcjhZeUNXUjBYWFVXOVdHdmNTRmdNTmhRQUNGRUFxZkxmNG0yM3NKRFJQMTk5eG92SWpLMlU3b2xCVlBET09OcVM2eURHa1hqZHk2SVVzUkZOYUkzdUNNTldyRHhmTUJzSENXcUhMVXBDOHE2ZWV1bUt3SGpMR3o1cng5VjlSd1hnM1dXMGpEUFJiYmpsQ1dIWG4zamItblBSSk5NUXIyX0prYUpXdnNoWmg1QjlZd3lRTC14T1FhLXlPZDJr?oc=5)
+
+---
+
+### [Chroniqueuse sportive Évelyne Audet | 17 heures à l’urgence pour une conjonctivite - 107.7 Estrie](https://news.google.com/rss/articles/CBMihgFBVV95cUxQVWRGZmhaVmxxOEx4NDVDQjRlWVhiN2JuRmJ5RWV3SXBpZzZNWHNrS2lobUdEVldVMHQyNExORkJrRExYY09ONmhVQVhkYnlUNk1ONGZPdXNmS0paamoxNk1hM3U5c0xhU01qR2pRMXJxR3FoeExkTmhUcmpiS0hhU1ZoaTJJdw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Conjonctivite</span>
+
+<span class="news-basis">Lien: “Conjonctivite” → indication prédite «&nbsp;Conjonctivite (conjunctivitis)&nbsp;» (L5)</span>
+
+Source: [107.7 Estrie](https://news.google.com/rss/articles/CBMihgFBVV95cUxQVWRGZmhaVmxxOEx4NDVDQjRlWVhiN2JuRmJ5RWV3SXBpZzZNWHNrS2lobUdEVldVMHQyNExORkJrRExYY09ONmhVQVhkYnlUNk1ONGZPdXNmS0paamoxNk1hM3U5c0xhU01qR2pRMXJxR3FoeExkTmhUcmpiS0hhU1ZoaTJJdw?oc=5)
+
+---
+
+### [L'animatrice Evelyne Audet fait un cri du coeur après avoir passé 17 heures à l’urgence pour une conjonctivite - Petit Petit Gamin](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZ2k0MnNtem9fSHJDZmNRSm0xRTZ5Y3FMUVRraG92b1luWk5kTnNQQV90XzNSdE43V1piMk8zcWhCQjJnY2ZXNGhTaFIxMmlVZU14UHZZUDdGRFo5VTJyOXhCbUZZTUVna1R1UnpXYnU0SjB1TzhvYXY4bXR0WnE1LUltT0xBRHlRWjA2eTZxVEFqWjZLR3pBVjZZdXVqQ05qNmZEVnZvR3hna2xGTlEwWm9jQTNNaGpySGs1a2pQR2otb2ZaOF9hVGZfSUtSaXNDYi1hLTlSY3dTUzZmV290ZkZVQ3c4SFE?oc=5)
+
+2026-12-12 <span class="news-indication-tag">Conjonctivite</span>
+
+<span class="news-basis">Lien: “Conjonctivite” → indication prédite «&nbsp;Conjonctivite (conjunctivitis)&nbsp;» (L5)</span>
+
+Source: [Petit Petit Gamin](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZ2k0MnNtem9fSHJDZmNRSm0xRTZ5Y3FMUVRraG92b1luWk5kTnNQQV90XzNSdE43V1piMk8zcWhCQjJnY2ZXNGhTaFIxMmlVZU14UHZZUDdGRFo5VTJyOXhCbUZZTUVna1R1UnpXYnU0SjB1TzhvYXY4bXR0WnE1LUltT0xBRHlRWjA2eTZxVEFqWjZLR3pBVjZZdXVqQ05qNmZEVnZvR3hna2xGTlEwWm9jQTNNaGpySGs1a2pQR2otb2ZaOF9hVGZfSUtSaXNDYi1hLTlSY3dTUzZmV290ZkZVQ3c4SFE?oc=5)
+
+---
 
 ### [Ne vous laissez pas aller à la complaisance face à la lèpre, même si le nombre de nouveaux cas a fortement diminué.](https://news.google.com/rss/articles/CBMiigFBVV95cUxOSFpBNzFTVFBOeTlGZ2p6QWZiNWRUQXE3dHE3bUY5NDJkWEY0R1hJbHJHc3pKNk1mNG9nUHpESlE3Q21GVUkwQmVZUXZYZDBabHIxX2g0c21zQUNUQTE3bFBpVy1yUmRsNkM1TGlJemh0TXNxU1MxZURpUVpLTzZPYWltb2J1UElHUVE?oc=5)
 

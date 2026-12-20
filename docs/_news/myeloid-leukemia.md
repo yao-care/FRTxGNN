@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur Leucémie myéloïde (myeloid leukemia)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur Leucémie myéloïde (myeloid leukemia). 1 articles, 10 médicaments associés."
+description: "Actualités santé sur Leucémie myéloïde (myeloid leukemia). 2 articles, 10 médicaments associés."
 permalink: /news/myeloid-leukemia/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-20
 ---
 
 # Actualités sur Leucémie myéloïde (myeloid leukemia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Leucémie myéloïde (myeloid leukemia) ?">
-<strong>Leucémie myéloïde (myeloid leukemia)</strong> compte actuellement <strong>1 articles d’actualité</strong> et 10 médicaments associés.
+<strong>Leucémie myéloïde (myeloid leukemia)</strong> compte actuellement <strong>2 articles d’actualité</strong> et 10 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;Leucémie my�
 </ul>
 </div>
 
-## Actualités associées (1)
+## Actualités associées (2)
+
+### [Oryzon monte de 4,9 % en Bourse après avoir présenté des données d’iadademstat pour la leucémie myéloïde](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPalRtdnNxcnpQNElRdzJ4a3laTGtOUDVlM0FDVEdNcTlnMG4xZElPRE9Fb2FHOWJLUW1wRUU3cjJ0a0JOai1XSWxGTWVuRHhLUEtMUzRBNU1ZN2dmM2E4QzNDWXJwb2tCSl9TZUlORVpBNDQ3blhTczMyaE1zSHVRaUVHYXpZSm5fa3ZiQlJPNTU3S1dlandTUFpyQjB4UDJzMkk1bWEwbHNud1p2T1VNZ195djBYeXlBd05YMlBRVlJrVDlDMmpXRHFmMmpvY3Q0dGRpYWItSdIB3AFBVV95cUxNc25waEhrNjNsRW1VT0VwNjR0VTRtVU1SV0Y1Wjk4T0ZYY2ZycEtFQlNTVzlkdl9qVkc3QlRQT09iS056VVFHNUQzME5jQ3FibnlCSTBqVzFaOW8wV1llbFpOR0tvbDBWZFZjN0o2Yms3akw1dFJ4SnpKLVk1dG1jODZISGhwcnlyWG5qa29Rd0pFbGZfVV9UMzFyeGVhYU1GM1Nmb2VjcHE5SWJqUTVpZ2RUUzZjeTl0QV9Vbkl6M0JoZk81QWFiMlRkLWVsMlhONDZ4LVVDVnEyNUVN?oc=5)
+
+2026-12-14
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPalRtdnNxcnpQNElRdzJ4a3laTGtOUDVlM0FDVEdNcTlnMG4xZElPRE9Fb2FHOWJLUW1wRUU3cjJ0a0JOai1XSWxGTWVuRHhLUEtMUzRBNU1ZN2dmM2E4QzNDWXJwb2tCSl9TZUlORVpBNDQ3blhTczMyaE1zSHVRaUVHYXpZSm5fa3ZiQlJPNTU3S1dlandTUFpyQjB4UDJzMkk1bWEwbHNud1p2T1VNZ195djBYeXlBd05YMlBRVlJrVDlDMmpXRHFmMmpvY3Q0dGRpYWItSdIB3AFBVV95cUxNc25waEhrNjNsRW1VT0VwNjR0VTRtVU1SV0Y1Wjk4T0ZYY2ZycEtFQlNTVzlkdl9qVkc3QlRQT09iS056VVFHNUQzME5jQ3FibnlCSTBqVzFaOW8wV1llbFpOR0tvbDBWZFZjN0o2Yms3akw1dFJ4SnpKLVk1dG1jODZISGhwcnlyWG5qa29Rd0pFbGZfVV9UMzFyeGVhYU1GM1Nmb2VjcHE5SWJqUTVpZ2RUUzZjeTl0QV9Vbkl6M0JoZk81QWFiMlRkLWVsMlhONDZ4LVVDVnEyNUVN?oc=5)
+
+---
 
 ### [Impulser le traitement dès le début, défi clé dans la leucémie myéloïde chronique](https://news.google.com/rss/articles/CBMitgFBVV95cUxQck8xbDJiNEczQXBwVWxhUmU2VjFtcE5HVnFHcVQ0enppZVZtTDczTUNIbi1CNzVORlJLeTRaa0hYVWlSRXI2Sm96OFZTYlBtZDl0ejVoTzRVdGNjNFZfY2dFcFQ5d1RSY2dsN3dpUnlXU3N5MlFQX1U5LUZoSUlGQ2pUanFZRncxMFQ5Q1dkbTVFa3lRdTNISGgzMmV3Yzd0Y2Fqc0pPLXM5NVBXT1JPT2NSSmpSd9IBuwFBVV95cUxNbWhPeVdTdFBvZThuVVAzWWVaUDB3bjZfT3dRUC1kUkxYZE83bDhqSnp5RlE1WHRmWmh4OUR1N1JNZ2szbkJKM2xWRFJUczZpcGF3dEc5djJSb1gyVUFWR1JfcEZvbXlLakIxc2JyREQyRzJtU3k5Um1ETW1vZ0ViRGpvWlZBcGc1TXk2UlRwS1N1bnVVT09Vd3F2S00xMF9NWTNfSGZPTUNfMWtZekFJSXhSQnAwRGRhbk5F?oc=5)
 

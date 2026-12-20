@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Ropinirole. 10 indications prédites."
 permalink: /news/ropinirole/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-17
 ---
 
 # Actualités sur Ropinirole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Ropinirole ?">
-<strong>Ropinirole</strong> compte actuellement <strong>19 articles d’actualité</strong> et 10 indications prédites.
+<strong>Ropinirole</strong> compte actuellement <strong>23 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,47 @@ Cette page associe les indications prédites par l’IA pour Ropinirole aux dern
 <p><a href="{{ '/drugs/ropinirole/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (19)
+## Actualités associées (23)
+
+### ["Une schizophrénie de l'État": le carburant E85 permet d'économiser jusqu'à 942 euros par an mais la France voudrait l'écarter après 2035](https://news.google.com/rss/articles/CBMiswJBVV95cUxQQklpY2tSUS1nVU9YNFZGaGJGUmFtUnUxdDhnaGxjYndjTl9GRHJKNlFVX05GcnRyMFZxZWx2Y3dqbkVKdlVlNkE2REg3MlMxV1otLWhYYTFwY2FWUkhpQXNEOVJtT0tpNGhJNkQwU3pQU0V5ZGlsSHZrRUx4dEdWWnlCQ3RVWE96T2ZnWWZoRXlpSUIxTnBxRjlPZ3FwTGhJREIyOEhJWHNwR1JjUnl4MVU1bzhzUmE3Y0tjeHhzVmpid2txa25PSGZuZTNEVFhKSTJiaWpUMjB1NjJoWHlWNmRiSlVBWjJpUko2VXJjaVVLLVh3ZEd5OHBCbEN0Q2U0djJlX1VzRHVwU2VhTFdKX0UxYjFKckxDUVR4bG5UTUJyT2RTSW03RTRNTDVFS2lIZXBz?oc=5)
+
+2026-12-17 <span class="news-indication-tag">schizophrénie</span>
+
+<span class="news-basis">Lien: “schizophrénie” → indication prédite «&nbsp;schizophrenia&nbsp;» (L5)</span>
+
+Source: [BFM](https://news.google.com/rss/articles/CBMiswJBVV95cUxQQklpY2tSUS1nVU9YNFZGaGJGUmFtUnUxdDhnaGxjYndjTl9GRHJKNlFVX05GcnRyMFZxZWx2Y3dqbkVKdlVlNkE2REg3MlMxV1otLWhYYTFwY2FWUkhpQXNEOVJtT0tpNGhJNkQwU3pQU0V5ZGlsSHZrRUx4dEdWWnlCQ3RVWE96T2ZnWWZoRXlpSUIxTnBxRjlPZ3FwTGhJREIyOEhJWHNwR1JjUnl4MVU1bzhzUmE3Y0tjeHhzVmpid2txa25PSGZuZTNEVFhKSTJiaWpUMjB1NjJoWHlWNmRiSlVBWjJpUko2VXJjaVVLLVh3ZEd5OHBCbEN0Q2U0djJlX1VzRHVwU2VhTFdKX0UxYjFKckxDUVR4bG5UTUJyT2RTSW03RTRNTDVFS2lIZXBz?oc=5)
+
+---
+
+### [TDAH et Alzheimer : ces médicaments sur une liste noire](https://news.google.com/rss/articles/CBMinwFBVV95cUxPMUloeFpxak0wdkR5akluMFJQQWd2X2NyUWcwdnRjdzJoMFVaU3NqU2dBdUV2SXYtbHFRWWpMalphTjdnSlBtTkw4Z2dOUTJFMmJsbVY2MGVyMzRiRmo2aWExeS1US2Q3ZEVYM2k4OFFXa1I5ZnhFT0prMkdhM25wUHU2UU44UGw5dks4UlpHanQwM0RPVDduN1NxLXd1cjA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L3)</span>
+
+Source: [Handicap.fr](https://news.google.com/rss/articles/CBMinwFBVV95cUxPMUloeFpxak0wdkR5akluMFJQQWd2X2NyUWcwdnRjdzJoMFVaU3NqU2dBdUV2SXYtbHFRWWpMalphTjdnSlBtTkw4Z2dOUTJFMmJsbVY2MGVyMzRiRmo2aWExeS1US2Q3ZEVYM2k4OFFXa1I5ZnhFT0prMkdhM25wUHU2UU44UGw5dks4UlpHanQwM0RPVDduN1NxLXd1cjA?oc=5)
+
+---
+
+### [8 idées reçues sur la schizophrénie - Marie Claire](https://news.google.com/rss/articles/CBMirwFBVV95cUxQX29QdU5VNlh4anJrSWFOcGhmWlBBbndCNHhhS2NmRWtkbFVFU3VYakR0dmxWWGpuYnhlVDIyTVhQZUtLWXZVeExpcWhiRXA2cFE2QzJxNE9KSVhGNUlwazZCOXphYWxXZG84SjIzbVIyNTJxUEo3dVkzeDAyeFZyZm4tS21oTUpMQmJNWFk1LVZfT01ONVlUaGpleHZqcFBxNHlJRGpQd21BcHFGVjJB?oc=5)
+
+2026-12-15 <span class="news-indication-tag">schizophrénie</span>
+
+<span class="news-basis">Lien: “schizophrénie” → indication prédite «&nbsp;schizophrenia&nbsp;» (L5)</span>
+
+Source: [Marie Claire](https://news.google.com/rss/articles/CBMirwFBVV95cUxQX29QdU5VNlh4anJrSWFOcGhmWlBBbndCNHhhS2NmRWtkbFVFU3VYakR0dmxWWGpuYnhlVDIyTVhQZUtLWXZVeExpcWhiRXA2cFE2QzJxNE9KSVhGNUlwazZCOXphYWxXZG84SjIzbVIyNTJxUEo3dVkzeDAyeFZyZm4tS21oTUpMQmJNWFk1LVZfT01ONVlUaGpleHZqcFBxNHlJRGpQd21BcHFGVjJB?oc=5)
+
+---
+
+### [Tolérance des apparences et schizophrénie du quotidien](https://news.google.com/rss/articles/CBMijwFBVV95cUxQRFZoMHcwVmk1V0FudlFzX01nckFYVEl5aUhxZWotSnB6dVB0emRPRnVrUGFNMmkySjZWVjh0SkNDRDFiVU5Yd05wSkFWREJ1QmpuNmVmQzZ6ZTlrVTYtcjh1U1pYOVdjUFNXT2wycWxweThXTGZ5dEFGcmJDbGhTZlpIVkM5c01VR1Z2SlBfTQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">schizophrénie</span>
+
+<span class="news-basis">Lien: “schizophrénie” → indication prédite «&nbsp;schizophrenia&nbsp;» (L5)</span>
+
+Source: [Medias24](https://news.google.com/rss/articles/CBMijwFBVV95cUxQRFZoMHcwVmk1V0FudlFzX01nckFYVEl5aUhxZWotSnB6dVB0emRPRnVrUGFNMmkySjZWVjh0SkNDRDFiVU5Yd05wSkFWREJ1QmpuNmVmQzZ6ZTlrVTYtcjh1U1pYOVdjUFNXT2wycWxweThXTGZ5dEFGcmJDbGhTZlpIVkM5c01VR1Z2SlBfTQ?oc=5)
+
+---
 
 ### [Smecta, Toplexil, traitements contre Alzheimer ou le TDAH : plus d’une centaine de médicaments à éviter selon la revue « Prescrire » - Sud Ouest](https://news.google.com/rss/articles/CBMiiwJBVV95cUxPVmxtNHB3Z0hUUGdBWkpsSUJ1Q2JGc3oxa0dOaHZWODQ0RGJ2ZTJJQkhUNnNfRk9vb3VxSGRzb1RUOFktVDYzSkZUS2QtOEc5cUFMVEtJdEg5OEFYUjdkdHNSU1hRM29fQ3FFT2hOY2swUG92YnlIeGZ1M2NMN1hxV2NXeXBzekNsUW9Pc3BpQkhxeTNaYjdUeDBQR2pvY1VPN3VaTVVJWXNmUHdmNl9laV82QzhtZUlOei1jQTZHM1Zzd295QUhJLUlqTkdaa05SWU56cUx1Z2ZjOGpSNDVJUDgxMzhBMGZaQnc5MWRqbThKcFE2NTI1Q3ZkNlNYbHF2WUxXVjNjZ1laOVk?oc=5)
 

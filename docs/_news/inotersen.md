@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Inotersen. 10 indications prédites."
 permalink: /news/inotersen/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-18
 ---
 
 # Actualités sur Inotersen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Inotersen ?">
-<strong>Inotersen</strong> compte actuellement <strong>23 articles d’actualité</strong> et 10 indications prédites.
+<strong>Inotersen</strong> compte actuellement <strong>36 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,147 @@ Cette page associe les indications prédites par l’IA pour Inotersen aux derni
 <p><a href="{{ '/drugs/inotersen/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (23)
+## Actualités associées (36)
+
+### [Infections nosocomiales au CHU de Nantes : un troisième cas de méningite déclaré chez un nouveau-né, la direction aux abonnés absents](https://news.google.com/rss/articles/CBMiqAJBVV95cUxNTUI5cFh0ZGhKOHhGV256RlNuLWtFYl9TOXZBYVdyTVZmSVBUNUpRUGdEN3E1aFhhcHphWFVlZ1JpbUp2SWYzSmpQbkJFR0s4djhmYWRmM21XSmFiRUIzNXd2bmVEeGQ5TlBUWFBGYUl0SDVhSjJHeVFDYzFJeHRfdU5fX3pvVE9EY3pISFB3Sk5JdV9ERXFabEh5a08zSTBBTUo4M2I0VEZqdXRiYUxaSlRyM0JpOUhxX3BRbzRxRkZaUXdOOE9Td2NnclhQVWlNU3M3UUpVTTZ2aEdSZ3Y5dmFoTlBobXV3VncwQWFMZ1Z2VkVXbE5sOEpEWWpkUTdjMlN2bmNpNXZCTW1KMFNCemhJMmoxLWV2dnJ3NGludXZBdl9OMTU5TA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">méningite</span>
+
+<span class="news-basis">Lien: “méningite” → indication prédite «&nbsp;infectious meningitis&nbsp;» (L5)</span>
+
+Source: [Ouest-France](https://news.google.com/rss/articles/CBMiqAJBVV95cUxNTUI5cFh0ZGhKOHhGV256RlNuLWtFYl9TOXZBYVdyTVZmSVBUNUpRUGdEN3E1aFhhcHphWFVlZ1JpbUp2SWYzSmpQbkJFR0s4djhmYWRmM21XSmFiRUIzNXd2bmVEeGQ5TlBUWFBGYUl0SDVhSjJHeVFDYzFJeHRfdU5fX3pvVE9EY3pISFB3Sk5JdV9ERXFabEh5a08zSTBBTUo4M2I0VEZqdXRiYUxaSlRyM0JpOUhxX3BRbzRxRkZaUXdOOE9Td2NnclhQVWlNU3M3UUpVTTZ2aEdSZ3Y5dmFoTlBobXV3VncwQWFMZ1Z2VkVXbE5sOEpEWWpkUTdjMlN2bmNpNXZCTW1KMFNCemhJMmoxLWV2dnJ3NGludXZBdl9OMTU5TA?oc=5)
+
+---
+
+### [L'OMS met en garde contre la propagation de la méningite à Gaza, sur fond de pénurie d'équipements de laboratoire - وكالة سبأ](https://news.google.com/rss/articles/CBMiT0FVX3lxTE94c3R0cGZVUXJCSThSY09OMTY1V0w3ekgwN3NFUF9zNFpaaFRaTFV0R3F1enlMYnh5VFl0RV9yWU5DRVFhX1psX09HQ3haYVE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">méningite</span>
+
+<span class="news-basis">Lien: “méningite” → indication prédite «&nbsp;infectious meningitis&nbsp;» (L5)</span>
+
+Source: [وكالة سبأ](https://news.google.com/rss/articles/CBMiT0FVX3lxTE94c3R0cGZVUXJCSThSY09OMTY1V0w3ekgwN3NFUF9zNFpaaFRaTFV0R3F1enlMYnh5VFl0RV9yWU5DRVFhX1psX09HQ3haYVE?oc=5)
+
+---
+
+### [Un homme de 65 ans est atteint de méningite tuberculeuse ; les médecins mettent en garde contre les signes à ne pas ignorer.](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQkZGS0ctU25FUE5DT1RNanlnSExWME85OW5QOS1KVDVJWkgyQzFweW5zU0tTRTJCenJIYTEyUHp2UkJaNHgxR0ZlTlBHOFU4R3c4M3d4aFFiV0VXMVlEVDZhaTJaRmlUOThnTjdranh6bG1HR1AzcXZYdVhZVzZKaEhjaG56aXZlUWs3ZklCZkVpRENWZWpqaUpjS0lXRkphU21QbER6M2d1QQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">méningite</span>
+
+<span class="news-basis">Lien: “méningite” → indication prédite «&nbsp;infectious meningitis&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQkZGS0ctU25FUE5DT1RNanlnSExWME85OW5QOS1KVDVJWkgyQzFweW5zU0tTRTJCenJIYTEyUHp2UkJaNHgxR0ZlTlBHOFU4R3c4M3d4aFFiV0VXMVlEVDZhaTJaRmlUOThnTjdranh6bG1HR1AzcXZYdVhZVzZKaEhjaG56aXZlUWs3ZklCZkVpRENWZWpqaUpjS0lXRkphU21QbER6M2d1QQ?oc=5)
+
+---
+
+### [Protéger proactivement les enfants contre le risque de méningite à méningocoque.](https://news.google.com/rss/articles/CBMihgFBVV95cUxOLVJPaHpHMHFEYU92ZWdFb1RPSTBwX0JTNEpVVnJMdW5uSGQwX0U5YVB5VVZKdzMzcVh6THZtVTh3Y1RaRzNQOTd5clI5THpqMHhCMUt2cDZsUUlXZWpEQWZzU0p6UDl1REFlNjVaZXRUN3hDbV9uVnkyZU1MSXJZc2JyWUtpQQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">méningite</span> <span class="news-indication-tag">méningite à méningocoque</span>
+
+<span class="news-basis">Lien: “méningite” → indication prédite «&nbsp;infectious meningitis&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxOLVJPaHpHMHFEYU92ZWdFb1RPSTBwX0JTNEpVVnJMdW5uSGQwX0U5YVB5VVZKdzMzcVh6THZtVTh3Y1RaRzNQOTd5clI5THpqMHhCMUt2cDZsUUlXZWpEQWZzU0p6UDl1REFlNjVaZXRUN3hDbV9uVnkyZU1MSXJZc2JyWUtpQQ?oc=5)
+
+---
+
+### [Méningite : pourquoi la saison sèche est une période à risque](https://news.google.com/rss/articles/CBMihwFBVV95cUxPOEplTVRMSVFsdlpJT0t1Tl82SkxyeXJzSjFuWlQ3RExza09QZG1KSXhWN0hSMERqOVhuQ3dscGN6Y3lvYUdaSWFEZE9Jb0hVNmxiUm9ubG5pbjU2RXFrQUZzNUFoVkg1a3FVN05WWFVSRzM0Nnk5c24zaTFnS0FVTUx5YmZ5V28?oc=5)
+
+2026-12-15 <span class="news-indication-tag">méningite</span>
+
+<span class="news-basis">Lien: “méningite” → indication prédite «&nbsp;infectious meningitis&nbsp;» (L5)</span>
+
+Source: [Gnatepe](https://news.google.com/rss/articles/CBMihwFBVV95cUxPOEplTVRMSVFsdlpJT0t1Tl82SkxyeXJzSjFuWlQ3RExza09QZG1KSXhWN0hSMERqOVhuQ3dscGN6Y3lvYUdaSWFEZE9Jb0hVNmxiUm9ubG5pbjU2RXFrQUZzNUFoVkg1a3FVN05WWFVSRzM0Nnk5c24zaTFnS0FVTUx5YmZ5V28?oc=5)
+
+---
+
+### [Prenez des mesures proactives pour prévenir et protéger les enfants contre la méningite à méningocoque.](https://news.google.com/rss/articles/CBMinwFBVV95cUxNajZwNFkxb2FtRXZzVHFyX0JYZ0w0ejBNd1pJTTFCbEtjWVRTaHAtTjh2a1NlZk9QWFlpQmtQV2RLN3k4ZlRac0ZBd2Z2Qjg1cXBrTTZOM2xjLTdDR2dzN0JZUkNtUHk5MXF3Q01hZnlrOVNNNGN5R0Mtd0RSMHNUbWZmZlU0VjJvOElraG9FYzdtVUpEQUxRalFQWkFhME0?oc=5)
+
+2026-12-15 <span class="news-indication-tag">méningite</span> <span class="news-indication-tag">méningite à méningocoque</span>
+
+<span class="news-basis">Lien: “méningite” → indication prédite «&nbsp;infectious meningitis&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNajZwNFkxb2FtRXZzVHFyX0JYZ0w0ejBNd1pJTTFCbEtjWVRTaHAtTjh2a1NlZk9QWFlpQmtQV2RLN3k4ZlRac0ZBd2Z2Qjg1cXBrTTZOM2xjLTdDR2dzN0JZUkNtUHk5MXF3Q01hZnlrOVNNNGN5R0Mtd0RSMHNUbWZmZlU0VjJvOElraG9FYzdtVUpEQUxRalFQWkFhME0?oc=5)
+
+---
+
+### [Pourquoi les experts avertissent-ils que « même un seul cas de méningite à méningocoque est un cas de trop » ?](https://news.google.com/rss/articles/CBMimgFBVV95cUxQMklvVnRSakhIdHRXUXl6ZDN5SXJzYy1XQTkwSUtETjdRcFFUcTZ5SGs0UkpnOFpIVjJkZ0ZKa3JQSmFWZGJHTldfZmZjNUhOWk9QNmtPUGl5UF94dUFrZjBIWUxuZy1EcmdWUXNuaHBaUzBnaXdrY016Vzdvb1NoX3k5LW1UOTVQMEdQSFJGV0QzZlVGa3hjV2hB?oc=5)
+
+2026-12-15 <span class="news-indication-tag">méningite</span> <span class="news-indication-tag">méningite à méningocoque</span>
+
+<span class="news-basis">Lien: “méningite” → indication prédite «&nbsp;infectious meningitis&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxQMklvVnRSakhIdHRXUXl6ZDN5SXJzYy1XQTkwSUtETjdRcFFUcTZ5SGs0UkpnOFpIVjJkZ0ZKa3JQSmFWZGJHTldfZmZjNUhOWk9QNmtPUGl5UF94dUFrZjBIWUxuZy1EcmdWUXNuaHBaUzBnaXdrY016Vzdvb1NoX3k5LW1UOTVQMEdQSFJGV0QzZlVGa3hjV2hB?oc=5)
+
+---
+
+### [Méningite : les cours suspendus dans trois écoles de Kirkouk - Kurdistan TV](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9HMTZTTTdNSmNsVWZJR0MyNnBTOTAtbE5CRUZmczF0U1NBTUJqbVdzQnQ1TThNdUJoSzlZY28tVFdMdVNHUFY4UmR6czZVVEJsSmRxX0xBTlk5OGlrZXFPcXNoX2N0dw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">méningite</span>
+
+<span class="news-basis">Lien: “méningite” → indication prédite «&nbsp;infectious meningitis&nbsp;» (L5)</span>
+
+Source: [Kurdistan TV](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9HMTZTTTdNSmNsVWZJR0MyNnBTOTAtbE5CRUZmczF0U1NBTUJqbVdzQnQ1TThNdUJoSzlZY28tVFdMdVNHUFY4UmR6czZVVEJsSmRxX0xBTlk5OGlrZXFPcXNoX2N0dw?oc=5)
+
+---
+
+### [Plus de 400 personnes ayant été en contact avec un cas de méningite à méningocoque à Ca Mau seront bientôt libérées de la surveillance.](https://news.google.com/rss/articles/CBMingFBVV95cUxPbF9FbE9PTEJXZnRzYm5FZUVwTmZBUlk0TTVoeHJ1TzRKVzYtSlplVXc0QldfZW5YSm5iYWVPU0xvLUFzZmZKbkJyNmtHZXg3QndPZW8wMXMtZkQ4ekp6bXd4ZlR5dlV1eHV2WjNZXzhhZWs4dXU2RS1LS1QxZ19YNTlQNm5ScXF3X09uLUdobkhTUUlRTFhtWkx2WlVkQQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">méningite</span> <span class="news-indication-tag">méningite à méningocoque</span>
+
+<span class="news-basis">Lien: “méningite” → indication prédite «&nbsp;infectious meningitis&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPbF9FbE9PTEJXZnRzYm5FZUVwTmZBUlk0TTVoeHJ1TzRKVzYtSlplVXc0QldfZW5YSm5iYWVPU0xvLUFzZmZKbkJyNmtHZXg3QndPZW8wMXMtZkQ4ekp6bXd4ZlR5dlV1eHV2WjNZXzhhZWs4dXU2RS1LS1QxZ19YNTlQNm5ScXF3X09uLUdobkhTUUlRTFhtWkx2WlVkQQ?oc=5)
+
+---
+
+### [De la méningite au concours télévisé sur YouTube : l’improbable histoire de Tom Saettel, devenu footballeur professionnel par des chemins de traverse - Le Monde.fr](https://news.google.com/rss/articles/CBMirwJBVV95cUxPOGxKLVNhRkxrcHU3SG0xalRtSXctQXgySjktN002THNVRFQ4NlRWRGFMUTAyX3VsYzFHYnJnM21fNlEyd1EyWkt1cUxZcXR0SFJaanNzWU5Qa00yNGtDb0E2aEM1ZG9mRDlKYXl2YmVpYk9iWml0YTl3OXZtRnFTNWxoNi1fRmVZeUU2OEtEZS1QeENjdWZicnY4ZVV3clBWUXl0TGozMW03aDh5Z0NMS0dJRHlVSTNqWFN6RW5yYTdSSFREeVhOMUhmMWk2NEhOSDdjS05KN09wRnVJVF83MElfdUJyNlJNbUJXbDdTRkpGWEVJLXRMTDA5eDRHb2hZMWVEX1FiYUJzSWpUM0EwZzFILWdGSFV4dlNtaTI0aFVpSUVsN1hreXJUWjFGa2s?oc=5)
+
+2026-12-12 <span class="news-indication-tag">méningite</span>
+
+<span class="news-basis">Lien: “méningite” → indication prédite «&nbsp;infectious meningitis&nbsp;» (L5)</span>
+
+Source: [Le Monde.fr](https://news.google.com/rss/articles/CBMirwJBVV95cUxPOGxKLVNhRkxrcHU3SG0xalRtSXctQXgySjktN002THNVRFQ4NlRWRGFMUTAyX3VsYzFHYnJnM21fNlEyd1EyWkt1cUxZcXR0SFJaanNzWU5Qa00yNGtDb0E2aEM1ZG9mRDlKYXl2YmVpYk9iWml0YTl3OXZtRnFTNWxoNi1fRmVZeUU2OEtEZS1QeENjdWZicnY4ZVV3clBWUXl0TGozMW03aDh5Z0NMS0dJRHlVSTNqWFN6RW5yYTdSSFREeVhOMUhmMWk2NEhOSDdjS05KN09wRnVJVF83MElfdUJyNlJNbUJXbDdTRkpGWEVJLXRMTDA5eDRHb2hZMWVEX1FiYUJzSWpUM0EwZzFILWdGSFV4dlNtaTI0aFVpSUVsN1hreXJUWjFGa2s?oc=5)
+
+---
+
+### [Lâm Đồng contrôle les cas de méningite à méningocoque dans la commune de Hiệp Thạnh](https://news.google.com/rss/articles/CBMingFBVV95cUxOVUNvVFZpaDlVa0Ita2d4cWlxV3JTVXhFMmVNMUd6NlRxbmxTZHlPdnAwWEpYamVDQzlZX1hSZlBTV1ZpWk9pcFd1Z2g2T01BODhqRXg1Q3RibEV6bGc5ekZtVlpoaVpTaXFnS2hwNFhMTGowTlNQelc0ZjR0RGhtSlF3NGhWN1p6NUtxVTBoaFdoZFNnZXFCcmRNTjNodw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">méningite</span> <span class="news-indication-tag">méningite à méningocoque</span>
+
+<span class="news-basis">Lien: “méningite” → indication prédite «&nbsp;infectious meningitis&nbsp;» (L5)</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxOVUNvVFZpaDlVa0Ita2d4cWlxV3JTVXhFMmVNMUd6NlRxbmxTZHlPdnAwWEpYamVDQzlZX1hSZlBTV1ZpWk9pcFd1Z2g2T01BODhqRXg1Q3RibEV6bGc5ekZtVlpoaVpTaXFnS2hwNFhMTGowTlNQelc0ZjR0RGhtSlF3NGhWN1p6NUtxVTBoaFdoZFNnZXFCcmRNTjNodw?oc=5)
+
+---
+
+### [Lam Dong : Les personnes ayant été en contact étroit avec un cas de méningite à méningocoque sont en bonne santé.](https://news.google.com/rss/articles/CBMirgFBVV95cUxQeTZ2YzVqeTdiTHBSUjhqTEhpN0NDLUVlLVFwdFVRNmRpbi1UYWhwZVk3MnYzdXgya05DY1hVSU1pRVBjYUtUV3RJTGtueU94TnMzNU9mbmRqTDFHREpYWjE1dUM5cFFOTUtjRWhEaWF3a3Y3QldiNDRZWGF6NlllVVluSlloNENPUUZzUks3UG9qdHJ6b2FLVU9lZ055dzIyR2d1bmZ4WXhyNjNUTnc?oc=5)
+
+2026-12-11 <span class="news-indication-tag">méningite</span> <span class="news-indication-tag">méningite à méningocoque</span>
+
+<span class="news-basis">Lien: “méningite” → indication prédite «&nbsp;infectious meningitis&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxQeTZ2YzVqeTdiTHBSUjhqTEhpN0NDLUVlLVFwdFVRNmRpbi1UYWhwZVk3MnYzdXgya05DY1hVSU1pRVBjYUtUV3RJTGtueU94TnMzNU9mbmRqTDFHREpYWjE1dUM5cFFOTUtjRWhEaWF3a3Y3QldiNDRZWGF6NlllVVluSlloNENPUUZzUks3UG9qdHJ6b2FLVU9lZ055dzIyR2d1bmZ4WXhyNjNUTnc?oc=5)
+
+---
+
+### [La province de Lam Dong met en œuvre d'urgence des mesures pour prévenir et contrôler la méningite à méningocoque.](https://news.google.com/rss/articles/CBMimwFBVV95cUxPWU5lNzdtTTVRY0pKYXB5RDZJQlZYenkyQ0ZrYkJXNnJPNjBHNnpVaWpZRlBXUkF0QV9YcHhUcks3cDMtQ2duNmQ5d2dCLWdPbVZWOE96YmU0NjhQbEU4bjktb1Z5Z3J2RDk1eFRsY2xZRG5fc3pka3MyMlMyQ1JmSEp2QzhDSHhwam9OZ2tVLWtVX0diS0k5N3Q1Yw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">méningite</span> <span class="news-indication-tag">méningite à méningocoque</span>
+
+<span class="news-basis">Lien: “méningite” → indication prédite «&nbsp;infectious meningitis&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxPWU5lNzdtTTVRY0pKYXB5RDZJQlZYenkyQ0ZrYkJXNnJPNjBHNnpVaWpZRlBXUkF0QV9YcHhUcks3cDMtQ2duNmQ5d2dCLWdPbVZWOE96YmU0NjhQbEU4bjktb1Z5Z3J2RDk1eFRsY2xZRG5fc3pka3MyMlMyQ1JmSEp2QzhDSHhwam9OZ2tVLWtVX0diS0k5N3Q1Yw?oc=5)
+
+---
+
+### [La province de Lam Dong a totalement maîtrisé l'épidémie de méningite à méningocoque.](https://news.google.com/rss/articles/CBMifkFVX3lxTFBGaXYxekh2aEdyXzc1bVYzR0dYT2FXZVA1REc5ZzNRLUlhM0w5bTh5WUpIb29jSFFmd21QSlF6ZmFLZzRKcUIyaTc0WWt6V3B4MmFQM2tuX3RRYjBzeDA5MHJNeThoNlVhUTZ4MUFzN0M5OVZGNmQya0Vmc2Vzdw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">méningite</span> <span class="news-indication-tag">méningite à méningocoque</span>
+
+<span class="news-basis">Lien: “méningite” → indication prédite «&nbsp;infectious meningitis&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTFBGaXYxekh2aEdyXzc1bVYzR0dYT2FXZVA1REc5ZzNRLUlhM0w5bTh5WUpIb29jSFFmd21QSlF6ZmFLZzRKcUIyaTc0WWt6V3B4MmFQM2tuX3RRYjBzeDA5MHJNeThoNlVhUTZ4MUFzN0M5OVZGNmQya0Vmc2Vzdw?oc=5)
+
+---
 
 ### [Østigård, deux hospitalisations et méningite écartée - Tu Futbolero](https://news.google.com/rss/articles/CBMioAFBVV95cUxPMWxZM3JSNjc3YUwwTnl1czFNZmtZbDJYQ3V1M29MTTFDd1JMTzB3dEZndEw3d0FaRW9TRFI3T2FjQVoxXzNHbk1VbThKbHBVeEZMcTNqUjVyYmpsN0RTS3VYQzB6R0dYUEhtMnB4RUJ0N3ZCR00xMHdfU3BRTmNQd0ZDanRpbFFwYXRURVc3SFREYW9fVTVMa3Y0eHplR21J?oc=5)
 
@@ -121,16 +261,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxNQU5IeU
 <span class="news-basis">Lien: “méningite” → indication prédite «&nbsp;infectious meningitis&nbsp;» (L5)</span>
 
 Source: [Foro3D](https://news.google.com/rss/articles/CBMisAFBVV95cUxPRk5HWXFUcFk0OGttNjFsLVlhR3hQTU9kVUxyaDhvRGlmbE9jenMyd3dlSnRYc2RpMnNWQ0xTaVYzOHROOTh5RzF6RUFKWkJEdVkxVUdtWGZiZlpBZjFqMElRRVUtLWJ1U3BPOFdjOWFOQ3g2T1pWOWNWYVRSSFVPR0VCc3p2NnJMMUR1SWtzN2d6U0FmbFBFNFI3bF9hbkpTY2RDWTdUVjFVa09HNDN1UQ?oc=5)
-
----
-
-### [L'OMS met en garde contre la propagation de la méningite à Gaza, sur fond de pénurie d'équipements de laboratoire - وكالة سبأ](https://news.google.com/rss/articles/CBMiT0FVX3lxTE94c3R0cGZVUXJCSThSY09OMTY1V0w3ekgwN3NFUF9zNFpaaFRaTFV0R3F1enlMYnh5VFl0RV9yWU5DRVFhX1psX09HQ3haYVE?oc=5)
-
-2026-12-05 <span class="news-indication-tag">méningite</span>
-
-<span class="news-basis">Lien: “méningite” → indication prédite «&nbsp;infectious meningitis&nbsp;» (L5)</span>
-
-Source: [وكالة سبأ](https://news.google.com/rss/articles/CBMiT0FVX3lxTE94c3R0cGZVUXJCSThSY09OMTY1V0w3ekgwN3NFUF9zNFpaaFRaTFV0R3F1enlMYnh5VFl0RV9yWU5DRVFhX1psX09HQ3haYVE?oc=5)
 
 ---
 

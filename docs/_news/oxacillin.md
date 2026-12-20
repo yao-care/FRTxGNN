@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Oxacillin. 4 indications prédites."
 permalink: /news/oxacillin/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # Actualités sur Oxacillin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Oxacillin ?">
-<strong>Oxacillin</strong> compte actuellement <strong>3 articles d’actualité</strong> et 4 indications prédites.
+<strong>Oxacillin</strong> compte actuellement <strong>4 articles d’actualité</strong> et 4 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ Cette page associe les indications prédites par l’IA pour Oxacillin aux derni
 <p><a href="{{ '/drugs/oxacillin/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (3)
+## Actualités associées (4)
+
+### [Au secours, j'ai une infection urinaire ! - Marie Claire](https://news.google.com/rss/articles/CBMizgFBVV95cUxOVHJxdUs4dmFQcnBxY2FRbjhSY21FSUtDZWc0bVJ5cWVOTUtsYk1yRU5HeUtYdWJWVkRDUDZxSmxXNWNITWtBNklaR1JsWWU1REt6cEVYUlRzU1pfckQtdUN0Mk1uRm5wVl9UMVNqdmZ4UVhOUnB1bm54UDNfOFdLQ182R0huQ2NhcDU0ZmRHbVdHa0g4SlRrTmtlRkNaMzZyNElUdGtKNTBkSkdYTGt3QWxrWmNmQnJkVl9aRTNLejQ2NWpPVEVvbFBudWJiZw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">infection urinaire</span>
+
+<span class="news-basis">Lien: “infection urinaire” → indication prédite «&nbsp;Infection des voies urinaires (urinary tract infection (disease))&nbsp;» (L5)</span>
+
+Source: [Marie Claire](https://news.google.com/rss/articles/CBMizgFBVV95cUxOVHJxdUs4dmFQcnBxY2FRbjhSY21FSUtDZWc0bVJ5cWVOTUtsYk1yRU5HeUtYdWJWVkRDUDZxSmxXNWNITWtBNklaR1JsWWU1REt6cEVYUlRzU1pfckQtdUN0Mk1uRm5wVl9UMVNqdmZ4UVhOUnB1bm54UDNfOFdLQ182R0huQ2NhcDU0ZmRHbVdHa0g4SlRrTmtlRkNaMzZyNElUdGtKNTBkSkdYTGt3QWxrWmNmQnJkVl9aRTNLejQ2NWpPVEVvbFBudWJiZw?oc=5)
+
+---
 
 ### [Effets secondaires après une cystoscopie : que faire si une infection urinaire est diagnostiquée - Hassan KOHEN](https://news.google.com/rss/articles/CBMijgFBVV95cUxPcjVEWEs5c2hFbWc5cFVKNjM3X2lCa09vY2twX1htaDdPM3FqY0ZHVEJIN1ZIbE1kTkV0clVpRmIxblNqc2Q4TVU0TEU3YzlVaUMzMWFva3RBbWF5Q0F4dkNnX09xRzF0QzJDNWR5SVpfcUdqcjRvUnByZkxSMzUxNm5TNDFoY0ZBQ3pnZVl3?oc=5)
 

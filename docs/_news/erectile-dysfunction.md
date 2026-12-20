@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur impuissance (erectile dysfunction)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur impuissance (erectile dysfunction). 13 articles, 2 médicaments associés."
+description: "Actualités santé sur impuissance (erectile dysfunction). 19 articles, 2 médicaments associés."
 permalink: /news/erectile-dysfunction/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-19
 ---
 
 # Actualités sur impuissance (erectile dysfunction)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent impuissance (erectile dysfunction) ?">
-<strong>impuissance (erectile dysfunction)</strong> compte actuellement <strong>13 articles d’actualité</strong> et 2 médicaments associés.
+<strong>impuissance (erectile dysfunction)</strong> compte actuellement <strong>19 articles d’actualité</strong> et 2 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,55 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;impuissance&n
 </ul>
 </div>
 
-## Actualités associées (13)
+## Actualités associées (19)
+
+### [Actualité | Risques radiologiques des enfants dans les mines : l’alerte de Félix Tshisekedi face à l’impuissance des projets sur le terrain](https://news.google.com/rss/articles/CBMijwJBVV95cUxPT2Q3R1lzM0lwaV95VTlYTk9SU2JVZGZzS2ZHQnNtQjZlV2NGZTdtbWxZZEZZNVpJQTVYZEhkaEk3UGNDWGFadm9Sc3dGVnV4T2JvV2F3RV93MXdUd2p1TTQzclRWMl9JTXd5dzl0RGFickttMkJiOWFsYmFZTFpaUmllb1B6bk1TM29mUUlGdmpkT3RERi1Vdk94RWd4MVdCSFVNX096R0k4eGxRU2xPTElKRU1LYUhEeUZhWWotN0ZTX2phRmtBb3JzdVloeDZuN2hCQi14NVV1eVJZamQ0WUx2OTZ3VjVtLXFDZ1pudGhHOUNFcm04alRCMjZFX3dTTFp2WTc2bndCODRJU21R?oc=5)
+
+2026-12-19
+
+Source: [mediacongo.net](https://news.google.com/rss/articles/CBMijwJBVV95cUxPT2Q3R1lzM0lwaV95VTlYTk9SU2JVZGZzS2ZHQnNtQjZlV2NGZTdtbWxZZEZZNVpJQTVYZEhkaEk3UGNDWGFadm9Sc3dGVnV4T2JvV2F3RV93MXdUd2p1TTQzclRWMl9JTXd5dzl0RGFickttMkJiOWFsYmFZTFpaUmllb1B6bk1TM29mUUlGdmpkT3RERi1Vdk94RWd4MVdCSFVNX096R0k4eGxRU2xPTElKRU1LYUhEeUZhWWotN0ZTX2phRmtBb3JzdVloeDZuN2hCQi14NVV1eVJZamQ0WUx2OTZ3VjVtLXFDZ1pudGhHOUNFcm04alRCMjZFX3dTTFp2WTc2bndCODRJU21R?oc=5)
+
+---
+
+### [Rapport Rodwell : les chiffres de l’impuissance](https://news.google.com/rss/articles/CBMimAFBVV95cUxQeTdVQ0thNjRUZ1U4RXlPMWttLWJST3A0elFuYjZKZHNqOTl6VUxhMzhBZVRmemRDSFFMbkZyRWh0Yl9WUUhDNmtKTnRhNDkwNjBhMmZTQ1UxNDFFRmt3QlFpRENURGxycHFKNG9XM2JiMVpNNTROWEhXWkZYUHllWXRSTlF4NUFLN1RadjV3TnVMWEtXcFI3Mw?oc=5)
+
+2026-12-19
+
+Source: [Frontières](https://news.google.com/rss/articles/CBMimAFBVV95cUxQeTdVQ0thNjRUZ1U4RXlPMWttLWJST3A0elFuYjZKZHNqOTl6VUxhMzhBZVRmemRDSFFMbkZyRWh0Yl9WUUhDNmtKTnRhNDkwNjBhMmZTQ1UxNDFFRmt3QlFpRENURGxycHFKNG9XM2JiMVpNNTROWEhXWkZYUHllWXRSTlF4NUFLN1RadjV3TnVMWEtXcFI3Mw?oc=5)
+
+---
+
+### [Après l’échec de son veto sur l’affaire Epstein, Trump face à son impuissance - Le Devoir](https://news.google.com/rss/articles/CBMiqAFBVV95cUxObE5OYXFVQ2dkdmdnejhxRG1aSWFoeU41azFqT2RNODVlSmhySVVOUVJSVFkwMzBPQ2dHOVRVajhEdTExYzVqTmhLalctbFBpQ05LOTJRTWpIUW5JSk1UZVhPdDFaeTJaUWd2ZGJNTk92bkFFX1doWWktdGZ6Y1JwOW1IUzlZZzdmeGN0dzVpWEJqUDJaX2JhaGphWnNxNHZHY2gzUFhIQ2g?oc=5)
+
+2026-12-19
+
+Source: [Le Devoir](https://news.google.com/rss/articles/CBMiqAFBVV95cUxObE5OYXFVQ2dkdmdnejhxRG1aSWFoeU41azFqT2RNODVlSmhySVVOUVJSVFkwMzBPQ2dHOVRVajhEdTExYzVqTmhLalctbFBpQ05LOTJRTWpIUW5JSk1UZVhPdDFaeTJaUWd2ZGJNTk92bkFFX1doWWktdGZ6Y1JwOW1IUzlZZzdmeGN0dzVpWEJqUDJaX2JhaGphWnNxNHZHY2gzUFhIQ2g?oc=5)
+
+---
+
+### ["Du producteur au consommateur" : l'anatomie d'une supercherie économique et d'une impuissance de classe - Actualités Tunisie Focus](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMmVBVmdMWURDNTFoYmZqNVVKWDBmY0M3VTMxTHZCaGVnZDhOeUs5bjBpeEFxaWJqSGZjcU5BU0FyUFpwNllnZW51US1BVHh4VWJyczBXN0tia3o2ZUtRX0dKcjNXWDFPVnJhMXg3ZFFmVDA3Q01mXzVvakR1RTZHUnFPM0RYLW5ucndndks1SnhrYlZtOExaVFJacnJINHViLTRMaVV6Q0pOMDhxQ2FrcUJqcFFOUDdUWmFFOWZPY3VXYzJVWmhiSGRNTl9rTU51NkxkeE1RMy1iZlE?oc=5)
+
+2026-12-18
+
+Source: [Actualités Tunisie Focus](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMmVBVmdMWURDNTFoYmZqNVVKWDBmY0M3VTMxTHZCaGVnZDhOeUs5bjBpeEFxaWJqSGZjcU5BU0FyUFpwNllnZW51US1BVHh4VWJyczBXN0tia3o2ZUtRX0dKcjNXWDFPVnJhMXg3ZFFmVDA3Q01mXzVvakR1RTZHUnFPM0RYLW5ucndndks1SnhrYlZtOExaVFJacnJINHViLTRMaVV6Q0pOMDhxQ2FrcUJqcFFOUDdUWmFFOWZPY3VXYzJVWmhiSGRNTl9rTU51NkxkeE1RMy1iZlE?oc=5)
+
+---
+
+### [« Organisations de défense des prisonniers » : Environ 350 enfants dans les prisons de l'ennemi sioniste ; l'impuissance du système international équivaut à une complicité silencieuse dans ce crime - وكالة سبأ](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCMGxRZC1IUGlSdEt6TGxBLVFaeWZMTk53SXZMM3pZUTlxUkZGNm1oMTU1cUNaY3ZrRU5vdzlxUWJzdmp4X2I3X3lpWUxncWV5bHBWQWJzaTgwdzQ?oc=5)
+
+2026-12-17
+
+Source: [وكالة سبأ](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCMGxRZC1IUGlSdEt6TGxBLVFaeWZMTk53SXZMM3pZUTlxUkZGNm1oMTU1cUNaY3ZrRU5vdzlxUWJzdmp4X2I3X3lpWUxncWV5bHBWQWJzaTgwdzQ?oc=5)
+
+---
+
+### [La dysfonction érectile et une faible production de spermatozoïdes peuvent être des signes de problèmes de santé graves - Noovo Info](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPOUtJdDlBTFRsempKRmFPSG1XUEdENXNoR1FSOGxZQ1RtRkpqX01wVnl0UVFXd1c2NXVpNWxoWkdSQkNudmJfa3gxc2tGdjFETTl1QUxSZUZfZVd1NmxMU1k2QUFWT0pLaE9QMWhsMUlVbGtndHhDamZTQ0ZDVmR2SzVwSXlwQ0llckFhb2gtU2pPOVZVXzZ6Z2tiTWVodGdjd1BuaS0xeHNIQjl5d0hoZ0FHUkdmMmNzbGZZQXo2YTFJc3B2djdYS0lYWUR2YmQ3c014dUJLLWxlVFJyYVlHclVDaXI4SHA3VWRCeExvaFg5R09rbVFDSWJ6RQ?oc=5)
+
+2026-12-16
+
+Source: [Noovo Info](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPOUtJdDlBTFRsempKRmFPSG1XUEdENXNoR1FSOGxZQ1RtRkpqX01wVnl0UVFXd1c2NXVpNWxoWkdSQkNudmJfa3gxc2tGdjFETTl1QUxSZUZfZVd1NmxMU1k2QUFWT0pLaE9QMWhsMUlVbGtndHhDamZTQ0ZDVmR2SzVwSXlwQ0llckFhb2gtU2pPOVZVXzZ6Z2tiTWVodGdjd1BuaS0xeHNIQjl5d0hoZ0FHUkdmMmNzbGZZQXo2YTFJc3B2djdYS0lYWUR2YmQ3c014dUJLLWxlVFJyYVlHclVDaXI4SHA3VWRCeExvaFg5R09rbVFDSWJ6RQ?oc=5)
+
+---
 
 ### [Une impuissance qui devient très préoccupante pour l’OL ! - Foot Mercato](https://news.google.com/rss/articles/CBMipgFBVV95cUxQS29wekFzNHBKdXdiN2JOXzEzamQ0R0JwNlBCemVlTmFKRndNNFRWYVJRbWNWWDJzR1hiR2dnbkNhWkFrT3Ixa3U3bHVCUGQydE5lbVUxV1kwSHVrOE1qUk9jRTJ5M1dJVHlTN1BxY3R1cVUtNUJ1SkNkTk1PbWJlQjU0U1RiMTN2QUNYUXBsT25FeUN4NzB4NHAwNDk4c0drQ2Vaa3Z3?oc=5)
 

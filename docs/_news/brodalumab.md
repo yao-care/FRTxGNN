@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Brodalumab. 10 indications prédites."
 permalink: /news/brodalumab/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-15
 ---
 
 # Actualités sur Brodalumab
@@ -44,16 +44,6 @@ Cette page associe les indications prédites par l’IA pour Brodalumab aux dern
 
 ## Actualités associées (2)
 
-### [Crion (54300) - Résultats de l'élection présidentielle 2027 - Le Figaro](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaG5YbFE0UWJXX19EQUVfQklET1NILTFnUE5UNzFOS2hLTTBhNG9MdVhUR3R0bDVTcXE1WmZDa2hrdUVSdVdTUkNlY3BkdVFfWjFWc2NKc20yenBVbWxrOWtlUjYwUFQxMkp6VEExc1V1UWxZMnIxSWZ6WFBaM3RKMlZmNlRHNGRvdm5HUzRnTkhBc3RKZHVHMWVOSjl0endXSWdFclVKZzE?oc=5)
-
-2026-12-09 <span class="news-indication-tag">CRION</span>
-
-<span class="news-basis">Lien: “CRION” → indication prédite «&nbsp;chronic relapsing inflammatory optic neuropathy&nbsp;» (L5)</span>
-
-Source: [Le Figaro](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaG5YbFE0UWJXX19EQUVfQklET1NILTFnUE5UNzFOS2hLTTBhNG9MdVhUR3R0bDVTcXE1WmZDa2hrdUVSdVdTUkNlY3BkdVFfWjFWc2NKc20yenBVbWxrOWtlUjYwUFQxMkp6VEExc1V1UWxZMnIxSWZ6WFBaM3RKMlZmNlRHNGRvdm5HUzRnTkhBc3RKZHVHMWVOSjl0endXSWdFclVKZzE?oc=5)
-
----
-
 ### [Crion. La magie de Saint-Nicolas a illuminé l'après-midi à Crion - L'Est Républicain](https://news.google.com/rss/articles/CBMitAFBVV95cUxOOXJUenVpajVHZEhCVG04WTJvYncyakhVOUpHcW5MUGtwVXU4b1E0cFR2OUVTTHFFemEyZDNrSDhpNkZGS3hVOGVFc1RPMXZsdE5BOEEzbDY1OWk2RE1TZTZqX1puME4xd3B1MTkwU0dMRDE1aHNINUxwWHZra09PejN6VjJsQWx6S0JZSWFRbGNwWEZDNF9RaFlpdHp6MGRfZW05Wkh0aGtWaVY3TkxCLWJvbGY?oc=5)
 
 2026-12-09 <span class="news-indication-tag">CRION</span>
@@ -61,6 +51,16 @@ Source: [Le Figaro](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaG5YbFE
 <span class="news-basis">Lien: “CRION” → indication prédite «&nbsp;chronic relapsing inflammatory optic neuropathy&nbsp;» (L5)</span>
 
 Source: [L'Est Républicain](https://news.google.com/rss/articles/CBMitAFBVV95cUxOOXJUenVpajVHZEhCVG04WTJvYncyakhVOUpHcW5MUGtwVXU4b1E0cFR2OUVTTHFFemEyZDNrSDhpNkZGS3hVOGVFc1RPMXZsdE5BOEEzbDY1OWk2RE1TZTZqX1puME4xd3B1MTkwU0dMRDE1aHNINUxwWHZra09PejN6VjJsQWx6S0JZSWFRbGNwWEZDNF9RaFlpdHp6MGRfZW05Wkh0aGtWaVY3TkxCLWJvbGY?oc=5)
+
+---
+
+### [Crion (54300) - Résultats de l'élection présidentielle 2027 - Le Figaro](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaG5YbFE0UWJXX19EQUVfQklET1NILTFnUE5UNzFOS2hLTTBhNG9MdVhUR3R0bDVTcXE1WmZDa2hrdUVSdVdTUkNlY3BkdVFfWjFWc2NKc20yenBVbWxrOWtlUjYwUFQxMkp6VEExc1V1UWxZMnIxSWZ6WFBaM3RKMlZmNlRHNGRvdm5HUzRnTkhBc3RKZHVHMWVOSjl0endXSWdFclVKZzE?oc=5)
+
+2026-12-09 <span class="news-indication-tag">CRION</span>
+
+<span class="news-basis">Lien: “CRION” → indication prédite «&nbsp;chronic relapsing inflammatory optic neuropathy&nbsp;» (L5)</span>
+
+Source: [Le Figaro](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaG5YbFE0UWJXX19EQUVfQklET1NILTFnUE5UNzFOS2hLTTBhNG9MdVhUR3R0bDVTcXE1WmZDa2hrdUVSdVdTUkNlY3BkdVFfWjFWc2NKc20yenBVbWxrOWtlUjYwUFQxMkp6VEExc1V1UWxZMnIxSWZ6WFBaM3RKMlZmNlRHNGRvdm5HUzRnTkhBc3RKZHVHMWVOSjl0endXSWdFclVKZzE?oc=5)
 
 ---
 

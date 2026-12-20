@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur schizophrénie (schizophrenia)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur schizophrénie (schizophrenia). 5 articles, 4 médicaments associés."
+description: "Actualités santé sur schizophrénie (schizophrenia). 8 articles, 4 médicaments associés."
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-17
 ---
 
 # Actualités sur schizophrénie (schizophrenia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent schizophrénie (schizophrenia) ?">
-<strong>schizophrénie (schizophrenia)</strong> compte actuellement <strong>5 articles d’actualité</strong> et 4 médicaments associés.
+<strong>schizophrénie (schizophrenia)</strong> compte actuellement <strong>8 articles d’actualité</strong> et 4 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,31 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;schizophréni
 </ul>
 </div>
 
-## Actualités associées (5)
+## Actualités associées (8)
+
+### ["Une schizophrénie de l'État": le carburant E85 permet d'économiser jusqu'à 942 euros par an mais la France voudrait l'écarter après 2035](https://news.google.com/rss/articles/CBMiswJBVV95cUxQQklpY2tSUS1nVU9YNFZGaGJGUmFtUnUxdDhnaGxjYndjTl9GRHJKNlFVX05GcnRyMFZxZWx2Y3dqbkVKdlVlNkE2REg3MlMxV1otLWhYYTFwY2FWUkhpQXNEOVJtT0tpNGhJNkQwU3pQU0V5ZGlsSHZrRUx4dEdWWnlCQ3RVWE96T2ZnWWZoRXlpSUIxTnBxRjlPZ3FwTGhJREIyOEhJWHNwR1JjUnl4MVU1bzhzUmE3Y0tjeHhzVmpid2txa25PSGZuZTNEVFhKSTJiaWpUMjB1NjJoWHlWNmRiSlVBWjJpUko2VXJjaVVLLVh3ZEd5OHBCbEN0Q2U0djJlX1VzRHVwU2VhTFdKX0UxYjFKckxDUVR4bG5UTUJyT2RTSW03RTRNTDVFS2lIZXBz?oc=5)
+
+2026-12-17
+
+Source: [BFM](https://news.google.com/rss/articles/CBMiswJBVV95cUxQQklpY2tSUS1nVU9YNFZGaGJGUmFtUnUxdDhnaGxjYndjTl9GRHJKNlFVX05GcnRyMFZxZWx2Y3dqbkVKdlVlNkE2REg3MlMxV1otLWhYYTFwY2FWUkhpQXNEOVJtT0tpNGhJNkQwU3pQU0V5ZGlsSHZrRUx4dEdWWnlCQ3RVWE96T2ZnWWZoRXlpSUIxTnBxRjlPZ3FwTGhJREIyOEhJWHNwR1JjUnl4MVU1bzhzUmE3Y0tjeHhzVmpid2txa25PSGZuZTNEVFhKSTJiaWpUMjB1NjJoWHlWNmRiSlVBWjJpUko2VXJjaVVLLVh3ZEd5OHBCbEN0Q2U0djJlX1VzRHVwU2VhTFdKX0UxYjFKckxDUVR4bG5UTUJyT2RTSW03RTRNTDVFS2lIZXBz?oc=5)
+
+---
+
+### [8 idées reçues sur la schizophrénie - Marie Claire](https://news.google.com/rss/articles/CBMirwFBVV95cUxQX29QdU5VNlh4anJrSWFOcGhmWlBBbndCNHhhS2NmRWtkbFVFU3VYakR0dmxWWGpuYnhlVDIyTVhQZUtLWXZVeExpcWhiRXA2cFE2QzJxNE9KSVhGNUlwazZCOXphYWxXZG84SjIzbVIyNTJxUEo3dVkzeDAyeFZyZm4tS21oTUpMQmJNWFk1LVZfT01ONVlUaGpleHZqcFBxNHlJRGpQd21BcHFGVjJB?oc=5)
+
+2026-12-15
+
+Source: [Marie Claire](https://news.google.com/rss/articles/CBMirwFBVV95cUxQX29QdU5VNlh4anJrSWFOcGhmWlBBbndCNHhhS2NmRWtkbFVFU3VYakR0dmxWWGpuYnhlVDIyTVhQZUtLWXZVeExpcWhiRXA2cFE2QzJxNE9KSVhGNUlwazZCOXphYWxXZG84SjIzbVIyNTJxUEo3dVkzeDAyeFZyZm4tS21oTUpMQmJNWFk1LVZfT01ONVlUaGpleHZqcFBxNHlJRGpQd21BcHFGVjJB?oc=5)
+
+---
+
+### [Tolérance des apparences et schizophrénie du quotidien](https://news.google.com/rss/articles/CBMijwFBVV95cUxQRFZoMHcwVmk1V0FudlFzX01nckFYVEl5aUhxZWotSnB6dVB0emRPRnVrUGFNMmkySjZWVjh0SkNDRDFiVU5Yd05wSkFWREJ1QmpuNmVmQzZ6ZTlrVTYtcjh1U1pYOVdjUFNXT2wycWxweThXTGZ5dEFGcmJDbGhTZlpIVkM5c01VR1Z2SlBfTQ?oc=5)
+
+2026-12-15
+
+Source: [Medias24](https://news.google.com/rss/articles/CBMijwFBVV95cUxQRFZoMHcwVmk1V0FudlFzX01nckFYVEl5aUhxZWotSnB6dVB0emRPRnVrUGFNMmkySjZWVjh0SkNDRDFiVU5Yd05wSkFWREJ1QmpuNmVmQzZ6ZTlrVTYtcjh1U1pYOVdjUFNXT2wycWxweThXTGZ5dEFGcmJDbGhTZlpIVkM5c01VR1Z2SlBfTQ?oc=5)
+
+---
 
 ### [Ce danger caché de la schizophrénie - Pourquoi Docteur](https://news.google.com/rss/articles/CBMilgFBVV95cUxPSVJsYWVmaVBHWHJFM1gxNzA4VDJfRHNtT2NFX3dCd3JUSW9kdHh0ZUtnVUtMRElHRlJaMWZMbjBXNEswZnVxdURYVF9uS0RwWWhodjh2a0YxRVo0SnNQWDJueTV6NGFib001c0FhZEE0aDI5ZjlDYkRSZVNJVXNDYXNxajVPdjg2U0pqUl9MQWNjQW5Ed1E?oc=5)
 

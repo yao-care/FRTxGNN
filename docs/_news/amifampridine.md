@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Amifampridine. 2 indications prédites."
 permalink: /news/amifampridine/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-17
 ---
 
 # Actualités sur Amifampridine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Amifampridine ?">
-<strong>Amifampridine</strong> compte actuellement <strong>1 articles d’actualité</strong> et 2 indications prédites.
+<strong>Amifampridine</strong> compte actuellement <strong>2 articles d’actualité</strong> et 2 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Cette page associe les indications prédites par l’IA pour Amifampridine aux d
 <p><a href="{{ '/drugs/amifampridine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (1)
+## Actualités associées (2)
+
+### [Glaucome : cartéolol et timolol ont-ils le même profil cardiovasculaire ?](https://news.google.com/rss/articles/CBMibEFVX3lxTE9STHJHakVrdTJtQ2loNjFaUXVOc2FyRWp2Slp2TkxCWTZ6clY4QTJRaWdhWUdReThsT3FzSVdqdXlMaG5vTDZyRVVZaE44MUd5aC1HTzAtT0NBcGdLYUZZSmJVaTBPMEszYkI5WA?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Glaucome</span>
+
+<span class="news-basis">Lien: “Glaucome” → indication prédite «&nbsp;Glaucome (glaucoma)&nbsp;» (L5)</span>
+
+Source: [Artsenkrant](https://news.google.com/rss/articles/CBMibEFVX3lxTE9STHJHakVrdTJtQ2loNjFaUXVOc2FyRWp2Slp2TkxCWTZ6clY4QTJRaWdhWUdReThsT3FzSVdqdXlMaG5vTDZyRVVZaE44MUd5aC1HTzAtT0NBcGdLYUZZSmJVaTBPMEszYkI5WA?oc=5)
+
+---
 
 ### [Glaucome en Algérie : Une pathologie cécitante exclue de la liste des maladies chroniques - El Watan](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQW1fY2FYZ1ZfUlVwMWZJVjJ6bmI1VkthVDNQN2d1R1ZpcVFBY2t0MGxWcjRsOWdIVWhod3lZV2RuNmRETFB4MnBXakVzRFRzRlAwV3ZTR1ZjUTFEN3hOZ2F6Mk53VkE3QVlxOVlYZTFmRzd1bWJoSXVmUVVQZEt2YklHVU13czFGLXRBN3lqNnBRQkd0UzdfTUtfMUxKYmt2VXlyUjNQTWd5RkE?oc=5)
 

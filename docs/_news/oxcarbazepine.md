@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Oxcarbazepine. 1 indications prédites."
 permalink: /news/oxcarbazepine/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-19
 ---
 
 # Actualités sur Oxcarbazepine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Oxcarbazepine ?">
-<strong>Oxcarbazepine</strong> compte actuellement <strong>2 articles d’actualité</strong> et 1 indications prédites.
+<strong>Oxcarbazepine</strong> compte actuellement <strong>4 articles d’actualité</strong> et 1 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,27 @@ Cette page associe les indications prédites par l’IA pour Oxcarbazepine aux d
 <p><a href="{{ '/drugs/oxcarbazepine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (2)
+## Actualités associées (4)
+
+### ["Ma vie est un calvaire" : atteint du syndrome des jambes sans repos depuis des années, Laurent Tirrier prépare un livre pour témoigner - Midi Libre](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQR3RzWnVSV0NqUnZrQzU4X1FvXzZXbVhwMk5manBXRHlBNW5hcDRqY1hpYlUxOVJKbzdTUEx3YkYwbDhzOC1xRklRTENGTHN6MXktWldETm9wd2F1X0MxOFhwdjhwVWxNaXB6VG80bUY3T3BRa0Iyb0dINEdYYjk3N21vY3VtaC12R1VDQzhvZjY3d3BLeC1qYzZLRXQ5V0JycUx1NGpvRkNGWmdZa2ZPU2Z0WDd1NVozMS12b2hrby1MV256REVteXNqNm1YLWNQV0RILXlBQkdGYlJUczc2SWxCNGIxVTdNb29YZGtRQmRCakRmTmpDQjhvY2FJNFQ0eEtSS0NnVElZVUU?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Syndrome des jambes sans repos</span>
+
+<span class="news-basis">Lien: “Syndrome des jambes sans repos” → indication prédite «&nbsp;Syndrome des jambes sans repos (restless legs syndrome)&nbsp;» (L5)</span>
+
+Source: [Midi Libre](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQR3RzWnVSV0NqUnZrQzU4X1FvXzZXbVhwMk5manBXRHlBNW5hcDRqY1hpYlUxOVJKbzdTUEx3YkYwbDhzOC1xRklRTENGTHN6MXktWldETm9wd2F1X0MxOFhwdjhwVWxNaXB6VG80bUY3T3BRa0Iyb0dINEdYYjk3N21vY3VtaC12R1VDQzhvZjY3d3BLeC1qYzZLRXQ5V0JycUx1NGpvRkNGWmdZa2ZPU2Z0WDd1NVozMS12b2hrby1MV256REVteXNqNm1YLWNQV0RILXlBQkdGYlJUczc2SWxCNGIxVTdNb29YZGtRQmRCakRmTmpDQjhvY2FJNFQ0eEtSS0NnVElZVUU?oc=5)
+
+---
+
+### [Politique monétaire: Jouahri, à contre-courant des impatiences](https://news.google.com/rss/articles/CBMipAFBVV95cUxOYXF2X0xNYmpoZ05xamZaN09OOEVWRndkVHlmQ3VsZVZoYVozMkFuYm5sNHNrQ2lCNVlMMWJKNUpueV9UcEI0WWEwMHBvUk1IY0lBeENKTkRIdFVSSm53TG9nYTZOWWp1QnRrQXJfRU9YM29YT3dBbTRHQUVlaUZoVGJGRTdwemdoVlRGZzVOYndSQlVFMjM3VXVnalREb1NWZ1h1RQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">impatiences</span>
+
+<span class="news-basis">Lien: “impatiences” → indication prédite «&nbsp;Syndrome des jambes sans repos (restless legs syndrome)&nbsp;» (L5)</span>
+
+Source: [Boursenews.ma](https://news.google.com/rss/articles/CBMipAFBVV95cUxOYXF2X0xNYmpoZ05xamZaN09OOEVWRndkVHlmQ3VsZVZoYVozMkFuYm5sNHNrQ2lCNVlMMWJKNUpueV9UcEI0WWEwMHBvUk1IY0lBeENKTkRIdFVSSm53TG9nYTZOWWp1QnRrQXJfRU9YM29YT3dBbTRHQUVlaUZoVGJGRTdwemdoVlRGZzVOYndSQlVFMjM3VXVnalREb1NWZ1h1RQ?oc=5)
+
+---
 
 ### [« Si on continue comme ça… » : aux côtés d’Édouard Philippe, les impatiences de Gérald Darmanin - Le Figaro](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOR3lWUjMwMURSM1NnX3hHdkNHSk9GYklVLVY2OWpzd1BfbkJPSE1PZHIxVklxZkJKRlU2QUZCLW9xV092UEotNWhtUGVRS3J2WGdPelFYOW1nQ3Y5dHNYTEhUZ2tDN3dXRmctNER1VnBuZFBIN2JuUzRYV2dGblVteDNFYjhqaHJuOGZNU2syUDg2ejJEMTVMTmJucUpsSEN1dncwWDU1dV80TzR6SFBaVEdUcE9RajUwN21oQkJRS1dHcG1YQjRuQXVmY2VwejdDd1NBbmI1aUFRSy1XU0xN?oc=5)
 

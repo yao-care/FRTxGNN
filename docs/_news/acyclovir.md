@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Acyclovir. 10 indications prédites."
 permalink: /news/acyclovir/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-16
 ---
 
 # Actualités sur Acyclovir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Acyclovir ?">
-<strong>Acyclovir</strong> compte actuellement <strong>11 articles d’actualité</strong> et 10 indications prédites.
+<strong>Acyclovir</strong> compte actuellement <strong>13 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Cette page associe les indications prédites par l’IA pour Acyclovir aux derni
 <p><a href="{{ '/drugs/acyclovir/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (11)
+## Actualités associées (13)
+
+### [Covid long : comprendre les symptômes et la prise en charge - Harmonie Santé](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdzRlWTlieFZoUzE1cjdIWFVjVXhwbVAyaDdmZm0wd0l4ZERnZEFiOUR5WmlvU1JmVEEwcTFQdVlnd0J5OVlXaWZkX29CX3ZxUUVJSFdWdVJOcWRlUHVCMXQ3Y2tPX2FBaHJQb1czM1l1OGJ5eDdBbjlNTWhMU3lkNmtJSS1SamFDUWlhRTRhSWNLZ0s0dHo4QzFXVlhtQUJBeDMzYlNhTzBVdlU?oc=5)
+
+2026-12-16 <span class="news-indication-tag">covid long</span>
+
+<span class="news-basis">Lien: “covid long” → indication prédite «&nbsp;sequela of COVID-19&nbsp;» (L5)</span>
+
+Source: [Harmonie Santé](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdzRlWTlieFZoUzE1cjdIWFVjVXhwbVAyaDdmZm0wd0l4ZERnZEFiOUR5WmlvU1JmVEEwcTFQdVlnd0J5OVlXaWZkX29CX3ZxUUVJSFdWdVJOcWRlUHVCMXQ3Y2tPX2FBaHJQb1czM1l1OGJ5eDdBbjlNTWhMU3lkNmtJSS1SamFDUWlhRTRhSWNLZ0s0dHo4QzFXVlhtQUJBeDMzYlNhTzBVdlU?oc=5)
+
+---
+
+### [Le sémaglutide sera testé contre le Covid long dans l’essai Tame LC](https://news.google.com/rss/articles/CBMijAFBVV95cUxQMlZqY2ZSQ3pYd2dOMDdHX3NQYlVKWWRTUHBGRVJjWGJGSlhVc0dabk5TMFo3VnQ3dEhEUDZ5VWtmTkJCeF9qb2xxTDZ0LTJzSEVXTEdpV0ZSME51bVh2ZThpSmRwdW9FM0RhSHRqdnlXMzV1OEFfTmZHV3ZpOTVteTFxdVljTVFUc1l0Mg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">covid long</span>
+
+<span class="news-basis">Lien: “covid long” → indication prédite «&nbsp;sequela of COVID-19&nbsp;» (L5)</span>
+
+Source: [Kosovarja](https://news.google.com/rss/articles/CBMijAFBVV95cUxQMlZqY2ZSQ3pYd2dOMDdHX3NQYlVKWWRTUHBGRVJjWGJGSlhVc0dabk5TMFo3VnQ3dEhEUDZ5VWtmTkJCeF9qb2xxTDZ0LTJzSEVXTEdpV0ZSME51bVh2ZThpSmRwdW9FM0RhSHRqdnlXMzV1OEFfTmZHV3ZpOTVteTFxdVljTVFUc1l0Mg?oc=5)
+
+---
 
 ### [Novo Nordisk et les NIH lancent un essai de l'ingrédient de médicament pour la perte de poids pour le Covid long. - Quartz en Français](https://news.google.com/rss/articles/CBMiekFVX3lxTE5mU2puVXNFaFNfTDNpeE1yaFJTdTRzemxkYmNaYnlPV0ZZaEYxM0F1enhRM1c4NG1Dc2dnaHBVQzNjWG9ZY0tCc1RBdGtGU1Zad1pXLUh2aFFaM1pIcnA2Qm9wdVppOS1LOFkyb1Z4TnF4bkVwajkyRDd3?oc=5)
 

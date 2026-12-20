@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur cardiomyopathie (cardiomyopathy)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur cardiomyopathie (cardiomyopathy). 2 articles, 1 médicaments associés."
+description: "Actualités santé sur cardiomyopathie (cardiomyopathy). 5 articles, 1 médicaments associés."
 permalink: /news/cardiomyopathy/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-18
 ---
 
 # Actualités sur cardiomyopathie (cardiomyopathy)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent cardiomyopathie (cardiomyopathy) ?">
-<strong>cardiomyopathie (cardiomyopathy)</strong> compte actuellement <strong>2 articles d’actualité</strong> et 1 médicaments associés.
+<strong>cardiomyopathie (cardiomyopathy)</strong> compte actuellement <strong>5 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;cardiomyopath
 </ul>
 </div>
 
-## Actualités associées (2)
+## Actualités associées (5)
+
+### [Aidons Pasha à se rétablir de sa cardiomyopathie hypertrophique !](https://news.google.com/rss/articles/CBMiowFBVV95cUxNaGc5UUpUcFVYOVBFLW5hbDFGMTZ2c1ZxREwtOUVwOGZRWjRHRkJxblhPcjU4YkctQXBQWU1FV3QtTzk5WUwwdF9LTVNNX2g1RDlXeWtxQVNNd1o0cms4bVFVSEFvWE9jUTZfRGJHWjZaUnFrVFprT1hRa0w5UXpQZ05vU3RpRS1RelRjZkczS2NEQndOYWJoZzhITEVmU1lpaGRV?oc=5)
+
+2026-12-17
+
+Source: [CotizUp](https://news.google.com/rss/articles/CBMiowFBVV95cUxNaGc5UUpUcFVYOVBFLW5hbDFGMTZ2c1ZxREwtOUVwOGZRWjRHRkJxblhPcjU4YkctQXBQWU1FV3QtTzk5WUwwdF9LTVNNX2g1RDlXeWtxQVNNd1o0cms4bVFVSEFvWE9jUTZfRGJHWjZaUnFrVFprT1hRa0w5UXpQZ05vU3RpRS1RelRjZkczS2NEQndOYWJoZzhITEVmU1lpaGRV?oc=5)
+
+---
+
+### [Cardiomyopathie hypertrophique : enfin des solutions médicamenteuses !](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMnR5M1FQUnExc0Y3aXFiZVpOR2h6RlE5WTJlRzBHSWF6VjZtM1k4MWZHMFYxVUhIUDZsbTZlMGRJWjFXTnFac3JqSHJmOFdKWW1xZlFjcnVSX2hHQnNVQy1kOU1QMWZBTk5yMTZDZzFJeHdwSUFXTEdPMUFVMVR0QUNNWXYzVFBKY0N6VFg5dnViYzQwODNGNklTM0FDeHhlREdxMFRGN2JLSkQzaXlPaktDVDBVYkZDb1otc0VIMTRsS1FnTHJRM041cy1fQ05lVWQ3dG1xc3JfVUY1SGpQS1BySjBsZHFR?oc=5)
+
+2026-12-15
+
+Source: [Cardio-online](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMnR5M1FQUnExc0Y3aXFiZVpOR2h6RlE5WTJlRzBHSWF6VjZtM1k4MWZHMFYxVUhIUDZsbTZlMGRJWjFXTnFac3JqSHJmOFdKWW1xZlFjcnVSX2hHQnNVQy1kOU1QMWZBTk5yMTZDZzFJeHdwSUFXTEdPMUFVMVR0QUNNWXYzVFBKY0N6VFg5dnViYzQwODNGNklTM0FDeHhlREdxMFRGN2JLSkQzaXlPaktDVDBVYkZDb1otc0VIMTRsS1FnTHJRM041cy1fQ05lVWQ3dG1xc3JfVUY1SGpQS1BySjBsZHFR?oc=5)
+
+---
+
+### [HAYA Therapeutics achève la partie 1 de l'essai de phase 1 de HTX-001 avec un profil d'innocuité favorable et administre une première dose à un patient atteint de cardiomyopathie hypertrophique non obstructive (nHCM) - Business Wire](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5nSGlSZ201alBJZXNIcHJuTjBMdGpYNFIyMktKYnVDVzJfNXRDdHhpSzdaM201OGVMLUhfcktIWGxCdFJKR2ZQOEhnclN6V3BGNVNoVVhSbWNQODViSXBMalMxVy1tMlU?oc=5)
+
+2026-12-15
+
+Source: [Business Wire](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5nSGlSZ201alBJZXNIcHJuTjBMdGpYNFIyMktKYnVDVzJfNXRDdHhpSzdaM201OGVMLUhfcktIWGxCdFJKR2ZQOEhnclN6V3BGNVNoVVhSbWNQODViSXBMalMxVy1tMlU?oc=5)
+
+---
 
 ### [Cardiomyopathie hypertrophique (CMH) : 9 Français sur 10 ne la connaissent pas - Bristol Myers Squibb](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc29zSjJaZW1wS0ROWGIyMDlscFZJQkNzWVJzNEVkR05UMlRfMnRlNG52OVZXQlpGYVNqOFhGRXc0cmljOVBBSlNFVGxFcDZBd3pqb1ZXWGJMUFJLN2VjSzVxTEFlMzF5aTF5RFNnekVqck0wT2hJcVdfR3lHRXk2S2pWOF9fUmY5dUp0d0NKaUQ1a2J3b3JTUndQQzd5SXZadWMyUWowanVGVG1fZXp3ZnVVNHdBV3VsVTlubkJwM2E?oc=5)
 

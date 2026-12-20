@@ -1,16 +1,103 @@
 ---
-layout: id_redirect
-permalink: /news/denosumab/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Actualités sur Denosumab"
+parent: Actualités santé
 nav_exclude: true
+description: "Actualités santé concernant Denosumab. 2 indications prédites."
+permalink: /news/denosumab/
+last_modified_at: 2026-12-18
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/denosumab/">
-<meta http-equiv="refresh" content="0; url=/drugs/denosumab/">
-<script>location="/drugs/denosumab/"</script>
-<a href="/drugs/denosumab/">/drugs/denosumab/</a>
-</html>
+
+# Actualités sur Denosumab
+
+[← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Quelles actualités concernent Denosumab ?">
+<strong>Denosumab</strong> compte actuellement <strong>2 articles d’actualité</strong> et 2 indications prédites.
+</p>
+
+<div class="key-takeaway">
+Cette page associe les indications prédites par l’IA pour Denosumab aux dernières actualités santé. Les indications surlignées en orange ont fait l’objet d’une couverture médiatique récente.
+</div>
+
+<div class="drug-info-card">
+<strong>Informations sur le médicament</strong>
+<ul>
+<li><strong>Niveau de preuve</strong>: L5</li>
+<li><strong>Indications prédites (2)</strong>:<ul>
+<li>Rétinopathie diabétique non proliférante sévère (severe nonproliferative diabetic retinopathy)</li>
+<li class="indication-matched">diabetic retinopathy<span class="indication-tag">📰 rétinopathie diabétique</span></li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/denosumab/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
+</div>
+
+## Actualités associées (2)
+
+### [Denosumab : réduction du risque d'ostéonécrose de la machoire au moins 5 mois après l'arrêt du traitement en cas d'extraction dentaire. - Fréquence médicale](https://news.google.com/rss/articles/CBMiogJBVV95cUxQWFV4NnA2MEtPYVF2b1l6VzlRR1phcmFmNEJ6cmdTdGYtVWktRkJjUFRQcnlrVFZEUDRUWGdramp1ZWhqelNHM0VBd3ZaYzZGSXVzVFVmYnItM1hmcmVYdzZ5NnN5bldqWTVHYm1xNE5xYml2akNORmdRQnE1STdGLTljWWxkWElUQ0NsbzdZeC12R2ZiLUlrZ0Z5eFI4RnJ3QlhQMVVOaEplUHd3a2J4RFFlUjlSWkgwcWhFVGRoWW9aY2k3Mlc0ZkRJTi0taUc3N2RPeEdtaDY1aDlXLWxmUnMxMmF5V2I0bWVySjF6cjZqREhkRWJTWWNtOUcwaEQ4WGYzUGtMQjUzSXRtZDdHdFBPQm45Y2oxLXlUcWlWNDU0UQ?oc=5)
+
+2026-12-16 <span class="news-drug-tag">Denosumab</span>
+
+<span class="news-basis">Lien: “denosumab” → l'article mentionne ce médicament</span>
+
+Source: [Fréquence médicale](https://news.google.com/rss/articles/CBMiogJBVV95cUxQWFV4NnA2MEtPYVF2b1l6VzlRR1phcmFmNEJ6cmdTdGYtVWktRkJjUFRQcnlrVFZEUDRUWGdramp1ZWhqelNHM0VBd3ZaYzZGSXVzVFVmYnItM1hmcmVYdzZ5NnN5bldqWTVHYm1xNE5xYml2akNORmdRQnE1STdGLTljWWxkWElUQ0NsbzdZeC12R2ZiLUlrZ0Z5eFI4RnJ3QlhQMVVOaEplUHd3a2J4RFFlUjlSWkgwcWhFVGRoWW9aY2k3Mlc0ZkRJTi0taUc3N2RPeEdtaDY1aDlXLWxmUnMxMmF5V2I0bWVySjF6cjZqREhkRWJTWWNtOUcwaEQ4WGYzUGtMQjUzSXRtZDdHdFBPQm45Y2oxLXlUcWlWNDU0UQ?oc=5)
+
+---
+
+### [Vosges : le dépistage de la rétinopathie diabétique au plus près des patients en 2027 - Vosges Info](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSzhxc1FObzdLaGdGcU9XcU81SHE5UnpUWFhqWDFMOENTOFJtTGlSajdBdXlCZGdZLVFVMUhVZk1tU1I4c3Vjb09pQVl2OUZZZ3ZrQU9xSjQtVTBTVDM0YnBhc0FESkhGdVJiUk1zc3BOZVJZUUxxeTF6VkFjcW1Eam5VS0IyYk9qTmdsUUhid19fOGJOc0t0MXdNRVlkN0dMVlRORy1BLTlDbldvMlRYcWdDRVZNaV9SVE9WZWl0SnpVeHM?oc=5)
+
+2026-12-14 <span class="news-indication-tag">rétinopathie diabétique</span>
+
+<span class="news-basis">Lien: “rétinopathie diabétique” → indication prédite «&nbsp;diabetic retinopathy&nbsp;» (L5)</span>
+
+Source: [Vosges Info](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSzhxc1FObzdLaGdGcU9XcU81SHE5UnpUWFhqWDFMOENTOFJtTGlSajdBdXlCZGdZLVFVMUhVZk1tU1I4c3Vjb09pQVl2OUZZZ3ZrQU9xSjQtVTBTVDM0YnBhc0FESkhGdVJiUk1zc3BOZVJZUUxxeTF6VkFjcW1Eam5VS0IyYk9qTmdsUUhid19fOGJOc0t0MXdNRVlkN0dMVlRORy1BLTlDbldvMlRYcWdDRVZNaV9SVE9WZWl0SnpVeHM?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Avertissement</strong>: Les actualités de cette page sont collectées automatiquement et servent uniquement de référence pour la recherche ; elles ne constituent pas un avis médical.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

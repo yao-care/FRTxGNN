@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Nicorandil. 6 indications prédites."
 permalink: /news/nicorandil/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-18
 ---
 
 # Actualités sur Nicorandil
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Nicorandil ?">
-<strong>Nicorandil</strong> compte actuellement <strong>4 articles d’actualité</strong> et 6 indications prédites.
+<strong>Nicorandil</strong> compte actuellement <strong>9 articles d’actualité</strong> et 6 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,57 @@ Cette page associe les indications prédites par l’IA pour Nicorandil aux dern
 <p><a href="{{ '/drugs/nicorandil/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (4)
+## Actualités associées (9)
+
+### [À Saint-Brieuc, le centre hospitalier fait l’acquisition d’un nouveau casque pour réduire la chute de cheveux des patients en chimiothérapie - Le Télégramme](https://news.google.com/rss/articles/CBMitAJBVV95cUxPN21haUZmOWxNdVlBNmNueHc4ZTUweXVxU1JnYzVESGRfa3dXVE9GemlnUHRYR3loWjVYbjRlWU50SGpzb1FldEo3UFNDTlNLRTlPZldKc0JVZWttZDJJdUVhZ1NzOHpWSllhX0d4ckVORVhDN3JacFJZRGM1MndCUWZyelB5X19EOW1hdTZaX09FWFl2T0xzQ09BdFlQQ1VLOWFmRW5zVHp4NEpXb21wUXJpaVZFQkpDSXFtZGtKM2xRRFVWTUZ3QVpEdnFkc0dqbml3Q1JFcEJ1ZXpScXIwT3A1SVRJVUZoRjdBREhEVUdXT2xtMG91bTVMdDFtOWNiRzlMeXNRV1FTVGMzRS03NVItZUFHWUJQaEFqTXMtb083dktrQjRiWWRrVmtCT0tYLTJPSw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">chute de cheveux</span>
+
+<span class="news-basis">Lien: “chute de cheveux” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L5)</span>
+
+Source: [Le Télégramme](https://news.google.com/rss/articles/CBMitAJBVV95cUxPN21haUZmOWxNdVlBNmNueHc4ZTUweXVxU1JnYzVESGRfa3dXVE9GemlnUHRYR3loWjVYbjRlWU50SGpzb1FldEo3UFNDTlNLRTlPZldKc0JVZWttZDJJdUVhZ1NzOHpWSllhX0d4ckVORVhDN3JacFJZRGM1MndCUWZyelB5X19EOW1hdTZaX09FWFl2T0xzQ09BdFlQQ1VLOWFmRW5zVHp4NEpXb21wUXJpaVZFQkpDSXFtZGtKM2xRRFVWTUZ3QVpEdnFkc0dqbml3Q1JFcEJ1ZXpScXIwT3A1SVRJVUZoRjdBREhEVUdXT2xtMG91bTVMdDFtOWNiRzlMeXNRV1FTVGMzRS03NVItZUFHWUJQaEFqTXMtb083dktrQjRiWWRrVmtCT0tYLTJPSw?oc=5)
+
+---
+
+### [Photo : L'huile d'olive pourrait également agir sur certains mécanismes impliqués dans l'alopécie androgénétique. Certains de ses composants pourraient inhiber la 5-alpha réductase, une enzyme impliquée dans la chute de cheveux. Pexels](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RN3hJNElkTzRYdWpZR0Qxby1ia1pmMXZVNTA2cW1QZ3lQTnJtM3FoWTZEd1I0TExFTDhMbURhMTdsTFNGWjhQNnVYRFFqWE9WN2MzMVdKQnFhV3RI?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Alopécie</span>
+
+<span class="news-basis">Lien: “Alopécie” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L5)</span>
+
+Source: [Purepeople](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RN3hJNElkTzRYdWpZR0Qxby1ia1pmMXZVNTA2cW1QZ3lQTnJtM3FoWTZEd1I0TExFTDhMbURhMTdsTFNGWjhQNnVYRFFqWE9WN2MzMVdKQnFhV3RI?oc=5)
+
+---
+
+### [Qu'est-ce que la pelade, cette maladie qui provoque une chute de cheveux massive ? - Marie Claire](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbHF4UE45N19lWkZqR0NhLVRRMkh1TzFuWHI3T2txZGRvN2NLTzFYMU1hMWlacjhQMVVtdVpVblNNT2tDWk56Y3NTNWlRVS1BMlFZU2dGazI0NTQxcDh3aWNQUXJ0ZWRiSlpRRWp5T2MtamU3RkdKVDFkOWVKQVdocjJYUG9CUHRVbUFka0JZSC1zUGJtN055N3pmc0FpWkJVRGliZF9ITC0xX1BveV9KUmpwX3Q3dzVzaXVZdmI4WDk?oc=5)
+
+2026-12-15 <span class="news-indication-tag">chute de cheveux</span> <span class="news-indication-tag">pelade</span>
+
+<span class="news-basis">Lien: “chute de cheveux” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L5)</span>
+
+Source: [Marie Claire](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbHF4UE45N19lWkZqR0NhLVRRMkh1TzFuWHI3T2txZGRvN2NLTzFYMU1hMWlacjhQMVVtdVpVblNNT2tDWk56Y3NTNWlRVS1BMlFZU2dGazI0NTQxcDh3aWNQUXJ0ZWRiSlpRRWp5T2MtamU3RkdKVDFkOWVKQVdocjJYUG9CUHRVbUFka0JZSC1zUGJtN055N3pmc0FpWkJVRGliZF9ITC0xX1BveV9KUmpwX3Q3dzVzaXVZdmI4WDk?oc=5)
+
+---
+
+### [Longtemps taboue, l’alopécie féminine est devenue une préoccupation esthétique majeure - Le Temps](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWFdUbWROWEZmclhUdmpWbzVTVGFIc09HcTdNZ2lrVjdueW5hSWhPZ1JLckRoOTUwZ2tiajBSYUlMbzN6cE5PYjZuWUkxUzQwUy1FWS1CeHRaanRVdTRhMUdxNkdNWFJBMEc0aVdJU09GQmxBRlV1ZFQ1aHpVN2xYcE9PUmFxQWxZYW5hTWNqVmpGTEVxZVJDUE9SR3JIQlZ3NDA1Vy1EVHd6TGY1V1BlVlkzX25UZ1JDZFFoOVNVRkw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Alopécie</span>
+
+<span class="news-basis">Lien: “Alopécie” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L5)</span>
+
+Source: [Le Temps](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWFdUbWROWEZmclhUdmpWbzVTVGFIc09HcTdNZ2lrVjdueW5hSWhPZ1JLckRoOTUwZ2tiajBSYUlMbzN6cE5PYjZuWUkxUzQwUy1FWS1CeHRaanRVdTRhMUdxNkdNWFJBMEc0aVdJU09GQmxBRlV1ZFQ1aHpVN2xYcE9PUmFxQWxZYW5hTWNqVmpGTEVxZVJDUE9SR3JIQlZ3NDA1Vy1EVHd6TGY1V1BlVlkzX25UZ1JDZFFoOVNVRkw?oc=5)
+
+---
+
+### [« On est très satisfaits » : l’hôpital de Château-Gontier dans le top 40 français sur la prise en charge de l’adénome de la prostate](https://news.google.com/rss/articles/CBMimwJBVV95cUxOcDhRODlhUnlZeVhSeXZFby1PMElWbk5mNjg3TUdLQmE0aUJ2aGZNMTZ0MUJxajBDYXVVR25SaG40UkZLZkFPak94eUo3Nk1FWDhzeUxLYnlzckpDamtRbE1JN2x0N05KaTU5aFlTSXk2RXh4cFFRVnpIeFE2VmJtWmgxelgwSnd4V19DYXpWZ2RjZ1Q2REI3U0VOcW03ZWNONkVJN0t1UnVQSmtRUDNTS2lIOXJtNGlLbzcxQVAxc081d2dlRjJNdHR4ZHdheUxJYXBNSS0tLVhQOWRLdF9OdzgtdmdiQkt3VndJbllDRV82YjRjLUJjLWNESUd5WUtlN2huZmZPMkVaS2FoVXRtTGxCTkNoeTlyVW5J?oc=5)
+
+2026-12-10 <span class="news-indication-tag">adénome de la prostate</span>
+
+<span class="news-basis">Lien: “adénome de la prostate” → indication prédite «&nbsp;Hyperplasie bénigne de la prostate (benign prostatic hyperplasia (disease))&nbsp;» (L4)</span>
+
+Source: [maville.com](https://news.google.com/rss/articles/CBMimwJBVV95cUxOcDhRODlhUnlZeVhSeXZFby1PMElWbk5mNjg3TUdLQmE0aUJ2aGZNMTZ0MUJxajBDYXVVR25SaG40UkZLZkFPak94eUo3Nk1FWDhzeUxLYnlzckpDamtRbE1JN2x0N05KaTU5aFlTSXk2RXh4cFFRVnpIeFE2VmJtWmgxelgwSnd4V19DYXpWZ2RjZ1Q2REI3U0VOcW03ZWNONkVJN0t1UnVQSmtRUDNTS2lIOXJtNGlLbzcxQVAxc081d2dlRjJNdHR4ZHdheUxJYXBNSS0tLVhQOWRLdF9OdzgtdmdiQkt3VndJbllDRV82YjRjLUJjLWNESUd5WUtlN2huZmZPMkVaS2FoVXRtTGxCTkNoeTlyVW5J?oc=5) · [maville.com](https://news.google.com/rss/articles/CBMilgJBVV95cUxNOVRRbVhOV2QyM01sa01rSjFyTk5yS21XZ1JGdXdDalFoM0pud1h4WWxpckhjTFBwQmJORG5IQWNBSkpnOS0zTDZXc2ZmaTEzbExHS2xITGFzM0lvTUhwVG5aX2tPN2JJVFBneTY5VlNSMkxVSmxzLXY3NGZ0TmlvQnBlWXlJSmJqR3pxZzFxUHJReEtkeGRmdXhzazNTc21WTUNmeGQzT2RrSGJrdUtJRmM4NnpJRFJqTFRSalZwX0ZYaGxESDh1ZjYtSFVuc0NmNElnX3F5T3U4RGF6XzVyam9sLTd1Wk51SnFaOEtmakdZVUlIalJQaF9mUHhrcnlTSEZubUxSalRuMWpjUC1oSWo5Yks1QQ?oc=5) · [Ouest-France](https://news.google.com/rss/articles/CBMirwJBVV95cUxPSDEzak50ZWpFODhyRU1iZjBHem1NdHdkbFhfZ1E0bVM1TzN0cUhkM1Ezb19id2tFNmhFdUNOUV9hZEVDcmtCcUhTTmNfVlVpVHlRQ1ZRV1ZHU2xVazlBSHBEMVR3bFRVYklsS01FTEYybUhXaGgxaDItblptTGhsM1hfQnlXbmlSb3o1S2VsVTd1LVBGd0d0TDYzbFR3WGRBd2NySVRnNUlFNlBjdWR2UDZEcldlN2hPeGVrUEtSWThDUlpobkdMbGNzRXNfdHlWUGpVcTIzWGZqU1hMdTd4RVhpdUd4NS1KME9sal9vZlMxQmI4c1UxemdmVjZoMEpXSF9wa1R2MnhOTzRoYnVOTHduZ3BFaFFERWNSekRKZzNOVm1mVlYzNkpwM2xpXzg?oc=5)
+
+---
 
 ### [Chute de cheveux due au stress causé par la pandémie - Bota Sot](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTzRpb3Vjcm5LaU4xSTNobFpsNGhpcWVyN0MtUUZUdGxRcXVHUmlFTkRvNml3Y0F4azBYYmNvdm1ra2IwY2FKY3pNbkFHMWx3Qk1nRnBQcU5JQmZQNWJqYm9HUTFsMkNoc01YNVZVcjFMUUpLY3M4UEY1aFdPUjV1T01fLTRzdFJUX2ZFQlY5dzFwN3djUlFmTDdsZGZ6REdoak1ydU9OMTYtc09IbjdUN19kNTc2Q003?oc=5)
 

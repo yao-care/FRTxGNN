@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur BPCO (obstructive lung disease)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur BPCO (obstructive lung disease). 4 articles, 2 médicaments associés."
+description: "Actualités santé sur BPCO (obstructive lung disease). 13 articles, 2 médicaments associés."
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-18
 ---
 
 # Actualités sur BPCO (obstructive lung disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent BPCO (obstructive lung disease) ?">
-<strong>BPCO (obstructive lung disease)</strong> compte actuellement <strong>4 articles d’actualité</strong> et 2 médicaments associés.
+<strong>BPCO (obstructive lung disease)</strong> compte actuellement <strong>13 articles d’actualité</strong> et 2 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -31,11 +31,83 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;BPCO&nbsp;» 
 </ul>
 </div>
 
-## Actualités associées (4)
+## Actualités associées (13)
+
+### [La BPCO, une maladie sournoise qui asphyxie ses victimes - Marie Claire](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeVlMbjdMNzlnWE1wdXRKM1B2NWNla082bzgtSXRzRXRXa1EyS05zOUlXUmk2UHFycU05cl9aX0o0LUt4bV91RmFYdlZnWFRYcDdUaldybzlyZ1Zya0ZHUk8ya3pfTmdVdDFsNFpaWURqY1pYNkRGUWFRNDJpck03X3F0ZF9KOEFSVVhmZTYxOTlkT3laUkdncEZGVnBCQ1hpMTRPdmhrYThvNHFXRW5mbzFzc0hkem85SVhlamtIRnVjSms?oc=5)
+
+2026-12-15
+
+Source: [Marie Claire](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeVlMbjdMNzlnWE1wdXRKM1B2NWNla082bzgtSXRzRXRXa1EyS05zOUlXUmk2UHFycU05cl9aX0o0LUt4bV91RmFYdlZnWFRYcDdUaldybzlyZ1Zya0ZHUk8ya3pfTmdVdDFsNFpaWURqY1pYNkRGUWFRNDJpck03X3F0ZF9KOEFSVVhmZTYxOTlkT3laUkdncEZGVnBCQ1hpMTRPdmhrYThvNHFXRW5mbzFzc0hkem85SVhlamtIRnVjSms?oc=5)
+
+---
+
+### [Bronchopneumopathie chronique obstructive : un fardeau pour le système de santé et la société.](https://news.google.com/rss/articles/CBMimAFBVV95cUxPbjBLaXNoeXdxWl9wdmhtU3BZWVFwLXVaZ193SnAzOFlBNW9Od0NDTWZNLTRBb1RSZTlTaXUyOU5FbE9iUUEzVS1CYkpZWkkyUkZGcFhWZ1N6WmtGUkZjV2dQMzYtYUtLVDBULUpsWVZ0LVBodXpSaUtrQ3JBWVdzMnBiMWV6OWpqVllnVVdEUFhwMVB6TUhXLQ?oc=5)
+
+2026-12-15
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxPbjBLaXNoeXdxWl9wdmhtU3BZWVFwLXVaZ193SnAzOFlBNW9Od0NDTWZNLTRBb1RSZTlTaXUyOU5FbE9iUUEzVS1CYkpZWkkyUkZGcFhWZ1N6WmtGUkZjV2dQMzYtYUtLVDBULUpsWVZ0LVBodXpSaUtrQ3JBWVdzMnBiMWV6OWpqVllnVVdEUFhwMVB6TUhXLQ?oc=5)
+
+---
+
+### [ALIMENTATION : Équilibrée, elle prévient aussi, la BPCO le cancer, l'Alzheimer, - Santé log](https://news.google.com/rss/articles/CBMirAFBVV95cUxOWlZlVFFTNTYzdDItZ3oyaFRuemJ4bTRxTnd5Wm1ldjJEd3NCQmVNVHZYTUhIODBOMHh5dEdJM3hVdFV0OHBWZkxQSWdwNlJMeTNiZFp3SndLZ1BTbUxMeUFfSzIzSzJXaGJpVHJjbmhhVWVIXzNzWjFXODJ3TzRzdjhFc1JGdS1oenZEMkpxSEpVS0NrWXZ3YlFqY2dVQ2pUallTQllPY0pjX0hz?oc=5)
+
+2026-12-15
+
+Source: [Santé log](https://news.google.com/rss/articles/CBMirAFBVV95cUxOWlZlVFFTNTYzdDItZ3oyaFRuemJ4bTRxTnd5Wm1ldjJEd3NCQmVNVHZYTUhIODBOMHh5dEdJM3hVdFV0OHBWZkxQSWdwNlJMeTNiZFp3SndLZ1BTbUxMeUFfSzIzSzJXaGJpVHJjbmhhVWVIXzNzWjFXODJ3TzRzdjhFc1JGdS1oenZEMkpxSEpVS0NrWXZ3YlFqY2dVQ2pUallTQllPY0pjX0hz?oc=5)
+
+---
+
+### [Broncho-pneumopathie chronique obstructive (BPCO) en Algérie : le poids économique d’une maladie sous-estimée - El Moudjahid](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOakttQTViZm5JZExzX1N4dEh1S0FCY1A5TVhEaHRYTlZ6N1RQNFBtZmJNTy1OWU1QUlN6S0syT0dpT0lHZjUtemJkTG5OdTdHUDhnVXJSQkdUaFYxX0MwZGhNeGMzV1hKNmhzM2xrTGVDbzlyeUNlU0JaTHo5V3QwUVJWNThpOEZ1QWJHY3ZMUG9hMGdxaUdkeVEwOURSenRpRGUxTzg5NXcxYWVndVlPRWhxRW5DejhtX2dJM2RPWG5EX3lHX29TeVRxMFA1UFFvRDlIMnd5eU9tNUg5NklCNEFRNWZwQjQy?oc=5)
+
+2026-12-14
+
+Source: [El Moudjahid](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOakttQTViZm5JZExzX1N4dEh1S0FCY1A5TVhEaHRYTlZ6N1RQNFBtZmJNTy1OWU1QUlN6S0syT0dpT0lHZjUtemJkTG5OdTdHUDhnVXJSQkdUaFYxX0MwZGhNeGMzV1hKNmhzM2xrTGVDbzlyeUNlU0JaTHo5V3QwUVJWNThpOEZ1QWJHY3ZMUG9hMGdxaUdkeVEwOURSenRpRGUxTzg5NXcxYWVndVlPRWhxRW5DejhtX2dJM2RPWG5EX3lHX29TeVRxMFA1UFFvRDlIMnd5eU9tNUg5NklCNEFRNWZwQjQy?oc=5)
+
+---
+
+### [Le Vietnam compte actuellement environ 2,2 millions de personnes atteintes de bronchopneumopathie chronique obstructive (BPCO).](https://news.google.com/rss/articles/CBMirgFBVV95cUxNMnNJUkQzazRRd2I2SzVhcGJHakcxRmQxaUlCcS1OZjJHLTgySzNIZUVxTzFLSDdFZGYxMmNYd3ZIYUhyb1Q3c1NNdVc2Q3N5aThsY0t5VFRpaHBRN1ItTW9XWk5uSDFRU0pxM2dlQTAxV0l3ZGlVNFNBWEdib1R1VHlRT05rR0V3TDB5dkpOZnVsREFTamZhaEE1cy1EZjNlYWN1WFRVT3Y0cDB1SFE?oc=5)
+
+2026-12-14
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxNMnNJUkQzazRRd2I2SzVhcGJHakcxRmQxaUlCcS1OZjJHLTgySzNIZUVxTzFLSDdFZGYxMmNYd3ZIYUhyb1Q3c1NNdVc2Q3N5aThsY0t5VFRpaHBRN1ItTW9XWk5uSDFRU0pxM2dlQTAxV0l3ZGlVNFNBWEdib1R1VHlRT05rR0V3TDB5dkpOZnVsREFTamZhaEE1cy1EZjNlYWN1WFRVT3Y0cDB1SFE?oc=5)
+
+---
+
+### [Promouvoir des politiques de prise en charge de la bronchopneumopathie chronique obstructive (BPCO) et étendre le traitement précoce afin de réduire le fardeau de 2,6 billions de VND.](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPM2JTd0pLdlpaMlpkQzRWZEQ3QU1kWnVpZ3ZKaEdiS19McXJ3amNYd0kyVmRNQnhsYmowQ0hHZmdLZjBJa2JrMU01Yk1kQUpnZFN4OVhfdWl2NUlZdFZTNWxlNmdpSjZmU1BJYkZDSlU4TGI4SGVfV1RlSVpQNjI0ZW1fLVlqc3NnYTdqNGRCQ3puZ3lONUNNcVE0R1VMWXBxT1lJbFkwQVAwN2VZQnJFWW0zZ3d5ZUtLQWVDOXByV25QX3R0SGNwcDlBUjlTRkdRdmRjRGZR?oc=5)
+
+2026-12-14
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPM2JTd0pLdlpaMlpkQzRWZEQ3QU1kWnVpZ3ZKaEdiS19McXJ3amNYd0kyVmRNQnhsYmowQ0hHZmdLZjBJa2JrMU01Yk1kQUpnZFN4OVhfdWl2NUlZdFZTNWxlNmdpSjZmU1BJYkZDSlU4TGI4SGVfV1RlSVpQNjI0ZW1fLVlqc3NnYTdqNGRCQ3puZ3lONUNNcVE0R1VMWXBxT1lJbFkwQVAwN2VZQnJFWW0zZ3d5ZUtLQWVDOXByV25QX3R0SGNwcDlBUjlTRkdRdmRjRGZR?oc=5)
+
+---
+
+### [Démêler les nœuds du diagnostic et du traitement de la bronchopneumopathie chronique obstructive.](https://news.google.com/rss/articles/CBMilgFBVV95cUxPbUE5bXdFQ0R4UG54OHpsSmphekRFd05HMGlNdU1neFMxWTlnMFVSYVZ2Y2dfTEU2Q0lud0ZIUXJNQ3ZTSXlscE1maTQwR200Zm9PdVdLMmhUN014RUhXcEQyNG54WV9tRHF6MmE2YjE1MldPSHF4ZDZPRjctaHBQdFBad2tEUW91UzdySzRGX0NSWndfc1E?oc=5)
+
+2026-12-12
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxPbUE5bXdFQ0R4UG54OHpsSmphekRFd05HMGlNdU1neFMxWTlnMFVSYVZ2Y2dfTEU2Q0lud0ZIUXJNQ3ZTSXlscE1maTQwR200Zm9PdVdLMmhUN014RUhXcEQyNG54WV9tRHF6MmE2YjE1MldPSHF4ZDZPRjctaHBQdFBad2tEUW91UzdySzRGX0NSWndfc1E?oc=5)
+
+---
+
+### [Marché des dispositifs aérosols-doseurs à l'horizon 2035 : la charge de l'asthme et de la BPCO soutient la croissance - Actualités et statistiques](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZnRxUGFFaWFtNk5jZzNsTzZoRUF5dW9qNDBzZm1JVFhnQ3dubUJhRWNaZGU1Tm9qLUtjdE50Q29lVVRFQ1lnRkJrb3p3SndKb0ZXWkdIa2Nfbk9zXzBwTEY3cFk0WTRwU1VnbDNqTjBmOEJTQWtQcEIwbkJjVWdfZVNUSEFSX0Fia3M5a0ZiRXVaRmNoVmFERm5IbmpsQWhkaHZmUm5SZ0tBbGN5UzJJc2xIdGMwa3FIWFBZemJRaXVDNnM5UHN5dw?oc=5)
+
+2026-12-11
+
+Source: [IndexBox](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZnRxUGFFaWFtNk5jZzNsTzZoRUF5dW9qNDBzZm1JVFhnQ3dubUJhRWNaZGU1Tm9qLUtjdE50Q29lVVRFQ1lnRkJrb3p3SndKb0ZXWkdIa2Nfbk9zXzBwTEY3cFk0WTRwU1VnbDNqTjBmOEJTQWtQcEIwbkJjVWdfZVNUSEFSX0Fia3M5a0ZiRXVaRmNoVmFERm5IbmpsQWhkaHZmUm5SZ0tBbGN5UzJJc2xIdGMwa3FIWFBZemJRaXVDNnM5UHN5dw?oc=5)
+
+---
+
+### [Promouvoir des politiques de lutte contre la bronchopneumopathie chronique obstructive.](https://news.google.com/rss/articles/CBMijwFBVV95cUxNempKcnNTM1c2ZndqVURhZThMTjBSWHJrdURhWFRrSU9LajEwemhleW5keTc4cjgwcnhDNjV6aV8xcEVKVHE5cjB2ZzFJX1V1QjNNMERGMHVWV2ZEWmFCODNIZWJqMlB3SmppTXpBYk1oWDdWQjVTNk1GNVJpam1IVjZLeTNSTzBiRWtBd1BtZw?oc=5)
+
+2026-12-11
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxNempKcnNTM1c2ZndqVURhZThMTjBSWHJrdURhWFRrSU9LajEwemhleW5keTc4cjgwcnhDNjV6aV8xcEVKVHE5cjB2ZzFJX1V1QjNNMERGMHVWV2ZEWmFCODNIZWJqMlB3SmppTXpBYk1oWDdWQjVTNk1GNVJpam1IVjZLeTNSTzBiRWtBd1BtZw?oc=5)
+
+---
 
 ### [BPCO : le tennis de table au secours des patients à Guyancourt - Presse Agence](https://news.google.com/rss/articles/CBMiugFBVV95cUxNSWdzYmRybEdFZFNsZ3poM1RqVk0zVHBiTmtEWUVoSVUtWDA0Q3lZMjhuTjhaQUJfTC1vZUQtRFA1MkJPdDU0R0djc3dHdTBUcE1ZbGZPV3hySXM2VFVGNzJPay10X2xTMWEtM3RwR1JVbXpNaDZmNnA0VzlYX2IzbFBTdC01SHBwREdiNjlqZTdvZHZMQkRPWTdDYlhXbllyX3FMM1lXa2N2UkVZNDdPLWRNTm5rNkNzaXc?oc=5)
 
-2026-12-10
+2026-12-11
 
 Source: [Presse Agence](https://news.google.com/rss/articles/CBMiugFBVV95cUxNSWdzYmRybEdFZFNsZ3poM1RqVk0zVHBiTmtEWUVoSVUtWDA0Q3lZMjhuTjhaQUJfTC1vZUQtRFA1MkJPdDU0R0djc3dHdTBUcE1ZbGZPV3hySXM2VFVGNzJPay10X2xTMWEtM3RwR1JVbXpNaDZmNnA0VzlYX2IzbFBTdC01SHBwREdiNjlqZTdvZHZMQkRPWTdDYlhXbllyX3FMM1lXa2N2UkVZNDdPLWRNTm5rNkNzaXc?oc=5)
 

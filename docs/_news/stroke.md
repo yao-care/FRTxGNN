@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur accident vasculaire cérébral (stroke)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur accident vasculaire cérébral (stroke). 2 articles, 3 médicaments associés."
+description: "Actualités santé sur accident vasculaire cérébral (stroke). 8 articles, 3 médicaments associés."
 permalink: /news/stroke/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-19
 ---
 
 # Actualités sur accident vasculaire cérébral (stroke)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent accident vasculaire cérébral (stroke) ?">
-<strong>accident vasculaire cérébral (stroke)</strong> compte actuellement <strong>2 articles d’actualité</strong> et 3 médicaments associés.
+<strong>accident vasculaire cérébral (stroke)</strong> compte actuellement <strong>8 articles d’actualité</strong> et 3 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,55 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;accident vasc
 </ul>
 </div>
 
-## Actualités associées (2)
+## Actualités associées (8)
+
+### [Comment se baigner en toute sécurité, limiter le risque d'accident vasculaire cérébral en hiver](https://news.google.com/rss/articles/CBMingFBVV95cUxNbndEOWdRb0EwYlBRVzkzazQtMUxKeHdfM2hFcFhkMjhnNjMzR043ampnS0FEU1JKeFNuYndPUkpoVHhPU0FPeDFaa0tVSjZ1d2xpMHIxZURqaWpmQzBBdDlBeHNYb3ItNy1yN3NVOHVVVGVBYXlYWHpsbkVmc3hfS0dHQ2VTVlczaXlrVUlveG9lNVM5ZFFFVFA2aDJOQQ?oc=5)
+
+2026-12-17
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxNbndEOWdRb0EwYlBRVzkzazQtMUxKeHdfM2hFcFhkMjhnNjMzR043ampnS0FEU1JKeFNuYndPUkpoVHhPU0FPeDFaa0tVSjZ1d2xpMHIxZURqaWpmQzBBdDlBeHNYb3ItNy1yN3NVOHVVVGVBYXlYWHpsbkVmc3hfS0dHQ2VTVlczaXlrVUlveG9lNVM5ZFFFVFA2aDJOQQ?oc=5)
+
+---
+
+### [Huit Espagnols sur dix ignorent le lien entre la grippe et le risque d’infarctus ou d’accident vasculaire cérébral](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQLTdFaURkZThNMlhhREloekUzM3VVd2taenpuMHZQWlpNeENsREpscGExTnZ0d0pFMFM0THNMWXZRQlZqbTF2Z01OaDh5NWtSeGtITTEtckMwYkpNTjNjT0JkS3ZnR2Z2UTVGa0dSZWxZOTZ3Ul82Nk10cjJXMU1FTWttdTRFNmgycFFCUUs3UzNQUEJIVlhnNWZQYnQxendtQnEweEpENTBoN2xIM3QtVlFQTGVTQmltQTA5OFk1OGhOaUcwbVB0MnhwR3FqYnZCU0lLcmdOUE9mcHZXV3BnTnFIUdIB6AFBVV95cUxORmstaFh2RE9pbWNWUzhNUHB2N2hrMExGYmFpaGNqZ09uZlAyM3M3azYwTkFJVDBpYzFqTXdSZmlJSk1iallnRTlBaVhPZmdsT25IQXh4WDg1eFpFd1lIMGlzUWNJTlUtVE8tR1pxbkpVcWFyUzFNSE43UG5XZFZoZlp0MVp0ZG11bHJFLTZWUUJRUjZHNFdnUmphbWh0YklEalRQMFZtTUxTbThKdjBqTmlHUC03WnJSaWR2cXZIMExlV2xtUmFNaDI4VDVmWDdaUjlWRmEydWtZUlNDb1FYeHlmTDRsRm1Z?oc=5)
+
+2026-12-16
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQLTdFaURkZThNMlhhREloekUzM3VVd2taenpuMHZQWlpNeENsREpscGExTnZ0d0pFMFM0THNMWXZRQlZqbTF2Z01OaDh5NWtSeGtITTEtckMwYkpNTjNjT0JkS3ZnR2Z2UTVGa0dSZWxZOTZ3Ul82Nk10cjJXMU1FTWttdTRFNmgycFFCUUs3UzNQUEJIVlhnNWZQYnQxendtQnEweEpENTBoN2xIM3QtVlFQTGVTQmltQTA5OFk1OGhOaUcwbVB0MnhwR3FqYnZCU0lLcmdOUE9mcHZXV3BnTnFIUdIB6AFBVV95cUxORmstaFh2RE9pbWNWUzhNUHB2N2hrMExGYmFpaGNqZ09uZlAyM3M3azYwTkFJVDBpYzFqTXdSZmlJSk1iallnRTlBaVhPZmdsT25IQXh4WDg1eFpFd1lIMGlzUWNJTlUtVE8tR1pxbkpVcWFyUzFNSE43UG5XZFZoZlp0MVp0ZG11bHJFLTZWUUJRUjZHNFdnUmphbWh0YklEalRQMFZtTUxTbThKdjBqTmlHUC03WnJSaWR2cXZIMExlV2xtUmFNaDI4VDVmWDdaUjlWRmEydWtZUlNDb1FYeHlmTDRsRm1Z?oc=5)
+
+---
+
+### [Le président de la Stroke Association propose une explication surprenante au doublement des décès.](https://news.google.com/rss/articles/CBMinAFBVV95cUxQblNCdWlVa2wtSnAyYzdwNEJ6V3NVR3hRV3RLWlExRHZuYkhlQ245bW1sMm5JUjRBbTFJV3dfSjUwTTh4RFNIaVpWT1J5UTVJU0hnM0RzTWFfVzEwS3pjTnNmdXFlUjdVaWg0Y2RxMzVPaDdqai1lZkpsb0VZQk0tbkdwNmxaemU5SlJmanBLV3VPZU9Gb05ueUI0QVc?oc=5)
+
+2026-12-15
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxQblNCdWlVa2wtSnAyYzdwNEJ6V3NVR3hRV3RLWlExRHZuYkhlQ245bW1sMm5JUjRBbTFJV3dfSjUwTTh4RFNIaVpWT1J5UTVJU0hnM0RzTWFfVzEwS3pjTnNmdXFlUjdVaWg0Y2RxMzVPaDdqai1lZkpsb0VZQk0tbkdwNmxaemU5SlJmanBLV3VPZU9Gb05ueUI0QVc?oc=5)
+
+---
+
+### [Les personnes qui suivaient le plus étroitement le régime de santé planétaire présentaient un risque d’accident vasculaire cérébral inférieur de 40 % - Ma Clinique](https://news.google.com/rss/articles/CBMi_gFBVV95cUxORW9vOXJrWG15OEg1SldxTzY3REtUQVFDLTBPc1I3enVCZExZRENYX1RCZjRiczAxcm1ta1lpZlQwSnRMOG4tT2xCaWJHUEdKOFdCclB1R1ROWmQxT3dvaXhCZ3M0a1djZEpIamJDTVZYTDE5TnBJQ2w2MjY2N0FQaUhSUWdEb0xDa2xVWDU4RjhIanJEOENHekt5SzJ3NmRLVVhibWNYRXBEOXpYNEJIaG5qRkJpWmFkYkxJdXB0ZDJrRWc1UmVST0xOX0Q5bFNHWTFEbTIyMy0wUnF3M1RveDVvTmxYQmE5TFMzT1VYQm9zS3VTSjlPYU94OVVnZw?oc=5)
+
+2026-12-14
+
+Source: [Ma Clinique](https://news.google.com/rss/articles/CBMi_gFBVV95cUxORW9vOXJrWG15OEg1SldxTzY3REtUQVFDLTBPc1I3enVCZExZRENYX1RCZjRiczAxcm1ta1lpZlQwSnRMOG4tT2xCaWJHUEdKOFdCclB1R1ROWmQxT3dvaXhCZ3M0a1djZEpIamJDTVZYTDE5TnBJQ2w2MjY2N0FQaUhSUWdEb0xDa2xVWDU4RjhIanJEOENHekt5SzJ3NmRLVVhibWNYRXBEOXpYNEJIaG5qRkJpWmFkYkxJdXB0ZDJrRWc1UmVST0xOX0Q5bFNHWTFEbTIyMy0wUnF3M1RveDVvTmxYQmE5TFMzT1VYQm9zS3VTSjlPYU94OVVnZw?oc=5)
+
+---
+
+### [Le vaccin contre le zona contribue-t-il à réduire le risque de crise cardiaque et d'accident vasculaire cérébral ?](https://news.google.com/rss/articles/CBMimgFBVV95cUxPcEl0Z3VqTXdGNFpmcy1VMWgwRlRqZnpoeHg2UnJJUDFHNEl4ZXI3emg0dTRwY3FUb0xNZTZrTVV2Y0gwa1FqakktRi0tQWRiS1NuZmdMTXlZSlZPV092dG11M09ydGNacGJqTDVLNkFtUmF1eEJ4QzJXZ3dpczIwWmNtbE9ySGxzeHJYTGFWd3BFSHV4RG5kUThn?oc=5)
+
+2026-12-13
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxPcEl0Z3VqTXdGNFpmcy1VMWgwRlRqZnpoeHg2UnJJUDFHNEl4ZXI3emg0dTRwY3FUb0xNZTZrTVV2Y0gwa1FqakktRi0tQWRiS1NuZmdMTXlZSlZPV092dG11M09ydGNacGJqTDVLNkFtUmF1eEJ4QzJXZ3dpczIwWmNtbE9ySGxzeHJYTGFWd3BFSHV4RG5kUThn?oc=5)
+
+---
+
+### [Signes pour reconnaître un pied engourdissant après un accident vasculaire cérébral](https://news.google.com/rss/articles/CBMijAFBVV95cUxNd0w2akZZM3oxUUcxU3NhVjRmNlZWTmE0SVZ2RWtJMElvUklfMjItTnVKaVNPVTBQUVlObHdLZmpKN0JKbzNsczdkc0VvY2dZT3d1SUpKUHRLS1liN0lYMXFLc1JGYzNyR21GOVBmSi1aTDBidndzS3NzanV3SXNxTVN5dC02cG80cEtiZg?oc=5)
+
+2026-12-13
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxNd0w2akZZM3oxUUcxU3NhVjRmNlZWTmE0SVZ2RWtJMElvUklfMjItTnVKaVNPVTBQUVlObHdLZmpKN0JKbzNsczdkc0VvY2dZT3d1SUpKUHRLS1liN0lYMXFLc1JGYzNyR21GOVBmSi1aTDBidndzS3NzanV3SXNxTVN5dC02cG80cEtiZg?oc=5)
+
+---
 
 ### [Mesurer la tension artérielle au bon moment aide à contrôler le risque d'accident vasculaire cérébral](https://news.google.com/rss/articles/CBMioAFBVV95cUxQZ0loLWRLNjlsOHJBSTkxRkdIN2NJWG5yNm9jZmY0OFJMTTNuRlgyd0pzM25sUk1PWGZVMVVJbVFBcFJfVzBpMlo4TndYZWJra044N3dyRnBOYmt3VEx2b0VuVTFWeldOY29zai1lV3JVdkFXRG9MNFI0TllYeUFFcVRKZXdiUUNDaUpDd1QtWVRBdi0yU2plUnFhNUg4b3Jl?oc=5)
 

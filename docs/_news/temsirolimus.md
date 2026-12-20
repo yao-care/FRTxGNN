@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Temsirolimus. 3 indications prédites."
 permalink: /news/temsirolimus/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-18
 ---
 
 # Actualités sur Temsirolimus
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Temsirolimus ?">
-<strong>Temsirolimus</strong> compte actuellement <strong>1 articles d’actualité</strong> et 3 indications prédites.
+<strong>Temsirolimus</strong> compte actuellement <strong>5 articles d’actualité</strong> et 3 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,47 @@ Cette page associe les indications prédites par l’IA pour Temsirolimus aux de
 <p><a href="{{ '/drugs/temsirolimus/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (1)
+## Actualités associées (5)
+
+### [Une jeune fille de 17 ans s'est rendue chez le médecin à cause de sang dans ses urines et a été choquée de découvrir qu'elle était atteinte d'une forme rare de cancer du rein.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdWx6NTN1YS1jRjBxcWhCRE00SEt4VTJtYkdMdVVmOExsTjdSQXhoUXBROVFKX1VZZk5zSGdpMzlYeVVISE5QemUyVVlnYzNfVjF5VVFRZXZaYzNtcE1kcml2TFIwbGNBYUdNNnlOTWNNYTNlTnlLdzRNMUJEX005eTd5RHlnLW4xckRGQnpwZVZuUzB5QjNUWjFfNDdKczlYWjAtLXFxQzlmdzA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">cancer du rein</span>
+
+<span class="news-basis">Lien: “cancer du rein” → indication d'origine</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdWx6NTN1YS1jRjBxcWhCRE00SEt4VTJtYkdMdVVmOExsTjdSQXhoUXBROVFKX1VZZk5zSGdpMzlYeVVISE5QemUyVVlnYzNfVjF5VVFRZXZaYzNtcE1kcml2TFIwbGNBYUdNNnlOTWNNYTNlTnlLdzRNMUJEX005eTd5RHlnLW4xckRGQnpwZVZuUzB5QjNUWjFfNDdKczlYWjAtLXFxQzlmdzA?oc=5)
+
+---
+
+### [Cancer du rein : RADAR apprend à lire les scanners sans injection](https://news.google.com/rss/articles/CBMib0FVX3lxTE9zMzVyb3pJUkRSTE01b3hsSDd4djB0QUtXRHZxNnh3eDNhY3hCSi1Ua3Vrai1MdVVYaVdKd2IwS2dUeWJZUlhOQUpjS2IwVG85cWpqaVZkNnJCTWZqVFhtSVJvM3plWUpSS044cGk1TQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">cancer du rein</span>
+
+<span class="news-basis">Lien: “cancer du rein” → indication d'origine</span>
+
+Source: [Unidivers](https://news.google.com/rss/articles/CBMib0FVX3lxTE9zMzVyb3pJUkRSTE01b3hsSDd4djB0QUtXRHZxNnh3eDNhY3hCSi1Ua3Vrai1MdVVYaVdKd2IwS2dUeWJZUlhOQUpjS2IwVG85cWpqaVZkNnJCTWZqVFhtSVJvM3plWUpSS044cGk1TQ?oc=5)
+
+---
+
+### [Vincent, 6 ans, est atteint d’un cancer du rein de stade 4 : comment un ballon de football reçu dans le ventre lui a sauvé la vie en Australie - Midi Libre](https://news.google.com/rss/articles/CBMigwJBVV95cUxQZXl0aUtOd000UmZoZXNyd3AwMnBQZHBPYUw4Q1pNdTVnMU9COFdYa2E5ZG9Fb3U0ZEY3QzM1M2RiRWE3QUxHdzRqclZzRUZ6bktua2pSdW16NGxQYXZlZ3hYZkJoNW1VMGxsOXdBVzdCX0xCQVNWU1lROGZ0dHB5YWVWZ2I3Y19zRERzYm4yMXc5TnFBMGhyV1ZxTG8wM3hMVkIxWU1jdWZfaXdadUtlWVdsUlB2RlVpZDZPSGV3ZlZrdEZDVEVQZ0ZiZWxNVS1pM1dTaGppVHk5c0NtV0hRLXFnejdSMF9wejBDb1lzNlBUVjI2V2huMkZKSnNaVzlHSkNB?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">cancer du rein</span>
+
+<span class="news-basis">Lien: “cancer du rein” → indication d'origine</span>
+
+Source: [Midi Libre](https://news.google.com/rss/articles/CBMigwJBVV95cUxQZXl0aUtOd000UmZoZXNyd3AwMnBQZHBPYUw4Q1pNdTVnMU9COFdYa2E5ZG9Fb3U0ZEY3QzM1M2RiRWE3QUxHdzRqclZzRUZ6bktua2pSdW16NGxQYXZlZ3hYZkJoNW1VMGxsOXdBVzdCX0xCQVNWU1lROGZ0dHB5YWVWZ2I3Y19zRERzYm4yMXc5TnFBMGhyV1ZxTG8wM3hMVkIxWU1jdWZfaXdadUtlWVdsUlB2RlVpZDZPSGV3ZlZrdEZDVEVQZ0ZiZWxNVS1pM1dTaGppVHk5c0NtV0hRLXFnejdSMF9wejBDb1lzNlBUVjI2V2huMkZKSnNaVzlHSkNB?oc=5)
+
+---
+
+### [Recherche : Un nouvel outil d'IA aide à détecter le cancer du rein grâce aux scanners CT.](https://news.google.com/rss/articles/CBMingFBVV95cUxPV2lFUnVJd29mcnR2NDB6T210Z0Q4QXh2MHNJMVZQOEs1X0R2TTV6d0FoNElBV1lCYjIxVVZtVVIxRnhZTGVBeEZlRm52SnZENEptVHZJTV9QbTVmczVkdmd6dGw4V01FVlpvOTRjbGJ3S21YWHgyclZyVE5Way1QalpxQWxkcHJyM2VQMW5lYnBOeGlmRDJWS3JRVnVJUQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">cancer du rein</span>
+
+<span class="news-basis">Lien: “cancer du rein” → indication d'origine</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPV2lFUnVJd29mcnR2NDB6T210Z0Q4QXh2MHNJMVZQOEs1X0R2TTV6d0FoNElBV1lCYjIxVVZtVVIxRnhZTGVBeEZlRm52SnZENEptVHZJTV9QbTVmczVkdmd6dGw4V01FVlpvOTRjbGJ3S21YWHgyclZyVE5Way1QalpxQWxkcHJyM2VQMW5lYnBOeGlmRDJWS3JRVnVJUQ?oc=5)
+
+---
 
 ### [Cancer du rein : une immunothérapie administrée plus tôt dans la journée associée à une meilleure survie](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPeWgtM2t6TVBvbUswRmpsaDRtTGQyX3pTVkRZM2d4XzFlY1VFWWJLeGlJM2JHYW50NzE5MXB4R1pINUlKdlZ6U2hRSloxWGFBX0ctWndJOFVtU0JIR2xxMVdDQUNkUUZOTWZud2I2OG9UQU1lelJfVFhHMGtQWjFRRHp4SnZoUlRRNF9hXzFDdTVGb2VCa2dUajA5cC1hSkkzYTQxOG8xRkhONWxpNGNtd1RrUDZ3aDgxNS1kWkxRd2Y1Zm9oY3FURW1wakliUnBabEtOby1nN3Y0di1sclJESnF3?oc=5)
 

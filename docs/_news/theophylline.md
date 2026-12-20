@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Theophylline. 6 indications prédites."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-15
 ---
 
 # Actualités sur Theophylline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Theophylline ?">
-<strong>Theophylline</strong> compte actuellement <strong>6 articles d’actualité</strong> et 6 indications prédites.
+<strong>Theophylline</strong> compte actuellement <strong>7 articles d’actualité</strong> et 6 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ Cette page associe les indications prédites par l’IA pour Theophylline aux de
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (6)
+## Actualités associées (7)
+
+### [Marché des dispositifs aérosols-doseurs à l'horizon 2035 : la charge de l'asthme et de la BPCO soutient la croissance - Actualités et statistiques](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZnRxUGFFaWFtNk5jZzNsTzZoRUF5dW9qNDBzZm1JVFhnQ3dubUJhRWNaZGU1Tm9qLUtjdE50Q29lVVRFQ1lnRkJrb3p3SndKb0ZXWkdIa2Nfbk9zXzBwTEY3cFk0WTRwU1VnbDNqTjBmOEJTQWtQcEIwbkJjVWdfZVNUSEFSX0Fia3M5a0ZiRXVaRmNoVmFERm5IbmpsQWhkaHZmUm5SZ0tBbGN5UzJJc2xIdGMwa3FIWFBZemJRaXVDNnM5UHN5dw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">asthme</span> <span class="news-indication-tag">BPCO</span>
+
+<span class="news-basis">Lien: “asthme” → indication d'origine</span>
+
+Source: [IndexBox](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZnRxUGFFaWFtNk5jZzNsTzZoRUF5dW9qNDBzZm1JVFhnQ3dubUJhRWNaZGU1Tm9qLUtjdE50Q29lVVRFQ1lnRkJrb3p3SndKb0ZXWkdIa2Nfbk9zXzBwTEY3cFk0WTRwU1VnbDNqTjBmOEJTQWtQcEIwbkJjVWdfZVNUSEFSX0Fia3M5a0ZiRXVaRmNoVmFERm5IbmpsQWhkaHZmUm5SZ0tBbGN5UzJJc2xIdGMwa3FIWFBZemJRaXVDNnM5UHN5dw?oc=5)
+
+---
 
 ### [Asthme et troubles du sommeil : identifier les traits traitables - Fréquence médicale](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOc21wdG9Lek0yZ1ROUGpKSGd6bDhTVXl0NWpadE56RWduZURvQklpbTdhcXN0bVM0VkhxdGdYVHhxNFI4Ykc3XzNvRWtaSF8xalNfaWJxQkVQUk9vODBKMVIxQ2NaZ3Z0Ry1icjcyQ1NENzBKZnYtSVJMSFpaaTdCR2NnSWFBcXdZNDlvZlB1bVdhSUh2NWVab2RFeGFVcEVielVFVGVxQWJ6M3RTUmpscktzajNKU2R1Ry0xeVdOdjRtd1U?oc=5)
 

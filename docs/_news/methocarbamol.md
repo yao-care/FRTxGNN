@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Methocarbamol. 10 indications prédites."
 permalink: /news/methocarbamol/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-18
 ---
 
 # Actualités sur Methocarbamol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Methocarbamol ?">
-<strong>Methocarbamol</strong> compte actuellement <strong>3 articles d’actualité</strong> et 10 indications prédites.
+<strong>Methocarbamol</strong> compte actuellement <strong>10 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Cette page associe les indications prédites par l’IA pour Methocarbamol aux d
 <li>panuveitis (disease)</li>
 <li>Anaphylaxie (anaphylaxis)</li>
 <li>iris disease</li>
-<li>uveitis</li>
+<li class="indication-matched">uveitis<span class="indication-tag">📰 uvéite</span></li>
 <li>ventricular tachycardia</li>
 <li>food-dependent exercise-induced anaphylaxis</li>
 <li>Conjonctivite (conjunctivitis)</li>
@@ -42,7 +42,77 @@ Cette page associe les indications prédites par l’IA pour Methocarbamol aux d
 <p><a href="{{ '/drugs/methocarbamol/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (3)
+## Actualités associées (10)
+
+### [Ne sous-estimez pas les démangeaisons après la prise de médicaments ; le risque de choc anaphylactique est potentiellement mortel.](https://news.google.com/rss/articles/CBMioAFBVV95cUxPdVZGYncxWERRUzVnbjF0blZpNEFHVUNPZjdZVktDVk81TVE3ZC00RWFiT0R2b3RCMUNDeTF1cW9xU0FPeEppbmhkVW5hWk1naVZOVndKcVIzRVBkeUY3eGhQU1RMbjY1RWNlM09TUjluVFFNaW5CSktCZ25jQXpRSUplSXhRUEJjSnZrNy1UdFRLS1E5cDNoMjJROXJodms0?oc=5)
+
+2026-12-18 <span class="news-indication-tag">choc anaphylactique</span>
+
+<span class="news-basis">Lien: “choc anaphylactique” → indication prédite «&nbsp;Anaphylaxie (anaphylaxis)&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxPdVZGYncxWERRUzVnbjF0blZpNEFHVUNPZjdZVktDVk81TVE3ZC00RWFiT0R2b3RCMUNDeTF1cW9xU0FPeEppbmhkVW5hWk1naVZOVndKcVIzRVBkeUY3eGhQU1RMbjY1RWNlM09TUjluVFFNaW5CSktCZ25jQXpRSUplSXhRUEJjSnZrNy1UdFRLS1E5cDNoMjJROXJodms0?oc=5)
+
+---
+
+### [Le dommage dans la couche protectrice des vaisseaux sanguins ouvre des voies face à l’anaphylaxie](https://news.google.com/rss/articles/CBMizAFBVV95cUxPWnRZWnlhWlU5ay1iXzUzVWFPUUxvcUV0ei1iU1VLaTlwSVdJR1BBT29BOTk2V0FPNTJfVkJXWElJRDBvUDJzVjhtVU5DTmFjOS1RMDNFVlNVNHM4UTc5OE5vV0ozS3hUQWtoejg2TW1FZW9kNnFlMFFDXzJOQ0YxV1Z3cDc5SjcyekhZQ0tDUjFySWhmQVJ2WTkwUG1wS0RVM1pDbm5xR1BZZGJodzluNFg2RFRxcTlmTU5GdTVtOWZ5WTFDbzc3dkhfWU3SAdIBQVVfeXFMTlJHSjZGYkZDbWMyZFA5Nl93WEVpaHhyTWlVVmptQUI3M3BjVmdINUdCOGtnaUkyUERlNGdGNVd3bXpZRW15OUZmOG84ZDVxZ3RCWXFhNTllTEU2dk84Tk9DVmR3SGJFYk8zQWdFUm41WjloQzBOWGE4S2ZKVzdZTDk0c1NTeUZlZkNUTjZoakxpQm1XVUJrNEZXYTh1OW9VSzhES0JsREk0cVQ5X3JqYjR0TkY0dXU1cGdRQ2tlU1BOYmd1Umt3eWtQQmFDTW5GN3lB?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Anaphylaxie</span>
+
+<span class="news-basis">Lien: “Anaphylaxie” → indication prédite «&nbsp;Anaphylaxie (anaphylaxis)&nbsp;» (L5)</span>
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMizAFBVV95cUxPWnRZWnlhWlU5ay1iXzUzVWFPUUxvcUV0ei1iU1VLaTlwSVdJR1BBT29BOTk2V0FPNTJfVkJXWElJRDBvUDJzVjhtVU5DTmFjOS1RMDNFVlNVNHM4UTc5OE5vV0ozS3hUQWtoejg2TW1FZW9kNnFlMFFDXzJOQ0YxV1Z3cDc5SjcyekhZQ0tDUjFySWhmQVJ2WTkwUG1wS0RVM1pDbm5xR1BZZGJodzluNFg2RFRxcTlmTU5GdTVtOWZ5WTFDbzc3dkhfWU3SAdIBQVVfeXFMTlJHSjZGYkZDbWMyZFA5Nl93WEVpaHhyTWlVVmptQUI3M3BjVmdINUdCOGtnaUkyUERlNGdGNVd3bXpZRW15OUZmOG84ZDVxZ3RCWXFhNTllTEU2dk84Tk9DVmR3SGJFYk8zQWdFUm41WjloQzBOWGE4S2ZKVzdZTDk0c1NTeUZlZkNUTjZoakxpQm1XVUJrNEZXYTh1OW9VSzhES0JsREk0cVQ5X3JqYjR0TkY0dXU1cGdRQ2tlU1BOYmd1Umt3eWtQQmFDTW5GN3lB?oc=5)
+
+---
+
+### [Une piqûre d'abeille a provoqué un choc anaphylactique chez un homme de 91 ans.](https://news.google.com/rss/articles/CBMif0FVX3lxTE1VWHFJX1BRRHFwLXVhUFBYQ1p1cWRXUHRyTEY1T1hfN3VZcWc0SjJhUFBJT1ZWT3o5azhpeGl4UkpHVTV3MGxqeW13SFc1QUlsR3BwMkc0V1F3WG1BMFZsWFphbFV6bHNuZnVEd3VfRWpaLVdoSDFJTFpHVWVvbTQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">choc anaphylactique</span>
+
+<span class="news-basis">Lien: “choc anaphylactique” → indication prédite «&nbsp;Anaphylaxie (anaphylaxis)&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE1VWHFJX1BRRHFwLXVhUFBYQ1p1cWRXUHRyTEY1T1hfN3VZcWc0SjJhUFBJT1ZWT3o5azhpeGl4UkpHVTV3MGxqeW13SFc1QUlsR3BwMkc0V1F3WG1BMFZsWFphbFV6bHNuZnVEd3VfRWpaLVdoSDFJTFpHVWVvbTQ?oc=5)
+
+---
+
+### [Un homme âgé souffre d'un grave choc anaphylactique après avoir été piqué par une abeille.](https://news.google.com/rss/articles/CBMid0FVX3lxTE00MlpZRGJobnloSWdrQWk5dzExYlVpQlR0WGQ5Q0pIWlBQWlZ0SkVhMFQ5U3JjT1M5TllCU09rOEU5Q3NSbngxeFRBNEJmemhoMGtHVDJzeWdpemVnaVRIYmVFa3RFTHVzeG1qZ3d0LTdSaXlfWk1Z?oc=5)
+
+2026-12-15 <span class="news-indication-tag">choc anaphylactique</span>
+
+<span class="news-basis">Lien: “choc anaphylactique” → indication prédite «&nbsp;Anaphylaxie (anaphylaxis)&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE00MlpZRGJobnloSWdrQWk5dzExYlVpQlR0WGQ5Q0pIWlBQWlZ0SkVhMFQ5U3JjT1M5TllCU09rOEU5Q3NSbngxeFRBNEJmemhoMGtHVDJzeWdpemVnaVRIYmVFa3RFTHVzeG1qZ3d0LTdSaXlfWk1Z?oc=5)
+
+---
+
+### [Chroniqueuse sportive Évelyne Audet | 17 heures à l’urgence pour une conjonctivite - 107.7 Estrie](https://news.google.com/rss/articles/CBMihgFBVV95cUxQVWRGZmhaVmxxOEx4NDVDQjRlWVhiN2JuRmJ5RWV3SXBpZzZNWHNrS2lobUdEVldVMHQyNExORkJrRExYY09ONmhVQVhkYnlUNk1ONGZPdXNmS0paamoxNk1hM3U5c0xhU01qR2pRMXJxR3FoeExkTmhUcmpiS0hhU1ZoaTJJdw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Conjonctivite</span>
+
+<span class="news-basis">Lien: “Conjonctivite” → indication prédite «&nbsp;Conjonctivite (conjunctivitis)&nbsp;» (L5)</span>
+
+Source: [107.7 Estrie](https://news.google.com/rss/articles/CBMihgFBVV95cUxQVWRGZmhaVmxxOEx4NDVDQjRlWVhiN2JuRmJ5RWV3SXBpZzZNWHNrS2lobUdEVldVMHQyNExORkJrRExYY09ONmhVQVhkYnlUNk1ONGZPdXNmS0paamoxNk1hM3U5c0xhU01qR2pRMXJxR3FoeExkTmhUcmpiS0hhU1ZoaTJJdw?oc=5)
+
+---
+
+### [Bilan sanguin de l'uvéite : ce qu'une deuxième poussée change - Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMijgFBVV95cUxOSk1LMVk5UzNyTmlwc203cTJVNF9tY0gxNkRJekVzUlVmRi04ZXhjM3Fka3QzMHRXaXhuM1hMU1AwODJ2MlFOWm5BSFJESl9GLVh1QzRTVTE5Szk3aVpMZHFkY3kyT0JJc0VxOW5KUlh3ZFA4QjFsdnl6RDE5OExtRl81NEpmMHVHX0JfN2NR?oc=5)
+
+2026-12-14 <span class="news-indication-tag">uvéite</span>
+
+<span class="news-basis">Lien: “uvéite” → indication prédite «&nbsp;uveitis&nbsp;» (L5)</span>
+
+Source: [Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMijgFBVV95cUxOSk1LMVk5UzNyTmlwc203cTJVNF9tY0gxNkRJekVzUlVmRi04ZXhjM3Fka3QzMHRXaXhuM1hMU1AwODJ2MlFOWm5BSFJESl9GLVh1QzRTVTE5Szk3aVpMZHFkY3kyT0JJc0VxOW5KUlh3ZFA4QjFsdnl6RDE5OExtRl81NEpmMHVHX0JfN2NR?oc=5)
+
+---
+
+### [L'animatrice Evelyne Audet fait un cri du coeur après avoir passé 17 heures à l’urgence pour une conjonctivite - Petit Petit Gamin](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZ2k0MnNtem9fSHJDZmNRSm0xRTZ5Y3FMUVRraG92b1luWk5kTnNQQV90XzNSdE43V1piMk8zcWhCQjJnY2ZXNGhTaFIxMmlVZU14UHZZUDdGRFo5VTJyOXhCbUZZTUVna1R1UnpXYnU0SjB1TzhvYXY4bXR0WnE1LUltT0xBRHlRWjA2eTZxVEFqWjZLR3pBVjZZdXVqQ05qNmZEVnZvR3hna2xGTlEwWm9jQTNNaGpySGs1a2pQR2otb2ZaOF9hVGZfSUtSaXNDYi1hLTlSY3dTUzZmV290ZkZVQ3c4SFE?oc=5)
+
+2026-12-12 <span class="news-indication-tag">Conjonctivite</span>
+
+<span class="news-basis">Lien: “Conjonctivite” → indication prédite «&nbsp;Conjonctivite (conjunctivitis)&nbsp;» (L5)</span>
+
+Source: [Petit Petit Gamin](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZ2k0MnNtem9fSHJDZmNRSm0xRTZ5Y3FMUVRraG92b1luWk5kTnNQQV90XzNSdE43V1piMk8zcWhCQjJnY2ZXNGhTaFIxMmlVZU14UHZZUDdGRFo5VTJyOXhCbUZZTUVna1R1UnpXYnU0SjB1TzhvYXY4bXR0WnE1LUltT0xBRHlRWjA2eTZxVEFqWjZLR3pBVjZZdXVqQ05qNmZEVnZvR3hna2xGTlEwWm9jQTNNaGpySGs1a2pQR2otb2ZaOF9hVGZfSUtSaXNDYi1hLTlSY3dTUzZmV290ZkZVQ3c4SFE?oc=5)
+
+---
 
 ### [Clinique sur la nourriture et la digestion | Le syndrome du côlon irritable plus répandu qu’on ne le pense - 98.5 Montréal](https://news.google.com/rss/articles/CBMimwFBVV95cUxNWTZEWDdPVDM2aU9Dcklhd2lyUmtSYmVuT2MxOGduUElXM0lrQ0FiWG02NUZlQUg3bUlCTWNHcEtfWW9UWXpGTkdKVnVDTTR6M2xmS08zT0RLUFp4dy02dDB1ZnRFblpiRmNqLUdWRkZZNHY2c1ZoWXdGdWZXZ2tSc2dIS2RXY3FsZHhhbmR6bEJYTUJEaUVhTElDYw?oc=5)
 

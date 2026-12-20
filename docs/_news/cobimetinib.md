@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Cobimetinib. 9 indications prédites."
 permalink: /news/cobimetinib/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
 # Actualités sur Cobimetinib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Cobimetinib ?">
-<strong>Cobimetinib</strong> compte actuellement <strong>9 articles d’actualité</strong> et 9 indications prédites.
+<strong>Cobimetinib</strong> compte actuellement <strong>12 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,37 @@ Cette page associe les indications prédites par l’IA pour Cobimetinib aux der
 <p><a href="{{ '/drugs/cobimetinib/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (9)
+## Actualités associées (12)
+
+### [« Dès qu’un médicament sera validé, ça ne restera pas confidentiel » : le CHU de Bordeaux fait une mise au point sur les traitements expérimentaux de la maladie de Charcot - Sud Ouest](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNTFKUDFMNFlTREtFeUlCX1JqRldTQ0JYZ3FtcklIWmttVTJES0RNU002SFVLbXBBWDZSdDRrWVBmSG1iOVNFcVhUOTJCQ25vSm5lNVc2X1VmYS1rX2gtVVBONDhYUjFjSk5yRWdobXQ0LXQxeV9YNGxuQlRWWDU0N2k0ZVpKM3pENkNmS2tQOURmdS1VUGVXVERZQmlxMXA2cmZsWTZQN2JtU2s4RVR2NlVua0wwYUpsbk5HSXZJXzFTNV9qTXVCUjFkZ3JSVC1taGpR?oc=5)
+
+2026-12-19 <span class="news-indication-tag">maladie de Charcot</span>
+
+<span class="news-basis">Lien: “maladie de Charcot” → indication prédite «&nbsp;Sclérose latérale amyotrophique (amyotrophic lateral sclerosis)&nbsp;» (L5)</span>
+
+Source: [Sud Ouest](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNTFKUDFMNFlTREtFeUlCX1JqRldTQ0JYZ3FtcklIWmttVTJES0RNU002SFVLbXBBWDZSdDRrWVBmSG1iOVNFcVhUOTJCQ25vSm5lNVc2X1VmYS1rX2gtVVBONDhYUjFjSk5yRWdobXQ0LXQxeV9YNGxuQlRWWDU0N2k0ZVpKM3pENkNmS2tQOURmdS1VUGVXVERZQmlxMXA2cmZsWTZQN2JtU2s4RVR2NlVua0wwYUpsbk5HSXZJXzFTNV9qTXVCUjFkZ3JSVC1taGpR?oc=5)
+
+---
+
+### [Un nouvel équipement de pointe au CHU d’Angers au service de la recherche sur la maladie de Charcot - Angers Villactu](https://news.google.com/rss/articles/CBMiygFBVV95cUxQcG00RkJlcHRTTDdraGU3bEVYRTFURlc4eEtWQjNqVHRCQklhWk1PbDBiYnpMNVl1U0xsRmpsUnprbDVwa0JYVk5tem9YVi1YTzc0dm5zbHd0X2EyUzhJaFY5UUVRVlBKbDVuSWlqUFVsZWxqcVVDTEIyYk9rSHZ6Y280MTZ1anBqSnlRRG1mdlQwWlN6RHI2dmJsdjJrY3pHYm9RNmNFb3QwLVJWek9NOFFTZDliREgxbERaUWR1RkVOMHJMa0pZUGpR?oc=5)
+
+2026-12-18 <span class="news-indication-tag">maladie de Charcot</span>
+
+<span class="news-basis">Lien: “maladie de Charcot” → indication prédite «&nbsp;Sclérose latérale amyotrophique (amyotrophic lateral sclerosis)&nbsp;» (L5)</span>
+
+Source: [Angers Villactu](https://news.google.com/rss/articles/CBMiygFBVV95cUxQcG00RkJlcHRTTDdraGU3bEVYRTFURlc4eEtWQjNqVHRCQklhWk1PbDBiYnpMNVl1U0xsRmpsUnprbDVwa0JYVk5tem9YVi1YTzc0dm5zbHd0X2EyUzhJaFY5UUVRVlBKbDVuSWlqUFVsZWxqcVVDTEIyYk9rSHZ6Y280MTZ1anBqSnlRRG1mdlQwWlN6RHI2dmJsdjJrY3pHYm9RNmNFb3QwLVJWek9NOFFTZDliREgxbERaUWR1RkVOMHJMa0pZUGpR?oc=5)
+
+---
+
+### [Ludres. Atteint de la maladie de Charcot, Grégory Vautrin s’en est allé - L'Est Républicain](https://news.google.com/rss/articles/CBMisAFBVV95cUxQUVFqSUJXVFlxbGo3ckdBQlFXZUpUc3gzVWdZNm15NkQ4Z3hJVGw0clVrbnloSnQ5LXhaSmZ5YlRnNThmOXlZeHA4WTc2S1NzREJqc0hQU3VBeXlLWHRpN2tOU3B6VGktRDNVZVlwSndxbjVNamdTaXNjNzBDRHpxWDRCQzZ5SjFlX1RHdDBpXzRKOGF1Y0hYaHZkbl9vME1ud2pDY1dORXh6c1BoMFh6SA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">maladie de Charcot</span>
+
+<span class="news-basis">Lien: “maladie de Charcot” → indication prédite «&nbsp;Sclérose latérale amyotrophique (amyotrophic lateral sclerosis)&nbsp;» (L5)</span>
+
+Source: [L'Est Républicain](https://news.google.com/rss/articles/CBMisAFBVV95cUxQUVFqSUJXVFlxbGo3ckdBQlFXZUpUc3gzVWdZNm15NkQ4Z3hJVGw0clVrbnloSnQ5LXhaSmZ5YlRnNThmOXlZeHA4WTc2S1NzREJqc0hQU3VBeXlLWHRpN2tOU3B6VGktRDNVZVlwSndxbjVNamdTaXNjNzBDRHpxWDRCQzZ5SjFlX1RHdDBpXzRKOGF1Y0hYaHZkbl9vME1ud2pDY1dORXh6c1BoMFh6SA?oc=5)
+
+---
 
 ### [Antoine Mesnier - Son combat contre la maladie de Charcot en replay - C dans l'air l'invité - France TV](https://news.google.com/rss/articles/CBMilAFBVV95cUxOVTZ4QnE5OTc0aEpWdHc0MDBGQlJEM1pOZEZMaDAzbEZGaFZzaDN2dEV1dmhGd0t1Y1VzSV9KNmpwVlRGM2RCTUtDREZEQ2J5RmtRalRIbjlhUW12SlRMcDEwdmY4SHRPQkpNcUgtcEIzN19ZdWFFaHYwMnhwbVI3U0t2bVBZVGtYWmNlWWROSVd0eFpw?oc=5)
 

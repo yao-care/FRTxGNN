@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Erdafitinib. 6 indications prédites."
 permalink: /news/erdafitinib/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-19
 ---
 
 # Actualités sur Erdafitinib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Erdafitinib ?">
-<strong>Erdafitinib</strong> compte actuellement <strong>11 articles d’actualité</strong> et 6 indications prédites.
+<strong>Erdafitinib</strong> compte actuellement <strong>15 articles d’actualité</strong> et 6 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,37 @@ Cette page associe les indications prédites par l’IA pour Erdafitinib aux der
 <p><a href="{{ '/drugs/erdafitinib/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (11)
+## Actualités associées (15)
+
+### [« Dès qu’un médicament sera validé, ça ne restera pas confidentiel » : le CHU de Bordeaux fait une mise au point sur les traitements expérimentaux de la maladie de Charcot - Sud Ouest](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNTFKUDFMNFlTREtFeUlCX1JqRldTQ0JYZ3FtcklIWmttVTJES0RNU002SFVLbXBBWDZSdDRrWVBmSG1iOVNFcVhUOTJCQ25vSm5lNVc2X1VmYS1rX2gtVVBONDhYUjFjSk5yRWdobXQ0LXQxeV9YNGxuQlRWWDU0N2k0ZVpKM3pENkNmS2tQOURmdS1VUGVXVERZQmlxMXA2cmZsWTZQN2JtU2s4RVR2NlVua0wwYUpsbk5HSXZJXzFTNV9qTXVCUjFkZ3JSVC1taGpR?oc=5)
+
+2026-12-19 <span class="news-indication-tag">maladie de Charcot</span>
+
+<span class="news-basis">Lien: “maladie de Charcot” → indication prédite «&nbsp;Sclérose latérale amyotrophique (amyotrophic lateral sclerosis)&nbsp;» (L5)</span>
+
+Source: [Sud Ouest](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNTFKUDFMNFlTREtFeUlCX1JqRldTQ0JYZ3FtcklIWmttVTJES0RNU002SFVLbXBBWDZSdDRrWVBmSG1iOVNFcVhUOTJCQ25vSm5lNVc2X1VmYS1rX2gtVVBONDhYUjFjSk5yRWdobXQ0LXQxeV9YNGxuQlRWWDU0N2k0ZVpKM3pENkNmS2tQOURmdS1VUGVXVERZQmlxMXA2cmZsWTZQN2JtU2s4RVR2NlVua0wwYUpsbk5HSXZJXzFTNV9qTXVCUjFkZ3JSVC1taGpR?oc=5)
+
+---
+
+### [Un nouvel équipement de pointe au CHU d’Angers au service de la recherche sur la maladie de Charcot - Angers Villactu](https://news.google.com/rss/articles/CBMiygFBVV95cUxQcG00RkJlcHRTTDdraGU3bEVYRTFURlc4eEtWQjNqVHRCQklhWk1PbDBiYnpMNVl1U0xsRmpsUnprbDVwa0JYVk5tem9YVi1YTzc0dm5zbHd0X2EyUzhJaFY5UUVRVlBKbDVuSWlqUFVsZWxqcVVDTEIyYk9rSHZ6Y280MTZ1anBqSnlRRG1mdlQwWlN6RHI2dmJsdjJrY3pHYm9RNmNFb3QwLVJWek9NOFFTZDliREgxbERaUWR1RkVOMHJMa0pZUGpR?oc=5)
+
+2026-12-18 <span class="news-indication-tag">maladie de Charcot</span>
+
+<span class="news-basis">Lien: “maladie de Charcot” → indication prédite «&nbsp;Sclérose latérale amyotrophique (amyotrophic lateral sclerosis)&nbsp;» (L5)</span>
+
+Source: [Angers Villactu](https://news.google.com/rss/articles/CBMiygFBVV95cUxQcG00RkJlcHRTTDdraGU3bEVYRTFURlc4eEtWQjNqVHRCQklhWk1PbDBiYnpMNVl1U0xsRmpsUnprbDVwa0JYVk5tem9YVi1YTzc0dm5zbHd0X2EyUzhJaFY5UUVRVlBKbDVuSWlqUFVsZWxqcVVDTEIyYk9rSHZ6Y280MTZ1anBqSnlRRG1mdlQwWlN6RHI2dmJsdjJrY3pHYm9RNmNFb3QwLVJWek9NOFFTZDliREgxbERaUWR1RkVOMHJMa0pZUGpR?oc=5)
+
+---
+
+### [Ludres. Atteint de la maladie de Charcot, Grégory Vautrin s’en est allé - L'Est Républicain](https://news.google.com/rss/articles/CBMisAFBVV95cUxQUVFqSUJXVFlxbGo3ckdBQlFXZUpUc3gzVWdZNm15NkQ4Z3hJVGw0clVrbnloSnQ5LXhaSmZ5YlRnNThmOXlZeHA4WTc2S1NzREJqc0hQU3VBeXlLWHRpN2tOU3B6VGktRDNVZVlwSndxbjVNamdTaXNjNzBDRHpxWDRCQzZ5SjFlX1RHdDBpXzRKOGF1Y0hYaHZkbl9vME1ud2pDY1dORXh6c1BoMFh6SA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">maladie de Charcot</span>
+
+<span class="news-basis">Lien: “maladie de Charcot” → indication prédite «&nbsp;Sclérose latérale amyotrophique (amyotrophic lateral sclerosis)&nbsp;» (L5)</span>
+
+Source: [L'Est Républicain](https://news.google.com/rss/articles/CBMisAFBVV95cUxQUVFqSUJXVFlxbGo3ckdBQlFXZUpUc3gzVWdZNm15NkQ4Z3hJVGw0clVrbnloSnQ5LXhaSmZ5YlRnNThmOXlZeHA4WTc2S1NzREJqc0hQU3VBeXlLWHRpN2tOU3B6VGktRDNVZVlwSndxbjVNamdTaXNjNzBDRHpxWDRCQzZ5SjFlX1RHdDBpXzRKOGF1Y0hYaHZkbl9vME1ud2pDY1dORXh6c1BoMFh6SA?oc=5)
+
+---
 
 ### [Antoine Mesnier - Son combat contre la maladie de Charcot en replay - C dans l'air l'invité - France TV](https://news.google.com/rss/articles/CBMilAFBVV95cUxOVTZ4QnE5OTc0aEpWdHc0MDBGQlJEM1pOZEZMaDAzbEZGaFZzaDN2dEV1dmhGd0t1Y1VzSV9KNmpwVlRGM2RCTUtDREZEQ2J5RmtRalRIbjlhUW12SlRMcDEwdmY4SHRPQkpNcUgtcEIzN19ZdWFFaHYwMnhwbVI3U0t2bVBZVGtYWmNlWWROSVd0eFpw?oc=5)
 
@@ -57,6 +87,16 @@ Source: [France TV](https://news.google.com/rss/articles/CBMilAFBVV95cUxOVTZ4QnE
 <span class="news-basis">Lien: “maladie de Charcot” → indication prédite «&nbsp;Sclérose latérale amyotrophique (amyotrophic lateral sclerosis)&nbsp;» (L5)</span>
 
 Source: [Maritima](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNmZaOEpONElCNDA2NHkyYlAwelJ5cU5oc1p0cXI0NlZPQUFmZTdzTjNtSU1pYkxQWFRRSXRLbERPVlNrLXA0dUxuUzkyZmVUelgzWWRQSFZpUG83MU5IblljbXMycWpNUEFGa2lnRnh3WThEb01LSGpQelV3NVBRSjJBWGczOGNrdUQwMUQ2Vk5hbTRxZENZQnlqR0V0dWZUQWM1ZjJwMkxQTjRwNzNmUXlINkpfQ1Z4V21wU24wM29ZQk0?oc=5)
+
+---
+
+### [La Fondation contre l’Hypertension Pulmonaire augmente le financement de PASION-HP et d’EMPATHY](https://news.google.com/rss/articles/CBMiygFBVV95cUxOcXIwWWRzSWMyYXdXV0xGX3VLWm5uekFDYnhXV2EtQ04zNk1xRkhMSHJrZEJsdElmQnNCNG95TXVtUk1ubDhDeThtcGc5UDhCb0t6cGVyZEhEdXVOR0R3alNqU25RNko1bFNQcnpCanBTMl9HMjd1ZU9jODl2Z19QQ3FYbWtKQUo1TjlDemprY19maUtxTjBQcjh3aDJEbjZBZ2V0elAyZ2o2LUZpSXBES1V3ZlMzS1hESEJFejhaOTZ5Z1p4aVozckx30gHPAUFVX3lxTFBrNHFyVGpwOEZwZWY0ZUJXel9GRVpsVWd2QUg5NTY2ck5iUVM2aXZrdXdrVjZ2Y0pjbnlWMHdoNXJ2OHV4WTA4SDVfek5OenVjTThsQjFNSDI3QXk2YUVBU2RhRTE5MUhiQkxFUmhzcVJqSDdkVkR1YVB4U3NJUkNScHdyekhwN2JGRGYxcnRPbjNaN2Q2Wjh0dDFObmZ6NHVZeG41WDZwSHRWSmVzSWVHb25vbEVFbk1jS3ZyVEJZbE5jUmNyNHJ4ZXYtUUJJbw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">Hypertension pulmonaire</span>
+
+<span class="news-basis">Lien: “Hypertension pulmonaire” → indication prédite «&nbsp;Hypertension pulmonaire (pulmonary hypertension)&nbsp;» (L5)</span>
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMiygFBVV95cUxOcXIwWWRzSWMyYXdXV0xGX3VLWm5uekFDYnhXV2EtQ04zNk1xRkhMSHJrZEJsdElmQnNCNG95TXVtUk1ubDhDeThtcGc5UDhCb0t6cGVyZEhEdXVOR0R3alNqU25RNko1bFNQcnpCanBTMl9HMjd1ZU9jODl2Z19QQ3FYbWtKQUo1TjlDemprY19maUtxTjBQcjh3aDJEbjZBZ2V0elAyZ2o2LUZpSXBES1V3ZlMzS1hESEJFejhaOTZ5Z1p4aVozckx30gHPAUFVX3lxTFBrNHFyVGpwOEZwZWY0ZUJXel9GRVpsVWd2QUg5NTY2ck5iUVM2aXZrdXdrVjZ2Y0pjbnlWMHdoNXJ2OHV4WTA4SDVfek5OenVjTThsQjFNSDI3QXk2YUVBU2RhRTE5MUhiQkxFUmhzcVJqSDdkVkR1YVB4U3NJUkNScHdyekhwN2JGRGYxcnRPbjNaN2Q2Wjh0dDFObmZ6NHVZeG41WDZwSHRWSmVzSWVHb25vbEVFbk1jS3ZyVEJZbE5jUmNyNHJ4ZXYtUUJJbw?oc=5)
 
 ---
 

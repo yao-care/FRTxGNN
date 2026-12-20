@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur salmonelle (salmonellosis)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur salmonelle (salmonellosis). 7 articles, 4 médicaments associés."
+description: "Actualités santé sur salmonelle (salmonellosis). 15 articles, 4 médicaments associés."
 permalink: /news/salmonellosis/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-17
 ---
 
 # Actualités sur salmonelle (salmonellosis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent salmonelle (salmonellosis) ?">
-<strong>salmonelle (salmonellosis)</strong> compte actuellement <strong>7 articles d’actualité</strong> et 4 médicaments associés.
+<strong>salmonelle (salmonellosis)</strong> compte actuellement <strong>15 articles d’actualité</strong> et 4 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,71 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;salmonelle&nb
 </ul>
 </div>
 
-## Actualités associées (7)
+## Actualités associées (15)
+
+### [Risque de contamination à la salmonelle : attention à ces barquettes de viande hachée rappelées dans toute la France](https://news.google.com/rss/articles/CBMihAJBVV95cUxPZjlSTUVvZVplMVYtRGhTYmp3ZE5VM0JNSWx0ajFNb1VrbTc1Y1JDdFM3czE5VnBybkM5VWlLX0lCelZ1ZThnd3lyNHFMVXpRMkdxcEJqcU5SQVdjMFMxdEQzU3Y1RXpCSm9MemRCajlvaGtvWm1naUhpVlBvQ1NMeHVNNlBrd19Mc21BSGpLc3dmM1NRdkttLTBUY3JPNjRCaUJDYTlXdlhYOGd4czNsaE1HWmVkTWtxZTdXUEF6aFdDQVA2T0hpR0VGWGhWdmdEdjI1RXM3UXdDRXZJWE5pWkZCQzlVSUZycFBDUlB0ZXhRMUZRN0UzcmJsVlpZQTJvZW9CdQ?oc=5)
+
+2026-12-15
+
+Source: [Nice-Matin](https://news.google.com/rss/articles/CBMihAJBVV95cUxPZjlSTUVvZVplMVYtRGhTYmp3ZE5VM0JNSWx0ajFNb1VrbTc1Y1JDdFM3czE5VnBybkM5VWlLX0lCelZ1ZThnd3lyNHFMVXpRMkdxcEJqcU5SQVdjMFMxdEQzU3Y1RXpCSm9MemRCajlvaGtvWm1naUhpVlBvQ1NMeHVNNlBrd19Mc21BSGpLc3dmM1NRdkttLTBUY3JPNjRCaUJDYTlXdlhYOGd4czNsaE1HWmVkTWtxZTdXUEF6aFdDQVA2T0hpR0VGWGhWdmdEdjI1RXM3UXdDRXZJWE5pWkZCQzlVSUZycFBDUlB0ZXhRMUZRN0UzcmJsVlpZQTJvZW9CdQ?oc=5)
+
+---
+
+### [Attention si vous avez acheté de la viande hachée, plusieurs lots rappelés dans toute la France pour un risque de contamination à la salmonelle - Femme Actuelle](https://news.google.com/rss/articles/CBMilgJBVV95cUxNZXRHaTlwZF94SWg3THdFb3Z6N25RYldXX0hxemNWNHNISTd0YWg5QUxqLVd1VFNVMjM3Y1JtVTkzN2E0ZHB6c2p5Ym1CTFlfRk84M3dnbjkwYVVka3J6b3ZZNWt4VHowSXZXeExLY0g1UE5JRDIwZzhOUHEyZXVkampoNGkzTWotbUlUS2M4WXNKcE1DbG9VVlIwWEI5dmItZUhyLVhxUjRNcHJaVnR2VC1ReU1DODdjMGwzVUFyOHpxTy0tek12TVBFR1ZHcUo2VV9COUFNek9BQXFGY1BMeUNQZ1dmdFdEN0Itb05JNEZ3RlVIRGk3T3o5UjBaTHhiSVFzTENkaldTRkVwZVdjVFBnZVFiZw?oc=5)
+
+2026-12-15
+
+Source: [Femme Actuelle](https://news.google.com/rss/articles/CBMilgJBVV95cUxNZXRHaTlwZF94SWg3THdFb3Z6N25RYldXX0hxemNWNHNISTd0YWg5QUxqLVd1VFNVMjM3Y1JtVTkzN2E0ZHB6c2p5Ym1CTFlfRk84M3dnbjkwYVVka3J6b3ZZNWt4VHowSXZXeExLY0g1UE5JRDIwZzhOUHEyZXVkampoNGkzTWotbUlUS2M4WXNKcE1DbG9VVlIwWEI5dmItZUhyLVhxUjRNcHJaVnR2VC1ReU1DODdjMGwzVUFyOHpxTy0tek12TVBFR1ZHcUo2VV9COUFNek9BQXFGY1BMeUNQZ1dmdFdEN0Itb05JNEZ3RlVIRGk3T3o5UjBaTHhiSVFzTENkaldTRkVwZVdjVFBnZVFiZw?oc=5)
+
+---
+
+### [Salmonellose : ne consommez pas cette viande vendue partout en France par Auchan, Leclerc, Intermarché et Système U](https://news.google.com/rss/articles/CBMiiAJBVV95cUxOaVUzQWh2V292Zy05S2VtMjZoWm50Nno3ckdxNWxxQjZVT2hCZXdWOGdNZTU5V19UNFBHSEttTkdsTFVDa3BBcWVFT1dTd1JJSXROajRnTnRXZWRta3VuNWwzT0hhWWYtMU14RTFKeFBGd3RrUm0wRmNsUXpjLWxwMl9aRkdSc0tIamllZFEwM2txWEpXaFV4a0pHZkdQc0VkbUJFUmpfOEFmd3NqT21aTXlYbkpKQ2tJNHVCaHZURkQxX3RSdlBHMU9pLTh2U2lGcGlIaGN1dC1KYmM1LUVtUDRteUd4U0xEQU9wdkQwd25GczBBWUVRT1c4YUZwN1ZCRXkwMWFqaDI?oc=5)
+
+2026-12-15
+
+Source: [maville.com](https://news.google.com/rss/articles/CBMiiAJBVV95cUxOaVUzQWh2V292Zy05S2VtMjZoWm50Nno3ckdxNWxxQjZVT2hCZXdWOGdNZTU5V19UNFBHSEttTkdsTFVDa3BBcWVFT1dTd1JJSXROajRnTnRXZWRta3VuNWwzT0hhWWYtMU14RTFKeFBGd3RrUm0wRmNsUXpjLWxwMl9aRkdSc0tIamllZFEwM2txWEpXaFV4a0pHZkdQc0VkbUJFUmpfOEFmd3NqT21aTXlYbkpKQ2tJNHVCaHZURkQxX3RSdlBHMU9pLTh2U2lGcGlIaGN1dC1KYmM1LUVtUDRteUd4U0xEQU9wdkQwd25GczBBWUVRT1c4YUZwN1ZCRXkwMWFqaDI?oc=5) · [Ouest-France](https://news.google.com/rss/articles/CBMinAJBVV95cUxNRVo5ZkdnOW00SW40b2YtamFsQXdNdDljVjFXMEc5UC1zWm5McmhGNUNXWXFIXzRKM1VId0xWaS1ncS1QTGNHaWppRE03empjN29vUjUwZmhYMElaLTk1ZG9YSHhBWFk3Y0p3TklINnBzeUtwcnhUZllrYjEwT2lwa1RQRkowOGlaZWltOU1XLXZzeVp5aGtQdklrSGN5ek9WMjAyYnotN2tDN011dm9NMi1TR01pb1NPbFFTUW5yYnAzZE1RX2JwT0ZVaDdBLW9TOHJISTdMWVZEc240R0ZHY2ZzcXpZajJNSlZ0V2NCRndzUm5wQnRZNUMwZ1hMcERaZEJ0djhoSE5BSWRvajhOOGFxM2xRVFc4NXVrbw?oc=5)
+
+---
+
+### [Des lots de viande hachée, contaminée par la salmonelle, vendus par plusieurs enseignes sont rappelés](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdkkzSEF5Q082bzJWbFRkTXB1Ml9XUTN3SDVHdHc0WkcyQVQyNzltWGp0UWY5aFplcVhCLTBEUzl3azJWaWxCUnFVb05kd2FoYlpkZ2ozM0pfSWlLWVRCRWgzMXVNUERYN1RFaHdzcDZwMUstSmRLOWVYam42bGoyMGs2MnFZWEFpT0FxeW45ZFpaWENyN08wWVlDT1BiNS0zX0V5X1NMNEFMeC1URTZSVnMyY2hUREd5TVc4UTJkWnNIZG93d1EzLWF0NVNqVGppd1hqVA?oc=5)
+
+2026-12-15
+
+Source: [Magicmaman](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdkkzSEF5Q082bzJWbFRkTXB1Ml9XUTN3SDVHdHc0WkcyQVQyNzltWGp0UWY5aFplcVhCLTBEUzl3azJWaWxCUnFVb05kd2FoYlpkZ2ozM0pfSWlLWVRCRWgzMXVNUERYN1RFaHdzcDZwMUstSmRLOWVYam42bGoyMGs2MnFZWEFpT0FxeW45ZFpaWENyN08wWVlDT1BiNS0zX0V5X1NMNEFMeC1URTZSVnMyY2hUREd5TVc4UTJkWnNIZG93d1EzLWF0NVNqVGppd1hqVA?oc=5)
+
+---
+
+### [Rappel produit : haché de dinde Volandrie 350 g pour risque de salmonellose - Cuisine AZ](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdWt2SWVkLXlmeExsRXIyaXdhamtUVi14enQ2YmhJU1ZQclgyekZlNVJzUlF1NC1WUlNRbllRdHhVUV9kR0hVeGoyTkU0MW5MdWV6azFaZzFaRjAydDZLY1BjN010NHhEYUx6cDVSOG9BU0tzY1RJWXE1b3BXcFVmdkFGaHhzaVVsMHdfVC0yODBRZVpaZE10YUVBc0dhVVhEekllcmtMaS1Rd19fc3BYdzZCUmFkdXRidHh3?oc=5)
+
+2026-12-15
+
+Source: [Cuisine AZ](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdWt2SWVkLXlmeExsRXIyaXdhamtUVi14enQ2YmhJU1ZQclgyekZlNVJzUlF1NC1WUlNRbllRdHhVUV9kR0hVeGoyTkU0MW5MdWV6azFaZzFaRjAydDZLY1BjN010NHhEYUx6cDVSOG9BU0tzY1RJWXE1b3BXcFVmdkFGaHhzaVVsMHdfVC0yODBRZVpaZE10YUVBc0dhVVhEekllcmtMaS1Rd19fc3BYdzZCUmFkdXRidHh3?oc=5)
+
+---
+
+### [Contamination à la salmonelle : un rappel massif de viande hachée dans toute la France](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOeTBHb0RXOFkxLTlpQ3N2OWw1RGdzNjJJNnRlcnJaanhQVENJWjZTZ0txY1BMQngybXFHRjg0ZC05QjZzWmtpZ0VnM3lMdmxLRVdXZ1NTNEpiSzRwVkVWMUNqNFVTcmRwelM5bThxUnhvbnpXLXMxbVZHWVp6dy04eTMxeFAzQnU2ZGN1VUR6dGdhZmJnb3NpQXVoVS01S2g4VlpqUEpZVUhPTy1ONlR6b3Q4MkhickhMZkU4QUt5Q3dIc3VGSDRIeVRUei1uZUxIa01UbmpzZw?oc=5)
+
+2026-12-15
+
+Source: [Linternaute.com](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOeTBHb0RXOFkxLTlpQ3N2OWw1RGdzNjJJNnRlcnJaanhQVENJWjZTZ0txY1BMQngybXFHRjg0ZC05QjZzWmtpZ0VnM3lMdmxLRVdXZ1NTNEpiSzRwVkVWMUNqNFVTcmRwelM5bThxUnhvbnpXLXMxbVZHWVp6dy04eTMxeFAzQnU2ZGN1VUR6dGdhZmJnb3NpQXVoVS01S2g4VlpqUEpZVUhPTy1ONlR6b3Q4MkhickhMZkU4QUt5Q3dIc3VGSDRIeVRUei1uZUxIa01UbmpzZw?oc=5)
+
+---
+
+### [Un risque de contamination à la salmonelle : de la viande hachée Maître Coq rappelée dans toute la France](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPM1FqX0tOdmRwZk5oMWNSa0p6TnlLN3JoQnpxSmc0U242VkN1U0N4bEdCTXhwYmt0UmlFR3o4clZxMmJlV2dTbW9nSXJyM3ZVeUkxd0pyNzZOSEdCUjg1Vm9KZnpaSFcxZ0wycmxBY2dYNWozcHZGOUdGQ091dWwyX3l0X2JmSzZFMU5sUnl0bFhSZ3IyTkFRR0FwcHVyem50bWlseUg1NHVPSWNuXzQzSWFtcEsyVTFlcjlibkdkMjJKQ1hXaWxETVBOTVZFbWE3bG0waU81cXhKSjNPU25SZWhTTzFIZzZlcDBnZEdmenlGdw?oc=5)
+
+2026-12-14
+
+Source: [RTL](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPM1FqX0tOdmRwZk5oMWNSa0p6TnlLN3JoQnpxSmc0U242VkN1U0N4bEdCTXhwYmt0UmlFR3o4clZxMmJlV2dTbW9nSXJyM3ZVeUkxd0pyNzZOSEdCUjg1Vm9KZnpaSFcxZ0wycmxBY2dYNWozcHZGOUdGQ091dWwyX3l0X2JmSzZFMU5sUnl0bFhSZ3IyTkFRR0FwcHVyem50bWlseUg1NHVPSWNuXzQzSWFtcEsyVTFlcjlibkdkMjJKQ1hXaWxETVBOTVZFbWE3bG0waU81cXhKSjNPU25SZWhTTzFIZzZlcDBnZEdmenlGdw?oc=5)
+
+---
+
+### [Rappel conso : haché de dinde Volandrie contaminé à la salmonelle - Passeport Santé](https://news.google.com/rss/articles/CBMiuwFBVV95cUxON1F4SERPejlqb2ZhbXZVMTltMHE1SUtiTjVEYnVpTVY2VTlOdkpMUXFoa1o0UWlCdDZLYU1XOXk1cmF3YlhmaW56ZjRXWGFraS16QXB6aEpSS3pHRHVYRTRJd2FSdy0tNjc4SWRSeHNlQm9HdnlTaTFwbzEzQmU2UXc2RzNaOENZVWctem10bVFtQlkybjlya1RCQTNvbGhmclVpWDFyZDQ5SmZSWTlsbV9MQUsyZ3pFQzdV?oc=5)
+
+2026-12-14
+
+Source: [Passeport Santé](https://news.google.com/rss/articles/CBMiuwFBVV95cUxON1F4SERPejlqb2ZhbXZVMTltMHE1SUtiTjVEYnVpTVY2VTlOdkpMUXFoa1o0UWlCdDZLYU1XOXk1cmF3YlhmaW56ZjRXWGFraS16QXB6aEpSS3pHRHVYRTRJd2FSdy0tNjc4SWRSeHNlQm9HdnlTaTFwbzEzQmU2UXc2RzNaOENZVWctem10bVFtQlkybjlya1RCQTNvbGhmclVpWDFyZDQ5SmZSWTlsbV9MQUsyZ3pFQzdV?oc=5)
+
+---
 
 ### [La salmonelle présente dans les œufs reste l’une des principales causes des foyers d’infection d’origine alimentaire dans l’UE](https://news.google.com/rss/articles/CBMimwFBVV95cUxOM0tUSjRSUEtmM1FrTUIyaVU2bEgySUNNczJ2NTl2RnlCQi05OTFpR1l1RUdBUXlKMi10LU1FRW5aNUt5a2VabG84MWhkMDM5M2xaQ19BemFPd3pIZFlUMHlZZlZYdHZSYTM5cWZDdjdBUkxjMU9hZ2xmT09TaXZzOGN3OFh1dDhVVkdZSkxXQ1d3RGlvZFBTZ3BTVQ?oc=5)
 

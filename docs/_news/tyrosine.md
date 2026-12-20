@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Tyrosine. 10 indications prédites."
 permalink: /news/tyrosine/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-20
 ---
 
 # Actualités sur Tyrosine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Tyrosine ?">
-<strong>Tyrosine</strong> compte actuellement <strong>20 articles d’actualité</strong> et 10 indications prédites.
+<strong>Tyrosine</strong> compte actuellement <strong>26 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,67 @@ Cette page associe les indications prédites par l’IA pour Tyrosine aux derni�
 <p><a href="{{ '/drugs/tyrosine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (20)
+## Actualités associées (26)
+
+### [Des pots d’accueils pour souhaiter la bienvenue aux vacanciers du Haut-Doubs](https://news.google.com/rss/articles/CBMipgFBVV95cUxQSHJVZlFXd2c0YWt3ek05RGFPaTRQYXg2NmJ0ckVneHlzNG9wN2swMy1rblpLMVFURW1ub3IxMEs3Z0ttemdvM0RfZkhyTVppX2FtRklfRmsxdTNvcnNaLWI2aS1KOFVZalF1R2NfemVWRllqNUI4Y3Z5T1oxdm5KX1NjNEFWTjE5QUgzLU11TVJhSTIxZVJIRjJ3UE5JM1BGSGgxb2tn?oc=5)
+
+2026-12-19 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
+
+Source: [maCommune.info](https://news.google.com/rss/articles/CBMipgFBVV95cUxQSHJVZlFXd2c0YWt3ek05RGFPaTRQYXg2NmJ0ckVneHlzNG9wN2swMy1rblpLMVFURW1ub3IxMEs3Z0ttemdvM0RfZkhyTVppX2FtRklfRmsxdTNvcnNaLWI2aS1KOFVZalF1R2NfemVWRllqNUI4Y3Z5T1oxdm5KX1NjNEFWTjE5QUgzLU11TVJhSTIxZVJIRjJ3UE5JM1BGSGgxb2tn?oc=5)
+
+---
+
+### [Nigeria : deux pots de terre et du sable mouillé, un frigo sans électricité - Mali Actu](https://news.google.com/rss/articles/CBMimgFBVV95cUxNdXNMRzZ1QjhoZmsxamhISFVrM3ZKTzA3SzltbzUtUmtwRkY0akQyX3FpMDNiUXhZUlowT1U0R0tQS0V6WXpiVU05RkFxS3UxejB1N0JkTmJPdU9mMmFCd1JMZUJ1T09tOG9HN2pUNXdDeHhlMGFMUVF3LVFJNkYzMTlfcDlwZGg2LTFtMklPZTZqR1ZmdDU0MGFB0gGiAUFVX3lxTE9HX3VoUFRkZ25qX29kRVh0ZERDTTFzNGk5bjBIRlFfNTJyOGhTRy1WSkViRWx4bmJ5dmJDdDdZNWRQbVFPaFdLTjZ6Skd1NnFQdkJUVjNiRklIbEV4RzR1RHJ5VU5reHQtOFUzcGF5T1dFNmY1X3o0VVVURm40dW10YWtUNEx3Q0gtd3JJWWktYmdrUk1oTmo3S3dVRHhoeEJfQQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
+
+Source: [Mali Actu](https://news.google.com/rss/articles/CBMimgFBVV95cUxNdXNMRzZ1QjhoZmsxamhISFVrM3ZKTzA3SzltbzUtUmtwRkY0akQyX3FpMDNiUXhZUlowT1U0R0tQS0V6WXpiVU05RkFxS3UxejB1N0JkTmJPdU9mMmFCd1JMZUJ1T09tOG9HN2pUNXdDeHhlMGFMUVF3LVFJNkYzMTlfcDlwZGg2LTFtMklPZTZqR1ZmdDU0MGFB0gGiAUFVX3lxTE9HX3VoUFRkZ25qX29kRVh0ZERDTTFzNGk5bjBIRlFfNTJyOGhTRy1WSkViRWx4bmJ5dmJDdDdZNWRQbVFPaFdLTjZ6Skd1NnFQdkJUVjNiRklIbEV4RzR1RHJ5VU5reHQtOFUzcGF5T1dFNmY1X3o0VVVURm40dW10YWtUNEx3Q0gtd3JJWWktYmdrUk1oTmo3S3dVRHhoeEJfQQ?oc=5)
+
+---
+
+### [Adoptions au Pérou : l'ambassade suisse encourageait les pots-de-vin - Dosya Haber](https://news.google.com/rss/articles/CBMirgFBVV95cUxNbnJTM1pxTGF4aUp4TkJwa1ZuLXduaFpxazlIbUxvWFo2UmpYc20ydVdOUVk3ZWtfekd6dWdLeXhNWWxENUMyV0dqcTZPdFRWNGl0c0hsQk1uV1g4M0pWd2ktQUxBNkR4b0liem5mcGsweVlOOEIwLXNaRF90MjQzY054aW90TGpSVklnT25yd2ZNYjZHWXk2SUdJejhhRVltUGhtbXdaRXU2clNJRHc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
+
+Source: [Dosya Haber](https://news.google.com/rss/articles/CBMirgFBVV95cUxNbnJTM1pxTGF4aUp4TkJwa1ZuLXduaFpxazlIbUxvWFo2UmpYc20ydVdOUVk3ZWtfekd6dWdLeXhNWWxENUMyV0dqcTZPdFRWNGl0c0hsQk1uV1g4M0pWd2ktQUxBNkR4b0liem5mcGsweVlOOEIwLXNaRF90MjQzY054aW90TGpSVklnT25yd2ZNYjZHWXk2SUdJejhhRVltUGhtbXdaRXU2clNJRHc?oc=5)
+
+---
+
+### [Adoptions au Pérou : la Suisse conseillait des pots-de-vin](https://news.google.com/rss/articles/CBMitAFBVV95cUxORHdxTVl5SjVXeVVnOUw0c1lFRDBpVE01eGV4b2dtS09nRTBqblBobmJWYkFsRlVuWFlQaVZsZXVQNVVXcVFadXV4WFVoOC1ZMlRiaWdsdEw3d0pSeVBoNFpxd3RpWEswdlJoU3FxNVpLaG5nSi1LZ0NrVWZ0TDIzbG1qZVdzSUZqc3psVTRaSlFISFlJd1pRWFJxUkpWZllodEJMbS1haVduQnVxUDIwOW5rUUw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
+
+Source: [rts.ch](https://news.google.com/rss/articles/CBMitAFBVV95cUxORHdxTVl5SjVXeVVnOUw0c1lFRDBpVE01eGV4b2dtS09nRTBqblBobmJWYkFsRlVuWFlQaVZsZXVQNVVXcVFadXV4WFVoOC1ZMlRiaWdsdEw3d0pSeVBoNFpxd3RpWEswdlJoU3FxNVpLaG5nSi1LZ0NrVWZ0TDIzbG1qZVdzSUZqc3psVTRaSlFISFlJd1pRWFJxUkpWZllodEJMbS1haVduQnVxUDIwOW5rUUw?oc=5)
+
+---
+
+### [J’aime donner du bonheur » : plutôt que de prendre sa retraite, Martine, 63 ans, prépare 12 000 pots de confiture par an - Le Parisien](https://news.google.com/rss/articles/CBMilAJBVV95cUxQdXVNMWNLR3NHU29FMlExNkpXY3hVVktTbWI3TXBvTjZWYU05RzVLX0VmQmd1TXIwVkt4WktfS2xrc21QeE0wMHE1eEVNNS1vWDFDakdBVWhJaENoYzZCdjhrM3ZVRm5rSjBWUnBDUDgwQ3lnZTQ4WUYycXZYbTg1VUxfTUdzb2hrVS1vM05hUC1SdUlreGY4NW1HLVlYcEYtS0p5dnlWcXhnRzM1Y2J4Y2R2OHVSTVR1Vl8xRS0yZDB4QUhDclVXdjZsV3JaN2tndDgtamhCX0J2b01DS29VSHFPOHlCVkltb3BHTEtBUmYwNnRzbDZKWVJpY0x6NkxZa0lPaDVJTDc5T1RrSFQ4dld5MkI?oc=5)
+
+2026-12-19 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
+
+Source: [Le Parisien](https://news.google.com/rss/articles/CBMilAJBVV95cUxQdXVNMWNLR3NHU29FMlExNkpXY3hVVktTbWI3TXBvTjZWYU05RzVLX0VmQmd1TXIwVkt4WktfS2xrc21QeE0wMHE1eEVNNS1vWDFDakdBVWhJaENoYzZCdjhrM3ZVRm5rSjBWUnBDUDgwQ3lnZTQ4WUYycXZYbTg1VUxfTUdzb2hrVS1vM05hUC1SdUlreGY4NW1HLVlYcEYtS0p5dnlWcXhnRzM1Y2J4Y2R2OHVSTVR1Vl8xRS0yZDB4QUhDclVXdjZsV3JaN2tndDgtamhCX0J2b01DS29VSHFPOHlCVkltb3BHTEtBUmYwNnRzbDZKWVJpY0x6NkxZa0lPaDVJTDc5T1RrSFQ4dld5MkI?oc=5)
+
+---
+
+### [Un cambriolage pour des bouteilles de vin, des pots d’échappement esquintés ou volés… Les faits divers de la Nièvre en bref - Le Journal du Centre](https://news.google.com/rss/articles/CBMiigJBVV95cUxPVmtCaFAtZkFwWFctS0ltWEJlWmFGVTFDNEFIZmNkNzVtbmlmS01sem9MYVRRclAxUHdiQ0hpRW1HTVQyWGVVSjBpQ0VKSjN2YmlfYzJKR1ZpOUFQVWszeUpKak1DYTlMNDd4bXJtLVIzazdpa0t2cjFUMndqd25WcGN1M0hyVHVVVXh4aXNnRzlNbTVzTzRZQlZmMzJuYVVaWkVpeVh5Sm8wZDdZOWMtbWtudklaNTNPclRhZzNhTjN2WWUzLWdmM1VqWUNwUUY4WGJGdkVOSlBkTlZPUEx3R2NyMFVtYWRsTlNfbXh2MFRqS0Nfa0s2MHYwYzVNQ0FOQl9rUGt0R2NQQQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
+
+Source: [Le Journal du Centre](https://news.google.com/rss/articles/CBMiigJBVV95cUxPVmtCaFAtZkFwWFctS0ltWEJlWmFGVTFDNEFIZmNkNzVtbmlmS01sem9MYVRRclAxUHdiQ0hpRW1HTVQyWGVVSjBpQ0VKSjN2YmlfYzJKR1ZpOUFQVWszeUpKak1DYTlMNDd4bXJtLVIzazdpa0t2cjFUMndqd25WcGN1M0hyVHVVVXh4aXNnRzlNbTVzTzRZQlZmMzJuYVVaWkVpeVh5Sm8wZDdZOWMtbWtudklaNTNPclRhZzNhTjN2WWUzLWdmM1VqWUNwUUY4WGJGdkVOSlBkTlZPUEx3R2NyMFVtYWRsTlNfbXh2MFRqS0Nfa0s2MHYwYzVNQ0FOQl9rUGt0R2NQQQ?oc=5)
+
+---
 
 ### [Conchy-les-Pots (60490) - Résultats de l'élection présidentielle 2027 - Le Figaro](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSFpHVVJiNm9RTHB6WGhzamNkd2dydERpSzVtMjJYTG41QmNaRGhNaVZVbDZJZ2g4TnM2cjlnQVFaZEJFczFyNHl4MlJTeW9FakpPZVpjRmg3dEVRcjZZRUVyV3FVdjIxYjNMVHo0N28zdTJSSTVITVloZzFxdVBBMU1lR2k1U3RCajdRQnMyOEd6S0RwVjJPUndVeDNRRmVjSy1rZ184YzJTYWM?oc=5)
 
