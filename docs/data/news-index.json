@@ -1,102 +1,7 @@
 {
-  "generated": "2026-12-20T19:19:13.398340+00:00",
-  "count": 775,
+  "generated": "2026-12-20T23:30:29.391939+00:00",
+  "count": 778,
   "news": [
-    {
-      "id": "213e6378d7c0",
-      "title": "Votre enfant a un TDAH ? Voici comment l’aider à gérer l’effervescence de Noël - Yahoo Life France",
-      "published": "2026-12-20T19:00:26+00:00",
-      "sources": [
-        {
-          "name": "Yahoo Life France",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9JQTdOSnh1ZWxxQjRRdzlNanp6b3Y3ZEhEdDNxR3JSaGpGWHlFVGNSMGY3eUVIeV8zSHpSVE51RzNVdEsycHFKX3M2Vl9BXzNobTBieC15RUxJcGVGLW14MHdPcTdYLWx3QlBZeEJGRGh0VG9LUnhR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "TDAH",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
-            },
-            {
-              "slug": "chlorobutanol",
-              "name": "Chlorobutanol",
-              "url": "/drugs/chlorobutanol/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            },
-            {
-              "slug": "disopyramide",
-              "name": "Disopyramide",
-              "url": "/drugs/disopyramide/"
-            },
-            {
-              "slug": "droperidol",
-              "name": "Droperidol",
-              "url": "/drugs/droperidol/"
-            },
-            {
-              "slug": "flavoxate",
-              "name": "Flavoxate",
-              "url": "/drugs/flavoxate/"
-            },
-            {
-              "slug": "imipramine",
-              "name": "Imipramine",
-              "url": "/drugs/imipramine/"
-            },
-            {
-              "slug": "pimozide",
-              "name": "Pimozide",
-              "url": "/drugs/pimozide/"
-            },
-            {
-              "slug": "pramipexole",
-              "name": "Pramipexole",
-              "url": "/drugs/pramipexole/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "trihexyphenidyl",
-              "name": "Trihexyphenidyl",
-              "url": "/drugs/trihexyphenidyl/"
-            },
-            {
-              "slug": "yohimbine",
-              "name": "Yohimbine",
-              "url": "/drugs/yohimbine/"
-            }
-          ]
-        }
-      ]
-    },
     {
       "id": "477f9ea3bc77",
       "title": "«L'IA augmente les chances de guérir le cancer»",
@@ -243,145 +148,6 @@
           "name": "asthma",
           "keyword": "asthme",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "a62d43b5d3de",
-      "title": "TDAH France : plus de 100 000 enregistrements et des milliers de reçus fiscaux en fuite",
-      "published": "2026-12-20T07:09:07+00:00",
-      "sources": [
-        {
-          "name": "Cyberattaque.org",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcWVmMTNTakpCUEtua1daMXZ2LWd3UzQzVXdqN3RyTlRRX3NySFhIdFhyT1Q3VS1lRUwzcVNTYTN1YUp1dUpoQWV6QTBicnJFSTBjemprc0FRaUtBWFc4VHUtYVBtUU0xRGgzb3E1TldJdTFhc0FLTk54QlJISVp3YkUxWlNhQTJKTTNkODdzMXN6djZ4cGNwMmJvRkhXRDBfcGZpMi1zYzBVM1RYb2pHWjJ6N1EyZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "TDAH",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
-            },
-            {
-              "slug": "chlorobutanol",
-              "name": "Chlorobutanol",
-              "url": "/drugs/chlorobutanol/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            },
-            {
-              "slug": "disopyramide",
-              "name": "Disopyramide",
-              "url": "/drugs/disopyramide/"
-            },
-            {
-              "slug": "droperidol",
-              "name": "Droperidol",
-              "url": "/drugs/droperidol/"
-            },
-            {
-              "slug": "flavoxate",
-              "name": "Flavoxate",
-              "url": "/drugs/flavoxate/"
-            },
-            {
-              "slug": "imipramine",
-              "name": "Imipramine",
-              "url": "/drugs/imipramine/"
-            },
-            {
-              "slug": "pimozide",
-              "name": "Pimozide",
-              "url": "/drugs/pimozide/"
-            },
-            {
-              "slug": "pramipexole",
-              "name": "Pramipexole",
-              "url": "/drugs/pramipexole/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "trihexyphenidyl",
-              "name": "Trihexyphenidyl",
-              "url": "/drugs/trihexyphenidyl/"
-            },
-            {
-              "slug": "yohimbine",
-              "name": "Yohimbine",
-              "url": "/drugs/yohimbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d80b06642896",
-      "title": "Le déjeuner que les personnes souffrant d'hypertension artérielle devraient privilégier",
-      "published": "2026-12-20T04:30:00+00:00",
-      "sources": [
-        {
-          "name": "Laodong.vn",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRmxYeVc2bnd1V2w3dmpMcVRTSmdNTG1WdkxfMmk3N0xNODUyYV9KWDhGbU1iTkRXVW5nSVBnUzVxWHI4THZlODhSWDlnZE42WU42dldWX2RrQktnSFdWMmxYOEpqUEhHNXhpNzlVamxfUU93ZWd1dWRjQzdZWjhiem5Fay1uVGQtSWpJcw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "hypertension",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "d5383da678bf",
-      "title": "« Ball-traps sur canards », « parc d’attractions pour chasseurs »… Un domaine accusé d’actes de cruauté dans le Tarn",
-      "published": "2026-12-20T01:16:01+00:00",
-      "sources": [
-        {
-          "name": "Actu.fr",
-          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOY3lDSTJhbU0zSktCZWxWU3ZUSlE0NjIydlBCRGRBRnlkZFlIa0JGQnZjZXY3V3dIUV9CTmdhZjJTeUhoR1NLV0VDdTFNVXVwY2pWYlVjblo4NVQzbjBkMXJkeDg5Z0FYbWo2WDFWTkFxSmYwb2xyNDhCOVl6Yzl4a1ptcUpiSFNLemp6d1B1N0VGNFB2aXBvdmRDNjV3U1Y1RFFrYUEybTZrZlVEVDJ3ZUZaVWRRRkE4WlhGWVdMdzhFQ3FyOUNzTGhGT1ZiVWNpeUJ3MFJIUWtUY2x4Y2xHR3EwN2FlaEx0MW5LbVZrYW5FdzA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "autosomal dominant familial periodic fever",
-          "keyword": "TRAPS",
-          "related_drugs": [
-            {
-              "slug": "siltuximab",
-              "name": "Siltuximab",
-              "url": "/drugs/siltuximab/"
-            }
-          ]
         }
       ]
     },
@@ -550,146 +316,6 @@
               "slug": "vinorelbine",
               "name": "Vinorelbine",
               "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "df084e12f0d5",
-      "title": "TDAH France : fuite de données revendiquée portant sur 55 782 lignes - Fuites Infos",
-      "published": "2026-12-18T23:07:15+00:00",
-      "sources": [
-        {
-          "name": "Fuites Infos",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE50cEk5MkF3ZURNaU0xd3RSUFhzcHc2Z3lEMmRLX2lqQ3d0b093MkVVTVpxRGVHNDV4aC1yODVMNmx2ZVlianFwLXJibHZXSkxsUC1BeEFqM0dPTFl3VlZJUGpzSQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "TDAH",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
-            },
-            {
-              "slug": "chlorobutanol",
-              "name": "Chlorobutanol",
-              "url": "/drugs/chlorobutanol/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            },
-            {
-              "slug": "disopyramide",
-              "name": "Disopyramide",
-              "url": "/drugs/disopyramide/"
-            },
-            {
-              "slug": "droperidol",
-              "name": "Droperidol",
-              "url": "/drugs/droperidol/"
-            },
-            {
-              "slug": "flavoxate",
-              "name": "Flavoxate",
-              "url": "/drugs/flavoxate/"
-            },
-            {
-              "slug": "imipramine",
-              "name": "Imipramine",
-              "url": "/drugs/imipramine/"
-            },
-            {
-              "slug": "pimozide",
-              "name": "Pimozide",
-              "url": "/drugs/pimozide/"
-            },
-            {
-              "slug": "pramipexole",
-              "name": "Pramipexole",
-              "url": "/drugs/pramipexole/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "trihexyphenidyl",
-              "name": "Trihexyphenidyl",
-              "url": "/drugs/trihexyphenidyl/"
-            },
-            {
-              "slug": "yohimbine",
-              "name": "Yohimbine",
-              "url": "/drugs/yohimbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "0e44c20b379d",
-      "title": "France Inter. . Noémie Merlant, actuellement à l'affiche de Roma Elastica, le dernier film de Bertrand Mandico, raconte son premier tournage avec Kate Winslet, et le trouble anxieux généralisé qui en a découlé.\n➡️ https://l.franceinter.fr/CiI",
-      "published": "2026-12-18T19:30:18+00:00",
-      "sources": [
-        {
-          "name": "Facebook",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOd0VTUDFiN2Izbko2cnBxcnBkb01OVzJTRmROTzdMbTZkdmxVd01rYnFuY2FjNUlMandXbjVKb2s3T2pXYTkwWmJ3eHBYZTJ4dVFUN3JLM2RyVmxXajNNaEhtMnhiSFBrajV3YXpQN2dmR2RsTEQ0MTVBMldkQTN5YUtiNC1saVY1YWc5WGFZMlBjN25EeWhza3RBM1ozaF94TGhXN1BBcDlEMWZyMEhCYjMzVFdJZ08yQmtXOFBmTzNTenI4ZVBnRFdZTUFTTjdKaFE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety disorder",
-          "keyword": "Trouble anxieux",
-          "related_drugs": [
-            {
-              "slug": "alverine",
-              "name": "Alverine",
-              "url": "/drugs/alverine/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "fluvoxamine",
-              "name": "Fluvoxamine",
-              "url": "/drugs/fluvoxamine/"
-            },
-            {
-              "slug": "lormetazepam",
-              "name": "Lormetazepam",
-              "url": "/drugs/lormetazepam/"
-            },
-            {
-              "slug": "serotonin",
-              "name": "Serotonin",
-              "url": "/drugs/serotonin/"
             }
           ]
         }
@@ -956,6 +582,885 @@
       ]
     },
     {
+      "id": "cb029377156b",
+      "title": "Cancer du pancréas : les patients réclament l’accès à ce médicament qui double la survie",
+      "published": "2026-12-18T14:00:03+00:00",
+      "sources": [
+        {
+          "name": "ma-sante.news",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOERUMHJnc2ZjQ29YdUJFalhLQ01iNjg4OW9yVjVuRW1jcnJMbnIzRUFuaXN3V1NuUG5mM1ROTGg3aVNaUk40eExvV2w4RExkQWFNR2E4bHNnUnAzRy00d2lzSVkyMFFwdVFCeGZMSUhyckJONUlrbUZyR1dTSExZYVN2NzRhOGJmS0Rvb2hB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lomustine",
+              "name": "Lomustine",
+              "url": "/drugs/lomustine/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1c8bd794797d",
+      "title": "Cancer du pancréas : pourquoi l’accès au traitement « miracle » se fait attendre en France - Pourquoi Docteur",
+      "published": "2026-12-18T06:55:00+00:00",
+      "sources": [
+        {
+          "name": "Pourquoi Docteur",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcHR5YlBrOGJIWlIyU0xlUHBBZlNpRUVoTVpRSmFKSVBMaWFUQ1VWdzhuWTdLZ25Ya3RmSmVvTlFKeE9hck9VMWdFaTdaZjNLNmlra3FPS0syUEFfNmRUbTY2QlJBZUluTDRrdHVxTnFYMzg0YTRCNVhqTmQ4WEl3NXp3ZElBcHFVQWx6ZVM2aldfbGF4aFNLQ2d4OWNXTV9KcEhNSElGZmczVWM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lomustine",
+              "name": "Lomustine",
+              "url": "/drugs/lomustine/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5c4d38d83e87",
+      "title": "Déchaussement des dents : des liens accrus avec le risque de démence confirmés par une nouvelle étude",
+      "published": "2026-12-17T18:15:00+00:00",
+      "sources": [
+        {
+          "name": "Medisite.fr",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMG1UMGcyeHpXQnZoazAyazllMWZwcTRyOWczVnl6XzBlV3J0YlF1c0JNVmExNmlEUkgzTFdpYVd2VG81OWx6clpLNHhYWE0xZTQtTy0wdTlhYjdQbkFPdTlxem9kR1FfTDdrdWZOdHA4NUxxOUw0ODFvSkE4aW53cUowX0NsYjI4eXdBM0xTZFpEcmJDUEdfSl8zRF80TmZiQ25jcjZxVHRVU1dEdFZNcmplX1dzbDV5NDZFUzVYSGo2QlFhc2JhRTdkVTJFQXNiX1lrd0ln?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gingival recession",
+          "keyword": "déchaussement des dents",
+          "related_drugs": [
+            {
+              "slug": "benzylpenicillin",
+              "name": "Benzylpenicillin",
+              "url": "/drugs/benzylpenicillin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8fadb73f6c1e",
+      "title": "Rhume, grippe… Quels alliés naturels pour soutenir nos défenses immunitaires cet hiver ?",
+      "published": "2026-12-17T16:30:05+00:00",
+      "sources": [
+        {
+          "name": "femina.fr",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaVoxUkswZHp4WGk5Zm1HOEhOOXc5YUVVOG1TbldFSWQwZXJwcWNXbWpTdGxvelBqWHFKQmpEYUNIQ1hsR3lMTGVNVmlzODlNSjEzN0RYb3Z1b3hFX01YWkxTd0FCaEo2YXVFcVBNVlhfMTVpS3FOX1ZXa3N4WklRV2hBTlktSGEwWnJhejNMNDNIVDByMS0yX2ptcHNsU0VZMHZsVlQ1bDdUSWRBSWFwVjZsNXBkTUhQME5xb0YyNm1HZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "rhume",
+          "related_drugs": [
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "meclizine",
+              "name": "Meclizine",
+              "url": "/drugs/meclizine/"
+            },
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            },
+            {
+              "slug": "yohimbine",
+              "name": "Yohimbine",
+              "url": "/drugs/yohimbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "793fce6a52a1",
+      "title": "Montchanin. Fibromyalgie « Quand on a 10 minutes de soulagement on est heureux » - Le JSL",
+      "published": "2026-12-17T13:01:00+00:00",
+      "sources": [
+        {
+          "name": "Le JSL",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYTVlOWdwc0ZxWThSYmtabVJjWU5CR053V09DeEpEYWlQaE9HNW9SNkNRRW16UVJyVC1KSDdjemNFNlF6bldpWFZXRWI4Vy1YY3RmUU5YWVRnUDh4OGlpd0RpMGZMcUt2UHBSYlEzWjExTnMyTVlHaU5zWS1MOUFUNWJzbzlxT0FYVnNJWXQ0YlVrb1NWQ3ZqTnJSRk5CQklsT0xSNlB2S2pBdzlhd3BvOVB3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromyalgie",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "sevoflurane",
+              "name": "Sevoflurane",
+              "url": "/drugs/sevoflurane/"
+            },
+            {
+              "slug": "talc",
+              "name": "Talc",
+              "url": "/drugs/talc/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "71e6f9c8de52",
+      "title": "Conférence gratuite dans le cadre de la Journée internationale de la fibromyalgie",
+      "published": "2026-12-17T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Néomédia",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNk9NLWcwSHh3Z1RqcEdtMmo1RWNJbnFHeXMxeTdTREwyeWdpeWtxd2FJb2tlWllLd2ZJQU9pUHEwWXIzWmZvYklfWm80X1dUdFJTYzJmTFl2UU03RzFRZkh6b3VCYmlWSUlYS3ZvdnFFb2lQUXBJVjRxdnk4bkpLMnRzQmRXRHAyVXJFZ1hOeW1hSnI0VTE5LUU1QjBCZUxKNlVxVGdBMUtJS1AzY1ZSQUFDSk8tNktabnRVSmh2N2YyZ2FsLXEzQjJIRmI3aTJydEo5NWJpWlE4SnYtU1E5SlhrSTJVXzQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromyalgie",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "sevoflurane",
+              "name": "Sevoflurane",
+              "url": "/drugs/sevoflurane/"
+            },
+            {
+              "slug": "talc",
+              "name": "Talc",
+              "url": "/drugs/talc/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "45b16043440b",
+      "title": "La démence à corps de Lewy serait plus difficile à diagnostiquer chez les femmes, voici pourquoi - Yahoo Life France",
+      "published": "2026-12-16T16:19:36+00:00",
+      "sources": [
+        {
+          "name": "Yahoo Life France",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNc1pvZ0Y3TFhLVk5vZ1pBVkE1dkFpN3Q2aHYtMlhvWlJhWTc3LVp6dWREQW1MTWlyLUNvOWVHX1hYeEQxR2FVd0JLQ1RQZ3pZNlZDYW9ZU2V4SWEwdllwTmkxN05XZ0M2U2hKbmNVX2xlc2VQSUtfbTlCLVItSTR5Tjl3V25TUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lewy body dementia",
+          "keyword": "démence à corps de Lewy",
+          "related_drugs": [
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "13a166ddea43",
+      "title": "Méningite : pourquoi la saison sèche est une période à risque",
+      "published": "2026-12-15T16:40:00+00:00",
+      "sources": [
+        {
+          "name": "Gnatepe",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOEplTVRMSVFsdlpJT0t1Tl82SkxyeXJzSjFuWlQ3RExza09QZG1KSXhWN0hSMERqOVhuQ3dscGN6Y3lvYUdaSWFEZE9Jb0hVNmxiUm9ubG5pbjU2RXFrQUZzNUFoVkg1a3FVN05WWFVSRzM0Nnk5c24zaTFnS0FVTUx5YmZ5V28?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "infectious meningitis",
+          "keyword": "méningite",
+          "related_drugs": [
+            {
+              "slug": "inotersen",
+              "name": "Inotersen",
+              "url": "/drugs/inotersen/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adc5f1d36c71",
+      "title": "Témoignage. Fabienne soulage sa fibromyalgie grâce aux cures thermales depuis plus de 20 ans : « Il n'y a que ça qui a fonctionné sur moi » - L'Officiel du Thermalisme",
+      "published": "2026-12-14T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "L'Officiel du Thermalisme",
+          "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNZUIyWjE4cy1XLVJJak1WckN0TUZsaXEtajV5QUVwUnRkUmdUVk54NTZmQVYzazF2Ykx4YkdrdWNJaFdXbmFZOURFcloyN2hEdUhYTWpTQlJVN0NEZkFVVmZQV3BOLW0yY3QyN2lnMDlERGFSSjctSS14eWd6cXRVaFpNVExBU0UxOTcxNmQ2LUdtZTRTa3FhMVdDMGc3LW4xbUNnNkZmZkhUZnBoVEU3RnhScFFoQWpMMmNHZUhkUGJzdko4Y1I3bmxJOVBzSzJDSkZfS214VmVpSFpXRDVFRDI0RW5URldSUi0yR1FBU3RKbnIxWHgxT04weHR2OUhxZFRhelZGTWRMN1J4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromyalgie",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "sevoflurane",
+              "name": "Sevoflurane",
+              "url": "/drugs/sevoflurane/"
+            },
+            {
+              "slug": "talc",
+              "name": "Talc",
+              "url": "/drugs/talc/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "213e6378d7c0",
+      "title": "Votre enfant a un TDAH ? Voici comment l’aider à gérer l’effervescence de Noël - Yahoo Life France",
+      "published": "2026-12-20T19:00:26+00:00",
+      "sources": [
+        {
+          "name": "Yahoo Life France",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9JQTdOSnh1ZWxxQjRRdzlNanp6b3Y3ZEhEdDNxR3JSaGpGWHlFVGNSMGY3eUVIeV8zSHpSVE51RzNVdEsycHFKX3M2Vl9BXzNobTBieC15RUxJcGVGLW14MHdPcTdYLWx3QlBZeEJGRGh0VG9LUnhR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "TDAH",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "chlorobutanol",
+              "name": "Chlorobutanol",
+              "url": "/drugs/chlorobutanol/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "disopyramide",
+              "name": "Disopyramide",
+              "url": "/drugs/disopyramide/"
+            },
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "flavoxate",
+              "name": "Flavoxate",
+              "url": "/drugs/flavoxate/"
+            },
+            {
+              "slug": "imipramine",
+              "name": "Imipramine",
+              "url": "/drugs/imipramine/"
+            },
+            {
+              "slug": "pimozide",
+              "name": "Pimozide",
+              "url": "/drugs/pimozide/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "trihexyphenidyl",
+              "name": "Trihexyphenidyl",
+              "url": "/drugs/trihexyphenidyl/"
+            },
+            {
+              "slug": "yohimbine",
+              "name": "Yohimbine",
+              "url": "/drugs/yohimbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a62d43b5d3de",
+      "title": "TDAH France : plus de 100 000 enregistrements et des milliers de reçus fiscaux en fuite",
+      "published": "2026-12-20T07:09:07+00:00",
+      "sources": [
+        {
+          "name": "Cyberattaque.org",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcWVmMTNTakpCUEtua1daMXZ2LWd3UzQzVXdqN3RyTlRRX3NySFhIdFhyT1Q3VS1lRUwzcVNTYTN1YUp1dUpoQWV6QTBicnJFSTBjemprc0FRaUtBWFc4VHUtYVBtUU0xRGgzb3E1TldJdTFhc0FLTk54QlJISVp3YkUxWlNhQTJKTTNkODdzMXN6djZ4cGNwMmJvRkhXRDBfcGZpMi1zYzBVM1RYb2pHWjJ6N1EyZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "TDAH",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "chlorobutanol",
+              "name": "Chlorobutanol",
+              "url": "/drugs/chlorobutanol/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "disopyramide",
+              "name": "Disopyramide",
+              "url": "/drugs/disopyramide/"
+            },
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "flavoxate",
+              "name": "Flavoxate",
+              "url": "/drugs/flavoxate/"
+            },
+            {
+              "slug": "imipramine",
+              "name": "Imipramine",
+              "url": "/drugs/imipramine/"
+            },
+            {
+              "slug": "pimozide",
+              "name": "Pimozide",
+              "url": "/drugs/pimozide/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "trihexyphenidyl",
+              "name": "Trihexyphenidyl",
+              "url": "/drugs/trihexyphenidyl/"
+            },
+            {
+              "slug": "yohimbine",
+              "name": "Yohimbine",
+              "url": "/drugs/yohimbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d80b06642896",
+      "title": "Le déjeuner que les personnes souffrant d'hypertension artérielle devraient privilégier",
+      "published": "2026-12-20T04:30:00+00:00",
+      "sources": [
+        {
+          "name": "Laodong.vn",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRmxYeVc2bnd1V2w3dmpMcVRTSmdNTG1WdkxfMmk3N0xNODUyYV9KWDhGbU1iTkRXVW5nSVBnUzVxWHI4THZlODhSWDlnZE42WU42dldWX2RrQktnSFdWMmxYOEpqUEhHNXhpNzlVamxfUU93ZWd1dWRjQzdZWjhiem5Fay1uVGQtSWpJcw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "d5383da678bf",
+      "title": "« Ball-traps sur canards », « parc d’attractions pour chasseurs »… Un domaine accusé d’actes de cruauté dans le Tarn",
+      "published": "2026-12-20T01:16:01+00:00",
+      "sources": [
+        {
+          "name": "Actu.fr",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOY3lDSTJhbU0zSktCZWxWU3ZUSlE0NjIydlBCRGRBRnlkZFlIa0JGQnZjZXY3V3dIUV9CTmdhZjJTeUhoR1NLV0VDdTFNVXVwY2pWYlVjblo4NVQzbjBkMXJkeDg5Z0FYbWo2WDFWTkFxSmYwb2xyNDhCOVl6Yzl4a1ptcUpiSFNLemp6d1B1N0VGNFB2aXBvdmRDNjV3U1Y1RFFrYUEybTZrZlVEVDJ3ZUZaVWRRRkE4WlhGWVdMdzhFQ3FyOUNzTGhGT1ZiVWNpeUJ3MFJIUWtUY2x4Y2xHR3EwN2FlaEx0MW5LbVZrYW5FdzA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "autosomal dominant familial periodic fever",
+          "keyword": "TRAPS",
+          "related_drugs": [
+            {
+              "slug": "siltuximab",
+              "name": "Siltuximab",
+              "url": "/drugs/siltuximab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "df084e12f0d5",
+      "title": "TDAH France : fuite de données revendiquée portant sur 55 782 lignes - Fuites Infos",
+      "published": "2026-12-18T23:07:15+00:00",
+      "sources": [
+        {
+          "name": "Fuites Infos",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE50cEk5MkF3ZURNaU0xd3RSUFhzcHc2Z3lEMmRLX2lqQ3d0b093MkVVTVpxRGVHNDV4aC1yODVMNmx2ZVlianFwLXJibHZXSkxsUC1BeEFqM0dPTFl3VlZJUGpzSQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "TDAH",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "chlorobutanol",
+              "name": "Chlorobutanol",
+              "url": "/drugs/chlorobutanol/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "disopyramide",
+              "name": "Disopyramide",
+              "url": "/drugs/disopyramide/"
+            },
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "flavoxate",
+              "name": "Flavoxate",
+              "url": "/drugs/flavoxate/"
+            },
+            {
+              "slug": "imipramine",
+              "name": "Imipramine",
+              "url": "/drugs/imipramine/"
+            },
+            {
+              "slug": "pimozide",
+              "name": "Pimozide",
+              "url": "/drugs/pimozide/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "trihexyphenidyl",
+              "name": "Trihexyphenidyl",
+              "url": "/drugs/trihexyphenidyl/"
+            },
+            {
+              "slug": "yohimbine",
+              "name": "Yohimbine",
+              "url": "/drugs/yohimbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0e44c20b379d",
+      "title": "France Inter. . Noémie Merlant, actuellement à l'affiche de Roma Elastica, le dernier film de Bertrand Mandico, raconte son premier tournage avec Kate Winslet, et le trouble anxieux généralisé qui en a découlé.\n➡️ https://l.franceinter.fr/CiI",
+      "published": "2026-12-18T19:30:18+00:00",
+      "sources": [
+        {
+          "name": "Facebook",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOd0VTUDFiN2Izbko2cnBxcnBkb01OVzJTRmROTzdMbTZkdmxVd01rYnFuY2FjNUlMandXbjVKb2s3T2pXYTkwWmJ3eHBYZTJ4dVFUN3JLM2RyVmxXajNNaEhtMnhiSFBrajV3YXpQN2dmR2RsTEQ0MTVBMldkQTN5YUtiNC1saVY1YWc5WGFZMlBjN25EeWhza3RBM1ozaF94TGhXN1BBcDlEMWZyMEhCYjMzVFdJZ08yQmtXOFBmTzNTenI4ZVBnRFdZTUFTTjdKaFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "Trouble anxieux",
+          "related_drugs": [
+            {
+              "slug": "alverine",
+              "name": "Alverine",
+              "url": "/drugs/alverine/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "fluvoxamine",
+              "name": "Fluvoxamine",
+              "url": "/drugs/fluvoxamine/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            },
+            {
+              "slug": "serotonin",
+              "name": "Serotonin",
+              "url": "/drugs/serotonin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "7c64f2c9cfa2",
       "title": "TDAH France : 60 000 documents PDF annoncés en fuite",
       "published": "2026-12-18T16:41:00+00:00",
@@ -1146,136 +1651,6 @@
       ]
     },
     {
-      "id": "cb029377156b",
-      "title": "Cancer du pancréas : les patients réclament l’accès à ce médicament qui double la survie",
-      "published": "2026-12-18T14:00:03+00:00",
-      "sources": [
-        {
-          "name": "ma-sante.news",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOERUMHJnc2ZjQ29YdUJFalhLQ01iNjg4OW9yVjVuRW1jcnJMbnIzRUFuaXN3V1NuUG5mM1ROTGg3aVNaUk40eExvV2w4RExkQWFNR2E4bHNnUnAzRy00d2lzSVkyMFFwdVFCeGZMSUhyckJONUlrbUZyR1dTSExZYVN2NzRhOGJmS0Rvb2hB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            },
-            {
-              "slug": "idelalisib",
-              "name": "Idelalisib",
-              "url": "/drugs/idelalisib/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "lomustine",
-              "name": "Lomustine",
-              "url": "/drugs/lomustine/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "ofatumumab",
-              "name": "Ofatumumab",
-              "url": "/drugs/ofatumumab/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "panobinostat",
-              "name": "Panobinostat",
-              "url": "/drugs/panobinostat/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "ribociclib",
-              "name": "Ribociclib",
-              "url": "/drugs/ribociclib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vandetanib",
-              "name": "Vandetanib",
-              "url": "/drugs/vandetanib/"
-            },
-            {
-              "slug": "venetoclax",
-              "name": "Venetoclax",
-              "url": "/drugs/venetoclax/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "1071c70b8763",
       "title": "Hypertension artérielle au Sénégal : 2 millions de personnes touchées, 1,8 million sans tension maîtrisée, l’AVC comme premier signal d’alarme",
       "published": "2026-12-18T08:48:00+00:00",
@@ -1291,136 +1666,6 @@
           "name": "hypertension",
           "keyword": "hypertension",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "1c8bd794797d",
-      "title": "Cancer du pancréas : pourquoi l’accès au traitement « miracle » se fait attendre en France - Pourquoi Docteur",
-      "published": "2026-12-18T06:55:00+00:00",
-      "sources": [
-        {
-          "name": "Pourquoi Docteur",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcHR5YlBrOGJIWlIyU0xlUHBBZlNpRUVoTVpRSmFKSVBMaWFUQ1VWdzhuWTdLZ25Ya3RmSmVvTlFKeE9hck9VMWdFaTdaZjNLNmlra3FPS0syUEFfNmRUbTY2QlJBZUluTDRrdHVxTnFYMzg0YTRCNVhqTmQ4WEl3NXp3ZElBcHFVQWx6ZVM2aldfbGF4aFNLQ2d4OWNXTV9KcEhNSElGZmczVWM?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            },
-            {
-              "slug": "idelalisib",
-              "name": "Idelalisib",
-              "url": "/drugs/idelalisib/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "lomustine",
-              "name": "Lomustine",
-              "url": "/drugs/lomustine/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "ofatumumab",
-              "name": "Ofatumumab",
-              "url": "/drugs/ofatumumab/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "panobinostat",
-              "name": "Panobinostat",
-              "url": "/drugs/panobinostat/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "ribociclib",
-              "name": "Ribociclib",
-              "url": "/drugs/ribociclib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vandetanib",
-              "name": "Vandetanib",
-              "url": "/drugs/vandetanib/"
-            },
-            {
-              "slug": "venetoclax",
-              "name": "Venetoclax",
-              "url": "/drugs/venetoclax/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
         }
       ]
     },
@@ -2586,86 +2831,6 @@
       ]
     },
     {
-      "id": "71e6f9c8de52",
-      "title": "Conférence gratuite dans le cadre de la Journée internationale de la fibromyalgie",
-      "published": "2026-12-17T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Néomédia",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNk9NLWcwSHh3Z1RqcEdtMmo1RWNJbnFHeXMxeTdTREwyeWdpeWtxd2FJb2tlWllLd2ZJQU9pUHEwWXIzWmZvYklfWm80X1dUdFJTYzJmTFl2UU03RzFRZkh6b3VCYmlWSUlYS3ZvdnFFb2lQUXBJVjRxdnk4bkpLMnRzQmRXRHAyVXJFZ1hOeW1hSnI0VTE5LUU1QjBCZUxKNlVxVGdBMUtJS1AzY1ZSQUFDSk8tNktabnRVSmh2N2YyZ2FsLXEzQjJIRmI3aTJydEo5NWJpWlE4SnYtU1E5SlhrSTJVXzQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "fibromyalgia",
-          "keyword": "fibromyalgie",
-          "related_drugs": [
-            {
-              "slug": "dexketoprofen",
-              "name": "Dexketoprofen",
-              "url": "/drugs/dexketoprofen/"
-            },
-            {
-              "slug": "sevoflurane",
-              "name": "Sevoflurane",
-              "url": "/drugs/sevoflurane/"
-            },
-            {
-              "slug": "talc",
-              "name": "Talc",
-              "url": "/drugs/talc/"
-            },
-            {
-              "slug": "zonisamide",
-              "name": "Zonisamide",
-              "url": "/drugs/zonisamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "793fce6a52a1",
-      "title": "Montchanin. Fibromyalgie « Quand on a 10 minutes de soulagement on est heureux » - Le JSL",
-      "published": "2026-12-17T01:06:59+00:00",
-      "sources": [
-        {
-          "name": "Le JSL",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYTVlOWdwc0ZxWThSYmtabVJjWU5CR053V09DeEpEYWlQaE9HNW9SNkNRRW16UVJyVC1KSDdjemNFNlF6bldpWFZXRWI4Vy1YY3RmUU5YWVRnUDh4OGlpd0RpMGZMcUt2UHBSYlEzWjExTnMyTVlHaU5zWS1MOUFUNWJzbzlxT0FYVnNJWXQ0YlVrb1NWQ3ZqTnJSRk5CQklsT0xSNlB2S2pBdzlhd3BvOVB3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "fibromyalgia",
-          "keyword": "fibromyalgie",
-          "related_drugs": [
-            {
-              "slug": "dexketoprofen",
-              "name": "Dexketoprofen",
-              "url": "/drugs/dexketoprofen/"
-            },
-            {
-              "slug": "sevoflurane",
-              "name": "Sevoflurane",
-              "url": "/drugs/sevoflurane/"
-            },
-            {
-              "slug": "talc",
-              "name": "Talc",
-              "url": "/drugs/talc/"
-            },
-            {
-              "slug": "zonisamide",
-              "name": "Zonisamide",
-              "url": "/drugs/zonisamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "14c1a62af3d2",
       "title": "\"L’irresponsabilité du gouvernement est totale\" : la France dérembourse le Zoladex, un traitement contre le cancer",
       "published": "2026-12-16T18:00:11+00:00",
@@ -3101,31 +3266,6 @@
       ]
     },
     {
-      "id": "13a166ddea43",
-      "title": "Méningite : pourquoi la saison sèche est une période à risque",
-      "published": "2026-12-15T16:40:00+00:00",
-      "sources": [
-        {
-          "name": "Gnatepe",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOEplTVRMSVFsdlpJT0t1Tl82SkxyeXJzSjFuWlQ3RExza09QZG1KSXhWN0hSMERqOVhuQ3dscGN6Y3lvYUdaSWFEZE9Jb0hVNmxiUm9ubG5pbjU2RXFrQUZzNUFoVkg1a3FVN05WWFVSRzM0Nnk5c24zaTFnS0FVTUx5YmZ5V28?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "infectious meningitis",
-          "keyword": "méningite",
-          "related_drugs": [
-            {
-              "slug": "inotersen",
-              "name": "Inotersen",
-              "url": "/drugs/inotersen/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "026ef9e4f38b",
       "title": "Cancer : un traitement déremboursé du jour au lendemain, « plusieurs milliers de patients devront payer plus de 1.000 euros par an - Les Echos",
       "published": "2026-12-15T08:30:09+00:00",
@@ -3250,46 +3390,6 @@
               "slug": "vinorelbine",
               "name": "Vinorelbine",
               "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "adc5f1d36c71",
-      "title": "Témoignage. Fabienne soulage sa fibromyalgie grâce aux cures thermales depuis plus de 20 ans : « Il n'y a que ça qui a fonctionné sur moi » - L'Officiel du Thermalisme",
-      "published": "2026-12-14T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "L'Officiel du Thermalisme",
-          "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNZUIyWjE4cy1XLVJJak1WckN0TUZsaXEtajV5QUVwUnRkUmdUVk54NTZmQVYzazF2Ykx4YkdrdWNJaFdXbmFZOURFcloyN2hEdUhYTWpTQlJVN0NEZkFVVmZQV3BOLW0yY3QyN2lnMDlERGFSSjctSS14eWd6cXRVaFpNVExBU0UxOTcxNmQ2LUdtZTRTa3FhMVdDMGc3LW4xbUNnNkZmZkhUZnBoVEU3RnhScFFoQWpMMmNHZUhkUGJzdko4Y1I3bmxJOVBzSzJDSkZfS214VmVpSFpXRDVFRDI0RW5URldSUi0yR1FBU3RKbnIxWHgxT04weHR2OUhxZFRhelZGTWRMN1J4?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "fibromyalgia",
-          "keyword": "fibromyalgie",
-          "related_drugs": [
-            {
-              "slug": "dexketoprofen",
-              "name": "Dexketoprofen",
-              "url": "/drugs/dexketoprofen/"
-            },
-            {
-              "slug": "sevoflurane",
-              "name": "Sevoflurane",
-              "url": "/drugs/sevoflurane/"
-            },
-            {
-              "slug": "talc",
-              "name": "Talc",
-              "url": "/drugs/talc/"
-            },
-            {
-              "slug": "zonisamide",
-              "name": "Zonisamide",
-              "url": "/drugs/zonisamide/"
             }
           ]
         }

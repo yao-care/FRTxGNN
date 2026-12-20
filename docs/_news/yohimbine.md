@@ -113,6 +113,16 @@ Source: [Les Affaires](https://news.google.com/rss/articles/CBMilAFBVV95cUxQaWVf
 
 ---
 
+### [Rhume, grippe… Quels alliés naturels pour soutenir nos défenses immunitaires cet hiver ?](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaVoxUkswZHp4WGk5Zm1HOEhOOXc5YUVVOG1TbldFSWQwZXJwcWNXbWpTdGxvelBqWHFKQmpEYUNIQ1hsR3lMTGVNVmlzODlNSjEzN0RYb3Z1b3hFX01YWkxTd0FCaEo2YXVFcVBNVlhfMTVpS3FOX1ZXa3N4WklRV2hBTlktSGEwWnJhejNMNDNIVDByMS0yX2ptcHNsU0VZMHZsVlQ1bDdUSWRBSWFwVjZsNXBkTUhQME5xb0YyNm1HZw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">rhume</span>
+
+<span class="news-basis">Lien: “rhume” → indication prédite «&nbsp;common cold&nbsp;» (L5)</span>
+
+Source: [femina.fr](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaVoxUkswZHp4WGk5Zm1HOEhOOXc5YUVVOG1TbldFSWQwZXJwcWNXbWpTdGxvelBqWHFKQmpEYUNIQ1hsR3lMTGVNVmlzODlNSjEzN0RYb3Z1b3hFX01YWkxTd0FCaEo2YXVFcVBNVlhfMTVpS3FOX1ZXa3N4WklRV2hBTlktSGEwWnJhejNMNDNIVDByMS0yX2ptcHNsU0VZMHZsVlQ1bDdUSWRBSWFwVjZsNXBkTUhQME5xb0YyNm1HZw?oc=5)
+
+---
+
 ### [TDAH et Alzheimer : ces médicaments sur une liste noire](https://news.google.com/rss/articles/CBMinwFBVV95cUxPMUloeFpxak0wdkR5akluMFJQQWd2X2NyUWcwdnRjdzJoMFVaU3NqU2dBdUV2SXYtbHFRWWpMalphTjdnSlBtTkw4Z2dOUTJFMmJsbVY2MGVyMzRiRmo2aWExeS1US2Q3ZEVYM2k4OFFXa1I5ZnhFT0prMkdhM25wUHU2UU44UGw5dks4UlpHanQwM0RPVDduN1NxLXd1cjA?oc=5)
 
 2026-12-17 <span class="news-indication-tag">TDAH</span>
@@ -530,16 +540,6 @@ Source: [Whatsupdoc](https://news.google.com/rss/articles/CBMixwFBVV95cUxQNFZIMV
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [Zonebourse Suisse](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQdjhTWVR5TG9MMVFHMnN1NG9OSE9INU9oeDVwcUU5dVZXRHdmOEhPTHZkUXRNQ01rUWViUFVfaFB1eWZ2ejBsVHdSSFhsQ3dxVFJGMHJIc2JPZEp6OU1OYkxTMTF4M3dyQUFBV0Z6aWpUeFQ2TDdOR1g4UkhGaTJMcHNzZm9ycFBHUWJHbVIzM0h3U2o3dV90cXpURGZRMFZ5Wm1IU2gteV90SW1LNWdzUGt0clJ3Q3lkeEF0dGxrUmpOUWpTb1hYd0N4cWFyVURQdWFadldXR2ZNcW0zbGlBbFRRNW0zU0ZMNFJYUTRPam5qQQ?oc=5)
-
----
-
-### [Avec sa toxine botulique, Ipsen démontre l'efficacité de son traitement contre les migraines - Les Echos](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPQkoyNkd4Z0k5RlNHX0NWSDJ5c0txRndxS3NqTEJ5dlBfNzJ0bm5xS00wQ2JsbTBqeVFwNlhEZ1dRcTV3bVFKWTdfc3pEa0pzQUJpaHYtSjI0czB0VHliYUkwMzVkQkx3c1FOOFg4UV80TE9wQXJxVVBFS3M3S29SODdFXzdvOHBzYjI0Z1liVVVSTjJOam5GbkhCdHlhVXdYOXJwR2xBRkJZM2tkMHR1YklVNWJOOEVSV3p0ZHJXSHVucXc1NXk5NVc0bVcyaF9tV1QxMFlLNUtqR0FndC1uaUxpUERKOHNJRnpZcURB?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraines</span>
-
-<span class="news-basis">Lien: “migraines” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Les Echos](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPQkoyNkd4Z0k5RlNHX0NWSDJ5c0txRndxS3NqTEJ5dlBfNzJ0bm5xS00wQ2JsbTBqeVFwNlhEZ1dRcTV3bVFKWTdfc3pEa0pzQUJpaHYtSjI0czB0VHliYUkwMzVkQkx3c1FOOFg4UV80TE9wQXJxVVBFS3M3S29SODdFXzdvOHBzYjI0Z1liVVVSTjJOam5GbkhCdHlhVXdYOXJwR2xBRkJZM2tkMHR1YklVNWJOOEVSV3p0ZHJXSHVucXc1NXk5NVc0bVcyaF9tV1QxMFlLNUtqR0FndC1uaUxpUERKOHNJRnpZcURB?oc=5)
 
 ---
 

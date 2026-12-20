@@ -429,6 +429,18 @@
       "count": 1
     }
   ],
+  "/drugs/benzylpenicillin/": [
+    {
+      "url": "/news/benzylpenicillin/",
+      "title": "Actualités sur Benzylpenicillin",
+      "count": 1
+    },
+    {
+      "url": "/news/gingival-recession/",
+      "title": "Actualités sur déchaussement des dents (gingival recession)",
+      "count": 1
+    }
+  ],
   "/drugs/bicalutamide/": [
     {
       "url": "/news/bicalutamide/",
@@ -1239,7 +1251,7 @@
     {
       "url": "/news/droperidol/",
       "title": "Actualités sur Droperidol",
-      "count": 44
+      "count": 45
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -1254,7 +1266,7 @@
     {
       "url": "/news/common-cold/",
       "title": "Actualités sur rhume (common cold)",
-      "count": 9
+      "count": 10
     }
   ],
   "/drugs/duloxetine/": [
@@ -1322,6 +1334,18 @@
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Actualités sur hépatite B (hepatitis b virus infection)",
       "count": 9
+    }
+  ],
+  "/drugs/entacapone/": [
+    {
+      "url": "/news/entacapone/",
+      "title": "Actualités sur Entacapone",
+      "count": 1
+    },
+    {
+      "url": "/news/lewy-body-dementia/",
+      "title": "Actualités sur démence à corps de Lewy (lewy body dementia)",
+      "count": 1
     }
   ],
   "/drugs/entecavir/": [
@@ -2376,12 +2400,12 @@
     {
       "url": "/news/meclizine/",
       "title": "Actualités sur Meclizine",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/common-cold/",
       "title": "Actualités sur rhume (common cold)",
-      "count": 9
+      "count": 10
     }
   ],
   "/drugs/mercaptopurine/": [
@@ -2417,7 +2441,7 @@
     {
       "url": "/news/methadone/",
       "title": "Actualités sur Methadone",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/headache-disorder/",
@@ -2427,7 +2451,7 @@
     {
       "url": "/news/common-cold/",
       "title": "Actualités sur rhume (common cold)",
-      "count": 9
+      "count": 10
     }
   ],
   "/drugs/methionine/": [
@@ -3564,12 +3588,12 @@
     {
       "url": "/news/salbutamol/",
       "title": "Actualités sur Salbutamol",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/common-cold/",
       "title": "Actualités sur rhume (common cold)",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/anaphylaxis/",
@@ -4000,6 +4024,18 @@
       "count": 1
     }
   ],
+  "/drugs/tolcapone/": [
+    {
+      "url": "/news/tolcapone/",
+      "title": "Actualités sur Tolcapone",
+      "count": 1
+    },
+    {
+      "url": "/news/lewy-body-dementia/",
+      "title": "Actualités sur démence à corps de Lewy (lewy body dementia)",
+      "count": 1
+    }
+  ],
   "/drugs/tramadol/": [
     {
       "url": "/news/tramadol/",
@@ -4338,7 +4374,7 @@
     {
       "url": "/news/common-cold/",
       "title": "Actualités sur rhume (common cold)",
-      "count": 9
+      "count": 10
     }
   ],
   "/drugs/zanamivir/": [
