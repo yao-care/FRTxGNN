@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Prasugrel. 9 indications prédites."
 permalink: /news/prasugrel/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # Actualités sur Prasugrel
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Prasugrel ?">
-<strong>Prasugrel</strong> compte actuellement <strong>47 articles d’actualité</strong> et 9 indications prédites.
+<strong>Prasugrel</strong> compte actuellement <strong>48 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Cette page associe les indications prédites par l’IA pour Prasugrel aux derni
 <p><a href="{{ '/drugs/prasugrel/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (47)
+## Actualités associées (48)
 
 ### [Traité pour une migraine pendant 18 mois, ce pilote avait un problème bien plus simple : voici la véritable cause - Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOG9RdHV0WV9FX1c4VGcySnVHaV9VZVFJVURiUVQ2ZE9mVDEydm9JSXppUWdhTi1Fbm5ZR3prWHVsR01kWGlBNTkwVkp3LXd6UUpubjV6NjFQQUdJZUs2cTQ2SXQxLXo5d09BcXBMQm4xN1l2MzdxX0xJY2RJUGtlVFlJTTFyMHRnT0k1eVcxTF9pd25sV2tXdzBxWFRUb19IWUZ1UVFMb0VfT3BOWHlJNUFhcGlZNTV0SlFYTy1mTVY3UkNsNHhfV18taUM5YmtCSEFYZzlBbkVCMlQ4Wmd5TmZlMU5uMkNqRHZPS2JRbWxmb1ZoUkJSRzNn?oc=5)
 
@@ -60,6 +60,16 @@ Source: [Futura, le média qui explore le monde](https://news.google.com/rss/art
 <span class="news-basis">Lien: “migraines” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [GQ France](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNN1c2YXJvZXp5c1VkWlptUmxQYmFIRU1DSU5BTksxM3pwQk1ocExXdWV5QlRRNVBIOFNTZXRMOFdUR05lcUM4Yjg5cDFmMjk2X01qQ0M5dXJmNzMwRUZhS0x1REVvTTBtQkJPRTJXTFRYUnE0U2FxeUNrU3pyN3VXTzhDTFZlRi1BbWx0MElydnoybTc5MGtqSUpuRmQ5Y1lJZVF6bm1WcU1WNGJhOEFrLVpiai1EUGk5dDU3bXNZSUMxVFhIV0xfNm9sM1IwVFVra0NWV2JNbw?oc=5)
+
+---
+
+### [Mohammed Al-Madani a perdu 40 kg et contracté la lèpre en prison - CAPJPO EuroPalestine](https://news.google.com/rss/articles/CBMipAFBVV95cUxNYzJrOTAyNU1EVGVQN3FSVjZXMmZpa2lGTGRnb0RwbmZ4SjUtMHYzTHV0SWp3REVpdXdMS2dlVTVNU1cyWWFQV21LV2lqRkVvZzREdWlROXBVbXJKbG1sTnQwcEZlV1JIS3ROWHZIa211UnRaTHd0Q3RkRll3ZmxJb0YyWVkxb09DcVZYbVVMOHhSSlZBSjAtdENHZUJJb3IydFdnRA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Lèpre</span>
+
+<span class="news-basis">Lien: “Lèpre” → indication prédite «&nbsp;Lèpre (leprosy)&nbsp;» (L5)</span>
+
+Source: [CAPJPO EuroPalestine](https://news.google.com/rss/articles/CBMipAFBVV95cUxNYzJrOTAyNU1EVGVQN3FSVjZXMmZpa2lGTGRnb0RwbmZ4SjUtMHYzTHV0SWp3REVpdXdMS2dlVTVNU1cyWWFQV21LV2lqRkVvZzREdWlROXBVbXJKbG1sTnQwcEZlV1JIS3ROWHZIa211UnRaTHd0Q3RkRll3ZmxJb0YyWVkxb09DcVZYbVVMOHhSSlZBSjAtdENHZUJJb3IydFdnRA?oc=5)
 
 ---
 

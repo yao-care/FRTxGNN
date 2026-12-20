@@ -252,12 +252,12 @@
     {
       "url": "/news/amsacrine/",
       "title": "Actualités sur Amsacrine",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/plasma-cell-myeloma/",
       "title": "Actualités sur Myélome multiple (plasma cell myeloma)",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/bronchitis/",
@@ -298,12 +298,12 @@
     {
       "url": "/news/aprepitant/",
       "title": "Actualités sur Aprepitant",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/leprosy/",
       "title": "Actualités sur Lèpre (leprosy)",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -433,12 +433,12 @@
     {
       "url": "/news/bicalutamide/",
       "title": "Actualités sur Bicalutamide",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/leprosy/",
       "title": "Actualités sur Lèpre (leprosy)",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -791,7 +791,7 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Actualités sur Leucémie myéloïde (myeloid leukemia)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/clofazimine/": [
@@ -1131,12 +1131,12 @@
     {
       "url": "/news/dihydralazine/",
       "title": "Actualités sur Dihydralazine",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/heart-disease/",
       "title": "Actualités sur maladie cardiaque (heart disease)",
-      "count": 24
+      "count": 25
     }
   ],
   "/drugs/dihydrocodeine/": [
@@ -1352,12 +1352,12 @@
     {
       "url": "/news/epirubicin/",
       "title": "Actualités sur Epirubicin",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Actualités sur Leucémie myéloïde (myeloid leukemia)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/erdafitinib/": [
@@ -1531,12 +1531,12 @@
     {
       "url": "/news/fenoterol/",
       "title": "Actualités sur Fenoterol",
-      "count": 20
+      "count": 26
     },
     {
       "url": "/news/postural-orthostatic-tachycardia-syndrome/",
       "title": "Actualités sur POTS (postural orthostatic tachycardia syndrome)",
-      "count": 20
+      "count": 26
     }
   ],
   "/drugs/fidaxomicin/": [
@@ -1594,7 +1594,7 @@
     {
       "url": "/news/plasma-cell-myeloma/",
       "title": "Actualités sur Myélome multiple (plasma cell myeloma)",
-      "count": 2
+      "count": 4
     }
   ],
   "/drugs/fluticasone/": [
@@ -1923,13 +1923,13 @@
       "count": 4
     },
     {
-      "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
-      "title": "Actualités sur leucémie myéloïde chronique (chronic myelogenous leukemia, bcr-abl1 positive)",
-      "count": 1
-    },
-    {
       "url": "/news/myeloid-leukemia/",
       "title": "Actualités sur Leucémie myéloïde (myeloid leukemia)",
+      "count": 2
+    },
+    {
+      "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
+      "title": "Actualités sur leucémie myéloïde chronique (chronic myelogenous leukemia, bcr-abl1 positive)",
       "count": 1
     }
   ],
@@ -2010,12 +2010,12 @@
     {
       "url": "/news/iobenguane/",
       "title": "Actualités sur Iobenguane",
-      "count": 20
+      "count": 26
     },
     {
       "url": "/news/postural-orthostatic-tachycardia-syndrome/",
       "title": "Actualités sur POTS (postural orthostatic tachycardia syndrome)",
-      "count": 20
+      "count": 26
     }
   ],
   "/drugs/iohexol/": [
@@ -2210,7 +2210,7 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Actualités sur Leucémie myéloïde (myeloid leukemia)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/lenvatinib/": [
@@ -2289,12 +2289,12 @@
     {
       "url": "/news/lonafarnib/",
       "title": "Actualités sur Lonafarnib",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/leprosy/",
       "title": "Actualités sur Lèpre (leprosy)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/loperamide/": [
@@ -2330,12 +2330,12 @@
     {
       "url": "/news/lumacaftor/",
       "title": "Actualités sur Lumacaftor",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/leprosy/",
       "title": "Actualités sur Lèpre (leprosy)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/manidipine/": [
@@ -2398,7 +2398,7 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Actualités sur Leucémie myéloïde (myeloid leukemia)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/meropenem/": [
@@ -2922,7 +2922,7 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Actualités sur Leucémie myéloïde (myeloid leukemia)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/parecoxib/": [
@@ -3083,16 +3083,16 @@
     {
       "url": "/news/plerixafor/",
       "title": "Actualités sur Plerixafor",
+      "count": 3
+    },
+    {
+      "url": "/news/myeloid-leukemia/",
+      "title": "Actualités sur Leucémie myéloïde (myeloid leukemia)",
       "count": 2
     },
     {
       "url": "/news/bronchitis/",
       "title": "Actualités sur bronchite (bronchitis)",
-      "count": 1
-    },
-    {
-      "url": "/news/myeloid-leukemia/",
-      "title": "Actualités sur Leucémie myéloïde (myeloid leukemia)",
       "count": 1
     }
   ],
@@ -3124,7 +3124,7 @@
     {
       "url": "/news/prasugrel/",
       "title": "Actualités sur Prasugrel",
-      "count": 47
+      "count": 48
     },
     {
       "url": "/news/migraine-disorder/",
@@ -3134,7 +3134,7 @@
     {
       "url": "/news/leprosy/",
       "title": "Actualités sur Lèpre (leprosy)",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -3187,12 +3187,12 @@
     {
       "url": "/news/pretomanid/",
       "title": "Actualités sur Pretomanid",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/leprosy/",
       "title": "Actualités sur Lèpre (leprosy)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/prilocaine/": [
@@ -3250,12 +3250,12 @@
     {
       "url": "/news/propafenone/",
       "title": "Actualités sur Propafenone",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/heart-disease/",
       "title": "Actualités sur maladie cardiaque (heart disease)",
-      "count": 24
+      "count": 25
     }
   ],
   "/drugs/propofol/": [
@@ -3373,19 +3373,19 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Actualités sur Leucémie myéloïde (myeloid leukemia)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/rifabutin/": [
     {
       "url": "/news/rifabutin/",
       "title": "Actualités sur Rifabutin",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/leprosy/",
       "title": "Actualités sur Lèpre (leprosy)",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/conjunctivitis/",
@@ -3547,12 +3547,12 @@
     {
       "url": "/news/roxithromycin/",
       "title": "Actualités sur Roxithromycin",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/leprosy/",
       "title": "Actualités sur Lèpre (leprosy)",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -3905,12 +3905,12 @@
     {
       "url": "/news/tezacaftor/",
       "title": "Actualités sur Tezacaftor",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/leprosy/",
       "title": "Actualités sur Lèpre (leprosy)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/theophylline/": [
@@ -4018,12 +4018,12 @@
     {
       "url": "/news/triamterene/",
       "title": "Actualités sur Triamterene",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/heart-disease/",
       "title": "Actualités sur maladie cardiaque (heart disease)",
-      "count": 24
+      "count": 25
     }
   ],
   "/drugs/trifarotene/": [
@@ -4090,12 +4090,12 @@
     {
       "url": "/news/tyrosine/",
       "title": "Actualités sur Tyrosine",
-      "count": 20
+      "count": 26
     },
     {
       "url": "/news/postural-orthostatic-tachycardia-syndrome/",
       "title": "Actualités sur POTS (postural orthostatic tachycardia syndrome)",
-      "count": 20
+      "count": 26
     }
   ],
   "/drugs/urofollitropin/": [
@@ -4112,7 +4112,7 @@
     {
       "url": "/news/postural-orthostatic-tachycardia-syndrome/",
       "title": "Actualités sur POTS (postural orthostatic tachycardia syndrome)",
-      "count": 20
+      "count": 26
     },
     {
       "url": "/news/restless-legs-syndrome/",
@@ -4357,12 +4357,12 @@
     {
       "url": "/news/zanubrutinib/",
       "title": "Actualités sur Zanubrutinib",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Actualités sur Leucémie myéloïde (myeloid leukemia)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/ziconotide/": [

@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Tezacaftor. 3 indications prédites."
 permalink: /news/tezacaftor/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-20
 ---
 
 # Actualités sur Tezacaftor
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Tezacaftor ?">
-<strong>Tezacaftor</strong> compte actuellement <strong>4 articles d’actualité</strong> et 3 indications prédites.
+<strong>Tezacaftor</strong> compte actuellement <strong>5 articles d’actualité</strong> et 3 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ Cette page associe les indications prédites par l’IA pour Tezacaftor aux dern
 <p><a href="{{ '/drugs/tezacaftor/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (4)
+## Actualités associées (5)
+
+### [Mohammed Al-Madani a perdu 40 kg et contracté la lèpre en prison - CAPJPO EuroPalestine](https://news.google.com/rss/articles/CBMipAFBVV95cUxNYzJrOTAyNU1EVGVQN3FSVjZXMmZpa2lGTGRnb0RwbmZ4SjUtMHYzTHV0SWp3REVpdXdMS2dlVTVNU1cyWWFQV21LV2lqRkVvZzREdWlROXBVbXJKbG1sTnQwcEZlV1JIS3ROWHZIa211UnRaTHd0Q3RkRll3ZmxJb0YyWVkxb09DcVZYbVVMOHhSSlZBSjAtdENHZUJJb3IydFdnRA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Lèpre</span>
+
+<span class="news-basis">Lien: “Lèpre” → indication prédite «&nbsp;Lèpre (leprosy)&nbsp;» (L5)</span>
+
+Source: [CAPJPO EuroPalestine](https://news.google.com/rss/articles/CBMipAFBVV95cUxNYzJrOTAyNU1EVGVQN3FSVjZXMmZpa2lGTGRnb0RwbmZ4SjUtMHYzTHV0SWp3REVpdXdMS2dlVTVNU1cyWWFQV21LV2lqRkVvZzREdWlROXBVbXJKbG1sTnQwcEZlV1JIS3ROWHZIa211UnRaTHd0Q3RkRll3ZmxJb0YyWVkxb09DcVZYbVVMOHhSSlZBSjAtdENHZUJJb3IydFdnRA?oc=5)
+
+---
 
 ### [Ne vous laissez pas aller à la complaisance face à la lèpre, même si le nombre de nouveaux cas a fortement diminué.](https://news.google.com/rss/articles/CBMiigFBVV95cUxOSFpBNzFTVFBOeTlGZ2p6QWZiNWRUQXE3dHE3bUY5NDJkWEY0R1hJbHJHc3pKNk1mNG9nUHpESlE3Q21GVUkwQmVZUXZYZDBabHIxX2g0c21zQUNUQTE3bFBpVy1yUmRsNkM1TGlJemh0TXNxU1MxZURpUVpLTzZPYWltb2J1UElHUVE?oc=5)
 

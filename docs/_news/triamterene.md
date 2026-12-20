@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Triamterene. 5 indications prédites."
 permalink: /news/triamterene/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Actualités sur Triamterene
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Triamterene ?">
-<strong>Triamterene</strong> compte actuellement <strong>24 articles d’actualité</strong> et 5 indications prédites.
+<strong>Triamterene</strong> compte actuellement <strong>25 articles d’actualité</strong> et 5 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ Cette page associe les indications prédites par l’IA pour Triamterene aux der
 <p><a href="{{ '/drugs/triamterene/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (24)
+## Actualités associées (25)
 
 ### [Dormir plus de 10 heures est associé à un risque accru de maladie cardiaque et d'AVC](https://news.google.com/rss/articles/CBMiS0FVX3lxTE91TEJZOGlxQVQyb0ZrZEpkenVYRDRFbzA1enZVNHlnTzV1b0twMlItSEdSazd0QllhQjNmcnNDNDVnVDlOV2hKZTRXQQ?oc=5)
 
@@ -96,6 +96,16 @@ Source: [Il Messaggero](https://news.google.com/rss/articles/CBMiuwFBVV95cUxON1l
 <span class="news-basis">Lien: “insuffisance cardiaque” → indication prédite «&nbsp;chronic pulmonary heart disease&nbsp;» (L4)</span>
 
 Source: [Pourquoi Docteur](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZGZwYm9YcDVfNnNNZVJqUS12SVRXcDlKMzA5YkFhSW1ERFE2WnZYUFVpWHdPVU1rb05SVlB1amprTV9HWDJTTkUwTG1QM0IxYXp6cmNGWGtjdjd4UElabVd2SjdxbUFRR1pvb1pDeVAzYi1sTWdBOW5qTjBtTE9uT3V6M2NJX2tXRU1QSEhVTWZvMTBNNjlsbDBVbG95c1h1SFNiY3hxUDR3aktmcDlaUDFQZjgzVFUzOXpDZDJyazc?oc=5) · [Yahoo Actualités](https://news.google.com/rss/articles/CBMiggFBVV95cUxNNGJQZUhvdjJGWVQyNDR3aFczWkpQZDNNVHBQMjN3ZHVtT3FIVXY1bjJneC1McHJEQWRHYnpMb2huVjhzV0tvLWo0cTdvRENTY0E4dXUwOUJza3kzTk1tYzNWcldTbjVFRTNwODRVcF9GYUNWRS14UHhmNVVVbUFpVWJB?oc=5)
+
+---
+
+### [Une simple lettre d'information peut-elle prévenir les maladies cardiaques ?](https://news.google.com/rss/articles/CBMipgFBVV95cUxOODI0RkpFa2p1eW1pNUNQNGYxeHhNVVpPeElDSG9NOFpKZk5yaEtkMXo5cVFNSGpURzg0WmNkQVEtQkRxVDBGcTB6YTRrb2JYZkhvTFBwX09yc2FzRTdyUlpCb2ZOR0JVX1NleFVPTV9PNVpMSFhLYkg3cFYwVnM4STlHZ2s5TWhLU2FJYUhIaW1sNC0wVEIzX1lCaVNDWU1uSTFCMmN3?oc=5)
+
+2026-12-15 <span class="news-indication-tag">maladies cardiaques</span>
+
+<span class="news-basis">Lien: “maladies cardiaques” → indication prédite «&nbsp;chronic pulmonary heart disease&nbsp;» (L4)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMipgFBVV95cUxOODI0RkpFa2p1eW1pNUNQNGYxeHhNVVpPeElDSG9NOFpKZk5yaEtkMXo5cVFNSGpURzg0WmNkQVEtQkRxVDBGcTB6YTRrb2JYZkhvTFBwX09yc2FzRTdyUlpCb2ZOR0JVX1NleFVPTV9PNVpMSFhLYkg3cFYwVnM4STlHZ2s5TWhLU2FJYUhIaW1sNC0wVEIzX1lCaVNDWU1uSTFCMmN3?oc=5)
 
 ---
 

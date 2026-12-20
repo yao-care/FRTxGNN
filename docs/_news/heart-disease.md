@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur maladie cardiaque (heart disease)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur maladie cardiaque (heart disease). 24 articles, 3 médicaments associés."
+description: "Actualités santé sur maladie cardiaque (heart disease). 25 articles, 3 médicaments associés."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Actualités sur maladie cardiaque (heart disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent maladie cardiaque (heart disease) ?">
-<strong>maladie cardiaque (heart disease)</strong> compte actuellement <strong>24 articles d’actualité</strong> et 3 médicaments associés.
+<strong>maladie cardiaque (heart disease)</strong> compte actuellement <strong>25 articles d’actualité</strong> et 3 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;maladie cardi
 </ul>
 </div>
 
-## Actualités associées (24)
+## Actualités associées (25)
 
 ### [Dormir plus de 10 heures est associé à un risque accru de maladie cardiaque et d'AVC](https://news.google.com/rss/articles/CBMiS0FVX3lxTE91TEJZOGlxQVQyb0ZrZEpkenVYRDRFbzA1enZVNHlnTzV1b0twMlItSEdSazd0QllhQjNmcnNDNDVnVDlOV2hKZTRXQQ?oc=5)
 
@@ -79,6 +79,14 @@ Source: [Il Messaggero](https://news.google.com/rss/articles/CBMiuwFBVV95cUxON1l
 2026-12-16
 
 Source: [Pourquoi Docteur](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZGZwYm9YcDVfNnNNZVJqUS12SVRXcDlKMzA5YkFhSW1ERFE2WnZYUFVpWHdPVU1rb05SVlB1amprTV9HWDJTTkUwTG1QM0IxYXp6cmNGWGtjdjd4UElabVd2SjdxbUFRR1pvb1pDeVAzYi1sTWdBOW5qTjBtTE9uT3V6M2NJX2tXRU1QSEhVTWZvMTBNNjlsbDBVbG95c1h1SFNiY3hxUDR3aktmcDlaUDFQZjgzVFUzOXpDZDJyazc?oc=5) · [Yahoo Actualités](https://news.google.com/rss/articles/CBMiggFBVV95cUxNNGJQZUhvdjJGWVQyNDR3aFczWkpQZDNNVHBQMjN3ZHVtT3FIVXY1bjJneC1McHJEQWRHYnpMb2huVjhzV0tvLWo0cTdvRENTY0E4dXUwOUJza3kzTk1tYzNWcldTbjVFRTNwODRVcF9GYUNWRS14UHhmNVVVbUFpVWJB?oc=5)
+
+---
+
+### [Une simple lettre d'information peut-elle prévenir les maladies cardiaques ?](https://news.google.com/rss/articles/CBMipgFBVV95cUxOODI0RkpFa2p1eW1pNUNQNGYxeHhNVVpPeElDSG9NOFpKZk5yaEtkMXo5cVFNSGpURzg0WmNkQVEtQkRxVDBGcTB6YTRrb2JYZkhvTFBwX09yc2FzRTdyUlpCb2ZOR0JVX1NleFVPTV9PNVpMSFhLYkg3cFYwVnM4STlHZ2s5TWhLU2FJYUhIaW1sNC0wVEIzX1lCaVNDWU1uSTFCMmN3?oc=5)
+
+2026-12-15
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMipgFBVV95cUxOODI0RkpFa2p1eW1pNUNQNGYxeHhNVVpPeElDSG9NOFpKZk5yaEtkMXo5cVFNSGpURzg0WmNkQVEtQkRxVDBGcTB6YTRrb2JYZkhvTFBwX09yc2FzRTdyUlpCb2ZOR0JVX1NleFVPTV9PNVpMSFhLYkg3cFYwVnM4STlHZ2s5TWhLU2FJYUhIaW1sNC0wVEIzX1lCaVNDWU1uSTFCMmN3?oc=5)
 
 ---
 

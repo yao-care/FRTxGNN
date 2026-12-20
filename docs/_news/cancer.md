@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé sur tumeur (cancer). 50 articles, 22 médicaments associés."
 permalink: /news/cancer/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Actualités sur tumeur (cancer)
@@ -205,6 +205,14 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOdGdLaE
 
 ---
 
+### [Le cancer du sang chez les jeunes, de nombreux cas détectés lorsque la maladie s'est développée](https://news.google.com/rss/articles/CBMitwFBVV95cUxPb2dQaFBxNzl4eWFYTTBOUm1yVGNhSWdOdnp2UjRNalR6YjFLN3BJQ3M4YkxaSmhzeC1UMjgwU1QzNHVCc2JkSnphYlhiQWNFRExiSXc4TXJuZ3lFLXZSVkJLeVl5YXhhNDVDZHJERkpuQTZieHdORDNyM002MGNGdkZDM3dUOWg4YkNCZUFpVm9ZY05Lbjl1SDV6eTFjZFhyMHZOR1BYdmNBZzZ5VzFBQTN4Q2tDSEk?oc=5)
+
+2026-12-18
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMitwFBVV95cUxPb2dQaFBxNzl4eWFYTTBOUm1yVGNhSWdOdnp2UjRNalR6YjFLN3BJQ3M4YkxaSmhzeC1UMjgwU1QzNHVCc2JkSnphYlhiQWNFRExiSXc4TXJuZ3lFLXZSVkJLeVl5YXhhNDVDZHJERkpuQTZieHdORDNyM002MGNGdkZDM3dUOWg4YkNCZUFpVm9ZY05Lbjl1SDV6eTFjZFhyMHZOR1BYdmNBZzZ5VzFBQTN4Q2tDSEk?oc=5)
+
+---
+
 ### [Cancer du pancréas : pourquoi l’accès au traitement « miracle » se fait attendre en France - Pourquoi Docteur](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcHR5YlBrOGJIWlIyU0xlUHBBZlNpRUVoTVpRSmFKSVBMaWFUQ1VWdzhuWTdLZ25Ya3RmSmVvTlFKeE9hck9VMWdFaTdaZjNLNmlra3FPS0syUEFfNmRUbTY2QlJBZUluTDRrdHVxTnFYMzg0YTRCNVhqTmQ4WEl3NXp3ZElBcHFVQWx6ZVM2aldfbGF4aFNLQ2d4OWNXTV9KcEhNSElGZmczVWM?oc=5)
 
 2026-12-18
@@ -365,6 +373,14 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdWx6NT
 
 ---
 
+### [Les immigrants noirs sont confrontés à de multiples obstacles au dépistage du cancer colorectal, selon une étude - Ma Clinique](https://news.google.com/rss/articles/CBMizwFBVV95cUxQNlRLdjFaczFZNGN1RkUzc0JDRGlXR0NOZGt4dzNzTmI1ZDhmUEoxQ1h2cE9JYS1MdmxOb19OdG1oZS15Tnc2Z2ZJYl9hVzljMzVqTFdsTG9fN0hJc3Y0RGJzd0ozRHVNdkdmSkFMb1dpRnRNdDBRR2gyV3hiY3FrT3V4bEpHeWR0V0FhM0hWLVY5WnlKVnZ3VXBfNUVpZ1RTRGw1ZlBvVzlWRXl6MkNyUkM1XzFSY0IwU2s3eFNPOUdPTGRvMmdveGJwcnBkVzQ?oc=5)
+
+2026-12-17
+
+Source: [Ma Clinique](https://news.google.com/rss/articles/CBMizwFBVV95cUxQNlRLdjFaczFZNGN1RkUzc0JDRGlXR0NOZGt4dzNzTmI1ZDhmUEoxQ1h2cE9JYS1MdmxOb19OdG1oZS15Tnc2Z2ZJYl9hVzljMzVqTFdsTG9fN0hJc3Y0RGJzd0ozRHVNdkdmSkFMb1dpRnRNdDBRR2gyV3hiY3FrT3V4bEpHeWR0V0FhM0hWLVY5WnlKVnZ3VXBfNUVpZ1RTRGw1ZlBvVzlWRXl6MkNyUkM1XzFSY0IwU2s3eFNPOUdPTGRvMmdveGJwcnBkVzQ?oc=5)
+
+---
+
 ### [Cancer au Liban : les assureurs envisagent de couvrir les traitements à domicile - L'Orient-Le Jour](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeFhETHFBSXVCdXdoc2hmbTU3UUtndGFFSzdyV3RSRTQtLVZ0NGx6VmdzOVZFcW9DN210dW15SURnQTNyem1NTkExdndvOU92S3o4ekZKS1V6UGc1d3hMcGxMNmUteWpTVEFVM0VSTE1RMG0yVVhfY2dNN21LX2hJd0trT09xTm1CNWphOU16RldxMjV3QmZrU1dUN083b05uTElLRDdIZTRVLU8wT0pYdGlqTnNBV3JwZ21BNy1GVUZqa3hvYVppMA?oc=5)
 
 2026-12-16
@@ -434,22 +450,6 @@ Source: [Le Figaro Santé](https://news.google.com/rss/articles/CBMi9wFBVV95cUxP
 2026-12-16
 
 Source: [Zonebourse](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNQ1duLXRXcWk0ekJMa2p3Y3dIOTFoTXE3UU1QX0NBcGt0QUl5ZFRfNzJ3Y2RoM2J3RW81WFBQME5PUnpFMGJINnR3eWFzeXdPMDVGdlFnN0M4RmRMYnJ1WF9CWjNzdG9EWU1nbmk2UDZaN2kweHJjczVPR0s4WUh5NjcxamlTR3lTVTRzTk1JdVRkWklpb085WXVsaHhUdjVpM3I0QjJaV0lwT24waGh0UmtLM1loMDh6RG1odHQtQzhTbVd2bUhxb2M5WDc3RXpYRWNucTZBLWFVTjc0dDVJWDFwcWJCVFVRWnZhaTNNaXE?oc=5)
-
----
-
-### [Cancer du foie : ces premiers signes discrets que les médecins conseillent de ne pas ignorer - Science et vie](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPQXc2bHlLVGhERmJsU1FtdXVRY3FYa0dTRHJfMC14dm5yWG9TNXFwSGJGVUhzVldCaUJmc1Q5cTVGNGxaeUd1bDlRNnRyS24wQ2dVZUE1czdzRFBfaDRvLW16ZVJZaEZSblJPLXktaW93T1ZBdG9NaUUwb3ZwUFRhZ0tDTWxhRGw3QjRqb2RtbGNKZmVNMEFvcFRDMVhVQzJnd0dmYVNEc296Vy15NG9lY2lBV0lTMkx1LTJyOUR0UGFkUDBOVjdjaWlteDA2eDZIRmpIZjNaUzBtY1lrTzBoeWptWEZxNDRiaGwzOU1mUQ?oc=5)
-
-2026-12-16
-
-Source: [Science et vie](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPQXc2bHlLVGhERmJsU1FtdXVRY3FYa0dTRHJfMC14dm5yWG9TNXFwSGJGVUhzVldCaUJmc1Q5cTVGNGxaeUd1bDlRNnRyS24wQ2dVZUE1czdzRFBfaDRvLW16ZVJZaEZSblJPLXktaW93T1ZBdG9NaUUwb3ZwUFRhZ0tDTWxhRGw3QjRqb2RtbGNKZmVNMEFvcFRDMVhVQzJnd0dmYVNEc296Vy15NG9lY2lBV0lTMkx1LTJyOUR0UGFkUDBOVjdjaWlteDA2eDZIRmpIZjNaUzBtY1lrTzBoeWptWEZxNDRiaGwzOU1mUQ?oc=5)
-
----
-
-### [Les États-Unis approuvent le premier test sanguin capable de détecter des signaux d'environ 100 types de cancer](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVl95dnpfbm9MMndjbExGWlpNN3VuMFpUTE15MmdsaVdGeGkzMV83bFcxemd2LVlyTG84UXVLb0p4a09ZdG1JdFdTVU5OaGpEamZxZHl0aUF4Ul9UR1BvOXNPQnBMUFRZclpvaXR5QWRfZldXRHdZSTBkQjFuZEVrNlJPdndkNnVWZ2t1WGV5UW5fcWJFazBVTkppWjdIdU1XNkNvS3BzSkxOWXVfT0swVERVcjlITlNOOEZBZVdwWXU?oc=5)
-
-2026-12-16
-
-Source: [CiberCuba](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVl95dnpfbm9MMndjbExGWlpNN3VuMFpUTE15MmdsaVdGeGkzMV83bFcxemd2LVlyTG84UXVLb0p4a09ZdG1JdFdTVU5OaGpEamZxZHl0aUF4Ul9UR1BvOXNPQnBMUFRZclpvaXR5QWRfZldXRHdZSTBkQjFuZEVrNlJPdndkNnVWZ2t1WGV5UW5fcWJFazBVTkppWjdIdU1XNkNvS3BzSkxOWXVfT0swVERVcjlITlNOOEZBZVdwWXU?oc=5)
 
 ---
 
