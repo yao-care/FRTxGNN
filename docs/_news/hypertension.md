@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur hypertension"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur hypertension. 12 articles, 1 médicaments associés."
+description: "Actualités santé sur hypertension. 13 articles, 1 médicaments associés."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Actualités sur hypertension
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent hypertension ?">
-<strong>hypertension</strong> compte actuellement <strong>12 articles d’actualité</strong> et 1 médicaments associés.
+<strong>hypertension</strong> compte actuellement <strong>13 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;hypertension&
 </ul>
 </div>
 
-## Actualités associées (12)
+## Actualités associées (13)
+
+### [Le déjeuner que les personnes souffrant d'hypertension artérielle devraient privilégier](https://news.google.com/rss/articles/CBMijAFBVV95cUxQRmxYeVc2bnd1V2w3dmpMcVRTSmdNTG1WdkxfMmk3N0xNODUyYV9KWDhGbU1iTkRXVW5nSVBnUzVxWHI4THZlODhSWDlnZE42WU42dldWX2RrQktnSFdWMmxYOEpqUEhHNXhpNzlVamxfUU93ZWd1dWRjQzdZWjhiem5Fay1uVGQtSWpJcw?oc=5)
+
+2026-12-20
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxQRmxYeVc2bnd1V2w3dmpMcVRTSmdNTG1WdkxfMmk3N0xNODUyYV9KWDhGbU1iTkRXVW5nSVBnUzVxWHI4THZlODhSWDlnZE42WU42dldWX2RrQktnSFdWMmxYOEpqUEhHNXhpNzlVamxfUU93ZWd1dWRjQzdZWjhiem5Fay1uVGQtSWpJcw?oc=5)
+
+---
 
 ### [Hypertension artérielle au Sénégal : 2 millions de personnes touchées, 1,8 million sans tension maîtrisée, l’AVC comme premier signal d’alarme](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOOFhHTFl0MlBCZHNUQVMzT3FzZGZPUVZhX1ZBQkVIWEtWTVJvMnZ5SmFsdjhiTGp2OGpoNmI5T0VmTTdXOXpxSTF6VTFudjllMUFOcXRwTUg0bzRrdmNnMHBNUHU0cDVFT3dvLU1oMDNRek1xbzVjcTVta0E2cTFnVVZIYTk1bUl5Qm1DdFhPc1NzdG1VVFJoamJOR25yM3dqLWRnTzZxNVVvbC1JejRrbnVlTGR3YWpYTFYtZDlJZnFSbDhyc1d2YmRyM3hsNE52Rm1ocHZPMjhwa0dKZjIxN3pTUU9HVmM?oc=5)
 

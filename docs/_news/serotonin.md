@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Serotonin. 9 indications prédites."
 permalink: /news/serotonin/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Actualités sur Serotonin
@@ -50,6 +50,17 @@ Cette page associe les indications prédites par l’IA pour Serotonin aux derni
 <span class="news-basis">Lien: “anxiété” → indication prédite «&nbsp;anxiety&nbsp;» (L5)</span>
 
 Source: [Doctissimo](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNm9zcmpyeUJXRlllMWhZWkhYNS1aWm0xZHR2bmJZSkFRWE5NTW9OQldpZDNxemNRdVAwSTdUdGtySFhkT080TGRMcG9aR09fRXZkdDZTQ3hkZFRLdWJYRGhnNGF4Tjc1emdFV3BqZHFyZHJiWHhPUHNmcFpHNEs3TnZXUWltMl9UaFVneUxLWVFlSVVDZTg4cVlMV1dnVDBqM3ZLSlNDXzZ3bkJNU3otaTlmeVFfdE1fVWRqNVh0amprRzJBN0dzRkNCYjdNb095cXd1UHFFV3lKNUR3dDByY1EwcGxPZUk?oc=5)
+
+---
+
+### [France Inter. . Noémie Merlant, actuellement à l'affiche de Roma Elastica, le dernier film de Bertrand Mandico, raconte son premier tournage avec Kate Winslet, et le trouble anxieux généralisé qui en a découlé.
+➡️ https://l.franceinter.fr/CiI](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOd0VTUDFiN2Izbko2cnBxcnBkb01OVzJTRmROTzdMbTZkdmxVd01rYnFuY2FjNUlMandXbjVKb2s3T2pXYTkwWmJ3eHBYZTJ4dVFUN3JLM2RyVmxXajNNaEhtMnhiSFBrajV3YXpQN2dmR2RsTEQ0MTVBMldkQTN5YUtiNC1saVY1YWc5WGFZMlBjN25EeWhza3RBM1ozaF94TGhXN1BBcDlEMWZyMEhCYjMzVFdJZ08yQmtXOFBmTzNTenI4ZVBnRFdZTUFTTjdKaFE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Trouble anxieux</span>
+
+<span class="news-basis">Lien: “Trouble anxieux” → indication prédite «&nbsp;Trouble anxieux (anxiety disorder)&nbsp;» (L5)</span>
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOd0VTUDFiN2Izbko2cnBxcnBkb01OVzJTRmROTzdMbTZkdmxVd01rYnFuY2FjNUlMandXbjVKb2s3T2pXYTkwWmJ3eHBYZTJ4dVFUN3JLM2RyVmxXajNNaEhtMnhiSFBrajV3YXpQN2dmR2RsTEQ0MTVBMldkQTN5YUtiNC1saVY1YWc5WGFZMlBjN25EeWhza3RBM1ozaF94TGhXN1BBcDlEMWZyMEhCYjMzVFdJZ08yQmtXOFBmTzNTenI4ZVBnRFdZTUFTTjdKaFE?oc=5)
 
 ---
 
@@ -530,16 +541,6 @@ Source: [Doctissimo](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQnluOD
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [IMDb](https://news.google.com/rss/articles/CBMidEFVX3lxTE51ZlNmTE1iYW5NYVJudDI5MTAzaW9QQmpjRkpZZ2dMQ25qQWhLYWFMVm9ERkF3VjFoUjlaWWUxeDF6anA5cFY2SGhSOTBXaTdvUHhSUklNdlZpZV8wU0pUQkU3dGFtN25zRG1tYS1XN3R3QWhS?oc=5)
-
----
-
-### [Attention au cercle vicieux des maladies cardiovasculaires et de l'anxiété.](https://news.google.com/rss/articles/CBMigAFBVV95cUxPM293b3ZSQXVYMk5PbHNqMHRDbnAwTXRmYkRHcHU1aWw3SkJ5UklYelFST2VVLUdyZ0gwRTNtRVUxak9MV1dfaDgzQ0Ria21GbTFZZkFULWVCNktuUEsyaVc1dTB0cU1Cb2VnYkd3TmZuUjVJeU1jNzBhSGJWd0FHSg?oc=5)
-
-2026-12-04 <span class="news-indication-tag">anxiété</span>
-
-<span class="news-basis">Lien: “anxiété” → indication prédite «&nbsp;anxiety&nbsp;» (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxPM293b3ZSQXVYMk5PbHNqMHRDbnAwTXRmYkRHcHU1aWw3SkJ5UklYelFST2VVLUdyZ0gwRTNtRVUxak9MV1dfaDgzQ0Ria21GbTFZZkFULWVCNktuUEsyaVc1dTB0cU1Cb2VnYkd3TmZuUjVJeU1jNzBhSGJWd0FHSg?oc=5)
 
 ---
 

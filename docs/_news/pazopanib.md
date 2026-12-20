@@ -40,6 +40,16 @@ Cette page associe les indications prédites par l’IA pour Pazopanib aux derni
 
 ## Actualités associées (50)
 
+### [«L'IA augmente les chances de guérir le cancer»](https://news.google.com/rss/articles/CBMisAFBVV95cUxQODY4akZHNzR1RXJpbjRkT2R4ZDJHbmJTTm5UMjdpajhnVmVEeDF5WlprNUJvYkVuXzAzaFBfNXVaMEliYzdsaFRxdHJRcERPME9zOFhvRmVRbVJJd2RxMkV3Q0lFTUpCVGV3eFUyMVBhcFN1UzVYQ0VYZ2tHUGdINDVNUkhGNGFNUF9ySVc1YTZzcFFnMWtYZnRaU0pMbEY3STJKbE1vWDJWcHRWcHNWNA?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;liposarcome (liposarcoma)&nbsp;» (L2), indication prédite «&nbsp;Dermatofibrosarcome protubérant (dermatofibrosarcoma protuberans)&nbsp;» (L2)</span>
+
+Source: [Watson](https://news.google.com/rss/articles/CBMisAFBVV95cUxQODY4akZHNzR1RXJpbjRkT2R4ZDJHbmJTTm5UMjdpajhnVmVEeDF5WlprNUJvYkVuXzAzaFBfNXVaMEliYzdsaFRxdHJRcERPME9zOFhvRmVRbVJJd2RxMkV3Q0lFTUpCVGV3eFUyMVBhcFN1UzVYQ0VYZ2tHUGdINDVNUkhGNGFNUF9ySVc1YTZzcFFnMWtYZnRaU0pMbEY3STJKbE1vWDJWcHRWcHNWNA?oc=5)
+
+---
+
 ### [11 000 patients atteints de cancer à Gaza confrontés à un manque de traitements ; des milliers attendent une évacuation médicale sur fond de restrictions israéliennes persistantes - وكالة سبأ](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5HellwQ1M0MkItWnA0Vmg3R1JLeGYtZDk4NDlaMWU3SnNGTlhkb2ZldWZuTU90N1dRaFU3WkxFRFQ2Z3FZSmhlNGRyWDFucVk?oc=5)
 
 2026-12-20 <span class="news-indication-tag">cancer</span>
@@ -527,16 +537,6 @@ Source: [Marianne](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWldZVEFE
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;liposarcome (liposarcoma)&nbsp;» (L2), indication prédite «&nbsp;Dermatofibrosarcome protubérant (dermatofibrosarcoma protuberans)&nbsp;» (L2)</span>
 
 Source: [Unidivers](https://news.google.com/rss/articles/CBMib0FVX3lxTE9zMzVyb3pJUkRSTE01b3hsSDd4djB0QUtXRHZxNnh3eDNhY3hCSi1Ua3Vrai1MdVVYaVdKd2IwS2dUeWJZUlhOQUpjS2IwVG85cWpqaVZkNnJCTWZqVFhtSVJvM3plWUpSS044cGk1TQ?oc=5)
-
----
-
-### [« Pour l’estime de soi » : l’hôpital de Saint-Brieuc reçoit un nouveau casque réfrigéré pour limiter la chute des cheveux pendant le cancer](https://news.google.com/rss/articles/CBMirgJBVV95cUxNSlRIYURrb0cyQ2piMHpoSTVpQmZ4d0I0b2ZIU1FjMG5uSUVoOENNZFBKbWhBQ19SZEF6bEpwMGk1X3BERElMOFlMSTdqdW1MdUFfZkphOWpBU245cXlHbFZEdTZkZ0tDN1Z5djJaVFJHMzZPRTl4OGlkYU1lWDZrSUh1b0IzVUtCQkgtNkc0OXk5ZnNxMk1TSVVkVVZDbkp2WWxSXzluNFFXVHc2aGRKLUhKVDYtN241NGlRczlkUUZNOHpUZmZWdElCVGZYMEstYm5qMmJGenFsRHBGRklSdkRlODZLS0E1Qm9qM245WEp6UmJHVU5VSFJQNXNUS1lISWtoU3FfclUtZTkxNGZ6ZGJSYkxwVTNHMjQzV0lCVmNvREJ4U1h6d2NidEZQQQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;liposarcome (liposarcoma)&nbsp;» (L2), indication prédite «&nbsp;Dermatofibrosarcome protubérant (dermatofibrosarcoma protuberans)&nbsp;» (L2)</span>
-
-Source: [Ouest-France](https://news.google.com/rss/articles/CBMirgJBVV95cUxNSlRIYURrb0cyQ2piMHpoSTVpQmZ4d0I0b2ZIU1FjMG5uSUVoOENNZFBKbWhBQ19SZEF6bEpwMGk1X3BERElMOFlMSTdqdW1MdUFfZkphOWpBU245cXlHbFZEdTZkZ0tDN1Z5djJaVFJHMzZPRTl4OGlkYU1lWDZrSUh1b0IzVUtCQkgtNkc0OXk5ZnNxMk1TSVVkVVZDbkp2WWxSXzluNFFXVHc2aGRKLUhKVDYtN241NGlRczlkUUZNOHpUZmZWdElCVGZYMEstYm5qMmJGenFsRHBGRklSdkRlODZLS0E1Qm9qM245WEp6UmJHVU5VSFJQNXNUS1lISWtoU3FfclUtZTkxNGZ6ZGJSYkxwVTNHMjQzV0lCVmNvREJ4U1h6d2NidEZQQQ?oc=5)
 
 ---
 

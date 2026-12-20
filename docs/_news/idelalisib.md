@@ -40,6 +40,16 @@ Cette page associe les indications prédites par l’IA pour Idelalisib aux dern
 
 ## Actualités associées (50)
 
+### [«L'IA augmente les chances de guérir le cancer»](https://news.google.com/rss/articles/CBMisAFBVV95cUxQODY4akZHNzR1RXJpbjRkT2R4ZDJHbmJTTm5UMjdpajhnVmVEeDF5WlprNUJvYkVuXzAzaFBfNXVaMEliYzdsaFRxdHJRcERPME9zOFhvRmVRbVJJd2RxMkV3Q0lFTUpCVGV3eFUyMVBhcFN1UzVYQ0VYZ2tHUGdINDVNUkhGNGFNUF9ySVc1YTZzcFFnMWtYZnRaU0pMbEY3STJKbE1vWDJWcHRWcHNWNA?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
+
+Source: [Watson](https://news.google.com/rss/articles/CBMisAFBVV95cUxQODY4akZHNzR1RXJpbjRkT2R4ZDJHbmJTTm5UMjdpajhnVmVEeDF5WlprNUJvYkVuXzAzaFBfNXVaMEliYzdsaFRxdHJRcERPME9zOFhvRmVRbVJJd2RxMkV3Q0lFTUpCVGV3eFUyMVBhcFN1UzVYQ0VYZ2tHUGdINDVNUkhGNGFNUF9ySVc1YTZzcFFnMWtYZnRaU0pMbEY3STJKbE1vWDJWcHRWcHNWNA?oc=5)
+
+---
+
 ### [11 000 patients atteints de cancer à Gaza confrontés à un manque de traitements ; des milliers attendent une évacuation médicale sur fond de restrictions israéliennes persistantes - وكالة سبأ](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5HellwQ1M0MkItWnA0Vmg3R1JLeGYtZDk4NDlaMWU3SnNGTlhkb2ZldWZuTU90N1dRaFU3WkxFRFQ2Z3FZSmhlNGRyWDFucVk?oc=5)
 
 2026-12-20 <span class="news-indication-tag">cancer</span>
@@ -527,16 +537,6 @@ Source: [Doctissimo](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOS2pESG
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
 
 Source: [Marianne](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWldZVEFEb24yYWRDVFlGZHZNcHpiMnlyNm4zV0dTT1F6dWxmWVdkbC1XUDB3TkRLMGMxUmtUV2pSWlZZRG1VWE9SdXVVSDE0MEM5VU9EYzkwMUdyMDQ3SnVJTmZqQXFvczI5X0RJaGZpSHpMYjZkWXhtbUFKaWt1UzRvRTVYSEo3aHEzOTFVa0dFMVZtYTVBdlRxZFJYbXRlNENhLWFhV2hicFMyTDR4Qzd3QThkRTN4MzFVSEpORG9RNGxNb0NUMkc4Si11dXVDUEFZckQ3eE02djNsbFVEWWhn?oc=5)
-
----
-
-### [Cancer du rein : RADAR apprend à lire les scanners sans injection](https://news.google.com/rss/articles/CBMib0FVX3lxTE9zMzVyb3pJUkRSTE01b3hsSDd4djB0QUtXRHZxNnh3eDNhY3hCSi1Ua3Vrai1MdVVYaVdKd2IwS2dUeWJZUlhOQUpjS2IwVG85cWpqaVZkNnJCTWZqVFhtSVJvM3plWUpSS044cGk1TQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">cancer du rein</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
-
-Source: [Unidivers](https://news.google.com/rss/articles/CBMib0FVX3lxTE9zMzVyb3pJUkRSTE01b3hsSDd4djB0QUtXRHZxNnh3eDNhY3hCSi1Ua3Vrai1MdVVYaVdKd2IwS2dUeWJZUlhOQUpjS2IwVG85cWpqaVZkNnJCTWZqVFhtSVJvM3plWUpSS044cGk1TQ?oc=5)
 
 ---
 
