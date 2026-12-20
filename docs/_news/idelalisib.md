@@ -120,6 +120,16 @@ Source: [Linfo.re](https://news.google.com/rss/articles/CBMiugFBVV95cUxPaWRNQnRZ
 
 ---
 
+### [Les antécédents de tabagisme déterminent les mutations qui entraînent la croissance du cancer du poumon - Ma Clinique](https://news.google.com/rss/articles/CBMixAFBVV95cUxQRlpxWUdqZWhTb3VKdzJDeW9uS3JjTGwyS3B3OG8xR1NObkRZSkpyVnd0cjNGMUZMQWhGT002MFFKamF6SXFJSllsT2JJY2w4NzdLRU9sQTJiTUFhRUg0MVFGS3FrNUVUZC1Sd0VqNGRyMUFuRmN0R3dMRlZzcGJsbUNxUGRTSldGd0JiUUF0d29fSzRxZWl3TktqS2JfUkxhV2FlSE5WQ05iT3cyd0J0TjFyM1BNaURSbVpFOWxWbmRiQnAz?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">tabagisme</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
+
+Source: [Ma Clinique](https://news.google.com/rss/articles/CBMixAFBVV95cUxQRlpxWUdqZWhTb3VKdzJDeW9uS3JjTGwyS3B3OG8xR1NObkRZSkpyVnd0cjNGMUZMQWhGT002MFFKamF6SXFJSllsT2JJY2w4NzdLRU9sQTJiTUFhRUg0MVFGS3FrNUVUZC1Sd0VqNGRyMUFuRmN0R3dMRlZzcGJsbUNxUGRTSldGd0JiUUF0d29fSzRxZWl3TktqS2JfUkxhV2FlSE5WQ05iT3cyd0J0TjFyM1BNaURSbVpFOWxWbmRiQnAz?oc=5)
+
+---
+
 ### [Cancer du pancréas : la HAS appelle le laboratoire à solliciter sans délai un accès précoce au Rasonque - Haute Autorité de Santé](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQanpjTWM5ejZtRERxTnh5NzNqd1ViMkl3Q3Z1TUNBSEhha1JnTXJETGNCU2ZSRlBrSVJnVndocXNHSXZ1dThNcUZmZk1kMXllMkZoYS12QnNpNGJncGwtem45Q0Fla0VkbXZsM0J2Q1JrMUtPU2h5R2ZTUE5VRWREZy0zcnpVZzI1Q2VZN2djVEpLMVZNVVVza3VSalpFSG5mSG03U2JmbzBYZFlxRTFucWhKbFZDU0U3Ylh2MHdKYnZaRXhEQjBwVGV6clBlX1NoUUs2aEhLa3YteDdn?oc=5)
 
 2026-12-18 <span class="news-indication-tag">cancer</span>
@@ -527,16 +537,6 @@ Source: [Marianne](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWldZVEFE
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
 
 Source: [Unidivers](https://news.google.com/rss/articles/CBMib0FVX3lxTE9zMzVyb3pJUkRSTE01b3hsSDd4djB0QUtXRHZxNnh3eDNhY3hCSi1Ua3Vrai1MdVVYaVdKd2IwS2dUeWJZUlhOQUpjS2IwVG85cWpqaVZkNnJCTWZqVFhtSVJvM3plWUpSS044cGk1TQ?oc=5)
-
----
-
-### [« Pour l’estime de soi » : l’hôpital de Saint-Brieuc reçoit un nouveau casque réfrigéré pour limiter la chute des cheveux pendant le cancer](https://news.google.com/rss/articles/CBMirgJBVV95cUxNSlRIYURrb0cyQ2piMHpoSTVpQmZ4d0I0b2ZIU1FjMG5uSUVoOENNZFBKbWhBQ19SZEF6bEpwMGk1X3BERElMOFlMSTdqdW1MdUFfZkphOWpBU245cXlHbFZEdTZkZ0tDN1Z5djJaVFJHMzZPRTl4OGlkYU1lWDZrSUh1b0IzVUtCQkgtNkc0OXk5ZnNxMk1TSVVkVVZDbkp2WWxSXzluNFFXVHc2aGRKLUhKVDYtN241NGlRczlkUUZNOHpUZmZWdElCVGZYMEstYm5qMmJGenFsRHBGRklSdkRlODZLS0E1Qm9qM245WEp6UmJHVU5VSFJQNXNUS1lISWtoU3FfclUtZTkxNGZ6ZGJSYkxwVTNHMjQzV0lCVmNvREJ4U1h6d2NidEZQQQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
-
-Source: [Ouest-France](https://news.google.com/rss/articles/CBMirgJBVV95cUxNSlRIYURrb0cyQ2piMHpoSTVpQmZ4d0I0b2ZIU1FjMG5uSUVoOENNZFBKbWhBQ19SZEF6bEpwMGk1X3BERElMOFlMSTdqdW1MdUFfZkphOWpBU245cXlHbFZEdTZkZ0tDN1Z5djJaVFJHMzZPRTl4OGlkYU1lWDZrSUh1b0IzVUtCQkgtNkc0OXk5ZnNxMk1TSVVkVVZDbkp2WWxSXzluNFFXVHc2aGRKLUhKVDYtN241NGlRczlkUUZNOHpUZmZWdElCVGZYMEstYm5qMmJGenFsRHBGRklSdkRlODZLS0E1Qm9qM245WEp6UmJHVU5VSFJQNXNUS1lISWtoU3FfclUtZTkxNGZ6ZGJSYkxwVTNHMjQzV0lCVmNvREJ4U1h6d2NidEZQQQ?oc=5)
 
 ---
 

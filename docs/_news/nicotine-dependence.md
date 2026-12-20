@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur tabagisme (nicotine dependence)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur tabagisme (nicotine dependence). 10 articles, 1 médicaments associés."
+description: "Actualités santé sur tabagisme (nicotine dependence). 12 articles, 1 médicaments associés."
 permalink: /news/nicotine-dependence/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-20
 ---
 
 # Actualités sur tabagisme (nicotine dependence)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent tabagisme (nicotine dependence) ?">
-<strong>tabagisme (nicotine dependence)</strong> compte actuellement <strong>10 articles d’actualité</strong> et 1 médicaments associés.
+<strong>tabagisme (nicotine dependence)</strong> compte actuellement <strong>12 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;tabagisme&nbs
 </ul>
 </div>
 
-## Actualités associées (10)
+## Actualités associées (12)
+
+### [Les antécédents de tabagisme déterminent les mutations qui entraînent la croissance du cancer du poumon - Ma Clinique](https://news.google.com/rss/articles/CBMixAFBVV95cUxQRlpxWUdqZWhTb3VKdzJDeW9uS3JjTGwyS3B3OG8xR1NObkRZSkpyVnd0cjNGMUZMQWhGT002MFFKamF6SXFJSllsT2JJY2w4NzdLRU9sQTJiTUFhRUg0MVFGS3FrNUVUZC1Sd0VqNGRyMUFuRmN0R3dMRlZzcGJsbUNxUGRTSldGd0JiUUF0d29fSzRxZWl3TktqS2JfUkxhV2FlSE5WQ05iT3cyd0J0TjFyM1BNaURSbVpFOWxWbmRiQnAz?oc=5)
+
+2026-12-18
+
+Source: [Ma Clinique](https://news.google.com/rss/articles/CBMixAFBVV95cUxQRlpxWUdqZWhTb3VKdzJDeW9uS3JjTGwyS3B3OG8xR1NObkRZSkpyVnd0cjNGMUZMQWhGT002MFFKamF6SXFJSllsT2JJY2w4NzdLRU9sQTJiTUFhRUg0MVFGS3FrNUVUZC1Sd0VqNGRyMUFuRmN0R3dMRlZzcGJsbUNxUGRTSldGd0JiUUF0d29fSzRxZWl3TktqS2JfUkxhV2FlSE5WQ05iT3cyd0J0TjFyM1BNaURSbVpFOWxWbmRiQnAz?oc=5)
+
+---
+
+### [Châtillon-sur-Chalaronne. Les élèves de CM2 sensibilisés aux méfaits du tabagisme - Le Progrès](https://news.google.com/rss/articles/CBMingFBVV95cUxQbkoyTmx2eVpJUGR0WG5qdjNqTy1VdS1FbUM5ZUxZR09qcjRLYlZRaHVodnBqTnpXSjZybVh1eVp2OWZxeDhzLWpoS3JXeURqZWJBZm5MTXg4WmNfbnhjS1ZPM3RfckVhQnZkaXVkLS1SLWdiRmVMaEc2TlNMMmNLSVBvdGQ2SGZvTk93dXdybm5DMHhrN1pJZ1g1X2V5Zw?oc=5)
+
+2026-12-18
+
+Source: [Le Progrès](https://news.google.com/rss/articles/CBMingFBVV95cUxQbkoyTmx2eVpJUGR0WG5qdjNqTy1VdS1FbUM5ZUxZR09qcjRLYlZRaHVodnBqTnpXSjZybVh1eVp2OWZxeDhzLWpoS3JXeURqZWJBZm5MTXg4WmNfbnhjS1ZPM3RfckVhQnZkaXVkLS1SLWdiRmVMaEc2TlNMMmNLSVBvdGQ2SGZvTk93dXdybm5DMHhrN1pJZ1g1X2V5Zw?oc=5)
+
+---
 
 ### [La taxe sur les produits de vapotage dans l'UE jugée "décevante" par une association de lutte contre le tabagisme](https://news.google.com/rss/articles/CBMiowJBVV95cUxOVHpJU2d4T0lzTC13R3Z0SzF2bHdtU1h3NU4wLW5SQ3FfSTEybHF4SFR0WnhzSGFndHBiQ05HRXRiYzJHQXU0UmY5TUFpT3RyYTZXUEhUZjh4OUtMOXF2UFRSamVxZW1mcjI5VHp4SFFEbm1hZ0VJM1Z2RWpJS1F0RUlIN3RVVGY1bGFINXVRb3RyU2ZkRnN4VHlYM3FxQkw3VHh5Z0FPZ2JVNl92Nm1aOFBrWlBUMXNLZXFJTUo5UWFqOURNOE5fOUEzbXkxOW1RTG9EU0xzMDdnclNmSHN4bjU5eFljaGJ1OWotRE5uckxubHdGZGE2M29BM3FEbjMzbmRVVE1LT1g3NEJnOEo3VGNwbTZnUWxyWnRZUHZwUXJNWk0?oc=5)
 

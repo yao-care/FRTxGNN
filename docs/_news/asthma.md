@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur asthme (asthma)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur asthme (asthma). 7 articles, 1 médicaments associés."
+description: "Actualités santé sur asthme (asthma). 8 articles, 1 médicaments associés."
 permalink: /news/asthma/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-20
 ---
 
 # Actualités sur asthme (asthma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent asthme (asthma) ?">
-<strong>asthme (asthma)</strong> compte actuellement <strong>7 articles d’actualité</strong> et 1 médicaments associés.
+<strong>asthme (asthma)</strong> compte actuellement <strong>8 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;asthme&nbsp;�
 </ul>
 </div>
 
-## Actualités associées (7)
+## Actualités associées (8)
+
+### [Asthme et allergies : les causes apparaîtraient dès les premières semaines de vie - Pourquoi Docteur](https://news.google.com/rss/articles/CBMitAFBVV95cUxQSjYzZE5MUHRvQmNjSFRoRVVxN003bzByY2Q1d2FkQ1pjQjIxZFBtRXhvQjhOZC1GeWxLb0NaVTkzeS04d0l0N0hIZFRuUXk4bTBvaDd4Z243Njg2WnhRNVFwV1BCRFFSQXQ3aS1pX29KSnpELUg2aUtDWFJxSm9ZXy1BWHhtODZGR0thYUpiTUY0bVJTcEZOUnFRdUFzWUpWRnZfUEw0S0VpMlRGRkZSQU5ndDI?oc=5)
+
+2026-12-20
+
+Source: [Pourquoi Docteur](https://news.google.com/rss/articles/CBMitAFBVV95cUxQSjYzZE5MUHRvQmNjSFRoRVVxN003bzByY2Q1d2FkQ1pjQjIxZFBtRXhvQjhOZC1GeWxLb0NaVTkzeS04d0l0N0hIZFRuUXk4bTBvaDd4Z243Njg2WnhRNVFwV1BCRFFSQXQ3aS1pX29KSnpELUg2aUtDWFJxSm9ZXy1BWHhtODZGR0thYUpiTUY0bVJTcEZOUnFRdUFzWUpWRnZfUEw0S0VpMlRGRkZSQU5ndDI?oc=5)
+
+---
 
 ### [Marché des dispositifs aérosols-doseurs à l'horizon 2035 : la charge de l'asthme et de la BPCO soutient la croissance - Actualités et statistiques](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZnRxUGFFaWFtNk5jZzNsTzZoRUF5dW9qNDBzZm1JVFhnQ3dubUJhRWNaZGU1Tm9qLUtjdE50Q29lVVRFQ1lnRkJrb3p3SndKb0ZXWkdIa2Nfbk9zXzBwTEY3cFk0WTRwU1VnbDNqTjBmOEJTQWtQcEIwbkJjVWdfZVNUSEFSX0Fia3M5a0ZiRXVaRmNoVmFERm5IbmpsQWhkaHZmUm5SZ0tBbGN5UzJJc2xIdGMwa3FIWFBZemJRaXVDNnM5UHN5dw?oc=5)
 

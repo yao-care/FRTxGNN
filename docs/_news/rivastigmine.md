@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Rivastigmine. 1 indications prédites."
 permalink: /news/rivastigmine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-20
 ---
 
 # Actualités sur Rivastigmine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Rivastigmine ?">
-<strong>Rivastigmine</strong> compte actuellement <strong>2 articles d’actualité</strong> et 1 indications prédites.
+<strong>Rivastigmine</strong> compte actuellement <strong>3 articles d’actualité</strong> et 1 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Cette page associe les indications prédites par l’IA pour Rivastigmine aux de
 <p><a href="{{ '/drugs/rivastigmine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (2)
+## Actualités associées (3)
+
+### [Glaucome : moins de contraintes pour mieux traiter au long cours ? - Professional Media Group](https://news.google.com/rss/articles/CBMibEFVX3lxTE1FQ2VYcjBWelZ1aE52aHFZaklrUHBWVXMycEJEc1QzRVdLRmxXN014bkZvYjd4NjRsazFqT0pHS3p5NTMyZWpIaGJfZUlOdW9RR0hicXZGLXl0cV9oTWNTS3F6c3BnQWJmSU1Ebw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">Glaucome</span>
+
+<span class="news-basis">Lien: “Glaucome” → indication prédite «&nbsp;Glaucome (glaucoma)&nbsp;» (L5)</span>
+
+Source: [Professional Media Group](https://news.google.com/rss/articles/CBMibEFVX3lxTE1FQ2VYcjBWelZ1aE52aHFZaklrUHBWVXMycEJEc1QzRVdLRmxXN014bkZvYjd4NjRsazFqT0pHS3p5NTMyZWpIaGJfZUlOdW9RR0hicXZGLXl0cV9oTWNTS3F6c3BnQWJmSU1Ebw?oc=5)
+
+---
 
 ### [Glaucome : cartéolol et timolol ont-ils le même profil cardiovasculaire ?](https://news.google.com/rss/articles/CBMibEFVX3lxTE9STHJHakVrdTJtQ2loNjFaUXVOc2FyRWp2Slp2TkxCWTZ6clY4QTJRaWdhWUdReThsT3FzSVdqdXlMaG5vTDZyRVVZaE44MUd5aC1HTzAtT0NBcGdLYUZZSmJVaTBPMEszYkI5WA?oc=5)
 
