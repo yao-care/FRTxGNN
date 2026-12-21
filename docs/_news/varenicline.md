@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Varenicline. 10 indications prédites."
 permalink: /news/varenicline/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-21
 ---
 
 # Actualités sur Varenicline
@@ -44,6 +44,16 @@ Cette page associe les indications prédites par l’IA pour Varenicline aux der
 
 ## Actualités associées (50)
 
+### [Chute de cheveux : "Au-delà du nombre de cheveux perdus, certains signes précoces doivent attirer l’attention", alerte une experte scientifique](https://news.google.com/rss/articles/CBMijwJBVV95cUxPQ3c1S0EyY3Z0ekdTN2pTSmVGX0piQ3hpRlQ3dG5ZRXJsU3R5bDFTN0c1VEhULVhWbHlYNjNSbURlS1R2cDZOQmZaTm9TZXVrdFA1LTNCSWN1QjZPWElCTmxCWGpMaVB2Q3B2YVhHUmpfd1hpZE5FR3hUMXlJT2Z1UUxBRTM2ak9RdzB2UkpPbi1vTjRBRmxzOHdOQ3FHcUJmMkNXdTFGbmV0M1JGRFdoakxfNEVZeEVYVzZKTXF5T0hoU2Z5M3doeHY4TmFsQVVINGRnTmNid0ZBUWZtSTJMMzZmbUNRM19IV0wxT1JQZjNwbnlSZFp0WE1EVnd5T1pYMFVhVFh2eDlqRkVSV0pZ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">chute de cheveux</span>
+
+<span class="news-basis">Lien: “chute de cheveux” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L5)</span>
+
+Source: [aufeminin.com](https://news.google.com/rss/articles/CBMijwJBVV95cUxPQ3c1S0EyY3Z0ekdTN2pTSmVGX0piQ3hpRlQ3dG5ZRXJsU3R5bDFTN0c1VEhULVhWbHlYNjNSbURlS1R2cDZOQmZaTm9TZXVrdFA1LTNCSWN1QjZPWElCTmxCWGpMaVB2Q3B2YVhHUmpfd1hpZE5FR3hUMXlJT2Z1UUxBRTM2ak9RdzB2UkpPbi1vTjRBRmxzOHdOQ3FHcUJmMkNXdTFGbmV0M1JGRFdoakxfNEVZeEVYVzZKTXF5T0hoU2Z5M3doeHY4TmFsQVVINGRnTmNid0ZBUWZtSTJMMzZmbUNRM19IV0wxT1JQZjNwbnlSZFp0WE1EVnd5T1pYMFVhVFh2eDlqRkVSV0pZ?oc=5)
+
+---
+
 ### [Traité pour une migraine pendant 18 mois, ce pilote avait un problème bien plus simple : voici la véritable cause - Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOG9RdHV0WV9FX1c4VGcySnVHaV9VZVFJVURiUVQ2ZE9mVDEydm9JSXppUWdhTi1Fbm5ZR3prWHVsR01kWGlBNTkwVkp3LXd6UUpubjV6NjFQQUdJZUs2cTQ2SXQxLXo5d09BcXBMQm4xN1l2MzdxX0xJY2RJUGtlVFlJTTFyMHRnT0k1eVcxTF9pd25sV2tXdzBxWFRUb19IWUZ1UVFMb0VfT3BOWHlJNUFhcGlZNTV0SlFYTy1mTVY3UkNsNHhfV18taUM5YmtCSEFYZzlBbkVCMlQ4Wmd5TmZlMU5uMkNqRHZPS2JRbWxmb1ZoUkJSRzNn?oc=5)
 
 2026-12-18 <span class="news-indication-tag">migraine</span>
@@ -71,6 +81,16 @@ Source: [Les Affaires](https://news.google.com/rss/articles/CBMilAFBVV95cUxQaWVf
 <span class="news-basis">Lien: “migraines” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [GQ France](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNN1c2YXJvZXp5c1VkWlptUmxQYmFIRU1DSU5BTksxM3pwQk1ocExXdWV5QlRRNVBIOFNTZXRMOFdUR05lcUM4Yjg5cDFmMjk2X01qQ0M5dXJmNzMwRUZhS0x1REVvTTBtQkJPRTJXTFRYUnE0U2FxeUNrU3pyN3VXTzhDTFZlRi1BbWx0MElydnoybTc5MGtqSUpuRmQ5Y1lJZVF6bm1WcU1WNGJhOEFrLVpiai1EUGk5dDU3bXNZSUMxVFhIV0xfNm9sM1IwVFVra0NWV2JNbw?oc=5)
+
+---
+
+### [Chute de cheveux à 24 ans](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzRkJONVBJU0RNbDJ5dExFLTFRN0RGS0Z1emNNUHJNRXVIWE1uRjBENXdrYTZhenRwVjFUbnpNZTVDeERfQmFfQm1BZWJkdDRzVU15aUNn?oc=5)
+
+2026-12-17 <span class="news-indication-tag">chute de cheveux</span>
+
+<span class="news-basis">Lien: “chute de cheveux” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzRkJONVBJU0RNbDJ5dExFLTFRN0RGS0Z1emNNUHJNRXVIWE1uRjBENXdrYTZhenRwVjFUbnpNZTVDeERfQmFfQm1BZWJkdDRzVU15aUNn?oc=5)
 
 ---
 
@@ -171,6 +191,16 @@ Source: [Le Temps](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWFdUbWRO
 <span class="news-basis">Lien: “migraines” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [TF1 Info](https://news.google.com/rss/articles/CBMikwJBVV95cUxPR1NieFRhcEl2d2NrbWM3SDRnV1liNG9rOTRsOHpxd2hYMHpGVEdiNDNZWFZJcFVUSHhDVG9LNlFHQ1BaajRMVHJUMHhtdDNCVXpHV1k3LTZwZE8wWjRna19MLWFwczN5dUR3Vms4eTRPc0F3RjB2Z2swR0NZazJLblY2ZHZfaWgtTThQVklINHI0OG5NNlBaVXVXRV8yTjBHdWJFRW5pX240cTM2YXBIWm9wWDcwN3JvSnR6NUJEWF83MWwwTXl1TzNPODRSbjdpRmF0amZuX2NwWE5YZG0tdVJnQnA3SlNBQThWSFhkUVA5c21sTFhsQWdfRk9Rc0dsUTd3RWpubWEzejNtTkUwVk4ySQ?oc=5)
+
+---
+
+### [Vanessa Hudgens dédramatise la chute de cheveux en post-partum avec une photo sans filtre - Marie Claire](https://news.google.com/rss/articles/CBMiugFBVV95cUxOMkpnX0QzOFNEZzg4dE9NTS1yeHFaY1dYT0pCdGxESXRtM0RSU2FmY1V3SnBZYkFYYWFnd1BKOFdib3lyRFpacG9LNVpsNkRJcWRvWlZ4TkpFUjFUeHdTOHJyclc0amlpRF9aVnlSNUl6c2EwV1V6eVcyYzVRdmFadHkyZFVRWFpKYjhxZXQtbnJiWjlwUFNVdFJRb3hlUjBwU2tySU1LS2dmVklGSnBsb0FteVN2dE1mMEE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">chute de cheveux</span>
+
+<span class="news-basis">Lien: “chute de cheveux” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L5)</span>
+
+Source: [Marie Claire](https://news.google.com/rss/articles/CBMiugFBVV95cUxOMkpnX0QzOFNEZzg4dE9NTS1yeHFaY1dYT0pCdGxESXRtM0RSU2FmY1V3SnBZYkFYYWFnd1BKOFdib3lyRFpacG9LNVpsNkRJcWRvWlZ4TkpFUjFUeHdTOHJyclc0amlpRF9aVnlSNUl6c2EwV1V6eVcyYzVRdmFadHkyZFVRWFpKYjhxZXQtbnJiWjlwUFNVdFJRb3hlUjBwU2tySU1LS2dmVklGSnBsb0FteVN2dE1mMEE?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ Source: [Boursier.com](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQc0Qy
 <span class="news-basis">Lien: “chute de cheveux” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L5)</span>
 
 Source: [Bota Sot](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTzRpb3Vjcm5LaU4xSTNobFpsNGhpcWVyN0MtUUZUdGxRcXVHUmlFTkRvNml3Y0F4azBYYmNvdm1ra2IwY2FKY3pNbkFHMWx3Qk1nRnBQcU5JQmZQNWJqYm9HUTFsMkNoc01YNVZVcjFMUUpLY3M4UEY1aFdPUjV1T01fLTRzdFJUX2ZFQlY5dzFwN3djUlFmTDdsZGZ6REdoak1ydU9OMTYtc09IbjdUN19kNTc2Q003?oc=5)
-
----
-
-### [Les médecins de l'hôpital Bach Mai mettent en garde contre des symptômes de maux de tête dangereux.](https://news.google.com/rss/articles/CBMikAFBVV95cUxOVG5QQjFQSXhDODdHODNKNVNMZThMLWVsTjloZ2Z0RnZad0FlRFM4RjRzUi1QT2RNUU91Q2JlbEgyY0RsOHVfbkRQMHYteDBYRXl4OWdhaG9nX2dGUzBaYU43VlpxUVNPcURrTzNDZU55d01tckx1ZUdwWnY3Y0tqZTRkOW12d1ZGd3Y0ZnFTa0c?oc=5)
-
-2026-12-07 <span class="news-indication-tag">maux de tête</span>
-
-<span class="news-basis">Lien: “maux de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxOVG5QQjFQSXhDODdHODNKNVNMZThMLWVsTjloZ2Z0RnZad0FlRFM4RjRzUi1QT2RNUU91Q2JlbEgyY0RsOHVfbkRQMHYteDBYRXl4OWdhaG9nX2dGUzBaYU43VlpxUVNPcURrTzNDZU55d01tckx1ZUdwWnY3Y0tqZTRkOW12d1ZGd3Y0ZnFTa0c?oc=5)
-
----
-
-### [Cette adolescente pensait souffrir de la chaleur, ses maux de tête cachaient une tumeur cérébrale - Science et vie](https://news.google.com/rss/articles/CBMijAJBVV95cUxQQXdrLXl6RVlvZ0ZzS09zMG5HSmtrRk9RdXJ5YmFZempDc2FWOW43cDRrcjA3RGZyY0FjekszOVdEUUd0VGUzalNaekM3XzhGMy1hUGdMX05mMDZ0eUMxQVdXek1BRnNvR3l1YVBwSDZVbnhDQmZ5TExDX3dvSUZMTnJkZlRyN1VYeWc1eHQ4OGNaTV91S0hSSDBPQ050ZmhRUUJrXzdIUncxUTFvblVBcVJ5azJzSVI4ZDZaVkZDeW1nZEFwTERhOEJuWHM5ZGN5X0JzeVBHQVpkdFE3VUZXTllYUUdHUlRhTWxpWlU4NllCZl9wRTVvV2hva0J1bHFuN3lsaGtrRG41cWNk?oc=5)
-
-2026-12-06 <span class="news-indication-tag">tumeur</span> <span class="news-indication-tag">maux de tête</span>
-
-<span class="news-basis">Lien: “maux de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L5)</span>
-
-Source: [Science et vie](https://news.google.com/rss/articles/CBMijAJBVV95cUxQQXdrLXl6RVlvZ0ZzS09zMG5HSmtrRk9RdXJ5YmFZempDc2FWOW43cDRrcjA3RGZyY0FjekszOVdEUUd0VGUzalNaekM3XzhGMy1hUGdMX05mMDZ0eUMxQVdXek1BRnNvR3l1YVBwSDZVbnhDQmZ5TExDX3dvSUZMTnJkZlRyN1VYeWc1eHQ4OGNaTV91S0hSSDBPQ050ZmhRUUJrXzdIUncxUTFvblVBcVJ5azJzSVI4ZDZaVkZDeW1nZEFwTERhOEJuWHM5ZGN5X0JzeVBHQVpkdFE3VUZXTllYUUdHUlRhTWxpWlU4NllCZl9wRTVvV2hva0J1bHFuN3lsaGtrRG41cWNk?oc=5)
-
----
-
-### [En proie aux migraines ? Ce neurologue révèle la règle d’or pour éviter les crises et retrouver un quotidien plus serein](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPcXVBLXdlT3VERmJqY0cxY01uc3pQendYZXM3VlRGdVRuWWlDdG40YmRfM3FDdjlYd2JTclhjVWJhQ2V5U0xpR3dUSTZhYmFfaE5VWGFvd3NlY3NEMG8xcEFvZEt5MU0xLWYzcktTZl94YWdWYU9UNnVReVdnVEZfbHdNeUdiak94MFN0VE1iMHNXRTEtZzNJUExuQVpVVmVrMUFmT09TeUF4MzN6Tm9MTEJDclJmNFU2ajdvUENnVnFqazFlbE1rZGVSbWZ0Y21oZjJfUUdjV2gzczF1OVVFWC1tZGdsYlRsVVNyZFBVTl91bC1tdEE?oc=5)
-
-2026-12-06 <span class="news-indication-tag">migraines</span>
-
-<span class="news-basis">Lien: “migraines” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Gala](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPcXVBLXdlT3VERmJqY0cxY01uc3pQendYZXM3VlRGdVRuWWlDdG40YmRfM3FDdjlYd2JTclhjVWJhQ2V5U0xpR3dUSTZhYmFfaE5VWGFvd3NlY3NEMG8xcEFvZEt5MU0xLWYzcktTZl94YWdWYU9UNnVReVdnVEZfbHdNeUdiak94MFN0VE1iMHNXRTEtZzNJUExuQVpVVmVrMUFmT09TeUF4MzN6Tm9MTEJDclJmNFU2ajdvUENnVnFqazFlbE1rZGVSbWZ0Y21oZjJfUUdjV2gzczF1OVVFWC1tZGdsYlRsVVNyZFBVTl91bC1tdEE?oc=5)
 
 ---
 

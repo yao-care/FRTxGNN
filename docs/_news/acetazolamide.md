@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Acetazolamide. 10 indications prédites."
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-21
 ---
 
 # Actualités sur Acetazolamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Acetazolamide ?">
-<strong>Acetazolamide</strong> compte actuellement <strong>5 articles d’actualité</strong> et 10 indications prédites.
+<strong>Acetazolamide</strong> compte actuellement <strong>6 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Cette page associe les indications prédites par l’IA pour Acetazolamide aux d
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (5)
+## Actualités associées (6)
 
 ### [Aidons Pasha à se rétablir de sa cardiomyopathie hypertrophique !](https://news.google.com/rss/articles/CBMiowFBVV95cUxNaGc5UUpUcFVYOVBFLW5hbDFGMTZ2c1ZxREwtOUVwOGZRWjRHRkJxblhPcjU4YkctQXBQWU1FV3QtTzk5WUwwdF9LTVNNX2g1RDlXeWtxQVNNd1o0cms4bVFVSEFvWE9jUTZfRGJHWjZaUnFrVFprT1hRa0w5UXpQZ05vU3RpRS1RelRjZkczS2NEQndOYWJoZzhITEVmU1lpaGRV?oc=5)
 
@@ -51,6 +51,16 @@ Cette page associe les indications prédites par l’IA pour Acetazolamide aux d
 <span class="news-basis">Lien: “cardiomyopathie hypertrophique” → indication prédite «&nbsp;hypertrophic cardiomyopathy&nbsp;» (L5); “cardiomyopathie” → indication prédite «&nbsp;cardiomyopathy&nbsp;» (L5)</span>
 
 Source: [CotizUp](https://news.google.com/rss/articles/CBMiowFBVV95cUxNaGc5UUpUcFVYOVBFLW5hbDFGMTZ2c1ZxREwtOUVwOGZRWjRHRkJxblhPcjU4YkctQXBQWU1FV3QtTzk5WUwwdF9LTVNNX2g1RDlXeWtxQVNNd1o0cms4bVFVSEFvWE9jUTZfRGJHWjZaUnFrVFprT1hRa0w5UXpQZ05vU3RpRS1RelRjZkczS2NEQndOYWJoZzhITEVmU1lpaGRV?oc=5)
+
+---
+
+### [HAYA Therapeutics achève la partie 1 de l'essai de phase 1 de HTX-001 avec un profil d'innocuité favorable et administre une première dose à un patient atteint de cardiomyopathie hypertrophique non obstructive (nHCM) - Yahoo Finance France](https://news.google.com/rss/articles/CBMimAFBVV95cUxPUlFqcjZNd1J4WXF6RzI4Sk41SDVDSUQtWkp1TEtqRmgyUXVtSWR0RFpKSXdscWlfVWRGdlZuNzdNblJHYk9ZQ3BrYjN6WGI3ZDZUZURTcURFQTNQQUpwbkVNcm1FYmF6WkE3LXZzSU1oYl9kVS01aU9mczlhOWRHd2lvTWJ1MHNpaHNrOHBHdXM3d1lrSENqeg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cardiomyopathie hypertrophique</span> <span class="news-indication-tag">cardiomyopathie</span>
+
+<span class="news-basis">Lien: “cardiomyopathie hypertrophique” → indication prédite «&nbsp;hypertrophic cardiomyopathy&nbsp;» (L5); “cardiomyopathie” → indication prédite «&nbsp;cardiomyopathy&nbsp;» (L5)</span>
+
+Source: [Yahoo Finance France](https://news.google.com/rss/articles/CBMimAFBVV95cUxPUlFqcjZNd1J4WXF6RzI4Sk41SDVDSUQtWkp1TEtqRmgyUXVtSWR0RFpKSXdscWlfVWRGdlZuNzdNblJHYk9ZQ3BrYjN6WGI3ZDZUZURTcURFQTNQQUpwbkVNcm1FYmF6WkE3LXZzSU1oYl9kVS01aU9mczlhOWRHd2lvTWJ1MHNpaHNrOHBHdXM3d1lrSENqeg?oc=5)
 
 ---
 
