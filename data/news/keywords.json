@@ -1,6 +1,6 @@
 {
   "generated": "2026-03-29",
-  "drug_count": 813,
+  "drug_count": 823,
   "drugs": [
     {
       "slug": "abacavir",
@@ -496,6 +496,17 @@
         "fr": []
       },
       "url": "/drugs/amlodipine/"
+    },
+    {
+      "slug": "ammonium",
+      "name": "Ammonium",
+      "keywords": {
+        "en": [
+          "ammonium"
+        ],
+        "fr": []
+      },
+      "url": "/drugs/ammonium/"
     },
     {
       "slug": "ammonium-chloride",
@@ -2621,6 +2632,17 @@
       "url": "/drugs/docusate/"
     },
     {
+      "slug": "docusate-de-sodium",
+      "name": "Docusate De Sodium",
+      "keywords": {
+        "en": [
+          "docusate de sodium"
+        ],
+        "fr": []
+      },
+      "url": "/drugs/docusate-de-sodium/"
+    },
+    {
       "slug": "dolutegravir",
       "name": "Dolutegravir",
       "keywords": {
@@ -4524,6 +4546,50 @@
       "url": "/drugs/ketorolac/"
     },
     {
+      "slug": "l-alanine",
+      "name": "L-Alanine",
+      "keywords": {
+        "en": [
+          "l-alanine"
+        ],
+        "fr": []
+      },
+      "url": "/drugs/l-alanine/"
+    },
+    {
+      "slug": "l-arginine",
+      "name": "L-Arginine",
+      "keywords": {
+        "en": [
+          "l-arginine"
+        ],
+        "fr": []
+      },
+      "url": "/drugs/l-arginine/"
+    },
+    {
+      "slug": "l-histidine",
+      "name": "L-Histidine",
+      "keywords": {
+        "en": [
+          "l-histidine"
+        ],
+        "fr": []
+      },
+      "url": "/drugs/l-histidine/"
+    },
+    {
+      "slug": "l-isoleucine",
+      "name": "L-Isoleucine",
+      "keywords": {
+        "en": [
+          "l-isoleucine"
+        ],
+        "fr": []
+      },
+      "url": "/drugs/l-isoleucine/"
+    },
+    {
       "slug": "l-lysine",
       "name": "L-Lysine",
       "keywords": {
@@ -4533,6 +4599,28 @@
         "fr": []
       },
       "url": "/drugs/l-lysine/"
+    },
+    {
+      "slug": "l-tyrosine",
+      "name": "L-Tyrosine",
+      "keywords": {
+        "en": [
+          "l-tyrosine"
+        ],
+        "fr": []
+      },
+      "url": "/drugs/l-tyrosine/"
+    },
+    {
+      "slug": "l-valine",
+      "name": "L-Valine",
+      "keywords": {
+        "en": [
+          "l-valine"
+        ],
+        "fr": []
+      },
+      "url": "/drugs/l-valine/"
     },
     {
       "slug": "labetalol",
@@ -6812,6 +6900,17 @@
       "url": "/drugs/prucalopride/"
     },
     {
+      "slug": "prucalopride-succinate",
+      "name": "Prucalopride Succinate",
+      "keywords": {
+        "en": [
+          "prucalopride succinate"
+        ],
+        "fr": []
+      },
+      "url": "/drugs/prucalopride-succinate/"
+    },
+    {
       "slug": "pseudoephedrine",
       "name": "Pseudoephedrine",
       "keywords": {
@@ -7558,6 +7657,17 @@
         "fr": []
       },
       "url": "/drugs/sirolimus/"
+    },
+    {
+      "slug": "sodium",
+      "name": "Sodium",
+      "keywords": {
+        "en": [
+          "sodium"
+        ],
+        "fr": []
+      },
+      "url": "/drugs/sodium/"
     },
     {
       "slug": "sofosbuvir",
@@ -13872,6 +13982,7 @@
         "acetylcysteine",
         "alimemazine",
         "ambroxol",
+        "ammonium",
         "ammonium-chloride",
         "cetirizine",
         "codeine",
@@ -13907,6 +14018,12 @@
         "ambroxol": [
           {
             "name": "maladie de la cavité nasale (nasal cavity disease)",
+            "level": "L5"
+          }
+        ],
+        "ammonium": [
+          {
+            "name": "Maladie de la cavité nasale (nasal cavity disease)",
             "level": "L5"
           }
         ],
@@ -14296,6 +14413,8 @@
       "related_drugs": [
         "acetylcysteine",
         "cysteine",
+        "l-tyrosine",
+        "l-valine",
         "tyrosine",
         "valine"
       ],
@@ -14307,6 +14426,18 @@
           }
         ],
         "cysteine": [
+          {
+            "name": "angle-closure glaucoma",
+            "level": "L5"
+          }
+        ],
+        "l-tyrosine": [
+          {
+            "name": "angle-closure glaucoma",
+            "level": "L5"
+          }
+        ],
+        "l-valine": [
           {
             "name": "angle-closure glaucoma",
             "level": "L5"
@@ -15209,6 +15340,7 @@
         "pitavastatin",
         "pravastatin",
         "prucalopride",
+        "prucalopride-succinate",
         "remdesivir",
         "rifabutin",
         "rifampicin",
@@ -15351,6 +15483,12 @@
         "prucalopride": [
           {
             "name": "Infection par le VIH (HIV infectious disease)",
+            "level": "L5"
+          }
+        ],
+        "prucalopride-succinate": [
+          {
+            "name": "HIV infectious disease",
             "level": "L5"
           }
         ],
@@ -15739,6 +15877,7 @@
       "related_drugs": [
         "adenosine",
         "amiodarone",
+        "l-valine",
         "methocarbamol",
         "thiopental",
         "valine",
@@ -15754,6 +15893,12 @@
         "amiodarone": [
           {
             "name": "bloc de branche (obsolete bundle branch block)",
+            "level": "L5"
+          }
+        ],
+        "l-valine": [
+          {
+            "name": "obsolete bundle branch block",
             "level": "L5"
           }
         ],
@@ -16271,6 +16416,10 @@
         "biotin",
         "histidine",
         "isoleucine",
+        "l-alanine",
+        "l-arginine",
+        "l-histidine",
+        "l-isoleucine",
         "l-lysine",
         "threonine"
       ],
@@ -16300,6 +16449,30 @@
           }
         ],
         "isoleucine": [
+          {
+            "name": "Gastroparésie (gastroparesis (disease))",
+            "level": "L5"
+          }
+        ],
+        "l-alanine": [
+          {
+            "name": "Gastroparésie (gastroparesis (disease))",
+            "level": "L5"
+          }
+        ],
+        "l-arginine": [
+          {
+            "name": "gastroparésie (gastroparesis (disease))",
+            "level": "L5"
+          }
+        ],
+        "l-histidine": [
+          {
+            "name": "Gastroparésie (gastroparesis (disease))",
+            "level": "L5"
+          }
+        ],
+        "l-isoleucine": [
           {
             "name": "Gastroparésie (gastroparesis (disease))",
             "level": "L5"
@@ -22876,7 +23049,8 @@
         "fosfomycin",
         "meropenem",
         "oxacillin",
-        "phenoxymethylpenicillin"
+        "phenoxymethylpenicillin",
+        "sodium"
       ],
       "related_basis": {
         "amikacin": [
@@ -22912,6 +23086,12 @@
         "phenoxymethylpenicillin": [
           {
             "name": "Épiglottite (epiglottitis)",
+            "level": "L5"
+          }
+        ],
+        "sodium": [
+          {
+            "name": "epiglottitis",
             "level": "L5"
           }
         ]
@@ -24588,6 +24768,8 @@
         "cabazitaxel",
         "fludarabine",
         "fluorescein",
+        "l-tyrosine",
+        "l-valine",
         "oxalic-acid",
         "palbociclib",
         "thyrotropin-alfa",
@@ -24622,6 +24804,18 @@
         "fluorescein": [
           {
             "name": "hyperthyroïdie (hyperthyroidism)",
+            "level": "L5"
+          }
+        ],
+        "l-tyrosine": [
+          {
+            "name": "hyperthyroidism",
+            "level": "L5"
+          }
+        ],
+        "l-valine": [
+          {
+            "name": "hyperthyroidism",
             "level": "L5"
           }
         ],
@@ -25907,7 +26101,8 @@
         "cefoxitin",
         "ceftolozane",
         "framycetin",
-        "meropenem"
+        "meropenem",
+        "sodium"
       ],
       "related_basis": {
         "ampicillin": [
@@ -25943,6 +26138,12 @@
         "meropenem": [
           {
             "name": "urétrite à Ureaplasma (Ureaplasma urethritis)",
+            "level": "L5"
+          }
+        ],
+        "sodium": [
+          {
+            "name": "Ureaplasma urethritis",
             "level": "L5"
           }
         ]
@@ -26331,6 +26532,8 @@
         "amsacrine",
         "carbimazole",
         "fludarabine",
+        "l-tyrosine",
+        "l-valine",
         "palbociclib",
         "propylthiouracil",
         "thiamine",
@@ -26353,6 +26556,18 @@
         "fludarabine": [
           {
             "name": "Résistance aux hormones thyroïdiennes due à une mutation du récepteur bêta des hormones thyroïdiennes (resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta)",
+            "level": "L5"
+          }
+        ],
+        "l-tyrosine": [
+          {
+            "name": "resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta",
+            "level": "L5"
+          }
+        ],
+        "l-valine": [
+          {
+            "name": "resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta",
             "level": "L5"
           }
         ],
@@ -26411,6 +26626,7 @@
         "diazepam",
         "flavoxate",
         "glycerin",
+        "l-tyrosine",
         "lormetazepam",
         "methocarbamol",
         "rocuronium",
@@ -26465,6 +26681,12 @@
           }
         ],
         "glycerin": [
+          {
+            "name": "Syndrome de la queue de cheval (cauda equina syndrome)",
+            "level": "L5"
+          }
+        ],
+        "l-tyrosine": [
           {
             "name": "Syndrome de la queue de cheval (cauda equina syndrome)",
             "level": "L5"
@@ -28833,6 +29055,7 @@
         "etravirine",
         "lamivudine",
         "prucalopride",
+        "prucalopride-succinate",
         "tenofovir-disoproxil",
         "tipranavir",
         "zidovudine"
@@ -28875,6 +29098,12 @@
           }
         ],
         "prucalopride": [
+          {
+            "name": "obsolete familial combined hyperlipidemia",
+            "level": "L5"
+          }
+        ],
+        "prucalopride-succinate": [
           {
             "name": "obsolete familial combined hyperlipidemia",
             "level": "L5"
@@ -31186,7 +31415,8 @@
         "aztreonam",
         "ceftolozane",
         "framycetin",
-        "meropenem"
+        "meropenem",
+        "sodium"
       ],
       "related_basis": {
         "aztreonam": [
@@ -31212,6 +31442,12 @@
             "name": "gonococcal urethritis",
             "level": "L5"
           }
+        ],
+        "sodium": [
+          {
+            "name": "gonococcal urethritis",
+            "level": "L5"
+          }
         ]
       },
       "original_drugs": []
@@ -31233,7 +31469,8 @@
         "aztreonam",
         "ceftolozane",
         "fosfomycin",
-        "framycetin"
+        "framycetin",
+        "sodium"
       ],
       "related_basis": {
         "aztreonam": [
@@ -31255,6 +31492,12 @@
           }
         ],
         "framycetin": [
+          {
+            "name": "xanthogranulomatous pyelonephritis",
+            "level": "L5"
+          }
+        ],
+        "sodium": [
           {
             "name": "xanthogranulomatous pyelonephritis",
             "level": "L5"
@@ -34533,12 +34776,19 @@
         "dyspepsie fonctionnelle"
       ],
       "related_drugs": [
-        "biotin"
+        "biotin",
+        "sodium"
       ],
       "related_basis": {
         "biotin": [
           {
             "name": "Dyspepsie (dyspepsia)",
+            "level": "L5"
+          }
+        ],
+        "sodium": [
+          {
+            "name": "dyspepsia",
             "level": "L5"
           }
         ]
@@ -35860,7 +36110,8 @@
       ],
       "related_drugs": [
         "brodalumab",
-        "prucalopride"
+        "prucalopride",
+        "prucalopride-succinate"
       ],
       "related_basis": {
         "brodalumab": [
@@ -35872,6 +36123,12 @@
         "prucalopride": [
           {
             "name": "Strongyloïdose (strongyloidiasis)",
+            "level": "L5"
+          }
+        ],
+        "prucalopride-succinate": [
+          {
+            "name": "strongyloidiasis",
             "level": "L5"
           }
         ]
@@ -38321,12 +38578,15 @@
         "framycetin",
         "gemfibrozil",
         "histidine",
+        "l-histidine",
+        "l-valine",
         "levocarnitine",
         "nitrofurantoin",
         "phenylalanine",
         "piperacillin",
         "raltitrexed",
         "rifabutin",
+        "sodium",
         "valine",
         "volanesorsen"
       ],
@@ -38373,6 +38633,18 @@
             "level": "L5"
           }
         ],
+        "l-histidine": [
+          {
+            "name": "sclerosing cholangitis",
+            "level": "L5"
+          }
+        ],
+        "l-valine": [
+          {
+            "name": "Cholangite sclérosante (sclerosing cholangitis)",
+            "level": "L5"
+          }
+        ],
         "levocarnitine": [
           {
             "name": "Cholangite sclérosante (sclerosing cholangitis)",
@@ -38406,6 +38678,12 @@
         "rifabutin": [
           {
             "name": "Cholangite sclérosante (sclerosing cholangitis)",
+            "level": "L5"
+          }
+        ],
+        "sodium": [
+          {
+            "name": "sclerosing cholangitis",
             "level": "L5"
           }
         ],
@@ -39551,12 +39829,26 @@
       ],
       "related_drugs": [
         "carbimazole",
+        "l-tyrosine",
+        "l-valine",
         "propylthiouracil",
         "tyrosine",
         "valine"
       ],
       "related_basis": {
         "carbimazole": [
+          {
+            "name": "hyperthyroxinemia",
+            "level": "L5"
+          }
+        ],
+        "l-tyrosine": [
+          {
+            "name": "hyperthyroxinemia",
+            "level": "L5"
+          }
+        ],
+        "l-valine": [
           {
             "name": "hyperthyroxinemia",
             "level": "L5"
@@ -40138,7 +40430,8 @@
       "related_drugs": [
         "ceftolozane",
         "fosfomycin",
-        "framycetin"
+        "framycetin",
+        "sodium"
       ],
       "related_basis": {
         "ceftolozane": [
@@ -40154,6 +40447,12 @@
           }
         ],
         "framycetin": [
+          {
+            "name": "uterine inflammatory disease",
+            "level": "L5"
+          }
+        ],
+        "sodium": [
           {
             "name": "uterine inflammatory disease",
             "level": "L5"
@@ -45087,6 +45386,7 @@
         "prasugrel",
         "pravastatin",
         "prucalopride",
+        "prucalopride-succinate",
         "raloxifene",
         "rosuvastatin"
       ],
@@ -45133,6 +45433,12 @@
             "level": "L5"
           }
         ],
+        "prucalopride-succinate": [
+          {
+            "name": "hypoalphalipoprotéinémie (hypoalphalipoproteinemia)",
+            "level": "L5"
+          }
+        ],
         "raloxifene": [
           {
             "name": "Hypoalphalipoprotéinémie (hypoalphalipoproteinemia)",
@@ -45168,6 +45474,7 @@
         "nimodipine",
         "prasugrel",
         "prucalopride",
+        "prucalopride-succinate",
         "remdesivir"
       ],
       "related_basis": {
@@ -45204,6 +45511,12 @@
         "prucalopride": [
           {
             "name": "Hypercholestérolémie familiale homozygote (homozygous familial hypercholesterolemia)",
+            "level": "L5"
+          }
+        ],
+        "prucalopride-succinate": [
+          {
+            "name": "homozygous familial hypercholesterolemia",
             "level": "L5"
           }
         ],
@@ -46159,6 +46472,7 @@
         "framycetin",
         "l-lysine",
         "phenylalanine",
+        "sodium",
         "tryptophan",
         "vitamin-a"
       ],
@@ -46182,6 +46496,12 @@
           }
         ],
         "phenylalanine": [
+          {
+            "name": "Déficit congénital en prothrombine (congenital prothrombin deficiency)",
+            "level": "L5"
+          }
+        ],
+        "sodium": [
           {
             "name": "Déficit congénital en prothrombine (congenital prothrombin deficiency)",
             "level": "L5"
@@ -47966,10 +48286,17 @@
       ],
       "related_drugs": [
         "docusate",
+        "docusate-de-sodium",
         "succinic-acid"
       ],
       "related_basis": {
         "docusate": [
+          {
+            "name": "Syndrome de Plummer-Vinson (Plummer-Vinson syndrome)",
+            "level": "L5"
+          }
+        ],
+        "docusate-de-sodium": [
           {
             "name": "Syndrome de Plummer-Vinson (Plummer-Vinson syndrome)",
             "level": "L5"
@@ -47994,10 +48321,17 @@
       },
       "related_drugs": [
         "docusate",
+        "docusate-de-sodium",
         "succinic-acid"
       ],
       "related_basis": {
         "docusate": [
+          {
+            "name": "vitamin B12- and folate-independent constitutional megaloblastic anemia",
+            "level": "L5"
+          }
+        ],
+        "docusate-de-sodium": [
           {
             "name": "vitamin B12- and folate-independent constitutional megaloblastic anemia",
             "level": "L5"
@@ -51029,6 +51363,7 @@
       "related_drugs": [
         "fenoterol",
         "iobenguane",
+        "l-tyrosine",
         "thyrotropin-alfa",
         "tyrosine",
         "urofollitropin"
@@ -51041,6 +51376,12 @@
           }
         ],
         "iobenguane": [
+          {
+            "name": "postural orthostatic tachycardia syndrome",
+            "level": "L5"
+          }
+        ],
+        "l-tyrosine": [
           {
             "name": "postural orthostatic tachycardia syndrome",
             "level": "L5"
@@ -54323,6 +54664,177 @@
         "tretinoin": [
           {
             "name": "juvenile arthritis due to defect in LACC1",
+            "level": "L5"
+          }
+        ]
+      },
+      "original_drugs": []
+    },
+    {
+      "name": "traumatic glaucoma",
+      "keywords": {
+        "en": [
+          "traumatic glaucoma"
+        ],
+        "fr": []
+      },
+      "related_drugs": [
+        "l-tyrosine",
+        "l-valine",
+        "tyrosine",
+        "valine"
+      ],
+      "related_basis": {
+        "l-tyrosine": [
+          {
+            "name": "traumatic glaucoma",
+            "level": "L5"
+          }
+        ],
+        "l-valine": [
+          {
+            "name": "traumatic glaucoma",
+            "level": "L5"
+          }
+        ],
+        "tyrosine": [
+          {
+            "name": "traumatic glaucoma",
+            "level": "L5"
+          }
+        ],
+        "valine": [
+          {
+            "name": "traumatic glaucoma",
+            "level": "L5"
+          }
+        ]
+      },
+      "original_drugs": []
+    },
+    {
+      "name": "aqueous misdirection",
+      "keywords": {
+        "en": [
+          "aqueous misdirection"
+        ],
+        "fr": [
+          "glaucome malin"
+        ]
+      },
+      "auto_terms": [
+        "glaucome malin"
+      ],
+      "related_drugs": [
+        "l-tyrosine",
+        "l-valine",
+        "serine",
+        "tyrosine",
+        "valine"
+      ],
+      "related_basis": {
+        "l-tyrosine": [
+          {
+            "name": "aqueous misdirection",
+            "level": "L5"
+          }
+        ],
+        "l-valine": [
+          {
+            "name": "aqueous misdirection",
+            "level": "L5"
+          }
+        ],
+        "serine": [
+          {
+            "name": "aqueous misdirection",
+            "level": "L5"
+          }
+        ],
+        "tyrosine": [
+          {
+            "name": "aqueous misdirection",
+            "level": "L5"
+          }
+        ],
+        "valine": [
+          {
+            "name": "aqueous misdirection",
+            "level": "L5"
+          }
+        ]
+      },
+      "original_drugs": []
+    },
+    {
+      "name": "neovascular glaucoma",
+      "keywords": {
+        "en": [
+          "neovascular glaucoma"
+        ],
+        "fr": [
+          "glaucome néovasculaire"
+        ]
+      },
+      "auto_terms": [
+        "glaucome néovasculaire"
+      ],
+      "related_drugs": [
+        "l-tyrosine",
+        "l-valine",
+        "tyrosine",
+        "valine"
+      ],
+      "related_basis": {
+        "l-tyrosine": [
+          {
+            "name": "neovascular glaucoma",
+            "level": "L5"
+          }
+        ],
+        "l-valine": [
+          {
+            "name": "neovascular glaucoma",
+            "level": "L5"
+          }
+        ],
+        "tyrosine": [
+          {
+            "name": "neovascular glaucoma",
+            "level": "L5"
+          }
+        ],
+        "valine": [
+          {
+            "name": "neovascular glaucoma",
+            "level": "L5"
+          }
+        ]
+      },
+      "original_drugs": []
+    },
+    {
+      "name": "glaucomatous atrophy of optic disc",
+      "keywords": {
+        "en": [
+          "glaucomatous atrophy of optic disc"
+        ],
+        "fr": []
+      },
+      "related_drugs": [
+        "l-valine",
+        "valine"
+      ],
+      "related_basis": {
+        "l-valine": [
+          {
+            "name": "glaucomatous atrophy of optic disc",
+            "level": "L5"
+          }
+        ],
+        "valine": [
+          {
+            "name": "glaucomatous atrophy of optic disc",
             "level": "L5"
           }
         ]
@@ -58523,12 +59035,19 @@
       ],
       "related_drugs": [
         "prucalopride",
+        "prucalopride-succinate",
         "rifaximin"
       ],
       "related_basis": {
         "prucalopride": [
           {
             "name": "Candidose buccale (oral candidiasis)",
+            "level": "L5"
+          }
+        ],
+        "prucalopride-succinate": [
+          {
+            "name": "oral candidiasis",
             "level": "L5"
           }
         ],
@@ -58557,10 +59076,17 @@
         "amylose primitive"
       ],
       "related_drugs": [
-        "prucalopride"
+        "prucalopride",
+        "prucalopride-succinate"
       ],
       "related_basis": {
         "prucalopride": [
+          {
+            "name": "primary amyloidosis",
+            "level": "L5"
+          }
+        ],
+        "prucalopride-succinate": [
           {
             "name": "primary amyloidosis",
             "level": "L5"
@@ -58578,10 +59104,17 @@
         "fr": []
       },
       "related_drugs": [
-        "prucalopride"
+        "prucalopride",
+        "prucalopride-succinate"
       ],
       "related_basis": {
         "prucalopride": [
+          {
+            "name": "acquired amyloid peripheral neuropathy",
+            "level": "L5"
+          }
+        ],
+        "prucalopride-succinate": [
           {
             "name": "acquired amyloid peripheral neuropathy",
             "level": "L5"
@@ -59622,46 +60155,6 @@
         "serine": [
           {
             "name": "intestinal pseudoobstruction, neuronal, chronic idiopathic, X-linked",
-            "level": "L5"
-          }
-        ]
-      },
-      "original_drugs": []
-    },
-    {
-      "name": "aqueous misdirection",
-      "keywords": {
-        "en": [
-          "aqueous misdirection"
-        ],
-        "fr": [
-          "glaucome malin"
-        ]
-      },
-      "auto_terms": [
-        "glaucome malin"
-      ],
-      "related_drugs": [
-        "serine",
-        "tyrosine",
-        "valine"
-      ],
-      "related_basis": {
-        "serine": [
-          {
-            "name": "aqueous misdirection",
-            "level": "L5"
-          }
-        ],
-        "tyrosine": [
-          {
-            "name": "aqueous misdirection",
-            "level": "L5"
-          }
-        ],
-        "valine": [
-          {
-            "name": "aqueous misdirection",
             "level": "L5"
           }
         ]
@@ -60819,67 +61312,6 @@
       "original_drugs": []
     },
     {
-      "name": "traumatic glaucoma",
-      "keywords": {
-        "en": [
-          "traumatic glaucoma"
-        ],
-        "fr": []
-      },
-      "related_drugs": [
-        "tyrosine",
-        "valine"
-      ],
-      "related_basis": {
-        "tyrosine": [
-          {
-            "name": "traumatic glaucoma",
-            "level": "L5"
-          }
-        ],
-        "valine": [
-          {
-            "name": "traumatic glaucoma",
-            "level": "L5"
-          }
-        ]
-      },
-      "original_drugs": []
-    },
-    {
-      "name": "neovascular glaucoma",
-      "keywords": {
-        "en": [
-          "neovascular glaucoma"
-        ],
-        "fr": [
-          "glaucome néovasculaire"
-        ]
-      },
-      "auto_terms": [
-        "glaucome néovasculaire"
-      ],
-      "related_drugs": [
-        "tyrosine",
-        "valine"
-      ],
-      "related_basis": {
-        "tyrosine": [
-          {
-            "name": "neovascular glaucoma",
-            "level": "L5"
-          }
-        ],
-        "valine": [
-          {
-            "name": "neovascular glaucoma",
-            "level": "L5"
-          }
-        ]
-      },
-      "original_drugs": []
-    },
-    {
       "name": "his bundle tachycardia",
       "keywords": {
         "en": [
@@ -60899,27 +61331,6 @@
         "urofollitropin": [
           {
             "name": "His bundle tachycardia",
-            "level": "L5"
-          }
-        ]
-      },
-      "original_drugs": []
-    },
-    {
-      "name": "glaucomatous atrophy of optic disc",
-      "keywords": {
-        "en": [
-          "glaucomatous atrophy of optic disc"
-        ],
-        "fr": []
-      },
-      "related_drugs": [
-        "valine"
-      ],
-      "related_basis": {
-        "valine": [
-          {
-            "name": "glaucomatous atrophy of optic disc",
             "level": "L5"
           }
         ]

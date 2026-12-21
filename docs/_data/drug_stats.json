@@ -1,12 +1,12 @@
 {
-  "generated": "2026-11-04",
-  "total_drugs": 813,
+  "generated": "2026-12-21",
+  "total_drugs": 823,
   "level_counts": {
     "L1": 10,
     "L2": 31,
     "L3": 31,
     "L4": 57,
-    "L5": 660
+    "L5": 670
   },
   "all_drugs": [
     {
@@ -278,6 +278,12 @@
       "slug": "amlodipine",
       "level": "L5",
       "indication_count": 9
+    },
+    {
+      "name": "Ammonium",
+      "slug": "ammonium",
+      "level": "L5",
+      "indication_count": 1
     },
     {
       "name": "Ammonium Chloride",
@@ -1438,6 +1444,12 @@
       "indication_count": 2
     },
     {
+      "name": "Docusate De Sodium",
+      "slug": "docusate_de_sodium",
+      "level": "L5",
+      "indication_count": 2
+    },
+    {
       "name": "Dolutegravir",
       "slug": "dolutegravir",
       "level": "L4",
@@ -2476,10 +2488,46 @@
       "indication_count": 3
     },
     {
+      "name": "L-Alanine",
+      "slug": "l-alanine",
+      "level": "L5",
+      "indication_count": 1
+    },
+    {
+      "name": "L-Arginine",
+      "slug": "l-arginine",
+      "level": "L5",
+      "indication_count": 1
+    },
+    {
+      "name": "L-Histidine",
+      "slug": "l-histidine",
+      "level": "L5",
+      "indication_count": 2
+    },
+    {
+      "name": "L-Isoleucine",
+      "slug": "l-isoleucine",
+      "level": "L5",
+      "indication_count": 1
+    },
+    {
       "name": "L-Lysine",
       "slug": "l-lysine",
       "level": "L5",
       "indication_count": 3
+    },
+    {
+      "name": "L-Tyrosine",
+      "slug": "l-tyrosine",
+      "level": "L5",
+      "indication_count": 10
+    },
+    {
+      "name": "L-Valine",
+      "slug": "l-valine",
+      "level": "L5",
+      "indication_count": 10
     },
     {
       "name": "Labetalol",
@@ -3724,6 +3772,12 @@
       "indication_count": 10
     },
     {
+      "name": "Prucalopride Succinate",
+      "slug": "prucalopride_succinate",
+      "level": "L5",
+      "indication_count": 10
+    },
+    {
       "name": "Pseudoephedrine",
       "slug": "pseudoephedrine",
       "level": "L5",
@@ -4130,6 +4184,12 @@
       "slug": "sirolimus",
       "level": "L5",
       "indication_count": 6
+    },
+    {
+      "name": "Sodium",
+      "slug": "sodium",
+      "level": "L5",
+      "indication_count": 10
     },
     {
       "name": "Sofosbuvir",

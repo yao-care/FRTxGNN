@@ -64124,6 +64124,60 @@
    ],
    "checked": "2026-12-01",
    "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "fr-moa-20261221-l-arginine-1",
+   "drug": "l-arginine",
+   "file": "l-arginine.md",
+   "action": "mechanism",
+   "claim": "Les données détaillées sur le mécanisme d'action du médicament ne sont pas disponibles dans les données compilées pour ce rapport.",
+   "replacement": "Selon la rubrique « Clinical Pharmacology » des informations de prescription approuvées par la FDA américaine (Prescribing Information) pour L-Arginine (traduction non officielle) : « La perfusion intraveineuse de R-Gene ® 10 induit souvent une élévation prononcée du taux plasmatique d'hormone de croissance humaine (HGH) chez les sujets dont la fonction hypophysaire est intacte. Cette élévation est généralement diminuée ou absente chez les patients présentant une altération de cette fonction. » Texte original en anglais : \"Intravenous infusion of R-Gene ® 10 often induces a pronounced rise in the plasma level of human growth hormone (HGH) in subjects with intact pituitary function. This rise is usually diminished or absent in patients with impairment of this function.\" ([DailyMed: R-Gene (arginine hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6accf33f-9841-4327-8923-93c42020ef12), version du 2024-04-02 ; consulté le 2026-12-21).",
+   "summary": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 Clinical Pharmacology 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: R-Gene (arginine hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6accf33f-9841-4327-8923-93c42020ef12",
+     "accessed": "2026-12-21",
+     "excerpt": "Intravenous infusion of R-Gene ® 10 often induces a pronounced rise in the plasma level of human growth hormone (HGH) in subjects with intact pituitary function. This rise is usually diminished or absent in patients with impairment of this function.",
+     "label_version": "2024-04-02",
+     "section": "Clinical Pharmacology",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "6accf33f-9841-4327-8923-93c42020ef12",
+     "translation": "La perfusion intraveineuse de R-Gene ® 10 induit souvent une élévation prononcée du taux plasmatique d'hormone de croissance humaine (HGH) chez les sujets dont la fonction hypophysaire est intacte. Cette élévation est généralement diminuée ou absente chez les patients présentant une altération de cette fonction.",
+     "translation_lang": "fr",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-21); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "fr-moa-20261221-prucalopride_succinate-1",
+   "drug": "prucalopride_succinate",
+   "file": "prucalopride_succinate.md",
+   "action": "mechanism",
+   "claim": "Actuellement, les données détaillées sur le mécanisme d'action ne sont pas disponibles dans les données compilées pour ce rapport.",
+   "replacement": "Selon la rubrique « Mechanism of Action » des informations de prescription approuvées par la FDA américaine (Prescribing Information) pour Prucalopride Succinate (traduction non officielle) : « Le prucalopride, un agoniste sélectif des récepteurs sérotoninergiques de type 4 (5-HT 4 ), est un agent prokinétique gastro-intestinal (GI) qui stimule le péristaltisme colique (contractions propagées de grande amplitude [HAPC]), ce qui augmente la motilité intestinale. Le prucalopride a été dépourvu d'effets médiés par les récepteurs 5-HT 2A, 5-HT 2B, 5-HT 3, de la motiline ou CCK-A in vitro à des concentrations dépassant d'un facteur 150 ou plus l'affinité pour le récepteur 5-HT 4. » Texte original en anglais : \"Prucalopride, a selective serotonin type 4 (5-HT 4 ) receptor agonist, is a gastrointestinal (GI) prokinetic agent that stimulates colonic peristalsis (high-amplitude propagating contractions [HAPCs]), which increases bowel motility. Prucalopride was devoid of effects mediated via 5-HT 2A, 5-HT 2B, 5-HT 3, motilin or CCK-A receptors in vitro at concentrations exceeding 5-HT 4 receptor affinity by 150-fold or greater.\" ([DailyMed: Motegrity (prucalopride) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bca1e4c6-4b2b-4876-8ab3-654629c4ff1b), version du 2025-07-17 ; consulté le 2026-12-21).",
+   "summary": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Motegrity (prucalopride) prescribing information, Takeda Pharmaceuticals America, Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bca1e4c6-4b2b-4876-8ab3-654629c4ff1b",
+     "accessed": "2026-12-21",
+     "excerpt": "Prucalopride, a selective serotonin type 4 (5-HT 4 ) receptor agonist, is a gastrointestinal (GI) prokinetic agent that stimulates colonic peristalsis (high-amplitude propagating contractions [HAPCs]), which increases bowel motility. Prucalopride was devoid of effects mediated via 5-HT 2A, 5-HT 2B, 5-HT 3, motilin or CCK-A receptors in vitro at concentrations exceeding 5-HT 4 receptor affinity by 150-fold or greater.",
+     "label_version": "2025-07-17",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "bca1e4c6-4b2b-4876-8ab3-654629c4ff1b",
+     "translation": "Le prucalopride, un agoniste sélectif des récepteurs sérotoninergiques de type 4 (5-HT 4 ), est un agent prokinétique gastro-intestinal (GI) qui stimule le péristaltisme colique (contractions propagées de grande amplitude [HAPC]), ce qui augmente la motilité intestinale. Le prucalopride a été dépourvu d'effets médiés par les récepteurs 5-HT 2A, 5-HT 2B, 5-HT 3, de la motiline ou CCK-A in vitro à des concentrations dépassant d'un facteur 150 ou plus l'affinité pour le récepteur 5-HT 4.",
+     "translation_lang": "fr",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-21); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
   }
  ]
 }

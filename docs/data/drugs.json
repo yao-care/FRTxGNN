@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-06",
-  "total_count": 813,
+  "generated": "2026-12-21",
+  "total_count": 823,
   "source": "FRTxGNN",
   "drugs": [
     {
@@ -452,6 +452,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/amlodipine/"
+    },
+    {
+      "slug": "ammonium",
+      "name": "Ammonium",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/ammonium/"
     },
     {
       "slug": "ammonium-chloride",
@@ -2384,6 +2394,16 @@
       "url": "/drugs/docusate/"
     },
     {
+      "slug": "docusate-de-sodium",
+      "name": "Docusate De Sodium",
+      "evidence_level": "L5",
+      "indication_count": 2,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/docusate-de-sodium/"
+    },
+    {
       "slug": "dolutegravir",
       "name": "Dolutegravir",
       "evidence_level": "L4",
@@ -4114,6 +4134,46 @@
       "url": "/drugs/ketorolac/"
     },
     {
+      "slug": "l-alanine",
+      "name": "L-Alanine",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/l-alanine/"
+    },
+    {
+      "slug": "l-arginine",
+      "name": "L-Arginine",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/l-arginine/"
+    },
+    {
+      "slug": "l-histidine",
+      "name": "L-Histidine",
+      "evidence_level": "L5",
+      "indication_count": 2,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/l-histidine/"
+    },
+    {
+      "slug": "l-isoleucine",
+      "name": "L-Isoleucine",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/l-isoleucine/"
+    },
+    {
       "slug": "l-lysine",
       "name": "L-Lysine",
       "evidence_level": "L5",
@@ -4122,6 +4182,26 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/l-lysine/"
+    },
+    {
+      "slug": "l-tyrosine",
+      "name": "L-Tyrosine",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/l-tyrosine/"
+    },
+    {
+      "slug": "l-valine",
+      "name": "L-Valine",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/l-valine/"
     },
     {
       "slug": "labetalol",
@@ -6194,6 +6274,16 @@
       "url": "/drugs/prucalopride/"
     },
     {
+      "slug": "prucalopride-succinate",
+      "name": "Prucalopride Succinate",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/prucalopride-succinate/"
+    },
+    {
       "slug": "pseudoephedrine",
       "name": "Pseudoephedrine",
       "evidence_level": "L5",
@@ -6872,6 +6962,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/sirolimus/"
+    },
+    {
+      "slug": "sodium",
+      "name": "Sodium",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/sodium/"
     },
     {
       "slug": "sofosbuvir",
