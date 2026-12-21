@@ -44,6 +44,16 @@ Cette page associe les indications prédites par l’IA pour Droperidol aux dern
 
 ## Actualités associées (50)
 
+### [Santé - Rhume, comment se déboucher le nez ? - France TV](https://news.google.com/rss/articles/CBMimAFBVV95cUxQSU5uMmdxR0g2TGduTUh6blBIbFJPU2wyaHc2d3J1OGgtLWpWdnUtWXpnclYtUHdOQWN0WHlnOWdQX3RxbWRPQzc2WTdCWVNmdndFX29jSS1rSGVubkl4eDV0b3FMZ1NHSHNtckZEc2hoNzdpcUdnZmdwRUQtQ2RUR05JdXozcjRBZFotT214eEwtN1F1U3I0TA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">rhume</span>
+
+<span class="news-basis">Lien: “rhume” → indication prédite «&nbsp;common cold&nbsp;» (L5)</span>
+
+Source: [France TV](https://news.google.com/rss/articles/CBMimAFBVV95cUxQSU5uMmdxR0g2TGduTUh6blBIbFJPU2wyaHc2d3J1OGgtLWpWdnUtWXpnclYtUHdOQWN0WHlnOWdQX3RxbWRPQzc2WTdCWVNmdndFX29jSS1rSGVubkl4eDV0b3FMZ1NHSHNtckZEc2hoNzdpcUdnZmdwRUQtQ2RUR05JdXozcjRBZFotT214eEwtN1F1U3I0TA?oc=5)
+
+---
+
 ### [Votre enfant a un TDAH ? Voici comment l’aider à gérer l’effervescence de Noël - Yahoo Life France](https://news.google.com/rss/articles/CBMid0FVX3lxTE9JQTdOSnh1ZWxxQjRRdzlNanp6b3Y3ZEhEdDNxR3JSaGpGWHlFVGNSMGY3eUVIeV8zSHpSVE51RzNVdEsycHFKX3M2Vl9BXzNobTBieC15RUxJcGVGLW14MHdPcTdYLWx3QlBZeEJGRGh0VG9LUnhR?oc=5)
 
 2026-12-20 <span class="news-indication-tag">TDAH</span>
@@ -531,16 +541,6 @@ Source: [Laodong.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxOREQ3bU
 <span class="news-basis">Lien: “rhume” → indication prédite «&nbsp;common cold&nbsp;» (L5)</span>
 
 Source: [Sud Ouest](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNOGJpTEZ6SkZ3ejN5S1BSQ0RhbjQ4d0hBSk1zdi10MVFJcTdTRXgxZ21xSXE0ZmRtcEFPc2NRNmJ0UG9vWUhobDNsOFUxeXJOUkRRcE4zVjVwejJuNHIzUGNWMGpkSDBsWGMwYW5sMXlyckdrRWpiTTRaSFdvMFRkZUNpYm16X2s1V2xIZjhiZ0dhUU4tYTRybkxyRTl5a1FCWktLVC1IeEtVRG5JaXFyc0ZWM3pQNUs4ZGtvTnU4OU1Mb19kYm9MVTZwVnlMZWc4M2hJWl9ZSW5DcjRKQll3YVFnNnlCbjJpbG5PY19MNA?oc=5) · [ladepeche.fr](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPeElJUUxncVhnWXpPV19MRDNHejB2RnVUdloydVZQcEFzODdyNl9PRVdtSjF6VEJnWlh2TV9JTVRDcVA4MmY2V0NVUVhqM2pzeWdDN1o4X2ppaS1OU1Zvckd1dEVaMlpCSTNuTnBITmFrYVJ1cUo3T2pLZHhxdWlQVjJZeUVsbXI2M2dPR1FtWmRTNWZkWHl3dzhwZnhIYTBzWVZmSzRMTElweS04VDVLOHVsLTBEYkxxUnJCVGIyaXNPcFdCeVd2S3BadXExV2dySlpJd1lPT19SRHZFNWVv?oc=5)
-
----
-
-### [Maux de tête et irritations… 40 enfants et adolescents pris en charge après un dégagement de chlore dans une piscine de Montpellier](https://news.google.com/rss/articles/CBMizwJBVV95cUxQcjYwQnhWcVJhTWFXSnB4aFVsY1NSbS1sdlpHY1Jscnlhd1o1VHhaUmtBb052SGJSZWV4V09uMWhEQmNQaFFvd0oybVNMdnVrcGxPM01ZUTdDbHZFNlhsWkFZTURlYmd2MUh0dlBOZHJ4clJNcVc1ZW5pT3pGR2JRV19NdmY5Z0k2SVdlZWc0NXFHRmZJWHdUc2tTdlZwc3FfT1A1U1BjRFBHMkg4NUNaRTBFWDVmanBkelBnYzJQMGVEVlBVUDI5bzlRcGR6OTFXSDhLMzAyMXJpMjAzRkg3eFNjbVB0X1dxdDc0SmNpLTlXOFpTYkVVN2x2UG9VUzl1UTBsemRXMDhSWlVtcGFDcmUtMU9FQ05kb1pYeGxVNF9vdkVoenVpX2Q3YXVMVkFRZ1l1RU9uaUFGRi05ZzdIeU5iQU8xeFBSNkNxeHJhOA?oc=5)
-
-2026-11-30 <span class="news-indication-tag">maux de tête</span>
-
-<span class="news-basis">Lien: “maux de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L3)</span>
-
-Source: [Ouest-France](https://news.google.com/rss/articles/CBMizwJBVV95cUxQcjYwQnhWcVJhTWFXSnB4aFVsY1NSbS1sdlpHY1Jscnlhd1o1VHhaUmtBb052SGJSZWV4V09uMWhEQmNQaFFvd0oybVNMdnVrcGxPM01ZUTdDbHZFNlhsWkFZTURlYmd2MUh0dlBOZHJ4clJNcVc1ZW5pT3pGR2JRV19NdmY5Z0k2SVdlZWc0NXFHRmZJWHdUc2tTdlZwc3FfT1A1U1BjRFBHMkg4NUNaRTBFWDVmanBkelBnYzJQMGVEVlBVUDI5bzlRcGR6OTFXSDhLMzAyMXJpMjAzRkg3eFNjbVB0X1dxdDc0SmNpLTlXOFpTYkVVN2x2UG9VUzl1UTBsemRXMDhSWlVtcGFDcmUtMU9FQ05kb1pYeGxVNF9vdkVoenVpX2Q3YXVMVkFRZ1l1RU9uaUFGRi05ZzdIeU5iQU8xeFBSNkNxeHJhOA?oc=5)
 
 ---
 

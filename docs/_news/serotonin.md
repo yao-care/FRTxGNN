@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Serotonin. 9 indications prédites."
 permalink: /news/serotonin/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Actualités sur Serotonin
@@ -42,6 +42,16 @@ Cette page associe les indications prédites par l’IA pour Serotonin aux derni
 </div>
 
 ## Actualités associées (50)
+
+### [Dépression, anxiété : le safran pourrait atténuer les symptômes et améliorer l’humeur](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSFFZVVBQbGI0dy1nZUdFWUlwOHh2bEpwTUhmRzhoN2ZrazNoZUVsZ3htaTdrU050MHBlOWhtN0RwZEtQYWwyOVlGVEVNLUJWUTJfcmFlQ1ZNTzFuWTBnNU5YclZhSGx0cTY3aWFSbjY4WFZXMW1wdmo3eUdORDF2MUpyei1xTDBzRXpOSmpFMXN2bldPQlZSY3RuT2FFMFFaRjlTcVRsUDZuOFcxR19xV3Jia0JWLUlfOXhuX0hhckxENTFTcEZoS2FjUnUyWUdHY2JYTVBpTWZtVWxfeFlmVw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">anxiété</span>
+
+<span class="news-basis">Lien: “anxiété” → indication prédite «&nbsp;anxiety&nbsp;» (L5)</span>
+
+Source: [Doctissimo](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSFFZVVBQbGI0dy1nZUdFWUlwOHh2bEpwTUhmRzhoN2ZrazNoZUVsZ3htaTdrU050MHBlOWhtN0RwZEtQYWwyOVlGVEVNLUJWUTJfcmFlQ1ZNTzFuWTBnNU5YclZhSGx0cTY3aWFSbjY4WFZXMW1wdmo3eUdORDF2MUpyei1xTDBzRXpOSmpFMXN2bldPQlZSY3RuT2FFMFFaRjlTcVRsUDZuOFcxR19xV3Jia0JWLUlfOXhuX0hhckxENTFTcEZoS2FjUnUyWUdHY2JYTVBpTWZtVWxfeFlmVw?oc=5)
+
+---
 
 ### [Toucher l’herbe pendant 5 minutes pourrait réduire l’anxiété et faire baisser la tension](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNm9zcmpyeUJXRlllMWhZWkhYNS1aWm0xZHR2bmJZSkFRWE5NTW9OQldpZDNxemNRdVAwSTdUdGtySFhkT080TGRMcG9aR09fRXZkdDZTQ3hkZFRLdWJYRGhnNGF4Tjc1emdFV3BqZHFyZHJiWHhPUHNmcFpHNEs3TnZXUWltMl9UaFVneUxLWVFlSVVDZTg4cVlMV1dnVDBqM3ZLSlNDXzZ3bkJNU3otaTlmeVFfdE1fVWRqNVh0amprRzJBN0dzRkNCYjdNb095cXd1UHFFV3lKNUR3dDByY1EwcGxPZUk?oc=5)
 
@@ -531,16 +541,6 @@ Source: [Futura, le média qui explore le monde](https://news.google.com/rss/art
 <span class="news-basis">Lien: “anxiété” → indication prédite «&nbsp;anxiety&nbsp;» (L5)</span>
 
 Source: [Doctissimo](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQnluODJpNFVjUVNJWTN1a0RxRW5KQ1Y3eFFPY3ZtR1laa3hKcFBTaUJCNlRTVk5NeTZHU2xmMFdkUE03VDF3aE9LbVJaM0pZYUtpZTYzNGN0WmlKV2ItT1pZUkREOWN6N3RUaDg5bHZzc0J2RmVCLVlsNkZVSzVBY3RsZUVHNFZYWWNLZjVnbWRfYzFqem1zR0hLMnNGdHBWNWVBSWJVRTduSTNhUjIwaHItM2g5UWlhSm1UQ3dYdWFiWnZzZFRvVDRrNUlsMW02Q0kydUd4bWZ3eE1FaE9zZ2s0NlI?oc=5)
-
----
-
-### [Ocular Migraine (2023)](https://news.google.com/rss/articles/CBMidEFVX3lxTE51ZlNmTE1iYW5NYVJudDI5MTAzaW9QQmpjRkpZZ2dMQ25qQWhLYWFMVm9ERkF3VjFoUjlaWWUxeDF6anA5cFY2SGhSOTBXaTdvUHhSUklNdlZpZV8wU0pUQkU3dGFtN25zRG1tYS1XN3R3QWhS?oc=5)
-
-2026-12-04 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [IMDb](https://news.google.com/rss/articles/CBMidEFVX3lxTE51ZlNmTE1iYW5NYVJudDI5MTAzaW9QQmpjRkpZZ2dMQ25qQWhLYWFMVm9ERkF3VjFoUjlaWWUxeDF6anA5cFY2SGhSOTBXaTdvUHhSUklNdlZpZV8wU0pUQkU3dGFtN25zRG1tYS1XN3R3QWhS?oc=5)
 
 ---
 

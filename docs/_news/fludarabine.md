@@ -44,6 +44,46 @@ Cette page associe les indications prédites par l’IA pour Fludarabine aux der
 
 ## Actualités associées (50)
 
+### [Des intervenants dans la prise en charge des malades atteints de cancer saluent la décision du président de la République d'ouvrir un couloir vert pour l'importation des médicaments - وكالة الأنباء الجزائرية](https://news.google.com/rss/articles/CBMi4AJBVV95cUxQUEVhaWRYLUJYb0NTcWV0YXBMNUo3OEFUV2ZqbTItYXJRT2ZsT1JyeE5MMzB6ZGVYcFFJOXlYblhBRHJnRV9XaTZnemFvQnIxRkRNdXhkZUd3LTIteEZmdm5ReEpFb2lLdnRtcjVOWmhSc255SWN6OXlPZ2NwVXdLeTJOaW1sSW5lSVJNbXV1VXZaVjVHaENWOEh6bFFaYmdGYWIwMktpUlBMQXJCOUZ1STZleTkwMDVoU3NNaHFKTjVIb1Nxc3VUenk1WWE4TTNrMms0N0hNNUFlemZkLS12TjBBY0pIS3l1emRGZnhaNkp6Z3JMWXZwWDNYX3ZrLXpERDBtdG5FblBqUmFnUWFsM2Q5a3oxdkdpYkxDVk1DcHZkV3VmaVdYQmdibjY1X2FDdllfVGVGWVFXZGwwTzg2Ymp1WEc1OVp4aDViaTdRSVg2VVlqeVZxdU80RVk1MzZa?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Myélome multiple (plasmocytome) (plasma cell myeloma)&nbsp;» (L2)</span>
+
+Source: [وكالة الأنباء الجزائرية](https://news.google.com/rss/articles/CBMi4AJBVV95cUxQUEVhaWRYLUJYb0NTcWV0YXBMNUo3OEFUV2ZqbTItYXJRT2ZsT1JyeE5MMzB6ZGVYcFFJOXlYblhBRHJnRV9XaTZnemFvQnIxRkRNdXhkZUd3LTIteEZmdm5ReEpFb2lLdnRtcjVOWmhSc255SWN6OXlPZ2NwVXdLeTJOaW1sSW5lSVJNbXV1VXZaVjVHaENWOEh6bFFaYmdGYWIwMktpUlBMQXJCOUZ1STZleTkwMDVoU3NNaHFKTjVIb1Nxc3VUenk1WWE4TTNrMms0N0hNNUFlemZkLS12TjBBY0pIS3l1emRGZnhaNkp6Z3JMWXZwWDNYX3ZrLXpERDBtdG5FblBqUmFnUWFsM2Q5a3oxdkdpYkxDVk1DcHZkV3VmaVdYQmdibjY1X2FDdllfVGVGWVFXZGwwTzg2Ymp1WEc1OVp4aDViaTdRSVg2VVlqeVZxdU80RVk1MzZa?oc=5)
+
+---
+
+### [Cancer du pancréas : le daraxonrasib, un traitement « révolutionnaire » qui tarde à arriver en France - La Croix](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcGJOcndtREZYUlBPVXBib25vU2pJNEtfZ3AzWFVGTkhsLTJLRkZTcFU3bDI3bkx6VWEzN01VX2F1S0o4Uy0xTWxNTWt2WWRUem5jNDByby1lMEFDdGFDVkdlRHpQOUY5NnVUZXh5T3RBSjFiMDNRQy1FWUVvTnZDR2J0U1VPNHZLUWJTaXFpOTRtZmt4ek14TmVqQjBxcTFyNkdXRDBZWmtIV09DTGhRQkdfdDNEX0RfWEFvSG5yaWQtZ0hTZ0Rqc3FfSDZJTm9SWVE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Myélome multiple (plasmocytome) (plasma cell myeloma)&nbsp;» (L2)</span>
+
+Source: [La Croix](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcGJOcndtREZYUlBPVXBib25vU2pJNEtfZ3AzWFVGTkhsLTJLRkZTcFU3bDI3bkx6VWEzN01VX2F1S0o4Uy0xTWxNTWt2WWRUem5jNDByby1lMEFDdGFDVkdlRHpQOUY5NnVUZXh5T3RBSjFiMDNRQy1FWUVvTnZDR2J0U1VPNHZLUWJTaXFpOTRtZmt4ek14TmVqQjBxcTFyNkdXRDBZWmtIV09DTGhRQkdfdDNEX0RfWEFvSG5yaWQtZ0hTZ0Rqc3FfSDZJTm9SWVE?oc=5)
+
+---
+
+### [INFO RTL - "Mes jours sont comptés" : dans l'attente du Rasonque, médicament contre le cancer du pancréas, une femme de 65 ans porte plainte contre Sébastien Lecornu](https://news.google.com/rss/articles/CBMirwJBVV95cUxORGtzRV9PaWtVbVROZE9yUjZ0V1REUTFzVE9TT0ZDS08zWWJCV25vcTVteThVSG9yUldUS0xicjJwYV8wSEw2SEZsVmVhYjZPLUlIZFIxcVNFcGhJU2pIOUJxX0x2eGdjSTdxZE9CZWNFSTJRWUZFc00teG1vU0FJdnFvT1JPN3BhbHgzRFI1eDJXMWpfNGdqTWNldW1uaVowM285X1NPdDdhZGpJd0RrQTdJeTNQcGstQTFCY2N3UlhROXVQVVFBSjdEcGV3NFdRS2oyRTlXVWxwTnpSRjl3dVJCdzJIMHRHd3RRaEduZDVDZGRaVVdMaF9LREs3ZjhTRjVCRGRVTk42bHVUMDRNOUQwd1NCNDAwQnJJcDRfVHhCblJEQnItam9vRHZXdjg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Myélome multiple (plasmocytome) (plasma cell myeloma)&nbsp;» (L2)</span>
+
+Source: [RTL](https://news.google.com/rss/articles/CBMirwJBVV95cUxORGtzRV9PaWtVbVROZE9yUjZ0V1REUTFzVE9TT0ZDS08zWWJCV25vcTVteThVSG9yUldUS0xicjJwYV8wSEw2SEZsVmVhYjZPLUlIZFIxcVNFcGhJU2pIOUJxX0x2eGdjSTdxZE9CZWNFSTJRWUZFc00teG1vU0FJdnFvT1JPN3BhbHgzRFI1eDJXMWpfNGdqTWNldW1uaVowM285X1NPdDdhZGpJd0RrQTdJeTNQcGstQTFCY2N3UlhROXVQVVFBSjdEcGV3NFdRS2oyRTlXVWxwTnpSRjl3dVJCdzJIMHRHd3RRaEduZDVDZGRaVVdMaF9LREs3ZjhTRjVCRGRVTk42bHVUMDRNOUQwd1NCNDAwQnJJcDRfVHhCblJEQnItam9vRHZXdjg?oc=5)
+
+---
+
+### [Cancer du pancréas : la HAS met la pression sur le laboratoire pour accélérer l’accès au daraxonrasib](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWFlZT2RfMEtRNkpYTUNUWi1sMmR5c1BFV3FHMTJvTzUyMUU5QTdoOElBdWItbmJTOHRFMVlxQnZ2SkpyenNXRDlCUmkwLVpsSzdQUnBBSkttMklrdUd6TENSVjc1U20ydTNHOXVTeFBYVlljLU1MUXd1cUlQYVpNQ1VIa2MtME9rektiSmQ1SG8tYnNvX2hrVXotcGZORXFGV0loSV9FMjVpa0hIUmxVU294WGstZGdsSlRZTV8zaXRrcnM?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Myélome multiple (plasmocytome) (plasma cell myeloma)&nbsp;» (L2)</span>
+
+Source: [Whatsupdoc](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWFlZT2RfMEtRNkpYTUNUWi1sMmR5c1BFV3FHMTJvTzUyMUU5QTdoOElBdWItbmJTOHRFMVlxQnZ2SkpyenNXRDlCUmkwLVpsSzdQUnBBSkttMklrdUd6TENSVjc1U20ydTNHOXVTeFBYVlljLU1MUXd1cUlQYVpNQ1VIa2MtME9rektiSmQ1SG8tYnNvX2hrVXotcGZORXFGV0loSV9FMjVpa0hIUmxVU294WGstZGdsSlRZTV8zaXRrcnM?oc=5)
+
+---
+
 ### [«L'IA augmente les chances de guérir le cancer»](https://news.google.com/rss/articles/CBMisAFBVV95cUxQODY4akZHNzR1RXJpbjRkT2R4ZDJHbmJTTm5UMjdpajhnVmVEeDF5WlprNUJvYkVuXzAzaFBfNXVaMEliYzdsaFRxdHJRcERPME9zOFhvRmVRbVJJd2RxMkV3Q0lFTUpCVGV3eFUyMVBhcFN1UzVYQ0VYZ2tHUGdINDVNUkhGNGFNUF9ySVc1YTZzcFFnMWtYZnRaU0pMbEY3STJKbE1vWDJWcHRWcHNWNA?oc=5)
 
 2026-12-20 <span class="news-indication-tag">cancer</span>
@@ -161,6 +201,16 @@ Source: [Ma Clinique](https://news.google.com/rss/articles/CBMixAFBVV95cUxQRlpxW
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Myélome multiple (plasmocytome) (plasma cell myeloma)&nbsp;» (L2)</span>
 
 Source: [Ma Clinique](https://news.google.com/rss/articles/CBMisAFBVV95cUxQcWJvSFQ3eVRoSzNZYjk0NmotblVTZ2RHZm9OT29xV3hqRzBmYUdOOC1JX0ZRZ29mTWlzTjVneFNTem1ZbnppN09XcS0wb1hRWkZVXzY2di0yOGR0ME04VVczZld6a3psZFhBa0tOS0xMTDFXbjRzazhjVmQ2T3ZMZmVheE1oSnliWFI5c3dOT0JUSVg5UDVMOGo0WUxvd0tvZk45bktnYWNQNmRPcl9tYg?oc=5)
+
+---
+
+### [Cancer du pancréas : la HAS appelle le laboratoire à solliciter sans délai un accès précoce au Rasonque - Haute Autorité de Santé](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPN3hHQjlfNG5fOEJCb1Nsa3VrOUFkTFNkQWM0Y2ZBbGlhOTAxU1RWSEtIV3puT0ozWnVJanZOMlB0Ny1kZXEyLVNsUlpaM2tyUVN5cWsxaVJNaENHX3FMOTdaNlc2TjBUa25wczJ4c2tNeDNoUmxiZS1vZGJnRnVoUENHc1ptaHZsbDZVU0lrLTNSeG0yNkppaFUzVm91eGZiYjRVQ0tSWnRCb0NPOXRKUEk4dERDWXMtUWlMZUhTbUZLVHZsYkdHbnJjd2p3eHJLNmZBRy1fSU5oLWNS?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Myélome multiple (plasmocytome) (plasma cell myeloma)&nbsp;» (L2)</span>
+
+Source: [Haute Autorité de Santé](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPN3hHQjlfNG5fOEJCb1Nsa3VrOUFkTFNkQWM0Y2ZBbGlhOTAxU1RWSEtIV3puT0ozWnVJanZOMlB0Ny1kZXEyLVNsUlpaM2tyUVN5cWsxaVJNaENHX3FMOTdaNlc2TjBUa25wczJ4c2tNeDNoUmxiZS1vZGJnRnVoUENHc1ptaHZsbDZVU0lrLTNSeG0yNkppaFUzVm91eGZiYjRVQ0tSWnRCb0NPOXRKUEk4dERDWXMtUWlMZUhTbUZLVHZsYkdHbnJjd2p3eHJLNmZBRy1fSU5oLWNS?oc=5)
 
 ---
 
@@ -491,56 +541,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxNRGs4en
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Myélome multiple (plasmocytome) (plasma cell myeloma)&nbsp;» (L2)</span>
 
 Source: [Santé Magazine](https://news.google.com/rss/articles/CBMiiwJBVV95cUxOVDV6SENXSHBtTzd3WlJRbGxUbk9ZUjhDS095bTJvXzVlMUgwTlNCRU5EYWd2ZUZ6V2d6XzlienU5ZXJfWXBDdTB6UFFJblVOTmdtMU5mR1JqUUtqQ3ZSeFVfeFBCZzNPcFd4U0t3N0NTSXhJT2k1X1k1alNUSkZGTmJVejFUbmFzLVJib0R1YWxCNng2ZElWdWxnNDhrTVNneDRIU045N3h4YXc2YjZuRDdPRXk4UnVRX0VURUlXb2tFVnppOXNNbEsyM2ZxOUtHYXcxLTBVWkVGYlBFc1J6V1JjNVRSMExfSkE5ZzBRd3g1Y2dyV2hhSGtsOEwxQ0xHUE9aWkR6SnlaNVU?oc=5)
-
----
-
-### [Une jeune fille de 17 ans s'est rendue chez le médecin à cause de sang dans ses urines et a été choquée de découvrir qu'elle était atteinte d'une forme rare de cancer du rein.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdWx6NTN1YS1jRjBxcWhCRE00SEt4VTJtYkdMdVVmOExsTjdSQXhoUXBROVFKX1VZZk5zSGdpMzlYeVVISE5QemUyVVlnYzNfVjF5VVFRZXZaYzNtcE1kcml2TFIwbGNBYUdNNnlOTWNNYTNlTnlLdzRNMUJEX005eTd5RHlnLW4xckRGQnpwZVZuUzB5QjNUWjFfNDdKczlYWjAtLXFxQzlmdzA?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">cancer du rein</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Myélome multiple (plasmocytome) (plasma cell myeloma)&nbsp;» (L2)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdWx6NTN1YS1jRjBxcWhCRE00SEt4VTJtYkdMdVVmOExsTjdSQXhoUXBROVFKX1VZZk5zSGdpMzlYeVVISE5QemUyVVlnYzNfVjF5VVFRZXZaYzNtcE1kcml2TFIwbGNBYUdNNnlOTWNNYTNlTnlLdzRNMUJEX005eTd5RHlnLW4xckRGQnpwZVZuUzB5QjNUWjFfNDdKczlYWjAtLXFxQzlmdzA?oc=5)
-
----
-
-### [Les immigrants noirs sont confrontés à de multiples obstacles au dépistage du cancer colorectal, selon une étude - Ma Clinique](https://news.google.com/rss/articles/CBMizwFBVV95cUxQNlRLdjFaczFZNGN1RkUzc0JDRGlXR0NOZGt4dzNzTmI1ZDhmUEoxQ1h2cE9JYS1MdmxOb19OdG1oZS15Tnc2Z2ZJYl9hVzljMzVqTFdsTG9fN0hJc3Y0RGJzd0ozRHVNdkdmSkFMb1dpRnRNdDBRR2gyV3hiY3FrT3V4bEpHeWR0V0FhM0hWLVY5WnlKVnZ3VXBfNUVpZ1RTRGw1ZlBvVzlWRXl6MkNyUkM1XzFSY0IwU2s3eFNPOUdPTGRvMmdveGJwcnBkVzQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Myélome multiple (plasmocytome) (plasma cell myeloma)&nbsp;» (L2)</span>
-
-Source: [Ma Clinique](https://news.google.com/rss/articles/CBMizwFBVV95cUxQNlRLdjFaczFZNGN1RkUzc0JDRGlXR0NOZGt4dzNzTmI1ZDhmUEoxQ1h2cE9JYS1MdmxOb19OdG1oZS15Tnc2Z2ZJYl9hVzljMzVqTFdsTG9fN0hJc3Y0RGJzd0ozRHVNdkdmSkFMb1dpRnRNdDBRR2gyV3hiY3FrT3V4bEpHeWR0V0FhM0hWLVY5WnlKVnZ3VXBfNUVpZ1RTRGw1ZlBvVzlWRXl6MkNyUkM1XzFSY0IwU2s3eFNPOUdPTGRvMmdveGJwcnBkVzQ?oc=5)
-
----
-
-### [Cancer au Liban : les assureurs envisagent de couvrir les traitements à domicile - L'Orient-Le Jour](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeFhETHFBSXVCdXdoc2hmbTU3UUtndGFFSzdyV3RSRTQtLVZ0NGx6VmdzOVZFcW9DN210dW15SURnQTNyem1NTkExdndvOU92S3o4ekZKS1V6UGc1d3hMcGxMNmUteWpTVEFVM0VSTE1RMG0yVVhfY2dNN21LX2hJd0trT09xTm1CNWphOU16RldxMjV3QmZrU1dUN083b05uTElLRDdIZTRVLU8wT0pYdGlqTnNBV3JwZ21BNy1GVUZqa3hvYVppMA?oc=5)
-
-2026-12-16 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Myélome multiple (plasmocytome) (plasma cell myeloma)&nbsp;» (L2)</span>
-
-Source: [L'Orient-Le Jour](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeFhETHFBSXVCdXdoc2hmbTU3UUtndGFFSzdyV3RSRTQtLVZ0NGx6VmdzOVZFcW9DN210dW15SURnQTNyem1NTkExdndvOU92S3o4ekZKS1V6UGc1d3hMcGxMNmUteWpTVEFVM0VSTE1RMG0yVVhfY2dNN21LX2hJd0trT09xTm1CNWphOU16RldxMjV3QmZrU1dUN083b05uTElLRDdIZTRVLU8wT0pYdGlqTnNBV3JwZ21BNy1GVUZqa3hvYVppMA?oc=5)
-
----
-
-### [Cancer du pancréas : malgré le feu vert européen, l’accès au daraxonrasib en France se fait encore attendre - RoseUp Association](https://news.google.com/rss/articles/CBMilwFBVV95cUxNUmtJU1BVUVk3NDhuYlIxYUFtSkJxcEY0R1VWeUdMakl0NGN3SnBacTZoNER0OFhpVnNYdGJqNjdicTVoZ016dWw0ZEc0VXJtRjFTdkY0anJPMEUtTmlrLWxTS2FTaTVtZjluSmgtQVRUcFRaeTlHU1JiTS1ZVGEybjdYRk1NNFdGeXV1Q0ltM2w3amtnRGQw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Myélome multiple (plasmocytome) (plasma cell myeloma)&nbsp;» (L2)</span>
-
-Source: [RoseUp Association](https://news.google.com/rss/articles/CBMilwFBVV95cUxNUmtJU1BVUVk3NDhuYlIxYUFtSkJxcEY0R1VWeUdMakl0NGN3SnBacTZoNER0OFhpVnNYdGJqNjdicTVoZ016dWw0ZEc0VXJtRjFTdkY0anJPMEUtTmlrLWxTS2FTaTVtZjluSmgtQVRUcFRaeTlHU1JiTS1ZVGEybjdYRk1NNFdGeXV1Q0ltM2w3amtnRGQw?oc=5)
-
----
-
-### [Advocate Health rapproche les essais cliniques sur le cancer des patients ruraux en Géorgie - Ma Clinique](https://news.google.com/rss/articles/CBMitAFBVV95cUxQZjhpSDRRRm00aGJ5ZVljVjNMTUxfNFdHcTN2aHoycDdESUkzbHFrVk9EU1hkSG0zUEw0VXduZVoxbWlxZlB5RlJtOGlvWHAyZjlHbnlLekR0ZnI3eGQ4aUNrdlVuaUptNF9MQXBDMlpnWkJLRzIzLUJ2cndVTjBvX2phOWZfMndZNHpUUWZ4RlBGZWtzQU5uNTZoeVpaRDBiRmFJVEFYNGFNdEctbnYySGhTVDg?oc=5)
-
-2026-12-16 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Myélome multiple (plasmocytome) (plasma cell myeloma)&nbsp;» (L2)</span>
-
-Source: [Ma Clinique](https://news.google.com/rss/articles/CBMitAFBVV95cUxQZjhpSDRRRm00aGJ5ZVljVjNMTUxfNFdHcTN2aHoycDdESUkzbHFrVk9EU1hkSG0zUEw0VXduZVoxbWlxZlB5RlJtOGlvWHAyZjlHbnlLekR0ZnI3eGQ4aUNrdlVuaUptNF9MQXBDMlpnWkJLRzIzLUJ2cndVTjBvX2phOWZfMndZNHpUUWZ4RlBGZWtzQU5uNTZoeVpaRDBiRmFJVEFYNGFNdEctbnYySGhTVDg?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Cilastatin ?">
-<strong>Cilastatin</strong> compte actuellement <strong>21 articles d’actualité</strong> et 9 indications prédites.
+<strong>Cilastatin</strong> compte actuellement <strong>22 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Cette page associe les indications prédites par l’IA pour Cilastatin aux dern
 <p><a href="{{ '/drugs/cilastatin/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (21)
+## Actualités associées (22)
+
+### [Bronchite : les antibiotiques sont-ils nécessaires ? quand s'inquiéter d'une toux persistante ? - Santé Magazine](https://news.google.com/rss/articles/CBMixAFBVV95cUxPZVlKd0dDMDA2X0tHa0lzdGFJMGtjcXI5OUhJdFpCejBXRU4za2pJRm5XTlYwaTJhbndEQXVJWUhPM0QtTkRPZ0VwWWZtUjJvLWZOY0lxSWM0ZkxsS3ZWY1FJV1VhNlNyVEdBSVNkUExlam1sTWh0N0hrek8wSDh6NzNVR2otS0FocU1QaUdKeFI0aktPWjNLZDhTNnBIbUJuSGNiWUdxcENfYmtFZEVST2lOX0xvSi14akFabmg3Rm1jaXFV?oc=5)
+
+2026-12-20 <span class="news-indication-tag">bronchite</span>
+
+<span class="news-basis">Lien: “bronchite” → indication prédite «&nbsp;bronchite (bronchitis)&nbsp;» (L5)</span>
+
+Source: [Santé Magazine](https://news.google.com/rss/articles/CBMixAFBVV95cUxPZVlKd0dDMDA2X0tHa0lzdGFJMGtjcXI5OUhJdFpCejBXRU4za2pJRm5XTlYwaTJhbndEQXVJWUhPM0QtTkRPZ0VwWWZtUjJvLWZOY0lxSWM0ZkxsS3ZWY1FJV1VhNlNyVEdBSVNkUExlam1sTWh0N0hrek8wSDh6NzNVR2otS0FocU1QaUdKeFI0aktPWjNLZDhTNnBIbUJuSGNiWUdxcENfYmtFZEVST2lOX0xvSi14akFabmg3Rm1jaXFV?oc=5)
+
+---
 
 ### [Les médecins mettent en garde contre le risque d'abus d'antibiotiques lors du traitement de la sinusite nasale](https://news.google.com/rss/articles/CBMitAFBVV95cUxNN0NoQm1sWEpkY0hiUVc4NFcwZVh0NFdBY3Fjc1JlaTBzUUZhalhuWV9YLVBSNmsxZFdoMlhZY0ZRdjJ6Rl9HblpaS3NENjNaTjlSc3JDUTRxcmFsSzhFTnRLT21md00xYW55R2dacUhDM2hwYnRpUTREeEN2R3lhTDYycVpDck9VMTNxN0FKelZZUHgyLVl4X1lYR0tmRHZJeHhpN1B4WjFPMmtTUWFscHNvZVY?oc=5)
 

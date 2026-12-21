@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Pemigatinib. 9 indications prédites."
 permalink: /news/pemigatinib/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Actualités sur Pemigatinib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Pemigatinib ?">
-<strong>Pemigatinib</strong> compte actuellement <strong>13 articles d’actualité</strong> et 9 indications prédites.
+<strong>Pemigatinib</strong> compte actuellement <strong>14 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Cette page associe les indications prédites par l’IA pour Pemigatinib aux der
 <p><a href="{{ '/drugs/pemigatinib/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (13)
+## Actualités associées (14)
+
+### [ReviR termine l’administration des doses de phase 1 pour RTX-117, candidat contre la maladie de Charcot-Marie-Tooth développé à l’aide de l’IA](https://news.google.com/rss/articles/CBMilwFBVV95cUxPUHJvLTdsLUZpLWxXMmI5MVVUU2NHWTBSR2NIbnNZUldBcEhDaHc1UWIzRlZBSm14eFluV09CVmlZbmk5Y1BIUXJQbjE1QmhTR1FpOExsaTRaT3laTkRveVh3WkQ4WXJuRlkwTllBb0wxcjZiSkdKaUZpbEdnVHlncnN5WGVIamRlVjl0RzFnZGdkcnJjU2Zn?oc=5)
+
+2026-12-21 <span class="news-indication-tag">maladie de Charcot</span>
+
+<span class="news-basis">Lien: “maladie de Charcot” → indication prédite «&nbsp;Sclérose latérale amyotrophique (amyotrophic lateral sclerosis)&nbsp;» (L5)</span>
+
+Source: [Unite.AI](https://news.google.com/rss/articles/CBMilwFBVV95cUxPUHJvLTdsLUZpLWxXMmI5MVVUU2NHWTBSR2NIbnNZUldBcEhDaHc1UWIzRlZBSm14eFluV09CVmlZbmk5Y1BIUXJQbjE1QmhTR1FpOExsaTRaT3laTkRveVh3WkQ4WXJuRlkwTllBb0wxcjZiSkdKaUZpbEdnVHlncnN5WGVIamRlVjl0RzFnZGdkcnJjU2Zn?oc=5)
+
+---
 
 ### [« Dès qu’un médicament sera validé, ça ne restera pas confidentiel » : le CHU de Bordeaux fait une mise au point sur les traitements expérimentaux de la maladie de Charcot - Sud Ouest](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNTFKUDFMNFlTREtFeUlCX1JqRldTQ0JYZ3FtcklIWmttVTJES0RNU002SFVLbXBBWDZSdDRrWVBmSG1iOVNFcVhUOTJCQ25vSm5lNVc2X1VmYS1rX2gtVVBONDhYUjFjSk5yRWdobXQ0LXQxeV9YNGxuQlRWWDU0N2k0ZVpKM3pENkNmS2tQOURmdS1VUGVXVERZQmlxMXA2cmZsWTZQN2JtU2s4RVR2NlVua0wwYUpsbk5HSXZJXzFTNV9qTXVCUjFkZ3JSVC1taGpR?oc=5)
 

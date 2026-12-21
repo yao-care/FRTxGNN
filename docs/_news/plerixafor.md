@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Plerixafor. 6 indications prédites."
 permalink: /news/plerixafor/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Actualités sur Plerixafor
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Plerixafor ?">
-<strong>Plerixafor</strong> compte actuellement <strong>3 articles d’actualité</strong> et 6 indications prédites.
+<strong>Plerixafor</strong> compte actuellement <strong>4 articles d’actualité</strong> et 6 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ Cette page associe les indications prédites par l’IA pour Plerixafor aux dern
 <p><a href="{{ '/drugs/plerixafor/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (3)
+## Actualités associées (4)
+
+### [Bronchite : les antibiotiques sont-ils nécessaires ? quand s'inquiéter d'une toux persistante ? - Santé Magazine](https://news.google.com/rss/articles/CBMixAFBVV95cUxPZVlKd0dDMDA2X0tHa0lzdGFJMGtjcXI5OUhJdFpCejBXRU4za2pJRm5XTlYwaTJhbndEQXVJWUhPM0QtTkRPZ0VwWWZtUjJvLWZOY0lxSWM0ZkxsS3ZWY1FJV1VhNlNyVEdBSVNkUExlam1sTWh0N0hrek8wSDh6NzNVR2otS0FocU1QaUdKeFI0aktPWjNLZDhTNnBIbUJuSGNiWUdxcENfYmtFZEVST2lOX0xvSi14akFabmg3Rm1jaXFV?oc=5)
+
+2026-12-20 <span class="news-indication-tag">bronchite</span>
+
+<span class="news-basis">Lien: “bronchite” → indication prédite «&nbsp;bronchite (bronchitis)&nbsp;» (L5)</span>
+
+Source: [Santé Magazine](https://news.google.com/rss/articles/CBMixAFBVV95cUxPZVlKd0dDMDA2X0tHa0lzdGFJMGtjcXI5OUhJdFpCejBXRU4za2pJRm5XTlYwaTJhbndEQXVJWUhPM0QtTkRPZ0VwWWZtUjJvLWZOY0lxSWM0ZkxsS3ZWY1FJV1VhNlNyVEdBSVNkUExlam1sTWh0N0hrek8wSDh6NzNVR2otS0FocU1QaUdKeFI0aktPWjNLZDhTNnBIbUJuSGNiWUdxcENfYmtFZEVST2lOX0xvSi14akFabmg3Rm1jaXFV?oc=5)
+
+---
 
 ### [Oryzon monte de 4,9 % en Bourse après avoir présenté des données d’iadademstat pour la leucémie myéloïde](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPalRtdnNxcnpQNElRdzJ4a3laTGtOUDVlM0FDVEdNcTlnMG4xZElPRE9Fb2FHOWJLUW1wRUU3cjJ0a0JOai1XSWxGTWVuRHhLUEtMUzRBNU1ZN2dmM2E4QzNDWXJwb2tCSl9TZUlORVpBNDQ3blhTczMyaE1zSHVRaUVHYXpZSm5fa3ZiQlJPNTU3S1dlandTUFpyQjB4UDJzMkk1bWEwbHNud1p2T1VNZ195djBYeXlBd05YMlBRVlJrVDlDMmpXRHFmMmpvY3Q0dGRpYWItSdIB3AFBVV95cUxNc25waEhrNjNsRW1VT0VwNjR0VTRtVU1SV0Y1Wjk4T0ZYY2ZycEtFQlNTVzlkdl9qVkc3QlRQT09iS056VVFHNUQzME5jQ3FibnlCSTBqVzFaOW8wV1llbFpOR0tvbDBWZFZjN0o2Yms3akw1dFJ4SnpKLVk1dG1jODZISGhwcnlyWG5qa29Rd0pFbGZfVV9UMzFyeGVhYU1GM1Nmb2VjcHE5SWJqUTVpZ2RUUzZjeTl0QV9Vbkl6M0JoZk81QWFiMlRkLWVsMlhONDZ4LVVDVnEyNUVN?oc=5)
 

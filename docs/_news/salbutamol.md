@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Salbutamol ?">
-<strong>Salbutamol</strong> compte actuellement <strong>22 articles d’actualité</strong> et 8 indications prédites.
+<strong>Salbutamol</strong> compte actuellement <strong>23 articles d’actualité</strong> et 8 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Cette page associe les indications prédites par l’IA pour Salbutamol aux dern
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (22)
+## Actualités associées (23)
+
+### [Santé - Rhume, comment se déboucher le nez ? - France TV](https://news.google.com/rss/articles/CBMimAFBVV95cUxQSU5uMmdxR0g2TGduTUh6blBIbFJPU2wyaHc2d3J1OGgtLWpWdnUtWXpnclYtUHdOQWN0WHlnOWdQX3RxbWRPQzc2WTdCWVNmdndFX29jSS1rSGVubkl4eDV0b3FMZ1NHSHNtckZEc2hoNzdpcUdnZmdwRUQtQ2RUR05JdXozcjRBZFotT214eEwtN1F1U3I0TA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">rhume</span>
+
+<span class="news-basis">Lien: “rhume” → indication prédite «&nbsp;common cold&nbsp;» (L5)</span>
+
+Source: [France TV](https://news.google.com/rss/articles/CBMimAFBVV95cUxQSU5uMmdxR0g2TGduTUh6blBIbFJPU2wyaHc2d3J1OGgtLWpWdnUtWXpnclYtUHdOQWN0WHlnOWdQX3RxbWRPQzc2WTdCWVNmdndFX29jSS1rSGVubkl4eDV0b3FMZ1NHSHNtckZEc2hoNzdpcUdnZmdwRUQtQ2RUR05JdXozcjRBZFotT214eEwtN1F1U3I0TA?oc=5)
+
+---
 
 ### [Rhume : le geste tout simple qui serait plus utile que les médicaments, selon un pharmacologue - Top Santé](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQMFlPaDZpNmE1QjFnNEZpOWM4ejZ1Y0hUblhIWC1saUlkMFBlcWpSYXJZeDIzNkw1ZzlUd2Q1ekg0cW1RemVYUkZPZTVTMUI1dmpvS3NFMTlpdUZPNU1BWVRYc2MzbVd1QmVha0FIWkdoNGUyVHVkbElNQkw3YktLeGlyS09PV2o1Yzk5RW1Ecm1xVG8wR3RkYWdJN1ZIa3BIbXVNOWtPQmE2X0pYdVZJdzhrQ1NCbE1aX2pYX2dxVkF1aGtGaVpfWFFtWC1UZVBvS3BUNXlCY2FvWl9zZnJjLVByQlhraVY2bi1YclhaUW5CcGVlVldMVg?oc=5)
 

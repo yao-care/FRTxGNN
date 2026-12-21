@@ -102,12 +102,12 @@
     {
       "url": "/news/almitrine/",
       "title": "Actualités sur Almitrine",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/bronchitis/",
       "title": "Actualités sur bronchite (bronchitis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/almotriptan/": [
@@ -138,12 +138,12 @@
     {
       "url": "/news/alprazolam/",
       "title": "Actualités sur Alprazolam",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/anxiety/",
       "title": "Actualités sur anxiété (anxiety)",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/anxiety-disorder/",
@@ -252,7 +252,7 @@
     {
       "url": "/news/amsacrine/",
       "title": "Actualités sur Amsacrine",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/plasma-cell-myeloma/",
@@ -262,7 +262,7 @@
     {
       "url": "/news/bronchitis/",
       "title": "Actualités sur bronchite (bronchitis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/amylmetacresol/": [
@@ -351,12 +351,12 @@
     {
       "url": "/news/avapritinib/",
       "title": "Actualités sur Avapritinib",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/amyotrophic-lateral-sclerosis/",
       "title": "Actualités sur maladie de Charcot (amyotrophic lateral sclerosis)",
-      "count": 12
+      "count": 13
     }
   ],
   "/drugs/avibactam/": [
@@ -522,12 +522,12 @@
     {
       "url": "/news/budesonide/",
       "title": "Actualités sur Budesonide",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/bronchitis/",
       "title": "Actualités sur bronchite (bronchitis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/bupivacaine/": [
@@ -558,16 +558,16 @@
     {
       "url": "/news/cabotegravir/",
       "title": "Actualités sur Cabotegravir",
+      "count": 3
+    },
+    {
+      "url": "/news/bronchitis/",
+      "title": "Actualités sur bronchite (bronchitis)",
       "count": 2
     },
     {
       "url": "/news/sclerosing-cholangitis/",
       "title": "Actualités sur Cholangite sclérosante (sclerosing cholangitis)",
-      "count": 1
-    },
-    {
-      "url": "/news/bronchitis/",
-      "title": "Actualités sur bronchite (bronchitis)",
       "count": 1
     }
   ],
@@ -621,12 +621,12 @@
     {
       "url": "/news/cefazolin/",
       "title": "Actualités sur Cefazolin",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/bronchitis/",
       "title": "Actualités sur bronchite (bronchitis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/chlorobutanol/": [
@@ -667,12 +667,12 @@
     {
       "url": "/news/ciclesonide/",
       "title": "Actualités sur Ciclesonide",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/bronchitis/",
       "title": "Actualités sur bronchite (bronchitis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/cidofovir/": [
@@ -691,12 +691,17 @@
     {
       "url": "/news/cilastatin/",
       "title": "Actualités sur Cilastatin",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Actualités sur salmonelle (salmonellosis)",
       "count": 17
+    },
+    {
+      "url": "/news/bronchitis/",
+      "title": "Actualités sur bronchite (bronchitis)",
+      "count": 2
     },
     {
       "url": "/news/sinusitis/",
@@ -706,11 +711,6 @@
     {
       "url": "/news/staphylococcus-aureus-infection/",
       "title": "Actualités sur Staphylococcus aureus (staphylococcus aureus infection)",
-      "count": 1
-    },
-    {
-      "url": "/news/bronchitis/",
-      "title": "Actualités sur bronchite (bronchitis)",
       "count": 1
     }
   ],
@@ -730,12 +730,12 @@
     {
       "url": "/news/cinchocaine/",
       "title": "Actualités sur Cinchocaine",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/bronchitis/",
       "title": "Actualités sur bronchite (bronchitis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/cisatracurium/": [
@@ -914,12 +914,12 @@
     {
       "url": "/news/cobimetinib/",
       "title": "Actualités sur Cobimetinib",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/amyotrophic-lateral-sclerosis/",
       "title": "Actualités sur maladie de Charcot (amyotrophic lateral sclerosis)",
-      "count": 12
+      "count": 13
     }
   ],
   "/drugs/colchicine/": [
@@ -1167,12 +1167,12 @@
     {
       "url": "/news/dimercaprol/",
       "title": "Actualités sur Dimercaprol",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/bronchitis/",
       "title": "Actualités sur bronchite (bronchitis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/diosmin/": [
@@ -1261,7 +1261,7 @@
     {
       "url": "/news/common-cold/",
       "title": "Actualités sur rhume (common cold)",
-      "count": 16
+      "count": 17
     },
     {
       "url": "/news/headache-disorder/",
@@ -1285,12 +1285,12 @@
     {
       "url": "/news/dupilumab/",
       "title": "Actualités sur Dupilumab",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/bronchitis/",
       "title": "Actualités sur bronchite (bronchitis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/durvalumab/": [
@@ -1388,12 +1388,12 @@
     {
       "url": "/news/erdafitinib/",
       "title": "Actualités sur Erdafitinib",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/amyotrophic-lateral-sclerosis/",
       "title": "Actualités sur maladie de Charcot (amyotrophic lateral sclerosis)",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -1917,12 +1917,12 @@
     {
       "url": "/news/hymecromone/",
       "title": "Actualités sur Hymecromone",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/bronchitis/",
       "title": "Actualités sur bronchite (bronchitis)",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/type-1-diabetes-mellitus/",
@@ -2046,12 +2046,12 @@
     {
       "url": "/news/iohexol/",
       "title": "Actualités sur Iohexol",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/anxiety/",
       "title": "Actualités sur anxiété (anxiety)",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/iopromide/": [
@@ -2337,12 +2337,12 @@
     {
       "url": "/news/lormetazepam/",
       "title": "Actualités sur Lormetazepam",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/anxiety/",
       "title": "Actualités sur anxiété (anxiety)",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/anxiety-disorder/",
@@ -2400,12 +2400,12 @@
     {
       "url": "/news/meclizine/",
       "title": "Actualités sur Meclizine",
-      "count": 16
+      "count": 17
     },
     {
       "url": "/news/common-cold/",
       "title": "Actualités sur rhume (common cold)",
-      "count": 16
+      "count": 17
     }
   ],
   "/drugs/mercaptopurine/": [
@@ -2441,12 +2441,12 @@
     {
       "url": "/news/methadone/",
       "title": "Actualités sur Methadone",
-      "count": 30
+      "count": 31
     },
     {
       "url": "/news/common-cold/",
       "title": "Actualités sur rhume (common cold)",
-      "count": 16
+      "count": 17
     },
     {
       "url": "/news/headache-disorder/",
@@ -2632,12 +2632,12 @@
     {
       "url": "/news/montelukast/",
       "title": "Actualités sur Montelukast",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/bronchitis/",
       "title": "Actualités sur bronchite (bronchitis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/morphine/": [
@@ -2697,12 +2697,12 @@
     {
       "url": "/news/natalizumab/",
       "title": "Actualités sur Natalizumab",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/bronchitis/",
       "title": "Actualités sur bronchite (bronchitis)",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/psoriasis/",
@@ -2714,12 +2714,12 @@
     {
       "url": "/news/neostigmine/",
       "title": "Actualités sur Neostigmine",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/bronchitis/",
       "title": "Actualités sur bronchite (bronchitis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/nicorandil/": [
@@ -2859,7 +2859,7 @@
     {
       "url": "/news/omalizumab/",
       "title": "Actualités sur Omalizumab",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/dermatitis/",
@@ -2869,7 +2869,7 @@
     {
       "url": "/news/bronchitis/",
       "title": "Actualités sur bronchite (bronchitis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/oxacillin/": [
@@ -2900,12 +2900,12 @@
     {
       "url": "/news/oxazepam/",
       "title": "Actualités sur Oxazepam",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/anxiety/",
       "title": "Actualités sur anxiété (anxiety)",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/oxcarbazepine/": [
@@ -3006,12 +3006,12 @@
     {
       "url": "/news/pemigatinib/",
       "title": "Actualités sur Pemigatinib",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/amyotrophic-lateral-sclerosis/",
       "title": "Actualités sur maladie de Charcot (amyotrophic lateral sclerosis)",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/amenorrhea/",
@@ -3107,17 +3107,17 @@
     {
       "url": "/news/plerixafor/",
       "title": "Actualités sur Plerixafor",
-      "count": 3
+      "count": 4
+    },
+    {
+      "url": "/news/bronchitis/",
+      "title": "Actualités sur bronchite (bronchitis)",
+      "count": 2
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Actualités sur Leucémie myéloïde (myeloid leukemia)",
       "count": 2
-    },
-    {
-      "url": "/news/bronchitis/",
-      "title": "Actualités sur bronchite (bronchitis)",
-      "count": 1
     }
   ],
   "/drugs/potassium/": [
@@ -3223,12 +3223,17 @@
     {
       "url": "/news/prilocaine/",
       "title": "Actualités sur Prilocaine",
-      "count": 46
+      "count": 47
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Actualités sur migraine (migraine disorder)",
       "count": 41
+    },
+    {
+      "url": "/news/bronchitis/",
+      "title": "Actualités sur bronchite (bronchitis)",
+      "count": 2
     },
     {
       "url": "/news/neuralgia/",
@@ -3239,11 +3244,6 @@
       "url": "/news/rhinitis/",
       "title": "Actualités sur rhinite (rhinitis)",
       "count": 2
-    },
-    {
-      "url": "/news/bronchitis/",
-      "title": "Actualités sur bronchite (bronchitis)",
-      "count": 1
     }
   ],
   "/drugs/primaquine/": [
@@ -3588,12 +3588,12 @@
     {
       "url": "/news/salbutamol/",
       "title": "Actualités sur Salbutamol",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/common-cold/",
       "title": "Actualités sur rhume (common cold)",
-      "count": 16
+      "count": 17
     },
     {
       "url": "/news/anaphylaxis/",
@@ -3644,7 +3644,7 @@
     {
       "url": "/news/anxiety/",
       "title": "Actualités sur anxiété (anxiety)",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/anxiety-disorder/",
@@ -3791,7 +3791,7 @@
     {
       "url": "/news/talc/",
       "title": "Actualités sur Talc",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/fibromyalgia/",
@@ -3801,7 +3801,7 @@
     {
       "url": "/news/bronchitis/",
       "title": "Actualités sur bronchite (bronchitis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/telmisartan/": [
@@ -3912,16 +3912,16 @@
     {
       "url": "/news/tetracaine/",
       "title": "Actualités sur Tetracaine",
+      "count": 3
+    },
+    {
+      "url": "/news/bronchitis/",
+      "title": "Actualités sur bronchite (bronchitis)",
       "count": 2
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "Actualités sur syndrome du côlon irritable (irritable bowel syndrome)",
-      "count": 1
-    },
-    {
-      "url": "/news/bronchitis/",
-      "title": "Actualités sur bronchite (bronchitis)",
       "count": 1
     }
   ],
@@ -4369,7 +4369,7 @@
     {
       "url": "/news/common-cold/",
       "title": "Actualités sur rhume (common cold)",
-      "count": 16
+      "count": 17
     },
     {
       "url": "/news/headache-disorder/",

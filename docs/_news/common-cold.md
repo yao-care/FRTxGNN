@@ -3,7 +3,7 @@ layout: default
 title: "Actualités sur rhume (common cold)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur rhume (common cold). 16 articles, 6 médicaments associés."
+description: "Actualités santé sur rhume (common cold). 17 articles, 6 médicaments associés."
 permalink: /news/common-cold/
 last_modified_at: 2026-12-21
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent rhume (common cold) ?">
-<strong>rhume (common cold)</strong> compte actuellement <strong>16 articles d’actualité</strong> et 6 médicaments associés.
+<strong>rhume (common cold)</strong> compte actuellement <strong>17 articles d’actualité</strong> et 6 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;rhume&nbsp;»
 </ul>
 </div>
 
-## Actualités associées (16)
+## Actualités associées (17)
+
+### [Santé - Rhume, comment se déboucher le nez ? - France TV](https://news.google.com/rss/articles/CBMimAFBVV95cUxQSU5uMmdxR0g2TGduTUh6blBIbFJPU2wyaHc2d3J1OGgtLWpWdnUtWXpnclYtUHdOQWN0WHlnOWdQX3RxbWRPQzc2WTdCWVNmdndFX29jSS1rSGVubkl4eDV0b3FMZ1NHSHNtckZEc2hoNzdpcUdnZmdwRUQtQ2RUR05JdXozcjRBZFotT214eEwtN1F1U3I0TA?oc=5)
+
+2026-12-21
+
+Source: [France TV](https://news.google.com/rss/articles/CBMimAFBVV95cUxQSU5uMmdxR0g2TGduTUh6blBIbFJPU2wyaHc2d3J1OGgtLWpWdnUtWXpnclYtUHdOQWN0WHlnOWdQX3RxbWRPQzc2WTdCWVNmdndFX29jSS1rSGVubkl4eDV0b3FMZ1NHSHNtckZEc2hoNzdpcUdnZmdwRUQtQ2RUR05JdXozcjRBZFotT214eEwtN1F1U3I0TA?oc=5)
+
+---
 
 ### [Rhume : le geste tout simple qui serait plus utile que les médicaments, selon un pharmacologue - Top Santé](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQMFlPaDZpNmE1QjFnNEZpOWM4ejZ1Y0hUblhIWC1saUlkMFBlcWpSYXJZeDIzNkw1ZzlUd2Q1ekg0cW1RemVYUkZPZTVTMUI1dmpvS3NFMTlpdUZPNU1BWVRYc2MzbVd1QmVha0FIWkdoNGUyVHVkbElNQkw3YktLeGlyS09PV2o1Yzk5RW1Ecm1xVG8wR3RkYWdJN1ZIa3BIbXVNOWtPQmE2X0pYdVZJdzhrQ1NCbE1aX2pYX2dxVkF1aGtGaVpfWFFtWC1UZVBvS3BUNXlCY2FvWl9zZnJjLVByQlhraVY2bi1YclhaUW5CcGVlVldMVg?oc=5)
 
