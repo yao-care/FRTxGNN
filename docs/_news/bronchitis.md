@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur bronchite (bronchitis)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur bronchite (bronchitis). 1 articles, 22 médicaments associés."
+description: "Actualités santé sur bronchite (bronchitis). 2 articles, 22 médicaments associés."
 permalink: /news/bronchitis/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-21
 ---
 
 # Actualités sur bronchite (bronchitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent bronchite (bronchitis) ?">
-<strong>bronchite (bronchitis)</strong> compte actuellement <strong>1 articles d’actualité</strong> et 22 médicaments associés.
+<strong>bronchite (bronchitis)</strong> compte actuellement <strong>2 articles d’actualité</strong> et 22 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -48,7 +48,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;bronchite&nbs
 </ul>
 </div>
 
-## Actualités associées (1)
+## Actualités associées (2)
+
+### [Bronchite : les antibiotiques sont-ils nécessaires ? quand s'inquiéter d'une toux persistante ? - Santé Magazine](https://news.google.com/rss/articles/CBMixAFBVV95cUxPZVlKd0dDMDA2X0tHa0lzdGFJMGtjcXI5OUhJdFpCejBXRU4za2pJRm5XTlYwaTJhbndEQXVJWUhPM0QtTkRPZ0VwWWZtUjJvLWZOY0lxSWM0ZkxsS3ZWY1FJV1VhNlNyVEdBSVNkUExlam1sTWh0N0hrek8wSDh6NzNVR2otS0FocU1QaUdKeFI0aktPWjNLZDhTNnBIbUJuSGNiWUdxcENfYmtFZEVST2lOX0xvSi14akFabmg3Rm1jaXFV?oc=5)
+
+2026-12-20
+
+Source: [Santé Magazine](https://news.google.com/rss/articles/CBMixAFBVV95cUxPZVlKd0dDMDA2X0tHa0lzdGFJMGtjcXI5OUhJdFpCejBXRU4za2pJRm5XTlYwaTJhbndEQXVJWUhPM0QtTkRPZ0VwWWZtUjJvLWZOY0lxSWM0ZkxsS3ZWY1FJV1VhNlNyVEdBSVNkUExlam1sTWh0N0hrek8wSDh6NzNVR2otS0FocU1QaUdKeFI0aktPWjNLZDhTNnBIbUJuSGNiWUdxcENfYmtFZEVST2lOX0xvSi14akFabmg3Rm1jaXFV?oc=5)
+
+---
 
 ### [Bronchite ou Covid : différences et symptômes](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1jNGVRYXJFWWNSQUF1OEJZM21TQ21ocUJEWV9vZGlyY2ZEcERONm13cVI4S3pNN0ZtM1VoejFzUWV1UkQxWi1WWFI3cU9nNUd1S0ZBQQ?oc=5)
 

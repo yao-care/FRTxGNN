@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Rotigotine. 10 indications prédites."
 permalink: /news/rotigotine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-21
 ---
 
 # Actualités sur Rotigotine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Rotigotine ?">
-<strong>Rotigotine</strong> compte actuellement <strong>23 articles d’actualité</strong> et 10 indications prédites.
+<strong>Rotigotine</strong> compte actuellement <strong>31 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,77 @@ Cette page associe les indications prédites par l’IA pour Rotigotine aux dern
 <p><a href="{{ '/drugs/rotigotine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (23)
+## Actualités associées (31)
+
+### [Votre enfant a un TDAH ? Voici comment l’aider à gérer l’effervescence de Noël - Yahoo Life France](https://news.google.com/rss/articles/CBMid0FVX3lxTE9JQTdOSnh1ZWxxQjRRdzlNanp6b3Y3ZEhEdDNxR3JSaGpGWHlFVGNSMGY3eUVIeV8zSHpSVE51RzNVdEsycHFKX3M2Vl9BXzNobTBieC15RUxJcGVGLW14MHdPcTdYLWx3QlBZeEJGRGh0VG9LUnhR?oc=5)
+
+2026-12-20 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
+
+Source: [Yahoo Life France](https://news.google.com/rss/articles/CBMid0FVX3lxTE9JQTdOSnh1ZWxxQjRRdzlNanp6b3Y3ZEhEdDNxR3JSaGpGWHlFVGNSMGY3eUVIeV8zSHpSVE51RzNVdEsycHFKX3M2Vl9BXzNobTBieC15RUxJcGVGLW14MHdPcTdYLWx3QlBZeEJGRGh0VG9LUnhR?oc=5)
+
+---
+
+### [TDAH France : plus de 100 000 enregistrements et des milliers de reçus fiscaux en fuite](https://news.google.com/rss/articles/CBMitgFBVV95cUxQcWVmMTNTakpCUEtua1daMXZ2LWd3UzQzVXdqN3RyTlRRX3NySFhIdFhyT1Q3VS1lRUwzcVNTYTN1YUp1dUpoQWV6QTBicnJFSTBjemprc0FRaUtBWFc4VHUtYVBtUU0xRGgzb3E1TldJdTFhc0FLTk54QlJISVp3YkUxWlNhQTJKTTNkODdzMXN6djZ4cGNwMmJvRkhXRDBfcGZpMi1zYzBVM1RYb2pHWjJ6N1EyZw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
+
+Source: [Cyberattaque.org](https://news.google.com/rss/articles/CBMitgFBVV95cUxQcWVmMTNTakpCUEtua1daMXZ2LWd3UzQzVXdqN3RyTlRRX3NySFhIdFhyT1Q3VS1lRUwzcVNTYTN1YUp1dUpoQWV6QTBicnJFSTBjemprc0FRaUtBWFc4VHUtYVBtUU0xRGgzb3E1TldJdTFhc0FLTk54QlJISVp3YkUxWlNhQTJKTTNkODdzMXN6djZ4cGNwMmJvRkhXRDBfcGZpMi1zYzBVM1RYb2pHWjJ6N1EyZw?oc=5)
+
+---
+
+### [Houssem Saâd: L’Etat tunisien est dans la schizophrénie - Mosaique FM](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5YcW9fRGxXbkt6MzB4SVdWcjBqUGZ1dm5mY2hWX1VtMER0UFlRV1dobk12eWVybkp6TGRLOHR5Nm1aSENPY1loNGRZMGtwb002a2RsS0V3YjRKaXZyaXJCcjl3VQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">schizophrénie</span>
+
+<span class="news-basis">Lien: “schizophrénie” → indication prédite «&nbsp;schizophrenia&nbsp;» (L5)</span>
+
+Source: [Mosaique FM](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5YcW9fRGxXbkt6MzB4SVdWcjBqUGZ1dm5mY2hWX1VtMER0UFlRV1dobk12eWVybkp6TGRLOHR5Nm1aSENPY1loNGRZMGtwb002a2RsS0V3YjRKaXZyaXJCcjl3VQ?oc=5)
+
+---
+
+### [TDAH France : fuite de données revendiquée portant sur 55 782 lignes - Fuites Infos](https://news.google.com/rss/articles/CBMiY0FVX3lxTE50cEk5MkF3ZURNaU0xd3RSUFhzcHc2Z3lEMmRLX2lqQ3d0b093MkVVTVpxRGVHNDV4aC1yODVMNmx2ZVlianFwLXJibHZXSkxsUC1BeEFqM0dPTFl3VlZJUGpzSQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
+
+Source: [Fuites Infos](https://news.google.com/rss/articles/CBMiY0FVX3lxTE50cEk5MkF3ZURNaU0xd3RSUFhzcHc2Z3lEMmRLX2lqQ3d0b093MkVVTVpxRGVHNDV4aC1yODVMNmx2ZVlianFwLXJibHZXSkxsUC1BeEFqM0dPTFl3VlZJUGpzSQ?oc=5)
+
+---
+
+### [TDAH France : 60 000 documents PDF annoncés en fuite](https://news.google.com/rss/articles/CBMiowFBVV95cUxQMzhDX3JpUVNGV2lRNHFsc3Z2VXo1LXpGdVlqVUVncGN6elNxYXBNX2ZMMDlDWUJYZWFqOHctQUNxbEtQSXZiYXM1bnRZaEduengwalp5azVvNzRocUQ2VGo0NldUNHZ3LUJrQ0FhRHF4OV90Y1VoQ2wtTWNObmsyR1lfZV9GbmlCcjM5Mk16NXpIRkVYNFE5UjRpNWZXUHU4cHUw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
+
+Source: [FrenchBreaches](https://news.google.com/rss/articles/CBMiowFBVV95cUxQMzhDX3JpUVNGV2lRNHFsc3Z2VXo1LXpGdVlqVUVncGN6elNxYXBNX2ZMMDlDWUJYZWFqOHctQUNxbEtQSXZiYXM1bnRZaEduengwalp5azVvNzRocUQ2VGo0NldUNHZ3LUJrQ0FhRHF4OV90Y1VoQ2wtTWNObmsyR1lfZV9GbmlCcjM5Mk16NXpIRkVYNFE5UjRpNWZXUHU4cHUw?oc=5)
+
+---
+
+### [TDAH France: 60,000 PDF documents announced as leaked](https://news.google.com/rss/articles/CBMinAFBVV95cUxNNnl5bDVvclN6a01SNGJFSmZaMXRkRURfMk9JLTZqOEprZjM0OUN6cXBIZzZjYjJEa0Rkd2RxZ3NQdUM2OUkzRExFQWxJZTlZekdrU2FrUEtpUXhCWFNhbWRPUFMzLWVSRm4yb3hhbkx4cUFYb3lyaVJoQnRqZjA2SUhlZ3pYN2JWOGtoZ3dCMEltZkZnckdIb2tNZlQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
+
+Source: [FrenchBreaches](https://news.google.com/rss/articles/CBMinAFBVV95cUxNNnl5bDVvclN6a01SNGJFSmZaMXRkRURfMk9JLTZqOEprZjM0OUN6cXBIZzZjYjJEa0Rkd2RxZ3NQdUM2OUkzRExFQWxJZTlZekdrU2FrUEtpUXhCWFNhbWRPUFMzLWVSRm4yb3hhbkx4cUFYb3lyaVJoQnRqZjA2SUhlZ3pYN2JWOGtoZ3dCMEltZkZnckdIb2tNZlQ?oc=5)
+
+---
+
+### [Carburant E85, la filière française dénonce la "schizophrénie" de l'Etat après 2035 - Auto Moto](https://news.google.com/rss/articles/CBMickFVX3lxTE1HQzVIbXk1QkRtSDNxRDA1enVyaG1JZ3JRVk40M0g3dW5YM1g5OUlrSFVWUVI1bVc2Tk9fVXFMUUJWdFJNWHFiU1NQZ25ZZ2hMWGpPV1BnY1o5aTIxYTVVTDlyZGhTUDJTbURsLTZ5SThxZw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">schizophrénie</span>
+
+<span class="news-basis">Lien: “schizophrénie” → indication prédite «&nbsp;schizophrenia&nbsp;» (L5)</span>
+
+Source: [Auto Moto](https://news.google.com/rss/articles/CBMickFVX3lxTE1HQzVIbXk1QkRtSDNxRDA1enVyaG1JZ3JRVk40M0g3dW5YM1g5OUlrSFVWUVI1bVc2Tk9fVXFMUUJWdFJNWHFiU1NQZ25ZZ2hMWGpPV1BnY1o5aTIxYTVVTDlyZGhTUDJTbURsLTZ5SThxZw?oc=5)
+
+---
 
 ### ["Une schizophrénie de l'État": le carburant E85 permet d'économiser jusqu'à 942 euros par an mais la France voudrait l'écarter après 2035](https://news.google.com/rss/articles/CBMiswJBVV95cUxQQklpY2tSUS1nVU9YNFZGaGJGUmFtUnUxdDhnaGxjYndjTl9GRHJKNlFVX05GcnRyMFZxZWx2Y3dqbkVKdlVlNkE2REg3MlMxV1otLWhYYTFwY2FWUkhpQXNEOVJtT0tpNGhJNkQwU3pQU0V5ZGlsSHZrRUx4dEdWWnlCQ3RVWE96T2ZnWWZoRXlpSUIxTnBxRjlPZ3FwTGhJREIyOEhJWHNwR1JjUnl4MVU1bzhzUmE3Y0tjeHhzVmpid2txa25PSGZuZTNEVFhKSTJiaWpUMjB1NjJoWHlWNmRiSlVBWjJpUko2VXJjaVVLLVh3ZEd5OHBCbEN0Q2U0djJlX1VzRHVwU2VhTFdKX0UxYjFKckxDUVR4bG5UTUJyT2RTSW03RTRNTDVFS2lIZXBz?oc=5)
 
@@ -61,6 +131,16 @@ Source: [BFM](https://news.google.com/rss/articles/CBMiswJBVV95cUxQQklpY2tSUS1nV
 <span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
 
 Source: [Handicap.fr](https://news.google.com/rss/articles/CBMinwFBVV95cUxPMUloeFpxak0wdkR5akluMFJQQWd2X2NyUWcwdnRjdzJoMFVaU3NqU2dBdUV2SXYtbHFRWWpMalphTjdnSlBtTkw4Z2dOUTJFMmJsbVY2MGVyMzRiRmo2aWExeS1US2Q3ZEVYM2k4OFFXa1I5ZnhFT0prMkdhM25wUHU2UU44UGw5dks4UlpHanQwM0RPVDduN1NxLXd1cjA?oc=5)
+
+---
+
+### [TDAH : Tentin® (dexamphétamine), une alternative quand le méthylphénidate ne suffit pas](https://news.google.com/rss/articles/CBMiywFBVV95cUxNVnd1YWotYnFJUHVLOG01NURFVXNCMkRmSHFZZGtBSFRCTGtFVC1CZ1FCQW9hSU1nWFpCT1ZPT1dIU0RVUDNlYVUyaVcwWlFic1haNmlUTV9VVVlzVTh1Y0FiRW94c3lZQ0cwcHNxMmpwN3M3Z0dFMy1UNnBCMnNuWHZXWVI1a1RDOWZSQS1sckloNk5TRHVmNEdVSkxSa291a2N6MzRxSHhVQW5FWnpwc25sc0pCS2xxeDdvb1U2TklIN3ZpbHZjdzJ6Yw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
+
+Source: [Pharma365](https://news.google.com/rss/articles/CBMiywFBVV95cUxNVnd1YWotYnFJUHVLOG01NURFVXNCMkRmSHFZZGtBSFRCTGtFVC1CZ1FCQW9hSU1nWFpCT1ZPT1dIU0RVUDNlYVUyaVcwWlFic1haNmlUTV9VVVlzVTh1Y0FiRW94c3lZQ0cwcHNxMmpwN3M3Z0dFMy1UNnBCMnNuWHZXWVI1a1RDOWZSQS1sckloNk5TRHVmNEdVSkxSa291a2N6MzRxSHhVQW5FWnpwc25sc0pCS2xxeDdvb1U2TklIN3ZpbHZjdzJ6Yw?oc=5)
 
 ---
 

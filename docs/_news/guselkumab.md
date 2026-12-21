@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Guselkumab. 8 indications prédites."
 permalink: /news/guselkumab/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-21
 ---
 
 # Actualités sur Guselkumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Guselkumab ?">
-<strong>Guselkumab</strong> compte actuellement <strong>1 articles d’actualité</strong> et 8 indications prédites.
+<strong>Guselkumab</strong> compte actuellement <strong>3 articles d’actualité</strong> et 8 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Cette page associe les indications prédites par l’IA pour Guselkumab aux dern
 <p><a href="{{ '/drugs/guselkumab/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (1)
+## Actualités associées (3)
+
+### [Vosges. Rétinotest® à Gérardmer : un dépistage gratuit de la rétinopathie diabétique se tiendra le 23 février - Vosges Matin](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZjB4YXNsR291bnU0SnE1VzltWERUek9ISkZHS1puc09GYWdOVERzbHpsSUNjaVc1Sm5ROUJRcGptVjBMMW9YcmdweTdacE9oR3cwTkZCZjFlMXpxQldWcURfM3dMYXdfcVhLLXoyN21scnJEbDZNbmhTZC05ajA2X3N3S2V1cjFyWGNmWTdZYng5djFNQjd1Y3o1TkdtNmxGU1BaM293WjlMQ0xqajJRUjBlOGdhQXVReGs0SUliY0NRQ2FYRUo4N0NtSTBrV2k1OTk3Vnc0LXlqZw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">rétinopathie diabétique</span>
+
+<span class="news-basis">Lien: “rétinopathie diabétique” → indication prédite «&nbsp;diabetic retinopathy&nbsp;» (L5)</span>
+
+Source: [Vosges Matin](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZjB4YXNsR291bnU0SnE1VzltWERUek9ISkZHS1puc09GYWdOVERzbHpsSUNjaVc1Sm5ROUJRcGptVjBMMW9YcmdweTdacE9oR3cwTkZCZjFlMXpxQldWcURfM3dMYXdfcVhLLXoyN21scnJEbDZNbmhTZC05ajA2X3N3S2V1cjFyWGNmWTdZYng5djFNQjd1Y3o1TkdtNmxGU1BaM293WjlMQ0xqajJRUjBlOGdhQXVReGs0SUliY0NRQ2FYRUo4N0NtSTBrV2k1OTk3Vnc0LXlqZw?oc=5)
+
+---
 
 ### [Vosges : le dépistage de la rétinopathie diabétique au plus près des patients en 2027 - Vosges Info](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSzhxc1FObzdLaGdGcU9XcU81SHE5UnpUWFhqWDFMOENTOFJtTGlSajdBdXlCZGdZLVFVMUhVZk1tU1I4c3Vjb09pQVl2OUZZZ3ZrQU9xSjQtVTBTVDM0YnBhc0FESkhGdVJiUk1zc3BOZVJZUUxxeTF6VkFjcW1Eam5VS0IyYk9qTmdsUUhid19fOGJOc0t0MXdNRVlkN0dMVlRORy1BLTlDbldvMlRYcWdDRVZNaV9SVE9WZWl0SnpVeHM?oc=5)
 
@@ -49,6 +59,16 @@ Cette page associe les indications prédites par l’IA pour Guselkumab aux dern
 <span class="news-basis">Lien: “rétinopathie diabétique” → indication prédite «&nbsp;diabetic retinopathy&nbsp;» (L5)</span>
 
 Source: [Vosges Info](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSzhxc1FObzdLaGdGcU9XcU81SHE5UnpUWFhqWDFMOENTOFJtTGlSajdBdXlCZGdZLVFVMUhVZk1tU1I4c3Vjb09pQVl2OUZZZ3ZrQU9xSjQtVTBTVDM0YnBhc0FESkhGdVJiUk1zc3BOZVJZUUxxeTF6VkFjcW1Eam5VS0IyYk9qTmdsUUhid19fOGJOc0t0MXdNRVlkN0dMVlRORy1BLTlDbldvMlRYcWdDRVZNaV9SVE9WZWl0SnpVeHM?oc=5)
+
+---
+
+### [Vosges : le dépistage de la rétinopathie diabétique au plus près des patients en 2027 - Vosges Info](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOEQ3VnhzLU8wU0VhVjZzZ1NDb09IQUZHY0ZBOEczQmpWeEtnTVVhc2RIYlpranlBazVmUGZYNTFWa1dwWFhXYTFWLUZ2aFBpRVpOa1puYm1ncFVLbEtCbXpwTVpNeXBtRTZJMVgzay1vUUdjbzFZSkFtLVlMZDlwVzhxaHRDOW5MRmJzRXNmNk0zczdPVGx2cWpoSlhLbUE2enowbWRScTV5SDBFX2tOZ3JWRmtmTld4WUxuTmxud3cxclFBbDl5Yw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">rétinopathie diabétique</span>
+
+<span class="news-basis">Lien: “rétinopathie diabétique” → indication prédite «&nbsp;diabetic retinopathy&nbsp;» (L5)</span>
+
+Source: [Vosges Info](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOEQ3VnhzLU8wU0VhVjZzZ1NDb09IQUZHY0ZBOEczQmpWeEtnTVVhc2RIYlpranlBazVmUGZYNTFWa1dwWFhXYTFWLUZ2aFBpRVpOa1puYm1ncFVLbEtCbXpwTVpNeXBtRTZJMVgzay1vUUdjbzFZSkFtLVlMZDlwVzhxaHRDOW5MRmJzRXNmNk0zczdPVGx2cWpoSlhLbUE2enowbWRScTV5SDBFX2tOZ3JWRmtmTld4WUxuTmxud3cxclFBbDl5Yw?oc=5)
 
 ---
 

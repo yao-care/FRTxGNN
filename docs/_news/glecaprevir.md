@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Glecaprevir. 10 indications prédites."
 permalink: /news/glecaprevir/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Actualités sur Glecaprevir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Glecaprevir ?">
-<strong>Glecaprevir</strong> compte actuellement <strong>9 articles d’actualité</strong> et 10 indications prédites.
+<strong>Glecaprevir</strong> compte actuellement <strong>10 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Cette page associe les indications prédites par l’IA pour Glecaprevir aux der
 <p><a href="{{ '/drugs/glecaprevir/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (9)
+## Actualités associées (10)
+
+### [Plus d'un million de morts par an : ce médicament rend le virus de l'hépatite B indétectable chez 1 patient sur 5 - Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi8wFBVV95cUxORzhJX1dPUHpnamVqSF95dFdWNkluUVpXQ2xvM01aX0h6a1VrS1NzN2RUalFsVG5qVnRhRU5JM2JKdEdlVHpqN0xRTGlqLUhNMTNSV3NXeEZvQ2N5cUcxSm5ZUFpfQ2lvRHNmWlo4RG1ySUtZVVNzeERYanhsaV9lWl8zZXBJZmpBQjdna1Fzak0yOHpHRzdoWDYySno4VTZpaDBBdkhIRUdNV3A5RElxSmUxdFRZS2tMSHRIN1AtNmZhV2lNaEtxYzJzeWVoWGJtUnJTVW5nS2E5T1lhQ0dja0lmTTVZMXFvWng3MHVOZVptaG8?oc=5)
+
+2026-12-21 <span class="news-indication-tag">hépatite B</span>
+
+<span class="news-basis">Lien: “hépatite B” → indication prédite «&nbsp;Infection par le virus de l'hépatite B (hepatitis B virus infection)&nbsp;» (L5)</span>
+
+Source: [Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi8wFBVV95cUxORzhJX1dPUHpnamVqSF95dFdWNkluUVpXQ2xvM01aX0h6a1VrS1NzN2RUalFsVG5qVnRhRU5JM2JKdEdlVHpqN0xRTGlqLUhNMTNSV3NXeEZvQ2N5cUcxSm5ZUFpfQ2lvRHNmWlo4RG1ySUtZVVNzeERYanhsaV9lWl8zZXBJZmpBQjdna1Fzak0yOHpHRzdoWDYySno4VTZpaDBBdkhIRUdNV3A5RElxSmUxdFRZS2tMSHRIN1AtNmZhV2lNaEtxYzJzeWVoWGJtUnJTVW5nS2E5T1lhQ0dja0lmTTVZMXFvWng3MHVOZVptaG8?oc=5)
+
+---
 
 ### [De nombreuses personnes ont besoin d'une transplantation hépatique car elles sous-estiment les risques liés à l'hépatite B.](https://news.google.com/rss/articles/CBMihAFBVV95cUxOeUtHUUtJaXZyZnRkTjU5RjRSR2hTaENhaFQwRmdJTERXOU8zb01BdDNKUEYzSnl4ZEdua1dGS3VtY0J5b3d3M09taHlUQmdKaTdpNndhTXNEUXNtRnVLcENHZGxaUERZNV9ILUR5ZVBxMmJLeE5jdDkxWlhDVkxNd2ZSNmY?oc=5)
 

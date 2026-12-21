@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur cardiomyopathie (cardiomyopathy)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur cardiomyopathie (cardiomyopathy). 5 articles, 1 médicaments associés."
+description: "Actualités santé sur cardiomyopathie (cardiomyopathy). 6 articles, 1 médicaments associés."
 permalink: /news/cardiomyopathy/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-21
 ---
 
 # Actualités sur cardiomyopathie (cardiomyopathy)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent cardiomyopathie (cardiomyopathy) ?">
-<strong>cardiomyopathie (cardiomyopathy)</strong> compte actuellement <strong>5 articles d’actualité</strong> et 1 médicaments associés.
+<strong>cardiomyopathie (cardiomyopathy)</strong> compte actuellement <strong>6 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;cardiomyopath
 </ul>
 </div>
 
-## Actualités associées (5)
+## Actualités associées (6)
 
 ### [Aidons Pasha à se rétablir de sa cardiomyopathie hypertrophique !](https://news.google.com/rss/articles/CBMiowFBVV95cUxNaGc5UUpUcFVYOVBFLW5hbDFGMTZ2c1ZxREwtOUVwOGZRWjRHRkJxblhPcjU4YkctQXBQWU1FV3QtTzk5WUwwdF9LTVNNX2g1RDlXeWtxQVNNd1o0cms4bVFVSEFvWE9jUTZfRGJHWjZaUnFrVFprT1hRa0w5UXpQZ05vU3RpRS1RelRjZkczS2NEQndOYWJoZzhITEVmU1lpaGRV?oc=5)
 
 2026-12-17
 
 Source: [CotizUp](https://news.google.com/rss/articles/CBMiowFBVV95cUxNaGc5UUpUcFVYOVBFLW5hbDFGMTZ2c1ZxREwtOUVwOGZRWjRHRkJxblhPcjU4YkctQXBQWU1FV3QtTzk5WUwwdF9LTVNNX2g1RDlXeWtxQVNNd1o0cms4bVFVSEFvWE9jUTZfRGJHWjZaUnFrVFprT1hRa0w5UXpQZ05vU3RpRS1RelRjZkczS2NEQndOYWJoZzhITEVmU1lpaGRV?oc=5)
+
+---
+
+### [HAYA Therapeutics achève la partie 1 de l'essai de phase 1 de HTX-001 avec un profil d'innocuité favorable et administre une première dose à un patient atteint de cardiomyopathie hypertrophique non obstructive (nHCM) - Yahoo Finance France](https://news.google.com/rss/articles/CBMimAFBVV95cUxPUlFqcjZNd1J4WXF6RzI4Sk41SDVDSUQtWkp1TEtqRmgyUXVtSWR0RFpKSXdscWlfVWRGdlZuNzdNblJHYk9ZQ3BrYjN6WGI3ZDZUZURTcURFQTNQQUpwbkVNcm1FYmF6WkE3LXZzSU1oYl9kVS01aU9mczlhOWRHd2lvTWJ1MHNpaHNrOHBHdXM3d1lrSENqeg?oc=5)
+
+2026-12-16
+
+Source: [Yahoo Finance France](https://news.google.com/rss/articles/CBMimAFBVV95cUxPUlFqcjZNd1J4WXF6RzI4Sk41SDVDSUQtWkp1TEtqRmgyUXVtSWR0RFpKSXdscWlfVWRGdlZuNzdNblJHYk9ZQ3BrYjN6WGI3ZDZUZURTcURFQTNQQUpwbkVNcm1FYmF6WkE3LXZzSU1oYl9kVS01aU9mczlhOWRHd2lvTWJ1MHNpaHNrOHBHdXM3d1lrSENqeg?oc=5)
 
 ---
 

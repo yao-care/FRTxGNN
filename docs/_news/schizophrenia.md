@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur schizophrénie (schizophrenia)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur schizophrénie (schizophrenia). 8 articles, 4 médicaments associés."
+description: "Actualités santé sur schizophrénie (schizophrenia). 10 articles, 4 médicaments associés."
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-21
 ---
 
 # Actualités sur schizophrénie (schizophrenia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent schizophrénie (schizophrenia) ?">
-<strong>schizophrénie (schizophrenia)</strong> compte actuellement <strong>8 articles d’actualité</strong> et 4 médicaments associés.
+<strong>schizophrénie (schizophrenia)</strong> compte actuellement <strong>10 articles d’actualité</strong> et 4 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,23 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;schizophréni
 </ul>
 </div>
 
-## Actualités associées (8)
+## Actualités associées (10)
+
+### [Houssem Saâd: L’Etat tunisien est dans la schizophrénie - Mosaique FM](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5YcW9fRGxXbkt6MzB4SVdWcjBqUGZ1dm5mY2hWX1VtMER0UFlRV1dobk12eWVybkp6TGRLOHR5Nm1aSENPY1loNGRZMGtwb002a2RsS0V3YjRKaXZyaXJCcjl3VQ?oc=5)
+
+2026-12-19
+
+Source: [Mosaique FM](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5YcW9fRGxXbkt6MzB4SVdWcjBqUGZ1dm5mY2hWX1VtMER0UFlRV1dobk12eWVybkp6TGRLOHR5Nm1aSENPY1loNGRZMGtwb002a2RsS0V3YjRKaXZyaXJCcjl3VQ?oc=5)
+
+---
+
+### [Carburant E85, la filière française dénonce la "schizophrénie" de l'Etat après 2035 - Auto Moto](https://news.google.com/rss/articles/CBMickFVX3lxTE1HQzVIbXk1QkRtSDNxRDA1enVyaG1JZ3JRVk40M0g3dW5YM1g5OUlrSFVWUVI1bVc2Tk9fVXFMUUJWdFJNWHFiU1NQZ25ZZ2hMWGpPV1BnY1o5aTIxYTVVTDlyZGhTUDJTbURsLTZ5SThxZw?oc=5)
+
+2026-12-18
+
+Source: [Auto Moto](https://news.google.com/rss/articles/CBMickFVX3lxTE1HQzVIbXk1QkRtSDNxRDA1enVyaG1JZ3JRVk40M0g3dW5YM1g5OUlrSFVWUVI1bVc2Tk9fVXFMUUJWdFJNWHFiU1NQZ25ZZ2hMWGpPV1BnY1o5aTIxYTVVTDlyZGhTUDJTbURsLTZ5SThxZw?oc=5)
+
+---
 
 ### ["Une schizophrénie de l'État": le carburant E85 permet d'économiser jusqu'à 942 euros par an mais la France voudrait l'écarter après 2035](https://news.google.com/rss/articles/CBMiswJBVV95cUxQQklpY2tSUS1nVU9YNFZGaGJGUmFtUnUxdDhnaGxjYndjTl9GRHJKNlFVX05GcnRyMFZxZWx2Y3dqbkVKdlVlNkE2REg3MlMxV1otLWhYYTFwY2FWUkhpQXNEOVJtT0tpNGhJNkQwU3pQU0V5ZGlsSHZrRUx4dEdWWnlCQ3RVWE96T2ZnWWZoRXlpSUIxTnBxRjlPZ3FwTGhJREIyOEhJWHNwR1JjUnl4MVU1bzhzUmE3Y0tjeHhzVmpid2txa25PSGZuZTNEVFhKSTJiaWpUMjB1NjJoWHlWNmRiSlVBWjJpUko2VXJjaVVLLVh3ZEd5OHBCbEN0Q2U0djJlX1VzRHVwU2VhTFdKX0UxYjFKckxDUVR4bG5UTUJyT2RTSW03RTRNTDVFS2lIZXBz?oc=5)
 

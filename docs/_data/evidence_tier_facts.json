@@ -1473,9 +1473,9 @@
   "by_level": {
    "L5": 670
   },
-  "with_current": 656,
+  "with_current": 646,
   "none_current": 5,
-  "without_data": 122,
+  "without_data": 125,
   "with_reviews": 651,
   "rows": [
    {
@@ -2370,72 +2370,6 @@
     "x": 0
    },
    {
-    "t": "L-Alanine",
-    "u": "/drugs/l-alanine/",
-    "l": "L5",
-    "i": "Gastroparésie",
-    "lt": 0,
-    "lv": 19,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
-    "t": "L-Arginine",
-    "u": "/drugs/l-arginine/",
-    "l": "L5",
-    "i": "gastroparésie",
-    "lt": 0,
-    "lv": 19,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
-    "x": null
-   },
-   {
-    "t": "L-Histidine",
-    "u": "/drugs/l-histidine/",
-    "l": "L5",
-    "i": "Gastroparésie",
-    "lt": 0,
-    "lv": 19,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
-    "t": "L-Isoleucine",
-    "u": "/drugs/l-isoleucine/",
-    "l": "L5",
-    "i": "Gastroparésie",
-    "lt": 0,
-    "lv": 19,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
-    "t": "L-Tyrosine",
-    "u": "/drugs/l-tyrosine/",
-    "l": "L5",
-    "i": "Syndrome de la queue de cheval",
-    "lt": 0,
-    "lv": 19,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
-    "t": "L-Valine",
-    "u": "/drugs/l-valine/",
-    "l": "L5",
-    "i": "Cholangite sclérosante",
-    "lt": 0,
-    "lv": 19,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
     "t": "Lamotrigine",
     "u": "/drugs/lamotrigine/",
     "l": "L5",
@@ -2533,17 +2467,6 @@
     "r": 3,
     "rs": "prémisse « 19 AMM valides » retirée",
     "x": 0
-   },
-   {
-    "t": "Sodium",
-    "u": "/drugs/sodium/",
-    "l": "L5",
-    "i": "Déficit congénital en prothrombine",
-    "lt": 0,
-    "lv": 19,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Threonine",
@@ -4944,17 +4867,6 @@
     "x": 0
    },
    {
-    "t": "Ammonium",
-    "u": "/drugs/ammonium/",
-    "l": "L5",
-    "i": "Maladie de la cavité nasale",
-    "lt": 4,
-    "lv": 4,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
     "t": "Ammonium Chloride",
     "u": "/drugs/ammonium-chloride/",
     "l": "L5",
@@ -6374,17 +6286,6 @@
     "x": 0
    },
    {
-    "t": "Docusate De Sodium",
-    "u": "/drugs/docusate-de-sodium/",
-    "l": "L5",
-    "i": "Syndrome de Plummer-Vinson",
-    "lt": 2,
-    "lv": 2,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
     "t": "Doravirine",
     "u": "/drugs/doravirine/",
     "l": "L5",
@@ -6889,17 +6790,6 @@
     "r": 2,
     "rs": "« 2 AMM valides sur 2 » → renvoi au tableau",
     "x": 0
-   },
-   {
-    "t": "Prucalopride Succinate",
-    "u": "/drugs/prucalopride-succinate/",
-    "l": "L5",
-    "i": "hypoalphalipoprotéinémie",
-    "lt": 2,
-    "lv": 2,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
-    "x": null
    },
    {
     "t": "Pyrazinamide",
@@ -8706,6 +8596,17 @@
     "x": 0
    },
    {
+    "t": "Ammonium",
+    "u": "/drugs/ammonium/",
+    "l": "L5",
+    "i": "Maladie de la cavité nasale",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Ataluren",
     "u": "/drugs/ataluren/",
     "l": "L5",
@@ -8750,6 +8651,17 @@
     "x": 0
    },
    {
+    "t": "Docusate De Sodium",
+    "u": "/drugs/docusate-de-sodium/",
+    "l": "L5",
+    "i": "Syndrome de Plummer-Vinson",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Estramustine",
     "u": "/drugs/estramustine/",
     "l": "L5",
@@ -8783,6 +8695,72 @@
     "x": 0
    },
    {
+    "t": "L-Alanine",
+    "u": "/drugs/l-alanine/",
+    "l": "L5",
+    "i": "Gastroparésie",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
+    "t": "L-Arginine",
+    "u": "/drugs/l-arginine/",
+    "l": "L5",
+    "i": "gastroparésie",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "x": null
+   },
+   {
+    "t": "L-Histidine",
+    "u": "/drugs/l-histidine/",
+    "l": "L5",
+    "i": "Gastroparésie",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
+    "t": "L-Isoleucine",
+    "u": "/drugs/l-isoleucine/",
+    "l": "L5",
+    "i": "Gastroparésie",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
+    "t": "L-Tyrosine",
+    "u": "/drugs/l-tyrosine/",
+    "l": "L5",
+    "i": "Syndrome de la queue de cheval",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
+    "t": "L-Valine",
+    "u": "/drugs/l-valine/",
+    "l": "L5",
+    "i": "Cholangite sclérosante",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Nordazepam",
     "u": "/drugs/nordazepam/",
     "l": "L5",
@@ -8814,6 +8792,28 @@
     "r": 3,
     "rs": "Supprimé : « 'autorisation française est annulée, et l »",
     "x": 0
+   },
+   {
+    "t": "Prucalopride Succinate",
+    "u": "/drugs/prucalopride-succinate/",
+    "l": "L5",
+    "i": "hypoalphalipoprotéinémie",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
+    "x": null
+   },
+   {
+    "t": "Sodium",
+    "u": "/drugs/sodium/",
+    "l": "L5",
+    "i": "Déficit congénital en prothrombine",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Talc",

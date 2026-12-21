@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Oxazepam. 1 indications prédites."
 permalink: /news/oxazepam/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Actualités sur Oxazepam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Oxazepam ?">
-<strong>Oxazepam</strong> compte actuellement <strong>10 articles d’actualité</strong> et 1 indications prédites.
+<strong>Oxazepam</strong> compte actuellement <strong>11 articles d’actualité</strong> et 1 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Cette page associe les indications prédites par l’IA pour Oxazepam aux derni�
 <p><a href="{{ '/drugs/oxazepam/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (10)
+## Actualités associées (11)
+
+### [Dépression, anxiété : le safran pourrait atténuer les symptômes et améliorer l’humeur](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSFFZVVBQbGI0dy1nZUdFWUlwOHh2bEpwTUhmRzhoN2ZrazNoZUVsZ3htaTdrU050MHBlOWhtN0RwZEtQYWwyOVlGVEVNLUJWUTJfcmFlQ1ZNTzFuWTBnNU5YclZhSGx0cTY3aWFSbjY4WFZXMW1wdmo3eUdORDF2MUpyei1xTDBzRXpOSmpFMXN2bldPQlZSY3RuT2FFMFFaRjlTcVRsUDZuOFcxR19xV3Jia0JWLUlfOXhuX0hhckxENTFTcEZoS2FjUnUyWUdHY2JYTVBpTWZtVWxfeFlmVw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">anxiété</span>
+
+<span class="news-basis">Lien: “anxiété” → indication d'origine</span>
+
+Source: [Doctissimo](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSFFZVVBQbGI0dy1nZUdFWUlwOHh2bEpwTUhmRzhoN2ZrazNoZUVsZ3htaTdrU050MHBlOWhtN0RwZEtQYWwyOVlGVEVNLUJWUTJfcmFlQ1ZNTzFuWTBnNU5YclZhSGx0cTY3aWFSbjY4WFZXMW1wdmo3eUdORDF2MUpyei1xTDBzRXpOSmpFMXN2bldPQlZSY3RuT2FFMFFaRjlTcVRsUDZuOFcxR19xV3Jia0JWLUlfOXhuX0hhckxENTFTcEZoS2FjUnUyWUdHY2JYTVBpTWZtVWxfeFlmVw?oc=5)
+
+---
 
 ### [Toucher l’herbe pendant 5 minutes pourrait réduire l’anxiété et faire baisser la tension](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNm9zcmpyeUJXRlllMWhZWkhYNS1aWm0xZHR2bmJZSkFRWE5NTW9OQldpZDNxemNRdVAwSTdUdGtySFhkT080TGRMcG9aR09fRXZkdDZTQ3hkZFRLdWJYRGhnNGF4Tjc1emdFV3BqZHFyZHJiWHhPUHNmcFpHNEs3TnZXUWltMl9UaFVneUxLWVFlSVVDZTg4cVlMV1dnVDBqM3ZLSlNDXzZ3bkJNU3otaTlmeVFfdE1fVWRqNVh0amprRzJBN0dzRkNCYjdNb095cXd1UHFFV3lKNUR3dDByY1EwcGxPZUk?oc=5)
 

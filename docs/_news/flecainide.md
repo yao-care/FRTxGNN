@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Flecainide. 9 indications prédites."
 permalink: /news/flecainide/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Actualités sur Flecainide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Flecainide ?">
-<strong>Flecainide</strong> compte actuellement <strong>8 articles d’actualité</strong> et 9 indications prédites.
+<strong>Flecainide</strong> compte actuellement <strong>9 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Cette page associe les indications prédites par l’IA pour Flecainide aux dern
 <p><a href="{{ '/drugs/flecainide/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (8)
+## Actualités associées (9)
+
+### [Les stroke mimics, une pathologie à ne pas confondre avec les AVC - Docteur Imago](https://news.google.com/rss/articles/CBMiqwFBVV95cUxObDIza1RhMzRpV2xMVG9MajZ0MnJVSUZOWGZwVGdaUE1uRjIyS1ZTUFBZOXJjLWFqWDBhTmFHWWVWUUFIRXI2NE1qRldFbEpBMFJGRU9JdnlZeEw3QWZ0ZTEwcjJOZjlfdENjMVVDamZUU1UwY29WWDZWX0liTUl1ZFQ3VkV3LUp1LUVwUkVGUmp5cHRfcVg3SmpYX3hDZFZobUpZbDlmU0ZUdWs?oc=5)
+
+2026-12-17 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Lien: “stroke” → indication prédite «&nbsp;Accident vasculaire cérébral (stroke disorder)&nbsp;» (L2)</span>
+
+Source: [Docteur Imago](https://news.google.com/rss/articles/CBMiqwFBVV95cUxObDIza1RhMzRpV2xMVG9MajZ0MnJVSUZOWGZwVGdaUE1uRjIyS1ZTUFBZOXJjLWFqWDBhTmFHWWVWUUFIRXI2NE1qRldFbEpBMFJGRU9JdnlZeEw3QWZ0ZTEwcjJOZjlfdENjMVVDamZUU1UwY29WWDZWX0liTUl1ZFQ3VkV3LUp1LUVwUkVGUmp5cHRfcVg3SmpYX3hDZFZobUpZbDlmU0ZUdWs?oc=5)
+
+---
 
 ### [Comment se baigner en toute sécurité, limiter le risque d'accident vasculaire cérébral en hiver](https://news.google.com/rss/articles/CBMingFBVV95cUxNbndEOWdRb0EwYlBRVzkzazQtMUxKeHdfM2hFcFhkMjhnNjMzR043ampnS0FEU1JKeFNuYndPUkpoVHhPU0FPeDFaa0tVSjZ1d2xpMHIxZURqaWpmQzBBdDlBeHNYb3ItNy1yN3NVOHVVVGVBYXlYWHpsbkVmc3hfS0dHQ2VTVlczaXlrVUlveG9lNVM5ZFFFVFA2aDJOQQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Chlorobutanol. 9 indications prédites."
 permalink: /news/chlorobutanol/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Actualités sur Chlorobutanol
@@ -43,6 +43,26 @@ Cette page associe les indications prédites par l’IA pour Chlorobutanol aux d
 
 ## Actualités associées (50)
 
+### [Votre enfant a un TDAH ? Voici comment l’aider à gérer l’effervescence de Noël - Yahoo Life France](https://news.google.com/rss/articles/CBMid0FVX3lxTE9JQTdOSnh1ZWxxQjRRdzlNanp6b3Y3ZEhEdDNxR3JSaGpGWHlFVGNSMGY3eUVIeV8zSHpSVE51RzNVdEsycHFKX3M2Vl9BXzNobTBieC15RUxJcGVGLW14MHdPcTdYLWx3QlBZeEJGRGh0VG9LUnhR?oc=5)
+
+2026-12-20 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
+
+Source: [Yahoo Life France](https://news.google.com/rss/articles/CBMid0FVX3lxTE9JQTdOSnh1ZWxxQjRRdzlNanp6b3Y3ZEhEdDNxR3JSaGpGWHlFVGNSMGY3eUVIeV8zSHpSVE51RzNVdEsycHFKX3M2Vl9BXzNobTBieC15RUxJcGVGLW14MHdPcTdYLWx3QlBZeEJGRGh0VG9LUnhR?oc=5)
+
+---
+
+### [TDAH France : plus de 100 000 enregistrements et des milliers de reçus fiscaux en fuite](https://news.google.com/rss/articles/CBMitgFBVV95cUxQcWVmMTNTakpCUEtua1daMXZ2LWd3UzQzVXdqN3RyTlRRX3NySFhIdFhyT1Q3VS1lRUwzcVNTYTN1YUp1dUpoQWV6QTBicnJFSTBjemprc0FRaUtBWFc4VHUtYVBtUU0xRGgzb3E1TldJdTFhc0FLTk54QlJISVp3YkUxWlNhQTJKTTNkODdzMXN6djZ4cGNwMmJvRkhXRDBfcGZpMi1zYzBVM1RYb2pHWjJ6N1EyZw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
+
+Source: [Cyberattaque.org](https://news.google.com/rss/articles/CBMitgFBVV95cUxQcWVmMTNTakpCUEtua1daMXZ2LWd3UzQzVXdqN3RyTlRRX3NySFhIdFhyT1Q3VS1lRUwzcVNTYTN1YUp1dUpoQWV6QTBicnJFSTBjemprc0FRaUtBWFc4VHUtYVBtUU0xRGgzb3E1TldJdTFhc0FLTk54QlJISVp3YkUxWlNhQTJKTTNkODdzMXN6djZ4cGNwMmJvRkhXRDBfcGZpMi1zYzBVM1RYb2pHWjJ6N1EyZw?oc=5)
+
+---
+
 ### [Actualité | Risques radiologiques des enfants dans les mines : l’alerte de Félix Tshisekedi face à l’impuissance des projets sur le terrain](https://news.google.com/rss/articles/CBMijwJBVV95cUxPT2Q3R1lzM0lwaV95VTlYTk9SU2JVZGZzS2ZHQnNtQjZlV2NGZTdtbWxZZEZZNVpJQTVYZEhkaEk3UGNDWGFadm9Sc3dGVnV4T2JvV2F3RV93MXdUd2p1TTQzclRWMl9JTXd5dzl0RGFickttMkJiOWFsYmFZTFpaUmllb1B6bk1TM29mUUlGdmpkT3RERi1Vdk94RWd4MVdCSFVNX096R0k4eGxRU2xPTElKRU1LYUhEeUZhWWotN0ZTX2phRmtBb3JzdVloeDZuN2hCQi14NVV1eVJZamQ0WUx2OTZ3VjVtLXFDZ1pudGhHOUNFcm04alRCMjZFX3dTTFp2WTc2bndCODRJU21R?oc=5)
 
 2026-12-19 <span class="news-indication-tag">impuissance</span>
@@ -70,6 +90,36 @@ Source: [Frontières](https://news.google.com/rss/articles/CBMimAFBVV95cUxQeTdVQ
 <span class="news-basis">Lien: “impuissance” → indication prédite «&nbsp;Dysfonction érectile (erectile dysfunction (disease))&nbsp;» (L5)</span>
 
 Source: [Le Devoir](https://news.google.com/rss/articles/CBMiqAFBVV95cUxObE5OYXFVQ2dkdmdnejhxRG1aSWFoeU41azFqT2RNODVlSmhySVVOUVJSVFkwMzBPQ2dHOVRVajhEdTExYzVqTmhLalctbFBpQ05LOTJRTWpIUW5JSk1UZVhPdDFaeTJaUWd2ZGJNTk92bkFFX1doWWktdGZ6Y1JwOW1IUzlZZzdmeGN0dzVpWEJqUDJaX2JhaGphWnNxNHZHY2gzUFhIQ2g?oc=5)
+
+---
+
+### [TDAH France : fuite de données revendiquée portant sur 55 782 lignes - Fuites Infos](https://news.google.com/rss/articles/CBMiY0FVX3lxTE50cEk5MkF3ZURNaU0xd3RSUFhzcHc2Z3lEMmRLX2lqQ3d0b093MkVVTVpxRGVHNDV4aC1yODVMNmx2ZVlianFwLXJibHZXSkxsUC1BeEFqM0dPTFl3VlZJUGpzSQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
+
+Source: [Fuites Infos](https://news.google.com/rss/articles/CBMiY0FVX3lxTE50cEk5MkF3ZURNaU0xd3RSUFhzcHc2Z3lEMmRLX2lqQ3d0b093MkVVTVpxRGVHNDV4aC1yODVMNmx2ZVlianFwLXJibHZXSkxsUC1BeEFqM0dPTFl3VlZJUGpzSQ?oc=5)
+
+---
+
+### [TDAH France : 60 000 documents PDF annoncés en fuite](https://news.google.com/rss/articles/CBMiowFBVV95cUxQMzhDX3JpUVNGV2lRNHFsc3Z2VXo1LXpGdVlqVUVncGN6elNxYXBNX2ZMMDlDWUJYZWFqOHctQUNxbEtQSXZiYXM1bnRZaEduengwalp5azVvNzRocUQ2VGo0NldUNHZ3LUJrQ0FhRHF4OV90Y1VoQ2wtTWNObmsyR1lfZV9GbmlCcjM5Mk16NXpIRkVYNFE5UjRpNWZXUHU4cHUw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
+
+Source: [FrenchBreaches](https://news.google.com/rss/articles/CBMiowFBVV95cUxQMzhDX3JpUVNGV2lRNHFsc3Z2VXo1LXpGdVlqVUVncGN6elNxYXBNX2ZMMDlDWUJYZWFqOHctQUNxbEtQSXZiYXM1bnRZaEduengwalp5azVvNzRocUQ2VGo0NldUNHZ3LUJrQ0FhRHF4OV90Y1VoQ2wtTWNObmsyR1lfZV9GbmlCcjM5Mk16NXpIRkVYNFE5UjRpNWZXUHU4cHUw?oc=5)
+
+---
+
+### [TDAH France: 60,000 PDF documents announced as leaked](https://news.google.com/rss/articles/CBMinAFBVV95cUxNNnl5bDVvclN6a01SNGJFSmZaMXRkRURfMk9JLTZqOEprZjM0OUN6cXBIZzZjYjJEa0Rkd2RxZ3NQdUM2OUkzRExFQWxJZTlZekdrU2FrUEtpUXhCWFNhbWRPUFMzLWVSRm4yb3hhbkx4cUFYb3lyaVJoQnRqZjA2SUhlZ3pYN2JWOGtoZ3dCMEltZkZnckdIb2tNZlQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
+
+Source: [FrenchBreaches](https://news.google.com/rss/articles/CBMinAFBVV95cUxNNnl5bDVvclN6a01SNGJFSmZaMXRkRURfMk9JLTZqOEprZjM0OUN6cXBIZzZjYjJEa0Rkd2RxZ3NQdUM2OUkzRExFQWxJZTlZekdrU2FrUEtpUXhCWFNhbWRPUFMzLWVSRm4yb3hhbkx4cUFYb3lyaVJoQnRqZjA2SUhlZ3pYN2JWOGtoZ3dCMEltZkZnckdIb2tNZlQ?oc=5)
 
 ---
 
@@ -130,6 +180,16 @@ Source: [GQ France](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNN1c2YXJ
 <span class="news-basis">Lien: “Dysfonction érectile” → indication prédite «&nbsp;Dysfonction érectile (erectile dysfunction (disease))&nbsp;» (L5)</span>
 
 Source: [Noovo Info](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPOUtJdDlBTFRsempKRmFPSG1XUEdENXNoR1FSOGxZQ1RtRkpqX01wVnl0UVFXd1c2NXVpNWxoWkdSQkNudmJfa3gxc2tGdjFETTl1QUxSZUZfZVd1NmxMU1k2QUFWT0pLaE9QMWhsMUlVbGtndHhDamZTQ0ZDVmR2SzVwSXlwQ0llckFhb2gtU2pPOVZVXzZ6Z2tiTWVodGdjd1BuaS0xeHNIQjl5d0hoZ0FHUkdmMmNzbGZZQXo2YTFJc3B2djdYS0lYWUR2YmQ3c014dUJLLWxlVFJyYVlHclVDaXI4SHA3VWRCeExvaFg5R09rbVFDSWJ6RQ?oc=5)
+
+---
+
+### [TDAH : Tentin® (dexamphétamine), une alternative quand le méthylphénidate ne suffit pas](https://news.google.com/rss/articles/CBMiywFBVV95cUxNVnd1YWotYnFJUHVLOG01NURFVXNCMkRmSHFZZGtBSFRCTGtFVC1CZ1FCQW9hSU1nWFpCT1ZPT1dIU0RVUDNlYVUyaVcwWlFic1haNmlUTV9VVVlzVTh1Y0FiRW94c3lZQ0cwcHNxMmpwN3M3Z0dFMy1UNnBCMnNuWHZXWVI1a1RDOWZSQS1sckloNk5TRHVmNEdVSkxSa291a2N6MzRxSHhVQW5FWnpwc25sc0pCS2xxeDdvb1U2TklIN3ZpbHZjdzJ6Yw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
+
+Source: [Pharma365](https://news.google.com/rss/articles/CBMiywFBVV95cUxNVnd1YWotYnFJUHVLOG01NURFVXNCMkRmSHFZZGtBSFRCTGtFVC1CZ1FCQW9hSU1nWFpCT1ZPT1dIU0RVUDNlYVUyaVcwWlFic1haNmlUTV9VVVlzVTh1Y0FiRW94c3lZQ0cwcHNxMmpwN3M3Z0dFMy1UNnBCMnNuWHZXWVI1a1RDOWZSQS1sckloNk5TRHVmNEdVSkxSa291a2N6MzRxSHhVQW5FWnpwc25sc0pCS2xxeDdvb1U2TklIN3ZpbHZjdzJ6Yw?oc=5)
 
 ---
 
@@ -480,66 +540,6 @@ Source: [Whatsupdoc](https://news.google.com/rss/articles/CBMixwFBVV95cUxQNFZIMV
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [Zonebourse Suisse](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQdjhTWVR5TG9MMVFHMnN1NG9OSE9INU9oeDVwcUU5dVZXRHdmOEhPTHZkUXRNQ01rUWViUFVfaFB1eWZ2ejBsVHdSSFhsQ3dxVFJGMHJIc2JPZEp6OU1OYkxTMTF4M3dyQUFBV0Z6aWpUeFQ2TDdOR1g4UkhGaTJMcHNzZm9ycFBHUWJHbVIzM0h3U2o3dV90cXpURGZRMFZ5Wm1IU2gteV90SW1LNWdzUGt0clJ3Q3lkeEF0dGxrUmpOUWpTb1hYd0N4cWFyVURQdWFadldXR2ZNcW0zbGlBbFRRNW0zU0ZMNFJYUTRPam5qQQ?oc=5)
-
----
-
-### [Avec sa toxine botulique, Ipsen démontre l'efficacité de son traitement contre les migraines - Les Echos](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPQkoyNkd4Z0k5RlNHX0NWSDJ5c0txRndxS3NqTEJ5dlBfNzJ0bm5xS00wQ2JsbTBqeVFwNlhEZ1dRcTV3bVFKWTdfc3pEa0pzQUJpaHYtSjI0czB0VHliYUkwMzVkQkx3c1FOOFg4UV80TE9wQXJxVVBFS3M3S29SODdFXzdvOHBzYjI0Z1liVVVSTjJOam5GbkhCdHlhVXdYOXJwR2xBRkJZM2tkMHR1YklVNWJOOEVSV3p0ZHJXSHVucXc1NXk5NVc0bVcyaF9tV1QxMFlLNUtqR0FndC1uaUxpUERKOHNJRnpZcURB?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraines</span>
-
-<span class="news-basis">Lien: “migraines” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Les Echos](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPQkoyNkd4Z0k5RlNHX0NWSDJ5c0txRndxS3NqTEJ5dlBfNzJ0bm5xS00wQ2JsbTBqeVFwNlhEZ1dRcTV3bVFKWTdfc3pEa0pzQUJpaHYtSjI0czB0VHliYUkwMzVkQkx3c1FOOFg4UV80TE9wQXJxVVBFS3M3S29SODdFXzdvOHBzYjI0Z1liVVVSTjJOam5GbkhCdHlhVXdYOXJwR2xBRkJZM2tkMHR1YklVNWJOOEVSV3p0ZHJXSHVucXc1NXk5NVc0bVcyaF9tV1QxMFlLNUtqR0FndC1uaUxpUERKOHNJRnpZcURB?oc=5)
-
----
-
-### [Ipsen : Dysport réussit sa phase III dans la migraine chronique, résultat partiel en épisodique - Idéal Investisseur](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcG13UGh4T2VJbWlXdnc2RHo2Tno1MnY4dy16cG1rclk0TDU2YWtZdWtpVU1qZUpuZnN4WWI5S1g3dmNDVVlnaURTYkNFeXhFeXlPM1FEQ3g1Rm5uejFsQTBXcnRLd2hEcVhNVnRPNUpVaWc3OEpnbDdMdkZrb2t1aXFSU21LemFKUEktcl96aVNKOFF5VEplbU42YlQ1aF82bnlnQ2RaQVMyNG93LWJLRTZpWnFNS3UzUU1ZS2c2Nl9qbkN4Xzk5Wm5uWXZlTlRVczJpRHB4RGE3TnZZZjRWTw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Idéal Investisseur](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcG13UGh4T2VJbWlXdnc2RHo2Tno1MnY4dy16cG1rclk0TDU2YWtZdWtpVU1qZUpuZnN4WWI5S1g3dmNDVVlnaURTYkNFeXhFeXlPM1FEQ3g1Rm5uejFsQTBXcnRLd2hEcVhNVnRPNUpVaWc3OEpnbDdMdkZrb2t1aXFSU21LemFKUEktcl96aVNKOFF5VEplbU42YlQ1aF82bnlnQ2RaQVMyNG93LWJLRTZpWnFNS3UzUU1ZS2c2Nl9qbkN4Xzk5Wm5uWXZlTlRVczJpRHB4RGE3TnZZZjRWTw?oc=5)
-
----
-
-### [Ipsen: résultats positifs pour le Dysport dans la prévention de la migraine - ABC Bourse](https://news.google.com/rss/articles/CBMitgFBVV95cUxQa2hKdFNDcDNoaWtKcWhZeGwxMTRIWFc2NEl0WVR6NjVrdHNyV05BOVJ0bUZDUkZZOHl0V1pHQVFIeUhuU3FlaGtjQTI3ek1ZNzRqZkUtSGFQYU5mbFVvekJmUVZWYXU2Mm4wWHBpcWxQSHZRa1MxVDZnY3hiWjRVYlEyTU0xQ3JTeHI5VnVXQjctYXhmNnZLZU1vNlEtUjg0dkpXUldnQmNaSmNETGM2ZTlsV0dmZw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [ABC Bourse](https://news.google.com/rss/articles/CBMitgFBVV95cUxQa2hKdFNDcDNoaWtKcWhZeGwxMTRIWFc2NEl0WVR6NjVrdHNyV05BOVJ0bUZDUkZZOHl0V1pHQVFIeUhuU3FlaGtjQTI3ek1ZNzRqZkUtSGFQYU5mbFVvekJmUVZWYXU2Mm4wWHBpcWxQSHZRa1MxVDZnY3hiWjRVYlEyTU0xQ3JTeHI5VnVXQjctYXhmNnZLZU1vNlEtUjg0dkpXUldnQmNaSmNETGM2ZTlsV0dmZw?oc=5)
-
----
-
-### [Des données d'efficacité positives pour Ipsen dans la migraine - Zonebourse Suisse](https://news.google.com/rss/articles/CBMivwFBVV95cUxQa3M4QlJkQm5pUHFxVHhWUWR1LW5vLWhhUkhZTUNxZUNIakQ0Q1FFOTktREFmNWYtVXM4cDgzQjg4Qy1BUDZfUE9TRDBsbVhUdkF5WHhUQnpHanBkV21Xbkh2NDY2MVp5Snk2cHJ6TkY2Y3AzWk9rM2c4a1dPTV9rVndEQUNjb0FoVE5EUEdCZXNYbEx1eUFjVG0ySnpqSWxpSWdWQ2hLMERmZUlQcUdSOFJvdVIybUFEa2o1VjM3TQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Zonebourse Suisse](https://news.google.com/rss/articles/CBMivwFBVV95cUxQa3M4QlJkQm5pUHFxVHhWUWR1LW5vLWhhUkhZTUNxZUNIakQ0Q1FFOTktREFmNWYtVXM4cDgzQjg4Qy1BUDZfUE9TRDBsbVhUdkF5WHhUQnpHanBkV21Xbkh2NDY2MVp5Snk2cHJ6TkY2Y3AzWk9rM2c4a1dPTV9rVndEQUNjb0FoVE5EUEdCZXNYbEx1eUFjVG0ySnpqSWxpSWdWQ2hLMERmZUlQcUdSOFJvdVIybUFEa2o1VjM3TQ?oc=5)
-
----
-
-### [Des données d'efficacité positives pour Ipsen dans la migraine - Bourse Direct](https://news.google.com/rss/articles/CBMikAJBVV95cUxOXzdaYnJZNEd4ejBiUWdjMGd2bjd4MC1XQTViaTN2dUpBdzFsdTlKNkhScGZqWkVwS3BoTWw0SEZuV1pFa3NRRTgtVVNzYmg5bW1JRmFlZWE2bGplTjItWVpiUWVuNE5nRVZyckVfTFNTWHRkd2NXV2Q3OFhSUDBaUGgxWktDU1kzMm9HYWpkTUZ0UkM4Nlp5aENrbWl1YXBVVlZXNEpJbG9iaVNoQWo4OXctTzFlb3hFcVBnX0loR0s0cVdDWWtNU1F6eEpTU1BiNUh1OEJnNmplQi1Za0N1RGF6T0xoNW9hUlVNMWVQaXcxeERkZkFTdndqN1llWDVxQ21xQlBUdEQzN1ZwVU1tcg?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Bourse Direct](https://news.google.com/rss/articles/CBMikAJBVV95cUxOXzdaYnJZNEd4ejBiUWdjMGd2bjd4MC1XQTViaTN2dUpBdzFsdTlKNkhScGZqWkVwS3BoTWw0SEZuV1pFa3NRRTgtVVNzYmg5bW1JRmFlZWE2bGplTjItWVpiUWVuNE5nRVZyckVfTFNTWHRkd2NXV2Q3OFhSUDBaUGgxWktDU1kzMm9HYWpkTUZ0UkM4Nlp5aENrbWl1YXBVVlZXNEpJbG9iaVNoQWo4OXctTzFlb3hFcVBnX0loR0s0cVdDWWtNU1F6eEpTU1BiNUh1OEJnNmplQi1Za0N1RGF6T0xoNW9hUlVNMWVQaXcxeERkZkFTdndqN1llWDVxQ21xQlBUdEQzN1ZwVU1tcg?oc=5)
-
----
-
-### [Ipsen : Dysport a réduit le nombre de jours de migraine par rapport au placebo](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQc0QyLTBHaTJidGxfdDgyNWxQLXBLdWxGVEJyMjlMWWNyblRUclRtYVQzOEFZOHUyWWRrVm5EYm9DNVpNRkpBdUxYZldzUE5FS2x0VmEtaml3aXRoVV9sbUEtbzlydDRFRk9GUDltNFFpcElRalVvU1BtRE9OazV2cmhFZ0JPckJIOUZXX0VRUlhtZmNCYUJJdGJtUXQ0aGRmcFhTSks5X1NsX2NPTHBFSHRtUzlKMEhOV1RrYjVjbU1tWXlDU3AwWld1LTFFNE1NaGxv?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Boursier.com](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQc0QyLTBHaTJidGxfdDgyNWxQLXBLdWxGVEJyMjlMWWNyblRUclRtYVQzOEFZOHUyWWRrVm5EYm9DNVpNRkpBdUxYZldzUE5FS2x0VmEtaml3aXRoVV9sbUEtbzlydDRFRk9GUDltNFFpcElRalVvU1BtRE9OazV2cmhFZ0JPckJIOUZXX0VRUlhtZmNCYUJJdGJtUXQ0aGRmcFhTSks5X1NsX2NPTHBFSHRtUzlKMEhOV1RrYjVjbU1tWXlDU3AwWld1LTFFNE1NaGxv?oc=5)
 
 ---
 

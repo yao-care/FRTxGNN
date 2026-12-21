@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Omalizumab. 9 indications prédites."
 permalink: /news/omalizumab/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-21
 ---
 
 # Actualités sur Omalizumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Omalizumab ?">
-<strong>Omalizumab</strong> compte actuellement <strong>5 articles d’actualité</strong> et 9 indications prédites.
+<strong>Omalizumab</strong> compte actuellement <strong>6 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Cette page associe les indications prédites par l’IA pour Omalizumab aux dern
 <p><a href="{{ '/drugs/omalizumab/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (5)
+## Actualités associées (6)
+
+### [Bronchite : les antibiotiques sont-ils nécessaires ? quand s'inquiéter d'une toux persistante ? - Santé Magazine](https://news.google.com/rss/articles/CBMixAFBVV95cUxPZVlKd0dDMDA2X0tHa0lzdGFJMGtjcXI5OUhJdFpCejBXRU4za2pJRm5XTlYwaTJhbndEQXVJWUhPM0QtTkRPZ0VwWWZtUjJvLWZOY0lxSWM0ZkxsS3ZWY1FJV1VhNlNyVEdBSVNkUExlam1sTWh0N0hrek8wSDh6NzNVR2otS0FocU1QaUdKeFI0aktPWjNLZDhTNnBIbUJuSGNiWUdxcENfYmtFZEVST2lOX0xvSi14akFabmg3Rm1jaXFV?oc=5)
+
+2026-12-20 <span class="news-indication-tag">bronchite</span>
+
+<span class="news-basis">Lien: “bronchite” → indication prédite «&nbsp;bronchite (bronchitis)&nbsp;» (L5)</span>
+
+Source: [Santé Magazine](https://news.google.com/rss/articles/CBMixAFBVV95cUxPZVlKd0dDMDA2X0tHa0lzdGFJMGtjcXI5OUhJdFpCejBXRU4za2pJRm5XTlYwaTJhbndEQXVJWUhPM0QtTkRPZ0VwWWZtUjJvLWZOY0lxSWM0ZkxsS3ZWY1FJV1VhNlNyVEdBSVNkUExlam1sTWh0N0hrek8wSDh6NzNVR2otS0FocU1QaUdKeFI0aktPWjNLZDhTNnBIbUJuSGNiWUdxcENfYmtFZEVST2lOX0xvSi14akFabmg3Rm1jaXFV?oc=5)
+
+---
 
 ### [Dermatite atopique : quel impact sur les patients et leur entourage ?](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNmV3RHlINlIzSk5BdUJqZWtyS2F3cDFLd3lhS0ptWDFXME9TRDhEWm4wQnZwNzktUHpWR2kyN0R4Q2JOT0lyQlZFRU5ULThpME9wLTdTLVJBQWQ2b2c5ZEdySjVlNFZmTDV6VjRYY0E3cWNCY0NGVmYxVFMyNHFXZXR6NjhRT3l2VGNwanFDUnhUUUozTWd0d2o5R1JNdWdueHhaVGtsTWVzSFQ1VERaMDVndGw1VmFrT1NYSHVGR1VVMkpLb1dYN0hCajU2Mi1sdEZYOA?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur accident vasculaire cérébral (stroke)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur accident vasculaire cérébral (stroke). 8 articles, 3 médicaments associés."
+description: "Actualités santé sur accident vasculaire cérébral (stroke). 9 articles, 3 médicaments associés."
 permalink: /news/stroke/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Actualités sur accident vasculaire cérébral (stroke)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent accident vasculaire cérébral (stroke) ?">
-<strong>accident vasculaire cérébral (stroke)</strong> compte actuellement <strong>8 articles d’actualité</strong> et 3 médicaments associés.
+<strong>accident vasculaire cérébral (stroke)</strong> compte actuellement <strong>9 articles d’actualité</strong> et 3 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;accident vasc
 </ul>
 </div>
 
-## Actualités associées (8)
+## Actualités associées (9)
+
+### [Les stroke mimics, une pathologie à ne pas confondre avec les AVC - Docteur Imago](https://news.google.com/rss/articles/CBMiqwFBVV95cUxObDIza1RhMzRpV2xMVG9MajZ0MnJVSUZOWGZwVGdaUE1uRjIyS1ZTUFBZOXJjLWFqWDBhTmFHWWVWUUFIRXI2NE1qRldFbEpBMFJGRU9JdnlZeEw3QWZ0ZTEwcjJOZjlfdENjMVVDamZUU1UwY29WWDZWX0liTUl1ZFQ3VkV3LUp1LUVwUkVGUmp5cHRfcVg3SmpYX3hDZFZobUpZbDlmU0ZUdWs?oc=5)
+
+2026-12-17
+
+Source: [Docteur Imago](https://news.google.com/rss/articles/CBMiqwFBVV95cUxObDIza1RhMzRpV2xMVG9MajZ0MnJVSUZOWGZwVGdaUE1uRjIyS1ZTUFBZOXJjLWFqWDBhTmFHWWVWUUFIRXI2NE1qRldFbEpBMFJGRU9JdnlZeEw3QWZ0ZTEwcjJOZjlfdENjMVVDamZUU1UwY29WWDZWX0liTUl1ZFQ3VkV3LUp1LUVwUkVGUmp5cHRfcVg3SmpYX3hDZFZobUpZbDlmU0ZUdWs?oc=5)
+
+---
 
 ### [Comment se baigner en toute sécurité, limiter le risque d'accident vasculaire cérébral en hiver](https://news.google.com/rss/articles/CBMingFBVV95cUxNbndEOWdRb0EwYlBRVzkzazQtMUxKeHdfM2hFcFhkMjhnNjMzR043ampnS0FEU1JKeFNuYndPUkpoVHhPU0FPeDFaa0tVSjZ1d2xpMHIxZURqaWpmQzBBdDlBeHNYb3ItNy1yN3NVOHVVVGVBYXlYWHpsbkVmc3hfS0dHQ2VTVlczaXlrVUlveG9lNVM5ZFFFVFA2aDJOQQ?oc=5)
 

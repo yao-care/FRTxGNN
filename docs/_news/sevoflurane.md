@@ -54,6 +54,16 @@ Source: [Futura, le média qui explore le monde](https://news.google.com/rss/art
 
 ---
 
+### [Montchanin. Fibromyalgie « Quand on a 10 minutes de soulagement on est heureux » - Le JSL](https://news.google.com/rss/articles/CBMisgFBVV95cUxQYTVlOWdwc0ZxWThSYmtabVJjWU5CR053V09DeEpEYWlQaE9HNW9SNkNRRW16UVJyVC1KSDdjemNFNlF6bldpWFZXRWI4Vy1YY3RmUU5YWVRnUDh4OGlpd0RpMGZMcUt2UHBSYlEzWjExTnMyTVlHaU5zWS1MOUFUNWJzbzlxT0FYVnNJWXQ0YlVrb1NWQ3ZqTnJSRk5CQklsT0xSNlB2S2pBdzlhd3BvOVB3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">fibromyalgie</span>
+
+<span class="news-basis">Lien: “fibromyalgie” → indication prédite «&nbsp;fibromyalgia&nbsp;» (L5)</span>
+
+Source: [Le JSL](https://news.google.com/rss/articles/CBMisgFBVV95cUxQYTVlOWdwc0ZxWThSYmtabVJjWU5CR053V09DeEpEYWlQaE9HNW9SNkNRRW16UVJyVC1KSDdjemNFNlF6bldpWFZXRWI4Vy1YY3RmUU5YWVRnUDh4OGlpd0RpMGZMcUt2UHBSYlEzWjExTnMyTVlHaU5zWS1MOUFUNWJzbzlxT0FYVnNJWXQ0YlVrb1NWQ3ZqTnJSRk5CQklsT0xSNlB2S2pBdzlhd3BvOVB3?oc=5)
+
+---
+
 ### [Biofeedback : tout savoir sur cette nouvelle technologie qui pourrait prévenir les migraines et aussi les soulager - GQ France](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNN1c2YXJvZXp5c1VkWlptUmxQYmFIRU1DSU5BTksxM3pwQk1ocExXdWV5QlRRNVBIOFNTZXRMOFdUR05lcUM4Yjg5cDFmMjk2X01qQ0M5dXJmNzMwRUZhS0x1REVvTTBtQkJPRTJXTFRYUnE0U2FxeUNrU3pyN3VXTzhDTFZlRi1BbWx0MElydnoybTc5MGtqSUpuRmQ5Y1lJZVF6bm1WcU1WNGJhOEFrLVpiai1EUGk5dDU3bXNZSUMxVFhIV0xfNm9sM1IwVFVra0NWV2JNbw?oc=5)
 
 2026-12-17 <span class="news-indication-tag">migraines</span>
@@ -71,16 +81,6 @@ Source: [GQ France](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNN1c2YXJ
 <span class="news-basis">Lien: “fibromyalgie” → indication prédite «&nbsp;fibromyalgia&nbsp;» (L5)</span>
 
 Source: [Néomédia](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNk9NLWcwSHh3Z1RqcEdtMmo1RWNJbnFHeXMxeTdTREwyeWdpeWtxd2FJb2tlWllLd2ZJQU9pUHEwWXIzWmZvYklfWm80X1dUdFJTYzJmTFl2UU03RzFRZkh6b3VCYmlWSUlYS3ZvdnFFb2lQUXBJVjRxdnk4bkpLMnRzQmRXRHAyVXJFZ1hOeW1hSnI0VTE5LUU1QjBCZUxKNlVxVGdBMUtJS1AzY1ZSQUFDSk8tNktabnRVSmh2N2YyZ2FsLXEzQjJIRmI3aTJydEo5NWJpWlE4SnYtU1E5SlhrSTJVXzQ?oc=5)
-
----
-
-### [Montchanin. Fibromyalgie « Quand on a 10 minutes de soulagement on est heureux » - Le JSL](https://news.google.com/rss/articles/CBMisgFBVV95cUxQYTVlOWdwc0ZxWThSYmtabVJjWU5CR053V09DeEpEYWlQaE9HNW9SNkNRRW16UVJyVC1KSDdjemNFNlF6bldpWFZXRWI4Vy1YY3RmUU5YWVRnUDh4OGlpd0RpMGZMcUt2UHBSYlEzWjExTnMyTVlHaU5zWS1MOUFUNWJzbzlxT0FYVnNJWXQ0YlVrb1NWQ3ZqTnJSRk5CQklsT0xSNlB2S2pBdzlhd3BvOVB3?oc=5)
-
-2026-12-17 <span class="news-indication-tag">fibromyalgie</span>
-
-<span class="news-basis">Lien: “fibromyalgie” → indication prédite «&nbsp;fibromyalgia&nbsp;» (L5)</span>
-
-Source: [Le JSL](https://news.google.com/rss/articles/CBMisgFBVV95cUxQYTVlOWdwc0ZxWThSYmtabVJjWU5CR053V09DeEpEYWlQaE9HNW9SNkNRRW16UVJyVC1KSDdjemNFNlF6bldpWFZXRWI4Vy1YY3RmUU5YWVRnUDh4OGlpd0RpMGZMcUt2UHBSYlEzWjExTnMyTVlHaU5zWS1MOUFUNWJzbzlxT0FYVnNJWXQ0YlVrb1NWQ3ZqTnJSRk5CQklsT0xSNlB2S2pBdzlhd3BvOVB3?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Droperidol. 10 indications prédites."
 permalink: /news/droperidol/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-21
 ---
 
 # Actualités sur Droperidol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Droperidol ?">
-<strong>Droperidol</strong> compte actuellement <strong>38 articles d’actualité</strong> et 10 indications prédites.
+<strong>Droperidol</strong> compte actuellement <strong>50 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,127 @@ Cette page associe les indications prédites par l’IA pour Droperidol aux dern
 <p><a href="{{ '/drugs/droperidol/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (38)
+## Actualités associées (50)
+
+### [Santé - Rhume, comment se déboucher le nez ? - France TV](https://news.google.com/rss/articles/CBMimAFBVV95cUxQSU5uMmdxR0g2TGduTUh6blBIbFJPU2wyaHc2d3J1OGgtLWpWdnUtWXpnclYtUHdOQWN0WHlnOWdQX3RxbWRPQzc2WTdCWVNmdndFX29jSS1rSGVubkl4eDV0b3FMZ1NHSHNtckZEc2hoNzdpcUdnZmdwRUQtQ2RUR05JdXozcjRBZFotT214eEwtN1F1U3I0TA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">rhume</span>
+
+<span class="news-basis">Lien: “rhume” → indication prédite «&nbsp;common cold&nbsp;» (L5)</span>
+
+Source: [France TV](https://news.google.com/rss/articles/CBMimAFBVV95cUxQSU5uMmdxR0g2TGduTUh6blBIbFJPU2wyaHc2d3J1OGgtLWpWdnUtWXpnclYtUHdOQWN0WHlnOWdQX3RxbWRPQzc2WTdCWVNmdndFX29jSS1rSGVubkl4eDV0b3FMZ1NHSHNtckZEc2hoNzdpcUdnZmdwRUQtQ2RUR05JdXozcjRBZFotT214eEwtN1F1U3I0TA?oc=5)
+
+---
+
+### [Votre enfant a un TDAH ? Voici comment l’aider à gérer l’effervescence de Noël - Yahoo Life France](https://news.google.com/rss/articles/CBMid0FVX3lxTE9JQTdOSnh1ZWxxQjRRdzlNanp6b3Y3ZEhEdDNxR3JSaGpGWHlFVGNSMGY3eUVIeV8zSHpSVE51RzNVdEsycHFKX3M2Vl9BXzNobTBieC15RUxJcGVGLW14MHdPcTdYLWx3QlBZeEJGRGh0VG9LUnhR?oc=5)
+
+2026-12-20 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
+
+Source: [Yahoo Life France](https://news.google.com/rss/articles/CBMid0FVX3lxTE9JQTdOSnh1ZWxxQjRRdzlNanp6b3Y3ZEhEdDNxR3JSaGpGWHlFVGNSMGY3eUVIeV8zSHpSVE51RzNVdEsycHFKX3M2Vl9BXzNobTBieC15RUxJcGVGLW14MHdPcTdYLWx3QlBZeEJGRGh0VG9LUnhR?oc=5)
+
+---
+
+### [Rhume : le geste tout simple qui serait plus utile que les médicaments, selon un pharmacologue - Top Santé](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQMFlPaDZpNmE1QjFnNEZpOWM4ejZ1Y0hUblhIWC1saUlkMFBlcWpSYXJZeDIzNkw1ZzlUd2Q1ekg0cW1RemVYUkZPZTVTMUI1dmpvS3NFMTlpdUZPNU1BWVRYc2MzbVd1QmVha0FIWkdoNGUyVHVkbElNQkw3YktLeGlyS09PV2o1Yzk5RW1Ecm1xVG8wR3RkYWdJN1ZIa3BIbXVNOWtPQmE2X0pYdVZJdzhrQ1NCbE1aX2pYX2dxVkF1aGtGaVpfWFFtWC1UZVBvS3BUNXlCY2FvWl9zZnJjLVByQlhraVY2bi1YclhaUW5CcGVlVldMVg?oc=5)
+
+2026-12-20 <span class="news-indication-tag">rhume</span>
+
+<span class="news-basis">Lien: “rhume” → indication prédite «&nbsp;common cold&nbsp;» (L5)</span>
+
+Source: [Top Santé](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQMFlPaDZpNmE1QjFnNEZpOWM4ejZ1Y0hUblhIWC1saUlkMFBlcWpSYXJZeDIzNkw1ZzlUd2Q1ekg0cW1RemVYUkZPZTVTMUI1dmpvS3NFMTlpdUZPNU1BWVRYc2MzbVd1QmVha0FIWkdoNGUyVHVkbElNQkw3YktLeGlyS09PV2o1Yzk5RW1Ecm1xVG8wR3RkYWdJN1ZIa3BIbXVNOWtPQmE2X0pYdVZJdzhrQ1NCbE1aX2pYX2dxVkF1aGtGaVpfWFFtWC1UZVBvS3BUNXlCY2FvWl9zZnJjLVByQlhraVY2bi1YclhaUW5CcGVlVldMVg?oc=5)
+
+---
+
+### [Sport et rhume : le Dr Gérald Kierzek dévoile la « règle du cou » pour savoir si vous pouvez vous entraîner](https://news.google.com/rss/articles/CBMi6wFBVV95cUxObXRmd18zWHl5eXRMblFiaGFqTWViSldnN19JT2RXQWV4Rkt4c1RJYUdrN0wxaWdNcjNISDhYMGJ0UF9xSy1qOWh5RWlvZWkxUUVYOExSMzlvcWp3TzE5Z3dGUHZvY2d2SjE2Uno5d3JkTERxbzNJS091UUpkcS1BZGZxT3ZCN1BtcG45ZWtvUUlZT2ppS29Ca0JEOVhkbElYcWREQk5kTWpWM1dOWEtTbHNGNjJpTzlIS0w1Y1czdUctcFdZa1VlOW9aLTE2WW9lVUlqUVlxbjN6MXBXLXRfaWJiZ1V0bnFUZDRV?oc=5)
+
+2026-12-20 <span class="news-indication-tag">rhume</span>
+
+<span class="news-basis">Lien: “rhume” → indication prédite «&nbsp;common cold&nbsp;» (L5)</span>
+
+Source: [Doctissimo](https://news.google.com/rss/articles/CBMi6wFBVV95cUxObXRmd18zWHl5eXRMblFiaGFqTWViSldnN19JT2RXQWV4Rkt4c1RJYUdrN0wxaWdNcjNISDhYMGJ0UF9xSy1qOWh5RWlvZWkxUUVYOExSMzlvcWp3TzE5Z3dGUHZvY2d2SjE2Uno5d3JkTERxbzNJS091UUpkcS1BZGZxT3ZCN1BtcG45ZWtvUUlZT2ppS29Ca0JEOVhkbElYcWREQk5kTWpWM1dOWEtTbHNGNjJpTzlIS0w1Y1czdUctcFdZa1VlOW9aLTE2WW9lVUlqUVlxbjN6MXBXLXRfaWJiZ1V0bnFUZDRV?oc=5)
+
+---
+
+### [J'ai un RhUme · 5G · corentin83 · TopTeams](https://news.google.com/rss/articles/CBMidEFVX3lxTE42ZEljSDJzX3Qybl9nOHM2bDVYTVE2RnJnblhGa1FqUjFBa2YyeHFITnZLbDYyU09rZmNtcDdxX09mV3pROWdDaUhjbjVtcmlKQl9ZUkNWQVhGa0tzcW5SR21oWU81dDFJS0RIX1FVRmtuYWRU?oc=5)
+
+2026-12-20 <span class="news-indication-tag">rhume</span>
+
+<span class="news-basis">Lien: “rhume” → indication prédite «&nbsp;common cold&nbsp;» (L5)</span>
+
+Source: [Pokemon-France.com](https://news.google.com/rss/articles/CBMidEFVX3lxTE42ZEljSDJzX3Qybl9nOHM2bDVYTVE2RnJnblhGa1FqUjFBa2YyeHFITnZLbDYyU09rZmNtcDdxX09mV3pROWdDaUhjbjVtcmlKQl9ZUkNWQVhGa0tzcW5SR21oWU81dDFJS0RIX1FVRmtuYWRU?oc=5)
+
+---
+
+### [TDAH France : plus de 100 000 enregistrements et des milliers de reçus fiscaux en fuite](https://news.google.com/rss/articles/CBMitgFBVV95cUxQcWVmMTNTakpCUEtua1daMXZ2LWd3UzQzVXdqN3RyTlRRX3NySFhIdFhyT1Q3VS1lRUwzcVNTYTN1YUp1dUpoQWV6QTBicnJFSTBjemprc0FRaUtBWFc4VHUtYVBtUU0xRGgzb3E1TldJdTFhc0FLTk54QlJISVp3YkUxWlNhQTJKTTNkODdzMXN6djZ4cGNwMmJvRkhXRDBfcGZpMi1zYzBVM1RYb2pHWjJ6N1EyZw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
+
+Source: [Cyberattaque.org](https://news.google.com/rss/articles/CBMitgFBVV95cUxQcWVmMTNTakpCUEtua1daMXZ2LWd3UzQzVXdqN3RyTlRRX3NySFhIdFhyT1Q3VS1lRUwzcVNTYTN1YUp1dUpoQWV6QTBicnJFSTBjemprc0FRaUtBWFc4VHUtYVBtUU0xRGgzb3E1TldJdTFhc0FLTk54QlJISVp3YkUxWlNhQTJKTTNkODdzMXN6djZ4cGNwMmJvRkhXRDBfcGZpMi1zYzBVM1RYb2pHWjJ6N1EyZw?oc=5)
+
+---
+
+### [10 pharmacies à Calgary offrent des tests gratuits pour détecter les virus pendant la saison du rhume et de la grippe](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNMVdPS0tzZjk3bWxiUmc2bWF6YWJhajJiMnVsYWhsOUtnRFZTMWlndDQwZFNTS3NwdE1JaERveUdMUzVZeTV3QlEteTF0ZFM3SXVpbG5Nd2ZpNm5uazlRMW94NUo5UVNzNk1OQ3VaUTBuOXRyX2VIbUxJNHZWRnh6NnFQMlJjWFM3SDRSY2xtdlVDRmpKTjRwWVBBX25Jcmp3blBLRXczNlh3Nnh0TkFKSzZBcUUzMnpTelc3b1ozM2VScHloRmQxZF9qVElLZjMwY2pHVU1FeXJyRUtkclBwYlk5dWxXUlJLdnc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">rhume</span>
+
+<span class="news-basis">Lien: “rhume” → indication prédite «&nbsp;common cold&nbsp;» (L5)</span>
+
+Source: [arabcanadanews.ca](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNMVdPS0tzZjk3bWxiUmc2bWF6YWJhajJiMnVsYWhsOUtnRFZTMWlndDQwZFNTS3NwdE1JaERveUdMUzVZeTV3QlEteTF0ZFM3SXVpbG5Nd2ZpNm5uazlRMW94NUo5UVNzNk1OQ3VaUTBuOXRyX2VIbUxJNHZWRnh6NnFQMlJjWFM3SDRSY2xtdlVDRmpKTjRwWVBBX25Jcmp3blBLRXczNlh3Nnh0TkFKSzZBcUUzMnpTelc3b1ozM2VScHloRmQxZF9qVElLZjMwY2pHVU1FeXJyRUtkclBwYlk5dWxXUlJLdnc?oc=5)
+
+---
+
+### [Rhume, grippe, toux… le froid dans le Var nous fait-il vraiment tomber malade ? - Var Actu](https://news.google.com/rss/articles/CBMinwFBVV95cUxPZjFSOURwcFM1UElhN2FlUUw0OUxVYVFnaGlaNVRXXzZtcXZXa3VEbG1JbDZCN2lFUGthTDFrMk12XzV3MjRLZjg4OXVRWjEwdm9qZXQ1OXoxYlhUVHRwb2tDa3hnNE9yUm84Tk4wcldnWlA5X3hLeGxhUWlWWEVlSnVBX0g0bE9GckFneHdSelo2NDB1VmdQNHU0N0ludW8?oc=5)
+
+2026-12-19 <span class="news-indication-tag">rhume</span>
+
+<span class="news-basis">Lien: “rhume” → indication prédite «&nbsp;common cold&nbsp;» (L5)</span>
+
+Source: [Var Actu](https://news.google.com/rss/articles/CBMinwFBVV95cUxPZjFSOURwcFM1UElhN2FlUUw0OUxVYVFnaGlaNVRXXzZtcXZXa3VEbG1JbDZCN2lFUGthTDFrMk12XzV3MjRLZjg4OXVRWjEwdm9qZXQ1OXoxYlhUVHRwb2tDa3hnNE9yUm84Tk4wcldnWlA5X3hLeGxhUWlWWEVlSnVBX0g0bE9GckFneHdSelo2NDB1VmdQNHU0N0ludW8?oc=5)
+
+---
+
+### [Rhume : 1 objet sur 3 touché par un malade porte encore des traces du virus le lendemain](https://news.google.com/rss/articles/CBMiygFBVV95cUxOUzdiZnd0VlkyYnBWQkRLNXdaZ1JueXc0b08tamN5Um43RTlQWVpxbGZya2pmUWhzV3JBVDdQNGg5WGNQZW1IRk1uMGhIOWhYUjlvTk5ZWXhMaUw0ZE5ubmtZRy14QjVRa2JwYTNXRm9qWTRJUDk2bks5VGVZeWJhN2tFZERpUlJneWg0bEFZNXBUQWk4MjJRYTI4Wk1uWTNvdk52QlZHU3ZwRTh2RThSTTVJU0o5N2xFcWdfRVFGMkt6QzRERW5SY0pR?oc=5)
+
+2026-12-19 <span class="news-indication-tag">rhume</span>
+
+<span class="news-basis">Lien: “rhume” → indication prédite «&nbsp;common cold&nbsp;» (L5)</span>
+
+Source: [JeChange](https://news.google.com/rss/articles/CBMiygFBVV95cUxOUzdiZnd0VlkyYnBWQkRLNXdaZ1JueXc0b08tamN5Um43RTlQWVpxbGZya2pmUWhzV3JBVDdQNGg5WGNQZW1IRk1uMGhIOWhYUjlvTk5ZWXhMaUw0ZE5ubmtZRy14QjVRa2JwYTNXRm9qWTRJUDk2bks5VGVZeWJhN2tFZERpUlJneWg0bEFZNXBUQWk4MjJRYTI4Wk1uWTNvdk52QlZHU3ZwRTh2RThSTTVJU0o5N2xFcWdfRVFGMkt6QzRERW5SY0pR?oc=5)
+
+---
+
+### [TDAH France : fuite de données revendiquée portant sur 55 782 lignes - Fuites Infos](https://news.google.com/rss/articles/CBMiY0FVX3lxTE50cEk5MkF3ZURNaU0xd3RSUFhzcHc2Z3lEMmRLX2lqQ3d0b093MkVVTVpxRGVHNDV4aC1yODVMNmx2ZVlianFwLXJibHZXSkxsUC1BeEFqM0dPTFl3VlZJUGpzSQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
+
+Source: [Fuites Infos](https://news.google.com/rss/articles/CBMiY0FVX3lxTE50cEk5MkF3ZURNaU0xd3RSUFhzcHc2Z3lEMmRLX2lqQ3d0b093MkVVTVpxRGVHNDV4aC1yODVMNmx2ZVlianFwLXJibHZXSkxsUC1BeEFqM0dPTFl3VlZJUGpzSQ?oc=5)
+
+---
+
+### [TDAH France : 60 000 documents PDF annoncés en fuite](https://news.google.com/rss/articles/CBMiowFBVV95cUxQMzhDX3JpUVNGV2lRNHFsc3Z2VXo1LXpGdVlqVUVncGN6elNxYXBNX2ZMMDlDWUJYZWFqOHctQUNxbEtQSXZiYXM1bnRZaEduengwalp5azVvNzRocUQ2VGo0NldUNHZ3LUJrQ0FhRHF4OV90Y1VoQ2wtTWNObmsyR1lfZV9GbmlCcjM5Mk16NXpIRkVYNFE5UjRpNWZXUHU4cHUw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
+
+Source: [FrenchBreaches](https://news.google.com/rss/articles/CBMiowFBVV95cUxQMzhDX3JpUVNGV2lRNHFsc3Z2VXo1LXpGdVlqVUVncGN6elNxYXBNX2ZMMDlDWUJYZWFqOHctQUNxbEtQSXZiYXM1bnRZaEduengwalp5azVvNzRocUQ2VGo0NldUNHZ3LUJrQ0FhRHF4OV90Y1VoQ2wtTWNObmsyR1lfZV9GbmlCcjM5Mk16NXpIRkVYNFE5UjRpNWZXUHU4cHUw?oc=5)
+
+---
+
+### [TDAH France: 60,000 PDF documents announced as leaked](https://news.google.com/rss/articles/CBMinAFBVV95cUxNNnl5bDVvclN6a01SNGJFSmZaMXRkRURfMk9JLTZqOEprZjM0OUN6cXBIZzZjYjJEa0Rkd2RxZ3NQdUM2OUkzRExFQWxJZTlZekdrU2FrUEtpUXhCWFNhbWRPUFMzLWVSRm4yb3hhbkx4cUFYb3lyaVJoQnRqZjA2SUhlZ3pYN2JWOGtoZ3dCMEltZkZnckdIb2tNZlQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
+
+Source: [FrenchBreaches](https://news.google.com/rss/articles/CBMinAFBVV95cUxNNnl5bDVvclN6a01SNGJFSmZaMXRkRURfMk9JLTZqOEprZjM0OUN6cXBIZzZjYjJEa0Rkd2RxZ3NQdUM2OUkzRExFQWxJZTlZekdrU2FrUEtpUXhCWFNhbWRPUFMzLWVSRm4yb3hhbkx4cUFYb3lyaVJoQnRqZjA2SUhlZ3pYN2JWOGtoZ3dCMEltZkZnckdIb2tNZlQ?oc=5)
+
+---
 
 ### [FNB Momentum: profiter des rendements sans maux de tête - Les Affaires](https://news.google.com/rss/articles/CBMilAFBVV95cUxQaWVfLXo5RV95aE9jUFNLZUwxaHdFVW5ZNUdRM2dzRjkzdXlmTFdEX1JzUC1VUF9VSkU1MUFrcWZTa0tsYUZXazVpQXFlMUd4RC1rWHhISGNHRzd3ODZZQ1ZLNER5eEgxeHV0UmNDbUFObzQyMlczNnFkbGVYNjduTTJVb25sc2k4dWpVYTBkYl96cGgz?oc=5)
 
@@ -51,6 +171,16 @@ Cette page associe les indications prédites par l’IA pour Droperidol aux dern
 <span class="news-basis">Lien: “maux de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L3)</span>
 
 Source: [Les Affaires](https://news.google.com/rss/articles/CBMilAFBVV95cUxQaWVfLXo5RV95aE9jUFNLZUwxaHdFVW5ZNUdRM2dzRjkzdXlmTFdEX1JzUC1VUF9VSkU1MUFrcWZTa0tsYUZXazVpQXFlMUd4RC1rWHhISGNHRzd3ODZZQ1ZLNER5eEgxeHV0UmNDbUFObzQyMlczNnFkbGVYNjduTTJVb25sc2k4dWpVYTBkYl96cGgz?oc=5)
+
+---
+
+### [Rhume, grippe… Quels alliés naturels pour soutenir nos défenses immunitaires cet hiver ?](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaVoxUkswZHp4WGk5Zm1HOEhOOXc5YUVVOG1TbldFSWQwZXJwcWNXbWpTdGxvelBqWHFKQmpEYUNIQ1hsR3lMTGVNVmlzODlNSjEzN0RYb3Z1b3hFX01YWkxTd0FCaEo2YXVFcVBNVlhfMTVpS3FOX1ZXa3N4WklRV2hBTlktSGEwWnJhejNMNDNIVDByMS0yX2ptcHNsU0VZMHZsVlQ1bDdUSWRBSWFwVjZsNXBkTUhQME5xb0YyNm1HZw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">rhume</span>
+
+<span class="news-basis">Lien: “rhume” → indication prédite «&nbsp;common cold&nbsp;» (L5)</span>
+
+Source: [femina.fr](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaVoxUkswZHp4WGk5Zm1HOEhOOXc5YUVVOG1TbldFSWQwZXJwcWNXbWpTdGxvelBqWHFKQmpEYUNIQ1hsR3lMTGVNVmlzODlNSjEzN0RYb3Z1b3hFX01YWkxTd0FCaEo2YXVFcVBNVlhfMTVpS3FOX1ZXa3N4WklRV2hBTlktSGEwWnJhejNMNDNIVDByMS0yX2ptcHNsU0VZMHZsVlQ1bDdUSWRBSWFwVjZsNXBkTUhQME5xb0YyNm1HZw?oc=5)
 
 ---
 
@@ -81,6 +211,16 @@ Source: [Ma Clinique](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMDQ1a
 <span class="news-basis">Lien: “mal de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L3)</span>
 
 Source: [Demócrata](https://news.google.com/rss/articles/CBMixAFBVV95cUxQa2V3ajNhcG84cHdoNHdUNGh2SkJQVk00ZzhGNklQdl9LRHpMUW1GRVVRS0FmZUk0djcyZkl0TkhfZXo5N1EtQnpfR25BVzc0c2tpSTdTZHBWLTQ5MGtwM0V4ZGt4dVZkT09lLXRkekNwQ0U0TDJBeGM3UnhKSnB0d0ltWGtQSEJ6RFAzS2tsRzI5aXExLVBWWnlWSE5CczBrM3M2UllDa1piV0tfRTdnQnY0a2dCX1gtUHdGR1FGc3hUd05M0gHKAUFVX3lxTE02MWJQMDl0U25fUUJEemRQcGJfNXhHWTJTSlRoWDFaVHVIRWREWUxXZ0lmY184dlhWdjFrLTd5RXNTTmVDcU1qMzRVWkFXVXpUZF9NV2dsZEdNRFUtVGkxbGJhMi1ob3l2anpINGptNU52QUtYOHBwT1ZIczFrbW9jRWVLZnlHeC1lYjdKV3kySjBGa3U0VmdEaTZrSlZkb0pCdGtra2tudUFwdnZrRFN4dy1iVzRUZVBzeUVDdlhVdVlQeEVhN21qVVE?oc=5)
+
+---
+
+### [TDAH : Tentin® (dexamphétamine), une alternative quand le méthylphénidate ne suffit pas](https://news.google.com/rss/articles/CBMiywFBVV95cUxNVnd1YWotYnFJUHVLOG01NURFVXNCMkRmSHFZZGtBSFRCTGtFVC1CZ1FCQW9hSU1nWFpCT1ZPT1dIU0RVUDNlYVUyaVcwWlFic1haNmlUTV9VVVlzVTh1Y0FiRW94c3lZQ0cwcHNxMmpwN3M3Z0dFMy1UNnBCMnNuWHZXWVI1a1RDOWZSQS1sckloNk5TRHVmNEdVSkxSa291a2N6MzRxSHhVQW5FWnpwc25sc0pCS2xxeDdvb1U2TklIN3ZpbHZjdzJ6Yw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
+
+Source: [Pharma365](https://news.google.com/rss/articles/CBMiywFBVV95cUxNVnd1YWotYnFJUHVLOG01NURFVXNCMkRmSHFZZGtBSFRCTGtFVC1CZ1FCQW9hSU1nWFpCT1ZPT1dIU0RVUDNlYVUyaVcwWlFic1haNmlUTV9VVVlzVTh1Y0FiRW94c3lZQ0cwcHNxMmpwN3M3Z0dFMy1UNnBCMnNuWHZXWVI1a1RDOWZSQS1sckloNk5TRHVmNEdVSkxSa291a2N6MzRxSHhVQW5FWnpwc25sc0pCS2xxeDdvb1U2TklIN3ZpbHZjdzJ6Yw?oc=5)
 
 ---
 
@@ -401,26 +541,6 @@ Source: [Laodong.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxOREQ3bU
 <span class="news-basis">Lien: “rhume” → indication prédite «&nbsp;common cold&nbsp;» (L5)</span>
 
 Source: [Sud Ouest](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNOGJpTEZ6SkZ3ejN5S1BSQ0RhbjQ4d0hBSk1zdi10MVFJcTdTRXgxZ21xSXE0ZmRtcEFPc2NRNmJ0UG9vWUhobDNsOFUxeXJOUkRRcE4zVjVwejJuNHIzUGNWMGpkSDBsWGMwYW5sMXlyckdrRWpiTTRaSFdvMFRkZUNpYm16X2s1V2xIZjhiZ0dhUU4tYTRybkxyRTl5a1FCWktLVC1IeEtVRG5JaXFyc0ZWM3pQNUs4ZGtvTnU4OU1Mb19kYm9MVTZwVnlMZWc4M2hJWl9ZSW5DcjRKQll3YVFnNnlCbjJpbG5PY19MNA?oc=5) · [ladepeche.fr](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPeElJUUxncVhnWXpPV19MRDNHejB2RnVUdloydVZQcEFzODdyNl9PRVdtSjF6VEJnWlh2TV9JTVRDcVA4MmY2V0NVUVhqM2pzeWdDN1o4X2ppaS1OU1Zvckd1dEVaMlpCSTNuTnBITmFrYVJ1cUo3T2pLZHhxdWlQVjJZeUVsbXI2M2dPR1FtWmRTNWZkWHl3dzhwZnhIYTBzWVZmSzRMTElweS04VDVLOHVsLTBEYkxxUnJCVGIyaXNPcFdCeVd2S3BadXExV2dySlpJd1lPT19SRHZFNWVv?oc=5)
-
----
-
-### [Maux de tête et irritations… 40 enfants et adolescents pris en charge après un dégagement de chlore dans une piscine de Montpellier](https://news.google.com/rss/articles/CBMizwJBVV95cUxQcjYwQnhWcVJhTWFXSnB4aFVsY1NSbS1sdlpHY1Jscnlhd1o1VHhaUmtBb052SGJSZWV4V09uMWhEQmNQaFFvd0oybVNMdnVrcGxPM01ZUTdDbHZFNlhsWkFZTURlYmd2MUh0dlBOZHJ4clJNcVc1ZW5pT3pGR2JRV19NdmY5Z0k2SVdlZWc0NXFHRmZJWHdUc2tTdlZwc3FfT1A1U1BjRFBHMkg4NUNaRTBFWDVmanBkelBnYzJQMGVEVlBVUDI5bzlRcGR6OTFXSDhLMzAyMXJpMjAzRkg3eFNjbVB0X1dxdDc0SmNpLTlXOFpTYkVVN2x2UG9VUzl1UTBsemRXMDhSWlVtcGFDcmUtMU9FQ05kb1pYeGxVNF9vdkVoenVpX2Q3YXVMVkFRZ1l1RU9uaUFGRi05ZzdIeU5iQU8xeFBSNkNxeHJhOA?oc=5)
-
-2026-11-30 <span class="news-indication-tag">maux de tête</span>
-
-<span class="news-basis">Lien: “maux de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L3)</span>
-
-Source: [Ouest-France](https://news.google.com/rss/articles/CBMizwJBVV95cUxQcjYwQnhWcVJhTWFXSnB4aFVsY1NSbS1sdlpHY1Jscnlhd1o1VHhaUmtBb052SGJSZWV4V09uMWhEQmNQaFFvd0oybVNMdnVrcGxPM01ZUTdDbHZFNlhsWkFZTURlYmd2MUh0dlBOZHJ4clJNcVc1ZW5pT3pGR2JRV19NdmY5Z0k2SVdlZWc0NXFHRmZJWHdUc2tTdlZwc3FfT1A1U1BjRFBHMkg4NUNaRTBFWDVmanBkelBnYzJQMGVEVlBVUDI5bzlRcGR6OTFXSDhLMzAyMXJpMjAzRkg3eFNjbVB0X1dxdDc0SmNpLTlXOFpTYkVVN2x2UG9VUzl1UTBsemRXMDhSWlVtcGFDcmUtMU9FQ05kb1pYeGxVNF9vdkVoenVpX2Q3YXVMVkFRZ1l1RU9uaUFGRi05ZzdIeU5iQU8xeFBSNkNxeHJhOA?oc=5)
-
----
-
-### [L'usage des médicaments contre le TDAH s'est stabilisé chez les jeunes Québécois - Université de Montréal](https://news.google.com/rss/articles/CBMiygFBVV95cUxOTjFTQzMtV1FFNmNPaW9tczhBNU5hVDE5cjUxRjZ1VUZ3ZFFGRHZncHZkaDRZSXg2WmxrSHVCdi11a1ZpcVkzVW1rbXpRMjFtY21fblg3TWJiYTE2SzdzcThjR2NrcEMxRzJCMHJEU0s3ek1qSEdXZEVHa1l5OE1XeHZwazVVLVQ4bU9GMHdmeXc2Tk56LVoxSEtGaVFySTE2VGdvc0I5c0pPcHhvYmVodGRMMkVuYmJoSmloWE9iLVllYk9lOVhaYTNB?oc=5)
-
-2026-11-30 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
-
-Source: [Université de Montréal](https://news.google.com/rss/articles/CBMiygFBVV95cUxOTjFTQzMtV1FFNmNPaW9tczhBNU5hVDE5cjUxRjZ1VUZ3ZFFGRHZncHZkaDRZSXg2WmxrSHVCdi11a1ZpcVkzVW1rbXpRMjFtY21fblg3TWJiYTE2SzdzcThjR2NrcEMxRzJCMHJEU0s3ek1qSEdXZEVHa1l5OE1XeHZwazVVLVQ4bU9GMHdmeXc2Tk56LVoxSEtGaVFySTE2VGdvc0I5c0pPcHhvYmVodGRMMkVuYmJoSmloWE9iLVllYk9lOVhaYTNB?oc=5)
 
 ---
 

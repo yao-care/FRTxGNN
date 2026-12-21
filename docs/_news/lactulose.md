@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Lactulose. 8 indications prédites."
 permalink: /news/lactulose/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-21
 ---
 
 # Actualités sur Lactulose
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Lactulose ?">
-<strong>Lactulose</strong> compte actuellement <strong>6 articles d’actualité</strong> et 8 indications prédites.
+<strong>Lactulose</strong> compte actuellement <strong>7 articles d’actualité</strong> et 8 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Cette page associe les indications prédites par l’IA pour Lactulose aux derni
 <p><a href="{{ '/drugs/lactulose/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (6)
+## Actualités associées (7)
+
+### [Une étude de Yale révèle des facteurs génétiques distincts du cancer des voies biliaires - Ma Clinique](https://news.google.com/rss/articles/CBMisAFBVV95cUxQcWJvSFQ3eVRoSzNZYjk0NmotblVTZ2RHZm9OT29xV3hqRzBmYUdOOC1JX0ZRZ29mTWlzTjVneFNTem1ZbnppN09XcS0wb1hRWkZVXzY2di0yOGR0ME04VVczZld6a3psZFhBa0tOS0xMTDFXbjRzazhjVmQ2T3ZMZmVheE1oSnliWFI5c3dOT0JUSVg5UDVMOGo0WUxvd0tvZk45bktnYWNQNmRPcl9tYg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">cancer des voies biliaires</span>
+
+<span class="news-basis">Lien: “cancer des voies biliaires” → indication prédite «&nbsp;bile duct neoplasm&nbsp;» (L5)</span>
+
+Source: [Ma Clinique](https://news.google.com/rss/articles/CBMisAFBVV95cUxQcWJvSFQ3eVRoSzNZYjk0NmotblVTZ2RHZm9OT29xV3hqRzBmYUdOOC1JX0ZRZ29mTWlzTjVneFNTem1ZbnppN09XcS0wb1hRWkZVXzY2di0yOGR0ME04VVczZld6a3psZFhBa0tOS0xMTDFXbjRzazhjVmQ2T3ZMZmVheE1oSnliWFI5c3dOT0JUSVg5UDVMOGo0WUxvd0tvZk45bktnYWNQNmRPcl9tYg?oc=5)
+
+---
 
 ### [Genfit lance la phase 2a de son essai contre un cancer des voies biliaires après des résultats positifs - Idéal Investisseur](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNMHhaWllJUnM1d2U4dFR1UXF6eEZRVTRMbnJTOUkzbkhiMHlvSmVBWWNWQ3dJRG1FczIzSEF5S0xhWUw3MUM2cjl2d2JVbEZ4NDhtVnExZ2ZjSWpDSlZ5WTJZUkF4REp4dVZQeXd2a1FRNXJNeVZQak9abktNcXlJV1h1WlItMGF1RUsyWDdvTUxJQVJXckk4QzEteTI5cnN5MHVrOUhIQnB6b0N6OHVNZlNMYkZhdFNfOHJzdFN0cTZhdXBPVVZJVWVaeUE3cllwM2wxb3M4dUFVX01jZmdwOUFoY0dUSW1TS25pOTNrRQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Siltuximab. 8 indications prédites."
 permalink: /news/siltuximab/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-20
 ---
 
 # Actualités sur Siltuximab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Siltuximab ?">
-<strong>Siltuximab</strong> compte actuellement <strong>2 articles d’actualité</strong> et 8 indications prédites.
+<strong>Siltuximab</strong> compte actuellement <strong>4 articles d’actualité</strong> et 8 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ Cette page associe les indications prédites par l’IA pour Siltuximab aux dern
 <p><a href="{{ '/drugs/siltuximab/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (2)
+## Actualités associées (4)
+
+### [« Ball-traps sur canards », « parc d’attractions pour chasseurs »… Un domaine accusé d’actes de cruauté dans le Tarn](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOY3lDSTJhbU0zSktCZWxWU3ZUSlE0NjIydlBCRGRBRnlkZFlIa0JGQnZjZXY3V3dIUV9CTmdhZjJTeUhoR1NLV0VDdTFNVXVwY2pWYlVjblo4NVQzbjBkMXJkeDg5Z0FYbWo2WDFWTkFxSmYwb2xyNDhCOVl6Yzl4a1ptcUpiSFNLemp6d1B1N0VGNFB2aXBvdmRDNjV3U1Y1RFFrYUEybTZrZlVEVDJ3ZUZaVWRRRkE4WlhGWVdMdzhFQ3FyOUNzTGhGT1ZiVWNpeUJ3MFJIUWtUY2x4Y2xHR3EwN2FlaEx0MW5LbVZrYW5FdzA?oc=5)
+
+2026-12-20 <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Lien: “TRAPS” → indication prédite «&nbsp;autosomal dominant familial periodic fever&nbsp;» (L5)</span>
+
+Source: [Actu.fr](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOY3lDSTJhbU0zSktCZWxWU3ZUSlE0NjIydlBCRGRBRnlkZFlIa0JGQnZjZXY3V3dIUV9CTmdhZjJTeUhoR1NLV0VDdTFNVXVwY2pWYlVjblo4NVQzbjBkMXJkeDg5Z0FYbWo2WDFWTkFxSmYwb2xyNDhCOVl6Yzl4a1ptcUpiSFNLemp6d1B1N0VGNFB2aXBvdmRDNjV3U1Y1RFFrYUEybTZrZlVEVDJ3ZUZaVWRRRkE4WlhGWVdMdzhFQ3FyOUNzTGhGT1ZiVWNpeUJ3MFJIUWtUY2x4Y2xHR3EwN2FlaEx0MW5LbVZrYW5FdzA?oc=5)
+
+---
+
+### [Bène-Tally: Exasperated by his advances, a young man traps a homosexual](https://news.google.com/rss/articles/CBMiygFBVV95cUxQdVViQ21aMlpUN3BPZllPcEs3ZGpKQi1PMnMxSHFwbXR4TnNzZzJ3QXBtdnlBUnd4QmgzTGk5YXhJSmZ2R1dFYTVPbFFIX2pUbkl4WEM3LXJMc0Q4S3liQWFoWHJXQ0h0Z3ZEN3NPbmZLdDQxM3QzaDYwYjVmZ1NHMmJISkp5UkxJbUVWcW53UGFzeTJSX1NkVi1FMlRzeTVUWUdOOFZCc3EwRHhhT3JLQzBzS1FhRWtvMHhKaVNvdExsWE5VNWEySHpB?oc=5)
+
+2026-12-17 <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Lien: “TRAPS” → indication prédite «&nbsp;autosomal dominant familial periodic fever&nbsp;» (L5)</span>
+
+Source: [Seneweb](https://news.google.com/rss/articles/CBMiygFBVV95cUxQdVViQ21aMlpUN3BPZllPcEs3ZGpKQi1PMnMxSHFwbXR4TnNzZzJ3QXBtdnlBUnd4QmgzTGk5YXhJSmZ2R1dFYTVPbFFIX2pUbkl4WEM3LXJMc0Q4S3liQWFoWHJXQ0h0Z3ZEN3NPbmZLdDQxM3QzaDYwYjVmZ1NHMmJISkp5UkxJbUVWcW53UGFzeTJSX1NkVi1FMlRzeTVUWUdOOFZCc3EwRHhhT3JLQzBzS1FhRWtvMHhKaVNvdExsWE5VNWEySHpB?oc=5)
+
+---
 
 ### [5 Traps Ryan Murphy's Glee Reboot Has To Avoid](https://news.google.com/rss/articles/CBMiakFVX3lxTE1DWkcwMWp3U2NhYk9iNUhUZ1liRUtsU2M1M3JPTnJmVDlCYlFHd21vV0p2VmZYNjduRVN6ajAyd25aUWxRZ3FsX05tWHJxbzZSMHVHQm90SThpQTZCbkxsVDQ4Z1hWTGMtQnc?oc=5)
 

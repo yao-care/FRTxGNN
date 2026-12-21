@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Talc. 10 indications prédites."
 permalink: /news/talc/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Actualités sur Talc
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Talc ?">
-<strong>Talc</strong> compte actuellement <strong>9 articles d’actualité</strong> et 10 indications prédites.
+<strong>Talc</strong> compte actuellement <strong>10 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,15 +42,15 @@ Cette page associe les indications prédites par l’IA pour Talc aux dernières
 <p><a href="{{ '/drugs/talc/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (9)
+## Actualités associées (10)
 
-### [Conférence gratuite dans le cadre de la Journée internationale de la fibromyalgie](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNk9NLWcwSHh3Z1RqcEdtMmo1RWNJbnFHeXMxeTdTREwyeWdpeWtxd2FJb2tlWllLd2ZJQU9pUHEwWXIzWmZvYklfWm80X1dUdFJTYzJmTFl2UU03RzFRZkh6b3VCYmlWSUlYS3ZvdnFFb2lQUXBJVjRxdnk4bkpLMnRzQmRXRHAyVXJFZ1hOeW1hSnI0VTE5LUU1QjBCZUxKNlVxVGdBMUtJS1AzY1ZSQUFDSk8tNktabnRVSmh2N2YyZ2FsLXEzQjJIRmI3aTJydEo5NWJpWlE4SnYtU1E5SlhrSTJVXzQ?oc=5)
+### [Bronchite : les antibiotiques sont-ils nécessaires ? quand s'inquiéter d'une toux persistante ? - Santé Magazine](https://news.google.com/rss/articles/CBMixAFBVV95cUxPZVlKd0dDMDA2X0tHa0lzdGFJMGtjcXI5OUhJdFpCejBXRU4za2pJRm5XTlYwaTJhbndEQXVJWUhPM0QtTkRPZ0VwWWZtUjJvLWZOY0lxSWM0ZkxsS3ZWY1FJV1VhNlNyVEdBSVNkUExlam1sTWh0N0hrek8wSDh6NzNVR2otS0FocU1QaUdKeFI0aktPWjNLZDhTNnBIbUJuSGNiWUdxcENfYmtFZEVST2lOX0xvSi14akFabmg3Rm1jaXFV?oc=5)
 
-2026-12-17 <span class="news-indication-tag">fibromyalgie</span>
+2026-12-20 <span class="news-indication-tag">bronchite</span>
 
-<span class="news-basis">Lien: “fibromyalgie” → indication prédite «&nbsp;fibromyalgia&nbsp;» (L5)</span>
+<span class="news-basis">Lien: “bronchite” → indication prédite «&nbsp;bronchite (bronchitis)&nbsp;» (L5)</span>
 
-Source: [Néomédia](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNk9NLWcwSHh3Z1RqcEdtMmo1RWNJbnFHeXMxeTdTREwyeWdpeWtxd2FJb2tlWllLd2ZJQU9pUHEwWXIzWmZvYklfWm80X1dUdFJTYzJmTFl2UU03RzFRZkh6b3VCYmlWSUlYS3ZvdnFFb2lQUXBJVjRxdnk4bkpLMnRzQmRXRHAyVXJFZ1hOeW1hSnI0VTE5LUU1QjBCZUxKNlVxVGdBMUtJS1AzY1ZSQUFDSk8tNktabnRVSmh2N2YyZ2FsLXEzQjJIRmI3aTJydEo5NWJpWlE4SnYtU1E5SlhrSTJVXzQ?oc=5)
+Source: [Santé Magazine](https://news.google.com/rss/articles/CBMixAFBVV95cUxPZVlKd0dDMDA2X0tHa0lzdGFJMGtjcXI5OUhJdFpCejBXRU4za2pJRm5XTlYwaTJhbndEQXVJWUhPM0QtTkRPZ0VwWWZtUjJvLWZOY0lxSWM0ZkxsS3ZWY1FJV1VhNlNyVEdBSVNkUExlam1sTWh0N0hrek8wSDh6NzNVR2otS0FocU1QaUdKeFI0aktPWjNLZDhTNnBIbUJuSGNiWUdxcENfYmtFZEVST2lOX0xvSi14akFabmg3Rm1jaXFV?oc=5)
 
 ---
 
@@ -61,6 +61,16 @@ Source: [Néomédia](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNk9NLW
 <span class="news-basis">Lien: “fibromyalgie” → indication prédite «&nbsp;fibromyalgia&nbsp;» (L5)</span>
 
 Source: [Le JSL](https://news.google.com/rss/articles/CBMisgFBVV95cUxQYTVlOWdwc0ZxWThSYmtabVJjWU5CR053V09DeEpEYWlQaE9HNW9SNkNRRW16UVJyVC1KSDdjemNFNlF6bldpWFZXRWI4Vy1YY3RmUU5YWVRnUDh4OGlpd0RpMGZMcUt2UHBSYlEzWjExTnMyTVlHaU5zWS1MOUFUNWJzbzlxT0FYVnNJWXQ0YlVrb1NWQ3ZqTnJSRk5CQklsT0xSNlB2S2pBdzlhd3BvOVB3?oc=5)
+
+---
+
+### [Conférence gratuite dans le cadre de la Journée internationale de la fibromyalgie](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNk9NLWcwSHh3Z1RqcEdtMmo1RWNJbnFHeXMxeTdTREwyeWdpeWtxd2FJb2tlWllLd2ZJQU9pUHEwWXIzWmZvYklfWm80X1dUdFJTYzJmTFl2UU03RzFRZkh6b3VCYmlWSUlYS3ZvdnFFb2lQUXBJVjRxdnk4bkpLMnRzQmRXRHAyVXJFZ1hOeW1hSnI0VTE5LUU1QjBCZUxKNlVxVGdBMUtJS1AzY1ZSQUFDSk8tNktabnRVSmh2N2YyZ2FsLXEzQjJIRmI3aTJydEo5NWJpWlE4SnYtU1E5SlhrSTJVXzQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">fibromyalgie</span>
+
+<span class="news-basis">Lien: “fibromyalgie” → indication prédite «&nbsp;fibromyalgia&nbsp;» (L5)</span>
+
+Source: [Néomédia](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNk9NLWcwSHh3Z1RqcEdtMmo1RWNJbnFHeXMxeTdTREwyeWdpeWtxd2FJb2tlWllLd2ZJQU9pUHEwWXIzWmZvYklfWm80X1dUdFJTYzJmTFl2UU03RzFRZkh6b3VCYmlWSUlYS3ZvdnFFb2lQUXBJVjRxdnk4bkpLMnRzQmRXRHAyVXJFZ1hOeW1hSnI0VTE5LUU1QjBCZUxKNlVxVGdBMUtJS1AzY1ZSQUFDSk8tNktabnRVSmh2N2YyZ2FsLXEzQjJIRmI3aTJydEo5NWJpWlE4SnYtU1E5SlhrSTJVXzQ?oc=5)
 
 ---
 

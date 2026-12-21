@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Vancomycin. 10 indications prédites."
 permalink: /news/vancomycin/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-21
 ---
 
 # Actualités sur Vancomycin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Vancomycin ?">
-<strong>Vancomycin</strong> compte actuellement <strong>17 articles d’actualité</strong> et 10 indications prédites.
+<strong>Vancomycin</strong> compte actuellement <strong>19 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Cette page associe les indications prédites par l’IA pour Vancomycin aux dern
 <p><a href="{{ '/drugs/vancomycin/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (17)
+## Actualités associées (19)
+
+### [Action Chipotle (CMG) : Starbucks dément, alerte salmonelle](https://news.google.com/rss/articles/CBMigAFBVV95cUxOVlJndkxnLU9XSzg1YWh0bHlyaW1zbk45N2hBZ2ZxdmVPZUpKUVV6QThseEwzSGFCM0lOQnBQZWUyX0tVMnByLVN3U2l4RC1RZl9zNTZFbEh0a3pIdnFUV0dKWFR4akFQVmppQXlCanE1NkdzdjBodFhob1A1ZXBpbA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">salmonelle</span>
+
+<span class="news-basis">Lien: “salmonelle” → indication prédite «&nbsp;salmonellosis&nbsp;» (L5)</span>
+
+Source: [Admirals](https://news.google.com/rss/articles/CBMigAFBVV95cUxOVlJndkxnLU9XSzg1YWh0bHlyaW1zbk45N2hBZ2ZxdmVPZUpKUVV6QThseEwzSGFCM0lOQnBQZWUyX0tVMnByLVN3U2l4RC1RZl9zNTZFbEh0a3pIdnFUV0dKWFR4akFQVmppQXlCanE1NkdzdjBodFhob1A1ZXBpbA?oc=5)
+
+---
 
 ### [Risque de contamination à la salmonelle : attention à ces barquettes de viande hachée rappelées dans toute la France](https://news.google.com/rss/articles/CBMihAJBVV95cUxPZjlSTUVvZVplMVYtRGhTYmp3ZE5VM0JNSWx0ajFNb1VrbTc1Y1JDdFM3czE5VnBybkM5VWlLX0lCelZ1ZThnd3lyNHFMVXpRMkdxcEJqcU5SQVdjMFMxdEQzU3Y1RXpCSm9MemRCajlvaGtvWm1naUhpVlBvQ1NMeHVNNlBrd19Mc21BSGpLc3dmM1NRdkttLTBUY3JPNjRCaUJDYTlXdlhYOGd4czNsaE1HWmVkTWtxZTdXUEF6aFdDQVA2T0hpR0VGWGhWdmdEdjI1RXM3UXdDRXZJWE5pWkZCQzlVSUZycFBDUlB0ZXhRMUZRN0UzcmJsVlpZQTJvZW9CdQ?oc=5)
 
@@ -64,13 +74,13 @@ Source: [Femme Actuelle](https://news.google.com/rss/articles/CBMilgJBVV95cUxNZX
 
 ---
 
-### [Salmonellose : ne consommez pas cette viande vendue partout en France par Auchan, Leclerc, Intermarché et Système U](https://news.google.com/rss/articles/CBMiiAJBVV95cUxOaVUzQWh2V292Zy05S2VtMjZoWm50Nno3ckdxNWxxQjZVT2hCZXdWOGdNZTU5V19UNFBHSEttTkdsTFVDa3BBcWVFT1dTd1JJSXROajRnTnRXZWRta3VuNWwzT0hhWWYtMU14RTFKeFBGd3RrUm0wRmNsUXpjLWxwMl9aRkdSc0tIamllZFEwM2txWEpXaFV4a0pHZkdQc0VkbUJFUmpfOEFmd3NqT21aTXlYbkpKQ2tJNHVCaHZURkQxX3RSdlBHMU9pLTh2U2lGcGlIaGN1dC1KYmM1LUVtUDRteUd4U0xEQU9wdkQwd25GczBBWUVRT1c4YUZwN1ZCRXkwMWFqaDI?oc=5)
+### [Salmonellose : ne consommez pas cette viande vendue partout en France par Auchan, Leclerc, Intermarché et Système U](https://news.google.com/rss/articles/CBMihgJBVV95cUxNZmEyMFd3VDhNVU1VVmFOcmJQV19MVTc3aTVMYklHbXE1dVJtRVhRa19GQVp4MmV0V2cxakVHb1U1OFlycE1IUEE4VXB1TTRBYmJVRDNpYTdSRXU2LVZxVm9mTWVoZ3FtU0lRSjYzZ0xmc2Y5Tkh3YmtRa21QdTdiUzdYc1UyTkFFUHJQSk1XeHhrTF9FUnZDQ3JPYmUtUkZjSUJzV3dNZ3F1akhyNW54SlVrVGx0V2RKdjZmQVpXR00yTEE5TmlyWlB0cFJYdkJUQ3FndjI2YkQya2FPZTlaQUtaaUZ3UjAtTHFYNTVlaDROX1g0RmlRSk5QSU03ck1mQ24xMjVn?oc=5)
 
 2026-12-15 <span class="news-indication-tag">salmonellose</span>
 
 <span class="news-basis">Lien: “salmonellose” → indication prédite «&nbsp;salmonellosis&nbsp;» (L5)</span>
 
-Source: [maville.com](https://news.google.com/rss/articles/CBMiiAJBVV95cUxOaVUzQWh2V292Zy05S2VtMjZoWm50Nno3ckdxNWxxQjZVT2hCZXdWOGdNZTU5V19UNFBHSEttTkdsTFVDa3BBcWVFT1dTd1JJSXROajRnTnRXZWRta3VuNWwzT0hhWWYtMU14RTFKeFBGd3RrUm0wRmNsUXpjLWxwMl9aRkdSc0tIamllZFEwM2txWEpXaFV4a0pHZkdQc0VkbUJFUmpfOEFmd3NqT21aTXlYbkpKQ2tJNHVCaHZURkQxX3RSdlBHMU9pLTh2U2lGcGlIaGN1dC1KYmM1LUVtUDRteUd4U0xEQU9wdkQwd25GczBBWUVRT1c4YUZwN1ZCRXkwMWFqaDI?oc=5) · [Ouest-France](https://news.google.com/rss/articles/CBMinAJBVV95cUxNRVo5ZkdnOW00SW40b2YtamFsQXdNdDljVjFXMEc5UC1zWm5McmhGNUNXWXFIXzRKM1VId0xWaS1ncS1QTGNHaWppRE03empjN29vUjUwZmhYMElaLTk1ZG9YSHhBWFk3Y0p3TklINnBzeUtwcnhUZllrYjEwT2lwa1RQRkowOGlaZWltOU1XLXZzeVp5aGtQdklrSGN5ek9WMjAyYnotN2tDN011dm9NMi1TR01pb1NPbFFTUW5yYnAzZE1RX2JwT0ZVaDdBLW9TOHJISTdMWVZEc240R0ZHY2ZzcXpZajJNSlZ0V2NCRndzUm5wQnRZNUMwZ1hMcERaZEJ0djhoSE5BSWRvajhOOGFxM2xRVFc4NXVrbw?oc=5)
+Source: [maville.com](https://news.google.com/rss/articles/CBMihgJBVV95cUxNZmEyMFd3VDhNVU1VVmFOcmJQV19MVTc3aTVMYklHbXE1dVJtRVhRa19GQVp4MmV0V2cxakVHb1U1OFlycE1IUEE4VXB1TTRBYmJVRDNpYTdSRXU2LVZxVm9mTWVoZ3FtU0lRSjYzZ0xmc2Y5Tkh3YmtRa21QdTdiUzdYc1UyTkFFUHJQSk1XeHhrTF9FUnZDQ3JPYmUtUkZjSUJzV3dNZ3F1akhyNW54SlVrVGx0V2RKdjZmQVpXR00yTEE5TmlyWlB0cFJYdkJUQ3FndjI2YkQya2FPZTlaQUtaaUZ3UjAtTHFYNTVlaDROX1g0RmlRSk5QSU03ck1mQ24xMjVn?oc=5) · [Ouest-France](https://news.google.com/rss/articles/CBMinAJBVV95cUxNRVo5ZkdnOW00SW40b2YtamFsQXdNdDljVjFXMEc5UC1zWm5McmhGNUNXWXFIXzRKM1VId0xWaS1ncS1QTGNHaWppRE03empjN29vUjUwZmhYMElaLTk1ZG9YSHhBWFk3Y0p3TklINnBzeUtwcnhUZllrYjEwT2lwa1RQRkowOGlaZWltOU1XLXZzeVp5aGtQdklrSGN5ek9WMjAyYnotN2tDN011dm9NMi1TR01pb1NPbFFTUW5yYnAzZE1RX2JwT0ZVaDdBLW9TOHJISTdMWVZEc240R0ZHY2ZzcXpZajJNSlZ0V2NCRndzUm5wQnRZNUMwZ1hMcERaZEJ0djhoSE5BSWRvajhOOGFxM2xRVFc4NXVrbw?oc=5)
 
 ---
 
@@ -111,6 +121,16 @@ Source: [Linternaute.com](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOe
 <span class="news-basis">Lien: “salmonelle” → indication prédite «&nbsp;salmonellosis&nbsp;» (L5)</span>
 
 Source: [RTL](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPM1FqX0tOdmRwZk5oMWNSa0p6TnlLN3JoQnpxSmc0U242VkN1U0N4bEdCTXhwYmt0UmlFR3o4clZxMmJlV2dTbW9nSXJyM3ZVeUkxd0pyNzZOSEdCUjg1Vm9KZnpaSFcxZ0wycmxBY2dYNWozcHZGOUdGQ091dWwyX3l0X2JmSzZFMU5sUnl0bFhSZ3IyTkFRR0FwcHVyem50bWlseUg1NHVPSWNuXzQzSWFtcEsyVTFlcjlibkdkMjJKQ1hXaWxETVBOTVZFbWE3bG0waU81cXhKSjNPU25SZWhTTzFIZzZlcDBnZEdmenlGdw?oc=5)
+
+---
+
+### [Ce haché de dinde Maître CoQ vendu chez Leclerc, Auchan, Intermarché et U est rappelé pour salmonelle](https://news.google.com/rss/articles/CBMifEFVX3lxTFBqTmtoekxDRldZdWJPc0dpY1JlZDdLMFRHR01tY3VBUmozRjN6WGpabE0tOEoxeWstcXN5MjdIZmEtSzg0RTBybGl4cGItYkQ3WHp4Q1NadEVibTJTTXdhUTBQUk1sQzBVRjRjTGxFeXZWQ0RnMGpvMmJkb0s?oc=5)
+
+2026-12-14 <span class="news-indication-tag">salmonelle</span>
+
+<span class="news-basis">Lien: “salmonelle” → indication prédite «&nbsp;salmonellosis&nbsp;» (L5)</span>
+
+Source: [LaboMaison](https://news.google.com/rss/articles/CBMifEFVX3lxTFBqTmtoekxDRldZdWJPc0dpY1JlZDdLMFRHR01tY3VBUmozRjN6WGpabE0tOEoxeWstcXN5MjdIZmEtSzg0RTBybGl4cGItYkQ3WHp4Q1NadEVibTJTTXdhUTBQUk1sQzBVRjRjTGxFeXZWQ0RnMGpvMmJkb0s?oc=5)
 
 ---
 

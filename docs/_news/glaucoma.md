@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur Glaucome (glaucoma)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur Glaucome (glaucoma). 2 articles, 3 médicaments associés."
+description: "Actualités santé sur Glaucome (glaucoma). 3 articles, 3 médicaments associés."
 permalink: /news/glaucoma/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-20
 ---
 
 # Actualités sur Glaucome (glaucoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Glaucome (glaucoma) ?">
-<strong>Glaucome (glaucoma)</strong> compte actuellement <strong>2 articles d’actualité</strong> et 3 médicaments associés.
+<strong>Glaucome (glaucoma)</strong> compte actuellement <strong>3 articles d’actualité</strong> et 3 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;Glaucome&nbsp
 </ul>
 </div>
 
-## Actualités associées (2)
+## Actualités associées (3)
+
+### [Glaucome : moins de contraintes pour mieux traiter au long cours ? - Professional Media Group](https://news.google.com/rss/articles/CBMibEFVX3lxTE1FQ2VYcjBWelZ1aE52aHFZaklrUHBWVXMycEJEc1QzRVdLRmxXN014bkZvYjd4NjRsazFqT0pHS3p5NTMyZWpIaGJfZUlOdW9RR0hicXZGLXl0cV9oTWNTS3F6c3BnQWJmSU1Ebw?oc=5)
+
+2026-12-19
+
+Source: [Professional Media Group](https://news.google.com/rss/articles/CBMibEFVX3lxTE1FQ2VYcjBWelZ1aE52aHFZaklrUHBWVXMycEJEc1QzRVdLRmxXN014bkZvYjd4NjRsazFqT0pHS3p5NTMyZWpIaGJfZUlOdW9RR0hicXZGLXl0cV9oTWNTS3F6c3BnQWJmSU1Ebw?oc=5)
+
+---
 
 ### [Glaucome : cartéolol et timolol ont-ils le même profil cardiovasculaire ?](https://news.google.com/rss/articles/CBMibEFVX3lxTE9STHJHakVrdTJtQ2loNjFaUXVOc2FyRWp2Slp2TkxCWTZ6clY4QTJRaWdhWUdReThsT3FzSVdqdXlMaG5vTDZyRVVZaE44MUd5aC1HTzAtT0NBcGdLYUZZSmJVaTBPMEszYkI5WA?oc=5)
 

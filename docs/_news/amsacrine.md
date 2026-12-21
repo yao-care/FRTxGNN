@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Amsacrine. 5 indications prédites."
 permalink: /news/amsacrine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Actualités sur Amsacrine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Amsacrine ?">
-<strong>Amsacrine</strong> compte actuellement <strong>5 articles d’actualité</strong> et 5 indications prédites.
+<strong>Amsacrine</strong> compte actuellement <strong>6 articles d’actualité</strong> et 5 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Cette page associe les indications prédites par l’IA pour Amsacrine aux derni
 <p><a href="{{ '/drugs/amsacrine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (5)
+## Actualités associées (6)
+
+### [Bronchite : les antibiotiques sont-ils nécessaires ? quand s'inquiéter d'une toux persistante ? - Santé Magazine](https://news.google.com/rss/articles/CBMixAFBVV95cUxPZVlKd0dDMDA2X0tHa0lzdGFJMGtjcXI5OUhJdFpCejBXRU4za2pJRm5XTlYwaTJhbndEQXVJWUhPM0QtTkRPZ0VwWWZtUjJvLWZOY0lxSWM0ZkxsS3ZWY1FJV1VhNlNyVEdBSVNkUExlam1sTWh0N0hrek8wSDh6NzNVR2otS0FocU1QaUdKeFI0aktPWjNLZDhTNnBIbUJuSGNiWUdxcENfYmtFZEVST2lOX0xvSi14akFabmg3Rm1jaXFV?oc=5)
+
+2026-12-20 <span class="news-indication-tag">bronchite</span>
+
+<span class="news-basis">Lien: “bronchite” → indication prédite «&nbsp;bronchite (bronchitis)&nbsp;» (L5)</span>
+
+Source: [Santé Magazine](https://news.google.com/rss/articles/CBMixAFBVV95cUxPZVlKd0dDMDA2X0tHa0lzdGFJMGtjcXI5OUhJdFpCejBXRU4za2pJRm5XTlYwaTJhbndEQXVJWUhPM0QtTkRPZ0VwWWZtUjJvLWZOY0lxSWM0ZkxsS3ZWY1FJV1VhNlNyVEdBSVNkUExlam1sTWh0N0hrek8wSDh6NzNVR2otS0FocU1QaUdKeFI0aktPWjNLZDhTNnBIbUJuSGNiWUdxcENfYmtFZEVST2lOX0xvSi14akFabmg3Rm1jaXFV?oc=5)
+
+---
 
 ### [Actualités médicales : un médicament de Pfizer contribue à freiner la progression de la maladie chez les patients atteints d'un myélome multiple récidivant](https://news.google.com/rss/articles/CBMid0FVX3lxTE9HckxTaFJvb25WUHE1WWxwYi1GTFhzTFN4Sk9UV0pPYThxY1l4VW9vb1FzeHdZNFhDSXk5UkpPNkpjNVBRZVNwMEdOUWtnSVc2ZnowODJGOTJ2NjVZZGUyc2tMcGVSYjE0YUV1X2VnZW9Ba3k1Q3Q4?oc=5)
 

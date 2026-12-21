@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Theophylline. 6 indications prédites."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-21
 ---
 
 # Actualités sur Theophylline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Theophylline ?">
-<strong>Theophylline</strong> compte actuellement <strong>7 articles d’actualité</strong> et 6 indications prédites.
+<strong>Theophylline</strong> compte actuellement <strong>9 articles d’actualité</strong> et 6 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,27 @@ Cette page associe les indications prédites par l’IA pour Theophylline aux de
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (7)
+## Actualités associées (9)
+
+### [Asthme et allergies : les causes apparaîtraient dès les premières semaines de vie - Pourquoi Docteur](https://news.google.com/rss/articles/CBMitAFBVV95cUxQSjYzZE5MUHRvQmNjSFRoRVVxN003bzByY2Q1d2FkQ1pjQjIxZFBtRXhvQjhOZC1GeWxLb0NaVTkzeS04d0l0N0hIZFRuUXk4bTBvaDd4Z243Njg2WnhRNVFwV1BCRFFSQXQ3aS1pX29KSnpELUg2aUtDWFJxSm9ZXy1BWHhtODZGR0thYUpiTUY0bVJTcEZOUnFRdUFzWUpWRnZfUEw0S0VpMlRGRkZSQU5ndDI?oc=5)
+
+2026-12-20 <span class="news-indication-tag">asthme</span>
+
+<span class="news-basis">Lien: “asthme” → indication d'origine</span>
+
+Source: [Pourquoi Docteur](https://news.google.com/rss/articles/CBMitAFBVV95cUxQSjYzZE5MUHRvQmNjSFRoRVVxN003bzByY2Q1d2FkQ1pjQjIxZFBtRXhvQjhOZC1GeWxLb0NaVTkzeS04d0l0N0hIZFRuUXk4bTBvaDd4Z243Njg2WnhRNVFwV1BCRFFSQXQ3aS1pX29KSnpELUg2aUtDWFJxSm9ZXy1BWHhtODZGR0thYUpiTUY0bVJTcEZOUnFRdUFzWUpWRnZfUEw0S0VpMlRGRkZSQU5ndDI?oc=5)
+
+---
+
+### [Santiago Quirce demande des traitements plus efficaces pour l’asthme sévère et la rhinosinusite](https://news.google.com/rss/articles/CBMiygFBVV95cUxNYXpmckNrTnJxWGZrQmhxWkhOS3pPaVQ2cmw1T0I4MXdlSDl3X3F3NDl3SGF1VXpQVUplMG1peWducTJZYzF1RGdzV1dPWU1Oc09LNnFxYkpONTJEd0Rvd1Zib3NkOVJ4eHd5SEhNc1dnbmdEUUdJTzBDdVJpV2xSTzRjeWxkZzNCTDBxeTJNckk0NERHSk1rd2g1YV80ZjJadDNsY0plaTNwdlpyM2FkWG1rbm15RDM4M0VKMW5XN2tqLWJzRTZiWDBn0gHPAUFVX3lxTE10LVlWR3l1dmllY3FnODZnNVluLTJyT3lDTXNBbUxDLTJOQzVocVJmWWpiNEo5R0JLYXZxZTY5OGNtQTVHZDdmYWY4S2xaTUx3dUZGTDRDUkc1QnNaRW5nNDNtaFVPbTg2X2N0U1k3REdzXzBjVldpb0FFb0tKcXV0UG9NUWVCWGdZU3o4LU1pTFJ3WHlINDdFR0Y4NmEwR1hXZnZoWnIySzFQY1gzdEE3eXhpamlmV00yR0hfbDhBVVRkTFNxaDNuN05tdTRoVQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">asthme</span>
+
+<span class="news-basis">Lien: “asthme” → indication d'origine</span>
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMiygFBVV95cUxNYXpmckNrTnJxWGZrQmhxWkhOS3pPaVQ2cmw1T0I4MXdlSDl3X3F3NDl3SGF1VXpQVUplMG1peWducTJZYzF1RGdzV1dPWU1Oc09LNnFxYkpONTJEd0Rvd1Zib3NkOVJ4eHd5SEhNc1dnbmdEUUdJTzBDdVJpV2xSTzRjeWxkZzNCTDBxeTJNckk0NERHSk1rd2g1YV80ZjJadDNsY0plaTNwdlpyM2FkWG1rbm15RDM4M0VKMW5XN2tqLWJzRTZiWDBn0gHPAUFVX3lxTE10LVlWR3l1dmllY3FnODZnNVluLTJyT3lDTXNBbUxDLTJOQzVocVJmWWpiNEo5R0JLYXZxZTY5OGNtQTVHZDdmYWY4S2xaTUx3dUZGTDRDUkc1QnNaRW5nNDNtaFVPbTg2X2N0U1k3REdzXzBjVldpb0FFb0tKcXV0UG9NUWVCWGdZU3o4LU1pTFJ3WHlINDdFR0Y4NmEwR1hXZnZoWnIySzFQY1gzdEE3eXhpamlmV00yR0hfbDhBVVRkTFNxaDNuN05tdTRoVQ?oc=5)
+
+---
 
 ### [Marché des dispositifs aérosols-doseurs à l'horizon 2035 : la charge de l'asthme et de la BPCO soutient la croissance - Actualités et statistiques](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZnRxUGFFaWFtNk5jZzNsTzZoRUF5dW9qNDBzZm1JVFhnQ3dubUJhRWNaZGU1Tm9qLUtjdE50Q29lVVRFQ1lnRkJrb3p3SndKb0ZXWkdIa2Nfbk9zXzBwTEY3cFk0WTRwU1VnbDNqTjBmOEJTQWtQcEIwbkJjVWdfZVNUSEFSX0Fia3M5a0ZiRXVaRmNoVmFERm5IbmpsQWhkaHZmUm5SZ0tBbGN5UzJJc2xIdGMwa3FIWFBZemJRaXVDNnM5UHN5dw?oc=5)
 
