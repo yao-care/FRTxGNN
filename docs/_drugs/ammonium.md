@@ -52,6 +52,7 @@ mais **aucun essai clinique ni aucune publication** ne soutient actuellement cet
 | Score de Prédiction TxGNN | 0.9994 |
 | Niveau de Preuve | L5 |
 | Statut de Marché en France | Commercialisé (autorisations valides : 4 sur 4) |
+| Nombre d'AMM | 4 (valides : 4) |
 | Décision Recommandée | Hold |
 
 ## Pourquoi Cette Prédiction est-elle Raisonnable ?

@@ -6251,6 +6251,76 @@
       "from": "\"Sodium : nouvelle indication prédite, Déficit congénital en prothrombine (congenital prothrombin deficiency) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
       "to": "\"Sodium : nouvelle indication prédite, Déficit congénital en prothrombine (congenital prothrombin deficiency) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
       "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ammonium.md",
+      "date": "2026-12-21",
+      "from": "\"Ammonium : nouvelle indication prédite, Maladie de la cavité nasale (nasal cavity disease) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"Ammonium : nouvelle indication prédite, Maladie de la cavité nasale (nasal cavity disease) (niveau de preuve L5). En France, AMM dans la BDPM : 4 (valides : 4)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/docusate_de_sodium.md",
+      "date": "2026-12-21",
+      "from": "\"Docusate De Sodium : nouvelle indication prédite, Syndrome de Plummer-Vinson (Plummer-Vinson syndrome) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"Docusate De Sodium : nouvelle indication prédite, Syndrome de Plummer-Vinson (Plummer-Vinson syndrome) (niveau de preuve L5). En France, AMM dans la BDPM : 2 (valides : 2)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-alanine.md",
+      "date": "2026-12-21",
+      "from": "\"L-Alanine : nouvelle indication prédite, Gastroparésie (gastroparesis (disease)) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Alanine : nouvelle indication prédite, Gastroparésie (gastroparesis (disease)) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-arginine.md",
+      "date": "2026-12-21",
+      "from": "\"L-Arginine : nouvelle indication prédite, gastroparésie (gastroparesis (disease)) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Arginine : nouvelle indication prédite, gastroparésie (gastroparesis (disease)) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-histidine.md",
+      "date": "2026-12-21",
+      "from": "\"L-Histidine : nouvelle indication prédite, Gastroparésie (gastroparesis (disease)) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Histidine : nouvelle indication prédite, Gastroparésie (gastroparesis (disease)) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-isoleucine.md",
+      "date": "2026-12-21",
+      "from": "\"L-Isoleucine : nouvelle indication prédite, Gastroparésie (gastroparesis (disease)) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Isoleucine : nouvelle indication prédite, Gastroparésie (gastroparesis (disease)) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-tyrosine.md",
+      "date": "2026-12-21",
+      "from": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-valine.md",
+      "date": "2026-12-21",
+      "from": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/prucalopride_succinate.md",
+      "date": "2026-12-21",
+      "from": "\"Prucalopride Succinate : nouvelle indication prédite, hypoalphalipoprotéinémie (hypoalphalipoproteinemia) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"Prucalopride Succinate : nouvelle indication prédite, hypoalphalipoprotéinémie (hypoalphalipoproteinemia) (niveau de preuve L5). En France, AMM dans la BDPM : 2 (valides : 2)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/sodium.md",
+      "date": "2026-12-21",
+      "from": "\"Sodium : nouvelle indication prédite, Déficit congénital en prothrombine (congenital prothrombin deficiency) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"Sodium : nouvelle indication prédite, Déficit congénital en prothrombine (congenital prothrombin deficiency) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
     }
   ]
 }

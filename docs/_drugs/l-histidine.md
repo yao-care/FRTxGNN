@@ -51,6 +51,7 @@ Le modèle TxGNN prédit qu'elle pourrait être utile dans la **gastroparésie (
 | Score de Prédiction TxGNN | 0.9955 |
 | Niveau de Preuve | L5 |
 | Statut de Marché en France | Commercialisé (autorisations valides : au moins 19) |
+| Nombre d'AMM | au moins 20 |
 | Décision Recommandée | Hold |
 
 ## Pourquoi Cette Prédiction est-elle Raisonnable ?

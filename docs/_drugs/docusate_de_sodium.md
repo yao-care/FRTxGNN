@@ -52,6 +52,7 @@ Aucun lien mécanistique crédible n'a été identifié.
 | Score de Prédiction TxGNN | 0.9918 |
 | Niveau de Preuve | L5 (prédiction du modèle uniquement, aucune étude réelle) |
 | Statut de Marché en France | Commercialisé (autorisations valides : 2 sur 2) |
+| Nombre d'AMM | 2 (valides : 2) |
 | Décision Recommandée | Hold |
 
 ## Pourquoi Cette Prédiction est-elle Raisonnable ?
