@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Ropinirole. 10 indications prédites."
 permalink: /news/ropinirole/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Actualités sur Ropinirole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Ropinirole ?">
-<strong>Ropinirole</strong> compte actuellement <strong>29 articles d’actualité</strong> et 10 indications prédites.
+<strong>Ropinirole</strong> compte actuellement <strong>31 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Cette page associe les indications prédites par l’IA pour Ropinirole aux dern
 <p><a href="{{ '/drugs/ropinirole/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (29)
+## Actualités associées (31)
 
 ### [Votre enfant a un TDAH ? Voici comment l’aider à gérer l’effervescence de Noël - Yahoo Life France](https://news.google.com/rss/articles/CBMid0FVX3lxTE9JQTdOSnh1ZWxxQjRRdzlNanp6b3Y3ZEhEdDNxR3JSaGpGWHlFVGNSMGY3eUVIeV8zSHpSVE51RzNVdEsycHFKX3M2Vl9BXzNobTBieC15RUxJcGVGLW14MHdPcTdYLWx3QlBZeEJGRGh0VG9LUnhR?oc=5)
 
@@ -61,6 +61,16 @@ Source: [Yahoo Life France](https://news.google.com/rss/articles/CBMid0FVX3lxTE9
 <span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L3)</span>
 
 Source: [Cyberattaque.org](https://news.google.com/rss/articles/CBMitgFBVV95cUxQcWVmMTNTakpCUEtua1daMXZ2LWd3UzQzVXdqN3RyTlRRX3NySFhIdFhyT1Q3VS1lRUwzcVNTYTN1YUp1dUpoQWV6QTBicnJFSTBjemprc0FRaUtBWFc4VHUtYVBtUU0xRGgzb3E1TldJdTFhc0FLTk54QlJISVp3YkUxWlNhQTJKTTNkODdzMXN6djZ4cGNwMmJvRkhXRDBfcGZpMi1zYzBVM1RYb2pHWjJ6N1EyZw?oc=5)
+
+---
+
+### [Houssem Saâd: L’Etat tunisien est dans la schizophrénie - Mosaique FM](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5YcW9fRGxXbkt6MzB4SVdWcjBqUGZ1dm5mY2hWX1VtMER0UFlRV1dobk12eWVybkp6TGRLOHR5Nm1aSENPY1loNGRZMGtwb002a2RsS0V3YjRKaXZyaXJCcjl3VQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">schizophrénie</span>
+
+<span class="news-basis">Lien: “schizophrénie” → indication prédite «&nbsp;schizophrenia&nbsp;» (L5)</span>
+
+Source: [Mosaique FM](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5YcW9fRGxXbkt6MzB4SVdWcjBqUGZ1dm5mY2hWX1VtMER0UFlRV1dobk12eWVybkp6TGRLOHR5Nm1aSENPY1loNGRZMGtwb002a2RsS0V3YjRKaXZyaXJCcjl3VQ?oc=5)
 
 ---
 
@@ -91,6 +101,16 @@ Source: [FrenchBreaches](https://news.google.com/rss/articles/CBMiowFBVV95cUxQMz
 <span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L3)</span>
 
 Source: [FrenchBreaches](https://news.google.com/rss/articles/CBMinAFBVV95cUxNNnl5bDVvclN6a01SNGJFSmZaMXRkRURfMk9JLTZqOEprZjM0OUN6cXBIZzZjYjJEa0Rkd2RxZ3NQdUM2OUkzRExFQWxJZTlZekdrU2FrUEtpUXhCWFNhbWRPUFMzLWVSRm4yb3hhbkx4cUFYb3lyaVJoQnRqZjA2SUhlZ3pYN2JWOGtoZ3dCMEltZkZnckdIb2tNZlQ?oc=5)
+
+---
+
+### [Carburant E85, la filière française dénonce la "schizophrénie" de l'Etat après 2035 - Auto Moto](https://news.google.com/rss/articles/CBMickFVX3lxTE1HQzVIbXk1QkRtSDNxRDA1enVyaG1JZ3JRVk40M0g3dW5YM1g5OUlrSFVWUVI1bVc2Tk9fVXFMUUJWdFJNWHFiU1NQZ25ZZ2hMWGpPV1BnY1o5aTIxYTVVTDlyZGhTUDJTbURsLTZ5SThxZw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">schizophrénie</span>
+
+<span class="news-basis">Lien: “schizophrénie” → indication prédite «&nbsp;schizophrenia&nbsp;» (L5)</span>
+
+Source: [Auto Moto](https://news.google.com/rss/articles/CBMickFVX3lxTE1HQzVIbXk1QkRtSDNxRDA1enVyaG1JZ3JRVk40M0g3dW5YM1g5OUlrSFVWUVI1bVc2Tk9fVXFMUUJWdFJNWHFiU1NQZ25ZZ2hMWGpPV1BnY1o5aTIxYTVVTDlyZGhTUDJTbURsLTZ5SThxZw?oc=5)
 
 ---
 

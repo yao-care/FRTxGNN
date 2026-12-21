@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur asthme (asthma)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur asthme (asthma). 8 articles, 1 médicaments associés."
+description: "Actualités santé sur asthme (asthma). 9 articles, 1 médicaments associés."
 permalink: /news/asthma/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Actualités sur asthme (asthma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent asthme (asthma) ?">
-<strong>asthme (asthma)</strong> compte actuellement <strong>8 articles d’actualité</strong> et 1 médicaments associés.
+<strong>asthme (asthma)</strong> compte actuellement <strong>9 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;asthme&nbsp;�
 </ul>
 </div>
 
-## Actualités associées (8)
+## Actualités associées (9)
 
 ### [Asthme et allergies : les causes apparaîtraient dès les premières semaines de vie - Pourquoi Docteur](https://news.google.com/rss/articles/CBMitAFBVV95cUxQSjYzZE5MUHRvQmNjSFRoRVVxN003bzByY2Q1d2FkQ1pjQjIxZFBtRXhvQjhOZC1GeWxLb0NaVTkzeS04d0l0N0hIZFRuUXk4bTBvaDd4Z243Njg2WnhRNVFwV1BCRFFSQXQ3aS1pX29KSnpELUg2aUtDWFJxSm9ZXy1BWHhtODZGR0thYUpiTUY0bVJTcEZOUnFRdUFzWUpWRnZfUEw0S0VpMlRGRkZSQU5ndDI?oc=5)
 
 2026-12-20
 
 Source: [Pourquoi Docteur](https://news.google.com/rss/articles/CBMitAFBVV95cUxQSjYzZE5MUHRvQmNjSFRoRVVxN003bzByY2Q1d2FkQ1pjQjIxZFBtRXhvQjhOZC1GeWxLb0NaVTkzeS04d0l0N0hIZFRuUXk4bTBvaDd4Z243Njg2WnhRNVFwV1BCRFFSQXQ3aS1pX29KSnpELUg2aUtDWFJxSm9ZXy1BWHhtODZGR0thYUpiTUY0bVJTcEZOUnFRdUFzWUpWRnZfUEw0S0VpMlRGRkZSQU5ndDI?oc=5)
+
+---
+
+### [Santiago Quirce demande des traitements plus efficaces pour l’asthme sévère et la rhinosinusite](https://news.google.com/rss/articles/CBMiygFBVV95cUxNYXpmckNrTnJxWGZrQmhxWkhOS3pPaVQ2cmw1T0I4MXdlSDl3X3F3NDl3SGF1VXpQVUplMG1peWducTJZYzF1RGdzV1dPWU1Oc09LNnFxYkpONTJEd0Rvd1Zib3NkOVJ4eHd5SEhNc1dnbmdEUUdJTzBDdVJpV2xSTzRjeWxkZzNCTDBxeTJNckk0NERHSk1rd2g1YV80ZjJadDNsY0plaTNwdlpyM2FkWG1rbm15RDM4M0VKMW5XN2tqLWJzRTZiWDBn0gHPAUFVX3lxTE10LVlWR3l1dmllY3FnODZnNVluLTJyT3lDTXNBbUxDLTJOQzVocVJmWWpiNEo5R0JLYXZxZTY5OGNtQTVHZDdmYWY4S2xaTUx3dUZGTDRDUkc1QnNaRW5nNDNtaFVPbTg2X2N0U1k3REdzXzBjVldpb0FFb0tKcXV0UG9NUWVCWGdZU3o4LU1pTFJ3WHlINDdFR0Y4NmEwR1hXZnZoWnIySzFQY1gzdEE3eXhpamlmV00yR0hfbDhBVVRkTFNxaDNuN05tdTRoVQ?oc=5)
+
+2026-12-14
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMiygFBVV95cUxNYXpmckNrTnJxWGZrQmhxWkhOS3pPaVQ2cmw1T0I4MXdlSDl3X3F3NDl3SGF1VXpQVUplMG1peWducTJZYzF1RGdzV1dPWU1Oc09LNnFxYkpONTJEd0Rvd1Zib3NkOVJ4eHd5SEhNc1dnbmdEUUdJTzBDdVJpV2xSTzRjeWxkZzNCTDBxeTJNckk0NERHSk1rd2g1YV80ZjJadDNsY0plaTNwdlpyM2FkWG1rbm15RDM4M0VKMW5XN2tqLWJzRTZiWDBn0gHPAUFVX3lxTE10LVlWR3l1dmllY3FnODZnNVluLTJyT3lDTXNBbUxDLTJOQzVocVJmWWpiNEo5R0JLYXZxZTY5OGNtQTVHZDdmYWY4S2xaTUx3dUZGTDRDUkc1QnNaRW5nNDNtaFVPbTg2X2N0U1k3REdzXzBjVldpb0FFb0tKcXV0UG9NUWVCWGdZU3o4LU1pTFJ3WHlINDdFR0Y4NmEwR1hXZnZoWnIySzFQY1gzdEE3eXhpamlmV00yR0hfbDhBVVRkTFNxaDNuN05tdTRoVQ?oc=5)
 
 ---
 
