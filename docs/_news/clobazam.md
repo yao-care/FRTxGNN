@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Clobazam. 10 indications prédites."
 permalink: /news/clobazam/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Actualités sur Clobazam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Clobazam ?">
-<strong>Clobazam</strong> compte actuellement <strong>21 articles d’actualité</strong> et 10 indications prédites.
+<strong>Clobazam</strong> compte actuellement <strong>24 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Cette page associe les indications prédites par l’IA pour Clobazam aux derni�
 <p><a href="{{ '/drugs/clobazam/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (21)
+## Actualités associées (24)
+
+### [Pitchside: Balogun brace fires Monaco to emphatic 6-0 Coupe de France victory](https://news.google.com/rss/articles/CBMiugFBVV95cUxQbWJzT1d4aDhTSVV2bjFNVnd0R3NqTFQ2SDhzQXgxLVZKeGNGOENtQ0VCQWNBODRnU1B1dTZGSWNDajNtWDZTMDFLeEFya1BsSHZVSG1TUUk4c19KZmFGTDI5ZHQwWVBWa1hGTDdsbWNZaDA0ZUk5TzhoTlktaVJjZHhhTTFQeEpoNjZGYXBVY3FSNDV5ckhFUU5PdWZ2bGVlMG1rSGdKZkpqN0Z5N29MNFczWXJaR2RpVVE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Lien: “FIRES” → indication prédite «&nbsp;Syndrome d'épilepsie lié à une infection fébrile (FIRES) (febrile infection-related epilepsy syndrome)&nbsp;» (L5)</span>
+
+Source: [OneFootball](https://news.google.com/rss/articles/CBMiugFBVV95cUxQbWJzT1d4aDhTSVV2bjFNVnd0R3NqTFQ2SDhzQXgxLVZKeGNGOENtQ0VCQWNBODRnU1B1dTZGSWNDajNtWDZTMDFLeEFya1BsSHZVSG1TUUk4c19KZmFGTDI5ZHQwWVBWa1hGTDdsbWNZaDA0ZUk5TzhoTlktaVJjZHhhTTFQeEpoNjZGYXBVY3FSNDV5ckhFUU5PdWZ2bGVlMG1rSGdKZkpqN0Z5N29MNFczWXJaR2RpVVE?oc=5)
+
+---
+
+### [Blakstad’s stunning strike fires Spurs Women to 1-0 victory over Man Utd](https://news.google.com/rss/articles/CBMiswFBVV95cUxOa0l2RWZra0FEeUk2QWE4ZnNaaVg3bzM1WE1ERGptbS0wcXE1VGczZTM1ZmNiVVQwc2tiU0tubHFVeGZiRWF4QW5vY1Z5YVB5a28xRF9DalZELTQ0Y0lYVFJFQlhqTDRrM1VlYWJFNGdaTlZRS0ZJSjM1ZXVVb2RScDN1c2luM2F3ckhwLTZkTGlrUHZ4OTVPSklFSkhWNlNuVW5hcUtham03V2VvalpEWVF1Zw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Lien: “FIRES” → indication prédite «&nbsp;Syndrome d'épilepsie lié à une infection fébrile (FIRES) (febrile infection-related epilepsy syndrome)&nbsp;» (L5)</span>
+
+Source: [OneFootball](https://news.google.com/rss/articles/CBMiswFBVV95cUxOa0l2RWZra0FEeUk2QWE4ZnNaaVg3bzM1WE1ERGptbS0wcXE1VGczZTM1ZmNiVVQwc2tiU0tubHFVeGZiRWF4QW5vY1Z5YVB5a28xRF9DalZELTQ0Y0lYVFJFQlhqTDRrM1VlYWJFNGdaTlZRS0ZJSjM1ZXVVb2RScDN1c2luM2F3ckhwLTZkTGlrUHZ4OTVPSklFSkhWNlNuVW5hcUtham03V2VvalpEWVF1Zw?oc=5)
+
+---
 
 ### [FRIENDLY FIRES, La Maroquinerie, PARIS – 29 janvier 2027](https://news.google.com/rss/articles/CBMijwFBVV95cUxOdldYU2cySXJXTHFVUVRCOGtjdEhvenZCcVpIVXVHUTQ4NkpWNDlCRGpxV1U1bzVnRzhwNW56d2dlOVNvbzR5R3ljWWM0bEZsLTRJQXdCa1VrVVJFZThQRnA0anotc1dtejMyUlNlc3gyYTNHTmtWcXdYcmdocm5TZnJzakF6cVZ2ajZ4c0xlZw?oc=5)
 
@@ -91,6 +111,26 @@ Source: [Bénin Web TV](https://news.google.com/rss/articles/CBMiowFBVV95cUxNdm9
 <span class="news-basis">Lien: “impatiences” → indication prédite «&nbsp;Syndrome des jambes sans repos (restless legs syndrome)&nbsp;» (L5)</span>
 
 Source: [Boursenews.ma](https://news.google.com/rss/articles/CBMipAFBVV95cUxOYXF2X0xNYmpoZ05xamZaN09OOEVWRndkVHlmQ3VsZVZoYVozMkFuYm5sNHNrQ2lCNVlMMWJKNUpueV9UcEI0WWEwMHBvUk1IY0lBeENKTkRIdFVSSm53TG9nYTZOWWp1QnRrQXJfRU9YM29YT3dBbTRHQUVlaUZoVGJGRTdwemdoVlRGZzVOYndSQlVFMjM3VXVnalREb1NWZ1h1RQ?oc=5)
+
+---
+
+### [FRIENDLY FIRES - La Maroquinerie - Paris, 75020 - Sortir à Paris - Le Parisien Etudiant - Le Parisien](https://news.google.com/rss/articles/CBMihwFBVV95cUxQc05NbXNsY0pQYU92emR0X19vcGZyQlFyellIVDBxTlFaQ1huOUpWSzAta25vU0o1ZE1lZW12RXE2WUVNQXZhdG1yUURSNTFaUlFsaHFwbDF1cmxzVDlEdmlaX19CZmpMNURHT2JUTDRGZ0NXWXNES0R5X2s3QVJMVFpRemt2Sjg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Lien: “FIRES” → indication prédite «&nbsp;Syndrome d'épilepsie lié à une infection fébrile (FIRES) (febrile infection-related epilepsy syndrome)&nbsp;» (L5)</span>
+
+Source: [Le Parisien](https://news.google.com/rss/articles/CBMihwFBVV95cUxQc05NbXNsY0pQYU92emR0X19vcGZyQlFyellIVDBxTlFaQ1huOUpWSzAta25vU0o1ZE1lZW12RXE2WUVNQXZhdG1yUURSNTFaUlFsaHFwbDF1cmxzVDlEdmlaX19CZmpMNURHT2JUTDRGZ0NXWXNES0R5X2s3QVJMVFpRemt2Sjg?oc=5)
+
+---
+
+### [US fires six air traffic controllers for timecard fraud, opens audit](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTC1UY0VUQ2VEeVNQV21DN0pNWDVodVd6VHp2SjFmVWNSLVg5UVF0ai1CcWVaLWZFRFZzVmVaUGxKc3hRcTdWTDdXc2I5UmFXRHM5aUJVT09QMWVIdkV2YWlGY2pNUGVjclV4QTJkTU5JSHBISW9YV3RwU0dERktLWG5ac21UTFBxMHZJRk9Fbktia0pYdW94VzJqVFpaSGg3QWxTNnNXS0ZQdVk4U1AwMWUwTElfWkg5MmlhZWN2VWFaNkE0bjhwSnJKd2ZGZklHZ1E?oc=5)
+
+2026-12-15 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Lien: “FIRES” → indication prédite «&nbsp;Syndrome d'épilepsie lié à une infection fébrile (FIRES) (febrile infection-related epilepsy syndrome)&nbsp;» (L5)</span>
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTC1UY0VUQ2VEeVNQV21DN0pNWDVodVd6VHp2SjFmVWNSLVg5UVF0ai1CcWVaLWZFRFZzVmVaUGxKc3hRcTdWTDdXc2I5UmFXRHM5aUJVT09QMWVIdkV2YWlGY2pNUGVjclV4QTJkTU5JSHBISW9YV3RwU0dERktLWG5ac21UTFBxMHZJRk9Fbktia0pYdW94VzJqVFpaSGg3QWxTNnNXS0ZQdVk4U1AwMWUwTElfWkg5MmlhZWN2VWFaNkE0bjhwSnJKd2ZGZklHZ1E?oc=5)
 
 ---
 
@@ -151,16 +191,6 @@ Source: [OneFootball](https://news.google.com/rss/articles/CBMilgFBVV95cUxPeThfM
 <span class="news-basis">Lien: “FIRES” → indication prédite «&nbsp;Syndrome d'épilepsie lié à une infection fébrile (FIRES) (febrile infection-related epilepsy syndrome)&nbsp;» (L5)</span>
 
 Source: [OneFootball](https://news.google.com/rss/articles/CBMilgFBVV95cUxPTHhNYUc1a0lwdjV4NFFmWmNhX01GQnREZHRvR0h5ZnJHZnMxVG1tQzRhZFU4Szd4SzFFSFRURF9xdFRjWVVVWWVKQTZ4T1ZSLVc4WnRaRS1pS21EMHJZM3ZFVWRSMXBoc1FaWG5DN0JCaFotTXUyczZzUW1nQllGdEEtRVZNUFJwYXRBbXFrUUZlM1UxdGc?oc=5)
-
----
-
-### [FRIENDLY FIRES - La Maroquinerie - Paris, 75020 - Sortir à Paris - Le Parisien Etudiant - Le Parisien](https://news.google.com/rss/articles/CBMihwFBVV95cUxQc05NbXNsY0pQYU92emR0X19vcGZyQlFyellIVDBxTlFaQ1huOUpWSzAta25vU0o1ZE1lZW12RXE2WUVNQXZhdG1yUURSNTFaUlFsaHFwbDF1cmxzVDlEdmlaX19CZmpMNURHT2JUTDRGZ0NXWXNES0R5X2s3QVJMVFpRemt2Sjg?oc=5)
-
-2026-12-13 <span class="news-indication-tag">FIRES</span>
-
-<span class="news-basis">Lien: “FIRES” → indication prédite «&nbsp;Syndrome d'épilepsie lié à une infection fébrile (FIRES) (febrile infection-related epilepsy syndrome)&nbsp;» (L5)</span>
-
-Source: [Le Parisien](https://news.google.com/rss/articles/CBMihwFBVV95cUxQc05NbXNsY0pQYU92emR0X19vcGZyQlFyellIVDBxTlFaQ1huOUpWSzAta25vU0o1ZE1lZW12RXE2WUVNQXZhdG1yUURSNTFaUlFsaHFwbDF1cmxzVDlEdmlaX19CZmpMNURHT2JUTDRGZ0NXWXNES0R5X2s3QVJMVFpRemt2Sjg?oc=5)
 
 ---
 

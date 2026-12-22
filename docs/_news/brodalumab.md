@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Brodalumab. 10 indications prédites."
 permalink: /news/brodalumab/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-22
 ---
 
 # Actualités sur Brodalumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Brodalumab ?">
-<strong>Brodalumab</strong> compte actuellement <strong>2 articles d’actualité</strong> et 10 indications prédites.
+<strong>Brodalumab</strong> compte actuellement <strong>3 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Cette page associe les indications prédites par l’IA pour Brodalumab aux dern
 <p><a href="{{ '/drugs/brodalumab/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (2)
+## Actualités associées (3)
+
+### [Crion (54) : élection présidentielle 2027 - mesinfos](https://news.google.com/rss/articles/CBMidkFVX3lxTE8zbHRfdTdoMkdFU2VRS1hCcElUZW9oRTBGZURiUkdYQnRjbW9uNXVyVmFUR0x3ci1MYTJfMnlzZVNtSnMwU2c2djNaRXpxSWlHaG1nYXJGcmR0dktLTmd5Q3k3NDNEMVVZRGFZUGh1aVNtM2M5bEE?oc=5)
+
+2026-12-20 <span class="news-indication-tag">CRION</span>
+
+<span class="news-basis">Lien: “CRION” → indication prédite «&nbsp;chronic relapsing inflammatory optic neuropathy&nbsp;» (L5)</span>
+
+Source: [mesinfos](https://news.google.com/rss/articles/CBMidkFVX3lxTE8zbHRfdTdoMkdFU2VRS1hCcElUZW9oRTBGZURiUkdYQnRjbW9uNXVyVmFUR0x3ci1MYTJfMnlzZVNtSnMwU2c2djNaRXpxSWlHaG1nYXJGcmR0dktLTmd5Q3k3NDNEMVVZRGFZUGh1aVNtM2M5bEE?oc=5)
+
+---
 
 ### [Crion. La magie de Saint-Nicolas a illuminé l'après-midi à Crion - L'Est Républicain](https://news.google.com/rss/articles/CBMitAFBVV95cUxOOXJUenVpajVHZEhCVG04WTJvYncyakhVOUpHcW5MUGtwVXU4b1E0cFR2OUVTTHFFemEyZDNrSDhpNkZGS3hVOGVFc1RPMXZsdE5BOEEzbDY1OWk2RE1TZTZqX1puME4xd3B1MTkwU0dMRDE1aHNINUxwWHZra09PejN6VjJsQWx6S0JZSWFRbGNwWEZDNF9RaFlpdHp6MGRfZW05Wkh0aGtWaVY3TkxCLWJvbGY?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur mélanome (melanoma)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur mélanome (melanoma). 13 articles, 2 médicaments associés."
+description: "Actualités santé sur mélanome (melanoma). 14 articles, 2 médicaments associés."
 permalink: /news/melanoma/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # Actualités sur mélanome (melanoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent mélanome (melanoma) ?">
-<strong>mélanome (melanoma)</strong> compte actuellement <strong>13 articles d’actualité</strong> et 2 médicaments associés.
+<strong>mélanome (melanoma)</strong> compte actuellement <strong>14 articles d’actualité</strong> et 2 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;mélanome&nbs
 </ul>
 </div>
 
-## Actualités associées (13)
+## Actualités associées (14)
+
+### [Merck et Moderna obtiennent un examen prioritaire dans le mélanome - Bourse Direct](https://news.google.com/rss/articles/CBMilgJBVV95cUxPLUNaY05MVkJNbU5xNE5TYk80dVVuY3E3VnpRbFJYNzdXSE5QMUZsbTVvYUJQVGVHQkJfNVVXa05tek9FTjJScUZxSnotSDdGZWtVNEU5SjR0RkRZU0VOaDhyNmtsSm9PSmkxNXB6bU0wWTE3clhVeFR2RnJSSjhBOU1MVWpRemxmN1hrYmRzVEVTMWRVWEhfQkRaaEdyMm5WNVNjS3JPSWtlemNSVDdyNU1waU5BdkYtWVpyQkpHQmNESUtwVHg3UVBpdjdWU3gwZEtFRE96WjlHQ2tIUkFpb28zZjJzanVQMV81Z0tud01kZk5ZZUszbWYtMTduMEdmMDI5MTVEZVZwOU5DTlVnd2tFcHE1UQ?oc=5)
+
+2026-12-22
+
+Source: [Bourse Direct](https://news.google.com/rss/articles/CBMilgJBVV95cUxPLUNaY05MVkJNbU5xNE5TYk80dVVuY3E3VnpRbFJYNzdXSE5QMUZsbTVvYUJQVGVHQkJfNVVXa05tek9FTjJScUZxSnotSDdGZWtVNEU5SjR0RkRZU0VOaDhyNmtsSm9PSmkxNXB6bU0wWTE3clhVeFR2RnJSSjhBOU1MVWpRemxmN1hrYmRzVEVTMWRVWEhfQkRaaEdyMm5WNVNjS3JPSWtlemNSVDdyNU1waU5BdkYtWVpyQkpHQmNESUtwVHg3UVBpdjdWU3gwZEtFRE96WjlHQ2tIUkFpb28zZjJzanVQMV81Z0tud01kZk5ZZUszbWYtMTduMEdmMDI5MTVEZVZwOU5DTlVnd2tFcHE1UQ?oc=5) · [Zonebourse Suisse](https://news.google.com/rss/articles/CBMixAFBVV95cUxNTHBOV0hOR0VEa1kzVmVHZ0xZSW9lWEVmdUN3Nmp3Wm9fUm1uV2Fhc0dZbTc1dUhmbVVPNWdBYy1QVDUyOWkxX0UycVFGTjRsOE0wcnFMT3BWbTRxSEVhZGZNcmVZUWFSQkhmTUNSY2lQSzh1akYtLUdUcndRcTVVX1dfUU9OX25vNWFjRTZSM1lsUnBkWUhDVVN5dnNRelpkRnNBNTUwaXFXdHAxcVBpXzJ4WGZ1ZU5aQlVsX3JWOW52dFN6?oc=5)
+
+---
 
 ### [IDEAYA Biosciences annonce l'acceptation par la FDA de sa demande d'autorisation de mise sur le marché pour le darovasertib en association avec le crizotinib chez les patients atteints de mélanome uvéal métastatique - AIM at Melanoma Foundation](https://news.google.com/rss/articles/CBMiigNBVV95cUxNc1dqSnFOY0xaMWJZMnJueGpmeENBX1VBWkFPTkt1eWhpREtsMzdldFNNTUJUSy1hUUswRnFLMnpMZEZpYm9vbVU4cTdZMzU5U1pqV3FxTHpEalZENXBzSGhETjk0MDBGU3NRYTV0ajJOTmc0UnE3Q2tmdENQeENybGF5UHFsM2lrVFhmQThOWkl5SzlOdWtOb2V5REE5dnNQRFhxWm9od1RaTVRqOXhqQV9QQl9lclRmd2VwU0ZHc04zczhwLVZiNFAyM2h3WkhTN3F0MW1jcmxWM0p3ZEY1ZE9IMS1ja1pTOHlycnZoTzhFbFBzNS1NbEJ2dkVnUkcyT0V2dEI3SUNyQ3Z2MVE1MV9uUktMV3pTSV95eDZ6bkcwUHRGQUh6YVVKQW5BT0w1a2YwcGdBSW9odHNxNnAyc1p6MDJMQk9xU052SkZpOFJPbDgxNzV1cnlxSUlyV1p0Ql91b1Frdl9JdDB1NUtHT2llMUpmM1gyX3plWUtTQ3JXWHpyWmprVnpn?oc=5)
 

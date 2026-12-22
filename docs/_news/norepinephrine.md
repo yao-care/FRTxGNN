@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Norepinephrine. 3 indications prédites."
 permalink: /news/norepinephrine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # Actualités sur Norepinephrine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Norepinephrine ?">
-<strong>Norepinephrine</strong> compte actuellement <strong>13 articles d’actualité</strong> et 3 indications prédites.
+<strong>Norepinephrine</strong> compte actuellement <strong>19 articles d’actualité</strong> et 3 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,67 @@ Cette page associe les indications prédites par l’IA pour Norepinephrine aux 
 <p><a href="{{ '/drugs/norepinephrine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (13)
+## Actualités associées (19)
+
+### [Cette alimentation bonne pour le cœur prévient aussi le cancer, la BPCO, Alzheimer, l'insuffisance rénale...](https://news.google.com/rss/articles/CBMi2gFBVV95cUxORERkUDBwVzBtZm14N2lmWXBJNFg1aVN0WFJUMTlDb3I2RGF4NV8tQjhaS0U2Vm1aVVVOaVg2T0pNd3dDWnRUNWhfdmdDSlMtZm5BU1NFQzFlZTkyWVVLMEFOVjdYTE1CNHl4dDVRY01wa1RTdFVQSjRCN25LT1VoaWd0N0RHRlpGVUUxX1lqNlVlRG5UbkozQmdDaDlGbWxPcTdQbi1rX1NMYVJiR2JBX3B2OXctLWN1aDdtMWZIWFdIOTNNMTRwRHFBNkNjOERJenhHa29kYW1EUQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">BPCO</span>
+
+<span class="news-basis">Lien: “BPCO” → indication prédite «&nbsp;Maladie pulmonaire obstructive (obstructive lung disease)&nbsp;» (L4)</span>
+
+Source: [Medisite.fr](https://news.google.com/rss/articles/CBMi2gFBVV95cUxORERkUDBwVzBtZm14N2lmWXBJNFg1aVN0WFJUMTlDb3I2RGF4NV8tQjhaS0U2Vm1aVVVOaVg2T0pNd3dDWnRUNWhfdmdDSlMtZm5BU1NFQzFlZTkyWVVLMEFOVjdYTE1CNHl4dDVRY01wa1RTdFVQSjRCN25LT1VoaWd0N0RHRlpGVUUxX1lqNlVlRG5UbkozQmdDaDlGbWxPcTdQbi1rX1NMYVJiR2JBX3B2OXctLWN1aDdtMWZIWFdIOTNNMTRwRHFBNkNjOERJenhHa29kYW1EUQ?oc=5)
+
+---
+
+### [CONDOR, le réseau de recherche clinique sur la BPCO - Université Paris Cité](https://news.google.com/rss/articles/CBMiR0FVX3lxTE01ZEVzM0NzLVVNdi02X3B0dVBBRG5lcF9lN1ZMY0RDeDlnZkZiQUlIbDg2d01UMXVja3ZLNFZCY1poeF96QzQ0?oc=5)
+
+2026-12-22 <span class="news-indication-tag">BPCO</span>
+
+<span class="news-basis">Lien: “BPCO” → indication prédite «&nbsp;Maladie pulmonaire obstructive (obstructive lung disease)&nbsp;» (L4)</span>
+
+Source: [Université Paris Cité](https://news.google.com/rss/articles/CBMiR0FVX3lxTE01ZEVzM0NzLVVNdi02X3B0dVBBRG5lcF9lN1ZMY0RDeDlnZkZiQUlIbDg2d01UMXVja3ZLNFZCY1poeF96QzQ0?oc=5)
+
+---
+
+### [BPCO : la nouvelle convention de revalidation respiratoire reportée - Le Spécialiste](https://news.google.com/rss/articles/CBMiswFBVV95cUxONnktQjcyTEUzWU1NV0NQcHh5anJWYUxBTUE2cmtkSXBtaGU3Y3FBQ01MRWp0X01RSlM0UlFkcEw3MU52WUR5VlVIQ21GOXAtc2pPQUFCSllKVVZhNk5Zb3dhdXZ6bHVBZERtR3J0OUtqYXF6c0dnTWNEcW1qYmVWbDBYeVV4QnU3VlpnYXJvdFN6NkVlb2pCZE5oQkUxSTZ3b0U2aklsTnNpbVg5TGNuUTBCaw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">BPCO</span>
+
+<span class="news-basis">Lien: “BPCO” → indication prédite «&nbsp;Maladie pulmonaire obstructive (obstructive lung disease)&nbsp;» (L4)</span>
+
+Source: [Le Spécialiste](https://news.google.com/rss/articles/CBMiswFBVV95cUxONnktQjcyTEUzWU1NV0NQcHh5anJWYUxBTUE2cmtkSXBtaGU3Y3FBQ01MRWp0X01RSlM0UlFkcEw3MU52WUR5VlVIQ21GOXAtc2pPQUFCSllKVVZhNk5Zb3dhdXZ6bHVBZERtR3J0OUtqYXF6c0dnTWNEcW1qYmVWbDBYeVV4QnU3VlpnYXJvdFN6NkVlb2pCZE5oQkUxSTZ3b0U2aklsTnNpbVg5TGNuUTBCaw?oc=5)
+
+---
+
+### [Par temps extrêmement froid, les personnes atteintes de bronchopneumopathie chronique obstructive (BPCO) courent un risque d'insuffisance respiratoire et de décès.](https://news.google.com/rss/articles/CBMipAFBVV95cUxQc3dyb1hsMVJjZUNvNVdtbEFtN1F3VHAyQmdCekxPaHZLNXFyS0ZpTWtfWlZ0VFBWWXRVcG81S0xfc0trdkVsbVpTYXU3UDQ0R1FLWHdOYTVFNy1hQ0RwOS1MOHpxVE5MX0N5ZVI1RkZvZXUyM1FwaWpSWGhlSmJwMnAwLXJNUm5FOFl0b0dWdXF6RWF5alE4Sjl1dkFnaXhBTUxIbg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">bronchopneumopathie chronique obstructive</span>
+
+<span class="news-basis">Lien: “bronchopneumopathie chronique obstructive” → indication prédite «&nbsp;Maladie pulmonaire obstructive (obstructive lung disease)&nbsp;» (L4)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxQc3dyb1hsMVJjZUNvNVdtbEFtN1F3VHAyQmdCekxPaHZLNXFyS0ZpTWtfWlZ0VFBWWXRVcG81S0xfc0trdkVsbVpTYXU3UDQ0R1FLWHdOYTVFNy1hQ0RwOS1MOHpxVE5MX0N5ZVI1RkZvZXUyM1FwaWpSWGhlSmJwMnAwLXJNUm5FOFl0b0dWdXF6RWF5alE4Sjl1dkFnaXhBTUxIbg?oc=5)
+
+---
+
+### [Le TTPG a mis la petite balle blanche au service du souffle Avec « Ping BPCO »](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNzVjOTF3VGF0ZjhqSjlOa25XcnJHcVFEVWlnYlNjSUk5bjA3dzBzVGJ5M3g2alA3MjhBWVdvWWRuSHFQdk9pVHB6OWF6Z3R2U0ZreTBiRFpBdHpkQjRYb2VQZ28tZmtTRHN4NDVLaWNrOGMtMkE2VnpsWk9VTEVkaENmbnZya1NwWkJic2NDbjV0dGdQRzhpUkJILVNaQTNJclVVWEtaY0FFMy12NFQtZjluZXBRTXRpSmZqRG41YUI5dw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">BPCO</span>
+
+<span class="news-basis">Lien: “BPCO” → indication prédite «&nbsp;Maladie pulmonaire obstructive (obstructive lung disease)&nbsp;» (L4)</span>
+
+Source: [hauteprovenceinfo.com](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNzVjOTF3VGF0ZjhqSjlOa25XcnJHcVFEVWlnYlNjSUk5bjA3dzBzVGJ5M3g2alA3MjhBWVdvWWRuSHFQdk9pVHB6OWF6Z3R2U0ZreTBiRFpBdHpkQjRYb2VQZ28tZmtTRHN4NDVLaWNrOGMtMkE2VnpsWk9VTEVkaENmbnZya1NwWkJic2NDbjV0dGdQRzhpUkJILVNaQTNJclVVWEtaY0FFMy12NFQtZjluZXBRTXRpSmZqRG41YUI5dw?oc=5)
+
+---
+
+### [Asthme ou BPCO? Aidez vos poumons à passer l'hiver!](https://news.google.com/rss/articles/CBMimwFBVV95cUxQYVRVZ0dDYnNIRE05OGNFNk1oV1I2OFJEOGlLMGlXbkExUGdTSmVXNVNRZFc0UHZad2U2UXFtbVh3dHRVYlZlZlhnY2kyLURpcXdsdzhHZVlkUWU5d0RMWmZxWDBENWd2VERnSVYwTkdDWk9XM1pIUUFmRjUzMGdxenQzck5jcTVqUmIyWGNlM0dhMHZBVFloRHE3Yw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">asthme</span> <span class="news-indication-tag">BPCO</span>
+
+<span class="news-basis">Lien: “BPCO” → indication prédite «&nbsp;Maladie pulmonaire obstructive (obstructive lung disease)&nbsp;» (L4)</span>
+
+Source: [Pharmacie.be](https://news.google.com/rss/articles/CBMimwFBVV95cUxQYVRVZ0dDYnNIRE05OGNFNk1oV1I2OFJEOGlLMGlXbkExUGdTSmVXNVNRZFc0UHZad2U2UXFtbVh3dHRVYlZlZlhnY2kyLURpcXdsdzhHZVlkUWU5d0RMWmZxWDBENWd2VERnSVYwTkdDWk9XM1pIUUFmRjUzMGdxenQzck5jcTVqUmIyWGNlM0dhMHZBVFloRHE3Yw?oc=5)
+
+---
 
 ### [La BPCO, une maladie sournoise qui asphyxie ses victimes - Marie Claire](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeVlMbjdMNzlnWE1wdXRKM1B2NWNla082bzgtSXRzRXRXa1EyS05zOUlXUmk2UHFycU05cl9aX0o0LUt4bV91RmFYdlZnWFRYcDdUaldybzlyZ1Zya0ZHUk8ya3pfTmdVdDFsNFpaWURqY1pYNkRGUWFRNDJpck03X3F0ZF9KOEFSVVhmZTYxOTlkT3laUkdncEZGVnBCQ1hpMTRPdmhrYThvNHFXRW5mbzFzc0hkem85SVhlamtIRnVjSms?oc=5)
 

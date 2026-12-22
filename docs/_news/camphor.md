@@ -43,6 +43,16 @@ Cette page associe les indications prédites par l’IA pour Camphor aux derniè
 
 ## Actualités associées (50)
 
+### [Dysfonction érectile après un pontage aortique, indemnisation refusée : comment contester ? - Hassan KOHEN](https://news.google.com/rss/articles/CBMilgFBVV95cUxNMG9xZ2xwa25EaGFMX2h1M1NkYzQwdG05enVTTncyNFNPM0cwZUFJWXhyb29sOVQwOFlnWm5kOUhaaXNIa3lKTDk1clR3WWM5bnNxRFVhb2FhOU54S2toQkJKOEhaNWVzQU1YRHdSekkwUFFQRWtLWVJzSld3QUlwV1ViaWRfSnVvcEVtMWh2cDJSdTk0ZUE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Dysfonction érectile</span>
+
+<span class="news-basis">Lien: “Dysfonction érectile” → indication prédite «&nbsp;Dysfonction érectile (erectile dysfunction (disease))&nbsp;» (L5)</span>
+
+Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMilgFBVV95cUxNMG9xZ2xwa25EaGFMX2h1M1NkYzQwdG05enVTTncyNFNPM0cwZUFJWXhyb29sOVQwOFlnWm5kOUhaaXNIa3lKTDk1clR3WWM5bnNxRFVhb2FhOU54S2toQkJKOEhaNWVzQU1YRHdSekkwUFFQRWtLWVJzSld3QUlwV1ViaWRfSnVvcEVtMWh2cDJSdTk0ZUE?oc=5)
+
+---
+
 ### [Doigts qui changent de couleur sous l'effet du froid : un médecin vous explique le syndrome de Raynaud et quand il faut s'inquiéter - TF1 Info](https://news.google.com/rss/articles/CBMiggJBVV95cUxNNnpWQnVSRENWZ1dVR0JxMVJlZHdvek0xbFR5N3d1WUp4ekc1SThGVzFiX3dpRW9kbTR5bHQ5SFdiWERCT2JORlB4WFJqdjlQc19jaGdxM2lwcDMyYnoweGdsYUVRb3Qzb0FkSGx1RFJrU3ZrOUtfTm1sRGF1ZTk2eklUdkliWEhUWUNzNklNSTJReks0UUY5QnhiMjFGWTJnc1hhbnF6ek4zTk9Mb3NaMTZVb3l6bUp3ZmJ0b2lSei04RXMxaFFGNlBiWUI5dTdLTm9ZREtYcDhSNVhtWG0zVkFYS2lFUHBqN2JDWjRxRmJQTkJQSmlWS2wyTmpnb2JDUGc?oc=5)
 
 2026-12-21 <span class="news-indication-tag">syndrome de Raynaud</span>
@@ -530,16 +540,6 @@ Source: [Bourse Direct](https://news.google.com/rss/articles/CBMikAJBVV95cUxOXzd
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [Boursier.com](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQc0QyLTBHaTJidGxfdDgyNWxQLXBLdWxGVEJyMjlMWWNyblRUclRtYVQzOEFZOHUyWWRrVm5EYm9DNVpNRkpBdUxYZldzUE5FS2x0VmEtaml3aXRoVV9sbUEtbzlydDRFRk9GUDltNFFpcElRalVvU1BtRE9OazV2cmhFZ0JPckJIOUZXX0VRUlhtZmNCYUJJdGJtUXQ0aGRmcFhTSks5X1NsX2NPTHBFSHRtUzlKMEhOV1RrYjVjbU1tWXlDU3AwWld1LTFFNE1NaGxv?oc=5)
-
----
-
-### [L’impuissance d’une mère, action contre la vie chère, victoire de l’USON… L’actu de la semaine dans la Nièvre en images - Le Journal du Centre](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOUFdpOE40RjVYazI2X2tMUXh6TGxUMWJtSFVYZUxwcG1MdzVFdndMcnJNMjdWMmtTdTBTaUhPZUlIZFVnXzNCLTgwMVpnLXJ5LWlYRFVORU1aU0Y2YXgxSkw1NjJJVDVFTk1xZ2lDNlZTR1Y2MWlUS3FiU2FpN2lBa0pXa0VremUwUGQ2emFuYkdGbG9EYzM5WDZEMmIxSkU4cHl6OG9YWXhMOUZ4c3lyMWk5ZXZHTWxRbmxPMldiZE02ZEo5YWFLQzh1MGtkU01reUkyQ1p4OUdlbG9WNFIyQVpYTVdJTGJSOTl2TFJvWWZYYlRFZzhVRkFxWQ?oc=5)
-
-2026-12-06 <span class="news-indication-tag">impuissance</span>
-
-<span class="news-basis">Lien: “impuissance” → indication prédite «&nbsp;Dysfonction érectile (erectile dysfunction (disease))&nbsp;» (L5)</span>
-
-Source: [Le Journal du Centre](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOUFdpOE40RjVYazI2X2tMUXh6TGxUMWJtSFVYZUxwcG1MdzVFdndMcnJNMjdWMmtTdTBTaUhPZUlIZFVnXzNCLTgwMVpnLXJ5LWlYRFVORU1aU0Y2YXgxSkw1NjJJVDVFTk1xZ2lDNlZTR1Y2MWlUS3FiU2FpN2lBa0pXa0VremUwUGQ2emFuYkdGbG9EYzM5WDZEMmIxSkU4cHl6OG9YWXhMOUZ4c3lyMWk5ZXZHTWxRbmxPMldiZE02ZEo5YWFLQzh1MGtkU01reUkyQ1p4OUdlbG9WNFIyQVpYTVdJTGJSOTl2TFJvWWZYYlRFZzhVRkFxWQ?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur Dermatite (dermatitis)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur Dermatite (dermatitis). 4 articles, 5 médicaments associés."
+description: "Actualités santé sur Dermatite (dermatitis). 5 articles, 5 médicaments associés."
 permalink: /news/dermatitis/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-22
 ---
 
 # Actualités sur Dermatite (dermatitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Dermatite (dermatitis) ?">
-<strong>Dermatite (dermatitis)</strong> compte actuellement <strong>4 articles d’actualité</strong> et 5 médicaments associés.
+<strong>Dermatite (dermatitis)</strong> compte actuellement <strong>5 articles d’actualité</strong> et 5 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;Dermatite&nbs
 </ul>
 </div>
 
-## Actualités associées (4)
+## Actualités associées (5)
+
+### [Dermatite atopique : une alternative thérapeutique avec un anticorps monoclonal - Fréquence médicale](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdlRVM19tNUVWd09fazhXNDQwQmFCN3QzOHhXdWlReGpnTXM2WFBlaVR5XzF1dTF2NXQ3NE8yMFVXYnIxYnBTZ3NUODVwYVQxTUdGWUNSaGI2YWswUDdmRjl3QlREZ25SUERRR0hHRXhneVNrcElBTV9sMlRHdThJYUt6cEcwb2RMYzlsMXRiMnNETkJLMTJxM1l6Q3c1b3ZsNmxpX1hDRTc0R0xZbGlQSURFT01ReWpxYVlUQjdrbUZhTjdOUlhjMi14ZXhpNHBVSXhvb3p4MXM?oc=5)
+
+2026-12-21
+
+Source: [Fréquence médicale](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdlRVM19tNUVWd09fazhXNDQwQmFCN3QzOHhXdWlReGpnTXM2WFBlaVR5XzF1dTF2NXQ3NE8yMFVXYnIxYnBTZ3NUODVwYVQxTUdGWUNSaGI2YWswUDdmRjl3QlREZ25SUERRR0hHRXhneVNrcElBTV9sMlRHdThJYUt6cEcwb2RMYzlsMXRiMnNETkJLMTJxM1l6Q3c1b3ZsNmxpX1hDRTc0R0xZbGlQSURFT01ReWpxYVlUQjdrbUZhTjdOUlhjMi14ZXhpNHBVSXhvb3p4MXM?oc=5)
+
+---
 
 ### [Dermatite atopique : quel impact sur les patients et leur entourage ?](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNmV3RHlINlIzSk5BdUJqZWtyS2F3cDFLd3lhS0ptWDFXME9TRDhEWm4wQnZwNzktUHpWR2kyN0R4Q2JOT0lyQlZFRU5ULThpME9wLTdTLVJBQWQ2b2c5ZEdySjVlNFZmTDV6VjRYY0E3cWNCY0NGVmYxVFMyNHFXZXR6NjhRT3l2VGNwanFDUnhUUUozTWd0d2o5R1JNdWdueHhaVGtsTWVzSFQ1VERaMDVndGw1VmFrT1NYSHVGR1VVMkpLb1dYN0hCajU2Mi1sdEZYOA?oc=5)
 

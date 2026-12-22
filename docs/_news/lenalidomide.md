@@ -38,6 +38,16 @@ Cette page associe les indications prédites par l’IA pour Lenalidomide aux de
 
 ## Actualités associées (50)
 
+### [Il coûte plus de 35.000 euros par mois : comment fonctionne le Rasonque, ce médicament contre le cancer du pancréas toujours indisponible en France ?](https://news.google.com/rss/articles/CBMikwJBVV95cUxNTUFkZ3Byd202V3Y3RzBtOHZ6cVlQa05aSGMtcENHVVZpRXhicWdtMW9UVW9rSzJ1U0dfeWVoaUFtc3hla1c5MHFPT3JUMVVHZWpoNGZlazlZTUdaYllxeDNiLUlWa1ozdjNpQzRXcEpqbjYwc2FVaHJ6NEE1RnU2NWhlR2dxbDBEVUZOc2ZHMWF2bU1CM1NkRTdhRzNLVWlTeDRhTklRQmhCQVRZQ3djWHR3RjNjZWdja1ZZWmJtX2U2YWR3bGFjX09NaVZRSnU5U1psWU1Mc1pDaE1aSTdnQUV4aktWWUI3d3hOQ2hMY04zRDY4TXRrTnNHM1JFemluUkg4ekxWdXNPSGpiSWZyaDUtVQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Leucémie myéloïde (myeloid leukemia)&nbsp;» (L2)</span>
+
+Source: [RTL](https://news.google.com/rss/articles/CBMikwJBVV95cUxNTUFkZ3Byd202V3Y3RzBtOHZ6cVlQa05aSGMtcENHVVZpRXhicWdtMW9UVW9rSzJ1U0dfeWVoaUFtc3hla1c5MHFPT3JUMVVHZWpoNGZlazlZTUdaYllxeDNiLUlWa1ozdjNpQzRXcEpqbjYwc2FVaHJ6NEE1RnU2NWhlR2dxbDBEVUZOc2ZHMWF2bU1CM1NkRTdhRzNLVWlTeDRhTklRQmhCQVRZQ3djWHR3RjNjZWdja1ZZWmJtX2U2YWR3bGFjX09NaVZRSnU5U1psWU1Mc1pDaE1aSTdnQUV4aktWWUI3d3hOQ2hMY04zRDY4TXRrTnNHM1JFemluUkg4ekxWdXNPSGpiSWZyaDUtVQ?oc=5)
+
+---
+
 ### [Paige Seifert a eu un cancer à 24 ans : voici les symptômes contre lesquels elle met en garde](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQkJvUW9Sb1pDVjhQdVpIWTF5dGlCc0tjRHhxS1RILVVXYzM3SXBwMmFEMEtFdktYenRyb1V3SVJnUVNpeWU2ZDVBbUs1eTdlRFE2WVRXajg3TnI1SmtoWXhQdEhEamoxY3gyMXc0dmFTbW5Ob0JCZWFQUFZzZ19FNlFvcTVTT01FVzc1MW5maW5lZUtoRUxQY2ZvUGlTTnY1QTF0N3BIZmI5ZTAwcXhDeU9EeUlmdzNBdnpCQTlvcTVjMUE?oc=5)
 
 2026-12-22 <span class="news-indication-tag">cancer</span>
@@ -165,6 +175,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxQRl9WV1
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Leucémie myéloïde (myeloid leukemia)&nbsp;» (L2)</span>
 
 Source: [Actu.fr](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQaXMtWjBxTHM1bVpQWVR1OVcxX2xPOEJiQ2RUaEdBWE9vXzRTQm5MMWdlWVZUNmlDQjNld1JGcVA4ZXZvanBQY1VpSHhvZ05ZcmVMc0trX25fcHpqWlhjd0ZVazhjNXltMXBLOUJJWEV5MFlTTHdMRWJBaE8zTC1WS3pTV1YzcDhON2xUaDAybTRrRUYwRExqcTZ1Qi14MnFoUHUzd3pDdlIxMm1UdDF4aVRCd1dBSmRqWHRjbjV6SjFEYURPR1RKbHU2Ymlkd28yZlM5SE9nMndydkNuclpYWmFkdzRmcHM?oc=5)
+
+---
+
+### [Cette alimentation bonne pour le cœur prévient aussi le cancer, la BPCO, Alzheimer, l'insuffisance rénale...](https://news.google.com/rss/articles/CBMi2gFBVV95cUxORERkUDBwVzBtZm14N2lmWXBJNFg1aVN0WFJUMTlDb3I2RGF4NV8tQjhaS0U2Vm1aVVVOaVg2T0pNd3dDWnRUNWhfdmdDSlMtZm5BU1NFQzFlZTkyWVVLMEFOVjdYTE1CNHl4dDVRY01wa1RTdFVQSjRCN25LT1VoaWd0N0RHRlpGVUUxX1lqNlVlRG5UbkozQmdDaDlGbWxPcTdQbi1rX1NMYVJiR2JBX3B2OXctLWN1aDdtMWZIWFdIOTNNMTRwRHFBNkNjOERJenhHa29kYW1EUQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">BPCO</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Leucémie myéloïde (myeloid leukemia)&nbsp;» (L2)</span>
+
+Source: [Medisite.fr](https://news.google.com/rss/articles/CBMi2gFBVV95cUxORERkUDBwVzBtZm14N2lmWXBJNFg1aVN0WFJUMTlDb3I2RGF4NV8tQjhaS0U2Vm1aVVVOaVg2T0pNd3dDWnRUNWhfdmdDSlMtZm5BU1NFQzFlZTkyWVVLMEFOVjdYTE1CNHl4dDVRY01wa1RTdFVQSjRCN25LT1VoaWd0N0RHRlpGVUUxX1lqNlVlRG5UbkozQmdDaDlGbWxPcTdQbi1rX1NMYVJiR2JBX3B2OXctLWN1aDdtMWZIWFdIOTNNMTRwRHFBNkNjOERJenhHa29kYW1EUQ?oc=5)
 
 ---
 
@@ -515,26 +535,6 @@ Source: [Lente Desportiva](https://news.google.com/rss/articles/CBMixgFBVV95cUxN
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Leucémie myéloïde (myeloid leukemia)&nbsp;» (L2)</span>
 
 Source: [Telquel.ma](https://news.google.com/rss/articles/CBMipgFBVV95cUxNTkVKSGNUZHFsMm8tYzc2Vnhhd3Y3MmV2VkVfY1VOUTNodk1BZ2VtR0R2RjVEU0lTNHNMWVJkSFpULU1CYzJOd3IxT0kyQ21MaEVwMEFCUnZFRlhnUnkwOHREa2l5MG04eEpuVGhON0szTE4tS3lUc05UMGtRaDJ5UUpzVDNLMjNqTy1ranpSellTNXl0bVM2cXZxbGNsYjVRT2h1TGF3?oc=5) · [Telquel.ma](https://news.google.com/rss/articles/CBMirwFBVV95cUxNUlNfWTNuNW9pcUd5bjFtNnJwVENiYldlRUQ5N2dZSld1X1FVZEdIRU5wU3dEVDFQUGdiUmNoUFQyektCZ0gxUXM4bE42TE81VDBPUmlrZXJ6UTl1MzVRWnlPTDRpNmVkNjdtZ0tEeEc0SVVpZFZRVFBLU3BOT1l4RHJCYWFja2RVREZmTnpERVNqc3VvakY1dzR6cjkzTm4wVmNwS0RKbUJyWmZyTE5F?oc=5)
-
----
-
-### [Cancer du sein : des soutiens-gorge adaptés bientôt remboursés](https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ2hZUzlmY251elMtOEE5VGFGWmRBXzlfWkw3NE9SUlFYNmt4WkNrNEF0UWhBTnN5dE5iaDE2alhDc3FIdVNoSEJoYlBZVFJxMmNYQk5aNDhYUmRTX2pXMTNrVGRnek1GU1ZFZnhncXlCaEtSeHgxVFg5WVQxRExjR2ItazJ3WjlWczEtUUJDeVVHS25LQnJzN1JSTC1CTHdjdmtmamFR?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Leucémie myéloïde (myeloid leukemia)&nbsp;» (L2)</span>
-
-Source: [VIDAL](https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ2hZUzlmY251elMtOEE5VGFGWmRBXzlfWkw3NE9SUlFYNmt4WkNrNEF0UWhBTnN5dE5iaDE2alhDc3FIdVNoSEJoYlBZVFJxMmNYQk5aNDhYUmRTX2pXMTNrVGRnek1GU1ZFZnhncXlCaEtSeHgxVFg5WVQxRExjR2ItazJ3WjlWczEtUUJDeVVHS25LQnJzN1JSTC1CTHdjdmtmamFR?oc=5)
-
----
-
-### [Nanobiotix : Le décalage du calendrier de son étude phare dans le cancer de la tête et du cou constitue un «net revers» pour Nanobiotix, qui plonge de 25% à la Bourse de Paris - BFM Bourse](https://news.google.com/rss/articles/CBMi4gJBVV95cUxPa2pUNnREV1M1akx3ZlFENE1FMUFEb2VpNkJDVG1qdTgxVlV3VzY0S3RHdVNMUzBUX1dnNF94cE5TUXRxZUtkMDBua01HWlhxVlU3VmFSdV9oMVJaX2RSQ1JSYXRVRDhyWURXd2tXT3RaV3FEeHFhWUN5U1ljcFhzZkZzdGhpa210NFNRR1ZaMzVmdUJySEc4MlFpckd5cDlEalIzRnNvQnM0WEZvdlhLSFZzZV9TQm04UXJsUkFMRGw3RTBfR1NqRzkxX0FQeUYtaEJQM2RJM0U1blN6dVFTdk5yY2Q2REFUMWllRGF2R1BGVlZhOVo2VnZEOEN0alF3ZjYzeEVUWUN3dkV5aU5FMzd1aVhlRXR5QzduOFBFNVpqMlhKOUQ2WUdhUlZabUNRZ1ZxT3B1NDlqMmJiUGdIMGs4SU9Mb1ZrQ0lxVFR5VmdPQkUtYkgxYVlJdm12czJMcVE?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Leucémie myéloïde (myeloid leukemia)&nbsp;» (L2)</span>
-
-Source: [BFM Bourse](https://news.google.com/rss/articles/CBMi4gJBVV95cUxPa2pUNnREV1M1akx3ZlFENE1FMUFEb2VpNkJDVG1qdTgxVlV3VzY0S3RHdVNMUzBUX1dnNF94cE5TUXRxZUtkMDBua01HWlhxVlU3VmFSdV9oMVJaX2RSQ1JSYXRVRDhyWURXd2tXT3RaV3FEeHFhWUN5U1ljcFhzZkZzdGhpa210NFNRR1ZaMzVmdUJySEc4MlFpckd5cDlEalIzRnNvQnM0WEZvdlhLSFZzZV9TQm04UXJsUkFMRGw3RTBfR1NqRzkxX0FQeUYtaEJQM2RJM0U1blN6dVFTdk5yY2Q2REFUMWllRGF2R1BGVlZhOVo2VnZEOEN0alF3ZjYzeEVUWUN3dkV5aU5FMzd1aVhlRXR5QzduOFBFNVpqMlhKOUQ2WUdhUlZabUNRZ1ZxT3B1NDlqMmJiUGdIMGs4SU9Mb1ZrQ0lxVFR5VmdPQkUtYkgxYVlJdm12czJMcVE?oc=5)
 
 ---
 

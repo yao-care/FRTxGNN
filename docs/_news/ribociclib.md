@@ -38,6 +38,16 @@ Cette page associe les indications prédites par l’IA pour Ribociclib aux dern
 
 ## Actualités associées (50)
 
+### [Il coûte plus de 35.000 euros par mois : comment fonctionne le Rasonque, ce médicament contre le cancer du pancréas toujours indisponible en France ?](https://news.google.com/rss/articles/CBMikwJBVV95cUxNTUFkZ3Byd202V3Y3RzBtOHZ6cVlQa05aSGMtcENHVVZpRXhicWdtMW9UVW9rSzJ1U0dfeWVoaUFtc3hla1c5MHFPT3JUMVVHZWpoNGZlazlZTUdaYllxeDNiLUlWa1ozdjNpQzRXcEpqbjYwc2FVaHJ6NEE1RnU2NWhlR2dxbDBEVUZOc2ZHMWF2bU1CM1NkRTdhRzNLVWlTeDRhTklRQmhCQVRZQ3djWHR3RjNjZWdja1ZZWmJtX2U2YWR3bGFjX09NaVZRSnU5U1psWU1Mc1pDaE1aSTdnQUV4aktWWUI3d3hOQ2hMY04zRDY4TXRrTnNHM1JFemluUkg4ekxWdXNPSGpiSWZyaDUtVQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Leucémie myéloïde (myeloid leukemia)&nbsp;» (L4)</span>
+
+Source: [RTL](https://news.google.com/rss/articles/CBMikwJBVV95cUxNTUFkZ3Byd202V3Y3RzBtOHZ6cVlQa05aSGMtcENHVVZpRXhicWdtMW9UVW9rSzJ1U0dfeWVoaUFtc3hla1c5MHFPT3JUMVVHZWpoNGZlazlZTUdaYllxeDNiLUlWa1ozdjNpQzRXcEpqbjYwc2FVaHJ6NEE1RnU2NWhlR2dxbDBEVUZOc2ZHMWF2bU1CM1NkRTdhRzNLVWlTeDRhTklRQmhCQVRZQ3djWHR3RjNjZWdja1ZZWmJtX2U2YWR3bGFjX09NaVZRSnU5U1psWU1Mc1pDaE1aSTdnQUV4aktWWUI3d3hOQ2hMY04zRDY4TXRrTnNHM1JFemluUkg4ekxWdXNPSGpiSWZyaDUtVQ?oc=5)
+
+---
+
 ### [Paige Seifert a eu un cancer à 24 ans : voici les symptômes contre lesquels elle met en garde](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQkJvUW9Sb1pDVjhQdVpIWTF5dGlCc0tjRHhxS1RILVVXYzM3SXBwMmFEMEtFdktYenRyb1V3SVJnUVNpeWU2ZDVBbUs1eTdlRFE2WVRXajg3TnI1SmtoWXhQdEhEamoxY3gyMXc0dmFTbW5Ob0JCZWFQUFZzZ19FNlFvcTVTT01FVzc1MW5maW5lZUtoRUxQY2ZvUGlTTnY1QTF0N3BIZmI5ZTAwcXhDeU9EeUlmdzNBdnpCQTlvcTVjMUE?oc=5)
 
 2026-12-22 <span class="news-indication-tag">cancer</span>
@@ -165,6 +175,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxQRl9WV1
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Leucémie myéloïde (myeloid leukemia)&nbsp;» (L4)</span>
 
 Source: [Actu.fr](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQaXMtWjBxTHM1bVpQWVR1OVcxX2xPOEJiQ2RUaEdBWE9vXzRTQm5MMWdlWVZUNmlDQjNld1JGcVA4ZXZvanBQY1VpSHhvZ05ZcmVMc0trX25fcHpqWlhjd0ZVazhjNXltMXBLOUJJWEV5MFlTTHdMRWJBaE8zTC1WS3pTV1YzcDhON2xUaDAybTRrRUYwRExqcTZ1Qi14MnFoUHUzd3pDdlIxMm1UdDF4aVRCd1dBSmRqWHRjbjV6SjFEYURPR1RKbHU2Ymlkd28yZlM5SE9nMndydkNuclpYWmFkdzRmcHM?oc=5)
+
+---
+
+### [Cette alimentation bonne pour le cœur prévient aussi le cancer, la BPCO, Alzheimer, l'insuffisance rénale...](https://news.google.com/rss/articles/CBMi2gFBVV95cUxORERkUDBwVzBtZm14N2lmWXBJNFg1aVN0WFJUMTlDb3I2RGF4NV8tQjhaS0U2Vm1aVVVOaVg2T0pNd3dDWnRUNWhfdmdDSlMtZm5BU1NFQzFlZTkyWVVLMEFOVjdYTE1CNHl4dDVRY01wa1RTdFVQSjRCN25LT1VoaWd0N0RHRlpGVUUxX1lqNlVlRG5UbkozQmdDaDlGbWxPcTdQbi1rX1NMYVJiR2JBX3B2OXctLWN1aDdtMWZIWFdIOTNNMTRwRHFBNkNjOERJenhHa29kYW1EUQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">BPCO</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Leucémie myéloïde (myeloid leukemia)&nbsp;» (L4)</span>
+
+Source: [Medisite.fr](https://news.google.com/rss/articles/CBMi2gFBVV95cUxORERkUDBwVzBtZm14N2lmWXBJNFg1aVN0WFJUMTlDb3I2RGF4NV8tQjhaS0U2Vm1aVVVOaVg2T0pNd3dDWnRUNWhfdmdDSlMtZm5BU1NFQzFlZTkyWVVLMEFOVjdYTE1CNHl4dDVRY01wa1RTdFVQSjRCN25LT1VoaWd0N0RHRlpGVUUxX1lqNlVlRG5UbkozQmdDaDlGbWxPcTdQbi1rX1NMYVJiR2JBX3B2OXctLWN1aDdtMWZIWFdIOTNNMTRwRHFBNkNjOERJenhHa29kYW1EUQ?oc=5)
 
 ---
 
@@ -515,26 +535,6 @@ Source: [ma-sante.news](https://news.google.com/rss/articles/CBMijgFBVV95cUxOOER
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Leucémie myéloïde (myeloid leukemia)&nbsp;» (L4)</span>
 
 Source: [Investing.com France](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUVotT3l2WDFsS3otN242Qk5IdWE1LWsyejhnQ2h4eUFFSHJzZFQ4VHRCSVZKOFhfX21QR2E3SVEtU3F2eXRyMWZzN1FweFRIVlRlNUN4UlZ6dUJacGJRVldUQnpLdXpvWXpDV2FWY2w2cGpJaGxVa3BJRGh0d1Y5aWtCRHZ6QXZmSmtwa1o1amo0SHRRZ0t5eU90UlJtdWw5WFpUTGxaQkVzaVF1Mk9RU1dncDJfU3lfLXZJeFVfQ1V4aURoT3VuWVdtMzRQY0ZZM2xNam10c24zai03eUE?oc=5)
-
----
-
-### [Lindsey Vonn se fait retirer des cellules cancéreuses de la paupière : «Terminé le cancer pour moi - Lente Desportiva](https://news.google.com/rss/articles/CBMixgFBVV95cUxNZkszR2tFQ05PTV8ySE0wV3VEckU1M1RRV1ZpbEg2OTM3YWRUS2dCTXRLcE1WaGFFU1RUazRDYTB4M3FpOFdCTWw2TVR2ZGM1cDI0Q0RoTFJzU2FSdlBMYjNRRk9Zb1ppQUNPd05FdFhxTEx1NUJXNENWbHpDcXA3MkxIcEZSVGR3SUI2b1FMSnJ2dG9RV0ZVRjJKVFllbFNHRjdVWUlOY05ZV2M4bDBmNEVLb0hCWTRPcXRzNGVSdHNpRGtVNmc?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Leucémie myéloïde (myeloid leukemia)&nbsp;» (L4)</span>
-
-Source: [Lente Desportiva](https://news.google.com/rss/articles/CBMixgFBVV95cUxNZkszR2tFQ05PTV8ySE0wV3VEckU1M1RRV1ZpbEg2OTM3YWRUS2dCTXRLcE1WaGFFU1RUazRDYTB4M3FpOFdCTWw2TVR2ZGM1cDI0Q0RoTFJzU2FSdlBMYjNRRk9Zb1ppQUNPd05FdFhxTEx1NUJXNENWbHpDcXA3MkxIcEZSVGR3SUI2b1FMSnJ2dG9RV0ZVRjJKVFllbFNHRjdVWUlOY05ZV2M4bDBmNEVLb0hCWTRPcXRzNGVSdHNpRGtVNmc?oc=5)
-
----
-
-### [Cancer de la vessie : premier feu vert pour l’ARNm de MSD et Moderna](https://news.google.com/rss/articles/CBMipgFBVV95cUxNTkVKSGNUZHFsMm8tYzc2Vnhhd3Y3MmV2VkVfY1VOUTNodk1BZ2VtR0R2RjVEU0lTNHNMWVJkSFpULU1CYzJOd3IxT0kyQ21MaEVwMEFCUnZFRlhnUnkwOHREa2l5MG04eEpuVGhON0szTE4tS3lUc05UMGtRaDJ5UUpzVDNLMjNqTy1ranpSellTNXl0bVM2cXZxbGNsYjVRT2h1TGF3?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Leucémie myéloïde (myeloid leukemia)&nbsp;» (L4)</span>
-
-Source: [Telquel.ma](https://news.google.com/rss/articles/CBMipgFBVV95cUxNTkVKSGNUZHFsMm8tYzc2Vnhhd3Y3MmV2VkVfY1VOUTNodk1BZ2VtR0R2RjVEU0lTNHNMWVJkSFpULU1CYzJOd3IxT0kyQ21MaEVwMEFCUnZFRlhnUnkwOHREa2l5MG04eEpuVGhON0szTE4tS3lUc05UMGtRaDJ5UUpzVDNLMjNqTy1ranpSellTNXl0bVM2cXZxbGNsYjVRT2h1TGF3?oc=5) · [Telquel.ma](https://news.google.com/rss/articles/CBMirwFBVV95cUxNUlNfWTNuNW9pcUd5bjFtNnJwVENiYldlRUQ5N2dZSld1X1FVZEdIRU5wU3dEVDFQUGdiUmNoUFQyektCZ0gxUXM4bE42TE81VDBPUmlrZXJ6UTl1MzVRWnlPTDRpNmVkNjdtZ0tEeEc0SVVpZFZRVFBLU3BOT1l4RHJCYWFja2RVREZmTnpERVNqc3VvakY1dzR6cjkzTm4wVmNwS0RKbUJyWmZyTE5F?oc=5)
 
 ---
 

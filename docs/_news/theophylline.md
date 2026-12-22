@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Theophylline. 6 indications prédites."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Actualités sur Theophylline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Theophylline ?">
-<strong>Theophylline</strong> compte actuellement <strong>9 articles d’actualité</strong> et 6 indications prédites.
+<strong>Theophylline</strong> compte actuellement <strong>10 articles d’actualité</strong> et 6 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ Cette page associe les indications prédites par l’IA pour Theophylline aux de
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (9)
+## Actualités associées (10)
 
 ### [Asthme et allergies : les causes apparaîtraient dès les premières semaines de vie - Pourquoi Docteur](https://news.google.com/rss/articles/CBMitAFBVV95cUxQSjYzZE5MUHRvQmNjSFRoRVVxN003bzByY2Q1d2FkQ1pjQjIxZFBtRXhvQjhOZC1GeWxLb0NaVTkzeS04d0l0N0hIZFRuUXk4bTBvaDd4Z243Njg2WnhRNVFwV1BCRFFSQXQ3aS1pX29KSnpELUg2aUtDWFJxSm9ZXy1BWHhtODZGR0thYUpiTUY0bVJTcEZOUnFRdUFzWUpWRnZfUEw0S0VpMlRGRkZSQU5ndDI?oc=5)
 
@@ -47,6 +47,16 @@ Cette page associe les indications prédites par l’IA pour Theophylline aux de
 <span class="news-basis">Lien: “asthme” → indication d'origine</span>
 
 Source: [Pourquoi Docteur](https://news.google.com/rss/articles/CBMitAFBVV95cUxQSjYzZE5MUHRvQmNjSFRoRVVxN003bzByY2Q1d2FkQ1pjQjIxZFBtRXhvQjhOZC1GeWxLb0NaVTkzeS04d0l0N0hIZFRuUXk4bTBvaDd4Z243Njg2WnhRNVFwV1BCRFFSQXQ3aS1pX29KSnpELUg2aUtDWFJxSm9ZXy1BWHhtODZGR0thYUpiTUY0bVJTcEZOUnFRdUFzWUpWRnZfUEw0S0VpMlRGRkZSQU5ndDI?oc=5)
+
+---
+
+### [Asthme ou BPCO? Aidez vos poumons à passer l'hiver!](https://news.google.com/rss/articles/CBMimwFBVV95cUxQYVRVZ0dDYnNIRE05OGNFNk1oV1I2OFJEOGlLMGlXbkExUGdTSmVXNVNRZFc0UHZad2U2UXFtbVh3dHRVYlZlZlhnY2kyLURpcXdsdzhHZVlkUWU5d0RMWmZxWDBENWd2VERnSVYwTkdDWk9XM1pIUUFmRjUzMGdxenQzck5jcTVqUmIyWGNlM0dhMHZBVFloRHE3Yw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">asthme</span> <span class="news-indication-tag">BPCO</span>
+
+<span class="news-basis">Lien: “asthme” → indication d'origine</span>
+
+Source: [Pharmacie.be](https://news.google.com/rss/articles/CBMimwFBVV95cUxQYVRVZ0dDYnNIRE05OGNFNk1oV1I2OFJEOGlLMGlXbkExUGdTSmVXNVNRZFc0UHZad2U2UXFtbVh3dHRVYlZlZlhnY2kyLURpcXdsdzhHZVlkUWU5d0RMWmZxWDBENWd2VERnSVYwTkdDWk9XM1pIUUFmRjUzMGdxenQzck5jcTVqUmIyWGNlM0dhMHZBVFloRHE3Yw?oc=5)
 
 ---
 

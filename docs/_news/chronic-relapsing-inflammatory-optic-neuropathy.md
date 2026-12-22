@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur CRION (chronic relapsing inflammatory optic neuropathy)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur CRION (chronic relapsing inflammatory optic neuropathy). 2 articles, 1 médicaments associés."
+description: "Actualités santé sur CRION (chronic relapsing inflammatory optic neuropathy). 3 articles, 1 médicaments associés."
 permalink: /news/chronic-relapsing-inflammatory-optic-neuropathy/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-22
 ---
 
 # Actualités sur CRION (chronic relapsing inflammatory optic neuropathy)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent CRION (chronic relapsing inflammatory optic neuropathy) ?">
-<strong>CRION (chronic relapsing inflammatory optic neuropathy)</strong> compte actuellement <strong>2 articles d’actualité</strong> et 1 médicaments associés.
+<strong>CRION (chronic relapsing inflammatory optic neuropathy)</strong> compte actuellement <strong>3 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;CRION&nbsp;»
 </ul>
 </div>
 
-## Actualités associées (2)
+## Actualités associées (3)
+
+### [Crion (54) : élection présidentielle 2027 - mesinfos](https://news.google.com/rss/articles/CBMidkFVX3lxTE8zbHRfdTdoMkdFU2VRS1hCcElUZW9oRTBGZURiUkdYQnRjbW9uNXVyVmFUR0x3ci1MYTJfMnlzZVNtSnMwU2c2djNaRXpxSWlHaG1nYXJGcmR0dktLTmd5Q3k3NDNEMVVZRGFZUGh1aVNtM2M5bEE?oc=5)
+
+2026-12-20
+
+Source: [mesinfos](https://news.google.com/rss/articles/CBMidkFVX3lxTE8zbHRfdTdoMkdFU2VRS1hCcElUZW9oRTBGZURiUkdYQnRjbW9uNXVyVmFUR0x3ci1MYTJfMnlzZVNtSnMwU2c2djNaRXpxSWlHaG1nYXJGcmR0dktLTmd5Q3k3NDNEMVVZRGFZUGh1aVNtM2M5bEE?oc=5)
+
+---
 
 ### [Crion. La magie de Saint-Nicolas a illuminé l'après-midi à Crion - L'Est Républicain](https://news.google.com/rss/articles/CBMitAFBVV95cUxOOXJUenVpajVHZEhCVG04WTJvYncyakhVOUpHcW5MUGtwVXU4b1E0cFR2OUVTTHFFemEyZDNrSDhpNkZGS3hVOGVFc1RPMXZsdE5BOEEzbDY1OWk2RE1TZTZqX1puME4xd3B1MTkwU0dMRDE1aHNINUxwWHZra09PejN6VjJsQWx6S0JZSWFRbGNwWEZDNF9RaFlpdHp6MGRfZW05Wkh0aGtWaVY3TkxCLWJvbGY?oc=5)
 
