@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Imipramine. 7 indications prédites."
 permalink: /news/imipramine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Actualités sur Imipramine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Imipramine ?">
-<strong>Imipramine</strong> compte actuellement <strong>21 articles d’actualité</strong> et 7 indications prédites.
+<strong>Imipramine</strong> compte actuellement <strong>22 articles d’actualité</strong> et 7 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Cette page associe les indications prédites par l’IA pour Imipramine aux dern
 <p><a href="{{ '/drugs/imipramine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (21)
+## Actualités associées (22)
+
+### [Le trouble obsessionnel compulsif et ses effets sur les personnes et leurs relations - Mosaique FM](https://news.google.com/rss/articles/CBMib0FVX3lxTFBaakFZVWR4N1dZdTRJMkp5cTc0TWJhNFhDSFVVQ1FQTVVMTXNmSGFnMm9JUFBTTDE3SV9ZSWdTQnFSYVI1S3BEMmpPUi1mUjAzLW5ZTUJnenNsWTdJN29KZUtwY1lOelJlOXJ0dGIzRQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">trouble obsessionnel compulsif</span>
+
+<span class="news-basis">Lien: “trouble obsessionnel compulsif” → indication prédite «&nbsp;Trouble obsessionnel-compulsif (obsessive-compulsive disorder)&nbsp;» (L5)</span>
+
+Source: [Mosaique FM](https://news.google.com/rss/articles/CBMib0FVX3lxTFBaakFZVWR4N1dZdTRJMkp5cTc0TWJhNFhDSFVVQ1FQTVVMTXNmSGFnMm9JUFBTTDE3SV9ZSWdTQnFSYVI1S3BEMmpPUi1mUjAzLW5ZTUJnenNsWTdJN29KZUtwY1lOelJlOXJ0dGIzRQ?oc=5)
+
+---
 
 ### [Votre enfant a un TDAH ? Voici comment l’aider à gérer l’effervescence de Noël - Yahoo Life France](https://news.google.com/rss/articles/CBMid0FVX3lxTE9JQTdOSnh1ZWxxQjRRdzlNanp6b3Y3ZEhEdDNxR3JSaGpGWHlFVGNSMGY3eUVIeV8zSHpSVE51RzNVdEsycHFKX3M2Vl9BXzNobTBieC15RUxJcGVGLW14MHdPcTdYLWx3QlBZeEJGRGh0VG9LUnhR?oc=5)
 

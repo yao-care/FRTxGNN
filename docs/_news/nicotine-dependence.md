@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur tabagisme (nicotine dependence)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur tabagisme (nicotine dependence). 12 articles, 1 médicaments associés."
+description: "Actualités santé sur tabagisme (nicotine dependence). 13 articles, 1 médicaments associés."
 permalink: /news/nicotine-dependence/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Actualités sur tabagisme (nicotine dependence)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent tabagisme (nicotine dependence) ?">
-<strong>tabagisme (nicotine dependence)</strong> compte actuellement <strong>12 articles d’actualité</strong> et 1 médicaments associés.
+<strong>tabagisme (nicotine dependence)</strong> compte actuellement <strong>13 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;tabagisme&nbs
 </ul>
 </div>
 
-## Actualités associées (12)
+## Actualités associées (13)
+
+### [Lutte contre le tabagisme : Le PNLTA sensibilise les tenanciers de maquis de Yopougon](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdzg4aDJNbjNMd0MwZ054ZEJQZGpBQlNqRXhNVmJaY2Q0MlA0MU1RR0xSNU5zNnliaV9ZM0NmMG9MeXJpVkItaXk2Z01DeVFBUTgtSE1pRHQ4TE5QOEVEZGJoVkVQZ0ZQc3ZsUHllSC1RSmR2NmtIZzFFS2JvdzEwbldna1JkUTQ4SWVXNHY2RDYwMTZtWTBkQlZrRjEySTJHb0Z4NGE2bGRUc3dIT01KQ0ZpNE00V0dBLUhXb1l1ZXIwMlk?oc=5)
+
+2026-12-22
+
+Source: [Linfodrome](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdzg4aDJNbjNMd0MwZ054ZEJQZGpBQlNqRXhNVmJaY2Q0MlA0MU1RR0xSNU5zNnliaV9ZM0NmMG9MeXJpVkItaXk2Z01DeVFBUTgtSE1pRHQ4TE5QOEVEZGJoVkVQZ0ZQc3ZsUHllSC1RSmR2NmtIZzFFS2JvdzEwbldna1JkUTQ4SWVXNHY2RDYwMTZtWTBkQlZrRjEySTJHb0Z4NGE2bGRUc3dIT01KQ0ZpNE00V0dBLUhXb1l1ZXIwMlk?oc=5)
+
+---
 
 ### [Les antécédents de tabagisme déterminent les mutations qui entraînent la croissance du cancer du poumon - Ma Clinique](https://news.google.com/rss/articles/CBMixAFBVV95cUxQRlpxWUdqZWhTb3VKdzJDeW9uS3JjTGwyS3B3OG8xR1NObkRZSkpyVnd0cjNGMUZMQWhGT002MFFKamF6SXFJSllsT2JJY2w4NzdLRU9sQTJiTUFhRUg0MVFGS3FrNUVUZC1Sd0VqNGRyMUFuRmN0R3dMRlZzcGJsbUNxUGRTSldGd0JiUUF0d29fSzRxZWl3TktqS2JfUkxhV2FlSE5WQ05iT3cyd0J0TjFyM1BNaURSbVpFOWxWbmRiQnAz?oc=5)
 

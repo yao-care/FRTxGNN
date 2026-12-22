@@ -380,7 +380,7 @@
     {
       "url": "/news/baclofen/",
       "title": "Actualités sur Baclofen",
-      "count": 33
+      "count": 34
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -390,7 +390,7 @@
     {
       "url": "/news/nicotine-dependence/",
       "title": "Actualités sur tabagisme (nicotine dependence)",
-      "count": 12
+      "count": 13
     }
   ],
   "/drugs/bendamustine/": [
@@ -515,12 +515,12 @@
     {
       "url": "/news/bromocriptine/",
       "title": "Actualités sur Bromocriptine",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Actualités sur schizophrénie (schizophrenia)",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/budesonide/": [
@@ -770,6 +770,18 @@
       "count": 1
     }
   ],
+  "/drugs/citalopram/": [
+    {
+      "url": "/news/citalopram/",
+      "title": "Actualités sur Citalopram",
+      "count": 1
+    },
+    {
+      "url": "/news/obsessive-compulsive-disorder/",
+      "title": "Actualités sur trouble obsessionnel compulsif (obsessive-compulsive disorder)",
+      "count": 1
+    }
+  ],
   "/drugs/clobazam/": [
     {
       "url": "/news/clobazam/",
@@ -907,7 +919,7 @@
     {
       "url": "/news/clozapine/",
       "title": "Actualités sur Clozapine",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -917,7 +929,7 @@
     {
       "url": "/news/bipolar-disorder/",
       "title": "Actualités sur trouble bipolaire (bipolar disorder)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/cobimetinib/": [
@@ -1283,6 +1295,11 @@
     {
       "url": "/news/duloxetine/",
       "title": "Actualités sur Duloxetine",
+      "count": 2
+    },
+    {
+      "url": "/news/obsessive-compulsive-disorder/",
+      "title": "Actualités sur trouble obsessionnel compulsif (obsessive-compulsive disorder)",
       "count": 1
     },
     {
@@ -1998,12 +2015,17 @@
     {
       "url": "/news/imipramine/",
       "title": "Actualités sur Imipramine",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Actualités sur TDAH (attention deficit-hyperactivity disorder)",
       "count": 21
+    },
+    {
+      "url": "/news/obsessive-compulsive-disorder/",
+      "title": "Actualités sur trouble obsessionnel compulsif (obsessive-compulsive disorder)",
+      "count": 1
     }
   ],
   "/drugs/indacaterol/": [
@@ -2217,12 +2239,17 @@
     {
       "url": "/news/lacosamide/",
       "title": "Actualités sur Lacosamide",
-      "count": 41
+      "count": 42
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Actualités sur migraine (migraine disorder)",
       "count": 41
+    },
+    {
+      "url": "/news/obsessive-compulsive-disorder/",
+      "title": "Actualités sur trouble obsessionnel compulsif (obsessive-compulsive disorder)",
+      "count": 1
     }
   ],
   "/drugs/lactulose/": [
@@ -2340,12 +2367,12 @@
     {
       "url": "/news/lomitapide/",
       "title": "Actualités sur Lomitapide",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/thrombocytopenia/",
       "title": "Actualités sur thrombopénie (thrombocytopenia)",
-      "count": 3
+      "count": 5
     }
   ],
   "/drugs/lomustine/": [
@@ -3086,7 +3113,7 @@
     {
       "url": "/news/pertuzumab/",
       "title": "Actualités sur Pertuzumab",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/phenol/": [
@@ -3194,7 +3221,7 @@
     {
       "url": "/news/pramipexole/",
       "title": "Actualités sur Pramipexole",
-      "count": 31
+      "count": 32
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -3204,7 +3231,7 @@
     {
       "url": "/news/schizophrenia/",
       "title": "Actualités sur schizophrénie (schizophrenia)",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/prasugrel/": [
@@ -3455,7 +3482,7 @@
     {
       "url": "/news/thrombocytopenia/",
       "title": "Actualités sur thrombopénie (thrombocytopenia)",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/myeloid-leukemia/",
@@ -3576,7 +3603,7 @@
     {
       "url": "/news/ropinirole/",
       "title": "Actualités sur Ropinirole",
-      "count": 31
+      "count": 32
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -3586,7 +3613,7 @@
     {
       "url": "/news/schizophrenia/",
       "title": "Actualités sur schizophrénie (schizophrenia)",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/ropivacaine/": [
@@ -3605,7 +3632,7 @@
     {
       "url": "/news/rotigotine/",
       "title": "Actualités sur Rotigotine",
-      "count": 31
+      "count": 32
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -3615,7 +3642,7 @@
     {
       "url": "/news/schizophrenia/",
       "title": "Actualités sur schizophrénie (schizophrenia)",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/roxadustat/": [
@@ -4021,7 +4048,7 @@
     {
       "url": "/news/thiopental/",
       "title": "Actualités sur Thiopental",
-      "count": 46
+      "count": 50
     },
     {
       "url": "/news/migraine-disorder/",
@@ -4031,7 +4058,7 @@
     {
       "url": "/news/substance-abusedependence/",
       "title": "Actualités sur toxicomanie (substance abuse/dependence)",
-      "count": 5
+      "count": 9
     }
   ],
   "/drugs/tiapride/": [
@@ -4398,12 +4425,12 @@
     {
       "url": "/news/voxelotor/",
       "title": "Actualités sur Voxelotor",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/thrombocytopenia/",
       "title": "Actualités sur thrombopénie (thrombocytopenia)",
-      "count": 3
+      "count": 5
     }
   ],
   "/drugs/voxilaprevir/": [

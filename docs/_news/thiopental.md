@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Thiopental. 8 indications prédites."
 permalink: /news/thiopental/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Actualités sur Thiopental
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Thiopental ?">
-<strong>Thiopental</strong> compte actuellement <strong>46 articles d’actualité</strong> et 8 indications prédites.
+<strong>Thiopental</strong> compte actuellement <strong>50 articles d’actualité</strong> et 8 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,47 @@ Cette page associe les indications prédites par l’IA pour Thiopental aux dern
 <p><a href="{{ '/drugs/thiopental/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (46)
+## Actualités associées (50)
+
+### [« Faire du porte-à-porte, vérifier chaque maison, identifier chaque individu » pour lutter contre la toxicomanie.](https://news.google.com/rss/articles/CBMimgFBVV95cUxPOUFhTTRQM0pwVVptSTFRNmd3WEVkSWdyUENXWGFSbHJ3R1hKbHNFRDRKTTZRZ1ZmcF83SjV5cXNoLW96eEtyN29KYkxsYTZwV3JhemVyclJQWWxfLWJnNld4ai0yd1lEUDBPdGM1UnhHaGpOWTk0QjZTWFVsZGJlREhpWEhhR1BuZXlTeGlWNEJQYXNVUWxUNmxB?oc=5)
+
+2026-12-22 <span class="news-indication-tag">toxicomanie</span>
+
+<span class="news-basis">Lien: “toxicomanie” → indication prédite «&nbsp;substance abuse/dependence&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxPOUFhTTRQM0pwVVptSTFRNmd3WEVkSWdyUENXWGFSbHJ3R1hKbHNFRDRKTTZRZ1ZmcF83SjV5cXNoLW96eEtyN29KYkxsYTZwV3JhemVyclJQWWxfLWJnNld4ai0yd1lEUDBPdGM1UnhHaGpOWTk0QjZTWFVsZGJlREhpWEhhR1BuZXlTeGlWNEJQYXNVUWxUNmxB?oc=5)
+
+---
+
+### [Un pilier de soutien sur le chemin de la réinsertion sociale après un traitement contre la toxicomanie.](https://news.google.com/rss/articles/CBMikgFBVV95cUxNYjNrUnFXclY4YkVSZzllRTI0YjhjYVJGZGlXMXpwMWV2b0c1RGFJd0owLXNJTC1laXcyUjZCTDZtM1RnLXZzZ21qMjRPemR4Slp1RWZ0cERxeW9ub2JDZTRfRHFLbUwwQ0Z6UzZ1WEJMMFExZ002Rjc5S3ozUlBxYkRhOG9CdzJjZEJFSWhwLUNLUQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">toxicomanie</span>
+
+<span class="news-basis">Lien: “toxicomanie” → indication prédite «&nbsp;substance abuse/dependence&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxNYjNrUnFXclY4YkVSZzllRTI0YjhjYVJGZGlXMXpwMWV2b0c1RGFJd0owLXNJTC1laXcyUjZCTDZtM1RnLXZzZ21qMjRPemR4Slp1RWZ0cERxeW9ub2JDZTRfRHFLbUwwQ0Z6UzZ1WEJMMFExZ002Rjc5S3ozUlBxYkRhOG9CdzJjZEJFSWhwLUNLUQ?oc=5)
+
+---
+
+### [Thanh Binh est déterminé à lutter contre la toxicomanie.](https://news.google.com/rss/articles/CBMid0FVX3lxTE0zSWNuNVJYbV9tRDg0TFdwYUlLdEFsdlZNMERzOWs5OElRTlhJeDU5aE9mZ1FXdmNLb1hnYzA1OFhoUElMQk5KSmU0cjFFZHR5OTRoY0xFTzlERWtONjJBZ2g3VGQxckdrRjl5OU1lX2ZabkZuSWZZ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">toxicomanie</span>
+
+<span class="news-basis">Lien: “toxicomanie” → indication prédite «&nbsp;substance abuse/dependence&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE0zSWNuNVJYbV9tRDg0TFdwYUlLdEFsdlZNMERzOWs5OElRTlhJeDU5aE9mZ1FXdmNLb1hnYzA1OFhoUElMQk5KSmU0cjFFZHR5OTRoY0xFTzlERWtONjJBZ2g3VGQxckdrRjl5OU1lX2ZabkZuSWZZ?oc=5)
+
+---
+
+### [Lutter contre la toxicomanie... Avec une dose supplémentaire ! - Mosaique FM](https://news.google.com/rss/articles/CBMib0FVX3lxTE1UdTJaQlQ1OUJZZnpqbHFzSDB2NkU2U0o0dUZOOWY1Mk41TWRCQklvVFZ1dXdtMmRUVi0zYWpTUHdiaUxQWVRDdkJoSGw1WUFVaF9tcGtVTlpMdmxMdG45bmJvVElHSnlKVWFyVUZidw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">toxicomanie</span>
+
+<span class="news-basis">Lien: “toxicomanie” → indication prédite «&nbsp;substance abuse/dependence&nbsp;» (L5)</span>
+
+Source: [Mosaique FM](https://news.google.com/rss/articles/CBMib0FVX3lxTE1UdTJaQlQ1OUJZZnpqbHFzSDB2NkU2U0o0dUZOOWY1Mk41TWRCQklvVFZ1dXdtMmRUVi0zYWpTUHdiaUxQWVRDdkJoSGw1WUFVaF9tcGtVTlpMdmxMdG45bmJvVElHSnlKVWFyVUZidw?oc=5)
+
+---
 
 ### [La consommation du cannabis est l’une des formes les plus dangereuses de toxicomanie﻿](https://news.google.com/rss/articles/CBMirwFBVV95cUxNNjF0SEZJbmthNnpKVmU0Y0NmOUt1dHJ1TVVMNFNOYWZUeU1fRmI3M0hsZ2lpRXJoSGFob3lESmRUZC1kclRWRUttRzRiM04yNzBkMkpWajBSeF96MmdNRVdyNC1MWGlFYkQ2U29scHVxSXpJVGZjNmZORTYyVGJCYkszSlpseXNzdUdXVUVyQjRCdkRuTjVfZ2FKUVpfT2Z4VUlWWWtDb1E4ajk2Nm9F?oc=5)
 

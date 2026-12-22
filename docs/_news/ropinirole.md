@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Ropinirole. 10 indications prédites."
 permalink: /news/ropinirole/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Actualités sur Ropinirole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Ropinirole ?">
-<strong>Ropinirole</strong> compte actuellement <strong>31 articles d’actualité</strong> et 10 indications prédites.
+<strong>Ropinirole</strong> compte actuellement <strong>32 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Cette page associe les indications prédites par l’IA pour Ropinirole aux dern
 <p><a href="{{ '/drugs/ropinirole/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (31)
+## Actualités associées (32)
+
+### [Permis suspendu pour trouble bipolaire ou schizophrénie : contester la décision et récupérer le droit de conduire - Hassan KOHEN](https://news.google.com/rss/articles/CBMimAFBVV95cUxNVGxpelU1YjAwMGg2S1psX0t2VUxPNnItTlZfc0stalpzVFZtZFRsdkF3bkswWVVfUVZMT3ZKQnhqZExYMGozaVdWUUpVbnZFNDB1OFppMHdMemYtRVhsc1dFUkdFazFrNFc5aGpRZWwwbXhzWndwM2liSERpcDJCWS1hamhpcFdxQVoybWtJd281R012Mm5jbw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">schizophrénie</span> <span class="news-indication-tag">trouble bipolaire</span>
+
+<span class="news-basis">Lien: “schizophrénie” → indication prédite «&nbsp;schizophrenia&nbsp;» (L5)</span>
+
+Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMimAFBVV95cUxNVGxpelU1YjAwMGg2S1psX0t2VUxPNnItTlZfc0stalpzVFZtZFRsdkF3bkswWVVfUVZMT3ZKQnhqZExYMGozaVdWUUpVbnZFNDB1OFppMHdMemYtRVhsc1dFUkdFazFrNFc5aGpRZWwwbXhzWndwM2liSERpcDJCWS1hamhpcFdxQVoybWtJd281R012Mm5jbw?oc=5)
+
+---
 
 ### [Votre enfant a un TDAH ? Voici comment l’aider à gérer l’effervescence de Noël - Yahoo Life France](https://news.google.com/rss/articles/CBMid0FVX3lxTE9JQTdOSnh1ZWxxQjRRdzlNanp6b3Y3ZEhEdDNxR3JSaGpGWHlFVGNSMGY3eUVIeV8zSHpSVE51RzNVdEsycHFKX3M2Vl9BXzNobTBieC15RUxJcGVGLW14MHdPcTdYLWx3QlBZeEJGRGh0VG9LUnhR?oc=5)
 

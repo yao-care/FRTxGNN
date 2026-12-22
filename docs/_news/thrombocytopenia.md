@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur thrombopénie (thrombocytopenia)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur thrombopénie (thrombocytopenia). 3 articles, 3 médicaments associés."
+description: "Actualités santé sur thrombopénie (thrombocytopenia). 5 articles, 3 médicaments associés."
 permalink: /news/thrombocytopenia/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Actualités sur thrombopénie (thrombocytopenia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent thrombopénie (thrombocytopenia) ?">
-<strong>thrombopénie (thrombocytopenia)</strong> compte actuellement <strong>3 articles d’actualité</strong> et 3 médicaments associés.
+<strong>thrombopénie (thrombocytopenia)</strong> compte actuellement <strong>5 articles d’actualité</strong> et 3 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,23 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;thrombopénie
 </ul>
 </div>
 
-## Actualités associées (3)
+## Actualités associées (5)
+
+### [Purpura muqueux et pétéchies chez un homme de 48 ans atteint de thrombopénie immune - CMAJ | Journal](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1heXh0enhMc0ZUYkpFMUg3NmI1MmhkTHhBNkplanozQUV0anR6ZEp5NjFnTlNWVlhraHBHMnVSejZidnRkeVVUSmVMeUQ4Y2pFa1E?oc=5)
+
+2026-12-21
+
+Source: [CMAJ | Journal](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1heXh0enhMc0ZUYkpFMUg3NmI1MmhkTHhBNkplanozQUV0anR6ZEp5NjFnTlNWVlhraHBHMnVSejZidnRkeVVUSmVMeUQ4Y2pFa1E?oc=5)
+
+---
+
+### [Novartis annonce que son étude de phase III Vayhit1 sur l’ianalumab dans la thrombopénie immune en première ligne n’a pas atteint son critère d’évaluation principal - Zonebourse Suisse](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRWZFc0JjaXVlVTh1RzVUb3hHM1RaVTRrOTFMenJtbVhOdjFEZzIyT0NKV0hSS3F4V21BeVJ5cEhpXzhMUUMzOEt1X0I4bUNfVGhsUzJjZGJuNV9sekM4d0cyTUctWXVyXzhkSEd1bjhYRE5EQlJZam9OMlNLSi1ibXFSV1R6LXNpN1RQZXhyc0tlU18tdEd4SlF5bERVUjVmaVhGUWdTdTRnWFhIR3lrZk5IRExpUmpEZmt4VS12bXRCNGd5YzdNSUQ5bWplY2w5bG5udXlndko5dmFUbklPM2NxTEhWZXRKaDNObnloOXI?oc=5)
+
+2026-12-21
+
+Source: [Zonebourse Suisse](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRWZFc0JjaXVlVTh1RzVUb3hHM1RaVTRrOTFMenJtbVhOdjFEZzIyT0NKV0hSS3F4V21BeVJ5cEhpXzhMUUMzOEt1X0I4bUNfVGhsUzJjZGJuNV9sekM4d0cyTUctWXVyXzhkSEd1bjhYRE5EQlJZam9OMlNLSi1ibXFSV1R6LXNpN1RQZXhyc0tlU18tdEd4SlF5bERVUjVmaVhGUWdTdTRnWFhIR3lrZk5IRExpUmpEZmt4VS12bXRCNGd5YzdNSUQ5bWplY2w5bG5udXlndko5dmFUbklPM2NxTEhWZXRKaDNObnloOXI?oc=5)
+
+---
 
 ### [Lakefront Biotherapeutics : 84 % des réponses au traitement de la thrombopénie immunitaire se maintiennent - Idéal Investisseur](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNWWozd2w3ajYtWmg0RDN4YVNtUzlQcThJZGx1Y1ZMbE9neXVqQVdSWTVoWnk0OFlLVFd5cWtkbi1sdUtuOXhzRVNxUHFfY2hzVndWd2ZvVC03cGF6Zy1UT1MtQ2pTSDd5cTBSNWVaZWlDUWdhSVVqa29qY19UZGVoUzlMZDVZUnI5a1psZ3hFUFAwQ1pGRnl2clM1SDA0OThxQU5UWWNSMFA3SWcwc2Q0eFF2SFdGQ2dnamlTTEVKSFc1X0NQOG4yeF9CT002Y2IxS25GdTFGMFI4UHpSV0FKRW1RZW4xS3dYd0VRMFpR?oc=5)
 

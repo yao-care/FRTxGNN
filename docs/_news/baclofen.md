@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Baclofen. 2 indications prédites."
 permalink: /news/baclofen/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Actualités sur Baclofen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Baclofen ?">
-<strong>Baclofen</strong> compte actuellement <strong>33 articles d’actualité</strong> et 2 indications prédites.
+<strong>Baclofen</strong> compte actuellement <strong>34 articles d’actualité</strong> et 2 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Cette page associe les indications prédites par l’IA pour Baclofen aux derni�
 <p><a href="{{ '/drugs/baclofen/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (33)
+## Actualités associées (34)
+
+### [Lutte contre le tabagisme : Le PNLTA sensibilise les tenanciers de maquis de Yopougon](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdzg4aDJNbjNMd0MwZ054ZEJQZGpBQlNqRXhNVmJaY2Q0MlA0MU1RR0xSNU5zNnliaV9ZM0NmMG9MeXJpVkItaXk2Z01DeVFBUTgtSE1pRHQ4TE5QOEVEZGJoVkVQZ0ZQc3ZsUHllSC1RSmR2NmtIZzFFS2JvdzEwbldna1JkUTQ4SWVXNHY2RDYwMTZtWTBkQlZrRjEySTJHb0Z4NGE2bGRUc3dIT01KQ0ZpNE00V0dBLUhXb1l1ZXIwMlk?oc=5)
+
+2026-12-22 <span class="news-indication-tag">tabagisme</span>
+
+<span class="news-basis">Lien: “tabagisme” → indication prédite «&nbsp;nicotine dependence&nbsp;» (L5)</span>
+
+Source: [Linfodrome](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdzg4aDJNbjNMd0MwZ054ZEJQZGpBQlNqRXhNVmJaY2Q0MlA0MU1RR0xSNU5zNnliaV9ZM0NmMG9MeXJpVkItaXk2Z01DeVFBUTgtSE1pRHQ4TE5QOEVEZGJoVkVQZ0ZQc3ZsUHllSC1RSmR2NmtIZzFFS2JvdzEwbldna1JkUTQ4SWVXNHY2RDYwMTZtWTBkQlZrRjEySTJHb0Z4NGE2bGRUc3dIT01KQ0ZpNE00V0dBLUhXb1l1ZXIwMlk?oc=5)
+
+---
 
 ### [Votre enfant a un TDAH ? Voici comment l’aider à gérer l’effervescence de Noël - Yahoo Life France](https://news.google.com/rss/articles/CBMid0FVX3lxTE9JQTdOSnh1ZWxxQjRRdzlNanp6b3Y3ZEhEdDNxR3JSaGpGWHlFVGNSMGY3eUVIeV8zSHpSVE51RzNVdEsycHFKX3M2Vl9BXzNobTBieC15RUxJcGVGLW14MHdPcTdYLWx3QlBZeEJGRGh0VG9LUnhR?oc=5)
 

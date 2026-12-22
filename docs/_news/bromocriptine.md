@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Bromocriptine. 10 indications prédites."
 permalink: /news/bromocriptine/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Actualités sur Bromocriptine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Bromocriptine ?">
-<strong>Bromocriptine</strong> compte actuellement <strong>10 articles d’actualité</strong> et 10 indications prédites.
+<strong>Bromocriptine</strong> compte actuellement <strong>11 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Cette page associe les indications prédites par l’IA pour Bromocriptine aux d
 <p><a href="{{ '/drugs/bromocriptine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (10)
+## Actualités associées (11)
+
+### [Permis suspendu pour trouble bipolaire ou schizophrénie : contester la décision et récupérer le droit de conduire - Hassan KOHEN](https://news.google.com/rss/articles/CBMimAFBVV95cUxNVGxpelU1YjAwMGg2S1psX0t2VUxPNnItTlZfc0stalpzVFZtZFRsdkF3bkswWVVfUVZMT3ZKQnhqZExYMGozaVdWUUpVbnZFNDB1OFppMHdMemYtRVhsc1dFUkdFazFrNFc5aGpRZWwwbXhzWndwM2liSERpcDJCWS1hamhpcFdxQVoybWtJd281R012Mm5jbw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">schizophrénie</span> <span class="news-indication-tag">trouble bipolaire</span>
+
+<span class="news-basis">Lien: “schizophrénie” → indication prédite «&nbsp;schizophrenia&nbsp;» (L5)</span>
+
+Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMimAFBVV95cUxNVGxpelU1YjAwMGg2S1psX0t2VUxPNnItTlZfc0stalpzVFZtZFRsdkF3bkswWVVfUVZMT3ZKQnhqZExYMGozaVdWUUpVbnZFNDB1OFppMHdMemYtRVhsc1dFUkdFazFrNFc5aGpRZWwwbXhzWndwM2liSERpcDJCWS1hamhpcFdxQVoybWtJd281R012Mm5jbw?oc=5)
+
+---
 
 ### [Houssem Saâd: L’Etat tunisien est dans la schizophrénie - Mosaique FM](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5YcW9fRGxXbkt6MzB4SVdWcjBqUGZ1dm5mY2hWX1VtMER0UFlRV1dobk12eWVybkp6TGRLOHR5Nm1aSENPY1loNGRZMGtwb002a2RsS0V3YjRKaXZyaXJCcjl3VQ?oc=5)
 
