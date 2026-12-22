@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Ramipril. 9 indications prédites."
 permalink: /news/ramipril/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-22
 ---
 
 # Actualités sur Ramipril
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Ramipril ?">
-<strong>Ramipril</strong> compte actuellement <strong>1 articles d’actualité</strong> et 9 indications prédites.
+<strong>Ramipril</strong> compte actuellement <strong>2 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Cette page associe les indications prédites par l’IA pour Ramipril aux derni�
 <p><a href="{{ '/drugs/ramipril/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (1)
+## Actualités associées (2)
+
+### [Avec une tension artérielle de 200/100 mmHg, cet homme de 56 ans a subi une grave hémorragie cérébrale.](https://news.google.com/rss/articles/CBMimgFBVV95cUxQLXZic3lCOFdYemF4V3V2a2ZGNVktYmlHNE45Q2tpZ25TWXNZSW8zMmFiM3dCeHUxY0dJOTNTTTNmQVdTZURJMFdacHhCZXFYSElFN3VXRDJRRzJINkRYb0dDQ2k5V1dPLWtWYzlETkFHUTg3WktWM0wyT3BWUkZoR1hXUXhqYWh0dkhxcFlCb1VlRldYX3Vpel9n?oc=5)
+
+2026-12-21 <span class="news-indication-tag">hémorragie cérébrale</span>
+
+<span class="news-basis">Lien: “hémorragie cérébrale” → indication prédite «&nbsp;intracerebral hemorrhage&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxQLXZic3lCOFdYemF4V3V2a2ZGNVktYmlHNE45Q2tpZ25TWXNZSW8zMmFiM3dCeHUxY0dJOTNTTTNmQVdTZURJMFdacHhCZXFYSElFN3VXRDJRRzJINkRYb0dDQ2k5V1dPLWtWYzlETkFHUTg3WktWM0wyT3BWUkZoR1hXUXhqYWh0dkhxcFlCb1VlRldYX3Vpel9n?oc=5)
+
+---
 
 ### [Sans la vitamine K donnée à la naissance, le risque d'hémorragie cérébrale est 2,4 fois plus élevé](https://news.google.com/rss/articles/CBMizAFBVV95cUxPcVdyanhubTRzRGxvYzVHNFpkUFMwSzVtTG5DY2hfM0Jrd0ZDYVVQcGZWZWlTUGlpaUlmTFRULTlsYW96cEJPYUJIR1NXY01pZTBfNWhPa0E3Vk56UGVvVzN2ZXU0Q0Z1emFkVXZvRHBFME9LRzlfVnJNZ3A3Wk9YdTFhb3I3R3lkMVJxX09uYTFhV3FkVFZZUjA4ODdfZ2dWbjRmVDR6X0RoZUpLdE1jVkRZS3N6NWNaZ1BOcU05enRKeXlGUGw3bnE2YzM?oc=5)
 

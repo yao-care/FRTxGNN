@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Terazosin. 10 indications prédites."
 permalink: /news/terazosin/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Actualités sur Terazosin
@@ -43,6 +43,16 @@ Cette page associe les indications prédites par l’IA pour Terazosin aux derni
 </div>
 
 ## Actualités associées (50)
+
+### [Doigts qui changent de couleur sous l'effet du froid : un médecin vous explique le syndrome de Raynaud et quand il faut s'inquiéter - TF1 Info](https://news.google.com/rss/articles/CBMiggJBVV95cUxNNnpWQnVSRENWZ1dVR0JxMVJlZHdvek0xbFR5N3d1WUp4ekc1SThGVzFiX3dpRW9kbTR5bHQ5SFdiWERCT2JORlB4WFJqdjlQc19jaGdxM2lwcDMyYnoweGdsYUVRb3Qzb0FkSGx1RFJrU3ZrOUtfTm1sRGF1ZTk2eklUdkliWEhUWUNzNklNSTJReks0UUY5QnhiMjFGWTJnc1hhbnF6ek4zTk9Mb3NaMTZVb3l6bUp3ZmJ0b2lSei04RXMxaFFGNlBiWUI5dTdLTm9ZREtYcDhSNVhtWG0zVkFYS2lFUHBqN2JDWjRxRmJQTkJQSmlWS2wyTmpnb2JDUGc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">syndrome de Raynaud</span>
+
+<span class="news-basis">Lien: “syndrome de Raynaud” → indication prédite «&nbsp;Raynaud disease&nbsp;» (L5)</span>
+
+Source: [TF1 Info](https://news.google.com/rss/articles/CBMiggJBVV95cUxNNnpWQnVSRENWZ1dVR0JxMVJlZHdvek0xbFR5N3d1WUp4ekc1SThGVzFiX3dpRW9kbTR5bHQ5SFdiWERCT2JORlB4WFJqdjlQc19jaGdxM2lwcDMyYnoweGdsYUVRb3Qzb0FkSGx1RFJrU3ZrOUtfTm1sRGF1ZTk2eklUdkliWEhUWUNzNklNSTJReks0UUY5QnhiMjFGWTJnc1hhbnF6ek4zTk9Mb3NaMTZVb3l6bUp3ZmJ0b2lSei04RXMxaFFGNlBiWUI5dTdLTm9ZREtYcDhSNVhtWG0zVkFYS2lFUHBqN2JDWjRxRmJQTkJQSmlWS2wyTmpnb2JDUGc?oc=5)
+
+---
 
 ### [Chute de cheveux : "Au-delà du nombre de cheveux perdus, certains signes précoces doivent attirer l’attention", alerte une experte scientifique](https://news.google.com/rss/articles/CBMijwJBVV95cUxPQ3c1S0EyY3Z0ekdTN2pTSmVGX0piQ3hpRlQ3dG5ZRXJsU3R5bDFTN0c1VEhULVhWbHlYNjNSbURlS1R2cDZOQmZaTm9TZXVrdFA1LTNCSWN1QjZPWElCTmxCWGpMaVB2Q3B2YVhHUmpfd1hpZE5FR3hUMXlJT2Z1UUxBRTM2ak9RdzB2UkpPbi1vTjRBRmxzOHdOQ3FHcUJmMkNXdTFGbmV0M1JGRFdoakxfNEVZeEVYVzZKTXF5T0hoU2Z5M3doeHY4TmFsQVVINGRnTmNid0ZBUWZtSTJMMzZmbUNRM19IV0wxT1JQZjNwbnlSZFp0WE1EVnd5T1pYMFVhVFh2eDlqRkVSV0pZ?oc=5)
 
@@ -531,16 +541,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxPSDRRLU
 <span class="news-basis">Lien: “migraines” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [Gala](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPcXVBLXdlT3VERmJqY0cxY01uc3pQendYZXM3VlRGdVRuWWlDdG40YmRfM3FDdjlYd2JTclhjVWJhQ2V5U0xpR3dUSTZhYmFfaE5VWGFvd3NlY3NEMG8xcEFvZEt5MU0xLWYzcktTZl94YWdWYU9UNnVReVdnVEZfbHdNeUdiak94MFN0VE1iMHNXRTEtZzNJUExuQVpVVmVrMUFmT09TeUF4MzN6Tm9MTEJDclJmNFU2ajdvUENnVnFqazFlbE1rZGVSbWZ0Y21oZjJfUUdjV2gzczF1OVVFWC1tZGdsYlRsVVNyZFBVTl91bC1tdEE?oc=5)
-
----
-
-### [Migraine chronique et MDPH : quel taux d’incapacité, quelle AAH, quelle RQTH et quel recours en cas de refus - Hassan KOHEN](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbmJxemJtQ3BfZ1JkMTNWSERWMlJYTnM5bmUwcnE3RGhzYTFoWVdmQ0xEMTA3OS1OS2o3N2tlLW5nRVNQOEZpWEo1SUN3SnhGQkE0b0FRbHNpTk9tWi1lVHFBMEg5cFV3YnVhT2pYemk0SUtsVGE4T2dJemFEbngzakQzY2RFZHdkNzFYeGdSUDZlUQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbmJxemJtQ3BfZ1JkMTNWSERWMlJYTnM5bmUwcnE3RGhzYTFoWVdmQ0xEMTA3OS1OS2o3N2tlLW5nRVNQOEZpWEo1SUN3SnhGQkE0b0FRbHNpTk9tWi1lVHFBMEg5cFV3YnVhT2pYemk0SUtsVGE4T2dJemFEbngzakQzY2RFZHdkNzFYeGdSUDZlUQ?oc=5)
 
 ---
 

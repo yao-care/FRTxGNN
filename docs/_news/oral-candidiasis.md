@@ -3,7 +3,7 @@ layout: default
 title: "Actualités sur muguet (oral candidiasis)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur muguet (oral candidiasis). 7 articles, 3 médicaments associés."
+description: "Actualités santé sur muguet (oral candidiasis). 7 articles, 2 médicaments associés."
 permalink: /news/oral-candidiasis/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent muguet (oral candidiasis) ?">
-<strong>muguet (oral candidiasis)</strong> compte actuellement <strong>7 articles d’actualité</strong> et 3 médicaments associés.
+<strong>muguet (oral candidiasis)</strong> compte actuellement <strong>7 articles d’actualité</strong> et 2 médicaments associés.
 </p>
 
 <div class="key-takeaway">

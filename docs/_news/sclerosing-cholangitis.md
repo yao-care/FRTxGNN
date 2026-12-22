@@ -3,7 +3,7 @@ layout: default
 title: "Actualités sur Cholangite sclérosante (sclerosing cholangitis)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur Cholangite sclérosante (sclerosing cholangitis). 1 articles, 18 médicaments associés."
+description: "Actualités santé sur Cholangite sclérosante (sclerosing cholangitis). 1 articles, 17 médicaments associés."
 permalink: /news/sclerosing-cholangitis/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Cholangite sclérosante (sclerosing cholangitis) ?">
-<strong>Cholangite sclérosante (sclerosing cholangitis)</strong> compte actuellement <strong>1 articles d’actualité</strong> et 18 médicaments associés.
+<strong>Cholangite sclérosante (sclerosing cholangitis)</strong> compte actuellement <strong>1 articles d’actualité</strong> et 17 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,6 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;Cholangite sc
 <li><a href="{{ '/drugs/piperacillin/' | relative_url }}">Piperacillin</a></li>
 <li><a href="{{ '/drugs/raltitrexed/' | relative_url }}">Raltitrexed</a></li>
 <li><a href="{{ '/drugs/rifabutin/' | relative_url }}">Rifabutin</a></li>
-<li><a href="{{ '/drugs/sodium/' | relative_url }}">Sodium</a></li>
 <li><a href="{{ '/drugs/valine/' | relative_url }}">Valine</a></li>
 <li><a href="{{ '/drugs/volanesorsen/' | relative_url }}">Volanesorsen</a></li>
 </ul>

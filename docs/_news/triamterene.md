@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Triamterene. 5 indications prédites."
 permalink: /news/triamterene/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Actualités sur Triamterene
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Triamterene ?">
-<strong>Triamterene</strong> compte actuellement <strong>25 articles d’actualité</strong> et 5 indications prédites.
+<strong>Triamterene</strong> compte actuellement <strong>27 articles d’actualité</strong> et 5 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ Cette page associe les indications prédites par l’IA pour Triamterene aux der
 <p><a href="{{ '/drugs/triamterene/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (25)
+## Actualités associées (27)
+
+### [Sans avoir recours à une intervention chirurgicale à cœur ouvert, un patient de 73 ans souffrant d'une grave maladie cardiaque s'est rétabli rapidement après une intervention de 3 heures.](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZUNGY0JVdVJPM05EaEFGNlFxSlpkQ0VhM3QyMUp0UXRLcVdQZ09OMnJ5UWR4SUhfclBkZl9KamsxTnA2TWxHa2V2QzVOWlNSUGExNkxFTUNrRndMQmo0OWpuSHNISXlnOTRRU3lzc1NIQUpTQ2VnSXRITC1iM0JTTXJlOXRRY09iRkx3ZHRnendsRGlFUURFTGNpbGNxZC1hMVMwcFRLU3VROTBfc2pHbVFHdHQ3d3Q2dTB6alZMLTZXRzM0TEpqZQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">maladie cardiaque</span>
+
+<span class="news-basis">Lien: “maladie cardiaque” → indication prédite «&nbsp;chronic pulmonary heart disease&nbsp;» (L4)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZUNGY0JVdVJPM05EaEFGNlFxSlpkQ0VhM3QyMUp0UXRLcVdQZ09OMnJ5UWR4SUhfclBkZl9KamsxTnA2TWxHa2V2QzVOWlNSUGExNkxFTUNrRndMQmo0OWpuSHNISXlnOTRRU3lzc1NIQUpTQ2VnSXRITC1iM0JTTXJlOXRRY09iRkx3ZHRnendsRGlFUURFTGNpbGNxZC1hMVMwcFRLU3VROTBfc2pHbVFHdHQ3d3Q2dTB6alZMLTZXRzM0TEpqZQ?oc=5)
+
+---
+
+### [Considérés comme sains, ces 3 aliments et boissons peuvent augmenter le risque de maladie cardiaque](https://news.google.com/rss/articles/CBMiS0FVX3lxTE0yekRLVlBOenltWGZLUVNnNEdELTB3MGF2WVRKVnRwbTN4V041dEhXS2d3ZzdSbkR3WTEzV3ZNSTd4NmRYQkZaOUN6WQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">maladie cardiaque</span>
+
+<span class="news-basis">Lien: “maladie cardiaque” → indication prédite «&nbsp;chronic pulmonary heart disease&nbsp;» (L4)</span>
+
+Source: [VOI.ID](https://news.google.com/rss/articles/CBMiS0FVX3lxTE0yekRLVlBOenltWGZLUVNnNEdELTB3MGF2WVRKVnRwbTN4V041dEhXS2d3ZzdSbkR3WTEzV3ZNSTd4NmRYQkZaOUN6WQ?oc=5)
+
+---
 
 ### [Dormir plus de 10 heures est associé à un risque accru de maladie cardiaque et d'AVC](https://news.google.com/rss/articles/CBMiS0FVX3lxTE91TEJZOGlxQVQyb0ZrZEpkenVYRDRFbzA1enZVNHlnTzV1b0twMlItSEdSazd0QllhQjNmcnNDNDVnVDlOV2hKZTRXQQ?oc=5)
 

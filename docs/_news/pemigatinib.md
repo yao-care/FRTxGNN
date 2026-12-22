@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Pemigatinib. 9 indications prédites."
 permalink: /news/pemigatinib/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Actualités sur Pemigatinib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Pemigatinib ?">
-<strong>Pemigatinib</strong> compte actuellement <strong>14 articles d’actualité</strong> et 9 indications prédites.
+<strong>Pemigatinib</strong> compte actuellement <strong>17 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,37 @@ Cette page associe les indications prédites par l’IA pour Pemigatinib aux der
 <p><a href="{{ '/drugs/pemigatinib/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (14)
+## Actualités associées (17)
+
+### [L'heure des Pros 2 replay du 22/12/2026 : Quand l'amour est plus fort que la maladie de Charcot](https://news.google.com/rss/articles/CBMixwFBVV95cUxOMjFpOVpCMUp2Q0t2d2dLM3BDSXhzQ1NNNjZBdE51TWJsN3RkeHVvV3ZrdFNTTS1QNFZBVEplandiZXkycXhkZnRvS2p5SUhhN1l3NTVhZVpCWHZtWTdpQ1JlZHNvZ1lWV2lYU3VIcmRlNXFITlhKZFNmS0U5eEJyN1JCN1ViWU5PSzRRS09TdVRHX0paUmhiN3ptYmxKM1hpTFBJejFSVzBJSHRJbEhKZEh2eXVGZ3V0enAzTUFoeGlRdS12RS1J?oc=5)
+
+2026-12-22 <span class="news-indication-tag">maladie de Charcot</span>
+
+<span class="news-basis">Lien: “maladie de Charcot” → indication prédite «&nbsp;Sclérose latérale amyotrophique (amyotrophic lateral sclerosis)&nbsp;» (L5)</span>
+
+Source: [TV-Programme.com](https://news.google.com/rss/articles/CBMixwFBVV95cUxOMjFpOVpCMUp2Q0t2d2dLM3BDSXhzQ1NNNjZBdE51TWJsN3RkeHVvV3ZrdFNTTS1QNFZBVEplandiZXkycXhkZnRvS2p5SUhhN1l3NTVhZVpCWHZtWTdpQ1JlZHNvZ1lWV2lYU3VIcmRlNXFITlhKZFNmS0U5eEJyN1JCN1ViWU5PSzRRS09TdVRHX0paUmhiN3ptYmxKM1hpTFBJejFSVzBJSHRJbEhKZEh2eXVGZ3V0enAzTUFoeGlRdS12RS1J?oc=5)
+
+---
+
+### [Le CHU d’Angers mise sur l’IA dans ses recherches sur la maladie de Charcot](https://news.google.com/rss/articles/CBMi_wFBVV95cUxPVzgzNExNSDhLM2RFUkdfM2k4TlJUdnpVSnpLWkhSUy1CZmNURGxFSTRfYVlQY05SVnR5a1dFUUpMVVdiYURrUnhsS2dqTklRamRXYTh6Y3pHZVVacEo2WmNnZnZDdzMteC1EV3BOWFgwei0zN3d0a2QxNUVEaWNfNUpxTWdQempFcGlDaGNGejBxRVVFUGVwa0praVpwOGpTNklVcHRkVEF1LVVTSnA1UEN6Q0l5d0c4a18ydk1zUkxsdU9GRVRwOVVVYzNlSEhiY21VRFZQM1Z0NmVVMHRDTld1Yk9jcGFwU3NCNVRGckI3ZTBTWjNzeU5xSE9qRlE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">maladie de Charcot</span>
+
+<span class="news-basis">Lien: “maladie de Charcot” → indication prédite «&nbsp;Sclérose latérale amyotrophique (amyotrophic lateral sclerosis)&nbsp;» (L5)</span>
+
+Source: [Ouest-France](https://news.google.com/rss/articles/CBMi_wFBVV95cUxPVzgzNExNSDhLM2RFUkdfM2k4TlJUdnpVSnpLWkhSUy1CZmNURGxFSTRfYVlQY05SVnR5a1dFUUpMVVdiYURrUnhsS2dqTklRamRXYTh6Y3pHZVVacEo2WmNnZnZDdzMteC1EV3BOWFgwei0zN3d0a2QxNUVEaWNfNUpxTWdQempFcGlDaGNGejBxRVVFUGVwa0praVpwOGpTNklVcHRkVEF1LVVTSnA1UEN6Q0l5d0c4a18ydk1zUkxsdU9GRVRwOVVVYzNlSEhiY21VRFZQM1Z0NmVVMHRDTld1Yk9jcGFwU3NCNVRGckI3ZTBTWjNzeU5xSE9qRlE?oc=5)
+
+---
+
+### [Plus de cas de maladie de Charcot à cause des vaccins contre la Covid-19, vraiment ? - Salle de presse de l'Inserm](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWTRDdEpua0ZxTFpRSVNEX1hIYmpkX3NFZEZna3JJM0NYOGU0WTJkbi01dTBtTGZURFRsTExDZWo1SGdGaDhoUG1RMWJRenl0VmUzWHU3TFB4V3lqSWJjWTRkVVoxZGR4Qm9qUS1TMy16UkZMRi1PN2NmMEhlOUlVQlUzQUktRWQ5N28tTGVOTUZrWkgxUk1WMGJXbFU1ZkFlYkxXaE9DVExscmIzbTJYVzUwQnFzNFZsT2I0?oc=5)
+
+2026-12-21 <span class="news-indication-tag">maladie de Charcot</span>
+
+<span class="news-basis">Lien: “maladie de Charcot” → indication prédite «&nbsp;Sclérose latérale amyotrophique (amyotrophic lateral sclerosis)&nbsp;» (L5)</span>
+
+Source: [Salle de presse de l'Inserm](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWTRDdEpua0ZxTFpRSVNEX1hIYmpkX3NFZEZna3JJM0NYOGU0WTJkbi01dTBtTGZURFRsTExDZWo1SGdGaDhoUG1RMWJRenl0VmUzWHU3TFB4V3lqSWJjWTRkVVoxZGR4Qm9qUS1TMy16UkZMRi1PN2NmMEhlOUlVQlUzQUktRWQ5N28tTGVOTUZrWkgxUk1WMGJXbFU1ZkFlYkxXaE9DVExscmIzbTJYVzUwQnFzNFZsT2I0?oc=5)
+
+---
 
 ### [ReviR termine l’administration des doses de phase 1 pour RTX-117, candidat contre la maladie de Charcot-Marie-Tooth développé à l’aide de l’IA](https://news.google.com/rss/articles/CBMilwFBVV95cUxPUHJvLTdsLUZpLWxXMmI5MVVUU2NHWTBSR2NIbnNZUldBcEhDaHc1UWIzRlZBSm14eFluV09CVmlZbmk5Y1BIUXJQbjE1QmhTR1FpOExsaTRaT3laTkRveVh3WkQ4WXJuRlkwTllBb0wxcjZiSkdKaUZpbEdnVHlncnN5WGVIamRlVjl0RzFnZGdkcnJjU2Zn?oc=5)
 

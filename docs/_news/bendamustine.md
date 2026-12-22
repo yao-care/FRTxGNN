@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Bendamustine. 10 indications prédites."
 permalink: /news/bendamustine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # Actualités sur Bendamustine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Bendamustine ?">
-<strong>Bendamustine</strong> compte actuellement <strong>5 articles d’actualité</strong> et 10 indications prédites.
+<strong>Bendamustine</strong> compte actuellement <strong>6 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Cette page associe les indications prédites par l’IA pour Bendamustine aux de
 <p><a href="{{ '/drugs/bendamustine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (5)
+## Actualités associées (6)
 
 ### [Lymphome du manteau chez les patients âgés — le zanubrutinib–rituximab prolonge la survie sans progression](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVF9xLU9vblJfZHlwNnFnR3llNkpmVjQxZHFyQXkzMXRONGJjVTlPWTAzUmxreTYyNXczd3Vta1lzQ0Q5SFhKTlZ2bUs0bHg1a2RYbWVCTUJ2anUxZ1NaQXZVaUl0Q3ZYcnVkRVJVUmltenJ2MlNmNEktQm51MXIwZW4yVkw5LUVjZ1NFR0dGc1FiQXNmcXJVWjRhMTFjYWxaaVlEekRjWXRxRHZKdUY4ZE1yMmR4NlRwYTlZelNPRDdZM3N0NV9GOU0zc3Bic3p5TDBoQWVuMTBTODZqdXFGSHJGVkJXYWdSWW95cmstaw?oc=5)
 
@@ -51,6 +51,16 @@ Cette page associe les indications prédites par l’IA pour Bendamustine aux de
 <span class="news-basis">Lien: “lymphome du manteau” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L5)</span>
 
 Source: [Caducée.net](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVF9xLU9vblJfZHlwNnFnR3llNkpmVjQxZHFyQXkzMXRONGJjVTlPWTAzUmxreTYyNXczd3Vta1lzQ0Q5SFhKTlZ2bUs0bHg1a2RYbWVCTUJ2anUxZ1NaQXZVaUl0Q3ZYcnVkRVJVUmltenJ2MlNmNEktQm51MXIwZW4yVkw5LUVjZ1NFR0dGc1FiQXNmcXJVWjRhMTFjYWxaaVlEekRjWXRxRHZKdUY4ZE1yMmR4NlRwYTlZelNPRDdZM3N0NV9GOU0zc3Bic3p5TDBoQWVuMTBTODZqdXFGSHJGVkJXYWdSWW95cmstaw?oc=5)
+
+---
+
+### [Lymphome du manteau : un inhibiteur de BTK optimise la survie sans progression - Fréquence médicale](https://news.google.com/rss/articles/CBMiygFBVV95cUxNZ3haVWRHam1Sa3NtblRyVU9mZFJsYTBlRm1raHd1ZXNHYmxGQVAyVEtnZ0lPTExsQ1Izb2pCVmVFMFJQblRHeTZYRTlwbzlPb0FuQ0NETjdoSnBmR1hMaWgzRWdNbTV2U0xrbXZKTksweno5ZXlDUWFhQjY1OU8tM0twODNSLWpMQW1PSWdDdzd6R3lHZkYyZVgtRmJZbm9KWEZYbF93bHRfc1BvOHVVa2FzWVptWWV4S1ZXMG9mV0lMS2ctZlJ4NG9R?oc=5)
+
+2026-12-16 <span class="news-indication-tag">lymphome du manteau</span>
+
+<span class="news-basis">Lien: “lymphome du manteau” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L5)</span>
+
+Source: [Fréquence médicale](https://news.google.com/rss/articles/CBMiygFBVV95cUxNZ3haVWRHam1Sa3NtblRyVU9mZFJsYTBlRm1raHd1ZXNHYmxGQVAyVEtnZ0lPTExsQ1Izb2pCVmVFMFJQblRHeTZYRTlwbzlPb0FuQ0NETjdoSnBmR1hMaWgzRWdNbTV2U0xrbXZKTksweno5ZXlDUWFhQjY1OU8tM0twODNSLWpMQW1PSWdDdzd6R3lHZkYyZVgtRmJZbm9KWEZYbF93bHRfc1BvOHVVa2FzWVptWWV4S1ZXMG9mV0lMS2ctZlJ4NG9R?oc=5)
 
 ---
 

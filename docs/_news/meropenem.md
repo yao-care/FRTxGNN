@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Meropenem. 7 indications prédites."
 permalink: /news/meropenem/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-22
 ---
 
 # Actualités sur Meropenem
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Meropenem ?">
-<strong>Meropenem</strong> compte actuellement <strong>1 articles d’actualité</strong> et 7 indications prédites.
+<strong>Meropenem</strong> compte actuellement <strong>2 articles d’actualité</strong> et 7 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Cette page associe les indications prédites par l’IA pour Meropenem aux derni
 <p><a href="{{ '/drugs/meropenem/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (1)
+## Actualités associées (2)
+
+### [Video: Dr. Bush Talks About Lyme Disease-Manuels MSD pour le grand public - MSD Manuals](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbi0wSDhZenNCWmExVjlJWWZEaUtuMUtOU1N6QTZ0cUg5V1ZuN2VhZkNzZ0pnXzB0Si1NNG1YMmFHRjdicnNVWHpmY1p5R0o2cUFicHk2bE9tRTdaMVpSY2FsQmV5MmhaaV84QllPWXdReVk2NDlyUG9EXzZqazZTUWg0MEt2eUpvOGo4RnltMDhJSS04SFZjM0ZNX05XZ2VyTnAzbkFxbG9KQQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">lyme disease</span>
+
+<span class="news-basis">Lien: “lyme disease” → indication prédite «&nbsp;Lyme disease&nbsp;» (L5)</span>
+
+Source: [MSD Manuals](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbi0wSDhZenNCWmExVjlJWWZEaUtuMUtOU1N6QTZ0cUg5V1ZuN2VhZkNzZ0pnXzB0Si1NNG1YMmFHRjdicnNVWHpmY1p5R0o2cUFicHk2bE9tRTdaMVpSY2FsQmV5MmhaaV84QllPWXdReVk2NDlyUG9EXzZqazZTUWg0MEt2eUpvOGo4RnltMDhJSS04SFZjM0ZNX05XZ2VyTnAzbkFxbG9KQQ?oc=5)
+
+---
 
 ### [Vaccin contre la maladie de Lyme : 73 % d'efficacité sur 9 437 volontaires, l'Europe examine le dossier](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZ3l0QWNfR0xCTXk0aENPTjNGUXd0d1dCaWhTbUlTNHU2Z2NMcExMZm91dk1SRzJ5Vm5TYXhRSGlLc1N4SXRPYW1TOGkxMFl2SDBHUlM4aUU1MlFvMlZDUExmYTlsSDUwN3ppNXpLNXo4Y0VGUXRXRkJzSTN6MDJCejM4UlNGcTVpNjVJbE1jM0Nad0Z2b09ZTWRHYVFlZlNNRUNaVjJWWFVhdlhJSmxQd0c5enV4a3NZNXVOM2N6bWx5dTFEMFlUcmE1SDdpZTZ5MWc?oc=5)
 

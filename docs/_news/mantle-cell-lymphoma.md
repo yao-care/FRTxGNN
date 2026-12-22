@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur lymphome du manteau (mantle cell lymphoma)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur lymphome du manteau (mantle cell lymphoma). 4 articles, 3 médicaments associés."
+description: "Actualités santé sur lymphome du manteau (mantle cell lymphoma). 5 articles, 3 médicaments associés."
 permalink: /news/mantle-cell-lymphoma/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # Actualités sur lymphome du manteau (mantle cell lymphoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent lymphome du manteau (mantle cell lymphoma) ?">
-<strong>lymphome du manteau (mantle cell lymphoma)</strong> compte actuellement <strong>4 articles d’actualité</strong> et 3 médicaments associés.
+<strong>lymphome du manteau (mantle cell lymphoma)</strong> compte actuellement <strong>5 articles d’actualité</strong> et 3 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,21 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;lymphome du m
 </ul>
 </div>
 
-## Actualités associées (4)
+## Actualités associées (5)
 
 ### [Lymphome du manteau chez les patients âgés — le zanubrutinib–rituximab prolonge la survie sans progression](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVF9xLU9vblJfZHlwNnFnR3llNkpmVjQxZHFyQXkzMXRONGJjVTlPWTAzUmxreTYyNXczd3Vta1lzQ0Q5SFhKTlZ2bUs0bHg1a2RYbWVCTUJ2anUxZ1NaQXZVaUl0Q3ZYcnVkRVJVUmltenJ2MlNmNEktQm51MXIwZW4yVkw5LUVjZ1NFR0dGc1FiQXNmcXJVWjRhMTFjYWxaaVlEekRjWXRxRHZKdUY4ZE1yMmR4NlRwYTlZelNPRDdZM3N0NV9GOU0zc3Bic3p5TDBoQWVuMTBTODZqdXFGSHJGVkJXYWdSWW95cmstaw?oc=5)
 
 2026-12-17
 
 Source: [Caducée.net](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVF9xLU9vblJfZHlwNnFnR3llNkpmVjQxZHFyQXkzMXRONGJjVTlPWTAzUmxreTYyNXczd3Vta1lzQ0Q5SFhKTlZ2bUs0bHg1a2RYbWVCTUJ2anUxZ1NaQXZVaUl0Q3ZYcnVkRVJVUmltenJ2MlNmNEktQm51MXIwZW4yVkw5LUVjZ1NFR0dGc1FiQXNmcXJVWjRhMTFjYWxaaVlEekRjWXRxRHZKdUY4ZE1yMmR4NlRwYTlZelNPRDdZM3N0NV9GOU0zc3Bic3p5TDBoQWVuMTBTODZqdXFGSHJGVkJXYWdSWW95cmstaw?oc=5)
+
+---
+
+### [Lymphome du manteau : un inhibiteur de BTK optimise la survie sans progression - Fréquence médicale](https://news.google.com/rss/articles/CBMiygFBVV95cUxNZ3haVWRHam1Sa3NtblRyVU9mZFJsYTBlRm1raHd1ZXNHYmxGQVAyVEtnZ0lPTExsQ1Izb2pCVmVFMFJQblRHeTZYRTlwbzlPb0FuQ0NETjdoSnBmR1hMaWgzRWdNbTV2U0xrbXZKTksweno5ZXlDUWFhQjY1OU8tM0twODNSLWpMQW1PSWdDdzd6R3lHZkYyZVgtRmJZbm9KWEZYbF93bHRfc1BvOHVVa2FzWVptWWV4S1ZXMG9mV0lMS2ctZlJ4NG9R?oc=5)
+
+2026-12-16
+
+Source: [Fréquence médicale](https://news.google.com/rss/articles/CBMiygFBVV95cUxNZ3haVWRHam1Sa3NtblRyVU9mZFJsYTBlRm1raHd1ZXNHYmxGQVAyVEtnZ0lPTExsQ1Izb2pCVmVFMFJQblRHeTZYRTlwbzlPb0FuQ0NETjdoSnBmR1hMaWgzRWdNbTV2U0xrbXZKTksweno5ZXlDUWFhQjY1OU8tM0twODNSLWpMQW1PSWdDdzd6R3lHZkYyZVgtRmJZbm9KWEZYbF93bHRfc1BvOHVVa2FzWVptWWV4S1ZXMG9mV0lMS2ctZlJ4NG9R?oc=5)
 
 ---
 

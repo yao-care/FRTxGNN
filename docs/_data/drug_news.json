@@ -20,7 +20,7 @@
     {
       "url": "/news/acetazolamide/",
       "title": "Actualités sur Acetazolamide",
-      "count": 6
+      "count": 8
     },
     {
       "url": "/news/hypertrophic-cardiomyopathy/",
@@ -31,6 +31,11 @@
       "url": "/news/cardiomyopathy/",
       "title": "Actualités sur cardiomyopathie (cardiomyopathy)",
       "count": 6
+    },
+    {
+      "url": "/news/glycogen-storage-disease-due-to-acid-maltase-deficiency-late-onset/",
+      "title": "Actualités sur maladie de Pompe (glycogen storage disease due to acid maltase deficiency, late-onset)",
+      "count": 2
     }
   ],
   "/drugs/acetylcysteine/": [
@@ -228,12 +233,12 @@
     {
       "url": "/news/amlodipine/",
       "title": "Actualités sur Amlodipine",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "Actualités sur hémorragie cérébrale (intracerebral hemorrhage)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/ampicillin/": [
@@ -351,12 +356,12 @@
     {
       "url": "/news/avapritinib/",
       "title": "Actualités sur Avapritinib",
-      "count": 13
+      "count": 16
     },
     {
       "url": "/news/amyotrophic-lateral-sclerosis/",
       "title": "Actualités sur maladie de Charcot (amyotrophic lateral sclerosis)",
-      "count": 13
+      "count": 16
     }
   ],
   "/drugs/avibactam/": [
@@ -392,12 +397,12 @@
     {
       "url": "/news/bendamustine/",
       "title": "Actualités sur Bendamustine",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/mantle-cell-lymphoma/",
       "title": "Actualités sur lymphome du manteau (mantle cell lymphoma)",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
@@ -591,6 +596,11 @@
       "url": "/news/pulmonary-hypertension/",
       "title": "Actualités sur Hypertension pulmonaire (pulmonary hypertension)",
       "count": 2
+    },
+    {
+      "url": "/news/raynaud-disease/",
+      "title": "Actualités sur syndrome de Raynaud (raynaud disease)",
+      "count": 1
     }
   ],
   "/drugs/caplacizumab/": [
@@ -914,12 +924,12 @@
     {
       "url": "/news/cobimetinib/",
       "title": "Actualités sur Cobimetinib",
-      "count": 13
+      "count": 16
     },
     {
       "url": "/news/amyotrophic-lateral-sclerosis/",
       "title": "Actualités sur maladie de Charcot (amyotrophic lateral sclerosis)",
-      "count": 13
+      "count": 16
     }
   ],
   "/drugs/colchicine/": [
@@ -1143,12 +1153,12 @@
     {
       "url": "/news/dihydralazine/",
       "title": "Actualités sur Dihydralazine",
-      "count": 25
+      "count": 27
     },
     {
       "url": "/news/heart-disease/",
       "title": "Actualités sur maladie cardiaque (heart disease)",
-      "count": 25
+      "count": 27
     }
   ],
   "/drugs/dihydrocodeine/": [
@@ -1388,12 +1398,12 @@
     {
       "url": "/news/erdafitinib/",
       "title": "Actualités sur Erdafitinib",
-      "count": 16
+      "count": 19
     },
     {
       "url": "/news/amyotrophic-lateral-sclerosis/",
       "title": "Actualités sur maladie de Charcot (amyotrophic lateral sclerosis)",
-      "count": 13
+      "count": 16
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -1555,12 +1565,17 @@
     {
       "url": "/news/fenoterol/",
       "title": "Actualités sur Fenoterol",
-      "count": 26
+      "count": 27
     },
     {
       "url": "/news/postural-orthostatic-tachycardia-syndrome/",
       "title": "Actualités sur POTS (postural orthostatic tachycardia syndrome)",
       "count": 26
+    },
+    {
+      "url": "/news/raynaud-disease/",
+      "title": "Actualités sur syndrome de Raynaud (raynaud disease)",
+      "count": 1
     }
   ],
   "/drugs/fidaxomicin/": [
@@ -1944,7 +1959,7 @@
     {
       "url": "/news/mantle-cell-lymphoma/",
       "title": "Actualités sur lymphome du manteau (mantle cell lymphoma)",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/myeloid-leukemia/",
@@ -2465,12 +2480,12 @@
     {
       "url": "/news/meropenem/",
       "title": "Actualités sur Meropenem",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/lyme-disease/",
       "title": "Actualités sur maladie de Lyme (lyme disease)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/methadone/": [
@@ -2985,6 +3000,18 @@
       "count": 2
     }
   ],
+  "/drugs/papaverine/": [
+    {
+      "url": "/news/papaverine/",
+      "title": "Actualités sur Papaverine",
+      "count": 1
+    },
+    {
+      "url": "/news/raynaud-disease/",
+      "title": "Actualités sur syndrome de Raynaud (raynaud disease)",
+      "count": 1
+    }
+  ],
   "/drugs/parecoxib/": [
     {
       "url": "/news/parecoxib/",
@@ -3042,12 +3069,12 @@
     {
       "url": "/news/pemigatinib/",
       "title": "Actualités sur Pemigatinib",
-      "count": 14
+      "count": 17
     },
     {
       "url": "/news/amyotrophic-lateral-sclerosis/",
       "title": "Actualités sur maladie de Charcot (amyotrophic lateral sclerosis)",
-      "count": 13
+      "count": 16
     },
     {
       "url": "/news/amenorrhea/",
@@ -3310,12 +3337,12 @@
     {
       "url": "/news/propafenone/",
       "title": "Actualités sur Propafenone",
-      "count": 25
+      "count": 27
     },
     {
       "url": "/news/heart-disease/",
       "title": "Actualités sur maladie cardiaque (heart disease)",
-      "count": 25
+      "count": 27
     }
   ],
   "/drugs/propofol/": [
@@ -3346,12 +3373,12 @@
     {
       "url": "/news/pyrazinamide/",
       "title": "Actualités sur Pyrazinamide",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/lyme-disease/",
       "title": "Actualités sur maladie de Lyme (lyme disease)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/raltitrexed/": [
@@ -3370,12 +3397,12 @@
     {
       "url": "/news/ramipril/",
       "title": "Actualités sur Ramipril",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "Actualités sur hémorragie cérébrale (intracerebral hemorrhage)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/regadenoson/": [
@@ -3727,23 +3754,6 @@
       "count": 4
     }
   ],
-  "/drugs/sodium/": [
-    {
-      "url": "/news/sodium/",
-      "title": "Actualités sur Sodium",
-      "count": 2
-    },
-    {
-      "url": "/news/sclerosing-cholangitis/",
-      "title": "Actualités sur Cholangite sclérosante (sclerosing cholangitis)",
-      "count": 1
-    },
-    {
-      "url": "/news/dyspepsia/",
-      "title": "Actualités sur dyspepsie fonctionnelle (dyspepsia)",
-      "count": 1
-    }
-  ],
   "/drugs/sofosbuvir/": [
     {
       "url": "/news/sofosbuvir/",
@@ -3796,17 +3806,17 @@
     {
       "url": "/news/streptomycin/",
       "title": "Actualités sur Streptomycin",
-      "count": 3
+      "count": 4
+    },
+    {
+      "url": "/news/lyme-disease/",
+      "title": "Actualités sur maladie de Lyme (lyme disease)",
+      "count": 2
     },
     {
       "url": "/news/conjunctivitis/",
       "title": "Actualités sur Conjonctivite (conjunctivitis)",
       "count": 2
-    },
-    {
-      "url": "/news/lyme-disease/",
-      "title": "Actualités sur maladie de Lyme (lyme disease)",
-      "count": 1
     }
   ],
   "/drugs/sulprostone/": [
@@ -3861,12 +3871,12 @@
     {
       "url": "/news/telmisartan/",
       "title": "Actualités sur Telmisartan",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "Actualités sur hémorragie cérébrale (intracerebral hemorrhage)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/temsirolimus/": [
@@ -3930,6 +3940,11 @@
       "url": "/news/alopecia/",
       "title": "Actualités sur chute de cheveux (alopecia)",
       "count": 11
+    },
+    {
+      "url": "/news/raynaud-disease/",
+      "title": "Actualités sur syndrome de Raynaud (raynaud disease)",
+      "count": 1
     }
   ],
   "/drugs/teriparatide/": [
@@ -4107,12 +4122,12 @@
     {
       "url": "/news/triamterene/",
       "title": "Actualités sur Triamterene",
-      "count": 25
+      "count": 27
     },
     {
       "url": "/news/heart-disease/",
       "title": "Actualités sur maladie cardiaque (heart disease)",
-      "count": 25
+      "count": 27
     }
   ],
   "/drugs/trifarotene/": [
@@ -4207,6 +4222,11 @@
       "url": "/news/restless-legs-syndrome/",
       "title": "Actualités sur Syndrome des jambes sans repos (restless legs syndrome)",
       "count": 4
+    },
+    {
+      "url": "/news/raynaud-disease/",
+      "title": "Actualités sur syndrome de Raynaud (raynaud disease)",
+      "count": 1
     }
   ],
   "/drugs/ustekinumab/": [

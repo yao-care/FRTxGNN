@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Acetazolamide. 10 indications prédites."
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Actualités sur Acetazolamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Acetazolamide ?">
-<strong>Acetazolamide</strong> compte actuellement <strong>6 articles d’actualité</strong> et 10 indications prédites.
+<strong>Acetazolamide</strong> compte actuellement <strong>8 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,14 @@ Cette page associe les indications prédites par l’IA pour Acetazolamide aux d
 <li>cirrhotic cardiomyopathy</li>
 <li class="indication-matched">cardiomyopathy<span class="indication-tag">📰 cardiomyopathie</span></li>
 <li>intestinal obstruction</li>
-<li>glycogen storage disease due to acid maltase deficiency, late-onset</li>
+<li class="indication-matched">glycogen storage disease due to acid maltase deficiency, late-onset<span class="indication-tag">📰 maladie de Pompe</span></li>
 <li>unclassified intestinal pseudoobstruction</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (6)
+## Actualités associées (8)
 
 ### [Aidons Pasha à se rétablir de sa cardiomyopathie hypertrophique !](https://news.google.com/rss/articles/CBMiowFBVV95cUxNaGc5UUpUcFVYOVBFLW5hbDFGMTZ2c1ZxREwtOUVwOGZRWjRHRkJxblhPcjU4YkctQXBQWU1FV3QtTzk5WUwwdF9LTVNNX2g1RDlXeWtxQVNNd1o0cms4bVFVSEFvWE9jUTZfRGJHWjZaUnFrVFprT1hRa0w5UXpQZ05vU3RpRS1RelRjZkczS2NEQndOYWJoZzhITEVmU1lpaGRV?oc=5)
 
@@ -61,6 +61,26 @@ Source: [CotizUp](https://news.google.com/rss/articles/CBMiowFBVV95cUxNaGc5UUpUc
 <span class="news-basis">Lien: “cardiomyopathie hypertrophique” → indication prédite «&nbsp;hypertrophic cardiomyopathy&nbsp;» (L5); “cardiomyopathie” → indication prédite «&nbsp;cardiomyopathy&nbsp;» (L5)</span>
 
 Source: [Yahoo Finance France](https://news.google.com/rss/articles/CBMimAFBVV95cUxPUlFqcjZNd1J4WXF6RzI4Sk41SDVDSUQtWkp1TEtqRmgyUXVtSWR0RFpKSXdscWlfVWRGdlZuNzdNblJHYk9ZQ3BrYjN6WGI3ZDZUZURTcURFQTNQQUpwbkVNcm1FYmF6WkE3LXZzSU1oYl9kVS01aU9mczlhOWRHd2lvTWJ1MHNpaHNrOHBHdXM3d1lrSENqeg?oc=5)
+
+---
+
+### [Lauréat des Trophées Bref Eco de l’Innovation 2026 (7/9) : RareUnyk mise sur une nouvelle molécule contre la maladie de Pompe - Bref Eco](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUDVNa0lrMXE0enl0cTBxc0dLTlpXM2Q2UlhiSDZtMldRYWlCUk9vUVlXMnRsclJYT1FLNVkxR1V0NUFrbmg1ZW1VUEotbGFBeXJSenlGZ1lyRXJJbzc3TnlVTW1Ud2FZTENGcFBZRUlNeVg3WWZmZmRXQmo3d2p2Tm93WXcwcDY2WE96alBYMzl2bkFoRW5FVEY5anJlM09aS3YzeXpTVnBiNDFQdGZmTXFoVmpFNnRuTGww?oc=5)
+
+2026-12-16 <span class="news-indication-tag">maladie de Pompe</span>
+
+<span class="news-basis">Lien: “maladie de Pompe” → indication prédite «&nbsp;glycogen storage disease due to acid maltase deficiency, late-onset&nbsp;» (L5)</span>
+
+Source: [Bref Eco](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUDVNa0lrMXE0enl0cTBxc0dLTlpXM2Q2UlhiSDZtMldRYWlCUk9vUVlXMnRsclJYT1FLNVkxR1V0NUFrbmg1ZW1VUEotbGFBeXJSenlGZ1lyRXJJbzc3TnlVTW1Ud2FZTENGcFBZRUlNeVg3WWZmZmRXQmo3d2p2Tm93WXcwcDY2WE96alBYMzl2bkFoRW5FVEY5anJlM09aS3YzeXpTVnBiNDFQdGZmTXFoVmpFNnRuTGww?oc=5)
+
+---
+
+### [La douleur chronique présente chez plus de 8 patients sur 10 atteints d’une forme tardive de maladie de Pompe - Institut Myologie](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNR3VPSWt6SzNKbTJyYjZPb2lQLVREMTk2N3pucnJENkt0WXVlVjl1RHdFWTZTcEgtVGM0WkNUakpvYUJaQzQ2TnFnaVdmTlRLYW9yMUlLUEtQQ2ItZlRTc0hRZ3RRLTFuLUpCN2FKOHRPZEJ3YXkxZmdMYWs1ZGJaRzg5ZVBuRWMwSnJFUEcyRjRCQ2FWemNybmJpSDIxalRsa3U3dnZXc3IxbW9iT0ctZndMRnpfWW91Q1VXb253SUwtaVBnc0Q5YVlvVDF3V1RlTlRiS2xNT01iVzN6dXo3akF1R2lIUFBMV1FaQzZweFlESzg?oc=5)
+
+2026-12-15 <span class="news-indication-tag">maladie de Pompe</span>
+
+<span class="news-basis">Lien: “maladie de Pompe” → indication prédite «&nbsp;glycogen storage disease due to acid maltase deficiency, late-onset&nbsp;» (L5)</span>
+
+Source: [Institut Myologie](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNR3VPSWt6SzNKbTJyYjZPb2lQLVREMTk2N3pucnJENkt0WXVlVjl1RHdFWTZTcEgtVGM0WkNUakpvYUJaQzQ2TnFnaVdmTlRLYW9yMUlLUEtQQ2ItZlRTc0hRZ3RRLTFuLUpCN2FKOHRPZEJ3YXkxZmdMYWs1ZGJaRzg5ZVBuRWMwSnJFUEcyRjRCQ2FWemNybmJpSDIxalRsa3U3dnZXc3IxbW9iT0ctZndMRnpfWW91Q1VXb253SUwtaVBnc0Q5YVlvVDF3V1RlTlRiS2xNT01iVzN6dXo3akF1R2lIUFBMV1FaQzZweFlESzg?oc=5)
 
 ---
 

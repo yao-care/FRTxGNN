@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur hémorragie cérébrale (intracerebral hemorrhage)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur hémorragie cérébrale (intracerebral hemorrhage). 1 articles, 3 médicaments associés."
+description: "Actualités santé sur hémorragie cérébrale (intracerebral hemorrhage). 2 articles, 3 médicaments associés."
 permalink: /news/intracerebral-hemorrhage/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-22
 ---
 
 # Actualités sur hémorragie cérébrale (intracerebral hemorrhage)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent hémorragie cérébrale (intracerebral hemorrhage) ?">
-<strong>hémorragie cérébrale (intracerebral hemorrhage)</strong> compte actuellement <strong>1 articles d’actualité</strong> et 3 médicaments associés.
+<strong>hémorragie cérébrale (intracerebral hemorrhage)</strong> compte actuellement <strong>2 articles d’actualité</strong> et 3 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;hémorragie c
 </ul>
 </div>
 
-## Actualités associées (1)
+## Actualités associées (2)
+
+### [Avec une tension artérielle de 200/100 mmHg, cet homme de 56 ans a subi une grave hémorragie cérébrale.](https://news.google.com/rss/articles/CBMimgFBVV95cUxQLXZic3lCOFdYemF4V3V2a2ZGNVktYmlHNE45Q2tpZ25TWXNZSW8zMmFiM3dCeHUxY0dJOTNTTTNmQVdTZURJMFdacHhCZXFYSElFN3VXRDJRRzJINkRYb0dDQ2k5V1dPLWtWYzlETkFHUTg3WktWM0wyT3BWUkZoR1hXUXhqYWh0dkhxcFlCb1VlRldYX3Vpel9n?oc=5)
+
+2026-12-21
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxQLXZic3lCOFdYemF4V3V2a2ZGNVktYmlHNE45Q2tpZ25TWXNZSW8zMmFiM3dCeHUxY0dJOTNTTTNmQVdTZURJMFdacHhCZXFYSElFN3VXRDJRRzJINkRYb0dDQ2k5V1dPLWtWYzlETkFHUTg3WktWM0wyT3BWUkZoR1hXUXhqYWh0dkhxcFlCb1VlRldYX3Vpel9n?oc=5)
+
+---
 
 ### [Sans la vitamine K donnée à la naissance, le risque d'hémorragie cérébrale est 2,4 fois plus élevé](https://news.google.com/rss/articles/CBMizAFBVV95cUxPcVdyanhubTRzRGxvYzVHNFpkUFMwSzVtTG5DY2hfM0Jrd0ZDYVVQcGZWZWlTUGlpaUlmTFRULTlsYW96cEJPYUJIR1NXY01pZTBfNWhPa0E3Vk56UGVvVzN2ZXU0Q0Z1emFkVXZvRHBFME9LRzlfVnJNZ3A3Wk9YdTFhb3I3R3lkMVJxX09uYTFhV3FkVFZZUjA4ODdfZ2dWbjRmVDR6X0RoZUpLdE1jVkRZS3N6NWNaZ1BOcU05enRKeXlGUGw3bnE2YzM?oc=5)
 

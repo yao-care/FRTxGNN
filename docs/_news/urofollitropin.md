@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Urofollitropin. 9 indications prédites."
 permalink: /news/urofollitropin/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Actualités sur Urofollitropin
@@ -42,6 +42,16 @@ Cette page associe les indications prédites par l’IA pour Urofollitropin aux 
 </div>
 
 ## Actualités associées (50)
+
+### [Doigts qui changent de couleur sous l'effet du froid : un médecin vous explique le syndrome de Raynaud et quand il faut s'inquiéter - TF1 Info](https://news.google.com/rss/articles/CBMiggJBVV95cUxNNnpWQnVSRENWZ1dVR0JxMVJlZHdvek0xbFR5N3d1WUp4ekc1SThGVzFiX3dpRW9kbTR5bHQ5SFdiWERCT2JORlB4WFJqdjlQc19jaGdxM2lwcDMyYnoweGdsYUVRb3Qzb0FkSGx1RFJrU3ZrOUtfTm1sRGF1ZTk2eklUdkliWEhUWUNzNklNSTJReks0UUY5QnhiMjFGWTJnc1hhbnF6ek4zTk9Mb3NaMTZVb3l6bUp3ZmJ0b2lSei04RXMxaFFGNlBiWUI5dTdLTm9ZREtYcDhSNVhtWG0zVkFYS2lFUHBqN2JDWjRxRmJQTkJQSmlWS2wyTmpnb2JDUGc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">syndrome de Raynaud</span>
+
+<span class="news-basis">Lien: “syndrome de Raynaud” → indication prédite «&nbsp;Raynaud disease&nbsp;» (L5)</span>
+
+Source: [TF1 Info](https://news.google.com/rss/articles/CBMiggJBVV95cUxNNnpWQnVSRENWZ1dVR0JxMVJlZHdvek0xbFR5N3d1WUp4ekc1SThGVzFiX3dpRW9kbTR5bHQ5SFdiWERCT2JORlB4WFJqdjlQc19jaGdxM2lwcDMyYnoweGdsYUVRb3Qzb0FkSGx1RFJrU3ZrOUtfTm1sRGF1ZTk2eklUdkliWEhUWUNzNklNSTJReks0UUY5QnhiMjFGWTJnc1hhbnF6ek4zTk9Mb3NaMTZVb3l6bUp3ZmJ0b2lSei04RXMxaFFGNlBiWUI5dTdLTm9ZREtYcDhSNVhtWG0zVkFYS2lFUHBqN2JDWjRxRmJQTkJQSmlWS2wyTmpnb2JDUGc?oc=5)
+
+---
 
 ### [Des pots d’accueils pour souhaiter la bienvenue aux vacanciers du Haut-Doubs](https://news.google.com/rss/articles/CBMipgFBVV95cUxQSHJVZlFXd2c0YWt3ek05RGFPaTRQYXg2NmJ0ckVneHlzNG9wN2swMy1rblpLMVFURW1ub3IxMEs3Z0ttemdvM0RfZkhyTVppX2FtRklfRmsxdTNvcnNaLWI2aS1KOFVZalF1R2NfemVWRllqNUI4Y3Z5T1oxdm5KX1NjNEFWTjE5QUgzLU11TVJhSTIxZVJIRjJ3UE5JM1BGSGgxb2tn?oc=5)
 
@@ -530,16 +540,6 @@ Source: [Gala](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPcXVBLXdlT3VE
 <span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
 
 Source: [Football Addict](https://news.google.com/rss/articles/CBMitgJBVV95cUxQV3N2Mks3Q3lYcXdhaXEzYzBMWFJOYWFMS2x4TkpRUk5jbDN2emVIMGR3dzhOSTFSaHFoYjJOZF9WQ0M0Y1hNN0JUcy1pUjJWYTIxejBPOXBkOGVMQ3VQbEhDQTVfVGF6dW5ZTjk3SVhUdW5sRnhwcXNVbEJuOUVkXzlPSkItUk9rdlhScmpTaTdlT2s0YmxXYV9YTF9Db2pDeWxRT1NlOTRlOFExVDZoSkZic3N1QkhhQnhPNkFrSWFBVDk3U2xOb3NUbGVEdmtDNzJuZmhzUjRNT2w4S2pkSHRnUUFDR0lPNlF5WTVoN2toYWttellJM1VSeHNHQTVlU0dONHlQME9MUjM5bEtoWXFteTNBUklWaEFIclYxNjJ2UXFGdHJVXzRrVWxtNUxGZjdSZ2J3?oc=5) · [DHnet](https://news.google.com/rss/articles/CBMiwwJBVV95cUxQUko4ajM2SC1SZUZGN3Y1ZlNRY1M3RDZ4Vnc0eFpCN2Zvd3VBQ0JEUTA4SThjeUxjdU9aVHIzVE5SOHRQeE1pZjBIdlAwenpScEltSEZiclBTTzVnRC03RU1TU1NMcXBzVHlJcW56Z2NNWmduUlh0Vm1SNmZjVFN6NUZ3d3VpZG56YmkzRWZ2UE56cVdYUEhWTXE5UDFwWTRUcHlNRkk3bEhLQUNfQXA4aVlBYnVoeW5jUzVsTTNrSF8tVG40UnZvYk5WQ2hGSzFVeW1aUk9haXFVTmhrbEpqMWFvczd3cTltM1djQUNIZUxpZXhjT0hfdHVXbmphc0w4Wk1vQWJBNl9WNDJVZVFoUmxtb29ZZWtzR2FiRUFTek85c011VnctYm9weGZTVkNzZ2FFZVpXdWZibHVvcXNpOTU3QQ?oc=5)
-
----
-
-### [Les 9 meilleurs arbres qui prospèrent en pots et en conteneurs, selon les experts en plantes - Mon Jardin ma maison](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPRWEta0xSTm1QSl9ZN3l0aG9TaVF1ZUFEQ2tVVl83UTh2T05uWDlJaEpvSzF0S0tuNlhMeTNJYnRwYmlRdDZYcVR6T1phc2d3LVVzSWktQzJmT3dfR0MwZU5iYnJDS3dvM1pTSUk1MEYxcmxmTkVSeUtBWVdrR2xVZGxjbkppS203czZjQlJNTjV6Qkp2QzlTYlppcXhxZUM0V2VwVUMtT2NSVmhWX2VsR09KSnJySG1NaWlabU1PbHduYUdJZDFhczcyV29Ic1RyRmhZQi1fblJHYkJrNXdMNEE0OG1PSHpGT053RERDNnJIdEJwWVRHVDl5MkU?oc=5)
-
-2026-12-06 <span class="news-indication-tag">POTS</span>
-
-<span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
-
-Source: [Mon Jardin ma maison](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPRWEta0xSTm1QSl9ZN3l0aG9TaVF1ZUFEQ2tVVl83UTh2T05uWDlJaEpvSzF0S0tuNlhMeTNJYnRwYmlRdDZYcVR6T1phc2d3LVVzSWktQzJmT3dfR0MwZU5iYnJDS3dvM1pTSUk1MEYxcmxmTkVSeUtBWVdrR2xVZGxjbkppS203czZjQlJNTjV6Qkp2QzlTYlppcXhxZUM0V2VwVUMtT2NSVmhWX2VsR09KSnJySG1NaWlabU1PbHduYUdJZDFhczcyV29Ic1RyRmhZQi1fblJHYkJrNXdMNEE0OG1PSHpGT053RERDNnJIdEJwWVRHVDl5MkU?oc=5)
 
 ---
 

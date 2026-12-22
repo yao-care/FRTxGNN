@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Streptomycin. 10 indications prédites."
 permalink: /news/streptomycin/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-22
 ---
 
 # Actualités sur Streptomycin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Streptomycin ?">
-<strong>Streptomycin</strong> compte actuellement <strong>3 articles d’actualité</strong> et 10 indications prédites.
+<strong>Streptomycin</strong> compte actuellement <strong>4 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Cette page associe les indications prédites par l’IA pour Streptomycin aux de
 <p><a href="{{ '/drugs/streptomycin/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (3)
+## Actualités associées (4)
+
+### [Video: Dr. Bush Talks About Lyme Disease-Manuels MSD pour le grand public - MSD Manuals](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbi0wSDhZenNCWmExVjlJWWZEaUtuMUtOU1N6QTZ0cUg5V1ZuN2VhZkNzZ0pnXzB0Si1NNG1YMmFHRjdicnNVWHpmY1p5R0o2cUFicHk2bE9tRTdaMVpSY2FsQmV5MmhaaV84QllPWXdReVk2NDlyUG9EXzZqazZTUWg0MEt2eUpvOGo4RnltMDhJSS04SFZjM0ZNX05XZ2VyTnAzbkFxbG9KQQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">lyme disease</span>
+
+<span class="news-basis">Lien: “lyme disease” → indication prédite «&nbsp;Lyme disease&nbsp;» (L5)</span>
+
+Source: [MSD Manuals](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbi0wSDhZenNCWmExVjlJWWZEaUtuMUtOU1N6QTZ0cUg5V1ZuN2VhZkNzZ0pnXzB0Si1NNG1YMmFHRjdicnNVWHpmY1p5R0o2cUFicHk2bE9tRTdaMVpSY2FsQmV5MmhaaV84QllPWXdReVk2NDlyUG9EXzZqazZTUWg0MEt2eUpvOGo4RnltMDhJSS04SFZjM0ZNX05XZ2VyTnAzbkFxbG9KQQ?oc=5)
+
+---
 
 ### [Chroniqueuse sportive Évelyne Audet | 17 heures à l’urgence pour une conjonctivite - 107.7 Estrie](https://news.google.com/rss/articles/CBMihgFBVV95cUxQVWRGZmhaVmxxOEx4NDVDQjRlWVhiN2JuRmJ5RWV3SXBpZzZNWHNrS2lobUdEVldVMHQyNExORkJrRExYY09ONmhVQVhkYnlUNk1ONGZPdXNmS0paamoxNk1hM3U5c0xhU01qR2pRMXJxR3FoeExkTmhUcmpiS0hhU1ZoaTJJdw?oc=5)
 

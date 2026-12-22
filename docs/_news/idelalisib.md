@@ -40,6 +40,46 @@ Cette page associe les indications prédites par l’IA pour Idelalisib aux dern
 
 ## Actualités associées (50)
 
+### [Cancer du pancréas : pourquoi ce nouveau traitement tarde-t-il à arriver en France ? Les patients se mobilisent - Femme Actuelle](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPdnhSQWFVNk1BaGUtZ0N6NjdQTWRXLTR0REVxYkdLVkhZUURxNXViS1NVb2pMWmtiN2Nva196eDRoaDctVUZoc3FuNGVKOGJ1RTBLUTF1bW5PR2ZPZGZmZ3pLbWwyQnRlN3hpRUpxTC1fQllMWS1OVVFTY2g4cGVPeU5qd2pQZVZldU1iRmJLYnRSNXJkUy1mT0NlQUFsMVhqbm9qM0Q4X0hjSEZMZzZzV1pnM0JYeUJfcThpZkFZVXRNWW9VU2wxMW42RlZ3cDdxd2FNVVYyR1BFNGd2dWhjZkM5UFhuM3J3emJxMW82elJZRjA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
+
+Source: [Femme Actuelle](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPdnhSQWFVNk1BaGUtZ0N6NjdQTWRXLTR0REVxYkdLVkhZUURxNXViS1NVb2pMWmtiN2Nva196eDRoaDctVUZoc3FuNGVKOGJ1RTBLUTF1bW5PR2ZPZGZmZ3pLbWwyQnRlN3hpRUpxTC1fQllMWS1OVVFTY2g4cGVPeU5qd2pQZVZldU1iRmJLYnRSNXJkUy1mT0NlQUFsMVhqbm9qM0Q4X0hjSEZMZzZzV1pnM0JYeUJfcThpZkFZVXRNWW9VU2wxMW42RlZ3cDdxd2FNVVYyR1BFNGd2dWhjZkM5UFhuM3J3emJxMW82elJZRjA?oc=5)
+
+---
+
+### [Cancer du pancréas. C'est quoi le Rasonque, ce médicament au cœur d'une plainte qui vise la ministre Stéphanie Rist](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQaXMtWjBxTHM1bVpQWVR1OVcxX2xPOEJiQ2RUaEdBWE9vXzRTQm5MMWdlWVZUNmlDQjNld1JGcVA4ZXZvanBQY1VpSHhvZ05ZcmVMc0trX25fcHpqWlhjd0ZVazhjNXltMXBLOUJJWEV5MFlTTHdMRWJBaE8zTC1WS3pTV1YzcDhON2xUaDAybTRrRUYwRExqcTZ1Qi14MnFoUHUzd3pDdlIxMm1UdDF4aVRCd1dBSmRqWHRjbjV6SjFEYURPR1RKbHU2Ymlkd28yZlM5SE9nMndydkNuclpYWmFkdzRmcHM?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
+
+Source: [Actu.fr](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQaXMtWjBxTHM1bVpQWVR1OVcxX2xPOEJiQ2RUaEdBWE9vXzRTQm5MMWdlWVZUNmlDQjNld1JGcVA4ZXZvanBQY1VpSHhvZ05ZcmVMc0trX25fcHpqWlhjd0ZVazhjNXltMXBLOUJJWEV5MFlTTHdMRWJBaE8zTC1WS3pTV1YzcDhON2xUaDAybTRrRUYwRExqcTZ1Qi14MnFoUHUzd3pDdlIxMm1UdDF4aVRCd1dBSmRqWHRjbjV6SjFEYURPR1RKbHU2Ymlkd28yZlM5SE9nMndydkNuclpYWmFkdzRmcHM?oc=5)
+
+---
+
+### [Cancer du pancréas : à Gustave Roussy, les malades attendent un médicament qui pourrait prolonger leur vie](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOQzY4OXNPR2d2U01hdUpLWWwyaXJrNkFydTN1ZzNZSnFMS2ZLRnk2NzVRMF9NV2lybkFSeFJuQWVib0J3NFZ6TVVMSUNUMFJ3T21qUGdIblpxdF9NS2M0SEJNTER6QVlRYTBvc3FFM3BGbnpzd2UxVF9ySkZNczhtRkM0NHhKLTQySldRVGpBcE9lbnc1QzItb2VOVGVHakowNjIxVEU4THB3N1hRam1kWXZsUHIzX2E3N3BDYjkzN1JwNXFNLURZc2hxSXUxU1phdjNXNXFKR0JNYU15X2hMc1ROc2F1Z1Z4WlJ1V2NUa0VYbEEyLVE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
+
+Source: [Actu.fr](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOQzY4OXNPR2d2U01hdUpLWWwyaXJrNkFydTN1ZzNZSnFMS2ZLRnk2NzVRMF9NV2lybkFSeFJuQWVib0J3NFZ6TVVMSUNUMFJ3T21qUGdIblpxdF9NS2M0SEJNTER6QVlRYTBvc3FFM3BGbnpzd2UxVF9ySkZNczhtRkM0NHhKLTQySldRVGpBcE9lbnc1QzItb2VOVGVHakowNjIxVEU4THB3N1hRam1kWXZsUHIzX2E3N3BDYjkzN1JwNXFNLURZc2hxSXUxU1phdjNXNXFKR0JNYU15X2hMc1ROc2F1Z1Z4WlJ1V2NUa0VYbEEyLVE?oc=5)
+
+---
+
+### [Des intervenants dans la prise en charge des malades atteints de cancer saluent la décision du président de la République d'ouvrir un couloir vert pour l'importation des médicaments - الإذاعة الجزائرية |](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fZlFMY1lTMElDVUdwUlVwNU00VXBXQWFjenkxRTYwN19VX3EwdmVPUFhBSUVPUERHRk9sWFdabUNXYUJHeFhNUW95RE8tRmJ2eExfd3VB?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
+
+Source: [الإذاعة الجزائرية |](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fZlFMY1lTMElDVUdwUlVwNU00VXBXQWFjenkxRTYwN19VX3EwdmVPUFhBSUVPUERHRk9sWFdabUNXYUJHeFhNUW95RE8tRmJ2eExfd3VB?oc=5)
+
+---
+
 ### [Des intervenants dans la prise en charge des malades atteints de cancer saluent la décision du président de la République d'ouvrir un couloir vert pour l'importation des médicaments - وكالة الأنباء الجزائرية](https://news.google.com/rss/articles/CBMi4AJBVV95cUxQUEVhaWRYLUJYb0NTcWV0YXBMNUo3OEFUV2ZqbTItYXJRT2ZsT1JyeE5MMzB6ZGVYcFFJOXlYblhBRHJnRV9XaTZnemFvQnIxRkRNdXhkZUd3LTIteEZmdm5ReEpFb2lLdnRtcjVOWmhSc255SWN6OXlPZ2NwVXdLeTJOaW1sSW5lSVJNbXV1VXZaVjVHaENWOEh6bFFaYmdGYWIwMktpUlBMQXJCOUZ1STZleTkwMDVoU3NNaHFKTjVIb1Nxc3VUenk1WWE4TTNrMms0N0hNNUFlemZkLS12TjBBY0pIS3l1emRGZnhaNkp6Z3JMWXZwWDNYX3ZrLXpERDBtdG5FblBqUmFnUWFsM2Q5a3oxdkdpYkxDVk1DcHZkV3VmaVdYQmdibjY1X2FDdllfVGVGWVFXZGwwTzg2Ymp1WEc1OVp4aDViaTdRSVg2VVlqeVZxdU80RVk1MzZa?oc=5)
 
 2026-12-21 <span class="news-indication-tag">cancer</span>
@@ -77,6 +117,26 @@ Source: [RTL](https://news.google.com/rss/articles/CBMirwJBVV95cUxORGtzRV9PaWtVb
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
 
 Source: [Whatsupdoc](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWFlZT2RfMEtRNkpYTUNUWi1sMmR5c1BFV3FHMTJvTzUyMUU5QTdoOElBdWItbmJTOHRFMVlxQnZ2SkpyenNXRDlCUmkwLVpsSzdQUnBBSkttMklrdUd6TENSVjc1U20ydTNHOXVTeFBYVlljLU1MUXd1cUlQYVpNQ1VIa2MtME9rektiSmQ1SG8tYnNvX2hrVXotcGZORXFGV0loSV9FMjVpa0hIUmxVU294WGstZGdsSlRZTV8zaXRrcnM?oc=5)
+
+---
+
+### [« C’est une véritable victoire ! » : à Paris, l’Institut Curie avance contre un cancer redoutable](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZUJpUDhJbUw3T1dtaFVMWEhzdVpudi1YUjc4VDhRTzh1OXg0amVyZzItSnh1c3lsQ3FPOWQzQUJleVJfT2gyV28wZm5XVWg2TzF6RnlkSmZzNlBiR1Mzdk5VZWpuaGpoVXhrSVliYUh3dVhaWEZ6SDU2ZmVKSGVudjR2VzVoMWxNa1B6OUJtYjJldkh5RXZRUjRDRm1xaml1MEIyMS1pLVF5cHVUY2FTRVZPUTlyWXlHbEt5LXJPd2xKOHE0dXY4dTcwdlVMSkFSYThUS3ltbnJZTy0t?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
+
+Source: [Actu.fr](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZUJpUDhJbUw3T1dtaFVMWEhzdVpudi1YUjc4VDhRTzh1OXg0amVyZzItSnh1c3lsQ3FPOWQzQUJleVJfT2gyV28wZm5XVWg2TzF6RnlkSmZzNlBiR1Mzdk5VZWpuaGpoVXhrSVliYUh3dVhaWEZ6SDU2ZmVKSGVudjR2VzVoMWxNa1B6OUJtYjJldkh5RXZRUjRDRm1xaml1MEIyMS1pLVF5cHVUY2FTRVZPUTlyWXlHbEt5LXJPd2xKOHE0dXY4dTcwdlVMSkFSYThUS3ltbnJZTy0t?oc=5)
+
+---
+
+### [La France refuse d'arrêter la déportation d'un Cubain atteint de cancer et du VIH qui craint le manque de médicaments sur l'île](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPLXZGN1dRVUhOOGlvSkNIa2JERUplMnBWUnJOcEF1eThsb1pLOTBXS0VCNGNYWEZfc3NTZHRRbTFWR3FNRlJRVEtfUzR1aUdxU01teklCeVowVmxqTTVmZVVvWDl1djRyNFB0OEtQX1hlbVFqZUY3TDNCY3Vwc0Z1NXE3YnlhRnFaX1hTQUNxc3RSZU9waW5xSXFVaC05eGR2VTlPWk4zMHo5Y0VLbGFVV3NkanRoZ0swVi15ZHdjVTliRHc?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
+
+Source: [CiberCuba](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPLXZGN1dRVUhOOGlvSkNIa2JERUplMnBWUnJOcEF1eThsb1pLOTBXS0VCNGNYWEZfc3NTZHRRbTFWR3FNRlJRVEtfUzR1aUdxU01teklCeVowVmxqTTVmZVVvWDl1djRyNFB0OEtQX1hlbVFqZUY3TDNCY3Vwc0Z1NXE3YnlhRnFaX1hTQUNxc3RSZU9waW5xSXFVaC05eGR2VTlPWk4zMHo5Y0VLbGFVV3NkanRoZ0swVi15ZHdjVTliRHc?oc=5)
 
 ---
 
@@ -477,66 +537,6 @@ Source: [ABC Bourse](https://news.google.com/rss/articles/CBMivgFBVV95cUxQUUxCSF
 <span class="news-basis">Lien: “carcinome” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
 
 Source: [PR Newswire Canada](https://news.google.com/rss/articles/CBMiugJBVV95cUxOVGJiRHgwRFM3V2c5RjhKWWtaVkh2dEE2UnZXcUVpTFcwWEtDRExKNExLQjh4clVYSUhWT1hvMEV2RHNVNmplbGhQNl96Q0ZLUXBSeXB1TFJjR0lGYlZ4VC1UOXhxcnd4T2ZEZjB1WV9kT0JYZ2x2MXQ2Z2w4QTlTRlVnOVMzWWhDb3A1ZlFHVkdDU2hROExqOUJ5RnYtN2xoLVNxWjNjMmFSRzc0dXVVLXlHcE5famVfeUJKS2RON19vTWlvWXBHWjdlTGtsUGF0S2ZySTd5N1NubndwT19GWVB5N01tOHY3SXd3dlFaWXJneGhqZnJ1TmkxREItdGJDenpYX3c0cDgwMThISlRUR2ZBalozcjdzWExQZjhPUnBlbnlmaDVMeHNtVlBMdnhVTGQtRmNScWJwQQ?oc=5)
-
----
-
-### [Merck et Moderna valident une étape clé pour leur thérapie ARNm contre le cancer de la vessie](https://news.google.com/rss/articles/CBMigAJBVV95cUxNV2hiYTF3SGRFZFhZZnFfUmJLWXFrOWlIdW5Nem9fWUY3TDRsY2lnektsNFVoQTFqWkIzbmk2cC1WTmc1LXRyOVhabFlyMGFyZllkNkhadDBCdGVmd0ZKek1Ga1dWbjZoT0s0djBmY3ByOFdJckRfQ09wOEI2VWpvM0t5UlpPRTBpU3h0YW15cFFmcFQ1WEZTb2QzU2FCMTVvNmRCZFBPUUxONVAzWl9JRzRad3BkZmd3eXBWaXJGWXFPck91MEZyZWZsVS01X2dDaktLQVZTTzFrZUdaQmt1cGs2WFdyMmRfaTJCd3R0VTlfQ3NDUUt0NDBfcjJhOWpE0gGGAkFVX3lxTFBucTE1S1dVNjlFUXJZMUE5UGowQnVWQks3aXlNbmY3SDYxWUNzamFFRDUxQUZ4WXliUXVXYzByX2g4SkZEdkZ0Tnl5YUY0T1ZoOGR4YlZlTnlBcm9nOWtOVkJpX3IxcWdHM0pvTWctZ2hhRHBlR3FKYTRXQ3dJV2FOdU1XYU9tMzZlWkQ0OGJaQXlmZ0lRV0NlTXBCNnJ3OXRwMUNJa0hCNEdKcENIaEk3ZFBVaThVRlNNOUtzTE1SSVNMMWxzRzJPc29QT0w5RG5zZHB1aFpPTmd6bnhfU212VWVzYjZjWXFxaHZhLXd1am8wM0FDcUJsSWJuMWZ6VGhyU21nUmc?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
-
-Source: [Boursorama](https://news.google.com/rss/articles/CBMigAJBVV95cUxNV2hiYTF3SGRFZFhZZnFfUmJLWXFrOWlIdW5Nem9fWUY3TDRsY2lnektsNFVoQTFqWkIzbmk2cC1WTmc1LXRyOVhabFlyMGFyZllkNkhadDBCdGVmd0ZKek1Ga1dWbjZoT0s0djBmY3ByOFdJckRfQ09wOEI2VWpvM0t5UlpPRTBpU3h0YW15cFFmcFQ1WEZTb2QzU2FCMTVvNmRCZFBPUUxONVAzWl9JRzRad3BkZmd3eXBWaXJGWXFPck91MEZyZWZsVS01X2dDaktLQVZTTzFrZUdaQmt1cGs2WFdyMmRfaTJCd3R0VTlfQ3NDUUt0NDBfcjJhOWpE0gGGAkFVX3lxTFBucTE1S1dVNjlFUXJZMUE5UGowQnVWQks3aXlNbmY3SDYxWUNzamFFRDUxQUZ4WXliUXVXYzByX2g4SkZEdkZ0Tnl5YUY0T1ZoOGR4YlZlTnlBcm9nOWtOVkJpX3IxcWdHM0pvTWctZ2hhRHBlR3FKYTRXQ3dJV2FOdU1XYU9tMzZlWkQ0OGJaQXlmZ0lRV0NlTXBCNnJ3OXRwMUNJa0hCNEdKcENIaEk3ZFBVaThVRlNNOUtzTE1SSVNMMWxzRzJPc29QT0w5RG5zZHB1aFpPTmd6bnhfU212VWVzYjZjWXFxaHZhLXd1am8wM0FDcUJsSWJuMWZ6VGhyU21nUmc?oc=5)
-
----
-
-### [Moderna et Merck annoncent des résultats encourageants du vaccin à ARNm contre le cancer de la vessie](https://news.google.com/rss/articles/CBMivwFBVV95cUxPT1FwcG5lMjZONXh6TXZrRnJha3phcUNKUEVlckJZOXVUTUJJa3dCMUJ2M0xwLThJMWZSVEt0VlpkQnVKVExHMHBxUnI1WEQyektRM2I2V0twY3FrUGhKZS04VFl5TnJsWDZtV2ZFQ2QwMDZibmJ0YlJxakF4VUZfQmJDZUZPdThIaXh6RnF6QVVSQ0hhZndwbnN1V3Q3WDRJa0FmZ1hVaThjRS1HUDNWN3V0dHE4VzI3WUxjTlU1dw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
-
-Source: [KarloBag.eu](https://news.google.com/rss/articles/CBMivwFBVV95cUxPT1FwcG5lMjZONXh6TXZrRnJha3phcUNKUEVlckJZOXVUTUJJa3dCMUJ2M0xwLThJMWZSVEt0VlpkQnVKVExHMHBxUnI1WEQyektRM2I2V0twY3FrUGhKZS04VFl5TnJsWDZtV2ZFQ2QwMDZibmJ0YlJxakF4VUZfQmJDZUZPdThIaXh6RnF6QVVSQ0hhZndwbnN1V3Q3WDRJa0FmZ1hVaThjRS1HUDNWN3V0dHE4VzI3WUxjTlU1dw?oc=5)
-
----
-
-### [L’action Moderna s’envole grâce à des données encourageantes sur un vaccin contre le cancer de la vessie - Investing.com France](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNQmlhMWpiOGZySzBOUWJRUi1iODVDWnlnX1dwWS10LWc1bm52Y3ZtdEpBbjZ5R2dRUnhRUThjWndVbkpOTnZ2YWJZd05fc05rVXA5dlNSemhHNl9HY2ZtWmtuWHRhX0dRTEcwVW9qNENqSlRWdEZTWVFidDYzLXNRVW9jbDJFOGc3SG5lNTJEeEdIaVpWd1lxN0hzMkNxM1p5WEQ5cVp1ay1ESzE3c0l5VG9TaGw0R2FIU0tpVmJCYzZtV0l0YmtvaUFEbE9UX2hNRmxCcl9MR2FvRVRVUEdMblhHYzNoNjZhb2RRNkJNUWJrSFlmSVJ1X0lmcTBSQQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
-
-Source: [Investing.com France](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNQmlhMWpiOGZySzBOUWJRUi1iODVDWnlnX1dwWS10LWc1bm52Y3ZtdEpBbjZ5R2dRUnhRUThjWndVbkpOTnZ2YWJZd05fc05rVXA5dlNSemhHNl9HY2ZtWmtuWHRhX0dRTEcwVW9qNENqSlRWdEZTWVFidDYzLXNRVW9jbDJFOGc3SG5lNTJEeEdIaVpWd1lxN0hzMkNxM1p5WEQ5cVp1ay1ESzE3c0l5VG9TaGw0R2FIU0tpVmJCYzZtV0l0YmtvaUFEbE9UX2hNRmxCcl9MR2FvRVRVUEdMblhHYzNoNjZhb2RRNkJNUWJrSFlmSVJ1X0lmcTBSQQ?oc=5)
-
----
-
-### [Moderna et Merck affirment que l’essai d’un vaccin contre le cancer de la vessie ouvre la voie à un usage plus large, les actions progressent - Zonebourse Suisse](https://news.google.com/rss/articles/CBMi8AFBVV95cUxORWtVMzJKc1pCVDNGZnJyN2VZRFVESmR5d0NDTldjX3R5akRCMFU0TlRPdTcyb1hjMDNJSHBGbmtMRVZzempBcTNMdllvV1NKQlNkMDFZUUstMlpfcHlKTTBHTk5sajBkQ3lqa3ZOUU90Uld6aXBib0FMWWpfM0NlSWJMRFlXNkpBTGhkU1M0ZUFoZy1vNVNCQW1BVGFJRDBRZ01pYmVSekpyVXQ4R1ktMm1JbURMX0ZEcjhodEQ5cGUycE5Jb2NNeDVqdWltMjlXaUY4QWNpYzB3OVhBYUVDckZtMGhWdktFUW10VnE0OWs?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
-
-Source: [Zonebourse Suisse](https://news.google.com/rss/articles/CBMi8AFBVV95cUxORWtVMzJKc1pCVDNGZnJyN2VZRFVESmR5d0NDTldjX3R5akRCMFU0TlRPdTcyb1hjMDNJSHBGbmtMRVZzempBcTNMdllvV1NKQlNkMDFZUUstMlpfcHlKTTBHTk5sajBkQ3lqa3ZOUU90Uld6aXBib0FMWWpfM0NlSWJMRFlXNkpBTGhkU1M0ZUFoZy1vNVNCQW1BVGFJRDBRZ01pYmVSekpyVXQ4R1ktMm1JbURMX0ZEcjhodEQ5cGUycE5Jb2NNeDVqdWltMjlXaUY4QWNpYzB3OVhBYUVDckZtMGhWdktFUW10VnE0OWs?oc=5)
-
----
-
-### [Cancer du pancréas : l'attente des oncologues et de leurs patients face à la lente arrivée du daraxonrasib](https://news.google.com/rss/articles/CBMixwFBVV95cUxQd1VKNDNMN2Juakc4T2hnQkRqcjlGaC00cmdvSG85a1BTa2ROX1UycUt0eWFaOU9kN1RXSVhiTGVhdVJ5ci1iNDYtVGlrTExMUHBmZTFWNDVVblA2NDBhTUNlTFJ0NWJCUmxwYUlrN0ZiRmRERmsxdVZzWUVMTUJkQ3BCb240dUN5VGp6Y1pPODRjNnFZX3RnLXlCelZKUGxVUGNLblVsMFVaNXhjLVFkMk1rNlFFZ0JGcmNzRVZ6cF9rbGhETXgw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
-
-Source: [Whatsupdoc](https://news.google.com/rss/articles/CBMixwFBVV95cUxQd1VKNDNMN2Juakc4T2hnQkRqcjlGaC00cmdvSG85a1BTa2ROX1UycUt0eWFaOU9kN1RXSVhiTGVhdVJ5ci1iNDYtVGlrTExMUHBmZTFWNDVVblA2NDBhTUNlTFJ0NWJCUmxwYUlrN0ZiRmRERmsxdVZzWUVMTUJkQ3BCb240dUN5VGp6Y1pPODRjNnFZX3RnLXlCelZKUGxVUGNLblVsMFVaNXhjLVFkMk1rNlFFZ0JGcmNzRVZ6cF9rbGhETXgw?oc=5)
-
----
-
-### [Microchirurgie pour reconstruire la langue d'un patient atteint de cancer âgé de 36 ans.](https://news.google.com/rss/articles/CBMihgFBVV95cUxNRGs4enI3Z1JTN0tPcTFLNExsOFE3UzU4VUQ2MDVPcG5FNEkxclhsaUdrVWxiR3lJdUNtazEzcE1jbmxiVWtNdS1HbnpkTzJueXhvYVhDVnd0UEdvX2lsdXBNRExDMUhfeGNHXzZVZ29qTzNQRkZMdVBOZzlDclpHSDRmSUpzdw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxNRGs4enI3Z1JTN0tPcTFLNExsOFE3UzU4VUQ2MDVPcG5FNEkxclhsaUdrVWxiR3lJdUNtazEzcE1jbmxiVWtNdS1HbnpkTzJueXhvYVhDVnd0UEdvX2lsdXBNRExDMUhfeGNHXzZVZ29qTzNQRkZMdVBOZzlDclpHSDRmSUpzdw?oc=5)
 
 ---
 
