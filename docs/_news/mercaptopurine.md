@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Mercaptopurine. 8 indications prédites."
 permalink: /news/mercaptopurine/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Actualités sur Mercaptopurine
@@ -179,6 +179,16 @@ Source: [L'Indépendant](https://news.google.com/rss/articles/CBMi7wFBVV95cUxObG
 <span class="news-basis">Lien: “tumeur” → indication prédite «&nbsp;leucémie myéloïde (myeloid leukemia)&nbsp;» (L3)</span>
 
 Source: [Linfo.re](https://news.google.com/rss/articles/CBMiugFBVV95cUxPaWRNQnRZdnBBck9mWVA4SUhaaDJRMUJod2ltdlJQc29aQzV6VGZnaXB6eXlOS1FIR3ROaDlSd2JIVFpTS045WE9hZ1RrTGJ6VDBDdVNNZ3B6MXlPQm9naV81clRYaGhhOW5Dcl9RVlRhRUVTUDgzaW5YbEZfYlRhSlk1Y2tOcm02Qm9TQWFjdEdXLXlFdElwWTk0V1NsLUFHdVVsRWJLdFVsQzVvRG45dHR4VW83Q3VaeEE?oc=5)
+
+---
+
+### [Cancer du sang : reconnaître les signes et les causes de la maladie.](https://news.google.com/rss/articles/CBMihwFBVV95cUxPekRLYm9zbVZRVDBpcC14OEo2cUpmQm1SVEl5djlxaWRuREZDWURyZTUyOVlnbEgta2E3RUVCRHdxY251UXppeTBfaHNkUEU4dGpPRW1tUk1fUjVMQXIwYnRKRk43UV80WnlWWDg0WkhBS2JFMlVwNWpWcFhGMFZnWlctM21CbzA?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;leucémie myéloïde (myeloid leukemia)&nbsp;» (L3)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxPekRLYm9zbVZRVDBpcC14OEo2cUpmQm1SVEl5djlxaWRuREZDWURyZTUyOVlnbEgta2E3RUVCRHdxY251UXppeTBfaHNkUEU4dGpPRW1tUk1fUjVMQXIwYnRKRk43UV80WnlWWDg0WkhBS2JFMlVwNWpWcFhGMFZnWlctM21CbzA?oc=5)
 
 ---
 
@@ -529,16 +539,6 @@ Source: [Whatsupdoc](https://news.google.com/rss/articles/CBMixwFBVV95cUxQd1VKND
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;leucémie myéloïde (myeloid leukemia)&nbsp;» (L3)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxNRGs4enI3Z1JTN0tPcTFLNExsOFE3UzU4VUQ2MDVPcG5FNEkxclhsaUdrVWxiR3lJdUNtazEzcE1jbmxiVWtNdS1HbnpkTzJueXhvYVhDVnd0UEdvX2lsdXBNRExDMUhfeGNHXzZVZ29qTzNQRkZMdVBOZzlDclpHSDRmSUpzdw?oc=5)
-
----
-
-### [Atteinte d'un cancer du pancréas, Valérie Paecht se bat pour avoir accès à un traitement indisponible en France - Santé Magazine](https://news.google.com/rss/articles/CBMiiwJBVV95cUxOVDV6SENXSHBtTzd3WlJRbGxUbk9ZUjhDS095bTJvXzVlMUgwTlNCRU5EYWd2ZUZ6V2d6XzlienU5ZXJfWXBDdTB6UFFJblVOTmdtMU5mR1JqUUtqQ3ZSeFVfeFBCZzNPcFd4U0t3N0NTSXhJT2k1X1k1alNUSkZGTmJVejFUbmFzLVJib0R1YWxCNng2ZElWdWxnNDhrTVNneDRIU045N3h4YXc2YjZuRDdPRXk4UnVRX0VURUlXb2tFVnppOXNNbEsyM2ZxOUtHYXcxLTBVWkVGYlBFc1J6V1JjNVRSMExfSkE5ZzBRd3g1Y2dyV2hhSGtsOEwxQ0xHUE9aWkR6SnlaNVU?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;leucémie myéloïde (myeloid leukemia)&nbsp;» (L3)</span>
-
-Source: [Santé Magazine](https://news.google.com/rss/articles/CBMiiwJBVV95cUxOVDV6SENXSHBtTzd3WlJRbGxUbk9ZUjhDS095bTJvXzVlMUgwTlNCRU5EYWd2ZUZ6V2d6XzlienU5ZXJfWXBDdTB6UFFJblVOTmdtMU5mR1JqUUtqQ3ZSeFVfeFBCZzNPcFd4U0t3N0NTSXhJT2k1X1k1alNUSkZGTmJVejFUbmFzLVJib0R1YWxCNng2ZElWdWxnNDhrTVNneDRIU045N3h4YXc2YjZuRDdPRXk4UnVRX0VURUlXb2tFVnppOXNNbEsyM2ZxOUtHYXcxLTBVWkVGYlBFc1J6V1JjNVRSMExfSkE5ZzBRd3g1Y2dyV2hhSGtsOEwxQ0xHUE9aWkR6SnlaNVU?oc=5)
 
 ---
 

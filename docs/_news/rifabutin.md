@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Rifabutin. 10 indications prédites."
 permalink: /news/rifabutin/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Actualités sur Rifabutin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Rifabutin ?">
-<strong>Rifabutin</strong> compte actuellement <strong>8 articles d’actualité</strong> et 10 indications prédites.
+<strong>Rifabutin</strong> compte actuellement <strong>9 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Cette page associe les indications prédites par l’IA pour Rifabutin aux derni
 <p><a href="{{ '/drugs/rifabutin/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (8)
+## Actualités associées (9)
+
+### [La lèpre à Madagascar (2011)](https://news.google.com/rss/articles/CBMihgFBVV95cUxPMzNhZFQzM0tELWlLSWNnQ21DTGpRVEp2dUxrNTJIOE5SYnc5NFBGc0t2b3UwS0ZVZVJwNEpYVGpwNkg3MHJ1QWJJSG8xYVhlcXRrZkIxN2hxaUxMb21HeDJSRzVaampxY2JxdVNoOUhfNVctcFZJaHM2a2lWYzFFMkk0VEJrdw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Lèpre</span>
+
+<span class="news-basis">Lien: “Lèpre” → indication prédite «&nbsp;Lèpre (leprosy)&nbsp;» (L5)</span>
+
+Source: [IMDb](https://news.google.com/rss/articles/CBMihgFBVV95cUxPMzNhZFQzM0tELWlLSWNnQ21DTGpRVEp2dUxrNTJIOE5SYnc5NFBGc0t2b3UwS0ZVZVJwNEpYVGpwNkg3MHJ1QWJJSG8xYVhlcXRrZkIxN2hxaUxMb21HeDJSRzVaampxY2JxdVNoOUhfNVctcFZJaHM2a2lWYzFFMkk0VEJrdw?oc=5)
+
+---
 
 ### [Mohammed Al-Madani a perdu 40 kg et contracté la lèpre en prison - CAPJPO EuroPalestine](https://news.google.com/rss/articles/CBMipAFBVV95cUxNYzJrOTAyNU1EVGVQN3FSVjZXMmZpa2lGTGRnb0RwbmZ4SjUtMHYzTHV0SWp3REVpdXdMS2dlVTVNU1cyWWFQV21LV2lqRkVvZzREdWlROXBVbXJKbG1sTnQwcEZlV1JIS3ROWHZIa211UnRaTHd0Q3RkRll3ZmxJb0YyWVkxb09DcVZYbVVMOHhSSlZBSjAtdENHZUJJb3IydFdnRA?oc=5)
 

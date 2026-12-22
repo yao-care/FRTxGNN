@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Amifampridine. 2 indications prédites."
 permalink: /news/amifampridine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Actualités sur Amifampridine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Amifampridine ?">
-<strong>Amifampridine</strong> compte actuellement <strong>3 articles d’actualité</strong> et 2 indications prédites.
+<strong>Amifampridine</strong> compte actuellement <strong>5 articles d’actualité</strong> et 2 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Cette page associe les indications prédites par l’IA pour Amifampridine aux d
 <p><a href="{{ '/drugs/amifampridine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (3)
+## Actualités associées (5)
+
+### [Avranches. L'Hôpital Privé classé 10e au niveau national pour la prise en charge du glaucome](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcWktblBydjlIMWMzU1BHTEc4al9YZi1vN08xYnM0REhYbXF6N0JQbG1qNDQwNnBRTEFENjU1M0QwcnJMRDJvUkRUVU5jMmxzN25EOW1tNVJMcVdZdGh0cEVKZHk4Q1lfa3VhSGI5YXVYR2VYRTFHZ0R0eGVKRk5kOFI5emQwT25ZM1VxbE1uRGxubjFiUlRZeDV2T3kwNkp1eTQ1QXVKMjloakFCaTR1S3BXNDFDUGZqamNUcmxOVkozYWVEWjZaS2hHZFdXcTQ3S1FHaw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Glaucome</span>
+
+<span class="news-basis">Lien: “Glaucome” → indication prédite «&nbsp;Glaucome (glaucoma)&nbsp;» (L5)</span>
+
+Source: [tendanceouest.com](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcWktblBydjlIMWMzU1BHTEc4al9YZi1vN08xYnM0REhYbXF6N0JQbG1qNDQwNnBRTEFENjU1M0QwcnJMRDJvUkRUVU5jMmxzN25EOW1tNVJMcVdZdGh0cEVKZHk4Q1lfa3VhSGI5YXVYR2VYRTFHZ0R0eGVKRk5kOFI5emQwT25ZM1VxbE1uRGxubjFiUlRZeDV2T3kwNkp1eTQ1QXVKMjloakFCaTR1S3BXNDFDUGZqamNUcmxOVkozYWVEWjZaS2hHZFdXcTQ3S1FHaw?oc=5)
+
+---
 
 ### [Glaucome : moins de contraintes pour mieux traiter au long cours ? - Professional Media Group](https://news.google.com/rss/articles/CBMibEFVX3lxTE1FQ2VYcjBWelZ1aE52aHFZaklrUHBWVXMycEJEc1QzRVdLRmxXN014bkZvYjd4NjRsazFqT0pHS3p5NTMyZWpIaGJfZUlOdW9RR0hicXZGLXl0cV9oTWNTS3F6c3BnQWJmSU1Ebw?oc=5)
 
@@ -43,6 +53,16 @@ Cette page associe les indications prédites par l’IA pour Amifampridine aux d
 <span class="news-basis">Lien: “Glaucome” → indication prédite «&nbsp;Glaucome (glaucoma)&nbsp;» (L5)</span>
 
 Source: [Professional Media Group](https://news.google.com/rss/articles/CBMibEFVX3lxTE1FQ2VYcjBWelZ1aE52aHFZaklrUHBWVXMycEJEc1QzRVdLRmxXN014bkZvYjd4NjRsazFqT0pHS3p5NTMyZWpIaGJfZUlOdW9RR0hicXZGLXl0cV9oTWNTS3F6c3BnQWJmSU1Ebw?oc=5)
+
+---
+
+### [La cilastatine atténue les dommages neuronaux du glaucome chez des souris mâles et femelles](https://news.google.com/rss/articles/CBMixAFBVV95cUxQazdVb2ZrTGdzSjBic25valNGZWNPX2xGeHFuTWg3MXJVVDdsUU1BUERlYkpWNGk2aFd1cXNhNUdVSXRMWDhYVG5KVU1rUU9DWWVxaDIwUkdZZWpSczNIbzIzOE1uOW5yYjJ1OWlrNkVkbTFYUnZzMUYxcG1HNnRERUJ5WERhUDJVOFFlMnpCWUZNMFVWNnViT0RVTzU4ZEhkNWpQaU1EVXZvSUNkMjJSR1BoeWdLcF9mbVkwRXFsN1Z0T3VC0gHKAUFVX3lxTE9ZR3VsbHV5ZHFpRWFQYUN3T28yMVhvVjA5T1JENmozQk8zd1E2SVlNLTBudkpabEhnOFdJSXFYNmZwLV9ERDNSTkJZT05ZTjNVdGNYZVE5SE5PalUxNkJkVFhGTWM0U2pXdzczdTlEUlFZVGtHblNhSzhGUmk0Vm1LYmtFQzBPODNiaWRpTThOLXdvZ1ZiTGJMNEduMmVId3NzMWU2THNZWjVmbzhsUUU3OENnNFN0eTVUTEwzTHNackhjR0JYWGVvN3c?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Glaucome</span>
+
+<span class="news-basis">Lien: “Glaucome” → indication prédite «&nbsp;Glaucome (glaucoma)&nbsp;» (L5)</span>
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMixAFBVV95cUxQazdVb2ZrTGdzSjBic25valNGZWNPX2xGeHFuTWg3MXJVVDdsUU1BUERlYkpWNGk2aFd1cXNhNUdVSXRMWDhYVG5KVU1rUU9DWWVxaDIwUkdZZWpSczNIbzIzOE1uOW5yYjJ1OWlrNkVkbTFYUnZzMUYxcG1HNnRERUJ5WERhUDJVOFFlMnpCWUZNMFVWNnViT0RVTzU4ZEhkNWpQaU1EVXZvSUNkMjJSR1BoeWdLcF9mbVkwRXFsN1Z0T3VC0gHKAUFVX3lxTE9ZR3VsbHV5ZHFpRWFQYUN3T28yMVhvVjA5T1JENmozQk8zd1E2SVlNLTBudkpabEhnOFdJSXFYNmZwLV9ERDNSTkJZT05ZTjNVdGNYZVE5SE5PalUxNkJkVFhGTWM0U2pXdzczdTlEUlFZVGtHblNhSzhGUmk0Vm1LYmtFQzBPODNiaWRpTThOLXdvZ1ZiTGJMNEduMmVId3NzMWU2THNZWjVmbzhsUUU3OENnNFN0eTVUTEwzTHNackhjR0JYWGVvN3c?oc=5)
 
 ---
 

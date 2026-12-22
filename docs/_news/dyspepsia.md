@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur dyspepsie fonctionnelle (dyspepsia)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur dyspepsie fonctionnelle (dyspepsia). 1 articles, 1 médicaments associés."
+description: "Actualités santé sur dyspepsie fonctionnelle (dyspepsia). 1 articles, 2 médicaments associés."
 permalink: /news/dyspepsia/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-22
 ---
 
 # Actualités sur dyspepsie fonctionnelle (dyspepsia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent dyspepsie fonctionnelle (dyspepsia) ?">
-<strong>dyspepsie fonctionnelle (dyspepsia)</strong> compte actuellement <strong>1 articles d’actualité</strong> et 1 médicaments associés.
+<strong>dyspepsie fonctionnelle (dyspepsia)</strong> compte actuellement <strong>1 articles d’actualité</strong> et 2 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -27,6 +27,7 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;dyspepsie fon
 <p>Les indications prédites par l'IA des médicaments suivants incluent cette maladie. Les prédictions n'ont pas été validées cliniquement :</p>
 <ul>
 <li><a href="{{ '/drugs/biotin/' | relative_url }}">Biotin</a></li>
+<li><a href="{{ '/drugs/sodium/' | relative_url }}">Sodium</a></li>
 </ul>
 </div>
 
