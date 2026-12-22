@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Prasugrel. 9 indications prédites."
 permalink: /news/prasugrel/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Actualités sur Prasugrel
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Prasugrel ?">
-<strong>Prasugrel</strong> compte actuellement <strong>48 articles d’actualité</strong> et 9 indications prédites.
+<strong>Prasugrel</strong> compte actuellement <strong>49 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Cette page associe les indications prédites par l’IA pour Prasugrel aux derni
 <p><a href="{{ '/drugs/prasugrel/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (48)
+## Actualités associées (49)
+
+### [La lèpre à Madagascar (2011)](https://news.google.com/rss/articles/CBMihgFBVV95cUxPMzNhZFQzM0tELWlLSWNnQ21DTGpRVEp2dUxrNTJIOE5SYnc5NFBGc0t2b3UwS0ZVZVJwNEpYVGpwNkg3MHJ1QWJJSG8xYVhlcXRrZkIxN2hxaUxMb21HeDJSRzVaampxY2JxdVNoOUhfNVctcFZJaHM2a2lWYzFFMkk0VEJrdw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Lèpre</span>
+
+<span class="news-basis">Lien: “Lèpre” → indication prédite «&nbsp;Lèpre (leprosy)&nbsp;» (L5)</span>
+
+Source: [IMDb](https://news.google.com/rss/articles/CBMihgFBVV95cUxPMzNhZFQzM0tELWlLSWNnQ21DTGpRVEp2dUxrNTJIOE5SYnc5NFBGc0t2b3UwS0ZVZVJwNEpYVGpwNkg3MHJ1QWJJSG8xYVhlcXRrZkIxN2hxaUxMb21HeDJSRzVaampxY2JxdVNoOUhfNVctcFZJaHM2a2lWYzFFMkk0VEJrdw?oc=5)
+
+---
 
 ### [Traité pour une migraine pendant 18 mois, ce pilote avait un problème bien plus simple : voici la véritable cause - Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOG9RdHV0WV9FX1c4VGcySnVHaV9VZVFJVURiUVQ2ZE9mVDEydm9JSXppUWdhTi1Fbm5ZR3prWHVsR01kWGlBNTkwVkp3LXd6UUpubjV6NjFQQUdJZUs2cTQ2SXQxLXo5d09BcXBMQm4xN1l2MzdxX0xJY2RJUGtlVFlJTTFyMHRnT0k1eVcxTF9pd25sV2tXdzBxWFRUb19IWUZ1UVFMb0VfT3BOWHlJNUFhcGlZNTV0SlFYTy1mTVY3UkNsNHhfV18taUM5YmtCSEFYZzlBbkVCMlQ4Wmd5TmZlMU5uMkNqRHZPS2JRbWxmb1ZoUkJSRzNn?oc=5)
 

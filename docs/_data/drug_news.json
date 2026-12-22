@@ -182,12 +182,12 @@
     {
       "url": "/news/amifampridine/",
       "title": "Actualités sur Amifampridine",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/glaucoma/",
       "title": "Actualités sur Glaucome (glaucoma)",
-      "count": 3
+      "count": 5
     }
   ],
   "/drugs/amikacin/": [
@@ -298,12 +298,12 @@
     {
       "url": "/news/aprepitant/",
       "title": "Actualités sur Aprepitant",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/leprosy/",
       "title": "Actualités sur Lèpre (leprosy)",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -445,12 +445,12 @@
     {
       "url": "/news/bicalutamide/",
       "title": "Actualités sur Bicalutamide",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/leprosy/",
       "title": "Actualités sur Lèpre (leprosy)",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -546,12 +546,12 @@
     {
       "url": "/news/cabergoline/",
       "title": "Actualités sur Cabergoline",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/glaucoma/",
       "title": "Actualités sur Glaucome (glaucoma)",
-      "count": 3
+      "count": 5
     }
   ],
   "/drugs/cabotegravir/": [
@@ -2162,6 +2162,42 @@
       "count": 14
     }
   ],
+  "/drugs/l-histidine/": [
+    {
+      "url": "/news/l-histidine/",
+      "title": "Actualités sur L-Histidine",
+      "count": 1
+    },
+    {
+      "url": "/news/sclerosing-cholangitis/",
+      "title": "Actualités sur Cholangite sclérosante (sclerosing cholangitis)",
+      "count": 1
+    }
+  ],
+  "/drugs/l-tyrosine/": [
+    {
+      "url": "/news/l-tyrosine/",
+      "title": "Actualités sur L-Tyrosine",
+      "count": 26
+    },
+    {
+      "url": "/news/postural-orthostatic-tachycardia-syndrome/",
+      "title": "Actualités sur POTS (postural orthostatic tachycardia syndrome)",
+      "count": 26
+    }
+  ],
+  "/drugs/l-valine/": [
+    {
+      "url": "/news/l-valine/",
+      "title": "Actualités sur L-Valine",
+      "count": 1
+    },
+    {
+      "url": "/news/sclerosing-cholangitis/",
+      "title": "Actualités sur Cholangite sclérosante (sclerosing cholangitis)",
+      "count": 1
+    }
+  ],
   "/drugs/lacosamide/": [
     {
       "url": "/news/lacosamide/",
@@ -2313,12 +2349,12 @@
     {
       "url": "/news/lonafarnib/",
       "title": "Actualités sur Lonafarnib",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/leprosy/",
       "title": "Actualités sur Lèpre (leprosy)",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/loperamide/": [
@@ -2354,12 +2390,12 @@
     {
       "url": "/news/lumacaftor/",
       "title": "Actualités sur Lumacaftor",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/leprosy/",
       "title": "Actualités sur Lèpre (leprosy)",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/manidipine/": [
@@ -3148,7 +3184,7 @@
     {
       "url": "/news/prasugrel/",
       "title": "Actualités sur Prasugrel",
-      "count": 48
+      "count": 49
     },
     {
       "url": "/news/migraine-disorder/",
@@ -3158,7 +3194,7 @@
     {
       "url": "/news/leprosy/",
       "title": "Actualités sur Lèpre (leprosy)",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -3211,12 +3247,12 @@
     {
       "url": "/news/pretomanid/",
       "title": "Actualités sur Pretomanid",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/leprosy/",
       "title": "Actualités sur Lèpre (leprosy)",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/prilocaine/": [
@@ -3404,12 +3440,12 @@
     {
       "url": "/news/rifabutin/",
       "title": "Actualités sur Rifabutin",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/leprosy/",
       "title": "Actualités sur Lèpre (leprosy)",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/conjunctivitis/",
@@ -3479,12 +3515,12 @@
     {
       "url": "/news/rivastigmine/",
       "title": "Actualités sur Rivastigmine",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/glaucoma/",
       "title": "Actualités sur Glaucome (glaucoma)",
-      "count": 3
+      "count": 5
     }
   ],
   "/drugs/rocuronium/": [
@@ -3571,12 +3607,12 @@
     {
       "url": "/news/roxithromycin/",
       "title": "Actualités sur Roxithromycin",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/leprosy/",
       "title": "Actualités sur Lèpre (leprosy)",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -3689,6 +3725,23 @@
       "url": "/news/autosomal-dominant-familial-periodic-fever/",
       "title": "Actualités sur TRAPS (autosomal dominant familial periodic fever)",
       "count": 4
+    }
+  ],
+  "/drugs/sodium/": [
+    {
+      "url": "/news/sodium/",
+      "title": "Actualités sur Sodium",
+      "count": 2
+    },
+    {
+      "url": "/news/sclerosing-cholangitis/",
+      "title": "Actualités sur Cholangite sclérosante (sclerosing cholangitis)",
+      "count": 1
+    },
+    {
+      "url": "/news/dyspepsia/",
+      "title": "Actualités sur dyspepsie fonctionnelle (dyspepsia)",
+      "count": 1
     }
   ],
   "/drugs/sofosbuvir/": [
@@ -3929,12 +3982,12 @@
     {
       "url": "/news/tezacaftor/",
       "title": "Actualités sur Tezacaftor",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/leprosy/",
       "title": "Actualités sur Lèpre (leprosy)",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/theophylline/": [

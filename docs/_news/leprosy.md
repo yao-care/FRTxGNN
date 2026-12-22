@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur Lèpre (leprosy)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur Lèpre (leprosy). 5 articles, 10 médicaments associés."
+description: "Actualités santé sur Lèpre (leprosy). 6 articles, 10 médicaments associés."
 permalink: /news/leprosy/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Actualités sur Lèpre (leprosy)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Lèpre (leprosy) ?">
-<strong>Lèpre (leprosy)</strong> compte actuellement <strong>5 articles d’actualité</strong> et 10 médicaments associés.
+<strong>Lèpre (leprosy)</strong> compte actuellement <strong>6 articles d’actualité</strong> et 10 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;Lèpre&nbsp;�
 </ul>
 </div>
 
-## Actualités associées (5)
+## Actualités associées (6)
+
+### [La lèpre à Madagascar (2011)](https://news.google.com/rss/articles/CBMihgFBVV95cUxPMzNhZFQzM0tELWlLSWNnQ21DTGpRVEp2dUxrNTJIOE5SYnc5NFBGc0t2b3UwS0ZVZVJwNEpYVGpwNkg3MHJ1QWJJSG8xYVhlcXRrZkIxN2hxaUxMb21HeDJSRzVaampxY2JxdVNoOUhfNVctcFZJaHM2a2lWYzFFMkk0VEJrdw?oc=5)
+
+2026-12-21
+
+Source: [IMDb](https://news.google.com/rss/articles/CBMihgFBVV95cUxPMzNhZFQzM0tELWlLSWNnQ21DTGpRVEp2dUxrNTJIOE5SYnc5NFBGc0t2b3UwS0ZVZVJwNEpYVGpwNkg3MHJ1QWJJSG8xYVhlcXRrZkIxN2hxaUxMb21HeDJSRzVaampxY2JxdVNoOUhfNVctcFZJaHM2a2lWYzFFMkk0VEJrdw?oc=5)
+
+---
 
 ### [Mohammed Al-Madani a perdu 40 kg et contracté la lèpre en prison - CAPJPO EuroPalestine](https://news.google.com/rss/articles/CBMipAFBVV95cUxNYzJrOTAyNU1EVGVQN3FSVjZXMmZpa2lGTGRnb0RwbmZ4SjUtMHYzTHV0SWp3REVpdXdMS2dlVTVNU1cyWWFQV21LV2lqRkVvZzREdWlROXBVbXJKbG1sTnQwcEZlV1JIS3ROWHZIa211UnRaTHd0Q3RkRll3ZmxJb0YyWVkxb09DcVZYbVVMOHhSSlZBSjAtdENHZUJJb3IydFdnRA?oc=5)
 

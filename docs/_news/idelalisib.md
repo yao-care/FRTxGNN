@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Idelalisib. 6 indications prédites."
 permalink: /news/idelalisib/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Actualités sur Idelalisib
@@ -177,6 +177,16 @@ Source: [L'Indépendant](https://news.google.com/rss/articles/CBMi7wFBVV95cUxObG
 <span class="news-basis">Lien: “tumeur” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
 
 Source: [Linfo.re](https://news.google.com/rss/articles/CBMiugFBVV95cUxPaWRNQnRZdnBBck9mWVA4SUhaaDJRMUJod2ltdlJQc29aQzV6VGZnaXB6eXlOS1FIR3ROaDlSd2JIVFpTS045WE9hZ1RrTGJ6VDBDdVNNZ3B6MXlPQm9naV81clRYaGhhOW5Dcl9RVlRhRUVTUDgzaW5YbEZfYlRhSlk1Y2tOcm02Qm9TQWFjdEdXLXlFdElwWTk0V1NsLUFHdVVsRWJLdFVsQzVvRG45dHR4VW83Q3VaeEE?oc=5)
+
+---
+
+### [Cancer du sang : reconnaître les signes et les causes de la maladie.](https://news.google.com/rss/articles/CBMihwFBVV95cUxPekRLYm9zbVZRVDBpcC14OEo2cUpmQm1SVEl5djlxaWRuREZDWURyZTUyOVlnbEgta2E3RUVCRHdxY251UXppeTBfaHNkUEU4dGpPRW1tUk1fUjVMQXIwYnRKRk43UV80WnlWWDg0WkhBS2JFMlVwNWpWcFhGMFZnWlctM21CbzA?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxPekRLYm9zbVZRVDBpcC14OEo2cUpmQm1SVEl5djlxaWRuREZDWURyZTUyOVlnbEgta2E3RUVCRHdxY251UXppeTBfaHNkUEU4dGpPRW1tUk1fUjVMQXIwYnRKRk43UV80WnlWWDg0WkhBS2JFMlVwNWpWcFhGMFZnWlctM21CbzA?oc=5)
 
 ---
 
@@ -527,16 +537,6 @@ Source: [Whatsupdoc](https://news.google.com/rss/articles/CBMixwFBVV95cUxQd1VKND
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxNRGs4enI3Z1JTN0tPcTFLNExsOFE3UzU4VUQ2MDVPcG5FNEkxclhsaUdrVWxiR3lJdUNtazEzcE1jbmxiVWtNdS1HbnpkTzJueXhvYVhDVnd0UEdvX2lsdXBNRExDMUhfeGNHXzZVZ29qTzNQRkZMdVBOZzlDclpHSDRmSUpzdw?oc=5)
-
----
-
-### [Lymphome du manteau chez les patients âgés — le zanubrutinib–rituximab prolonge la survie sans progression](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVF9xLU9vblJfZHlwNnFnR3llNkpmVjQxZHFyQXkzMXRONGJjVTlPWTAzUmxreTYyNXczd3Vta1lzQ0Q5SFhKTlZ2bUs0bHg1a2RYbWVCTUJ2anUxZ1NaQXZVaUl0Q3ZYcnVkRVJVUmltenJ2MlNmNEktQm51MXIwZW4yVkw5LUVjZ1NFR0dGc1FiQXNmcXJVWjRhMTFjYWxaaVlEekRjWXRxRHZKdUY4ZE1yMmR4NlRwYTlZelNPRDdZM3N0NV9GOU0zc3Bic3p5TDBoQWVuMTBTODZqdXFGSHJGVkJXYWdSWW95cmstaw?oc=5)
-
-2026-12-17 <span class="news-drug-tag">Zanubrutinib</span> <span class="news-indication-tag">lymphome du manteau</span>
-
-<span class="news-basis">Lien: “lymphome du manteau” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
-
-Source: [Caducée.net](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVF9xLU9vblJfZHlwNnFnR3llNkpmVjQxZHFyQXkzMXRONGJjVTlPWTAzUmxreTYyNXczd3Vta1lzQ0Q5SFhKTlZ2bUs0bHg1a2RYbWVCTUJ2anUxZ1NaQXZVaUl0Q3ZYcnVkRVJVUmltenJ2MlNmNEktQm51MXIwZW4yVkw5LUVjZ1NFR0dGc1FiQXNmcXJVWjRhMTFjYWxaaVlEekRjWXRxRHZKdUY4ZE1yMmR4NlRwYTlZelNPRDdZM3N0NV9GOU0zc3Bic3p5TDBoQWVuMTBTODZqdXFGSHJGVkJXYWdSWW95cmstaw?oc=5)
 
 ---
 

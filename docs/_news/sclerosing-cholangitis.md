@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur Cholangite sclérosante (sclerosing cholangitis)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur Cholangite sclérosante (sclerosing cholangitis). 1 articles, 15 médicaments associés."
+description: "Actualités santé sur Cholangite sclérosante (sclerosing cholangitis). 1 articles, 18 médicaments associés."
 permalink: /news/sclerosing-cholangitis/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-22
 ---
 
 # Actualités sur Cholangite sclérosante (sclerosing cholangitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Cholangite sclérosante (sclerosing cholangitis) ?">
-<strong>Cholangite sclérosante (sclerosing cholangitis)</strong> compte actuellement <strong>1 articles d’actualité</strong> et 15 médicaments associés.
+<strong>Cholangite sclérosante (sclerosing cholangitis)</strong> compte actuellement <strong>1 articles d’actualité</strong> et 18 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -32,12 +32,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;Cholangite sc
 <li><a href="{{ '/drugs/framycetin/' | relative_url }}">Framycetin</a></li>
 <li><a href="{{ '/drugs/gemfibrozil/' | relative_url }}">Gemfibrozil</a></li>
 <li><a href="{{ '/drugs/histidine/' | relative_url }}">Histidine</a></li>
+<li><a href="{{ '/drugs/l-histidine/' | relative_url }}">L-Histidine</a></li>
+<li><a href="{{ '/drugs/l-valine/' | relative_url }}">L-Valine</a></li>
 <li><a href="{{ '/drugs/levocarnitine/' | relative_url }}">Levocarnitine</a></li>
 <li><a href="{{ '/drugs/nitrofurantoin/' | relative_url }}">Nitrofurantoin</a></li>
 <li><a href="{{ '/drugs/phenylalanine/' | relative_url }}">Phenylalanine</a></li>
 <li><a href="{{ '/drugs/piperacillin/' | relative_url }}">Piperacillin</a></li>
 <li><a href="{{ '/drugs/raltitrexed/' | relative_url }}">Raltitrexed</a></li>
 <li><a href="{{ '/drugs/rifabutin/' | relative_url }}">Rifabutin</a></li>
+<li><a href="{{ '/drugs/sodium/' | relative_url }}">Sodium</a></li>
 <li><a href="{{ '/drugs/valine/' | relative_url }}">Valine</a></li>
 <li><a href="{{ '/drugs/volanesorsen/' | relative_url }}">Volanesorsen</a></li>
 </ul>

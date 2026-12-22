@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Amsacrine. 5 indications prédites."
 permalink: /news/amsacrine/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Actualités sur Amsacrine
@@ -39,6 +39,16 @@ Cette page associe les indications prédites par l’IA pour Amsacrine aux derni
 
 ## Actualités associées (6)
 
+### [Un nouveau cadre recommande une orientation précoce vers un traitement par cellules CAR T pour le myélome multiple - Ma Clinique](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMUtsRlJGRk9hdV9lYVkyY3gtN1hTY1BNREtVbktoR1VOZ2JJdzNZRDNpRmdXaVh4RVN6SUdMUmlBQURJY2NPUklLTUk5T3lYN3ZtX2ZKZVdRNG9yNUUzNE1Pdkhub3c1X0JFdnZYWlQyMzFLNWEzeXl1Q1BqUUR2WWZoa1Nqb0w0ZXdvb3lHa1p6R3RTNTk5b2JEd1VxQVUydDlqdVRldkxlRGxzWGhYNTZZbjc5RHVCUzRkQWZIV0w1MDVkTkFEeXZjcGI0dkRDbUJz?oc=5)
+
+2026-12-20 <span class="news-indication-tag">Myélome multiple</span>
+
+<span class="news-basis">Lien: “Myélome multiple” → indication prédite «&nbsp;Myélome multiple (plasmocytome) (plasma cell myeloma)&nbsp;» (L5)</span>
+
+Source: [Ma Clinique](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMUtsRlJGRk9hdV9lYVkyY3gtN1hTY1BNREtVbktoR1VOZ2JJdzNZRDNpRmdXaVh4RVN6SUdMUmlBQURJY2NPUklLTUk5T3lYN3ZtX2ZKZVdRNG9yNUUzNE1Pdkhub3c1X0JFdnZYWlQyMzFLNWEzeXl1Q1BqUUR2WWZoa1Nqb0w0ZXdvb3lHa1p6R3RTNTk5b2JEd1VxQVUydDlqdVRldkxlRGxzWGhYNTZZbjc5RHVCUzRkQWZIV0w1MDVkTkFEeXZjcGI0dkRDbUJz?oc=5)
+
+---
+
 ### [Bronchite : les antibiotiques sont-ils nécessaires ? quand s'inquiéter d'une toux persistante ? - Santé Magazine](https://news.google.com/rss/articles/CBMixAFBVV95cUxPZVlKd0dDMDA2X0tHa0lzdGFJMGtjcXI5OUhJdFpCejBXRU4za2pJRm5XTlYwaTJhbndEQXVJWUhPM0QtTkRPZ0VwWWZtUjJvLWZOY0lxSWM0ZkxsS3ZWY1FJV1VhNlNyVEdBSVNkUExlam1sTWh0N0hrek8wSDh6NzNVR2otS0FocU1QaUdKeFI0aktPWjNLZDhTNnBIbUJuSGNiWUdxcENfYmtFZEVST2lOX0xvSi14akFabmg3Rm1jaXFV?oc=5)
 
 2026-12-20 <span class="news-indication-tag">bronchite</span>
@@ -46,16 +56,6 @@ Cette page associe les indications prédites par l’IA pour Amsacrine aux derni
 <span class="news-basis">Lien: “bronchite” → indication prédite «&nbsp;bronchite (bronchitis)&nbsp;» (L5)</span>
 
 Source: [Santé Magazine](https://news.google.com/rss/articles/CBMixAFBVV95cUxPZVlKd0dDMDA2X0tHa0lzdGFJMGtjcXI5OUhJdFpCejBXRU4za2pJRm5XTlYwaTJhbndEQXVJWUhPM0QtTkRPZ0VwWWZtUjJvLWZOY0lxSWM0ZkxsS3ZWY1FJV1VhNlNyVEdBSVNkUExlam1sTWh0N0hrek8wSDh6NzNVR2otS0FocU1QaUdKeFI0aktPWjNLZDhTNnBIbUJuSGNiWUdxcENfYmtFZEVST2lOX0xvSi14akFabmg3Rm1jaXFV?oc=5)
-
----
-
-### [Actualités médicales : un médicament de Pfizer contribue à freiner la progression de la maladie chez les patients atteints d'un myélome multiple récidivant](https://news.google.com/rss/articles/CBMid0FVX3lxTE9HckxTaFJvb25WUHE1WWxwYi1GTFhzTFN4Sk9UV0pPYThxY1l4VW9vb1FzeHdZNFhDSXk5UkpPNkpjNVBRZVNwMEdOUWtnSVc2ZnowODJGOTJ2NjVZZGUyc2tMcGVSYjE0YUV1X2VnZW9Ba3k1Q3Q4?oc=5)
-
-2026-12-15 <span class="news-indication-tag">Myélome multiple</span>
-
-<span class="news-basis">Lien: “Myélome multiple” → indication prédite «&nbsp;Myélome multiple (plasmocytome) (plasma cell myeloma)&nbsp;» (L5)</span>
-
-Source: [TradingView](https://news.google.com/rss/articles/CBMid0FVX3lxTE9HckxTaFJvb25WUHE1WWxwYi1GTFhzTFN4Sk9UV0pPYThxY1l4VW9vb1FzeHdZNFhDSXk5UkpPNkpjNVBRZVNwMEdOUWtnSVc2ZnowODJGOTJ2NjVZZGUyc2tMcGVSYjE0YUV1X2VnZW9Ba3k1Q3Q4?oc=5) · [Boursorama](https://news.google.com/rss/articles/CBMi0AJBVV95cUxOeTRvb05ueXp5cHVjRndwMGhWNWlEMlBzTUtkU0FlNVUtdDlHaDNnNXp5QXZLajN1azZpN3dzRlZ3SnoyQUg1cXU3VmJkVkNjUkhIalJValF4eHd2bjFiT0pWVGZOU3RIWkxWOUthenc2Nk42WmVoc1hWX2x1MmwxTUdDcU5oY1VRekFDTnZZWmIzVVNPMzR0MjVQNXpVQndoNXJBZmFwbGVhaTRnQW1XdVdwRW5YMlMwSGJleENhaW5VSW5LR3pna2g5SGRhS2xaWFh2c182MFZEeWd1VnJDRTZ2LWhPNWdVendFMHpEVmI5TmJ4SFNSQ3owQmVVcDdScFRlTThQVzVvaXh2cmRYbFozWlRMUHlCZUJrYjFLT3NFLWRXVk5vVTQ5ZndDYlFzcmFVSzNlZ3dBLUZ1cTZQNDVmV1l0WENoWWNVaXQyd0rSAdYCQVVfeXFMT1ZYWFo0OTVBbkdEYWhYeU1FY3p6Y0FQR2ZvdGpZeEZ3LW44YVpWMjZTellpN2FpbmFBUVF2OUVMckhnMlRlT0hSbDNTem1xZU5vS0FhQjl1c2dNaTRfN3VOeExydklXcnRhRHJFM1R2bU1CX1FfdFJ4NmpOQkduVmJYZ2hOeDloa1pDT1FXdWxZcjdIVXJtYktBb2xfZEdWZG9uMHF5T05LMXkxelhDOG5MZjZ4OU9uNmt3elprQkRmdUR3RF9YYUx4dkU1MXR1NHBZbEpHeEIxV3p0SjlmdzdLc3J0NzdLbWxFU3RVeExnUUY0c2RUc1RLOW8wd09nMldnYnZtQ3FzMWNzQU41NmJpM0ZjcElmOXN4M2NZRDJMY0dMNk1RTmE1ajRiNDlKM3V0djZUZUZvUTB2V3hwVzZJX2ZZMFVkX3JIdFYwdFlUNzBNRkZB?oc=5)
 
 ---
 
