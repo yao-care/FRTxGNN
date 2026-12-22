@@ -1,6 +1,6 @@
 {
-  "total": 789,
-  "generated_at": "2026-12-21T20:59:09.840859",
+  "total": 799,
+  "generated_at": "2026-12-22T06:28:15.289456",
   "drugs": [
     {
       "name": "Abacavir",
@@ -687,6 +687,17 @@
         "MRI defined brain infarct",
         "ABri amyloidosis",
         "intracerebral hemorrhage"
+      ]
+    },
+    {
+      "name": "Ammonium",
+      "file": "ammonium.md",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "predicted_indication": "",
+      "inn": "Ammonium chloride",
+      "predicted_indications": [
+        "nasal cavity disease"
       ]
     },
     {
@@ -3703,6 +3714,18 @@
       ]
     },
     {
+      "name": "Docusate De Sodium",
+      "file": "docusate_de_sodium.md",
+      "evidence_level": "L5",
+      "indication_count": 2,
+      "predicted_indication": "",
+      "inn": "Docusate",
+      "predicted_indications": [
+        "Plummer-Vinson syndrome",
+        "vitamin B12- and folate-independent constitutional megaloblastic anemia"
+      ]
+    },
+    {
       "name": "Dolutegravir",
       "file": "dolutegravir.md",
       "evidence_level": "L4",
@@ -6402,6 +6425,51 @@
       ]
     },
     {
+      "name": "L-Alanine",
+      "file": "l-alanine.md",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "predicted_indication": "",
+      "inn": "Alanine",
+      "predicted_indications": [
+        "gastroparesis (disease)"
+      ]
+    },
+    {
+      "name": "L-Arginine",
+      "file": "l-arginine.md",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "predicted_indication": "",
+      "inn": "Arginine",
+      "predicted_indications": [
+        "gastroparesis (disease)"
+      ]
+    },
+    {
+      "name": "L-Histidine",
+      "file": "l-histidine.md",
+      "evidence_level": "L5",
+      "indication_count": 2,
+      "predicted_indication": "",
+      "inn": "Histidine",
+      "predicted_indications": [
+        "gastroparesis (disease)",
+        "sclerosing cholangitis"
+      ]
+    },
+    {
+      "name": "L-Isoleucine",
+      "file": "l-isoleucine.md",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "predicted_indication": "",
+      "inn": "Isoleucine",
+      "predicted_indications": [
+        "gastroparesis (disease)"
+      ]
+    },
+    {
       "name": "L-Lysine",
       "file": "l-lysine.md",
       "evidence_level": "L5",
@@ -6412,6 +6480,46 @@
         "gastroparesis (disease)",
         "congenital prothrombin deficiency",
         "obsolete vitamin D deficiency"
+      ]
+    },
+    {
+      "name": "L-Tyrosine",
+      "file": "l-tyrosine.md",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "predicted_indication": "",
+      "inn": "Tyrosine",
+      "predicted_indications": [
+        "cauda equina syndrome",
+        "obsolete neurogenic bladder (disease)",
+        "angle-closure glaucoma",
+        "hyperthyroidism",
+        "postural orthostatic tachycardia syndrome",
+        "hyperthyroxinemia",
+        "resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta",
+        "traumatic glaucoma",
+        "aqueous misdirection",
+        "neovascular glaucoma"
+      ]
+    },
+    {
+      "name": "L-Valine",
+      "file": "l-valine.md",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "predicted_indication": "",
+      "inn": "Valine",
+      "predicted_indications": [
+        "sclerosing cholangitis",
+        "angle-closure glaucoma",
+        "hyperthyroidism",
+        "aqueous misdirection",
+        "traumatic glaucoma",
+        "neovascular glaucoma",
+        "glaucomatous atrophy of optic disc",
+        "resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta",
+        "obsolete bundle branch block",
+        "hyperthyroxinemia"
       ]
     },
     {
@@ -9486,6 +9594,26 @@
       ]
     },
     {
+      "name": "Prucalopride Succinate",
+      "file": "prucalopride_succinate.md",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "predicted_indication": "",
+      "inn": "Prucalopride",
+      "predicted_indications": [
+        "hypoalphalipoproteinemia",
+        "homozygous familial hypercholesterolemia",
+        "duodenal ulcer (disease)",
+        "oral candidiasis",
+        "obsolete familial combined hyperlipidemia",
+        "amyloidosis (disease)",
+        "strongyloidiasis",
+        "HIV infectious disease",
+        "primary amyloidosis",
+        "acquired amyloid peripheral neuropathy"
+      ]
+    },
+    {
       "name": "Pseudoephedrine",
       "file": "pseudoephedrine.md",
       "evidence_level": "L5",
@@ -10549,6 +10677,26 @@
         "benign PEComa",
         "lung PEComa",
         "vulva sarcoma"
+      ]
+    },
+    {
+      "name": "Sodium",
+      "file": "sodium.md",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "predicted_indication": "",
+      "inn": "Sodium acetate",
+      "predicted_indications": [
+        "congenital prothrombin deficiency",
+        "epiglottitis",
+        "urinary tract infection (disease)",
+        "sclerosing cholangitis",
+        "gonococcal urethritis",
+        "Ureaplasma urethritis",
+        "dyspepsia",
+        "uterine inflammatory disease",
+        "gastroparesis (disease)",
+        "xanthogranulomatous pyelonephritis"
       ]
     },
     {
