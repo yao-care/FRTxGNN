@@ -629,7 +629,7 @@
     "docusate_de_sodium": {
       "tail": "En France, AMM dans la BDPM : 2 (valides : 2)",
       "original": "Indication d'origine : Non renseignée dans les données locales",
-      "date": "2026-12-21"
+      "date": "2026-12-22"
     },
     "donepezil": {
       "tail": "En France, AMM dans la BDPM : 24 (valides : 20)",
@@ -1124,32 +1124,32 @@
     "l-alanine": {
       "tail": "En France, AMM dans la BDPM : au moins 20",
       "original": "Indication d'origine : Non renseignée dans les données locales",
-      "date": "2026-12-21"
+      "date": "2026-12-22"
     },
     "l-arginine": {
       "tail": "En France, AMM dans la BDPM : au moins 20",
       "original": "Indication d'origine : Non renseignée dans les données locales",
-      "date": "2026-12-21"
+      "date": "2026-12-22"
     },
     "l-histidine": {
       "tail": "En France, AMM dans la BDPM : au moins 20",
       "original": "Indication d'origine : Non renseignée dans les données locales",
-      "date": "2026-12-21"
+      "date": "2026-12-22"
     },
     "l-isoleucine": {
       "tail": "En France, AMM dans la BDPM : au moins 20",
       "original": "Indication d'origine : Non renseignée dans les données locales",
-      "date": "2026-12-21"
+      "date": "2026-12-22"
     },
     "l-tyrosine": {
       "tail": "En France, AMM dans la BDPM : au moins 20",
       "original": "Indication d'origine : Non renseignée dans les données locales",
-      "date": "2026-12-21"
+      "date": "2026-12-22"
     },
     "l-valine": {
       "tail": "En France, AMM dans la BDPM : au moins 20",
       "original": "Indication d'origine : Non renseignée dans les données locales",
-      "date": "2026-12-21"
+      "date": "2026-12-22"
     },
     "labetalol": {
       "tail": "En France, AMM dans la BDPM : 3 (valides : 3)",
@@ -6320,6 +6320,475 @@
       "date": "2026-12-21",
       "from": "\"Sodium : nouvelle indication prédite, Déficit congénital en prothrombine (congenital prothrombin deficiency) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
       "to": "\"Sodium : nouvelle indication prédite, Déficit congénital en prothrombine (congenital prothrombin deficiency) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-tyrosine.md",
+      "date": "2026-12-21",
+      "from": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-valine.md",
+      "date": "2026-12-21",
+      "from": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-tyrosine.md",
+      "date": "2026-12-21",
+      "from": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-valine.md",
+      "date": "2026-12-21",
+      "from": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-tyrosine.md",
+      "date": "2026-12-21",
+      "from": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-valine.md",
+      "date": "2026-12-21",
+      "from": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-tyrosine.md",
+      "date": "2026-12-21",
+      "from": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-valine.md",
+      "date": "2026-12-21",
+      "from": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-tyrosine.md",
+      "date": "2026-12-21",
+      "from": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-valine.md",
+      "date": "2026-12-21",
+      "from": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-tyrosine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-valine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-tyrosine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-valine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-tyrosine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-valine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-tyrosine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-valine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-tyrosine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-valine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-tyrosine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-valine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-tyrosine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-valine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-tyrosine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-valine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-tyrosine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-valine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-tyrosine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-valine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-tyrosine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-valine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-tyrosine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-valine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-tyrosine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-valine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-tyrosine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-valine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-tyrosine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-valine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-tyrosine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-valine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-tyrosine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-valine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-tyrosine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-valine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-tyrosine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-valine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-tyrosine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-valine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-tyrosine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-valine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-tyrosine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-valine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-tyrosine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-valine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-tyrosine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-valine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-tyrosine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-valine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/docusate_de_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Docusate De Sodium : nouvelle indication prédite, Syndrome de Plummer-Vinson (Plummer-Vinson syndrome) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"Docusate De Sodium : nouvelle indication prédite, Syndrome de Plummer-Vinson (Plummer-Vinson syndrome) (niveau de preuve L5). En France, AMM dans la BDPM : 2 (valides : 2)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-alanine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Alanine : nouvelle indication prédite, Gastroparésie (gastroparesis (disease)) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Alanine : nouvelle indication prédite, Gastroparésie (gastroparesis (disease)) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-arginine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Arginine : nouvelle indication prédite, gastroparésie (gastroparesis (disease)) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Arginine : nouvelle indication prédite, gastroparésie (gastroparesis (disease)) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-histidine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Histidine : nouvelle indication prédite, Gastroparésie (gastroparesis (disease)) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Histidine : nouvelle indication prédite, Gastroparésie (gastroparesis (disease)) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-isoleucine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Isoleucine : nouvelle indication prédite, Gastroparésie (gastroparesis (disease)) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Isoleucine : nouvelle indication prédite, Gastroparésie (gastroparesis (disease)) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-tyrosine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Tyrosine : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-valine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locales\"",
+      "to": "\"L-Valine : nouvelle indication prédite, Cholangite sclérosante (sclerosing cholangitis) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20\"",
       "tool": ".claude/drug_meta_description.py --apply"
     }
   ]

@@ -1,21 +1,20 @@
 ---
 layout: default
 title: Sodium
-parent: Prédiction du modèle uniquement (L5)
+parent: Usages connus uniquement (aucune nouvelle prédiction)
 nav_order: 716
-evidence_level: L5
-indication_count: 10
-drugbank_id: DB09395
-monitor_inn: "Sodium acetate"
-predicted_indications: ["congenital prothrombin deficiency", "epiglottitis", "urinary tract infection (disease)", "sclerosing cholangitis", "gonococcal urethritis", "Ureaplasma urethritis", "dyspepsia", "uterine inflammatory disease", "gastroparesis (disease)", "xanthogranulomatous pyelonephritis"]
+noindex: true
+sitemap: false
 last_modified_at: 2026-12-22
-description: "Sodium : nouvelle indication prédite, Déficit congénital en prothrombine (congenital prothrombin deficiency) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20"
+predicted_indications: []
+indication_count: 0
+evidence_level: N/A
 ---
 
 # Sodium
 {: .fs-9 }
 
-Niveau de preuve: **L5** | Indications prédites: **10** 
+Niveau de preuve: **N/A** | Indications prédites: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,41 +33,16 @@ Niveau de preuve: **L5** | Indications prédites: **10**
 
 </div>
 
-## Sodium: Déficit congénital en prothrombine (congenital prothrombin deficiency)
+## Sodium
 {: .text-alpha }
-
-## Résumé en Une Phrase
-
-« Sodium » est une entrée générique qui regroupe de nombreux produits à base de sodium, et son mécanisme d'action n'est pas documenté dans les données compilées pour ce rapport.
-Le modèle TxGNN prédit qu'il pourrait être utile pour le **déficit congénital en prothrombine (congenital prothrombin deficiency)**, mais **aucun essai clinique** et **aucune publication** ne soutiennent cette prédiction.
 
 ## Aperçu Rapide
 
 | Élément | Contenu |
 |------|------|
 | Indication Originale | Non renseignée dans les données locales |
-| Nouvelle Indication Prédite | Déficit congénital en prothrombine (congenital prothrombin deficiency) |
-| Score de Prédiction TxGNN | 0.9998 |
-| Niveau de Preuve | L5 |
 | Statut de Marché en France | Commercialisé (autorisations valides : au moins 19) |
 | Nombre d'AMM | au moins 20 |
-| Décision Recommandée | Hold |
-
-## Pourquoi Cette Prédiction est-elle Raisonnable ?
-
-Actuellement, les données détaillées sur le mécanisme d'action ne sont pas disponibles. L'entrée « sodium » ne désigne pas une substance active précise : elle recouvre des produits très différents (sels de sodium, solutés, radiopharmaceutiques, etc.). Il n'est donc pas possible de rattacher le score élevé à une action pharmacologique définie.
-
-Le déficit congénital en prothrombine est une maladie monogénique de la coagulation. Un agent contenant du sodium n'a pas de moyen plausible de corriger un tel déficit. Le score élevé résulte vraisemblablement d'une identité de médicament ambiguë plutôt que d'un lien biologique réel.
-
-Cette prédiction ne peut donc pas être interprétée en l'état. L'entrée doit d'abord être rattachée à un composé précis avant toute évaluation.
-
-## Preuves d'Essais Cliniques
-
-Aucun essai clinique associé enregistré actuellement.
-
-## Preuves de la Littérature
-
-Aucune littérature associée disponible actuellement.
 
 ## Informations de Marché en France
 
@@ -108,18 +82,6 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 Veuillez consulter la notice pour les informations de sécurité.
 
-## Conclusion et Prochaines Étapes
-
-**Décision : Hold**
-
-**Justification :**
-L'entrée « sodium » est non spécifique, sans mécanisme d'action documenté, et aucune étude clinique ou publication ne soutient la prédiction pour le déficit congénital en prothrombine. Le score élevé ne peut pas être expliqué pharmacologiquement.
-
-**Pour avancer, les éléments suivants sont nécessaires :**
-- Identifier le composé précis (sel et principe actif) derrière l'entrée « sodium »
-- Obtenir les données de mécanisme d'action (par exemple via DrugBank)
-- Récupérer et analyser les mises en garde et contre-indications des notices de l'ANSM
-- Rechercher des études directement consacrées au déficit congénital en prothrombine avec le composé identifié
 ## Avertissement
 
 Ce contenu est uniquement destiné à la recherche et ne constitue pas un avis médical.

@@ -1,16 +1,16 @@
 {
   "resourceType": "ClinicalUseDefinition",
-  "id": "db09395-ureaplasma-urethritis",
+  "id": "db00117-gastroparesis-disease",
   "type": "indication",
   "subject": [
     {
-      "reference": "MedicationKnowledge/db09395"
+      "reference": "MedicationKnowledge/db00117"
     }
   ],
   "indication": {
     "diseaseSymptomProcedure": {
       "concept": {
-        "text": "Ureaplasma urethritis"
+        "text": "gastroparesis (disease)"
       }
     }
   },

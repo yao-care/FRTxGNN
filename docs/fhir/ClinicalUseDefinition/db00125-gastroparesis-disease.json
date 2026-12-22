@@ -1,16 +1,16 @@
 {
   "resourceType": "ClinicalUseDefinition",
-  "id": "db09395-urinary-tract-infection-disease",
+  "id": "db00125-gastroparesis-disease",
   "type": "indication",
   "subject": [
     {
-      "reference": "MedicationKnowledge/db09395"
+      "reference": "MedicationKnowledge/db00125"
     }
   ],
   "indication": {
     "diseaseSymptomProcedure": {
       "concept": {
-        "text": "urinary tract infection (disease)"
+        "text": "gastroparesis (disease)"
       }
     }
   },

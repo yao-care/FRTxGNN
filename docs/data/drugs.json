@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-21",
-  "total_count": 823,
+  "generated": "2026-12-22",
+  "total_count": 820,
   "source": "FRTxGNN",
   "drugs": [
     {
@@ -452,16 +452,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/amlodipine/"
-    },
-    {
-      "slug": "ammonium",
-      "name": "Ammonium",
-      "evidence_level": "L5",
-      "indication_count": 1,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/ammonium/"
     },
     {
       "slug": "ammonium-chloride",
@@ -6274,16 +6264,6 @@
       "url": "/drugs/prucalopride/"
     },
     {
-      "slug": "prucalopride-succinate",
-      "name": "Prucalopride Succinate",
-      "evidence_level": "L5",
-      "indication_count": 10,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/prucalopride-succinate/"
-    },
-    {
       "slug": "pseudoephedrine",
       "name": "Pseudoephedrine",
       "evidence_level": "L5",
@@ -6962,16 +6942,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/sirolimus/"
-    },
-    {
-      "slug": "sodium",
-      "name": "Sodium",
-      "evidence_level": "L5",
-      "indication_count": 10,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/sodium/"
     },
     {
       "slug": "sofosbuvir",

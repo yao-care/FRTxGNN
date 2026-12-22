@@ -13,7 +13,7 @@
 ## Données du site
 
 - Jeu de données des médicaments: Base de données publique des médicaments (BDPM, ANSM) : CIS_bdpm.txt et CIS_COMPO_bdpm.txt — https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt, https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_COMPO_bdpm.txt
-- Niveaux de preuve des 823 rapports de médicaments: L1 10 · L2 31 · L3 31 · L4 57 · L5 670 · N/A 24 (N/A = Usages connus uniquement (aucune nouvelle prédiction))
+- Niveaux de preuve des 820 rapports de médicaments: L1 10 · L2 31 · L3 31 · L4 57 · L5 667 · N/A 24 (N/A = Usages connus uniquement (aucune nouvelle prédiction))
 <!-- site-data:end -->
 
 ## Pages principales

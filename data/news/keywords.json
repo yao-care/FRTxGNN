@@ -1,6 +1,6 @@
 {
   "generated": "2026-03-29",
-  "drug_count": 823,
+  "drug_count": 820,
   "drugs": [
     {
       "slug": "abacavir",
@@ -496,17 +496,6 @@
         "fr": []
       },
       "url": "/drugs/amlodipine/"
-    },
-    {
-      "slug": "ammonium",
-      "name": "Ammonium",
-      "keywords": {
-        "en": [
-          "ammonium"
-        ],
-        "fr": []
-      },
-      "url": "/drugs/ammonium/"
     },
     {
       "slug": "ammonium-chloride",
@@ -6900,17 +6889,6 @@
       "url": "/drugs/prucalopride/"
     },
     {
-      "slug": "prucalopride-succinate",
-      "name": "Prucalopride Succinate",
-      "keywords": {
-        "en": [
-          "prucalopride succinate"
-        ],
-        "fr": []
-      },
-      "url": "/drugs/prucalopride-succinate/"
-    },
-    {
       "slug": "pseudoephedrine",
       "name": "Pseudoephedrine",
       "keywords": {
@@ -7657,17 +7635,6 @@
         "fr": []
       },
       "url": "/drugs/sirolimus/"
-    },
-    {
-      "slug": "sodium",
-      "name": "Sodium",
-      "keywords": {
-        "en": [
-          "sodium"
-        ],
-        "fr": []
-      },
-      "url": "/drugs/sodium/"
     },
     {
       "slug": "sofosbuvir",
@@ -13982,7 +13949,6 @@
         "acetylcysteine",
         "alimemazine",
         "ambroxol",
-        "ammonium",
         "ammonium-chloride",
         "cetirizine",
         "codeine",
@@ -14018,12 +13984,6 @@
         "ambroxol": [
           {
             "name": "maladie de la cavité nasale (nasal cavity disease)",
-            "level": "L5"
-          }
-        ],
-        "ammonium": [
-          {
-            "name": "Maladie de la cavité nasale (nasal cavity disease)",
             "level": "L5"
           }
         ],
@@ -15340,7 +15300,6 @@
         "pitavastatin",
         "pravastatin",
         "prucalopride",
-        "prucalopride-succinate",
         "remdesivir",
         "rifabutin",
         "rifampicin",
@@ -15483,12 +15442,6 @@
         "prucalopride": [
           {
             "name": "Infection par le VIH (HIV infectious disease)",
-            "level": "L5"
-          }
-        ],
-        "prucalopride-succinate": [
-          {
-            "name": "HIV infectious disease",
             "level": "L5"
           }
         ],
@@ -23049,8 +23002,7 @@
         "fosfomycin",
         "meropenem",
         "oxacillin",
-        "phenoxymethylpenicillin",
-        "sodium"
+        "phenoxymethylpenicillin"
       ],
       "related_basis": {
         "amikacin": [
@@ -23086,12 +23038,6 @@
         "phenoxymethylpenicillin": [
           {
             "name": "Épiglottite (epiglottitis)",
-            "level": "L5"
-          }
-        ],
-        "sodium": [
-          {
-            "name": "epiglottitis",
             "level": "L5"
           }
         ]
@@ -26101,8 +26047,7 @@
         "cefoxitin",
         "ceftolozane",
         "framycetin",
-        "meropenem",
-        "sodium"
+        "meropenem"
       ],
       "related_basis": {
         "ampicillin": [
@@ -26138,12 +26083,6 @@
         "meropenem": [
           {
             "name": "urétrite à Ureaplasma (Ureaplasma urethritis)",
-            "level": "L5"
-          }
-        ],
-        "sodium": [
-          {
-            "name": "Ureaplasma urethritis",
             "level": "L5"
           }
         ]
@@ -29055,7 +28994,6 @@
         "etravirine",
         "lamivudine",
         "prucalopride",
-        "prucalopride-succinate",
         "tenofovir-disoproxil",
         "tipranavir",
         "zidovudine"
@@ -29098,12 +29036,6 @@
           }
         ],
         "prucalopride": [
-          {
-            "name": "obsolete familial combined hyperlipidemia",
-            "level": "L5"
-          }
-        ],
-        "prucalopride-succinate": [
           {
             "name": "obsolete familial combined hyperlipidemia",
             "level": "L5"
@@ -31415,8 +31347,7 @@
         "aztreonam",
         "ceftolozane",
         "framycetin",
-        "meropenem",
-        "sodium"
+        "meropenem"
       ],
       "related_basis": {
         "aztreonam": [
@@ -31442,12 +31373,6 @@
             "name": "gonococcal urethritis",
             "level": "L5"
           }
-        ],
-        "sodium": [
-          {
-            "name": "gonococcal urethritis",
-            "level": "L5"
-          }
         ]
       },
       "original_drugs": []
@@ -31469,8 +31394,7 @@
         "aztreonam",
         "ceftolozane",
         "fosfomycin",
-        "framycetin",
-        "sodium"
+        "framycetin"
       ],
       "related_basis": {
         "aztreonam": [
@@ -31492,12 +31416,6 @@
           }
         ],
         "framycetin": [
-          {
-            "name": "xanthogranulomatous pyelonephritis",
-            "level": "L5"
-          }
-        ],
-        "sodium": [
           {
             "name": "xanthogranulomatous pyelonephritis",
             "level": "L5"
@@ -34776,19 +34694,12 @@
         "dyspepsie fonctionnelle"
       ],
       "related_drugs": [
-        "biotin",
-        "sodium"
+        "biotin"
       ],
       "related_basis": {
         "biotin": [
           {
             "name": "Dyspepsie (dyspepsia)",
-            "level": "L5"
-          }
-        ],
-        "sodium": [
-          {
-            "name": "dyspepsia",
             "level": "L5"
           }
         ]
@@ -36110,8 +36021,7 @@
       ],
       "related_drugs": [
         "brodalumab",
-        "prucalopride",
-        "prucalopride-succinate"
+        "prucalopride"
       ],
       "related_basis": {
         "brodalumab": [
@@ -36123,12 +36033,6 @@
         "prucalopride": [
           {
             "name": "Strongyloïdose (strongyloidiasis)",
-            "level": "L5"
-          }
-        ],
-        "prucalopride-succinate": [
-          {
-            "name": "strongyloidiasis",
             "level": "L5"
           }
         ]
@@ -38586,7 +38490,6 @@
         "piperacillin",
         "raltitrexed",
         "rifabutin",
-        "sodium",
         "valine",
         "volanesorsen"
       ],
@@ -38678,12 +38581,6 @@
         "rifabutin": [
           {
             "name": "Cholangite sclérosante (sclerosing cholangitis)",
-            "level": "L5"
-          }
-        ],
-        "sodium": [
-          {
-            "name": "sclerosing cholangitis",
             "level": "L5"
           }
         ],
@@ -40430,8 +40327,7 @@
       "related_drugs": [
         "ceftolozane",
         "fosfomycin",
-        "framycetin",
-        "sodium"
+        "framycetin"
       ],
       "related_basis": {
         "ceftolozane": [
@@ -40447,12 +40343,6 @@
           }
         ],
         "framycetin": [
-          {
-            "name": "uterine inflammatory disease",
-            "level": "L5"
-          }
-        ],
-        "sodium": [
           {
             "name": "uterine inflammatory disease",
             "level": "L5"
@@ -45386,7 +45276,6 @@
         "prasugrel",
         "pravastatin",
         "prucalopride",
-        "prucalopride-succinate",
         "raloxifene",
         "rosuvastatin"
       ],
@@ -45433,12 +45322,6 @@
             "level": "L5"
           }
         ],
-        "prucalopride-succinate": [
-          {
-            "name": "hypoalphalipoprotéinémie (hypoalphalipoproteinemia)",
-            "level": "L5"
-          }
-        ],
         "raloxifene": [
           {
             "name": "Hypoalphalipoprotéinémie (hypoalphalipoproteinemia)",
@@ -45474,7 +45357,6 @@
         "nimodipine",
         "prasugrel",
         "prucalopride",
-        "prucalopride-succinate",
         "remdesivir"
       ],
       "related_basis": {
@@ -45511,12 +45393,6 @@
         "prucalopride": [
           {
             "name": "Hypercholestérolémie familiale homozygote (homozygous familial hypercholesterolemia)",
-            "level": "L5"
-          }
-        ],
-        "prucalopride-succinate": [
-          {
-            "name": "homozygous familial hypercholesterolemia",
             "level": "L5"
           }
         ],
@@ -46472,7 +46348,6 @@
         "framycetin",
         "l-lysine",
         "phenylalanine",
-        "sodium",
         "tryptophan",
         "vitamin-a"
       ],
@@ -46496,12 +46371,6 @@
           }
         ],
         "phenylalanine": [
-          {
-            "name": "Déficit congénital en prothrombine (congenital prothrombin deficiency)",
-            "level": "L5"
-          }
-        ],
-        "sodium": [
           {
             "name": "Déficit congénital en prothrombine (congenital prothrombin deficiency)",
             "level": "L5"
@@ -59035,19 +58904,12 @@
       ],
       "related_drugs": [
         "prucalopride",
-        "prucalopride-succinate",
         "rifaximin"
       ],
       "related_basis": {
         "prucalopride": [
           {
             "name": "Candidose buccale (oral candidiasis)",
-            "level": "L5"
-          }
-        ],
-        "prucalopride-succinate": [
-          {
-            "name": "oral candidiasis",
             "level": "L5"
           }
         ],
@@ -59076,17 +58938,10 @@
         "amylose primitive"
       ],
       "related_drugs": [
-        "prucalopride",
-        "prucalopride-succinate"
+        "prucalopride"
       ],
       "related_basis": {
         "prucalopride": [
-          {
-            "name": "primary amyloidosis",
-            "level": "L5"
-          }
-        ],
-        "prucalopride-succinate": [
           {
             "name": "primary amyloidosis",
             "level": "L5"
@@ -59104,17 +58959,10 @@
         "fr": []
       },
       "related_drugs": [
-        "prucalopride",
-        "prucalopride-succinate"
+        "prucalopride"
       ],
       "related_basis": {
         "prucalopride": [
-          {
-            "name": "acquired amyloid peripheral neuropathy",
-            "level": "L5"
-          }
-        ],
-        "prucalopride-succinate": [
           {
             "name": "acquired amyloid peripheral neuropathy",
             "level": "L5"

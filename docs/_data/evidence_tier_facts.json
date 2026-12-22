@@ -1469,14 +1469,14 @@
   }
  },
  "low": {
-  "count": 670,
+  "count": 667,
   "by_level": {
-   "L5": 670
+   "L5": 667
   },
-  "with_current": 656,
+  "with_current": 653,
   "none_current": 5,
-  "without_data": 122,
-  "with_reviews": 651,
+  "without_data": 121,
+  "with_reviews": 650,
   "rows": [
    {
     "t": "Salbutamol",
@@ -2387,7 +2387,7 @@
     "i": "gastroparésie",
     "lt": 0,
     "lv": 19,
-    "r": 1,
+    "r": 2,
     "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
     "x": null
    },
@@ -2533,17 +2533,6 @@
     "r": 3,
     "rs": "prémisse « 19 AMM valides » retirée",
     "x": 0
-   },
-   {
-    "t": "Sodium",
-    "u": "/drugs/sodium/",
-    "l": "L5",
-    "i": "Déficit congénital en prothrombine",
-    "lt": 0,
-    "lv": 19,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Threonine",
@@ -4944,17 +4933,6 @@
     "x": 0
    },
    {
-    "t": "Ammonium",
-    "u": "/drugs/ammonium/",
-    "l": "L5",
-    "i": "Maladie de la cavité nasale",
-    "lt": 4,
-    "lv": 4,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
     "t": "Ammonium Chloride",
     "u": "/drugs/ammonium-chloride/",
     "l": "L5",
@@ -6889,17 +6867,6 @@
     "r": 2,
     "rs": "« 2 AMM valides sur 2 » → renvoi au tableau",
     "x": 0
-   },
-   {
-    "t": "Prucalopride Succinate",
-    "u": "/drugs/prucalopride-succinate/",
-    "l": "L5",
-    "i": "hypoalphalipoprotéinémie",
-    "lt": 2,
-    "lv": 2,
-    "r": 1,
-    "rs": "Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage…",
-    "x": null
    },
    {
     "t": "Pyrazinamide",

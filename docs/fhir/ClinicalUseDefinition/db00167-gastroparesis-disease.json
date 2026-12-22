@@ -1,16 +1,16 @@
 {
   "resourceType": "ClinicalUseDefinition",
-  "id": "db09395-congenital-prothrombin-deficiency",
+  "id": "db00167-gastroparesis-disease",
   "type": "indication",
   "subject": [
     {
-      "reference": "MedicationKnowledge/db09395"
+      "reference": "MedicationKnowledge/db00167"
     }
   ],
   "indication": {
     "diseaseSymptomProcedure": {
       "concept": {
-        "text": "congenital prothrombin deficiency"
+        "text": "gastroparesis (disease)"
       }
     }
   },

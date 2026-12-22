@@ -1,16 +1,16 @@
 {
   "resourceType": "ClinicalUseDefinition",
-  "id": "db09395-epiglottitis",
+  "id": "db00135-obsolete-neurogenic-bladder-disease",
   "type": "indication",
   "subject": [
     {
-      "reference": "MedicationKnowledge/db09395"
+      "reference": "MedicationKnowledge/db00135"
     }
   ],
   "indication": {
     "diseaseSymptomProcedure": {
       "concept": {
-        "text": "epiglottitis"
+        "text": "obsolete neurogenic bladder (disease)"
       }
     }
   },
