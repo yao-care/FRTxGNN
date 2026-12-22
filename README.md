@@ -34,7 +34,7 @@ Predictions de repositionnement de medicaments pour les medicaments approuves pa
 | **L2** | 31 | ECR unique ou plusieurs Phase 2 |
 | **L3** | 31 | Etudes observationnelles |
 | **L4** | 57 | Etudes precliniques / mecanistiques |
-| **L5** | 660 | Prediction computationnelle uniquement |
+| **L5** | 667 | Prediction computationnelle uniquement |
 | **N/A** | 24 | Usages connus uniquement (aucune nouvelle prédiction) |
 
 ### Par source
