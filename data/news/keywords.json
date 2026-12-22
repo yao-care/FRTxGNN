@@ -1,6 +1,6 @@
 {
   "generated": "2026-03-29",
-  "drug_count": 820,
+  "drug_count": 814,
   "drugs": [
     {
       "slug": "abacavir",
@@ -4535,50 +4535,6 @@
       "url": "/drugs/ketorolac/"
     },
     {
-      "slug": "l-alanine",
-      "name": "L-Alanine",
-      "keywords": {
-        "en": [
-          "l-alanine"
-        ],
-        "fr": []
-      },
-      "url": "/drugs/l-alanine/"
-    },
-    {
-      "slug": "l-arginine",
-      "name": "L-Arginine",
-      "keywords": {
-        "en": [
-          "l-arginine"
-        ],
-        "fr": []
-      },
-      "url": "/drugs/l-arginine/"
-    },
-    {
-      "slug": "l-histidine",
-      "name": "L-Histidine",
-      "keywords": {
-        "en": [
-          "l-histidine"
-        ],
-        "fr": []
-      },
-      "url": "/drugs/l-histidine/"
-    },
-    {
-      "slug": "l-isoleucine",
-      "name": "L-Isoleucine",
-      "keywords": {
-        "en": [
-          "l-isoleucine"
-        ],
-        "fr": []
-      },
-      "url": "/drugs/l-isoleucine/"
-    },
-    {
       "slug": "l-lysine",
       "name": "L-Lysine",
       "keywords": {
@@ -4588,28 +4544,6 @@
         "fr": []
       },
       "url": "/drugs/l-lysine/"
-    },
-    {
-      "slug": "l-tyrosine",
-      "name": "L-Tyrosine",
-      "keywords": {
-        "en": [
-          "l-tyrosine"
-        ],
-        "fr": []
-      },
-      "url": "/drugs/l-tyrosine/"
-    },
-    {
-      "slug": "l-valine",
-      "name": "L-Valine",
-      "keywords": {
-        "en": [
-          "l-valine"
-        ],
-        "fr": []
-      },
-      "url": "/drugs/l-valine/"
     },
     {
       "slug": "labetalol",
@@ -14373,8 +14307,6 @@
       "related_drugs": [
         "acetylcysteine",
         "cysteine",
-        "l-tyrosine",
-        "l-valine",
         "tyrosine",
         "valine"
       ],
@@ -14386,18 +14318,6 @@
           }
         ],
         "cysteine": [
-          {
-            "name": "angle-closure glaucoma",
-            "level": "L5"
-          }
-        ],
-        "l-tyrosine": [
-          {
-            "name": "angle-closure glaucoma",
-            "level": "L5"
-          }
-        ],
-        "l-valine": [
           {
             "name": "angle-closure glaucoma",
             "level": "L5"
@@ -15830,7 +15750,6 @@
       "related_drugs": [
         "adenosine",
         "amiodarone",
-        "l-valine",
         "methocarbamol",
         "thiopental",
         "valine",
@@ -15846,12 +15765,6 @@
         "amiodarone": [
           {
             "name": "bloc de branche (obsolete bundle branch block)",
-            "level": "L5"
-          }
-        ],
-        "l-valine": [
-          {
-            "name": "obsolete bundle branch block",
             "level": "L5"
           }
         ],
@@ -16369,10 +16282,6 @@
         "biotin",
         "histidine",
         "isoleucine",
-        "l-alanine",
-        "l-arginine",
-        "l-histidine",
-        "l-isoleucine",
         "l-lysine",
         "threonine"
       ],
@@ -16402,30 +16311,6 @@
           }
         ],
         "isoleucine": [
-          {
-            "name": "Gastroparésie (gastroparesis (disease))",
-            "level": "L5"
-          }
-        ],
-        "l-alanine": [
-          {
-            "name": "Gastroparésie (gastroparesis (disease))",
-            "level": "L5"
-          }
-        ],
-        "l-arginine": [
-          {
-            "name": "gastroparésie (gastroparesis (disease))",
-            "level": "L5"
-          }
-        ],
-        "l-histidine": [
-          {
-            "name": "Gastroparésie (gastroparesis (disease))",
-            "level": "L5"
-          }
-        ],
-        "l-isoleucine": [
           {
             "name": "Gastroparésie (gastroparesis (disease))",
             "level": "L5"
@@ -24714,8 +24599,6 @@
         "cabazitaxel",
         "fludarabine",
         "fluorescein",
-        "l-tyrosine",
-        "l-valine",
         "oxalic-acid",
         "palbociclib",
         "thyrotropin-alfa",
@@ -24750,18 +24633,6 @@
         "fluorescein": [
           {
             "name": "hyperthyroïdie (hyperthyroidism)",
-            "level": "L5"
-          }
-        ],
-        "l-tyrosine": [
-          {
-            "name": "hyperthyroidism",
-            "level": "L5"
-          }
-        ],
-        "l-valine": [
-          {
-            "name": "hyperthyroidism",
             "level": "L5"
           }
         ],
@@ -26471,8 +26342,6 @@
         "amsacrine",
         "carbimazole",
         "fludarabine",
-        "l-tyrosine",
-        "l-valine",
         "palbociclib",
         "propylthiouracil",
         "thiamine",
@@ -26495,18 +26364,6 @@
         "fludarabine": [
           {
             "name": "Résistance aux hormones thyroïdiennes due à une mutation du récepteur bêta des hormones thyroïdiennes (resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta)",
-            "level": "L5"
-          }
-        ],
-        "l-tyrosine": [
-          {
-            "name": "resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta",
-            "level": "L5"
-          }
-        ],
-        "l-valine": [
-          {
-            "name": "resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta",
             "level": "L5"
           }
         ],
@@ -26565,7 +26422,6 @@
         "diazepam",
         "flavoxate",
         "glycerin",
-        "l-tyrosine",
         "lormetazepam",
         "methocarbamol",
         "rocuronium",
@@ -26620,12 +26476,6 @@
           }
         ],
         "glycerin": [
-          {
-            "name": "Syndrome de la queue de cheval (cauda equina syndrome)",
-            "level": "L5"
-          }
-        ],
-        "l-tyrosine": [
           {
             "name": "Syndrome de la queue de cheval (cauda equina syndrome)",
             "level": "L5"
@@ -38482,8 +38332,6 @@
         "framycetin",
         "gemfibrozil",
         "histidine",
-        "l-histidine",
-        "l-valine",
         "levocarnitine",
         "nitrofurantoin",
         "phenylalanine",
@@ -38531,18 +38379,6 @@
           }
         ],
         "histidine": [
-          {
-            "name": "Cholangite sclérosante (sclerosing cholangitis)",
-            "level": "L5"
-          }
-        ],
-        "l-histidine": [
-          {
-            "name": "sclerosing cholangitis",
-            "level": "L5"
-          }
-        ],
-        "l-valine": [
           {
             "name": "Cholangite sclérosante (sclerosing cholangitis)",
             "level": "L5"
@@ -39726,26 +39562,12 @@
       ],
       "related_drugs": [
         "carbimazole",
-        "l-tyrosine",
-        "l-valine",
         "propylthiouracil",
         "tyrosine",
         "valine"
       ],
       "related_basis": {
         "carbimazole": [
-          {
-            "name": "hyperthyroxinemia",
-            "level": "L5"
-          }
-        ],
-        "l-tyrosine": [
-          {
-            "name": "hyperthyroxinemia",
-            "level": "L5"
-          }
-        ],
-        "l-valine": [
           {
             "name": "hyperthyroxinemia",
             "level": "L5"
@@ -51232,7 +51054,6 @@
       "related_drugs": [
         "fenoterol",
         "iobenguane",
-        "l-tyrosine",
         "thyrotropin-alfa",
         "tyrosine",
         "urofollitropin"
@@ -51245,12 +51066,6 @@
           }
         ],
         "iobenguane": [
-          {
-            "name": "postural orthostatic tachycardia syndrome",
-            "level": "L5"
-          }
-        ],
-        "l-tyrosine": [
           {
             "name": "postural orthostatic tachycardia syndrome",
             "level": "L5"
@@ -54533,177 +54348,6 @@
         "tretinoin": [
           {
             "name": "juvenile arthritis due to defect in LACC1",
-            "level": "L5"
-          }
-        ]
-      },
-      "original_drugs": []
-    },
-    {
-      "name": "traumatic glaucoma",
-      "keywords": {
-        "en": [
-          "traumatic glaucoma"
-        ],
-        "fr": []
-      },
-      "related_drugs": [
-        "l-tyrosine",
-        "l-valine",
-        "tyrosine",
-        "valine"
-      ],
-      "related_basis": {
-        "l-tyrosine": [
-          {
-            "name": "traumatic glaucoma",
-            "level": "L5"
-          }
-        ],
-        "l-valine": [
-          {
-            "name": "traumatic glaucoma",
-            "level": "L5"
-          }
-        ],
-        "tyrosine": [
-          {
-            "name": "traumatic glaucoma",
-            "level": "L5"
-          }
-        ],
-        "valine": [
-          {
-            "name": "traumatic glaucoma",
-            "level": "L5"
-          }
-        ]
-      },
-      "original_drugs": []
-    },
-    {
-      "name": "aqueous misdirection",
-      "keywords": {
-        "en": [
-          "aqueous misdirection"
-        ],
-        "fr": [
-          "glaucome malin"
-        ]
-      },
-      "auto_terms": [
-        "glaucome malin"
-      ],
-      "related_drugs": [
-        "l-tyrosine",
-        "l-valine",
-        "serine",
-        "tyrosine",
-        "valine"
-      ],
-      "related_basis": {
-        "l-tyrosine": [
-          {
-            "name": "aqueous misdirection",
-            "level": "L5"
-          }
-        ],
-        "l-valine": [
-          {
-            "name": "aqueous misdirection",
-            "level": "L5"
-          }
-        ],
-        "serine": [
-          {
-            "name": "aqueous misdirection",
-            "level": "L5"
-          }
-        ],
-        "tyrosine": [
-          {
-            "name": "aqueous misdirection",
-            "level": "L5"
-          }
-        ],
-        "valine": [
-          {
-            "name": "aqueous misdirection",
-            "level": "L5"
-          }
-        ]
-      },
-      "original_drugs": []
-    },
-    {
-      "name": "neovascular glaucoma",
-      "keywords": {
-        "en": [
-          "neovascular glaucoma"
-        ],
-        "fr": [
-          "glaucome néovasculaire"
-        ]
-      },
-      "auto_terms": [
-        "glaucome néovasculaire"
-      ],
-      "related_drugs": [
-        "l-tyrosine",
-        "l-valine",
-        "tyrosine",
-        "valine"
-      ],
-      "related_basis": {
-        "l-tyrosine": [
-          {
-            "name": "neovascular glaucoma",
-            "level": "L5"
-          }
-        ],
-        "l-valine": [
-          {
-            "name": "neovascular glaucoma",
-            "level": "L5"
-          }
-        ],
-        "tyrosine": [
-          {
-            "name": "neovascular glaucoma",
-            "level": "L5"
-          }
-        ],
-        "valine": [
-          {
-            "name": "neovascular glaucoma",
-            "level": "L5"
-          }
-        ]
-      },
-      "original_drugs": []
-    },
-    {
-      "name": "glaucomatous atrophy of optic disc",
-      "keywords": {
-        "en": [
-          "glaucomatous atrophy of optic disc"
-        ],
-        "fr": []
-      },
-      "related_drugs": [
-        "l-valine",
-        "valine"
-      ],
-      "related_basis": {
-        "l-valine": [
-          {
-            "name": "glaucomatous atrophy of optic disc",
-            "level": "L5"
-          }
-        ],
-        "valine": [
-          {
-            "name": "glaucomatous atrophy of optic disc",
             "level": "L5"
           }
         ]
@@ -60010,6 +59654,46 @@
       "original_drugs": []
     },
     {
+      "name": "aqueous misdirection",
+      "keywords": {
+        "en": [
+          "aqueous misdirection"
+        ],
+        "fr": [
+          "glaucome malin"
+        ]
+      },
+      "auto_terms": [
+        "glaucome malin"
+      ],
+      "related_drugs": [
+        "serine",
+        "tyrosine",
+        "valine"
+      ],
+      "related_basis": {
+        "serine": [
+          {
+            "name": "aqueous misdirection",
+            "level": "L5"
+          }
+        ],
+        "tyrosine": [
+          {
+            "name": "aqueous misdirection",
+            "level": "L5"
+          }
+        ],
+        "valine": [
+          {
+            "name": "aqueous misdirection",
+            "level": "L5"
+          }
+        ]
+      },
+      "original_drugs": []
+    },
+    {
       "name": "autosomal dominant familial periodic fever",
       "keywords": {
         "en": [
@@ -61160,6 +60844,67 @@
       "original_drugs": []
     },
     {
+      "name": "traumatic glaucoma",
+      "keywords": {
+        "en": [
+          "traumatic glaucoma"
+        ],
+        "fr": []
+      },
+      "related_drugs": [
+        "tyrosine",
+        "valine"
+      ],
+      "related_basis": {
+        "tyrosine": [
+          {
+            "name": "traumatic glaucoma",
+            "level": "L5"
+          }
+        ],
+        "valine": [
+          {
+            "name": "traumatic glaucoma",
+            "level": "L5"
+          }
+        ]
+      },
+      "original_drugs": []
+    },
+    {
+      "name": "neovascular glaucoma",
+      "keywords": {
+        "en": [
+          "neovascular glaucoma"
+        ],
+        "fr": [
+          "glaucome néovasculaire"
+        ]
+      },
+      "auto_terms": [
+        "glaucome néovasculaire"
+      ],
+      "related_drugs": [
+        "tyrosine",
+        "valine"
+      ],
+      "related_basis": {
+        "tyrosine": [
+          {
+            "name": "neovascular glaucoma",
+            "level": "L5"
+          }
+        ],
+        "valine": [
+          {
+            "name": "neovascular glaucoma",
+            "level": "L5"
+          }
+        ]
+      },
+      "original_drugs": []
+    },
+    {
       "name": "his bundle tachycardia",
       "keywords": {
         "en": [
@@ -61179,6 +60924,27 @@
         "urofollitropin": [
           {
             "name": "His bundle tachycardia",
+            "level": "L5"
+          }
+        ]
+      },
+      "original_drugs": []
+    },
+    {
+      "name": "glaucomatous atrophy of optic disc",
+      "keywords": {
+        "en": [
+          "glaucomatous atrophy of optic disc"
+        ],
+        "fr": []
+      },
+      "related_drugs": [
+        "valine"
+      ],
+      "related_basis": {
+        "valine": [
+          {
+            "name": "glaucomatous atrophy of optic disc",
             "level": "L5"
           }
         ]

@@ -1,12 +1,12 @@
 {
   "generated": "2026-12-22",
-  "total_drugs": 820,
+  "total_drugs": 814,
   "level_counts": {
     "L1": 10,
     "L2": 31,
     "L3": 31,
     "L4": 57,
-    "L5": 667
+    "L5": 661
   },
   "all_drugs": [
     {
@@ -2482,46 +2482,10 @@
       "indication_count": 3
     },
     {
-      "name": "L-Alanine",
-      "slug": "l-alanine",
-      "level": "L5",
-      "indication_count": 1
-    },
-    {
-      "name": "L-Arginine",
-      "slug": "l-arginine",
-      "level": "L5",
-      "indication_count": 1
-    },
-    {
-      "name": "L-Histidine",
-      "slug": "l-histidine",
-      "level": "L5",
-      "indication_count": 2
-    },
-    {
-      "name": "L-Isoleucine",
-      "slug": "l-isoleucine",
-      "level": "L5",
-      "indication_count": 1
-    },
-    {
       "name": "L-Lysine",
       "slug": "l-lysine",
       "level": "L5",
       "indication_count": 3
-    },
-    {
-      "name": "L-Tyrosine",
-      "slug": "l-tyrosine",
-      "level": "L5",
-      "indication_count": 10
-    },
-    {
-      "name": "L-Valine",
-      "slug": "l-valine",
-      "level": "L5",
-      "indication_count": 10
     },
     {
       "name": "Labetalol",

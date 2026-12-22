@@ -3,6 +3,7 @@ layout: default
 title: Arginine
 parent: Prédiction du modèle uniquement (L5)
 nav_order: 70
+drugbank_id: DB00125
 evidence_level: L5
 indication_count: 1
 monitor_inn: "ARGININE"

@@ -196,6 +196,7 @@
         "AuTxGNN",
         "CHTxGNN",
         "CaTxGNN",
+        "EuTxGNN",
         "HkTxGNN",
         "KrTxGNN",
         "UkTxGNN"
@@ -343,7 +344,7 @@
       ]
     },
     "db00117": {
-      "page": "l-histidine",
+      "page": "histidine",
       "how": "drugbank_id"
     },
     "db00120": {
@@ -391,7 +392,7 @@
       ]
     },
     "db00125": {
-      "page": "l-arginine",
+      "page": "arginine",
       "how": "drugbank_id"
     },
     "db00133": {
@@ -420,7 +421,7 @@
       ]
     },
     "db00135": {
-      "page": "l-tyrosine",
+      "page": "tyrosine",
       "how": "drugbank_id"
     },
     "db00139": {
@@ -503,11 +504,11 @@
       ]
     },
     "db00160": {
-      "page": "l-alanine",
+      "page": "alanine",
       "how": "drugbank_id"
     },
     "db00161": {
-      "page": "l-valine",
+      "page": "valine",
       "how": "drugbank_id"
     },
     "db00162": {
@@ -529,7 +530,7 @@
       ]
     },
     "db00167": {
-      "page": "l-isoleucine",
+      "page": "isoleucine",
       "how": "drugbank_id"
     },
     "db00169": {
@@ -921,6 +922,7 @@
         "CaTxGNN",
         "ITTxGNN",
         "SATxGNN",
+        "SgTxGNN",
         "UkTxGNN",
         "UsTxGNN"
       ]
@@ -2150,6 +2152,7 @@
         "CHTxGNN",
         "CaTxGNN",
         "DETxGNN",
+        "EuTxGNN",
         "FITxGNN",
         "HkTxGNN",
         "InTxGNN",
@@ -2342,6 +2345,7 @@
         "COTxGNN",
         "CaTxGNN",
         "DETxGNN",
+        "EuTxGNN",
         "FITxGNN",
         "HkTxGNN",
         "ITTxGNN",
@@ -2799,6 +2803,7 @@
         "KrTxGNN",
         "MyTxGNN",
         "SATxGNN",
+        "SgTxGNN",
         "UkTxGNN",
         "UsTxGNN"
       ]
@@ -4994,6 +4999,7 @@
         "HkTxGNN",
         "KrTxGNN",
         "MyTxGNN",
+        "SgTxGNN",
         "UkTxGNN"
       ]
     },
@@ -6021,6 +6027,7 @@
         "HkTxGNN",
         "KrTxGNN",
         "NOTxGNN",
+        "SgTxGNN",
         "ZaTxGNN"
       ]
     },
@@ -7098,6 +7105,7 @@
       "sources": [
         "CHTxGNN",
         "DkTxGNN",
+        "EuTxGNN",
         "HkTxGNN",
         "KrTxGNN"
       ]

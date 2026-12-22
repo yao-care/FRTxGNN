@@ -1,6 +1,6 @@
 {
   "generated": "2026-12-22",
-  "total_count": 820,
+  "total_count": 814,
   "source": "FRTxGNN",
   "drugs": [
     {
@@ -4124,46 +4124,6 @@
       "url": "/drugs/ketorolac/"
     },
     {
-      "slug": "l-alanine",
-      "name": "L-Alanine",
-      "evidence_level": "L5",
-      "indication_count": 1,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/l-alanine/"
-    },
-    {
-      "slug": "l-arginine",
-      "name": "L-Arginine",
-      "evidence_level": "L5",
-      "indication_count": 1,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/l-arginine/"
-    },
-    {
-      "slug": "l-histidine",
-      "name": "L-Histidine",
-      "evidence_level": "L5",
-      "indication_count": 2,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/l-histidine/"
-    },
-    {
-      "slug": "l-isoleucine",
-      "name": "L-Isoleucine",
-      "evidence_level": "L5",
-      "indication_count": 1,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/l-isoleucine/"
-    },
-    {
       "slug": "l-lysine",
       "name": "L-Lysine",
       "evidence_level": "L5",
@@ -4172,26 +4132,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/l-lysine/"
-    },
-    {
-      "slug": "l-tyrosine",
-      "name": "L-Tyrosine",
-      "evidence_level": "L5",
-      "indication_count": 10,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/l-tyrosine/"
-    },
-    {
-      "slug": "l-valine",
-      "name": "L-Valine",
-      "evidence_level": "L5",
-      "indication_count": 10,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/l-valine/"
     },
     {
       "slug": "labetalol",

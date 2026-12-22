@@ -19,7 +19,7 @@ Predictions de repositionnement de medicaments pour les medicaments approuves pa
 
 | Element | Nombre |
 |------|------|
-| **Rapports de medicaments** | 820 |
+| **Rapports de medicaments** | 814 |
 | **Predictions totales** | 19,482,538 |
 | **Medicaments uniques** | 1,141 |
 | **Indications uniques** | 17,041 |

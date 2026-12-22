@@ -3,6 +3,7 @@ layout: default
 title: Alanine
 parent: Prédiction du modèle uniquement (L5)
 nav_order: 31
+drugbank_id: DB00160
 evidence_level: L5
 indication_count: 1
 last_modified_at: 2026-11-24

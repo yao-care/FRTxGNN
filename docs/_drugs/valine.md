@@ -3,6 +3,7 @@ layout: default
 title: Valine
 parent: Preuves modérées (L3-L4)
 nav_order: 801
+drugbank_id: DB00161
 evidence_level: L4
 indication_count: 10
 last_modified_at: 2026-11-24
