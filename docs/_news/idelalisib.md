@@ -40,6 +40,16 @@ Cette page associe les indications prédites par l’IA pour Idelalisib aux dern
 
 ## Actualités associées (50)
 
+### [Cancer du pancréas : un traitement novateur bloqué en France](https://news.google.com/rss/articles/CBMipgFBVV95cUxNbm0wRDluNjVKQmhGZUNBbHpheXRIV1FKaERpcXZkRDdXYWppZU16bmdBY3JyQVN2ajhiVE5kVGJSY1VZNlpMQndIMGVPTDRaeWRZQW1JSUFJcDRONE1jc05lUExkREJZbERNbEphRXVrVWc5akZwTnY4T0FzUWdjcGgtUGNHVi1YQU8xbnZoVV9IWG5zUDdvT09JaEd0d1lObHZPWjVB?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
+
+Source: [franceinfo](https://news.google.com/rss/articles/CBMipgFBVV95cUxNbm0wRDluNjVKQmhGZUNBbHpheXRIV1FKaERpcXZkRDdXYWppZU16bmdBY3JyQVN2ajhiVE5kVGJSY1VZNlpMQndIMGVPTDRaeWRZQW1JSUFJcDRONE1jc05lUExkREJZbERNbEphRXVrVWc5akZwTnY4T0FzUWdjcGgtUGNHVi1YQU8xbnZoVV9IWG5zUDdvT09JaEd0d1lObHZPWjVB?oc=5)
+
+---
+
 ### [Cancer, douleur : ces médicaments dont les secrets viennent des océans](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVnJFNmpPNmtUWEUyVVgydVBZNE8wSXd4ZDdPUFZSenZvVjN6QksxeFFoakhvbzNlNEE2QzNweHdxZmZzT0k0bGpsNUVWbExINXRYVDgwUTlrWm5EaHNnTnRlN1ctWGxtTk9XRXA2TkJBUEp4STlmRFZuMnAzUnNpRWVVRXlrOXRycnBrS1psTElCeTJtT0EyR3JKZnRhalBKRXdNTTlHY1NBUy1sSmp2dW04Z0RfRHZW?oc=5)
 
 2026-12-23 <span class="news-indication-tag">cancer</span>
@@ -47,6 +57,16 @@ Cette page associe les indications prédites par l’IA pour Idelalisib aux dern
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
 
 Source: [Atlantico](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVnJFNmpPNmtUWEUyVVgydVBZNE8wSXd4ZDdPUFZSenZvVjN6QksxeFFoakhvbzNlNEE2QzNweHdxZmZzT0k0bGpsNUVWbExINXRYVDgwUTlrWm5EaHNnTnRlN1ctWGxtTk9XRXA2TkJBUEp4STlmRFZuMnAzUnNpRWVVRXlrOXRycnBrS1psTElCeTJtT0EyR3JKZnRhalBKRXdNTTlHY1NBUy1sSmp2dW04Z0RfRHZW?oc=5)
+
+---
+
+### [Cancer du sein ou de la prostate : le Zoladex n’est plus remboursé, des malades en colère](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRmkyRnZlWFJ3am0taFJRX3pGdHFyaDExRHhNTDRyRVVDTmpFNHo3ZU5QWDV2UEp1d1ZMa3B4S0ljTFNBdTdncmE5aEswLWlrOEE0YzFLVWVpV084TjdqQlYyVWtPOWMtYXltV0pxd2QxVFdNd2hwYTJwMFdZVEtoMmtwUDBtelF5OWJNclpBaDBfVGZMQVBnbWRIYjNCWEhhNE9wUXdXS19td1E2b3dYRE92dUNVdTlEVFRR?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
+
+Source: [12actu.com](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRmkyRnZlWFJ3am0taFJRX3pGdHFyaDExRHhNTDRyRVVDTmpFNHo3ZU5QWDV2UEp1d1ZMa3B4S0ljTFNBdTdncmE5aEswLWlrOEE0YzFLVWVpV084TjdqQlYyVWtPOWMtYXltV0pxd2QxVFdNd2hwYTJwMFdZVEtoMmtwUDBtelF5OWJNclpBaDBfVGZMQVBnbWRIYjNCWEhhNE9wUXdXS19td1E2b3dYRE92dUNVdTlEVFRR?oc=5)
 
 ---
 
@@ -110,6 +130,16 @@ Source: [20 Minutes](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZEdNSm
 
 ---
 
+### [Un oncologue révèle un symptôme de cancer que la plupart ignorent : "Ce signe après avoir bu de l'alcool doit alerter" - Top Santé](https://news.google.com/rss/articles/CBMiggJBVV95cUxNeExabUMwOW1JLXdSMzZvSzJlZHZxNWx5TzdIOHJNNEpEZFFXbV9md2JzY3F3Q0J5VkZmNll2VGZuWVJkeTZud0JYbHZQeFdFS3Q2MXhES1JWdVQwYm0wcUdyS09wMzZyWC1JSWpGRnNjZFdnUVJweWFYVkRVbXFvQmxHaTZqLTVVQTlnYTRpV0RhYWpQblF5ZXc1T25ybUNXT1JHalo0TnRmVm1qZEpiV0djVk56ZmZBMWVyT2d1bTFDUUt4M0RfZ0g3OWlWeDhQZkFlLTAzMUV1UUlPOGRPZDZ1TjNWbnMyU1dJUFpQMHpCSk56TWl4Ry1XM1lYREktSlE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
+
+Source: [Top Santé](https://news.google.com/rss/articles/CBMiggJBVV95cUxNeExabUMwOW1JLXdSMzZvSzJlZHZxNWx5TzdIOHJNNEpEZFFXbV9md2JzY3F3Q0J5VkZmNll2VGZuWVJkeTZud0JYbHZQeFdFS3Q2MXhES1JWdVQwYm0wcUdyS09wMzZyWC1JSWpGRnNjZFdnUVJweWFYVkRVbXFvQmxHaTZqLTVVQTlnYTRpV0RhYWpQblF5ZXc1T25ybUNXT1JHalo0TnRmVm1qZEpiV0djVk56ZmZBMWVyT2d1bTFDUUt4M0RfZ0g3OWlWeDhQZkFlLTAzMUV1UUlPOGRPZDZ1TjNWbnMyU1dJUFpQMHpCSk56TWl4Ry1XM1lYREktSlE?oc=5)
+
+---
+
 ### ["Mes jours sont comptés" : atteinte d'un cancer du pancréas, elle porte plainte contre Sébastien Lecornu pour accéder à un médicament](https://news.google.com/rss/articles/CBMihwJBVV95cUxPY1pnQ2F6ZmlPSGF0Wk5YbU03MmVoMUtxY2U0QlEzc3Z0N05Gb3lDbWl3bjluWXlTeGFmalR2alVJb1lIajJCZS0zY015MmFmY3E2Q2tOQ2ZxaV9yVTdJbUJxNGowRXFWVFpqRktRX1NkV005TGJZUndwYUR6U2Zybmt6VjlIMHRzUGt5c3BxMkJRcDVCcHRtd2NHWl82TWE2US1XNDctWElvZFFFeER1bzhtUlFQVnlacWhnM3QtYk04WWtjNkg2NW1xZEFrOGZPcXFEUm5YSWFURktFMDF0aEV2V0phR1pKNHFmUFdmZzRfN01RYlBCYWxTTG5iQWVDM2RjNjhqWQ?oc=5)
 
 2026-12-22 <span class="news-indication-tag">cancer</span>
@@ -117,6 +147,16 @@ Source: [20 Minutes](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZEdNSm
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
 
 Source: [ladepeche.fr](https://news.google.com/rss/articles/CBMihwJBVV95cUxPY1pnQ2F6ZmlPSGF0Wk5YbU03MmVoMUtxY2U0QlEzc3Z0N05Gb3lDbWl3bjluWXlTeGFmalR2alVJb1lIajJCZS0zY015MmFmY3E2Q2tOQ2ZxaV9yVTdJbUJxNGowRXFWVFpqRktRX1NkV005TGJZUndwYUR6U2Zybmt6VjlIMHRzUGt5c3BxMkJRcDVCcHRtd2NHWl82TWE2US1XNDctWElvZFFFeER1bzhtUlFQVnlacWhnM3QtYk04WWtjNkg2NW1xZEFrOGZPcXFEUm5YSWFURktFMDF0aEV2V0phR1pKNHFmUFdmZzRfN01RYlBCYWxTTG5iQWVDM2RjNjhqWQ?oc=5)
+
+---
+
+### [Le modèle standard de risque cardiaque sous-estime le danger pour les survivantes du cancer du sein - Ma Clinique](https://news.google.com/rss/articles/CBMivwFBVV95cUxNeHM2eUxKd2dMM3VLMl9lM3cyNWY5ZFVvTWVTZzhuekVCdDdDRHFtRVozLTJyV1VwcnFqbTJ0eUJMOFFfeVVSRHdhbDhJaHBjNEpmdnZCRE5uRUUtbjc2LWwzTW5tTHVsWnRhY3hGU2lETUJiVkRCN0NmbTRaQzBsX0dzRjJjWXNxQmEtWTNXWHI1SC1IQjQxa21SNmVmQ1Q2eWR4RWpmVHZBckZXcnpLUDgxUGVneDZhUG1seHRjaw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
+
+Source: [Ma Clinique](https://news.google.com/rss/articles/CBMivwFBVV95cUxNeHM2eUxKd2dMM3VLMl9lM3cyNWY5ZFVvTWVTZzhuekVCdDdDRHFtRVozLTJyV1VwcnFqbTJ0eUJMOFFfeVVSRHdhbDhJaHBjNEpmdnZCRE5uRUUtbjc2LWwzTW5tTHVsWnRhY3hGU2lETUJiVkRCN0NmbTRaQzBsX0dzRjJjWXNxQmEtWTNXWHI1SC1IQjQxa21SNmVmQ1Q2eWR4RWpmVHZBckZXcnpLUDgxUGVneDZhUG1seHRjaw?oc=5)
 
 ---
 
@@ -497,46 +537,6 @@ Source: [Haute Autorité de Santé](https://news.google.com/rss/articles/CBMi3AF
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
 
 Source: [Haute Autorité de Santé](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQanpjTWM5ejZtRERxTnh5NzNqd1ViMkl3Q3Z1TUNBSEhha1JnTXJETGNCU2ZSRlBrSVJnVndocXNHSXZ1dThNcUZmZk1kMXllMkZoYS12QnNpNGJncGwtem45Q0Fla0VkbXZsM0J2Q1JrMUtPU2h5R2ZTUE5VRWREZy0zcnpVZzI1Q2VZN2djVEpLMVZNVVVza3VSalpFSG5mSG03U2JmbzBYZFlxRTFucWhKbFZDU0U3Ylh2MHdKYnZaRXhEQjBwVGV6clBlX1NoUUs2aEhLa3YteDdn?oc=5)
-
----
-
-### [Cancer de la vessie : ce vaccin personnalisé pourrait aider à prévenir les récidives après une opération](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPa0ZxTHd5Rnd0RFdONW96WFAzSUZkZzl1VXhZSzZGY1RtY3ozczRWaEtkR2NpVGd4ZVlKZVd3TEdyMUFMTkdXSG9ZNFhPX1BoZklmX2Y1TndxbC1jalRxeVBTUy0zSjNQZFhhSDkxdDJkcGhMZ3FHakk3X2NLQ3JTNnV1X0lZaU1aOVZKUFgyVG4tWmlaa29obHR0R0thVTlSN2FYU1gtWnlpbjM0aG54MUJQTFY0SEhKcXM3UkdyQnF3MXRxU09BUC16MVJiWlRPN3ZSaGR5dTd6TFlzcjN0YkVmNWNZZTJvRVZHQw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
-
-Source: [Doctissimo](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPa0ZxTHd5Rnd0RFdONW96WFAzSUZkZzl1VXhZSzZGY1RtY3ozczRWaEtkR2NpVGd4ZVlKZVd3TEdyMUFMTkdXSG9ZNFhPX1BoZklmX2Y1TndxbC1jalRxeVBTUy0zSjNQZFhhSDkxdDJkcGhMZ3FHakk3X2NLQ3JTNnV1X0lZaU1aOVZKUFgyVG4tWmlaa29obHR0R0thVTlSN2FYU1gtWnlpbjM0aG54MUJQTFY0SEhKcXM3UkdyQnF3MXRxU09BUC16MVJiWlRPN3ZSaGR5dTd6TFlzcjN0YkVmNWNZZTJvRVZHQw?oc=5)
-
----
-
-### [« Pour moi, j’allais mourir il y a deux mois » : diagnostiqué d’une tumeur, un joueur de D5 française va affronter le PSG en Coupe de France](https://news.google.com/rss/articles/CBMiywFBVV95cUxQNlNyTGtMZnFyd0U5M2RReVctdGlXQkcxTURaZlo2LWpUYzlnNFVCNV9lUTRTb0tIOXZhbHZGaF9LNXQ5X2lWRUtTSzczU0E2aTFYaW10WTAyY0NrZ1BHRWQyRjFmUk1mVnNzNzdFRzB3dURBWk90T2VwOEc5clU3M2VVdHNHaW5NVzM4UlZLNDBfWUNPRVZMVlo3c2ZIamRFWFk3U1NWT0FoZXBXcldSekp6VU9GbjNnNE5VTmtYdkhpdk5XaERMV3FJNA?oc=5)
-
-2026-12-18 <span class="news-indication-tag">tumeur</span>
-
-<span class="news-basis">Lien: “tumeur” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
-
-Source: [Sudinfo](https://news.google.com/rss/articles/CBMiywFBVV95cUxQNlNyTGtMZnFyd0U5M2RReVctdGlXQkcxTURaZlo2LWpUYzlnNFVCNV9lUTRTb0tIOXZhbHZGaF9LNXQ5X2lWRUtTSzczU0E2aTFYaW10WTAyY0NrZ1BHRWQyRjFmUk1mVnNzNzdFRzB3dURBWk90T2VwOEc5clU3M2VVdHNHaW5NVzM4UlZLNDBfWUNPRVZMVlo3c2ZIamRFWFk3U1NWT0FoZXBXcldSekp6VU9GbjNnNE5VTmtYdkhpdk5XaERMV3FJNA?oc=5)
-
----
-
-### [Cancer du pancréas : Une Varoise lance une pétition pour qu’un médicament prometteur soit autorisé en France](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZHVZWlN1UU9KelRYd1FoZTJRX09UbXEtYW9tT0Y0b2Y3TFpudVVMMWw5TTRQejA4WHhTVF9qZzFCa2xmY1hiMkplMkc4NU8xWE11cnNVNWNLWjctaTZ3VVpqVjc3TnVycUJteE5UVXdsX05PMW14aDFiU255dXQyYVR4ZjBGTjVKMVJqMl9BRGZJX1FOc2pJOVg3TjU3S0ZRcDBLcm5LUVdSaW13Xzh4NDZRX3Zva1RQMVJMODVkMlFyM2pwenBTWDJKUjYweU1CZUNVTzd1V0xYdm1qeU9faVhpSVd6Y3BGdnpvdVJvRHc?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
-
-Source: [Doctissimo](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZHVZWlN1UU9KelRYd1FoZTJRX09UbXEtYW9tT0Y0b2Y3TFpudVVMMWw5TTRQejA4WHhTVF9qZzFCa2xmY1hiMkplMkc4NU8xWE11cnNVNWNLWjctaTZ3VVpqVjc3TnVycUJteE5UVXdsX05PMW14aDFiU255dXQyYVR4ZjBGTjVKMVJqMl9BRGZJX1FOc2pJOVg3TjU3S0ZRcDBLcm5LUVdSaW13Xzh4NDZRX3Zva1RQMVJMODVkMlFyM2pwenBTWDJKUjYweU1CZUNVTzd1V0xYdm1qeU9faVhpSVd6Y3BGdnpvdVJvRHc?oc=5)
-
----
-
-### [Cas clinique – Cancer du sein, immunothérapie et lésions pancréatiques - Journal International de Médecine](https://news.google.com/rss/articles/CBMimgFBVV95cUxNSGM0aWExejVadDdGNHJXYk5Vb2s2dGxUT0hJZWJ1SlRQUzFhT1RKTVhScFNPSVBpdUEtMWdFWlBLTmdnWU9BT3BIU1pDLXdTbzhKUXFIR255dHZDWlRZTlo1YU4zdDU4RDhCdi1HZ3hTUjhuWExjRTJOWlRvVUdsS1VhY1Mzb2R3OWZSZ3BKWlBsMV9xZ21QRHJ3?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;lymphome à cellules du manteau (mantle cell lymphoma)&nbsp;» (L3)</span>
-
-Source: [Journal International de Médecine](https://news.google.com/rss/articles/CBMimgFBVV95cUxNSGM0aWExejVadDdGNHJXYk5Vb2s2dGxUT0hJZWJ1SlRQUzFhT1RKTVhScFNPSVBpdUEtMWdFWlBLTmdnWU9BT3BIU1pDLXdTbzhKUXFIR255dHZDWlRZTlo1YU4zdDU4RDhCdi1HZ3hTUjhuWExjRTJOWlRvVUdsS1VhY1Mzb2R3OWZSZ3BKWlBsMV9xZ21QRHJ3?oc=5)
 
 ---
 

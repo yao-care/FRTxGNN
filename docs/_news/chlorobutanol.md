@@ -43,6 +43,26 @@ Cette page associe les indications prédites par l’IA pour Chlorobutanol aux d
 
 ## Actualités associées (50)
 
+### [Dix jours après la disparition de Luka, 21 ans, les enquêteurs privilégient la piste d’« une urgence, une situation d’impuissance ou un accident - Le Parisien](https://news.google.com/rss/articles/CBMiwAJBVV95cUxNZUxFQkNHTFBVQmZBVTE0V0pWMnNqZmtTd1IxS2ZJaFIzaXI4V04zQTF5dUtoRnZQaC1waDdNcThIR25Ta0Y4eWZqTjRMVmk5YVRXX0p5ZzJ3bU9KTklxQU44SW5nTUwtbnZPaUwxZHJqcnEwd2tUN3BmTzV2Ynd6MjNDMVJaOXpLdkF4bUpNVllGVWhnRkV1YjRhNzJZRzhrTFFmV2lRcWVIOVAyME03ejY1ckpHbk5DeklQUWF6WFptc1hsa2pNVWplUGV2cTV0b2JZM0pWSFNBbzNBOGdkOEFxaVZaUXBDejNZckNBcWtzcExlQm9wX2hwbWdNX09JZWdtMnRFdmlULTVNMkw4d2p6ajUzRXA5S25fMEVPb1M2RUZrVzViaTJZaHNoNjBhZjFFeGZPMlByR29CbFk1QQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">impuissance</span>
+
+<span class="news-basis">Lien: “impuissance” → indication prédite «&nbsp;Dysfonction érectile (erectile dysfunction (disease))&nbsp;» (L5)</span>
+
+Source: [Le Parisien](https://news.google.com/rss/articles/CBMiwAJBVV95cUxNZUxFQkNHTFBVQmZBVTE0V0pWMnNqZmtTd1IxS2ZJaFIzaXI4V04zQTF5dUtoRnZQaC1waDdNcThIR25Ta0Y4eWZqTjRMVmk5YVRXX0p5ZzJ3bU9KTklxQU44SW5nTUwtbnZPaUwxZHJqcnEwd2tUN3BmTzV2Ynd6MjNDMVJaOXpLdkF4bUpNVllGVWhnRkV1YjRhNzJZRzhrTFFmV2lRcWVIOVAyME03ejY1ckpHbk5DeklQUWF6WFptc1hsa2pNVWplUGV2cTV0b2JZM0pWSFNBbzNBOGdkOEFxaVZaUXBDejNZckNBcWtzcExlQm9wX2hwbWdNX09JZWdtMnRFdmlULTVNMkw4d2p6ajUzRXA5S25fMEVPb1M2RUZrVzViaTJZaHNoNjBhZjFFeGZPMlByR29CbFk1QQ?oc=5)
+
+---
+
+### [Disparition de Luka: la police allemande privilégie la piste d'"une urgence, une situation d'impuissance ou éventuellement un accident"](https://news.google.com/rss/articles/CBMioAJBVV95cUxObzNRTldTdklfU2Rrajl5V05OSzZiV2NpYVotQTVZamY5NXBxMkpjV0VQOEtYTENVRjcybWtZSWRTMXNfLWI0cGd5cU5CZk0wSzdOUFdxTWwzZW9mMTlNeXpVeEJEamZoTktQNjVaY0VKZjIwOXNfV2pBX09hM1BjMlVUeUljU0hRNXdJa0VlZGladFEyTU81Rk9aUVBMRUFFLVItNWk2ZGlLRU1KaHdTOF9qUEVydXpMdVRKYksyaXM4ZG1HU1VQWEo0OU5mY2l2Zm9YTll5TVNjakdvX3NleXN0NW9UdlVxUVF3aGw5MWF1MzUwTG1qc0taQVgxTDlrallvQ0xicktndE1fanV6ajdXWU9lbHlBUEJoamNGZGg?oc=5)
+
+2026-12-23 <span class="news-indication-tag">impuissance</span>
+
+<span class="news-basis">Lien: “impuissance” → indication prédite «&nbsp;Dysfonction érectile (erectile dysfunction (disease))&nbsp;» (L5)</span>
+
+Source: [BFM](https://news.google.com/rss/articles/CBMioAJBVV95cUxObzNRTldTdklfU2Rrajl5V05OSzZiV2NpYVotQTVZamY5NXBxMkpjV0VQOEtYTENVRjcybWtZSWRTMXNfLWI0cGd5cU5CZk0wSzdOUFdxTWwzZW9mMTlNeXpVeEJEamZoTktQNjVaY0VKZjIwOXNfV2pBX09hM1BjMlVUeUljU0hRNXdJa0VlZGladFEyTU81Rk9aUVBMRUFFLVItNWk2ZGlLRU1KaHdTOF9qUEVydXpMdVRKYksyaXM4ZG1HU1VQWEo0OU5mY2l2Zm9YTll5TVNjakdvX3NleXN0NW9UdlVxUVF3aGw5MWF1MzUwTG1qc0taQVgxTDlrallvQ0xicktndE1fanV6ajdXWU9lbHlBUEJoamNGZGg?oc=5) · [BFM](https://news.google.com/rss/articles/CBMinwJBVV95cUxPRWlkb1VlX2RjZHFjZ1BRVzhyRzZybF9odVZRVFE0ejdZSmJPT083SE1jQTQ2Wk1ETFE0dGNiVlJoRkdGZ1N3UnpCZmZZcWtURkxqZm5QWVJUYUVaaDg5dDdhdXlpbHpSbDJQcXZXVVpnaURldkM4ckM0ZlVzTWNocEwxclI1Qzh1aFJEX3N5elFIRHkzMjh2UkN1NEg0enZ3WXJhaVJnSFhsT1hMS3JQYldPc2hfblpVeFRESlFSUVBWcTVLaEZZcHVRY3RQazBQNVkwWEZGdjRxUTZ3VldVN2c3TkRvejhJTGIyZkdKS3EzRmNITno2ZjNiYU05WDNJSnRmS1pNTlZILXFyRjZKMzhRMUdiZE4zNmhOWk9qcw?oc=5)
+
+---
+
 ### [TDAH chez l'enfant : des vêtements équipés de capteurs pourraient-ils aider au diagnostic ?](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdW9ibGZMNi1sZjZYQ1VJRlpCckZUemJRN2ozZnVTMXkxYWJ2U3RPbW1PSmlVUGs3aUNrZS1vUTQ4VWpBNTlWRnh3RnFwT25YZFhjMnJqN0tma1M2QWM2NTd3aEV6Q2E5UEs3WE5zbkdKTFd3UWc1Mk9hR0hZWkFlSk96a3RWbFFQS21vaVc3SGdqY2k1OFBCdk4wY0J3SElJZmFUdWJiNFdlT3U5MmExaEo1TkZPUVc4SkVxZkJ3bUVZdWFrSW9ib0lHY05HQ1VkRWZtRnU4TE50aHliLW11SEZobXp4dG5DUzRoMw?oc=5)
 
 2026-12-23 <span class="news-indication-tag">TDAH</span>
@@ -60,6 +80,36 @@ Source: [ici.fr](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdW9ibGZMNi
 <span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
 
 Source: [RTBF](https://news.google.com/rss/articles/CBMisAFBVV95cUxQVU12eXRVTWxGUnRPZXQzNW5XdnRYSF80NTdvVmxYN01wNFBxNjRsb012alN6Z1FXUmVGcUl3Z3hFZlJzQ09XdFZ3Q1hoSFFGTmxFTkJxLTJUenFzeUpFcklYVTZsWVlXZm5VZWRUelFrZjZDXzdKRHRaRW9OUEVDdXp1VE1NRGIwQnZJWlExRjdXTnVwVHI0NU5zVTFNMi16MkZJcnBIMVd5OEdJUEdBaA?oc=5)
+
+---
+
+### [Bérénice Levet : les nouveaux billets en euros, un «aveu d’inexistence et d’impuissance»](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaVhVdjBXVjFiVW1ZbC1aamNNZEpBcFBrRnRzSGJYa3lPVnlMOE5Ib3lEQUFQeERwSkpHS2NKX0lnb1JtNldhaW5nUFlJM1BfMU5PczhCbW5fQzR1Vjd1NGRvS2NmMmp3eTNHTm1wWHhmQTJRYmF3YmFieWJCWnBUWHFPUmVxcDlVR2VUNnZqdUV1MWlseGViNlZ5YjgzeDgydUI0aG13b3R2YzRRWEwzRngtWHc0c3Q5X1ZlVTE1TWs?oc=5)
+
+2026-12-22 <span class="news-indication-tag">impuissance</span>
+
+<span class="news-basis">Lien: “impuissance” → indication prédite «&nbsp;Dysfonction érectile (erectile dysfunction (disease))&nbsp;» (L5)</span>
+
+Source: [lejdd.fr](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaVhVdjBXVjFiVW1ZbC1aamNNZEpBcFBrRnRzSGJYa3lPVnlMOE5Ib3lEQUFQeERwSkpHS2NKX0lnb1JtNldhaW5nUFlJM1BfMU5PczhCbW5fQzR1Vjd1NGRvS2NmMmp3eTNHTm1wWHhmQTJRYmF3YmFieWJCWnBUWHFPUmVxcDlVR2VUNnZqdUV1MWlseGViNlZ5YjgzeDgydUI0aG13b3R2YzRRWEwzRngtWHc0c3Q5X1ZlVTE1TWs?oc=5)
+
+---
+
+### [Rapport Rodwell : les chiffres de l’impuissance](https://news.google.com/rss/articles/CBMimAFBVV95cUxQeTdVQ0thNjRUZ1U4RXlPMWttLWJST3A0elFuYjZKZHNqOTl6VUxhMzhBZVRmemRDSFFMbkZyRWh0Yl9WUUhDNmtKTnRhNDkwNjBhMmZTQ1UxNDFFRmt3QlFpRENURGxycHFKNG9XM2JiMVpNNTROWEhXWkZYUHllWXRSTlF4NUFLN1RadjV3TnVMWEtXcFI3Mw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">impuissance</span>
+
+<span class="news-basis">Lien: “impuissance” → indication prédite «&nbsp;Dysfonction érectile (erectile dysfunction (disease))&nbsp;» (L5)</span>
+
+Source: [Frontières](https://news.google.com/rss/articles/CBMimAFBVV95cUxQeTdVQ0thNjRUZ1U4RXlPMWttLWJST3A0elFuYjZKZHNqOTl6VUxhMzhBZVRmemRDSFFMbkZyRWh0Yl9WUUhDNmtKTnRhNDkwNjBhMmZTQ1UxNDFFRmt3QlFpRENURGxycHFKNG9XM2JiMVpNNTROWEhXWkZYUHllWXRSTlF4NUFLN1RadjV3TnVMWEtXcFI3Mw?oc=5)
+
+---
+
+### [11 votes depuis juillet et toujours aucun accord : comment l’impossible succession à la tête de l’ONU révèle son impuissance](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPRWx2YS13dTg0RGh0OUVxdzlQLVoxOV9KLWRsbXdLSm85VjgxbnhUX2d6aW5xWVhWRmJaMVE0aW14UmI2Mi1zQS1jYkgzS1paYWZZcGFkSmR0eE1lSWE3QmZFNVE5MmJNMVJ0amh1RmVXVUMzdjI1blJfMVBKZVBjSkpBa0hOZTZMQU1tZ3MtZnVveGF3NWdhM2hYX2RJY3ktbDV5N0VxTFB6THg4RU1ZTHdpSXJ4eEFQWm1XVnVEeHY1NkNISlRZSlUtN0xpZTNid29hbm5uT25EeGV6V2d4WTdSUlVpQzFLUVFyLVBDOGU?oc=5)
+
+2026-12-22 <span class="news-indication-tag">impuissance</span>
+
+<span class="news-basis">Lien: “impuissance” → indication prédite «&nbsp;Dysfonction érectile (erectile dysfunction (disease))&nbsp;» (L5)</span>
+
+Source: [Challenges](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPRWx2YS13dTg0RGh0OUVxdzlQLVoxOV9KLWRsbXdLSm85VjgxbnhUX2d6aW5xWVhWRmJaMVE0aW14UmI2Mi1zQS1jYkgzS1paYWZZcGFkSmR0eE1lSWE3QmZFNVE5MmJNMVJ0amh1RmVXVUMzdjI1blJfMVBKZVBjSkpBa0hOZTZMQU1tZ3MtZnVveGF3NWdhM2hYX2RJY3ktbDV5N0VxTFB6THg4RU1ZTHdpSXJ4eEFQWm1XVnVEeHY1NkNISlRZSlUtN0xpZTNid29hbm5uT25EeGV6V2d4WTdSUlVpQzFLUVFyLVBDOGU?oc=5)
 
 ---
 
@@ -110,16 +160,6 @@ Source: [Cyberattaque.org](https://news.google.com/rss/articles/CBMitgFBVV95cUxQ
 <span class="news-basis">Lien: “impuissance” → indication prédite «&nbsp;Dysfonction érectile (erectile dysfunction (disease))&nbsp;» (L5)</span>
 
 Source: [mediacongo.net](https://news.google.com/rss/articles/CBMijwJBVV95cUxPT2Q3R1lzM0lwaV95VTlYTk9SU2JVZGZzS2ZHQnNtQjZlV2NGZTdtbWxZZEZZNVpJQTVYZEhkaEk3UGNDWGFadm9Sc3dGVnV4T2JvV2F3RV93MXdUd2p1TTQzclRWMl9JTXd5dzl0RGFickttMkJiOWFsYmFZTFpaUmllb1B6bk1TM29mUUlGdmpkT3RERi1Vdk94RWd4MVdCSFVNX096R0k4eGxRU2xPTElKRU1LYUhEeUZhWWotN0ZTX2phRmtBb3JzdVloeDZuN2hCQi14NVV1eVJZamQ0WUx2OTZ3VjVtLXFDZ1pudGhHOUNFcm04alRCMjZFX3dTTFp2WTc2bndCODRJU21R?oc=5)
-
----
-
-### [Rapport Rodwell : les chiffres de l’impuissance](https://news.google.com/rss/articles/CBMimAFBVV95cUxQeTdVQ0thNjRUZ1U4RXlPMWttLWJST3A0elFuYjZKZHNqOTl6VUxhMzhBZVRmemRDSFFMbkZyRWh0Yl9WUUhDNmtKTnRhNDkwNjBhMmZTQ1UxNDFFRmt3QlFpRENURGxycHFKNG9XM2JiMVpNNTROWEhXWkZYUHllWXRSTlF4NUFLN1RadjV3TnVMWEtXcFI3Mw?oc=5)
-
-2026-12-19 <span class="news-indication-tag">impuissance</span>
-
-<span class="news-basis">Lien: “impuissance” → indication prédite «&nbsp;Dysfonction érectile (erectile dysfunction (disease))&nbsp;» (L5)</span>
-
-Source: [Frontières](https://news.google.com/rss/articles/CBMimAFBVV95cUxQeTdVQ0thNjRUZ1U4RXlPMWttLWJST3A0elFuYjZKZHNqOTl6VUxhMzhBZVRmemRDSFFMbkZyRWh0Yl9WUUhDNmtKTnRhNDkwNjBhMmZTQ1UxNDFFRmt3QlFpRENURGxycHFKNG9XM2JiMVpNNTROWEhXWkZYUHllWXRSTlF4NUFLN1RadjV3TnVMWEtXcFI3Mw?oc=5)
 
 ---
 
@@ -500,46 +540,6 @@ Source: [Santé Magazine](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPd
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [Daily Beirut](https://news.google.com/rss/articles/CBMinAFBVV95cUxQLVNmSk9hencydXRNd1BLQnNGQjRtTTl3RGVKMUlLa3l5Q2JkZ19rVi1ZejA1VHd3aHZiYVI1UEtuQU1nUUZsdHBfY0Ixck1NMDBtMUJ2U05uSlphV0xkQktwSXFnYmxZM2ZRNmtLakVSUVZNUXhQYURFb0ZKZzl3QXI4aDNhaFNSTUUzSHpjbnhwcnNScEt6Y19IOVI?oc=5)
-
----
-
-### [Impuissance sexuelle, quand l'érection devient problématique](https://news.google.com/rss/articles/CBMijgFBVV95cUxOaUxYVlpLN0dRN1NEbnNVclV2alZHMExBWDJ3MlU3dy1YZFVGTE9ubkFJV1dTSWowbnByU1pCTGw5QUR1SHdrRnlKaU9BYWdpWG1hQ0JROXBkUk5hblYyN1ZNZXlCTmpnNllJd3ZrOVN0U0FFcWozTTlZa1hZR3VxeFFadW54Q0dMNk5lMVRR?oc=5)
-
-2026-12-08 <span class="news-indication-tag">impuissance</span>
-
-<span class="news-basis">Lien: “impuissance” → indication prédite «&nbsp;Dysfonction érectile (erectile dysfunction (disease))&nbsp;» (L5)</span>
-
-Source: [DW.com](https://news.google.com/rss/articles/CBMijgFBVV95cUxOaUxYVlpLN0dRN1NEbnNVclV2alZHMExBWDJ3MlU3dy1YZFVGTE9ubkFJV1dTSWowbnByU1pCTGw5QUR1SHdrRnlKaU9BYWdpWG1hQ0JROXBkUk5hblYyN1ZNZXlCTmpnNllJd3ZrOVN0U0FFcWozTTlZa1hZR3VxeFFadW54Q0dMNk5lMVRR?oc=5)
-
----
-
-### [Médicaments contre le TDAH | La consommation se stabilise chez les jeunes au Québec - La Presse](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYVV3RkUzQndVOHhLZDFCcE1sV0VzRl96b014SzV4WncteW1XWW0tX0tTc3NBbEpJLWFNNEFISF9lYVI2akNpd0RNdjlKZmZESTBJcEdnMXpIZkxrNWFjSlphMGdnZVl1akE4Z18yal9La245bFZkV216M1I1WHE2Nnp5aGtUcjlOUlptTURtUjdLN095QkVjZUJtNzdlOGdNdGRtV29wZ0tLWUpkT3NFS0MtNXl0M2JLcUtQTFJOUkRRa3BTSGcyZ1BoX3BJdDlpVzhn?oc=5)
-
-2026-12-08 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
-
-Source: [La Presse](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYVV3RkUzQndVOHhLZDFCcE1sV0VzRl96b014SzV4WncteW1XWW0tX0tTc3NBbEpJLWFNNEFISF9lYVI2akNpd0RNdjlKZmZESTBJcEdnMXpIZkxrNWFjSlphMGdnZVl1akE4Z18yal9La245bFZkV216M1I1WHE2Nnp5aGtUcjlOUlptTURtUjdLN095QkVjZUJtNzdlOGdNdGRtV29wZ0tLWUpkT3NFS0MtNXl0M2JLcUtQTFJOUkRRa3BTSGcyZ1BoX3BJdDlpVzhn?oc=5)
-
----
-
-### [Migraine : un traitement expérimental donne des résultats prometteurs, un nouvel espoir pour 12 millions de Français ?](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPa0ppTHBSaWVZLWNUVWtZaS1MalhhS2JYbDI0bW5CT2RfOXZOSGN6bjZ0M21LOGJlc1FLQ090OU92dW9xNzVPSmRqUzY3czRUdVhPNzBiX2UtME5oQnRGUjVpOWVKSVA1UjNLX2JPQk0zLVlsMXJZTV9GVmRFN1VieHp5cEpFVVJlUmx1UU1iaXN5SmV5QTBmWUREZHlhdUV0eDRSRVl1bjFIbTBpTlE3aE9ENnJ3Skt5RjFUVTMzcUZQT2NDalBVWTlJYU5NQTBhNVBRZWh6WHNxbUlGa2E4NjZ0OGJsZw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Actu.fr](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPa0ppTHBSaWVZLWNUVWtZaS1MalhhS2JYbDI0bW5CT2RfOXZOSGN6bjZ0M21LOGJlc1FLQ090OU92dW9xNzVPSmRqUzY3czRUdVhPNzBiX2UtME5oQnRGUjVpOWVKSVA1UjNLX2JPQk0zLVlsMXJZTV9GVmRFN1VieHp5cEpFVVJlUmx1UU1iaXN5SmV5QTBmWUREZHlhdUV0eDRSRVl1bjFIbTBpTlE3aE9ENnJ3Skt5RjFUVTMzcUZQT2NDalBVWTlJYU5NQTBhNVBRZWh6WHNxbUlGa2E4NjZ0OGJsZw?oc=5)
-
----
-
-### [Ipsen : Le traitement d'Ipsen a eu des résultats prometteurs sur les migraines chroniques mais moins sur les formes épisodiques, le laboratoire pharmaceutique recule en Bourse - BFM Bourse](https://news.google.com/rss/articles/CBMi3wJBVV95cUxOOHpOYWJqNUQxLTRmQWFXMU5lR01CWnFWQVk1a3VHSko4VXJKRzAyWXZHZWxVbm8yVVN1UTRRZGRUQW9sWjZuS3ZOMW1YWTJ5WTJkU1dHVjRYXzA2WWN4OTIyWmZiVWR2OHFleHl6NlN3d01Rc3VEOEhJWHplZ0tFcDA3ZERjNGdJWXplaXVuV2o0NHNRN3RIT0FDdHJxcUw3LXN0aWZvQjlNNTVkSVpvcy1LcVRXWmN0ZmpRek01cGM5cW9OdFRqS0czd2E0aTNsMktDcWtIbmM3NWVMdWVLMkhxVEZVRnVKTloxOFc3MUFPZVpyOV9uWmR3bWNGLUdoYTJnUE9GVlFDVUo5Z0tIbFhjLWg4aU5rcml3U3dVMXgyck9MX0NSbU9HR0Y4VWxrdWNYV1g4c0REY2t4SlJRcmhiUTBaclRLWEJlNjdPYmoyQUxibWEtR0ZtSGxlMzg?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraines</span>
-
-<span class="news-basis">Lien: “migraines” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [BFM Bourse](https://news.google.com/rss/articles/CBMi3wJBVV95cUxOOHpOYWJqNUQxLTRmQWFXMU5lR01CWnFWQVk1a3VHSko4VXJKRzAyWXZHZWxVbm8yVVN1UTRRZGRUQW9sWjZuS3ZOMW1YWTJ5WTJkU1dHVjRYXzA2WWN4OTIyWmZiVWR2OHFleHl6NlN3d01Rc3VEOEhJWHplZ0tFcDA3ZERjNGdJWXplaXVuV2o0NHNRN3RIT0FDdHJxcUw3LXN0aWZvQjlNNTVkSVpvcy1LcVRXWmN0ZmpRek01cGM5cW9OdFRqS0czd2E0aTNsMktDcWtIbmM3NWVMdWVLMkhxVEZVRnVKTloxOFc3MUFPZVpyOV9uWmR3bWNGLUdoYTJnUE9GVlFDVUo5Z0tIbFhjLWg4aU5rcml3U3dVMXgyck9MX0NSbU9HR0Y4VWxrdWNYV1g4c0REY2t4SlJRcmhiUTBaclRLWEJlNjdPYmoyQUxibWEtR0ZtSGxlMzg?oc=5)
 
 ---
 

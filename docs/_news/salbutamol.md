@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Salbutamol ?">
-<strong>Salbutamol</strong> compte actuellement <strong>24 articles d’actualité</strong> et 8 indications prédites.
+<strong>Salbutamol</strong> compte actuellement <strong>25 articles d’actualité</strong> et 8 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Cette page associe les indications prédites par l’IA pour Salbutamol aux dern
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (24)
+## Actualités associées (25)
+
+### [Hyperkaliémie aux urgences : insuline-glucose et salbutamol](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNZ3pReFo0LTVjbVNsVFFHcmpPYlZsNThIUS1vemRtOU9vd0FDalVsWUpaYWtQdldsblJEcnd1LTZVeWVoMVhiQWQ0UXBYT05lOFJrdU9RMlVyREw2X0I1MjR5UDNISXhkcWgzQzI0MkJfblFPdUs3Vlg5UGgwWGhWOFVaeGtxNnUwdVpHZ01UNnNoekpFQ1hMbHVkcXh5bTl4WHJuOWJWM3VwdXVQX3c4QTlRd09mTEt4V0hySVlvZDh3aTY1cl9pcVEwaVNsMDdna3J1S0RuMHFoNkNrY3dxaDFOY3JGdHZmaHpmMnZLQ0VWWmw4SzlCREp5VQ?oc=5)
+
+2026-12-23 <span class="news-drug-tag">Salbutamol</span>
+
+<span class="news-basis">Lien: “salbutamol” → l'article mentionne ce médicament</span>
+
+Source: [Caducée.net](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNZ3pReFo0LTVjbVNsVFFHcmpPYlZsNThIUS1vemRtOU9vd0FDalVsWUpaYWtQdldsblJEcnd1LTZVeWVoMVhiQWQ0UXBYT05lOFJrdU9RMlVyREw2X0I1MjR5UDNISXhkcWgzQzI0MkJfblFPdUs3Vlg5UGgwWGhWOFVaeGtxNnUwdVpHZ01UNnNoekpFQ1hMbHVkcXh5bTl4WHJuOWJWM3VwdXVQX3c4QTlRd09mTEt4V0hySVlvZDh3aTY1cl9pcVEwaVNsMDdna3J1S0RuMHFoNkNrY3dxaDFOY3JGdHZmaHpmMnZLQ0VWWmw4SzlCREp5VQ?oc=5)
+
+---
 
 ### [Jamie a des tentacules, Un sacré rhume S04 mercredi 23 décembre 2026 sur Canal J : résumé et diffusions - Programme TV Ouest](https://news.google.com/rss/articles/CBMitgFBVV95cUxQVzU2Mi01UUptaWpQLWEtTV9Qb05kNk5hOWZmcUNfdUVmQzhYSXJkb1BvckR3SVFnV2RWYndGenVqZVk3SU85dVdyVzNyelJKTWRwRjdNWDBUOXVRcHdnSE1YNnlQZV90NDZRNUszLVB2YzlYbnBGU09lMDFmZFFBcy1DRW5UY1hMTkx2WVdOU2E0bzYyUzluZmtacHVQVno3Z25KbjA1TFBpcGgxN3AzbDhKNjBtQQ?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur insuffisance surrénalienne (adrenocortical insufficiency)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur insuffisance surrénalienne (adrenocortical insufficiency). 2 articles, 1 médicaments associés."
+description: "Actualités santé sur insuffisance surrénalienne (adrenocortical insufficiency). 3 articles, 1 médicaments associés."
 permalink: /news/adrenocortical-insufficiency/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-23
 ---
 
 # Actualités sur insuffisance surrénalienne (adrenocortical insufficiency)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent insuffisance surrénalienne (adrenocortical insufficiency) ?">
-<strong>insuffisance surrénalienne (adrenocortical insufficiency)</strong> compte actuellement <strong>2 articles d’actualité</strong> et 1 médicaments associés.
+<strong>insuffisance surrénalienne (adrenocortical insufficiency)</strong> compte actuellement <strong>3 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;insuffisance 
 </ul>
 </div>
 
-## Actualités associées (2)
+## Actualités associées (3)
+
+### [Insuffisance surrénalienne due à un abus d'analgésiques.](https://news.google.com/rss/articles/CBMif0FVX3lxTE5zeVRUUExraG5nczBiMTVLUjZZNDgzcExzaVBtWVVHR2dvLVBSTVJxTE1adTNzTDJQS1dZQ2ZiLVQ5dG9EUkxpMHBXaTFvV1F1UmJzOUhNN2tqb01hLWpUSld0eVpmejlkQ3JNZmpzMkFVcEpOUS01NmdvZG1RZUE?oc=5)
+
+2026-12-20
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE5zeVRUUExraG5nczBiMTVLUjZZNDgzcExzaVBtWVVHR2dvLVBSTVJxTE1adTNzTDJQS1dZQ2ZiLVQ5dG9EUkxpMHBXaTFvV1F1UmJzOUhNN2tqb01hLWpUSld0eVpmejlkQ3JNZmpzMkFVcEpOUS01NmdvZG1RZUE?oc=5)
+
+---
 
 ### [Les patients atteints de goutte développent des déformations articulaires et une insuffisance surrénalienne en raison de l'utilisation de médicaments non réglementés.](https://news.google.com/rss/articles/CBMikwFBVV95cUxQWE5RUnlWYXZVYU5ZdzFtUDJFMXV5ZWNVb0tQd19vcHVLOExRVTN0OENqTnBtdzB3eUJkdC1icFJaV1RlUnRVV1NkSnJ1cU9SdTNkZTY3ZDd1RTk0UlhrSGZwY2JxVXVfaFdEZEdwQUpDaWJhNVhEd3cydEJHd29zYXFGUW14WDFPUExZUU9QM1pyV2c?oc=5)
 

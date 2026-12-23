@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Actualités sur Syndrome des jambes sans repos (restless legs syndrome)"
+title: "Actualités sur impatiences (restless legs syndrome)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur Syndrome des jambes sans repos (restless legs syndrome). 4 articles, 7 médicaments associés."
+description: "Actualités santé sur impatiences (restless legs syndrome). 5 articles, 7 médicaments associés."
 permalink: /news/restless-legs-syndrome/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-23
 ---
 
-# Actualités sur Syndrome des jambes sans repos (restless legs syndrome)
+# Actualités sur impatiences (restless legs syndrome)
 
 [← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Quelles actualités concernent Syndrome des jambes sans repos (restless legs syndrome) ?">
-<strong>Syndrome des jambes sans repos (restless legs syndrome)</strong> compte actuellement <strong>4 articles d’actualité</strong> et 7 médicaments associés.
+<p class="key-answer" data-question="Quelles actualités concernent impatiences (restless legs syndrome) ?">
+<strong>impatiences (restless legs syndrome)</strong> compte actuellement <strong>5 articles d’actualité</strong> et 7 médicaments associés.
 </p>
 
 <div class="key-takeaway">
-Cette page rassemble les dernières actualités santé sur «&nbsp;Syndrome des jambes sans repos&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
+Cette page rassemble les dernières actualités santé sur «&nbsp;impatiences&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
 </div>
 
 <div class="related-drugs-card">
@@ -36,7 +36,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;Syndrome des 
 </ul>
 </div>
 
-## Actualités associées (4)
+## Actualités associées (5)
+
+### [Emmanuel Macron au Liban : des "impatiences" mais pas de "regret"…. Ce qu’il faut retenir de ce déplacement hautement symbolique du Président - Midi Libre](https://news.google.com/rss/articles/CBMijgJBVV95cUxNMjc5dkQxeHJJUV9MUDI2MGRERnNZNmhKOEdqNzh6U0NsazRLMW9EbHdfTXp0YnZPVkJILVM0X1BUNjJ6S1dCU29oNnVsTl9mRVYwUEJqbFFTLTFpMmtYVFR3THYwYV9MZ3pxdmZBT1hEVW9LX0JTY19zYVp5ZVlGVEUxR0ZwR1ozOUwzSzZpWnYyejRNcVVtUlpta2FpOWh6SkE3TFBUVGVDSVBMSkVvbGpJZnAzNHpFTlE3LWhkTGlLZ3pURVJIMjVTNkMtZ2RsdHRRUGlMeWFzX2Y2WV9OYUQ2UW1uS2Vad3FRQ3hNdURmcnRkLVlEUHMycVRSdTBIYWFPd285a0dBSzZSUXc?oc=5)
+
+2026-12-22
+
+Source: [Midi Libre](https://news.google.com/rss/articles/CBMijgJBVV95cUxNMjc5dkQxeHJJUV9MUDI2MGRERnNZNmhKOEdqNzh6U0NsazRLMW9EbHdfTXp0YnZPVkJILVM0X1BUNjJ6S1dCU29oNnVsTl9mRVYwUEJqbFFTLTFpMmtYVFR3THYwYV9MZ3pxdmZBT1hEVW9LX0JTY19zYVp5ZVlGVEUxR0ZwR1ozOUwzSzZpWnYyejRNcVVtUlpta2FpOWh6SkE3TFBUVGVDSVBMSkVvbGpJZnAzNHpFTlE3LWhkTGlLZ3pURVJIMjVTNkMtZ2RsdHRRUGlMeWFzX2Y2WV9OYUQ2UW1uS2Vad3FRQ3hNdURmcnRkLVlEUHMycVRSdTBIYWFPd285a0dBSzZSUXc?oc=5)
+
+---
 
 ### ["Ma vie est un calvaire" : atteint du syndrome des jambes sans repos depuis des années, Laurent Tirrier prépare un livre pour témoigner - Midi Libre](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQR3RzWnVSV0NqUnZrQzU4X1FvXzZXbVhwMk5manBXRHlBNW5hcDRqY1hpYlUxOVJKbzdTUEx3YkYwbDhzOC1xRklRTENGTHN6MXktWldETm9wd2F1X0MxOFhwdjhwVWxNaXB6VG80bUY3T3BRa0Iyb0dINEdYYjk3N21vY3VtaC12R1VDQzhvZjY3d3BLeC1qYzZLRXQ5V0JycUx1NGpvRkNGWmdZa2ZPU2Z0WDd1NVozMS12b2hrby1MV256REVteXNqNm1YLWNQV0RILXlBQkdGYlJUczc2SWxCNGIxVTdNb29YZGtRQmRCakRmTmpDQjhvY2FJNFQ0eEtSS0NnVElZVUU?oc=5)
 
