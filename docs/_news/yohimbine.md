@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Yohimbine. 9 indications prédites."
 permalink: /news/yohimbine/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-23
 ---
 
 # Actualités sur Yohimbine
@@ -160,6 +160,16 @@ Source: [FrenchBreaches](https://news.google.com/rss/articles/CBMiowFBVV95cUxQMz
 <span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L4)</span>
 
 Source: [FrenchBreaches](https://news.google.com/rss/articles/CBMinAFBVV95cUxNNnl5bDVvclN6a01SNGJFSmZaMXRkRURfMk9JLTZqOEprZjM0OUN6cXBIZzZjYjJEa0Rkd2RxZ3NQdUM2OUkzRExFQWxJZTlZekdrU2FrUEtpUXhCWFNhbWRPUFMzLWVSRm4yb3hhbkx4cUFYb3lyaVJoQnRqZjA2SUhlZ3pYN2JWOGtoZ3dCMEltZkZnckdIb2tNZlQ?oc=5)
+
+---
+
+### [Traité pour une migraine pendant 18 mois, ce pilote avait un problème bien plus simple : voici la véritable cause - Yahoo Life France](https://news.google.com/rss/articles/CBMihAFBVV95cUxObXN1UEFlUWd0RDRjZ1RBalBjMEZPZnJkQ3I5dlB3dHlIcWo3LVVnX1FQNlAydUJ1VXZsQXdVSEZwb2taS2hpODloNGY4ekszVmhqeTI4TmM4RHcwcU8wZWlxLWUzaWswUDE5Z2s3NnNSaEZhVGxkeWtJVEFVN3lBTlJkMWo?oc=5)
+
+2026-12-18 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [Yahoo Life France](https://news.google.com/rss/articles/CBMihAFBVV95cUxObXN1UEFlUWd0RDRjZ1RBalBjMEZPZnJkQ3I5dlB3dHlIcWo3LVVnX1FQNlAydUJ1VXZsQXdVSEZwb2taS2hpODloNGY4ekszVmhqeTI4TmM4RHcwcU8wZWlxLWUzaWswUDE5Z2s3NnNSaEZhVGxkeWtJVEFVN3lBTlJkMWo?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [La Presse](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYVV3RkU
 <span class="news-basis">Lien: “maux de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L5)</span>
 
 Source: [mobidevices.com](https://news.google.com/rss/articles/CBMibkFVX3lxTE5mcFczdmZ3T2diUEVHZ2xaM0xMVVh3U3pnOHotMW9TR000elhVWWF4MFg5ZlFmaDNfbExvNXp4SldZaC1BRjkxN3B3ZjZCSk01OEdQZmU2R19jNGVRdTY5LUNtaVNWRElwaW5TNk5n?oc=5)
-
----
-
-### [Migraine : un traitement expérimental donne des résultats prometteurs, un nouvel espoir pour 12 millions de Français ?](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPa0ppTHBSaWVZLWNUVWtZaS1MalhhS2JYbDI0bW5CT2RfOXZOSGN6bjZ0M21LOGJlc1FLQ090OU92dW9xNzVPSmRqUzY3czRUdVhPNzBiX2UtME5oQnRGUjVpOWVKSVA1UjNLX2JPQk0zLVlsMXJZTV9GVmRFN1VieHp5cEpFVVJlUmx1UU1iaXN5SmV5QTBmWUREZHlhdUV0eDRSRVl1bjFIbTBpTlE3aE9ENnJ3Skt5RjFUVTMzcUZQT2NDalBVWTlJYU5NQTBhNVBRZWh6WHNxbUlGa2E4NjZ0OGJsZw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Actu.fr](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPa0ppTHBSaWVZLWNUVWtZaS1MalhhS2JYbDI0bW5CT2RfOXZOSGN6bjZ0M21LOGJlc1FLQ090OU92dW9xNzVPSmRqUzY3czRUdVhPNzBiX2UtME5oQnRGUjVpOWVKSVA1UjNLX2JPQk0zLVlsMXJZTV9GVmRFN1VieHp5cEpFVVJlUmx1UU1iaXN5SmV5QTBmWUREZHlhdUV0eDRSRVl1bjFIbTBpTlE3aE9ENnJ3Skt5RjFUVTMzcUZQT2NDalBVWTlJYU5NQTBhNVBRZWh6WHNxbUlGa2E4NjZ0OGJsZw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Chlorobutanol. 9 indications prédites."
 permalink: /news/chlorobutanol/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Actualités sur Chlorobutanol
@@ -130,6 +130,16 @@ Source: [FrenchBreaches](https://news.google.com/rss/articles/CBMiowFBVV95cUxQMz
 <span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
 
 Source: [FrenchBreaches](https://news.google.com/rss/articles/CBMinAFBVV95cUxNNnl5bDVvclN6a01SNGJFSmZaMXRkRURfMk9JLTZqOEprZjM0OUN6cXBIZzZjYjJEa0Rkd2RxZ3NQdUM2OUkzRExFQWxJZTlZekdrU2FrUEtpUXhCWFNhbWRPUFMzLWVSRm4yb3hhbkx4cUFYb3lyaVJoQnRqZjA2SUhlZ3pYN2JWOGtoZ3dCMEltZkZnckdIb2tNZlQ?oc=5)
+
+---
+
+### [Traité pour une migraine pendant 18 mois, ce pilote avait un problème bien plus simple : voici la véritable cause - Yahoo Life France](https://news.google.com/rss/articles/CBMihAFBVV95cUxObXN1UEFlUWd0RDRjZ1RBalBjMEZPZnJkQ3I5dlB3dHlIcWo3LVVnX1FQNlAydUJ1VXZsQXdVSEZwb2taS2hpODloNGY4ekszVmhqeTI4TmM4RHcwcU8wZWlxLWUzaWswUDE5Z2s3NnNSaEZhVGxkeWtJVEFVN3lBTlJkMWo?oc=5)
+
+2026-12-18 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [Yahoo Life France](https://news.google.com/rss/articles/CBMihAFBVV95cUxObXN1UEFlUWd0RDRjZ1RBalBjMEZPZnJkQ3I5dlB3dHlIcWo3LVVnX1FQNlAydUJ1VXZsQXdVSEZwb2taS2hpODloNGY4ekszVmhqeTI4TmM4RHcwcU8wZWlxLWUzaWswUDE5Z2s3NnNSaEZhVGxkeWtJVEFVN3lBTlJkMWo?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [Frandroid](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbVhmbFd
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [Zonebourse Suisse](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQTmU5NlVRakFxZW03UXJEaF9qa0pGUVcyUWwxaVYzZXNCSWJGTWIzaXh1QnU0Xy1uWGxkeGwtM0V6QjdhX2NjZzc2OXZYMlVSWnFqemQ3TDJzdWlMQU45WTNHV25oRGhEWHRjbmxfXzU4YmNIWkNURGJwT1NueTJQUWs5ZXluQW85V1J4bE8xY0I0ZGptSTY5MXdzQWNQTW5Jd2ZaRVp0djVpR0t0VEpXSjlwWlU3YlJCYXVlZVE5Rzh4TXFkai1JdVJVY1JLT1h1ZldHN2tKTG1qeXVpek10aHJXdVZGZi1zN0VMT0U5WE9EUQ?oc=5)
-
----
-
-### [Migraine : une nouvelle toxine botulique aux portes de l'autorisation de mise sur le marché](https://news.google.com/rss/articles/CBMixwFBVV95cUxQNFZIMVVRTnctZVljcDRWelUtaWRVREUzblJwcmlFYzhFanNmTF9PSmJjUWp5SlAtM3FFRl9hR0h5OG9TS0xyN0Q4YWFldzZTd0FMR3RLbVk0Tk1yYXNaZVVzbDZCTEZ5ekFCc1RlajNnR1VYU2ZpMS1vdWtaa3ByLUtrdWo3TkJnd2F5OHI2c1dyb3h0dE04NVRVdnRTNTV5WG5nU1lIRWsyVEJKT3ZrZDcwUl8zdUpXTi1Pek1ieGRKV0ZpTC1B?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Whatsupdoc](https://news.google.com/rss/articles/CBMixwFBVV95cUxQNFZIMVVRTnctZVljcDRWelUtaWRVREUzblJwcmlFYzhFanNmTF9PSmJjUWp5SlAtM3FFRl9hR0h5OG9TS0xyN0Q4YWFldzZTd0FMR3RLbVk0Tk1yYXNaZVVzbDZCTEZ5ekFCc1RlajNnR1VYU2ZpMS1vdWtaa3ByLUtrdWo3TkJnd2F5OHI2c1dyb3h0dE04NVRVdnRTNTV5WG5nU1lIRWsyVEJKT3ZrZDcwUl8zdUpXTi1Pek1ieGRKV0ZpTC1B?oc=5)
 
 ---
 

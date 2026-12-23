@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Sevoflurane. 10 indications prédites."
 permalink: /news/sevoflurane/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-23
 ---
 
 # Actualités sur Sevoflurane
@@ -30,7 +30,7 @@ Cette page associe les indications prédites par l’IA pour Sevoflurane aux der
 <li>Angor de Prinzmetal (Prinzmetal angina)</li>
 <li>Syndrome de Gilles de la Tourette (Tourette syndrome)</li>
 <li class="indication-matched">fibromyalgia<span class="indication-tag">📰 fibromyalgie</span></li>
-<li class="indication-matched">tendinitis<span class="indication-tag">📰 tendinite</span></li>
+<li>tendinitis</li>
 <li>myositis fibrosa</li>
 <li>idiopathic granulomatous myositis</li>
 <li>Syndrome néphrogénique d'antidiurèse inappropriée (nephrogenic syndrome of inappropriate antidiuresis)</li>
@@ -43,6 +43,16 @@ Cette page associe les indications prédites par l’IA pour Sevoflurane aux der
 </div>
 
 ## Actualités associées (50)
+
+### [Traité pour une migraine pendant 18 mois, ce pilote avait un problème bien plus simple : voici la véritable cause - Yahoo Life France](https://news.google.com/rss/articles/CBMihAFBVV95cUxObXN1UEFlUWd0RDRjZ1RBalBjMEZPZnJkQ3I5dlB3dHlIcWo3LVVnX1FQNlAydUJ1VXZsQXdVSEZwb2taS2hpODloNGY4ekszVmhqeTI4TmM4RHcwcU8wZWlxLWUzaWswUDE5Z2s3NnNSaEZhVGxkeWtJVEFVN3lBTlJkMWo?oc=5)
+
+2026-12-18 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [Yahoo Life France](https://news.google.com/rss/articles/CBMihAFBVV95cUxObXN1UEFlUWd0RDRjZ1RBalBjMEZPZnJkQ3I5dlB3dHlIcWo3LVVnX1FQNlAydUJ1VXZsQXdVSEZwb2taS2hpODloNGY4ekszVmhqeTI4TmM4RHcwcU8wZWlxLWUzaWswUDE5Z2s3NnNSaEZhVGxkeWtJVEFVN3lBTlJkMWo?oc=5)
+
+---
 
 ### [Traité pour une migraine pendant 18 mois, ce pilote avait un problème bien plus simple : voici la véritable cause - Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOG9RdHV0WV9FX1c4VGcySnVHaV9VZVFJVURiUVQ2ZE9mVDEydm9JSXppUWdhTi1Fbm5ZR3prWHVsR01kWGlBNTkwVkp3LXd6UUpubjV6NjFQQUdJZUs2cTQ2SXQxLXo5d09BcXBMQm4xN1l2MzdxX0xJY2RJUGtlVFlJTTFyMHRnT0k1eVcxTF9pd25sV2tXdzBxWFRUb19IWUZ1UVFMb0VfT3BOWHlJNUFhcGlZNTV0SlFYTy1mTVY3UkNsNHhfV18taUM5YmtCSEFYZzlBbkVCMlQ4Wmd5TmZlMU5uMkNqRHZPS2JRbWxmb1ZoUkJSRzNn?oc=5)
 
@@ -531,16 +541,6 @@ Source: [Demócrata](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNZzdGSE
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [TradingView](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNTk5tVUZ0ek16eERfTjNIZUFiNF84ZjhXc3RfOWtWNUp2alp4SV9JZEg0cWtDcG5mNnBGYkwzT3ZUNTJmS0NuLUFPSThRd2d2UmRKSWI4RUstc2NheGphYnZtTkI4WU0zR1dCM00zcmtVWk5aM1Q2MXFCeUh6OVJYbDJQd2tyQk9UbGFfTGtSTkhraUw3N2ttX01RMFUtdklFNzFTVUtjYzdMNmpIUUJGMGdrdXBfTTZCaUZGZ1lHak9pQnI5MG1NQ1ZtRm9WVW5xajJxQUhQU3dCMllPamFwa1l0aS1kOXpWN0hZZmdMUQ?oc=5)
-
----
-
-### [Tendinite de l'épaule ou épicondylite d'un fonctionnaire : faire reconnaître la maladie professionnelle et contester un refus - Hassan KOHEN](https://news.google.com/rss/articles/CBMiugFBVV95cUxQRXpzRlh1VFhhZllYRThPNkRFTms0dHF6WktZX2psS25Pb2xPQ1N6TjlDVzZ2SmRBckwxY2E1Qk10MDY5M0NBVTNrNmc5RmFVZXBpOTB5bi10QjJ2X3ZKTU5jQnFHcE5YZmR1Yzh5Y2JTRTcxcTR5ZFF5QmpyTS1FME52RTZBejlIUlhqZW5NQlplbGxyWDc2YWhzd0lCRHNBNU1JU01rT1lZVkU4NDNITDh3eEF5c29reXc?oc=5)
-
-2026-11-29 <span class="news-indication-tag">tendinite</span>
-
-<span class="news-basis">Lien: “tendinite” → indication prédite «&nbsp;tendinitis&nbsp;» (L5)</span>
-
-Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMiugFBVV95cUxQRXpzRlh1VFhhZllYRThPNkRFTms0dHF6WktZX2psS25Pb2xPQ1N6TjlDVzZ2SmRBckwxY2E1Qk10MDY5M0NBVTNrNmc5RmFVZXBpOTB5bi10QjJ2X3ZKTU5jQnFHcE5YZmR1Yzh5Y2JTRTcxcTR5ZFF5QmpyTS1FME52RTZBejlIUlhqZW5NQlplbGxyWDc2YWhzd0lCRHNBNU1JU01rT1lZVkU4NDNITDh3eEF5c29reXc?oc=5)
 
 ---
 

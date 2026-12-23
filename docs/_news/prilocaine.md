@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Prilocaine. 10 indications prédites."
 permalink: /news/prilocaine/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-23
 ---
 
 # Actualités sur Prilocaine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Prilocaine ?">
-<strong>Prilocaine</strong> compte actuellement <strong>47 articles d’actualité</strong> et 10 indications prédites.
+<strong>Prilocaine</strong> compte actuellement <strong>48 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Cette page associe les indications prédites par l’IA pour Prilocaine aux dern
 <p><a href="{{ '/drugs/prilocaine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (47)
+## Actualités associées (48)
 
 ### [Bronchite : les antibiotiques sont-ils nécessaires ? quand s'inquiéter d'une toux persistante ? - Santé Magazine](https://news.google.com/rss/articles/CBMixAFBVV95cUxPZVlKd0dDMDA2X0tHa0lzdGFJMGtjcXI5OUhJdFpCejBXRU4za2pJRm5XTlYwaTJhbndEQXVJWUhPM0QtTkRPZ0VwWWZtUjJvLWZOY0lxSWM0ZkxsS3ZWY1FJV1VhNlNyVEdBSVNkUExlam1sTWh0N0hrek8wSDh6NzNVR2otS0FocU1QaUdKeFI0aktPWjNLZDhTNnBIbUJuSGNiWUdxcENfYmtFZEVST2lOX0xvSi14akFabmg3Rm1jaXFV?oc=5)
 
@@ -51,6 +51,16 @@ Cette page associe les indications prédites par l’IA pour Prilocaine aux dern
 <span class="news-basis">Lien: “bronchite” → indication prédite «&nbsp;bronchite (bronchitis)&nbsp;» (L5)</span>
 
 Source: [Santé Magazine](https://news.google.com/rss/articles/CBMixAFBVV95cUxPZVlKd0dDMDA2X0tHa0lzdGFJMGtjcXI5OUhJdFpCejBXRU4za2pJRm5XTlYwaTJhbndEQXVJWUhPM0QtTkRPZ0VwWWZtUjJvLWZOY0lxSWM0ZkxsS3ZWY1FJV1VhNlNyVEdBSVNkUExlam1sTWh0N0hrek8wSDh6NzNVR2otS0FocU1QaUdKeFI0aktPWjNLZDhTNnBIbUJuSGNiWUdxcENfYmtFZEVST2lOX0xvSi14akFabmg3Rm1jaXFV?oc=5)
+
+---
+
+### [Traité pour une migraine pendant 18 mois, ce pilote avait un problème bien plus simple : voici la véritable cause - Yahoo Life France](https://news.google.com/rss/articles/CBMihAFBVV95cUxObXN1UEFlUWd0RDRjZ1RBalBjMEZPZnJkQ3I5dlB3dHlIcWo3LVVnX1FQNlAydUJ1VXZsQXdVSEZwb2taS2hpODloNGY4ekszVmhqeTI4TmM4RHcwcU8wZWlxLWUzaWswUDE5Z2s3NnNSaEZhVGxkeWtJVEFVN3lBTlJkMWo?oc=5)
+
+2026-12-18 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [Yahoo Life France](https://news.google.com/rss/articles/CBMihAFBVV95cUxObXN1UEFlUWd0RDRjZ1RBalBjMEZPZnJkQ3I5dlB3dHlIcWo3LVVnX1FQNlAydUJ1VXZsQXdVSEZwb2taS2hpODloNGY4ekszVmhqeTI4TmM4RHcwcU8wZWlxLWUzaWswUDE5Z2s3NnNSaEZhVGxkeWtJVEFVN3lBTlJkMWo?oc=5)
 
 ---
 

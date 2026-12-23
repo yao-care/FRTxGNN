@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Prasugrel. 9 indications prédites."
 permalink: /news/prasugrel/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Actualités sur Prasugrel
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Prasugrel ?">
-<strong>Prasugrel</strong> compte actuellement <strong>49 articles d’actualité</strong> et 9 indications prédites.
+<strong>Prasugrel</strong> compte actuellement <strong>50 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Cette page associe les indications prédites par l’IA pour Prasugrel aux derni
 <p><a href="{{ '/drugs/prasugrel/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (49)
+## Actualités associées (50)
 
 ### [La lèpre à Madagascar (2011)](https://news.google.com/rss/articles/CBMihgFBVV95cUxPMzNhZFQzM0tELWlLSWNnQ21DTGpRVEp2dUxrNTJIOE5SYnc5NFBGc0t2b3UwS0ZVZVJwNEpYVGpwNkg3MHJ1QWJJSG8xYVhlcXRrZkIxN2hxaUxMb21HeDJSRzVaampxY2JxdVNoOUhfNVctcFZJaHM2a2lWYzFFMkk0VEJrdw?oc=5)
 
@@ -50,6 +50,16 @@ Cette page associe les indications prédites par l’IA pour Prasugrel aux derni
 <span class="news-basis">Lien: “Lèpre” → indication prédite «&nbsp;Lèpre (leprosy)&nbsp;» (L5)</span>
 
 Source: [IMDb](https://news.google.com/rss/articles/CBMihgFBVV95cUxPMzNhZFQzM0tELWlLSWNnQ21DTGpRVEp2dUxrNTJIOE5SYnc5NFBGc0t2b3UwS0ZVZVJwNEpYVGpwNkg3MHJ1QWJJSG8xYVhlcXRrZkIxN2hxaUxMb21HeDJSRzVaampxY2JxdVNoOUhfNVctcFZJaHM2a2lWYzFFMkk0VEJrdw?oc=5)
+
+---
+
+### [Traité pour une migraine pendant 18 mois, ce pilote avait un problème bien plus simple : voici la véritable cause - Yahoo Life France](https://news.google.com/rss/articles/CBMihAFBVV95cUxObXN1UEFlUWd0RDRjZ1RBalBjMEZPZnJkQ3I5dlB3dHlIcWo3LVVnX1FQNlAydUJ1VXZsQXdVSEZwb2taS2hpODloNGY4ekszVmhqeTI4TmM4RHcwcU8wZWlxLWUzaWswUDE5Z2s3NnNSaEZhVGxkeWtJVEFVN3lBTlJkMWo?oc=5)
+
+2026-12-18 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [Yahoo Life France](https://news.google.com/rss/articles/CBMihAFBVV95cUxObXN1UEFlUWd0RDRjZ1RBalBjMEZPZnJkQ3I5dlB3dHlIcWo3LVVnX1FQNlAydUJ1VXZsQXdVSEZwb2taS2hpODloNGY4ekszVmhqeTI4TmM4RHcwcU8wZWlxLWUzaWswUDE5Z2s3NnNSaEZhVGxkeWtJVEFVN3lBTlJkMWo?oc=5)
 
 ---
 

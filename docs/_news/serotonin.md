@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Serotonin. 9 indications prédites."
 permalink: /news/serotonin/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-23
 ---
 
 # Actualités sur Serotonin
@@ -81,6 +81,16 @@ Source: [Facebook](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOd0VTUDFi
 <span class="news-basis">Lien: “anxiété” → indication prédite «&nbsp;anxiety&nbsp;» (L5)</span>
 
 Source: [Zonebourse Suisse](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPbmFrcVMtX0ozcUcta1UzTXYxUF9sRUlDSHZOU0V3UGR5aFZXSmpueGdCS3pjekw5MG9EYkpPZzFuenFnZHIyNm1zU29acWFwWjM4aHgzNi10OGNub1N0TjB0Z2twbm9BbS10RDJWeE5fTHVJV1h0VlgtTmRhT2lMQURlTTVQMktmVHdPemU5RmxKVVdnUlVid19rb0VHZUpVTW9QTUJBUXY3NllIb1VmR2pSRVZibndXajAtTkdrcmRRTjdNdzNDS1FPQU1oTUIwMzNOdzZxakVhcjlKZ2V4am1fTTZyVmpXT0E?oc=5)
+
+---
+
+### [Traité pour une migraine pendant 18 mois, ce pilote avait un problème bien plus simple : voici la véritable cause - Yahoo Life France](https://news.google.com/rss/articles/CBMihAFBVV95cUxObXN1UEFlUWd0RDRjZ1RBalBjMEZPZnJkQ3I5dlB3dHlIcWo3LVVnX1FQNlAydUJ1VXZsQXdVSEZwb2taS2hpODloNGY4ekszVmhqeTI4TmM4RHcwcU8wZWlxLWUzaWswUDE5Z2s3NnNSaEZhVGxkeWtJVEFVN3lBTlJkMWo?oc=5)
+
+2026-12-18 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [Yahoo Life France](https://news.google.com/rss/articles/CBMihAFBVV95cUxObXN1UEFlUWd0RDRjZ1RBalBjMEZPZnJkQ3I5dlB3dHlIcWo3LVVnX1FQNlAydUJ1VXZsQXdVSEZwb2taS2hpODloNGY4ekszVmhqeTI4TmM4RHcwcU8wZWlxLWUzaWswUDE5Z2s3NnNSaEZhVGxkeWtJVEFVN3lBTlJkMWo?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [Mutualité Française Occitanie](https://news.google.com/rss/articles/C
 <span class="news-basis">Lien: “anxiété” → indication prédite «&nbsp;anxiety&nbsp;» (L5)</span>
 
 Source: [Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPRFhJZ050LTBCZm8tY2dNUHFhSmtudWV6Y3ZROFljQ2tSSG11a2dRanVPVjlPUHA5bjQ1T21BSGJZX0tzbjlCQWR5OGhER1BRamphN2wyWFVYaHJ6RHhDczk0aXhuejRVejVqUEF3UkJYTkkzWkxyczZ6Q0RSemdhQm5hbUtfMnREVDBELWV3Nkg3a2lvaWR3TW52Z0lhcVRfUEo1NFh2aVlaZjBJNXlZVzR0a1hweVQyb2pDdFduNk1HVjZVM0lNeEZ4N1JjenhMenFRekdSYktpX1U4cFNXRDFyY0toYzdVSEx6dEc0OEZ1TzA?oc=5)
-
----
-
-### [Covid long, dépression et anxiété : un volume de matière blanche plus élevé observé dans le cerveau](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQnluODJpNFVjUVNJWTN1a0RxRW5KQ1Y3eFFPY3ZtR1laa3hKcFBTaUJCNlRTVk5NeTZHU2xmMFdkUE03VDF3aE9LbVJaM0pZYUtpZTYzNGN0WmlKV2ItT1pZUkREOWN6N3RUaDg5bHZzc0J2RmVCLVlsNkZVSzVBY3RsZUVHNFZYWWNLZjVnbWRfYzFqem1zR0hLMnNGdHBWNWVBSWJVRTduSTNhUjIwaHItM2g5UWlhSm1UQ3dYdWFiWnZzZFRvVDRrNUlsMW02Q0kydUd4bWZ3eE1FaE9zZ2s0NlI?oc=5)
-
-2026-12-04 <span class="news-indication-tag">covid long</span> <span class="news-indication-tag">anxiété</span>
-
-<span class="news-basis">Lien: “anxiété” → indication prédite «&nbsp;anxiety&nbsp;» (L5)</span>
-
-Source: [Doctissimo](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQnluODJpNFVjUVNJWTN1a0RxRW5KQ1Y3eFFPY3ZtR1laa3hKcFBTaUJCNlRTVk5NeTZHU2xmMFdkUE03VDF3aE9LbVJaM0pZYUtpZTYzNGN0WmlKV2ItT1pZUkREOWN6N3RUaDg5bHZzc0J2RmVCLVlsNkZVSzVBY3RsZUVHNFZYWWNLZjVnbWRfYzFqem1zR0hLMnNGdHBWNWVBSWJVRTduSTNhUjIwaHItM2g5UWlhSm1UQ3dYdWFiWnZzZFRvVDRrNUlsMW02Q0kydUd4bWZ3eE1FaE9zZ2s0NlI?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Ginseng. 10 indications prédites."
 permalink: /news/ginseng/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-23
 ---
 
 # Actualités sur Ginseng
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Ginseng ?">
-<strong>Ginseng</strong> compte actuellement <strong>16 articles d’actualité</strong> et 10 indications prédites.
+<strong>Ginseng</strong> compte actuellement <strong>17 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Cette page associe les indications prédites par l’IA pour Ginseng aux derniè
 <p><a href="{{ '/drugs/ginseng/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (16)
+## Actualités associées (17)
+
+### [Crème Winlevi contre l'acné : non remboursée par la Sécu, contrairement à ces traitements](https://news.google.com/rss/articles/CBMimAFBVV95cUxOTTFuTEFuREJwRG1nWVlmS25CYVdzOEpiZEJFUDY2aVlmRzRWMmtldWFFdXdvOFVSbC10XzA1WGtHZ2o0NWxmazdwQlNveERnZnZpV3NrdlNXcDZZZ1JKcEw2UVFZR3c5Ykh2c0U5QkZaXzZUTXVnUWVJZmVJMWVRSWRXU3BudzluVjVKbWpmYjNycTFhNUY3Sg?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Acné</span>
+
+<span class="news-basis">Lien: “Acné” → indication prédite «&nbsp;Acné (acne (disease))&nbsp;» (L5)</span>
+
+Source: [Selectra](https://news.google.com/rss/articles/CBMimAFBVV95cUxOTTFuTEFuREJwRG1nWVlmS25CYVdzOEpiZEJFUDY2aVlmRzRWMmtldWFFdXdvOFVSbC10XzA1WGtHZ2o0NWxmazdwQlNveERnZnZpV3NrdlNXcDZZZ1JKcEw2UVFZR3c5Ykh2c0U5QkZaXzZUTXVnUWVJZmVJMWVRSWRXU3BudzluVjVKbWpmYjNycTFhNUY3Sg?oc=5)
+
+---
 
 ### [Vosges. Rétinotest® à Gérardmer : un dépistage gratuit de la rétinopathie diabétique se tiendra le 23 février - Vosges Matin](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZjB4YXNsR291bnU0SnE1VzltWERUek9ISkZHS1puc09GYWdOVERzbHpsSUNjaVc1Sm5ROUJRcGptVjBMMW9YcmdweTdacE9oR3cwTkZCZjFlMXpxQldWcURfM3dMYXdfcVhLLXoyN21scnJEbDZNbmhTZC05ajA2X3N3S2V1cjFyWGNmWTdZYng5djFNQjd1Y3o1TkdtNmxGU1BaM293WjlMQ0xqajJRUjBlOGdhQXVReGs0SUliY0NRQ2FYRUo4N0NtSTBrV2k1OTk3Vnc0LXlqZw?oc=5)
 

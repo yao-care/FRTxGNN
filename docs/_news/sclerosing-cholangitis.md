@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur Cholangite sclérosante (sclerosing cholangitis)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur Cholangite sclérosante (sclerosing cholangitis). 1 articles, 17 médicaments associés."
+description: "Actualités santé sur Cholangite sclérosante (sclerosing cholangitis). 1 articles, 15 médicaments associés."
 permalink: /news/sclerosing-cholangitis/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Actualités sur Cholangite sclérosante (sclerosing cholangitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Cholangite sclérosante (sclerosing cholangitis) ?">
-<strong>Cholangite sclérosante (sclerosing cholangitis)</strong> compte actuellement <strong>1 articles d’actualité</strong> et 17 médicaments associés.
+<strong>Cholangite sclérosante (sclerosing cholangitis)</strong> compte actuellement <strong>1 articles d’actualité</strong> et 15 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -32,8 +32,6 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;Cholangite sc
 <li><a href="{{ '/drugs/framycetin/' | relative_url }}">Framycetin</a></li>
 <li><a href="{{ '/drugs/gemfibrozil/' | relative_url }}">Gemfibrozil</a></li>
 <li><a href="{{ '/drugs/histidine/' | relative_url }}">Histidine</a></li>
-<li><a href="{{ '/drugs/l-histidine/' | relative_url }}">L-Histidine</a></li>
-<li><a href="{{ '/drugs/l-valine/' | relative_url }}">L-Valine</a></li>
 <li><a href="{{ '/drugs/levocarnitine/' | relative_url }}">Levocarnitine</a></li>
 <li><a href="{{ '/drugs/nitrofurantoin/' | relative_url }}">Nitrofurantoin</a></li>
 <li><a href="{{ '/drugs/phenylalanine/' | relative_url }}">Phenylalanine</a></li>

@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Tocofersolan. 2 indications prédites."
 permalink: /news/tocofersolan/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-23
 ---
 
 # Actualités sur Tocofersolan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Tocofersolan ?">
-<strong>Tocofersolan</strong> compte actuellement <strong>13 articles d’actualité</strong> et 2 indications prédites.
+<strong>Tocofersolan</strong> compte actuellement <strong>14 articles d’actualité</strong> et 2 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Cette page associe les indications prédites par l’IA pour Tocofersolan aux de
 <p><a href="{{ '/drugs/tocofersolan/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (13)
+## Actualités associées (14)
+
+### [Crème Winlevi contre l'acné : non remboursée par la Sécu, contrairement à ces traitements](https://news.google.com/rss/articles/CBMimAFBVV95cUxOTTFuTEFuREJwRG1nWVlmS25CYVdzOEpiZEJFUDY2aVlmRzRWMmtldWFFdXdvOFVSbC10XzA1WGtHZ2o0NWxmazdwQlNveERnZnZpV3NrdlNXcDZZZ1JKcEw2UVFZR3c5Ykh2c0U5QkZaXzZUTXVnUWVJZmVJMWVRSWRXU3BudzluVjVKbWpmYjNycTFhNUY3Sg?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Acné</span>
+
+<span class="news-basis">Lien: “Acné” → indication prédite «&nbsp;Acné (acne (disease))&nbsp;» (L5)</span>
+
+Source: [Selectra](https://news.google.com/rss/articles/CBMimAFBVV95cUxOTTFuTEFuREJwRG1nWVlmS25CYVdzOEpiZEJFUDY2aVlmRzRWMmtldWFFdXdvOFVSbC10XzA1WGtHZ2o0NWxmazdwQlNveERnZnZpV3NrdlNXcDZZZ1JKcEw2UVFZR3c5Ykh2c0U5QkZaXzZUTXVnUWVJZmVJMWVRSWRXU3BudzluVjVKbWpmYjNycTFhNUY3Sg?oc=5)
+
+---
 
 ### [Rides, acné, bonne mine: les masques LED sont en vogue, mais sont-ils vraiment efficaces?](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPazJEeXppTy13aXJJNkNqQ3EydmxwYVdIX3Z2akdLNWE1SlNXMnBGZHZpSUhxOTlaNldpS0JPZ25TR3FQTjBTMHZudGxrbnd6MWsxTGIwWlJzMzdnU1M3TFJXQU96U0swSWNNbnlac0I0OG9DZzliVWFmeXFxLVNfenp0a243ZnBaazNoaWQxckRGT2ZhbEM0amNiakV5M0o0WVNvNlZLM2U5TVFZZHFnTlZOcVZRakVmSnotSVRWUVlBdUhESzR5b1lQUjNLT2k5TEowWFlReUp5Y2hnUHpodHVwclU4TGNlUGdSeVRSamEzRVI2WkE?oc=5)
 

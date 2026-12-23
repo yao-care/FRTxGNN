@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Urofollitropin. 9 indications prédites."
 permalink: /news/urofollitropin/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Actualités sur Urofollitropin
@@ -110,6 +110,16 @@ Source: [Le Parisien](https://news.google.com/rss/articles/CBMilAJBVV95cUxQdXVNM
 <span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
 
 Source: [Le Journal du Centre](https://news.google.com/rss/articles/CBMiigJBVV95cUxPVmtCaFAtZkFwWFctS0ltWEJlWmFGVTFDNEFIZmNkNzVtbmlmS01sem9MYVRRclAxUHdiQ0hpRW1HTVQyWGVVSjBpQ0VKSjN2YmlfYzJKR1ZpOUFQVWszeUpKak1DYTlMNDd4bXJtLVIzazdpa0t2cjFUMndqd25WcGN1M0hyVHVVVXh4aXNnRzlNbTVzTzRZQlZmMzJuYVVaWkVpeVh5Sm8wZDdZOWMtbWtudklaNTNPclRhZzNhTjN2WWUzLWdmM1VqWUNwUUY4WGJGdkVOSlBkTlZPUEx3R2NyMFVtYWRsTlNfbXh2MFRqS0Nfa0s2MHYwYzVNQ0FOQl9rUGt0R2NQQQ?oc=5)
+
+---
+
+### [Traité pour une migraine pendant 18 mois, ce pilote avait un problème bien plus simple : voici la véritable cause - Yahoo Life France](https://news.google.com/rss/articles/CBMihAFBVV95cUxObXN1UEFlUWd0RDRjZ1RBalBjMEZPZnJkQ3I5dlB3dHlIcWo3LVVnX1FQNlAydUJ1VXZsQXdVSEZwb2taS2hpODloNGY4ekszVmhqeTI4TmM4RHcwcU8wZWlxLWUzaWswUDE5Z2s3NnNSaEZhVGxkeWtJVEFVN3lBTlJkMWo?oc=5)
+
+2026-12-18 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [Yahoo Life France](https://news.google.com/rss/articles/CBMihAFBVV95cUxObXN1UEFlUWd0RDRjZ1RBalBjMEZPZnJkQ3I5dlB3dHlIcWo3LVVnX1FQNlAydUJ1VXZsQXdVSEZwb2taS2hpODloNGY4ekszVmhqeTI4TmM4RHcwcU8wZWlxLWUzaWswUDE5Z2s3NnNSaEZhVGxkeWtJVEFVN3lBTlJkMWo?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [KOHA.net](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTjFKQTRC
 <span class="news-basis">Lien: “migraines” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [Gala](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPcXVBLXdlT3VERmJqY0cxY01uc3pQendYZXM3VlRGdVRuWWlDdG40YmRfM3FDdjlYd2JTclhjVWJhQ2V5U0xpR3dUSTZhYmFfaE5VWGFvd3NlY3NEMG8xcEFvZEt5MU0xLWYzcktTZl94YWdWYU9UNnVReVdnVEZfbHdNeUdiak94MFN0VE1iMHNXRTEtZzNJUExuQVpVVmVrMUFmT09TeUF4MzN6Tm9MTEJDclJmNFU2ajdvUENnVnFqazFlbE1rZGVSbWZ0Y21oZjJfUUdjV2gzczF1OVVFWC1tZGdsYlRsVVNyZFBVTl91bC1tdEE?oc=5)
-
----
-
-### [5 pots, 12 groupes, 2 scénarios et des contraintes : tout comprendre sur le tirage ultra-complexe de l'Euro 2028 pour les Diables rouges - Football Addict](https://news.google.com/rss/articles/CBMitgJBVV95cUxQV3N2Mks3Q3lYcXdhaXEzYzBMWFJOYWFMS2x4TkpRUk5jbDN2emVIMGR3dzhOSTFSaHFoYjJOZF9WQ0M0Y1hNN0JUcy1pUjJWYTIxejBPOXBkOGVMQ3VQbEhDQTVfVGF6dW5ZTjk3SVhUdW5sRnhwcXNVbEJuOUVkXzlPSkItUk9rdlhScmpTaTdlT2s0YmxXYV9YTF9Db2pDeWxRT1NlOTRlOFExVDZoSkZic3N1QkhhQnhPNkFrSWFBVDk3U2xOb3NUbGVEdmtDNzJuZmhzUjRNT2w4S2pkSHRnUUFDR0lPNlF5WTVoN2toYWttellJM1VSeHNHQTVlU0dONHlQME9MUjM5bEtoWXFteTNBUklWaEFIclYxNjJ2UXFGdHJVXzRrVWxtNUxGZjdSZ2J3?oc=5)
-
-2026-12-06 <span class="news-indication-tag">POTS</span>
-
-<span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
-
-Source: [Football Addict](https://news.google.com/rss/articles/CBMitgJBVV95cUxQV3N2Mks3Q3lYcXdhaXEzYzBMWFJOYWFMS2x4TkpRUk5jbDN2emVIMGR3dzhOSTFSaHFoYjJOZF9WQ0M0Y1hNN0JUcy1pUjJWYTIxejBPOXBkOGVMQ3VQbEhDQTVfVGF6dW5ZTjk3SVhUdW5sRnhwcXNVbEJuOUVkXzlPSkItUk9rdlhScmpTaTdlT2s0YmxXYV9YTF9Db2pDeWxRT1NlOTRlOFExVDZoSkZic3N1QkhhQnhPNkFrSWFBVDk3U2xOb3NUbGVEdmtDNzJuZmhzUjRNT2w4S2pkSHRnUUFDR0lPNlF5WTVoN2toYWttellJM1VSeHNHQTVlU0dONHlQME9MUjM5bEtoWXFteTNBUklWaEFIclYxNjJ2UXFGdHJVXzRrVWxtNUxGZjdSZ2J3?oc=5) · [DHnet](https://news.google.com/rss/articles/CBMiwwJBVV95cUxQUko4ajM2SC1SZUZGN3Y1ZlNRY1M3RDZ4Vnc0eFpCN2Zvd3VBQ0JEUTA4SThjeUxjdU9aVHIzVE5SOHRQeE1pZjBIdlAwenpScEltSEZiclBTTzVnRC03RU1TU1NMcXBzVHlJcW56Z2NNWmduUlh0Vm1SNmZjVFN6NUZ3d3VpZG56YmkzRWZ2UE56cVdYUEhWTXE5UDFwWTRUcHlNRkk3bEhLQUNfQXA4aVlBYnVoeW5jUzVsTTNrSF8tVG40UnZvYk5WQ2hGSzFVeW1aUk9haXFVTmhrbEpqMWFvczd3cTltM1djQUNIZUxpZXhjT0hfdHVXbmphc0w4Wk1vQWJBNl9WNDJVZVFoUmxtb29ZZWtzR2FiRUFTek85c011VnctYm9weGZTVkNzZ2FFZVpXdWZibHVvcXNpOTU3QQ?oc=5)
 
 ---
 
