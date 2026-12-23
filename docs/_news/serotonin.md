@@ -43,6 +43,16 @@ Cette page associe les indications prédites par l’IA pour Serotonin aux derni
 
 ## Actualités associées (50)
 
+### ["Marion Cotillard a été super présente à ce moment là" : Noémie Merlant se livre avec émotion sur son trouble anxieux généralisé - Marie Claire](https://news.google.com/rss/articles/CBMilAJBVV95cUxOdU41aFdHU0Z1NW5VdzJRSThiZDJlcUR4bkNkYnB3SGVEZlpnTVNQcjByRHNvek1uSGNXQUVTSndjTmRWaEQzenotdHVIenMtY21mUWVFaGRYbVMwS2pqekt5Y2JqaENWV0pYN3p3SHEtYjd5OU83ZWFOcFdiUGlmRmFlQkVueUZDMWpPbGhoZDR3NVUzNkVybnFOQkZBczZXNVNUZU5oRVN3elE4QzN0UjYxTjI4dHZPOEFidjNKM3BlYnN4aEV2TTdFMmVrWHY2Y1BHVmpvMGJQVTNaMEp4SVlYc1VFdDh6dkljM3V1b3hTR3RCMVdwcXRvRld0Wl9LM3lUZDNzNUQzaHlfc09GbnRFM3E?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Trouble anxieux</span>
+
+<span class="news-basis">Lien: “Trouble anxieux” → indication prédite «&nbsp;Trouble anxieux (anxiety disorder)&nbsp;» (L5)</span>
+
+Source: [Marie Claire](https://news.google.com/rss/articles/CBMilAJBVV95cUxOdU41aFdHU0Z1NW5VdzJRSThiZDJlcUR4bkNkYnB3SGVEZlpnTVNQcjByRHNvek1uSGNXQUVTSndjTmRWaEQzenotdHVIenMtY21mUWVFaGRYbVMwS2pqekt5Y2JqaENWV0pYN3p3SHEtYjd5OU83ZWFOcFdiUGlmRmFlQkVueUZDMWpPbGhoZDR3NVUzNkVybnFOQkZBczZXNVNUZU5oRVN3elE4QzN0UjYxTjI4dHZPOEFidjNKM3BlYnN4aEV2TTdFMmVrWHY2Y1BHVmpvMGJQVTNaMEp4SVlYc1VFdDh6dkljM3V1b3hTR3RCMVdwcXRvRld0Wl9LM3lUZDNzNUQzaHlfc09GbnRFM3E?oc=5)
+
+---
+
 ### [Dépression, anxiété : le safran pourrait atténuer les symptômes et améliorer l’humeur](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSFFZVVBQbGI0dy1nZUdFWUlwOHh2bEpwTUhmRzhoN2ZrazNoZUVsZ3htaTdrU050MHBlOWhtN0RwZEtQYWwyOVlGVEVNLUJWUTJfcmFlQ1ZNTzFuWTBnNU5YclZhSGx0cTY3aWFSbjY4WFZXMW1wdmo3eUdORDF2MUpyei1xTDBzRXpOSmpFMXN2bldPQlZSY3RuT2FFMFFaRjlTcVRsUDZuOFcxR19xV3Jia0JWLUlfOXhuX0hhckxENTFTcEZoS2FjUnUyWUdHY2JYTVBpTWZtVWxfeFlmVw?oc=5)
 
 2026-12-21 <span class="news-indication-tag">anxiété</span>
@@ -531,16 +541,6 @@ Source: [JIM.fr](https://news.google.com/rss/articles/CBMipwFBVV95cUxOSEx4dnNpeU
 <span class="news-basis">Lien: “migraines” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [Mutualité Française Occitanie](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRk1mNU9KVXlOQURsOWNjX2d0X0ZVS3IzWTd1WHQtZ2gtZEcwZjBhdDlqWHdzV0xnNmo0OENGc2ZrUmFTWVl6Q3Z1X29QV2wtYXF4X2FTc3FOcDgta01feEhYM0EzMTBwU2NHWTZqRkVQcHY2YXQzMXR0Y1VxRFNVMmkzTzd4YUxqZnVyMC01UG9QMkplMHJwRUp4ZmJnQlZVWWJkRVpBNkVUa0Z0WDl1RFNCVmlRSnBMTHJjeXVTNWhPcEFKamR2ZWNDTXhaR2JNYXg4Qk1EdmRlcEFPekE?oc=5)
-
----
-
-### [Dépression, anxiété : ces psychiatres veulent que l'activité physique soit prescrite comme un traitement - Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPRFhJZ050LTBCZm8tY2dNUHFhSmtudWV6Y3ZROFljQ2tSSG11a2dRanVPVjlPUHA5bjQ1T21BSGJZX0tzbjlCQWR5OGhER1BRamphN2wyWFVYaHJ6RHhDczk0aXhuejRVejVqUEF3UkJYTkkzWkxyczZ6Q0RSemdhQm5hbUtfMnREVDBELWV3Nkg3a2lvaWR3TW52Z0lhcVRfUEo1NFh2aVlaZjBJNXlZVzR0a1hweVQyb2pDdFduNk1HVjZVM0lNeEZ4N1JjenhMenFRekdSYktpX1U4cFNXRDFyY0toYzdVSEx6dEc0OEZ1TzA?oc=5)
-
-2026-12-04 <span class="news-indication-tag">anxiété</span>
-
-<span class="news-basis">Lien: “anxiété” → indication prédite «&nbsp;anxiety&nbsp;» (L5)</span>
-
-Source: [Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPRFhJZ050LTBCZm8tY2dNUHFhSmtudWV6Y3ZROFljQ2tSSG11a2dRanVPVjlPUHA5bjQ1T21BSGJZX0tzbjlCQWR5OGhER1BRamphN2wyWFVYaHJ6RHhDczk0aXhuejRVejVqUEF3UkJYTkkzWkxyczZ6Q0RSemdhQm5hbUtfMnREVDBELWV3Nkg3a2lvaWR3TW52Z0lhcVRfUEo1NFh2aVlaZjBJNXlZVzR0a1hweVQyb2pDdFduNk1HVjZVM0lNeEZ4N1JjenhMenFRekdSYktpX1U4cFNXRDFyY0toYzdVSEx6dEc0OEZ1TzA?oc=5)
 
 ---
 

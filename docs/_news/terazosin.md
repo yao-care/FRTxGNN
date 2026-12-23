@@ -44,6 +44,16 @@ Cette page associe les indications prédites par l’IA pour Terazosin aux derni
 
 ## Actualités associées (50)
 
+### [Nektar lance un essai de phase 3 sur le rezpegaldesleukin dans l’alopécie areata](https://news.google.com/rss/articles/CBMimgFBVV95cUxNSXllSEE4UUtkT25abDBvM3RxY2pFRlBzZkJSTXljMWJvLVl0SEF2RC1lcDQ5VVNyT1gwSFB1WVJWalR2YkNmUHZTYXNaeUdTd2U2SktJanQ5WWpVTmRNUzY4YVFuTHBwd1dvb1p0RjJxS0ctTXdBemRHYUxFeVI2bDdEQ3ZabFg4X2dnQ05fZkxiMjVXZ2cxemh3?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Alopécie</span> <span class="news-indication-tag">alopécie areata</span>
+
+<span class="news-basis">Lien: “Alopécie” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L5)</span>
+
+Source: [Securities.io](https://news.google.com/rss/articles/CBMimgFBVV95cUxNSXllSEE4UUtkT25abDBvM3RxY2pFRlBzZkJSTXljMWJvLVl0SEF2RC1lcDQ5VVNyT1gwSFB1WVJWalR2YkNmUHZTYXNaeUdTd2U2SktJanQ5WWpVTmRNUzY4YVFuTHBwd1dvb1p0RjJxS0ctTXdBemRHYUxFeVI2bDdEQ3ZabFg4X2dnQ05fZkxiMjVXZ2cxemh3?oc=5) · [Investing.com France](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOTg4ZkQtUU0zaEszb1ZsSlZtYXRoNWhGLWpDTld1Njdibm1fT09oQUFYYjV5aFljdWFLN0hXeEFlWGQ1VUh0TWo5aFpSMVV4d0tNN2ZUa3YzZFdnbk9yT19nSkRtRDMzbGRBUDkyNFEyMkdNc1pTbk9TU3pkelZtdkt3alRVSzFSRGFJaF90SWNGUXBRWWlkRnVoRllSeE02WEZxeGhLSHdTMm0zbm9UV1V5bDY1UXNvcVVyLUxHbjRpaTZVYVltUg?oc=5)
+
+---
+
 ### [Doigts qui changent de couleur sous l'effet du froid : un médecin vous explique le syndrome de Raynaud et quand il faut s'inquiéter - TF1 Info](https://news.google.com/rss/articles/CBMiggJBVV95cUxNNnpWQnVSRENWZ1dVR0JxMVJlZHdvek0xbFR5N3d1WUp4ekc1SThGVzFiX3dpRW9kbTR5bHQ5SFdiWERCT2JORlB4WFJqdjlQc19jaGdxM2lwcDMyYnoweGdsYUVRb3Qzb0FkSGx1RFJrU3ZrOUtfTm1sRGF1ZTk2eklUdkliWEhUWUNzNklNSTJReks0UUY5QnhiMjFGWTJnc1hhbnF6ek4zTk9Mb3NaMTZVb3l6bUp3ZmJ0b2lSei04RXMxaFFGNlBiWUI5dTdLTm9ZREtYcDhSNVhtWG0zVkFYS2lFUHBqN2JDWjRxRmJQTkJQSmlWS2wyTmpnb2JDUGc?oc=5)
 
 2026-12-21 <span class="news-indication-tag">syndrome de Raynaud</span>
@@ -531,16 +541,6 @@ Source: [Boursier.com](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQc0Qy
 <span class="news-basis">Lien: “chute de cheveux” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L5)</span>
 
 Source: [Bota Sot](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTzRpb3Vjcm5LaU4xSTNobFpsNGhpcWVyN0MtUUZUdGxRcXVHUmlFTkRvNml3Y0F4azBYYmNvdm1ra2IwY2FKY3pNbkFHMWx3Qk1nRnBQcU5JQmZQNWJqYm9HUTFsMkNoc01YNVZVcjFMUUpLY3M4UEY1aFdPUjV1T01fLTRzdFJUX2ZFQlY5dzFwN3djUlFmTDdsZGZ6REdoak1ydU9OMTYtc09IbjdUN19kNTc2Q003?oc=5)
-
----
-
-### [Hypertension artérielle : Ne croyez pas que le simple fait de prendre vos médicaments régulièrement vous permette de manger des aliments salés sans restriction.](https://news.google.com/rss/articles/CBMikwFBVV95cUxPSDRRLUZMdUpjbTVfd0tkc2tNZlF1Sk5YMTRhSy1JYlNzZnk0ME9GN1d3TXNiaUVqX2hjOEZnZ3A1QUlUcnB3UW5RLUtDTTVmeXBhMVVRdTJJNkJaSmwyNlhNRVctVjMxbG9adF93TTJGdk5LWnFiajQxRHZGQXYySDVGNm1zaGdVX3FuT2xqWFZKV1U?oc=5)
-
-2026-12-07 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Lien: “hypertension” → indication d'origine</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxPSDRRLUZMdUpjbTVfd0tkc2tNZlF1Sk5YMTRhSy1JYlNzZnk0ME9GN1d3TXNiaUVqX2hjOEZnZ3A1QUlUcnB3UW5RLUtDTTVmeXBhMVVRdTJJNkJaSmwyNlhNRVctVjMxbG9adF93TTJGdk5LWnFiajQxRHZGQXYySDVGNm1zaGdVX3FuT2xqWFZKV1U?oc=5)
 
 ---
 

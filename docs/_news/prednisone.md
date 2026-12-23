@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Prednisone. 9 indications prédites."
 permalink: /news/prednisone/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-23
 ---
 
 # Actualités sur Prednisone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Prednisone ?">
-<strong>Prednisone</strong> compte actuellement <strong>3 articles d’actualité</strong> et 9 indications prédites.
+<strong>Prednisone</strong> compte actuellement <strong>4 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Cette page associe les indications prédites par l’IA pour Prednisone aux dern
 <p><a href="{{ '/drugs/prednisone/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (3)
+## Actualités associées (4)
+
+### [Nektar lance un essai de phase 3 sur le rezpegaldesleukin dans l’alopécie areata](https://news.google.com/rss/articles/CBMimgFBVV95cUxNSXllSEE4UUtkT25abDBvM3RxY2pFRlBzZkJSTXljMWJvLVl0SEF2RC1lcDQ5VVNyT1gwSFB1WVJWalR2YkNmUHZTYXNaeUdTd2U2SktJanQ5WWpVTmRNUzY4YVFuTHBwd1dvb1p0RjJxS0ctTXdBemRHYUxFeVI2bDdEQ3ZabFg4X2dnQ05fZkxiMjVXZ2cxemh3?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Alopécie</span> <span class="news-indication-tag">alopécie areata</span>
+
+<span class="news-basis">Lien: “alopécie areata” → indication prédite «&nbsp;Pelade (alopecia areata)&nbsp;» (L3)</span>
+
+Source: [Securities.io](https://news.google.com/rss/articles/CBMimgFBVV95cUxNSXllSEE4UUtkT25abDBvM3RxY2pFRlBzZkJSTXljMWJvLVl0SEF2RC1lcDQ5VVNyT1gwSFB1WVJWalR2YkNmUHZTYXNaeUdTd2U2SktJanQ5WWpVTmRNUzY4YVFuTHBwd1dvb1p0RjJxS0ctTXdBemRHYUxFeVI2bDdEQ3ZabFg4X2dnQ05fZkxiMjVXZ2cxemh3?oc=5) · [Investing.com France](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOTg4ZkQtUU0zaEszb1ZsSlZtYXRoNWhGLWpDTld1Njdibm1fT09oQUFYYjV5aFljdWFLN0hXeEFlWGQ1VUh0TWo5aFpSMVV4d0tNN2ZUa3YzZFdnbk9yT19nSkRtRDMzbGRBUDkyNFEyMkdNc1pTbk9TU3pkelZtdkt3alRVSzFSRGFJaF90SWNGUXBRWWlkRnVoRllSeE02WEZxeGhLSHdTMm0zbm9UV1V5bDY1UXNvcVVyLUxHbjRpaTZVYVltUg?oc=5)
+
+---
 
 ### [Qu'est-ce que la pelade, cette maladie qui provoque une chute de cheveux massive ? - Marie Claire](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbHF4UE45N19lWkZqR0NhLVRRMkh1TzFuWHI3T2txZGRvN2NLTzFYMU1hMWlacjhQMVVtdVpVblNNT2tDWk56Y3NTNWlRVS1BMlFZU2dGazI0NTQxcDh3aWNQUXJ0ZWRiSlpRRWp5T2MtamU3RkdKVDFkOWVKQVdocjJYUG9CUHRVbUFka0JZSC1zUGJtN055N3pmc0FpWkJVRGliZF9ITC0xX1BveV9KUmpwX3Q3dzVzaXVZdmI4WDk?oc=5)
 

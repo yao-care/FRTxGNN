@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur Trouble anxieux (anxiety disorder)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur Trouble anxieux (anxiety disorder). 3 articles, 6 médicaments associés."
+description: "Actualités santé sur Trouble anxieux (anxiety disorder). 4 articles, 6 médicaments associés."
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-23
 ---
 
 # Actualités sur Trouble anxieux (anxiety disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Trouble anxieux (anxiety disorder) ?">
-<strong>Trouble anxieux (anxiety disorder)</strong> compte actuellement <strong>3 articles d’actualité</strong> et 6 médicaments associés.
+<strong>Trouble anxieux (anxiety disorder)</strong> compte actuellement <strong>4 articles d’actualité</strong> et 6 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;Trouble anxie
 </ul>
 </div>
 
-## Actualités associées (3)
+## Actualités associées (4)
+
+### ["Marion Cotillard a été super présente à ce moment là" : Noémie Merlant se livre avec émotion sur son trouble anxieux généralisé - Marie Claire](https://news.google.com/rss/articles/CBMilAJBVV95cUxOdU41aFdHU0Z1NW5VdzJRSThiZDJlcUR4bkNkYnB3SGVEZlpnTVNQcjByRHNvek1uSGNXQUVTSndjTmRWaEQzenotdHVIenMtY21mUWVFaGRYbVMwS2pqekt5Y2JqaENWV0pYN3p3SHEtYjd5OU83ZWFOcFdiUGlmRmFlQkVueUZDMWpPbGhoZDR3NVUzNkVybnFOQkZBczZXNVNUZU5oRVN3elE4QzN0UjYxTjI4dHZPOEFidjNKM3BlYnN4aEV2TTdFMmVrWHY2Y1BHVmpvMGJQVTNaMEp4SVlYc1VFdDh6dkljM3V1b3hTR3RCMVdwcXRvRld0Wl9LM3lUZDNzNUQzaHlfc09GbnRFM3E?oc=5)
+
+2026-12-22
+
+Source: [Marie Claire](https://news.google.com/rss/articles/CBMilAJBVV95cUxOdU41aFdHU0Z1NW5VdzJRSThiZDJlcUR4bkNkYnB3SGVEZlpnTVNQcjByRHNvek1uSGNXQUVTSndjTmRWaEQzenotdHVIenMtY21mUWVFaGRYbVMwS2pqekt5Y2JqaENWV0pYN3p3SHEtYjd5OU83ZWFOcFdiUGlmRmFlQkVueUZDMWpPbGhoZDR3NVUzNkVybnFOQkZBczZXNVNUZU5oRVN3elE4QzN0UjYxTjI4dHZPOEFidjNKM3BlYnN4aEV2TTdFMmVrWHY2Y1BHVmpvMGJQVTNaMEp4SVlYc1VFdDh6dkljM3V1b3hTR3RCMVdwcXRvRld0Wl9LM3lUZDNzNUQzaHlfc09GbnRFM3E?oc=5)
+
+---
 
 ### [France Inter. . Noémie Merlant, actuellement à l'affiche de Roma Elastica, le dernier film de Bertrand Mandico, raconte son premier tournage avec Kate Winslet, et le trouble anxieux généralisé qui en a découlé.
 ➡️ https://l.franceinter.fr/CiI](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOd0VTUDFiN2Izbko2cnBxcnBkb01OVzJTRmROTzdMbTZkdmxVd01rYnFuY2FjNUlMandXbjVKb2s3T2pXYTkwWmJ3eHBYZTJ4dVFUN3JLM2RyVmxXajNNaEhtMnhiSFBrajV3YXpQN2dmR2RsTEQ0MTVBMldkQTN5YUtiNC1saVY1YWc5WGFZMlBjN25EeWhza3RBM1ozaF94TGhXN1BBcDlEMWZyMEhCYjMzVFdJZ08yQmtXOFBmTzNTenI4ZVBnRFdZTUFTTjdKaFE?oc=5)
