@@ -1,6 +1,6 @@
 {
-  "total": 796,
-  "generated_at": "2026-12-22T19:06:03.541396",
+  "total": 790,
+  "generated_at": "2026-12-23T05:46:25.119847",
   "drugs": [
     {
       "name": "Abacavir",
@@ -6414,51 +6414,6 @@
       ]
     },
     {
-      "name": "L-Alanine",
-      "file": "l-alanine.md",
-      "evidence_level": "L5",
-      "indication_count": 1,
-      "predicted_indication": "",
-      "inn": "Alanine",
-      "predicted_indications": [
-        "gastroparesis (disease)"
-      ]
-    },
-    {
-      "name": "L-Arginine",
-      "file": "l-arginine.md",
-      "evidence_level": "L5",
-      "indication_count": 1,
-      "predicted_indication": "",
-      "inn": "Arginine",
-      "predicted_indications": [
-        "gastroparesis (disease)"
-      ]
-    },
-    {
-      "name": "L-Histidine",
-      "file": "l-histidine.md",
-      "evidence_level": "L5",
-      "indication_count": 2,
-      "predicted_indication": "",
-      "inn": "Histidine",
-      "predicted_indications": [
-        "gastroparesis (disease)",
-        "sclerosing cholangitis"
-      ]
-    },
-    {
-      "name": "L-Isoleucine",
-      "file": "l-isoleucine.md",
-      "evidence_level": "L5",
-      "indication_count": 1,
-      "predicted_indication": "",
-      "inn": "Isoleucine",
-      "predicted_indications": [
-        "gastroparesis (disease)"
-      ]
-    },
-    {
       "name": "L-Lysine",
       "file": "l-lysine.md",
       "evidence_level": "L5",
@@ -6469,46 +6424,6 @@
         "gastroparesis (disease)",
         "congenital prothrombin deficiency",
         "obsolete vitamin D deficiency"
-      ]
-    },
-    {
-      "name": "L-Tyrosine",
-      "file": "l-tyrosine.md",
-      "evidence_level": "L5",
-      "indication_count": 10,
-      "predicted_indication": "",
-      "inn": "Tyrosine",
-      "predicted_indications": [
-        "cauda equina syndrome",
-        "obsolete neurogenic bladder (disease)",
-        "angle-closure glaucoma",
-        "hyperthyroidism",
-        "postural orthostatic tachycardia syndrome",
-        "hyperthyroxinemia",
-        "resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta",
-        "traumatic glaucoma",
-        "aqueous misdirection",
-        "neovascular glaucoma"
-      ]
-    },
-    {
-      "name": "L-Valine",
-      "file": "l-valine.md",
-      "evidence_level": "L5",
-      "indication_count": 10,
-      "predicted_indication": "",
-      "inn": "Valine",
-      "predicted_indications": [
-        "sclerosing cholangitis",
-        "angle-closure glaucoma",
-        "hyperthyroidism",
-        "aqueous misdirection",
-        "traumatic glaucoma",
-        "neovascular glaucoma",
-        "glaucomatous atrophy of optic disc",
-        "resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta",
-        "obsolete bundle branch block",
-        "hyperthyroxinemia"
       ]
     },
     {
