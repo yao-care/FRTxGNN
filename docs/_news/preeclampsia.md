@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur prééclampsie (preeclampsia)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur prééclampsie (preeclampsia). 2 articles, 2 médicaments associés."
+description: "Actualités santé sur prééclampsie (preeclampsia). 3 articles, 2 médicaments associés."
 permalink: /news/preeclampsia/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-23
 ---
 
 # Actualités sur prééclampsie (preeclampsia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent prééclampsie (preeclampsia) ?">
-<strong>prééclampsie (preeclampsia)</strong> compte actuellement <strong>2 articles d’actualité</strong> et 2 médicaments associés.
+<strong>prééclampsie (preeclampsia)</strong> compte actuellement <strong>3 articles d’actualité</strong> et 2 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;prééclampsi
 </ul>
 </div>
 
-## Actualités associées (2)
+## Actualités associées (3)
+
+### [Une prise de sang précoce pourrait mieux repérer le risque de prééclampsie - Yahoo Actualités](https://news.google.com/rss/articles/CBMihgFBVV95cUxOamdYN0xMMVJSdGNZNzlqYS1Ja1NFcG5venF3cDZ1bUI0THRnejFIb1VwS3hidElFRk1Tb2lndzJrTlNHbWtJVkhKZnNNenZPTmdvbC13ZldSQTlDZVB5SWg4RGxPdk9uZmNpNjhvVy1PYzFWai14ck1abk45V3puTEo5WVZzQQ?oc=5)
+
+2026-12-21
+
+Source: [Yahoo Actualités](https://news.google.com/rss/articles/CBMihgFBVV95cUxOamdYN0xMMVJSdGNZNzlqYS1Ja1NFcG5venF3cDZ1bUI0THRnejFIb1VwS3hidElFRk1Tb2lndzJrTlNHbWtJVkhKZnNNenZPTmdvbC13ZldSQTlDZVB5SWg4RGxPdk9uZmNpNjhvVy1PYzFWai14ck1abk45V3puTEo5WVZzQQ?oc=5)
+
+---
 
 ### [Grossesse : j’ai souffert d’une prééclampsie, quel suivi médical dois-je adopter par la suite ?](https://news.google.com/rss/articles/CBMiygFBVV95cUxNRkJSWDgwem5kNjZBdXZZVXdHREt0dUZxbTVTZ1hlTHcxdldRS1FPc2ozOHl1RnlvRFdxekw2bEJQNEE4RG1VWEVVVndCS0VneHpfOVhOZnZPNE5rYnpCd3VhMnBTbU9SMlhMczZad2o2VkJCaVB6TkpNSjhEYnRxaFJyRVpUMmNoVHZFcG9lY3dXQkZPUlp0VFJhZ3hQM0U5dUMwaW5RWTR3eE9zcl9WODZNMDUxcDN0Yk9kX3JOOGxnOUw2c21kMUtB?oc=5)
 
