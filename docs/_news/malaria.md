@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur paludisme (malaria)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur paludisme (malaria). 32 articles, 2 médicaments associés."
+description: "Actualités santé sur paludisme (malaria). 35 articles, 2 médicaments associés."
 permalink: /news/malaria/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-24
 ---
 
 # Actualités sur paludisme (malaria)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent paludisme (malaria) ?">
-<strong>paludisme (malaria)</strong> compte actuellement <strong>32 articles d’actualité</strong> et 2 médicaments associés.
+<strong>paludisme (malaria)</strong> compte actuellement <strong>35 articles d’actualité</strong> et 2 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,31 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;paludisme&nbs
 </ul>
 </div>
 
-## Actualités associées (32)
+## Actualités associées (35)
+
+### [Élimination du paludisme : Un nouveau succès reconnu par l’Oms - Matin Libre](https://news.google.com/rss/articles/CBMimgFBVV95cUxQR1MtY3JkeGp6MUVDLU5jVEs5Z0ZOSjg4cWNjckRxb29hX2s3cmpob1p0SGJtWW1xNUVjRGE1SVh1VnFIOWlnbjZtOWJBUHVzUUoxckNwZEhORS1PbUNXeDMyWmFFS2QyLUJRQTlNVWtZeWJWTnFKX191LTZxNGdQVGxuWGxmbS0zbW5pTzBndnJkaE9JcHFEOTdB?oc=5)
+
+2026-12-24
+
+Source: [Matin Libre](https://news.google.com/rss/articles/CBMimgFBVV95cUxQR1MtY3JkeGp6MUVDLU5jVEs5Z0ZOSjg4cWNjckRxb29hX2s3cmpob1p0SGJtWW1xNUVjRGE1SVh1VnFIOWlnbjZtOWJBUHVzUUoxckNwZEhORS1PbUNXeDMyWmFFS2QyLUJRQTlNVWtZeWJWTnFKX191LTZxNGdQVGxuWGxmbS0zbW5pTzBndnJkaE9JcHFEOTdB?oc=5)
+
+---
+
+### [Paludisme : sept décès enregistrés à Koulikoro en trois mois - Studio Tamani](https://news.google.com/rss/articles/CBMimgFBVV95cUxQVEpicUlHN1BTakoxMmxERjNIM1lGcGxPOHh6dFlUbFY0NXBTMzk5OUpRZkpySTRtUXBlaDhDTWhkTjl4SWJqVU5HSnNOS2RMR0M1X3dsYy1kbDZpaFltbzJFMHdKTFpYS1pwR3IzS0MtaVVMTmJGRi1PN3loYUpvbjlKRkY2b0UzcE9zLS1mQzNxVDhnZUt5TEp3?oc=5)
+
+2026-12-23
+
+Source: [Studio Tamani](https://news.google.com/rss/articles/CBMimgFBVV95cUxQVEpicUlHN1BTakoxMmxERjNIM1lGcGxPOHh6dFlUbFY0NXBTMzk5OUpRZkpySTRtUXBlaDhDTWhkTjl4SWJqVU5HSnNOS2RMR0M1X3dsYy1kbDZpaFltbzJFMHdKTFpYS1pwR3IzS0MtaVVMTmJGRi1PN3loYUpvbjlKRkY2b0UzcE9zLS1mQzNxVDhnZUt5TEp3?oc=5)
+
+---
+
+### [Évolution: comment le paludisme a façonné les premières populations humaines](https://news.google.com/rss/articles/CBMi1wFBVV95cUxORXlPbmlNZVJCdjJMeWFyNFN1WkNBWlpXV2ZDME5rWHJyZDJyMjZ6NEFhSFYxWGEwVTVLVVA3THAtcXNMOWVqRmxxZTBRZms5WENsdDZBcXdFY24wNXFRd04wYTFjWmY4MzlnZnNWOG04aS1La2Jybk5nMDYwSE1hYVZITHNwYlloamE5SkVDS1ltN0pxWnVrVGxhRW1WVU9tbGdibkFmYmJUZFZzX1JXTUFvTThwX2Zxa3JlRmx4NkpVR3NRSXA4Zzg3QVVtN2p5OHVXbDhXRQ?oc=5)
+
+2026-12-22
+
+Source: [RFI](https://news.google.com/rss/articles/CBMi1wFBVV95cUxORXlPbmlNZVJCdjJMeWFyNFN1WkNBWlpXV2ZDME5rWHJyZDJyMjZ6NEFhSFYxWGEwVTVLVVA3THAtcXNMOWVqRmxxZTBRZms5WENsdDZBcXdFY24wNXFRd04wYTFjWmY4MzlnZnNWOG04aS1La2Jybk5nMDYwSE1hYVZITHNwYlloamE5SkVDS1ltN0pxWnVrVGxhRW1WVU9tbGdibkFmYmJUZFZzX1JXTUFvTThwX2Zxa3JlRmx4NkpVR3NRSXA4Zzg3QVVtN2p5OHVXbDhXRQ?oc=5) · [www.epochtimes.fr](https://news.google.com/rss/articles/CBMihAJBVV95cUxNU09Xbm90MVJuM29FTkJ5VVlibEE5YWcwVExveWpnS0RPSEZKejVvQ1RYNlI0NjFwb2tvNDZBMGcxd3NUb2tWZ0V6RnBhN3NCMXBHaTZnbzB3SldzZHowT0tqR2FwSl80WHhWNDdYZGZkdzVFamJ3OG1IOGFCamM4d3ViNld2SWtldy1Ld2Y3bGNzSERfTmRzZjVJQmYyT2FBZzNmdG1sZFhyTXlrNVhGOVNueURpaTh4cU9ZQ1lZVnJWWWlOdEk5SzA1elJ3NkxCWmVfWkFCb2VFSkJ4TDJwaS1VcGpZR2dZbk1TLTN0QUkyYW41dXUtTl9FZklPOWhvdkpFUA?oc=5)
+
+---
 
 ### [La région Sud n'a enregistré aucun cas de paludisme de transmission locale et a renforcé le contrôle des cas importés.](https://news.google.com/rss/articles/CBMisgFBVV95cUxNcXJJUjFBMFA3U0xNdkdoT21QZXRRbGtkQjZ1NDdtdHBIb0pBRHZENmhJcHJmVy0zcEJvQ2I4Vk5UdzdRSzhRTy1YVXFOa0ItWS1sMlY1UXVycWlRbVVOZElhQ3J3STFfNGNmWk5tYlE5dUhfbUhkVi00NFFHalhVblhERXhqREhVMkdvVzRLeVlTekRrTzFBQmZ4M1Blc0FxX3RoOGEtdnB0X2psVWdxTXB3?oc=5)
 
