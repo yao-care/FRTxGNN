@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Olmesartan. 10 indications prédites."
 permalink: /news/olmesartan/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-24
 ---
 
 # Actualités sur Olmesartan
@@ -44,6 +44,26 @@ Cette page associe les indications prédites par l’IA pour Olmesartan aux dern
 
 ## Actualités associées (50)
 
+### [Traitements contre la calvitie – Gare aux intoxications de chiens et chats - Que Choisir](https://news.google.com/rss/articles/CBMiugFBVV95cUxPamwwb1c0NzJTUU5LMlNobkhNY3R0ZG9sbm5RN3c4SzlkTTdQWGZyYk1PMDQtZjdtdDVJTkxIbFhiaEFiM21lX19fS3JfNFdnc29Rd2UxcHZkTDl5MDZYTXlSVEF5bzhaelUxeXhMMGVRWWVXQjg4czNNd2hQQzEzdnhsSzlVa3BPQ0JQeHFvRGdRR2g4ekYyM3p3dkJzdlJZNkJCYjdUTzlnVWJkczY3MzJkaUNkS0kxaXc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">calvitie</span>
+
+<span class="news-basis">Lien: “calvitie” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L3)</span>
+
+Source: [Que Choisir](https://news.google.com/rss/articles/CBMiugFBVV95cUxPamwwb1c0NzJTUU5LMlNobkhNY3R0ZG9sbm5RN3c4SzlkTTdQWGZyYk1PMDQtZjdtdDVJTkxIbFhiaEFiM21lX19fS3JfNFdnc29Rd2UxcHZkTDl5MDZYTXlSVEF5bzhaelUxeXhMMGVRWWVXQjg4czNNd2hQQzEzdnhsSzlVa3BPQ0JQeHFvRGdRR2g4ekYyM3p3dkJzdlJZNkJCYjdUTzlnVWJkczY3MzJkaUNkS0kxaXc?oc=5)
+
+---
+
+### [Nektar lance un essai de phase 3 sur le rezpegaldesleukin dans l’alopécie areata](https://news.google.com/rss/articles/CBMimgFBVV95cUxNSXllSEE4UUtkT25abDBvM3RxY2pFRlBzZkJSTXljMWJvLVl0SEF2RC1lcDQ5VVNyT1gwSFB1WVJWalR2YkNmUHZTYXNaeUdTd2U2SktJanQ5WWpVTmRNUzY4YVFuTHBwd1dvb1p0RjJxS0ctTXdBemRHYUxFeVI2bDdEQ3ZabFg4X2dnQ05fZkxiMjVXZ2cxemh3?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Alopécie</span> <span class="news-indication-tag">alopécie areata</span>
+
+<span class="news-basis">Lien: “Alopécie” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L3)</span>
+
+Source: [Securities.io](https://news.google.com/rss/articles/CBMimgFBVV95cUxNSXllSEE4UUtkT25abDBvM3RxY2pFRlBzZkJSTXljMWJvLVl0SEF2RC1lcDQ5VVNyT1gwSFB1WVJWalR2YkNmUHZTYXNaeUdTd2U2SktJanQ5WWpVTmRNUzY4YVFuTHBwd1dvb1p0RjJxS0ctTXdBemRHYUxFeVI2bDdEQ3ZabFg4X2dnQ05fZkxiMjVXZ2cxemh3?oc=5) · [Investing.com France](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOTg4ZkQtUU0zaEszb1ZsSlZtYXRoNWhGLWpDTld1Njdibm1fT09oQUFYYjV5aFljdWFLN0hXeEFlWGQ1VUh0TWo5aFpSMVV4d0tNN2ZUa3YzZFdnbk9yT19nSkRtRDMzbGRBUDkyNFEyMkdNc1pTbk9TU3pkelZtdkt3alRVSzFSRGFJaF90SWNGUXBRWWlkRnVoRllSeE02WEZxeGhLSHdTMm0zbm9UV1V5bDY1UXNvcVVyLUxHbjRpaTZVYVltUg?oc=5)
+
+---
+
 ### [Chute de cheveux : "Au-delà du nombre de cheveux perdus, certains signes précoces doivent attirer l’attention", alerte une experte scientifique](https://news.google.com/rss/articles/CBMijwJBVV95cUxPQ3c1S0EyY3Z0ekdTN2pTSmVGX0piQ3hpRlQ3dG5ZRXJsU3R5bDFTN0c1VEhULVhWbHlYNjNSbURlS1R2cDZOQmZaTm9TZXVrdFA1LTNCSWN1QjZPWElCTmxCWGpMaVB2Q3B2YVhHUmpfd1hpZE5FR3hUMXlJT2Z1UUxBRTM2ak9RdzB2UkpPbi1vTjRBRmxzOHdOQ3FHcUJmMkNXdTFGbmV0M1JGRFdoakxfNEVZeEVYVzZKTXF5T0hoU2Z5M3doeHY4TmFsQVVINGRnTmNid0ZBUWZtSTJMMzZmbUNRM19IV0wxT1JQZjNwbnlSZFp0WE1EVnd5T1pYMFVhVFh2eDlqRkVSV0pZ?oc=5)
 
 2026-12-20 <span class="news-indication-tag">chute de cheveux</span>
@@ -54,6 +74,16 @@ Source: [aufeminin.com](https://news.google.com/rss/articles/CBMijwJBVV95cUxPQ3c
 
 ---
 
+### [Traité pour une migraine pendant 18 mois, ce pilote avait un problème bien plus simple : voici la véritable cause - Yahoo Life France](https://news.google.com/rss/articles/CBMihAFBVV95cUxObXN1UEFlUWd0RDRjZ1RBalBjMEZPZnJkQ3I5dlB3dHlIcWo3LVVnX1FQNlAydUJ1VXZsQXdVSEZwb2taS2hpODloNGY4ekszVmhqeTI4TmM4RHcwcU8wZWlxLWUzaWswUDE5Z2s3NnNSaEZhVGxkeWtJVEFVN3lBTlJkMWo?oc=5)
+
+2026-12-18 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L3)</span>
+
+Source: [Yahoo Life France](https://news.google.com/rss/articles/CBMihAFBVV95cUxObXN1UEFlUWd0RDRjZ1RBalBjMEZPZnJkQ3I5dlB3dHlIcWo3LVVnX1FQNlAydUJ1VXZsQXdVSEZwb2taS2hpODloNGY4ekszVmhqeTI4TmM4RHcwcU8wZWlxLWUzaWswUDE5Z2s3NnNSaEZhVGxkeWtJVEFVN3lBTlJkMWo?oc=5)
+
+---
+
 ### [Traité pour une migraine pendant 18 mois, ce pilote avait un problème bien plus simple : voici la véritable cause - Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOG9RdHV0WV9FX1c4VGcySnVHaV9VZVFJVURiUVQ2ZE9mVDEydm9JSXppUWdhTi1Fbm5ZR3prWHVsR01kWGlBNTkwVkp3LXd6UUpubjV6NjFQQUdJZUs2cTQ2SXQxLXo5d09BcXBMQm4xN1l2MzdxX0xJY2RJUGtlVFlJTTFyMHRnT0k1eVcxTF9pd25sV2tXdzBxWFRUb19IWUZ1UVFMb0VfT3BOWHlJNUFhcGlZNTV0SlFYTy1mTVY3UkNsNHhfV18taUM5YmtCSEFYZzlBbkVCMlQ4Wmd5TmZlMU5uMkNqRHZPS2JRbWxmb1ZoUkJSRzNn?oc=5)
 
 2026-12-18 <span class="news-indication-tag">migraine</span>
@@ -61,6 +91,16 @@ Source: [aufeminin.com](https://news.google.com/rss/articles/CBMijwJBVV95cUxPQ3c
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L3)</span>
 
 Source: [Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOG9RdHV0WV9FX1c4VGcySnVHaV9VZVFJVURiUVQ2ZE9mVDEydm9JSXppUWdhTi1Fbm5ZR3prWHVsR01kWGlBNTkwVkp3LXd6UUpubjV6NjFQQUdJZUs2cTQ2SXQxLXo5d09BcXBMQm4xN1l2MzdxX0xJY2RJUGtlVFlJTTFyMHRnT0k1eVcxTF9pd25sV2tXdzBxWFRUb19IWUZ1UVFMb0VfT3BOWHlJNUFhcGlZNTV0SlFYTy1mTVY3UkNsNHhfV18taUM5YmtCSEFYZzlBbkVCMlQ4Wmd5TmZlMU5uMkNqRHZPS2JRbWxmb1ZoUkJSRzNn?oc=5)
+
+---
+
+### [Calvitie précoce : cette habitude alimentaire pourrait accélérer la perte des cheveux chez les hommes - YOP L](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRDhxcktVYjJRejNqTzdKSWdRNEJBSlpMRllhejFPTDJNcXBZdWtxZlhRdHJaVWZaVk1LQkR5a2JXd1AzUmIyWE51aXJwNm1FeVlQb2JLYXVyQkZwenJ0RFp6WmVwLUtEVUpBbXZ4T0hLMUpRUFRncGtvMV9NdUZIYnlsS3I3UC1TeE1sZ1dPTnljY2F0MzA4aW41X2E4Ny0wUmdyWGtHZi1NRm9ZV3RxVFdWZnRUbVpBT19VZTllX0Q?oc=5)
+
+2026-12-17 <span class="news-indication-tag">calvitie</span>
+
+<span class="news-basis">Lien: “calvitie” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L3)</span>
+
+Source: [YOP L-FRII](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRDhxcktVYjJRejNqTzdKSWdRNEJBSlpMRllhejFPTDJNcXBZdWtxZlhRdHJaVWZaVk1LQkR5a2JXd1AzUmIyWE51aXJwNm1FeVlQb2JLYXVyQkZwenJ0RFp6WmVwLUtEVUpBbXZ4T0hLMUpRUFRncGtvMV9NdUZIYnlsS3I3UC1TeE1sZ1dPTnljY2F0MzA4aW41X2E4Ny0wUmdyWGtHZi1NRm9ZV3RxVFdWZnRUbVpBT19VZTllX0Q?oc=5)
 
 ---
 
@@ -501,46 +541,6 @@ Source: [IndexBox](https://news.google.com/rss/articles/CBMiowFBVV95cUxNUjVjRXNU
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L3)</span>
 
 Source: [Yahoo Actualités](https://news.google.com/rss/articles/CBMimAFBVV95cUxNWktOOHY1OVltWUxKVFY2cnkxczRHSGI0VE9ZRXhPa3UxNExodko5NEdjTllqanFWTjBxUWNsQ2VWYzlXa3VkUXhKMmwtZ3Z0WXM5aDhYd21Ta3M0QUt6czFWVURva1BQM2tDVHM5US1RMVpzdjJVbldLM092dHZtRExFbE42OFNQZjNxbXRVdUphSFE0TGlLSQ?oc=5)
-
----
-
-### [Migraine : un nouvel espoir de guérison pour les patients qui ne répondent à aucun traitement](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVUZWOXd1QlRBeFJibW1rZmdzaHEwLVJGdS1DQU9haUpJUU1EQVk1Rm5GcmpxcGpodk9XRzI0Q0t3MkJ3YU1QcVB6Y1l4clYwWlczeVA3c0tJemdfdTBPVXlOMWdNdmdMeDRFLVlJWllLSmZ0ME40VW9UUzBocVQ3eFhMY042NF9fZW5jU0szZTdSbDFUMWRqYWtrWDBkNFdyMG1GblNmMUYwVk92MVRFVVZRbFE2Zkw5Y2l4b1R6WkdqcEtvVFdVY2VHSlRLdkl4WFE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L3)</span>
-
-Source: [franceinfo](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVUZWOXd1QlRBeFJibW1rZmdzaHEwLVJGdS1DQU9haUpJUU1EQVk1Rm5GcmpxcGpodk9XRzI0Q0t3MkJ3YU1QcVB6Y1l4clYwWlczeVA3c0tJemdfdTBPVXlOMWdNdmdMeDRFLVlJWllLSmZ0ME40VW9UUzBocVQ3eFhMY042NF9fZW5jU0szZTdSbDFUMWRqYWtrWDBkNFdyMG1GblNmMUYwVk92MVRFVVZRbFE2Zkw5Y2l4b1R6WkdqcEtvVFdVY2VHSlRLdkl4WFE?oc=5)
-
----
-
-### [Calvitie : ce peigne électrique fait presque repousser tous les poils en 28 jours chez la souris, une piste très prometteuse pour les cheveux - Charente Libre](https://news.google.com/rss/articles/CBMilwJBVV95cUxOYWRjMktLZ18xQ2ZNWlRWekNWX25DQV8ySDNRY0ZacUFhT29QaGlBbmM4dEN2cWpsQmV6aWpWQVNCLWI2UTVDblkycFgweUZyeHQzQ25zMnZYd0FGSWxwVTVfRTlSY0prRGhPRGJBWE5BVlF4TlJ3NVM4Q0x1dC02bjRkM0dRdlVmSEEtT1YzY1FmSGFmZjNDeHA2elVQMHZObDZJR3U3TXNoWjBEb0R1bHpkamhFa2o5ZkwtakZzMjY0R1lnWU1UdzNqWXRQbkU5dkt4Qk5FckIyR2pvbmRiM212c1FZMVRBSG9fTXU5ZDNDSjRENzQ2Zm1oUk1hbkRWS3V5dzdreWMzNzN2V1ZnZ1hFN0lQQzQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">calvitie</span>
-
-<span class="news-basis">Lien: “calvitie” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L3)</span>
-
-Source: [Charente Libre](https://news.google.com/rss/articles/CBMilwJBVV95cUxOYWRjMktLZ18xQ2ZNWlRWekNWX25DQV8ySDNRY0ZacUFhT29QaGlBbmM4dEN2cWpsQmV6aWpWQVNCLWI2UTVDblkycFgweUZyeHQzQ25zMnZYd0FGSWxwVTVfRTlSY0prRGhPRGJBWE5BVlF4TlJ3NVM4Q0x1dC02bjRkM0dRdlVmSEEtT1YzY1FmSGFmZjNDeHA2elVQMHZObDZJR3U3TXNoWjBEb0R1bHpkamhFa2o5ZkwtakZzMjY0R1lnWU1UdzNqWXRQbkU5dkt4Qk5FckIyR2pvbmRiM212c1FZMVRBSG9fTXU5ZDNDSjRENzQ2Zm1oUk1hbkRWS3V5dzdreWMzNzN2V1ZnZ1hFN0lQQzQ?oc=5)
-
----
-
-### [La Clinique Beau Soleil AÉSIO Santé récompensée pour son parcours innovant dédié aux migraines sévères - Mutualité Française Occitanie](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRk1mNU9KVXlOQURsOWNjX2d0X0ZVS3IzWTd1WHQtZ2gtZEcwZjBhdDlqWHdzV0xnNmo0OENGc2ZrUmFTWVl6Q3Z1X29QV2wtYXF4X2FTc3FOcDgta01feEhYM0EzMTBwU2NHWTZqRkVQcHY2YXQzMXR0Y1VxRFNVMmkzTzd4YUxqZnVyMC01UG9QMkplMHJwRUp4ZmJnQlZVWWJkRVpBNkVUa0Z0WDl1RFNCVmlRSnBMTHJjeXVTNWhPcEFKamR2ZWNDTXhaR2JNYXg4Qk1EdmRlcEFPekE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">migraines</span>
-
-<span class="news-basis">Lien: “migraines” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L3)</span>
-
-Source: [Mutualité Française Occitanie](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRk1mNU9KVXlOQURsOWNjX2d0X0ZVS3IzWTd1WHQtZ2gtZEcwZjBhdDlqWHdzV0xnNmo0OENGc2ZrUmFTWVl6Q3Z1X29QV2wtYXF4X2FTc3FOcDgta01feEhYM0EzMTBwU2NHWTZqRkVQcHY2YXQzMXR0Y1VxRFNVMmkzTzd4YUxqZnVyMC01UG9QMkplMHJwRUp4ZmJnQlZVWWJkRVpBNkVUa0Z0WDl1RFNCVmlRSnBMTHJjeXVTNWhPcEFKamR2ZWNDTXhaR2JNYXg4Qk1EdmRlcEFPekE?oc=5)
-
----
-
-### [Ocular Migraine (2023)](https://news.google.com/rss/articles/CBMidEFVX3lxTE51ZlNmTE1iYW5NYVJudDI5MTAzaW9QQmpjRkpZZ2dMQ25qQWhLYWFMVm9ERkF3VjFoUjlaWWUxeDF6anA5cFY2SGhSOTBXaTdvUHhSUklNdlZpZV8wU0pUQkU3dGFtN25zRG1tYS1XN3R3QWhS?oc=5)
-
-2026-12-04 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L3)</span>
-
-Source: [IMDb](https://news.google.com/rss/articles/CBMidEFVX3lxTE51ZlNmTE1iYW5NYVJudDI5MTAzaW9QQmpjRkpZZ2dMQ25qQWhLYWFMVm9ERkF3VjFoUjlaWWUxeDF6anA5cFY2SGhSOTBXaTdvUHhSUklNdlZpZV8wU0pUQkU3dGFtN25zRG1tYS1XN3R3QWhS?oc=5)
 
 ---
 

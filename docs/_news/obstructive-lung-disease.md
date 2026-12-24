@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur BPCO (obstructive lung disease)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur BPCO (obstructive lung disease). 19 articles, 2 médicaments associés."
+description: "Actualités santé sur BPCO (obstructive lung disease). 20 articles, 2 médicaments associés."
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Actualités sur BPCO (obstructive lung disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent BPCO (obstructive lung disease) ?">
-<strong>BPCO (obstructive lung disease)</strong> compte actuellement <strong>19 articles d’actualité</strong> et 2 médicaments associés.
+<strong>BPCO (obstructive lung disease)</strong> compte actuellement <strong>20 articles d’actualité</strong> et 2 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;BPCO&nbsp;» 
 </ul>
 </div>
 
-## Actualités associées (19)
+## Actualités associées (20)
+
+### [Asthme, BPCO, emphysème… 7 conseils pour mieux vivre avec une maladie respiratoire chronique](https://news.google.com/rss/articles/CBMiyAFBVV95cUxORHBYUWFuTjgzeU5iaVQ4dVd5VnY0cWlHVzl1TGxUcGhxLUJvN0tMaUx5Q3hSbnVaYXQ1RnZIUFVuem5hUWlzT3IxTjlRQVBpVU1mRXhXaWlRU25BMVA3S2taeExJMUVtLVZBejBEUEJRanV2ZVdCY2NFYUxpX0FSWFpacGVSN042eXZubG9RYW5GNTJLaVpsYXNabFB3RW42YmxHbXpRM28xR3p6U25NQjN1OG8wU28tTURLWnZvOVR4RFN3SnVDYw?oc=5)
+
+2026-12-23
+
+Source: [femina.fr](https://news.google.com/rss/articles/CBMiyAFBVV95cUxORHBYUWFuTjgzeU5iaVQ4dVd5VnY0cWlHVzl1TGxUcGhxLUJvN0tMaUx5Q3hSbnVaYXQ1RnZIUFVuem5hUWlzT3IxTjlRQVBpVU1mRXhXaWlRU25BMVA3S2taeExJMUVtLVZBejBEUEJRanV2ZVdCY2NFYUxpX0FSWFpacGVSN042eXZubG9RYW5GNTJLaVpsYXNabFB3RW42YmxHbXpRM28xR3p6U25NQjN1OG8wU28tTURLWnZvOVR4RFN3SnVDYw?oc=5)
+
+---
 
 ### [Cette alimentation bonne pour le cœur prévient aussi le cancer, la BPCO, Alzheimer, l'insuffisance rénale...](https://news.google.com/rss/articles/CBMi2gFBVV95cUxORERkUDBwVzBtZm14N2lmWXBJNFg1aVN0WFJUMTlDb3I2RGF4NV8tQjhaS0U2Vm1aVVVOaVg2T0pNd3dDWnRUNWhfdmdDSlMtZm5BU1NFQzFlZTkyWVVLMEFOVjdYTE1CNHl4dDVRY01wa1RTdFVQSjRCN25LT1VoaWd0N0RHRlpGVUUxX1lqNlVlRG5UbkozQmdDaDlGbWxPcTdQbi1rX1NMYVJiR2JBX3B2OXctLWN1aDdtMWZIWFdIOTNNMTRwRHFBNkNjOERJenhHa29kYW1EUQ?oc=5)
 

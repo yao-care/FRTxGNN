@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Milrinone. 9 indications prédites."
 permalink: /news/milrinone/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-24
 ---
 
 # Actualités sur Milrinone
@@ -43,6 +43,26 @@ Cette page associe les indications prédites par l’IA pour Milrinone aux derni
 
 ## Actualités associées (50)
 
+### [Traitements contre la calvitie – Gare aux intoxications de chiens et chats - Que Choisir](https://news.google.com/rss/articles/CBMiugFBVV95cUxPamwwb1c0NzJTUU5LMlNobkhNY3R0ZG9sbm5RN3c4SzlkTTdQWGZyYk1PMDQtZjdtdDVJTkxIbFhiaEFiM21lX19fS3JfNFdnc29Rd2UxcHZkTDl5MDZYTXlSVEF5bzhaelUxeXhMMGVRWWVXQjg4czNNd2hQQzEzdnhsSzlVa3BPQ0JQeHFvRGdRR2g4ekYyM3p3dkJzdlJZNkJCYjdUTzlnVWJkczY3MzJkaUNkS0kxaXc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">calvitie</span>
+
+<span class="news-basis">Lien: “calvitie” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L5)</span>
+
+Source: [Que Choisir](https://news.google.com/rss/articles/CBMiugFBVV95cUxPamwwb1c0NzJTUU5LMlNobkhNY3R0ZG9sbm5RN3c4SzlkTTdQWGZyYk1PMDQtZjdtdDVJTkxIbFhiaEFiM21lX19fS3JfNFdnc29Rd2UxcHZkTDl5MDZYTXlSVEF5bzhaelUxeXhMMGVRWWVXQjg4czNNd2hQQzEzdnhsSzlVa3BPQ0JQeHFvRGdRR2g4ekYyM3p3dkJzdlJZNkJCYjdUTzlnVWJkczY3MzJkaUNkS0kxaXc?oc=5)
+
+---
+
+### [Nektar lance un essai de phase 3 sur le rezpegaldesleukin dans l’alopécie areata](https://news.google.com/rss/articles/CBMimgFBVV95cUxNSXllSEE4UUtkT25abDBvM3RxY2pFRlBzZkJSTXljMWJvLVl0SEF2RC1lcDQ5VVNyT1gwSFB1WVJWalR2YkNmUHZTYXNaeUdTd2U2SktJanQ5WWpVTmRNUzY4YVFuTHBwd1dvb1p0RjJxS0ctTXdBemRHYUxFeVI2bDdEQ3ZabFg4X2dnQ05fZkxiMjVXZ2cxemh3?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Alopécie</span> <span class="news-indication-tag">alopécie areata</span>
+
+<span class="news-basis">Lien: “Alopécie” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L5)</span>
+
+Source: [Securities.io](https://news.google.com/rss/articles/CBMimgFBVV95cUxNSXllSEE4UUtkT25abDBvM3RxY2pFRlBzZkJSTXljMWJvLVl0SEF2RC1lcDQ5VVNyT1gwSFB1WVJWalR2YkNmUHZTYXNaeUdTd2U2SktJanQ5WWpVTmRNUzY4YVFuTHBwd1dvb1p0RjJxS0ctTXdBemRHYUxFeVI2bDdEQ3ZabFg4X2dnQ05fZkxiMjVXZ2cxemh3?oc=5) · [Investing.com France](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOTg4ZkQtUU0zaEszb1ZsSlZtYXRoNWhGLWpDTld1Njdibm1fT09oQUFYYjV5aFljdWFLN0hXeEFlWGQ1VUh0TWo5aFpSMVV4d0tNN2ZUa3YzZFdnbk9yT19nSkRtRDMzbGRBUDkyNFEyMkdNc1pTbk9TU3pkelZtdkt3alRVSzFSRGFJaF90SWNGUXBRWWlkRnVoRllSeE02WEZxeGhLSHdTMm0zbm9UV1V5bDY1UXNvcVVyLUxHbjRpaTZVYVltUg?oc=5)
+
+---
+
 ### [Chute de cheveux : "Au-delà du nombre de cheveux perdus, certains signes précoces doivent attirer l’attention", alerte une experte scientifique](https://news.google.com/rss/articles/CBMijwJBVV95cUxPQ3c1S0EyY3Z0ekdTN2pTSmVGX0piQ3hpRlQ3dG5ZRXJsU3R5bDFTN0c1VEhULVhWbHlYNjNSbURlS1R2cDZOQmZaTm9TZXVrdFA1LTNCSWN1QjZPWElCTmxCWGpMaVB2Q3B2YVhHUmpfd1hpZE5FR3hUMXlJT2Z1UUxBRTM2ak9RdzB2UkpPbi1vTjRBRmxzOHdOQ3FHcUJmMkNXdTFGbmV0M1JGRFdoakxfNEVZeEVYVzZKTXF5T0hoU2Z5M3doeHY4TmFsQVVINGRnTmNid0ZBUWZtSTJMMzZmbUNRM19IV0wxT1JQZjNwbnlSZFp0WE1EVnd5T1pYMFVhVFh2eDlqRkVSV0pZ?oc=5)
 
 2026-12-20 <span class="news-indication-tag">chute de cheveux</span>
@@ -50,6 +70,16 @@ Cette page associe les indications prédites par l’IA pour Milrinone aux derni
 <span class="news-basis">Lien: “chute de cheveux” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L5)</span>
 
 Source: [aufeminin.com](https://news.google.com/rss/articles/CBMijwJBVV95cUxPQ3c1S0EyY3Z0ekdTN2pTSmVGX0piQ3hpRlQ3dG5ZRXJsU3R5bDFTN0c1VEhULVhWbHlYNjNSbURlS1R2cDZOQmZaTm9TZXVrdFA1LTNCSWN1QjZPWElCTmxCWGpMaVB2Q3B2YVhHUmpfd1hpZE5FR3hUMXlJT2Z1UUxBRTM2ak9RdzB2UkpPbi1vTjRBRmxzOHdOQ3FHcUJmMkNXdTFGbmV0M1JGRFdoakxfNEVZeEVYVzZKTXF5T0hoU2Z5M3doeHY4TmFsQVVINGRnTmNid0ZBUWZtSTJMMzZmbUNRM19IV0wxT1JQZjNwbnlSZFp0WE1EVnd5T1pYMFVhVFh2eDlqRkVSV0pZ?oc=5)
+
+---
+
+### [Traité pour une migraine pendant 18 mois, ce pilote avait un problème bien plus simple : voici la véritable cause - Yahoo Life France](https://news.google.com/rss/articles/CBMihAFBVV95cUxObXN1UEFlUWd0RDRjZ1RBalBjMEZPZnJkQ3I5dlB3dHlIcWo3LVVnX1FQNlAydUJ1VXZsQXdVSEZwb2taS2hpODloNGY4ekszVmhqeTI4TmM4RHcwcU8wZWlxLWUzaWswUDE5Z2s3NnNSaEZhVGxkeWtJVEFVN3lBTlJkMWo?oc=5)
+
+2026-12-18 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [Yahoo Life France](https://news.google.com/rss/articles/CBMihAFBVV95cUxObXN1UEFlUWd0RDRjZ1RBalBjMEZPZnJkQ3I5dlB3dHlIcWo3LVVnX1FQNlAydUJ1VXZsQXdVSEZwb2taS2hpODloNGY4ekszVmhqeTI4TmM4RHcwcU8wZWlxLWUzaWswUDE5Z2s3NnNSaEZhVGxkeWtJVEFVN3lBTlJkMWo?oc=5)
 
 ---
 
@@ -70,6 +100,16 @@ Source: [Futura, le média qui explore le monde](https://news.google.com/rss/art
 <span class="news-basis">Lien: “maux de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L5)</span>
 
 Source: [Les Affaires](https://news.google.com/rss/articles/CBMilAFBVV95cUxQaWVfLXo5RV95aE9jUFNLZUwxaHdFVW5ZNUdRM2dzRjkzdXlmTFdEX1JzUC1VUF9VSkU1MUFrcWZTa0tsYUZXazVpQXFlMUd4RC1rWHhISGNHRzd3ODZZQ1ZLNER5eEgxeHV0UmNDbUFObzQyMlczNnFkbGVYNjduTTJVb25sc2k4dWpVYTBkYl96cGgz?oc=5)
+
+---
+
+### [Calvitie précoce : cette habitude alimentaire pourrait accélérer la perte des cheveux chez les hommes - YOP L](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRDhxcktVYjJRejNqTzdKSWdRNEJBSlpMRllhejFPTDJNcXBZdWtxZlhRdHJaVWZaVk1LQkR5a2JXd1AzUmIyWE51aXJwNm1FeVlQb2JLYXVyQkZwenJ0RFp6WmVwLUtEVUpBbXZ4T0hLMUpRUFRncGtvMV9NdUZIYnlsS3I3UC1TeE1sZ1dPTnljY2F0MzA4aW41X2E4Ny0wUmdyWGtHZi1NRm9ZV3RxVFdWZnRUbVpBT19VZTllX0Q?oc=5)
+
+2026-12-17 <span class="news-indication-tag">calvitie</span>
+
+<span class="news-basis">Lien: “calvitie” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L5)</span>
+
+Source: [YOP L-FRII](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRDhxcktVYjJRejNqTzdKSWdRNEJBSlpMRllhejFPTDJNcXBZdWtxZlhRdHJaVWZaVk1LQkR5a2JXd1AzUmIyWE51aXJwNm1FeVlQb2JLYXVyQkZwenJ0RFp6WmVwLUtEVUpBbXZ4T0hLMUpRUFRncGtvMV9NdUZIYnlsS3I3UC1TeE1sZ1dPTnljY2F0MzA4aW41X2E4Ny0wUmdyWGtHZi1NRm9ZV3RxVFdWZnRUbVpBT19VZTllX0Q?oc=5)
 
 ---
 
@@ -500,46 +540,6 @@ Source: [Zonebourse Suisse](https://news.google.com/rss/articles/CBMivwFBVV95cUx
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [Bourse Direct](https://news.google.com/rss/articles/CBMikAJBVV95cUxOXzdaYnJZNEd4ejBiUWdjMGd2bjd4MC1XQTViaTN2dUpBdzFsdTlKNkhScGZqWkVwS3BoTWw0SEZuV1pFa3NRRTgtVVNzYmg5bW1JRmFlZWE2bGplTjItWVpiUWVuNE5nRVZyckVfTFNTWHRkd2NXV2Q3OFhSUDBaUGgxWktDU1kzMm9HYWpkTUZ0UkM4Nlp5aENrbWl1YXBVVlZXNEpJbG9iaVNoQWo4OXctTzFlb3hFcVBnX0loR0s0cVdDWWtNU1F6eEpTU1BiNUh1OEJnNmplQi1Za0N1RGF6T0xoNW9hUlVNMWVQaXcxeERkZkFTdndqN1llWDVxQ21xQlBUdEQzN1ZwVU1tcg?oc=5)
-
----
-
-### [Ipsen : Dysport a réduit le nombre de jours de migraine par rapport au placebo](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQc0QyLTBHaTJidGxfdDgyNWxQLXBLdWxGVEJyMjlMWWNyblRUclRtYVQzOEFZOHUyWWRrVm5EYm9DNVpNRkpBdUxYZldzUE5FS2x0VmEtaml3aXRoVV9sbUEtbzlydDRFRk9GUDltNFFpcElRalVvU1BtRE9OazV2cmhFZ0JPckJIOUZXX0VRUlhtZmNCYUJJdGJtUXQ0aGRmcFhTSks5X1NsX2NPTHBFSHRtUzlKMEhOV1RrYjVjbU1tWXlDU3AwWld1LTFFNE1NaGxv?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Boursier.com](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQc0QyLTBHaTJidGxfdDgyNWxQLXBLdWxGVEJyMjlMWWNyblRUclRtYVQzOEFZOHUyWWRrVm5EYm9DNVpNRkpBdUxYZldzUE5FS2x0VmEtaml3aXRoVV9sbUEtbzlydDRFRk9GUDltNFFpcElRalVvU1BtRE9OazV2cmhFZ0JPckJIOUZXX0VRUlhtZmNCYUJJdGJtUXQ0aGRmcFhTSks5X1NsX2NPTHBFSHRtUzlKMEhOV1RrYjVjbU1tWXlDU3AwWld1LTFFNE1NaGxv?oc=5)
-
----
-
-### [Chute de cheveux due au stress causé par la pandémie - Bota Sot](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTzRpb3Vjcm5LaU4xSTNobFpsNGhpcWVyN0MtUUZUdGxRcXVHUmlFTkRvNml3Y0F4azBYYmNvdm1ra2IwY2FKY3pNbkFHMWx3Qk1nRnBQcU5JQmZQNWJqYm9HUTFsMkNoc01YNVZVcjFMUUpLY3M4UEY1aFdPUjV1T01fLTRzdFJUX2ZFQlY5dzFwN3djUlFmTDdsZGZ6REdoak1ydU9OMTYtc09IbjdUN19kNTc2Q003?oc=5)
-
-2026-12-08 <span class="news-indication-tag">chute de cheveux</span>
-
-<span class="news-basis">Lien: “chute de cheveux” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L5)</span>
-
-Source: [Bota Sot](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTzRpb3Vjcm5LaU4xSTNobFpsNGhpcWVyN0MtUUZUdGxRcXVHUmlFTkRvNml3Y0F4azBYYmNvdm1ra2IwY2FKY3pNbkFHMWx3Qk1nRnBQcU5JQmZQNWJqYm9HUTFsMkNoc01YNVZVcjFMUUpLY3M4UEY1aFdPUjV1T01fLTRzdFJUX2ZFQlY5dzFwN3djUlFmTDdsZGZ6REdoak1ydU9OMTYtc09IbjdUN19kNTc2Q003?oc=5)
-
----
-
-### [Les médecins de l'hôpital Bach Mai mettent en garde contre des symptômes de maux de tête dangereux.](https://news.google.com/rss/articles/CBMikAFBVV95cUxOVG5QQjFQSXhDODdHODNKNVNMZThMLWVsTjloZ2Z0RnZad0FlRFM4RjRzUi1QT2RNUU91Q2JlbEgyY0RsOHVfbkRQMHYteDBYRXl4OWdhaG9nX2dGUzBaYU43VlpxUVNPcURrTzNDZU55d01tckx1ZUdwWnY3Y0tqZTRkOW12d1ZGd3Y0ZnFTa0c?oc=5)
-
-2026-12-07 <span class="news-indication-tag">maux de tête</span>
-
-<span class="news-basis">Lien: “maux de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxOVG5QQjFQSXhDODdHODNKNVNMZThMLWVsTjloZ2Z0RnZad0FlRFM4RjRzUi1QT2RNUU91Q2JlbEgyY0RsOHVfbkRQMHYteDBYRXl4OWdhaG9nX2dGUzBaYU43VlpxUVNPcURrTzNDZU55d01tckx1ZUdwWnY3Y0tqZTRkOW12d1ZGd3Y0ZnFTa0c?oc=5)
-
----
-
-### [Cette adolescente pensait souffrir de la chaleur, ses maux de tête cachaient une tumeur cérébrale - Science et vie](https://news.google.com/rss/articles/CBMijAJBVV95cUxQQXdrLXl6RVlvZ0ZzS09zMG5HSmtrRk9RdXJ5YmFZempDc2FWOW43cDRrcjA3RGZyY0FjekszOVdEUUd0VGUzalNaekM3XzhGMy1hUGdMX05mMDZ0eUMxQVdXek1BRnNvR3l1YVBwSDZVbnhDQmZ5TExDX3dvSUZMTnJkZlRyN1VYeWc1eHQ4OGNaTV91S0hSSDBPQ050ZmhRUUJrXzdIUncxUTFvblVBcVJ5azJzSVI4ZDZaVkZDeW1nZEFwTERhOEJuWHM5ZGN5X0JzeVBHQVpkdFE3VUZXTllYUUdHUlRhTWxpWlU4NllCZl9wRTVvV2hva0J1bHFuN3lsaGtrRG41cWNk?oc=5)
-
-2026-12-06 <span class="news-indication-tag">tumeur</span> <span class="news-indication-tag">maux de tête</span>
-
-<span class="news-basis">Lien: “maux de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L5)</span>
-
-Source: [Science et vie](https://news.google.com/rss/articles/CBMijAJBVV95cUxQQXdrLXl6RVlvZ0ZzS09zMG5HSmtrRk9RdXJ5YmFZempDc2FWOW43cDRrcjA3RGZyY0FjekszOVdEUUd0VGUzalNaekM3XzhGMy1hUGdMX05mMDZ0eUMxQVdXek1BRnNvR3l1YVBwSDZVbnhDQmZ5TExDX3dvSUZMTnJkZlRyN1VYeWc1eHQ4OGNaTV91S0hSSDBPQ050ZmhRUUJrXzdIUncxUTFvblVBcVJ5azJzSVI4ZDZaVkZDeW1nZEFwTERhOEJuWHM5ZGN5X0JzeVBHQVpkdFE3VUZXTllYUUdHUlRhTWxpWlU4NllCZl9wRTVvV2hva0J1bHFuN3lsaGtrRG41cWNk?oc=5)
 
 ---
 

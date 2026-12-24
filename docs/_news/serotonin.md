@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Serotonin. 9 indications prédites."
 permalink: /news/serotonin/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-24
 ---
 
 # Actualités sur Serotonin
@@ -42,6 +42,26 @@ Cette page associe les indications prédites par l’IA pour Serotonin aux derni
 </div>
 
 ## Actualités associées (50)
+
+### [« Les réunions de Noël virent souvent à la lutte de tranchées » : comment lutter contre l’anxiété pendant les fêtes - Le Point](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQQkVnU0gtcHE1bnVzWGFxeG5LYk96NFc2ZS13N0NhLWNrRndFbkhORlVjNE50MHFNZkpOSWxOZG1BaFVxWWlkOVA1aE01ZDRKUzNKcWtpTDVxQ1YwdFpOdE9ETGh6YW5PQ2MzQUpZNF83c2dsMEdUS1ZfdW5VY01BNnRONkVCSUpnOTQ2OERQUndqYWY1MVI1aWpfLUVIWF9rLU1oN3kzZlRVWXRtY0E5YmpOY3AyckQzblFrN05vR1dXa2kyd1VpeFZrZ2NFX3hubG45c0taY0NfNWdfTnBhRHZEc1FZWjg4aW1YdlF3?oc=5)
+
+2026-12-23 <span class="news-indication-tag">anxiété</span>
+
+<span class="news-basis">Lien: “anxiété” → indication prédite «&nbsp;anxiety&nbsp;» (L5)</span>
+
+Source: [Le Point](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQQkVnU0gtcHE1bnVzWGFxeG5LYk96NFc2ZS13N0NhLWNrRndFbkhORlVjNE50MHFNZkpOSWxOZG1BaFVxWWlkOVA1aE01ZDRKUzNKcWtpTDVxQ1YwdFpOdE9ETGh6YW5PQ2MzQUpZNF83c2dsMEdUS1ZfdW5VY01BNnRONkVCSUpnOTQ2OERQUndqYWY1MVI1aWpfLUVIWF9rLU1oN3kzZlRVWXRtY0E5YmpOY3AyckQzblFrN05vR1dXa2kyd1VpeFZrZ2NFX3hubG45c0taY0NfNWdfTnBhRHZEc1FZWjg4aW1YdlF3?oc=5)
+
+---
+
+### ["Marion Cotillard a été super présente à ce moment là" : Noémie Merlant se livre avec émotion sur son trouble anxieux généralisé - Marie Claire](https://news.google.com/rss/articles/CBMilAJBVV95cUxOdU41aFdHU0Z1NW5VdzJRSThiZDJlcUR4bkNkYnB3SGVEZlpnTVNQcjByRHNvek1uSGNXQUVTSndjTmRWaEQzenotdHVIenMtY21mUWVFaGRYbVMwS2pqekt5Y2JqaENWV0pYN3p3SHEtYjd5OU83ZWFOcFdiUGlmRmFlQkVueUZDMWpPbGhoZDR3NVUzNkVybnFOQkZBczZXNVNUZU5oRVN3elE4QzN0UjYxTjI4dHZPOEFidjNKM3BlYnN4aEV2TTdFMmVrWHY2Y1BHVmpvMGJQVTNaMEp4SVlYc1VFdDh6dkljM3V1b3hTR3RCMVdwcXRvRld0Wl9LM3lUZDNzNUQzaHlfc09GbnRFM3E?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Trouble anxieux</span>
+
+<span class="news-basis">Lien: “Trouble anxieux” → indication prédite «&nbsp;Trouble anxieux (anxiety disorder)&nbsp;» (L5)</span>
+
+Source: [Marie Claire](https://news.google.com/rss/articles/CBMilAJBVV95cUxOdU41aFdHU0Z1NW5VdzJRSThiZDJlcUR4bkNkYnB3SGVEZlpnTVNQcjByRHNvek1uSGNXQUVTSndjTmRWaEQzenotdHVIenMtY21mUWVFaGRYbVMwS2pqekt5Y2JqaENWV0pYN3p3SHEtYjd5OU83ZWFOcFdiUGlmRmFlQkVueUZDMWpPbGhoZDR3NVUzNkVybnFOQkZBczZXNVNUZU5oRVN3elE4QzN0UjYxTjI4dHZPOEFidjNKM3BlYnN4aEV2TTdFMmVrWHY2Y1BHVmpvMGJQVTNaMEp4SVlYc1VFdDh6dkljM3V1b3hTR3RCMVdwcXRvRld0Wl9LM3lUZDNzNUQzaHlfc09GbnRFM3E?oc=5)
+
+---
 
 ### [Dépression, anxiété : le safran pourrait atténuer les symptômes et améliorer l’humeur](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSFFZVVBQbGI0dy1nZUdFWUlwOHh2bEpwTUhmRzhoN2ZrazNoZUVsZ3htaTdrU050MHBlOWhtN0RwZEtQYWwyOVlGVEVNLUJWUTJfcmFlQ1ZNTzFuWTBnNU5YclZhSGx0cTY3aWFSbjY4WFZXMW1wdmo3eUdORDF2MUpyei1xTDBzRXpOSmpFMXN2bldPQlZSY3RuT2FFMFFaRjlTcVRsUDZuOFcxR19xV3Jia0JWLUlfOXhuX0hhckxENTFTcEZoS2FjUnUyWUdHY2JYTVBpTWZtVWxfeFlmVw?oc=5)
 
@@ -81,6 +101,16 @@ Source: [Facebook](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOd0VTUDFi
 <span class="news-basis">Lien: “anxiété” → indication prédite «&nbsp;anxiety&nbsp;» (L5)</span>
 
 Source: [Zonebourse Suisse](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPbmFrcVMtX0ozcUcta1UzTXYxUF9sRUlDSHZOU0V3UGR5aFZXSmpueGdCS3pjekw5MG9EYkpPZzFuenFnZHIyNm1zU29acWFwWjM4aHgzNi10OGNub1N0TjB0Z2twbm9BbS10RDJWeE5fTHVJV1h0VlgtTmRhT2lMQURlTTVQMktmVHdPemU5RmxKVVdnUlVid19rb0VHZUpVTW9QTUJBUXY3NllIb1VmR2pSRVZibndXajAtTkdrcmRRTjdNdzNDS1FPQU1oTUIwMzNOdzZxakVhcjlKZ2V4am1fTTZyVmpXT0E?oc=5)
+
+---
+
+### [Traité pour une migraine pendant 18 mois, ce pilote avait un problème bien plus simple : voici la véritable cause - Yahoo Life France](https://news.google.com/rss/articles/CBMihAFBVV95cUxObXN1UEFlUWd0RDRjZ1RBalBjMEZPZnJkQ3I5dlB3dHlIcWo3LVVnX1FQNlAydUJ1VXZsQXdVSEZwb2taS2hpODloNGY4ekszVmhqeTI4TmM4RHcwcU8wZWlxLWUzaWswUDE5Z2s3NnNSaEZhVGxkeWtJVEFVN3lBTlJkMWo?oc=5)
+
+2026-12-18 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [Yahoo Life France](https://news.google.com/rss/articles/CBMihAFBVV95cUxObXN1UEFlUWd0RDRjZ1RBalBjMEZPZnJkQ3I5dlB3dHlIcWo3LVVnX1FQNlAydUJ1VXZsQXdVSEZwb2taS2hpODloNGY4ekszVmhqeTI4TmM4RHcwcU8wZWlxLWUzaWswUDE5Z2s3NnNSaEZhVGxkeWtJVEFVN3lBTlJkMWo?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ Source: [franceinfo](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVUZWOX
 <span class="news-basis">Lien: “anxiété” → indication prédite «&nbsp;anxiety&nbsp;» (L5)</span>
 
 Source: [JIM.fr](https://news.google.com/rss/articles/CBMipwFBVV95cUxOSEx4dnNpeUU1UG81STNTaHpHc2ZyYUJPSzdhQ3FyX08xN1FveTI3WjFUQnJsdS1teTdfUWkxUVNhYVFaRVVzYXo3UVNtWHB3bEt6MUlKUU1uSUdZYlNISVM5ZVoxZ1I4M2dUcTREd2NlUFhCTzMzaGJqMllKcWVFTDZiZHBYUFNCVDhCa3hWSzFuY0hJRkk5bmctY2J6R0xsYndPY09tQQ?oc=5)
-
----
-
-### [La Clinique Beau Soleil AÉSIO Santé récompensée pour son parcours innovant dédié aux migraines sévères - Mutualité Française Occitanie](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRk1mNU9KVXlOQURsOWNjX2d0X0ZVS3IzWTd1WHQtZ2gtZEcwZjBhdDlqWHdzV0xnNmo0OENGc2ZrUmFTWVl6Q3Z1X29QV2wtYXF4X2FTc3FOcDgta01feEhYM0EzMTBwU2NHWTZqRkVQcHY2YXQzMXR0Y1VxRFNVMmkzTzd4YUxqZnVyMC01UG9QMkplMHJwRUp4ZmJnQlZVWWJkRVpBNkVUa0Z0WDl1RFNCVmlRSnBMTHJjeXVTNWhPcEFKamR2ZWNDTXhaR2JNYXg4Qk1EdmRlcEFPekE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">migraines</span>
-
-<span class="news-basis">Lien: “migraines” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Mutualité Française Occitanie](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRk1mNU9KVXlOQURsOWNjX2d0X0ZVS3IzWTd1WHQtZ2gtZEcwZjBhdDlqWHdzV0xnNmo0OENGc2ZrUmFTWVl6Q3Z1X29QV2wtYXF4X2FTc3FOcDgta01feEhYM0EzMTBwU2NHWTZqRkVQcHY2YXQzMXR0Y1VxRFNVMmkzTzd4YUxqZnVyMC01UG9QMkplMHJwRUp4ZmJnQlZVWWJkRVpBNkVUa0Z0WDl1RFNCVmlRSnBMTHJjeXVTNWhPcEFKamR2ZWNDTXhaR2JNYXg4Qk1EdmRlcEFPekE?oc=5)
-
----
-
-### [Dépression, anxiété : ces psychiatres veulent que l'activité physique soit prescrite comme un traitement - Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPRFhJZ050LTBCZm8tY2dNUHFhSmtudWV6Y3ZROFljQ2tSSG11a2dRanVPVjlPUHA5bjQ1T21BSGJZX0tzbjlCQWR5OGhER1BRamphN2wyWFVYaHJ6RHhDczk0aXhuejRVejVqUEF3UkJYTkkzWkxyczZ6Q0RSemdhQm5hbUtfMnREVDBELWV3Nkg3a2lvaWR3TW52Z0lhcVRfUEo1NFh2aVlaZjBJNXlZVzR0a1hweVQyb2pDdFduNk1HVjZVM0lNeEZ4N1JjenhMenFRekdSYktpX1U4cFNXRDFyY0toYzdVSEx6dEc0OEZ1TzA?oc=5)
-
-2026-12-04 <span class="news-indication-tag">anxiété</span>
-
-<span class="news-basis">Lien: “anxiété” → indication prédite «&nbsp;anxiety&nbsp;» (L5)</span>
-
-Source: [Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPRFhJZ050LTBCZm8tY2dNUHFhSmtudWV6Y3ZROFljQ2tSSG11a2dRanVPVjlPUHA5bjQ1T21BSGJZX0tzbjlCQWR5OGhER1BRamphN2wyWFVYaHJ6RHhDczk0aXhuejRVejVqUEF3UkJYTkkzWkxyczZ6Q0RSemdhQm5hbUtfMnREVDBELWV3Nkg3a2lvaWR3TW52Z0lhcVRfUEo1NFh2aVlaZjBJNXlZVzR0a1hweVQyb2pDdFduNk1HVjZVM0lNeEZ4N1JjenhMenFRekdSYktpX1U4cFNXRDFyY0toYzdVSEx6dEc0OEZ1TzA?oc=5)
-
----
-
-### [Covid long, dépression et anxiété : un volume de matière blanche plus élevé observé dans le cerveau](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQnluODJpNFVjUVNJWTN1a0RxRW5KQ1Y3eFFPY3ZtR1laa3hKcFBTaUJCNlRTVk5NeTZHU2xmMFdkUE03VDF3aE9LbVJaM0pZYUtpZTYzNGN0WmlKV2ItT1pZUkREOWN6N3RUaDg5bHZzc0J2RmVCLVlsNkZVSzVBY3RsZUVHNFZYWWNLZjVnbWRfYzFqem1zR0hLMnNGdHBWNWVBSWJVRTduSTNhUjIwaHItM2g5UWlhSm1UQ3dYdWFiWnZzZFRvVDRrNUlsMW02Q0kydUd4bWZ3eE1FaE9zZ2s0NlI?oc=5)
-
-2026-12-04 <span class="news-indication-tag">covid long</span> <span class="news-indication-tag">anxiété</span>
-
-<span class="news-basis">Lien: “anxiété” → indication prédite «&nbsp;anxiety&nbsp;» (L5)</span>
-
-Source: [Doctissimo](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQnluODJpNFVjUVNJWTN1a0RxRW5KQ1Y3eFFPY3ZtR1laa3hKcFBTaUJCNlRTVk5NeTZHU2xmMFdkUE03VDF3aE9LbVJaM0pZYUtpZTYzNGN0WmlKV2ItT1pZUkREOWN6N3RUaDg5bHZzc0J2RmVCLVlsNkZVSzVBY3RsZUVHNFZYWWNLZjVnbWRfYzFqem1zR0hLMnNGdHBWNWVBSWJVRTduSTNhUjIwaHItM2g5UWlhSm1UQ3dYdWFiWnZzZFRvVDRrNUlsMW02Q0kydUd4bWZ3eE1FaE9zZ2s0NlI?oc=5)
 
 ---
 

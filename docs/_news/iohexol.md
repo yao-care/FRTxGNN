@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Iohexol. 2 indications prédites."
 permalink: /news/iohexol/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-24
 ---
 
 # Actualités sur Iohexol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Iohexol ?">
-<strong>Iohexol</strong> compte actuellement <strong>11 articles d’actualité</strong> et 2 indications prédites.
+<strong>Iohexol</strong> compte actuellement <strong>12 articles d’actualité</strong> et 2 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Cette page associe les indications prédites par l’IA pour Iohexol aux derniè
 <p><a href="{{ '/drugs/iohexol/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (11)
+## Actualités associées (12)
+
+### [« Les réunions de Noël virent souvent à la lutte de tranchées » : comment lutter contre l’anxiété pendant les fêtes - Le Point](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQQkVnU0gtcHE1bnVzWGFxeG5LYk96NFc2ZS13N0NhLWNrRndFbkhORlVjNE50MHFNZkpOSWxOZG1BaFVxWWlkOVA1aE01ZDRKUzNKcWtpTDVxQ1YwdFpOdE9ETGh6YW5PQ2MzQUpZNF83c2dsMEdUS1ZfdW5VY01BNnRONkVCSUpnOTQ2OERQUndqYWY1MVI1aWpfLUVIWF9rLU1oN3kzZlRVWXRtY0E5YmpOY3AyckQzblFrN05vR1dXa2kyd1VpeFZrZ2NFX3hubG45c0taY0NfNWdfTnBhRHZEc1FZWjg4aW1YdlF3?oc=5)
+
+2026-12-23 <span class="news-indication-tag">anxiété</span>
+
+<span class="news-basis">Lien: “anxiété” → indication prédite «&nbsp;anxiety&nbsp;» (L5)</span>
+
+Source: [Le Point](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQQkVnU0gtcHE1bnVzWGFxeG5LYk96NFc2ZS13N0NhLWNrRndFbkhORlVjNE50MHFNZkpOSWxOZG1BaFVxWWlkOVA1aE01ZDRKUzNKcWtpTDVxQ1YwdFpOdE9ETGh6YW5PQ2MzQUpZNF83c2dsMEdUS1ZfdW5VY01BNnRONkVCSUpnOTQ2OERQUndqYWY1MVI1aWpfLUVIWF9rLU1oN3kzZlRVWXRtY0E5YmpOY3AyckQzblFrN05vR1dXa2kyd1VpeFZrZ2NFX3hubG45c0taY0NfNWdfTnBhRHZEc1FZWjg4aW1YdlF3?oc=5)
+
+---
 
 ### [Dépression, anxiété : le safran pourrait atténuer les symptômes et améliorer l’humeur](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSFFZVVBQbGI0dy1nZUdFWUlwOHh2bEpwTUhmRzhoN2ZrazNoZUVsZ3htaTdrU050MHBlOWhtN0RwZEtQYWwyOVlGVEVNLUJWUTJfcmFlQ1ZNTzFuWTBnNU5YclZhSGx0cTY3aWFSbjY4WFZXMW1wdmo3eUdORDF2MUpyei1xTDBzRXpOSmpFMXN2bldPQlZSY3RuT2FFMFFaRjlTcVRsUDZuOFcxR19xV3Jia0JWLUlfOXhuX0hhckxENTFTcEZoS2FjUnUyWUdHY2JYTVBpTWZtVWxfeFlmVw?oc=5)
 

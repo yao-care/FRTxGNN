@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Camphor. 9 indications prédites."
 permalink: /news/camphor/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Actualités sur Camphor
@@ -43,6 +43,56 @@ Cette page associe les indications prédites par l’IA pour Camphor aux derniè
 
 ## Actualités associées (50)
 
+### [Dix jours après la disparition de Luka, 21 ans, les enquêteurs privilégient la piste d’« une urgence, une situation d’impuissance ou un accident - Le Parisien](https://news.google.com/rss/articles/CBMiwAJBVV95cUxNZUxFQkNHTFBVQmZBVTE0V0pWMnNqZmtTd1IxS2ZJaFIzaXI4V04zQTF5dUtoRnZQaC1waDdNcThIR25Ta0Y4eWZqTjRMVmk5YVRXX0p5ZzJ3bU9KTklxQU44SW5nTUwtbnZPaUwxZHJqcnEwd2tUN3BmTzV2Ynd6MjNDMVJaOXpLdkF4bUpNVllGVWhnRkV1YjRhNzJZRzhrTFFmV2lRcWVIOVAyME03ejY1ckpHbk5DeklQUWF6WFptc1hsa2pNVWplUGV2cTV0b2JZM0pWSFNBbzNBOGdkOEFxaVZaUXBDejNZckNBcWtzcExlQm9wX2hwbWdNX09JZWdtMnRFdmlULTVNMkw4d2p6ajUzRXA5S25fMEVPb1M2RUZrVzViaTJZaHNoNjBhZjFFeGZPMlByR29CbFk1QQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">impuissance</span>
+
+<span class="news-basis">Lien: “impuissance” → indication prédite «&nbsp;Dysfonction érectile (erectile dysfunction (disease))&nbsp;» (L5)</span>
+
+Source: [Le Parisien](https://news.google.com/rss/articles/CBMiwAJBVV95cUxNZUxFQkNHTFBVQmZBVTE0V0pWMnNqZmtTd1IxS2ZJaFIzaXI4V04zQTF5dUtoRnZQaC1waDdNcThIR25Ta0Y4eWZqTjRMVmk5YVRXX0p5ZzJ3bU9KTklxQU44SW5nTUwtbnZPaUwxZHJqcnEwd2tUN3BmTzV2Ynd6MjNDMVJaOXpLdkF4bUpNVllGVWhnRkV1YjRhNzJZRzhrTFFmV2lRcWVIOVAyME03ejY1ckpHbk5DeklQUWF6WFptc1hsa2pNVWplUGV2cTV0b2JZM0pWSFNBbzNBOGdkOEFxaVZaUXBDejNZckNBcWtzcExlQm9wX2hwbWdNX09JZWdtMnRFdmlULTVNMkw4d2p6ajUzRXA5S25fMEVPb1M2RUZrVzViaTJZaHNoNjBhZjFFeGZPMlByR29CbFk1QQ?oc=5)
+
+---
+
+### [Disparition de Luka: la police allemande privilégie la piste d'"une urgence, une situation d'impuissance ou éventuellement un accident"](https://news.google.com/rss/articles/CBMioAJBVV95cUxObzNRTldTdklfU2Rrajl5V05OSzZiV2NpYVotQTVZamY5NXBxMkpjV0VQOEtYTENVRjcybWtZSWRTMXNfLWI0cGd5cU5CZk0wSzdOUFdxTWwzZW9mMTlNeXpVeEJEamZoTktQNjVaY0VKZjIwOXNfV2pBX09hM1BjMlVUeUljU0hRNXdJa0VlZGladFEyTU81Rk9aUVBMRUFFLVItNWk2ZGlLRU1KaHdTOF9qUEVydXpMdVRKYksyaXM4ZG1HU1VQWEo0OU5mY2l2Zm9YTll5TVNjakdvX3NleXN0NW9UdlVxUVF3aGw5MWF1MzUwTG1qc0taQVgxTDlrallvQ0xicktndE1fanV6ajdXWU9lbHlBUEJoamNGZGg?oc=5)
+
+2026-12-23 <span class="news-indication-tag">impuissance</span>
+
+<span class="news-basis">Lien: “impuissance” → indication prédite «&nbsp;Dysfonction érectile (erectile dysfunction (disease))&nbsp;» (L5)</span>
+
+Source: [BFM](https://news.google.com/rss/articles/CBMioAJBVV95cUxObzNRTldTdklfU2Rrajl5V05OSzZiV2NpYVotQTVZamY5NXBxMkpjV0VQOEtYTENVRjcybWtZSWRTMXNfLWI0cGd5cU5CZk0wSzdOUFdxTWwzZW9mMTlNeXpVeEJEamZoTktQNjVaY0VKZjIwOXNfV2pBX09hM1BjMlVUeUljU0hRNXdJa0VlZGladFEyTU81Rk9aUVBMRUFFLVItNWk2ZGlLRU1KaHdTOF9qUEVydXpMdVRKYksyaXM4ZG1HU1VQWEo0OU5mY2l2Zm9YTll5TVNjakdvX3NleXN0NW9UdlVxUVF3aGw5MWF1MzUwTG1qc0taQVgxTDlrallvQ0xicktndE1fanV6ajdXWU9lbHlBUEJoamNGZGg?oc=5) · [BFM](https://news.google.com/rss/articles/CBMinwJBVV95cUxPRWlkb1VlX2RjZHFjZ1BRVzhyRzZybF9odVZRVFE0ejdZSmJPT083SE1jQTQ2Wk1ETFE0dGNiVlJoRkdGZ1N3UnpCZmZZcWtURkxqZm5QWVJUYUVaaDg5dDdhdXlpbHpSbDJQcXZXVVpnaURldkM4ckM0ZlVzTWNocEwxclI1Qzh1aFJEX3N5elFIRHkzMjh2UkN1NEg0enZ3WXJhaVJnSFhsT1hMS3JQYldPc2hfblpVeFRESlFSUVBWcTVLaEZZcHVRY3RQazBQNVkwWEZGdjRxUTZ3VldVN2c3TkRvejhJTGIyZkdKS3EzRmNITno2ZjNiYU05WDNJSnRmS1pNTlZILXFyRjZKMzhRMUdiZE4zNmhOWk9qcw?oc=5)
+
+---
+
+### [Bérénice Levet : les nouveaux billets en euros, un «aveu d’inexistence et d’impuissance»](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaVhVdjBXVjFiVW1ZbC1aamNNZEpBcFBrRnRzSGJYa3lPVnlMOE5Ib3lEQUFQeERwSkpHS2NKX0lnb1JtNldhaW5nUFlJM1BfMU5PczhCbW5fQzR1Vjd1NGRvS2NmMmp3eTNHTm1wWHhmQTJRYmF3YmFieWJCWnBUWHFPUmVxcDlVR2VUNnZqdUV1MWlseGViNlZ5YjgzeDgydUI0aG13b3R2YzRRWEwzRngtWHc0c3Q5X1ZlVTE1TWs?oc=5)
+
+2026-12-22 <span class="news-indication-tag">impuissance</span>
+
+<span class="news-basis">Lien: “impuissance” → indication prédite «&nbsp;Dysfonction érectile (erectile dysfunction (disease))&nbsp;» (L5)</span>
+
+Source: [lejdd.fr](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaVhVdjBXVjFiVW1ZbC1aamNNZEpBcFBrRnRzSGJYa3lPVnlMOE5Ib3lEQUFQeERwSkpHS2NKX0lnb1JtNldhaW5nUFlJM1BfMU5PczhCbW5fQzR1Vjd1NGRvS2NmMmp3eTNHTm1wWHhmQTJRYmF3YmFieWJCWnBUWHFPUmVxcDlVR2VUNnZqdUV1MWlseGViNlZ5YjgzeDgydUI0aG13b3R2YzRRWEwzRngtWHc0c3Q5X1ZlVTE1TWs?oc=5)
+
+---
+
+### [Rapport Rodwell : les chiffres de l’impuissance](https://news.google.com/rss/articles/CBMimAFBVV95cUxQeTdVQ0thNjRUZ1U4RXlPMWttLWJST3A0elFuYjZKZHNqOTl6VUxhMzhBZVRmemRDSFFMbkZyRWh0Yl9WUUhDNmtKTnRhNDkwNjBhMmZTQ1UxNDFFRmt3QlFpRENURGxycHFKNG9XM2JiMVpNNTROWEhXWkZYUHllWXRSTlF4NUFLN1RadjV3TnVMWEtXcFI3Mw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">impuissance</span>
+
+<span class="news-basis">Lien: “impuissance” → indication prédite «&nbsp;Dysfonction érectile (erectile dysfunction (disease))&nbsp;» (L5)</span>
+
+Source: [Frontières](https://news.google.com/rss/articles/CBMimAFBVV95cUxQeTdVQ0thNjRUZ1U4RXlPMWttLWJST3A0elFuYjZKZHNqOTl6VUxhMzhBZVRmemRDSFFMbkZyRWh0Yl9WUUhDNmtKTnRhNDkwNjBhMmZTQ1UxNDFFRmt3QlFpRENURGxycHFKNG9XM2JiMVpNNTROWEhXWkZYUHllWXRSTlF4NUFLN1RadjV3TnVMWEtXcFI3Mw?oc=5)
+
+---
+
+### [11 votes depuis juillet et toujours aucun accord : comment l’impossible succession à la tête de l’ONU révèle son impuissance](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPRWx2YS13dTg0RGh0OUVxdzlQLVoxOV9KLWRsbXdLSm85VjgxbnhUX2d6aW5xWVhWRmJaMVE0aW14UmI2Mi1zQS1jYkgzS1paYWZZcGFkSmR0eE1lSWE3QmZFNVE5MmJNMVJ0amh1RmVXVUMzdjI1blJfMVBKZVBjSkpBa0hOZTZMQU1tZ3MtZnVveGF3NWdhM2hYX2RJY3ktbDV5N0VxTFB6THg4RU1ZTHdpSXJ4eEFQWm1XVnVEeHY1NkNISlRZSlUtN0xpZTNid29hbm5uT25EeGV6V2d4WTdSUlVpQzFLUVFyLVBDOGU?oc=5)
+
+2026-12-22 <span class="news-indication-tag">impuissance</span>
+
+<span class="news-basis">Lien: “impuissance” → indication prédite «&nbsp;Dysfonction érectile (erectile dysfunction (disease))&nbsp;» (L5)</span>
+
+Source: [Challenges](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPRWx2YS13dTg0RGh0OUVxdzlQLVoxOV9KLWRsbXdLSm85VjgxbnhUX2d6aW5xWVhWRmJaMVE0aW14UmI2Mi1zQS1jYkgzS1paYWZZcGFkSmR0eE1lSWE3QmZFNVE5MmJNMVJ0amh1RmVXVUMzdjI1blJfMVBKZVBjSkpBa0hOZTZMQU1tZ3MtZnVveGF3NWdhM2hYX2RJY3ktbDV5N0VxTFB6THg4RU1ZTHdpSXJ4eEFQWm1XVnVEeHY1NkNISlRZSlUtN0xpZTNid29hbm5uT25EeGV6V2d4WTdSUlVpQzFLUVFyLVBDOGU?oc=5)
+
+---
+
 ### [Dysfonction érectile après un pontage aortique, indemnisation refusée : comment contester ? - Hassan KOHEN](https://news.google.com/rss/articles/CBMilgFBVV95cUxNMG9xZ2xwa25EaGFMX2h1M1NkYzQwdG05enVTTncyNFNPM0cwZUFJWXhyb29sOVQwOFlnWm5kOUhaaXNIa3lKTDk1clR3WWM5bnNxRFVhb2FhOU54S2toQkJKOEhaNWVzQU1YRHdSekkwUFFQRWtLWVJzSld3QUlwV1ViaWRfSnVvcEVtMWh2cDJSdTk0ZUE?oc=5)
 
 2026-12-21 <span class="news-indication-tag">Dysfonction érectile</span>
@@ -73,16 +123,6 @@ Source: [mediacongo.net](https://news.google.com/rss/articles/CBMijwJBVV95cUxPT2
 
 ---
 
-### [Rapport Rodwell : les chiffres de l’impuissance](https://news.google.com/rss/articles/CBMimAFBVV95cUxQeTdVQ0thNjRUZ1U4RXlPMWttLWJST3A0elFuYjZKZHNqOTl6VUxhMzhBZVRmemRDSFFMbkZyRWh0Yl9WUUhDNmtKTnRhNDkwNjBhMmZTQ1UxNDFFRmt3QlFpRENURGxycHFKNG9XM2JiMVpNNTROWEhXWkZYUHllWXRSTlF4NUFLN1RadjV3TnVMWEtXcFI3Mw?oc=5)
-
-2026-12-19 <span class="news-indication-tag">impuissance</span>
-
-<span class="news-basis">Lien: “impuissance” → indication prédite «&nbsp;Dysfonction érectile (erectile dysfunction (disease))&nbsp;» (L5)</span>
-
-Source: [Frontières](https://news.google.com/rss/articles/CBMimAFBVV95cUxQeTdVQ0thNjRUZ1U4RXlPMWttLWJST3A0elFuYjZKZHNqOTl6VUxhMzhBZVRmemRDSFFMbkZyRWh0Yl9WUUhDNmtKTnRhNDkwNjBhMmZTQ1UxNDFFRmt3QlFpRENURGxycHFKNG9XM2JiMVpNNTROWEhXWkZYUHllWXRSTlF4NUFLN1RadjV3TnVMWEtXcFI3Mw?oc=5)
-
----
-
 ### [Après l’échec de son veto sur l’affaire Epstein, Trump face à son impuissance - Le Devoir](https://news.google.com/rss/articles/CBMiqAFBVV95cUxObE5OYXFVQ2dkdmdnejhxRG1aSWFoeU41azFqT2RNODVlSmhySVVOUVJSVFkwMzBPQ2dHOVRVajhEdTExYzVqTmhLalctbFBpQ05LOTJRTWpIUW5JSk1UZVhPdDFaeTJaUWd2ZGJNTk92bkFFX1doWWktdGZ6Y1JwOW1IUzlZZzdmeGN0dzVpWEJqUDJaX2JhaGphWnNxNHZHY2gzUFhIQ2g?oc=5)
 
 2026-12-19 <span class="news-indication-tag">impuissance</span>
@@ -90,6 +130,16 @@ Source: [Frontières](https://news.google.com/rss/articles/CBMimAFBVV95cUxQeTdVQ
 <span class="news-basis">Lien: “impuissance” → indication prédite «&nbsp;Dysfonction érectile (erectile dysfunction (disease))&nbsp;» (L5)</span>
 
 Source: [Le Devoir](https://news.google.com/rss/articles/CBMiqAFBVV95cUxObE5OYXFVQ2dkdmdnejhxRG1aSWFoeU41azFqT2RNODVlSmhySVVOUVJSVFkwMzBPQ2dHOVRVajhEdTExYzVqTmhLalctbFBpQ05LOTJRTWpIUW5JSk1UZVhPdDFaeTJaUWd2ZGJNTk92bkFFX1doWWktdGZ6Y1JwOW1IUzlZZzdmeGN0dzVpWEJqUDJaX2JhaGphWnNxNHZHY2gzUFhIQ2g?oc=5)
+
+---
+
+### [Traité pour une migraine pendant 18 mois, ce pilote avait un problème bien plus simple : voici la véritable cause - Yahoo Life France](https://news.google.com/rss/articles/CBMihAFBVV95cUxObXN1UEFlUWd0RDRjZ1RBalBjMEZPZnJkQ3I5dlB3dHlIcWo3LVVnX1FQNlAydUJ1VXZsQXdVSEZwb2taS2hpODloNGY4ekszVmhqeTI4TmM4RHcwcU8wZWlxLWUzaWswUDE5Z2s3NnNSaEZhVGxkeWtJVEFVN3lBTlJkMWo?oc=5)
+
+2026-12-18 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [Yahoo Life France](https://news.google.com/rss/articles/CBMihAFBVV95cUxObXN1UEFlUWd0RDRjZ1RBalBjMEZPZnJkQ3I5dlB3dHlIcWo3LVVnX1FQNlAydUJ1VXZsQXdVSEZwb2taS2hpODloNGY4ekszVmhqeTI4TmM4RHcwcU8wZWlxLWUzaWswUDE5Z2s3NnNSaEZhVGxkeWtJVEFVN3lBTlJkMWo?oc=5)
 
 ---
 
@@ -490,56 +540,6 @@ Source: [Zonebourse Suisse](https://news.google.com/rss/articles/CBMi8gFBVV95cUx
 <span class="news-basis">Lien: “migraines” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [Les Echos](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPQkoyNkd4Z0k5RlNHX0NWSDJ5c0txRndxS3NqTEJ5dlBfNzJ0bm5xS00wQ2JsbTBqeVFwNlhEZ1dRcTV3bVFKWTdfc3pEa0pzQUJpaHYtSjI0czB0VHliYUkwMzVkQkx3c1FOOFg4UV80TE9wQXJxVVBFS3M3S29SODdFXzdvOHBzYjI0Z1liVVVSTjJOam5GbkhCdHlhVXdYOXJwR2xBRkJZM2tkMHR1YklVNWJOOEVSV3p0ZHJXSHVucXc1NXk5NVc0bVcyaF9tV1QxMFlLNUtqR0FndC1uaUxpUERKOHNJRnpZcURB?oc=5)
-
----
-
-### [Ipsen : Dysport réussit sa phase III dans la migraine chronique, résultat partiel en épisodique - Idéal Investisseur](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcG13UGh4T2VJbWlXdnc2RHo2Tno1MnY4dy16cG1rclk0TDU2YWtZdWtpVU1qZUpuZnN4WWI5S1g3dmNDVVlnaURTYkNFeXhFeXlPM1FEQ3g1Rm5uejFsQTBXcnRLd2hEcVhNVnRPNUpVaWc3OEpnbDdMdkZrb2t1aXFSU21LemFKUEktcl96aVNKOFF5VEplbU42YlQ1aF82bnlnQ2RaQVMyNG93LWJLRTZpWnFNS3UzUU1ZS2c2Nl9qbkN4Xzk5Wm5uWXZlTlRVczJpRHB4RGE3TnZZZjRWTw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Idéal Investisseur](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcG13UGh4T2VJbWlXdnc2RHo2Tno1MnY4dy16cG1rclk0TDU2YWtZdWtpVU1qZUpuZnN4WWI5S1g3dmNDVVlnaURTYkNFeXhFeXlPM1FEQ3g1Rm5uejFsQTBXcnRLd2hEcVhNVnRPNUpVaWc3OEpnbDdMdkZrb2t1aXFSU21LemFKUEktcl96aVNKOFF5VEplbU42YlQ1aF82bnlnQ2RaQVMyNG93LWJLRTZpWnFNS3UzUU1ZS2c2Nl9qbkN4Xzk5Wm5uWXZlTlRVczJpRHB4RGE3TnZZZjRWTw?oc=5)
-
----
-
-### [Ipsen: résultats positifs pour le Dysport dans la prévention de la migraine - ABC Bourse](https://news.google.com/rss/articles/CBMitgFBVV95cUxQa2hKdFNDcDNoaWtKcWhZeGwxMTRIWFc2NEl0WVR6NjVrdHNyV05BOVJ0bUZDUkZZOHl0V1pHQVFIeUhuU3FlaGtjQTI3ek1ZNzRqZkUtSGFQYU5mbFVvekJmUVZWYXU2Mm4wWHBpcWxQSHZRa1MxVDZnY3hiWjRVYlEyTU0xQ3JTeHI5VnVXQjctYXhmNnZLZU1vNlEtUjg0dkpXUldnQmNaSmNETGM2ZTlsV0dmZw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [ABC Bourse](https://news.google.com/rss/articles/CBMitgFBVV95cUxQa2hKdFNDcDNoaWtKcWhZeGwxMTRIWFc2NEl0WVR6NjVrdHNyV05BOVJ0bUZDUkZZOHl0V1pHQVFIeUhuU3FlaGtjQTI3ek1ZNzRqZkUtSGFQYU5mbFVvekJmUVZWYXU2Mm4wWHBpcWxQSHZRa1MxVDZnY3hiWjRVYlEyTU0xQ3JTeHI5VnVXQjctYXhmNnZLZU1vNlEtUjg0dkpXUldnQmNaSmNETGM2ZTlsV0dmZw?oc=5)
-
----
-
-### [Des données d'efficacité positives pour Ipsen dans la migraine - Zonebourse Suisse](https://news.google.com/rss/articles/CBMivwFBVV95cUxQa3M4QlJkQm5pUHFxVHhWUWR1LW5vLWhhUkhZTUNxZUNIakQ0Q1FFOTktREFmNWYtVXM4cDgzQjg4Qy1BUDZfUE9TRDBsbVhUdkF5WHhUQnpHanBkV21Xbkh2NDY2MVp5Snk2cHJ6TkY2Y3AzWk9rM2c4a1dPTV9rVndEQUNjb0FoVE5EUEdCZXNYbEx1eUFjVG0ySnpqSWxpSWdWQ2hLMERmZUlQcUdSOFJvdVIybUFEa2o1VjM3TQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Zonebourse Suisse](https://news.google.com/rss/articles/CBMivwFBVV95cUxQa3M4QlJkQm5pUHFxVHhWUWR1LW5vLWhhUkhZTUNxZUNIakQ0Q1FFOTktREFmNWYtVXM4cDgzQjg4Qy1BUDZfUE9TRDBsbVhUdkF5WHhUQnpHanBkV21Xbkh2NDY2MVp5Snk2cHJ6TkY2Y3AzWk9rM2c4a1dPTV9rVndEQUNjb0FoVE5EUEdCZXNYbEx1eUFjVG0ySnpqSWxpSWdWQ2hLMERmZUlQcUdSOFJvdVIybUFEa2o1VjM3TQ?oc=5)
-
----
-
-### [Des données d'efficacité positives pour Ipsen dans la migraine - Bourse Direct](https://news.google.com/rss/articles/CBMikAJBVV95cUxOXzdaYnJZNEd4ejBiUWdjMGd2bjd4MC1XQTViaTN2dUpBdzFsdTlKNkhScGZqWkVwS3BoTWw0SEZuV1pFa3NRRTgtVVNzYmg5bW1JRmFlZWE2bGplTjItWVpiUWVuNE5nRVZyckVfTFNTWHRkd2NXV2Q3OFhSUDBaUGgxWktDU1kzMm9HYWpkTUZ0UkM4Nlp5aENrbWl1YXBVVlZXNEpJbG9iaVNoQWo4OXctTzFlb3hFcVBnX0loR0s0cVdDWWtNU1F6eEpTU1BiNUh1OEJnNmplQi1Za0N1RGF6T0xoNW9hUlVNMWVQaXcxeERkZkFTdndqN1llWDVxQ21xQlBUdEQzN1ZwVU1tcg?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Bourse Direct](https://news.google.com/rss/articles/CBMikAJBVV95cUxOXzdaYnJZNEd4ejBiUWdjMGd2bjd4MC1XQTViaTN2dUpBdzFsdTlKNkhScGZqWkVwS3BoTWw0SEZuV1pFa3NRRTgtVVNzYmg5bW1JRmFlZWE2bGplTjItWVpiUWVuNE5nRVZyckVfTFNTWHRkd2NXV2Q3OFhSUDBaUGgxWktDU1kzMm9HYWpkTUZ0UkM4Nlp5aENrbWl1YXBVVlZXNEpJbG9iaVNoQWo4OXctTzFlb3hFcVBnX0loR0s0cVdDWWtNU1F6eEpTU1BiNUh1OEJnNmplQi1Za0N1RGF6T0xoNW9hUlVNMWVQaXcxeERkZkFTdndqN1llWDVxQ21xQlBUdEQzN1ZwVU1tcg?oc=5)
-
----
-
-### [Ipsen : Dysport a réduit le nombre de jours de migraine par rapport au placebo](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQc0QyLTBHaTJidGxfdDgyNWxQLXBLdWxGVEJyMjlMWWNyblRUclRtYVQzOEFZOHUyWWRrVm5EYm9DNVpNRkpBdUxYZldzUE5FS2x0VmEtaml3aXRoVV9sbUEtbzlydDRFRk9GUDltNFFpcElRalVvU1BtRE9OazV2cmhFZ0JPckJIOUZXX0VRUlhtZmNCYUJJdGJtUXQ0aGRmcFhTSks5X1NsX2NPTHBFSHRtUzlKMEhOV1RrYjVjbU1tWXlDU3AwWld1LTFFNE1NaGxv?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Boursier.com](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQc0QyLTBHaTJidGxfdDgyNWxQLXBLdWxGVEJyMjlMWWNyblRUclRtYVQzOEFZOHUyWWRrVm5EYm9DNVpNRkpBdUxYZldzUE5FS2x0VmEtaml3aXRoVV9sbUEtbzlydDRFRk9GUDltNFFpcElRalVvU1BtRE9OazV2cmhFZ0JPckJIOUZXX0VRUlhtZmNCYUJJdGJtUXQ0aGRmcFhTSks5X1NsX2NPTHBFSHRtUzlKMEhOV1RrYjVjbU1tWXlDU3AwWld1LTFFNE1NaGxv?oc=5)
 
 ---
 

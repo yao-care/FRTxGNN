@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur covid long (sequela of covid-19)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur covid long (sequela of covid-19). 13 articles, 2 médicaments associés."
+description: "Actualités santé sur covid long (sequela of covid-19). 17 articles, 2 médicaments associés."
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-23
 ---
 
 # Actualités sur covid long (sequela of covid-19)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent covid long (sequela of covid-19) ?">
-<strong>covid long (sequela of covid-19)</strong> compte actuellement <strong>13 articles d’actualité</strong> et 2 médicaments associés.
+<strong>covid long (sequela of covid-19)</strong> compte actuellement <strong>17 articles d’actualité</strong> et 2 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,39 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;covid long&nb
 </ul>
 </div>
 
-## Actualités associées (13)
+## Actualités associées (17)
+
+### [L'Ozempic pour guérir le Covid long : la piste des chercheurs américains va être testée sur 774 personnes - Science et vie](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOcVNpMFVVR2dlVzJwVXYzdHZlQ0NpY3FiR05ndk9HWlN3ZE9JUTRfUlBTV1EzdFlJbHJuSjQ5LWZsQ2VndDhraGNyZGpsU0NYMzkzYlZqSkdFaVdVdnlXTnc1bjdoMExGcVZhOTZIX3pIVW01bWI2NkI2N1pnRDJVd2xSZ1Zyc2t3bjhBYXF4djJJMjZYRWwtdjNLQ0t0UUV5NjhlX184TzZRRTNsaFJvckw4NWQ5UXY0LS03MHdpUjJIUGNEYXhCOG5GMzQtUExpSHpWd3JxQWk5cGtJdC1PcVZ2OUFSU1ZWSzl0azA4TUM3UQ?oc=5)
+
+2026-12-22
+
+Source: [Science et vie](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOcVNpMFVVR2dlVzJwVXYzdHZlQ0NpY3FiR05ndk9HWlN3ZE9JUTRfUlBTV1EzdFlJbHJuSjQ5LWZsQ2VndDhraGNyZGpsU0NYMzkzYlZqSkdFaVdVdnlXTnc1bjdoMExGcVZhOTZIX3pIVW01bWI2NkI2N1pnRDJVd2xSZ1Zyc2t3bjhBYXF4djJJMjZYRWwtdjNLQ0t0UUV5NjhlX184TzZRRTNsaFJvckw4NWQ5UXY0LS03MHdpUjJIUGNEYXhCOG5GMzQtUExpSHpWd3JxQWk5cGtJdC1PcVZ2OUFSU1ZWSzl0azA4TUM3UQ?oc=5)
+
+---
+
+### [Covid long : une simple prise de sang pourrait détecter les symptômes persistants - Marie Claire](https://news.google.com/rss/articles/CBMipAFBVV95cUxPOEw2eVNDMWs4dUs5c2xJS3ZHN1NhdzZIc2F5dnMxUTV2OXFPU2FUU0FNOHQ3eWo0bTd3UDlyRW9PMUNaTHY0amtOWm9jRC02VElpT3hwUnRocDg0YWtaUlpJTGxNc0hQS2tOZERiQ2VXWl9aWWVKd3BVb0kwM2lvWnFtU3YyQk03TFM1OVVJMnpnbEFWOU9wS0Fvai03Y1BqT1lpcA?oc=5)
+
+2026-12-19
+
+Source: [Marie Claire](https://news.google.com/rss/articles/CBMipAFBVV95cUxPOEw2eVNDMWs4dUs5c2xJS3ZHN1NhdzZIc2F5dnMxUTV2OXFPU2FUU0FNOHQ3eWo0bTd3UDlyRW9PMUNaTHY0amtOWm9jRC02VElpT3hwUnRocDg0YWtaUlpJTGxNc0hQS2tOZERiQ2VXWl9aWWVKd3BVb0kwM2lvWnFtU3YyQk03TFM1OVVJMnpnbEFWOU9wS0Fvai03Y1BqT1lpcA?oc=5)
+
+---
+
+### [Covid long : 9 choses que l’on sait six ans après le début de la pandémie](https://news.google.com/rss/articles/CBMitwFBVV95cUxPOGF3XzhvTFZkbHF3YkpfS2xwQWpsenloaXBoSHpFRzdjSl9qeExIZEhENTFqTWZMel92R1VOaFdRM1htZ050QnpNQXFmZGVOYXRFSVFHZnBFYy0wWC11XzUwMlJwN0dTcFhmR3ZhMWtQbEhDS0Z0VmdYUkpFUUZBYWFwS0l4MElKdkdnRnRpNjVIamlKUkRNNVBIN09qRmduYnBRSktoektIaE85SVpTZDkxNDFHNGs?oc=5)
+
+2026-12-17
+
+Source: [vih.org](https://news.google.com/rss/articles/CBMitwFBVV95cUxPOGF3XzhvTFZkbHF3YkpfS2xwQWpsenloaXBoSHpFRzdjSl9qeExIZEhENTFqTWZMel92R1VOaFdRM1htZ050QnpNQXFmZGVOYXRFSVFHZnBFYy0wWC11XzUwMlJwN0dTcFhmR3ZhMWtQbEhDS0Z0VmdYUkpFUUZBYWFwS0l4MElKdkdnRnRpNjVIamlKUkRNNVBIN09qRmduYnBRSktoektIaE85SVpTZDkxNDFHNGs?oc=5)
+
+---
+
+### [Alors qu’on la pensait atteinte de Covid long, une adolescente de 19 ans diagnostiquée démente - Marie Claire](https://news.google.com/rss/articles/CBMitgFBVV95cUxORWp1MXh3Sm1iZ3dOYmpBSzNwRngzMENyWVRJUzFNS3l5dmh3cjJxbGc0Sll6cHB3cVFBMGVYSFZ3VmhDZGpvclN0c1N0VG1QbmNYLUlPU3JaUDNQZW5QSEJKZWpnVHQxTlZVSUdrbXFsLWhZVWltb2g0cW55QmpZcDZyOG01TlVYNzFyZUl0UF9yMzVRUy11eFR1aHJCcTN3LVR6RWkxQjllZHNxOUMxMFdfVzd4UQ?oc=5)
+
+2026-12-16
+
+Source: [Marie Claire](https://news.google.com/rss/articles/CBMitgFBVV95cUxORWp1MXh3Sm1iZ3dOYmpBSzNwRngzMENyWVRJUzFNS3l5dmh3cjJxbGc0Sll6cHB3cVFBMGVYSFZ3VmhDZGpvclN0c1N0VG1QbmNYLUlPU3JaUDNQZW5QSEJKZWpnVHQxTlZVSUdrbXFsLWhZVWltb2g0cW55QmpZcDZyOG01TlVYNzFyZUl0UF9yMzVRUy11eFR1aHJCcTN3LVR6RWkxQjllZHNxOUMxMFdfVzd4UQ?oc=5)
+
+---
 
 ### [Covid long : comprendre les symptômes et la prise en charge - Harmonie Santé](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdzRlWTlieFZoUzE1cjdIWFVjVXhwbVAyaDdmZm0wd0l4ZERnZEFiOUR5WmlvU1JmVEEwcTFQdVlnd0J5OVlXaWZkX29CX3ZxUUVJSFdWdVJOcWRlUHVCMXQ3Y2tPX2FBaHJQb1czM1l1OGJ5eDdBbjlNTWhMU3lkNmtJSS1SamFDUWlhRTRhSWNLZ0s0dHo4QzFXVlhtQUJBeDMzYlNhTzBVdlU?oc=5)
 

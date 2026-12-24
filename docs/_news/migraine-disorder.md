@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur migraine (migraine disorder)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur migraine (migraine disorder). 41 articles, 48 médicaments associés."
+description: "Actualités santé sur migraine (migraine disorder). 42 articles, 48 médicaments associés."
 permalink: /news/migraine-disorder/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-23
 ---
 
 # Actualités sur migraine (migraine disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent migraine (migraine disorder) ?">
-<strong>migraine (migraine disorder)</strong> compte actuellement <strong>41 articles d’actualité</strong> et 48 médicaments associés.
+<strong>migraine (migraine disorder)</strong> compte actuellement <strong>42 articles d’actualité</strong> et 48 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -82,7 +82,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;migraine&nbsp
 </ul>
 </div>
 
-## Actualités associées (41)
+## Actualités associées (42)
+
+### [Traité pour une migraine pendant 18 mois, ce pilote avait un problème bien plus simple : voici la véritable cause - Yahoo Life France](https://news.google.com/rss/articles/CBMihAFBVV95cUxObXN1UEFlUWd0RDRjZ1RBalBjMEZPZnJkQ3I5dlB3dHlIcWo3LVVnX1FQNlAydUJ1VXZsQXdVSEZwb2taS2hpODloNGY4ekszVmhqeTI4TmM4RHcwcU8wZWlxLWUzaWswUDE5Z2s3NnNSaEZhVGxkeWtJVEFVN3lBTlJkMWo?oc=5)
+
+2026-12-18
+
+Source: [Yahoo Life France](https://news.google.com/rss/articles/CBMihAFBVV95cUxObXN1UEFlUWd0RDRjZ1RBalBjMEZPZnJkQ3I5dlB3dHlIcWo3LVVnX1FQNlAydUJ1VXZsQXdVSEZwb2taS2hpODloNGY4ekszVmhqeTI4TmM4RHcwcU8wZWlxLWUzaWswUDE5Z2s3NnNSaEZhVGxkeWtJVEFVN3lBTlJkMWo?oc=5)
+
+---
 
 ### [Traité pour une migraine pendant 18 mois, ce pilote avait un problème bien plus simple : voici la véritable cause - Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOG9RdHV0WV9FX1c4VGcySnVHaV9VZVFJVURiUVQ2ZE9mVDEydm9JSXppUWdhTi1Fbm5ZR3prWHVsR01kWGlBNTkwVkp3LXd6UUpubjV6NjFQQUdJZUs2cTQ2SXQxLXo5d09BcXBMQm4xN1l2MzdxX0xJY2RJUGtlVFlJTTFyMHRnT0k1eVcxTF9pd25sV2tXdzBxWFRUb19IWUZ1UVFMb0VfT3BOWHlJNUFhcGlZNTV0SlFYTy1mTVY3UkNsNHhfV18taUM5YmtCSEFYZzlBbkVCMlQ4Wmd5TmZlMU5uMkNqRHZPS2JRbWxmb1ZoUkJSRzNn?oc=5)
 

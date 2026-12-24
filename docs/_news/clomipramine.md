@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Clomipramine. 8 indications prédites."
 permalink: /news/clomipramine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-23
 ---
 
 # Actualités sur Clomipramine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Clomipramine ?">
-<strong>Clomipramine</strong> compte actuellement <strong>25 articles d’actualité</strong> et 8 indications prédites.
+<strong>Clomipramine</strong> compte actuellement <strong>31 articles d’actualité</strong> et 8 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,67 @@ Cette page associe les indications prédites par l’IA pour Clomipramine aux de
 <p><a href="{{ '/drugs/clomipramine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (25)
+## Actualités associées (31)
+
+### [Tensions sur la clomipramine : pas de nouvelle initiation de traitement - Le Moniteur des pharmacies](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTk5YaXRDaGJIOFN6cDhQVFhUSmtqYWJ5NzRmRVFDMjNLWGZabkhoQ0JmTjd3dWpxQ0pRTktGRjFfa3UwNHUzT2IxT1JJYnF1ZzFya0Q2UGlQbUhTRERxQlRBTGxWa1AzSkRMZVVBbUJyZ1FIV3VVTk4wZEVjQkwtZ2dsV1JMNmhsRHBmMXIxWU5rS0RLS1hubFdYemE3V2hOM1E3N0FKZVFRbDEwVENsN1VWVDhnM2RZbllGWkljUDEtOGVFS25wUDV5ZFFlcm9IYlhjMFM1c3ZnTm1INFZHT2Jpaw?oc=5)
+
+2026-12-23 <span class="news-drug-tag">Clomipramine</span>
+
+<span class="news-basis">Lien: “clomipramine” → l'article mentionne ce médicament</span>
+
+Source: [Le Moniteur des pharmacies](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTk5YaXRDaGJIOFN6cDhQVFhUSmtqYWJ5NzRmRVFDMjNLWGZabkhoQ0JmTjd3dWpxQ0pRTktGRjFfa3UwNHUzT2IxT1JJYnF1ZzFya0Q2UGlQbUhTRERxQlRBTGxWa1AzSkRMZVVBbUJyZ1FIV3VVTk4wZEVjQkwtZ2dsV1JMNmhsRHBmMXIxWU5rS0RLS1hubFdYemE3V2hOM1E3N0FKZVFRbDEwVENsN1VWVDhnM2RZbllGWkljUDEtOGVFS25wUDV5ZFFlcm9IYlhjMFM1c3ZnTm1INFZHT2Jpaw?oc=5)
+
+---
+
+### [Actualité - Tensions en clomipramine : évitez les initiations de traitement](https://news.google.com/rss/articles/CBMimgFBVV95cUxOYmR1SVlUalpxNXoyUndKYXlQLUhfMG9yN04ydk1XUnBmLWc2T2hleGYtOV9rVEw1MlA2OTRnaXYtNjVELUc1MzlYd1BhcVQyQ0hjcDRNVWJFRV9ZMEhEUDdYWVktNFpXZkdBdllNNzRDV3o4MGRlZ3lFS1NVSXBRSV9TTFdKUXVNdWt2ZjF3RFplTHRzdUJFdmFB?oc=5)
+
+2026-12-23 <span class="news-drug-tag">Clomipramine</span>
+
+<span class="news-basis">Lien: “clomipramine” → l'article mentionne ce médicament</span>
+
+Source: [ANSM](https://news.google.com/rss/articles/CBMimgFBVV95cUxOYmR1SVlUalpxNXoyUndKYXlQLUhfMG9yN04ydk1XUnBmLWc2T2hleGYtOV9rVEw1MlA2OTRnaXYtNjVELUc1MzlYd1BhcVQyQ0hjcDRNVWJFRV9ZMEhEUDdYWVktNFpXZkdBdllNNzRDV3o4MGRlZ3lFS1NVSXBRSV9TTFdKUXVNdWt2ZjF3RFplTHRzdUJFdmFB?oc=5)
+
+---
+
+### [TDAH chez l'enfant : des vêtements équipés de capteurs pourraient-ils aider au diagnostic ?](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdW9ibGZMNi1sZjZYQ1VJRlpCckZUemJRN2ozZnVTMXkxYWJ2U3RPbW1PSmlVUGs3aUNrZS1vUTQ4VWpBNTlWRnh3RnFwT25YZFhjMnJqN0tma1M2QWM2NTd3aEV6Q2E5UEs3WE5zbkdKTFd3UWc1Mk9hR0hZWkFlSk96a3RWbFFQS21vaVc3SGdqY2k1OFBCdk4wY0J3SElJZmFUdWJiNFdlT3U5MmExaEo1TkZPUVc4SkVxZkJ3bUVZdWFrSW9ib0lHY05HQ1VkRWZtRnU4TE50aHliLW11SEZobXp4dG5DUzRoMw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
+
+Source: [ici.fr](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdW9ibGZMNi1sZjZYQ1VJRlpCckZUemJRN2ozZnVTMXkxYWJ2U3RPbW1PSmlVUGs3aUNrZS1vUTQ4VWpBNTlWRnh3RnFwT25YZFhjMnJqN0tma1M2QWM2NTd3aEV6Q2E5UEs3WE5zbkdKTFd3UWc1Mk9hR0hZWkFlSk96a3RWbFFQS21vaVc3SGdqY2k1OFBCdk4wY0J3SElJZmFUdWJiNFdlT3U5MmExaEo1TkZPUVc4SkVxZkJ3bUVZdWFrSW9ib0lHY05HQ1VkRWZtRnU4TE50aHliLW11SEZobXp4dG5DUzRoMw?oc=5)
+
+---
+
+### [TDAH à l’école : les aménagements individuels sont-ils vraiment une solution efficace ?](https://news.google.com/rss/articles/CBMisAFBVV95cUxQVU12eXRVTWxGUnRPZXQzNW5XdnRYSF80NTdvVmxYN01wNFBxNjRsb012alN6Z1FXUmVGcUl3Z3hFZlJzQ09XdFZ3Q1hoSFFGTmxFTkJxLTJUenFzeUpFcklYVTZsWVlXZm5VZWRUelFrZjZDXzdKRHRaRW9OUEVDdXp1VE1NRGIwQnZJWlExRjdXTnVwVHI0NU5zVTFNMi16MkZJcnBIMVd5OEdJUEdBaA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
+
+Source: [RTBF](https://news.google.com/rss/articles/CBMisAFBVV95cUxQVU12eXRVTWxGUnRPZXQzNW5XdnRYSF80NTdvVmxYN01wNFBxNjRsb012alN6Z1FXUmVGcUl3Z3hFZlJzQ09XdFZ3Q1hoSFFGTmxFTkJxLTJUenFzeUpFcklYVTZsWVlXZm5VZWRUelFrZjZDXzdKRHRaRW9OUEVDdXp1VE1NRGIwQnZJWlExRjdXTnVwVHI0NU5zVTFNMi16MkZJcnBIMVd5OEdJUEdBaA?oc=5)
+
+---
+
+### ["Marion Cotillard a été super présente à ce moment là" : Noémie Merlant se livre avec émotion sur son trouble anxieux généralisé - Marie Claire](https://news.google.com/rss/articles/CBMilAJBVV95cUxOdU41aFdHU0Z1NW5VdzJRSThiZDJlcUR4bkNkYnB3SGVEZlpnTVNQcjByRHNvek1uSGNXQUVTSndjTmRWaEQzenotdHVIenMtY21mUWVFaGRYbVMwS2pqekt5Y2JqaENWV0pYN3p3SHEtYjd5OU83ZWFOcFdiUGlmRmFlQkVueUZDMWpPbGhoZDR3NVUzNkVybnFOQkZBczZXNVNUZU5oRVN3elE4QzN0UjYxTjI4dHZPOEFidjNKM3BlYnN4aEV2TTdFMmVrWHY2Y1BHVmpvMGJQVTNaMEp4SVlYc1VFdDh6dkljM3V1b3hTR3RCMVdwcXRvRld0Wl9LM3lUZDNzNUQzaHlfc09GbnRFM3E?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Trouble anxieux</span>
+
+<span class="news-basis">Lien: “Trouble anxieux” → indication prédite «&nbsp;Trouble anxieux (anxiety disorder)&nbsp;» (L5)</span>
+
+Source: [Marie Claire](https://news.google.com/rss/articles/CBMilAJBVV95cUxOdU41aFdHU0Z1NW5VdzJRSThiZDJlcUR4bkNkYnB3SGVEZlpnTVNQcjByRHNvek1uSGNXQUVTSndjTmRWaEQzenotdHVIenMtY21mUWVFaGRYbVMwS2pqekt5Y2JqaENWV0pYN3p3SHEtYjd5OU83ZWFOcFdiUGlmRmFlQkVueUZDMWpPbGhoZDR3NVUzNkVybnFOQkZBczZXNVNUZU5oRVN3elE4QzN0UjYxTjI4dHZPOEFidjNKM3BlYnN4aEV2TTdFMmVrWHY2Y1BHVmpvMGJQVTNaMEp4SVlYc1VFdDh6dkljM3V1b3hTR3RCMVdwcXRvRld0Wl9LM3lUZDNzNUQzaHlfc09GbnRFM3E?oc=5)
+
+---
+
+### [Fuite de données TDAH France : reçus fiscaux exposés, que vérifier ? - dpo partage](https://news.google.com/rss/articles/CBMihgFBVV95cUxOZjdmM0ZCLTR0bEpSTzhCSUFvVTkyaGVPY0djckZqMTExQUVYY05QdlpKVVpaWktOQmNRMkJzUFlUVHNVRlpRWnJvYWJaZF95WVpZSGVNbDk4VzV2TU1VcUFyaHVRMWVHdlN2NWNGUWF0V0ROSDdhVEFOdDJSR25OVktHQ1BfZw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
+
+Source: [dpo partage](https://news.google.com/rss/articles/CBMihgFBVV95cUxOZjdmM0ZCLTR0bEpSTzhCSUFvVTkyaGVPY0djckZqMTExQUVYY05QdlpKVVpaWktOQmNRMkJzUFlUVHNVRlpRWnJvYWJaZF95WVpZSGVNbDk4VzV2TU1VcUFyaHVRMWVHdlN2NWNGUWF0V0ROSDdhVEFOdDJSR25OVktHQ1BfZw?oc=5)
+
+---
 
 ### [Votre enfant a un TDAH ? Voici comment l’aider à gérer l’effervescence de Noël - Yahoo Life France](https://news.google.com/rss/articles/CBMid0FVX3lxTE9JQTdOSnh1ZWxxQjRRdzlNanp6b3Y3ZEhEdDNxR3JSaGpGWHlFVGNSMGY3eUVIeV8zSHpSVE51RzNVdEsycHFKX3M2Vl9BXzNobTBieC15RUxJcGVGLW14MHdPcTdYLWx3QlBZeEJGRGh0VG9LUnhR?oc=5)
 

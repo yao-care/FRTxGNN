@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Thiopental. 8 indications prédites."
 permalink: /news/thiopental/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Actualités sur Thiopental
@@ -109,6 +109,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOcElXeW
 <span class="news-basis">Lien: “toxicomanie” → indication prédite «&nbsp;substance abuse/dependence&nbsp;» (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTzJxSTFzRjNpZUJocXJTcmZYSHRDY190TVJiblRsRVpRYkdlWVBxUGdZTDdfcE5mZ3REb0o4bFZLQWtOOG83eXNLSUpBOERybkh5VXJUZ2pEWnVaMmM2YWtsR1JqZGwyQXNSNmpjYUxlOEpFd2t3cFNwTDkzZlRxVmFNT2RacHNTczFDeUFhRzBKcHZpbFkyUS1zSEktMnF3YzVTczkyMjE?oc=5)
+
+---
+
+### [Traité pour une migraine pendant 18 mois, ce pilote avait un problème bien plus simple : voici la véritable cause - Yahoo Life France](https://news.google.com/rss/articles/CBMihAFBVV95cUxObXN1UEFlUWd0RDRjZ1RBalBjMEZPZnJkQ3I5dlB3dHlIcWo3LVVnX1FQNlAydUJ1VXZsQXdVSEZwb2taS2hpODloNGY4ekszVmhqeTI4TmM4RHcwcU8wZWlxLWUzaWswUDE5Z2s3NnNSaEZhVGxkeWtJVEFVN3lBTlJkMWo?oc=5)
+
+2026-12-18 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [Yahoo Life France](https://news.google.com/rss/articles/CBMihAFBVV95cUxObXN1UEFlUWd0RDRjZ1RBalBjMEZPZnJkQ3I5dlB3dHlIcWo3LVVnX1FQNlAydUJ1VXZsQXdVSEZwb2taS2hpODloNGY4ekszVmhqeTI4TmM4RHcwcU8wZWlxLWUzaWswUDE5Z2s3NnNSaEZhVGxkeWtJVEFVN3lBTlJkMWo?oc=5)
 
 ---
 
@@ -529,16 +539,6 @@ Source: [재경일보](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1WZ0ND
 <span class="news-basis">Lien: “toxicomanie” → indication prédite «&nbsp;substance abuse/dependence&nbsp;» (L5)</span>
 
 Source: [Bota Sot](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPYldIZlFud0FTN1dmOUpwSV9YbjJocWFJT1dZNDRPQlpxSXotcjVDYzFJbmw2aUhRb3oxS1pOZTMzelpTQUszNUFNZW1yR3BnbmdGR05JdnFESG9BWWZkRlM3eGthd3lSa0h4OVFyRzFPQ1BWTFlyTEVjSDk0b3pRWktrTVRYajVHSWV6VDVPV01URExSUmMzalJMek5uQTJnVy1tVmZTVldvdnRCTzl3dS0wcGNScmpQTUVEYkxKU25ueU4tdTI5VmgtbGxFcmdSam9ZTEpDQXgxLW5xUTByWkxmYWVENDA?oc=5)
-
----
-
-### [AbbVie Reports Rapid Symptom Relief For Depression Candidate Bretisilocin And Positive Migraine Data](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNTk5tVUZ0ek16eERfTjNIZUFiNF84ZjhXc3RfOWtWNUp2alp4SV9JZEg0cWtDcG5mNnBGYkwzT3ZUNTJmS0NuLUFPSThRd2d2UmRKSWI4RUstc2NheGphYnZtTkI4WU0zR1dCM00zcmtVWk5aM1Q2MXFCeUh6OVJYbDJQd2tyQk9UbGFfTGtSTkhraUw3N2ttX01RMFUtdklFNzFTVUtjYzdMNmpIUUJGMGdrdXBfTTZCaUZGZ1lHak9pQnI5MG1NQ1ZtRm9WVW5xajJxQUhQU3dCMllPamFwa1l0aS1kOXpWN0hZZmdMUQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [TradingView](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNTk5tVUZ0ek16eERfTjNIZUFiNF84ZjhXc3RfOWtWNUp2alp4SV9JZEg0cWtDcG5mNnBGYkwzT3ZUNTJmS0NuLUFPSThRd2d2UmRKSWI4RUstc2NheGphYnZtTkI4WU0zR1dCM00zcmtVWk5aM1Q2MXFCeUh6OVJYbDJQd2tyQk9UbGFfTGtSTkhraUw3N2ttX01RMFUtdklFNzFTVUtjYzdMNmpIUUJGMGdrdXBfTTZCaUZGZ1lHak9pQnI5MG1NQ1ZtRm9WVW5xajJxQUhQU3dCMllPamFwa1l0aS1kOXpWN0hZZmdMUQ?oc=5)
 
 ---
 

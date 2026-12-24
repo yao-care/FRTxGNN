@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Dronedarone. 9 indications prédites."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-23
 ---
 
 # Actualités sur Dronedarone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Dronedarone ?">
-<strong>Dronedarone</strong> compte actuellement <strong>9 articles d’actualité</strong> et 9 indications prédites.
+<strong>Dronedarone</strong> compte actuellement <strong>14 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,57 @@ Cette page associe les indications prédites par l’IA pour Dronedarone aux der
 <p><a href="{{ '/drugs/dronedarone/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (9)
+## Actualités associées (14)
+
+### [L'hôpital général de Vinh Long a traité avec succès son premier accident vasculaire cérébral ischémique aigu causé par l'obstruction d'un vaisseau sanguin majeur.](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTEdCYXlCcmVadE5rS0JJUEhNY09RN2tuY0hOTC0wUDJDa0ctUXRpU3hsRzJQanRucTg5VkpOd0tWZllCV3l1aFhSbGtmcEhEYlg1Ulh0dXZaeGJ0SUI2ZWQwZkttX0JiNFVtV3hTem14ekZxQ0Q3dG5WOU4xblZRUnlEV0FEc0ttbEoxZkpVa2NkU21SVmdxSEVTWEljUDYySkhxVU54aFNLal9WY3dyd2JWRF9kUU9hVlVDREVCTFM?oc=5)
+
+2026-12-23 <span class="news-indication-tag">accident vasculaire cérébral</span>
+
+<span class="news-basis">Lien: “accident vasculaire cérébral” → indication prédite «&nbsp;Accident vasculaire cérébral (stroke disorder)&nbsp;» (L4)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTEdCYXlCcmVadE5rS0JJUEhNY09RN2tuY0hOTC0wUDJDa0ctUXRpU3hsRzJQanRucTg5VkpOd0tWZllCV3l1aFhSbGtmcEhEYlg1Ulh0dXZaeGJ0SUI2ZWQwZkttX0JiNFVtV3hTem14ekZxQ0Q3dG5WOU4xblZRUnlEV0FEc0ttbEoxZkpVa2NkU21SVmdxSEVTWEljUDYySkhxVU54aFNLal9WY3dyd2JWRF9kUU9hVlVDREVCTFM?oc=5)
+
+---
+
+### [Déchirure soudaine de la bouche, méfiez-vous du risque d'accident vasculaire cérébral](https://news.google.com/rss/articles/CBMilAFBVV95cUxQaXlOWlJPQXAzOElrMkh5dG53ZV9KTnZUSW9CblR4bExhd2pDYUpqc1JBQlBHUHIxMlVlUU51MGtVYkd6dkM1a1pJOWhHRkRjN0FGdUxCZXgwTERhdHVGbjJ2cXpQcmhxNGNaR1M5dXVQNU0yQ1Y1aGRyUnpMeXpBY0VLNGhnX2drNV9Sd2RBbERBS3l5?oc=5)
+
+2026-12-23 <span class="news-indication-tag">accident vasculaire cérébral</span>
+
+<span class="news-basis">Lien: “accident vasculaire cérébral” → indication prédite «&nbsp;Accident vasculaire cérébral (stroke disorder)&nbsp;» (L4)</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxQaXlOWlJPQXAzOElrMkh5dG53ZV9KTnZUSW9CblR4bExhd2pDYUpqc1JBQlBHUHIxMlVlUU51MGtVYkd6dkM1a1pJOWhHRkRjN0FGdUxCZXgwTERhdHVGbjJ2cXpQcmhxNGNaR1M5dXVQNU0yQ1Y1aGRyUnpMeXpBY0VLNGhnX2drNV9Sd2RBbERBS3l5?oc=5)
+
+---
+
+### [Le froid intense prolongé augmente le risque d'accident vasculaire cérébral, les jeunes doivent être vigilants](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQlBGMU5mV3REb3poclNIeUV2ZnN5SEN4bV9RUXpLclhTSlp3UVhZTWNEX29fYkVnWUo5ZjJDZmFycFlpSWRVUHYxSHhDbUFTeWgwQ3FSTnlyNDNiZUs3NnFrTFlLblJmSGQ1MlFUa1FSODVFNTcxczRyVzVJUHhyQjNrODQweENSVnd6ampBdTdDSXhmSjBvUTBNQXhpeHVjYi14ZkxCWWVKVTQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">accident vasculaire cérébral</span>
+
+<span class="news-basis">Lien: “accident vasculaire cérébral” → indication prédite «&nbsp;Accident vasculaire cérébral (stroke disorder)&nbsp;» (L4)</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQlBGMU5mV3REb3poclNIeUV2ZnN5SEN4bV9RUXpLclhTSlp3UVhZTWNEX29fYkVnWUo5ZjJDZmFycFlpSWRVUHYxSHhDbUFTeWgwQ3FSTnlyNDNiZUs3NnFrTFlLblJmSGQ1MlFUa1FSODVFNTcxczRyVzVJUHhyQjNrODQweENSVnd6ampBdTdDSXhmSjBvUTBNQXhpeHVjYi14ZkxCWWVKVTQ?oc=5)
+
+---
+
+### [Temps froid, soyez vigilant face aux 5 signes avant-coureurs d'accident vasculaire cérébral](https://news.google.com/rss/articles/CBMilwFBVV95cUxNZXMzQXcxMnI3cjZ4bHZvNjFCcDVBUkRMaERKUHF1eTVFTjFsX1kwS2JjSDRaM0F4Z1o5bE80THozWklBVnpPR0tkWGFEbVU4LUhBeEp5Tmh6QWNnaGh2ZUFrY3QzLWllbU9ISEV4ZU1pWjFfRVBUV0dlU3M4OVZPcldtc2pENTg2bnNQdmJIZFJpVnBjX3FR?oc=5)
+
+2026-12-22 <span class="news-indication-tag">accident vasculaire cérébral</span>
+
+<span class="news-basis">Lien: “accident vasculaire cérébral” → indication prédite «&nbsp;Accident vasculaire cérébral (stroke disorder)&nbsp;» (L4)</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxNZXMzQXcxMnI3cjZ4bHZvNjFCcDVBUkRMaERKUHF1eTVFTjFsX1kwS2JjSDRaM0F4Z1o5bE80THozWklBVnpPR0tkWGFEbVU4LUhBeEp5Tmh6QWNnaGh2ZUFrY3QzLWllbU9ISEV4ZU1pWjFfRVBUV0dlU3M4OVZPcldtc2pENTg2bnNQdmJIZFJpVnBjX3FR?oc=5)
+
+---
+
+### [Risque accru d'accident vasculaire cérébral par temps très froid, les gens doivent faire attention](https://news.google.com/rss/articles/CBMioAFBVV95cUxQd1RkYVhGQ01LRHRHcS1JSmR2ekJHaExDdDdPUWpPbXFsMUlvOUtKSkV5ZWliNnVGMVpyaUV3WGdHV0ZCd3NZNC1uWlRlS2tDX0hmSU9nMndNMER0QlJhR1dGMkJ6RzRMTnphRFFNUUZlUFVtOWhlZUZ6NVg5M3dLc1o3NTV5UDRGQjRyXzBZQkxvckJLQzBvaXotYXU0U0xO?oc=5)
+
+2026-12-22 <span class="news-indication-tag">accident vasculaire cérébral</span>
+
+<span class="news-basis">Lien: “accident vasculaire cérébral” → indication prédite «&nbsp;Accident vasculaire cérébral (stroke disorder)&nbsp;» (L4)</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxQd1RkYVhGQ01LRHRHcS1JSmR2ekJHaExDdDdPUWpPbXFsMUlvOUtKSkV5ZWliNnVGMVpyaUV3WGdHV0ZCd3NZNC1uWlRlS2tDX0hmSU9nMndNMER0QlJhR1dGMkJ6RzRMTnphRFFNUUZlUFVtOWhlZUZ6NVg5M3dLc1o3NTV5UDRGQjRyXzBZQkxvckJLQzBvaXotYXU0U0xO?oc=5)
+
+---
 
 ### [Les stroke mimics, une pathologie à ne pas confondre avec les AVC - Docteur Imago](https://news.google.com/rss/articles/CBMiqwFBVV95cUxObDIza1RhMzRpV2xMVG9MajZ0MnJVSUZOWGZwVGdaUE1uRjIyS1ZTUFBZOXJjLWFqWDBhTmFHWWVWUUFIRXI2NE1qRldFbEpBMFJGRU9JdnlZeEw3QWZ0ZTEwcjJOZjlfdENjMVVDamZUU1UwY29WWDZWX0liTUl1ZFQ3VkV3LUp1LUVwUkVGUmp5cHRfcVg3SmpYX3hDZFZobUpZbDlmU0ZUdWs?oc=5)
 

@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Lactulose. 8 indications prédites."
 permalink: /news/lactulose/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-24
 ---
 
 # Actualités sur Lactulose
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Lactulose ?">
-<strong>Lactulose</strong> compte actuellement <strong>7 articles d’actualité</strong> et 8 indications prédites.
+<strong>Lactulose</strong> compte actuellement <strong>8 articles d’actualité</strong> et 8 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Cette page associe les indications prédites par l’IA pour Lactulose aux derni
 <p><a href="{{ '/drugs/lactulose/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (7)
+## Actualités associées (8)
+
+### [Pourquoi les personnes âgées et les personnes diabétiques doivent-elles prendre des précautions particulières contre les calculs rénaux par temps froid ?](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSk04ZnUyb3FNR0NsM085ckR3dklFZ3FxN2t5bEpTRmRHb0MzRDVhcDVOLXZGZmUya3JvVW1VMEFsRkpvZHhOU2JJNV9tN1FWZlNXMl9SbGJZaTVDWFE5ako0SXRTQjllNWtPTXRFdENKQ3UzbVdGUWw3YnQ4S1o5eTZIUDRQY3lBVTBkV3FZcG1rQkYycTJ6QWE2RU5GdmJYaFBYd2FpbVY?oc=5)
+
+2026-12-22 <span class="news-indication-tag">calculs rénaux</span>
+
+<span class="news-basis">Lien: “calculs rénaux” → indication prédite «&nbsp;nephrolithiasis&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSk04ZnUyb3FNR0NsM085ckR3dklFZ3FxN2t5bEpTRmRHb0MzRDVhcDVOLXZGZmUya3JvVW1VMEFsRkpvZHhOU2JJNV9tN1FWZlNXMl9SbGJZaTVDWFE5ako0SXRTQjllNWtPTXRFdENKQ3UzbVdGUWw3YnQ4S1o5eTZIUDRQY3lBVTBkV3FZcG1rQkYycTJ6QWE2RU5GdmJYaFBYd2FpbVY?oc=5)
+
+---
 
 ### [Une étude de Yale révèle des facteurs génétiques distincts du cancer des voies biliaires - Ma Clinique](https://news.google.com/rss/articles/CBMisAFBVV95cUxQcWJvSFQ3eVRoSzNZYjk0NmotblVTZ2RHZm9OT29xV3hqRzBmYUdOOC1JX0ZRZ29mTWlzTjVneFNTem1ZbnppN09XcS0wb1hRWkZVXzY2di0yOGR0ME04VVczZld6a3psZFhBa0tOS0xMTDFXbjRzazhjVmQ2T3ZMZmVheE1oSnliWFI5c3dOT0JUSVg5UDVMOGo0WUxvd0tvZk45bktnYWNQNmRPcl9tYg?oc=5)
 

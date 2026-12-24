@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Temsirolimus. 3 indications prédites."
 permalink: /news/temsirolimus/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-24
 ---
 
 # Actualités sur Temsirolimus
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Temsirolimus ?">
-<strong>Temsirolimus</strong> compte actuellement <strong>5 articles d’actualité</strong> et 3 indications prédites.
+<strong>Temsirolimus</strong> compte actuellement <strong>7 articles d’actualité</strong> et 3 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,27 @@ Cette page associe les indications prédites par l’IA pour Temsirolimus aux de
 <p><a href="{{ '/drugs/temsirolimus/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (5)
+## Actualités associées (7)
+
+### [Suite à deux symptômes inhabituels, la jeune fille a consulté un médecin et a découvert qu'elle avait un cancer du rein.](https://news.google.com/rss/articles/CBMijAFBVV95cUxPcUJTLW15QjdyX29ydWFwUGtVMWFCd1B2UDJnUVlpc0dkc0FsUDJ5MzU5TnNQQzNwZHZNc1dlb2trbWFab0c1NktvZ29LLU13cjBLVE9qZDd1UWRBdXRQamxmd3NaZmVLdEdUQ20tMmxoaDIyWlpWTWt3VnVob19CYzZnclU1RkcwTng2Sw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">cancer du rein</span>
+
+<span class="news-basis">Lien: “cancer du rein” → indication d'origine</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxPcUJTLW15QjdyX29ydWFwUGtVMWFCd1B2UDJnUVlpc0dkc0FsUDJ5MzU5TnNQQzNwZHZNc1dlb2trbWFab0c1NktvZ29LLU13cjBLVE9qZDd1UWRBdXRQamxmd3NaZmVLdEdUQ20tMmxoaDIyWlpWTWt3VnVob19CYzZnclU1RkcwTng2Sw?oc=5)
+
+---
+
+### [Santé - Une IA pour dépister le cancer du rein - France TV](https://news.google.com/rss/articles/CBMinwFBVV95cUxOU2FVSkc5MW83OUtvekFNSlhjZExUdEwwUHh5MjFVM2s5MGJPM2taR3VZcTlCUzNwbGVjSFVaSGt6QU9MUjlYb3JYeGM4TjZINVFmNEpxcTNZeGpNdXFrdTJOLS11bjZlZ256Z2NROXdZV2ZNQ1oyajA5OG9CWnJKYWd2VnhVWXhXYjhJNGozVEFlMzlWY2RxTEVBQVRiWUU?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">cancer du rein</span>
+
+<span class="news-basis">Lien: “cancer du rein” → indication d'origine</span>
+
+Source: [France TV](https://news.google.com/rss/articles/CBMinwFBVV95cUxOU2FVSkc5MW83OUtvekFNSlhjZExUdEwwUHh5MjFVM2s5MGJPM2taR3VZcTlCUzNwbGVjSFVaSGt6QU9MUjlYb3JYeGM4TjZINVFmNEpxcTNZeGpNdXFrdTJOLS11bjZlZ256Z2NROXdZV2ZNQ1oyajA5OG9CWnJKYWd2VnhVWXhXYjhJNGozVEFlMzlWY2RxTEVBQVRiWUU?oc=5)
+
+---
 
 ### [Une jeune fille de 17 ans s'est rendue chez le médecin à cause de sang dans ses urines et a été choquée de découvrir qu'elle était atteinte d'une forme rare de cancer du rein.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdWx6NTN1YS1jRjBxcWhCRE00SEt4VTJtYkdMdVVmOExsTjdSQXhoUXBROVFKX1VZZk5zSGdpMzlYeVVISE5QemUyVVlnYzNfVjF5VVFRZXZaYzNtcE1kcml2TFIwbGNBYUdNNnlOTWNNYTNlTnlLdzRNMUJEX005eTd5RHlnLW4xckRGQnpwZVZuUzB5QjNUWjFfNDdKczlYWjAtLXFxQzlmdzA?oc=5)
 

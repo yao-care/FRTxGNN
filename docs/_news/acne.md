@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur Acné (acne)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur Acné (acne). 12 articles, 17 médicaments associés."
+description: "Actualités santé sur Acné (acne). 13 articles, 17 médicaments associés."
 permalink: /news/acne/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-23
 ---
 
 # Actualités sur Acné (acne)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Acné (acne) ?">
-<strong>Acné (acne)</strong> compte actuellement <strong>12 articles d’actualité</strong> et 17 médicaments associés.
+<strong>Acné (acne)</strong> compte actuellement <strong>13 articles d’actualité</strong> et 17 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -53,7 +53,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;Acné&nbsp;»
 </ul>
 </div>
 
-## Actualités associées (12)
+## Actualités associées (13)
+
+### [Crème Winlevi contre l'acné : non remboursée par la Sécu, contrairement à ces traitements](https://news.google.com/rss/articles/CBMimAFBVV95cUxOTTFuTEFuREJwRG1nWVlmS25CYVdzOEpiZEJFUDY2aVlmRzRWMmtldWFFdXdvOFVSbC10XzA1WGtHZ2o0NWxmazdwQlNveERnZnZpV3NrdlNXcDZZZ1JKcEw2UVFZR3c5Ykh2c0U5QkZaXzZUTXVnUWVJZmVJMWVRSWRXU3BudzluVjVKbWpmYjNycTFhNUY3Sg?oc=5)
+
+2026-12-22
+
+Source: [Selectra](https://news.google.com/rss/articles/CBMimAFBVV95cUxOTTFuTEFuREJwRG1nWVlmS25CYVdzOEpiZEJFUDY2aVlmRzRWMmtldWFFdXdvOFVSbC10XzA1WGtHZ2o0NWxmazdwQlNveERnZnZpV3NrdlNXcDZZZ1JKcEw2UVFZR3c5Ykh2c0U5QkZaXzZUTXVnUWVJZmVJMWVRSWRXU3BudzluVjVKbWpmYjNycTFhNUY3Sg?oc=5)
+
+---
 
 ### [Rides, acné, bonne mine: les masques LED sont en vogue, mais sont-ils vraiment efficaces?](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPazJEeXppTy13aXJJNkNqQ3EydmxwYVdIX3Z2akdLNWE1SlNXMnBGZHZpSUhxOTlaNldpS0JPZ25TR3FQTjBTMHZudGxrbnd6MWsxTGIwWlJzMzdnU1M3TFJXQU96U0swSWNNbnlac0I0OG9DZzliVWFmeXFxLVNfenp0a243ZnBaazNoaWQxckRGT2ZhbEM0amNiakV5M0o0WVNvNlZLM2U5TVFZZHFnTlZOcVZRakVmSnotSVRWUVlBdUhESzR5b1lQUjNLT2k5TEowWFlReUp5Y2hnUHpodHVwclU4TGNlUGdSeVRSamEzRVI2WkE?oc=5)
 

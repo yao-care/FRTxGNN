@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur POTS (postural orthostatic tachycardia syndrome)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur POTS (postural orthostatic tachycardia syndrome). 26 articles, 6 médicaments associés."
+description: "Actualités santé sur POTS (postural orthostatic tachycardia syndrome). 26 articles, 5 médicaments associés."
 permalink: /news/postural-orthostatic-tachycardia-syndrome/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Actualités sur POTS (postural orthostatic tachycardia syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent POTS (postural orthostatic tachycardia syndrome) ?">
-<strong>POTS (postural orthostatic tachycardia syndrome)</strong> compte actuellement <strong>26 articles d’actualité</strong> et 6 médicaments associés.
+<strong>POTS (postural orthostatic tachycardia syndrome)</strong> compte actuellement <strong>26 articles d’actualité</strong> et 5 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,6 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;POTS&nbsp;» 
 <ul>
 <li><a href="{{ '/drugs/fenoterol/' | relative_url }}">Fenoterol</a></li>
 <li><a href="{{ '/drugs/iobenguane/' | relative_url }}">Iobenguane</a></li>
-<li><a href="{{ '/drugs/l-tyrosine/' | relative_url }}">L-Tyrosine</a></li>
 <li><a href="{{ '/drugs/tyrosine/' | relative_url }}">Tyrosine</a></li>
 <li><a href="{{ '/drugs/urofollitropin/' | relative_url }}">Urofollitropin</a></li>
 </ul>
