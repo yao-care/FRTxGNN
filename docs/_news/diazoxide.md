@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Diazoxide ?">
-<strong>Diazoxide</strong> compte actuellement <strong>14 articles d’actualité</strong> et 9 indications prédites.
+<strong>Diazoxide</strong> compte actuellement <strong>15 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Cette page associe les indications prédites par l’IA pour Diazoxide aux derni
 <p><a href="{{ '/drugs/diazoxide/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (14)
+## Actualités associées (15)
+
+### [Perdre ses cheveux et prothèses capillaires | Vivre avec l'alopécie: «Chaque petit pas est tellement une victoire - 98.5 Montréal](https://news.google.com/rss/articles/CBMioAFBVV95cUxPeXRDUWVncVdPV3NXdTk4REZwc3BBRUNWTE4tbHNXemtiWG10SGRlQnJoMzJaaWstNUhkUUhnNVBPeXAwblg0QmtmblZISVoxUjRaVjFRdGoxdmI5Y1ByZFpIYW11OGo5Mkt2ekVSWGxDajlQcVBtSUh6N0szUXZqTkZGTHVFWVQ1SS1BdHp4dmZ1blNyZFJyaXVySy1sYXhF?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Alopécie</span>
+
+<span class="news-basis">Lien: “Alopécie” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L5)</span>
+
+Source: [98.5 Montréal](https://news.google.com/rss/articles/CBMioAFBVV95cUxPeXRDUWVncVdPV3NXdTk4REZwc3BBRUNWTE4tbHNXemtiWG10SGRlQnJoMzJaaWstNUhkUUhnNVBPeXAwblg0QmtmblZISVoxUjRaVjFRdGoxdmI5Y1ByZFpIYW11OGo5Mkt2ekVSWGxDajlQcVBtSUh6N0szUXZqTkZGTHVFWVQ1SS1BdHp4dmZ1blNyZFJyaXVySy1sYXhF?oc=5)
+
+---
 
 ### [Traitements contre la calvitie – Gare aux intoxications de chiens et chats - Que Choisir](https://news.google.com/rss/articles/CBMiugFBVV95cUxPamwwb1c0NzJTUU5LMlNobkhNY3R0ZG9sbm5RN3c4SzlkTTdQWGZyYk1PMDQtZjdtdDVJTkxIbFhiaEFiM21lX19fS3JfNFdnc29Rd2UxcHZkTDl5MDZYTXlSVEF5bzhaelUxeXhMMGVRWWVXQjg4czNNd2hQQzEzdnhsSzlVa3BPQ0JQeHFvRGdRR2g4ekYyM3p3dkJzdlJZNkJCYjdUTzlnVWJkczY3MzJkaUNkS0kxaXc?oc=5)
 
@@ -53,13 +63,13 @@ Source: [Que Choisir](https://news.google.com/rss/articles/CBMiugFBVV95cUxPamwwb
 
 ---
 
-### [Nektar lance un essai de phase 3 sur le rezpegaldesleukin dans l’alopécie areata](https://news.google.com/rss/articles/CBMimgFBVV95cUxNSXllSEE4UUtkT25abDBvM3RxY2pFRlBzZkJSTXljMWJvLVl0SEF2RC1lcDQ5VVNyT1gwSFB1WVJWalR2YkNmUHZTYXNaeUdTd2U2SktJanQ5WWpVTmRNUzY4YVFuTHBwd1dvb1p0RjJxS0ctTXdBemRHYUxFeVI2bDdEQ3ZabFg4X2dnQ05fZkxiMjVXZ2cxemh3?oc=5)
+### [Nektar lance une étude de phase 3 sur le rezpegaldesleukin dans l’alopécie - Investing.com France](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOTg4ZkQtUU0zaEszb1ZsSlZtYXRoNWhGLWpDTld1Njdibm1fT09oQUFYYjV5aFljdWFLN0hXeEFlWGQ1VUh0TWo5aFpSMVV4d0tNN2ZUa3YzZFdnbk9yT19nSkRtRDMzbGRBUDkyNFEyMkdNc1pTbk9TU3pkelZtdkt3alRVSzFSRGFJaF90SWNGUXBRWWlkRnVoRllSeE02WEZxeGhLSHdTMm0zbm9UV1V5bDY1UXNvcVVyLUxHbjRpaTZVYVltUg?oc=5)
 
-2026-12-22 <span class="news-indication-tag">Alopécie</span> <span class="news-indication-tag">alopécie areata</span>
+2026-12-22 <span class="news-indication-tag">Alopécie</span>
 
 <span class="news-basis">Lien: “Alopécie” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L5)</span>
 
-Source: [Securities.io](https://news.google.com/rss/articles/CBMimgFBVV95cUxNSXllSEE4UUtkT25abDBvM3RxY2pFRlBzZkJSTXljMWJvLVl0SEF2RC1lcDQ5VVNyT1gwSFB1WVJWalR2YkNmUHZTYXNaeUdTd2U2SktJanQ5WWpVTmRNUzY4YVFuTHBwd1dvb1p0RjJxS0ctTXdBemRHYUxFeVI2bDdEQ3ZabFg4X2dnQ05fZkxiMjVXZ2cxemh3?oc=5) · [Investing.com France](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOTg4ZkQtUU0zaEszb1ZsSlZtYXRoNWhGLWpDTld1Njdibm1fT09oQUFYYjV5aFljdWFLN0hXeEFlWGQ1VUh0TWo5aFpSMVV4d0tNN2ZUa3YzZFdnbk9yT19nSkRtRDMzbGRBUDkyNFEyMkdNc1pTbk9TU3pkelZtdkt3alRVSzFSRGFJaF90SWNGUXBRWWlkRnVoRllSeE02WEZxeGhLSHdTMm0zbm9UV1V5bDY1UXNvcVVyLUxHbjRpaTZVYVltUg?oc=5)
+Source: [Investing.com France](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOTg4ZkQtUU0zaEszb1ZsSlZtYXRoNWhGLWpDTld1Njdibm1fT09oQUFYYjV5aFljdWFLN0hXeEFlWGQ1VUh0TWo5aFpSMVV4d0tNN2ZUa3YzZFdnbk9yT19nSkRtRDMzbGRBUDkyNFEyMkdNc1pTbk9TU3pkelZtdkt3alRVSzFSRGFJaF90SWNGUXBRWWlkRnVoRllSeE02WEZxeGhLSHdTMm0zbm9UV1V5bDY1UXNvcVVyLUxHbjRpaTZVYVltUg?oc=5)
 
 ---
 

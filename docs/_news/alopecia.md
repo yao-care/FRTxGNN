@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Actualités sur calvitie (alopecia)"
+title: "Actualités sur Alopécie (alopecia)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur calvitie (alopecia). 14 articles, 17 médicaments associés."
+description: "Actualités santé sur Alopécie (alopecia). 15 articles, 17 médicaments associés."
 permalink: /news/alopecia/
 last_modified_at: 2026-12-24
 ---
 
-# Actualités sur calvitie (alopecia)
+# Actualités sur Alopécie (alopecia)
 
 [← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Quelles actualités concernent calvitie (alopecia) ?">
-<strong>calvitie (alopecia)</strong> compte actuellement <strong>14 articles d’actualité</strong> et 17 médicaments associés.
+<p class="key-answer" data-question="Quelles actualités concernent Alopécie (alopecia) ?">
+<strong>Alopécie (alopecia)</strong> compte actuellement <strong>15 articles d’actualité</strong> et 17 médicaments associés.
 </p>
 
 <div class="key-takeaway">
-Cette page rassemble les dernières actualités santé sur «&nbsp;calvitie&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
+Cette page rassemble les dernières actualités santé sur «&nbsp;Alopécie&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
 </div>
 
 <div class="related-drugs-card">
@@ -46,7 +46,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;calvitie&nbsp
 </ul>
 </div>
 
-## Actualités associées (14)
+## Actualités associées (15)
+
+### [Perdre ses cheveux et prothèses capillaires | Vivre avec l'alopécie: «Chaque petit pas est tellement une victoire - 98.5 Montréal](https://news.google.com/rss/articles/CBMioAFBVV95cUxPeXRDUWVncVdPV3NXdTk4REZwc3BBRUNWTE4tbHNXemtiWG10SGRlQnJoMzJaaWstNUhkUUhnNVBPeXAwblg0QmtmblZISVoxUjRaVjFRdGoxdmI5Y1ByZFpIYW11OGo5Mkt2ekVSWGxDajlQcVBtSUh6N0szUXZqTkZGTHVFWVQ1SS1BdHp4dmZ1blNyZFJyaXVySy1sYXhF?oc=5)
+
+2026-12-23
+
+Source: [98.5 Montréal](https://news.google.com/rss/articles/CBMioAFBVV95cUxPeXRDUWVncVdPV3NXdTk4REZwc3BBRUNWTE4tbHNXemtiWG10SGRlQnJoMzJaaWstNUhkUUhnNVBPeXAwblg0QmtmblZISVoxUjRaVjFRdGoxdmI5Y1ByZFpIYW11OGo5Mkt2ekVSWGxDajlQcVBtSUh6N0szUXZqTkZGTHVFWVQ1SS1BdHp4dmZ1blNyZFJyaXVySy1sYXhF?oc=5)
+
+---
 
 ### [Traitements contre la calvitie – Gare aux intoxications de chiens et chats - Que Choisir](https://news.google.com/rss/articles/CBMiugFBVV95cUxPamwwb1c0NzJTUU5LMlNobkhNY3R0ZG9sbm5RN3c4SzlkTTdQWGZyYk1PMDQtZjdtdDVJTkxIbFhiaEFiM21lX19fS3JfNFdnc29Rd2UxcHZkTDl5MDZYTXlSVEF5bzhaelUxeXhMMGVRWWVXQjg4czNNd2hQQzEzdnhsSzlVa3BPQ0JQeHFvRGdRR2g4ekYyM3p3dkJzdlJZNkJCYjdUTzlnVWJkczY3MzJkaUNkS0kxaXc?oc=5)
 
@@ -56,11 +64,11 @@ Source: [Que Choisir](https://news.google.com/rss/articles/CBMiugFBVV95cUxPamwwb
 
 ---
 
-### [Nektar lance un essai de phase 3 sur le rezpegaldesleukin dans l’alopécie areata](https://news.google.com/rss/articles/CBMimgFBVV95cUxNSXllSEE4UUtkT25abDBvM3RxY2pFRlBzZkJSTXljMWJvLVl0SEF2RC1lcDQ5VVNyT1gwSFB1WVJWalR2YkNmUHZTYXNaeUdTd2U2SktJanQ5WWpVTmRNUzY4YVFuTHBwd1dvb1p0RjJxS0ctTXdBemRHYUxFeVI2bDdEQ3ZabFg4X2dnQ05fZkxiMjVXZ2cxemh3?oc=5)
+### [Nektar lance une étude de phase 3 sur le rezpegaldesleukin dans l’alopécie - Investing.com France](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOTg4ZkQtUU0zaEszb1ZsSlZtYXRoNWhGLWpDTld1Njdibm1fT09oQUFYYjV5aFljdWFLN0hXeEFlWGQ1VUh0TWo5aFpSMVV4d0tNN2ZUa3YzZFdnbk9yT19nSkRtRDMzbGRBUDkyNFEyMkdNc1pTbk9TU3pkelZtdkt3alRVSzFSRGFJaF90SWNGUXBRWWlkRnVoRllSeE02WEZxeGhLSHdTMm0zbm9UV1V5bDY1UXNvcVVyLUxHbjRpaTZVYVltUg?oc=5)
 
 2026-12-22
 
-Source: [Securities.io](https://news.google.com/rss/articles/CBMimgFBVV95cUxNSXllSEE4UUtkT25abDBvM3RxY2pFRlBzZkJSTXljMWJvLVl0SEF2RC1lcDQ5VVNyT1gwSFB1WVJWalR2YkNmUHZTYXNaeUdTd2U2SktJanQ5WWpVTmRNUzY4YVFuTHBwd1dvb1p0RjJxS0ctTXdBemRHYUxFeVI2bDdEQ3ZabFg4X2dnQ05fZkxiMjVXZ2cxemh3?oc=5) · [Investing.com France](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOTg4ZkQtUU0zaEszb1ZsSlZtYXRoNWhGLWpDTld1Njdibm1fT09oQUFYYjV5aFljdWFLN0hXeEFlWGQ1VUh0TWo5aFpSMVV4d0tNN2ZUa3YzZFdnbk9yT19nSkRtRDMzbGRBUDkyNFEyMkdNc1pTbk9TU3pkelZtdkt3alRVSzFSRGFJaF90SWNGUXBRWWlkRnVoRllSeE02WEZxeGhLSHdTMm0zbm9UV1V5bDY1UXNvcVVyLUxHbjRpaTZVYVltUg?oc=5)
+Source: [Investing.com France](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOTg4ZkQtUU0zaEszb1ZsSlZtYXRoNWhGLWpDTld1Njdibm1fT09oQUFYYjV5aFljdWFLN0hXeEFlWGQ1VUh0TWo5aFpSMVV4d0tNN2ZUa3YzZFdnbk9yT19nSkRtRDMzbGRBUDkyNFEyMkdNc1pTbk9TU3pkelZtdkt3alRVSzFSRGFJaF90SWNGUXBRWWlkRnVoRllSeE02WEZxeGhLSHdTMm0zbm9UV1V5bDY1UXNvcVVyLUxHbjRpaTZVYVltUg?oc=5)
 
 ---
 

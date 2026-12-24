@@ -44,6 +44,16 @@ Cette page associe les indications prédites par l’IA pour Glycerin aux derni�
 
 ## Actualités associées (50)
 
+### [Perdre ses cheveux et prothèses capillaires | Vivre avec l'alopécie: «Chaque petit pas est tellement une victoire - 98.5 Montréal](https://news.google.com/rss/articles/CBMioAFBVV95cUxPeXRDUWVncVdPV3NXdTk4REZwc3BBRUNWTE4tbHNXemtiWG10SGRlQnJoMzJaaWstNUhkUUhnNVBPeXAwblg0QmtmblZISVoxUjRaVjFRdGoxdmI5Y1ByZFpIYW11OGo5Mkt2ekVSWGxDajlQcVBtSUh6N0szUXZqTkZGTHVFWVQ1SS1BdHp4dmZ1blNyZFJyaXVySy1sYXhF?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Alopécie</span>
+
+<span class="news-basis">Lien: “Alopécie” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L5)</span>
+
+Source: [98.5 Montréal](https://news.google.com/rss/articles/CBMioAFBVV95cUxPeXRDUWVncVdPV3NXdTk4REZwc3BBRUNWTE4tbHNXemtiWG10SGRlQnJoMzJaaWstNUhkUUhnNVBPeXAwblg0QmtmblZISVoxUjRaVjFRdGoxdmI5Y1ByZFpIYW11OGo5Mkt2ekVSWGxDajlQcVBtSUh6N0szUXZqTkZGTHVFWVQ1SS1BdHp4dmZ1blNyZFJyaXVySy1sYXhF?oc=5)
+
+---
+
 ### [Traitements contre la calvitie – Gare aux intoxications de chiens et chats - Que Choisir](https://news.google.com/rss/articles/CBMiugFBVV95cUxPamwwb1c0NzJTUU5LMlNobkhNY3R0ZG9sbm5RN3c4SzlkTTdQWGZyYk1PMDQtZjdtdDVJTkxIbFhiaEFiM21lX19fS3JfNFdnc29Rd2UxcHZkTDl5MDZYTXlSVEF5bzhaelUxeXhMMGVRWWVXQjg4czNNd2hQQzEzdnhsSzlVa3BPQ0JQeHFvRGdRR2g4ekYyM3p3dkJzdlJZNkJCYjdUTzlnVWJkczY3MzJkaUNkS0kxaXc?oc=5)
 
 2026-12-23 <span class="news-indication-tag">calvitie</span>
@@ -54,13 +64,13 @@ Source: [Que Choisir](https://news.google.com/rss/articles/CBMiugFBVV95cUxPamwwb
 
 ---
 
-### [Nektar lance un essai de phase 3 sur le rezpegaldesleukin dans l’alopécie areata](https://news.google.com/rss/articles/CBMimgFBVV95cUxNSXllSEE4UUtkT25abDBvM3RxY2pFRlBzZkJSTXljMWJvLVl0SEF2RC1lcDQ5VVNyT1gwSFB1WVJWalR2YkNmUHZTYXNaeUdTd2U2SktJanQ5WWpVTmRNUzY4YVFuTHBwd1dvb1p0RjJxS0ctTXdBemRHYUxFeVI2bDdEQ3ZabFg4X2dnQ05fZkxiMjVXZ2cxemh3?oc=5)
+### [Nektar lance une étude de phase 3 sur le rezpegaldesleukin dans l’alopécie - Investing.com France](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOTg4ZkQtUU0zaEszb1ZsSlZtYXRoNWhGLWpDTld1Njdibm1fT09oQUFYYjV5aFljdWFLN0hXeEFlWGQ1VUh0TWo5aFpSMVV4d0tNN2ZUa3YzZFdnbk9yT19nSkRtRDMzbGRBUDkyNFEyMkdNc1pTbk9TU3pkelZtdkt3alRVSzFSRGFJaF90SWNGUXBRWWlkRnVoRllSeE02WEZxeGhLSHdTMm0zbm9UV1V5bDY1UXNvcVVyLUxHbjRpaTZVYVltUg?oc=5)
 
-2026-12-22 <span class="news-indication-tag">Alopécie</span> <span class="news-indication-tag">alopécie areata</span>
+2026-12-22 <span class="news-indication-tag">Alopécie</span>
 
 <span class="news-basis">Lien: “Alopécie” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L5)</span>
 
-Source: [Securities.io](https://news.google.com/rss/articles/CBMimgFBVV95cUxNSXllSEE4UUtkT25abDBvM3RxY2pFRlBzZkJSTXljMWJvLVl0SEF2RC1lcDQ5VVNyT1gwSFB1WVJWalR2YkNmUHZTYXNaeUdTd2U2SktJanQ5WWpVTmRNUzY4YVFuTHBwd1dvb1p0RjJxS0ctTXdBemRHYUxFeVI2bDdEQ3ZabFg4X2dnQ05fZkxiMjVXZ2cxemh3?oc=5) · [Investing.com France](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOTg4ZkQtUU0zaEszb1ZsSlZtYXRoNWhGLWpDTld1Njdibm1fT09oQUFYYjV5aFljdWFLN0hXeEFlWGQ1VUh0TWo5aFpSMVV4d0tNN2ZUa3YzZFdnbk9yT19nSkRtRDMzbGRBUDkyNFEyMkdNc1pTbk9TU3pkelZtdkt3alRVSzFSRGFJaF90SWNGUXBRWWlkRnVoRllSeE02WEZxeGhLSHdTMm0zbm9UV1V5bDY1UXNvcVVyLUxHbjRpaTZVYVltUg?oc=5)
+Source: [Investing.com France](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOTg4ZkQtUU0zaEszb1ZsSlZtYXRoNWhGLWpDTld1Njdibm1fT09oQUFYYjV5aFljdWFLN0hXeEFlWGQ1VUh0TWo5aFpSMVV4d0tNN2ZUa3YzZFdnbk9yT19nSkRtRDMzbGRBUDkyNFEyMkdNc1pTbk9TU3pkelZtdkt3alRVSzFSRGFJaF90SWNGUXBRWWlkRnVoRllSeE02WEZxeGhLSHdTMm0zbm9UV1V5bDY1UXNvcVVyLUxHbjRpaTZVYVltUg?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [IndexBox](https://news.google.com/rss/articles/CBMiowFBVV95cUxNUjVjRXNU
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [Yahoo Actualités](https://news.google.com/rss/articles/CBMimAFBVV95cUxNWktOOHY1OVltWUxKVFY2cnkxczRHSGI0VE9ZRXhPa3UxNExodko5NEdjTllqanFWTjBxUWNsQ2VWYzlXa3VkUXhKMmwtZ3Z0WXM5aDhYd21Ta3M0QUt6czFWVURva1BQM2tDVHM5US1RMVpzdjJVbldLM092dHZtRExFbE42OFNQZjNxbXRVdUphSFE0TGlLSQ?oc=5)
-
----
-
-### [Migraine : un nouvel espoir de guérison pour les patients qui ne répondent à aucun traitement](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVUZWOXd1QlRBeFJibW1rZmdzaHEwLVJGdS1DQU9haUpJUU1EQVk1Rm5GcmpxcGpodk9XRzI0Q0t3MkJ3YU1QcVB6Y1l4clYwWlczeVA3c0tJemdfdTBPVXlOMWdNdmdMeDRFLVlJWllLSmZ0ME40VW9UUzBocVQ3eFhMY042NF9fZW5jU0szZTdSbDFUMWRqYWtrWDBkNFdyMG1GblNmMUYwVk92MVRFVVZRbFE2Zkw5Y2l4b1R6WkdqcEtvVFdVY2VHSlRLdkl4WFE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [franceinfo](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVUZWOXd1QlRBeFJibW1rZmdzaHEwLVJGdS1DQU9haUpJUU1EQVk1Rm5GcmpxcGpodk9XRzI0Q0t3MkJ3YU1QcVB6Y1l4clYwWlczeVA3c0tJemdfdTBPVXlOMWdNdmdMeDRFLVlJWllLSmZ0ME40VW9UUzBocVQ3eFhMY042NF9fZW5jU0szZTdSbDFUMWRqYWtrWDBkNFdyMG1GblNmMUYwVk92MVRFVVZRbFE2Zkw5Y2l4b1R6WkdqcEtvVFdVY2VHSlRLdkl4WFE?oc=5)
 
 ---
 

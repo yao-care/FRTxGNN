@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Risdiplam. 1 indications prédites."
 permalink: /news/risdiplam/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Actualités sur Risdiplam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Risdiplam ?">
-<strong>Risdiplam</strong> compte actuellement <strong>13 articles d’actualité</strong> et 1 indications prédites.
+<strong>Risdiplam</strong> compte actuellement <strong>17 articles d’actualité</strong> et 1 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,27 @@ Cette page associe les indications prédites par l’IA pour Risdiplam aux derni
 <p><a href="{{ '/drugs/risdiplam/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (13)
+## Actualités associées (17)
+
+### [Almirall cède les droits de sa crème contre l’acné pour 30 millions de dollars - Zonebourse Suisse](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZ3VaMmUyMW53VnZLd3MwYXU3NVFNUWpWZG9jWWJMdC13Q3VleXhtT0tOc3ZSOGdpd3p1VVRNQjg0ZW1Pd21rWk0zandrRVFsQVBEc2ZaNlF3RjU5cVJTUjFveU9ZaktVSlZhcEZfMy1sTXc5S0NEMTdrQk90VkVaODRiUjA4OGdfb2t6d0duV05BeXE4aEE1cWp6OGJacVVrQWt0a0VzaWctZDlQYW1aV3o2ZmkxZExjRnVlYWhXVEpwUkF0U0VRQ0JUZG1WR08yVEdFWndn?oc=5)
+
+2026-12-24 <span class="news-indication-tag">Acné</span>
+
+<span class="news-basis">Lien: “Acné” → indication prédite «&nbsp;Acné (acne (disease))&nbsp;» (L5)</span>
+
+Source: [Zonebourse Suisse](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZ3VaMmUyMW53VnZLd3MwYXU3NVFNUWpWZG9jWWJMdC13Q3VleXhtT0tOc3ZSOGdpd3p1VVRNQjg0ZW1Pd21rWk0zandrRVFsQVBEc2ZaNlF3RjU5cVJTUjFveU9ZaktVSlZhcEZfMy1sTXc5S0NEMTdrQk90VkVaODRiUjA4OGdfb2t6d0duV05BeXE4aEE1cWp6OGJacVVrQWt0a0VzaWctZDlQYW1aV3o2ZmkxZExjRnVlYWhXVEpwUkF0U0VRQ0JUZG1WR08yVEdFWndn?oc=5)
+
+---
+
+### [Cipher Pharmaceuticals acquiert les droits américains du traitement contre l’acné Azelex pour 30 millions de dollars - Zonebourse Suisse](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOMThBcnZLR1ZOaE1BcDZWYTNFanlwSnVnRWVpTHlEQnY2cXJndmFHSTU2akpSdWNEMThTemVUaG1zbWxTOEw3ZUs1VHlvZ2lmb1QtbjdBSzRXRnd6RkszZk1EenlnNTJ0ZGJNMjlTenRMVjNYZXB1ZFFIY3BBVHNHNXM1SE95Q1dsb3dxaXdzV0N1eThlN2FDdUhjTmxPdXhrcDNsTGlHVTMyc3dKb08xaVZQV29zc2Vuc3ppeVBha1N3STkxSnlYOHlkRlYta1NveHZWTEp5UHFldlIxczYzdENxUno0cHdYamRMVGdzSjY?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Acné</span>
+
+<span class="news-basis">Lien: “Acné” → indication prédite «&nbsp;Acné (acne (disease))&nbsp;» (L5)</span>
+
+Source: [Zonebourse Suisse](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOMThBcnZLR1ZOaE1BcDZWYTNFanlwSnVnRWVpTHlEQnY2cXJndmFHSTU2akpSdWNEMThTemVUaG1zbWxTOEw3ZUs1VHlvZ2lmb1QtbjdBSzRXRnd6RkszZk1EenlnNTJ0ZGJNMjlTenRMVjNYZXB1ZFFIY3BBVHNHNXM1SE95Q1dsb3dxaXdzV0N1eThlN2FDdUhjTmxPdXhrcDNsTGlHVTMyc3dKb08xaVZQV29zc2Vuc3ppeVBha1N3STkxSnlYOHlkRlYta1NveHZWTEp5UHFldlIxczYzdENxUno0cHdYamRMVGdzSjY?oc=5)
+
+---
 
 ### [Crème Winlevi contre l'acné : non remboursée par la Sécu, contrairement à ces traitements](https://news.google.com/rss/articles/CBMimAFBVV95cUxOTTFuTEFuREJwRG1nWVlmS25CYVdzOEpiZEJFUDY2aVlmRzRWMmtldWFFdXdvOFVSbC10XzA1WGtHZ2o0NWxmazdwQlNveERnZnZpV3NrdlNXcDZZZ1JKcEw2UVFZR3c5Ykh2c0U5QkZaXzZUTXVnUWVJZmVJMWVRSWRXU3BudzluVjVKbWpmYjNycTFhNUY3Sg?oc=5)
 
@@ -42,6 +62,28 @@ Cette page associe les indications prédites par l’IA pour Risdiplam aux derni
 <span class="news-basis">Lien: “Acné” → indication prédite «&nbsp;Acné (acne (disease))&nbsp;» (L5)</span>
 
 Source: [Selectra](https://news.google.com/rss/articles/CBMimAFBVV95cUxOTTFuTEFuREJwRG1nWVlmS25CYVdzOEpiZEJFUDY2aVlmRzRWMmtldWFFdXdvOFVSbC10XzA1WGtHZ2o0NWxmazdwQlNveERnZnZpV3NrdlNXcDZZZ1JKcEw2UVFZR3c5Ykh2c0U5QkZaXzZUTXVnUWVJZmVJMWVRSWRXU3BudzluVjVKbWpmYjNycTFhNUY3Sg?oc=5)
+
+---
+
+### [Cuiseaux. Caries, microbes, transpiration, acné : des solutions données aux collégiens - Le JSL](https://news.google.com/rss/articles/CBMitAFBVV95cUxNamd3VGZibEl3Vl9xRjhIVEF4S1NVZkdmajkybW9mTG9rT09jX2JwRUUxZl82dTI4XzlqQmJvblJjX253U29vNlNuUnhIZk9Gck1kZGNhNXVhdkxyZm5xbmt3aUcwYVNvckF5YnptbVkwSXpDN29QQnpGVTIxYW5DeXpuN1dUd0RPMXJKbmNTNWx6NnFCamp4WndkOHZwUUhqelo2QXFSUFlNeGRyMDltMDNzTEY?oc=5)
+
+2026-12-20 <span class="news-indication-tag">Acné</span>
+
+<span class="news-basis">Lien: “Acné” → indication prédite «&nbsp;Acné (acne (disease))&nbsp;» (L5)</span>
+
+Source: [Le JSL](https://news.google.com/rss/articles/CBMitAFBVV95cUxNamd3VGZibEl3Vl9xRjhIVEF4S1NVZkdmajkybW9mTG9rT09jX2JwRUUxZl82dTI4XzlqQmJvblJjX253U29vNlNuUnhIZk9Gck1kZGNhNXVhdkxyZm5xbmt3aUcwYVNvckF5YnptbVkwSXpDN29QQnpGVTIxYW5DeXpuN1dUd0RPMXJKbmNTNWx6NnFCamp4WndkOHZwUUhqelo2QXFSUFlNeGRyMDltMDNzTEY?oc=5)
+
+---
+
+### [France Inter. . « Faut avoir de l'acné pour jouer ça ! » Dans « À la régulière » avec Mehdi Maïzi, Étienne de Crécy raconte comment le hardstyle a bouleversé la scène électronique après le Covid. Un nouveau courant, beaucoup plus rapide et puissant, qui a même conquis le grand public. Une révolution qu'il regarde avec amusement, même s'il reconnaît ne pas réussir à en faire lui-même ! 
+
+L’émission complète : https://l.franceinter.fr/xm3](https://news.google.com/rss/articles/CBMixAFBVV95cUxQUzVzWVN0YjNhUGU0a2dvYTIta2xJWVdWZDJMS1M1djkzbTltSEJTeGpjTDI3NnAta3ZzMW5CSUZPNkZsbkpKVGtaeG80bzRRalFZZGNCMlFZbnhTTVM5bTBVTGlWNm5WZUtPX3Q2WEV6N2RMQ3lvdWgzdnlhMXhIMVNiTWlYOFdvMVdpUjNqbDZpN00tV2E3dENuWWxvOFJIbTVHNUh4MHNkczVLbENVX0J4Smo4aFdSckgzc3RQQlExaklk?oc=5)
+
+2026-12-19 <span class="news-indication-tag">Acné</span>
+
+<span class="news-basis">Lien: “Acné” → indication prédite «&nbsp;Acné (acne (disease))&nbsp;» (L5)</span>
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMixAFBVV95cUxQUzVzWVN0YjNhUGU0a2dvYTIta2xJWVdWZDJMS1M1djkzbTltSEJTeGpjTDI3NnAta3ZzMW5CSUZPNkZsbkpKVGtaeG80bzRRalFZZGNCMlFZbnhTTVM5bTBVTGlWNm5WZUtPX3Q2WEV6N2RMQ3lvdWgzdnlhMXhIMVNiTWlYOFdvMVdpUjNqbDZpN00tV2E3dENuWWxvOFJIbTVHNUh4MHNkczVLbENVX0J4Smo4aFdSckgzc3RQQlExaklk?oc=5)
 
 ---
 

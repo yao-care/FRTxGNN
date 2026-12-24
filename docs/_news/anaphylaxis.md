@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Actualités sur choc anaphylactique (anaphylaxis)"
+title: "Actualités sur Anaphylaxie (anaphylaxis)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur choc anaphylactique (anaphylaxis). 6 articles, 5 médicaments associés."
+description: "Actualités santé sur Anaphylaxie (anaphylaxis). 7 articles, 5 médicaments associés."
 permalink: /news/anaphylaxis/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-24
 ---
 
-# Actualités sur choc anaphylactique (anaphylaxis)
+# Actualités sur Anaphylaxie (anaphylaxis)
 
 [← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Quelles actualités concernent choc anaphylactique (anaphylaxis) ?">
-<strong>choc anaphylactique (anaphylaxis)</strong> compte actuellement <strong>6 articles d’actualité</strong> et 5 médicaments associés.
+<p class="key-answer" data-question="Quelles actualités concernent Anaphylaxie (anaphylaxis) ?">
+<strong>Anaphylaxie (anaphylaxis)</strong> compte actuellement <strong>7 articles d’actualité</strong> et 5 médicaments associés.
 </p>
 
 <div class="key-takeaway">
-Cette page rassemble les dernières actualités santé sur «&nbsp;choc anaphylactique&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
+Cette page rassemble les dernières actualités santé sur «&nbsp;Anaphylaxie&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
 </div>
 
 <div class="related-drugs-card">
@@ -34,7 +34,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;choc anaphyla
 </ul>
 </div>
 
-## Actualités associées (6)
+## Actualités associées (7)
+
+### [AEPNAA cherche que davantage de communautés approuvent des mesures scolaires face à l’anaphylaxie en 2027](https://news.google.com/rss/articles/CBMi1wFBVV95cUxORWZObUxhbnpZSHpzM0drSW1zenNCRFN1dXJmVk1RekFRdjhZaVlCLXNmczdpN3pqbFNINVdFaXotVDA1WV93bGJMZ3d5RWc1MlFNLVBndjNfSGY1cXFMZnNNMkk2ei1yYm5yMzdYazFBTEJsU3BqcXMyLUxtcXRJNUxUb3pGdnNrakpsNW1EQnlNd1JjM25KeVVpRTJhWnRMdkkwU2sxZWI3cnhNTlEwRGZiOG5tVmY4R3F5WnRYNG03dnU4bUY2b3puNVpzaEhjdHJNZXFvONIB3AFBVV95cUxOeFlvVk8xYXAyYmtET1NfZkIteUZPLTljYkEwd01nMnZ4dmdYell2Mm8tR2pqWEdyQlBpSVJaUDNYTTlBQ3dfQS1Mank4OG1NT1NSYVpLY1hkM2FveVBDb0VISE1pOGQ0Y1JMU1VfT0pMdk95WTVIZFdGR3FKX3lNemYxbXk3NnF1WmFDb2VNWU1sLXFoeUM3SE9oanIzRXpsMTFMdnVmdjVHV1hXWTRsdi1ZenMtd0FNeU12MUJENDhJMFpjRzYyQWhDcHJLek1VVXhqcXJGTi13VzU4?oc=5)
+
+2026-12-22
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMi1wFBVV95cUxORWZObUxhbnpZSHpzM0drSW1zenNCRFN1dXJmVk1RekFRdjhZaVlCLXNmczdpN3pqbFNINVdFaXotVDA1WV93bGJMZ3d5RWc1MlFNLVBndjNfSGY1cXFMZnNNMkk2ei1yYm5yMzdYazFBTEJsU3BqcXMyLUxtcXRJNUxUb3pGdnNrakpsNW1EQnlNd1JjM25KeVVpRTJhWnRMdkkwU2sxZWI3cnhNTlEwRGZiOG5tVmY4R3F5WnRYNG03dnU4bUY2b3puNVpzaEhjdHJNZXFvONIB3AFBVV95cUxOeFlvVk8xYXAyYmtET1NfZkIteUZPLTljYkEwd01nMnZ4dmdYell2Mm8tR2pqWEdyQlBpSVJaUDNYTTlBQ3dfQS1Mank4OG1NT1NSYVpLY1hkM2FveVBDb0VISE1pOGQ0Y1JMU1VfT0pMdk95WTVIZFdGR3FKX3lNemYxbXk3NnF1WmFDb2VNWU1sLXFoeUM3SE9oanIzRXpsMTFMdnVmdjVHV1hXWTRsdi1ZenMtd0FNeU12MUJENDhJMFpjRzYyQWhDcHJLek1VVXhqcXJGTi13VzU4?oc=5)
+
+---
 
 ### [Ne sous-estimez pas les démangeaisons après la prise de médicaments ; le risque de choc anaphylactique est potentiellement mortel.](https://news.google.com/rss/articles/CBMioAFBVV95cUxPdVZGYncxWERRUzVnbjF0blZpNEFHVUNPZjdZVktDVk81TVE3ZC00RWFiT0R2b3RCMUNDeTF1cW9xU0FPeEppbmhkVW5hWk1naVZOVndKcVIzRVBkeUY3eGhQU1RMbjY1RWNlM09TUjluVFFNaW5CSktCZ25jQXpRSUplSXhRUEJjSnZrNy1UdFRLS1E5cDNoMjJROXJodms0?oc=5)
 

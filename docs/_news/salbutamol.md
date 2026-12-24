@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Salbutamol. 8 indications prédites."
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Actualités sur Salbutamol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Salbutamol ?">
-<strong>Salbutamol</strong> compte actuellement <strong>25 articles d’actualité</strong> et 8 indications prédites.
+<strong>Salbutamol</strong> compte actuellement <strong>26 articles d’actualité</strong> et 8 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Cette page associe les indications prédites par l’IA pour Salbutamol aux dern
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (25)
+## Actualités associées (26)
 
 ### [Hyperkaliémie aux urgences : insuline-glucose et salbutamol](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNZ3pReFo0LTVjbVNsVFFHcmpPYlZsNThIUS1vemRtOU9vd0FDalVsWUpaYWtQdldsblJEcnd1LTZVeWVoMVhiQWQ0UXBYT05lOFJrdU9RMlVyREw2X0I1MjR5UDNISXhkcWgzQzI0MkJfblFPdUs3Vlg5UGgwWGhWOFVaeGtxNnUwdVpHZ01UNnNoekpFQ1hMbHVkcXh5bTl4WHJuOWJWM3VwdXVQX3c4QTlRd09mTEt4V0hySVlvZDh3aTY1cl9pcVEwaVNsMDdna3J1S0RuMHFoNkNrY3dxaDFOY3JGdHZmaHpmMnZLQ0VWWmw4SzlCREp5VQ?oc=5)
 
@@ -69,6 +69,16 @@ Source: [Programme TV Ouest-France](https://news.google.com/rss/articles/CBMitgF
 <span class="news-basis">Lien: “rhume” → indication prédite «&nbsp;common cold&nbsp;» (L5)</span>
 
 Source: [France TV](https://news.google.com/rss/articles/CBMimAFBVV95cUxQSU5uMmdxR0g2TGduTUh6blBIbFJPU2wyaHc2d3J1OGgtLWpWdnUtWXpnclYtUHdOQWN0WHlnOWdQX3RxbWRPQzc2WTdCWVNmdndFX29jSS1rSGVubkl4eDV0b3FMZ1NHSHNtckZEc2hoNzdpcUdnZmdwRUQtQ2RUR05JdXozcjRBZFotT214eEwtN1F1U3I0TA?oc=5)
+
+---
+
+### [AEPNAA cherche que davantage de communautés approuvent des mesures scolaires face à l’anaphylaxie en 2027](https://news.google.com/rss/articles/CBMi1wFBVV95cUxORWZObUxhbnpZSHpzM0drSW1zenNCRFN1dXJmVk1RekFRdjhZaVlCLXNmczdpN3pqbFNINVdFaXotVDA1WV93bGJMZ3d5RWc1MlFNLVBndjNfSGY1cXFMZnNNMkk2ei1yYm5yMzdYazFBTEJsU3BqcXMyLUxtcXRJNUxUb3pGdnNrakpsNW1EQnlNd1JjM25KeVVpRTJhWnRMdkkwU2sxZWI3cnhNTlEwRGZiOG5tVmY4R3F5WnRYNG03dnU4bUY2b3puNVpzaEhjdHJNZXFvONIB3AFBVV95cUxOeFlvVk8xYXAyYmtET1NfZkIteUZPLTljYkEwd01nMnZ4dmdYell2Mm8tR2pqWEdyQlBpSVJaUDNYTTlBQ3dfQS1Mank4OG1NT1NSYVpLY1hkM2FveVBDb0VISE1pOGQ0Y1JMU1VfT0pMdk95WTVIZFdGR3FKX3lNemYxbXk3NnF1WmFDb2VNWU1sLXFoeUM3SE9oanIzRXpsMTFMdnVmdjVHV1hXWTRsdi1ZenMtd0FNeU12MUJENDhJMFpjRzYyQWhDcHJLek1VVXhqcXJGTi13VzU4?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Anaphylaxie</span>
+
+<span class="news-basis">Lien: “Anaphylaxie” → indication prédite «&nbsp;Anaphylaxie (anaphylaxis)&nbsp;» (L5)</span>
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMi1wFBVV95cUxORWZObUxhbnpZSHpzM0drSW1zenNCRFN1dXJmVk1RekFRdjhZaVlCLXNmczdpN3pqbFNINVdFaXotVDA1WV93bGJMZ3d5RWc1MlFNLVBndjNfSGY1cXFMZnNNMkk2ei1yYm5yMzdYazFBTEJsU3BqcXMyLUxtcXRJNUxUb3pGdnNrakpsNW1EQnlNd1JjM25KeVVpRTJhWnRMdkkwU2sxZWI3cnhNTlEwRGZiOG5tVmY4R3F5WnRYNG03dnU4bUY2b3puNVpzaEhjdHJNZXFvONIB3AFBVV95cUxOeFlvVk8xYXAyYmtET1NfZkIteUZPLTljYkEwd01nMnZ4dmdYell2Mm8tR2pqWEdyQlBpSVJaUDNYTTlBQ3dfQS1Mank4OG1NT1NSYVpLY1hkM2FveVBDb0VISE1pOGQ0Y1JMU1VfT0pMdk95WTVIZFdGR3FKX3lNemYxbXk3NnF1WmFDb2VNWU1sLXFoeUM3SE9oanIzRXpsMTFMdnVmdjVHV1hXWTRsdi1ZenMtd0FNeU12MUJENDhJMFpjRzYyQWhDcHJLek1VVXhqcXJGTi13VzU4?oc=5)
 
 ---
 

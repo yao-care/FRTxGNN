@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Flecainide. 9 indications prédites."
 permalink: /news/flecainide/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Actualités sur Flecainide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Flecainide ?">
-<strong>Flecainide</strong> compte actuellement <strong>14 articles d’actualité</strong> et 9 indications prédites.
+<strong>Flecainide</strong> compte actuellement <strong>15 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Cette page associe les indications prédites par l’IA pour Flecainide aux dern
 <p><a href="{{ '/drugs/flecainide/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (14)
+## Actualités associées (15)
+
+### [Ribo dépose une demande d'essai clinique de phase 2 dans l'UE pour le siRNA anti-FXI RBD1119 en prévention secondaire de l'AVC (ORBIT-XI-Stroke) - Yahoo Finance France](https://news.google.com/rss/articles/CBMimwFBVV95cUxNZ1dZUEhDRmg1SnNNWEMwcUpqY0JpOGYtVmx0UHRRUXVxT0NhcnlLSVMwelVBWjktNFJEQmw4Z2U1c0dOQmZuQU5UekpEZlVlb1pTTlQtX1E0U28yQ2FWMTJfOThZMExKdXp4dDNYeUpsZ3IzYVFzcDRibk44M3JqeXFlSGhpcU1ER25tNWxsS2pRaTBMRHh4bXRadw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Lien: “stroke” → indication prédite «&nbsp;Accident vasculaire cérébral (stroke disorder)&nbsp;» (L2)</span>
+
+Source: [Yahoo Finance France](https://news.google.com/rss/articles/CBMimwFBVV95cUxNZ1dZUEhDRmg1SnNNWEMwcUpqY0JpOGYtVmx0UHRRUXVxT0NhcnlLSVMwelVBWjktNFJEQmw4Z2U1c0dOQmZuQU5UekpEZlVlb1pTTlQtX1E0U28yQ2FWMTJfOThZMExKdXp4dDNYeUpsZ3IzYVFzcDRibk44M3JqeXFlSGhpcU1ER25tNWxsS2pRaTBMRHh4bXRadw?oc=5)
+
+---
 
 ### [L'hôpital général de Vinh Long a traité avec succès son premier accident vasculaire cérébral ischémique aigu causé par l'obstruction d'un vaisseau sanguin majeur.](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTEdCYXlCcmVadE5rS0JJUEhNY09RN2tuY0hOTC0wUDJDa0ctUXRpU3hsRzJQanRucTg5VkpOd0tWZllCV3l1aFhSbGtmcEhEYlg1Ulh0dXZaeGJ0SUI2ZWQwZkttX0JiNFVtV3hTem14ekZxQ0Q3dG5WOU4xblZRUnlEV0FEc0ttbEoxZkpVa2NkU21SVmdxSEVTWEljUDYySkhxVU54aFNLal9WY3dyd2JWRF9kUU9hVlVDREVCTFM?oc=5)
 

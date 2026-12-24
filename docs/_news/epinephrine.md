@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Epinephrine ?">
-<strong>Epinephrine</strong> compte actuellement <strong>20 articles d’actualité</strong> et 3 indications prédites.
+<strong>Epinephrine</strong> compte actuellement <strong>21 articles d’actualité</strong> et 3 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ Cette page associe les indications prédites par l’IA pour Epinephrine aux der
 <p><a href="{{ '/drugs/epinephrine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (20)
+## Actualités associées (21)
 
 ### [Asthme, BPCO, emphysème… 7 conseils pour mieux vivre avec une maladie respiratoire chronique](https://news.google.com/rss/articles/CBMiyAFBVV95cUxORHBYUWFuTjgzeU5iaVQ4dVd5VnY0cWlHVzl1TGxUcGhxLUJvN0tMaUx5Q3hSbnVaYXQ1RnZIUFVuem5hUWlzT3IxTjlRQVBpVU1mRXhXaWlRU25BMVA3S2taeExJMUVtLVZBejBEUEJRanV2ZVdCY2NFYUxpX0FSWFpacGVSN042eXZubG9RYW5GNTJLaVpsYXNabFB3RW42YmxHbXpRM28xR3p6U25NQjN1OG8wU28tTURLWnZvOVR4RFN3SnVDYw?oc=5)
 
@@ -64,6 +64,16 @@ Source: [Medisite.fr](https://news.google.com/rss/articles/CBMi2gFBVV95cUxORERkU
 <span class="news-basis">Lien: “BPCO” → indication prédite «&nbsp;Maladie pulmonaire obstructive (obstructive lung disease)&nbsp;» (L5)</span>
 
 Source: [Université Paris Cité](https://news.google.com/rss/articles/CBMiR0FVX3lxTE01ZEVzM0NzLVVNdi02X3B0dVBBRG5lcF9lN1ZMY0RDeDlnZkZiQUlIbDg2d01UMXVja3ZLNFZCY1poeF96QzQ0?oc=5)
+
+---
+
+### [BPCO : la nouvelle convention de revalidation respiratoire reportée](https://news.google.com/rss/articles/CBMisAFBVV95cUxQVS1PZm5qRnpjWXFXZ2llVmI1SEtJOFlhMkhDbU8xaWpibDI1R2FlUmg3QXF4QjJlVzFndUt6RnQwSzV5RjVsekNOSm55Y1Y5eExqRWhidmJGMlBaYlQya3NiZ3p2ajc1aUJGc2FUY2NQMlBJbHdMOUdVcjB3UVV4UXhZeFdKVDV3akx3QjBuUEdONk9xREg5dVVFSnNGbVdlRVVvUGQzRTBLNzVpekFHYw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">BPCO</span>
+
+<span class="news-basis">Lien: “BPCO” → indication prédite «&nbsp;Maladie pulmonaire obstructive (obstructive lung disease)&nbsp;» (L5)</span>
+
+Source: [Medi-Sphere](https://news.google.com/rss/articles/CBMisAFBVV95cUxQVS1PZm5qRnpjWXFXZ2llVmI1SEtJOFlhMkhDbU8xaWpibDI1R2FlUmg3QXF4QjJlVzFndUt6RnQwSzV5RjVsekNOSm55Y1Y5eExqRWhidmJGMlBaYlQya3NiZ3p2ajc1aUJGc2FUY2NQMlBJbHdMOUdVcjB3UVV4UXhZeFdKVDV3akx3QjBuUEdONk9xREg5dVVFSnNGbVdlRVVvUGQzRTBLNzVpekFHYw?oc=5)
 
 ---
 

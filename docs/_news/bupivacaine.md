@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Bupivacaine. 4 indications prédites."
 permalink: /news/bupivacaine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Actualités sur Bupivacaine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Bupivacaine ?">
-<strong>Bupivacaine</strong> compte actuellement <strong>5 articles d’actualité</strong> et 4 indications prédites.
+<strong>Bupivacaine</strong> compte actuellement <strong>6 articles d’actualité</strong> et 4 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ Cette page associe les indications prédites par l’IA pour Bupivacaine aux der
 <p><a href="{{ '/drugs/bupivacaine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (5)
+## Actualités associées (6)
+
+### [Dermatite atopique : une alternative thérapeutique avec un anticorps monoclonal - Fréquence médicale](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQS2NieC1zQjdZUW5JcG5TLUs2NWdBRl8yUFB1U3JCVC04TGZvMGxrZjZhRC1ES1RReEFVcGJHOHNQVV8zalE3Yloxd2s1V1YxemhiZml5NUFleDc4T2hwVkJSRlRLQURZWEs5eExZLVNyZzNqdktBQmhrNUNfRHljOHNyS3UxSjRBdUdfeXViaGhpSmE1WVRKaUZwenhxUllUdlM3NllrcUhmNW1RTmJ5VGhSaFRScWxNbkdHWFd1d2FhUEwyZEFSd2g4dDZFaWI0UXZR?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Dermatite</span>
+
+<span class="news-basis">Lien: “Dermatite” → indication d'origine</span>
+
+Source: [Fréquence médicale](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQS2NieC1zQjdZUW5JcG5TLUs2NWdBRl8yUFB1U3JCVC04TGZvMGxrZjZhRC1ES1RReEFVcGJHOHNQVV8zalE3Yloxd2s1V1YxemhiZml5NUFleDc4T2hwVkJSRlRLQURZWEs5eExZLVNyZzNqdktBQmhrNUNfRHljOHNyS3UxSjRBdUdfeXViaGhpSmE1WVRKaUZwenhxUllUdlM3NllrcUhmNW1RTmJ5VGhSaFRScWxNbkdHWFd1d2FhUEwyZEFSd2g4dDZFaWI0UXZR?oc=5)
+
+---
 
 ### [Dermatite atopique : une alternative thérapeutique avec un anticorps monoclonal - Fréquence médicale](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdlRVM19tNUVWd09fazhXNDQwQmFCN3QzOHhXdWlReGpnTXM2WFBlaVR5XzF1dTF2NXQ3NE8yMFVXYnIxYnBTZ3NUODVwYVQxTUdGWUNSaGI2YWswUDdmRjl3QlREZ25SUERRR0hHRXhneVNrcElBTV9sMlRHdThJYUt6cEcwb2RMYzlsMXRiMnNETkJLMTJxM1l6Q3c1b3ZsNmxpX1hDRTc0R0xZbGlQSURFT01ReWpxYVlUQjdrbUZhTjdOUlhjMi14ZXhpNHBVSXhvb3p4MXM?oc=5)
 

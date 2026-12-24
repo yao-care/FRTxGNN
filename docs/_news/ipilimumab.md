@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Ipilimumab. 1 indications prédites."
 permalink: /news/ipilimumab/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Actualités sur Ipilimumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Ipilimumab ?">
-<strong>Ipilimumab</strong> compte actuellement <strong>14 articles d’actualité</strong> et 1 indications prédites.
+<strong>Ipilimumab</strong> compte actuellement <strong>15 articles d’actualité</strong> et 1 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -33,15 +33,25 @@ Cette page associe les indications prédites par l’IA pour Ipilimumab aux dern
 <p><a href="{{ '/drugs/ipilimumab/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (14)
+## Actualités associées (15)
 
-### [Merck et Moderna obtiennent un examen prioritaire dans le mélanome - Bourse Direct](https://news.google.com/rss/articles/CBMilgJBVV95cUxPLUNaY05MVkJNbU5xNE5TYk80dVVuY3E3VnpRbFJYNzdXSE5QMUZsbTVvYUJQVGVHQkJfNVVXa05tek9FTjJScUZxSnotSDdGZWtVNEU5SjR0RkRZU0VOaDhyNmtsSm9PSmkxNXB6bU0wWTE3clhVeFR2RnJSSjhBOU1MVWpRemxmN1hrYmRzVEVTMWRVWEhfQkRaaEdyMm5WNVNjS3JPSWtlemNSVDdyNU1waU5BdkYtWVpyQkpHQmNESUtwVHg3UVBpdjdWU3gwZEtFRE96WjlHQ2tIUkFpb28zZjJzanVQMV81Z0tud01kZk5ZZUszbWYtMTduMEdmMDI5MTVEZVZwOU5DTlVnd2tFcHE1UQ?oc=5)
+### [Merck et Moderna obtiennent un examen prioritaire dans le mélanome - Zonebourse Suisse](https://news.google.com/rss/articles/CBMixAFBVV95cUxNTHBOV0hOR0VEa1kzVmVHZ0xZSW9lWEVmdUN3Nmp3Wm9fUm1uV2Fhc0dZbTc1dUhmbVVPNWdBYy1QVDUyOWkxX0UycVFGTjRsOE0wcnFMT3BWbTRxSEVhZGZNcmVZUWFSQkhmTUNSY2lQSzh1akYtLUdUcndRcTVVX1dfUU9OX25vNWFjRTZSM1lsUnBkWUhDVVN5dnNRelpkRnNBNTUwaXFXdHAxcVBpXzJ4WGZ1ZU5aQlVsX3JWOW52dFN6?oc=5)
 
 2026-12-22 <span class="news-indication-tag">mélanome</span>
 
 <span class="news-basis">Lien: “mélanome” → indication d'origine</span>
 
-Source: [Bourse Direct](https://news.google.com/rss/articles/CBMilgJBVV95cUxPLUNaY05MVkJNbU5xNE5TYk80dVVuY3E3VnpRbFJYNzdXSE5QMUZsbTVvYUJQVGVHQkJfNVVXa05tek9FTjJScUZxSnotSDdGZWtVNEU5SjR0RkRZU0VOaDhyNmtsSm9PSmkxNXB6bU0wWTE3clhVeFR2RnJSSjhBOU1MVWpRemxmN1hrYmRzVEVTMWRVWEhfQkRaaEdyMm5WNVNjS3JPSWtlemNSVDdyNU1waU5BdkYtWVpyQkpHQmNESUtwVHg3UVBpdjdWU3gwZEtFRE96WjlHQ2tIUkFpb28zZjJzanVQMV81Z0tud01kZk5ZZUszbWYtMTduMEdmMDI5MTVEZVZwOU5DTlVnd2tFcHE1UQ?oc=5) · [Zonebourse Suisse](https://news.google.com/rss/articles/CBMixAFBVV95cUxNTHBOV0hOR0VEa1kzVmVHZ0xZSW9lWEVmdUN3Nmp3Wm9fUm1uV2Fhc0dZbTc1dUhmbVVPNWdBYy1QVDUyOWkxX0UycVFGTjRsOE0wcnFMT3BWbTRxSEVhZGZNcmVZUWFSQkhmTUNSY2lQSzh1akYtLUdUcndRcTVVX1dfUU9OX25vNWFjRTZSM1lsUnBkWUhDVVN5dnNRelpkRnNBNTUwaXFXdHAxcVBpXzJ4WGZ1ZU5aQlVsX3JWOW52dFN6?oc=5)
+Source: [Zonebourse Suisse](https://news.google.com/rss/articles/CBMixAFBVV95cUxNTHBOV0hOR0VEa1kzVmVHZ0xZSW9lWEVmdUN3Nmp3Wm9fUm1uV2Fhc0dZbTc1dUhmbVVPNWdBYy1QVDUyOWkxX0UycVFGTjRsOE0wcnFMT3BWbTRxSEVhZGZNcmVZUWFSQkhmTUNSY2lQSzh1akYtLUdUcndRcTVVX1dfUU9OX25vNWFjRTZSM1lsUnBkWUhDVVN5dnNRelpkRnNBNTUwaXFXdHAxcVBpXzJ4WGZ1ZU5aQlVsX3JWOW52dFN6?oc=5) · [Bourse Direct](https://news.google.com/rss/articles/CBMilgJBVV95cUxPLUNaY05MVkJNbU5xNE5TYk80dVVuY3E3VnpRbFJYNzdXSE5QMUZsbTVvYUJQVGVHQkJfNVVXa05tek9FTjJScUZxSnotSDdGZWtVNEU5SjR0RkRZU0VOaDhyNmtsSm9PSmkxNXB6bU0wWTE3clhVeFR2RnJSSjhBOU1MVWpRemxmN1hrYmRzVEVTMWRVWEhfQkRaaEdyMm5WNVNjS3JPSWtlemNSVDdyNU1waU5BdkYtWVpyQkpHQmNESUtwVHg3UVBpdjdWU3gwZEtFRE96WjlHQ2tIUkFpb28zZjJzanVQMV81Z0tud01kZk5ZZUszbWYtMTduMEdmMDI5MTVEZVZwOU5DTlVnd2tFcHE1UQ?oc=5)
+
+---
+
+### [La FDA accepte la demande d’examen de la thérapie contre le mélanome de Merck et Moderna - Investing.com France](https://news.google.com/rss/articles/CBMi2wFBVV95cUxONDAzYUR4eWJCSVpBMTVFRW01X0p2b1ltekp5Q3JlY0ZEOVJYMktYdE1PcjgwZkFlN1F0R3pBSXdzeFJURUlEUjBrVmY5NWd3aDNHa2hxTEk4aWhySGs3VVFKOHlzYXBtbGxuY2lPTjNzSHpfcmZaVmNia29HX3J2UGVOVkFMcHF0M2RGUHVoU1ozSDRCUTIzdVUyQjJ0ZVc1dGdKbm5hQzFHLUhfWUhrSXVfWjU3NkJNX2h1UGlRUE9ZYTVfb0ExTE5oNzFfWnE0NUhrbUF1RGhpMk0?oc=5)
+
+2026-12-22 <span class="news-indication-tag">mélanome</span>
+
+<span class="news-basis">Lien: “mélanome” → indication d'origine</span>
+
+Source: [Investing.com France](https://news.google.com/rss/articles/CBMi2wFBVV95cUxONDAzYUR4eWJCSVpBMTVFRW01X0p2b1ltekp5Q3JlY0ZEOVJYMktYdE1PcjgwZkFlN1F0R3pBSXdzeFJURUlEUjBrVmY5NWd3aDNHa2hxTEk4aWhySGs3VVFKOHlzYXBtbGxuY2lPTjNzSHpfcmZaVmNia29HX3J2UGVOVkFMcHF0M2RGUHVoU1ozSDRCUTIzdVUyQjJ0ZVc1dGdKbm5hQzFHLUhfWUhrSXVfWjU3NkJNX2h1UGlRUE9ZYTVfb0ExTE5oNzFfWnE0NUhrbUF1RGhpMk0?oc=5)
 
 ---
 

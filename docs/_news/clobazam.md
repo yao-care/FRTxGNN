@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Clobazam. 10 indications prédites."
 permalink: /news/clobazam/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Actualités sur Clobazam
@@ -54,13 +54,13 @@ Source: [Midi Libre](https://news.google.com/rss/articles/CBMijgJBVV95cUxNMjc5dk
 
 ---
 
-### [Pitchside: Balogun brace fires Monaco to emphatic 6-0 Coupe de France victory](https://news.google.com/rss/articles/CBMiugFBVV95cUxQbWJzT1d4aDhTSVV2bjFNVnd0R3NqTFQ2SDhzQXgxLVZKeGNGOENtQ0VCQWNBODRnU1B1dTZGSWNDajNtWDZTMDFLeEFya1BsSHZVSG1TUUk4c19KZmFGTDI5ZHQwWVBWa1hGTDdsbWNZaDA0ZUk5TzhoTlktaVJjZHhhTTFQeEpoNjZGYXBVY3FSNDV5ckhFUU5PdWZ2bGVlMG1rSGdKZkpqN0Z5N29MNFczWXJaR2RpVVE?oc=5)
+### [Balogun brace fires Monaco to emphatic 6-0 Coupe de France victory](https://news.google.com/rss/articles/CBMirAFBVV95cUxNTENvRWUwNnl6STZuS2RHNlZpTnZaWF8zaWVnb094cGp3NGExSHJ0NVNWdFpfNDJ6MjhmeWRJM0JhUFMweGdEWEpCVllJdGpYMTE3WWRqd29wdzNTa29DSmlSWi1HZk1KVnNEV18yb09BTFBfd09mR09rRDdMZTdpbUJ4eF93ZmVESWRFdnZCNTBxVGYxOGhwSG5XaVV2ZjVnSFBNVGhOTVhvQWo0?oc=5)
 
 2026-12-22 <span class="news-indication-tag">FIRES</span>
 
 <span class="news-basis">Lien: “FIRES” → indication prédite «&nbsp;Syndrome d'épilepsie lié à une infection fébrile (FIRES) (febrile infection-related epilepsy syndrome)&nbsp;» (L5)</span>
 
-Source: [OneFootball](https://news.google.com/rss/articles/CBMiugFBVV95cUxQbWJzT1d4aDhTSVV2bjFNVnd0R3NqTFQ2SDhzQXgxLVZKeGNGOENtQ0VCQWNBODRnU1B1dTZGSWNDajNtWDZTMDFLeEFya1BsSHZVSG1TUUk4c19KZmFGTDI5ZHQwWVBWa1hGTDdsbWNZaDA0ZUk5TzhoTlktaVJjZHhhTTFQeEpoNjZGYXBVY3FSNDV5ckhFUU5PdWZ2bGVlMG1rSGdKZkpqN0Z5N29MNFczWXJaR2RpVVE?oc=5)
+Source: [OneFootball](https://news.google.com/rss/articles/CBMirAFBVV95cUxNTENvRWUwNnl6STZuS2RHNlZpTnZaWF8zaWVnb094cGp3NGExSHJ0NVNWdFpfNDJ6MjhmeWRJM0JhUFMweGdEWEpCVllJdGpYMTE3WWRqd29wdzNTa29DSmlSWi1HZk1KVnNEV18yb09BTFBfd09mR09rRDdMZTdpbUJ4eF93ZmVESWRFdnZCNTBxVGYxOGhwSG5XaVV2ZjVnSFBNVGhOTVhvQWo0?oc=5) · [OneFootball](https://news.google.com/rss/articles/CBMiugFBVV95cUxQbWJzT1d4aDhTSVV2bjFNVnd0R3NqTFQ2SDhzQXgxLVZKeGNGOENtQ0VCQWNBODRnU1B1dTZGSWNDajNtWDZTMDFLeEFya1BsSHZVSG1TUUk4c19KZmFGTDI5ZHQwWVBWa1hGTDdsbWNZaDA0ZUk5TzhoTlktaVJjZHhhTTFQeEpoNjZGYXBVY3FSNDV5ckhFUU5PdWZ2bGVlMG1rSGdKZkpqN0Z5N29MNFczWXJaR2RpVVE?oc=5)
 
 ---
 
