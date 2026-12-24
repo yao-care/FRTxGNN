@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Glycerin. 10 indications prédites."
 permalink: /news/glycerin/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Actualités sur Glycerin
@@ -44,6 +44,16 @@ Cette page associe les indications prédites par l’IA pour Glycerin aux derni�
 
 ## Actualités associées (50)
 
+### [Traitements contre la calvitie – Gare aux intoxications de chiens et chats - Que Choisir](https://news.google.com/rss/articles/CBMiugFBVV95cUxPamwwb1c0NzJTUU5LMlNobkhNY3R0ZG9sbm5RN3c4SzlkTTdQWGZyYk1PMDQtZjdtdDVJTkxIbFhiaEFiM21lX19fS3JfNFdnc29Rd2UxcHZkTDl5MDZYTXlSVEF5bzhaelUxeXhMMGVRWWVXQjg4czNNd2hQQzEzdnhsSzlVa3BPQ0JQeHFvRGdRR2g4ekYyM3p3dkJzdlJZNkJCYjdUTzlnVWJkczY3MzJkaUNkS0kxaXc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">calvitie</span>
+
+<span class="news-basis">Lien: “calvitie” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L5)</span>
+
+Source: [Que Choisir](https://news.google.com/rss/articles/CBMiugFBVV95cUxPamwwb1c0NzJTUU5LMlNobkhNY3R0ZG9sbm5RN3c4SzlkTTdQWGZyYk1PMDQtZjdtdDVJTkxIbFhiaEFiM21lX19fS3JfNFdnc29Rd2UxcHZkTDl5MDZYTXlSVEF5bzhaelUxeXhMMGVRWWVXQjg4czNNd2hQQzEzdnhsSzlVa3BPQ0JQeHFvRGdRR2g4ekYyM3p3dkJzdlJZNkJCYjdUTzlnVWJkczY3MzJkaUNkS0kxaXc?oc=5)
+
+---
+
 ### [Nektar lance un essai de phase 3 sur le rezpegaldesleukin dans l’alopécie areata](https://news.google.com/rss/articles/CBMimgFBVV95cUxNSXllSEE4UUtkT25abDBvM3RxY2pFRlBzZkJSTXljMWJvLVl0SEF2RC1lcDQ5VVNyT1gwSFB1WVJWalR2YkNmUHZTYXNaeUdTd2U2SktJanQ5WWpVTmRNUzY4YVFuTHBwd1dvb1p0RjJxS0ctTXdBemRHYUxFeVI2bDdEQ3ZabFg4X2dnQ05fZkxiMjVXZ2cxemh3?oc=5)
 
 2026-12-22 <span class="news-indication-tag">Alopécie</span> <span class="news-indication-tag">alopécie areata</span>
@@ -81,6 +91,16 @@ Source: [Yahoo Life France](https://news.google.com/rss/articles/CBMihAFBVV95cUx
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOG9RdHV0WV9FX1c4VGcySnVHaV9VZVFJVURiUVQ2ZE9mVDEydm9JSXppUWdhTi1Fbm5ZR3prWHVsR01kWGlBNTkwVkp3LXd6UUpubjV6NjFQQUdJZUs2cTQ2SXQxLXo5d09BcXBMQm4xN1l2MzdxX0xJY2RJUGtlVFlJTTFyMHRnT0k1eVcxTF9pd25sV2tXdzBxWFRUb19IWUZ1UVFMb0VfT3BOWHlJNUFhcGlZNTV0SlFYTy1mTVY3UkNsNHhfV18taUM5YmtCSEFYZzlBbkVCMlQ4Wmd5TmZlMU5uMkNqRHZPS2JRbWxmb1ZoUkJSRzNn?oc=5)
+
+---
+
+### [Calvitie précoce : cette habitude alimentaire pourrait accélérer la perte des cheveux chez les hommes - YOP L](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRDhxcktVYjJRejNqTzdKSWdRNEJBSlpMRllhejFPTDJNcXBZdWtxZlhRdHJaVWZaVk1LQkR5a2JXd1AzUmIyWE51aXJwNm1FeVlQb2JLYXVyQkZwenJ0RFp6WmVwLUtEVUpBbXZ4T0hLMUpRUFRncGtvMV9NdUZIYnlsS3I3UC1TeE1sZ1dPTnljY2F0MzA4aW41X2E4Ny0wUmdyWGtHZi1NRm9ZV3RxVFdWZnRUbVpBT19VZTllX0Q?oc=5)
+
+2026-12-17 <span class="news-indication-tag">calvitie</span>
+
+<span class="news-basis">Lien: “calvitie” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L5)</span>
+
+Source: [YOP L-FRII](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRDhxcktVYjJRejNqTzdKSWdRNEJBSlpMRllhejFPTDJNcXBZdWtxZlhRdHJaVWZaVk1LQkR5a2JXd1AzUmIyWE51aXJwNm1FeVlQb2JLYXVyQkZwenJ0RFp6WmVwLUtEVUpBbXZ4T0hLMUpRUFRncGtvMV9NdUZIYnlsS3I3UC1TeE1sZ1dPTnljY2F0MzA4aW41X2E4Ny0wUmdyWGtHZi1NRm9ZV3RxVFdWZnRUbVpBT19VZTllX0Q?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [Yahoo Actualités](https://news.google.com/rss/articles/CBMimAFBVV95cUx
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [franceinfo](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVUZWOXd1QlRBeFJibW1rZmdzaHEwLVJGdS1DQU9haUpJUU1EQVk1Rm5GcmpxcGpodk9XRzI0Q0t3MkJ3YU1QcVB6Y1l4clYwWlczeVA3c0tJemdfdTBPVXlOMWdNdmdMeDRFLVlJWllLSmZ0ME40VW9UUzBocVQ3eFhMY042NF9fZW5jU0szZTdSbDFUMWRqYWtrWDBkNFdyMG1GblNmMUYwVk92MVRFVVZRbFE2Zkw5Y2l4b1R6WkdqcEtvVFdVY2VHSlRLdkl4WFE?oc=5)
-
----
-
-### [Calvitie : ce peigne électrique fait presque repousser tous les poils en 28 jours chez la souris, une piste très prometteuse pour les cheveux - Charente Libre](https://news.google.com/rss/articles/CBMilwJBVV95cUxOYWRjMktLZ18xQ2ZNWlRWekNWX25DQV8ySDNRY0ZacUFhT29QaGlBbmM4dEN2cWpsQmV6aWpWQVNCLWI2UTVDblkycFgweUZyeHQzQ25zMnZYd0FGSWxwVTVfRTlSY0prRGhPRGJBWE5BVlF4TlJ3NVM4Q0x1dC02bjRkM0dRdlVmSEEtT1YzY1FmSGFmZjNDeHA2elVQMHZObDZJR3U3TXNoWjBEb0R1bHpkamhFa2o5ZkwtakZzMjY0R1lnWU1UdzNqWXRQbkU5dkt4Qk5FckIyR2pvbmRiM212c1FZMVRBSG9fTXU5ZDNDSjRENzQ2Zm1oUk1hbkRWS3V5dzdreWMzNzN2V1ZnZ1hFN0lQQzQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">calvitie</span>
-
-<span class="news-basis">Lien: “calvitie” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L5)</span>
-
-Source: [Charente Libre](https://news.google.com/rss/articles/CBMilwJBVV95cUxOYWRjMktLZ18xQ2ZNWlRWekNWX25DQV8ySDNRY0ZacUFhT29QaGlBbmM4dEN2cWpsQmV6aWpWQVNCLWI2UTVDblkycFgweUZyeHQzQ25zMnZYd0FGSWxwVTVfRTlSY0prRGhPRGJBWE5BVlF4TlJ3NVM4Q0x1dC02bjRkM0dRdlVmSEEtT1YzY1FmSGFmZjNDeHA2elVQMHZObDZJR3U3TXNoWjBEb0R1bHpkamhFa2o5ZkwtakZzMjY0R1lnWU1UdzNqWXRQbkU5dkt4Qk5FckIyR2pvbmRiM212c1FZMVRBSG9fTXU5ZDNDSjRENzQ2Zm1oUk1hbkRWS3V5dzdreWMzNzN2V1ZnZ1hFN0lQQzQ?oc=5)
-
----
-
-### [La Clinique Beau Soleil AÉSIO Santé récompensée pour son parcours innovant dédié aux migraines sévères - Mutualité Française Occitanie](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRk1mNU9KVXlOQURsOWNjX2d0X0ZVS3IzWTd1WHQtZ2gtZEcwZjBhdDlqWHdzV0xnNmo0OENGc2ZrUmFTWVl6Q3Z1X29QV2wtYXF4X2FTc3FOcDgta01feEhYM0EzMTBwU2NHWTZqRkVQcHY2YXQzMXR0Y1VxRFNVMmkzTzd4YUxqZnVyMC01UG9QMkplMHJwRUp4ZmJnQlZVWWJkRVpBNkVUa0Z0WDl1RFNCVmlRSnBMTHJjeXVTNWhPcEFKamR2ZWNDTXhaR2JNYXg4Qk1EdmRlcEFPekE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">migraines</span>
-
-<span class="news-basis">Lien: “migraines” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Mutualité Française Occitanie](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRk1mNU9KVXlOQURsOWNjX2d0X0ZVS3IzWTd1WHQtZ2gtZEcwZjBhdDlqWHdzV0xnNmo0OENGc2ZrUmFTWVl6Q3Z1X29QV2wtYXF4X2FTc3FOcDgta01feEhYM0EzMTBwU2NHWTZqRkVQcHY2YXQzMXR0Y1VxRFNVMmkzTzd4YUxqZnVyMC01UG9QMkplMHJwRUp4ZmJnQlZVWWJkRVpBNkVUa0Z0WDl1RFNCVmlRSnBMTHJjeXVTNWhPcEFKamR2ZWNDTXhaR2JNYXg4Qk1EdmRlcEFPekE?oc=5)
 
 ---
 

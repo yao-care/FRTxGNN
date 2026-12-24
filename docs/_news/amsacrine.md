@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Amsacrine. 5 indications prédites."
 permalink: /news/amsacrine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Actualités sur Amsacrine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Amsacrine ?">
-<strong>Amsacrine</strong> compte actuellement <strong>6 articles d’actualité</strong> et 5 indications prédites.
+<strong>Amsacrine</strong> compte actuellement <strong>7 articles d’actualité</strong> et 5 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Cette page associe les indications prédites par l’IA pour Amsacrine aux derni
 <p><a href="{{ '/drugs/amsacrine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (6)
+## Actualités associées (7)
+
+### [Bronchite hivernale : pourquoi les antibiotiques restent rares - Dosya Haber](https://news.google.com/rss/articles/CBMipgFBVV95cUxPd2ppTWpDSlZxZkpWVUVZRENGX1VkcFRBWmNneDVWZElEQ1pWZ3llTVdBdVVKMnd0THhUNkZhcVp0Y3ZKb1YwMVdFYmotUkN1SzZDb2FrdkRpUTk2TjJpWkE1d0NkNXFxN1RLOXBrUElIQm11LWwxdkRDX3lucDZsWnA2eDJUSEJaanNObm9SMTdMdmdsX3VnSlhkZ2RFSkhjOEdvN0d3?oc=5)
+
+2026-12-20 <span class="news-indication-tag">bronchite</span>
+
+<span class="news-basis">Lien: “bronchite” → indication prédite «&nbsp;bronchite (bronchitis)&nbsp;» (L5)</span>
+
+Source: [Dosya Haber](https://news.google.com/rss/articles/CBMipgFBVV95cUxPd2ppTWpDSlZxZkpWVUVZRENGX1VkcFRBWmNneDVWZElEQ1pWZ3llTVdBdVVKMnd0THhUNkZhcVp0Y3ZKb1YwMVdFYmotUkN1SzZDb2FrdkRpUTk2TjJpWkE1d0NkNXFxN1RLOXBrUElIQm11LWwxdkRDX3lucDZsWnA2eDJUSEJaanNObm9SMTdMdmdsX3VnSlhkZ2RFSkhjOEdvN0d3?oc=5)
+
+---
 
 ### [Un nouveau cadre recommande une orientation précoce vers un traitement par cellules CAR T pour le myélome multiple - Ma Clinique](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMUtsRlJGRk9hdV9lYVkyY3gtN1hTY1BNREtVbktoR1VOZ2JJdzNZRDNpRmdXaVh4RVN6SUdMUmlBQURJY2NPUklLTUk5T3lYN3ZtX2ZKZVdRNG9yNUUzNE1Pdkhub3c1X0JFdnZYWlQyMzFLNWEzeXl1Q1BqUUR2WWZoa1Nqb0w0ZXdvb3lHa1p6R3RTNTk5b2JEd1VxQVUydDlqdVRldkxlRGxzWGhYNTZZbjc5RHVCUzRkQWZIV0w1MDVkTkFEeXZjcGI0dkRDbUJz?oc=5)
 

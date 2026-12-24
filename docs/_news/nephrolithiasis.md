@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur calculs rénaux (nephrolithiasis)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur calculs rénaux (nephrolithiasis). 3 articles, 1 médicaments associés."
+description: "Actualités santé sur calculs rénaux (nephrolithiasis). 4 articles, 1 médicaments associés."
 permalink: /news/nephrolithiasis/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-24
 ---
 
 # Actualités sur calculs rénaux (nephrolithiasis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent calculs rénaux (nephrolithiasis) ?">
-<strong>calculs rénaux (nephrolithiasis)</strong> compte actuellement <strong>3 articles d’actualité</strong> et 1 médicaments associés.
+<strong>calculs rénaux (nephrolithiasis)</strong> compte actuellement <strong>4 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;calculs réna
 </ul>
 </div>
 
-## Actualités associées (3)
+## Actualités associées (4)
+
+### [Pourquoi les personnes âgées et les personnes diabétiques doivent-elles prendre des précautions particulières contre les calculs rénaux par temps froid ?](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSk04ZnUyb3FNR0NsM085ckR3dklFZ3FxN2t5bEpTRmRHb0MzRDVhcDVOLXZGZmUya3JvVW1VMEFsRkpvZHhOU2JJNV9tN1FWZlNXMl9SbGJZaTVDWFE5ako0SXRTQjllNWtPTXRFdENKQ3UzbVdGUWw3YnQ4S1o5eTZIUDRQY3lBVTBkV3FZcG1rQkYycTJ6QWE2RU5GdmJYaFBYd2FpbVY?oc=5)
+
+2026-12-22
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSk04ZnUyb3FNR0NsM085ckR3dklFZ3FxN2t5bEpTRmRHb0MzRDVhcDVOLXZGZmUya3JvVW1VMEFsRkpvZHhOU2JJNV9tN1FWZlNXMl9SbGJZaTVDWFE5ako0SXRTQjllNWtPTXRFdENKQ3UzbVdGUWw3YnQ4S1o5eTZIUDRQY3lBVTBkV3FZcG1rQkYycTJ6QWE2RU5GdmJYaFBYd2FpbVY?oc=5)
+
+---
 
 ### [Les feuilles de compassion et la bière ne sont pas un remède contre les calculs rénaux](https://news.google.com/rss/articles/CBMingFBVV95cUxOMFpvX3hZQ2xieUI0anlPTE9ENHZGUldCV0hiX0U3SUhKazNDdW44aVUtelh1VlBUOFF0c21rM3A0ZnN6a1FsTERQWERSekxJWnlvVEI3WkNHemlYU2dVT0FieFNVbGtDZi0zMThYdUNua1pxM0tzREdXVGF2VXJjaDhKWXpsMTIwcUR4eklpNkZybU1iak85bHBGbk9Mdw?oc=5)
 

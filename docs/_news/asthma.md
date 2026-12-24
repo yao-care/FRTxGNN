@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur asthme (asthma)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur asthme (asthma). 10 articles, 1 médicaments associés."
+description: "Actualités santé sur asthme (asthma). 11 articles, 1 médicaments associés."
 permalink: /news/asthma/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Actualités sur asthme (asthma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent asthme (asthma) ?">
-<strong>asthme (asthma)</strong> compte actuellement <strong>10 articles d’actualité</strong> et 1 médicaments associés.
+<strong>asthme (asthma)</strong> compte actuellement <strong>11 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;asthme&nbsp;�
 </ul>
 </div>
 
-## Actualités associées (10)
+## Actualités associées (11)
+
+### [Asthme, BPCO, emphysème… 7 conseils pour mieux vivre avec une maladie respiratoire chronique](https://news.google.com/rss/articles/CBMiyAFBVV95cUxORHBYUWFuTjgzeU5iaVQ4dVd5VnY0cWlHVzl1TGxUcGhxLUJvN0tMaUx5Q3hSbnVaYXQ1RnZIUFVuem5hUWlzT3IxTjlRQVBpVU1mRXhXaWlRU25BMVA3S2taeExJMUVtLVZBejBEUEJRanV2ZVdCY2NFYUxpX0FSWFpacGVSN042eXZubG9RYW5GNTJLaVpsYXNabFB3RW42YmxHbXpRM28xR3p6U25NQjN1OG8wU28tTURLWnZvOVR4RFN3SnVDYw?oc=5)
+
+2026-12-23
+
+Source: [femina.fr](https://news.google.com/rss/articles/CBMiyAFBVV95cUxORHBYUWFuTjgzeU5iaVQ4dVd5VnY0cWlHVzl1TGxUcGhxLUJvN0tMaUx5Q3hSbnVaYXQ1RnZIUFVuem5hUWlzT3IxTjlRQVBpVU1mRXhXaWlRU25BMVA3S2taeExJMUVtLVZBejBEUEJRanV2ZVdCY2NFYUxpX0FSWFpacGVSN042eXZubG9RYW5GNTJLaVpsYXNabFB3RW42YmxHbXpRM28xR3p6U25NQjN1OG8wU28tTURLWnZvOVR4RFN3SnVDYw?oc=5)
+
+---
 
 ### [Asthme et allergies : les causes apparaîtraient dès les premières semaines de vie - Pourquoi Docteur](https://news.google.com/rss/articles/CBMitAFBVV95cUxQSjYzZE5MUHRvQmNjSFRoRVVxN003bzByY2Q1d2FkQ1pjQjIxZFBtRXhvQjhOZC1GeWxLb0NaVTkzeS04d0l0N0hIZFRuUXk4bTBvaDd4Z243Njg2WnhRNVFwV1BCRFFSQXQ3aS1pX29KSnpELUg2aUtDWFJxSm9ZXy1BWHhtODZGR0thYUpiTUY0bVJTcEZOUnFRdUFzWUpWRnZfUEw0S0VpMlRGRkZSQU5ndDI?oc=5)
 

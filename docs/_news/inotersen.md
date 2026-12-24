@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Inotersen. 10 indications prédites."
 permalink: /news/inotersen/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-24
 ---
 
 # Actualités sur Inotersen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Inotersen ?">
-<strong>Inotersen</strong> compte actuellement <strong>36 articles d’actualité</strong> et 10 indications prédites.
+<strong>Inotersen</strong> compte actuellement <strong>38 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Cette page associe les indications prédites par l’IA pour Inotersen aux derni
 <p><a href="{{ '/drugs/inotersen/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (36)
+## Actualités associées (38)
+
+### [Casadei forfait deux mois pour appendicite au FC Annecy - Tu Futbolero](https://news.google.com/rss/articles/CBMipwFBVV95cUxPUjRIVlZFQVJVa3FXNm91QkI0ZTZJR3B2WHpNbEp1WTFJNW9fS2kxYndIVXVWc2NJWHNhUkxoWS1OU0lMWDNoQ1Vvd3pfeVZLNklTNWNoZ0NoMlcwcnhTc2gzYmJXQno3T2xObHdMRWFsMTJKNGhRUk1wQ3ZBU0VYbEV1WXFucFcyQTJvdk5RWEFpbTJ0RHA3ZjF5cVNxZDZSbnRwTHVBZw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">appendicite</span>
+
+<span class="news-basis">Lien: “appendicite” → indication prédite «&nbsp;appendicitis&nbsp;» (L5)</span>
+
+Source: [Tu Futbolero](https://news.google.com/rss/articles/CBMipwFBVV95cUxPUjRIVlZFQVJVa3FXNm91QkI0ZTZJR3B2WHpNbEp1WTFJNW9fS2kxYndIVXVWc2NJWHNhUkxoWS1OU0lMWDNoQ1Vvd3pfeVZLNklTNWNoZ0NoMlcwcnhTc2gzYmJXQno3T2xObHdMRWFsMTJKNGhRUk1wQ3ZBU0VYbEV1WXFucFcyQTJvdk5RWEFpbTJ0RHA3ZjF5cVNxZDZSbnRwTHVBZw?oc=5)
+
+---
+
+### [Football - Ligue 2. FC Annecy : Casadei forfait à cause de l’appendicite - Le Dauphiné Libéré](https://news.google.com/rss/articles/CBMimgFBVV95cUxPQk9MTmU3TUNOVmdZdWFwZjJfWFhnQ3RST2hBYl9FODVsRWFzSVMwcTFuejVRdGRqSVBhSl84NUlQc0RZTE8zblJ0cTNQZDJQd2RaLTRwX3ZNVFNpQ2o3ZENyS2VxbGxGeC1SVEdOQ1pqdHVGS0x1d3ZFMmw2U0RfdnY5QmRQNzR1OHpKSzZyRjhFb1pGd0dBVEVn?oc=5)
+
+2026-12-20 <span class="news-indication-tag">appendicite</span>
+
+<span class="news-basis">Lien: “appendicite” → indication prédite «&nbsp;appendicitis&nbsp;» (L5)</span>
+
+Source: [Le Dauphiné Libéré](https://news.google.com/rss/articles/CBMimgFBVV95cUxPQk9MTmU3TUNOVmdZdWFwZjJfWFhnQ3RST2hBYl9FODVsRWFzSVMwcTFuejVRdGRqSVBhSl84NUlQc0RZTE8zblJ0cTNQZDJQd2RaLTRwX3ZNVFNpQ2o3ZENyS2VxbGxGeC1SVEdOQ1pqdHVGS0x1d3ZFMmw2U0RfdnY5QmRQNzR1OHpKSzZyRjhFb1pGd0dBVEVn?oc=5)
+
+---
 
 ### [Infections nosocomiales au CHU de Nantes : un troisième cas de méningite déclaré chez un nouveau-né, la direction aux abonnés absents](https://news.google.com/rss/articles/CBMiqAJBVV95cUxNTUI5cFh0ZGhKOHhGV256RlNuLWtFYl9TOXZBYVdyTVZmSVBUNUpRUGdEN3E1aFhhcHphWFVlZ1JpbUp2SWYzSmpQbkJFR0s4djhmYWRmM21XSmFiRUIzNXd2bmVEeGQ5TlBUWFBGYUl0SDVhSjJHeVFDYzFJeHRfdU5fX3pvVE9EY3pISFB3Sk5JdV9ERXFabEh5a08zSTBBTUo4M2I0VEZqdXRiYUxaSlRyM0JpOUhxX3BRbzRxRkZaUXdOOE9Td2NnclhQVWlNU3M3UUpVTTZ2aEdSZ3Y5dmFoTlBobXV3VncwQWFMZ1Z2VkVXbE5sOEpEWWpkUTdjMlN2bmNpNXZCTW1KMFNCemhJMmoxLWV2dnJ3NGludXZBdl9OMTU5TA?oc=5)
 

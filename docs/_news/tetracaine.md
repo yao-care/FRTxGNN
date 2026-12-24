@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Tetracaine. 9 indications prédites."
 permalink: /news/tetracaine/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-24
 ---
 
 # Actualités sur Tetracaine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Tetracaine ?">
-<strong>Tetracaine</strong> compte actuellement <strong>3 articles d’actualité</strong> et 9 indications prédites.
+<strong>Tetracaine</strong> compte actuellement <strong>4 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Cette page associe les indications prédites par l’IA pour Tetracaine aux dern
 <p><a href="{{ '/drugs/tetracaine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (3)
+## Actualités associées (4)
+
+### [Bronchite hivernale : pourquoi les antibiotiques restent rares - Dosya Haber](https://news.google.com/rss/articles/CBMipgFBVV95cUxPd2ppTWpDSlZxZkpWVUVZRENGX1VkcFRBWmNneDVWZElEQ1pWZ3llTVdBdVVKMnd0THhUNkZhcVp0Y3ZKb1YwMVdFYmotUkN1SzZDb2FrdkRpUTk2TjJpWkE1d0NkNXFxN1RLOXBrUElIQm11LWwxdkRDX3lucDZsWnA2eDJUSEJaanNObm9SMTdMdmdsX3VnSlhkZ2RFSkhjOEdvN0d3?oc=5)
+
+2026-12-20 <span class="news-indication-tag">bronchite</span>
+
+<span class="news-basis">Lien: “bronchite” → indication prédite «&nbsp;bronchite (bronchitis)&nbsp;» (L5)</span>
+
+Source: [Dosya Haber](https://news.google.com/rss/articles/CBMipgFBVV95cUxPd2ppTWpDSlZxZkpWVUVZRENGX1VkcFRBWmNneDVWZElEQ1pWZ3llTVdBdVVKMnd0THhUNkZhcVp0Y3ZKb1YwMVdFYmotUkN1SzZDb2FrdkRpUTk2TjJpWkE1d0NkNXFxN1RLOXBrUElIQm11LWwxdkRDX3lucDZsWnA2eDJUSEJaanNObm9SMTdMdmdsX3VnSlhkZ2RFSkhjOEdvN0d3?oc=5)
+
+---
 
 ### [Bronchite : les antibiotiques sont-ils nécessaires ? quand s'inquiéter d'une toux persistante ? - Santé Magazine](https://news.google.com/rss/articles/CBMixAFBVV95cUxPZVlKd0dDMDA2X0tHa0lzdGFJMGtjcXI5OUhJdFpCejBXRU4za2pJRm5XTlYwaTJhbndEQXVJWUhPM0QtTkRPZ0VwWWZtUjJvLWZOY0lxSWM0ZkxsS3ZWY1FJV1VhNlNyVEdBSVNkUExlam1sTWh0N0hrek8wSDh6NzNVR2otS0FocU1QaUdKeFI0aktPWjNLZDhTNnBIbUJuSGNiWUdxcENfYmtFZEVST2lOX0xvSi14akFabmg3Rm1jaXFV?oc=5)
 

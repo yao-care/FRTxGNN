@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Omalizumab. 9 indications prédites."
 permalink: /news/omalizumab/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Actualités sur Omalizumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Omalizumab ?">
-<strong>Omalizumab</strong> compte actuellement <strong>7 articles d’actualité</strong> et 9 indications prédites.
+<strong>Omalizumab</strong> compte actuellement <strong>8 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Cette page associe les indications prédites par l’IA pour Omalizumab aux dern
 <p><a href="{{ '/drugs/omalizumab/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (7)
+## Actualités associées (8)
 
 ### [Dermatite atopique : une alternative thérapeutique avec un anticorps monoclonal - Fréquence médicale](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdlRVM19tNUVWd09fazhXNDQwQmFCN3QzOHhXdWlReGpnTXM2WFBlaVR5XzF1dTF2NXQ3NE8yMFVXYnIxYnBTZ3NUODVwYVQxTUdGWUNSaGI2YWswUDdmRjl3QlREZ25SUERRR0hHRXhneVNrcElBTV9sMlRHdThJYUt6cEcwb2RMYzlsMXRiMnNETkJLMTJxM1l6Q3c1b3ZsNmxpX1hDRTc0R0xZbGlQSURFT01ReWpxYVlUQjdrbUZhTjdOUlhjMi14ZXhpNHBVSXhvb3p4MXM?oc=5)
 
@@ -50,6 +50,16 @@ Cette page associe les indications prédites par l’IA pour Omalizumab aux dern
 <span class="news-basis">Lien: “Dermatite” → indication prédite «&nbsp;Dermatite (dermatitis)&nbsp;» (L5)</span>
 
 Source: [Fréquence médicale](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdlRVM19tNUVWd09fazhXNDQwQmFCN3QzOHhXdWlReGpnTXM2WFBlaVR5XzF1dTF2NXQ3NE8yMFVXYnIxYnBTZ3NUODVwYVQxTUdGWUNSaGI2YWswUDdmRjl3QlREZ25SUERRR0hHRXhneVNrcElBTV9sMlRHdThJYUt6cEcwb2RMYzlsMXRiMnNETkJLMTJxM1l6Q3c1b3ZsNmxpX1hDRTc0R0xZbGlQSURFT01ReWpxYVlUQjdrbUZhTjdOUlhjMi14ZXhpNHBVSXhvb3p4MXM?oc=5)
+
+---
+
+### [Bronchite hivernale : pourquoi les antibiotiques restent rares - Dosya Haber](https://news.google.com/rss/articles/CBMipgFBVV95cUxPd2ppTWpDSlZxZkpWVUVZRENGX1VkcFRBWmNneDVWZElEQ1pWZ3llTVdBdVVKMnd0THhUNkZhcVp0Y3ZKb1YwMVdFYmotUkN1SzZDb2FrdkRpUTk2TjJpWkE1d0NkNXFxN1RLOXBrUElIQm11LWwxdkRDX3lucDZsWnA2eDJUSEJaanNObm9SMTdMdmdsX3VnSlhkZ2RFSkhjOEdvN0d3?oc=5)
+
+2026-12-20 <span class="news-indication-tag">bronchite</span>
+
+<span class="news-basis">Lien: “bronchite” → indication prédite «&nbsp;bronchite (bronchitis)&nbsp;» (L5)</span>
+
+Source: [Dosya Haber](https://news.google.com/rss/articles/CBMipgFBVV95cUxPd2ppTWpDSlZxZkpWVUVZRENGX1VkcFRBWmNneDVWZElEQ1pWZ3llTVdBdVVKMnd0THhUNkZhcVp0Y3ZKb1YwMVdFYmotUkN1SzZDb2FrdkRpUTk2TjJpWkE1d0NkNXFxN1RLOXBrUElIQm11LWwxdkRDX3lucDZsWnA2eDJUSEJaanNObm9SMTdMdmdsX3VnSlhkZ2RFSkhjOEdvN0d3?oc=5)
 
 ---
 

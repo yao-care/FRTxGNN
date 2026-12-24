@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur cancer du rein (renal carcinoma)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur cancer du rein (renal carcinoma). 5 articles, 2 médicaments associés."
+description: "Actualités santé sur cancer du rein (renal carcinoma). 7 articles, 2 médicaments associés."
 permalink: /news/renal-carcinoma/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-24
 ---
 
 # Actualités sur cancer du rein (renal carcinoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent cancer du rein (renal carcinoma) ?">
-<strong>cancer du rein (renal carcinoma)</strong> compte actuellement <strong>5 articles d’actualité</strong> et 2 médicaments associés.
+<strong>cancer du rein (renal carcinoma)</strong> compte actuellement <strong>7 articles d’actualité</strong> et 2 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,23 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;cancer du rei
 </ul>
 </div>
 
-## Actualités associées (5)
+## Actualités associées (7)
+
+### [Suite à deux symptômes inhabituels, la jeune fille a consulté un médecin et a découvert qu'elle avait un cancer du rein.](https://news.google.com/rss/articles/CBMijAFBVV95cUxPcUJTLW15QjdyX29ydWFwUGtVMWFCd1B2UDJnUVlpc0dkc0FsUDJ5MzU5TnNQQzNwZHZNc1dlb2trbWFab0c1NktvZ29LLU13cjBLVE9qZDd1UWRBdXRQamxmd3NaZmVLdEdUQ20tMmxoaDIyWlpWTWt3VnVob19CYzZnclU1RkcwTng2Sw?oc=5)
+
+2026-12-21
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxPcUJTLW15QjdyX29ydWFwUGtVMWFCd1B2UDJnUVlpc0dkc0FsUDJ5MzU5TnNQQzNwZHZNc1dlb2trbWFab0c1NktvZ29LLU13cjBLVE9qZDd1UWRBdXRQamxmd3NaZmVLdEdUQ20tMmxoaDIyWlpWTWt3VnVob19CYzZnclU1RkcwTng2Sw?oc=5)
+
+---
+
+### [Santé - Une IA pour dépister le cancer du rein - France TV](https://news.google.com/rss/articles/CBMinwFBVV95cUxOU2FVSkc5MW83OUtvekFNSlhjZExUdEwwUHh5MjFVM2s5MGJPM2taR3VZcTlCUzNwbGVjSFVaSGt6QU9MUjlYb3JYeGM4TjZINVFmNEpxcTNZeGpNdXFrdTJOLS11bjZlZ256Z2NROXdZV2ZNQ1oyajA5OG9CWnJKYWd2VnhVWXhXYjhJNGozVEFlMzlWY2RxTEVBQVRiWUU?oc=5)
+
+2026-12-18
+
+Source: [France TV](https://news.google.com/rss/articles/CBMinwFBVV95cUxOU2FVSkc5MW83OUtvekFNSlhjZExUdEwwUHh5MjFVM2s5MGJPM2taR3VZcTlCUzNwbGVjSFVaSGt6QU9MUjlYb3JYeGM4TjZINVFmNEpxcTNZeGpNdXFrdTJOLS11bjZlZ256Z2NROXdZV2ZNQ1oyajA5OG9CWnJKYWd2VnhVWXhXYjhJNGozVEFlMzlWY2RxTEVBQVRiWUU?oc=5)
+
+---
 
 ### [Une jeune fille de 17 ans s'est rendue chez le médecin à cause de sang dans ses urines et a été choquée de découvrir qu'elle était atteinte d'une forme rare de cancer du rein.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdWx6NTN1YS1jRjBxcWhCRE00SEt4VTJtYkdMdVVmOExsTjdSQXhoUXBROVFKX1VZZk5zSGdpMzlYeVVISE5QemUyVVlnYzNfVjF5VVFRZXZaYzNtcE1kcml2TFIwbGNBYUdNNnlOTWNNYTNlTnlLdzRNMUJEX005eTd5RHlnLW4xckRGQnpwZVZuUzB5QjNUWjFfNDdKczlYWjAtLXFxQzlmdzA?oc=5)
 

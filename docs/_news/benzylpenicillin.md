@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Benzylpenicillin. 7 indications prédites."
 permalink: /news/benzylpenicillin/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-24
 ---
 
 # Actualités sur Benzylpenicillin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Benzylpenicillin ?">
-<strong>Benzylpenicillin</strong> compte actuellement <strong>1 articles d’actualité</strong> et 7 indications prédites.
+<strong>Benzylpenicillin</strong> compte actuellement <strong>2 articles d’actualité</strong> et 7 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ Cette page associe les indications prédites par l’IA pour Benzylpenicillin au
 <li><strong>Indications prédites (7)</strong>:<ul>
 <li>Péricoronarite (pericoronitis)</li>
 <li class="indication-matched">gingival recession<span class="indication-tag">📰 déchaussement des dents</span></li>
-<li>canker sore</li>
+<li class="indication-matched">canker sore<span class="indication-tag">📰 aphte</span></li>
 <li>ulcerative stomatitis</li>
 <li>denture stomatitis</li>
 <li>chemotherapy-induced oral mucositis</li>
@@ -39,7 +39,17 @@ Cette page associe les indications prédites par l’IA pour Benzylpenicillin au
 <p><a href="{{ '/drugs/benzylpenicillin/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (1)
+## Actualités associées (2)
+
+### [Cancer de la langue, de la bouche ou de la gorge découvert trop tard, pris pour un aphte ou une infection : prouver la faute et obtenir réparation - Hassan KOHEN](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVFRSa2ZFb19MVWR1N1hKdWlKQ3IxZnluNkZtcjVrelVHZTdDSVVpTkttTElCU202Uk5aNF9reWh4VzhvNE5ncE9hWTBsZ0pIZ3ZFUllzMGlCX0hIcEtkc3MxbnpFbXN6LXNNZGpVZFgxdHp2UG4waHFSeUFiTWsyVEFmM0NPSWNlRFItckE5d29URDAtb3JHZmFXR2FycnhreUtTV2ZvYUdGQQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">aphte</span>
+
+<span class="news-basis">Lien: “aphte” → indication prédite «&nbsp;canker sore&nbsp;» (L5)</span>
+
+Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVFRSa2ZFb19MVWR1N1hKdWlKQ3IxZnluNkZtcjVrelVHZTdDSVVpTkttTElCU202Uk5aNF9reWh4VzhvNE5ncE9hWTBsZ0pIZ3ZFUllzMGlCX0hIcEtkc3MxbnpFbXN6LXNNZGpVZFgxdHp2UG4waHFSeUFiTWsyVEFmM0NPSWNlRFItckE5d29URDAtb3JHZmFXR2FycnhreUtTV2ZvYUdGQQ?oc=5)
+
+---
 
 ### [Déchaussement des dents : des liens accrus avec le risque de démence confirmés par une nouvelle étude](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMG1UMGcyeHpXQnZoazAyazllMWZwcTRyOWczVnl6XzBlV3J0YlF1c0JNVmExNmlEUkgzTFdpYVd2VG81OWx6clpLNHhYWE0xZTQtTy0wdTlhYjdQbkFPdTlxem9kR1FfTDdrdWZOdHA4NUxxOUw0ODFvSkE4aW53cUowX0NsYjI4eXdBM0xTZFpEcmJDUEdfSl8zRF80TmZiQ25jcjZxVHRVU1dEdFZNcmplX1dzbDV5NDZFUzVYSGo2QlFhc2JhRTdkVTJFQXNiX1lrd0ln?oc=5)
 
