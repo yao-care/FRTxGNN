@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Meclizine. 6 indications prédites."
 permalink: /news/meclizine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Actualités sur Meclizine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Meclizine ?">
-<strong>Meclizine</strong> compte actuellement <strong>18 articles d’actualité</strong> et 6 indications prédites.
+<strong>Meclizine</strong> compte actuellement <strong>19 articles d’actualité</strong> et 6 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ Cette page associe les indications prédites par l’IA pour Meclizine aux derni
 <p><a href="{{ '/drugs/meclizine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (18)
+## Actualités associées (19)
+
+### [Prendre une douche froide peut déclencher une réaction anaphylactique chez les personnes souffrant d'urticaire au froid.](https://news.google.com/rss/articles/CBMilwFBVV95cUxQa0IwNmM2TTZISUlmWkxRd0xPMVBYc2pVUVY5NXNfUTRscjN0dVVURXpzUVVNaWNUc1Nub3N3RXdlblMyam8yRFp0TGJITUpIcmpQaUtyNWl5RU5iUzQ1dUp3WGxiOUd1RXJHaGFlYm5aTHNwbGRTZ2g2YXVhdWFNNWdLTnFLSzNDX3hPa3VUVEo3U3dfenBN?oc=5)
+
+2026-12-25 <span class="news-indication-tag">urticaire au froid</span>
+
+<span class="news-basis">Lien: “urticaire au froid” → indication prédite «&nbsp;urticaire au froid (cold urticaria)&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxQa0IwNmM2TTZISUlmWkxRd0xPMVBYc2pVUVY5NXNfUTRscjN0dVVURXpzUVVNaWNUc1Nub3N3RXdlblMyam8yRFp0TGJITUpIcmpQaUtyNWl5RU5iUzQ1dUp3WGxiOUd1RXJHaGFlYm5aTHNwbGRTZ2g2YXVhdWFNNWdLTnFLSzNDX3hPa3VUVEo3U3dfenBN?oc=5)
+
+---
 
 ### [Jamie a des tentacules, Un sacré rhume S04 mercredi 23 décembre 2026 sur Canal J : résumé et diffusions - Programme TV Ouest](https://news.google.com/rss/articles/CBMitgFBVV95cUxQVzU2Mi01UUptaWpQLWEtTV9Qb05kNk5hOWZmcUNfdUVmQzhYSXJkb1BvckR3SVFnV2RWYndGenVqZVk3SU85dVdyVzNyelJKTWRwRjdNWDBUOXVRcHdnSE1YNnlQZV90NDZRNUszLVB2YzlYbnBGU09lMDFmZFFBcy1DRW5UY1hMTkx2WVdOU2E0bzYyUzluZmtacHVQVno3Z25KbjA1TFBpcGgxN3AzbDhKNjBtQQ?oc=5)
 

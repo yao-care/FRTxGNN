@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Urofollitropin. 9 indications prédites."
 permalink: /news/urofollitropin/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Actualités sur Urofollitropin
@@ -42,6 +42,16 @@ Cette page associe les indications prédites par l’IA pour Urofollitropin aux 
 </div>
 
 ## Actualités associées (50)
+
+### [Des mains qui deviennent violettes par temps froid doivent faire suspecter un syndrome de Raynaud, qui peut entraîner une nécrose.](https://news.google.com/rss/articles/CBMioAFBVV95cUxONmY4TGZuOE5nM0ZLLXRJN0sta2t4a1JrdGdOdlEzcnBDVU1URmZpMTQtTDR0YTRaZVFnRDhTSzZvSHlvMXZvX3hWMmZ5WHpnTnUwM193LXo1Um83UERfLWJMSHM2WkxnQ0F2azg1UjZVVGV2QTdYU240enYyZUlDQ2k2dnBzT2YwVDN6alZiZUNzek1Yd2RCdTVIT1hlV0ND?oc=5)
+
+2026-12-25 <span class="news-indication-tag">syndrome de Raynaud</span>
+
+<span class="news-basis">Lien: “syndrome de Raynaud” → indication prédite «&nbsp;Raynaud disease&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxONmY4TGZuOE5nM0ZLLXRJN0sta2t4a1JrdGdOdlEzcnBDVU1URmZpMTQtTDR0YTRaZVFnRDhTSzZvSHlvMXZvX3hWMmZ5WHpnTnUwM193LXo1Um83UERfLWJMSHM2WkxnQ0F2azg1UjZVVGV2QTdYU240enYyZUlDQ2k2dnBzT2YwVDN6alZiZUNzek1Yd2RCdTVIT1hlV0ND?oc=5)
+
+---
 
 ### [Emmanuel Macron au Liban : des "impatiences" mais pas de "regret"…. Ce qu’il faut retenir de ce déplacement hautement symbolique du Président - Midi Libre](https://news.google.com/rss/articles/CBMijgJBVV95cUxNMjc5dkQxeHJJUV9MUDI2MGRERnNZNmhKOEdqNzh6U0NsazRLMW9EbHdfTXp0YnZPVkJILVM0X1BUNjJ6S1dCU29oNnVsTl9mRVYwUEJqbFFTLTFpMmtYVFR3THYwYV9MZ3pxdmZBT1hEVW9LX0JTY19zYVp5ZVlGVEUxR0ZwR1ozOUwzSzZpWnYyejRNcVVtUlpta2FpOWh6SkE3TFBUVGVDSVBMSkVvbGpJZnAzNHpFTlE3LWhkTGlLZ3pURVJIMjVTNkMtZ2RsdHRRUGlMeWFzX2Y2WV9OYUQ2UW1uS2Vad3FRQ3hNdURmcnRkLVlEUHMycVRSdTBIYWFPd285a0dBSzZSUXc?oc=5)
 
@@ -530,16 +540,6 @@ Source: [Hockey30](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY3gxcTRT
 <span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
 
 Source: [L'essentiel](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPS2lFcjM4NGxIbkpsbmNhTGhJOFd2NnhpSGtGdk9WVUY4TTEzUmYzeTZ3ekltWXM2Z3ZiLUlPNVA0bm50VVlMZDZXbDduQ1JxN0VEV0MxYzhQUFZ3ZlgyLVpPMmg5WHFWa3pZLVVQYWs4aEpBZGV6UHBiOTlxU3NhdVlXcGJwX00xZWx3LVFub1VwWDViRDdHWXJOMkVVZkVISVFCSVo3TlpqRGZNRTF2SE8tTjhXT01NckFDVE5MVFh3bnM?oc=5)
-
----
-
-### [Un citoyen albanais a été arrêté après avoir proféré des menaces et offert des pots-de-vin à des policiers.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTjFKQTRCNExNNmphVUo1VDhDQ3FWUUdsVm53bUtWc3Q3cVJaNzVVN3dRUUlZdzMxZTlzTWVldXhyS2ZkUXhQb1QwYnh4X1hEcTlORlFOckpFZVIzNS1ReEt6alRWODR1SlBjbS1sb3pUb0tvYUo1YnlpLU1NcW1MZlg5d3F0UHNNTzBhTDJ1dUkzQkpUbDV3em1tSDFCUmp3ZmVZSXo2eXY?oc=5)
-
-2026-12-07 <span class="news-indication-tag">POTS</span>
-
-<span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
-
-Source: [KOHA.net](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTjFKQTRCNExNNmphVUo1VDhDQ3FWUUdsVm53bUtWc3Q3cVJaNzVVN3dRUUlZdzMxZTlzTWVldXhyS2ZkUXhQb1QwYnh4X1hEcTlORlFOckpFZVIzNS1ReEt6alRWODR1SlBjbS1sb3pUb0tvYUo1YnlpLU1NcW1MZlg5d3F0UHNNTzBhTDJ1dUkzQkpUbDV3em1tSDFCUmp3ZmVZSXo2eXY?oc=5)
 
 ---
 

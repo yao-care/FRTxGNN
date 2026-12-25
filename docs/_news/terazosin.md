@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Terazosin. 10 indications prédites."
 permalink: /news/terazosin/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Actualités sur Terazosin
@@ -43,6 +43,16 @@ Cette page associe les indications prédites par l’IA pour Terazosin aux derni
 </div>
 
 ## Actualités associées (50)
+
+### [Des mains qui deviennent violettes par temps froid doivent faire suspecter un syndrome de Raynaud, qui peut entraîner une nécrose.](https://news.google.com/rss/articles/CBMioAFBVV95cUxONmY4TGZuOE5nM0ZLLXRJN0sta2t4a1JrdGdOdlEzcnBDVU1URmZpMTQtTDR0YTRaZVFnRDhTSzZvSHlvMXZvX3hWMmZ5WHpnTnUwM193LXo1Um83UERfLWJMSHM2WkxnQ0F2azg1UjZVVGV2QTdYU240enYyZUlDQ2k2dnBzT2YwVDN6alZiZUNzek1Yd2RCdTVIT1hlV0ND?oc=5)
+
+2026-12-25 <span class="news-indication-tag">syndrome de Raynaud</span>
+
+<span class="news-basis">Lien: “syndrome de Raynaud” → indication prédite «&nbsp;Raynaud disease&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxONmY4TGZuOE5nM0ZLLXRJN0sta2t4a1JrdGdOdlEzcnBDVU1URmZpMTQtTDR0YTRaZVFnRDhTSzZvSHlvMXZvX3hWMmZ5WHpnTnUwM193LXo1Um83UERfLWJMSHM2WkxnQ0F2azg1UjZVVGV2QTdYU240enYyZUlDQ2k2dnBzT2YwVDN6alZiZUNzek1Yd2RCdTVIT1hlV0ND?oc=5)
+
+---
 
 ### [Perdre ses cheveux et prothèses capillaires | Vivre avec l'alopécie: «Chaque petit pas est tellement une victoire - 98.5 Montréal](https://news.google.com/rss/articles/CBMioAFBVV95cUxPeXRDUWVncVdPV3NXdTk4REZwc3BBRUNWTE4tbHNXemtiWG10SGRlQnJoMzJaaWstNUhkUUhnNVBPeXAwblg0QmtmblZISVoxUjRaVjFRdGoxdmI5Y1ByZFpIYW11OGo5Mkt2ekVSWGxDajlQcVBtSUh6N0szUXZqTkZGTHVFWVQ1SS1BdHp4dmZ1blNyZFJyaXVySy1sYXhF?oc=5)
 
@@ -531,16 +541,6 @@ Source: [Idéal Investisseur](https://news.google.com/rss/articles/CBMi4AFBVV95c
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [ABC Bourse](https://news.google.com/rss/articles/CBMitgFBVV95cUxQa2hKdFNDcDNoaWtKcWhZeGwxMTRIWFc2NEl0WVR6NjVrdHNyV05BOVJ0bUZDUkZZOHl0V1pHQVFIeUhuU3FlaGtjQTI3ek1ZNzRqZkUtSGFQYU5mbFVvekJmUVZWYXU2Mm4wWHBpcWxQSHZRa1MxVDZnY3hiWjRVYlEyTU0xQ3JTeHI5VnVXQjctYXhmNnZLZU1vNlEtUjg0dkpXUldnQmNaSmNETGM2ZTlsV0dmZw?oc=5)
-
----
-
-### [Des données d'efficacité positives pour Ipsen dans la migraine - Zonebourse Suisse](https://news.google.com/rss/articles/CBMivwFBVV95cUxQa3M4QlJkQm5pUHFxVHhWUWR1LW5vLWhhUkhZTUNxZUNIakQ0Q1FFOTktREFmNWYtVXM4cDgzQjg4Qy1BUDZfUE9TRDBsbVhUdkF5WHhUQnpHanBkV21Xbkh2NDY2MVp5Snk2cHJ6TkY2Y3AzWk9rM2c4a1dPTV9rVndEQUNjb0FoVE5EUEdCZXNYbEx1eUFjVG0ySnpqSWxpSWdWQ2hLMERmZUlQcUdSOFJvdVIybUFEa2o1VjM3TQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Zonebourse Suisse](https://news.google.com/rss/articles/CBMivwFBVV95cUxQa3M4QlJkQm5pUHFxVHhWUWR1LW5vLWhhUkhZTUNxZUNIakQ0Q1FFOTktREFmNWYtVXM4cDgzQjg4Qy1BUDZfUE9TRDBsbVhUdkF5WHhUQnpHanBkV21Xbkh2NDY2MVp5Snk2cHJ6TkY2Y3AzWk9rM2c4a1dPTV9rVndEQUNjb0FoVE5EUEdCZXNYbEx1eUFjVG0ySnpqSWxpSWdWQ2hLMERmZUlQcUdSOFJvdVIybUFEa2o1VjM3TQ?oc=5)
 
 ---
 

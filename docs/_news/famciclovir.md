@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Famciclovir. 9 indications prédites."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Actualités sur Famciclovir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Famciclovir ?">
-<strong>Famciclovir</strong> compte actuellement <strong>19 articles d’actualité</strong> et 9 indications prédites.
+<strong>Famciclovir</strong> compte actuellement <strong>20 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Cette page associe les indications prédites par l’IA pour Famciclovir aux der
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (19)
+## Actualités associées (20)
+
+### [Vaccination, covid long, variants… l’OMS fait le point sur la lutte contre le covid - Le Soir](https://news.google.com/rss/articles/CBMixgFBVV95cUxQd0QxdFk5d2JxTkF4cjVUS0toZ2tDV1dudlBGXzVicUVGRWdrZG84MU5mTDIzejQtVTJIb09mbzhDYUM1SXR2TWlndm45SHdNbEtxY05fcmNtWmg2a1Nuclh4dHQ2UUhBNzRZZGctSGlMR2RfbXBCWTlDTHowSzNDVFl4OUo5eWVxLVJuVTI1WE5MZVNQMWFMaGtJWkQ0Ml84R0k1b1VxWEFIUXV2ZGR3cEdYWEJqeEJwODc1X3dadGhOT0I3b3c?oc=5)
+
+2026-12-23 <span class="news-indication-tag">covid long</span>
+
+<span class="news-basis">Lien: “covid long” → indication prédite «&nbsp;sequela of COVID-19&nbsp;» (L5)</span>
+
+Source: [Le Soir](https://news.google.com/rss/articles/CBMixgFBVV95cUxQd0QxdFk5d2JxTkF4cjVUS0toZ2tDV1dudlBGXzVicUVGRWdrZG84MU5mTDIzejQtVTJIb09mbzhDYUM1SXR2TWlndm45SHdNbEtxY05fcmNtWmg2a1Nuclh4dHQ2UUhBNzRZZGctSGlMR2RfbXBCWTlDTHowSzNDVFl4OUo5eWVxLVJuVTI1WE5MZVNQMWFMaGtJWkQ0Ml84R0k1b1VxWEFIUXV2ZGR3cEdYWEJqeEJwODc1X3dadGhOT0I3b3c?oc=5)
+
+---
 
 ### [L'Ozempic pour guérir le Covid long : la piste des chercheurs américains va être testée sur 774 personnes - Science et vie](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOcVNpMFVVR2dlVzJwVXYzdHZlQ0NpY3FiR05ndk9HWlN3ZE9JUTRfUlBTV1EzdFlJbHJuSjQ5LWZsQ2VndDhraGNyZGpsU0NYMzkzYlZqSkdFaVdVdnlXTnc1bjdoMExGcVZhOTZIX3pIVW01bWI2NkI2N1pnRDJVd2xSZ1Zyc2t3bjhBYXF4djJJMjZYRWwtdjNLQ0t0UUV5NjhlX184TzZRRTNsaFJvckw4NWQ5UXY0LS03MHdpUjJIUGNEYXhCOG5GMzQtUExpSHpWd3JxQWk5cGtJdC1PcVZ2OUFSU1ZWSzl0azA4TUM3UQ?oc=5)
 

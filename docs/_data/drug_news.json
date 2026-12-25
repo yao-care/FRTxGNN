@@ -66,12 +66,12 @@
     {
       "url": "/news/acyclovir/",
       "title": "Actualités sur Acyclovir",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/sequela-of-covid-19/",
       "title": "Actualités sur covid long (sequela of covid-19)",
-      "count": 17
+      "count": 18
     }
   ],
   "/drugs/agomelatine/": [
@@ -598,14 +598,14 @@
       "count": 24
     },
     {
-      "url": "/news/pulmonary-hypertension/",
-      "title": "Actualités sur Hypertension pulmonaire (pulmonary hypertension)",
+      "url": "/news/raynaud-disease/",
+      "title": "Actualités sur syndrome de Raynaud (raynaud disease)",
       "count": 2
     },
     {
-      "url": "/news/raynaud-disease/",
-      "title": "Actualités sur syndrome de Raynaud (raynaud disease)",
-      "count": 1
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Actualités sur Hypertension pulmonaire (pulmonary hypertension)",
+      "count": 2
     }
   ],
   "/drugs/caplacizumab/": [
@@ -1052,6 +1052,18 @@
       "count": 1
     }
   ],
+  "/drugs/degarelix/": [
+    {
+      "url": "/news/degarelix/",
+      "title": "Actualités sur Degarelix",
+      "count": 1
+    },
+    {
+      "url": "/news/cold-urticaria/",
+      "title": "Actualités sur urticaire au froid (cold urticaria)",
+      "count": 1
+    }
+  ],
   "/drugs/denosumab/": [
     {
       "url": "/news/denosumab/",
@@ -1182,12 +1194,29 @@
     {
       "url": "/news/dihydrocodeine/",
       "title": "Actualités sur Dihydrocodeine",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Actualités sur maux de tête (headache disorder)",
       "count": 14
+    },
+    {
+      "url": "/news/cold-urticaria/",
+      "title": "Actualités sur urticaire au froid (cold urticaria)",
+      "count": 1
+    }
+  ],
+  "/drugs/dimenhydrinate/": [
+    {
+      "url": "/news/dimenhydrinate/",
+      "title": "Actualités sur Dimenhydrinate",
+      "count": 1
+    },
+    {
+      "url": "/news/cold-urticaria/",
+      "title": "Actualités sur urticaire au froid (cold urticaria)",
+      "count": 1
     }
   ],
   "/drugs/dimercaprol/": [
@@ -1546,12 +1575,12 @@
     {
       "url": "/news/famciclovir/",
       "title": "Actualités sur Famciclovir",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/sequela-of-covid-19/",
       "title": "Actualités sur covid long (sequela of covid-19)",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/chickenpox/",
@@ -1587,7 +1616,7 @@
     {
       "url": "/news/fenoterol/",
       "title": "Actualités sur Fenoterol",
-      "count": 27
+      "count": 28
     },
     {
       "url": "/news/postural-orthostatic-tachycardia-syndrome/",
@@ -1597,7 +1626,7 @@
     {
       "url": "/news/raynaud-disease/",
       "title": "Actualités sur syndrome de Raynaud (raynaud disease)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/fidaxomicin/": [
@@ -2228,13 +2257,13 @@
       "count": 8
     },
     {
-      "url": "/news/nephrolithiasis/",
-      "title": "Actualités sur calculs rénaux (nephrolithiasis)",
+      "url": "/news/bile-duct-neoplasm/",
+      "title": "Actualités sur cancer des voies biliaires (bile duct neoplasm)",
       "count": 4
     },
     {
-      "url": "/news/bile-duct-neoplasm/",
-      "title": "Actualités sur cancer des voies biliaires (bile duct neoplasm)",
+      "url": "/news/nephrolithiasis/",
+      "title": "Actualités sur calculs rénaux (nephrolithiasis)",
       "count": 4
     }
   ],
@@ -2447,12 +2476,17 @@
     {
       "url": "/news/meclizine/",
       "title": "Actualités sur Meclizine",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/common-cold/",
       "title": "Actualités sur rhume (common cold)",
       "count": 18
+    },
+    {
+      "url": "/news/cold-urticaria/",
+      "title": "Actualités sur urticaire au froid (cold urticaria)",
+      "count": 1
     }
   ],
   "/drugs/mercaptopurine/": [
@@ -3000,12 +3034,12 @@
     {
       "url": "/news/papaverine/",
       "title": "Actualités sur Papaverine",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/raynaud-disease/",
       "title": "Actualités sur syndrome de Raynaud (raynaud disease)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/parecoxib/": [
@@ -3940,7 +3974,7 @@
     {
       "url": "/news/raynaud-disease/",
       "title": "Actualités sur syndrome de Raynaud (raynaud disease)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/teriparatide/": [
@@ -4222,7 +4256,7 @@
     {
       "url": "/news/raynaud-disease/",
       "title": "Actualités sur syndrome de Raynaud (raynaud disease)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/ustekinumab/": [
