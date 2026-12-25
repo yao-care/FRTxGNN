@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur schizophrénie (schizophrenia)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur schizophrénie (schizophrenia). 11 articles, 4 médicaments associés."
+description: "Actualités santé sur schizophrénie (schizophrenia). 13 articles, 4 médicaments associés."
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
 # Actualités sur schizophrénie (schizophrenia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent schizophrénie (schizophrenia) ?">
-<strong>schizophrénie (schizophrenia)</strong> compte actuellement <strong>11 articles d’actualité</strong> et 4 médicaments associés.
+<strong>schizophrénie (schizophrenia)</strong> compte actuellement <strong>13 articles d’actualité</strong> et 4 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,23 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;schizophréni
 </ul>
 </div>
 
-## Actualités associées (11)
+## Actualités associées (13)
+
+### ["J’ai eu une voix et un flash" : interné à Rennes pour schizophrénie, Florent est devenu soignant à Guillaume-Régnier](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNR0FadXNTVk8td0JfczlxeUxBRXdHQUdsaEZMNUpmOVhmWDdsb2N0NEE2emFnQWVxMmZJTmMtaTRpZUkzT0xsRkViVFdSM20wTFlHSUJtVXZ4TS1qRG5FV3ZOTEdLLUN4QnJVUDhQWll5SHA1VUFvRGlTU05DbUw5clRrc2VMeS1fMmpVakozbURNQ1JsbU5jWEt1aHVQRkZxVVBHc3NmNkZUOXNzbDVrOTVmR001TkEzWENWSE9uZU1KejZsZUM2RllqYUdqWWlTVGlUd0t0TU5VRUdVdHdJVUFmZmdJXy1uSDJ1RXpGcG9TazRKWlkw?oc=5)
+
+2026-12-24
+
+Source: [Actu.fr](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNR0FadXNTVk8td0JfczlxeUxBRXdHQUdsaEZMNUpmOVhmWDdsb2N0NEE2emFnQWVxMmZJTmMtaTRpZUkzT0xsRkViVFdSM20wTFlHSUJtVXZ4TS1qRG5FV3ZOTEdLLUN4QnJVUDhQWll5SHA1VUFvRGlTU05DbUw5clRrc2VMeS1fMmpVakozbURNQ1JsbU5jWEt1aHVQRkZxVVBHc3NmNkZUOXNzbDVrOTVmR001TkEzWENWSE9uZU1KejZsZUM2RllqYUdqWWlTVGlUd0t0TU5VRUdVdHdJVUFmZmdJXy1uSDJ1RXpGcG9TazRKWlkw?oc=5)
+
+---
+
+### [Évolution : un fragment d’ADN néandertalien réduit le risque de schizophrénie - European Scientist](https://news.google.com/rss/articles/CBMiugFBVV95cUxPRU1GMmlLbkFKMGtOMTVmbk92NlZXT2htbjB5Um1CSlhOYlRDbmYtU2UzVFhFT1YzbW1hSWlBem5FSlZkSWxEb0sxalJPNVhPMlRLWUZYeGdXUTJzN0VHdGhlOGNiSURKLUNaUlBNSWh6QUFSOEJHSTVTVllySktZd3p4c0VTVDhUcC1VN1l5MkNPelA1RnprTkZYZXJSNzl6OVdTV21YYXIyaVNkakZnM2RLNEUxcFRjWlE?oc=5)
+
+2026-12-23
+
+Source: [European Scientist](https://news.google.com/rss/articles/CBMiugFBVV95cUxPRU1GMmlLbkFKMGtOMTVmbk92NlZXT2htbjB5Um1CSlhOYlRDbmYtU2UzVFhFT1YzbW1hSWlBem5FSlZkSWxEb0sxalJPNVhPMlRLWUZYeGdXUTJzN0VHdGhlOGNiSURKLUNaUlBNSWh6QUFSOEJHSTVTVllySktZd3p4c0VTVDhUcC1VN1l5MkNPelA1RnprTkZYZXJSNzl6OVdTV21YYXIyaVNkakZnM2RLNEUxcFRjWlE?oc=5)
+
+---
 
 ### [Permis suspendu pour trouble bipolaire ou schizophrénie : contester la décision et récupérer le droit de conduire - Hassan KOHEN](https://news.google.com/rss/articles/CBMimAFBVV95cUxNVGxpelU1YjAwMGg2S1psX0t2VUxPNnItTlZfc0stalpzVFZtZFRsdkF3bkswWVVfUVZMT3ZKQnhqZExYMGozaVdWUUpVbnZFNDB1OFppMHdMemYtRVhsc1dFUkdFazFrNFc5aGpRZWwwbXhzWndwM2liSERpcDJCWS1hamhpcFdxQVoybWtJd281R012Mm5jbw?oc=5)
 

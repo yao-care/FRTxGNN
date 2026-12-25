@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Ropinirole. 10 indications prédites."
 permalink: /news/ropinirole/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Actualités sur Ropinirole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Ropinirole ?">
-<strong>Ropinirole</strong> compte actuellement <strong>35 articles d’actualité</strong> et 10 indications prédites.
+<strong>Ropinirole</strong> compte actuellement <strong>37 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Cette page associe les indications prédites par l’IA pour Ropinirole aux dern
 <p><a href="{{ '/drugs/ropinirole/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (35)
+## Actualités associées (37)
+
+### ["J’ai eu une voix et un flash" : interné à Rennes pour schizophrénie, Florent est devenu soignant à Guillaume-Régnier](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNR0FadXNTVk8td0JfczlxeUxBRXdHQUdsaEZMNUpmOVhmWDdsb2N0NEE2emFnQWVxMmZJTmMtaTRpZUkzT0xsRkViVFdSM20wTFlHSUJtVXZ4TS1qRG5FV3ZOTEdLLUN4QnJVUDhQWll5SHA1VUFvRGlTU05DbUw5clRrc2VMeS1fMmpVakozbURNQ1JsbU5jWEt1aHVQRkZxVVBHc3NmNkZUOXNzbDVrOTVmR001TkEzWENWSE9uZU1KejZsZUM2RllqYUdqWWlTVGlUd0t0TU5VRUdVdHdJVUFmZmdJXy1uSDJ1RXpGcG9TazRKWlkw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">schizophrénie</span>
+
+<span class="news-basis">Lien: “schizophrénie” → indication prédite «&nbsp;schizophrenia&nbsp;» (L5)</span>
+
+Source: [Actu.fr](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNR0FadXNTVk8td0JfczlxeUxBRXdHQUdsaEZMNUpmOVhmWDdsb2N0NEE2emFnQWVxMmZJTmMtaTRpZUkzT0xsRkViVFdSM20wTFlHSUJtVXZ4TS1qRG5FV3ZOTEdLLUN4QnJVUDhQWll5SHA1VUFvRGlTU05DbUw5clRrc2VMeS1fMmpVakozbURNQ1JsbU5jWEt1aHVQRkZxVVBHc3NmNkZUOXNzbDVrOTVmR001TkEzWENWSE9uZU1KejZsZUM2RllqYUdqWWlTVGlUd0t0TU5VRUdVdHdJVUFmZmdJXy1uSDJ1RXpGcG9TazRKWlkw?oc=5)
+
+---
+
+### [Évolution : un fragment d’ADN néandertalien réduit le risque de schizophrénie - European Scientist](https://news.google.com/rss/articles/CBMiugFBVV95cUxPRU1GMmlLbkFKMGtOMTVmbk92NlZXT2htbjB5Um1CSlhOYlRDbmYtU2UzVFhFT1YzbW1hSWlBem5FSlZkSWxEb0sxalJPNVhPMlRLWUZYeGdXUTJzN0VHdGhlOGNiSURKLUNaUlBNSWh6QUFSOEJHSTVTVllySktZd3p4c0VTVDhUcC1VN1l5MkNPelA1RnprTkZYZXJSNzl6OVdTV21YYXIyaVNkakZnM2RLNEUxcFRjWlE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">schizophrénie</span>
+
+<span class="news-basis">Lien: “schizophrénie” → indication prédite «&nbsp;schizophrenia&nbsp;» (L5)</span>
+
+Source: [European Scientist](https://news.google.com/rss/articles/CBMiugFBVV95cUxPRU1GMmlLbkFKMGtOMTVmbk92NlZXT2htbjB5Um1CSlhOYlRDbmYtU2UzVFhFT1YzbW1hSWlBem5FSlZkSWxEb0sxalJPNVhPMlRLWUZYeGdXUTJzN0VHdGhlOGNiSURKLUNaUlBNSWh6QUFSOEJHSTVTVllySktZd3p4c0VTVDhUcC1VN1l5MkNPelA1RnprTkZYZXJSNzl6OVdTV21YYXIyaVNkakZnM2RLNEUxcFRjWlE?oc=5)
+
+---
 
 ### [TDAH chez l'enfant : des vêtements équipés de capteurs pourraient-ils aider au diagnostic ?](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdW9ibGZMNi1sZjZYQ1VJRlpCckZUemJRN2ozZnVTMXkxYWJ2U3RPbW1PSmlVUGs3aUNrZS1vUTQ4VWpBNTlWRnh3RnFwT25YZFhjMnJqN0tma1M2QWM2NTd3aEV6Q2E5UEs3WE5zbkdKTFd3UWc1Mk9hR0hZWkFlSk96a3RWbFFQS21vaVc3SGdqY2k1OFBCdk4wY0J3SElJZmFUdWJiNFdlT3U5MmExaEo1TkZPUVc4SkVxZkJ3bUVZdWFrSW9ib0lHY05HQ1VkRWZtRnU4TE50aHliLW11SEZobXp4dG5DUzRoMw?oc=5)
 

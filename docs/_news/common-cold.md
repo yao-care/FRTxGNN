@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur rhume (common cold)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur rhume (common cold). 18 articles, 6 médicaments associés."
+description: "Actualités santé sur rhume (common cold). 22 articles, 6 médicaments associés."
 permalink: /news/common-cold/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Actualités sur rhume (common cold)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent rhume (common cold) ?">
-<strong>rhume (common cold)</strong> compte actuellement <strong>18 articles d’actualité</strong> et 6 médicaments associés.
+<strong>rhume (common cold)</strong> compte actuellement <strong>22 articles d’actualité</strong> et 6 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,39 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;rhume&nbsp;»
 </ul>
 </div>
 
-## Actualités associées (18)
+## Actualités associées (22)
+
+### [Harmattan en Guinée : toux, rhume… Les conseils pratiques du Dr Ben Youssouf Keita](https://news.google.com/rss/articles/CBMirAFBVV95cUxNUEtqeXZDYWw2QXlNS2pkSm0xSEcxQWFDTkZscWRRZE5NeVRDeGpVU0xYa3NEVUgxclc1QVFfT2gySlF4WDB3U3RFSE53R2JYbXlfRS1XeUhiampBcVVDOFUyVll1MVhCc2NWOENPMG05TFpsc3Y5eE5WeF9HREd3czI0MFVDRnpCX1pnY1dVSVpBQjNUZUIzYnRpY094Yk1JWnctV3ltakZWZkkx?oc=5)
+
+2026-12-24
+
+Source: [Africaguinee.com](https://news.google.com/rss/articles/CBMirAFBVV95cUxNUEtqeXZDYWw2QXlNS2pkSm0xSEcxQWFDTkZscWRRZE5NeVRDeGpVU0xYa3NEVUgxclc1QVFfT2gySlF4WDB3U3RFSE53R2JYbXlfRS1XeUhiampBcVVDOFUyVll1MVhCc2NWOENPMG05TFpsc3Y5eE5WeF9HREd3czI0MFVDRnpCX1pnY1dVSVpBQjNUZUIzYnRpY094Yk1JWnctV3ltakZWZkkx?oc=5)
+
+---
+
+### [Grippe, rhume : cette habitude saine est déconseillée par un infectiologue quand on est malade - Top Santé](https://news.google.com/rss/articles/CBMiugFBVV95cUxQTndIUnAySTRxNk85dGlHb3AzWWVHeW9ObVZxOEUxUjN0cGxpQXBxaFBVajRUVExKTkE2RTJDbjBua3dJeDhCaXBGa2xqUnRiZmpZTDc5bHBudzdLMF9pVWJuNUxHM2Q4QV9DNGhqSUZqX2VyV3NiMFI3SFBudHp3azVCcEliaW9HOTZReXRPV0dLTVJYWTBJMzVJUkZoTXpMUVhkREtRd1R1bmxlb3FjQWo1RHpSczdQMGc?oc=5)
+
+2026-12-23
+
+Source: [Top Santé](https://news.google.com/rss/articles/CBMiugFBVV95cUxQTndIUnAySTRxNk85dGlHb3AzWWVHeW9ObVZxOEUxUjN0cGxpQXBxaFBVajRUVExKTkE2RTJDbjBua3dJeDhCaXBGa2xqUnRiZmpZTDc5bHBudzdLMF9pVWJuNUxHM2Q4QV9DNGhqSUZqX2VyV3NiMFI3SFBudHp3azVCcEliaW9HOTZReXRPV0dLTVJYWTBJMzVJUkZoTXpMUVhkREtRd1R1bmxlb3FjQWo1RHpSczdQMGc?oc=5)
+
+---
+
+### [Grippe, Covid ou rhume : comment faire la différence avant Noël ? - Charente Libre](https://news.google.com/rss/articles/CBMiggFBVV95cUxNQkd4SEw4TGoyeWh4RVRDNVNaZEdEZ2JzYVU2ekdrUlV2cTFrZ3dTeUUxa0dYdEZoX2hLd1F3cDM3OXBPa0dwWVFkLXVhTE1EWnRWbWdrSXc0b2RWTFNJNmo4ZWUyWXpmVm11N0tpQzA5Q0FPdE9FNERsbDVUa1hyZmNn?oc=5)
+
+2026-12-23
+
+Source: [Charente Libre](https://news.google.com/rss/articles/CBMiggFBVV95cUxNQkd4SEw4TGoyeWh4RVRDNVNaZEdEZ2JzYVU2ekdrUlV2cTFrZ3dTeUUxa0dYdEZoX2hLd1F3cDM3OXBPa0dwWVFkLXVhTE1EWnRWbWdrSXc0b2RWTFNJNmo4ZWUyWXpmVm11N0tpQzA5Q0FPdE9FNERsbDVUa1hyZmNn?oc=5)
+
+---
+
+### [Fièvre, toux, courbatures : comment faire la différence entre grippe, Covid et simple rhume ? - Charente Libre](https://news.google.com/rss/articles/CBMizwFBVV95cUxQY1ZNMGFaNjVjUVhMZURJNTBpalN1YkZNSjVDTjVlN3JtMU5BNVZOR1UwZE5SWmVKRjFleVVkb0dkaml3ZVVMYlNYRGVuNzZqN2hYQi1kQWhZU0xVWTNtXzlhejJCcmhZQlJvb0xyNDcyRnM2Z1dyc1VjN2trVFd1MlRLNU5yeTh6TWppcUVzZmtHeVRLU0JobHNoaE9BZkV0Nm1CTUdQNTVhOHlBcXZVM0s2eHFUdjNmQ04xSUFGalRSYnJrVm5xeWtZMExpVVk?oc=5)
+
+2026-12-23
+
+Source: [Charente Libre](https://news.google.com/rss/articles/CBMizwFBVV95cUxQY1ZNMGFaNjVjUVhMZURJNTBpalN1YkZNSjVDTjVlN3JtMU5BNVZOR1UwZE5SWmVKRjFleVVkb0dkaml3ZVVMYlNYRGVuNzZqN2hYQi1kQWhZU0xVWTNtXzlhejJCcmhZQlJvb0xyNDcyRnM2Z1dyc1VjN2trVFd1MlRLNU5yeTh6TWppcUVzZmtHeVRLU0JobHNoaE9BZkV0Nm1CTUdQNTVhOHlBcXZVM0s2eHFUdjNmQ04xSUFGalRSYnJrVm5xeWtZMExpVVk?oc=5)
+
+---
 
 ### [Jamie a des tentacules, Un sacré rhume S04 mercredi 23 décembre 2026 sur Canal J : résumé et diffusions - Programme TV Ouest](https://news.google.com/rss/articles/CBMitgFBVV95cUxQVzU2Mi01UUptaWpQLWEtTV9Qb05kNk5hOWZmcUNfdUVmQzhYSXJkb1BvckR3SVFnV2RWYndGenVqZVk3SU85dVdyVzNyelJKTWRwRjdNWDBUOXVRcHdnSE1YNnlQZV90NDZRNUszLVB2YzlYbnBGU09lMDFmZFFBcy1DRW5UY1hMTkx2WVdOU2E0bzYyUzluZmtacHVQVno3Z25KbjA1TFBpcGgxN3AzbDhKNjBtQQ?oc=5)
 

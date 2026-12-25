@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Vancomycin. 10 indications prédites."
 permalink: /news/vancomycin/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-25
 ---
 
 # Actualités sur Vancomycin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Vancomycin ?">
-<strong>Vancomycin</strong> compte actuellement <strong>19 articles d’actualité</strong> et 10 indications prédites.
+<strong>Vancomycin</strong> compte actuellement <strong>31 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,127 @@ Cette page associe les indications prédites par l’IA pour Vancomycin aux dern
 <p><a href="{{ '/drugs/vancomycin/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (19)
+## Actualités associées (31)
+
+### [Salmonelle : des rôtis de volaille rappelés dans toute la France - Orange Actualités](https://news.google.com/rss/articles/CBMizwFBVV95cUxNdjFJOGhPZ1BRU1hUcDFHcmVUZU5jb25jY3NUdDJNOERPejhVVzBla2R3MklOYzctZzh5VDZIYVlUMUowY0JNUHV1Tl81WXBMTnlyLTVnUXZWTVFPT24wSWZ2cEp3MlFDU2FST0IzMDc1bjZZdUQ5UmdyS3RYaVd1Q01kSUhheERpbWtjakZ5aGVYTTdEUjZ3Y3kzUDFmUEhySjN2NGJZREo3bnBRSG5oSHpBNG95b2t3TUp4MG9kVXlpdC1BTHd5YW1XMWFqRnM?oc=5)
+
+2026-12-25 <span class="news-indication-tag">salmonelle</span>
+
+<span class="news-basis">Lien: “salmonelle” → indication prédite «&nbsp;salmonellosis&nbsp;» (L5)</span>
+
+Source: [Orange Actualités](https://news.google.com/rss/articles/CBMizwFBVV95cUxNdjFJOGhPZ1BRU1hUcDFHcmVUZU5jb25jY3NUdDJNOERPejhVVzBla2R3MklOYzctZzh5VDZIYVlUMUowY0JNUHV1Tl81WXBMTnlyLTVnUXZWTVFPT24wSWZ2cEp3MlFDU2FST0IzMDc1bjZZdUQ5UmdyS3RYaVd1Q01kSUhheERpbWtjakZ5aGVYTTdEUjZ3Y3kzUDFmUEhySjN2NGJZREo3bnBRSG5oSHpBNG95b2t3TUp4MG9kVXlpdC1BTHd5YW1XMWFqRnM?oc=5)
+
+---
+
+### [Votre rôti de Noël est-il concerné ? Des produits vendus dans toute la France rappelés pour un risque de salmonelle](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQUFlJUFdwUjNrYm1ydWhLOE9VNXNla09pUTI4bm9FbDQ4eGxpWUtwN0ZWMjNRaXJxZGNocFVrM2hNVWFINTAzVWlENk1hbHBhVTB6VWw5UjBDMnBqYnRFWHJuVm1ocWxLWWhrcXdGWmZJRXRSNlBmbVNSMHRtcXcwVnhuTWVtM0NXUEdBY2I1QUNaODJyZjRhUnVpamI4SW5Oc3ZRS0tRNU9hSGsxRW5lTU9DMVlVWldpVTNNTWxtY1ZQTjZSQnZuLXlfYTd1NW9ZTW40MkQwMGtKcXlXdlpteEF2dkI2VVBLYUVDWTl0OWdkekly?oc=5)
+
+2026-12-24 <span class="news-indication-tag">salmonelle</span>
+
+<span class="news-basis">Lien: “salmonelle” → indication prédite «&nbsp;salmonellosis&nbsp;» (L5)</span>
+
+Source: [ladepeche.fr](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQUFlJUFdwUjNrYm1ydWhLOE9VNXNla09pUTI4bm9FbDQ4eGxpWUtwN0ZWMjNRaXJxZGNocFVrM2hNVWFINTAzVWlENk1hbHBhVTB6VWw5UjBDMnBqYnRFWHJuVm1ocWxLWWhrcXdGWmZJRXRSNlBmbVNSMHRtcXcwVnhuTWVtM0NXUEdBY2I1QUNaODJyZjRhUnVpamI4SW5Oc3ZRS0tRNU9hSGsxRW5lTU9DMVlVWldpVTNNTWxtY1ZQTjZSQnZuLXlfYTd1NW9ZTW40MkQwMGtKcXlXdlpteEF2dkI2VVBLYUVDWTl0OWdkekly?oc=5)
+
+---
+
+### [RappelConso : alerte à la salmonelle sur des rôtis de fête - Dosya Haber](https://news.google.com/rss/articles/CBMioAFBVV95cUxNNE1jMzhMQnhyeUJqSlVVaVZ2VnNNRTJNaWdEYTE1dEtiSHRkS01vZk5hUFRHdlRWT2NDdk4tNV9BMF95S1N0VUFIM1VCMzEzXzNYdlBNZDRZSHJiR1h1ZzJrOE96MXlRc0FWSURqR3JlamNOcnFZRW9tajBVdkNzSzRwSEVyeEpIRGk0cktFSk1SWGE4cnl2ZFRpZDl1QlZa?oc=5)
+
+2026-12-24 <span class="news-indication-tag">salmonelle</span>
+
+<span class="news-basis">Lien: “salmonelle” → indication prédite «&nbsp;salmonellosis&nbsp;» (L5)</span>
+
+Source: [Dosya Haber](https://news.google.com/rss/articles/CBMioAFBVV95cUxNNE1jMzhMQnhyeUJqSlVVaVZ2VnNNRTJNaWdEYTE1dEtiSHRkS01vZk5hUFRHdlRWT2NDdk4tNV9BMF95S1N0VUFIM1VCMzEzXzNYdlBNZDRZSHJiR1h1ZzJrOE96MXlRc0FWSURqR3JlamNOcnFZRW9tajBVdkNzSzRwSEVyeEpIRGk0cktFSk1SWGE4cnl2ZFRpZDl1QlZa?oc=5)
+
+---
+
+### [Rappel à la veille de Noël : des rôtis de volaille suspectés de contamination par la salmonelle](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVEF3czZPQi12TUF1T0llaTdZLW9XUEtNdVV1SVdmRG1mNW5kNUZVV1V6TEVBXzEzX2dlZHhtWi1WYWZidlhHZ0F3aDZHSkhYSVI3WDFEb1RKdm9nYXVpandBTTV0Y1Z3YWhHS3hzQjBVNE9fR3FNb1VlcHY1X1ZyRHE1LXlZSkFkZDZ3LUd3Zk1jM05SUVlkd3V3ZGNoZmtUTkdPTDU1RUZyeWxpbTZROEJEUzQxRWs1b2NLQ21BandrZGs3SEpYbldhSTBhc2dORFlHTllOWFc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">salmonelle</span>
+
+<span class="news-basis">Lien: “salmonelle” → indication prédite «&nbsp;salmonellosis&nbsp;» (L5)</span>
+
+Source: [ici.fr](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVEF3czZPQi12TUF1T0llaTdZLW9XUEtNdVV1SVdmRG1mNW5kNUZVV1V6TEVBXzEzX2dlZHhtWi1WYWZidlhHZ0F3aDZHSkhYSVI3WDFEb1RKdm9nYXVpandBTTV0Y1Z3YWhHS3hzQjBVNE9fR3FNb1VlcHY1X1ZyRHE1LXlZSkFkZDZ3LUd3Zk1jM05SUVlkd3V3ZGNoZmtUTkdPTDU1RUZyeWxpbTZROEJEUzQxRWs1b2NLQ21BandrZGs3SEpYbldhSTBhc2dORFlHTllOWFc?oc=5)
+
+---
+
+### [Salmonelle dans les eaux d’irrigation à Sousse : des mesures de désinfection engagées - La Presse de Tunisie](https://news.google.com/rss/articles/CBMiugFBVV95cUxOT3pvR1FkZ1FaQmlqanRHX2l1aUktOFJtMXVYQWVzRTk3NG5oRUFocWttT2VpQ2wzUjZWcVNWMUxMLVNhZXVPSnloWk0waDI0dldjUXJMc2VZRHNTNVlWVXhiTVlPYWJuWVNGdWZtODdralA5cnp1RUpURlFTMnlPck1XSmg3QXVTd1A3QVMyXzlTd2I2TV9fQ2hzck5rYW1FeGtaQkVjLWJ6VFlhMVA2ZUxRQWRKdU4wN3c?oc=5)
+
+2026-12-24 <span class="news-indication-tag">salmonelle</span>
+
+<span class="news-basis">Lien: “salmonelle” → indication prédite «&nbsp;salmonellosis&nbsp;» (L5)</span>
+
+Source: [La Presse de Tunisie](https://news.google.com/rss/articles/CBMiugFBVV95cUxOT3pvR1FkZ1FaQmlqanRHX2l1aUktOFJtMXVYQWVzRTk3NG5oRUFocWttT2VpQ2wzUjZWcVNWMUxMLVNhZXVPSnloWk0waDI0dldjUXJMc2VZRHNTNVlWVXhiTVlPYWJuWVNGdWZtODdralA5cnp1RUpURlFTMnlPck1XSmg3QXVTd1A3QVMyXzlTd2I2TV9fQ2hzck5rYW1FeGtaQkVjLWJ6VFlhMVA2ZUxRQWRKdU4wN3c?oc=5)
+
+---
+
+### [Rappel produit : ne consommez pas ces rôtis pour le réveillon de Noël, ils peuvent être contaminés à la salmonelle - TF1 Info](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZm1sS0hsSmV2UnVZM0ZBSEtUMVRBWTRGWUZBU3FIYVlqTDJyMHpXdW9jUlRuZDJBYmphSktYa3dudnlXVm1kNW5YcW1tVmdEbzFZS2JWU0xGYnNhZWxqTmV2UTBoVE9lTTAwTGN0NkxTZW9vbFVaMVVGdUcycWZkTm9MVExHcFpjOWhCNE03TGx6QVc5REdOeGptYnd1VmJLTjJLOWFpQk41TTFYaEtDWlNiQWh1Q0RNQWJqX01QZWhjQm5zeGpYaWF3VEZEVjdBanlSVXdIWEljWG9VVUxiWS1aaXR3aU90?oc=5)
+
+2026-12-24 <span class="news-indication-tag">salmonelle</span>
+
+<span class="news-basis">Lien: “salmonelle” → indication prédite «&nbsp;salmonellosis&nbsp;» (L5)</span>
+
+Source: [TF1 Info](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZm1sS0hsSmV2UnVZM0ZBSEtUMVRBWTRGWUZBU3FIYVlqTDJyMHpXdW9jUlRuZDJBYmphSktYa3dudnlXVm1kNW5YcW1tVmdEbzFZS2JWU0xGYnNhZWxqTmV2UTBoVE9lTTAwTGN0NkxTZW9vbFVaMVVGdUcycWZkTm9MVExHcFpjOWhCNE03TGx6QVc5REdOeGptYnd1VmJLTjJLOWFpQk41TTFYaEtDWlNiQWh1Q0RNQWJqX01QZWhjQm5zeGpYaWF3VEZEVjdBanlSVXdIWEljWG9VVUxiWS1aaXR3aU90?oc=5)
+
+---
+
+### [223 millions et salmonellose : que cache l'appel d'offres pour les repas scolaires à Kyiv ?](https://news.google.com/rss/articles/CBMipgFBVV95cUxPMktieUY5VGRXR1hYR0JUT1JJU1E2Q2p6bzY0ajJ1VGowZ0xXaG9VVWJON3pTNXZaX21BSXhjRnlyLVZiTjRKM0hSUXRySHNHZnZyZng2TTV0MUZ3MXNQamltSlVyVzhrcGFGV0U5eHQ3Vmh1dmd1NU1HRFlubmFMNXBGYmNrOFAyNm82OGp3RF9Xb09uRnZaeDF4UmE2UTdycnBMNEZR?oc=5)
+
+2026-12-24 <span class="news-indication-tag">salmonellose</span>
+
+<span class="news-basis">Lien: “salmonellose” → indication prédite «&nbsp;salmonellosis&nbsp;» (L5)</span>
+
+Source: [Kyiv1](https://news.google.com/rss/articles/CBMipgFBVV95cUxPMktieUY5VGRXR1hYR0JUT1JJU1E2Q2p6bzY0ajJ1VGowZ0xXaG9VVWJON3pTNXZaX21BSXhjRnlyLVZiTjRKM0hSUXRySHNHZnZyZng2TTV0MUZ3MXNQamltSlVyVzhrcGFGV0U5eHQ3Vmh1dmd1NU1HRFlubmFMNXBGYmNrOFAyNm82OGp3RF9Xb09uRnZaeDF4UmE2UTdycnBMNEZR?oc=5)
+
+---
+
+### [Salmonelle dans les eaux d’irrigation à Sousse : l’eau coupée dans trois zones agricoles](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQWmJOako2S2QwOHF1bDFqWlBUWlhGNUplaWVCb2hiVVFscVJuVU5YLW1qYWdwR3lDUE5EYUdfOTBPZndhUjdWbnlJdHJtbU1zSGZRRWlvanNCYXhHTUJ1MVhGNEN3TlVIb0pWazBDU2lySU9WRk0wOXA0SnJ3UGZjQ196SVFGUVl2R21JQWhBeFdOYzdnQkdtZU1yZXNseEdLR3c2WV9XT2U4dHFHUldGX3RqZ2ZmY1oyRWFnYTYxdTljdlYxdy1ndWdIQXlOREZPODJtLVFyZ1QyZUt1RTBKS1I3Ull6eDJ3?oc=5)
+
+2026-12-24 <span class="news-indication-tag">salmonelle</span>
+
+<span class="news-basis">Lien: “salmonelle” → indication prédite «&nbsp;salmonellosis&nbsp;» (L5)</span>
+
+Source: [Tuniscope](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQWmJOako2S2QwOHF1bDFqWlBUWlhGNUplaWVCb2hiVVFscVJuVU5YLW1qYWdwR3lDUE5EYUdfOTBPZndhUjdWbnlJdHJtbU1zSGZRRWlvanNCYXhHTUJ1MVhGNEN3TlVIb0pWazBDU2lySU9WRk0wOXA0SnJ3UGZjQ196SVFGUVl2R21JQWhBeFdOYzdnQkdtZU1yZXNseEdLR3c2WV9XT2U4dHFHUldGX3RqZ2ZmY1oyRWFnYTYxdTljdlYxdy1ndWdIQXlOREZPODJtLVFyZ1QyZUt1RTBKS1I3Ull6eDJ3?oc=5)
+
+---
+
+### [Salmonelle dans les eaux d’irrigation : un risque sanitaire qui interroge le traitement des eaux usées en Tunisie - Business News](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPYm5XbVNXZ3huWjR6YkVRWU05SzNQRzFEUnZ0TldhNmx3NkR4aU4xdXh5R2dXcVY1U0JXYXVnekxKc1duMjMtY2pRTDYwdmsxOS1zTWNRYThHZFBYaE1YV09udjNtbFFlQnNFSG5mNTJpUFhFWVd1Q1Z0ek0yak1pdk5EbkZoOXJ5eEtkYS05bkpobUpPYzdTX2NRWXpRMURVVWVIbU1kUHFOY20zT3N4LWlsekZzUGVaR3FSbjhiWTlTQVVmMGNxOG95LXFhWlcyc3RTUmdFSkFpNVBPdFRyY1BtMTV2UF8yWGdRUzMzbw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">salmonelle</span>
+
+<span class="news-basis">Lien: “salmonelle” → indication prédite «&nbsp;salmonellosis&nbsp;» (L5)</span>
+
+Source: [Business News](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPYm5XbVNXZ3huWjR6YkVRWU05SzNQRzFEUnZ0TldhNmx3NkR4aU4xdXh5R2dXcVY1U0JXYXVnekxKc1duMjMtY2pRTDYwdmsxOS1zTWNRYThHZFBYaE1YV09udjNtbFFlQnNFSG5mNTJpUFhFWVd1Q1Z0ek0yak1pdk5EbkZoOXJ5eEtkYS05bkpobUpPYzdTX2NRWXpRMURVVWVIbU1kUHFOY20zT3N4LWlsekZzUGVaR3FSbjhiWTlTQVVmMGNxOG95LXFhWlcyc3RTUmdFSkFpNVBPdFRyY1BtMTV2UF8yWGdRUzMzbw?oc=5)
+
+---
+
+### [Salmonelle : Franprix, Casino, Vival… Du saucisson sec rappelé partout en France](https://news.google.com/rss/articles/CBMiiAJBVV95cUxOSFUtQnB2RXBGZUJoZU90RkRzNzNNNzZCQWI0aXVnS2hOSjBhdVZFXzFkVExacFRxWEdFdEpDMlZuOW5mSGxSbzI5amIzeVVjRDQ3VG9qbTY1OXVZd1ZxN2lCMmtULUxVeDFIWUhVdEg0THVTRGpTckVWdFpsekQtdkF6anRlWVl6dXV3TGc0azA0VmFIbWxrdEdFUVBfWWlnc09vTlQ5RXdRc1o3Um5DV05ZZTdUR1Bld0s2aXI0SGpCdmJXUHJWNkFKamY0MXh6eGtYQWRmM0FsRWhiVUM1NXRCM1B5WmFlTGVMR1g5UFQ4QkhiU3lFekhxazV6eGtkeEdUV1NZSGI?oc=5)
+
+2026-12-23 <span class="news-indication-tag">salmonelle</span>
+
+<span class="news-basis">Lien: “salmonelle” → indication prédite «&nbsp;salmonellosis&nbsp;» (L5)</span>
+
+Source: [Ouest-France](https://news.google.com/rss/articles/CBMiiAJBVV95cUxOSFUtQnB2RXBGZUJoZU90RkRzNzNNNzZCQWI0aXVnS2hOSjBhdVZFXzFkVExacFRxWEdFdEpDMlZuOW5mSGxSbzI5amIzeVVjRDQ3VG9qbTY1OXVZd1ZxN2lCMmtULUxVeDFIWUhVdEg0THVTRGpTckVWdFpsekQtdkF6anRlWVl6dXV3TGc0azA0VmFIbWxrdEdFUVBfWWlnc09vTlQ5RXdRc1o3Um5DV05ZZTdUR1Bld0s2aXI0SGpCdmJXUHJWNkFKamY0MXh6eGtYQWRmM0FsRWhiVUM1NXRCM1B5WmFlTGVMR1g5UFQ4QkhiU3lFekhxazV6eGtkeEdUV1NZSGI?oc=5)
+
+---
+
+### [Vous avez acheté du fromage chez Grand Frais ? Cette référence contient de la salmonelle](https://news.google.com/rss/articles/CBMic0FVX3lxTE1lNTJJbWIyakxlajRfNHlUVW05T1BpX2ZIRFFNODNGZm9tU05zSExrckFSQmhCMWtaWnhsTm53ZjZoUVlnWTc2Snl2M21SYjdvYW91Yy01b0tTRjZfVkYtYy1aU0hLWWZRRHR3aTF3T1NfdlE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">salmonelle</span>
+
+<span class="news-basis">Lien: “salmonelle” → indication prédite «&nbsp;salmonellosis&nbsp;» (L5)</span>
+
+Source: [Econostrum.info](https://news.google.com/rss/articles/CBMic0FVX3lxTE1lNTJJbWIyakxlajRfNHlUVW05T1BpX2ZIRFFNODNGZm9tU05zSExrckFSQmhCMWtaWnhsTm53ZjZoUVlnWTc2Snl2M21SYjdvYW91Yy01b0tTRjZfVkYtYy1aU0hLWWZRRHR3aTF3T1NfdlE?oc=5)
+
+---
+
+### [Salmonelle : ce fromage vendu partout en France chez Grand Frais est contaminé, vous ne devez pas le consommer](https://news.google.com/rss/articles/CBMiswJBVV95cUxOR2dweFAwbEc4UFVmQ2tPVzZDdEJWQy04OEJjYktJb0NwcEFrenRScGlYZHBBUGVaVFlhbHNsSlJSRS1YS0hiVk9icUFtWUhidV9HdndycGVwOVRCclJKVF80bWZXS0Y0b2N4NXFBNU4xUHhST0lOLVBHSjVPY2xiVWprSDdXRXlveDk3Snp5cEJLY2dJanhtamtqUG51WDJ5R0FlZ2plWFVtWTVGbEx0SVRkbkI1WkJlS0tVbmF6VTJXN1JEQ1NOT21xVXBYRDdQSVRUNGctVTFIMElUMUdudjg2UXA0RUJZN3U4UXAtdlFvSElpazdBUGJITVkyd1dJYTY4Z3lBemtBTWNnSVhOSnhJYVZReVExdUlGVUstS2FNaHBzMVpjY19HanFlOEpGWGJv?oc=5)
+
+2026-12-22 <span class="news-indication-tag">salmonelle</span>
+
+<span class="news-basis">Lien: “salmonelle” → indication prédite «&nbsp;salmonellosis&nbsp;» (L5)</span>
+
+Source: [Ouest-France](https://news.google.com/rss/articles/CBMiswJBVV95cUxOR2dweFAwbEc4UFVmQ2tPVzZDdEJWQy04OEJjYktJb0NwcEFrenRScGlYZHBBUGVaVFlhbHNsSlJSRS1YS0hiVk9icUFtWUhidV9HdndycGVwOVRCclJKVF80bWZXS0Y0b2N4NXFBNU4xUHhST0lOLVBHSjVPY2xiVWprSDdXRXlveDk3Snp5cEJLY2dJanhtamtqUG51WDJ5R0FlZ2plWFVtWTVGbEx0SVRkbkI1WkJlS0tVbmF6VTJXN1JEQ1NOT21xVXBYRDdQSVRUNGctVTFIMElUMUdudjg2UXA0RUJZN3U4UXAtdlFvSElpazdBUGJITVkyd1dJYTY4Z3lBemtBTWNnSVhOSnhJYVZReVExdUlGVUstS2FNaHBzMVpjY19HanFlOEpGWGJv?oc=5)
+
+---
 
 ### [Action Chipotle (CMG) : Starbucks dément, alerte salmonelle](https://news.google.com/rss/articles/CBMigAFBVV95cUxOVlJndkxnLU9XSzg1YWh0bHlyaW1zbk45N2hBZ2ZxdmVPZUpKUVV6QThseEwzSGFCM0lOQnBQZWUyX0tVMnByLVN3U2l4RC1RZl9zNTZFbEh0a3pIdnFUV0dKWFR4akFQVmppQXlCanE1NkdzdjBodFhob1A1ZXBpbA?oc=5)
 

@@ -44,6 +44,76 @@ Cette page associe les indications prédites par l’IA pour Vandetanib aux dern
 
 ## Actualités associées (50)
 
+### [France: le traitement Rasonque contre le cancer du pancréas disponible «en janvier»](https://news.google.com/rss/articles/CBMivwFBVV95cUxNaHZhcDg2ZkJYVGFaT1htczk2ZDd2dmYtMk9yU1BzOWRqV1E3RzRLT0pvam9Kb01mNDc5TEhYTWJFdjJ1UnBUblp3X1A5QUtQdTRyZkMtWGpWdHBTSGkxOFMtS0xJS0Zld2hXbnJsUXJGOGFTX1FzZ1Z2OHVvVHgwSXllc2JPWUQ1VDl3MTBBWXRBUmo0cElTVmU4VGg1QVlLdnJhNUdweXdBV1FfSFFaUkxOeUh1ZWJZSW9fX3FFOA?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Carcinome à cellules rénales (renal cell carcinoma (disease))&nbsp;» (L3)</span>
+
+Source: [RFI](https://news.google.com/rss/articles/CBMivwFBVV95cUxNaHZhcDg2ZkJYVGFaT1htczk2ZDd2dmYtMk9yU1BzOWRqV1E3RzRLT0pvam9Kb01mNDc5TEhYTWJFdjJ1UnBUblp3X1A5QUtQdTRyZkMtWGpWdHBTSGkxOFMtS0xJS0Zld2hXbnJsUXJGOGFTX1FzZ1Z2OHVvVHgwSXllc2JPWUQ1VDl3MTBBWXRBUmo0cElTVmU4VGg1QVlLdnJhNUdweXdBV1FfSFFaUkxOeUh1ZWJZSW9fX3FFOA?oc=5)
+
+---
+
+### [Cancer du pancréas : Emmanuel Macron annonce un accès accéléré au Rasonque, un immense espoir en France](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOZkQ1cTZtb3FPa3dvSmZsMUtCc2xSWnJfb2dlNmR0bHFWWmdJMmpRUEJyWkx2WGNvc1FVY0JVZmU2aHRFT2Q3NnpQenpXS0VudTJ1WExCSXE3dVdZVGZHeEpRVEVDYkd1eXdLLUstbjhPeEN6LXJSSHJVaVVGRlFvUUJjNTZON0I3ZDl1bTBMM1ZYeW9ITnlGcDItTndFMnEyM3NLRTVDWUtDbDBBQy1hRFdtanl4dlFxU3BTM2tQR21LSFZlLUdqOGQwamNHWTI5ckZpRVJBMS10cFlSQUUzUzBBc2dRV2R4aEE?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Carcinome à cellules rénales (renal cell carcinoma (disease))&nbsp;» (L3)</span>
+
+Source: [Doctissimo](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOZkQ1cTZtb3FPa3dvSmZsMUtCc2xSWnJfb2dlNmR0bHFWWmdJMmpRUEJyWkx2WGNvc1FVY0JVZmU2aHRFT2Q3NnpQenpXS0VudTJ1WExCSXE3dVdZVGZHeEpRVEVDYkd1eXdLLUstbjhPeEN6LXJSSHJVaVVGRlFvUUJjNTZON0I3ZDl1bTBMM1ZYeW9ITnlGcDItTndFMnEyM3NLRTVDWUtDbDBBQy1hRFdtanl4dlFxU3BTM2tQR21LSFZlLUdqOGQwamNHWTI5ckZpRVJBMS10cFlSQUUzUzBBc2dRV2R4aEE?oc=5)
+
+---
+
+### [Cancer du sein triple négatif : les effets inattendus de ce médicament - Pourquoi Docteur](https://news.google.com/rss/articles/CBMipwFBVV95cUxNZjFteGhzYWRjMWMtZmlXYjA4R0xsNjlKWWtwSUhLZmU0R1JFS2RqUDEyNFhWaGlRMmI0YlEyejJJU000aE85d3FIMmFwSmp5c3JwV2RmMkFIYjk0c3pLd1hveV84OGNsSFl2OE03RmE5ZWMwTDZPQ0dEUFVaRWkycVNQbDdxcnFpREhDOWtEeF9ob3I1THpZSlRfZU5LS0I1eWMwNkVYQQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Carcinome à cellules rénales (renal cell carcinoma (disease))&nbsp;» (L3)</span>
+
+Source: [Pourquoi Docteur](https://news.google.com/rss/articles/CBMipwFBVV95cUxNZjFteGhzYWRjMWMtZmlXYjA4R0xsNjlKWWtwSUhLZmU0R1JFS2RqUDEyNFhWaGlRMmI0YlEyejJJU000aE85d3FIMmFwSmp5c3JwV2RmMkFIYjk0c3pLd1hveV84OGNsSFl2OE03RmE5ZWMwTDZPQ0dEUFVaRWkycVNQbDdxcnFpREhDOWtEeF9ob3I1THpZSlRfZU5LS0I1eWMwNkVYQQ?oc=5)
+
+---
+
+### [Cancer du pancréas : comment le daraxonrasib a fait disparaître des tumeurs - Courrier international](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOenk4a1l5elM0T1hLTDczNGc1NFY3WTU5Q19feVlCV0h1THR3SUxsNF9qT3lyNkplMkExdXdsSEkzNExFUWVab2R0WVBqMmtQeTZUOWM0OHVvZzRiakg2MFpaZ3pSZkN0ZDJGOHFodWdEaUxUanFOTW9nY2FneWlOSnNWQ1B4TmhLWVpOVEJxMEtJaEhIZG5hS0toMFkweGp1NzNfWEk5MjRJSjJiTk9CNDhQX0hXUWlEaFBZZ01YODl5TnBHYXZSVmhRTmNUdVZVWGZr?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Carcinome à cellules rénales (renal cell carcinoma (disease))&nbsp;» (L3)</span>
+
+Source: [Courrier international](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOenk4a1l5elM0T1hLTDczNGc1NFY3WTU5Q19feVlCV0h1THR3SUxsNF9qT3lyNkplMkExdXdsSEkzNExFUWVab2R0WVBqMmtQeTZUOWM0OHVvZzRiakg2MFpaZ3pSZkN0ZDJGOHFodWdEaUxUanFOTW9nY2FneWlOSnNWQ1B4TmhLWVpOVEJxMEtJaEhIZG5hS0toMFkweGp1NzNfWEk5MjRJSjJiTk9CNDhQX0hXUWlEaFBZZ01YODl5TnBHYXZSVmhRTmNUdVZVWGZr?oc=5)
+
+---
+
+### [Cancer du pancréas : « Le plus beau cadeau de Noël » de Valérie Paecht après l'annonce d'un accès accéléré au traitement](https://news.google.com/rss/articles/CBMinAJBVV95cUxOeXIwdFBJbExyeU0zckRMenA1XzkwbGtUN2dmRk0tblQ2dnZOaWFNNm1idDZqTmhKSWFlT3dnRTVUVm9TZGlJVEQteHNDR3NnUndqNmFabDN1dkFvZHgxbWdGdUYxVGc1cjNSNE9kUjlBMWhJMkdsR1pmZDhfeTl2YWl3SVgwVHM0Mm5tanVIZGRFNVJrWnM2dnNDbDFPb0dwTHNkZ1VadzhzVER0YzdWSXByeS04UjE4eTF6bXNGbzViZHZ6bHh4UTFhY01RVDU1SkNpT0VYQ2ZIOVdCdTJiN2c1YU90S0pBa2NJODE1S184aFQtbTdSMzh4cU9BWWlmRE5Gbmlna0ItclgtTUtnckhjNmY1cXZLQ0xxMQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Carcinome à cellules rénales (renal cell carcinoma (disease))&nbsp;» (L3)</span>
+
+Source: [ici.fr](https://news.google.com/rss/articles/CBMinAJBVV95cUxOeXIwdFBJbExyeU0zckRMenA1XzkwbGtUN2dmRk0tblQ2dnZOaWFNNm1idDZqTmhKSWFlT3dnRTVUVm9TZGlJVEQteHNDR3NnUndqNmFabDN1dkFvZHgxbWdGdUYxVGc1cjNSNE9kUjlBMWhJMkdsR1pmZDhfeTl2YWl3SVgwVHM0Mm5tanVIZGRFNVJrWnM2dnNDbDFPb0dwTHNkZ1VadzhzVER0YzdWSXByeS04UjE4eTF6bXNGbzViZHZ6bHh4UTFhY01RVDU1SkNpT0VYQ2ZIOVdCdTJiN2c1YU90S0pBa2NJODE1S184aFQtbTdSMzh4cU9BWWlmRE5Gbmlna0ItclgtTUtnckhjNmY1cXZLQ0xxMQ?oc=5)
+
+---
+
+### [« C’est le plus beau cadeau de Noël » : Valérie Paecht salue l’accès accéléré au Rasonque contre le cancer du pancréas et retire sa plainte](https://news.google.com/rss/articles/CBMiswJBVV95cUxOUDJvZ1h6MmZGTHVTaU52SFAzZjdsUkw1ZTNMQzZYemhEZzJoRVJBcC1FaEZTQWJWZXNpUWdsR0FOTkxTX053M1BZVmdtSWRRZl9KdTBwTXBuVFgwR2dHTVRMZ0JVaDFzSkE0ejdWc2tldUJfNmpBSkc5bEhSWFhRbHFaZGRGck1fMlBUZTg5VmxnQ1ZZQkV0blZpSVNJakZBajVRZmNWVW50OHRyd0dsOU03c2FPa1dGVDhuTUt6aFllVFVJSExsRTB0LVBKWVBEMC03aXhwVzBwY0I1MUEzMGFVZDZnb3RxOUVLUnF1cGxIYk1fNlhWbzYzX05yT0k5Y3RGNEpETWYzNEJ1Z3psNHBNLWxxWHdzUlF0UUEwcmhIdEh6cmdDRTVFN2dyY3VrVDc4?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Carcinome à cellules rénales (renal cell carcinoma (disease))&nbsp;» (L3)</span>
+
+Source: [Ouest-France](https://news.google.com/rss/articles/CBMiswJBVV95cUxOUDJvZ1h6MmZGTHVTaU52SFAzZjdsUkw1ZTNMQzZYemhEZzJoRVJBcC1FaEZTQWJWZXNpUWdsR0FOTkxTX053M1BZVmdtSWRRZl9KdTBwTXBuVFgwR2dHTVRMZ0JVaDFzSkE0ejdWc2tldUJfNmpBSkc5bEhSWFhRbHFaZGRGck1fMlBUZTg5VmxnQ1ZZQkV0blZpSVNJakZBajVRZmNWVW50OHRyd0dsOU03c2FPa1dGVDhuTUt6aFllVFVJSExsRTB0LVBKWVBEMC03aXhwVzBwY0I1MUEzMGFVZDZnb3RxOUVLUnF1cGxIYk1fNlhWbzYzX05yT0k5Y3RGNEpETWYzNEJ1Z3psNHBNLWxxWHdzUlF0UUEwcmhIdEh6cmdDRTVFN2dyY3VrVDc4?oc=5)
+
+---
+
+### [Cancer du pancréas : à La Seyne-sur-Mer, elle porte plainte contre le gouvernement pour accéder à un traitement](https://news.google.com/rss/articles/CBMilwJBVV95cUxPb2VoOGVseHVIeW1BSHdUWHZsZlM5b0dRYkdER3poUmNVemIxeklLWTg0eFQ3Y2JTeDNRRk9fRU1zSFNWX3JoWERtU1Q5U25KVWI3RzhIeXpyRTdqLWNnVDRucnl4bkJtSUdCVXoxLWpiamtlNUtxYUlQbHJIZi1BN2FiWEp6ZF9FVnF3WVNpMGM3Um5Ldk9HaHV6eTJ0Zm53YkJYbTBVNEVGdURhemhSLUJVRzVzdDVPNUNCcE9DZEx3MFBiTjZYWWNVQUFtVWVldEpiM1FmZWx1T3BUMUw4d21PUFFIanlsVlkxTDFtX2hJX3gyWDNNWFVyRUFoSVVLREFWQ0I0dlIzaHRpRUVLelljV3Bnc3M?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Carcinome à cellules rénales (renal cell carcinoma (disease))&nbsp;» (L3)</span>
+
+Source: [Actu.fr](https://news.google.com/rss/articles/CBMilwJBVV95cUxPb2VoOGVseHVIeW1BSHdUWHZsZlM5b0dRYkdER3poUmNVemIxeklLWTg0eFQ3Y2JTeDNRRk9fRU1zSFNWX3JoWERtU1Q5U25KVWI3RzhIeXpyRTdqLWNnVDRucnl4bkJtSUdCVXoxLWpiamtlNUtxYUlQbHJIZi1BN2FiWEp6ZF9FVnF3WVNpMGM3Um5Ldk9HaHV6eTJ0Zm53YkJYbTBVNEVGdURhemhSLUJVRzVzdDVPNUNCcE9DZEx3MFBiTjZYWWNVQUFtVWVldEpiM1FmZWx1T3BUMUw4d21PUFFIanlsVlkxTDFtX2hJX3gyWDNNWFVyRUFoSVVLREFWQ0I0dlIzaHRpRUVLelljV3Bnc3M?oc=5)
+
+---
+
 ### [Cancer du pancréas : ce traitement qui a presque doublé la survie des patients pourrait arriver en France dès janvier - Le Point](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNSXFXVTJtZGJuUDUycDZyT3RZNjdKZE5ZbE0tSGRzME0wT0g1M0pNb2tsT0puQnNtYnV2Uy1mSm9WWDNlRUhpZWVzZG8zT251S052MXZaVExrTEl2dEI4TDQ3WThOcVFlblJQYkM3bl9kemtqdGlGYjQtNUdNbUJzbV85NXlPcTQ5d3RMU3lGRFYwSHNjSTcxWm51NGhTOTZyYmpmRkU0X0l4dzYxSE01cmtTVlJLVDlyUUIwSU1xSUFOOGdqVjdaMmlPaDVvMnB6ZEgzaUE2VTg1bGFkQW9qY3l6Z2dybWN2?oc=5)
 
 2026-12-24 <span class="news-indication-tag">cancer</span>
@@ -191,6 +261,16 @@ Source: [franceinfo](https://news.google.com/rss/articles/CBMi0wJBVV95cUxNRkhuU0
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Carcinome à cellules rénales (renal cell carcinoma (disease))&nbsp;» (L3)</span>
 
 Source: [RTL](https://news.google.com/rss/articles/CBMijgJBVV95cUxPeTF1NkIyQzhiSjBWQzdBNHRudmV0c2l1aHMxTnlId3hhRG1oQ1duTnNUcjEtbUVieW1oZGV4cXI4NTk2aU5nNFlBREVLRUZteXNlSzBvUl9PMnRKalAwU1ZyRG5KakVOblVNTy1YVm1aM2dUS3VGWE9BcFl3YWtYcUYtZTd3Skl0ZlM5M2NoX3ZqZnhRR1Y0MUUta2lvZ2F4ZVRjalQxeTZUanZ6V1NXZW0xZllYX3ZkVkRMcVdVUElUTFVRaFZWRmU3ZWItYm1vSjlGNDd5SUNERkhSZ1NJc2J5cDVodUczSGtuZUkwOUxmWGV6dWxfMWkwbnBVaG5tV0pxWHFnMUx5TmVIWmc?oc=5)
+
+---
+
+### [Cancer du pancréas : Emmanuel Macron annonce "l’engagement pour un accès accéléré" au nouveau traitement Rasonque](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPV0NUX1kxdDh1RXc2VHhnUkgydWRWLUl6SGU3R1NoSGxzanhzTE9nbEo0bkpnZHVibklUZDlaazBYYlhNcHRSbWNlOXU0T2h5aTJxRDNibEs0QjI5TGVpel8ySHMydWVYZG9YMGN1Wk16anJ1NkV3bW5zY2VTdTNVNjJrVEJJUmN4c2Rvakw5MWplNzVweHJ6b3QtbFF3RHFzQVhQSlZLeDEyaHFfa2pGeVJEYlZ6YXdVLXI2Q0dBRjhBWFJtQmZnbDE1dldyNUlBRUg0eXo4TFFPQ0dkWGdxRDNXanZVRWFjUVpJNVo3aklQMEFHcFRxdGt3ODR0Z0stRWpIR3MxdkY?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Carcinome à cellules rénales (renal cell carcinoma (disease))&nbsp;» (L3)</span>
+
+Source: [ici.fr](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPV0NUX1kxdDh1RXc2VHhnUkgydWRWLUl6SGU3R1NoSGxzanhzTE9nbEo0bkpnZHVibklUZDlaazBYYlhNcHRSbWNlOXU0T2h5aTJxRDNibEs0QjI5TGVpel8ySHMydWVYZG9YMGN1Wk16anJ1NkV3bW5zY2VTdTNVNjJrVEJJUmN4c2Rvakw5MWplNzVweHJ6b3QtbFF3RHFzQVhQSlZLeDEyaHFfa2pGeVJEYlZ6YXdVLXI2Q0dBRjhBWFJtQmZnbDE1dldyNUlBRUg0eXo4TFFPQ0dkWGdxRDNXanZVRWFjUVpJNVo3aklQMEFHcFRxdGt3ODR0Z0stRWpIR3MxdkY?oc=5) · [Le Figaro Santé](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOYWxTbzlIVndSYzBVTWk2QkRWWldQZzJCeTRDaUFlbW1rekNpSXlXLS10NXlhb2JBUTJxcXpSeHh0XzBlOHAzS04yYmdiYkM3NS1tXzJlbU1lY3E4N0tUMndIcXllTl9oSkVtSklNQ0otRGNjX2ZDd2xOaFZVcVotNnVpUjRYZnRFT3RGN0FhazRBQmNrOGhzaTJlQWtDNzd4bGRFZ0UxLTg1V1NFQUtHWEt4SG5udFJ3R1E0eWh1U1hnLXpLUGZpWC0wdTdaZk9NMmtqX1hKREhSY2YyM05XZGpLang3YzFkUi05MFhBeThSZw?oc=5)
 
 ---
 
@@ -461,86 +541,6 @@ Source: [Top Santé](https://news.google.com/rss/articles/CBMiggJBVV95cUxNeExabU
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Carcinome à cellules rénales (renal cell carcinoma (disease))&nbsp;» (L3)</span>
 
 Source: [ladepeche.fr](https://news.google.com/rss/articles/CBMihwJBVV95cUxPY1pnQ2F6ZmlPSGF0Wk5YbU03MmVoMUtxY2U0QlEzc3Z0N05Gb3lDbWl3bjluWXlTeGFmalR2alVJb1lIajJCZS0zY015MmFmY3E2Q2tOQ2ZxaV9yVTdJbUJxNGowRXFWVFpqRktRX1NkV005TGJZUndwYUR6U2Zybmt6VjlIMHRzUGt5c3BxMkJRcDVCcHRtd2NHWl82TWE2US1XNDctWElvZFFFeER1bzhtUlFQVnlacWhnM3QtYk04WWtjNkg2NW1xZEFrOGZPcXFEUm5YSWFURktFMDF0aEV2V0phR1pKNHFmUFdmZzRfN01RYlBCYWxTTG5iQWVDM2RjNjhqWQ?oc=5)
-
----
-
-### [Le modèle standard de risque cardiaque sous-estime le danger pour les survivantes du cancer du sein - Ma Clinique](https://news.google.com/rss/articles/CBMivwFBVV95cUxNeHM2eUxKd2dMM3VLMl9lM3cyNWY5ZFVvTWVTZzhuekVCdDdDRHFtRVozLTJyV1VwcnFqbTJ0eUJMOFFfeVVSRHdhbDhJaHBjNEpmdnZCRE5uRUUtbjc2LWwzTW5tTHVsWnRhY3hGU2lETUJiVkRCN0NmbTRaQzBsX0dzRjJjWXNxQmEtWTNXWHI1SC1IQjQxa21SNmVmQ1Q2eWR4RWpmVHZBckZXcnpLUDgxUGVneDZhUG1seHRjaw?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Carcinome à cellules rénales (renal cell carcinoma (disease))&nbsp;» (L3)</span>
-
-Source: [Ma Clinique](https://news.google.com/rss/articles/CBMivwFBVV95cUxNeHM2eUxKd2dMM3VLMl9lM3cyNWY5ZFVvTWVTZzhuekVCdDdDRHFtRVozLTJyV1VwcnFqbTJ0eUJMOFFfeVVSRHdhbDhJaHBjNEpmdnZCRE5uRUUtbjc2LWwzTW5tTHVsWnRhY3hGU2lETUJiVkRCN0NmbTRaQzBsX0dzRjJjWXNxQmEtWTNXWHI1SC1IQjQxa21SNmVmQ1Q2eWR4RWpmVHZBckZXcnpLUDgxUGVneDZhUG1seHRjaw?oc=5)
-
----
-
-### [Cancer du pancréas : pourquoi cette patiente attaque le gouvernement en justice - Pourquoi Docteur](https://news.google.com/rss/articles/CBMitgFBVV95cUxQR1pxOGlEdzF4Rkh3b2hONXUyNTQxWHVfM0I4NS04MlQ5UXIyY1FjbTRTbHFUZkQwc2ZtNnBqako0Q3pxbDNaNmdhVmphMkFjTWdnOGxtNHF0UjhwYk1lMFdEbTFzLUpPQWxFdndfc0xoVW5EM1l6RXpKaUdrNUlKbnpjTHFINVVqWFJnMHEyMTdWenM2ZVQzMDRHcUpRdVZ4M2hrWHlfYV9wNVhRZS1mUGhjUlVfQQ?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Carcinome à cellules rénales (renal cell carcinoma (disease))&nbsp;» (L3)</span>
-
-Source: [Pourquoi Docteur](https://news.google.com/rss/articles/CBMitgFBVV95cUxQR1pxOGlEdzF4Rkh3b2hONXUyNTQxWHVfM0I4NS04MlQ5UXIyY1FjbTRTbHFUZkQwc2ZtNnBqako0Q3pxbDNaNmdhVmphMkFjTWdnOGxtNHF0UjhwYk1lMFdEbTFzLUpPQWxFdndfc0xoVW5EM1l6RXpKaUdrNUlKbnpjTHFINVVqWFJnMHEyMTdWenM2ZVQzMDRHcUpRdVZ4M2hrWHlfYV9wNVhRZS1mUGhjUlVfQQ?oc=5)
-
----
-
-### [Intismeran, Rasonque… Ces nouveaux médicaments stars de la lutte contre le cancer qui vont forcer la France à accélérer - Les Echos](https://news.google.com/rss/articles/CBMikgJBVV95cUxOQkIzUDV3NnlSNDZBSjB4ZDIzNE5fdlM4WDZLZlFhVEhHajVSeXVNTWdmem1sMGtQLUJhY1ZBTlN2dVVIMW5PRll5LXVmcW9zUHd4dXJVbUhiTlZKc2FpQ1BDbEU0ZHZtWHFBU21nZF8yeHdwMEM5dEVHNVVxaUhrY0V6UzJWMXdIaGRieHJoQVdPQ05IeFdLMmFLcXdSZlp2OGQ5UC1wN1RXN213alFhVlhpM0lYMFlSNUJqSEtSN283X2U4dDJXWVlyQ2NVazBJR1VKRWpJTGI1UXZYVU1QN0phUmo2aDZsZ2VBdllBU1hTRFVyeGt4Q0xabmNMZXNleFRDZTh2TnJtNElnUVhMelVn?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Carcinome à cellules rénales (renal cell carcinoma (disease))&nbsp;» (L3)</span>
-
-Source: [Les Echos](https://news.google.com/rss/articles/CBMikgJBVV95cUxOQkIzUDV3NnlSNDZBSjB4ZDIzNE5fdlM4WDZLZlFhVEhHajVSeXVNTWdmem1sMGtQLUJhY1ZBTlN2dVVIMW5PRll5LXVmcW9zUHd4dXJVbUhiTlZKc2FpQ1BDbEU0ZHZtWHFBU21nZF8yeHdwMEM5dEVHNVVxaUhrY0V6UzJWMXdIaGRieHJoQVdPQ05IeFdLMmFLcXdSZlp2OGQ5UC1wN1RXN213alFhVlhpM0lYMFlSNUJqSEtSN283X2U4dDJXWVlyQ2NVazBJR1VKRWpJTGI1UXZYVU1QN0phUmo2aDZsZ2VBdllBU1hTRFVyeGt4Q0xabmNMZXNleFRDZTh2TnJtNElnUVhMelVn?oc=5)
-
----
-
-### [Les lymphocytes du tumeur aident à identifier à qui le pertuzumab est le plus bénéfique](https://news.google.com/rss/articles/CBMivwFBVV95cUxOTmV3SHVhRy15ZHVpWW9mLXJrOFpjS0lIOEpXdThKQTN5MnlSVDlDT0xwdGtRUFpEZUk5WG5nZGF3NW5kOXhtVDZVSHJfU3Fpa28yck9TQ212cUhkTTBzMGU2eFlVNlE4OGpvNXEwR0I2M2hFNlNzX3QwZE9RelJoYlM4S0FvdnRkUHdXV2l0VTFDdlNaUERCYlNhNmhYdGo2dlZHOVNMYTNmUFFxcU9pQmd0OV80emt5UjU0TlhPa9IBxAFBVV95cUxOcWdrVjdwRlZsWmVXYU84eU1pMW90S0hZUjY3aTRWSXQ3N0RONFRrMnpaTlZHYy1lNG5LbU0xdHFPMFd0UllZZFFxYVZ4el9wWXVPU2hqWVFyR3VCVmQ5ZGROWmliT1ZqZjVqdlhUQi1ZWGtyRFp0VWR1UVk2cVRhWHJSZHU1NzFGdXRoQkNhaFd3em81QnNEaDlkcVk2RFJrdEplZGpQMW16MTNFQk1KdXNMOTRfOVdIcUhxSmFRdTlnWnlE?oc=5)
-
-2026-12-22 <span class="news-drug-tag">Pertuzumab</span> <span class="news-indication-tag">tumeur</span>
-
-<span class="news-basis">Lien: “tumeur” → indication prédite «&nbsp;Carcinome à cellules rénales (renal cell carcinoma (disease))&nbsp;» (L3)</span>
-
-Source: [Demócrata](https://news.google.com/rss/articles/CBMivwFBVV95cUxOTmV3SHVhRy15ZHVpWW9mLXJrOFpjS0lIOEpXdThKQTN5MnlSVDlDT0xwdGtRUFpEZUk5WG5nZGF3NW5kOXhtVDZVSHJfU3Fpa28yck9TQ212cUhkTTBzMGU2eFlVNlE4OGpvNXEwR0I2M2hFNlNzX3QwZE9RelJoYlM4S0FvdnRkUHdXV2l0VTFDdlNaUERCYlNhNmhYdGo2dlZHOVNMYTNmUFFxcU9pQmd0OV80emt5UjU0TlhPa9IBxAFBVV95cUxOcWdrVjdwRlZsWmVXYU84eU1pMW90S0hZUjY3aTRWSXQ3N0RONFRrMnpaTlZHYy1lNG5LbU0xdHFPMFd0UllZZFFxYVZ4el9wWXVPU2hqWVFyR3VCVmQ5ZGROWmliT1ZqZjVqdlhUQi1ZWGtyRFp0VWR1UVk2cVRhWHJSZHU1NzFGdXRoQkNhaFd3em81QnNEaDlkcVk2RFJrdEplZGpQMW16MTNFQk1KdXNMOTRfOVdIcUhxSmFRdTlnWnlE?oc=5)
-
----
-
-### [Cancer du pancréas : pourquoi le nouveau traitement prometteur n'est-il pas encore accessible aux patients français - TF1 Info](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZkFWUEJMTERzUnpjQldNYUZ6Z1RUOTRQamo3c0h0MGJGRHFjUUx4Y3pibmVnaDM1dDhfZU8ySUk4elQtQ0pQcHJVM3RibGJoZ1dKU3JUZmZDeG1kZEJ5dmZSSkxCcE9RejdwY3MxbXNySklQQ2RaRjBKZ3JNLVJkMlQySmlNVWtRSHUtbk9MMUZXRHplSjFzRlQ4UWRTZVZJYVlOeFdxQm5OOVNYVXB4Q3NxQ0FhdF9WLU5ZVEM3YmhuVkZjcTZfTkltZzVXRTV3R2RlQXNFTUpqTXJaQ044UVY0aGc0UE1Qd0ZZ?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Carcinome à cellules rénales (renal cell carcinoma (disease))&nbsp;» (L3)</span>
-
-Source: [TF1 Info](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZkFWUEJMTERzUnpjQldNYUZ6Z1RUOTRQamo3c0h0MGJGRHFjUUx4Y3pibmVnaDM1dDhfZU8ySUk4elQtQ0pQcHJVM3RibGJoZ1dKU3JUZmZDeG1kZEJ5dmZSSkxCcE9RejdwY3MxbXNySklQQ2RaRjBKZ3JNLVJkMlQySmlNVWtRSHUtbk9MMUZXRHplSjFzRlQ4UWRTZVZJYVlOeFdxQm5OOVNYVXB4Q3NxQ0FhdF9WLU5ZVEM3YmhuVkZjcTZfTkltZzVXRTV3R2RlQXNFTUpqTXJaQ044UVY0aGc0UE1Qd0ZZ?oc=5)
-
----
-
-### [Pourquoi le Rasonque, traitement prometteur contre le cancer du pancréas, n’est pas encore disponible en France](https://news.google.com/rss/articles/CBMijwJBVV95cUxNNzdmWWlRRHZBZTJaMHpvSWV3S2x5Q1plRmVOSmpJeFA3X1dxLVZnVE9SbVZCY1lDX3NYejZxbUF1cWdhRUhmVm5HMUQyaTZjek5Ca3Zua2FJZS1SbW9GdkdVdk85ZUY3MklFZXFWSFQtX1lveG1pQzJKVlVrbU1CbDcydUNHOXlUYjVVMXoycmRGeWFDU2pNZEYwcjZyYTNMdW1ZeFhHalpaTkF0VDhTemlOYVpuLVBPUHhOc2x1cEdhYllvNTZjTkwxRmx5OFNwSExKRGZ6TGZJRGlGRmxwSTVtV2ZlWEl3Q3JBQ0djLTdKY1Bfa0xpQVVFZDNLQkU2b3BDREFlMXNTaXRoYnow?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Carcinome à cellules rénales (renal cell carcinoma (disease))&nbsp;» (L3)</span>
-
-Source: [Ouest-France](https://news.google.com/rss/articles/CBMijwJBVV95cUxNNzdmWWlRRHZBZTJaMHpvSWV3S2x5Q1plRmVOSmpJeFA3X1dxLVZnVE9SbVZCY1lDX3NYejZxbUF1cWdhRUhmVm5HMUQyaTZjek5Ca3Zua2FJZS1SbW9GdkdVdk85ZUY3MklFZXFWSFQtX1lveG1pQzJKVlVrbU1CbDcydUNHOXlUYjVVMXoycmRGeWFDU2pNZEYwcjZyYTNMdW1ZeFhHalpaTkF0VDhTemlOYVpuLVBPUHhOc2x1cEdhYllvNTZjTkwxRmx5OFNwSExKRGZ6TGZJRGlGRmxwSTVtV2ZlWEl3Q3JBQ0djLTdKY1Bfa0xpQVVFZDNLQkU2b3BDREFlMXNTaXRoYnow?oc=5)
-
----
-
-### [Rasonque et cancer du pancréas, quel accès en France ?](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPM2twMHlWVmtlMmIwUlVVcGFUamVBMTk0S3pUQ0JNM3F6eXJyeXBJVnJXRE45TTQteDVFY3JLOUxRcWl6QlpVMF9yYW9HVWtqdzgwcHBHQjFodjQ3S00wMmZVSXNBS2p1WWNQWUVFUHdXcVZ1cWRxekdKdTRnOUxMTTdqa1d2OGYyb0VHemdQY3VGdjJQNm1BbGNaSEZPa2FuMTBrcmJSdDFIemY5Xzd0dGZVRDFpdF9LSVl6QXVISlNtVE0?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Carcinome à cellules rénales (renal cell carcinoma (disease))&nbsp;» (L3)</span>
-
-Source: [Elsan](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPM2twMHlWVmtlMmIwUlVVcGFUamVBMTk0S3pUQ0JNM3F6eXJyeXBJVnJXRE45TTQteDVFY3JLOUxRcWl6QlpVMF9yYW9HVWtqdzgwcHBHQjFodjQ3S00wMmZVSXNBS2p1WWNQWUVFUHdXcVZ1cWRxekdKdTRnOUxMTTdqa1d2OGYyb0VHemdQY3VGdjJQNm1BbGNaSEZPa2FuMTBrcmJSdDFIemY5Xzd0dGZVRDFpdF9LSVl6QXVISlNtVE0?oc=5)
-
----
-
-### [« Mes jours sont comptés » : réclamant l’accès à un traitement contre le cancer du pancréas, une patiente attaque le Premier ministre - Paris Match](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZ01uZGQwMVBUNk1CVUoyOG1jX1hzbmxCVjhmWHdDS0dVeS1yUnJ0ZEZXOXotS2FHNEI0TVFlMGVxbnFwM0x3d1RNYzlYYnZaSXBMMENRMmtmTW91Rm9PQTF4SDNuR2pLazRtb1Bfdm5LT1RLY2ZvTHBjeEFZdXhVM1FUR01KNmJqSnNKdUhkVzk3MTE3ekxSNUR2MmRoakppdTRQYjAxYU9oMDAtMUYxOXRKY0pDc1ZUWWw4T283UjN4dDdKOG1DeEpOamxfZU15TnNNX0padGdPV2IzZmhwam9nR2FYV0F1ZTFCejl3?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Carcinome à cellules rénales (renal cell carcinoma (disease))&nbsp;» (L3)</span>
-
-Source: [Paris Match](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZ01uZGQwMVBUNk1CVUoyOG1jX1hzbmxCVjhmWHdDS0dVeS1yUnJ0ZEZXOXotS2FHNEI0TVFlMGVxbnFwM0x3d1RNYzlYYnZaSXBMMENRMmtmTW91Rm9PQTF4SDNuR2pLazRtb1Bfdm5LT1RLY2ZvTHBjeEFZdXhVM1FUR01KNmJqSnNKdUhkVzk3MTE3ekxSNUR2MmRoakppdTRQYjAxYU9oMDAtMUYxOXRKY0pDc1ZUWWw4T283UjN4dDdKOG1DeEpOamxfZU15TnNNX0padGdPV2IzZmhwam9nR2FYV0F1ZTFCejl3?oc=5)
 
 ---
 

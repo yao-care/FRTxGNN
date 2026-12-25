@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Yohimbine. 9 indications prédites."
 permalink: /news/yohimbine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Actualités sur Yohimbine
@@ -42,6 +42,46 @@ Cette page associe les indications prédites par l’IA pour Yohimbine aux derni
 </div>
 
 ## Actualités associées (50)
+
+### [Harmattan en Guinée : toux, rhume… Les conseils pratiques du Dr Ben Youssouf Keita](https://news.google.com/rss/articles/CBMirAFBVV95cUxNUEtqeXZDYWw2QXlNS2pkSm0xSEcxQWFDTkZscWRRZE5NeVRDeGpVU0xYa3NEVUgxclc1QVFfT2gySlF4WDB3U3RFSE53R2JYbXlfRS1XeUhiampBcVVDOFUyVll1MVhCc2NWOENPMG05TFpsc3Y5eE5WeF9HREd3czI0MFVDRnpCX1pnY1dVSVpBQjNUZUIzYnRpY094Yk1JWnctV3ltakZWZkkx?oc=5)
+
+2026-12-24 <span class="news-indication-tag">rhume</span>
+
+<span class="news-basis">Lien: “rhume” → indication prédite «&nbsp;common cold&nbsp;» (L5)</span>
+
+Source: [Africaguinee.com](https://news.google.com/rss/articles/CBMirAFBVV95cUxNUEtqeXZDYWw2QXlNS2pkSm0xSEcxQWFDTkZscWRRZE5NeVRDeGpVU0xYa3NEVUgxclc1QVFfT2gySlF4WDB3U3RFSE53R2JYbXlfRS1XeUhiampBcVVDOFUyVll1MVhCc2NWOENPMG05TFpsc3Y5eE5WeF9HREd3czI0MFVDRnpCX1pnY1dVSVpBQjNUZUIzYnRpY094Yk1JWnctV3ltakZWZkkx?oc=5)
+
+---
+
+### [Grippe, rhume : cette habitude saine est déconseillée par un infectiologue quand on est malade - Top Santé](https://news.google.com/rss/articles/CBMiugFBVV95cUxQTndIUnAySTRxNk85dGlHb3AzWWVHeW9ObVZxOEUxUjN0cGxpQXBxaFBVajRUVExKTkE2RTJDbjBua3dJeDhCaXBGa2xqUnRiZmpZTDc5bHBudzdLMF9pVWJuNUxHM2Q4QV9DNGhqSUZqX2VyV3NiMFI3SFBudHp3azVCcEliaW9HOTZReXRPV0dLTVJYWTBJMzVJUkZoTXpMUVhkREtRd1R1bmxlb3FjQWo1RHpSczdQMGc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">rhume</span>
+
+<span class="news-basis">Lien: “rhume” → indication prédite «&nbsp;common cold&nbsp;» (L5)</span>
+
+Source: [Top Santé](https://news.google.com/rss/articles/CBMiugFBVV95cUxQTndIUnAySTRxNk85dGlHb3AzWWVHeW9ObVZxOEUxUjN0cGxpQXBxaFBVajRUVExKTkE2RTJDbjBua3dJeDhCaXBGa2xqUnRiZmpZTDc5bHBudzdLMF9pVWJuNUxHM2Q4QV9DNGhqSUZqX2VyV3NiMFI3SFBudHp3azVCcEliaW9HOTZReXRPV0dLTVJYWTBJMzVJUkZoTXpMUVhkREtRd1R1bmxlb3FjQWo1RHpSczdQMGc?oc=5)
+
+---
+
+### [Grippe, Covid ou rhume : comment faire la différence avant Noël ? - Charente Libre](https://news.google.com/rss/articles/CBMiggFBVV95cUxNQkd4SEw4TGoyeWh4RVRDNVNaZEdEZ2JzYVU2ekdrUlV2cTFrZ3dTeUUxa0dYdEZoX2hLd1F3cDM3OXBPa0dwWVFkLXVhTE1EWnRWbWdrSXc0b2RWTFNJNmo4ZWUyWXpmVm11N0tpQzA5Q0FPdE9FNERsbDVUa1hyZmNn?oc=5)
+
+2026-12-23 <span class="news-indication-tag">rhume</span>
+
+<span class="news-basis">Lien: “rhume” → indication prédite «&nbsp;common cold&nbsp;» (L5)</span>
+
+Source: [Charente Libre](https://news.google.com/rss/articles/CBMiggFBVV95cUxNQkd4SEw4TGoyeWh4RVRDNVNaZEdEZ2JzYVU2ekdrUlV2cTFrZ3dTeUUxa0dYdEZoX2hLd1F3cDM3OXBPa0dwWVFkLXVhTE1EWnRWbWdrSXc0b2RWTFNJNmo4ZWUyWXpmVm11N0tpQzA5Q0FPdE9FNERsbDVUa1hyZmNn?oc=5)
+
+---
+
+### [Fièvre, toux, courbatures : comment faire la différence entre grippe, Covid et simple rhume ? - Charente Libre](https://news.google.com/rss/articles/CBMizwFBVV95cUxQY1ZNMGFaNjVjUVhMZURJNTBpalN1YkZNSjVDTjVlN3JtMU5BNVZOR1UwZE5SWmVKRjFleVVkb0dkaml3ZVVMYlNYRGVuNzZqN2hYQi1kQWhZU0xVWTNtXzlhejJCcmhZQlJvb0xyNDcyRnM2Z1dyc1VjN2trVFd1MlRLNU5yeTh6TWppcUVzZmtHeVRLU0JobHNoaE9BZkV0Nm1CTUdQNTVhOHlBcXZVM0s2eHFUdjNmQ04xSUFGalRSYnJrVm5xeWtZMExpVVk?oc=5)
+
+2026-12-23 <span class="news-indication-tag">rhume</span>
+
+<span class="news-basis">Lien: “rhume” → indication prédite «&nbsp;common cold&nbsp;» (L5)</span>
+
+Source: [Charente Libre](https://news.google.com/rss/articles/CBMizwFBVV95cUxQY1ZNMGFaNjVjUVhMZURJNTBpalN1YkZNSjVDTjVlN3JtMU5BNVZOR1UwZE5SWmVKRjFleVVkb0dkaml3ZVVMYlNYRGVuNzZqN2hYQi1kQWhZU0xVWTNtXzlhejJCcmhZQlJvb0xyNDcyRnM2Z1dyc1VjN2trVFd1MlRLNU5yeTh6TWppcUVzZmtHeVRLU0JobHNoaE9BZkV0Nm1CTUdQNTVhOHlBcXZVM0s2eHFUdjNmQ04xSUFGalRSYnJrVm5xeWtZMExpVVk?oc=5)
+
+---
 
 ### [Jamie a des tentacules, Un sacré rhume S04 mercredi 23 décembre 2026 sur Canal J : résumé et diffusions - Programme TV Ouest](https://news.google.com/rss/articles/CBMitgFBVV95cUxQVzU2Mi01UUptaWpQLWEtTV9Qb05kNk5hOWZmcUNfdUVmQzhYSXJkb1BvckR3SVFnV2RWYndGenVqZVk3SU85dVdyVzNyelJKTWRwRjdNWDBUOXVRcHdnSE1YNnlQZV90NDZRNUszLVB2YzlYbnBGU09lMDFmZFFBcy1DRW5UY1hMTkx2WVdOU2E0bzYyUzluZmtacHVQVno3Z25KbjA1TFBpcGgxN3AzbDhKNjBtQQ?oc=5)
 
@@ -500,46 +540,6 @@ Source: [Femmes du Maroc](https://news.google.com/rss/articles/CBMipgFBVV95cUxNN
 <span class="news-basis">Lien: “rhume” → indication prédite «&nbsp;common cold&nbsp;» (L5)</span>
 
 Source: [KarloBag.eu](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQTJNOFFCdEtpNWlpM2JhVUNxcFVEZmxGM0RfMEEtMm43N0RQQWVET0FDSG95X29XODR2cWMxV2pWQUxHTkFySWEyUlJCNmRLQkRjMVZ4dzZuSFV6MkZKZUZJZnYzWDNqR3JRamx2eHFnQ1dXYXVieGVPd0tKUGJMQzJQcWJfSHpLQXR2VS1FTVVhbXZ4TTNPUUZsei1ZY1BSamJTdUdoRkdkTEtFQzB3XzVQeUZEeDB6bFdRbGFTektwdU0?oc=5)
-
----
-
-### [Rhume, grippe, Covid : l’hiver débarque au Liban - Ici Beyrouth](https://news.google.com/rss/articles/CBMijgFBVV95cUxPNlRlc2J2bWJIWTJqcWFrNFg2UjV2UUNjNF9RdWN0aENDMXVETFhCTEgwTTVPN290RGNnMUF2dUNCV3FRVDEyZmpmNnNCWk1XeFRVREhvSEcwdkhjbGRubW5scWtHM180eDVKQzh3Y2pKNlFQTE1rZE5VREVoNGk1QmpHV2xad2hER3AyZldn?oc=5)
-
-2026-12-09 <span class="news-indication-tag">rhume</span>
-
-<span class="news-basis">Lien: “rhume” → indication prédite «&nbsp;common cold&nbsp;» (L5)</span>
-
-Source: [Ici Beyrouth](https://news.google.com/rss/articles/CBMijgFBVV95cUxPNlRlc2J2bWJIWTJqcWFrNFg2UjV2UUNjNF9RdWN0aENDMXVETFhCTEgwTTVPN290RGNnMUF2dUNCV3FRVDEyZmpmNnNCWk1XeFRVREhvSEcwdkhjbGRubW5scWtHM180eDVKQzh3Y2pKNlFQTE1rZE5VREVoNGk1QmpHV2xad2hER3AyZldn?oc=5)
-
----
-
-### [Biathlon | « Ça a tourné en gros rhume » : malade et forfait la semaine passée en Autriche, Lou Jeanmonnot est bien présente au Grand-Bornand - Nordic Mag](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOOW80a1VMU25LUFV6RmZweFpjV2ROSEhHOGtfS3NzbXROV2tzVlc1ZnNzalFZN3ZDaTlRN2ZKaVZGT1B2LV82blg1Mk95ZUtlQlMtQTRkd0hGbkhxVnpoRWlBOWs1VEpHdW9ieVhBM080VV9TSnp3TEgtUXZHZEVwcGM4ck5kTjBBa1NZQmVHci1DYzEtZXk0XzRSdGRITHQtcURORk1nY3lNTGxwSzlXcEZwdTNKdmhfS0xuSmNxZ25aUy0zaXJBWlgwVmxOTE1GM3Y4VzNkU1JxNzRZUTVGYWVJaHI5cFhoM2lMZTloSjktcmdNZGtyUA?oc=5)
-
-2026-12-09 <span class="news-indication-tag">rhume</span>
-
-<span class="news-basis">Lien: “rhume” → indication prédite «&nbsp;common cold&nbsp;» (L5)</span>
-
-Source: [Nordic Mag](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOOW80a1VMU25LUFV6RmZweFpjV2ROSEhHOGtfS3NzbXROV2tzVlc1ZnNzalFZN3ZDaTlRN2ZKaVZGT1B2LV82blg1Mk95ZUtlQlMtQTRkd0hGbkhxVnpoRWlBOWs1VEpHdW9ieVhBM080VV9TSnp3TEgtUXZHZEVwcGM4ck5kTjBBa1NZQmVHci1DYzEtZXk0XzRSdGRITHQtcURORk1nY3lNTGxwSzlXcEZwdTNKdmhfS0xuSmNxZ25aUy0zaXJBWlgwVmxOTE1GM3Y4VzNkU1JxNzRZUTVGYWVJaHI5cFhoM2lMZTloSjktcmdNZGtyUA?oc=5)
-
----
-
-### [Migraine et tabac : le risque d’AVC serait plus élevé chez les femmes qui cumulent les deux](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNYnA5ZjB4aTVqTGROWUxJaThDbHpWcXNRTFZ3M1o1YXZfVmVCSERYd2l5bVNKSjVEWEtDM1NFWDZPSUl1Nm1VVTVDRF9fcGtwMGtJVGhleGtmOVZqQW9xcHVfS1E0cUJyUjNoZWZQZmNYWVhURUxMOUYzcUVTTGpiRVNlVVBWMnhaUmVEZVNhVUF1QVowd2g2SlJQZFpQaTV0T2V5MTlUWE5oQWV4V25OQzF0V29yUG83NWxscmFQUFVCa2c5UHpZZVlQUGtOamdkYTFuRWp6ZTc1QQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Doctissimo](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNYnA5ZjB4aTVqTGROWUxJaThDbHpWcXNRTFZ3M1o1YXZfVmVCSERYd2l5bVNKSjVEWEtDM1NFWDZPSUl1Nm1VVTVDRF9fcGtwMGtJVGhleGtmOVZqQW9xcHVfS1E0cUJyUjNoZWZQZmNYWVhURUxMOUYzcUVTTGpiRVNlVVBWMnhaUmVEZVNhVUF1QVowd2g2SlJQZFpQaTV0T2V5MTlUWE5oQWV4V25OQzF0V29yUG83NWxscmFQUFVCa2c5UHpZZVlQUGtOamdkYTFuRWp6ZTc1QQ?oc=5)
-
----
-
-### [Traitements pour le TDAH ou l'Alzheimer, Smecta, Toplexil... Ces médicaments "à écarter" selon la revue Prescrire](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNV2ZSeEc0cVZoVC14NkVVMkd0clVmWER6ekgwZEJFdlVKaHpHUGo5ejNCOFRjTi1mTlViRWhBd21YSG9RVGRUbFB0MU1WSmxCQmo5dWdIV3l1dko1c1FabXQxY0tkRENPcElsTjBwOWpVQWhnYzFHVFFRSGhPcEZNN25PZnR5MTZLRFBhWXRiRzh4XzNNX1RnSnFXNVZHalBCRHE2emJXLTdDSDBDZm1aV19CeWlsZXM1ZWFlM2dTSzZtSWY3QWJIWDZacDJQLU8xWWRBT1Q3bDhEd1ZOUXE4UGVNaHplNWoyaDhv?oc=5)
-
-2026-12-09 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L4)</span>
-
-Source: [BFM](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNV2ZSeEc0cVZoVC14NkVVMkd0clVmWER6ekgwZEJFdlVKaHpHUGo5ejNCOFRjTi1mTlViRWhBd21YSG9RVGRUbFB0MU1WSmxCQmo5dWdIV3l1dko1c1FabXQxY0tkRENPcElsTjBwOWpVQWhnYzFHVFFRSGhPcEZNN25PZnR5MTZLRFBhWXRiRzh4XzNNX1RnSnFXNVZHalBCRHE2emJXLTdDSDBDZm1aV19CeWlsZXM1ZWFlM2dTSzZtSWY3QWJIWDZacDJQLU8xWWRBT1Q3bDhEd1ZOUXE4UGVNaHplNWoyaDhv?oc=5)
 
 ---
 

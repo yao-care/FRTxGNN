@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Lipegfilgrastim. 5 indications prédites."
 permalink: /news/lipegfilgrastim/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-25
 ---
 
 # Actualités sur Lipegfilgrastim
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Lipegfilgrastim ?">
-<strong>Lipegfilgrastim</strong> compte actuellement <strong>3 articles d’actualité</strong> et 5 indications prédites.
+<strong>Lipegfilgrastim</strong> compte actuellement <strong>5 articles d’actualité</strong> et 5 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ Cette page associe les indications prédites par l’IA pour Lipegfilgrastim aux
 <p><a href="{{ '/drugs/lipegfilgrastim/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (3)
+## Actualités associées (5)
+
+### [Diapo. Opérations de rétinopathie diabétique retransmises en direct au congrès FLORetina ICOOR - Le360 - Le média des actualités du Maroc](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTnNEdlVvRU0tZ2kwQVhWM0tNMGxtWGo5NERkNy1lOEJhWDk5T01pQXJjUkpFNjFadlBZQkNNS2pkWG1qRXBmNmljdUE0ZEtrRGd1Q0xwU3QzQVNGbWVnWmcxUkhRdFN2TlNocl9hSzZmMGgxcW5wdUk3Vi0tOXVzdmdrMXVtUHoxWnh6MjV0TFhOMGdmdW9VbEdORXd6M1pqZUpXTTh1TTRMcTUzNFEzSDZtQ2RMUHRBRnpXczVsYlVkTFhhYTF0dV9ucVZsXy1Od1U5NkJmZkx2NFV6VUNrbkpkaw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">rétinopathie diabétique</span>
+
+<span class="news-basis">Lien: “rétinopathie diabétique” → indication prédite «&nbsp;diabetic retinopathy&nbsp;» (L5)</span>
+
+Source: [Le360 - Le média des actualités du Maroc](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTnNEdlVvRU0tZ2kwQVhWM0tNMGxtWGo5NERkNy1lOEJhWDk5T01pQXJjUkpFNjFadlBZQkNNS2pkWG1qRXBmNmljdUE0ZEtrRGd1Q0xwU3QzQVNGbWVnWmcxUkhRdFN2TlNocl9hSzZmMGgxcW5wdUk3Vi0tOXVzdmdrMXVtUHoxWnh6MjV0TFhOMGdmdW9VbEdORXd6M1pqZUpXTTh1TTRMcTUzNFEzSDZtQ2RMUHRBRnpXczVsYlVkTFhhYTF0dV9ucVZsXy1Od1U5NkJmZkx2NFV6VUNrbkpkaw?oc=5)
+
+---
+
+### [Rétinopathie diabétique : cette complication silencieuse du diabète qui peut progressivement faire perdre la vue](https://news.google.com/rss/articles/CBMiowFBVV95cUxOUmpVU0VlZ0k1T2I5SVFOdS1Uejd3dHVlMUZORFZpZkJickdPeXV0d0pQSFlmX2ZlQ0dZcjN0bG00WXdvZDNoWHpuNGhpUXlBT21aeXlnV1hOZkhiaDQ4SXg0dDdOa2ZjZkFQa21TUy03UDVXbUFCd2pLNEVPcmlqZTNMOWNoNkhTTEE0TFVsWVNYYlB4dk1tZGVyV3pLUXN4a1Rv?oc=5)
+
+2026-12-22 <span class="news-indication-tag">rétinopathie diabétique</span>
+
+<span class="news-basis">Lien: “rétinopathie diabétique” → indication prédite «&nbsp;diabetic retinopathy&nbsp;» (L5)</span>
+
+Source: [Entrevue.fr](https://news.google.com/rss/articles/CBMiowFBVV95cUxOUmpVU0VlZ0k1T2I5SVFOdS1Uejd3dHVlMUZORFZpZkJickdPeXV0d0pQSFlmX2ZlQ0dZcjN0bG00WXdvZDNoWHpuNGhpUXlBT21aeXlnV1hOZkhiaDQ4SXg0dDdOa2ZjZkFQa21TUy03UDVXbUFCd2pLNEVPcmlqZTNMOWNoNkhTTEE0TFVsWVNYYlB4dk1tZGVyV3pLUXN4a1Rv?oc=5)
+
+---
 
 ### [Vosges. Rétinotest® à Gérardmer : un dépistage gratuit de la rétinopathie diabétique se tiendra le 23 février - Vosges Matin](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZjB4YXNsR291bnU0SnE1VzltWERUek9ISkZHS1puc09GYWdOVERzbHpsSUNjaVc1Sm5ROUJRcGptVjBMMW9YcmdweTdacE9oR3cwTkZCZjFlMXpxQldWcURfM3dMYXdfcVhLLXoyN21scnJEbDZNbmhTZC05ajA2X3N3S2V1cjFyWGNmWTdZYng5djFNQjd1Y3o1TkdtNmxGU1BaM293WjlMQ0xqajJRUjBlOGdhQXVReGs0SUliY0NRQ2FYRUo4N0NtSTBrV2k1OTk3Vnc0LXlqZw?oc=5)
 
