@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Dihydralazine. 10 indications prédites."
 permalink: /news/dihydralazine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
 # Actualités sur Dihydralazine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Dihydralazine ?">
-<strong>Dihydralazine</strong> compte actuellement <strong>27 articles d’actualité</strong> et 10 indications prédites.
+<strong>Dihydralazine</strong> compte actuellement <strong>28 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Cette page associe les indications prédites par l’IA pour Dihydralazine aux d
 <p><a href="{{ '/drugs/dihydralazine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (27)
+## Actualités associées (28)
+
+### [AAH ou pension d'invalidité refusée après un infarctus ou pour une insuffisance cardiaque : contester le taux et obtenir ses droits - Hassan KOHEN](https://news.google.com/rss/articles/CBMirgFBVV95cUxQSVZCS3JuTjE1cGFQSTBlaFNZbzF2dTcyOGZrcF9XdmE0b2tLMF9tRF93Z2xqUk1rU2VEelJnUWFWaHJFX3I5ZE1CN0I0TmVpMkpvOTFqWkRYVTkxN1NQMkd4MTltSWc0NHI5dGlqQkhWQlR2Y0RfMFNnMkh4NDg5ZTJLeGJuWUp0WU1jMnBuLXNDeTJqR0p6SkVZcUFNYWFxUWt2MC1CMTExVGxlR0E?oc=5)
+
+2026-12-24 <span class="news-indication-tag">insuffisance cardiaque</span>
+
+<span class="news-basis">Lien: “insuffisance cardiaque” → indication prédite «&nbsp;maladie cardiaque (heart disease)&nbsp;» (L3)</span>
+
+Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMirgFBVV95cUxQSVZCS3JuTjE1cGFQSTBlaFNZbzF2dTcyOGZrcF9XdmE0b2tLMF9tRF93Z2xqUk1rU2VEelJnUWFWaHJFX3I5ZE1CN0I0TmVpMkpvOTFqWkRYVTkxN1NQMkd4MTltSWc0NHI5dGlqQkhWQlR2Y0RfMFNnMkh4NDg5ZTJLeGJuWUp0WU1jMnBuLXNDeTJqR0p6SkVZcUFNYWFxUWt2MC1CMTExVGxlR0E?oc=5)
+
+---
 
 ### [Sans avoir recours à une intervention chirurgicale à cœur ouvert, un patient de 73 ans souffrant d'une grave maladie cardiaque s'est rétabli rapidement après une intervention de 3 heures.](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZUNGY0JVdVJPM05EaEFGNlFxSlpkQ0VhM3QyMUp0UXRLcVdQZ09OMnJ5UWR4SUhfclBkZl9KamsxTnA2TWxHa2V2QzVOWlNSUGExNkxFTUNrRndMQmo0OWpuSHNISXlnOTRRU3lzc1NIQUpTQ2VnSXRITC1iM0JTTXJlOXRRY09iRkx3ZHRnendsRGlFUURFTGNpbGNxZC1hMVMwcFRLU3VROTBfc2pHbVFHdHQ3d3Q2dTB6alZMLTZXRzM0TEpqZQ?oc=5)
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Actualités sur maladie cardiaque (heart disease)"
+title: "Actualités sur insuffisance cardiaque (heart disease)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur maladie cardiaque (heart disease). 27 articles, 3 médicaments associés."
+description: "Actualités santé sur insuffisance cardiaque (heart disease). 28 articles, 3 médicaments associés."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
-# Actualités sur maladie cardiaque (heart disease)
+# Actualités sur insuffisance cardiaque (heart disease)
 
 [← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Quelles actualités concernent maladie cardiaque (heart disease) ?">
-<strong>maladie cardiaque (heart disease)</strong> compte actuellement <strong>27 articles d’actualité</strong> et 3 médicaments associés.
+<p class="key-answer" data-question="Quelles actualités concernent insuffisance cardiaque (heart disease) ?">
+<strong>insuffisance cardiaque (heart disease)</strong> compte actuellement <strong>28 articles d’actualité</strong> et 3 médicaments associés.
 </p>
 
 <div class="key-takeaway">
-Cette page rassemble les dernières actualités santé sur «&nbsp;maladie cardiaque&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
+Cette page rassemble les dernières actualités santé sur «&nbsp;insuffisance cardiaque&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;maladie cardi
 </ul>
 </div>
 
-## Actualités associées (27)
+## Actualités associées (28)
+
+### [AAH ou pension d'invalidité refusée après un infarctus ou pour une insuffisance cardiaque : contester le taux et obtenir ses droits - Hassan KOHEN](https://news.google.com/rss/articles/CBMirgFBVV95cUxQSVZCS3JuTjE1cGFQSTBlaFNZbzF2dTcyOGZrcF9XdmE0b2tLMF9tRF93Z2xqUk1rU2VEelJnUWFWaHJFX3I5ZE1CN0I0TmVpMkpvOTFqWkRYVTkxN1NQMkd4MTltSWc0NHI5dGlqQkhWQlR2Y0RfMFNnMkh4NDg5ZTJLeGJuWUp0WU1jMnBuLXNDeTJqR0p6SkVZcUFNYWFxUWt2MC1CMTExVGxlR0E?oc=5)
+
+2026-12-24
+
+Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMirgFBVV95cUxQSVZCS3JuTjE1cGFQSTBlaFNZbzF2dTcyOGZrcF9XdmE0b2tLMF9tRF93Z2xqUk1rU2VEelJnUWFWaHJFX3I5ZE1CN0I0TmVpMkpvOTFqWkRYVTkxN1NQMkd4MTltSWc0NHI5dGlqQkhWQlR2Y0RfMFNnMkh4NDg5ZTJLeGJuWUp0WU1jMnBuLXNDeTJqR0p6SkVZcUFNYWFxUWt2MC1CMTExVGxlR0E?oc=5)
+
+---
 
 ### [Sans avoir recours à une intervention chirurgicale à cœur ouvert, un patient de 73 ans souffrant d'une grave maladie cardiaque s'est rétabli rapidement après une intervention de 3 heures.](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZUNGY0JVdVJPM05EaEFGNlFxSlpkQ0VhM3QyMUp0UXRLcVdQZ09OMnJ5UWR4SUhfclBkZl9KamsxTnA2TWxHa2V2QzVOWlNSUGExNkxFTUNrRndMQmo0OWpuSHNISXlnOTRRU3lzc1NIQUpTQ2VnSXRITC1iM0JTTXJlOXRRY09iRkx3ZHRnendsRGlFUURFTGNpbGNxZC1hMVMwcFRLU3VROTBfc2pHbVFHdHQ3d3Q2dTB6alZMLTZXRzM0TEpqZQ?oc=5)
 

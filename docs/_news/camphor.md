@@ -43,6 +43,16 @@ Cette page associe les indications prédites par l’IA pour Camphor aux derniè
 
 ## Actualités associées (50)
 
+### [Budget 2027 : la France face au prix de l’impuissance](https://news.google.com/rss/articles/CBMiuAJBVV95cUxOckI1SHpQQS1YUmVmZDcwWDNKOUlTUGdhWkRzUEw2d1B5dmk5cEV6WXA4R3pqTGFWalJvOW9kbmk1SkRSTUljSnJpWndaQkZaUER1NUtlWk5uM2Ffek1zbDN3YVdfWldscTl2QTlKd3h5cU9IaTVmUjlBT0JodVB1bDAzd0ZfSmVGUDctZGV3UVdUMlBUTlhxMGpFOEJvQXBFRzFCSGZZRVNYMk9tcHJYUVQ5UThza2d2SFZZSjJkU1R5RzY0a3ZaZFhGUkRZcnVKWnpUQWpPM1BEZlJGdmpZeTZubk9nUDUwdngyNDRfVV9TQ1F5MFN4Q0dqdV9kUlpiYVZndExXNGJ2cDQ5Sm4yNFFNTXk1N0pYVVJCdUFfVXdnbE1VcS1GaWVzZXJVUWxZRXZzclhaa1M?oc=5)
+
+2026-12-25 <span class="news-indication-tag">impuissance</span>
+
+<span class="news-basis">Lien: “impuissance” → indication prédite «&nbsp;Dysfonction érectile (erectile dysfunction (disease))&nbsp;» (L5)</span>
+
+Source: [Atlantico](https://news.google.com/rss/articles/CBMiuAJBVV95cUxOckI1SHpQQS1YUmVmZDcwWDNKOUlTUGdhWkRzUEw2d1B5dmk5cEV6WXA4R3pqTGFWalJvOW9kbmk1SkRSTUljSnJpWndaQkZaUER1NUtlWk5uM2Ffek1zbDN3YVdfWldscTl2QTlKd3h5cU9IaTVmUjlBT0JodVB1bDAzd0ZfSmVGUDctZGV3UVdUMlBUTlhxMGpFOEJvQXBFRzFCSGZZRVNYMk9tcHJYUVQ5UThza2d2SFZZSjJkU1R5RzY0a3ZaZFhGUkRZcnVKWnpUQWpPM1BEZlJGdmpZeTZubk9nUDUwdngyNDRfVV9TQ1F5MFN4Q0dqdV9kUlpiYVZndExXNGJ2cDQ5Sm4yNFFNTXk1N0pYVVJCdUFfVXdnbE1VcS1GaWVzZXJVUWxZRXZzclhaa1M?oc=5)
+
+---
+
 ### [Des mains qui deviennent violettes par temps froid doivent faire suspecter un syndrome de Raynaud, qui peut entraîner une nécrose.](https://news.google.com/rss/articles/CBMioAFBVV95cUxONmY4TGZuOE5nM0ZLLXRJN0sta2t4a1JrdGdOdlEzcnBDVU1URmZpMTQtTDR0YTRaZVFnRDhTSzZvSHlvMXZvX3hWMmZ5WHpnTnUwM193LXo1Um83UERfLWJMSHM2WkxnQ0F2azg1UjZVVGV2QTdYU240enYyZUlDQ2k2dnBzT2YwVDN6alZiZUNzek1Yd2RCdTVIT1hlV0ND?oc=5)
 
 2026-12-25 <span class="news-indication-tag">syndrome de Raynaud</span>
@@ -50,6 +60,16 @@ Cette page associe les indications prédites par l’IA pour Camphor aux derniè
 <span class="news-basis">Lien: “syndrome de Raynaud” → indication prédite «&nbsp;Raynaud disease&nbsp;» (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxONmY4TGZuOE5nM0ZLLXRJN0sta2t4a1JrdGdOdlEzcnBDVU1URmZpMTQtTDR0YTRaZVFnRDhTSzZvSHlvMXZvX3hWMmZ5WHpnTnUwM193LXo1Um83UERfLWJMSHM2WkxnQ0F2azg1UjZVVGV2QTdYU240enYyZUlDQ2k2dnBzT2YwVDN6alZiZUNzek1Yd2RCdTVIT1hlV0ND?oc=5)
+
+---
+
+### ["Banalisation de la violence" et "aveu d'impuissance totale" : la "garantie émeutes" pointée du doigt par Nicolas Doze - TF1 Info](https://news.google.com/rss/articles/CBMikgJBVV95cUxPNDFXcVlranYwajJIYlV5NjNVWFhtRTBJYjVvTVRxOGZQMGpWU1dtNWQxY0N4N29ZdHBSQTg3cVBWSlp3ODcxTVR2TC12RVNwSkZjbkpJZEMwOXRlOFlQT0hRUkdJOVVjS1pKVGJpWVhDV0twazFSOV9lQzZwb1c3c09tczBpeW1KTlVGUVJFMnMtal81NnZVdzRQNWtDd1NjYjZaTWtyMGtyLUNuUTZKODlrT1VrVlExaU9CSXB6bjZaNGNvVnNPUHp1Ty1zcFYyLW5NNTdtTjcxbnNodGtIWHhHRzFucXE4ZjZ3eTFDTndlQmdmUHhuNmN3MENrWmtwN2lnNXB2OXF6eFRaVHB6ZVV3?oc=5)
+
+2026-12-24 <span class="news-indication-tag">impuissance</span>
+
+<span class="news-basis">Lien: “impuissance” → indication prédite «&nbsp;Dysfonction érectile (erectile dysfunction (disease))&nbsp;» (L5)</span>
+
+Source: [TF1 Info](https://news.google.com/rss/articles/CBMikgJBVV95cUxPNDFXcVlranYwajJIYlV5NjNVWFhtRTBJYjVvTVRxOGZQMGpWU1dtNWQxY0N4N29ZdHBSQTg3cVBWSlp3ODcxTVR2TC12RVNwSkZjbkpJZEMwOXRlOFlQT0hRUkdJOVVjS1pKVGJpWVhDV0twazFSOV9lQzZwb1c3c09tczBpeW1KTlVGUVJFMnMtal81NnZVdzRQNWtDd1NjYjZaTWtyMGtyLUNuUTZKODlrT1VrVlExaU9CSXB6bjZaNGNvVnNPUHp1Ty1zcFYyLW5NNTdtTjcxbnNodGtIWHhHRzFucXE4ZjZ3eTFDTndlQmdmUHhuNmN3MENrWmtwN2lnNXB2OXF6eFRaVHB6ZVV3?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ Source: [Frandroid](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbVhmbFd
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [Zonebourse Suisse](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQTmU5NlVRakFxZW03UXJEaF9qa0pGUVcyUWwxaVYzZXNCSWJGTWIzaXh1QnU0Xy1uWGxkeGwtM0V6QjdhX2NjZzc2OXZYMlVSWnFqemQ3TDJzdWlMQU45WTNHV25oRGhEWHRjbmxfXzU4YmNIWkNURGJwT1NueTJQUWs5ZXluQW85V1J4bE8xY0I0ZGptSTY5MXdzQWNQTW5Jd2ZaRVp0djVpR0t0VEpXSjlwWlU3YlJCYXVlZVE5Rzh4TXFkai1JdVJVY1JLT1h1ZldHN2tKTG1qeXVpek10aHJXdVZGZi1zN0VMT0U5WE9EUQ?oc=5)
-
----
-
-### [Migraine : une nouvelle toxine botulique aux portes de l'autorisation de mise sur le marché](https://news.google.com/rss/articles/CBMixwFBVV95cUxQNFZIMVVRTnctZVljcDRWelUtaWRVREUzblJwcmlFYzhFanNmTF9PSmJjUWp5SlAtM3FFRl9hR0h5OG9TS0xyN0Q4YWFldzZTd0FMR3RLbVk0Tk1yYXNaZVVzbDZCTEZ5ekFCc1RlajNnR1VYU2ZpMS1vdWtaa3ByLUtrdWo3TkJnd2F5OHI2c1dyb3h0dE04NVRVdnRTNTV5WG5nU1lIRWsyVEJKT3ZrZDcwUl8zdUpXTi1Pek1ieGRKV0ZpTC1B?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Whatsupdoc](https://news.google.com/rss/articles/CBMixwFBVV95cUxQNFZIMVVRTnctZVljcDRWelUtaWRVREUzblJwcmlFYzhFanNmTF9PSmJjUWp5SlAtM3FFRl9hR0h5OG9TS0xyN0Q4YWFldzZTd0FMR3RLbVk0Tk1yYXNaZVVzbDZCTEZ5ekFCc1RlajNnR1VYU2ZpMS1vdWtaa3ByLUtrdWo3TkJnd2F5OHI2c1dyb3h0dE04NVRVdnRTNTV5WG5nU1lIRWsyVEJKT3ZrZDcwUl8zdUpXTi1Pek1ieGRKV0ZpTC1B?oc=5)
-
----
-
-### [AbbVie publie des résultats complets positifs de phase 3 pour Aquipta dans la prévention de la migraine menstruelle - Zonebourse Suisse](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQdjhTWVR5TG9MMVFHMnN1NG9OSE9INU9oeDVwcUU5dVZXRHdmOEhPTHZkUXRNQ01rUWViUFVfaFB1eWZ2ejBsVHdSSFhsQ3dxVFJGMHJIc2JPZEp6OU1OYkxTMTF4M3dyQUFBV0Z6aWpUeFQ2TDdOR1g4UkhGaTJMcHNzZm9ycFBHUWJHbVIzM0h3U2o3dV90cXpURGZRMFZ5Wm1IU2gteV90SW1LNWdzUGt0clJ3Q3lkeEF0dGxrUmpOUWpTb1hYd0N4cWFyVURQdWFadldXR2ZNcW0zbGlBbFRRNW0zU0ZMNFJYUTRPam5qQQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Zonebourse Suisse](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQdjhTWVR5TG9MMVFHMnN1NG9OSE9INU9oeDVwcUU5dVZXRHdmOEhPTHZkUXRNQ01rUWViUFVfaFB1eWZ2ejBsVHdSSFhsQ3dxVFJGMHJIc2JPZEp6OU1OYkxTMTF4M3dyQUFBV0Z6aWpUeFQ2TDdOR1g4UkhGaTJMcHNzZm9ycFBHUWJHbVIzM0h3U2o3dV90cXpURGZRMFZ5Wm1IU2gteV90SW1LNWdzUGt0clJ3Q3lkeEF0dGxrUmpOUWpTb1hYd0N4cWFyVURQdWFadldXR2ZNcW0zbGlBbFRRNW0zU0ZMNFJYUTRPam5qQQ?oc=5)
 
 ---
 

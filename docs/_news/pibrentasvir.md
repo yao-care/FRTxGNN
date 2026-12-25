@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Pibrentasvir. 10 indications prédites."
 permalink: /news/pibrentasvir/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-25
 ---
 
 # Actualités sur Pibrentasvir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Pibrentasvir ?">
-<strong>Pibrentasvir</strong> compte actuellement <strong>10 articles d’actualité</strong> et 10 indications prédites.
+<strong>Pibrentasvir</strong> compte actuellement <strong>15 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,15 +42,65 @@ Cette page associe les indications prédites par l’IA pour Pibrentasvir aux de
 <p><a href="{{ '/drugs/pibrentasvir/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (10)
+## Actualités associées (15)
 
-### [Plus d'un million de morts par an : ce médicament rend le virus de l'hépatite B indétectable chez 1 patient sur 5 - Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi8wFBVV95cUxORzhJX1dPUHpnamVqSF95dFdWNkluUVpXQ2xvM01aX0h6a1VrS1NzN2RUalFsVG5qVnRhRU5JM2JKdEdlVHpqN0xRTGlqLUhNMTNSV3NXeEZvQ2N5cUcxSm5ZUFpfQ2lvRHNmWlo4RG1ySUtZVVNzeERYanhsaV9lWl8zZXBJZmpBQjdna1Fzak0yOHpHRzdoWDYySno4VTZpaDBBdkhIRUdNV3A5RElxSmUxdFRZS2tMSHRIN1AtNmZhV2lNaEtxYzJzeWVoWGJtUnJTVW5nS2E5T1lhQ0dja0lmTTVZMXFvWng3MHVOZVptaG8?oc=5)
+### [Titre de séjour pour soins refusé avec une hépatite B : prouver que le traitement est inaccessible au pays et faire annuler le refus - Hassan KOHEN](https://news.google.com/rss/articles/CBMipwFBVV95cUxPR2xDY3hZSjhQeU8tTjhiWjJDRWV2ZFIwREloY1c0bThfcDVza2VfcTJPYi1QbWVmckQ5X2htVTBQRnJiVVZpMVMyTXlWV0w5R0ZrZ0drYXpVcTdPb2I5cDc2cTB1RU9kRllUQ2tVcDdzWDY0WmRsYk1MVlVydVlybVRuYnJtbFNQdHFCRE5GY09td0ZZdG1pOE1BWjhMV3ZhREVpRXVsZw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">hépatite B</span>
+
+<span class="news-basis">Lien: “hépatite B” → indication prédite «&nbsp;Infection par le virus de l'hépatite B (hepatitis B virus infection)&nbsp;» (L5)</span>
+
+Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMipwFBVV95cUxPR2xDY3hZSjhQeU8tTjhiWjJDRWV2ZFIwREloY1c0bThfcDVza2VfcTJPYi1QbWVmckQ5X2htVTBQRnJiVVZpMVMyTXlWV0w5R0ZrZ0drYXpVcTdPb2I5cDc2cTB1RU9kRllUQ2tVcDdzWDY0WmRsYk1MVlVydVlybVRuYnJtbFNQdHFCRE5GY09td0ZZdG1pOE1BWjhMV3ZhREVpRXVsZw?oc=5)
+
+---
+
+### [Maîtrisez l'hépatite B avant qu'il ne soit trop tard.](https://news.google.com/rss/articles/CBMic0FVX3lxTE00ZnJFZ0Ruclk1ZU1uVFA1ZEtxcjVEWk42SUpNVDB3OVFpTGF3VVJMMi1kVDRuWHRwZjN6VjJpdkp4RUx3djA0SllQTHJyMUNGMlBMWlo0RHFJSkZYRGo3SVlHNkFyUHZLQVVLN0htclV6aWc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hépatite B</span>
+
+<span class="news-basis">Lien: “hépatite B” → indication prédite «&nbsp;Infection par le virus de l'hépatite B (hepatitis B virus infection)&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMic0FVX3lxTE00ZnJFZ0Ruclk1ZU1uVFA1ZEtxcjVEWk42SUpNVDB3OVFpTGF3VVJMMi1kVDRuWHRwZjN6VjJpdkp4RUx3djA0SllQTHJyMUNGMlBMWlo0RHFJSkZYRGo3SVlHNkFyUHZLQVVLN0htclV6aWc?oc=5)
+
+---
+
+### [Togo : accélérer les progrès vers la triple élimination de la transmission mère-enfant du VIH, de la syphilis et de l’hépatite B - WHO | Regional Office for Africa](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPbkxLTDdOek5lN0UzeTBsRGEyMEZ5OXJMaU05ZXA5OVUtdUgySW1wR0dDX0FXa1FfNnNQSTViRDBBZmFJQi1RdFllZ3VnSlFBWGpFaC1sNGkySWRBSUtISGJCclE4UzVFOXdzZk9SaUEzeGZvUF9pRFpyUlJxY3pqZElsLUI4amtoV1dZS3pzbEt1SnVUMWE5RGpseHZobXlKUWhhTE1UR1d4V0xjUzRYa1F4RmctUVlZQXFGSTZ0b3AzYW5aUUdYQjlpWUszX3ZuRjFXQ2VlazJSOWtQQmktUzFFWTdTWFE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hépatite B</span>
+
+<span class="news-basis">Lien: “hépatite B” → indication prédite «&nbsp;Infection par le virus de l'hépatite B (hepatitis B virus infection)&nbsp;» (L5)</span>
+
+Source: [WHO | Regional Office for Africa](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPbkxLTDdOek5lN0UzeTBsRGEyMEZ5OXJMaU05ZXA5OVUtdUgySW1wR0dDX0FXa1FfNnNQSTViRDBBZmFJQi1RdFllZ3VnSlFBWGpFaC1sNGkySWRBSUtISGJCclE4UzVFOXdzZk9SaUEzeGZvUF9pRFpyUlJxY3pqZElsLUI4amtoV1dZS3pzbEt1SnVUMWE5RGpseHZobXlKUWhhTE1UR1d4V0xjUzRYa1F4RmctUVlZQXFGSTZ0b3AzYW5aUUdYQjlpWUszX3ZuRjFXQ2VlazJSOWtQQmktUzFFWTdTWFE?oc=5) · [WHO | Regional Office for Africa](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNQmtDa3FzWkVvYnJUdTE2aVdfVEpFSGVjcEhwVXl5WU9icXBfM1dEWmZxZlNTcVV1MWNrN3hScG5mdGFfSGo5T1dYV3hUNFFNZEhtRmcwMldGTmVfdWFPd0Zad3ladE5vSWdKYmxYMjJxbFo0MmJkVV9QRnJoVXk3VE13dFM2UGFMbzhiX0U4QWZSZV81Q3VBbGt5RzFJcl9mamhTZUF3VGl4NmEtWW14NFp6Zk1VTy1YZjQyRnF2X0ZkaVR2bmlYOHRkLWlzS25sWHJMbFBIS3BZeXRFaThEME5nOWcyRFhwdWc?oc=5) · [WHO | Regional Office for Africa](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPWnJtaWxBbWlfWXdSeVl6QVRTODNiSFNPZ1lvVTc0SFY0ZVcxWnhBdjI5am9yR25RY2kyWGN1UVhaNnBBY05OaUdJMUE4LXl2MEs0eGhJOWo2TXNDM1pMV0JvWG1uWTBKRTd0LXlzdnB6cUNTNUtZVHl5UThwY0UtZ1VlZkdjT2pqcXhfcy1uZXdRLXlBeVhzX2hsc2p0ZmRKVkx2N2R5Vkh2V0NOdzIzcWpRS2xvN1V4bGNXdXNxMWY4ZFdsQ2Jkb2ZhYURaNzNfYWlYcFYzUzEzQUJYWThnOGR2M1RjMUV3UUE?oc=5)
+
+---
+
+### [Protéger les enfants nés de mères infectées par le VIH ou l'hépatite B.](https://news.google.com/rss/articles/CBMie0FVX3lxTE1FUUZFTVkxei1HM2ZfTUI1a1RFSTI3WFBhMXVOaUVLN21aWUF3a3VOemhlQVp6UFZ4bkhLbFQwN0ZrYVhzNmFZMDctYmVCZ1RkeXloeU5hbVYwZnRFaXk5Sm1ONEdySFhadlJnc0UzMjRmZDBaR05DZS10RQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hépatite B</span>
+
+<span class="news-basis">Lien: “hépatite B” → indication prédite «&nbsp;Infection par le virus de l'hépatite B (hepatitis B virus infection)&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMie0FVX3lxTE1FUUZFTVkxei1HM2ZfTUI1a1RFSTI3WFBhMXVOaUVLN21aWUF3a3VOemhlQVp6UFZ4bkhLbFQwN0ZrYVhzNmFZMDctYmVCZ1RkeXloeU5hbVYwZnRFaXk5Sm1ONEdySFhadlJnc0UzMjRmZDBaR05DZS10RQ?oc=5)
+
+---
+
+### [Togo : triple élimination du VIH, de la syphilis et de l’hépatite B à l’horizon 2029 - Journal du Togo](https://news.google.com/rss/articles/CBMirwFBVV95cUxPRkh6SE5BMldwLVRNaEtLWHoxQlo2V2lnXzVleV9iWE5OT1p2dEpiXzZ2WmlidWNjRGItRXFuTmRoV0sybEpWRFFrVWpodFZrdnZ4bG41S3BkVHprYmJCSzdZVkhFTzVhTmMxSXZkbEFTNG1rejV3ZUJMcS1Wdld3UE1oVDA0SXgwTXZNd1VBRmxvemVKVXZPNFJqSEdLU0ZOR25mOGFqWUVFdEwwS1Iw?oc=5)
 
 2026-12-21 <span class="news-indication-tag">hépatite B</span>
 
 <span class="news-basis">Lien: “hépatite B” → indication prédite «&nbsp;Infection par le virus de l'hépatite B (hepatitis B virus infection)&nbsp;» (L5)</span>
 
-Source: [Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi8wFBVV95cUxORzhJX1dPUHpnamVqSF95dFdWNkluUVpXQ2xvM01aX0h6a1VrS1NzN2RUalFsVG5qVnRhRU5JM2JKdEdlVHpqN0xRTGlqLUhNMTNSV3NXeEZvQ2N5cUcxSm5ZUFpfQ2lvRHNmWlo4RG1ySUtZVVNzeERYanhsaV9lWl8zZXBJZmpBQjdna1Fzak0yOHpHRzdoWDYySno4VTZpaDBBdkhIRUdNV3A5RElxSmUxdFRZS2tMSHRIN1AtNmZhV2lNaEtxYzJzeWVoWGJtUnJTVW5nS2E5T1lhQ0dja0lmTTVZMXFvWng3MHVOZVptaG8?oc=5)
+Source: [Journal du Togo](https://news.google.com/rss/articles/CBMirwFBVV95cUxPRkh6SE5BMldwLVRNaEtLWHoxQlo2V2lnXzVleV9iWE5OT1p2dEpiXzZ2WmlidWNjRGItRXFuTmRoV0sybEpWRFFrVWpodFZrdnZ4bG41S3BkVHprYmJCSzdZVkhFTzVhTmMxSXZkbEFTNG1rejV3ZUJMcS1Wdld3UE1oVDA0SXgwTXZNd1VBRmxvemVKVXZPNFJqSEdLU0ZOR25mOGFqWUVFdEwwS1Iw?oc=5)
+
+---
+
+### [Plus d'un million de morts par an : ce médicament rend le virus de l'hépatite B indétectable chez 1 patient sur 5 - Yahoo Life France](https://news.google.com/rss/articles/CBMihAFBVV95cUxNZTJ2R2pWVU1xX1ZtRG5OekJuNU5Gemg2bU1JN1o1QV90cnpoaF9QRUlJQVpab2dxR0xoUGVoRkJpOUItN3pCdzhGdldJUDAzeU5Yc0VuRnpNbUthSEFGUXRFdU1yWU5iWmlBV0RhOTdzOF85YmhkLWRja3lmcFlaMkJ5YUo?oc=5)
+
+2026-12-21 <span class="news-indication-tag">hépatite B</span>
+
+<span class="news-basis">Lien: “hépatite B” → indication prédite «&nbsp;Infection par le virus de l'hépatite B (hepatitis B virus infection)&nbsp;» (L5)</span>
+
+Source: [Yahoo Life France](https://news.google.com/rss/articles/CBMihAFBVV95cUxNZTJ2R2pWVU1xX1ZtRG5OekJuNU5Gemg2bU1JN1o1QV90cnpoaF9QRUlJQVpab2dxR0xoUGVoRkJpOUItN3pCdzhGdldJUDAzeU5Yc0VuRnpNbUthSEFGUXRFdU1yWU5iWmlBV0RhOTdzOF85YmhkLWRja3lmcFlaMkJ5YUo?oc=5) · [Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi8wFBVV95cUxORzhJX1dPUHpnamVqSF95dFdWNkluUVpXQ2xvM01aX0h6a1VrS1NzN2RUalFsVG5qVnRhRU5JM2JKdEdlVHpqN0xRTGlqLUhNMTNSV3NXeEZvQ2N5cUcxSm5ZUFpfQ2lvRHNmWlo4RG1ySUtZVVNzeERYanhsaV9lWl8zZXBJZmpBQjdna1Fzak0yOHpHRzdoWDYySno4VTZpaDBBdkhIRUdNV3A5RElxSmUxdFRZS2tMSHRIN1AtNmZhV2lNaEtxYzJzeWVoWGJtUnJTVW5nS2E5T1lhQ0dja0lmTTVZMXFvWng3MHVOZVptaG8?oc=5)
 
 ---
 

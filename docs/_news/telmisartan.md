@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Telmisartan. 9 indications prédites."
 permalink: /news/telmisartan/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
 # Actualités sur Telmisartan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Telmisartan ?">
-<strong>Telmisartan</strong> compte actuellement <strong>2 articles d’actualité</strong> et 9 indications prédites.
+<strong>Telmisartan</strong> compte actuellement <strong>3 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Cette page associe les indications prédites par l’IA pour Telmisartan aux der
 <p><a href="{{ '/drugs/telmisartan/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (2)
+## Actualités associées (3)
+
+### [Un policier mobile fait don de plaquettes pour sauver un patient dans un état critique suite à une hémorragie cérébrale.](https://news.google.com/rss/articles/CBMirAFBVV95cUxNTldwandsc0dROVhudlJlUTlVNEw0eE5Uekg1NzNrWFV6NkRDZlVZbWhPbEVhZkhWaVg2UHpGUU1VSWFnaEEtaTFidE1QTEdqdHEtdFNlcWQxNG5lSzBUUkFQeVo3VjZuNTI2VTZSQ1hqNXRBUVFTcElkai04cG5pMXRaYlZOZDR2RHFkWHZuWUVMS2trcFlMZTE4NUp0ejlXV1JySnBiZEV5eHot?oc=5)
+
+2026-12-25 <span class="news-indication-tag">hémorragie cérébrale</span>
+
+<span class="news-basis">Lien: “hémorragie cérébrale” → indication prédite «&nbsp;intracerebral hemorrhage&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxNTldwandsc0dROVhudlJlUTlVNEw0eE5Uekg1NzNrWFV6NkRDZlVZbWhPbEVhZkhWaVg2UHpGUU1VSWFnaEEtaTFidE1QTEdqdHEtdFNlcWQxNG5lSzBUUkFQeVo3VjZuNTI2VTZSQ1hqNXRBUVFTcElkai04cG5pMXRaYlZOZDR2RHFkWHZuWUVMS2trcFlMZTE4NUp0ejlXV1JySnBiZEV5eHot?oc=5)
+
+---
 
 ### [Avec une tension artérielle de 200/100 mmHg, cet homme de 56 ans a subi une grave hémorragie cérébrale.](https://news.google.com/rss/articles/CBMimgFBVV95cUxQLXZic3lCOFdYemF4V3V2a2ZGNVktYmlHNE45Q2tpZ25TWXNZSW8zMmFiM3dCeHUxY0dJOTNTTTNmQVdTZURJMFdacHhCZXFYSElFN3VXRDJRRzJINkRYb0dDQ2k5V1dPLWtWYzlETkFHUTg3WktWM0wyT3BWUkZoR1hXUXhqYWh0dkhxcFlCb1VlRldYX3Vpel9n?oc=5)
 

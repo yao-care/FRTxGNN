@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Volanesorsen. 10 indications prédites."
 permalink: /news/volanesorsen/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-25
 ---
 
 # Actualités sur Volanesorsen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Volanesorsen ?">
-<strong>Volanesorsen</strong> compte actuellement <strong>25 articles d’actualité</strong> et 10 indications prédites.
+<strong>Volanesorsen</strong> compte actuellement <strong>26 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -36,13 +36,23 @@ Cette page associe les indications prédites par l’IA pour Volanesorsen aux de
 <li>sickle cell-hemoglobin c disease syndrome</li>
 <li>hereditary persistence of fetal hemoglobin-sickle cell disease syndrome</li>
 <li class="indication-matched">meningococcal infection<span class="indication-tag">📰 méningite à méningocoque</span></li>
-<li>paroxysmal nocturnal hemoglobinuria</li>
+<li class="indication-matched">paroxysmal nocturnal hemoglobinuria<span class="indication-tag">📰 hémoglobinurie paroxystique nocturne</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/volanesorsen/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (25)
+## Actualités associées (26)
+
+### [Regeneron indique que l’association de cemdisiran et de pozelimab atteint les principaux objectifs d’un essai de phase avancée dans l’hémoglobinurie paroxystique nocturne - Zonebourse Suisse](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNTW9CRUVJRHlkNmwtNHJoZTZYLXhabWp4M255SUNWTXZyNnhjRkk2Y2d0b2s0YzFka0RBQlJBdUFtSi1DaDZpMTFVSEZiWlJxeGU5ZnVzem5qSURqbmZFcWFxbDVEcXlsZ2wtS3BMZDZHWjd3cFJ2aGVvQ0pxMWpldTdFSWxLOHEybjlWdGZuQlRSUXdwcXo0Z04zWFBQaVVLQkpNT2diZTBLZmJzOHRkTEl6RXhwbll3SnhNWUJsLU11Q0VydEt1SkstYTAyWTJZRXRabWZObTNjdlVhZlBhdC1EQUFBLWplMUtyand2dkc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hémoglobinurie paroxystique nocturne</span>
+
+<span class="news-basis">Lien: “hémoglobinurie paroxystique nocturne” → indication prédite «&nbsp;paroxysmal nocturnal hemoglobinuria&nbsp;» (L5)</span>
+
+Source: [Zonebourse Suisse](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNTW9CRUVJRHlkNmwtNHJoZTZYLXhabWp4M255SUNWTXZyNnhjRkk2Y2d0b2s0YzFka0RBQlJBdUFtSi1DaDZpMTFVSEZiWlJxeGU5ZnVzem5qSURqbmZFcWFxbDVEcXlsZ2wtS3BMZDZHWjd3cFJ2aGVvQ0pxMWpldTdFSWxLOHEybjlWdGZuQlRSUXdwcXo0Z04zWFBQaVVLQkpNT2diZTBLZmJzOHRkTEl6RXhwbll3SnhNWUJsLU11Q0VydEt1SkstYTAyWTJZRXRabWZObTNjdlVhZlBhdC1EQUFBLWplMUtyand2dkc?oc=5)
+
+---
 
 ### [Protéger proactivement les enfants contre le risque de méningite à méningocoque.](https://news.google.com/rss/articles/CBMihgFBVV95cUxOLVJPaHpHMHFEYU92ZWdFb1RPSTBwX0JTNEpVVnJMdW5uSGQwX0U5YVB5VVZKdzMzcVh6THZtVTh3Y1RaRzNQOTd5clI5THpqMHhCMUt2cDZsUUlXZWpEQWZzU0p6UDl1REFlNjVaZXRUN3hDbV9uVnkyZU1MSXJZc2JyWUtpQQ?oc=5)
 

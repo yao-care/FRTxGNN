@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur accident vasculaire cérébral (stroke)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur accident vasculaire cérébral (stroke). 15 articles, 3 médicaments associés."
+description: "Actualités santé sur accident vasculaire cérébral (stroke). 16 articles, 3 médicaments associés."
 permalink: /news/stroke/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Actualités sur accident vasculaire cérébral (stroke)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent accident vasculaire cérébral (stroke) ?">
-<strong>accident vasculaire cérébral (stroke)</strong> compte actuellement <strong>15 articles d’actualité</strong> et 3 médicaments associés.
+<strong>accident vasculaire cérébral (stroke)</strong> compte actuellement <strong>16 articles d’actualité</strong> et 3 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;accident vasc
 </ul>
 </div>
 
-## Actualités associées (15)
+## Actualités associées (16)
+
+### [Les signes d'accident vasculaire cérébral facilement confondus avec un coup de vent](https://news.google.com/rss/articles/CBMilAFBVV95cUxOaENxakl4OTlqLUZEZnFKWnJiczdyaGZZa09JbVBXUkQtalcwYmFheXk4OWYzUXFLc2tYOEFyU044Z2dUZzlnb0pKU3U2RjhiNWJyWWVvaGxncklRbk9YcHlMbVJLWk1wR0lzVjdzME5oWl9lRnFGaVE5ZHFnNkNLdjRDZWhRTndhQ2ZlVXA3aXctSXVZ?oc=5)
+
+2026-12-25
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxOaENxakl4OTlqLUZEZnFKWnJiczdyaGZZa09JbVBXUkQtalcwYmFheXk4OWYzUXFLc2tYOEFyU044Z2dUZzlnb0pKU3U2RjhiNWJyWWVvaGxncklRbk9YcHlMbVJLWk1wR0lzVjdzME5oWl9lRnFGaVE5ZHFnNkNLdjRDZWhRTndhQ2ZlVXA3aXctSXVZ?oc=5)
+
+---
 
 ### [Ribo dépose une demande d'essai clinique de phase 2 dans l'UE pour le siRNA anti-FXI RBD1119 en prévention secondaire de l'AVC (ORBIT-XI-Stroke) - Yahoo Finance France](https://news.google.com/rss/articles/CBMimwFBVV95cUxNZ1dZUEhDRmg1SnNNWEMwcUpqY0JpOGYtVmx0UHRRUXVxT0NhcnlLSVMwelVBWjktNFJEQmw4Z2U1c0dOQmZuQU5UekpEZlVlb1pTTlQtX1E0U28yQ2FWMTJfOThZMExKdXp4dDNYeUpsZ3IzYVFzcDRibk44M3JqeXFlSGhpcU1ER25tNWxsS2pRaTBMRHh4bXRadw?oc=5)
 
