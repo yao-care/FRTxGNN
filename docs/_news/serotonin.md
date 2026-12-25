@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Serotonin. 9 indications prédites."
 permalink: /news/serotonin/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Actualités sur Serotonin
@@ -42,6 +42,56 @@ Cette page associe les indications prédites par l’IA pour Serotonin aux derni
 </div>
 
 ## Actualités associées (50)
+
+### [Le cardinal Chow, évêque de Hong Kong, déclare dans son message de Noël que l’accent mis sur la sécurité nationale génère « anxiété, ressentiment et frustration ».](https://news.google.com/rss/articles/CBMinwJBVV95cUxPSi1yNkNacG1rVFZOSkRPN0hpaExJUS11UFFGRUw5WWNXOVJON3hzMVE1SklfZXJYSDN0R2l2SmM0aXVxdW5WcUt0ZmtCZzBVVEtlWHRWTkU2TllxUGlhM0ZxMnRiOUljd0Y3S1BjS0dic2liV3V0d1psMDhJdzdIeE54VTh6ZEFvZjFoY1laRVI1dzF6T1pHTElYSFc1bHB5MnNiN1RWN3NuNDF5c0pGZXZDQnc4aVNBWHE3aFg2am9ybm9iOV9DYTF2Zmx0UGhuaWVQWS03MV9fT2ZLYTFQVXdfRUYzWGt2NjVYdUoxN1B0ZHZXUHJqYTVNem1qbjdXZGtmODNqNEs3Rk5CRWl2R3p2RzY3M2pZLXFsaDVBOA?oc=5)
+
+2026-12-25 <span class="news-indication-tag">anxiété</span>
+
+<span class="news-basis">Lien: “anxiété” → indication prédite «&nbsp;anxiety&nbsp;» (L5)</span>
+
+Source: [infovaticana](https://news.google.com/rss/articles/CBMinwJBVV95cUxPSi1yNkNacG1rVFZOSkRPN0hpaExJUS11UFFGRUw5WWNXOVJON3hzMVE1SklfZXJYSDN0R2l2SmM0aXVxdW5WcUt0ZmtCZzBVVEtlWHRWTkU2TllxUGlhM0ZxMnRiOUljd0Y3S1BjS0dic2liV3V0d1psMDhJdzdIeE54VTh6ZEFvZjFoY1laRVI1dzF6T1pHTElYSFc1bHB5MnNiN1RWN3NuNDF5c0pGZXZDQnc4aVNBWHE3aFg2am9ybm9iOV9DYTF2Zmx0UGhuaWVQWS03MV9fT2ZLYTFQVXdfRUYzWGt2NjVYdUoxN1B0ZHZXUHJqYTVNem1qbjdXZGtmODNqNEs3Rk5CRWl2R3p2RzY3M2pZLXFsaDVBOA?oc=5)
+
+---
+
+### [Groupe de discussion sur le refus scolaire lié à l'anxiété à Olivet](https://news.google.com/rss/articles/CBMizgFBVV95cUxPekNVaHczR043RTFzcUtvWjlUYjQ2Qm9yQkJMdFVuOWJIUk11UDBHM1VKU3g1bmFMamN6OFVCVS1PMGVSTGVLaG9jeDhPc2VFV3FrNXNSQ1RtbHNjcC1Eb2lncTZoQXhvMy13bDNxTzJLWjJpTllUWXM5OGliSktLVEF2RXRDdGFyZGZSalc5VmsweWVKcU43Z0g1T2hoMmtEY0hWb3ZUMUpneFdnUWhrNGlDN0Z0c3dmRUxndUE4bTN0WkdKYWVaLTRPcnRrZw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">anxiété</span>
+
+<span class="news-basis">Lien: “anxiété” → indication prédite «&nbsp;anxiety&nbsp;» (L5)</span>
+
+Source: [jds.fr](https://news.google.com/rss/articles/CBMizgFBVV95cUxPekNVaHczR043RTFzcUtvWjlUYjQ2Qm9yQkJMdFVuOWJIUk11UDBHM1VKU3g1bmFMamN6OFVCVS1PMGVSTGVLaG9jeDhPc2VFV3FrNXNSQ1RtbHNjcC1Eb2lncTZoQXhvMy13bDNxTzJLWjJpTllUWXM5OGliSktLVEF2RXRDdGFyZGZSalc5VmsweWVKcU43Z0g1T2hoMmtEY0hWb3ZUMUpneFdnUWhrNGlDN0Z0c3dmRUxndUE4bTN0WkdKYWVaLTRPcnRrZw?oc=5)
+
+---
+
+### [Chronique web | Natalophobie: «La peur ou l'anxiété associée à Noël et à tout ce qui vient avec - 98.5 Montréal](https://news.google.com/rss/articles/CBMisAFBVV95cUxQT3dZNTR1NUVyMmJIOXNIRlZVekVrVEdZa0YzazQ1RVRqOFlhTFBlT2puWWI0QmJsZS1FMDlzM2lyOHA3cXY0V2ZEVDJGMUxuZXdvckJwbEdrNkt1MWVwQUdMRlAyeFZDajU1WndkNWYwWnJKRjFwMEZOMjhzc3cxS3d4NWU0bmo1NFgyS2xZbmNvdElicERNd0EtSFVnVmJLQXV1YmRhU1NwR29XMEFZUw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">anxiété</span>
+
+<span class="news-basis">Lien: “anxiété” → indication prédite «&nbsp;anxiety&nbsp;» (L5)</span>
+
+Source: [98.5 Montréal](https://news.google.com/rss/articles/CBMisAFBVV95cUxQT3dZNTR1NUVyMmJIOXNIRlZVekVrVEdZa0YzazQ1RVRqOFlhTFBlT2puWWI0QmJsZS1FMDlzM2lyOHA3cXY0V2ZEVDJGMUxuZXdvckJwbEdrNkt1MWVwQUdMRlAyeFZDajU1WndkNWYwWnJKRjFwMEZOMjhzc3cxS3d4NWU0bmo1NFgyS2xZbmNvdElicERNd0EtSFVnVmJLQXV1YmRhU1NwR29XMEFZUw?oc=5)
+
+---
+
+### [Chirurgie à tout prix - Au revoir l'anxiété (S08E08), à la tv](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZF9UekwyVExpZGd2SW1QNGJEdHMwWlgyeWdnNDZBTE9oUFJuLThIb2E2Uzd4dFpnYXFreFRmMzlqcnhOWldKRDZjczV0WnVNdG5ESGgxdHByVG9aUXVoZWZSY05zMzViTnNoN2E1eXpDWG1LV0xXZ1hmX1Q5YzdaVXhCR2dkSENkSGZyM0lxVEpXWV82dTV2RWhXZ1pVeFV4MWJQRzg5S1I?oc=5)
+
+2026-12-24 <span class="news-indication-tag">anxiété</span>
+
+<span class="news-basis">Lien: “anxiété” → indication prédite «&nbsp;anxiety&nbsp;» (L5)</span>
+
+Source: [Linternaute.com](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZF9UekwyVExpZGd2SW1QNGJEdHMwWlgyeWdnNDZBTE9oUFJuLThIb2E2Uzd4dFpnYXFreFRmMzlqcnhOWldKRDZjczV0WnVNdG5ESGgxdHByVG9aUXVoZWZSY05zMzViTnNoN2E1eXpDWG1LV0xXZ1hmX1Q5YzdaVXhCR2dkSENkSGZyM0lxVEpXWV82dTV2RWhXZ1pVeFV4MWJQRzg5S1I?oc=5)
+
+---
+
+### [Nochebuena suspendue à La Havane : anxiété et confusion face aux rumeurs d'une attaque des États-Unis contre le régime, selon Reuters](https://news.google.com/rss/articles/CBMivgFBVV95cUxQek92Z3RaNEZka3VOaXdlUU85b28yd25SU08wSDVxWFcwU2Yza0ZHSHBQdzd1NnZaMlNVNDMwUUVFR2ZXMklLb29MYmY5NTdWSnhXN3pSTTZFenNXbWFBcndrZ2ZWWTloUVRObWJsTnJkUjR6bDgxRExGNkQ2cmNOS1pBRzRDdXE0dERrdUhxMXRwczZFWE1UTVlPZEhPU2lGRVp2UUxvcl9PenI5a0NTUnJ4V3JVRE5oVDVDOG9R?oc=5)
+
+2026-12-24 <span class="news-indication-tag">anxiété</span>
+
+<span class="news-basis">Lien: “anxiété” → indication prédite «&nbsp;anxiety&nbsp;» (L5)</span>
+
+Source: [CiberCuba](https://news.google.com/rss/articles/CBMivgFBVV95cUxQek92Z3RaNEZka3VOaXdlUU85b28yd25SU08wSDVxWFcwU2Yza0ZHSHBQdzd1NnZaMlNVNDMwUUVFR2ZXMklLb29MYmY5NTdWSnhXN3pSTTZFenNXbWFBcndrZ2ZWWTloUVRObWJsTnJkUjR6bDgxRExGNkQ2cmNOS1pBRzRDdXE0dERrdUhxMXRwczZFWE1UTVlPZEhPU2lGRVp2UUxvcl9PenI5a0NTUnJ4V3JVRE5oVDVDOG9R?oc=5)
+
+---
 
 ### [« Les réunions de Noël virent souvent à la lutte de tranchées » : comment lutter contre l’anxiété pendant les fêtes - Le Point](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQQkVnU0gtcHE1bnVzWGFxeG5LYk96NFc2ZS13N0NhLWNrRndFbkhORlVjNE50MHFNZkpOSWxOZG1BaFVxWWlkOVA1aE01ZDRKUzNKcWtpTDVxQ1YwdFpOdE9ETGh6YW5PQ2MzQUpZNF83c2dsMEdUS1ZfdW5VY01BNnRONkVCSUpnOTQ2OERQUndqYWY1MVI1aWpfLUVIWF9rLU1oN3kzZlRVWXRtY0E5YmpOY3AyckQzblFrN05vR1dXa2kyd1VpeFZrZ2NFX3hubG45c0taY0NfNWdfTnBhRHZEc1FZWjg4aW1YdlF3?oc=5)
 
@@ -491,56 +541,6 @@ Source: [Boursier.com](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQc0Qy
 <span class="news-basis">Lien: “migraines” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [Gala](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPcXVBLXdlT3VERmJqY0cxY01uc3pQendYZXM3VlRGdVRuWWlDdG40YmRfM3FDdjlYd2JTclhjVWJhQ2V5U0xpR3dUSTZhYmFfaE5VWGFvd3NlY3NEMG8xcEFvZEt5MU0xLWYzcktTZl94YWdWYU9UNnVReVdnVEZfbHdNeUdiak94MFN0VE1iMHNXRTEtZzNJUExuQVpVVmVrMUFmT09TeUF4MzN6Tm9MTEJDclJmNFU2ajdvUENnVnFqazFlbE1rZGVSbWZ0Y21oZjJfUUdjV2gzczF1OVVFWC1tZGdsYlRsVVNyZFBVTl91bC1tdEE?oc=5)
-
----
-
-### [Migraine chronique et MDPH : quel taux d’incapacité, quelle AAH, quelle RQTH et quel recours en cas de refus - Hassan KOHEN](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbmJxemJtQ3BfZ1JkMTNWSERWMlJYTnM5bmUwcnE3RGhzYTFoWVdmQ0xEMTA3OS1OS2o3N2tlLW5nRVNQOEZpWEo1SUN3SnhGQkE0b0FRbHNpTk9tWi1lVHFBMEg5cFV3YnVhT2pYemk0SUtsVGE4T2dJemFEbngzakQzY2RFZHdkNzFYeGdSUDZlUQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbmJxemJtQ3BfZ1JkMTNWSERWMlJYTnM5bmUwcnE3RGhzYTFoWVdmQ0xEMTA3OS1OS2o3N2tlLW5nRVNQOEZpWEo1SUN3SnhGQkE0b0FRbHNpTk9tWi1lVHFBMEg5cFV3YnVhT2pYemk0SUtsVGE4T2dJemFEbngzakQzY2RFZHdkNzFYeGdSUDZlUQ?oc=5)
-
----
-
-### [Le biofeedback sur application réduit les jours de migraine, selon un essai norvégien - Actualités et statistiques](https://news.google.com/rss/articles/CBMiowFBVV95cUxNUjVjRXNUVjlHZ1hsaFBPOGx1cHVHMDVuekFiQklNY3NtYW5GNWl3UnR1SHRUZEsxQ2IwZi1zLWpUcm5FQ3B5MWdyNzdfVndyVXVTa2prRm5SYTI2TkYwcEwyVlJGNDM0N2tQN3F1YU1sYmtEMU5yQlVWZ0k3OGpYV2dLV19EbzVWTXp0Zzk2N1c1R25vSEtjY1hCNmpubW5LMVFZ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [IndexBox](https://news.google.com/rss/articles/CBMiowFBVV95cUxNUjVjRXNUVjlHZ1hsaFBPOGx1cHVHMDVuekFiQklNY3NtYW5GNWl3UnR1SHRUZEsxQ2IwZi1zLWpUcm5FQ3B5MWdyNzdfVndyVXVTa2prRm5SYTI2TkYwcEwyVlJGNDM0N2tQN3F1YU1sYmtEMU5yQlVWZ0k3OGpYV2dLV19EbzVWTXp0Zzk2N1c1R25vSEtjY1hCNmpubW5LMVFZ?oc=5)
-
----
-
-### [Une appli norvégienne de biofeedback réduit les jours de migraine - Yahoo Actualités](https://news.google.com/rss/articles/CBMimAFBVV95cUxNWktOOHY1OVltWUxKVFY2cnkxczRHSGI0VE9ZRXhPa3UxNExodko5NEdjTllqanFWTjBxUWNsQ2VWYzlXa3VkUXhKMmwtZ3Z0WXM5aDhYd21Ta3M0QUt6czFWVURva1BQM2tDVHM5US1RMVpzdjJVbldLM092dHZtRExFbE42OFNQZjNxbXRVdUphSFE0TGlLSQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Yahoo Actualités](https://news.google.com/rss/articles/CBMimAFBVV95cUxNWktOOHY1OVltWUxKVFY2cnkxczRHSGI0VE9ZRXhPa3UxNExodko5NEdjTllqanFWTjBxUWNsQ2VWYzlXa3VkUXhKMmwtZ3Z0WXM5aDhYd21Ta3M0QUt6czFWVURva1BQM2tDVHM5US1RMVpzdjJVbldLM092dHZtRExFbE42OFNQZjNxbXRVdUphSFE0TGlLSQ?oc=5)
-
----
-
-### [Migraine : un nouvel espoir de guérison pour les patients qui ne répondent à aucun traitement](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVUZWOXd1QlRBeFJibW1rZmdzaHEwLVJGdS1DQU9haUpJUU1EQVk1Rm5GcmpxcGpodk9XRzI0Q0t3MkJ3YU1QcVB6Y1l4clYwWlczeVA3c0tJemdfdTBPVXlOMWdNdmdMeDRFLVlJWllLSmZ0ME40VW9UUzBocVQ3eFhMY042NF9fZW5jU0szZTdSbDFUMWRqYWtrWDBkNFdyMG1GblNmMUYwVk92MVRFVVZRbFE2Zkw5Y2l4b1R6WkdqcEtvVFdVY2VHSlRLdkl4WFE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [franceinfo](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVUZWOXd1QlRBeFJibW1rZmdzaHEwLVJGdS1DQU9haUpJUU1EQVk1Rm5GcmpxcGpodk9XRzI0Q0t3MkJ3YU1QcVB6Y1l4clYwWlczeVA3c0tJemdfdTBPVXlOMWdNdmdMeDRFLVlJWllLSmZ0ME40VW9UUzBocVQ3eFhMY042NF9fZW5jU0szZTdSbDFUMWRqYWtrWDBkNFdyMG1GblNmMUYwVk92MVRFVVZRbFE2Zkw5Y2l4b1R6WkdqcEtvVFdVY2VHSlRLdkl4WFE?oc=5)
-
----
-
-### [Anxiété des étudiants : l'activité physique aide, sans recette miracle](https://news.google.com/rss/articles/CBMipwFBVV95cUxOSEx4dnNpeUU1UG81STNTaHpHc2ZyYUJPSzdhQ3FyX08xN1FveTI3WjFUQnJsdS1teTdfUWkxUVNhYVFaRVVzYXo3UVNtWHB3bEt6MUlKUU1uSUdZYlNISVM5ZVoxZ1I4M2dUcTREd2NlUFhCTzMzaGJqMllKcWVFTDZiZHBYUFNCVDhCa3hWSzFuY0hJRkk5bmctY2J6R0xsYndPY09tQQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">anxiété</span>
-
-<span class="news-basis">Lien: “anxiété” → indication prédite «&nbsp;anxiety&nbsp;» (L5)</span>
-
-Source: [JIM.fr](https://news.google.com/rss/articles/CBMipwFBVV95cUxOSEx4dnNpeUU1UG81STNTaHpHc2ZyYUJPSzdhQ3FyX08xN1FveTI3WjFUQnJsdS1teTdfUWkxUVNhYVFaRVVzYXo3UVNtWHB3bEt6MUlKUU1uSUdZYlNISVM5ZVoxZ1I4M2dUcTREd2NlUFhCTzMzaGJqMllKcWVFTDZiZHBYUFNCVDhCa3hWSzFuY0hJRkk5bmctY2J6R0xsYndPY09tQQ?oc=5)
 
 ---
 

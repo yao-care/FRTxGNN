@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur appendicite (appendicitis)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur appendicite (appendicitis). 3 articles, 1 médicaments associés."
+description: "Actualités santé sur appendicite (appendicitis). 5 articles, 1 médicaments associés."
 permalink: /news/appendicitis/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Actualités sur appendicite (appendicitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent appendicite (appendicitis) ?">
-<strong>appendicite (appendicitis)</strong> compte actuellement <strong>3 articles d’actualité</strong> et 1 médicaments associés.
+<strong>appendicite (appendicitis)</strong> compte actuellement <strong>5 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;appendicite&n
 </ul>
 </div>
 
-## Actualités associées (3)
+## Actualités associées (5)
+
+### [Ahmed Touba (Le Havre) opéré de l'appendicite : quatre semaines - Tu Futbolero](https://news.google.com/rss/articles/CBMirAFBVV95cUxNSDRRWUc2eVA5Mmp2X2c0ZG1QS3pfeEhvZ25ZRENhanY2U1BReHBQakdlZjdjQWdZOE1KQ2JYci1obng0RU9SaUhUdFMyUklFcmFjTUM1NmI5cWRQaDZXZWpNdURsNEtSOXgyX3RaR25xOS0xb1QweGdjSG53OFN4T1p4Q05ZS3FKVE5DVHpqQ3ZnRC1qamhxWmVFM19BNXRwTTRhZ1pDajRTcEFs?oc=5)
+
+2026-12-24
+
+Source: [Tu Futbolero](https://news.google.com/rss/articles/CBMirAFBVV95cUxNSDRRWUc2eVA5Mmp2X2c0ZG1QS3pfeEhvZ25ZRENhanY2U1BReHBQakdlZjdjQWdZOE1KQ2JYci1obng0RU9SaUhUdFMyUklFcmFjTUM1NmI5cWRQaDZXZWpNdURsNEtSOXgyX3RaR25xOS0xb1QweGdjSG53OFN4T1p4Q05ZS3FKVE5DVHpqQ3ZnRC1qamhxWmVFM19BNXRwTTRhZ1pDajRTcEFs?oc=5)
+
+---
+
+### [Le Havre : Ahmed Touba a été opéré d'une appendicite et sera absent plusieurs semaines](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQY0s3dEhFTmVBTkJkVXJGRVVUYUY4UGNmVGJ3Z3VKcjF5Z2V0N1hwOWR2Q0JTdkpEMzZ5ZVNXcVlVNDROMGllbFdpSGQwb2RwUGFLTjZpMUx5SDZONUl4OW1lSEFYVlVRMG5DQk9XWGx4OVQ1eDVMaXNSR1cyRTBYeUVNd3l6eTFORG1uOHhqR2d4enZuYS05cWhfV3hfaDRZenl5Y1VZbDNOSF9EQS1ZQlRlNDZ3bmtMREdjSEhqYS1Mbkt2dWYzN19ncnRkaHhS?oc=5)
+
+2026-12-24
+
+Source: [L'Équipe](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQY0s3dEhFTmVBTkJkVXJGRVVUYUY4UGNmVGJ3Z3VKcjF5Z2V0N1hwOWR2Q0JTdkpEMzZ5ZVNXcVlVNDROMGllbFdpSGQwb2RwUGFLTjZpMUx5SDZONUl4OW1lSEFYVlVRMG5DQk9XWGx4OVQ1eDVMaXNSR1cyRTBYeUVNd3l6eTFORG1uOHhqR2d4enZuYS05cWhfV3hfaDRZenl5Y1VZbDNOSF9EQS1ZQlRlNDZ3bmtMREdjSEhqYS1Mbkt2dWYzN19ncnRkaHhS?oc=5)
+
+---
 
 ### [Casadei forfait deux mois pour appendicite au FC Annecy - Tu Futbolero](https://news.google.com/rss/articles/CBMipwFBVV95cUxPUjRIVlZFQVJVa3FXNm91QkI0ZTZJR3B2WHpNbEp1WTFJNW9fS2kxYndIVXVWc2NJWHNhUkxoWS1OU0lMWDNoQ1Vvd3pfeVZLNklTNWNoZ0NoMlcwcnhTc2gzYmJXQno3T2xObHdMRWFsMTJKNGhRUk1wQ3ZBU0VYbEV1WXFucFcyQTJvdk5RWEFpbTJ0RHA3ZjF5cVNxZDZSbnRwTHVBZw?oc=5)
 

@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Lormetazepam. 8 indications prédites."
 permalink: /news/lormetazepam/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Actualités sur Lormetazepam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Lormetazepam ?">
-<strong>Lormetazepam</strong> compte actuellement <strong>16 articles d’actualité</strong> et 8 indications prédites.
+<strong>Lormetazepam</strong> compte actuellement <strong>21 articles d’actualité</strong> et 8 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,57 @@ Cette page associe les indications prédites par l’IA pour Lormetazepam aux de
 <p><a href="{{ '/drugs/lormetazepam/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (16)
+## Actualités associées (21)
+
+### [Le cardinal Chow, évêque de Hong Kong, déclare dans son message de Noël que l’accent mis sur la sécurité nationale génère « anxiété, ressentiment et frustration ».](https://news.google.com/rss/articles/CBMinwJBVV95cUxPSi1yNkNacG1rVFZOSkRPN0hpaExJUS11UFFGRUw5WWNXOVJON3hzMVE1SklfZXJYSDN0R2l2SmM0aXVxdW5WcUt0ZmtCZzBVVEtlWHRWTkU2TllxUGlhM0ZxMnRiOUljd0Y3S1BjS0dic2liV3V0d1psMDhJdzdIeE54VTh6ZEFvZjFoY1laRVI1dzF6T1pHTElYSFc1bHB5MnNiN1RWN3NuNDF5c0pGZXZDQnc4aVNBWHE3aFg2am9ybm9iOV9DYTF2Zmx0UGhuaWVQWS03MV9fT2ZLYTFQVXdfRUYzWGt2NjVYdUoxN1B0ZHZXUHJqYTVNem1qbjdXZGtmODNqNEs3Rk5CRWl2R3p2RzY3M2pZLXFsaDVBOA?oc=5)
+
+2026-12-25 <span class="news-indication-tag">anxiété</span>
+
+<span class="news-basis">Lien: “anxiété” → indication prédite «&nbsp;anxiety&nbsp;» (L5)</span>
+
+Source: [infovaticana](https://news.google.com/rss/articles/CBMinwJBVV95cUxPSi1yNkNacG1rVFZOSkRPN0hpaExJUS11UFFGRUw5WWNXOVJON3hzMVE1SklfZXJYSDN0R2l2SmM0aXVxdW5WcUt0ZmtCZzBVVEtlWHRWTkU2TllxUGlhM0ZxMnRiOUljd0Y3S1BjS0dic2liV3V0d1psMDhJdzdIeE54VTh6ZEFvZjFoY1laRVI1dzF6T1pHTElYSFc1bHB5MnNiN1RWN3NuNDF5c0pGZXZDQnc4aVNBWHE3aFg2am9ybm9iOV9DYTF2Zmx0UGhuaWVQWS03MV9fT2ZLYTFQVXdfRUYzWGt2NjVYdUoxN1B0ZHZXUHJqYTVNem1qbjdXZGtmODNqNEs3Rk5CRWl2R3p2RzY3M2pZLXFsaDVBOA?oc=5)
+
+---
+
+### [Groupe de discussion sur le refus scolaire lié à l'anxiété à Olivet](https://news.google.com/rss/articles/CBMizgFBVV95cUxPekNVaHczR043RTFzcUtvWjlUYjQ2Qm9yQkJMdFVuOWJIUk11UDBHM1VKU3g1bmFMamN6OFVCVS1PMGVSTGVLaG9jeDhPc2VFV3FrNXNSQ1RtbHNjcC1Eb2lncTZoQXhvMy13bDNxTzJLWjJpTllUWXM5OGliSktLVEF2RXRDdGFyZGZSalc5VmsweWVKcU43Z0g1T2hoMmtEY0hWb3ZUMUpneFdnUWhrNGlDN0Z0c3dmRUxndUE4bTN0WkdKYWVaLTRPcnRrZw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">anxiété</span>
+
+<span class="news-basis">Lien: “anxiété” → indication prédite «&nbsp;anxiety&nbsp;» (L5)</span>
+
+Source: [jds.fr](https://news.google.com/rss/articles/CBMizgFBVV95cUxPekNVaHczR043RTFzcUtvWjlUYjQ2Qm9yQkJMdFVuOWJIUk11UDBHM1VKU3g1bmFMamN6OFVCVS1PMGVSTGVLaG9jeDhPc2VFV3FrNXNSQ1RtbHNjcC1Eb2lncTZoQXhvMy13bDNxTzJLWjJpTllUWXM5OGliSktLVEF2RXRDdGFyZGZSalc5VmsweWVKcU43Z0g1T2hoMmtEY0hWb3ZUMUpneFdnUWhrNGlDN0Z0c3dmRUxndUE4bTN0WkdKYWVaLTRPcnRrZw?oc=5)
+
+---
+
+### [Chronique web | Natalophobie: «La peur ou l'anxiété associée à Noël et à tout ce qui vient avec - 98.5 Montréal](https://news.google.com/rss/articles/CBMisAFBVV95cUxQT3dZNTR1NUVyMmJIOXNIRlZVekVrVEdZa0YzazQ1RVRqOFlhTFBlT2puWWI0QmJsZS1FMDlzM2lyOHA3cXY0V2ZEVDJGMUxuZXdvckJwbEdrNkt1MWVwQUdMRlAyeFZDajU1WndkNWYwWnJKRjFwMEZOMjhzc3cxS3d4NWU0bmo1NFgyS2xZbmNvdElicERNd0EtSFVnVmJLQXV1YmRhU1NwR29XMEFZUw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">anxiété</span>
+
+<span class="news-basis">Lien: “anxiété” → indication prédite «&nbsp;anxiety&nbsp;» (L5)</span>
+
+Source: [98.5 Montréal](https://news.google.com/rss/articles/CBMisAFBVV95cUxQT3dZNTR1NUVyMmJIOXNIRlZVekVrVEdZa0YzazQ1RVRqOFlhTFBlT2puWWI0QmJsZS1FMDlzM2lyOHA3cXY0V2ZEVDJGMUxuZXdvckJwbEdrNkt1MWVwQUdMRlAyeFZDajU1WndkNWYwWnJKRjFwMEZOMjhzc3cxS3d4NWU0bmo1NFgyS2xZbmNvdElicERNd0EtSFVnVmJLQXV1YmRhU1NwR29XMEFZUw?oc=5)
+
+---
+
+### [Chirurgie à tout prix - Au revoir l'anxiété (S08E08), à la tv](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZF9UekwyVExpZGd2SW1QNGJEdHMwWlgyeWdnNDZBTE9oUFJuLThIb2E2Uzd4dFpnYXFreFRmMzlqcnhOWldKRDZjczV0WnVNdG5ESGgxdHByVG9aUXVoZWZSY05zMzViTnNoN2E1eXpDWG1LV0xXZ1hmX1Q5YzdaVXhCR2dkSENkSGZyM0lxVEpXWV82dTV2RWhXZ1pVeFV4MWJQRzg5S1I?oc=5)
+
+2026-12-24 <span class="news-indication-tag">anxiété</span>
+
+<span class="news-basis">Lien: “anxiété” → indication prédite «&nbsp;anxiety&nbsp;» (L5)</span>
+
+Source: [Linternaute.com](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZF9UekwyVExpZGd2SW1QNGJEdHMwWlgyeWdnNDZBTE9oUFJuLThIb2E2Uzd4dFpnYXFreFRmMzlqcnhOWldKRDZjczV0WnVNdG5ESGgxdHByVG9aUXVoZWZSY05zMzViTnNoN2E1eXpDWG1LV0xXZ1hmX1Q5YzdaVXhCR2dkSENkSGZyM0lxVEpXWV82dTV2RWhXZ1pVeFV4MWJQRzg5S1I?oc=5)
+
+---
+
+### [Nochebuena suspendue à La Havane : anxiété et confusion face aux rumeurs d'une attaque des États-Unis contre le régime, selon Reuters](https://news.google.com/rss/articles/CBMivgFBVV95cUxQek92Z3RaNEZka3VOaXdlUU85b28yd25SU08wSDVxWFcwU2Yza0ZHSHBQdzd1NnZaMlNVNDMwUUVFR2ZXMklLb29MYmY5NTdWSnhXN3pSTTZFenNXbWFBcndrZ2ZWWTloUVRObWJsTnJkUjR6bDgxRExGNkQ2cmNOS1pBRzRDdXE0dERrdUhxMXRwczZFWE1UTVlPZEhPU2lGRVp2UUxvcl9PenI5a0NTUnJ4V3JVRE5oVDVDOG9R?oc=5)
+
+2026-12-24 <span class="news-indication-tag">anxiété</span>
+
+<span class="news-basis">Lien: “anxiété” → indication prédite «&nbsp;anxiety&nbsp;» (L5)</span>
+
+Source: [CiberCuba](https://news.google.com/rss/articles/CBMivgFBVV95cUxQek92Z3RaNEZka3VOaXdlUU85b28yd25SU08wSDVxWFcwU2Yza0ZHSHBQdzd1NnZaMlNVNDMwUUVFR2ZXMklLb29MYmY5NTdWSnhXN3pSTTZFenNXbWFBcndrZ2ZWWTloUVRObWJsTnJkUjR6bDgxRExGNkQ2cmNOS1pBRzRDdXE0dERrdUhxMXRwczZFWE1UTVlPZEhPU2lGRVp2UUxvcl9PenI5a0NTUnJ4V3JVRE5oVDVDOG9R?oc=5)
+
+---
 
 ### [« Les réunions de Noël virent souvent à la lutte de tranchées » : comment lutter contre l’anxiété pendant les fêtes - Le Point](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQQkVnU0gtcHE1bnVzWGFxeG5LYk96NFc2ZS13N0NhLWNrRndFbkhORlVjNE50MHFNZkpOSWxOZG1BaFVxWWlkOVA1aE01ZDRKUzNKcWtpTDVxQ1YwdFpOdE9ETGh6YW5PQ2MzQUpZNF83c2dsMEdUS1ZfdW5VY01BNnRONkVCSUpnOTQ2OERQUndqYWY1MVI1aWpfLUVIWF9rLU1oN3kzZlRVWXRtY0E5YmpOY3AyckQzblFrN05vR1dXa2kyd1VpeFZrZ2NFX3hubG45c0taY0NfNWdfTnBhRHZEc1FZWjg4aW1YdlF3?oc=5)
 

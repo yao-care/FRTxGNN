@@ -42,6 +42,36 @@ Cette page associe les indications prédites par l’IA pour Everolimus aux dern
 
 ## Actualités associées (50)
 
+### [Édito. Un médicament contre le cancer du pancréas : l’espoir de jours meilleurs - Paris Normandie](https://news.google.com/rss/articles/CBMizwFBVV95cUxPekxtdVRRdGdoNmdhekJyUFJtZ1FoUnh4cTVtLVd2LUVlU2M3RnU2Rm5IVTlhUHlpbXl6cHJmOFdPdVRsOFl4eDhjM3lYX0xrODhKeHNWRnFPN1RxYzMtdC03RzNjZlNoMjZ2NWhlaG1yUGZJeVVrQzZBcFNHT0hQOW5ZMTVsejNfWGZlaWZnSC1KOGZBWkdaN29NUzRyRzU0T1J3TVNVNFdrTXNhMU1fM3cwUTh1VWZHM1FidHZ0RmZ4aGVqc1o5NlNJUThrQ2M?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;liposarcome (liposarcoma)&nbsp;» (L2)</span>
+
+Source: [Paris Normandie](https://news.google.com/rss/articles/CBMizwFBVV95cUxPekxtdVRRdGdoNmdhekJyUFJtZ1FoUnh4cTVtLVd2LUVlU2M3RnU2Rm5IVTlhUHlpbXl6cHJmOFdPdVRsOFl4eDhjM3lYX0xrODhKeHNWRnFPN1RxYzMtdC03RzNjZlNoMjZ2NWhlaG1yUGZJeVVrQzZBcFNHT0hQOW5ZMTVsejNfWGZlaWZnSC1KOGZBWkdaN29NUzRyRzU0T1J3TVNVNFdrTXNhMU1fM3cwUTh1VWZHM1FidHZ0RmZ4aGVqc1o5NlNJUThrQ2M?oc=5)
+
+---
+
+### ["Le plus beau jour de ma vie": Valérie Paecht, atteinte d'un cancer du pancréas, salue l'accès accéléré au médicament Rasonque en France](https://news.google.com/rss/articles/CBMijgJBVV95cUxNUy1ULVRFamZlQTIxcXp1N0d3eWRBWG1nZjN4eGlIQWMxRUVmSFdGUHdQa1k2Z3FId2lKeHJ2T2s1Nmx3MDQ4R0xwcmZkRkxHT3NnQ3plS2RrUm5SN0pyVHV6TDNyUjFSb2VGcWlmOTA5d1NzbWIwOWhEOTJNQkF2ckswU0l5aHpCZ2N0S1MtMlUyc2RrV3BhV0t2Wm5ZSFJWWWNlbTJTZGp2Q3NaaUxwUTlURVlWRkFkTE1ZaUx5YnFJSHVFTjN4UFVxX1A0Z2tXNlRZbzVKRkpfTkZOZWJmMm5mNFA4bFdGWkpyak9jMWtQdmpQQmtEZFE2a3FiSmliWHFTcHV6Z2prRDBOd0E?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;liposarcome (liposarcoma)&nbsp;» (L2)</span>
+
+Source: [BFM](https://news.google.com/rss/articles/CBMijgJBVV95cUxNUy1ULVRFamZlQTIxcXp1N0d3eWRBWG1nZjN4eGlIQWMxRUVmSFdGUHdQa1k2Z3FId2lKeHJ2T2s1Nmx3MDQ4R0xwcmZkRkxHT3NnQ3plS2RrUm5SN0pyVHV6TDNyUjFSb2VGcWlmOTA5d1NzbWIwOWhEOTJNQkF2ckswU0l5aHpCZ2N0S1MtMlUyc2RrV3BhV0t2Wm5ZSFJWWWNlbTJTZGp2Q3NaaUxwUTlURVlWRkFkTE1ZaUx5YnFJSHVFTjN4UFVxX1A0Z2tXNlRZbzVKRkpfTkZOZWJmMm5mNFA4bFdGWkpyak9jMWtQdmpQQmtEZFE2a3FiSmliWHFTcHV6Z2prRDBOd0E?oc=5)
+
+---
+
+### ["J'adorerais le prendre dans mes bras" : Valérie Paecht, atteinte d'un cancer du pancréas, remercie Emmanuel Macron sur RTL après l'annonce d'un accord sur le Rasonque](https://news.google.com/rss/articles/CBMiqgJBVV95cUxQY3J6bEF0UWkzMGY0RVptMm81TWtpSnhJMnppdDVhRTB3bGlGWU52cXNtcXRBejJWQU1hZFV0T1Nqb1JNU21XQTdjZUFwcmg5cnRia0RMb0hscGFaSjZFLUlTTF9DNUdrX2pwaEFQWjVTLWd5TVU1Y3FpN1dTa1o2S1JQSmhQcllrVmhMdnhTTUpOcFM2T182S2VIQ2ozUzgtaWJLalRaUF9fWWgyV1pmS1JXMXhUT3BEdXdsWlprZElyNmNxdklibXpHWXNRdWk3dzBuNlBMLWtmZFVZbUh0SzVJVjhGSkFXZU1IX0N2RzZGTEF5LUZVN2xEVHZ0Z2haYmEwcFNPYklvM1JTWktPbWl4Wl96TFZVd2F1aFVZVEozZktTWVQ3NjRn?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;liposarcome (liposarcoma)&nbsp;» (L2)</span>
+
+Source: [RTL](https://news.google.com/rss/articles/CBMiqgJBVV95cUxQY3J6bEF0UWkzMGY0RVptMm81TWtpSnhJMnppdDVhRTB3bGlGWU52cXNtcXRBejJWQU1hZFV0T1Nqb1JNU21XQTdjZUFwcmg5cnRia0RMb0hscGFaSjZFLUlTTF9DNUdrX2pwaEFQWjVTLWd5TVU1Y3FpN1dTa1o2S1JQSmhQcllrVmhMdnhTTUpOcFM2T182S2VIQ2ozUzgtaWJLalRaUF9fWWgyV1pmS1JXMXhUT3BEdXdsWlprZElyNmNxdklibXpHWXNRdWk3dzBuNlBMLWtmZFVZbUh0SzVJVjhGSkFXZU1IX0N2RzZGTEF5LUZVN2xEVHZ0Z2haYmEwcFNPYklvM1JTWktPbWl4Wl96TFZVd2F1aFVZVEozZktTWVQ3NjRn?oc=5)
+
+---
+
 ### [France: le traitement Rasonque contre le cancer du pancréas disponible «en janvier»](https://news.google.com/rss/articles/CBMivwFBVV95cUxNaHZhcDg2ZkJYVGFaT1htczk2ZDd2dmYtMk9yU1BzOWRqV1E3RzRLT0pvam9Kb01mNDc5TEhYTWJFdjJ1UnBUblp3X1A5QUtQdTRyZkMtWGpWdHBTSGkxOFMtS0xJS0Zld2hXbnJsUXJGOGFTX1FzZ1Z2OHVvVHgwSXllc2JPWUQ1VDl3MTBBWXRBUmo0cElTVmU4VGg1QVlLdnJhNUdweXdBV1FfSFFaUkxOeUh1ZWJZSW9fX3FFOA?oc=5)
 
 2026-12-25 <span class="news-indication-tag">cancer</span>
@@ -62,6 +92,16 @@ Source: [Doctissimo](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOZkQ1cT
 
 ---
 
+### [Qu’est-ce que le Rasonque, ce médicament qui double l’espérance de vie des malades du cancer du pancréas ? - Le Nouvel Obs](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNY1Q0M2NuSzJYQng3TG9vVU15Y1g2RTRRYmZkUmI2bEQ4VVE3ZVRxdVE3Qk96a2EwWDlfM0hZSWNLRVQ1bW1oSWtyUmNJbGJCV0EzSHFKdGp2aktWOTdxcjBqNGJxdVJCVllQV3RVd3h4aGUwSDBUOUFuLVQ4MFR1cU41djNMdjU0bFVDdGtfQVJHUGJFX3FNQ3YwWWJhODJkOVdFVkpMNG1qZ2VlaHdtN1pNQ3YwUG1pWWlIMldoTHNaS1dhU1dEdGtYeldCNENkRVl2WVA2b0piWDBwanMzbnJrWmQyMFEyNWoxTHNiVUFhRjA?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;liposarcome (liposarcoma)&nbsp;» (L2)</span>
+
+Source: [Le Nouvel Obs](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNY1Q0M2NuSzJYQng3TG9vVU15Y1g2RTRRYmZkUmI2bEQ4VVE3ZVRxdVE3Qk96a2EwWDlfM0hZSWNLRVQ1bW1oSWtyUmNJbGJCV0EzSHFKdGp2aktWOTdxcjBqNGJxdVJCVllQV3RVd3h4aGUwSDBUOUFuLVQ4MFR1cU41djNMdjU0bFVDdGtfQVJHUGJFX3FNQ3YwWWJhODJkOVdFVkpMNG1qZ2VlaHdtN1pNQ3YwUG1pWWlIMldoTHNaS1dhU1dEdGtYeldCNENkRVl2WVA2b0piWDBwanMzbnJrWmQyMFEyNWoxTHNiVUFhRjA?oc=5)
+
+---
+
 ### [Cancer du sein triple négatif : les effets inattendus de ce médicament - Pourquoi Docteur](https://news.google.com/rss/articles/CBMipwFBVV95cUxNZjFteGhzYWRjMWMtZmlXYjA4R0xsNjlKWWtwSUhLZmU0R1JFS2RqUDEyNFhWaGlRMmI0YlEyejJJU000aE85d3FIMmFwSmp5c3JwV2RmMkFIYjk0c3pLd1hveV84OGNsSFl2OE03RmE5ZWMwTDZPQ0dEUFVaRWkycVNQbDdxcnFpREhDOWtEeF9ob3I1THpZSlRfZU5LS0I1eWMwNkVYQQ?oc=5)
 
 2026-12-25 <span class="news-indication-tag">cancer</span>
@@ -79,6 +119,16 @@ Source: [Pourquoi Docteur](https://news.google.com/rss/articles/CBMipwFBVV95cUxN
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;liposarcome (liposarcoma)&nbsp;» (L2)</span>
 
 Source: [Courrier international](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOenk4a1l5elM0T1hLTDczNGc1NFY3WTU5Q19feVlCV0h1THR3SUxsNF9qT3lyNkplMkExdXdsSEkzNExFUWVab2R0WVBqMmtQeTZUOWM0OHVvZzRiakg2MFpaZ3pSZkN0ZDJGOHFodWdEaUxUanFOTW9nY2FneWlOSnNWQ1B4TmhLWVpOVEJxMEtJaEhIZG5hS0toMFkweGp1NzNfWEk5MjRJSjJiTk9CNDhQX0hXUWlEaFBZZ01YODl5TnBHYXZSVmhRTmNUdVZVWGZr?oc=5)
+
+---
+
+### [Accès accéléré à un médicament contre le cancer du pancréas : "C'est mon plus beau cadeau de Noël", salue Valérie Paecht - Radio France](https://news.google.com/rss/articles/CBMioAJBVV95cUxObWQ5ZFZFTlFORmZYZVd4aUh6czRfTWYyNFVzX19KRjk5UUZsSVdKT1hVRU8zRzJqN2h4SzFBaEtoNU44d3NrTEVOT2N4LUY0TFNWaklVMTNJV283a3YyYVFicEF1dU9hZnByNTlXUmkwY3Zvc09pV1c5ZVBXSmIxbUJmMjFNM1lmQmh0bUxLYjRaVUNqU1V5dS1CNF9wYS12aG1tbkR0S3JzQXltVWpwelA0VFA1ZVhPSnBQNmlkVVMwVXJ5RFF1c3NCQjRmdktMZk1NQmoyeEJPUDlLX0tkejRlZklWQjRBUzQ1VjBmcVNvSEE0RGItZDF3UEdpN0FlTHFyZTUzUVZOQmd2R0FoMkFlckZFbFowUjh5QVlmUVA?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;liposarcome (liposarcoma)&nbsp;» (L2)</span>
+
+Source: [Radio France](https://news.google.com/rss/articles/CBMioAJBVV95cUxObWQ5ZFZFTlFORmZYZVd4aUh6czRfTWYyNFVzX19KRjk5UUZsSVdKT1hVRU8zRzJqN2h4SzFBaEtoNU44d3NrTEVOT2N4LUY0TFNWaklVMTNJV283a3YyYVFicEF1dU9hZnByNTlXUmkwY3Zvc09pV1c5ZVBXSmIxbUJmMjFNM1lmQmh0bUxLYjRaVUNqU1V5dS1CNF9wYS12aG1tbkR0S3JzQXltVWpwelA0VFA1ZVhPSnBQNmlkVVMwVXJ5RFF1c3NCQjRmdktMZk1NQmoyeEJPUDlLX0tkejRlZklWQjRBUzQ1VjBmcVNvSEE0RGItZDF3UEdpN0FlTHFyZTUzUVZOQmd2R0FoMkFlckZFbFowUjh5QVlmUVA?oc=5)
 
 ---
 
@@ -202,13 +252,13 @@ Source: [www.lamarseillaise.fr](https://news.google.com/rss/articles/CBMiwgFBVV9
 
 ---
 
-### [Cancer du pancréas : un accord trouvé pour "un accès accéléré" au nouveau traitement Rasonque en France - Corse Matin](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNLTQxQzlPZm9fRnZVYXBYa1R2MUtLMHJCWGducVNwTWMwNDExSEZib3FUcHFwZE1KZ3hQZklRc01oX2plTjFaZERpU01zYlZQVHctZTNWVFdlNkFEaHNxWm94NENZQTkyUmZpVi1Td09ILVpoMlJSSEtYOTE3aTQ5OTRNanlPN2F3MmVrbG5Ha1pIWE5oMzJpQkF5R3pxSDZxU3FQSk5JYVRieFNlMDU0a2lpcE5hVVB1dlBHU2R6WkhxZGpjUVg3NF94cW5tbjQyclJ3U2lNTFJiRUszcXEzWmVOSWdOdHBmRGlwRXNidXQ3Q0E?oc=5)
+### [Cancer du pancréas : un accord a été trouvé pour « un accès accéléré » au nouveau traitement Rasonque « dès janvier » - La Voix du Nord](https://news.google.com/rss/articles/CBMizwFBVV95cUxNZzl3cGtSVE5ocmt4SjdLclJPMENkVkszV3Rsb2ttX3o1bGJqUDNkU3pTeHJ5NlJxUkpZTkh2eFlzTFdCM0pBOVhDYllqWjdHVlBGNlVZNEVueTJmQnFUYXhwdEh2Z2pHNUlWRnYzMklxUzNLa05Kb3hsLWh0OEN4aElKWEUzOFd5bmhnR05weGVuUXNReWhOM3JnN0xLQ1lTMFNfOWRSclUwdi1XOWxhUnV3N0hsakV4SGwtRFJpcFpZX21CMWlxMWIwek5iWEU?oc=5)
 
 2026-12-24 <span class="news-indication-tag">cancer</span>
 
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;liposarcome (liposarcoma)&nbsp;» (L2)</span>
 
-Source: [Corse Matin](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNLTQxQzlPZm9fRnZVYXBYa1R2MUtLMHJCWGducVNwTWMwNDExSEZib3FUcHFwZE1KZ3hQZklRc01oX2plTjFaZERpU01zYlZQVHctZTNWVFdlNkFEaHNxWm94NENZQTkyUmZpVi1Td09ILVpoMlJSSEtYOTE3aTQ5OTRNanlPN2F3MmVrbG5Ha1pIWE5oMzJpQkF5R3pxSDZxU3FQSk5JYVRieFNlMDU0a2lpcE5hVVB1dlBHU2R6WkhxZGpjUVg3NF94cW5tbjQyclJ3U2lNTFJiRUszcXEzWmVOSWdOdHBmRGlwRXNidXQ3Q0E?oc=5)
+Source: [La Voix du Nord](https://news.google.com/rss/articles/CBMizwFBVV95cUxNZzl3cGtSVE5ocmt4SjdLclJPMENkVkszV3Rsb2ttX3o1bGJqUDNkU3pTeHJ5NlJxUkpZTkh2eFlzTFdCM0pBOVhDYllqWjdHVlBGNlVZNEVueTJmQnFUYXhwdEh2Z2pHNUlWRnYzMklxUzNLa05Kb3hsLWh0OEN4aElKWEUzOFd5bmhnR05weGVuUXNReWhOM3JnN0xLQ1lTMFNfOWRSclUwdi1XOWxhUnV3N0hsakV4SGwtRFJpcFpZX21CMWlxMWIwek5iWEU?oc=5) · [Corse Matin](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNLTQxQzlPZm9fRnZVYXBYa1R2MUtLMHJCWGducVNwTWMwNDExSEZib3FUcHFwZE1KZ3hQZklRc01oX2plTjFaZERpU01zYlZQVHctZTNWVFdlNkFEaHNxWm94NENZQTkyUmZpVi1Td09ILVpoMlJSSEtYOTE3aTQ5OTRNanlPN2F3MmVrbG5Ha1pIWE5oMzJpQkF5R3pxSDZxU3FQSk5JYVRieFNlMDU0a2lpcE5hVVB1dlBHU2R6WkhxZGpjUVg3NF94cW5tbjQyclJ3U2lNTFJiRUszcXEzWmVOSWdOdHBmRGlwRXNidXQ3Q0E?oc=5)
 
 ---
 
@@ -289,6 +339,16 @@ Source: [franceinfo](https://news.google.com/rss/articles/CBMitgJBVV95cUxNbDJ5S0
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;liposarcome (liposarcoma)&nbsp;» (L2)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxPMURsN0FxVGYyY3BGUklVenN4VFM4RGdjZl9wZTZIc2xMbjAyeG1xbmV0SkdWNnRMRWV5NlJJc0lyLXJJYnpDU1dhTVFjWDdsZl9Obm1uTU4wd0g5cGlGc0dvMmdmR3ZxM3BPV0pCNXBCeENtRUt1ZjMtdlRJaGx0bU1WRjMxM3hOckRtVjhNVF9jT3NYa3c?oc=5)
+
+---
+
+### [Les traitements de la famille de l’Ozempic pourraient empêcher les récidives du cancer du sein - TIME France](https://news.google.com/rss/articles/CBMixgFBVV95cUxNMm0xZkZYWTVzU0htRUlJMFVmN0tDcjVPcGFGZDhGenlZTlhIRkZQN19QZWRfSk4wSnRBdl9uMlJNdThQekJKQmhhNzdMVnR1MDFlOHl1Z1MxRC1DYW9ZZVVhNl9lSEVrM3FGU3JKVVZaeHVOVUppLVg1NVpEREJVQi1TdGltWnljbWRRZGx1VDBXU2xkNy12YU9yajBzaWQ4NWFlN1B5U3paODZvYTZIU09qQU1BZEQxVzRLbmFTOFQ0N3pfMGc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;liposarcome (liposarcoma)&nbsp;» (L2)</span>
+
+Source: [TIME France](https://news.google.com/rss/articles/CBMixgFBVV95cUxNMm0xZkZYWTVzU0htRUlJMFVmN0tDcjVPcGFGZDhGenlZTlhIRkZQN19QZWRfSk4wSnRBdl9uMlJNdThQekJKQmhhNzdMVnR1MDFlOHl1Z1MxRC1DYW9ZZVVhNl9lSEVrM3FGU3JKVVZaeHVOVUppLVg1NVpEREJVQi1TdGltWnljbWRRZGx1VDBXU2xkNy12YU9yajBzaWQ4NWFlN1B5U3paODZvYTZIU09qQU1BZEQxVzRLbmFTOFQ0N3pfMGc?oc=5)
 
 ---
 
@@ -479,66 +539,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxOR3ZQc3
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;liposarcome (liposarcoma)&nbsp;» (L2)</span>
 
 Source: [Top Santé](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNQjlRZ044dXVXWk5RX25Dd1lNYW5rdGNMN1VNaWxFNmxkUU5SaHk2amtUdVk4ckRBZUxjRGdYY2VpRFJQaE1FQXR6NUlzY0prVnhOU2pmWmdhOUUwTmdfcmlWZ01xR01Ld21SM1BMX3JPdExBU1dnUmhDTmtrcU1XNUt0TFVvZ2l5LXBVZzNaSm1BQXlXZ0NDQU9SUF9TNWFDN0Y0SjZXeVA5b3R3Mml6cTJqdklMZi1WSFJLTElYYTQ5R3c1WHBweG9NX05saGxnbmc4V0RoNnRfZ2kwX0tLTU54T1hZX3hkUlE?oc=5)
-
----
-
-### [Il coûte plus de 35.000 euros par mois : comment fonctionne le Rasonque, ce médicament contre le cancer du pancréas toujours indisponible en France ?](https://news.google.com/rss/articles/CBMikwJBVV95cUxNTUFkZ3Byd202V3Y3RzBtOHZ6cVlQa05aSGMtcENHVVZpRXhicWdtMW9UVW9rSzJ1U0dfeWVoaUFtc3hla1c5MHFPT3JUMVVHZWpoNGZlazlZTUdaYllxeDNiLUlWa1ozdjNpQzRXcEpqbjYwc2FVaHJ6NEE1RnU2NWhlR2dxbDBEVUZOc2ZHMWF2bU1CM1NkRTdhRzNLVWlTeDRhTklRQmhCQVRZQ3djWHR3RjNjZWdja1ZZWmJtX2U2YWR3bGFjX09NaVZRSnU5U1psWU1Mc1pDaE1aSTdnQUV4aktWWUI3d3hOQ2hMY04zRDY4TXRrTnNHM1JFemluUkg4ekxWdXNPSGpiSWZyaDUtVQ?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;liposarcome (liposarcoma)&nbsp;» (L2)</span>
-
-Source: [RTL](https://news.google.com/rss/articles/CBMikwJBVV95cUxNTUFkZ3Byd202V3Y3RzBtOHZ6cVlQa05aSGMtcENHVVZpRXhicWdtMW9UVW9rSzJ1U0dfeWVoaUFtc3hla1c5MHFPT3JUMVVHZWpoNGZlazlZTUdaYllxeDNiLUlWa1ozdjNpQzRXcEpqbjYwc2FVaHJ6NEE1RnU2NWhlR2dxbDBEVUZOc2ZHMWF2bU1CM1NkRTdhRzNLVWlTeDRhTklRQmhCQVRZQ3djWHR3RjNjZWdja1ZZWmJtX2U2YWR3bGFjX09NaVZRSnU5U1psWU1Mc1pDaE1aSTdnQUV4aktWWUI3d3hOQ2hMY04zRDY4TXRrTnNHM1JFemluUkg4ekxWdXNPSGpiSWZyaDUtVQ?oc=5)
-
----
-
-### [Paige Seifert a eu un cancer à 24 ans : voici les symptômes contre lesquels elle met en garde](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQkJvUW9Sb1pDVjhQdVpIWTF5dGlCc0tjRHhxS1RILVVXYzM3SXBwMmFEMEtFdktYenRyb1V3SVJnUVNpeWU2ZDVBbUs1eTdlRFE2WVRXajg3TnI1SmtoWXhQdEhEamoxY3gyMXc0dmFTbW5Ob0JCZWFQUFZzZ19FNlFvcTVTT01FVzc1MW5maW5lZUtoRUxQY2ZvUGlTTnY1QTF0N3BIZmI5ZTAwcXhDeU9EeUlmdzNBdnpCQTlvcTVjMUE?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;liposarcome (liposarcoma)&nbsp;» (L2)</span>
-
-Source: [Newsner](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQkJvUW9Sb1pDVjhQdVpIWTF5dGlCc0tjRHhxS1RILVVXYzM3SXBwMmFEMEtFdktYenRyb1V3SVJnUVNpeWU2ZDVBbUs1eTdlRFE2WVRXajg3TnI1SmtoWXhQdEhEamoxY3gyMXc0dmFTbW5Ob0JCZWFQUFZzZ19FNlFvcTVTT01FVzc1MW5maW5lZUtoRUxQY2ZvUGlTTnY1QTF0N3BIZmI5ZTAwcXhDeU9EeUlmdzNBdnpCQTlvcTVjMUE?oc=5)
-
----
-
-### [Cancer du pancréas : une patiente française annonce saisir la Cour de justice de la République pour accélérer l’accès à un traitement innovant, déjà autorisé par l’UE - Le Monde.fr](https://news.google.com/rss/articles/CBMi0gJBVV95cUxOWkR4dmFZUFhFQkNJU1dldzJhaHQwM3JpSnd0MGxieE9FczlFcWZhUXFGcDhDajM3bkl6N2w0dGlQR3ZTWjNMSHdMc2MycHliNjN6ZUNWM0Vycm9GN3hEd1VNblppQkVsV1ZkX2VtSUNQNm5FMWFZTjROX09YT1hMRVpKSEE1U3djUVVhMmFib2Y0cmNLbzhhaThQM0RBZm8zcUxWY3F2a21YUjM2U3NBajFRMTdPOEVtbUY2dmZpRXhOZjJSOXAwNF9jUFBGOVRDT1hnSUxhTjZDSXhVUTZsaTd6NFRaUE10aFN6ZFdKU2dmMHpaZ3lHdEpJZG1TTjZGMDAwSVVlbDc4R2dVdENFQVQyd0pVdHRxSFc0TC0tZktkTzdrVDM3VXoxZUo3UEg0TTZqOWVVejNjZ0FDR0QwM2dsX3hOZTR5dHBGdTJWZkRBdw?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;liposarcome (liposarcoma)&nbsp;» (L2)</span>
-
-Source: [Le Monde.fr](https://news.google.com/rss/articles/CBMi0gJBVV95cUxOWkR4dmFZUFhFQkNJU1dldzJhaHQwM3JpSnd0MGxieE9FczlFcWZhUXFGcDhDajM3bkl6N2w0dGlQR3ZTWjNMSHdMc2MycHliNjN6ZUNWM0Vycm9GN3hEd1VNblppQkVsV1ZkX2VtSUNQNm5FMWFZTjROX09YT1hMRVpKSEE1U3djUVVhMmFib2Y0cmNLbzhhaThQM0RBZm8zcUxWY3F2a21YUjM2U3NBajFRMTdPOEVtbUY2dmZpRXhOZjJSOXAwNF9jUFBGOVRDT1hnSUxhTjZDSXhVUTZsaTd6NFRaUE10aFN6ZFdKU2dmMHpaZ3lHdEpJZG1TTjZGMDAwSVVlbDc4R2dVdENFQVQyd0pVdHRxSFc0TC0tZktkTzdrVDM3VXoxZUo3UEg0TTZqOWVVejNjZ0FDR0QwM2dsX3hOZTR5dHBGdTJWZkRBdw?oc=5)
-
----
-
-### [Sa plainte peut lui faire gagner des mois de vie sur son cancer du pancréas - 20 Minutes](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZEdNSmZCa1plWlhGSjhxS294d2NQM1NDaG43aTlDcUpzOU9iODlyelJuMWthQjItVmRlREtscWlPTno2M0gwd25mUHBRNXFET09VZFV3M3FUU1NZWlJpZ3l2QjJwX1A2enFBNUEtbzdudTFJRHlHaVBjdXl5WEhDMWpNRHFQcmU1SXhRcmVQRDZoR1FYRkV5OTdvNWUyaF9VLWFCeEdTVGM5UVdaSHVXX3NCNXA3ZDVUNmFtelAzWVpxcjg?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;liposarcome (liposarcoma)&nbsp;» (L2)</span>
-
-Source: [20 Minutes](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZEdNSmZCa1plWlhGSjhxS294d2NQM1NDaG43aTlDcUpzOU9iODlyelJuMWthQjItVmRlREtscWlPTno2M0gwd25mUHBRNXFET09VZFV3M3FUU1NZWlJpZ3l2QjJwX1A2enFBNUEtbzdudTFJRHlHaVBjdXl5WEhDMWpNRHFQcmU1SXhRcmVQRDZoR1FYRkV5OTdvNWUyaF9VLWFCeEdTVGM5UVdaSHVXX3NCNXA3ZDVUNmFtelAzWVpxcjg?oc=5)
-
----
-
-### [Un oncologue révèle un symptôme de cancer que la plupart ignorent : "Ce signe après avoir bu de l'alcool doit alerter" - Top Santé](https://news.google.com/rss/articles/CBMiggJBVV95cUxNeExabUMwOW1JLXdSMzZvSzJlZHZxNWx5TzdIOHJNNEpEZFFXbV9md2JzY3F3Q0J5VkZmNll2VGZuWVJkeTZud0JYbHZQeFdFS3Q2MXhES1JWdVQwYm0wcUdyS09wMzZyWC1JSWpGRnNjZFdnUVJweWFYVkRVbXFvQmxHaTZqLTVVQTlnYTRpV0RhYWpQblF5ZXc1T25ybUNXT1JHalo0TnRmVm1qZEpiV0djVk56ZmZBMWVyT2d1bTFDUUt4M0RfZ0g3OWlWeDhQZkFlLTAzMUV1UUlPOGRPZDZ1TjNWbnMyU1dJUFpQMHpCSk56TWl4Ry1XM1lYREktSlE?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;liposarcome (liposarcoma)&nbsp;» (L2)</span>
-
-Source: [Top Santé](https://news.google.com/rss/articles/CBMiggJBVV95cUxNeExabUMwOW1JLXdSMzZvSzJlZHZxNWx5TzdIOHJNNEpEZFFXbV9md2JzY3F3Q0J5VkZmNll2VGZuWVJkeTZud0JYbHZQeFdFS3Q2MXhES1JWdVQwYm0wcUdyS09wMzZyWC1JSWpGRnNjZFdnUVJweWFYVkRVbXFvQmxHaTZqLTVVQTlnYTRpV0RhYWpQblF5ZXc1T25ybUNXT1JHalo0TnRmVm1qZEpiV0djVk56ZmZBMWVyT2d1bTFDUUt4M0RfZ0g3OWlWeDhQZkFlLTAzMUV1UUlPOGRPZDZ1TjNWbnMyU1dJUFpQMHpCSk56TWl4Ry1XM1lYREktSlE?oc=5)
-
----
-
-### ["Mes jours sont comptés" : atteinte d'un cancer du pancréas, elle porte plainte contre Sébastien Lecornu pour accéder à un médicament](https://news.google.com/rss/articles/CBMihwJBVV95cUxPY1pnQ2F6ZmlPSGF0Wk5YbU03MmVoMUtxY2U0QlEzc3Z0N05Gb3lDbWl3bjluWXlTeGFmalR2alVJb1lIajJCZS0zY015MmFmY3E2Q2tOQ2ZxaV9yVTdJbUJxNGowRXFWVFpqRktRX1NkV005TGJZUndwYUR6U2Zybmt6VjlIMHRzUGt5c3BxMkJRcDVCcHRtd2NHWl82TWE2US1XNDctWElvZFFFeER1bzhtUlFQVnlacWhnM3QtYk04WWtjNkg2NW1xZEFrOGZPcXFEUm5YSWFURktFMDF0aEV2V0phR1pKNHFmUFdmZzRfN01RYlBCYWxTTG5iQWVDM2RjNjhqWQ?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;liposarcome (liposarcoma)&nbsp;» (L2)</span>
-
-Source: [ladepeche.fr](https://news.google.com/rss/articles/CBMihwJBVV95cUxPY1pnQ2F6ZmlPSGF0Wk5YbU03MmVoMUtxY2U0QlEzc3Z0N05Gb3lDbWl3bjluWXlTeGFmalR2alVJb1lIajJCZS0zY015MmFmY3E2Q2tOQ2ZxaV9yVTdJbUJxNGowRXFWVFpqRktRX1NkV005TGJZUndwYUR6U2Zybmt6VjlIMHRzUGt5c3BxMkJRcDVCcHRtd2NHWl82TWE2US1XNDctWElvZFFFeER1bzhtUlFQVnlacWhnM3QtYk04WWtjNkg2NW1xZEFrOGZPcXFEUm5YSWFURktFMDF0aEV2V0phR1pKNHFmUFdmZzRfN01RYlBCYWxTTG5iQWVDM2RjNjhqWQ?oc=5)
 
 ---
 
