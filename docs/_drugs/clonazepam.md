@@ -5,7 +5,7 @@ parent: Preuves modérées (L3-L4)
 nav_order: 187
 evidence_level: L3
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "clonazepam"
 predicted_indications: ["restless legs syndrome", "insomnia (disease)", "trigeminal nerve neoplasm"]
 description: "Clonazepam : nouvelle indication prédite, Syndrome des jambes sans repos (restless legs syndrome) (niveau de preuve L3). En France, AMM dans la BDPM : 3 (valides : 3)"
@@ -109,6 +109,20 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-clonazepam-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de RIVOTRIL 2,5 mg/ml, solution buvable en goutte (code CIS 61496251), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Dans le traitement de l'épilepsie chez l'enfant, soit en monothérapie temporaire, soit en association à un autre traitement antiépileptique :
+> · traitement des épilepsies généralisées : crises cloniques, toniques, tonico-cloniques, absences, crises myocloniques, atoniques, spasmes infantiles et syndrome de Lennox-Gastaut ;
+> · traitement des épilepsies partielles : crises partielles avec ou sans généralisation secondaire.
+
+Source : [RIVOTRIL 2,5 mg/ml, solution buvable en goutte — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61496251/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 61496251 ; date d'AMM : 1986-12-01 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-clonazepam-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (et non du texte de la notice) : insuffisance hépatique et maladies du foie, maladies rénales, maladies de la vésicule biliaire, porphyries, glaucome (à angle ouvert et à angle fermé), syndrome d'apnées du sommeil (obstructif ou autre), syndrome d'hypoventilation centrale congénitale, insuffisance respiratoire, troubles liés à l'usage de substances ou dépendance.
@@ -159,6 +173,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « puisque les trois AMM sont annulées » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Klonopin (clonazepam) prescribing information, H2-Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cfa0d79a-843c-4b88-95a1-e9511d649ca1) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de RIVOTRIL 2,5 mg/ml, solution buvable en goutte est citée | Section sourcée ajoutée | [RIVOTRIL 2,5 mg/ml, solution buvable en goutte — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61496251/extrait) |
 
 <!-- review:end log -->
 

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "alimemazine"
 predicted_indications: ["IgE responsiveness, atopic", "nasal cavity disease", "recalcitrant atopic dermatitis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Alimemazine : nouvelle indication prédite, Réactivité IgE atopique (IgE responsiveness, atopic) (niveau de preuve L5). En France, AMM dans la BDPM : 2 (valides : 2)"
 ---
 
@@ -82,6 +82,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-alimemazine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de THERALENE 5 mg, comprimé pelliculé sécable (code CIS 66801066), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> · Adulte: traitement des insomnies occasionnelles ou transitoires.
+> · Enfant de plus de 6 ans et pesant plus de 20 kg : traitement de courte durée et de deuxième intention des insomnies d'endormissement liées à un état d'hyperéveil (vigilance accrue liée à des manifestations anxieuses au coucher), après échec des mesures comportementales seules.
+
+Source : [THERALENE 5 mg, comprimé pelliculé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/66801066/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 66801066 ; date d'AMM : 1986-10-22 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-alimemazine-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications relevées pour cette classe de médicament (hors texte de notice)** : syndrome du QT long (y compris familial), torsades de pointes, arrêt cardiaque soudain, troubles de la conduction cardiaque, infarctus du myocarde, hypotension orthostatique, épilepsie, maladies hépatiques, neutropénie, agranulocytose, leucopénie, thrombocytopénie, anémie, hyperplasie bénigne de la prostate, abus de substances/dépendance, hyperglycémie, obésité, carcinome mammaire féminin, ainsi que d'autres affections neurologiques (atrophie multisystématisée, dystonie, blépharospasme, maladie des noyaux gris centraux).
@@ -101,6 +114,19 @@ Les mises en garde et contre-indications issues de la notice ne sont pas disponi
 - Obtenir les données sur le mécanisme d'action
 - Identifier des études cliniques ou publications portant directement sur la réactivité IgE atopique
 - Préciser un critère d'évaluation clinique concret (par exemple, un symptôme ou une maladie atopique définie) avant toute évaluation ultérieure
+
+<!-- review:begin log -->
+
+## Journal de vérification
+
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+
+| Date de vérification | Élément | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de THERALENE 5 mg, comprimé pelliculé sécable est citée | Section sourcée ajoutée | [THERALENE 5 mg, comprimé pelliculé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/66801066/extrait) |
+
+<!-- review:end log -->
+
 ## Avertissement
 
 Ce contenu est uniquement destiné à la recherche et ne constitue pas un avis médical.

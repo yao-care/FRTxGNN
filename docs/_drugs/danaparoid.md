@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 211
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "danaparoid"
 predicted_indications: ["Glanzmann thrombasthenia", "primary release disorder of platelets", "pseudo-von Willebrand disease", "bleeding diathesis due to a collagen receptor defect", "hemorrhagic disorder due to a constitutional thrombocytopenia", "Scott syndrome"]
 description: "Danaparoid : nouvelle indication prédite, Glanzmann thrombasthenia (niveau de preuve L5). En France, AMM dans la BDPM : 1 (valides : 1)"
@@ -89,6 +89,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-danaparoid-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ORGARAN 750 UI anti-Xa/0,6 mL, solution injectable en ampoule (code CIS 69449143), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> · Traitement prophylactique de la maladie thrombo-embolique en chirurgie oncologique et orthopédique.
+> · Traitement prophylactique des manifestations thrombo-emboliques chez les patients ayant des antécédents documentés de thrombopénie induite par héparine (TIH) et nécessitant un traitement préventif antithrombotique par voie parentérale.
+
+Source : [ORGARAN 750 UI anti-Xa/0,6 mL, solution injectable en ampoule — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/69449143/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 69449143 ; date d'AMM : 1996-07-15 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-danaparoid-1 -->
+
 ## Considérations de sécurité
 
 **Interactions médicamenteuses** : 139 interactions ont été recensées. Parmi les exemples signalés, plusieurs sont de niveau **majeur**, avec un risque hémorragique additif attendu :
@@ -144,6 +157,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « et l'AMM française est annulée » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « Clarifier l'indication d'origine de l'AMM annulée » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ORGARAN 750 UI anti-Xa/0,6 mL, solution injectable en ampoule est citée | Section sourcée ajoutée | [ORGARAN 750 UI anti-Xa/0,6 mL, solution injectable en ampoule — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/69449143/extrait) |
 
 <!-- review:end log -->
 

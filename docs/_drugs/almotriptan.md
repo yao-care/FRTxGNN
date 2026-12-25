@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 2
 monitor_inn: "almotriptan"
 predicted_indications: ["atrophoderma vermiculata", "ulerythema ophryogenesis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Almotriptan : nouvelle indication prédite, Atrophodermie vermiculée (niveau de preuve L5). Indication d'origine : Migraine"
 ---
 
@@ -111,6 +111,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-almotriptan-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ALMOGRAN 12,5 mg, comprimé pelliculé (code CIS 63564808), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Traitement de la phase céphalalgique de la crise de migraine avec ou sans aura.
+
+Source : [ALMOGRAN 12,5 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/63564808/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 63564808 ; date d'AMM : 2000-11-27 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-almotriptan-1 -->
+
 ## Considérations de Sécurité
 
 Les mises en garde et contre-indications issues de la notice ne sont pas disponibles dans les données compilées ; veuillez consulter la notice pour ces informations.
@@ -146,6 +158,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: almotriptan prescribing information, Ajanta Pharma USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6fa380c4-c885-4743-85bf-88819ae68645) |
 | 2026-11-24 | Nombre d'AMM mis à jour | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ALMOGRAN 12,5 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [ALMOGRAN 12,5 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/63564808/extrait) |
 
 <!-- review:end log -->
 

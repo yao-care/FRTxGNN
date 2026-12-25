@@ -5,7 +5,7 @@ parent: Preuves élevées (L1-L2)
 nav_order: 728
 evidence_level: L2
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "tacrolimus"
 predicted_indications: ["seborrheic dermatitis", "parapsoriasis"]
 description: "Tacrolimus : nouvelle indication prédite, Dermatite séborrhéique (seborrheic dermatitis) (niveau de preuve L2). En France, AMM dans la BDPM : au moins 20"
@@ -148,6 +148,19 @@ Parmi les AMM recensées figurent également des formes topiques (pommade) : TAK
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-tacrolimus-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de CONFEROPORT 1 mg, gélule à libération prolongée (code CIS 60876980), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Prévention du rejet du greffon chez les adultes transplantés rénaux ou hépatiques.
+> Traitement du rejet de l’allogreffe résistant à un traitement par d’autres médicaments immuno-suppresseurs chez les patients adultes.
+
+Source : [CONFEROPORT 1 mg, gélule à libération prolongée — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60876980/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60876980 ; date d'AMM : 2021-03-01 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-tacrolimus-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances (non issues de la notice)** : hypertension, syndrome du QT long et torsades de pointes, insuffisance hépatique, maladie rénale, épilepsie, hyperglycémie et diabète (dont acidocétose), infections (herpès, zona, mononucléose infectieuse, infection chronique par le virus d'Epstein-Barr), leuco-encéphalopathie multifocale progressive, syndrome de leuco-encéphalopathie postérieure, cancers et lymphomes (dont lymphome primitif du système nerveux central), délire, déficience intellectuelle, anémie aplasique héréditaire.
@@ -203,6 +216,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-24 | Mention du nombre d'AMM affichées dans l'ancien tableau retirée | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 | 2026-12-01 | « 20 AMM valides » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 | 2026-12-01 | « les 20 AMM » → « les AMM recensées » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de CONFEROPORT 1 mg, gélule à libération prolongée est citée | Section sourcée ajoutée | [CONFEROPORT 1 mg, gélule à libération prolongée — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60876980/extrait) |
 
 <!-- review:end log -->
 

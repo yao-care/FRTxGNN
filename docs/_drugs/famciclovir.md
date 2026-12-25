@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 315
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Famciclovir : nouvelle indication prédite, Névralgie post-infectieuse (niveau de preuve L5). Indication d'origine : Zona (herpès zoster)"
 monitor_inn: "FAMCICLOVIR"
 predicted_indications: ["post-infectious neuralgia", "sequela of COVID-19", "hepatitis C induced liver cirrhosis", "malignant pleural mesothelioma", "AIDS-related disorder", "malignant epithelioid mesothelioma", "chickenpox", "sarcomatoid mesothelioma", "malignant visceral pleura tumor"]
@@ -80,6 +80,21 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-famciclovir-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ORAVIR 500 mg, comprimé pelliculé (code CIS 62801318), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Infections à Virus Varicelle Zona (VZV) - zona
+> ORAVIR est indiqué dans
+> · le traitement du zona et du zona ophtalmique chez le patient adulte immunocompétent (voir rubrique 4.4)
+> · le traitement du zona chez le patient adulte immunodéprimé (voir rubrique 4.4)
+
+Source : [ORAVIR 500 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/62801318/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 62801318 ; date d'AMM : 1996-07-08 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-famciclovir-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances (hors notice)** : maladie rénale, pyourétère.
@@ -116,6 +131,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « De plus, les deux AMM françaises sont annulées, ce qui limite toute avancée pratique » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: famciclovir prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2c44b8d2-3b70-4e8b-af03-2e917178f761) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ORAVIR 500 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [ORAVIR 500 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/62801318/extrait) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 572
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "paliperidone"
 predicted_indications: ["retinal dystrophy with or without extraocular anomalies", "myopia X-linked", "syndromic myopia", "hydranencephaly (disease)", "congenital disorder of glycosylation with defective fucosylation", "myopia 26, X-linked, female-limited", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "Charcot-Marie-Tooth disease, demyelinating, type 1G", "atypical glycine encephalopathy"]
 description: "Paliperidone : nouvelle indication prédite, Dystrophie rétinienne avec ou sans anomalies extra-oculaires (retinal dystrophy with or without extraocular anomalies) (niveau de preuve L5). Indication d'…"
@@ -124,6 +124,19 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-paliperidone-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de PALIPERIDONE ZENTIVA 25 mg, suspension injectable à libération prolongée en seringue préremplie (code CIS 60007565), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> PALIPERIDONE ZENTIVA est indiqué dans le traitement d’entretien de la schizophrénie chez les patients adultes stabilisés par la palipéridone ou la rispéridone.
+> Chez les patients adultes sélectionnés atteints de schizophrénie et ayant précédemment répondu à la palipéridone ou à la rispéridone orale, PALIPERIDONE ZENTIVA peut être utilisé sans stabilisation préalable par un traitement oral si les symptômes psychotiques sont légers à modérés et si un traitement injectable à action prolongée est nécessaire.
+
+Source : [PALIPERIDONE ZENTIVA 25 mg, suspension injectable à libération prolongée en seringue préremplie — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60007565/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60007565 ; date d'AMM : 2025-07-08 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-paliperidone-1 -->
+
 ## Considérations de Sécurité
 
 **Contre-indications issues du graphe de connaissances** (et non du texte de la notice) : syndrome du QT long (y compris familial), torsades de pointes, hypotension orthostatique, atrophie multisystématisée, épilepsie, diabète et acidocétose diabétique, hyperglycémie, neutropénie, agranulocytose, infarctus du myocarde, maladie de Crohn et maladies inflammatoires de l'intestin, hyperlipidémie, obésité, insuffisance rénale, carcinome mammaire féminin, maladies des noyaux gris centraux, entre autres.
@@ -163,6 +176,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « Les 17 AMM recensées sont toutes annulées » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Invega (paliperidone) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7b8e5b26-b9e4-4704-921b-3c3c0d159916) |
 | 2026-11-24 | Nombre d'AMM mis à jour | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de PALIPERIDONE ZENTIVA 25 mg, suspension injectable à libération prolongée en seringue préremplie est citée | Section sourcée ajoutée | [PALIPERIDONE ZENTIVA 25 mg, suspension injectable à libération prolongée en seringue préremplie — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60007565/extrait) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 212
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "DANAZOL"
 predicted_indications: ["amenorrhea (disease)", "blunt duct adenosis of breast", "apocrine adenosis of breast", "fat necrosis of breast", "breast abscess", "lactation disease", "breast adenosis", "vulvovaginitis", "vulvitis"]
 description: "Danazol : nouvelle indication prédite, Aménorrhée (amenorrhea (disease)) (niveau de preuve L5). En France, AMM dans la BDPM : 1 (valides : 1)"
@@ -99,6 +99,18 @@ Le danazol est présent dans la BDPM (DANATROL, laboratoire Fidia) ; le statut �
 
 <!-- review:end fr-lic-20261201s-danazol-1 -->
 
+<!-- review:begin fr-lsmpc-20261225-danazol-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de DANATROL 200 mg, gélule (code CIS 64906556), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> · Endométriose : traitement des symptômes associés à l'endométriose et/ou traitement pour réduire l'importance des foyers endométriotiques. Le danazol peut être utilisé soit en association avec la chirurgie, soit comme seul traitement hormonal chez les patients non répondeurs aux autres traitements.
+
+Source : [DANATROL 200 mg, gélule — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/64906556/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 64906556 ; date d'AMM : 1979-07-19 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-danazol-1 -->
+
 ## Considérations de Sécurité
 
 **Interactions médicamenteuses** (100 interactions recensées, dont les principales) :
@@ -132,6 +144,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: danazol prescribing information, Chartwell RX, LLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=55ad6325-16f6-4f0c-a1dc-734847052d0b) |
 | 2026-12-01 | « commercialisé, 1 AMM valide » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de DANATROL 200 mg, gélule est citée | Section sourcée ajoutée | [DANATROL 200 mg, gélule — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/64906556/extrait) |
 
 <!-- review:end log -->
 

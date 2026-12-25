@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 477
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "meloxicam"
 predicted_indications: ["acromesomelic dysplasia, Hunter-Thompson type", "brachyolmia-amelogenesis imperfecta syndrome", "myosclerosis", "brachyolmia", "pseudoachondroplasia", "rheumatoid nodulosis", "WHIM syndrome", "colobomatous microphthalmia-rhizomelic dysplasia syndrome"]
 description: "Meloxicam : nouvelle indication prédite, Dysplasie acromésomélique de type Hunter-Thompson (acromesomelic dysplasia, Hunter-Thompson type) (niveau de preuve L5). Indication d'origine : Non renseignée…"
@@ -106,6 +106,20 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-meloxicam-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de MELOXICAM BIOGARAN 15 mg, comprimé sécable (code CIS 60330522), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> · Traitement symptomatique de courte durée des poussées aiguës d'arthrose ;
+> · Traitement symptomatique au long cours de la polyarthrite rhumatoïde et de la spondylarthrite ankylosante ;
+> · MELOXICAM BIOGARAN est indiqué chez l’adulte et l’enfant âgé de 16 ans et plus.
+
+Source : [MELOXICAM BIOGARAN 15 mg, comprimé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60330522/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60330522 ; date d'AMM : 2009-08-27 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-meloxicam-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (et non du texte de la notice) : hypertension, insuffisance rénale ou atteinte rénale, insuffisance cardiaque congestive, maladies cardiovasculaires (infarctus du myocarde, accident vasculaire cérébral, infarctus cérébral, thrombose coronaire), ulcère peptique actif, gastrite, troubles de la coagulation, anémies, diabète et acidocétose diabétique, hyperlipidémie, abus de substances.
@@ -147,6 +161,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « (AMM toutes annulées) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Zybic (meloxicam) prescribing information, Redmont Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a1c2d65f-ebb1-48bf-8fa1-c216f7d570ec) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de MELOXICAM BIOGARAN 15 mg, comprimé sécable est citée | Section sourcée ajoutée | [MELOXICAM BIOGARAN 15 mg, comprimé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60330522/extrait) |
 
 <!-- review:end log -->
 

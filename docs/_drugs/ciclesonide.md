@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 5
 monitor_inn: "ciclesonide"
 predicted_indications: ["atopic eczema", "2-hydroxyethyl methacrylate sensitization", "dermatitis, atopic", "bronchitis", "contact dermatitis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Ciclesonide : nouvelle indication prédite, Eczéma atopique (atopic eczema) (niveau de preuve L5). En France, AMM dans la BDPM : 2 (valides : 2)"
 ---
 
@@ -83,6 +83,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-ciclesonide-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ALVESCO 80 microgrammes/dose, solution pour inhalation en flacon pressurisé (code CIS 63599556), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Alvesco est indiqué dans le traitement continu de l'asthme persistant chez l'adulte et l'adolescent (12 ans et plus).
+
+Source : [ALVESCO 80 microgrammes/dose, solution pour inhalation en flacon pressurisé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/63599556/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 63599556 ; date d'AMM : 2009-02-23 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-ciclesonide-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions Médicamenteuses** : 63 interactions recensées. Parmi les principales :
@@ -111,11 +123,12 @@ Veuillez consulter la notice pour les autres informations de sécurité (mises e
 
 ## Journal de vérification
 
-Ci-dessous le journal de vérification de cette page. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle) ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Alvesco (ciclesonide) prescribing information, Covis Pharma US, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9f6112fb-78ef-43cf-8ae3-36370eb45468) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ALVESCO 80 microgrammes/dose, solution pour inhalation en flacon pressurisé est citée | Section sourcée ajoutée | [ALVESCO 80 microgrammes/dose, solution pour inhalation en flacon pressurisé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/63599556/extrait) |
 
 <!-- review:end log -->
 

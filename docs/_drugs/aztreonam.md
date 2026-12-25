@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "aztreonam"
 predicted_indications: ["hyperamylasemia", "polyclonal hyperviscosity syndrome", "congenital analbuminemia", "gonococcal urethritis", "Ureaplasma urethritis", "blood group incompatibility", "premalignant hematological system disease", "epiglottitis", "monoclonal gammopathy", "xanthogranulomatous pyelonephritis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Aztreonam : nouvelle indication prédite, Hyperamylasémie (hyperamylasemia) (niveau de preuve L5). En France, AMM dans la BDPM : 3 (valides : 3)"
 ---
 
@@ -84,6 +84,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-aztreonam-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de CAYSTON 75 mg, poudre et solvant pour solution pour inhalation par nébiliseur (code CIS 61054849), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Cayston est indiqué dans le traitement des infections pulmonaires chroniques dues à Pseudomonas aeruginosa chez les patients atteints de mucoviscidose âgés de 6 ans et plus.
+> Il convient de tenir compte des recommandations officielles concernant l’utilisation appropriée des antibactériens.
+
+Source : [CAYSTON 75 mg, poudre et solvant pour solution pour inhalation par nébiliseur — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/cayston-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 61054849 ; date d'AMM : 2009-09-21 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-aztreonam-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions médicamenteuses** : 27 interactions sont recensées dans les données compilées. Les interactions de niveau modéré concernent l'acide picosulfurique, le dicoumarol et la warfarine (surveillance de l'anticoagulation à envisager). Les autres interactions listées, dont le niveau n'est pas précisé, incluent notamment l'oméprazole, le pantoprazole, la vancomycine, l'amikacine, le tacrolimus, l'amphotéricine B, l'héparine et la morphine.
@@ -107,11 +120,12 @@ La prédiction repose uniquement sur le score du modèle (0,9973), sans essai cl
 
 ## Journal de vérification
 
-Ci-dessous le journal de vérification de cette page. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle) ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: aztreonam prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d4500795-3b07-4a7d-b432-73cafbb3dbc6) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de CAYSTON 75 mg, poudre et solvant pour solution pour inhalation par nébiliseur est citée | Section sourcée ajoutée | [CAYSTON 75 mg, poudre et solvant pour solution pour inhalation par nébiliseur — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/cayston-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Preuves modérées (L3-L4)
 nav_order: 759
 evidence_level: L3
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Tiapride : nouvelle indication prédite, Migraine (niveau de preuve L3). Indication d'origine : Non disponible (texte d'indication vide dans les AMM)"
 monitor_inn: "TIAPRIDE"
 predicted_indications: ["migraine disorder"]
@@ -95,6 +95,21 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-tiapride-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de TIAPRIDAL 100 mg, comprimé sécable (code CIS 67890598), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> TIAPRIDAL 100 mg, comprimé sécable est indiqué :
+> Chez l'adulte :
+> · Traitement de courte durée des états d'agitation et d'agressivité, notamment chez les patients présentant des symptômes psychotiques ;
+> · Chorée sévère dans la maladie de Huntington.
+
+Source : [TIAPRIDAL 100 mg, comprimé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/67890598/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 67890598 ; date d'AMM : 1988-07-27 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-tiapride-1 -->
+
 ## Considérations de Sécurité
 
 Veuillez consulter la notice pour les informations de sécurité. Aucune mise en garde, contre-indication ni interaction médicamenteuse n'est disponible dans les données compilées pour ce rapport.
@@ -136,6 +151,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « et les raisons de l'annulation des AMM » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-24 | Nombre d'AMM mis à jour | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de TIAPRIDAL 100 mg, comprimé sécable est citée | Section sourcée ajoutée | [TIAPRIDAL 100 mg, comprimé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/67890598/extrait) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 655
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "RAVULIZUMAB"
 predicted_indications: ["autosomal recessive severe congenital neutropenia due to G6PC3 deficiency", "cyclic hematopoiesis", "primary hyperoxaluria", "severe congenital neutropenia", "autosomal recessive severe congenital neutropenia due to CXCR2 deficiency", "primary immunodeficiency syndrome due to p14 deficiency", "pseudo-von Willebrand disease", "X-linked severe congenital neutropenia", "primary release disorder of platelets", "megaloblastic anemia (disease)"]
 description: "Ravulizumab : nouvelle indication prédite, Neutropénie congénitale sévère autosomique récessive par déficit en G6PC3 (autosomal recessive severe congenital neutro… (niveau de preuve L5). Indication d…"
@@ -83,6 +83,21 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-ravulizumab-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ULTOMIRIS 300 mg/3 mL, solution à diluer pour perfusion (code CIS 61808523), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Hémoglobinurie paroxystique nocturne (HPN)
+> Ultomiris est indiqué pour le traitement de l’HPN chez les patients adultes et chez les patients pédiatriques pesant 10 kg ou plus :
+> - qui présentent une hémolyse avec un ou des symptômes cliniques indiquant une forte activité de la maladie ;
+> - qui sont stables sur le plan clinique après un traitement par l’eculizumab pendant au moins les 6 derniers mois.
+
+Source : [ULTOMIRIS 300 mg/3 mL, solution à diluer pour perfusion — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/ultomiris-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 61808523 ; date d'AMM : 2020-11-18 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-ravulizumab-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indication issue du graphe de connaissances** : infection à méningocoque (donnée issue des relations médicament-maladie du graphe, et non du texte de la notice).
@@ -129,6 +144,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « Les AMM françaises sont toutes annulées » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « (AMM annulées) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Ultomiris (ravulizumab) prescribing information, Alexion Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a9a590d9-0217-43c7-908d-e62a71279791) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ULTOMIRIS 300 mg/3 mL, solution à diluer pour perfusion est citée | Section sourcée ajoutée | [ULTOMIRIS 300 mg/3 mL, solution à diluer pour perfusion — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/ultomiris-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

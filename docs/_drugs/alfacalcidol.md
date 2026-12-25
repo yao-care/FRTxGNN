@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "ALFACALCIDOL"
 predicted_indications: ["craniofacial conodysplasia", "acromesomelic dysplasia, Campailla Martinelli type", "renal tubular acidosis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Alfacalcidol : nouvelle indication prédite, Conodysplasie crânio-faciale (niveau de preuve L5). Indication d'origine : Hyperparathyroïdie, ostéite fibreuse, hypoparathyroïdie…"
 ---
 
@@ -111,6 +111,23 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-alfacalcidol-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ALFACALCIDOL THERAMEX 1 microgramme, capsule molle (code CIS 62626139), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> · Ostéodystrophie rénale :
+> o traitement curatif de l'ostéodystrophie rénale radiologiquement évidente et/ou avec élévation des phosphatases alcalines et hypocalcémie (o traitement préventif de l'ostéodystrophie rénale uniquement chez l'enfant insuffisant rénal mais non chez l'adulte.
+> · Rachitismes pseudo-carentiels.
+> · Rachitismes et ostéomalacies par hypophosphatémie vitamino-résistante en association avec un supplément de PO4.
+> · Hypoparathyroïdismes et pseudo-hypoparathyroïdismes.
+> · Prévention de l'hypocalcémie post-parathyroïdectomie en cas d'hyperparathyroïdisme primaire ou tertiaire.
+
+Source : [ALFACALCIDOL THERAMEX 1 microgramme, capsule molle — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/62626139/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 62626139 ; date d'AMM : 1991-04-16 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-alfacalcidol-1 -->
+
 ## Considérations de Sécurité
 
 Veuillez consulter la notice pour les informations de sécurité.
@@ -144,6 +161,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé (révisé le 2026-11-20 ; version antérieure conservée dans le journal) | [ChEMBL CHEMBL1601669 (alfacalcidol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1601669) |
 | 2026-11-20 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé (révisé le 2026-11-20 ; version antérieure conservée dans le journal) | [ChEMBL CHEMBL1601669 (alfacalcidol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1601669) |
 | 2026-12-01 | « 10 AMM valides » → sans nombre ni statut | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ALFACALCIDOL THERAMEX 1 microgramme, capsule molle est citée | Section sourcée ajoutée | [ALFACALCIDOL THERAMEX 1 microgramme, capsule molle — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/62626139/extrait) |
 
 <!-- review:end log -->
 

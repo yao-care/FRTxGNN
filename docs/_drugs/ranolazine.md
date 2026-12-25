@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 652
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Ranolazine : nouvelle indication prédite, Syndrome néphrogénique d'antidiurèse inappropriée (niveau de preuve L5). Indication d'origine : Non renseignée dans les données compilées"
 monitor_inn: "RANOLAZINE"
 predicted_indications: ["nephrogenic syndrome of inappropriate antidiuresis"]
@@ -90,6 +90,18 @@ Les autorisations du tableau ci-dessus sont détenues par MENARINI INTERNATIONAL
 
 <!-- review:end fr-lic-20261201s-ranolazine-1 -->
 
+<!-- review:begin fr-lsmpc-20261225-ranolazine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de RANEXA 375 mg, comprimé à libération prolongée (code CIS 63170891), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Ranexa est indiqué chez l’adulte en association dans le traitement symptomatique des patients atteints d’angine de poitrine (angor) stable mal contrôlés ou intolérants aux antiangoreux de première intention (comme les bêtabloquants et/ou les antagonistes calciques).
+
+Source : [RANEXA 375 mg, comprimé à libération prolongée — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/ranexa-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 63170891 ; date d'AMM : 2008-07-09 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-ranolazine-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (relations médicament-maladie de TxGNN/PrimeKG, et non texte de la notice) : syndrome du QT long, syndrome du QT long familial, torsades de pointes, maladie rénale, pyo-uretère, cirrhose du foie.
@@ -125,6 +137,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Aspruzyo Sprinkle (ranolazine) prescribing information, SUN PHARMACEUTICAL INDUSTRIES, INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dd9f81e4-50da-4551-aed5-559d304df42e) |
 | 2026-12-01 | « les deux autorisations valides » → titulaire conservé, renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de RANEXA 375 mg, comprimé à libération prolongée est citée | Section sourcée ajoutée | [RANEXA 375 mg, comprimé à libération prolongée — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/ranexa-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

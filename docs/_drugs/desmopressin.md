@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 226
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "desmopressin"
 predicted_indications: ["congenital prothrombin deficiency", "inherited thrombophilia", "Glanzmann thrombasthenia", "primary release disorder of platelets", "Scott syndrome", "flood factor deficiency"]
 description: "Desmopressin : nouvelle indication prédite, Déficit congénital en prothrombine (congenital prothrombin deficiency) (niveau de preuve L5)."
@@ -111,6 +111,21 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-desmopressin-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de OCTIM 150 microgrammes/dose, solution pour pulvérisation nasale (code CIS 61396361), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Prévention et traitement des accidents hémorragiques survenant au cours de :
+> · l'hémophilie A mineure (taux de facteur VIII supérieur à 5 %),
+> · la maladie de Willebrand à l'exception des formes sévères (type 3 ou type 2B),
+> · et chez les conductrices d'hémophilie A à risque hémorragique.
+
+Source : [OCTIM 150 microgrammes/dose, solution pour pulvérisation nasale — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61396361/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 61396361 ; date d'AMM : 1996-07-31 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-desmopressin-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications ou maladies à risque signalées dans les données compilées** : hypertension, cardiopathie coronarienne, insuffisance rénale, mucoviscidose, polydipsie, intoxication par l'eau, diabète insipide dipsogène, rhinite allergique ou vasomotrice, pharyngite, rhume et infections respiratoires. Ces éléments ne proviennent pas du texte d'une notice et doivent être vérifiés.
@@ -140,6 +155,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Ddavp (desmopressin acetate) prescribing information, Ferring Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=651f6fee-a2c7-431b-8d5d-58b156c72244) |
 | 2026-12-01 | « toutes ces AMM sont valides » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de OCTIM 150 microgrammes/dose, solution pour pulvérisation nasale est citée | Section sourcée ajoutée | [OCTIM 150 microgrammes/dose, solution pour pulvérisation nasale — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61396361/extrait) |
 
 <!-- review:end log -->
 

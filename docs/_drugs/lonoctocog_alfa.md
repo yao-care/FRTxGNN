@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 459
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "LONOCTOCOG ALFA"
 predicted_indications: ["pseudo-von Willebrand disease", "primary release disorder of platelets", "Glanzmann thrombasthenia", "Scott syndrome"]
 description: "Lonoctocog Alfa : nouvelle indication prédite, Pseudo-maladie de von Willebrand (pseudo-von Willebrand disease) (niveau de preuve L5). En France, AMM dans la BDPM : 7 (valides : 7)"
@@ -116,6 +116,19 @@ Les AMM recensées figurent dans le tableau ci-dessus.
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-lonoctocog_alfa-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de AFSTYLA 2500 UI, poudre et solvant pour solution injectable (code CIS 61411315), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Traitement et prophylaxie des hémorragies chez les patients hémophiles A (déficit congénital en facteur VIII).
+> AFSTYLA peut être utilisé dans toutes les tranches d'âge.
+
+Source : [AFSTYLA 2500 UI, poudre et solvant pour solution injectable — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/afstyla-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 61411315 ; date d'AMM : 2017-01-04 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-lonoctocog_alfa-1 -->
+
 ## Considérations de Sécurité
 
 Veuillez consulter la notice pour les informations de sécurité. Aucune interaction médicamenteuse n'a été retrouvée dans les données compilées pour ce rapport.
@@ -153,6 +166,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « Les 7 AMM (titulaire : C L Behring, Allemagne) sont annulées ; s » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « (raisons de l'annulation des AMM, disponibilité éventuelle sous un autre statut) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé (révisé le 2026-11-20 ; version antérieure conservée dans le journal) | [ChEMBL CHEMBL4594603 (lonoctocog alfa): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4594603) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de AFSTYLA 2500 UI, poudre et solvant pour solution injectable est citée | Section sourcée ajoutée | [AFSTYLA 2500 UI, poudre et solvant pour solution injectable — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/afstyla-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

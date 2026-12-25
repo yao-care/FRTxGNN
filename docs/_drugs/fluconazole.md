@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 331
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "FLUCONAZOLE"
 predicted_indications: ["punctate epithelial keratoconjunctivitis"]
 description: "Fluconazole : nouvelle indication prédite, Kératoconjonctivite épithéliale ponctuée (punctate epithelial keratoconjunctivitis) (niveau de preuve L5). Indication d'origine : Non renseignée dans les do…"
@@ -130,6 +130,25 @@ Les autres formes concernées par des AMM abrogées : poudre pour suspension buv
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-fluconazole-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de FLUCONAZOLE EVOLUGEN 50 mg, gélule (code CIS 60560861), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> FLUCONAZOLE EVOLUGEN est indiqué dans les infections fongiques suivantes (voir rubrique 5.1).
+> FLUCONAZOLE EVOLUGEN est indiqué chez l'adulte dans le traitement de :
+> · Méningite à cryptocoques (voir rubrique 4.4).
+> · Coccidioïdomycose (voir rubrique 4.4).
+> · Candidoses invasives.
+> · Candidoses des muqueuses, y compris les candidoses oropharyngées, œsophagiennes, la candidurie et les candidoses cutanéo-muqueuses chroniques.
+> · Candidoses buccales atrophiques chroniques (douleurs résultant du port d'une prothèse dentaire) lorsque l'hygiène dentaire ou un traitement local sont insuffisants.
+> · Candidoses vaginales, aiguës ou récidivantes ; lorsqu’un traitement local n’est pas possible.
+
+Source : [FLUCONAZOLE EVOLUGEN 50 mg, gélule — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60560861/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60560861 ; date d'AMM : 2008-11-10 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-fluconazole-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (relations médicament-maladie, et non texte de la notice) : syndrome du QT long (y compris familial), maladie rénale, pyo-uretère, maladie hépatique, maladie de la vésicule biliaire.
@@ -174,6 +193,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-15 | « Les autres formes concernées par des AMM annulées  » → « Les autres formes concernées par des AMM abrogées  » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_bdpm.txt); [Base de données publique des médicaments (BDPM) – CIS_COMPO_bdpm](https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_COMPO_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Diflucan (fluconazole) prescribing information, Roerig](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f694c617-3383-416c-91b6-b94fda371204) |
 | 2026-12-01 | prémisse « 20 AMM valides » retirée | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de FLUCONAZOLE EVOLUGEN 50 mg, gélule est citée | Section sourcée ajoutée | [FLUCONAZOLE EVOLUGEN 50 mg, gélule — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60560861/extrait) |
 
 <!-- review:end log -->
 

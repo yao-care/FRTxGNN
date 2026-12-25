@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 417
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "isotretinoin"
 predicted_indications: ["malignant hypertensive renal disease"]
 description: "Isotretinoin : nouvelle indication prédite, Malignant hypertensive renal disease (niveau de preuve L5). En France, AMM dans la BDPM : 17 (valides : 17)"
@@ -111,6 +111,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-isotretinoin-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ISOTRETINOINE ACNETRAIT 20 mg, capsule molle (code CIS 60265569), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Acnés sévères (telles que acné nodulaire, acné conglobata ou acné susceptible d'entraîner des cicatrices définitives) résistantes à des cures appropriées de traitement classique comportant des antibiotiques systémiques et un traitement topique.
+
+Source : [ISOTRETINOINE ACNETRAIT 20 mg, capsule molle — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60265569/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60265569 ; date d'AMM : 2001-12-28 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-isotretinoin-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (relations médicament-maladie, et non texte de notice) : troubles anxieux, troubles névrotiques et dysthymiques, maladie rénale, pancréatite, maladie hépatique, maladie de la vésicule biliaire, angio-œdème (y compris héréditaire et acquis), maladie inflammatoire de l'intestin, ostéoporose, lupus érythémateux systémique, troubles psychotiques et mentaux (dont schizophréniformes et schizo-affectifs), carence en potassium, diabète et acidocétose diabétique, neutropénie, agranulocytose et trouble hypotensif.
@@ -153,6 +165,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « Une formulation topique (ROACCUTANE 0,05 %, gel pour application locale, SERP, AMM 66296030) figure également parmi les AMM annulées » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « et l'intérêt réglementaire, vu l'annulation de toutes les AMM » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Zenatane (isotretinoin) prescribing information, Dr. Reddy's Laboratories Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=27b3cf26-f22e-5b70-1c24-009933b7c6ee) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ISOTRETINOINE ACNETRAIT 20 mg, capsule molle est citée | Section sourcée ajoutée | [ISOTRETINOINE ACNETRAIT 20 mg, capsule molle — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60265569/extrait) |
 
 <!-- review:end log -->
 

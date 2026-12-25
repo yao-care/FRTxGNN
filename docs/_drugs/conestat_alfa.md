@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 197
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "CONESTAT ALFA"
 predicted_indications: ["serpinopathy with toxic serpin polymerization", "primary release disorder of platelets", "pseudo-von Willebrand disease", "Glanzmann thrombasthenia", "Scott syndrome", "hemorrhagic disorder due to a constitutional thrombocytopenia", "bleeding diathesis due to a collagen receptor defect", "fetal and neonatal alloimmune thrombocytopenia"]
 description: "Conestat Alfa : nouvelle indication prédite, Serpinopathy with toxic serpin polymerization (niveau de preuve L5). En France, AMM dans la BDPM : 2 (valides : 2)"
@@ -110,6 +110,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-conestat_alfa-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de RUCONEST 2100 U, poudre pour solution injectable (code CIS 60634703), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Ruconest est indiqué dans le traitement des crises aiguës d’angiœdème chez les adultes, les adolescents et les enfants (âgés de 2 ans et plus) présentant un angiœdème héréditaire (AOH) en raison d’un déficit en inhibiteur de la C1 estérase.
+
+Source : [RUCONEST 2100 U, poudre pour solution injectable — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/ruconest-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 60634703 ; date d'AMM : 2010-10-28 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-conestat_alfa-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions médicamenteuses** : 41 interactions sont recensées. Une est de niveau **majeur** (carfilzomib). Les autres listées sont de niveau modéré, notamment :
@@ -140,11 +152,12 @@ Pour les mises en garde et contre-indications, veuillez consulter la notice.
 
 ## Journal de vérification
 
-Ci-dessous le journal de vérification de cette page. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle) ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé (révisé le 2026-11-20 ; version antérieure conservée dans le journal) | [ChEMBL CHEMBL2108350 (conestat alfa): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2108350) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de RUCONEST 2100 U, poudre pour solution injectable est citée | Section sourcée ajoutée | [RUCONEST 2100 U, poudre pour solution injectable — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/ruconest-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

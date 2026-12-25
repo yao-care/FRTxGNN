@@ -5,7 +5,7 @@ parent: Preuves modérées (L3-L4)
 nav_order: 113
 evidence_level: L3
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Brentuximab Vedotin : nouvelle indication prédite, Lymphome folliculaire (niveau de preuve L3). Indication d'origine : Lymphome de Hodgkin (lymphome de Hodgkin classique)"
 monitor_inn: "brentuximab vedotin"
 predicted_indications: ["follicular lymphoma", "myeloid leukemia", "acute lymphoblastic/lymphocytic leukemia", "B-cell neoplasm", "chronic lymphocytic leukemia/small lymphocytic lymphoma with immunoglobulin heavy chain variable-region gene somatic hypermutation", "pregerminal center chronic lymphocytic leukemia/small lymphocytic lymphoma", "Richter syndrome", "mantle cell lymphoma", "ganglioneuroblastoma (disease)", "vertebral anomalies and variable endocrine and T-cell dysfunction"]
@@ -112,6 +112,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-brentuximab_vedotin-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ADCETRIS 50 mg, poudre pour solution à diluer pour perfusion (code CIS 68438457), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Lymphome hodgkinien
+> ADCETRIS est indiqué dans le traitement du lymphome hodgkinien (LH) CD30 positif de stade III ou IV chez les patients adultes non précédemment traités, en association avec la doxorubicine, la vinblastine et la dacarbazine (AVD) (voir rubriques 4.2 et 5.1).
+
+Source : [ADCETRIS 50 mg, poudre pour solution à diluer pour perfusion — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/adcetris-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 68438457 ; date d'AMM : 2012-10-25 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-brentuximab_vedotin-1 -->
+
 ## Cytotoxicite
 
 | Element | Contenu |
@@ -175,6 +188,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « 'AMM francaise est annulee et l » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « (AMM annulee) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ADCETRIS 50 mg, poudre pour solution à diluer pour perfusion est citée | Section sourcée ajoutée | [ADCETRIS 50 mg, poudre pour solution à diluer pour perfusion — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/adcetris-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

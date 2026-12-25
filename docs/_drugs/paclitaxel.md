@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 570
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "PACLITAXEL"
 predicted_indications: ["parameningeal embryonal rhabdomyosarcoma", "botryoid-type embryonal rhabdomyosarcoma of the vagina"]
 description: "Paclitaxel : nouvelle indication prédite, Parameningeal embryonal rhabdomyosarcoma (niveau de preuve L5). En France, AMM dans la BDPM : 12 (valides : 11)"
@@ -128,6 +128,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-paclitaxel-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de PACLITAXEL KABI 6 mg/ml, solution à diluer pour perfusion (code CIS 61174122), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Cancer de l’ovaire :
+> En traitement de première intention du cancer de l’ovaire, le paclitaxel est indiqué chez les patientes présentant une maladie avancée ou résiduelle (> 1 cm) après laparotomie initiale, en association avec le cisplatine.
+
+Source : [PACLITAXEL KABI 6 mg/ml, solution à diluer pour perfusion — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61174122/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 61174122 ; date d'AMM : 2009-04-15 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-paclitaxel-1 -->
+
 ## Cytotoxicité
 
 | Élément | Contenu |
@@ -199,6 +212,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « et les 12 AMM françaises sont toutes annulées, ce qui impose des garde-fous réglementaires » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « (raisons de l'annulation des AMM, éventuelles autorisations par d'autres procédures) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Paclitaxel Protein-Bound Particles For Injectable Suspension (Albumin-Bound) (paclitaxel) prescribing information, NorthStar Rx LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e9d5093-fbfc-470a-8520-811c46a8870c) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de PACLITAXEL KABI 6 mg/ml, solution à diluer pour perfusion est citée | Section sourcée ajoutée | [PACLITAXEL KABI 6 mg/ml, solution à diluer pour perfusion — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61174122/extrait) |
 
 <!-- review:end log -->
 

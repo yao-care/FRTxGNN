@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 35
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Alfentanil : nouvelle indication prédite, Syndrome néphrogénique d'antidiurèse inappropriée (SNAI) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données d'AMM disponibles"
 monitor_inn: "ALFENTANIL"
 predicted_indications: ["nephrogenic syndrome of inappropriate antidiuresis"]
@@ -91,6 +91,21 @@ Le texte des indications approuvées n'est pas renseigné pour ces AMM. Le titul
 
 <!-- review:end fr-lic-20261124-alfentanil-1 -->
 
+<!-- review:begin fr-lsmpc-20261225-alfentanil-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de RAPIFEN 5 mg (0,5 mg/ml), solution injectable (code CIS 63670722), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Analgésique central réservé à l'anesthésie.
+> RAPIFEN est indiqué chez l’adulte :
+> · En raison de son action rapide et de courte durée, l'alfentanil est particulièrement indiqué pour l'anesthésie ambulatoire ou de courte durée.
+> · L'alfentanil peut être également utilisé pour les interventions de durée moyenne ou longue sous forme de réinjections à la demande ou en perfusion continue.
+
+Source : [RAPIFEN 5 mg (0,5 mg/ml), solution injectable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/63670722/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 63670722 ; date d'AMM : 1984-01-20 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-alfentanil-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (relations médicament-maladie de PrimeKG, et non texte de la notice) : maladie rénale, pyo-uretère, maladie hépatique, maladie de la vésicule biliaire, trouble hypotensif, pseudotumeur cérébrale, hypertension intracrânienne.
@@ -131,6 +146,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « es AMM françaises sont toutes annulées et l » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-24 | Nombre d'AMM mis à jour | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 | 2026-12-01 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [ChEMBL CHEMBL1200531 (alfentanil hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200531) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de RAPIFEN 5 mg (0,5 mg/ml), solution injectable est citée | Section sourcée ajoutée | [RAPIFEN 5 mg (0,5 mg/ml), solution injectable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/63670722/extrait) |
 
 <!-- review:end log -->
 

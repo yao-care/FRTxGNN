@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 266
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Dutasteride : nouvelle indication prédite, Hypertrichose universelle congénitale de type Ambras (niveau de preuve L5). Indication d'origine : Hyperplasie bénigne de la prostate"
 monitor_inn: "dutasteride"
 predicted_indications: ["Ambras type hypertrichosis universalis congenita", "hypertrichosis (disease)", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "hypotrichosis simplex of the scalp", "congenital hypotrichosis milia", "diffuse alopecia areata", "migraine with brainstem aura", "familial isolated trichomegaly"]
@@ -109,6 +109,19 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-dutasteride-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de DUTASTERIDE VIATRIS 0,5 mg, capsule molle (code CIS 60008724), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Traitement des symptômes modérés à sévères de l'hypertrophie bénigne de la prostate (HBP).
+> Réduction du risque de rétention aiguë d'urine (RAU) et de chirurgie chez les patients ayant des symptômes modérés à sévères de l'HBP.
+
+Source : [DUTASTERIDE VIATRIS 0,5 mg, capsule molle — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60008724/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60008724 ; date d'AMM : 2018-12-20 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-dutasteride-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (et non du texte de la notice) : atrophie multisystématisée, syndrome de tachycardie orthostatique posturale, hypotension orthostatique, maladie hépatique, maladie de la vésicule biliaire, priapisme, syndrome de l'iris hypotonique peropératoire.
@@ -155,6 +168,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-15 | « de la disponibilité du produit en France (AMM annu » → « de la disponibilité du produit en France (la plupa » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_bdpm.txt); [Base de données publique des médicaments (BDPM) – CIS_COMPO_bdpm](https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_COMPO_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: dutasteride prescribing information, Strides Pharma Science Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c78d18cf-05df-4154-b2f9-39cc374ca9e3) |
 | 2026-12-01 | phrase « 20 AMM valides » supprimée | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de DUTASTERIDE VIATRIS 0,5 mg, capsule molle est citée | Section sourcée ajoutée | [DUTASTERIDE VIATRIS 0,5 mg, capsule molle — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60008724/extrait) |
 
 <!-- review:end log -->
 

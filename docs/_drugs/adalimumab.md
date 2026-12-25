@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "ADALIMUMAB"
 predicted_indications: ["hypermobility of coccyx", "Kummell disease", "vertebral disease"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Adalimumab : nouvelle indication prédite, Hypermobilité du coccyx (hypermobility of coccyx) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20"
 ---
 
@@ -104,6 +104,20 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-adalimumab-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de HUKYNDRA 80 mg, solution injectable en stylo prérempli (code CIS 61010977), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Arthrite juvénile idiopathique
+> Arthrite juvénile idiopathique polyarticulaire
+> Hukyndra en association au méthotrexate est indiqué pour le traitement de l’arthrite juvénile idiopathique polyarticulaire évolutive chez les patients à partir de 2 ans en cas de réponse insuffisante à un ou plusieurs traitements de fond. Hukyndra peut être administré en monothérapie en cas d’intolérance au méthotrexate ou lorsque la poursuite du traitement par le méthotrexate est inadaptée (pour l’efficacité en monothérapie, voir rubrique 5.1).
+
+Source : [HUKYNDRA 80 mg, solution injectable en stylo prérempli — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/hukyndra-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 61010977 ; date d'AMM : 2024-12-12 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-adalimumab-1 -->
+
 ## Considérations de Sécurité
 
 Les mises en garde et les contre-indications ne sont pas disponibles dans les données compilées. Veuillez consulter la notice pour ces informations.
@@ -133,11 +147,12 @@ La prédiction repose uniquement sur le score du modèle (0.9977), sans essai cl
 
 ## Journal de vérification
 
-Ci-dessous le journal de vérification de cette page. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle) ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Simlandi (adalimumab-ryvk) prescribing information, Teva Pharmaceuticals USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=12f609c9-2088-bb05-e063-6394a90a9ecc) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de HUKYNDRA 80 mg, solution injectable en stylo prérempli est citée | Section sourcée ajoutée | [HUKYNDRA 80 mg, solution injectable en stylo prérempli — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/hukyndra-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

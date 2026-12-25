@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 203
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "CYCLOPHOSPHAMIDE"
 predicted_indications: ["vertebral anomalies and variable endocrine and T-cell dysfunction", "retroperitoneal neoplasm"]
 description: "Cyclophosphamide : nouvelle indication prédite, Vertebral anomalies and variable endocrine and T-cell dysfunction (niveau de preuve L5). En France, AMM dans la BDPM : 8 (valides : 8)"
@@ -95,6 +95,25 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-cyclophosphamide-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de CYCLOPHOSPHAMIDE REDDY PHARMA 1000 mg/2 mL, solution à diluer pour solution injectable/pour perfusion (code CIS 60853152), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Le cyclophosphamide peut être utilisé seul ou en association avec d’autres agents chimiothérapeutiques, selon l’indication.
+> Le cyclophosphamide est indiqué uniquement chez l’adulte pour le traitement de :
+> · leucémie lymphocytaire chronique (LLC),
+> · leucémie lymphocytaire aiguë (LLA),
+> · pour le conditionnement avant une greffe de moelle osseuse, dans le traitement de la leucémie lymphoblastique aiguë, de la leucémie myélogène chronique et de la leucémie myélogène aiguë : en association avec une irradiation totale du corps ou le busulfan,
+> · lymphome de Hodgkin, lymphome non hodgkinien et myélome multiple,
+> · cancer métastatique de l’ovaire et du sein,
+> · traitement adjuvant du cancer du sein,
+
+Source : [CYCLOPHOSPHAMIDE REDDY PHARMA 1000 mg/2 mL, solution à diluer pour solution injectable/pour perfusion — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60853152/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60853152 ; date d'AMM : 2021-12-15 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-cyclophosphamide-1 -->
+
 ## Cytotoxicité
 
 | Élément | Contenu |
@@ -136,6 +155,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Frindovyx (cyclophosphamide) prescribing information, AVYXA Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5ad8ea65-4c98-487a-9c8d-df778765ec5e) |
 | 2026-11-24 | Nombre d'AMM mis à jour | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de CYCLOPHOSPHAMIDE REDDY PHARMA 1000 mg/2 mL, solution à diluer pour solution injectable/pour perfusion est citée | Section sourcée ajoutée | [CYCLOPHOSPHAMIDE REDDY PHARMA 1000 mg/2 mL, solution à diluer pour solution injectable/pour perfusion — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60853152/extrait) |
 
 <!-- review:end log -->
 

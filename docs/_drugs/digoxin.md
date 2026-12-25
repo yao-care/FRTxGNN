@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 241
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "digoxin"
 predicted_indications: ["Prinzmetal angina", "duodenal obstruction", "duodenal ulcer (disease)", "duodenogastric reflux", "hypoalphalipoproteinemia"]
 description: "Digoxin : nouvelle indication prédite, Angor de Prinzmetal (Prinzmetal angina) (niveau de preuve L5). En France, AMM dans la BDPM : 4 (valides : 4)"
@@ -93,6 +93,19 @@ Les AMM du tableau ci-dessus sont détenues par TEOFARMA ; leur statut à jour f
 
 <!-- review:end fr-lic-20261201s-digoxin-2 -->
 
+<!-- review:begin fr-lsmpc-20261225-digoxin-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de DIGOXINE NATIVELLE 5 microgrammes/0,1 ml, solution buvable en gouttes (code CIS 61917063), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> · Insuffisance cardiaque.
+> · Troubles du rythme supraventriculaire: ralentissement ou réduction de la fibrillation auriculaire ou du flutter auriculaire.
+
+Source : [DIGOXINE NATIVELLE 5 microgrammes/0,1 ml, solution buvable en gouttes — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61917063/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 61917063 ; date d'AMM : 1989-02-20 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-digoxin-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (relations médicament-maladie, et non texte de la notice) : insuffisance rénale, hypokaliémie, hypercalcémie, néphrocalcinose, troubles du métabolisme du phosphore, infarctus du myocarde, thrombose coronarienne, hémoglobinopathie, cœur pulmonaire, syndrome de Wolff-Parkinson-White, maladie du sinus (y compris familiale), fibrillation ventriculaire, cardiomyopathie hypertrophique (y compris familiale), bloc auriculo-ventriculaire, myxœdème et hypothyroïdie (y compris congénitale), myocardite, péricardite constrictive, cardiomyopathie restrictive, pyouretère.
@@ -131,6 +144,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Lanoxin (digoxin) prescribing information, Covis Pharma US, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9ec84cac-6ecc-43dc-8006-6ccc029e2707) |
 | 2026-12-01 | « 4 AMM valides » retiré | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 | 2026-12-01 | « quatre AMM valides » → titulaire conservé, renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de DIGOXINE NATIVELLE 5 microgrammes/0,1 ml, solution buvable en gouttes est citée | Section sourcée ajoutée | [DIGOXINE NATIVELLE 5 microgrammes/0,1 ml, solution buvable en gouttes — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61917063/extrait) |
 
 <!-- review:end log -->
 

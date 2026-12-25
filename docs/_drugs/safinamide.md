@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 689
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "safinamide"
 predicted_indications: ["Rasmussen subacute encephalitis", "myelitis", "PLA2G6-associated neurodegeneration"]
 description: "Safinamide : nouvelle indication prédite, Encéphalite subaiguë de Rasmussen (Rasmussen subacute encephalitis) (niveau de preuve L5). En France, AMM dans la BDPM : 2 (valides : 2)"
@@ -83,6 +83,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-safinamide-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de XADAGO 50 mg, comprimé pelliculé (code CIS 61882445), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Xadago est indiqué en association à une dose stable de lévodopa (L-dopa) seule ou en association avec d’autres médicaments antiparkinsoniens chez des patients adultes atteints d’une maladie de Parkinson (MP) idiopathique fluctuant à un stade intermédiaire ou avancé de la maladie.
+
+Source : [XADAGO 50 mg, comprimé pelliculé — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/xadago-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 61882445 ; date d'AMM : 2015-02-24 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-safinamide-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions Médicamenteuses** : 110 interactions ont été identifiées. Parmi celles listées :
@@ -128,6 +140,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « le médicament n'a plus d'AMM en vigueur en France et » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « (AMM annulées) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Xadago (safinamide mesylate) prescribing information, MDD US Operations LLC, a subsidiary of Supernus Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c4d65f28-983f-42b4-bb23-023ae0fe81b2) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de XADAGO 50 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [XADAGO 50 mg, comprimé pelliculé — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/xadago-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 675
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Rivaroxaban : nouvelle indication prédite, Polyarthrite rhumatoïde (niveau de preuve L5). Indication d'origine : Non renseignée dans les données compilées"
 monitor_inn: "RIVAROXABAN"
 predicted_indications: ["rheumatoid arthritis", "gout", "HIV infectious disease", "brachydactyly-syndactyly syndrome"]
@@ -116,6 +116,19 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-rivaroxaban-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de RIVAROXABAN ZENTIVA 2,5 mg, comprimé pelliculé (code CIS 60378887), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> RIVAROXABAN ZENTIVA, co-administré avec de l’acide acétylsalicylique (AAS) seul ou avec de l’AAS plus du clopidogrel ou de la ticlopidine, est indiqué pour la prévention des événements athérothrombotiques chez les patients adultes suite à un syndrome coronarien aigu (SCA) avec élévation des biomarqueurs cardiaques (voir rubriques 4.3, 4.4 et 5.1).
+> RIVAROXABAN ZENTIVA, co-administré avec de l’acide acétylsalicylique (AAS), est indiqué pour la prévention des événements athérothrombotiques chez les patients adultes présentant une maladie coronarienne (MC) ou une maladie artérielle périphérique (MAP) symptomatique à haut risque d’événements ischémiques.
+
+Source : [RIVAROXABAN ZENTIVA 2,5 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60378887/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60378887 ; date d'AMM : 2020-01-06 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-rivaroxaban-1 -->
+
 ## Considérations de Sécurité
 
 - **Maladies associées à une contre-indication (graphe de connaissances)** : insuffisance hépatique, maladie rénale, pyo-uretère, maladie hépatique, maladie de la vésicule biliaire, trouble de la coagulation sanguine. Ces éléments proviennent du graphe de connaissances et non du texte de la notice.
@@ -168,6 +181,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « et le médicament n'a plus d'AMM valide en France » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Xarelto (rivaroxaban) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10db92f9-2300-4a80-836b-673e1ae91610) |
 | 2026-12-01 | prémisse « 20 AMM valides » retirée | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de RIVAROXABAN ZENTIVA 2,5 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [RIVAROXABAN ZENTIVA 2,5 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60378887/extrait) |
 
 <!-- review:end log -->
 

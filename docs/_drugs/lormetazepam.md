@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 466
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "lormetazepam"
 predicted_indications: ["alcohol withdrawal delirium", "hallucinogen abuse", "barbiturate abuse", "antidepressant type abuse", "anxiety", "cauda equina syndrome", "anxiety disorder", "benign paroxysmal torticollis of infancy"]
 description: "Lormetazepam : nouvelle indication prédite, Délire de sevrage alcoolique (alcohol withdrawal delirium) (niveau de preuve L5). En France, AMM dans la BDPM : 2 (valides : 2)"
@@ -91,6 +91,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-lormetazepam-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de LORMETAZEPAM ARROW 2 mg, comprimé sécable (code CIS 60186584), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Traitement à court terme de l’insomnie.
+> Les benzodiazépines sont uniquement indiquées lorsque les troubles sont sévères, invalidants ou provoquant une détresse extrême.
+
+Source : [LORMETAZEPAM ARROW 2 mg, comprimé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60186584/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60186584 ; date d'AMM : 2013-11-22 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-lormetazepam-1 -->
+
 ## Considérations de Sécurité
 
 Veuillez consulter la notice pour les informations de sécurité.
@@ -118,6 +131,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | « les deux AMM valides » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de LORMETAZEPAM ARROW 2 mg, comprimé sécable est citée | Section sourcée ajoutée | [LORMETAZEPAM ARROW 2 mg, comprimé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60186584/extrait) |
 
 <!-- review:end log -->
 

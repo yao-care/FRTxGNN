@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "acetazolamide"
 predicted_indications: ["exercise-induced malignant hyperthermia", "hypertrophic cardiomyopathy", "congenital myopathy with excess of thin filaments", "hypertrophic cardiomyopathy due to intensive athletic training", "distal myopathy, Tateyama type", "cirrhotic cardiomyopathy", "cardiomyopathy", "intestinal obstruction", "glycogen storage disease due to acid maltase deficiency, late-onset", "unclassified intestinal pseudoobstruction"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Acetazolamide : nouvelle indication prédite, Hyperthermie maligne d'effort (exercise-induced malignant hyperthermia) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données loca…"
 ---
 
@@ -82,6 +82,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 Les données locales comportent deux AMM, toutes deux pour des spécialités à base d'acétazolamide seule. Le statut de marché indiqué par les données est « commercialisé ».
 
+<!-- review:begin fr-lsmpc-20261225-acetazolamide-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de DIAMOX 500 mg, poudre et solvant pour préparation injectable (code CIS 63463588), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> · Traitement d'attaque des hypertonies oculaires élevées.
+> · Traitement de certaines alcaloses métaboliques, en particulier au cours des décompensations des insuffisances respiratoires chroniques, nécessitant le recours à la ventilation mécanique.
+
+Source : [DIAMOX 500 mg, poudre et solvant pour préparation injectable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/63463588/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 63463588 ; date d'AMM : 1986-06-20 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-acetazolamide-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions médicamenteuses** : 165 interactions sont recensées. Parmi les exemples disponibles :
@@ -109,11 +122,12 @@ La prédiction repose uniquement sur le score du modèle (0.9995), sans essai cl
 
 ## Journal de vérification
 
-Ci-dessous le journal de vérification de cette page. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle) ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: acetazolamide prescribing information, Chartwell RX, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e8e48a25-5f6c-4b5a-a5f2-ee87aabea33b) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de DIAMOX 500 mg, poudre et solvant pour préparation injectable est citée | Section sourcée ajoutée | [DIAMOX 500 mg, poudre et solvant pour préparation injectable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/63463588/extrait) |
 
 <!-- review:end log -->
 

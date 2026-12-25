@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 573
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "PALIVIZUMAB"
 predicted_indications: ["benign neoplasm of tongue", "epiglottis neoplasm", "cervical neuroblastoma", "benign neoplasm of hypopharynx", "benign neoplasm of floor of mouth", "tumor of testis and paratestis", "cystic neoplasm", "schwannoma of jugular foramen", "mesenchymoma", "thyroglossal duct cyst"]
 description: "Palivizumab : nouvelle indication prédite, Benign neoplasm of tongue (niveau de preuve L5). En France, AMM dans la BDPM : 2 (valides : 2)"
@@ -102,6 +102,21 @@ Les AMM du tableau ci-dessus sont détenues par ASTRAZENECA AB. Le texte des ind
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-palivizumab-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de SYNAGIS 100 mg/ml, solution injectable (code CIS 67810869), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Synagis est indiqué pour la prévention des infections respiratoires basses graves, dues au virus respiratoire syncytial (VRS), nécessitant une hospitalisation chez les enfants à risque élevé d’infection à VRS :
+> • Enfants nés à 35 semaines d’âge gestationnel ou moins et de moins de 6 mois au début de l’épidémie saisonnière à VRS,
+> • Enfants de moins de 2 ans ayant nécessité un traitement pour dysplasie bronchopulmonaire au cours des 6 derniers mois,
+> • Enfants de moins de 2 ans atteints d’une cardiopathie congénitale avec retentissement hémodynamique.
+
+Source : [SYNAGIS 100 mg/ml, solution injectable — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/synagis-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 67810869 ; date d'AMM : 2014-08-22 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-palivizumab-1 -->
+
 ## Considérations de Sécurité
 
 Veuillez consulter la notice pour les informations de sécurité. Aucune interaction médicamenteuse n'a été retrouvée dans les données compilées.
@@ -139,6 +154,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « De plus, les deux AMM françaises sont annulées et les informations de sécurité issues de la notice manquent » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé (révisé le 2026-11-20 ; version antérieure conservée dans le journal) | [ChEMBL CHEMBL1201586 (palivizumab): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201586) |
 | 2026-12-01 | « les deux AMM » → les AMM du tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de SYNAGIS 100 mg/ml, solution injectable est citée | Section sourcée ajoutée | [SYNAGIS 100 mg/ml, solution injectable — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/synagis-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

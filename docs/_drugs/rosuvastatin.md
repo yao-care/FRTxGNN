@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 681
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "rosuvastatin"
 predicted_indications: ["cholesterol-ester transfer protein deficiency", "brain stem infarction", "HIV infectious disease", "hypoalphalipoproteinemia", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "ABri amyloidosis"]
 description: "Rosuvastatin : nouvelle indication prédite, Cholesterol-ester transfer protein deficiency (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20"
@@ -142,6 +142,19 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-rosuvastatin-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ROSUVASTATINE EVOLUGEN 20 mg, comprimé pelliculé (code CIS 61062358), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Traitement des hypercholestérolémies
+> Adultes, adolescents et enfants âgés de 6 ans ou plus avec hypercholestérolémies pures (type IIa incluant les hypercholestérolémies familiales hétérozygotes) ou dyslipidémies mixtes (type IIb) en complément d’un régime lorsque la réponse au régime et aux autres traitements non pharmacologiques (exercice, perte de poids) n’est pas suffisante.
+
+Source : [ROSUVASTATINE EVOLUGEN 20 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61062358/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 61062358 ; date d'AMM : 2017-07-31 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-rosuvastatin-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (et non du texte de la notice) : maladie du foie, maladie de la vésicule biliaire, hypothyroïdie (dont myxœdème et hypothyroïdie congénitale), myopathie et maladies musculaires, paralysie périodique familiale, abus de substances/dépendance, rhabdomyolyse, fasciite nodulaire, traumatisme, protéinurie.
@@ -185,6 +198,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « les 20 AMM étant toutes annulées » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Crestor (rosuvastatin) prescribing information, AstraZeneca Pharmaceuticals LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=325a5d0e-9a72-4015-9fcd-1655fb504cee) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ROSUVASTATINE EVOLUGEN 20 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [ROSUVASTATINE EVOLUGEN 20 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61062358/extrait) |
 
 <!-- review:end log -->
 

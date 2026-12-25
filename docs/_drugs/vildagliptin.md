@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 812
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "vildagliptin"
 predicted_indications: ["classic stiff person syndrome", "focal stiff limb syndrome", "thiamine-responsive dysfunction syndrome", "opsismodysplasia", "drug-induced localized lipodystrophy", "centrifugal lipodystrophy", "pressure-induced localized lipoatrophy", "idiopathic localized lipodystrophy", "pancreatic agenesis"]
 description: "Vildagliptin : nouvelle indication prédite, Syndrome de la personne raide classique (classic stiff person syndrome) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données local…"
@@ -105,6 +105,20 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-vildagliptin-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de VILDAGLIPTINE ZENTIVA 50 mg, comprimé (code CIS 60586660), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> La vildagliptine est indiquée en complément d’un régime alimentaire et de l’exercice physique pour améliorer le contrôle de la glycémie chez les patients adultes diabétiques de type 2 :
+> · en monothérapie chez les patients pour lesquels la metformine n’est pas appropriée en raison d’une intolérance ou d’une contre-indication.
+> · en association avec d’autres médicaments antidiabétiques, y compris l’insuline, quand ces derniers ne permettent pas d’obtenir un contrôle glycémique suffisant (voir rubriques 4.4, 4.5 et 5.1 pour les données disponibles sur les différentes associations).
+
+Source : [VILDAGLIPTINE ZENTIVA 50 mg, comprimé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60586660/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60586660 ; date d'AMM : 2019-02-27 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-vildagliptin-1 -->
+
 ## Considérations de sécurité
 
 Veuillez consulter la notice pour les informations de sécurité. Aucune interaction médicament-médicament n'a été identifiée dans les données compilées. Seules des interactions pharmacologiques avec des cibles protéiques (DPP-4, DPP-8, DPP-9, TRPV4) sont documentées.
@@ -141,6 +155,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « Les 18 AMM recensées sont toutes annulées » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « Le médicament n'a plus d'AMM valide en France, ce qui limite aussi sa disponibilité pratique » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé (révisé le 2026-11-20 ; version antérieure conservée dans le journal) | [ChEMBL CHEMBL142703 (vildagliptin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL142703) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de VILDAGLIPTINE ZENTIVA 50 mg, comprimé est citée | Section sourcée ajoutée | [VILDAGLIPTINE ZENTIVA 50 mg, comprimé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60586660/extrait) |
 
 <!-- review:end log -->
 

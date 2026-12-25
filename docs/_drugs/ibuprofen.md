@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 385
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "ibuprofen"
 predicted_indications: ["acromesomelic dysplasia, Hunter-Thompson type", "brachyolmia-amelogenesis imperfecta syndrome", "myosclerosis", "brachyolmia", "brachydactyly-syndactyly syndrome", "pseudoachondroplasia", "colobomatous microphthalmia-rhizomelic dysplasia syndrome"]
 description: "Ibuprofen : nouvelle indication prédite, Dysplasie acromésomélique de type Hunter-Thompson (acromesomelic dysplasia, Hunter-Thompson type) (niveau de preuve L5). Indication d'origine : Non renseignée…"
@@ -120,6 +120,19 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 Les autres AMM concernent notamment ANTARENE, ADVIL, SPIFEN, SPEDIFEN, ADVILCAPS ainsi que des génériques. Une présentation en solution pour application cutanée (IBUPROFENE CHEMINEAU 5 %) figure aussi parmi elles.
 
+<!-- review:begin fr-lsmpc-20261225-ibuprofen-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de SPEDIFEN 200 mg, comprimé (code CIS 60282846), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Ce médicament contient un anti-inflammatoire non stéroïdien : l'ibuprofène.
+> Il est indiqué, chez l'adulte et l'enfant de plus de 20 kg (soit environ 6 ans), dans le traitement de courte durée de la fièvre et/ou des douleurs telles que maux de tête, états grippaux, douleurs dentaires, courbatures, règles douloureuses.
+
+Source : [SPEDIFEN 200 mg, comprimé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60282846/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60282846 ; date d'AMM : 2003-01-23 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-ibuprofen-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (et non du texte de la notice) : hypertension, insuffisance hépatique, hépatopathies, maladie rénale, épilepsie, BPCO, ulcère peptique, maladie inflammatoire chronique de l'intestin, thrombopénie, troubles de la coagulation, accident vasculaire cérébral, infarctus du myocarde et du cerveau, lupus érythémateux systémique, hypothyroïdie, diabète et acidocétose diabétique, hypertrophie bénigne de la prostate, hypotension, carence en potassium, maladie de la vésicule biliaire, pyo-uretère, abus de substances.
@@ -168,6 +181,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-15 | « Éclaircissement du statut réglementaire (AMM annul » → « Éclaircissement du statut réglementaire (la plupar » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_bdpm.txt); [Base de données publique des médicaments (BDPM) – CIS_COMPO_bdpm](https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_COMPO_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Caldolor (ibuprofen) prescribing information, Cumberland Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1eaa7790-f1a1-4f51-b10a-cbbaf033f684) |
 | 2026-12-01 | « commercialisé, 20 AMM valides » retiré | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de SPEDIFEN 200 mg, comprimé est citée | Section sourcée ajoutée | [SPEDIFEN 200 mg, comprimé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60282846/extrait) |
 
 <!-- review:end log -->
 

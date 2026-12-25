@@ -5,7 +5,7 @@ parent: Preuves élevées (L1-L2)
 nav_order: 186
 evidence_level: L1
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "CLOMIPRAMINE"
 predicted_indications: ["anxiety disorder", "benign paroxysmal torticollis of infancy", "histrionic personality disorder (disease)", "schizoid personality disorder", "paranoid personality disorder", "schizotypal personality disorder", "agoraphobia", "attention deficit-hyperactivity disorder"]
 description: "Clomipramine : nouvelle indication prédite, Trouble anxieux (anxiety disorder) (niveau de preuve L1). En France, AMM dans la BDPM : 10 (valides : 9)"
@@ -115,6 +115,21 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-clomipramine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de CLOMIPRAMINE SANDOZ 75 mg, comprimé pelliculé sécable (code CIS 60528874), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> · épisodes dépressifs majeurs (c'est-à-dire caractérisés),
+> · troubles obsessionnels compulsifs,
+> · prévention des attaques de panique avec ou sans agoraphobie,
+> · certains états dépressifs apparaissant lors des schizophrénies, en association avec un traitement neuroleptique,
+
+Source : [CLOMIPRAMINE SANDOZ 75 mg, comprimé pelliculé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60528874/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60528874 ; date d'AMM : 2003-04-16 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-clomipramine-1 -->
+
 ## Considerations de Securite
 
 Les informations de la notice (mises en garde, contre-indications) ne sont pas disponibles dans les donnees compilees. Veuillez consulter la notice pour ces informations.
@@ -159,6 +174,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « et les AMM francaises sont toutes annulees » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « toutes les AMM etant annulees, y compris la voie d'acces possible » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de CLOMIPRAMINE SANDOZ 75 mg, comprimé pelliculé sécable est citée | Section sourcée ajoutée | [CLOMIPRAMINE SANDOZ 75 mg, comprimé pelliculé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60528874/extrait) |
 
 <!-- review:end log -->
 

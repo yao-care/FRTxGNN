@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 627
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "pregabalin"
 predicted_indications: ["tendinitis", "myositis fibrosa", "idiopathic granulomatous myositis", "inclusion body myositis", "migraine disorder", "migraine with brainstem aura"]
 description: "Pregabalin : nouvelle indication prédite, Tendinitis (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20"
@@ -131,6 +131,21 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-pregabalin-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de PREGABALINE CRISTERS PHARMA 25 mg, gélule (code CIS 60165394), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Douleurs neuropathiques
+> La prégabaline est indiquée dans le traitement des douleurs neuropathiques périphériques et centrales chez l'adulte.
+> Epilepsie
+> La prégabaline est indiquée chez l'adulte en association dans le traitement des crises épileptiques partielles avec ou sans généralisation secondaire.
+
+Source : [PREGABALINE CRISTERS PHARMA 25 mg, gélule — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60165394/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60165394 ; date d'AMM : 2015-09-07 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-pregabalin-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (relations médicament-maladie, et non texte de notice) : trouble anxieux, trouble névrotique, trouble dysthymique, thrombocytopénie, angio-œdème (acquis, héréditaire, induit par les bloqueurs du système rénine-angiotensine, non histaminique), myopathie, maladie musculaire, maladie du muscle squelettique, paralysie périodique familiale, rhabdomyolyse, fasciite nodulaire, insuffisance rénale, bloc auriculo-ventriculaire.
@@ -180,6 +195,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « Les 20 AMM sont annulées » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Lyrica Cr (pregabalin) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f280bbd8-2af2-444a-bd96-e409337ca6dd) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de PREGABALINE CRISTERS PHARMA 25 mg, gélule est citée | Section sourcée ajoutée | [PREGABALINE CRISTERS PHARMA 25 mg, gélule — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60165394/extrait) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Preuves élevées (L1-L2)
 nav_order: 234
 evidence_level: L2
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "diazepam"
 predicted_indications: ["insomnia (disease)", "cauda equina syndrome", "sleep disorder, initiating and maintaining sleep", "attention deficit hyperactivity disorder, inattentive type", "barbiturate abuse", "antidepressant type abuse", "hallucinogen abuse", "specific developmental disorder", "attention deficit-hyperactivity disorder", "obsolete neurogenic bladder (disease)"]
 description: "Diazepam : nouvelle indication prédite, Insomnie (insomnia (disease)) (niveau de preuve L2). En France, AMM dans la BDPM : 10 (valides : 10)"
@@ -106,6 +106,19 @@ Le statut à jour des AMM du diazépam figure dans l'Aperçu rapide et dans le t
 
 <!-- review:end fr-lic-20261201s-diazepam-1 -->
 
+<!-- review:begin fr-lsmpc-20261225-diazepam-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de VALIUM 10 mg, comprimé sécable (code CIS 60290800), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> · Traitement symptomatique des manifestations anxieuses sévères et/ou invalidantes,
+> · Prévention et traitement du delirium tremens et des autres manifestations du sevrage alcoolique.
+
+Source : [VALIUM 10 mg, comprimé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60290800/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60290800 ; date d'AMM : 1986-10-22 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-diazepam-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications à vérifier** (relations de sécurité compilées pour ce rapport, hors texte de notice) : insuffisance hépatique et maladie du foie, maladie de la vésicule biliaire, glaucome à angle ouvert et à angle fermé, syndrome d'apnée du sommeil, insuffisance respiratoire et maladie pulmonaire, myasthénie grave et maladie de la jonction neuromusculaire, troubles liés à l'usage de substances et dépendance, troubles anxieux, troubles névrotiques et dysthymiques.
@@ -137,6 +150,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Valium (diazepam) prescribing information, Waylis Therapeutics LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=260e2041-2bb3-482f-850e-b5d47a7bdbe6) |
 | 2026-12-01 | « 10 AMM valides » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de VALIUM 10 mg, comprimé sécable est citée | Section sourcée ajoutée | [VALIUM 10 mg, comprimé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60290800/extrait) |
 
 <!-- review:end log -->
 

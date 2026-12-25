@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 446
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-25
 monitor_inn: "letrozole"
 predicted_indications: ["nipple carcinoma", "Ehrlich tumor carcinoma", "breast fibrocystic disease", "benign mammary dysplasia"]
 description: "Letrozole : nouvelle indication prédite, Carcinome du mamelon (nipple carcinoma) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20"
@@ -118,6 +118,19 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-letrozole-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de LETROZOLE ARROW LAB 2,5 mg, comprimé pelliculé (code CIS 60293216), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> · Traitement adjuvant du cancer du sein invasif à un stade précoce chez la femme ménopausée avec des récepteurs hormonaux positifs.
+> · Prolongation du traitement adjuvant du cancer du sein hormono-dépendant invasif chez la femme ménopausée ayant préalablement reçu un traitement adjuvant standard par le tamoxifène pendant 5 ans.
+
+Source : [LETROZOLE ARROW LAB 2,5 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60293216/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60293216 ; date d'AMM : 2020-11-05 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-letrozole-1 -->
+
 ## Cytotoxicité
 
 | Élément | Contenu |
@@ -158,6 +171,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-12 | Supprimé : « Les 20 AMM enregistrées sont valides ; » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Femara (letrozole) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=82b77d74-085f-45ac-a7dd-1f5c038bf406) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de LETROZOLE ARROW LAB 2,5 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [LETROZOLE ARROW LAB 2,5 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60293216/extrait) |
 
 <!-- review:end log -->
 

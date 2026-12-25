@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 326
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "FILGRASTIM"
 predicted_indications: ["primary release disorder of platelets", "pseudo-von Willebrand disease", "Glanzmann thrombasthenia", "Scott syndrome", "hemorrhagic disorder due to a constitutional thrombocytopenia", "bleeding diathesis due to a collagen receptor defect", "C1 inhibitor deficiency", "serpinopathy with toxic serpin polymerization", "fetal and neonatal alloimmune thrombocytopenia", "platelet-type bleeding disorder"]
 description: "Filgrastim : nouvelle indication prédite, Primary release disorder of platelets (niveau de preuve L5). En France, AMM dans la BDPM : 18 (valides : 18)"
@@ -126,6 +126,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-filgrastim-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ZARZIO 48 MU/0,5 mL, solution injectable ou pour perfusion en seringue préremplie (code CIS 60514839), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> - Réduction de la durée des neutropénies et de l’incidence des neutropénies fébriles chez les patients traités par une chimiothérapie cytotoxique pour un cancer (à l’exception des leucémies myéloïdes chroniques et des syndromes myélodysplasiques) et réduction de la durée des neutropénies chez les patients recevant une thérapie myélosuppressive suivie d’une greffe de moelle osseuse et présentant un risque accru de neutropénie sévère prolongée.
+> L’innocuité et l’efficacité du filgrastim sont similaires chez l’adulte et chez l’enfant recevant une chimiothérapie cytotoxique.
+
+Source : [ZARZIO 48 MU/0,5 mL, solution injectable ou pour perfusion en seringue préremplie — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/zarzio-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 60514839 ; date d'AMM : 2009-02-06 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-filgrastim-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions médicamenteuses** : 100 interactions ont été recensées, dont les premières de niveau modéré (source DDInter) : iobenguane (I-131), fludésoxyglucose (18F), ibritumomab tiuxétan, tositumomab (avec ou sans I-131), lévamisole, triméetrexate, mercaptopurine, abémaciclib, paclitaxel, acalabrutinib, aldesleukine, alemtuzumab, altrétamine, trioxyde d'arsenic, asparaginase, avapritinib, azacitidine, belantamab mafodotin, bendamustine. Il s'agit surtout d'agents antinéoplasiques et de radiopharmaceutiques.
@@ -171,6 +184,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-24 | Nombre d'AMM mis à jour | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 | 2026-11-24 | Nombre d'AMM mis à jour | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 | 2026-11-24 | Nombre d'AMM mis à jour | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ZARZIO 48 MU/0,5 mL, solution injectable ou pour perfusion en seringue préremplie est citée | Section sourcée ajoutée | [ZARZIO 48 MU/0,5 mL, solution injectable ou pour perfusion en seringue préremplie — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/zarzio-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

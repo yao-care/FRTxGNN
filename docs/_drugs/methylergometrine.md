@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 489
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Methylergometrine : nouvelle indication prédite, Hypertrichose (niveau de preuve L5). Indication d'origine : Non renseignée dans les données d'AMM compilées (usage utérotonique s…"
 monitor_inn: "methylergometrine"
 predicted_indications: ["hypertrichosis (disease)", "pulmonary hypertension", "migraine disorder", "Ambras type hypertrichosis universalis congenita", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "kyphoscoliotic heart disease", "migraine with brainstem aura", "nephrogenic syndrome of inappropriate antidiuresis"]
@@ -88,6 +88,20 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-methylergometrine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de METHERGIN 0,20 mg/1 ml, solution injectable, ampoule (code CIS 66417119), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> · En obstétrique : prise en charge de la délivrance en cas d’urgence obstétricale :
+> hémorragie de la délivrance et du post-partum, après césarienne, après curetage et interruption de grossesse par aspiration ou curetage, subinvolution ou atonie de l’utérus, après expulsion de l’enfant.
+> · En cardiologie : l’utilisation par voie intraveineuse est exceptionnelle et strictement réservée à la réalisation du test au METHERGIN en milieu cardiologique spécialisé (voir rubrique 5.1).
+
+Source : [METHERGIN 0,20 mg/1 ml, solution injectable, ampoule — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/66417119/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 66417119 ; date d'AMM : 1995-07-11 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-methylergometrine-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (liens médicament-maladie, et non texte de la notice) : hypertension et troubles hypertensifs, épilepsie, maladie rénale, pyo-uretère, maladie hépatique, maladie de la vésicule biliaire, accident vasculaire cérébral et troubles cérébrovasculaires, infarctus cérébral, artériopathie oblitérante, syndrome HELLP.
@@ -126,6 +140,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « Le profil de sécurité vasculaire de la classe et la seule AMM française annulée renforcent la recommandation de ne pas poursuivre » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-12 | Tableau : l’AMM 66417119 (METHERGIN 0) est active, non annulée | Remplacé par le tableau d'AMM généré par programme (auparavant : Corrigé) | [Base de données publique des médicaments (BDPM)](https://base-donnees-publique.medicaments.gouv.fr/) |
 | 2026-12-01 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: methylergonovine maleate prescribing information, Breckenridge Pharmaceutical, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bccff44-2a39-400a-b8a4-2eb5249fdbc8) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de METHERGIN 0,20 mg/1 ml, solution injectable, ampoule est citée | Section sourcée ajoutée | [METHERGIN 0,20 mg/1 ml, solution injectable, ampoule — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/66417119/extrait) |
 
 <!-- review:end log -->
 

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "carvedilol"
 predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension with unclear multifactorial mechanism", "pulmonary hypertension owing to lung disease and/or hypoxia", "Braddock syndrome"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Carvedilol : nouvelle indication prédite, Maladie rénale hypertensive maligne (malignant hypertensive renal disease) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données loca…"
 ---
 
@@ -110,6 +110,19 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-carvedilol-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de CARVEDILOL VIATRIS 25 mg, comprimé pelliculé sécable (code CIS 60016308), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Traitement de l'insuffisance cardiaque chronique stable, légère, modérée et sévère (fraction d'éjection ≤ 35 %), en association avec le traitement conventionnel comportant inhibiteur de l'enzyme de conversion, diurétique et, le plus souvent, digitalique.
+> · Dans un programme d'études cliniques, chez des patients en insuffisance cardiaque légère à modérée, le carvédilol a permis de réduire la mortalité à 6 mois de 50 %, IC95 % \[33 % - 75 %\] (voir rubrique 5.1).
+
+Source : [CARVEDILOL VIATRIS 25 mg, comprimé pelliculé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60016308/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60016308 ; date d'AMM : 2006-02-13 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-carvedilol-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions Médicamenteuses** : 329 interactions recensées. La plus notable est de niveau majeur avec l'épinéphrine. Plusieurs interactions modérées concernent notamment l'hydrocortisone, la dexaméthasone, la bétaméthasone, le budésonide, la triamcinolone, la morphine, l'atropine, l'hyoscyamine, le bupropion, la canagliflozine, l'acétohexamide, la lorcasérine et des sels de calcium.
@@ -138,6 +151,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Coreg (carvedilol) prescribing information, Waylis Therapeutics LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=07c619c6-4a0c-445e-94fa-664a54f68a39) |
 | 2026-11-24 | Mention du nombre d'AMM affichées dans l'ancien tableau retirée | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de CARVEDILOL VIATRIS 25 mg, comprimé pelliculé sécable est citée | Section sourcée ajoutée | [CARVEDILOL VIATRIS 25 mg, comprimé pelliculé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60016308/extrait) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 583
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Pegfilgrastim : nouvelle indication prédite, Rétinopathie diabétique non proliférante sévère (seconde prédiction :… (niveau de preuve L5). Indication d'origine : Non renseignée dans les données d'AMM…"
 monitor_inn: "PEGFILGRASTIM"
 predicted_indications: ["severe nonproliferative diabetic retinopathy", "diabetic retinopathy"]
@@ -100,6 +100,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-pegfilgrastim-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de DYRUPEG 6 mg, solution injectable en seringue préremplie (code CIS 60390334), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Réduction de la durée des neutropénies et de l’incidence des neutropénies fébriles chez les patients adultes traités par une chimiothérapie cytotoxique pour une pathologie maligne (à l’exception des leucémies myéloïdes chroniques et des syndromes myélodysplasiques).
+
+Source : [DYRUPEG 6 mg, solution injectable en seringue préremplie — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/dyrupeg-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 60390334 ; date d'AMM : 2025-03-28 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-pegfilgrastim-1 -->
+
 ## Considérations de Sécurité
 
 **Interactions Médicamenteuses** : 100 interactions ont été recensées. Les 20 premières, toutes de niveau modéré, concernent notamment : pegvaliase, iobenguane (I-131), fludéoxyglucose (18F), ibritumomab tiuxétan, tositumomab, lévamisole, triméthrexate, mercaptopurine, abémaciclib, paclitaxel, acalabrutinib, aldesleukine, alemtuzumab, altrétamine, trioxyde d'arsenic, asparaginase, avapritinib, azacitidine et bélantamab mafodotin.
@@ -138,6 +150,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « Les 10 AMM recensées sont annulées » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Armlupeg (pegfilgrastim-unne) prescribing information, Lupin Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c48fe1a7-63d7-4dce-bb53-a913cb0ade83) |
 | 2026-11-24 | Nombre d'AMM mis à jour | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de DYRUPEG 6 mg, solution injectable en seringue préremplie est citée | Section sourcée ajoutée | [DYRUPEG 6 mg, solution injectable en seringue préremplie — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/dyrupeg-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

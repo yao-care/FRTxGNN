@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 539
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "NITISINONE"
 predicted_indications: ["renal tubular acidosis", "galactosemia", "serpinopathy with toxic serpin polymerization", "C1 inhibitor deficiency", "glycogen storage disease", "adult polyglucosan body disease", "glycogen storage disease due to glucose-6-phosphatase deficiency", "Griscelli syndrome", "granulomatous disease, chronic, X-linked", "ermine phenotype"]
 description: "Nitisinone : nouvelle indication prédite, Acidose tubulaire rénale (renal tubular acidosis) (niveau de preuve L5). En France, AMM dans la BDPM : 12 (valides : 9)"
@@ -108,6 +108,19 @@ Au total, 9 AMM sont recensées, dont 9 valides. Le médicament est commercialis
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-nitisinone-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de NITISINONE DIPHARMA 20 mg, gélule (code CIS 60069307), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Tyrosinémie héréditaire de type 1 (HT-1)
+> NITISINONE DIPHARMA est indiqué pour le traitement des patients adultes et pédiatriques (quel que soit l’âge) avec diagnostic confirmé de tyrosinémie héréditaire de type 1 (HT-1), en association avec un régime alimentaire à faible teneur en tyrosine et en phénylalanine.
+
+Source : [NITISINONE DIPHARMA 20 mg, gélule — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60069307/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60069307 ; date d'AMM : 2020-06-04 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-nitisinone-1 -->
+
 ## Considérations de Sécurité
 
 Les mises en garde et contre-indications issues de la notice ne sont pas disponibles. Veuillez consulter la notice pour ces informations.
@@ -154,6 +167,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « Par ailleurs, les 9 AMM françaises sont annulées » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « (AMM annulées) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Nityr (nitisinone) prescribing information, Cycle Pharmaceuticals Ltd.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=00fd1905-27e4-420e-8dc5-a69e4ddc1526) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de NITISINONE DIPHARMA 20 mg, gélule est citée | Section sourcée ajoutée | [NITISINONE DIPHARMA 20 mg, gélule — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60069307/extrait) |
 
 <!-- review:end log -->
 

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "bedaquiline"
 predicted_indications: ["vulvovaginal candidiasis", "fascioliasis", "urea cycle disorder", "esophageal candidiasis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Bedaquiline : nouvelle indication prédite, Candidose vulvovaginale (vulvovaginal candidiasis) (niveau de preuve L5). En France, AMM dans la BDPM : 1 (valides : 1)"
 ---
 
@@ -86,6 +86,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-bedaquiline-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de SIRTURO 100 mg, comprimé (code CIS 65690588), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> SIRTURO est indiqué dans le cadre d’une association appropriée avec d’autres médicaments chez les patients adultes et pédiatriques (âgés de 2 ans à moins de 18 ans et pesant au moins 7 kg) atteints de tuberculose (TB) pulmonaire due à Mycobacterium tuberculosis résistant au moins à la rifampicine et à l’isoniazide.
+> Il convient de tenir compte des recommandations officielles sur l’utilisation appropriée des antibactériens.
+
+Source : [SIRTURO 100 mg, comprimé — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/sirturo-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 65690588 ; date d'AMM : 2014-03-05 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-bedaquiline-1 -->
+
 ## Considérations de Sécurité
 
 **Interactions médicamenteuses** : 226 interactions sont recensées dans les données compilées. Parmi celles de niveau majeur figurent :
@@ -123,6 +136,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Sirturo (bedaquiline fumarate) prescribing information, Janssen Products, LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1534c9ae-4948-4cf4-9f66-222a99db6d0e) |
 | 2026-12-01 | « commercialisé sous le nom SIRTURO » → figure dans la BDPM | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de SIRTURO 100 mg, comprimé est citée | Section sourcée ajoutée | [SIRTURO 100 mg, comprimé — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/sirturo-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

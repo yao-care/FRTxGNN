@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 737
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "tenecteplase"
 predicted_indications: ["congenital coronary artery anomaly", "coronary stenosis", "partial deletion of the short arm of chromosome 16", "beta-thalassemia with other manifestations", "hemolytic anemia due to glucophosphate isomerase deficiency", "pyropoikilocytosis, hereditary", "pyruvate kinase deficiency of red cells"]
 description: "Tenecteplase : nouvelle indication prédite, Congenital coronary artery anomaly (niveau de preuve L5). En France, AMM dans la BDPM : 2 (valides : 2)"
@@ -103,6 +103,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-tenecteplase-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de METALYSE 5000 unités (25 mg), poudre pour solution injectable (code CIS 62750941), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Metalyse est un traitement thrombolytique indiqué chez les adultes en cas de suspicion d’infarctus du myocarde avec soit persistance d’un sus-décalage du segment ST, soit un bloc de branche gauche récent, dans les 6 heures suivant l’apparition des symptômes d’infarctus aigu du myocarde.
+
+Source : [METALYSE 5000 unités (25 mg), poudre pour solution injectable — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/metalyse-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 62750941 ; date d'AMM : 2024-01-12 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-tenecteplase-1 -->
+
 ## Considérations de Sécurité
 
 **Interactions Médicamenteuses** : 137 interactions sont répertoriées. Parmi les principales :
@@ -146,6 +158,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « Les deux AMM, détenues par Boehringer Ingelheim International, sont annulées » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « De plus, les deux AMM françaises sont annulées » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Tnkase (tenecteplase) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e647640d-c395-4b4b-a0be-1162f9c21d84) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de METALYSE 5000 unités (25 mg), poudre pour solution injectable est citée | Section sourcée ajoutée | [METALYSE 5000 unités (25 mg), poudre pour solution injectable — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/metalyse-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

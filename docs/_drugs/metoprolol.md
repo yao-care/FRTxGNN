@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 6
 monitor_inn: "metoprolol"
 predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension with unclear multifactorial mechanism", "pulmonary hypertension owing to lung disease and/or hypoxia", "Braddock syndrome", "chronic pulmonary heart disease", "trichotillomania"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Metoprolol : nouvelle indication prédite, Maladie rénale hypertensive maligne (malignant hypertensive renal disease) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données loca…"
 ---
 
@@ -114,6 +114,21 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-metoprolol-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de METOPROLOL ARROW LAB 50 mg, comprimé pelliculé sécable (code CIS 62679309), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> · Hypertension artérielle.
+> · Angor.
+> · Prévention du décès de cause cardiaque et de la récidive de l’infarctus après la phase aiguë d’un infarctus du myocarde.
+> · Arythmies cardiaques, en particulier tachycardie supraventriculaire, réduction de la fréquence ventriculaire en cas de fibrillation auriculaire et d’extrasystole ventriculaire.
+
+Source : [METOPROLOL ARROW LAB 50 mg, comprimé pelliculé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/62679309/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 62679309 ; date d'AMM : 2018-12-07 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-metoprolol-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications (relations enregistrées dans le graphe de connaissances, et non texte de notice)** : trouble anxieux, pancréatite, maladie hépatique, lupus érythémateux systémique, psoriasis, diabète sucré et acidocétose diabétique, hypotension, goutte, myasthénie grave, phéochromocytome, encéphalopathie hépatique, anurie, hyperparathyroïdie, entre autres.
@@ -146,6 +161,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Toprol Xl (metoprolol succinate) prescribing information, Melinta Therapeutics, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=496ddfaa-7c9c-4888-b747-a210249b367a) |
 | 2026-12-01 | « 14 AMM valides » → sans nombre ni statut | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de METOPROLOL ARROW LAB 50 mg, comprimé pelliculé sécable est citée | Section sourcée ajoutée | [METOPROLOL ARROW LAB 50 mg, comprimé pelliculé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/62679309/extrait) |
 
 <!-- review:end log -->
 

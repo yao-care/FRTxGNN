@@ -3,7 +3,7 @@ layout: default
 title: Flunarizine
 parent: Usages connus uniquement (aucune nouvelle prédiction)
 nav_order: 336
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Flunarizine : usages connus et statut commercial en France ; actuellement aucune nouvelle indication candidate"
 predicted_indications: []
 indication_count: 0
@@ -81,6 +81,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-flunarizine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de SIBELIUM 10 mg, comprimé sécable (code CIS 61247136), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Traitement de fond de la migraine lorsque les autres thérapeutiques sont inefficaces ou mal tolérées.
+
+Source : [SIBELIUM 10 mg, comprimé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61247136/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 61247136 ; date d'AMM : 1985-05-28 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-flunarizine-1 -->
+
 ## Considérations de Sécurité
 
 **Interactions et pharmacologie :** les données d'interaction compilées ne mentionnent pas d'interaction médicamenteuse cliniquement classée. Elles décrivent des cibles pharmacologiques : récepteur D2 et canaux calciques Cav3.1, Cav3.2 et Cav3.3. L'activité antagoniste D2 justifie une vigilance particulière. Une étude pharmacocinétique de phase 1 (NCT00752466) a évalué l'association avec le topiramate, mais ses résultats ne sont pas détaillés dans les données compilées.
@@ -88,6 +100,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 Veuillez consulter la notice pour les mises en garde et contre-indications, qui ne sont pas disponibles dans les données compilées.
 
 ---
+
+<!-- review:begin log -->
+
+## Journal de vérification
+
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+
+| Date de vérification | Élément | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de SIBELIUM 10 mg, comprimé sécable est citée | Section sourcée ajoutée | [SIBELIUM 10 mg, comprimé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61247136/extrait) |
+
+<!-- review:end log -->
 
 ## Avertissement
 

@@ -3,7 +3,7 @@ layout: default
 title: Trastuzumab Emtansine
 parent: Usages connus uniquement (aucune nouvelle prédiction)
 nav_order: 781
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Trastuzumab Emtansine : usages connus et statut commercial en France ; actuellement aucune nouvelle indication candidate"
 predicted_indications: []
 indication_count: 0
@@ -85,6 +85,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-trastuzumab_emtansine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de KADCYLA 100 mg, poudre pour solution à diluer pour perfusion (code CIS 62170212), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Cancer du sein précoce
+> Kadcyla, en monothérapie, est indiqué dans le traitement adjuvant de patients adultes atteints d’un cancer du sein précoce HER2 positif qui présentent une maladie résiduelle invasive, au niveau du sein et/ou des ganglions lymphatiques, après un traitement néoadjuvant à base de taxane et d’un traitement anti-HER2.
+
+Source : [KADCYLA 100 mg, poudre pour solution à diluer pour perfusion — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/kadcyla-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 62170212 ; date d'AMM : 2013-11-15 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-trastuzumab_emtansine-1 -->
+
 ## Cytotoxicité
 
 | Élément | Contenu |
@@ -106,6 +119,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 Veuillez consulter la notice pour les mises en garde et contre-indications.
 
 ---
+
+<!-- review:begin log -->
+
+## Journal de vérification
+
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+
+| Date de vérification | Élément | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de KADCYLA 100 mg, poudre pour solution à diluer pour perfusion est citée | Section sourcée ajoutée | [KADCYLA 100 mg, poudre pour solution à diluer pour perfusion — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/kadcyla-epar-product-information_fr.pdf) |
+
+<!-- review:end log -->
 
 ## Avertissement
 

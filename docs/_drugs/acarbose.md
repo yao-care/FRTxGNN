@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "ACARBOSE"
 predicted_indications: ["classic stiff person syndrome", "focal stiff limb syndrome", "thiamine-responsive dysfunction syndrome", "opsismodysplasia", "drug-induced localized lipodystrophy", "centrifugal lipodystrophy", "pressure-induced localized lipoatrophy", "idiopathic localized lipodystrophy", "pancreatic agenesis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Acarbose : nouvelle indication prédite, Syndrome de la personne raide classique (classic stiff person syndrome) (niveau de preuve L5). En France, AMM dans la BDPM : 16 (valides : 12)"
 ---
 
@@ -104,6 +104,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-acarbose-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ACARBOSE VIATRIS 100 mg, comprimé sécable (code CIS 60946941), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Traitement du diabète non insulino-dépendant, en complément du régime alimentaire, en monothérapie comme en association aux autres thérapeutiques antidiabétiques.
+
+Source : [ACARBOSE VIATRIS 100 mg, comprimé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60946941/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60946941 ; date d'AMM : 2013-10-16 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-acarbose-1 -->
+
 ## Considérations de Sécurité
 
 - **Maladies pour lesquelles une contre-indication est signalée dans les données compilées** : maladie rénale, maladie hépatique, cirrhose du foie, maladie de la vésicule biliaire, maladie inflammatoire chronique de l'intestin, pyo-uretère, hypoglycémie, traumatisme. Ces éléments ne proviennent pas du texte de la notice et doivent être vérifiés avec celle-ci.
@@ -136,6 +148,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: acarbose prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1ba7a072-03b0-41f2-be7a-101145bdef3a) |
 | 2026-11-24 | Nombre d'AMM mis à jour | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ACARBOSE VIATRIS 100 mg, comprimé sécable est citée | Section sourcée ajoutée | [ACARBOSE VIATRIS 100 mg, comprimé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60946941/extrait) |
 
 <!-- review:end log -->
 

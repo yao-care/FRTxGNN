@@ -3,7 +3,7 @@ layout: default
 title: Betaxolol
 parent: Usages connus uniquement (aucune nouvelle prédiction)
 nav_order: 102
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Betaxolol : usages connus et statut commercial en France ; actuellement aucune nouvelle indication candidate"
 predicted_indications: []
 indication_count: 0
@@ -87,6 +87,20 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-betaxolol-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de BETAXOLOL TEVA SANTE 20 mg, comprimé pelliculé sécable (code CIS 63760582), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Traitement de l'hypertension.
+> Traitement prophylactique de l'angor d'effort stable.
+> BETAXOLOL TEVA SANTE est indiqué chez l'adulte.
+
+Source : [BETAXOLOL TEVA SANTE 20 mg, comprimé pelliculé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/63760582/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 63760582 ; date d'AMM : 2013-03-06 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-betaxolol-1 -->
+
 ## Considérations de Sécurité
 
 Les mises en garde et contre-indications issues de la notice ne sont pas disponibles. Veuillez consulter la notice pour ces informations.
@@ -99,6 +113,18 @@ Les mises en garde et contre-indications issues de la notice ne sont pas disponi
   - Surrénales et tumeurs : phéochromocytome, paragangliome sympathique, cancers de la surrénale, du cœur, du duodénum et de l'intestin grêle.
   - Autres : insuffisance rénale, pyo-uretère, maladie hépatique, maladie de la vésicule biliaire, psoriasis, parapsoriasis, troubles anxieux, névrotiques et dysthymiques.
 - **Interactions médicamenteuses** : 174 interactions recensées. Parmi celles listées, la plupart sont de niveau modéré : épinéphrine, hydrocortisone, hyoscyamine, bupropion, triamcinolone, morphine, atropine, dexaméthasone, bétaméthasone, acétohexamide, budésonide et sels de calcium (acétate, carbonate, citrate, glubionate, gluconate, lactate). Les interactions mineures concernent l'acide acétylsalicylique, l'hydroxyde d'aluminium et l'attapulgite.
+
+<!-- review:begin log -->
+
+## Journal de vérification
+
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+
+| Date de vérification | Élément | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de BETAXOLOL TEVA SANTE 20 mg, comprimé pelliculé sécable est citée | Section sourcée ajoutée | [BETAXOLOL TEVA SANTE 20 mg, comprimé pelliculé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/63760582/extrait) |
+
+<!-- review:end log -->
 
 ## Avertissement
 

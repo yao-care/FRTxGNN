@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 7
 monitor_inn: "aceclofenac"
 predicted_indications: ["brachyolmia-amelogenesis imperfecta syndrome", "acromesomelic dysplasia, Hunter-Thompson type", "myosclerosis", "brachyolmia", "pseudoachondroplasia", "hypermobility of coccyx", "Kummell disease"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Aceclofenac : nouvelle indication prédite, Syndrome brachyolmie-amélogenèse imparfaite (brachyolmia-amelogenesis imperfecta syndrome) (niveau de preuve L5). Indication d'origine : Non renseignée dans…"
 ---
 
@@ -84,6 +84,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-aceclofenac-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ACECLOFENAC VIATRIS 100 mg, comprimé pelliculé (code CIS 63092688), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> ACECLOFENAC VIATRIS 100 mg, comprimé pelliculé est indiqué chez les adultes dans le traitement symptomatique de la douleur et de l'inflammation dans l'arthrose, la polyarthrite rhumatoïde et la spondylarthrite ankylosante.
+
+Source : [ACECLOFENAC VIATRIS 100 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/63092688/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 63092688 ; date d'AMM : 2006-02-27 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-aceclofenac-1 -->
+
 ## Considérations de Sécurité
 
 Veuillez consulter la notice pour les informations de sécurité.
@@ -100,6 +112,19 @@ La prédiction repose uniquement sur le score du modèle (0.9989), sans essai cl
 - Données de sécurité issues de la notice (mises en garde et contre-indications)
 - Données précliniques ou cliniques portant directement sur cette maladie
 - Évaluation de la pertinence clinique au regard d'une maladie génétique rare du squelette
+
+<!-- review:begin log -->
+
+## Journal de vérification
+
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+
+| Date de vérification | Élément | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ACECLOFENAC VIATRIS 100 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [ACECLOFENAC VIATRIS 100 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/63092688/extrait) |
+
+<!-- review:end log -->
+
 ## Avertissement
 
 Ce contenu est uniquement destiné à la recherche et ne constitue pas un avis médical.

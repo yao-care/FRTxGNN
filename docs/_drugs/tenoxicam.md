@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 8
 monitor_inn: "tenoxicam"
 predicted_indications: ["brachydactyly-syndactyly syndrome", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "headache disorder", "hypotrichosis simplex of the scalp", "congenital hypotrichosis milia", "diffuse alopecia areata", "trigeminal autonomic cephalalgia", "alopecia"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Tenoxicam : nouvelle indication prédite, Brachydactyly-syndactyly syndrome (niveau de preuve L5). En France, AMM dans la BDPM : 1 (valides : 1)"
 ---
 
@@ -94,6 +94,21 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-tenoxicam-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de TILCOTIL 20 mg, comprimé pelliculé sécable (code CIS 67841804), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Elles procèdent de l'activité anti-inflammatoire du ténoxicam, de l'importance des manifestations d'intolérance auxquelles le médicament donne lieu et de sa place dans l'éventail des produits anti-inflammatoires actuellement disponibles.
+> Elles sont limitées chez l'adulte et l'enfant à partir de 15 ans au :
+> · Traitement symptomatique au long cours :
+> o des rhumatismes inflammatoires chroniques notamment polyarthrite rhumatoïde, spondylarthrite ankylosante ou syndromes apparentés, tel que le syndrome de Fiessinger - Leroy - Reiter et rhumatisme psoriasique ;
+
+Source : [TILCOTIL 20 mg, comprimé pelliculé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/67841804/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 67841804 ; date d'AMM : 1986-12-29 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-tenoxicam-1 -->
+
 ## Considérations de Sécurité
 
 - **Signal de sécurité de la littérature** : un rapport de cas de 1997 ([PMID 9303679](https://pubmed.ncbi.nlm.nih.gov/9303679/)) décrit une alopécie survenue sous ténoxicam, comme effet indésirable possible. Il s'agit d'un signal isolé, de faible niveau de preuve, mais à garder en mémoire.
@@ -115,6 +130,19 @@ Pour les autres informations de sécurité (mises en garde, contre-indications, 
 - Toute étude, même préclinique, portant directement sur cette maladie
 
 **Remarque sur les autres candidats prédits :** parmi les indications prédites suivantes, seul le **trouble céphalalgique** (score 0,9968) dispose d'un essai clinique de phase 4 en cours ([NCT06786650](https://clinicaltrials.gov/study/NCT06786650), n = 100, ténoxicam IV contre ibuprofène IV dans la crise migraineuse aiguë, sans résultats publiés). Les publications associées portent sur les AINS en général, et non sur le ténoxicam seul. Cette piste reste plus plausible sur le plan biologique et mériterait d'être évaluée en priorité comme question de recherche. Les autres candidats (syndromes congénitaux, hypotrichoses, alopécie) n'ont aucune preuve de bénéfice.
+
+<!-- review:begin log -->
+
+## Journal de vérification
+
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+
+| Date de vérification | Élément | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de TILCOTIL 20 mg, comprimé pelliculé sécable est citée | Section sourcée ajoutée | [TILCOTIL 20 mg, comprimé pelliculé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/67841804/extrait) |
+
+<!-- review:end log -->
+
 ## Avertissement
 
 Ce contenu est uniquement destiné à la recherche et ne constitue pas un avis médical.

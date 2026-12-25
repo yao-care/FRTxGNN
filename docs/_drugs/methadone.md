@@ -5,7 +5,7 @@ parent: Preuves modérées (L3-L4)
 nav_order: 484
 evidence_level: L4
 indication_count: 7
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Methadone : nouvelle indication prédite, Syndrome de Gilles de la Tourette (niveau de preuve L4). Indication d'origine : Non renseignée dans les données d'AMM"
 monitor_inn: "methadone"
 predicted_indications: ["Tourette syndrome", "nephrogenic syndrome of inappropriate antidiuresis", "trichotillomania", "headache disorder", "manic bipolar affective disorder", "trigeminal autonomic cephalalgia", "common cold"]
@@ -110,6 +110,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-methadone-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de METHADONE AP-HP 10 mg, gélule (code CIS 60998856), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Traitement de substitution des pharmacodépendances majeures aux opioïdes dans le cadre d'une prise en charge médicale, sociale et psychologique, en relais de la forme sirop chez des patients traités par la forme sirop depuis au moins un an et stabilisés, notamment au plan médical et des conduites addictives.
+> Le traitement est réservé aux adultes et adolescents de plus de 15 ans.
+
+Source : [METHADONE AP-HP 10 mg, gélule — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60998856/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60998856 ; date d'AMM : 2007-09-20 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-methadone-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances (non issues de la notice)** : syndrome du QT long (y compris familial), torsades de pointes, arrêt cardiaque soudain, maladie de la conduction cardiaque, insuffisance respiratoire, asthme, épilepsie, maladie rénale, maladie hépatique, maladie de la vésicule biliaire, hypothyroïdie et myxœdème, maladie inflammatoire chronique de l'intestin, iléus paralytique, occlusion intestinale, hypertrophie bénigne de la prostate, sténose urétrale, hypotension, hypertension intracrânienne, troubles liés à l'usage de substances.
@@ -155,6 +168,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « es deux AMM françaises sont annulées, et l » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Methadose Dispersible (methadone hydrochloride) prescribing information, SpecGx LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=544483e6-6f9d-4371-9e93-313e54e0ea05) |
 | 2026-11-24 | Nombre d'AMM mis à jour | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de METHADONE AP-HP 10 mg, gélule est citée | Section sourcée ajoutée | [METHADONE AP-HP 10 mg, gélule — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60998856/extrait) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 310
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "etravirine"
 predicted_indications: ["feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "fibroma of prostate", "Brenner tumor", "benign reproductive system neoplasm", "benign prostate phyllodes tumor", "obsolete familial combined hyperlipidemia"]
 description: "Etravirine : nouvelle indication prédite, Syndrome d'immunodéficience acquise féline (feline acquired immunodeficiency syndrome) (niveau de preuve L5). Indication d'origine : Non renseignée dans les …"
@@ -85,6 +85,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-etravirine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de INTELENCE 100 mg, comprimé (code CIS 63514730), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> INTELENCE, en association avec un inhibiteur de protéase boosté et d'autres médicaments antirétroviraux, est indiqué dans le traitement de l'infection par le virus de l'immunodéficience humaine de type 1 (VIH-1) chez les adultes pré-traités par des antirétroviraux et chez les enfants et adolescents à partir de l’âge de 2 ans pré-traités par des antirétroviraux (voir rubriques 4.4, 4.5 et 5.1).
+
+Source : [INTELENCE 100 mg, comprimé — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/intelence-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 63514730 ; date d'AMM : 2008-08-28 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-etravirine-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (relations médicament-maladie, et non texte de notice) : infection chronique par le virus de l'hépatite C, infection par le virus de l'hépatite C, infection chronique par le virus de l'hépatite B, maladie du système nerveux périphérique, neuropathie périphérique.
@@ -128,6 +140,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « Les AMM françaises sont toutes annulées » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Intelence (etravirine) prescribing information, Janssen Products LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6a9cbc29-9f15-4b24-8d86-206b82887f3d) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de INTELENCE 100 mg, comprimé est citée | Section sourcée ajoutée | [INTELENCE 100 mg, comprimé — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/intelence-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Preuves élevées (L1-L2)
 nav_order: 509
 evidence_level: L2
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "moclobemide"
 predicted_indications: ["agoraphobia", "benign paroxysmal torticollis of infancy"]
 description: "Moclobemide : nouvelle indication prédite, Agoraphobie (agoraphobia) (niveau de preuve L2). En France, AMM dans la BDPM : 1 (valides : 1)"
@@ -93,6 +93,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-moclobemide-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de MOCLAMINE 150 mg, comprimé pelliculé sécable (code CIS 62439997), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Episodes dépressifs majeurs (c'est-à-dire caractérisés).
+
+Source : [MOCLAMINE 150 mg, comprimé pelliculé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/62439997/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 62439997 ; date d'AMM : 1990-09-12 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-moclobemide-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions Médicamenteuses** : les données de pharmacologie compilées identifient deux cibles du moclobémide, la monoamine oxydase A (MAO-A) et la monoamine oxydase B (MAO-B). Aucun niveau de gravité d'interaction n'est renseigné.
@@ -141,6 +153,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « et le produit n'a plus qu'une AMM annulée en France » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-12-01 | Supprimé : « (AMM annulée) » | Corrigé (révisé le 2026-12-01 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé (révisé le 2026-11-20 ; version antérieure conservée dans le journal) | [ChEMBL CHEMBL86304 (moclobemide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL86304) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de MOCLAMINE 150 mg, comprimé pelliculé sécable est citée | Section sourcée ajoutée | [MOCLAMINE 150 mg, comprimé pelliculé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/62439997/extrait) |
 
 <!-- review:end log -->
 

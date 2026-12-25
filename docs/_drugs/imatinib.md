@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 391
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Imatinib : nouvelle indication prédite, Fibrosarcome cardiaque (heart fibrosarcoma) (niveau de preuve L5). Indication d'origine : Mastocytose systémique, tumeur stromale gastro-intestinale…"
 monitor_inn: "IMATINIB"
 predicted_indications: ["heart fibrosarcoma", "fibroblastic neoplasm", "conventional fibrosarcoma", "kidney fibrosarcoma", "low grade fibromyxoid sarcoma", "liposarcoma", "liver fibrosarcoma", "autosomal recessive familial Mediterranean fever", "ovarian myxoid liposarcoma", "familial rhabdoid tumor"]
@@ -118,6 +118,23 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-imatinib-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de IMATINIB SANDOZ 400 mg, comprimé pelliculé sécable (code CIS 60663441), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> IMATINIB SANDOZ est indiqué dans le traitement :
+> · des patients adultes et enfants atteints de leucémie myéloïde chronique (LMC) chromosome Philadelphie (bcr-abl) positive (Ph+) nouvellement diagnostiquée lorsque la greffe de moelle osseuse ne peut être envisagée comme un traitement de première intention,
+> · des patients adultes et enfants atteints de LMC Ph+ en phase chronique après échec du traitement par l’interféron alpha, ou en phase accélérée ou en crise blastique,
+> · des patients adultes et enfants atteints de leucémie aiguë lymphoïde chromosome Philadelphie positive (LAL Ph+) nouvellement diagnostiquée en association avec la chimiothérapie,
+> · des patients adultes atteints de LAL Ph+ réfractaire ou en rechute en monothérapie,
+> · des patients adultes atteints de syndromes myélodysplasiques/myéloprolifératifs (SMD/SMP)associés à des réarrangements du gène du PDGFR (platelet-derived growth factor receptor),
+
+Source : [IMATINIB SANDOZ 400 mg, comprimé pelliculé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60663441/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60663441 ; date d'AMM : 2016-09-02 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-imatinib-1 -->
+
 ## Cytotoxicité
 
 | Élément | Contenu |
@@ -184,6 +201,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « es AMM françaises sont toutes annulées, et l » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « et clarification du statut des AMM annulées » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Gleevec (imatinib mesylate) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=211ef2da-2868-4a77-8055-1cb2cd78e24b) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de IMATINIB SANDOZ 400 mg, comprimé pelliculé sécable est citée | Section sourcée ajoutée | [IMATINIB SANDOZ 400 mg, comprimé pelliculé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60663441/extrait) |
 
 <!-- review:end log -->
 

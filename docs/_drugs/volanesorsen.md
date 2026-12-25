@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 819
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Volanesorsen : nouvelle indication prédite, Anémie mégaloblastique (niveau de preuve L5). Indication d'origine : Non renseignée dans les données d'AMM"
 monitor_inn: "volanesorsen"
 predicted_indications: ["megaloblastic anemia (disease)", "sclerosing cholangitis", "sickle cell disease and related diseases", "sickle cell-hemoglobin E disease syndrome", "sickle cell-hemoglobin d disease syndrome", "sickle cell-beta-thalassemia disease syndrome", "sickle cell-hemoglobin c disease syndrome", "hereditary persistence of fetal hemoglobin-sickle cell disease syndrome", "meningococcal infection", "paroxysmal nocturnal hemoglobinuria"]
@@ -96,6 +96,18 @@ Titulaire : AKCEA THERAPEUTICS IRELAND (Irlande).
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-volanesorsen-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de WAYLIVRA 285 mg, solution injectable en seringue préremplie (code CIS 65766872), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Waylivra est indiqué en complément d’un régime diététique chez les patients adultes atteints d’un syndrome d’hyperchylomicronémie familiale (SHCF) génétiquement confirmé et à risque élevé de pancréatite, chez qui la réponse aux mesures diététiques et à un traitement de réduction des triglycérides a étéinsufisante .
+
+Source : [WAYLIVRA 285 mg, solution injectable en seringue préremplie — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/waylivra-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 65766872 ; date d'AMM : 2019-05-03 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-volanesorsen-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (et non du texte de la notice) : thrombopénie.
@@ -135,6 +147,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « 'AMM française est de plus annulée, et l » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-12 | Tableau : l’AMM 65766872 (WAYLIVRA 285 mg) est active, non annulée | Remplacé par le tableau d'AMM généré par programme (auparavant : Corrigé) | [Base de données publique des médicaments (BDPM)](https://base-donnees-publique.medicaments.gouv.fr/) |
 | 2026-12-01 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [ChEMBL CHEMBL3544989 (volanesorsen sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3544989) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de WAYLIVRA 285 mg, solution injectable en seringue préremplie est citée | Section sourcée ajoutée | [WAYLIVRA 285 mg, solution injectable en seringue préremplie — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/waylivra-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

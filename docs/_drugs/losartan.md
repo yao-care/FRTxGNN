@@ -5,7 +5,7 @@ parent: Preuves modérées (L3-L4)
 nav_order: 467
 evidence_level: L4
 indication_count: 7
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "losartan"
 predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension owing to lung disease and/or hypoxia", "pulmonary hypertension with unclear multifactorial mechanism", "Braddock syndrome", "Prinzmetal angina", "autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome", "brain small vessel disease 1 with or without ocular anomalies"]
 description: "Losartan : nouvelle indication prédite, Malignant hypertensive renal disease (niveau de preuve L4). En France, AMM dans la BDPM : au moins 20"
@@ -105,6 +105,19 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-losartan-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de LOSARTAN ZYDUS 50 mg, comprimé pelliculé sécable (code CIS 60443477), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> · Traitement de l'hypertension artérielle essentielle chez les adultes et les enfants et adolescents âgés de 6 à 18 ans.
+> · Traitement de l’atteinte rénale chez les patients adultes diabétiques de type 2, hypertendus, avec protéinurie ≥ 0,5 g/jour, dans le cadre d'un traitement antihypertenseur (voir rubriques 4.3, 4.4, 4.5 et 5.1).
+
+Source : [LOSARTAN ZYDUS 50 mg, comprimé pelliculé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60443477/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60443477 ; date d'AMM : 2008-04-10 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-losartan-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances (non issues de la notice)** : pancréatite, maladie hépatique, maladie de la vésicule biliaire, lupus érythémateux systémique, carence en potassium, diabète, acidocétose diabétique, hyperuricémie, hypotension, hyperparathyroïdie, encéphalopathie hépatique, anurie, goutte, hypercalcémie, néphrocalcinose, obstruction de l'artère rénale, insuffisance rénale. Ces associations sont à interpréter avec prudence ; elles proviennent d'un graphe de connaissances et non du texte officiel de la notice.
@@ -142,11 +155,12 @@ La notice officielle (mises en garde et contre-indications) n'a pas pu être exp
 
 ## Journal de vérification
 
-Ci-dessous le journal de vérification de cette page. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle) ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Losartan Potassium 50 Mg (losartan potassium) prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=498f26a1-5030-4f9b-9599-07d50e912d41) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de LOSARTAN ZYDUS 50 mg, comprimé pelliculé sécable est citée | Section sourcée ajoutée | [LOSARTAN ZYDUS 50 mg, comprimé pelliculé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60443477/extrait) |
 
 <!-- review:end log -->
 

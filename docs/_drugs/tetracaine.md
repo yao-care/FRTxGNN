@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 749
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "tetracaine"
 predicted_indications: ["acrodermatitis chronica atrophicans", "neonatal dermatomyositis", "bronchitis", "secondary interstitial lung disease specific to childhood associated with a connective tissue disease", "acne keloid", "hydroa vacciniforme, familial", "amyopathic dermatomyositis", "cauda equina syndrome", "irritable bowel syndrome"]
 description: "Tetracaine : nouvelle indication prédite, Acrodermatite chronique atrophiante (acrodermatitis chronica atrophicans) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données local…"
@@ -119,6 +119,21 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-tetracaine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de TETRACAINE 1 POUR CENT THEA, collyre en solution en récipient unidose (code CIS 61200510), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Tous gestes nécessitant une anesthésie locale de la cornée et de la conjonctive, tels que :
+> · tonométrie
+> · examens par verre de contact
+> · extraction des corps étrangers superficiels de la cornée et de la conjonctive.
+
+Source : [TETRACAINE 1 POUR CENT THEA, collyre en solution en récipient unidose — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61200510/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 61200510 ; date d'AMM : 1977-10-06 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-tetracaine-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (associations du modèle, et non texte de notice) : épilepsie, maladies rénales, hépatiques, de la vésicule biliaire, cardiaques et cardiovasculaires (dont arrêt cardiaque soudain et troubles de la conduction), insuffisance respiratoire, myasthénie grave et maladies de la jonction neuromusculaire, déficit en butyrylcholinestérase, hyperthyroïdie (maladie de Basedow, thyrotoxicose), ainsi que des affections oculaires (uvéite, maladies de l'iris et du corps ciliaire, panuvéite, infections oculaires, conjonctivite).
@@ -163,6 +178,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « (AMM aujourd'hui annulée) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « a seule AMM française est annulée, et l » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: tetracaine hydrochloride prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=01fba5f8-a60a-444c-9abd-299540b8815a) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de TETRACAINE 1 POUR CENT THEA, collyre en solution en récipient unidose est citée | Section sourcée ajoutée | [TETRACAINE 1 POUR CENT THEA, collyre en solution en récipient unidose — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61200510/extrait) |
 
 <!-- review:end log -->
 

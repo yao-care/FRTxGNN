@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 525
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "naproxen"
 predicted_indications: ["brachydactyly-syndactyly syndrome", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "acromesomelic dysplasia, Hunter-Thompson type", "brachyolmia-amelogenesis imperfecta syndrome"]
 description: "Naproxen : nouvelle indication prédite, Brachydactyly-syndactyly syndrome (niveau de preuve L5). En France, AMM dans la BDPM : 12 (valides : 12)"
@@ -115,6 +115,22 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-naproxen-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de NAPROSYNE 1000 mg, comprimé (code CIS 60752908), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Elles procèdent de l'activité anti-inflammatoire du naproxène, de l'importance des manifestations d'intolérance auxquelles le médicament donne lieu et de sa place dans l'éventail des produits anti-inflammatoires actuellement disponibles.
+> Elles sont limitées, chez l'adulte (à partir de 15 ans), au traitement symptomatique de courte durée des poussées aiguës des :
+> · rhumatismes abarticulaires tels que périarthrites scapulo-humérales, tendinites, bursites,
+> · arthroses,
+> · lombalgies.
+
+Source : [NAPROSYNE 1000 mg, comprimé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60752908/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60752908 ; date d'AMM : 1991-12-03 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-naproxen-1 -->
+
 ## Considerations de Securite
 
 - **Contre-indications issues du graphe de connaissances** (relations médicament-maladie, et non texte de notice) : hypertension, insuffisance hépatique, maladie hépatique, maladie rénale, insuffisance cardiaque congestive, maladie coronarienne, infarctus du myocarde, accident vasculaire cérébral et infarctus cérébral, troubles de la coagulation, épilepsie, diabète et acidocétose diabétique, ostéoporose, obésité, anémie et hémoglobinopathies, maladie de la vésicule biliaire, hyperplasie bénigne de la prostate, abus ou dépendance aux substances.
@@ -155,6 +171,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « Les 12 AMM du naproxène en France sont toutes annulées » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « (AMM annulées) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Naprelan (naproxen sodium) prescribing information, Upsher-Smith Laboratories, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b8a51c9a-488e-4377-a041-436f6a2f8893) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de NAPROSYNE 1000 mg, comprimé est citée | Section sourcée ajoutée | [NAPROSYNE 1000 mg, comprimé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60752908/extrait) |
 
 <!-- review:end log -->
 

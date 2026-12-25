@@ -5,7 +5,7 @@ parent: Preuves élevées (L1-L2)
 nav_order: 381
 evidence_level: L2
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "HYDROCORTISONE"
 predicted_indications: ["alopecia areata", "alopecia mucinosa", "telogen effluvium", "Quinquaud's folliculitis decalvans", "alopecia antibody deficiency", "hereditary hypotrichosis with recurrent skin vesicles", "alopecia-intellectual disability-hypergonadotropic hypogonadism syndrome", "atrichia with papular lesions", "alopecia universalis onychodystrophy vitiligo"]
 description: "Hydrocortisone : nouvelle indication prédite, Alopécie areata (alopecia areata) (niveau de preuve L2). En France, AMM dans la BDPM : 19 (valides : 19)"
@@ -116,6 +116,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-hydrocortisone-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de LOCOID, pommade (code CIS 60676481), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> LOCOID est indiqué dans le traitement des dermatoses inflammatoires, allergiques et prurigineuses non causées par des microorganismes.
+> 1. Indications privilégiées où la corticothérapie locale est tenue pour le meilleur traitement
+
+Source : [LOCOID, pommade — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60676481/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60676481 ; date d'AMM : 1978-02-13 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-hydrocortisone-1 -->
+
 ## Considérations de sécurité
 
 - **Interactions médicamenteuses** : 100 interactions sont recensées. Parmi les exemples : adalimumab (niveau majeur) ; ibuprofène, kétorolac, nifédipine, éthinylestradiol, isotrétinoïne, zidovudine et acétazolamide (niveau modéré) ; salbutamol et formotérol (niveau mineur).
@@ -145,6 +158,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Alkindi Sprinkle (hydrocortisone) prescribing information, Eton Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=26c13a5f-7119-4c6a-bf10-fda4e07d7682) |
 | 2026-11-24 | Nombre d'AMM mis à jour | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de LOCOID, pommade est citée | Section sourcée ajoutée | [LOCOID, pommade — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60676481/extrait) |
 
 <!-- review:end log -->
 

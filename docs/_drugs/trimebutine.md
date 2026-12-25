@@ -5,7 +5,7 @@ parent: Preuves élevées (L1-L2)
 nav_order: 790
 evidence_level: L2
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Trimebutine : nouvelle indication prédite, Migraine (migraine disorder) (niveau de preuve L2). Indication d'origine : Non renseignée dans les données d'AMM"
 monitor_inn: "trimebutine"
 predicted_indications: ["migraine disorder", "migraine with brainstem aura"]
@@ -125,6 +125,18 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-trimebutine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de DEBRIDAT 100 mg, comprimé pelliculé (code CIS 60246750), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Traitement symptomatique des douleurs, des troubles du transit et de l'inconfort intestinal liés aux troubles fonctionnels intestinaux.
+
+Source : [DEBRIDAT 100 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60246750/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60246750 ; date d'AMM : 1989-01-10 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-trimebutine-1 -->
+
 ## Considérations de Sécurité
 
 Veuillez consulter la notice pour les informations de sécurité. Les mises en garde et contre-indications de la notice ANSM n'ont pas pu être exploitées, et aucune interaction médicamenteuse n'a été retrouvée dans les données compilées.
@@ -170,6 +182,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « Les 20 AMM recensées sont toutes au statut « abrogé/annulé » » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-12-01 | « commercialisé, 17 AMM valides » retiré | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 | 2026-12-01 | « raison de l'annulation des AMM » → situation réglementaire | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de DEBRIDAT 100 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [DEBRIDAT 100 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60246750/extrait) |
 
 <!-- review:end log -->
 

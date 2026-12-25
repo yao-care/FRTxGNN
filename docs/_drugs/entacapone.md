@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 284
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "ENTACAPONE"
 predicted_indications: ["PLA2G6-associated neurodegeneration", "Rasmussen subacute encephalitis", "myelitis", "paralysis agitans, juvenile, of Hunt", "transaldolase deficiency", "lethal infantile mitochondrial myopathy", "Lewy body dementia", "fructose-1,6-bisphosphatase deficiency", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "progressive supranuclear palsy-corticobasal syndrome"]
 description: "Entacapone : nouvelle indication prédite, Neurodégénérescence associée à PLA2G6 (PLA2G6-associated neurodegeneration) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données loc…"
@@ -119,6 +119,18 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-entacapone-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ENTACAPONE VIATRIS 200 mg, comprimé pelliculé (code CIS 65562898), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> L’entacapone est indiqué comme adjuvant aux traitements standard par lévodopa/bensérazide ou lévodopa/carbidopa chez des patients adultes atteints de la maladie de Parkinson et de fluctuations motrices de fin de dose qui ne peuvent être stabilisées avec ces associations.
+
+Source : [ENTACAPONE VIATRIS 200 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/65562898/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 65562898 ; date d'AMM : 2012-06-15 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-entacapone-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (et non du texte de la notice) : atrophie multisystématisée, hypotension orthostatique, syndrome de tachycardie orthostatique posturale, dyskinésie d'origine médicamenteuse, épilepsie, ulcère gastrique ou peptique, troubles anxieux, troubles psychotiques et autres troubles mentaux, insuffisance rénale, maladie hépatique, maladie de la vésicule biliaire, glaucome (à angle ouvert et à angle fermé), diabète et acidocétose diabétique, mélanome, infarctus du myocarde, mort subite cardiaque, maladies de la conduction cardiaque, hémoglobinopathies, maladies diarrhéiques.
@@ -165,6 +177,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « et les AMM françaises sont toutes annulées » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: entacapone prescribing information, Rising Pharma Holdings, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ee02a04a-4b42-4cfa-8d9d-b1459c0ee9fd) |
 | 2026-12-01 | prémisse « 20 AMM valides » retirée | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ENTACAPONE VIATRIS 200 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [ENTACAPONE VIATRIS 200 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/65562898/extrait) |
 
 <!-- review:end log -->
 

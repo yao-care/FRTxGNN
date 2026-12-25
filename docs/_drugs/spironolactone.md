@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 713
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "SPIRONOLACTONE"
 predicted_indications: ["hypotrichosis simplex of the scalp", "congenital hypotrichosis milia"]
 description: "Spironolactone : nouvelle indication prédite, Hypotrichose simple du cuir chevelu (hypotrichosis simplex of the scalp) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données lo…"
@@ -104,6 +104,21 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-spironolactone-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de SPIRONOLACTONE VIATRIS 75 mg, comprimé pelliculé (code CIS 60021127), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Chez l’adulte et chez l’enfant
+> · Traitement de l'hyperaldostéronisme primaire.
+> · Hyperaldostéronisme réactionnel à un traitement diurétique efficace.
+> · Hypertension artérielle essentielle.
+
+Source : [SPIRONOLACTONE VIATRIS 75 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60021127/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60021127 ; date d'AMM : 1997-03-28 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-spironolactone-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications (issues du graphe de connaissances, et non du texte de la notice)** : maladie rénale, anurie, pyourétère, pancréatite, lupus érythémateux systémique (y compris pédiatrique), carence en potassium, diabète sucré, acidocétose diabétique, hyperuricémie, goutte, hyperparathyroïdie, ostéite fibreuse, coma hépatique, encéphalopathie hépatique, ictère néonatal, hypercalcémie, néphrocalcinose, troubles du métabolisme du phosphore.
@@ -151,6 +166,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « et les AMM françaises sont toutes annulées » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Aldactone (spironolactone) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0fed2822-3a03-4b64-9857-c682fcd462bc) |
 | 2026-12-01 | « raison de l'annulation des AMM » → renvoi à l'Aperçu rapide | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de SPIRONOLACTONE VIATRIS 75 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [SPIRONOLACTONE VIATRIS 75 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60021127/extrait) |
 
 <!-- review:end log -->
 

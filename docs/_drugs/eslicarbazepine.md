@@ -5,7 +5,7 @@ parent: Preuves élevées (L1-L2)
 nav_order: 298
 evidence_level: L2
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "eslicarbazepine"
 predicted_indications: ["migraine disorder", "migraine with brainstem aura", "insomnia (disease)", "atrophoderma vermiculata", "ulerythema ophryogenesis"]
 description: "Eslicarbazepine : nouvelle indication prédite, Migraine (migraine disorder) (niveau de preuve L2). En France, AMM dans la BDPM : 2 (valides : 2)"
@@ -98,6 +98,20 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-eslicarbazepine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ESLICARBAZEPINE ARROW 800 mg, comprimé sécable (code CIS 63927729), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> ESLICARBAZEPINE ARROW est indiqué :
+> · en monothérapie dans le traitement de l’épilepsie partielle avec ou sans généralisation secondaire chez des adultes avec une épilepsie récemment diagnostiquée ;
+> · en association chez les adultes, les adolescents et les enfants de plus de 6 ans dans le traitement de l’épilepsie partielle avec ou sans généralisation secondaire.
+
+Source : [ESLICARBAZEPINE ARROW 800 mg, comprimé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/63927729/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 63927729 ; date d'AMM : 2022-12-28 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-eslicarbazepine-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions Médicamenteuses** : 125 interactions sont recensées. Parmi les interactions de niveau modéré figurent : aprépitant, morphine (y compris liposomale), opium, difénoxine, diphénoxylate, dronabinol, nabilone, éliglustat, naloxégol, mannitol, métoclopramide, nitisinone, rolapitant, rosuvastatine, simvastatine, sibutramine, éthanol, acide folique et cobicistat.
@@ -142,6 +156,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « es AMM françaises sont toutes annulées et l » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « Clarifier les raisons de l'annulation des AMM et le statut de marché actuel » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Aptiom (eslicarbazepine acetate) prescribing information, Sumitomo Pharma America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3d0c9554-eaeb-4694-8089-00133fcadce3) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ESLICARBAZEPINE ARROW 800 mg, comprimé sécable est citée | Section sourcée ajoutée | [ESLICARBAZEPINE ARROW 800 mg, comprimé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/63927729/extrait) |
 
 <!-- review:end log -->
 

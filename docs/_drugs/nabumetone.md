@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 520
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "nabumetone"
 predicted_indications: ["acromesomelic dysplasia, Hunter-Thompson type", "brachyolmia-amelogenesis imperfecta syndrome", "myosclerosis", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "brachyolmia", "brachydactyly-syndactyly syndrome", "pseudoachondroplasia", "WHIM syndrome", "rheumatoid nodulosis"]
 description: "Nabumetone : nouvelle indication prédite, Dysplasie acromésomélique de type Hunter-Thompson (acromesomelic dysplasia, Hunter-Thompson type) (niveau de preuve L5). Indication d'origine : Non renseigné…"
@@ -89,6 +89,20 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-nabumetone-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de NABUCOM 1 g, comprimé dispersible (code CIS 60774655), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Elles procèdent de l'activité anti-inflammatoire du principal métabolite de la nabumétone, l'acide 6-méthoxy-2-naphtyl acétique (6 MNA), de l'importance des manifestations d'intolérance auxquelles le médicament donne lieu, et de sa place dans l'éventail des produits anti-inflammatoires actuellement disponibles. Elles sont limitées à :
+> · traitement symptomatique au long cours :
+> o des rhumatismes inflammatoires chroniques notamment polyarthrite rhumatoïde ;
+
+Source : [NABUCOM 1 g, comprimé dispersible — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60774655/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60774655 ; date d'AMM : 1990-04-30 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-nabumetone-1 -->
+
 ## Considérations de Sécurité
 
 Les textes de mises en garde et de contre-indications de la notice n'ont pas pu être récupérés. Veuillez consulter la notice pour les informations de sécurité officielles.
@@ -131,6 +145,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « Les deux AMM, détenues par EXPANSCIENCE, sont annulées : il n'existe actuellement aucune présentation commercialisée en France » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « e médicament n'a plus d'AMM valide en France, et l » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé (révisé le 2026-11-20 ; version antérieure conservée dans le journal) | [ChEMBL CHEMBL1070 (nabumetone): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1070) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de NABUCOM 1 g, comprimé dispersible est citée | Section sourcée ajoutée | [NABUCOM 1 g, comprimé dispersible — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60774655/extrait) |
 
 <!-- review:end log -->
 

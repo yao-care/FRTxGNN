@@ -5,7 +5,7 @@ parent: Preuves élevées (L1-L2)
 nav_order: 726
 evidence_level: L2
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "SUNITINIB"
 predicted_indications: ["liposarcoma", "ovarian myxoid liposarcoma", "dermatofibrosarcoma protuberans", "angiolipoma", "heart fibrosarcoma"]
 description: "Sunitinib : nouvelle indication prédite, Liposarcome (liposarcoma) (niveau de preuve L2). En France, AMM dans la BDPM : au moins 20"
@@ -129,6 +129,19 @@ Les AMM recensées (tableau ci-dessus) concernent des médicaments génériques 
 
 <!-- review:end fr-lic-20261106-sunitinib-1 -->
 
+<!-- review:begin fr-lsmpc-20261225-sunitinib-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de SUNITINIB BIOGARAN 50 mg, gélule (code CIS 61176657), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Tumeur stromale gastro-intestinale (GIST)
+> SUNITINIB BIOGARAN est indiqué dans le traitement des tumeurs stromales gastro-intestinales (GIST) malignes non résécables et/ou métastatiques chez l’adulte, après échec d’un traitement par imatinib dû à une résistance ou à une intolérance.
+
+Source : [SUNITINIB BIOGARAN 50 mg, gélule — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61176657/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 61176657 ; date d'AMM : 2020-02-06 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-sunitinib-1 -->
+
 ## Cytotoxicité
 
 | Élément | Contenu |
@@ -198,6 +211,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « Vérifier la disponibilité réelle du sunitinib en France, compte tenu de l'annulation de toutes les AMM » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Sutent (sunitinib malate) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=43a4d7f8-48ae-4a63-9108-2fa8e3ea9d9c) |
 | 2026-12-01 | « 20 AMM valides » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de SUNITINIB BIOGARAN 50 mg, gélule est citée | Section sourcée ajoutée | [SUNITINIB BIOGARAN 50 mg, gélule — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61176657/extrait) |
 
 <!-- review:end log -->
 

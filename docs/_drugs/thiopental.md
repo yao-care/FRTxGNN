@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 754
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "thiopental"
 predicted_indications: ["trichotillomania", "Prinzmetal angina", "migraine disorder", "Tourette syndrome", "migraine with brainstem aura", "obsolete bundle branch block", "substance abuse/dependence", "nephrogenic syndrome of inappropriate antidiuresis"]
 description: "Thiopental : nouvelle indication prédite, Trichotillomanie (trichotillomania) (niveau de preuve L5). En France, AMM dans la BDPM : 4 (valides : 4)"
@@ -93,6 +93,20 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-thiopental-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de THIOPENTAL PANPHARMA 500 mg, poudre pour solution injectable (code CIS 65000261), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> THIOPENTAL PANPHARMA est utilisé dans les indications suivantes :
+> · Anesthésie de courte durée sans intubation (anesthésie brève lors d'interventions chirurgicales ne nécessitant aucune préparation pour une ventilation mécanique) ;
+> · Induction d'une anesthésie générale avec ou sans intubation (induction d'une anesthésie de plus longue durée pour des interventions chirurgicales avec ou sans préparation pour une ventilation mécanique).
+
+Source : [THIOPENTAL PANPHARMA 500 mg, poudre pour solution injectable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/65000261/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 65000261 ; date d'AMM : 2017-09-21 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-thiopental-1 -->
+
 ## Considérations de Sécurité
 
 Les mises en garde et contre-indications issues de la notice ne sont pas disponibles dans les données compilées. Veuillez consulter la notice pour ces informations.
@@ -130,6 +144,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « Vérifier la disponibilité réelle du produit en France, compte tenu de l'annulation de toutes les AMM » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-12-01 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [ChEMBL CHEMBL738 (thiopental sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL738) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de THIOPENTAL PANPHARMA 500 mg, poudre pour solution injectable est citée | Section sourcée ajoutée | [THIOPENTAL PANPHARMA 500 mg, poudre pour solution injectable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/65000261/extrait) |
 
 <!-- review:end log -->
 

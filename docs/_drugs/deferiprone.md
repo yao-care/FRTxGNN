@@ -5,7 +5,7 @@ parent: Preuves modérées (L3-L4)
 nav_order: 220
 evidence_level: L4
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "deferiprone"
 predicted_indications: ["hepatic porphyria", "hepatopulmonary syndrome", "hepatoportal sclerosis", "primitive portal vein thrombosis", "idiopathic copper-associated cirrhosis", "early-onset familial noncirrhotic portal hypertension", "pyruvate kinase deficiency of red cells", "pyropoikilocytosis, hereditary"]
 description: "Deferiprone : nouvelle indication prédite, Porphyrie hépatique (hepatic porphyria) (niveau de preuve L4). En France, AMM dans la BDPM : 6 (valides : 6)"
@@ -95,6 +95,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-deferiprone-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de FERRIPROX 1000 mg, comprimé pelliculé (code CIS 60508302), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Ferriprox en monothérapie est indiqué dans le traitement de la surcharge en fer chez les patients présentant une thalassémie majeure lorsque le traitement chélateur en cours est contre-indiqué ou inadapté.
+> Ferriprox associé à un autre chélateur (voir rubrique 4.4) est indiqué chez les patients présentant une thalassémie majeure lorsque la monothérapie avec un autre chélateur du fer est inefficace ou lorsque la prévention ou le traitement des conséquences de la surcharge en fer menaçant le pronostic vital (surcharge cardiaque principalement) justifie qu'on y remédie de manière rapide et efficace (voir rubrique 4.2).
+
+Source : [FERRIPROX 1000 mg, comprimé pelliculé — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/ferriprox-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 60508302 ; date d'AMM : 2010-07-28 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-deferiprone-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions Médicamenteuses** : 246 interactions ont été identifiées. Parmi les principales, toutes de niveau modéré, figurent les sels de calcium (phosphate, acétate, carbonate, citrate, gluconate, lactate), les sels de magnésium (oxyde, carbonate, chlorure, citrate, gluconate, hydroxyde, sulfate), l'hydroxyde d'aluminium, le magaldrate, l'attapulgite, le kaolin, le sucralfate et le fer. Il s'agit surtout de cations polyvalents et d'antiacides qui peuvent se lier à la déferiprone.
@@ -131,6 +144,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « Une sixième AMM annulée existe (66508896, DEFERIPRONE LIPOMED 500 mg, comprimé pelliculé) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « Clarifier les raisons de l'annulation des AMM en France et les voies d'accès possibles au médicament » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Ferriprox (deferiprone) prescribing information, Chiesi USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=946718ff-df43-1baa-74d1-e5bcfbe8ad86) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de FERRIPROX 1000 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [FERRIPROX 1000 mg, comprimé pelliculé — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/ferriprox-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Preuves modérées (L3-L4)
 nav_order: 535
 evidence_level: L4
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Nicorandil : nouvelle indication prédite, Hyperplasie bénigne de la prostate (niveau de preuve L4). Indication d'origine : Angor chronique stable (d'après les données pharmacologiques"
 monitor_inn: "NICORANDIL"
 predicted_indications: ["benign prostatic hyperplasia (disease)", "alopecia", "hypotrichosis simplex of the scalp", "congenital hypotrichosis milia", "diffuse alopecia areata", "osteoarthritis"]
@@ -114,6 +114,18 @@ Les AMM recensées figurent dans le tableau ci-dessus.
 
 <!-- review:end fr-lic-20261106-nicorandil-2 -->
 
+<!-- review:begin fr-lsmpc-20261225-nicorandil-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de NICORANDIL EG 20 mg, comprimé (code CIS 60789543), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> NICORANDIL EG est indiqué dans le traitement symptomatique des patients adultes atteints d’angor stable insuffisamment contrôlés ou présentant une contre-indication ou une intolérance aux traitements anti-angineux de première intention (tels que bêtabloquants et/ou antagonistes calciques).
+
+Source : [NICORANDIL EG 20 mg, comprimé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60789543/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60789543 ; date d'AMM : 2015-02-20 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-nicorandil-1 -->
+
 ## Considérations de Sécurité
 
 **Interactions et pharmacologie :** les données compilées signalent uniquement une activité sur les canaux potassiques Kir6.1 et Kir6.2, qui correspond au mécanisme pharmacologique du médicament et non à une interaction médicamenteuse cliniquement documentée.
@@ -163,6 +175,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « (toutes en monothérapie et toutes annulées) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « (14 AMM valides sur 14) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-13 | Supprimé : étape fondée sur une annulation des AMM | Vérification retirée (2026-11-24 : d'après la BDPM (données du 2026-11-23 ; fiche produit consultée le 2026-11-24), 2 des 14 AMM de nicorandil sont abrogées (61786176, 61613167) ; le texte d'origine est donc exact et la correction est retirée ; auparavant : Corrigé) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de NICORANDIL EG 20 mg, comprimé est citée | Section sourcée ajoutée | [NICORANDIL EG 20 mg, comprimé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60789543/extrait) |
 
 <!-- review:end log -->
 

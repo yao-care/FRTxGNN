@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 530
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "nelarabine"
 predicted_indications: ["relapsing-remitting multiple sclerosis"]
 description: "Nelarabine : nouvelle indication prédite, Sclérose en plaques récurrente-rémittente (relapsing-remitting multiple sclerosis) (niveau de preuve L5). Indication d'origine : Non renseignée dans les donn…"
@@ -82,6 +82,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-nelarabine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ATRIANCE 5 mg/ml, solution pour perfusion (code CIS 66034512), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> La nélarabine est indiquée dans le traitement des patients ayant une leucémie aiguë lymphoblastique à cellules T (LAL-T) ou un lymphome lymphoblastique à cellules T (LLB-T), non répondeurs ou en rechute après au moins deux lignes de chimiothérapie.
+> En raison de la faible population de patients dans ces pathologies, les informations étayant ces indications sont basées sur des données limitées.
+
+Source : [ATRIANCE 5 mg/ml, solution pour perfusion — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/atriance-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 66034512 ; date d'AMM : 2007-08-22 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-nelarabine-1 -->
+
 ## Cytotoxicité
 
 | Élément | Contenu |
@@ -129,6 +142,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « et l'AMM française est annulée » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Arranon (nelarabine) prescribing information, Sandoz Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0f9051de-5c4d-4c0f-8c19-e15214498cca) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ATRIANCE 5 mg/ml, solution pour perfusion est citée | Section sourcée ajoutée | [ATRIANCE 5 mg/ml, solution pour perfusion — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/atriance-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

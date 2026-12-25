@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "pentoxyverine"
 predicted_indications: ["nasal cavity disease"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Pentoxyverine : nouvelle indication prédite, Maladie de la cavité nasale (niveau de preuve L5). Indication d'origine : Relations enregistrées dans le graphe de connaissances : rhinite alle…"
 ---
 
@@ -101,6 +101,18 @@ Les AMM du tableau ci-dessus concernent des spécialités à base d'un seul prin
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-pentoxyverine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de PENTOXYVERINE CLARIX 0,15 % ADULTES, sirop (code CIS 67025669), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Traitement de courte durée des toux sèches et des toux d'irritation chez l'adulte (à partir de 15 ans).
+
+Source : [PENTOXYVERINE CLARIX 0,15 % ADULTES, sirop — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/67025669/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 67025669 ; date d'AMM : 1996-05-06 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-pentoxyverine-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications signalées dans le graphe de connaissances** (relations du graphe, et non texte de notice) : hypertension, bronchopneumopathie chronique obstructive, pancréatite, ulcère gastroduodénal, troubles psychotiques et schizophréniformes, diabète et acidocalcémie diabétique, hyperplasie bénigne de la prostate, rhabdomyolyse, maladie coronarienne et infarctus du myocarde, athérosclérose, arrêt cardiaque soudain, troubles de la conduction cardiaque, glaucome à angle fermé, hypertension oculaire, acidose métabolique, hémoglobinopathie, fasciite nodulaire.
@@ -132,6 +144,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | « les deux AMM valides » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de PENTOXYVERINE CLARIX 0,15 % ADULTES, sirop est citée | Section sourcée ajoutée | [PENTOXYVERINE CLARIX 0,15 % ADULTES, sirop — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/67025669/extrait) |
 
 <!-- review:end log -->
 

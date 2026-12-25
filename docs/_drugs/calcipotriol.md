@@ -7,7 +7,7 @@ evidence_level: L3
 indication_count: 10
 monitor_inn: "calcipotriol"
 predicted_indications: ["seborrheic keratosis", "vulvar inverted follicular keratosis", "vulvovaginitis", "vulvitis", "vulvar neoplasm", "ulceration of vulva", "vulvar squamous neoplasm", "postmenopausal atrophic vaginitis", "bone Paget disease", "breast fibrocystic disease"]
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Calcipotriol : nouvelle indication prédite, Kératose séborrhéique (seborrheic keratosis) (niveau de preuve L3). En France, AMM dans la BDPM : 9 (valides : 9)"
 ---
 
@@ -97,6 +97,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 Les données compilées indiquent que le calcipotriol est commercialisé en France, sous forme de pommade, crème, gel et mousse cutanée. Le texte d'indication n'est pas renseigné dans les AMM.
 
+<!-- review:begin fr-lsmpc-20261225-calcipotriol-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de DAIVONEX 50 microgrammes/gramme, pommade (code CIS 62596393), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Traitement topique du psoriasis en plaques (psoriasis vulgaire) affectant jusqu'à 40 % de la surface corporelle.
+
+Source : [DAIVONEX 50 microgrammes/gramme, pommade — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/62596393/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 62596393 ; date d'AMM : 1992-05-25 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-calcipotriol-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications à vérifier** : le médicament est associé à des situations nécessitant de la prudence, notamment l'hypercalcémie et les troubles du métabolisme du calcium, la néphrocalcinose, l'insuffisance surrénalienne, l'atrophie cutanée, les télangiectasies, ainsi que diverses ichtyoses et la maladie de Darier. Ces éléments ne proviennent pas du texte d'une notice.
@@ -121,11 +133,12 @@ Les publications portent sur de petites séries et des rapports de cas, sans ess
 
 ## Journal de vérification
 
-Ci-dessous le journal de vérification de cette page. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle) ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Sorilux (calcipotriene) prescribing information, Mayne Pharma](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=51f208d0-7b3f-44cc-8bed-92fa3d2e7bbe) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de DAIVONEX 50 microgrammes/gramme, pommade est citée | Section sourcée ajoutée | [DAIVONEX 50 microgrammes/gramme, pommade — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/62596393/extrait) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 593
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "PERTUZUMAB"
 predicted_indications: ["ectomesenchymoma", "malignant cutaneous granular cell skin tumor", "human herpesvirus 8-related tumor", "middle ear neuroendocrine tumor", "prostatic urethra urothelial carcinoma", "kidney pelvis sarcomatoid transitional cell carcinoma"]
 description: "Pertuzumab : nouvelle indication prédite, Ectomesenchymoma (niveau de preuve L5). En France, AMM dans la BDPM : 3 (valides : 3)"
@@ -109,6 +109,21 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-pertuzumab-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de PERJETA 420 mg, solution à diluer pour perfusion (code CIS 60912227), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Cancer du sein précoce
+> Perjeta est indiqué en association au trastuzumab et à une chimiothérapie, dans :
+> • le traitement néoadjuvant de patients adultes atteints d'un cancer du sein HER2 positif localement avancé, inflammatoire ou à un stade précoce avec un risque élevé de récidive (voir rubrique 5.1)
+> • le traitement adjuvant de patients adultes atteints d'un cancer du sein précoce HER2 positif avec un risque élevé de récidive (voir rubrique 5.1).
+
+Source : [PERJETA 420 mg, solution à diluer pour perfusion — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/perjeta-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 60912227 ; date d'AMM : 2013-03-04 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-pertuzumab-1 -->
+
 ## Cytotoxicité
 
 | Élément | Contenu |
@@ -158,6 +173,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « Clarification du statut réglementaire en France : les 3 AMM sont annulées et leurs indications ne sont pas renseignées » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de PERJETA 420 mg, solution à diluer pour perfusion est citée | Section sourcée ajoutée | [PERJETA 420 mg, solution à diluer pour perfusion — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/perjeta-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

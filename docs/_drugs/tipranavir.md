@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 766
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "TIPRANAVIR"
 predicted_indications: ["feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "obsolete familial combined hyperlipidemia", "fibroma of prostate", "Brenner tumor", "benign reproductive system neoplasm", "benign prostate phyllodes tumor"]
 description: "Tipranavir : nouvelle indication prédite, Syndrome d'immunodéficience acquise féline (feline acquired immunodeficiency syndrome) (niveau de preuve L5). Indication d'origine : Non renseignée dans les …"
@@ -85,6 +85,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-tipranavir-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de APTIVUS 250 mg, capsule molle (code CIS 67219072), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Aptivus, co-administré avec le ritonavir à faible dose, est indiqué dans le traitement de l’infection par le VIH-1 en association avec d’autres agents antirétroviraux, chez les adultes et les adolescents âgés de 12 ans et plus, lourdement prétraités ayant une surface corporelle ≥ 1,3 m2 ou pesant ≥ 36 kg et ayant des virus multi résistants aux inhibiteurs de protéase. Aptivus doit être utilisé uniquement dans le cadre d’une association de traitements antirétroviraux chez des patients n’ayant pas d’autres alternatives thérapeutiques.
+
+Source : [APTIVUS 250 mg, capsule molle — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/aptivus-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 67219072 ; date d'AMM : 2005-10-25 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-tipranavir-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (relations médicament-maladie, et non texte de la notice) : insuffisance hépatique, maladie du foie, hépatite (dont infections chroniques par les virus des hépatites B et C), maladie de la vésicule biliaire, hyperglycémie, diabète, acidocétose diabétique, troubles de la coagulation, hémophilie, hypertriglycéridémie, hyperbilirubinémie (dont forme héréditaire et syndrome de Gilbert), traumatisme, tumeur cérébrale et hémorragie intracrânienne.
@@ -122,6 +134,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « e, l'AMM française est annulé » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé (révisé le 2026-11-20 ; version antérieure conservée dans le journal) | [ChEMBL CHEMBL222559 (tipranavir): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL222559) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de APTIVUS 250 mg, capsule molle est citée | Section sourcée ajoutée | [APTIVUS 250 mg, capsule molle — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/aptivus-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

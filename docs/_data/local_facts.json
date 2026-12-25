@@ -21,12 +21,13 @@
   "items_current": 3471
  },
  "reviews": {
-  "records": 1874,
-  "pages": 784,
-  "public_pages_with_records": 780,
+  "records": 2580,
+  "pages": 808,
+  "public_pages_with_records": 804,
   "by_action": {
    "correct": 1185,
-   "mechanism": 689
+   "mechanism": 689,
+   "section": 706
   }
  },
  "fhir": {
@@ -40,7 +41,7 @@
    "l": "L5",
    "lt": 26,
    "lv": 23,
-   "r": 1,
+   "r": 2,
    "i": "Conjonctivite papillaire"
   },
   {
@@ -49,7 +50,7 @@
    "l": "L5",
    "lt": 20,
    "lv": 20,
-   "r": 1,
+   "r": 2,
    "i": "Trouble déficitaire de l'attention avec hyperactivité"
   },
   {
@@ -58,7 +59,7 @@
    "l": "L5",
    "lt": 24,
    "lv": 20,
-   "r": 2,
+   "r": 3,
    "i": "psychogenic movement disorders"
   },
   {
@@ -67,7 +68,7 @@
    "l": "L5",
    "lt": 20,
    "lv": 20,
-   "r": 2,
+   "r": 3,
    "i": "hypermobility of coccyx"
   },
   {
@@ -76,7 +77,7 @@
    "l": "L5",
    "lt": 20,
    "lv": 20,
-   "r": 2,
+   "r": 3,
    "i": "Angor de Prinzmetal"
   },
   {
@@ -85,7 +86,7 @@
    "l": "L5",
    "lt": 20,
    "lv": 20,
-   "r": 1,
+   "r": 2,
    "i": "Hypertrichose universelle congénitale de type Ambras"
   },
   {
@@ -103,7 +104,7 @@
    "l": "L5",
    "lt": 19,
    "lv": 19,
-   "r": 2,
+   "r": 3,
    "i": "Ésotropie"
   }
  ],
@@ -114,7 +115,7 @@
    "l": "L3",
    "lt": 1,
    "lv": 0,
-   "r": 3,
+   "r": 4,
    "i": "Bronchite"
   },
   {
@@ -123,7 +124,7 @@
    "l": "L5",
    "lt": 3,
    "lv": 0,
-   "r": 3,
+   "r": 4,
    "i": "Cholestase intrahépatique récurrente bénigne"
   },
   {
@@ -132,7 +133,7 @@
    "l": "L5",
    "lt": 1,
    "lv": 0,
-   "r": 1,
+   "r": 2,
    "i": "Péritonite pelvienne aiguë de la femme"
   },
   {
@@ -150,7 +151,7 @@
    "l": "L5",
    "lt": 1,
    "lv": 0,
-   "r": 3,
+   "r": 4,
    "i": "diabetic cataract"
   },
   {
@@ -171,7 +172,7 @@
    "l": "L1",
    "lt": 9,
    "lv": 9,
-   "r": 7,
+   "r": 8,
    "i": "Sarcome d'Ewing"
   },
   {
@@ -180,7 +181,7 @@
    "l": "L2",
    "lt": 0,
    "lv": 20,
-   "r": 6,
+   "r": 7,
    "i": "Dermatite séborrhéique"
   },
   {
@@ -189,7 +190,7 @@
    "l": "L5",
    "lt": 19,
    "lv": 17,
-   "r": 5,
+   "r": 6,
    "i": "amenorrhea (disease)"
   },
   {
@@ -198,7 +199,7 @@
    "l": "L5",
    "lt": 4,
    "lv": 4,
-   "r": 5,
+   "r": 6,
    "i": "Tourette syndrome"
   },
   {
@@ -207,7 +208,7 @@
    "l": "L5",
    "lt": 8,
    "lv": 8,
-   "r": 5,
+   "r": 6,
    "i": "pseudo-von Willebrand disease"
   },
   {
@@ -216,7 +217,7 @@
    "l": "L5",
    "lt": 18,
    "lv": 18,
-   "r": 5,
+   "r": 6,
    "i": "primary release disorder of platelets"
   }
  ],
@@ -226,38 +227,160 @@
   "l": "L1",
   "lt": 19,
   "lv": 19,
-  "r": 3,
+  "r": 4,
   "i": "hypertensive disorder"
  },
  "recent_reviews": [
   {
+   "t": "Zuclopenthixol",
+   "u": "/drugs/zuclopenthixol/",
+   "s": "La rubrique 4.1 Indications thérapeutiques du RCP français de CLOPIXOL 2 POUR CENT, solution buvable en…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Zonisamide",
+   "u": "/drugs/zonisamide/",
+   "s": "La rubrique 4.1 Indications thérapeutiques du RCP français de ZONEGRAN 25 mg, gélule est citée",
+   "d": "2026-12-25"
+  },
+  {
    "t": "Zolpidem",
    "u": "/drugs/zolpidem/",
-   "s": "« toutes valides » retiré",
-   "d": "2026-12-01"
+   "s": "La rubrique 4.1 Indications thérapeutiques du RCP français de ZOLPIDEM ALMUS 10 mg, comprimé pelliculé…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Zolmitriptan",
+   "u": "/drugs/zolmitriptan/",
+   "s": "La rubrique 4.1 Indications thérapeutiques du RCP français de ZOLMITRIPTAN ZYDUS FRANCE 2,5 mg, comprimé…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Zidovudine",
+   "u": "/drugs/zidovudine/",
+   "s": "La rubrique 4.1 Indications thérapeutiques du RCP français de RETROVIR 10 mg/ml, solution à diluer pour…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Ziconotide",
+   "u": "/drugs/ziconotide/",
+   "s": "La rubrique 4.1 Indications thérapeutiques du RCP français de PRIALT 100 microgrammes/ml, solution pour…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Zanubrutinib",
+   "u": "/drugs/zanubrutinib/",
+   "s": "La rubrique 4.1 Indications thérapeutiques du RCP français de BRUKINSA 80 mg, gélule est citée",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Zanamivir",
+   "u": "/drugs/zanamivir/",
+   "s": "La rubrique 4.1 Indications thérapeutiques du RCP français de DECTOVA 10 mg/1 mL, solution pour perfusion est…",
+   "d": "2026-12-25"
   },
   {
    "t": "Yohimbine",
    "u": "/drugs/yohimbine/",
-   "s": "« absence d'AMM valide » retirée",
-   "d": "2026-12-01"
+   "s": "La rubrique 4.1 Indications thérapeutiques du RCP français de YOCORAL 5 mg, comprimé est citée",
+   "d": "2026-12-25"
   },
   {
-   "t": "Voxilaprevir",
-   "u": "/drugs/voxilaprevir/",
-   "s": "« commercialisé en association (VOSEVI) » → figure dans la BDPM",
-   "d": "2026-12-01"
+   "t": "Warfarin",
+   "u": "/drugs/warfarin/",
+   "s": "La rubrique 4.1 Indications thérapeutiques du RCP français de COUMADINE 5 mg, comprimé sécable est citée",
+   "d": "2026-12-25"
   },
   {
    "t": "Vortioxetine",
    "u": "/drugs/vortioxetine/",
-   "s": "« 4 AMM valides » → sans nombre ni statut",
-   "d": "2026-12-01"
+   "s": "La rubrique 4.1 Indications thérapeutiques du RCP français de BRINTELLIX 20 mg, comprimé pelliculé est citée",
+   "d": "2026-12-25"
   },
   {
    "t": "Vonicog Alfa",
    "u": "/drugs/vonicog-alfa/",
-   "s": "« 2 AMM toutes deux valides » retiré",
+   "s": "La rubrique 4.1 Indications thérapeutiques du RCP français de VEYVONDI 650 UI poudre et solvant pour solution…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Volanesorsen",
+   "u": "/drugs/volanesorsen/",
+   "s": "La rubrique 4.1 Indications thérapeutiques du RCP français de WAYLIVRA 285 mg, solution injectable en…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vismodegib",
+   "u": "/drugs/vismodegib/",
+   "s": "La rubrique 4.1 Indications thérapeutiques du RCP français de ERIVEDGE 150 mg, gélule est citée",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vinorelbine",
+   "u": "/drugs/vinorelbine/",
+   "s": "La rubrique 4.1 Indications thérapeutiques du RCP français de VINORELBINE PIERRE FABRE 20 mg, capsule molle…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vindesine",
+   "u": "/drugs/vindesine/",
+   "s": "La rubrique 4.1 Indications thérapeutiques du RCP français de ELDISINE 5 mg, poudre pour solution injectable…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vincristine",
+   "u": "/drugs/vincristine/",
+   "s": "La rubrique 4.1 Indications thérapeutiques du RCP français de VINCRISTINE HOSPIRA 2 mg/2 ml, solution…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vinblastine",
+   "u": "/drugs/vinblastine/",
+   "s": "La rubrique 4.1 Indications thérapeutiques du RCP français de VELBE 10 mg, poudre pour solution injectable…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vildagliptin",
+   "u": "/drugs/vildagliptin/",
+   "s": "La rubrique 4.1 Indications thérapeutiques du RCP français de VILDAGLIPTINE ZENTIVA 50 mg, comprimé est citée",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Verteporfin",
+   "u": "/drugs/verteporfin/",
+   "s": "La rubrique 4.1 Indications thérapeutiques du RCP français de VISUDYNE 15 mg, poudre pour solution pour…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Verapamil",
+   "u": "/drugs/verapamil/",
+   "s": "La rubrique 4.1 Indications thérapeutiques du RCP français de ISOPTINE 5 mg/2 ml, solution injectable est…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Venetoclax",
+   "u": "/drugs/venetoclax/",
+   "s": "La rubrique 4.1 Indications thérapeutiques du RCP français de VENCLYXTO 10 mg, comprimé pelliculé est citée",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Varenicline",
+   "u": "/drugs/varenicline/",
+   "s": "La rubrique 4.1 Indications thérapeutiques du RCP français de CHAMPIX 1 mg, comprimé pelliculé est citée",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vandetanib",
+   "u": "/drugs/vandetanib/",
+   "s": "La rubrique 4.1 Indications thérapeutiques du RCP français de CAPRELSA 100 mg, comprimé pelliculé est citée",
+   "d": "2026-12-25"
+  }
+ ],
+ "recent_licence_reviews": [
+  {
+   "t": "Voxilaprevir",
+   "u": "/drugs/voxilaprevir/",
+   "s": "« commercialisé en association (VOSEVI) » → figure dans la BDPM",
    "d": "2026-12-01"
   },
   {
@@ -267,21 +390,9 @@
    "d": "2026-12-01"
   },
   {
-   "t": "Vincristine",
-   "u": "/drugs/vincristine/",
-   "s": "« 3 AMM valides » → sans nombre ni statut",
-   "d": "2026-12-01"
-  },
-  {
    "t": "Vestronidase Alfa",
    "u": "/drugs/vestronidase-alfa/",
    "s": "« unique AMM valide » → renvoi au tableau",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Vandetanib",
-   "u": "/drugs/vandetanib/",
-   "s": "« les deux AMM valides » → renvoi au tableau",
    "d": "2026-12-01"
   },
   {
@@ -297,36 +408,6 @@
    "d": "2026-12-01"
   },
   {
-   "t": "Trimebutine",
-   "u": "/drugs/trimebutine/",
-   "s": "« commercialisé, 17 AMM valides » retiré",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Tocofersolan",
-   "u": "/drugs/tocofersolan/",
-   "s": "« commercialisé (VEDROP) » → figure dans la BDPM",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Tobramycin",
-   "u": "/drugs/tobramycin/",
-   "s": "« 12 AMM valides sur 12 » → renvoi au tableau",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Tioconazole",
-   "u": "/drugs/tioconazole/",
-   "s": "« les deux AMM valides » → renvoi au tableau",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Tildrakizumab",
-   "u": "/drugs/tildrakizumab/",
-   "s": "« trois AMM valides » → titulaire conservé, renvoi au tableau",
-   "d": "2026-12-01"
-  },
-  {
    "t": "Threonine",
    "u": "/drugs/threonine/",
    "s": "phrase « 19 AMM valides » supprimée",
@@ -339,89 +420,9 @@
    "d": "2026-12-01"
   },
   {
-   "t": "Theophylline",
-   "u": "/drugs/theophylline/",
-   "s": "« six AMM valides » → titulaire conservé, renvoi au tableau",
-   "d": "2026-12-01"
-  },
-  {
    "t": "Tertatolol",
    "u": "/drugs/tertatolol/",
    "s": "« non commercialisé » → renvoi à l'Aperçu rapide",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Teriparatide",
-   "u": "/drugs/teriparatide/",
-   "s": "puce « 8 AMM toutes valides » supprimée",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Talc",
-   "u": "/drugs/talc/",
-   "s": "« aucune AMM valide » retiré ; niveau L4 inchangé",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Tacrolimus",
-   "u": "/drugs/tacrolimus/",
-   "s": "« 20 AMM valides » → renvoi au tableau",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Sunitinib",
-   "u": "/drugs/sunitinib/",
-   "s": "« 20 AMM valides » → renvoi au tableau",
-   "d": "2026-12-01"
-  }
- ],
- "recent_licence_reviews": [
-  {
-   "t": "Zolpidem",
-   "u": "/drugs/zolpidem/",
-   "s": "« toutes valides » retiré",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Yohimbine",
-   "u": "/drugs/yohimbine/",
-   "s": "« absence d'AMM valide » retirée",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Voxilaprevir",
-   "u": "/drugs/voxilaprevir/",
-   "s": "« commercialisé en association (VOSEVI) » → figure dans la BDPM",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Vortioxetine",
-   "u": "/drugs/vortioxetine/",
-   "s": "« 4 AMM valides » → sans nombre ni statut",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Vonicog Alfa",
-   "u": "/drugs/vonicog-alfa/",
-   "s": "« 2 AMM toutes deux valides » retiré",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Vitamin A",
-   "u": "/drugs/vitamin-a/",
-   "s": "puce « plus d'AMM valide » supprimée",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Vincristine",
-   "u": "/drugs/vincristine/",
-   "s": "« 3 AMM valides » → sans nombre ni statut",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Vestronidase Alfa",
-   "u": "/drugs/vestronidase-alfa/",
-   "s": "« unique AMM valide » → renvoi au tableau",
    "d": "2026-12-01"
   }
  ],

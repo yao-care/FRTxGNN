@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 210
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "dalteparin"
 predicted_indications: ["thrombophilia due to protein C deficiency, autosomal recessive", "primary release disorder of platelets", "pseudo-von Willebrand disease", "atypical hemolytic-uremic syndrome with thrombomodulin anomaly", "neuropathy, painful"]
 description: "Dalteparin : nouvelle indication prédite, Thrombophilie par déficit en protéine C, autosomique récessif (thrombophilia due to protein C deficiency… (niveau de preuve L5). Indication d'origine : Non r…"
@@ -102,6 +102,20 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-dalteparin-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de FRAGMINE 18 000 U.I. anti-Xa/0,72 mL, solution injectable en seringue pré-remplie (code CIS 60521926), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Cette héparine est une héparine de bas poids moléculaire (HBPM).
+> Population adulte
+> Traitement prolongé de la maladie thromboembolique veineuse (MTEV) symptomatique et prévention de ses récidives, chez les patients cancéreux.
+
+Source : [FRAGMINE 18 000 U.I. anti-Xa/0,72 mL, solution injectable en seringue pré-remplie — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60521926/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60521926 ; date d'AMM : 2010-01-20 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-dalteparin-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (et non du texte de la notice) : insuffisance hépatique, thrombopénie, thrombopénie induite par l'héparine, hémophilie et autres troubles de la coagulation, déficit en antithrombine III, hémorragie intracrânienne ou intracérébrale, ulcère gastroduodénal actif, maladies inflammatoires chroniques de l'intestin, endocardite infectieuse, rétinopathies (diabétique, hypertensive), décollement placentaire, thrombasthénie de Glanzmann et déficits qualitatifs des plaquettes, ostéoporose.
@@ -149,6 +163,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « (AMM annulées) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-12 | Supprimé : « (9 AMM valides sur 9) » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Fragmin (dalteparin sodium) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=23527b8b-9b28-4e6d-9751-33b143975ac7) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de FRAGMINE 18 000 U.I. anti-Xa/0,72 mL, solution injectable en seringue pré-remplie est citée | Section sourcée ajoutée | [FRAGMINE 18 000 U.I. anti-Xa/0,72 mL, solution injectable en seringue pré-remplie — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60521926/extrait) |
 
 <!-- review:end log -->
 

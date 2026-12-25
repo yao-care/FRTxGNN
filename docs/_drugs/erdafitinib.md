@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 292
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Erdafitinib : nouvelle indication prédite, Hypertension pulmonaire (niveau de preuve L5). Indication d'origine : Non renseignée dans les données compilées"
 monitor_inn: "ERDAFITINIB"
 predicted_indications: ["pulmonary hypertension", "kyphoscoliotic heart disease", "amenorrhea (disease)", "rheumatoid arthritis", "amyotrophic lateral sclerosis", "brachydactyly-syndactyly syndrome"]
@@ -75,6 +75,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-erdafitinib-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de BALVERSA 5 mg, comprimé pelliculé (code CIS 60039171), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Balversa est indiqué en monothérapie pour le traitement des patients adultes atteints de carcinome urothélial (CU) non résécable ou métastatique, présentant des altérations génétiques du FGFR3 sensibles au traitement et qui ont précédemment reçu au moins une ligne de traitement contenant un inhibiteur de PD-1 ou de PD-L1 dans le cadre d'un traitement non résécable ou métastatique (voir rubrique 5.1).
+
+Source : [BALVERSA 5 mg, comprimé pelliculé — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/balversa-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 60039171 ; date d'AMM : 2024-08-22 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-erdafitinib-1 -->
+
 ## Cytotoxicite
 
 | Element | Contenu |
@@ -137,6 +149,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « es AMM françaises sont toutes annulées et l » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Balversa (erdafitinib) prescribing information, Janssen Products LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2a8aa5c0-6c92-4566-8c45-e8f4d1fc20ee) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de BALVERSA 5 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [BALVERSA 5 mg, comprimé pelliculé — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/balversa-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

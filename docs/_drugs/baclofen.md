@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 2
 monitor_inn: "baclofen"
 predicted_indications: ["attention deficit-hyperactivity disorder", "nicotine dependence"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Baclofen : nouvelle indication prédite, Trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder) (niveau de preuve L5). Indication d'origine : Non renseignée d…"
 ---
 
@@ -109,6 +109,22 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 Les autorisations de mise sur le marché recensées concernent des spécialités à base de baclofène seul (comprimés et solutions injectables ou pour perfusion intrathécale, notamment Lioresal, Baclocur et Baclofène Aguettant). Aucun texte d'indication n'est enregistré dans les données locales.
 
+<!-- review:begin fr-lsmpc-20261225-baclofen-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de LIORESAL 10 mg, comprimé sécable (code CIS 60304050), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Adulte
+> Le baclofène est indiqué comme traitement des :
+> · Contractures spastiques de la sclérose en plaques.
+> · Contractures spastiques des affections médullaires (d'étiologie infectieuse, dégénérative, traumatique, néoplasique).
+> · Contractures spastiques d'origine cérébrale.
+
+Source : [LIORESAL 10 mg, comprimé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60304050/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60304050 ; date d'AMM : 1997-12-16 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-baclofen-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions médicamenteuses** : 120 interactions sont recensées. Les principales, de niveau majeur, concernent la **morphine** et la **morphine liposomale**. Des interactions de niveau modéré sont signalées avec le dronabinol, le métoclopramide, la nabilone, l'opium, la sibutramine, la difénoxine et le diphénoxylate.
@@ -131,11 +147,12 @@ Pour les mises en garde et contre-indications, veuillez consulter la notice.
 
 ## Journal de vérification
 
-Ci-dessous le journal de vérification de cette page. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle) ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Lyvispah (baclofen) prescribing information, Anvi Pharmaceuticals Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5b13c40d-a109-f838-e063-6294a90aecf2) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de LIORESAL 10 mg, comprimé sécable est citée | Section sourcée ajoutée | [LIORESAL 10 mg, comprimé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60304050/extrait) |
 
 <!-- review:end log -->
 

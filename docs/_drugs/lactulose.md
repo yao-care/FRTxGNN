@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 431
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "LACTULOSE"
 predicted_indications: ["acute urate nephropathy", "nephrolithiasis", "obstructive jaundice", "bile duct disease", "biliary tract disease", "hyperphosphatemia (disease)", "exercise-induced malignant hyperthermia", "bile duct neoplasm"]
 description: "Lactulose : nouvelle indication prédite, Acute urate nephropathy (niveau de preuve L5). En France, AMM dans la BDPM : 18 (valides : 17)"
@@ -113,6 +113,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-lactulose-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de DUPHALAC 10 g/15 ml, solution buvable en sachet (code CIS 60155329), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> · Traitement symptomatique de la constipation.
+> · Encéphalopathie hépatique.
+
+Source : [DUPHALAC 10 g/15 ml, solution buvable en sachet — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60155329/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60155329 ; date d'AMM : 1986-12-22 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-lactulose-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (associations médicament-maladie, et non texte de la notice) : diabète sucré, acidocétose diabétique, appendicite, galactosémie, glycogénose, déficit en G6PD, cystinurie, malabsorption du glucose-galactose.
@@ -151,6 +164,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-15 | « Clarifier le statut réglementaire (AMM annulées) » → « Clarifier le statut réglementaire (la plupart des  » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_bdpm.txt); [Base de données publique des médicaments (BDPM) – CIS_COMPO_bdpm](https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_COMPO_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Enulose (lactulose) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fa3aae7c-6f98-4fbb-85dc-32affe9874d5) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de DUPHALAC 10 g/15 ml, solution buvable en sachet est citée | Section sourcée ajoutée | [DUPHALAC 10 g/15 ml, solution buvable en sachet — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60155329/extrait) |
 
 <!-- review:end log -->
 

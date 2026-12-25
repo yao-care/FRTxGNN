@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 458
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Lonafarnib : nouvelle indication prédite, Lèpre (niveau de preuve L5). Indication d'origine : Non renseignée dans les données d'AMM"
 monitor_inn: "LONAFARNIB"
 predicted_indications: ["leprosy"]
@@ -82,6 +82,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-lonafarnib-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ZOKINVY 75 mg, gélule (code CIS 61837140), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Zokinvy est indiqué pour le traitement de patients âgés de 12 mois et plus ayant un diagnostic génétiquement confirmé de syndrome de Hutchinson-Gilford (progéria) ou de laminopathie progéroïde présentant soit une mutation LMNA hétérozygote avec accumulation de protéines de type progérine, soit une mutation ZMPSTE24 homozygote ou hétérozygote composite.
+
+Source : [ZOKINVY 75 mg, gélule — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/zokinvy-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 61837140 ; date d'AMM : 2022-07-18 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-lonafarnib-1 -->
+
 ## Cytotoxicité
 
 | Élément | Contenu |
@@ -141,6 +153,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « De plus, les AMM françaises sont toutes annulées et les données de sécurité issues de la notice sont absentes, ce qui bloque le passage à l' » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Zokinvy (lonafarnib) prescribing information, Sentynl Therapeutics, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=97391d0c-943e-4c5a-8423-68e163aa7f50) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ZOKINVY 75 mg, gélule est citée | Section sourcée ajoutée | [ZOKINVY 75 mg, gélule — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/zokinvy-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

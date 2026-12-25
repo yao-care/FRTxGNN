@@ -5,7 +5,7 @@ parent: Preuves modérées (L3-L4)
 nav_order: 81
 evidence_level: L4
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Atropine : nouvelle indication prédite, Migraine (migraine disorder) (niveau de preuve L4). Indication d'origine : Non renseignée dans les AMM disponibles"
 monitor_inn: "ATROPINE"
 predicted_indications: ["migraine disorder", "migraine with brainstem aura"]
@@ -132,6 +132,22 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-atropine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ATROPINE ALCON 0,5 POUR CENT, collyre (code CIS 60476979), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> · Traitement des inflammations uvéales :
+> o uvéites antérieures (iritis, iridocyclites) et postérieures,
+> o réactions uvéales secondaires à une agression ou un traitement chirurgical.
+> · Cycloplégie pour réfraction (indispensable chez l'enfant strabique) en particulier en présence d'un strabisme accommodatif.
+> · Dans certains cas, utilisation pour réaliser une pénalisation optique dans le traitement de l'amblyopie en particulier unilatérale.
+
+Source : [ATROPINE ALCON 0,5 POUR CENT, collyre — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60476979/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60476979 ; date d'AMM : 1986-06-20 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-atropine-1 -->
+
 ## Considérations de Sécurité
 
 **Interactions médicamenteuses** (100 interactions recensées ; principales ci-dessous) :
@@ -175,6 +191,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « Deux AMM supplémentaires, également annulées, existent (Atropine Alcon 0,5 % et 0,3 %, collyres) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « es AMM françaises sont toutes annulées et l » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Atropen Auto-Injector (atropine) prescribing information, Meridian Medical Technologies LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e2d4307d-da8f-49f5-aac0-02355dd9ffb7) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ATROPINE ALCON 0,5 POUR CENT, collyre est citée | Section sourcée ajoutée | [ATROPINE ALCON 0,5 POUR CENT, collyre — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60476979/extrait) |
 
 <!-- review:end log -->
 

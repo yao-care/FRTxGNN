@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 832
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Zonisamide : nouvelle indication prédite, Syndrome de Gilles de la Tourette (rang 1) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données d'AMM disponibles (les textes d'indi…"
 monitor_inn: "ZONISAMIDE"
 predicted_indications: ["Tourette syndrome", "trichotillomania", "methemoglobinemia, alpha type", "methemoglobinemia", "Prinzmetal angina", "methemoglobin reductase deficiency", "manic bipolar affective disorder", "fibromyalgia", "conjunctivitis"]
@@ -136,6 +136,20 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-zonisamide-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ZONEGRAN 25 mg, gélule (code CIS 61088036), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Zonegran est indiqué :
+> -  en monothérapie dans le traitement de l’épilepsie partielle avec ou sans généralisation secondaire, chez les patients adultes présentant une épilepsie nouvellement diagnostiquée (voir rubrique 5.1) ;
+> -  en association dans le traitement de l’épilepsie partielle avec ou sans généralisation secondaire chez les adultes, adolescents et enfants âgés de 6 ans et plus.
+
+Source : [ZONEGRAN 25 mg, gélule — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/zonegran-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 61088036 ; date d'AMM : 2005-03-10 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-zonisamide-1 -->
+
 ## Considérations de sécurité
 
 - **Contre-indications issues du graphe de connaissances** (liens médicament-maladie du graphe, et non texte de notice) : troubles anxieux et névrotiques, troubles psychotiques et schizo-affectifs, maladie rénale, lithiase rénale, maladie hépatique, maladie de la vésicule biliaire, acidose métabolique, agranulocytose et diverses neutropénies, maladies diarrhéiques.
@@ -178,6 +192,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « Le médicament est commercialisé en France, avec 20 AMM valides sur 20 » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-13 | Supprimé : « les raisons de l'annulation des AMM » | Vérification retirée (2026-11-24 : d'après la BDPM (données du 2026-11-23 ; fiche produit consultée le 2026-11-24), 3 des 20 AMM de zonisamide sont abrogées (62540779, 62096228, 65110708) ; le texte d'origine est donc exact et la correction est retirée ; auparavant : Corrigé) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Zonegran (zonisamide) prescribing information, Advanz Pharma (US) Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d12de43e-3ac3-4335-bc85-70d7366a91eb) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ZONEGRAN 25 mg, gélule est citée | Section sourcée ajoutée | [ZONEGRAN 25 mg, gélule — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/zonegran-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

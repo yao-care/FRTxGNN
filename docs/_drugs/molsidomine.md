@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 512
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "MOLSIDOMINE"
 predicted_indications: ["alopecia", "vascular disease", "venous thoracic outlet syndrome", "arterial thoracic outlet syndrome", "idiopathic spontaneous coronary artery dissection", "hypotrichosis simplex of the scalp", "visceral calciphylaxis", "neurogenic thoracic outlet syndrome", "hemangioendothelioma", "congenital hypotrichosis milia"]
 description: "Molsidomine : nouvelle indication prédite, Alopecia (niveau de preuve L5). En France, AMM dans la BDPM : 9 (valides : 7)"
@@ -120,6 +120,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-molsidomine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de MOLSIDOMINE BIOGARAN 2 mg, comprimé sécable (code CIS 62011103), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Traitement préventif de la crise angineuse sous toutes ses formes.
+> Les comprimés de MOLSIDOMINE BIOGARAN ne sont pas adaptés au traitement de la crise d'angor.
+
+Source : [MOLSIDOMINE BIOGARAN 2 mg, comprimé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/62011103/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 62011103 ; date d'AMM : 2000-09-13 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-molsidomine-1 -->
+
 ## Considérations de Sécurité
 
 Les mises en garde, contre-indications et interactions médicamenteuses ne sont pas disponibles dans les données compilées. Veuillez consulter la notice pour les informations de sécurité.
@@ -165,6 +178,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « Clarifier les raisons de l'annulation des AMM (réglementaires, commerciales ou de sécurité) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-24 | Supprimé : « et les 8 AMM françaises (sur 8) sont valides » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – fiche 60740076](https://base-donnees-publique.medicaments.gouv.fr/medicament/60740076/extrait) |
 | 2026-11-24 | Tableau : l’AMM 60740076 (MOLSIDOMINE ARROW 2 mg) est archivée, non active | Remplacé par le tableau d'AMM généré par programme (auparavant : Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal)) | [Base de données publique des médicaments (BDPM) – fiche 60740076](https://base-donnees-publique.medicaments.gouv.fr/medicament/60740076/extrait) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de MOLSIDOMINE BIOGARAN 2 mg, comprimé sécable est citée | Section sourcée ajoutée | [MOLSIDOMINE BIOGARAN 2 mg, comprimé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/62011103/extrait) |
 
 <!-- review:end log -->
 

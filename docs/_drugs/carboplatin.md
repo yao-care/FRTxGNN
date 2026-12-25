@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "carboplatin"
 predicted_indications: ["rectum mucinous adenocarcinoma", "colon mucinous adenocarcinoma", "adult germ cell tumor", "cervical mucinous adenocarcinoma", "gallbladder mucinous adenocarcinoma", "endometrial mucinous adenocarcinoma", "villoglandular endometrial endometrioid adenocarcinoma", "endometrial mixed adenocarcinoma", "extrahepatic bile duct mucinous adenocarcinoma"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Carboplatin : nouvelle indication prédite, Adénocarcinome mucineux du rectum (rectum mucinous adenocarcinoma) (niveau de preuve L5). En France, AMM dans la BDPM : 8 (valides : 8)"
 ---
 
@@ -91,6 +91,21 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 Le carboplatine est commercialisé en France, sous forme de solutions à diluer pour perfusion et de solutions pour perfusion, par plusieurs laboratoires. Le détail des autorisations de mise sur le marché (numéros, produits, formes) est généré par le site à partir des données réglementaires locales. L'indication approuvée n'est pas renseignée dans les données locales.
 
+<!-- review:begin fr-lsmpc-20261225-carboplatin-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de CARBOPLATINE HIKMA 10 mg/mL, solution à diluer pour perfusion (code CIS 61095461), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Traitement du carcinome de l’ovaire d’origine épithéliale à un stade avancé :
+> · en traitement de première ligne,
+> · en traitement de deuxième ligne, après l’échec d’autres traitements.
+> Tumeurs testiculaires germinales séminomateuses à haut risque (stade I) en traitement adjuvant.
+
+Source : [CARBOPLATINE HIKMA 10 mg/mL, solution à diluer pour perfusion — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61095461/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 61095461 ; date d'AMM : 2023-10-19 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-carboplatin-1 -->
+
 ## Cytotoxicité
 
 | Élément | Contenu |
@@ -131,11 +146,12 @@ La prédiction repose uniquement sur le modèle (niveau de preuve L5). Aucun ess
 
 ## Journal de vérification
 
-Ci-dessous le journal de vérification de cette page. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle) ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Kyxata (carboplatin) prescribing information, AVYXA Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f91c48da-68d1-4aa7-89b8-d84a3e8b629b) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de CARBOPLATINE HIKMA 10 mg/mL, solution à diluer pour perfusion est citée | Section sourcée ajoutée | [CARBOPLATINE HIKMA 10 mg/mL, solution à diluer pour perfusion — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61095461/extrait) |
 
 <!-- review:end log -->
 

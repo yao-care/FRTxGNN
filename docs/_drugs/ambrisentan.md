@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 5
 monitor_inn: "AMBRISENTAN"
 predicted_indications: ["pulmonary arteriovenous malformation (disease)", "malformation syndrome with odontal and/or periodontal component", "hypotrichosis simplex of the scalp", "hypertrichosis (disease)", "syndrome with a Dandy-Walker malformation as major feature"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Ambrisentan : nouvelle indication prédite, Malformation artério-veineuse pulmonaire (pulmonary arteriovenous malformation (disease)) (niveau de preuve L5). Indication d'origine : Non renseignée dans …"
 ---
 
@@ -103,6 +103,18 @@ Les AMM recensées figurent dans le tableau ci-dessus.
 
 <!-- review:end fr-lic-20261124-ambrisentan-1 -->
 
+<!-- review:begin fr-lsmpc-20261225-ambrisentan-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de AMBRISENTAN VIATRIS 5 mg, comprimé pelliculé (code CIS 61398654), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Ambrisentan Viatris est indiqué, seul ou en association, dans le traitement de l’hypertension artérielle pulmonaire (HTAP) chez les patients adultes en classes fonctionnelles II et III (classification de l’OMS) (voir rubrique 5.1). L’efficacité a été montrée dans l’HTAP idiopathique et dans l’HTAP associée à une collagénose systémique.
+
+Source : [AMBRISENTAN VIATRIS 5 mg, comprimé pelliculé — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/ambrisentan-viatris-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 61398654 ; date d'AMM : 2019-06-20 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-ambrisentan-1 -->
+
 ## Considérations de Sécurité
 
 - **Maladies pour lesquelles des relations de contre-indication sont enregistrées dans les données de référence** (et non issues du texte de la notice) : insuffisance cardiaque congestive, anémie, anémie macrocytaire, maladie veino-occlusive pulmonaire.
@@ -135,6 +147,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Letairis (ambrisentan) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=725d4e73-6c83-477a-adc6-0ae4a133a844) |
 | 2026-11-24 | Nombre d'AMM mis à jour | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de AMBRISENTAN VIATRIS 5 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [AMBRISENTAN VIATRIS 5 mg, comprimé pelliculé — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/ambrisentan-viatris-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

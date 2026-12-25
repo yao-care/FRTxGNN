@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "AFLIBERCEPT"
 predicted_indications: ["esotropia"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Aflibercept : nouvelle indication prédite, Ésotropie (esotropia) (niveau de preuve L5). En France, AMM dans la BDPM : 19 (valides : 19)"
 ---
 
@@ -107,6 +107,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-aflibercept-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ZALTRAP 25 mg/ml, solution à diluer pour perfusion (code CIS 60089217), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> ZALTRAP en association avec la chimiothérapie irinotécan/5-fluorouracile/acide folinique(FOLFIRI) est indiqué chez les adultes atteints d’un cancer colorectal métastatique (CCRM) résistant ou ayant progressé après un traitement à base d’oxaliplatine.
+
+Source : [ZALTRAP 25 mg/ml, solution à diluer pour perfusion — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/zaltrap-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 60089217 ; date d'AMM : 2013-02-01 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-aflibercept-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions médicamenteuses** : 78 interactions sont recensées. Parmi celles listées, les interactions de niveau majeur concernent notamment la défériprone, le samarium (153Sm) lexidronam, l'adalimumab, le baricitinib, le certolizumab pegol, la cladribine et la clozapine. Des interactions de niveau modéré concernent entre autres le chloramphénicol, la zidovudine, l'azathioprine, l'anakinra, l'alemtuzumab et plusieurs vaccins.
@@ -136,6 +148,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Pavblu (aflibercept-ayyh) prescribing information, Amgen, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c61062f3-80ec-4a20-8c28-46e468592a06) |
 | 2026-11-24 | Nombre d'AMM mis à jour | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ZALTRAP 25 mg/ml, solution à diluer pour perfusion est citée | Section sourcée ajoutée | [ZALTRAP 25 mg/ml, solution à diluer pour perfusion — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/zaltrap-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

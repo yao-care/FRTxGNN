@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 392
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "imiglucerase"
 predicted_indications: ["Hurler syndrome", "Scheie syndrome", "benign neoplasm of adrenal gland", "autosomal ichthyosis syndrome with fatal disease course", "cholesteryl ester storage disease"]
 description: "Imiglucerase : nouvelle indication prédite, Syndrome de Hurler (Hurler syndrome) (niveau de preuve L5). En France, AMM dans la BDPM : 1 (valides : 1)"
@@ -96,6 +96,23 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-imiglucerase-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de CEREZYME 400 U, poudre pour solution à diluer pour perfusion (code CIS 62616337), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> L’utilisation de Cerezyme (imiglucérase) est indiquée comme traitement enzymatique substitutif au long cours chez des patients ayant un diagnostic confirmé de maladie de Gaucher non neuronopathique (type 1) ou neuronopathique chronique (type 3) et présentant des manifestations non neurologiques cliniquement significatives de la maladie.
+> Les manifestations non neurologiques de la maladie de Gaucher comprennent un ou plusieurs des troubles suivants :
+> • Anémie, après exclusion de toute autre cause telle qu’une carence en fer
+> • Thrombocytopénie
+> • Anomalies osseuses, après exclusion de toute autre cause telle qu’une carence en vitamine D
+> • Hépatomégalie ou splénomégalie
+
+Source : [CEREZYME 400 U, poudre pour solution à diluer pour perfusion — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/cerezyme-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 62616337 ; date d'AMM : 2000-01-28 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-imiglucerase-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions Médicamenteuses** : une interaction de niveau **modéré** est rapportée avec le **miglustat** (source : DDInter).
@@ -137,6 +154,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « De plus, l'unique AMM française est annulée » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Cerezyme (imiglucerase) prescribing information, Genzyme Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=df60f030-866b-4374-a31f-8ae3f6b45c38) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de CEREZYME 400 U, poudre pour solution à diluer pour perfusion est citée | Section sourcée ajoutée | [CEREZYME 400 U, poudre pour solution à diluer pour perfusion — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/cerezyme-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

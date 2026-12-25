@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 829
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "ZIDOVUDINE"
 predicted_indications: ["feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "obsolete familial combined hyperlipidemia"]
 description: "Zidovudine : nouvelle indication prédite, Syndrome d'immunodéficience acquise féline (feline acquired immunodeficiency syndrome) (niveau de preuve L5). Indication d'origine : Non renseignée dans les …"
@@ -123,6 +123,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-zidovudine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de RETROVIR 10 mg/ml, solution à diluer pour perfusion (code CIS 60132743), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> RETROVIR solution à diluer pour perfusion est indiqué dans le traitement à court terme des manifestations sévères de l'infection due au Virus de l'Immunodéficience Humaine (VIH) chez les patients au stade SIDA (Syndrome d'Immunodéficience Acquise), dans l'impossibilité de prendre les formes orales de RETROVIR. Dans la mesure du possible, RETROVIR solution à diluer ne devra pas être utilisé en monothérapie pour cette indication (voir rubrique 5.1).
+
+Source : [RETROVIR 10 mg/ml, solution à diluer pour perfusion — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60132743/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60132743 ; date d'AMM : 1987-10-13 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-zidovudine-1 -->
+
 ## Considérations de Sécurité
 
 Les informations issues de la notice (mises en garde, contre-indications) ne sont pas disponibles dans les données compilées pour ce rapport. Veuillez consulter la notice pour ces informations.
@@ -166,6 +178,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « Les neuf AMM de la zidovudine (seule ou en association) sont annulées » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « et les 9 AMM françaises sont toutes annulées » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Retrovir (zidovudine) prescribing information, ViiV Healthcare Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6df09f15-b102-431c-adde-d7aeef6f5d84) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de RETROVIR 10 mg/ml, solution à diluer pour perfusion est citée | Section sourcée ajoutée | [RETROVIR 10 mg/ml, solution à diluer pour perfusion — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60132743/extrait) |
 
 <!-- review:end log -->
 

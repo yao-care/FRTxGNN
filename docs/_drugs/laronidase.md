@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 437
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "LARONIDASE"
 predicted_indications: ["Sanfilippo syndrome"]
 description: "Laronidase : nouvelle indication prédite, Syndrome de Sanfilippo (Sanfilippo syndrome) (niveau de preuve L5). En France, AMM dans la BDPM : 1 (valides : 1)"
@@ -101,6 +101,18 @@ La laronidase est présente dans la BDPM (ALDURAZYME) ; le statut à jour des AM
 
 <!-- review:end fr-lic-20261201s-laronidase-1 -->
 
+<!-- review:begin fr-lsmpc-20261225-laronidase-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ALDURAZYME 100 U/ml, solution à diluer pour perfusion (code CIS 66328396), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Aldurazyme est indiqué en tant que traitement enzymatique substitutif à long terme chez les patients présentant un diagnostic confirmé de mucopolysaccharidose de type I (MPS I ; déficit d’α-L- iduronidase), afin de traiter les manifestations non neurologiques de la maladie (voir rubrique 5.1).
+
+Source : [ALDURAZYME 100 U/ml, solution à diluer pour perfusion — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/aldurazyme-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 66328396 ; date d'AMM : 2003-06-10 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-laronidase-1 -->
+
 ## Considérations de Sécurité
 
 **Interactions Médicamenteuses** (2 interactions mineures) :
@@ -134,6 +146,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Aldurazyme (laronidase) prescribing information, Genzyme Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a80ac249-cae4-41f3-88bb-344088b20e60) |
 | 2026-12-01 | « commercialisée, 1 AMM valide » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ALDURAZYME 100 U/ml, solution à diluer pour perfusion est citée | Section sourcée ajoutée | [ALDURAZYME 100 U/ml, solution à diluer pour perfusion — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/aldurazyme-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

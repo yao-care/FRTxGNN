@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "brivaracetam"
 predicted_indications: ["beta-ketothiolase deficiency"]
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-25
 description: "Brivaracetam : nouvelle indication prédite, Déficit en bêta-cétothiolase (beta-ketothiolase deficiency) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20"
 ---
 
@@ -106,6 +106,18 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-brivaracetam-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de BRIVIACT 10 mg/ml, solution injectable/pour perfusion (code CIS 60579228), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Briviact est indiqué en association dans le traitement des crises partielles avec ou sans généralisation secondaire chez les adultes, les adolescents et les enfants à partir de 2 ans présentant une épilepsie.
+
+Source : [BRIVIACT 10 mg/ml, solution injectable/pour perfusion — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/briviact-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 60579228 ; date d'AMM : 2016-01-14 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-brivaracetam-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions médicamenteuses** : 69 interactions sont recensées. Parmi les principales, de niveau modéré : morphine (y compris liposomale), opium, dronabinol, nabilone, métoclopramide, sibutramine, difénoxine, diphénoxylate, éthanol, prométhazine et clopidogrel. De niveau mineur : inhibiteurs de la pompe à protons (oméprazole, ésoméprazole, lansoprazole, dexlansoprazole, pantoprazole), chlorpropamide, tolbutamide et cilostazol.
@@ -135,6 +147,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Briviact (brivaracetam) prescribing information, UCB, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3cf2f439-0e97-443e-8e33-25ecef616f6c) |
 | 2026-11-24 | Nombre d'AMM mis à jour | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de BRIVIACT 10 mg/ml, solution injectable/pour perfusion est citée | Section sourcée ajoutée | [BRIVIACT 10 mg/ml, solution injectable/pour perfusion — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/briviact-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

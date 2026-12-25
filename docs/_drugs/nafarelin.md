@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 522
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "nafarelin"
 predicted_indications: ["Ambras type hypertrichosis universalis congenita", "malformation syndrome with odontal and/or periodontal component", "hypertrichosis (disease)", "pelvic organ prolapse", "syndrome with a Dandy-Walker malformation as major feature", "physiological sexual disorder", "female genital tuberculosis", "isolated genetic hair shaft abnormality", "dysplasia of cervix"]
 description: "Nafarelin : nouvelle indication prédite, Hypertrichose universelle congénitale de type Ambras (Ambras type hypertrichosis universalis congenita) (niveau de preuve L5). Indication d'origine : Non rens…"
@@ -84,6 +84,20 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-nafarelin-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de SYNAREL 0,2 mg/dose, solution pour pulvérisation nasale (code CIS 63954950), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> 1) Endométriose à localisation génitale et extragénitale (du stade I au stade IV).
+> L'expérience clinique relative au traitement de l'endométriose est limitée aux femmes âgées de 18 ans et plus.
+> 2) Désensibilisation hypophysaire au cours de l'induction de l'ovulation en vue d'une fécondation in vitro suivie d'un transfert d'embryons.
+
+Source : [SYNAREL 0,2 mg/dose, solution pour pulvérisation nasale — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/63954950/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 63954950 ; date d'AMM : 1990-07-27 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-nafarelin-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (non issues de la notice) : hypertension, hyperglycémie, ostéoporose (dont ostéoporose post-ménopausique), diabète, acidocétose diabétique, abus/dépendance de substances, obésité (dont obésité monogénique).
@@ -120,6 +134,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « De plus, l'AMM française est annulée » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Synarel (nafarelin acetate) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d0aa57cb-d2f4-46d7-af43-7c8b06aa81a6) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de SYNAREL 0,2 mg/dose, solution pour pulvérisation nasale est citée | Section sourcée ajoutée | [SYNAREL 0,2 mg/dose, solution pour pulvérisation nasale — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/63954950/extrait) |
 
 <!-- review:end log -->
 

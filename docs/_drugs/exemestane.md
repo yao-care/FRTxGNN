@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 313
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Exemestane : nouvelle indication prédite, Déficience en antithrombine de type 2 (niveau de preuve L5). Indication d'origine : Non renseignée dans les données d'AMM compilées"
 monitor_inn: "exemestane"
 predicted_indications: ["antithrombin deficiency type 2", "amenorrhea (disease)", "factor 5 excess with spontaneous thrombosis", "heparin cofactor 2 deficiency", "thrombophilia", "migraine disorder", "migraine with brainstem aura"]
@@ -144,6 +144,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-exemestane-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de EXEMESTANE SANDOZ 25 mg, comprimé pelliculé (code CIS 60207459), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> L'exémestane est indiqué dans le traitement adjuvant du cancer du sein invasif à un stade précoce exprimant des récepteurs aux estrogènes, chez les femmes ménopausées, à la suite d'un traitement adjuvant initial d'une durée de 2 à 3 ans par tamoxifène.
+> L'exémestane est indiqué dans le traitement du cancer du sein à un stade avancé chez la femme ménopausée naturellement ou artificiellement après échec du traitement par antiestrogènes.
+
+Source : [EXEMESTANE SANDOZ 25 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60207459/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60207459 ; date d'AMM : 2010-10-28 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-exemestane-1 -->
+
 ## Cytotoxicité
 
 | Élément | Contenu |
@@ -197,6 +210,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Aromasin (exemestane) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cf066b7a-032a-416c-8d40-15ba581423e3) |
 | 2026-11-24 | Nombre d'AMM mis à jour | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 | 2026-11-24 | Nombre d'AMM mis à jour | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de EXEMESTANE SANDOZ 25 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [EXEMESTANE SANDOZ 25 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60207459/extrait) |
 
 <!-- review:end log -->
 

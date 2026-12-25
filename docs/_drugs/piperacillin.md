@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 606
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Piperacillin : nouvelle indication prédite, Polyarthrite rhumatoïde (niveau de preuve L5). Indication d'origine : Non renseignée dans les données d'AMM compilées"
 monitor_inn: "piperacillin"
 predicted_indications: ["rheumatoid arthritis", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "brachydactyly-syndactyly syndrome", "sclerosing cholangitis", "autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome", "brain small vessel disease 1 with or without ocular anomalies", "diabetic nephropathy", "WHIM syndrome"]
@@ -118,6 +118,18 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-piperacillin-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de PIPERACILLINE PANPHARMA 1 g, poudre pour solution injectable (I.M., I.V.) (code CIS 60251352), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Elles procèdent de l’activité antibactérienne et des caractéristiques pharmacocinétiques de la pipéracilline. Elles tiennent compte à la fois des études cliniques auxquelles a donné lieu le médicament et de sa place dans l’éventail des produits antibactériens actuellement disponibles.
+
+Source : [PIPERACILLINE PANPHARMA 1 g, poudre pour solution injectable (I.M., I.V.) — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60251352/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60251352 ; date d'AMM : 1997-12-05 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-piperacillin-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions médicamenteuses** (81 interactions recensées) : principales interactions notables :
@@ -159,6 +171,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-15 | « Clarification du statut réglementaire (AMM annulée » → « Clarification du statut réglementaire (la plupart  » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_bdpm.txt); [Base de données publique des médicaments (BDPM) – CIS_COMPO_bdpm](https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_COMPO_bdpm.txt) |
 | 2026-12-01 | « commercialisé, 20 AMM valides » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 | 2026-12-01 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [ChEMBL CHEMBL1200820 (piperacillin sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200820) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de PIPERACILLINE PANPHARMA 1 g, poudre pour solution injectable (I.M., I.V.) est citée | Section sourcée ajoutée | [PIPERACILLINE PANPHARMA 1 g, poudre pour solution injectable (I.M., I.V.) — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60251352/extrait) |
 
 <!-- review:end log -->
 

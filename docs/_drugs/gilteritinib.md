@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 360
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "gilteritinib"
 predicted_indications: ["bulbar polio"]
 description: "Gilteritinib : nouvelle indication prédite, Poliomyélite bulbaire (bulbar polio) (niveau de preuve L5). En France, AMM dans la BDPM : 1 (valides : 1)"
@@ -81,6 +81,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-gilteritinib-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de XOSPATA 40 mg, comprimé pelliculé (code CIS 66204797), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Xospata est indiqué en monothérapie chez les adultes présentant une leucémie aiguë myéloïde (LAM) en rechute ou réfractaire porteurs d’une mutation du gène FLT3 (voir rubriques 4.2 et 5.1).
+
+Source : [XOSPATA 40 mg, comprimé pelliculé — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/xospata-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 66204797 ; date d'AMM : 2019-10-24 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-gilteritinib-1 -->
+
 ## Cytotoxicité
 
 | Élément | Contenu |
@@ -129,6 +141,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « De plus, l'AMM française est annulée et les données de sécurité de la notice sont absentes » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Xospata (gilteritinib) prescribing information, Astellas Pharma US, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b5ff59aa-9c0d-49a8-9053-1f179b482383) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de XOSPATA 40 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [XOSPATA 40 mg, comprimé pelliculé — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/xospata-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

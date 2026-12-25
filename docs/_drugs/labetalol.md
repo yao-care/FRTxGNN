@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 428
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "labetalol"
 predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension owing to lung disease and/or hypoxia", "pulmonary hypertension with unclear multifactorial mechanism"]
 description: "Labetalol : nouvelle indication prédite, Malignant hypertensive renal disease (niveau de preuve L5). En France, AMM dans la BDPM : 3 (valides : 3)"
@@ -88,6 +88,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-labetalol-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de TRANDATE 5 mg/ml, solution injectable (code CIS 60558554), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> · Hypertension accompagnée d'une atteinte viscérale menaçant le pronostic vital à très court terme (urgence hypertensive) notamment lors de :
+
+Source : [TRANDATE 5 mg/ml, solution injectable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60558554/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60558554 ; date d'AMM : 1979-03-22 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-labetalol-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (et non du texte de la notice) : insuffisance hépatique, maladie hépatique, encéphalopathie hépatique, coma hépatique, maladie rénale, anurie, bloc auriculo-ventriculaire, emphysème pulmonaire, maladie bronchique, diabète et acidocétose diabétique, lupus érythémateux systémique, goutte, hypotension, pancréatite, maladie de la vésicule biliaire, troubles anxieux, hyperparathyroïdie, hypercalcémie, néphrocalcinose, carence en potassium, ictère néonatal et syndrome de l'iris flasque peropératoire.
@@ -135,6 +147,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « 'AMM française est annulée, et l » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « l'AMM étant annulée » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Labetalol Hcl In Dextrose (labetalol hydrochloride) prescribing information, Hikma Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=99a715a0-4579-410c-b102-7ef6fab8db55) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de TRANDATE 5 mg/ml, solution injectable est citée | Section sourcée ajoutée | [TRANDATE 5 mg/ml, solution injectable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60558554/extrait) |
 
 <!-- review:end log -->
 

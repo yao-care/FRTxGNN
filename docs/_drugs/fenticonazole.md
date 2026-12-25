@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 324
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "fenticonazole"
 predicted_indications: ["trichomonal vulvovaginitis", "postmenopausal atrophic vaginitis", "vulvitis", "herpetic vulvovaginitis"]
 description: "Fenticonazole : nouvelle indication prédite, Vulvovaginite à trichomonas (trichomonal vulvovaginitis) (niveau de preuve L5). En France, AMM dans la BDPM : 5 (valides : 4)"
@@ -97,6 +97,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-fenticonazole-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de TERLOMEXIN 200 mg, capsule molle vaginale (code CIS 60010967), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> · Candidoses génitales (vulvo-vaginite, cervicite) surinfectées ou non par des bactéries Gram+.
+
+Source : [TERLOMEXIN 200 mg, capsule molle vaginale — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60010967/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60010967 ; date d'AMM : 1994-10-12 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-fenticonazole-1 -->
+
 ## Considérations de sécurité
 
 Veuillez consulter la notice pour les informations de sécurité.
@@ -123,6 +135,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Nombre d'AMM mis à jour | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de TERLOMEXIN 200 mg, capsule molle vaginale est citée | Section sourcée ajoutée | [TERLOMEXIN 200 mg, capsule molle vaginale — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60010967/extrait) |
 
 <!-- review:end log -->
 

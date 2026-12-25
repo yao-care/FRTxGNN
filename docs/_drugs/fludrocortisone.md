@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 334
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "fludrocortisone"
 predicted_indications: ["primary cutaneous T-cell lymphoma", "cystic teratoma", "spinal cord dermoid cyst", "dermoid cyst of ovary", "disease of orbital part of eye adnexa", "eye disease", "disease of orbital region", "exostosis"]
 description: "Fludrocortisone : nouvelle indication prédite, Primary cutaneous T-cell lymphoma (niveau de preuve L5). En France, AMM dans la BDPM : 5 (valides : 5)"
@@ -100,6 +100,21 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-fludrocortisone-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de FLUCORTAC 100 microgrammes/mL, solution buvable (code CIS 61955498), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> FLUCORTAC 100 microgrammes/mL, solution buvable est indiqué dans les cas suivants :
+> Traitement substitutif en cas de déficit en minéralocorticoïdes, en association avec un glucocorticoïde,
+> · dans l’insuffisance surrénalienne primaire (maladie d’Addison) et
+> · l’hyperplasie congénitale des surrénales avec perte de sel
+
+Source : [FLUCORTAC 100 microgrammes/mL, solution buvable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61955498/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 61955498 ; date d'AMM : 2022-01-05 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-fludrocortisone-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions médicamenteuses** : 446 interactions sont répertoriées. Parmi celles listées, une est de niveau majeur : **bupropion**. Les autres sont de niveau modéré, notamment les antidiabétiques (acarbose, pioglitazone, alogliptine, linagliptine, canagliflozine, dapagliflozine, empagliflozine, chlorpropamide, albiglutide, dulaglutide), l'amphotéricine B (y compris complexe lipidique), l'acide acétylsalicylique, la clarithromycine, l'aprépitant, le bisacodyl, l'acide picosulfurique, l'oxandrolone et l'oxymétholone.
@@ -138,6 +153,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « es cinq AMM françaises sont toutes annulées, et l » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: fludrocortisone acetate prescribing information, Major Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=933e28ef-05e8-419e-a786-21eab67f33a2) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de FLUCORTAC 100 microgrammes/mL, solution buvable est citée | Section sourcée ajoutée | [FLUCORTAC 100 microgrammes/mL, solution buvable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61955498/extrait) |
 
 <!-- review:end log -->
 

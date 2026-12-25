@@ -5,7 +5,7 @@ parent: Preuves modérées (L3-L4)
 nav_order: 317
 evidence_level: L4
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "febuxostat"
 predicted_indications: ["hypouricemia, renal", "hypoxanthine guanine phosphoribosyltransferase partial deficiency", "Lesch-Nyhan syndrome"]
 description: "Febuxostat : nouvelle indication prédite, Hypouricémie rénale (hypouricemia, renal) (niveau de preuve L4). En France, AMM dans la BDPM : au moins 20"
@@ -129,6 +129,19 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-febuxostat-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de FEBUXOSTAT TEVA SANTE 120 mg, comprimé pelliculé (code CIS 60661383), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> FEBUXOSTAT TEVA SANTE est indiqué dans le traitement de l’hyperuricémie chronique dans les cas où un dépôt d’urate s’est déjà produit (incluant des antécédents ou la présence de tophus et/ou d’arthrite goutteuse).
+> FEBUXOSTAT TEVA SANTE est indiqué dans la prévention et le traitement de l’hyperuricémie, chez les patients adultes traités par chimiothérapie pour des hémopathies malignes et à risque intermédiaire ou à haut risque de syndrome de lyse tumorale (SLT).
+
+Source : [FEBUXOSTAT TEVA SANTE 120 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60661383/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60661383 ; date d'AMM : 2018-01-26 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-febuxostat-1 -->
+
 ## Considerations de Securite
 
 - **Contre-indications issues du graphe de connaissances** (et non du texte de la notice) : accident vasculaire cérébral, maladie cérébrovasculaire, infarctus cérébral, infarctus du myocarde, thrombose coronaire, hémoglobinopathie.
@@ -172,6 +185,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « Les 20 MM sont annulées et a » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Uloric (febuxostat) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=54de10ef-fe5f-4930-b91d-6bbb04c664bd) |
 | 2026-12-01 | phrase « 20 AMM valides » supprimée | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de FEBUXOSTAT TEVA SANTE 120 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [FEBUXOSTAT TEVA SANTE 120 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60661383/extrait) |
 
 <!-- review:end log -->
 

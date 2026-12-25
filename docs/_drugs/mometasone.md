@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 513
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Mometasone : nouvelle indication prédite, Lymphome cutané primitif à cellules T (niveau de preuve L5). Indication d'origine : Non précisée dans les AMM compilées (usage connu : asthme…"
 monitor_inn: "mometasone"
 predicted_indications: ["primary cutaneous T-cell lymphoma"]
@@ -124,6 +124,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-mometasone-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de MOMETASONE SUBSTIPHARM 50 microgrammes/dose, suspension pour pulvérisation nasale (code CIS 60877018), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> MOMETASONE SUBSTIPHARM est indiqué chez les adultes et les enfants à partir de 3 ans en traitement symptomatique de la rhinite allergique saisonnière ou de la rhinite perannuelle.
+> MOMETASONE SUBSTIPHARM est indiqué dans le traitement de la polypose nasale chez les adultes à partir de 18 ans.
+
+Source : [MOMETASONE SUBSTIPHARM 50 microgrammes/dose, suspension pour pulvérisation nasale — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60877018/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60877018 ; date d'AMM : 2018-06-20 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-mometasone-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions médicamenteuses** : seule une interaction pharmacologique est répertoriée, correspondant à la cible du médicament (récepteur des glucocorticoïdes, NR3C1), sans niveau de gravité défini. Aucune interaction avec un autre médicament n'est documentée.
@@ -163,6 +176,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « Les 17 AMM compilées sont toutes annulées » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Asmanex Hfa (mometasone furoate) prescribing information, Organon LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0c6d63da-41bc-4894-bead-198e66c848ac) |
 | 2026-11-24 | Nombre d'AMM mis à jour | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de MOMETASONE SUBSTIPHARM 50 microgrammes/dose, suspension pour pulvérisation nasale est citée | Section sourcée ajoutée | [MOMETASONE SUBSTIPHARM 50 microgrammes/dose, suspension pour pulvérisation nasale — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60877018/extrait) |
 
 <!-- review:end log -->
 

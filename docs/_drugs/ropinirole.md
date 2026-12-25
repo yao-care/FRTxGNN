@@ -5,7 +5,7 @@ parent: Preuves modérées (L3-L4)
 nav_order: 679
 evidence_level: L3
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "ROPINIROLE"
 predicted_indications: ["attention deficit-hyperactivity disorder", "faciodigitogenital syndrome", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "retinal dystrophy with or without extraocular anomalies", "schizophrenia", "myopia X-linked", "congenital disorder of glycosylation with defective fucosylation", "atypical glycine encephalopathy", "myopia 26, X-linked, female-limited", "Charcot-Marie-Tooth disease, demyelinating, type 1G"]
 description: "Ropinirole : nouvelle indication prédite, Attention deficit-hyperactivity disorder (niveau de preuve L3). En France, AMM dans la BDPM : au moins 20"
@@ -111,6 +111,20 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-ropinirole-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ROPINIROLE BIOGARAN LP 8 mg, comprimé pelliculé à libération prolongée (code CIS 60093639), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Maladie de Parkinson dans les conditions suivantes :
+> · traitement de première intention en monothérapie pour différer la mise à la dopathérapie ;
+> · association à la lévodopa en cours d'évolution de la maladie lorsque l'effet de la dopathérapie s'épuise ou devient inconstant, et qu'apparaissent des fluctuations de l'effet thérapeutique (fluctuations de type « fin de dose » ou effets « on-off »).
+
+Source : [ROPINIROLE BIOGARAN LP 8 mg, comprimé pelliculé à libération prolongée — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60093639/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60093639 ; date d'AMM : 2013-07-26 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-ropinirole-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (et non du texte de la notice) : atrophie multisystématisée, syndrome de tachycardie orthostatique posturale, hypotension orthostatique, dyskinésie d'origine médicamenteuse, insuffisance hépatique, troubles psychotiques, trouble schizophréniforme, trouble schizo-affectif, troubles mentaux, troubles hypotensifs.
@@ -164,6 +178,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « Le produit n'a plus d'AMM valide en France » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « (AMM annulée) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: ropinirole prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e9ba4108-7095-4771-840e-bf1e08b5f4da) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ROPINIROLE BIOGARAN LP 8 mg, comprimé pelliculé à libération prolongée est citée | Section sourcée ajoutée | [ROPINIROLE BIOGARAN LP 8 mg, comprimé pelliculé à libération prolongée — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60093639/extrait) |
 
 <!-- review:end log -->
 

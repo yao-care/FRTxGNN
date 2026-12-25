@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 641
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "PYRAZINAMIDE"
 predicted_indications: ["infectious otitis media", "middle ear disease", "otosalpingitis", "chronic otitis media", "suppurative otitis media", "non-suppurative otitis media", "middle ear cholesterol granuloma", "allergic otitis media", "Lyme disease", "infectious otitis interna"]
 description: "Pyrazinamide : nouvelle indication prédite, Otite moyenne infectieuse (infectious otitis media) (niveau de preuve L5). En France, AMM dans la BDPM : 2 (valides : 2)"
@@ -92,6 +92,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-pyrazinamide-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de PIRILENE 500 mg, comprimé (code CIS 66454982), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> · Traitement des nouveaux cas de tuberculose pulmonaire par traitement court en association avec les antibiotiques standards (rifampicine, isoniazide, et éthambutol), pendant les deux premiers mois du traitement, pour accélérer la vitesse de négativation de l'expectoration et réduire la durée globale du traitement (6 mois).
+> · Traitement de la tuberculose pulmonaire et extrapulmonaire à bacilles résistants aux antibiotiques majeurs (isoniazide et/ou rifampicine) en association avec les autres antibiotiques disponibles.
+
+Source : [PIRILENE 500 mg, comprimé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/66454982/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 66454982 ; date d'AMM : 1980-07-22 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-pyrazinamide-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications ou maladies à risque (graphe de connaissances, hors notice)** : insuffisance hépatique (y compris aiguë), maladie du foie, hépatite, porphyries (héréditaire, troubles du métabolisme des porphyrines), maladie de la vésicule biliaire, diabète et acidocétose diabétique, goutte, neuropathie périphérique et maladies du système nerveux périphérique, abus ou dépendance à une substance, acétylation lente.
@@ -136,6 +149,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « e médicament n'a plus d'AMM valide en France (2 AMM annulées), et l » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé (révisé le 2026-11-20 ; version antérieure conservée dans le journal) | [ChEMBL CHEMBL614 (pyrazinamide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL614) |
 | 2026-12-01 | prémisse « commercialisé, 2 AMM valides sur 2 » retirée | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de PIRILENE 500 mg, comprimé est citée | Section sourcée ajoutée | [PIRILENE 500 mg, comprimé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/66454982/extrait) |
 
 <!-- review:end log -->
 

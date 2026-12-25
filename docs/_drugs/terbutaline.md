@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 743
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "TERBUTALINE"
 predicted_indications: ["respiratory malformation", "Rienhoff syndrome"]
 description: "Terbutaline : nouvelle indication prédite, Malformation respiratoire (respiratory malformation) (niveau de preuve L5). En France, AMM dans la BDPM : 6 (valides : 6)"
@@ -100,6 +100,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 La terbutaline est commercialisée en France ; la licence recensée est valide.
 
+<!-- review:begin fr-lsmpc-20261225-terbutaline-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de BRICANYL TURBUHALER 500 microgrammes/dose, poudre pour inhalation (code CIS 60961427), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> · Traitement symptomatique de la crise d'asthme.
+> · Traitement symptomatique des exacerbations au cours de la maladie asthmatique ou de la bronchite chronique obstructive lorsqu'il existe une composante réversible.
+
+Source : [BRICANYL TURBUHALER 500 microgrammes/dose, poudre pour inhalation — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60961427/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60961427 ; date d'AMM : 1990-05-17 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-terbutaline-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues des bases de données (hors texte de la notice)** : hypertension, épilepsie, hyperglycémie, diabète et acidocétose diabétique, carence en potassium, arrêt cardiaque soudain, maladie de la conduction cardiaque, insuffisance respiratoire, hyperthyroïdie (maladie de Basedow, thyrotoxicose), œdème pulmonaire, ischémie myocardique, maladie coronarienne, décollement placentaire.
@@ -126,11 +139,12 @@ Aucune étude citée ne porte directement sur la malformation respiratoire, et a
 
 ## Journal de vérification
 
-Ci-dessous le journal de vérification de cette page. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle) ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: terbutaline sulfate prescribing information, Chartwell RX, LLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=859267c6-3d14-4123-9b9d-4fc248f09726) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de BRICANYL TURBUHALER 500 microgrammes/dose, poudre pour inhalation est citée | Section sourcée ajoutée | [BRICANYL TURBUHALER 500 microgrammes/dose, poudre pour inhalation — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60961427/extrait) |
 
 <!-- review:end log -->
 

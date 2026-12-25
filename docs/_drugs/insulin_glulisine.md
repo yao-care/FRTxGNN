@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 403
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "insulin glulisine"
 predicted_indications: ["thiamine-responsive dysfunction syndrome", "opsismodysplasia", "classic stiff person syndrome", "focal stiff limb syndrome", "autoimmune oophoritis", "pancreatic agenesis", "drug-induced localized lipodystrophy", "centrifugal lipodystrophy", "pressure-induced localized lipoatrophy"]
 description: "Insulin Glulisine : nouvelle indication prédite, Thiamine-responsive dysfunction syndrome (niveau de preuve L5). En France, AMM dans la BDPM : 3 (valides : 3)"
@@ -128,6 +128,18 @@ Les AMM du tableau ci-dessus sont détenues par SANOFI AVENTIS (Allemagne).
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-insulin_glulisine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de APIDRA 100 Unités/ml, solution injectable en cartouche (code CIS 62679768), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Traitement du diabète de l’adulte, l’adolescent et l’enfant à partir de 6 ans nécessitant un traitement par insuline.
+
+Source : [APIDRA 100 Unités/ml, solution injectable en cartouche — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/apidra-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 62679768 ; date d'AMM : 2004-09-27 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-insulin_glulisine-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions médicamenteuses** : 353 interactions sont recensées. Parmi les exemples les plus notables, de niveau modéré :
@@ -187,6 +199,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « Clarifier les raisons de l'annulation des AMM et la disponibilité réelle du produit en France » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Apidra (insulin glulisine) prescribing information, sanofi-aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e7af6a7a-8046-4fb4-9979-4ec4230b23aa) |
 | 2026-12-01 | « les trois AMM » → les AMM du tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de APIDRA 100 Unités/ml, solution injectable en cartouche est citée | Section sourcée ajoutée | [APIDRA 100 Unités/ml, solution injectable en cartouche — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/apidra-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 561
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "ORLISTAT"
 predicted_indications: ["hypervitaminosis"]
 description: "Orlistat : nouvelle indication prédite, Hypervitaminose (hypervitaminosis) (niveau de preuve L5). En France, AMM dans la BDPM : 2 (valides : 2)"
@@ -94,6 +94,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-orlistat-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de XENICAL 120 mg, gélule (code CIS 65715632), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Xenical est indiqué en association à un régime modérément hypocalorique, dans le traitement de l’obésité (Indice de Masse Corporelle (IMC) supérieur ou égal à 30 kg/m2), ou du surpoids (IMC supérieur ou égal à 28 kg/m2) associé à des facteurs de risques.
+> Le traitement par orlistat doit être arrêté après 12 semaines si les patients n’ont pas perdu au moins 5 % du poids initial mesuré au début du traitement.
+
+Source : [XENICAL 120 mg, gélule — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/xenical-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 65715632 ; date d'AMM : 1998-07-29 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-orlistat-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (liens médicament-maladie, et non texte de la notice) : insuffisance hépatique, hyperoxalurie primaire, anorexie mentale, boulimie, carence vitaminique, cholestase (y compris cholestase intrahépatique récurrente bénigne et familiale), atteinte hépatique d'origine médicamenteuse.
@@ -134,6 +147,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Xenical (orlistat) prescribing information, H2-Pharma LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6240792b-9224-2d10-e053-2a91aa0a2c3e) |
 | 2026-12-01 | phrase « commercialisé, 2 AMM valides sur 2 » supprimée | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de XENICAL 120 mg, gélule est citée | Section sourcée ajoutée | [XENICAL 120 mg, gélule — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/xenical-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 93
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "benazepril"
 predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension with unclear multifactorial mechanism", "pulmonary hypertension owing to lung disease and/or hypoxia", "Braddock syndrome"]
 description: "Benazepril : nouvelle indication prédite, Maladie rénale hypertensive maligne (malignant hypertensive renal disease) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données loca…"
@@ -97,6 +97,19 @@ Le bénazépril dispose d'AMM actives en France (voir le tableau de synthèse ci
 
 <!-- review:end fr-lic-20261031-benazepril-1 -->
 
+<!-- review:begin fr-lsmpc-20261225-benazepril-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de BENAZEPRIL EG 10 mg, comprimé pelliculé sécable (code CIS 61179913), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Hypertension artérielle.
+> Ralentissement de la progression de l'insuffisance rénale chez les patients atteints d'une néphropathie glomérulaire avec hypertension et protéinurie et ayant une clairance de la créatinine entre 30 et 60 ml/min. Le risque de survenue d'hyperkaliémie chez ces patients doit être pris en compte, une surveillance adaptée est indispensable.
+
+Source : [BENAZEPRIL EG 10 mg, comprimé pelliculé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61179913/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 61179913 ; date d'AMM : 2006-09-11 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-benazepril-1 -->
+
 ## Considerations de Securite
 
 - **Contre-indications issues du graphe de connaissances** (relations médicament-maladie, et non texte de la notice) : insuffisance hépatique, encéphalopathie hépatique, maladie rénale, anurie, pancréatite, maladie de la vésicule biliaire, angio-œdème (acquis, héréditaire, induit par les bloqueurs du système rénine-angiotensine-aldostérone), lupus érythémateux systémique, carence en potassium, diabète et acidocétose diabétique, neutropénie, agranulocytose, hypotension, hyperparathyroïdie, connectivites, ictère néonatal, entre autres.
@@ -143,6 +156,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-10-31 | Aucune AMM n'est enregistrée en France pour le bénazépril dans les données compilées : le médicament apparaît comme non commercialisé. | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Lotensin (benazepril hydrochloride) prescribing information, Validus Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2abb091b-a53e-46b0-9b84-e5ee8f2bdd8e) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de BENAZEPRIL EG 10 mg, comprimé pelliculé sécable est citée | Section sourcée ajoutée | [BENAZEPRIL EG 10 mg, comprimé pelliculé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61179913/extrait) |
 
 <!-- review:end log -->
 

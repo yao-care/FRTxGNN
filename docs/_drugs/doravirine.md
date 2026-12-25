@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 256
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "DORAVIRINE"
 predicted_indications: ["simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
 description: "Doravirine : nouvelle indication prédite, Infection par le virus de l'immunodéficience simienne (simian immunodeficiency virus infection) (niveau de preuve L5). Indication d'origine : Non renseignée …"
@@ -82,6 +82,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-doravirine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de PIFELTRO 100 mg, comprimé pelliculé (code CIS 68914027), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Pifeltro est indiqué, en association avec d’autres médicaments antirétroviraux, pour le traitement des adultes et adolescents âgés de 12 ans et plus pesant au moins 35 kg infectés par le virus de l’immunodéficience humaine de type 1 (VIH-1) sans preuve antérieure ou actuelle de résistance à la classe des inhibiteurs non nucléosidiques de la transcriptase inverse (INNTI) (voir rubriques 4.4 et 5.1).
+
+Source : [PIFELTRO 100 mg, comprimé pelliculé — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/pifeltro-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 68914027 ; date d'AMM : 2018-11-22 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-doravirine-1 -->
+
 ## Considérations de Sécurité
 
 **Interactions Médicamenteuses** : 59 interactions ont été recensées. Parmi les exemples relevés :
@@ -120,6 +132,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « et le médicament n'a plus d'AMM valide en France » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Pifeltro (doravirine) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ff06e5cc-f47a-4779-816b-0e5b13e88a25) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de PIFELTRO 100 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [PIFELTRO 100 mg, comprimé pelliculé — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/pifeltro-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

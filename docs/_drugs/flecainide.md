@@ -5,7 +5,7 @@ parent: Preuves élevées (L1-L2)
 nav_order: 329
 evidence_level: L2
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "flecainide"
 predicted_indications: ["stroke disorder", "sick sinus syndrome 2, autosomal dominant", "ABri amyloidosis", "sarcoglycanopathy", "Wildervanck syndrome", "macrocephaly, dysmorphic facies, and psychomotor retardation", "duodenal obstruction", "cerebrovascular disorder", "nephrogenic syndrome of inappropriate antidiuresis"]
 description: "Flecainide : nouvelle indication prédite, Accident vasculaire cérébral (stroke disorder) (niveau de preuve L2). En France, AMM dans la BDPM : au moins 20"
@@ -132,6 +132,18 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-flecainide-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de FLECAINIDE ZENTIVA LP 100 mg, gélule à libération prolongée (code CIS 60356613), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> · Traitement et prévention des récidives des troubles du rythme ventriculaires documentés, symptomatiques et invalidants, en l'absence confirmée d'altération de la fonction ventriculaire gauche et/ou de coronaropathie avérée. Il convient d'initier le traitement avec des posologies faibles et de pratiquer des contrôles ECG.
+
+Source : [FLECAINIDE ZENTIVA LP 100 mg, gélule à libération prolongée — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60356613/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60356613 ; date d'AMM : 2013-10-07 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-flecainide-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (et non du texte de la notice) : maladie rénale, maladie hépatique, maladie de la vésicule biliaire, carence en potassium, infarctus du myocarde, thrombose coronaire, hémoglobinopathie, bloc auriculo-ventriculaire, syndrome du sinus malade (y compris forme familiale), pyourétère.
@@ -183,6 +195,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-12-01 | « 20 AMM valides » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 | 2026-12-01 | prémisse « 20 AMM valides » retirée | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 | 2026-12-01 | « absence d'AMM valide en France » retiré de la justification (décision inchangée) | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de FLECAINIDE ZENTIVA LP 100 mg, gélule à libération prolongée est citée | Section sourcée ajoutée | [FLECAINIDE ZENTIVA LP 100 mg, gélule à libération prolongée — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60356613/extrait) |
 
 <!-- review:end log -->
 

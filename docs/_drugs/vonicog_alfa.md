@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 8
 monitor_inn: "VONICOG ALFA"
 predicted_indications: ["primary release disorder of platelets", "Glanzmann thrombasthenia", "hemophilia", "Scott syndrome", "acquired coagulation factor deficiency", "bleeding diathesis due to a collagen receptor defect", "hemorrhagic disorder due to a constitutional thrombocytopenia", "flood factor deficiency"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Vonicog Alfa : nouvelle indication prédite, Primary release disorder of platelets (niveau de preuve L5). En France, AMM dans la BDPM : 2 (valides : 2)"
 ---
 
@@ -113,6 +113,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 | 7 | Trouble hémorragique lié à une thrombopénie constitutionnelle | 0,9992 | Aucune | Le VWF n'agit ni sur le nombre ni sur la production des plaquettes |
 | 8 | « Flood factor deficiency » | 0,9990 | Aucune | Terme ne correspondant à aucune entité clinique reconnue ; probable artefact d'ontologie à vérifier |
 
+<!-- review:begin fr-lsmpc-20261225-vonicog_alfa-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de VEYVONDI 650 UI poudre et solvant pour solution injectable (code CIS 65346733), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Pour la prévention et le traitement des hémorragies ou des saignements d’origine chirurgicale chez les adultes (âgés de 18 ans et plus) atteints de la maladie de Willebrand (MvW), lorsque le traitement par la desmopressine (DDAVP) seule est inefficace ou contre-indiqué.
+> Traitement des hémorragies chez les enfants (âgés de moins de 18 ans) atteints de la maladie de Willebrand (MvW), lorsque le traitement par la desmopressine (DDAVP) seule est inefficace ou contre-indiqué.
+
+Source : [VEYVONDI 650 UI poudre et solvant pour solution injectable — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/veyvondi-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 65346733 ; date d'AMM : 2018-08-31 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-vonicog_alfa-1 -->
+
 ## Considérations de Sécurité
 
 Veuillez consulter la notice pour les informations de sécurité. Aucune interaction médicamenteuse n'a été retrouvée dans les données compilées, et les mises en garde et contre-indications de la notice n'ont pas pu être extraites.
@@ -141,6 +154,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé (révisé le 2026-11-20 ; version antérieure conservée dans le journal) | [ChEMBL CHEMBL2107873 (vonicog alfa): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107873) |
 | 2026-12-01 | « 2 AMM toutes deux valides » retiré | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de VEYVONDI 650 UI poudre et solvant pour solution injectable est citée | Section sourcée ajoutée | [VEYVONDI 650 UI poudre et solvant pour solution injectable — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/veyvondi-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

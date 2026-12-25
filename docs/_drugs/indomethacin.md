@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 397
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "indomethacin"
 predicted_indications: ["brachydactyly-syndactyly syndrome", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "acromesomelic dysplasia, Hunter-Thompson type", "WHIM syndrome", "brachyolmia-amelogenesis imperfecta syndrome", "brachyolmia", "myosclerosis", "juvenile idiopathic arthritis", "rheumatoid factor-positive polyarticular juvenile idiopathic arthritis", "rheumatoid nodulosis"]
 description: "Indomethacin : nouvelle indication prédite, Brachydactyly-syndactyly syndrome (niveau de preuve L5). En France, AMM dans la BDPM : 6 (valides : 6)"
@@ -114,6 +114,20 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-indomethacin-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de INDOCOLLYRE 0,1 %, collyre en solution (code CIS 60921824), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> · Inhibition du myosis per-opératoire
+> · Prévention des manifestations inflammatoires liées aux interventions chirurgicales de la cataracte et du segment antérieur de l’œil.
+> · Traitement des manifestations douloureuses oculaires liées à la kératectomie photoréfractive au cours des premiers jours post-opératoires.
+
+Source : [INDOCOLLYRE 0,1 %, collyre en solution — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60921824/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60921824 ; date d'AMM : 1996-10-22 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-indomethacin-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (et non du texte de la notice) : hypertension, épilepsie, ulcère gastrique et duodénal, ulcère peptique actif, maladie rénale, maladie hépatique, thrombopénie, troubles de la coagulation, asthme, infarctus du myocarde et maladies cardiovasculaires, maladies inflammatoires de l'intestin (dont la rectocolite hémorragique), entérocolite nécrosante, hémorragie intracérébrale, troubles anxieux et dysthymiques, maladie de la vésicule biliaire, hémoglobinopathies.
@@ -154,6 +168,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « Une sixième AMM (69668450, INDOBIOTIC, collyre unidose) est également annulée » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « (AMM annulées) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Indocin (indomethacin) prescribing information, Zyla Life Sciences US LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=73878376-1d24-423b-9f37-3666e83c95da) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de INDOCOLLYRE 0,1 %, collyre en solution est citée | Section sourcée ajoutée | [INDOCOLLYRE 0,1 %, collyre en solution — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60921824/extrait) |
 
 <!-- review:end log -->
 

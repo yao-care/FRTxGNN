@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 40
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Alitretinoin : nouvelle indication prédite, Aménorrhée (niveau de preuve L5). Indication d'origine : Non précisée dans les données d'AMM"
 monitor_inn: "alitretinoin"
 predicted_indications: ["amenorrhea (disease)", "acne (disease)", "atypical coarctation of aorta", "pregnancy associated osteoporosis", "aortic malformation", "postmenopausal osteoporosis", "autosomal dominant neovascular inflammatory vitreoretinopathy", "breast fibrocystic disease", "benign mammary dysplasia", "Worth syndrome"]
@@ -91,6 +91,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-alitretinoin-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ALIZEM 10 mg, capsule molle (code CIS 63446165), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> ALIZEM est indiqué chez l’adulte atteint d’eczéma chronique sévère des mains, ne répondant pas au traitement par des dermocorticoïdes puissants.
+> Les patients ayant des signes prédominants d’hyperkératose seront plus susceptibles de répondre au traitement que ceux pour lesquels la dyshidrose est prédominante (voir rubrique 5.1).
+
+Source : [ALIZEM 10 mg, capsule molle — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/63446165/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 63446165 ; date d'AMM : 2019-01-16 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-alitretinoin-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (liens médicament-maladie, et non texte de notice) : mycosis fongoïde et variantes, lymphome cutané primitif à cellules T, mycosis fongoïde folliculotrope, réticulose pagétoïde localisée, cutis laxa granulomateuse (granulomatous slack skin).
@@ -128,6 +141,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « Texte des indications approuvées des AMM annulées et raisons de l'annulation » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Panretin (alitretinoin) prescribing information, Advanz Pharma (US) Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=49c16717-7d86-4257-80c9-baa1417e5555) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ALIZEM 10 mg, capsule molle est citée | Section sourcée ajoutée | [ALIZEM 10 mg, capsule molle — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/63446165/extrait) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 319
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "felodipine"
 predicted_indications: ["pulmonary hypertension with unclear multifactorial mechanism", "pulmonary hypertension owing to lung disease and/or hypoxia", "malignant hypertensive renal disease", "Braddock syndrome", "chronic pulmonary heart disease"]
 description: "Felodipine : nouvelle indication prédite, Pulmonary hypertension with unclear multifactorial mechanism (niveau de preuve L5). En France, AMM dans la BDPM : 4 (valides : 4)"
@@ -93,6 +93,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-felodipine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de FELODIPINE ZENTIVA L.P. 5 mg, comprimé pelliculé à libération prolongée (code CIS 67139288), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> · Hypertension artérielle.
+> · Angor stable.
+
+Source : [FELODIPINE ZENTIVA L.P. 5 mg, comprimé pelliculé à libération prolongée — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/67139288/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 67139288 ; date d'AMM : 2007-01-26 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-felodipine-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances (non issues de la notice)** : maladie rénale, maladie hépatique, maladie de la vésicule biliaire, angiœdème (dont héréditaire et acquis), neutropénie, agranulocytose, sténose aortique, hypotension, cardiomyopathie hypertrophique, infarctus du myocarde, coronaropathie et athérosclérose, obstruction de l'artère rénale, hémoglobinopathie, maladies du tissu conjonctif, des os et du cartilage. Ces éléments sont indicatifs et doivent être vérifiés avec la notice officielle. Notamment, la présence de la coronaropathie et de l'infarctus du myocarde dans cette liste mérite une attention particulière pour l'indication envisagée.
@@ -130,6 +143,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « les AMM étant toutes annulées » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Felopdipine (felodipine) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=129c48eb-29f2-462b-ad8a-b3bf1b193115) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de FELODIPINE ZENTIVA L.P. 5 mg, comprimé pelliculé à libération prolongée est citée | Section sourcée ajoutée | [FELODIPINE ZENTIVA L.P. 5 mg, comprimé pelliculé à libération prolongée — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/67139288/extrait) |
 
 <!-- review:end log -->
 

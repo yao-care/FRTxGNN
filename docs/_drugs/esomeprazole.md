@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 299
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "esomeprazole"
 predicted_indications: ["duodenal obstruction"]
 description: "Esomeprazole : nouvelle indication prédite, Duodenal obstruction (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20"
@@ -125,6 +125,20 @@ Les autres formes recensées sont les granulés pour suspension buvable (INEXIUM
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-esomeprazole-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ESOMEPRAZOLE SUN PHARMA 40 mg, poudre pour solution injectable/pour perfusion (code CIS 60920487), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> ESOMEPRAZOLE SUN PHARMA 40 mg, poudre pour solution injectable/pour perfusion est indiqué chez les adultes comme :
+> · traitement antisécrétoire gastrique lorsque la voie orale n’est pas possible, par exemple dans :
+> o le reflux gastro-œsophagien (RGO) chez les patients ayant une œsophagite et/ou des symptômes sévères de reflux,
+
+Source : [ESOMEPRAZOLE SUN PHARMA 40 mg, poudre pour solution injectable/pour perfusion — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60920487/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60920487 ; date d'AMM : 2017-08-25 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-esomeprazole-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (et non du texte de la notice) : insuffisance hépatique, ostéoporose, ostéoporose post-ménopausique, fracture osseuse, gastrite atrophique chronique.
@@ -159,6 +173,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « Les 20 AMM recensées sont toutes annulées » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Nexium (esomeprazole magnesium) prescribing information, AstraZeneca Pharmaceuticals LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f4853677-1622-4037-688b-fdf533a11d96) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ESOMEPRAZOLE SUN PHARMA 40 mg, poudre pour solution injectable/pour perfusion est citée | Section sourcée ajoutée | [ESOMEPRAZOLE SUN PHARMA 40 mg, poudre pour solution injectable/pour perfusion — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60920487/extrait) |
 
 <!-- review:end log -->
 

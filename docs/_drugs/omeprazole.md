@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 560
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "omeprazole"
 predicted_indications: ["duodenal obstruction"]
 description: "Omeprazole : nouvelle indication prédite, Duodenal obstruction (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20"
@@ -114,6 +114,25 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-omeprazole-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de OMEPRAZOLE ALMUS 20 mg, gélule gastro-résistante (code CIS 60806188), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Les gélules d’oméprazole sont indiquées dans :
+> Adultes
+> · Traitement des ulcères duodénaux.
+> · Prévention des récidives d’ulcères duodénaux.
+> · Traitement des ulcères gastriques.
+> · Prévention des récidives d’ulcères gastriques.
+> · En association à des antibiotiques appropriés, éradication de Helicobacter pylori (H. pylori) dans la maladie ulcéreuse gastroduodénale.
+> · Traitement des ulcères gastriques et duodénaux associés à la prise d’anti-inflammatoires non stéroïdiens (AINS).
+
+Source : [OMEPRAZOLE ALMUS 20 mg, gélule gastro-résistante — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60806188/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60806188 ; date d'AMM : 2010-11-30 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-omeprazole-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (relations médicament-maladie, et non texte de notice) : insuffisance hépatique, maladie hépatique, maladie de la vésicule biliaire, insuffisance cardiaque congestive, ostéoporose (dont postménopausique), fracture osseuse, gastrite atrophique chronique.
@@ -166,6 +185,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « (toutes AMM annulées) » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-15 | « (AMM annulées vs produits réellement disponibles) » → « (AMM actives ou abrogées vs produits réellement co » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_bdpm.txt); [Base de données publique des médicaments (BDPM) – CIS_COMPO_bdpm](https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_COMPO_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Prilosec (omeprazole magnesium) prescribing information, Covis Pharma US, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b6761f84-53ac-4745-a8c8-1e5427d7e179) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de OMEPRAZOLE ALMUS 20 mg, gélule gastro-résistante est citée | Section sourcée ajoutée | [OMEPRAZOLE ALMUS 20 mg, gélule gastro-résistante — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60806188/extrait) |
 
 <!-- review:end log -->
 

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "ASFOTASE ALFA"
 predicted_indications: ["mitochondrial oxidative phosphorylation disorder due to nuclear DNA anomalies", "Steel syndrome", "exocrine pancreatic insufficiency", "Scheie syndrome", "Hurler syndrome", "lysosomal storage disease with skeletal involvement", "familial apolipoprotein C-II deficiency", "esophageal varices with bleeding", "esophageal varices without bleeding", "cystinosis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Asfotase Alfa : nouvelle indication prédite, Trouble de la phosphorylation oxydative mitochondriale dû à des anomalies de l'ADN nucléaire (mitochondrial oxidative p… (niveau de preuve L5). Indication…"
 ---
 
@@ -82,6 +82,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 L'asfotase alfa est commercialisée en France (laboratoire ALEXION EUROPE).
 
+<!-- review:begin fr-lsmpc-20261225-asfotase_alfa-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de STRENSIQ 40 mg/ml, solution injectable (code CIS 64450234), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Strensiq est indiqué dans le traitement enzymatique substitutif au long cours chez les patients de tous âges atteints d’hypophosphatasie dont les premiers signes sont apparus avant l'âge de 18 ans pour traiter les manifestations osseuses de la maladie (voir rubrique 5.1).
+
+Source : [STRENSIQ 40 mg/ml, solution injectable — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/strensiq-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 64450234 ; date d'AMM : 2015-08-28 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-asfotase_alfa-1 -->
+
 ## Considérations de Sécurité
 
 Veuillez consulter la notice pour les informations de sécurité. Aucune interaction médicamenteuse n'a été retrouvée dans les données compilées.
@@ -103,11 +115,12 @@ La prédiction repose uniquement sur le score du modèle (niveau L5), sans essai
 
 ## Journal de vérification
 
-Ci-dessous le journal de vérification de cette page. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle) ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Strensiq (asfotase alfa) prescribing information, Alexion Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3387574f-5eaa-4501-a71d-4cbfbd563031) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de STRENSIQ 40 mg/ml, solution injectable est citée | Section sourcée ajoutée | [STRENSIQ 40 mg/ml, solution injectable — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/strensiq-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

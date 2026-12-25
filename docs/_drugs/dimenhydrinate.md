@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 246
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "DIMENHYDRINATE"
 predicted_indications: ["allergic urticaria", "cold urticaria"]
 description: "Dimenhydrinate : nouvelle indication prédite, Urticaire allergique (allergic urticaria) (niveau de preuve L5). En France, AMM dans la BDPM : 4 (valides : 4)"
@@ -96,6 +96,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-dimenhydrinate-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de NAUSICALM ADULTES 50 mg, gélule (code CIS 60173964), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> · Traitement symptomatique de courte durée des nausées et des vomissements non accompagnés de fièvre.
+> · Prévention et traitement du mal des transports.
+
+Source : [NAUSICALM ADULTES 50 mg, gélule — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60173964/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60173964 ; date d'AMM : 1984-12-24 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-dimenhydrinate-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (relations médicament-maladie, ne provenant pas du texte de la notice) : hypertension, maladie hépatique, maladie de la vésicule biliaire, thrombopénie, hyperglycémie, diabète et acidocérose diabétique, ulcère gastroduodénal, hypertrophie bénigne de la prostate, obstruction du col vésical, hypotension, goutte, abus/dépendance à des substances, troubles de la coagulation, syndromes coronariens aigus, maladie coronarienne et infarctus du myocarde, hémoglobinopathie, hypertension oculaire et glaucome à angle fermé, sténose du pylore, hyperthyroïdie (maladie de Basedow, thyrotoxicose), hypophosphatémie.
@@ -129,6 +142,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « (AMM toutes annulées) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: dimenhydrinate prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bc71539e-1a33-4709-8a24-c2894e8dbc1c) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de NAUSICALM ADULTES 50 mg, gélule est citée | Section sourcée ajoutée | [NAUSICALM ADULTES 50 mg, gélule — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60173964/extrait) |
 
 <!-- review:end log -->
 

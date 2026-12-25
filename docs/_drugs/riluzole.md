@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 669
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "RILUZOLE"
 predicted_indications: ["bilateral parasagittal parieto-occipital polymicrogyria", "axial spondylometaphyseal dysplasia", "lower motor neuron syndrome with late-adult onset", "trichomegaly-retina pigmentary degeneration-dwarfism syndrome", "lethal arthrogryposis-anterior horn cell disease syndrome", "monomelic amyotrophy", "Mills syndrome", "autosomal dominant mitochondrial myopathy with exercise intolerance"]
 description: "Riluzole : nouvelle indication prédite, Polymicrogyrie parasagittale pariéto-occipitale bilatérale (bilateral parasagittal parieto-occipital polymicrogyria) (niveau de preuve L5)."
@@ -97,6 +97,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-riluzole-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de RILUZOLE ARROW 50 mg, comprimé pelliculé (code CIS 60951632), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> RILUZOLE ARROW est indiqué pour prolonger la durée de vie ou pour retarder le recours à la ventilation mécanique assistée chez les patients atteints de sclérose latérale amyotrophique (SLA).
+> Les essais cliniques ont montré que le riluzole augmente la survie des patients atteints de SLA (voir rubrique 5.1).
+
+Source : [RILUZOLE ARROW 50 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60951632/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60951632 ; date d'AMM : 2009-05-22 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-riluzole-1 -->
+
 ## Considérations de Sécurité
 
 Les mises en garde et contre-indications issues de la notice ne figurent pas dans les données compilées ; veuillez consulter la notice pour ces informations.
@@ -126,6 +139,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-24 | AMM valides : 10 → 9 (1 abrogée) | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – fiche 62414855](https://base-donnees-publique.medicaments.gouv.fr/medicament/62414855/extrait) |
 | 2026-12-01 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé (révisé le 2026-12-01 ; version antérieure conservée dans le journal) | [ChEMBL CHEMBL744 (riluzole): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL744) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de RILUZOLE ARROW 50 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [RILUZOLE ARROW 50 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60951632/extrait) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Preuves modérées (L3-L4)
 nav_order: 666
 evidence_level: L4
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "rifampicin"
 predicted_indications: ["conjunctivitis", "multiple endocrine neoplasia", "acne (disease)", "conjunctivitis (disease)", "HIV infectious disease", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "rheumatoid arthritis", "acute contagious conjunctivitis", "simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome"]
 description: "Rifampicin : nouvelle indication prédite, Conjonctivite (conjunctivitis) (niveau de preuve L4). En France, AMM dans la BDPM : 6 (valides : 6)"
@@ -116,6 +116,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-rifampicin-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de RIFADINE IV 600 mg, poudre et solvant pour solution pour perfusion (code CIS 63096551), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Elles procèdent de l'activité antibactérienne et des caractéristiques pharmacocinétiques de la rifampicine. Elles tiennent compte à la fois des études cliniques auxquelles a donné lieu ce médicament et de sa place dans l'éventail des produits antibactériens actuellement disponibles.
+
+Source : [RIFADINE IV 600 mg, poudre et solvant pour solution pour perfusion — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/63096551/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 63096551 ; date d'AMM : 1981-05-21 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-rifampicin-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (relations médicament-maladie, et non texte de la notice) : insuffisance hépatique et hépatopathies (dont hépatite et insuffisance hépatique aiguë), porphyries, maladies de la vésicule biliaire, thrombocytopénie, neutropénie, agranulocytose, pancytopénie, anémies (dont aplasique et macrocytaire), diabète et acidocétose diabétique, goutte, neuropathies périphériques, abus ou dépendance à une substance, acétylation lente, troubles anxieux, névrotiques et dysthymiques, méningite non infectieuse.
@@ -154,6 +166,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: rifampin prescribing information, Mylan Institutional LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8be91604-d7cd-4f2b-997d-e3364e4092e5) |
 | 2026-12-01 | « 6 AMM valides sur 6 » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 | 2026-12-01 | phrase « 6 AMM valides » supprimée | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de RIFADINE IV 600 mg, poudre et solvant pour solution pour perfusion est citée | Section sourcée ajoutée | [RIFADINE IV 600 mg, poudre et solvant pour solution pour perfusion — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/63096551/extrait) |
 
 <!-- review:end log -->
 

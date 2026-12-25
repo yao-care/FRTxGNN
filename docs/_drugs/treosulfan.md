@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 783
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Treosulfan : nouvelle indication prédite, Cataracte diabétique (niveau de preuve L5). Indication d'origine : Non renseignée dans les données d'AMM compilées (usage connu : condit…"
 monitor_inn: "treosulfan"
 predicted_indications: ["diabetic cataract"]
@@ -81,6 +81,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-treosulfan-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de TRECONDI 1 g, poudre pour solution pour perfusion (code CIS 68966390), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Le tréosulfan en association avec la fludarabine est indiqué comme traitement de conditionnement préalable à une greffe allogénique de cellules souches hématopoïétiques (CSH) chez les patients adultes et chez les patients pédiatriques atteints de pathologies malignes et non malignes âgé de plus d’1 mois.
+
+Source : [TRECONDI 1 g, poudre pour solution pour perfusion — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/trecondi-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 68966390 ; date d'AMM : 2019-06-20 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-treosulfan-1 -->
+
 ## Cytotoxicité
 
 | Élément | Contenu |
@@ -124,6 +136,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « Les deux AMM françaises sont en outre annulées » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Grafapex (treosulfan) prescribing information, Medexus Pharma, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2d06b03c-17aa-0492-e063-6294a90abd8f) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de TRECONDI 1 g, poudre pour solution pour perfusion est citée | Section sourcée ajoutée | [TRECONDI 1 g, poudre pour solution pour perfusion — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/trecondi-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

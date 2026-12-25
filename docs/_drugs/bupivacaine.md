@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 123
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Bupivacaine : nouvelle indication prédite, Acrodermatite chronique atrophiante (niveau de preuve L5). Indication d'origine : Dermatite (selon la base de connaissances TxGNN"
 monitor_inn: "bupivacaine"
 predicted_indications: ["acrodermatitis chronica atrophicans", "neonatal dermatomyositis", "secondary interstitial lung disease specific to childhood associated with a connective tissue disease", "amyopathic dermatomyositis"]
@@ -100,6 +100,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-bupivacaine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de BUPIVACAINE VIATRIS 20 mg/4 ml, solution injectable pour voie intra rachidienne en ampoule (code CIS 61578015), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Rachianesthésie chez les adultes et les enfants de tous âges avant interventions chirurgicales relevant de ce type d'anesthésie : chirurgie des membres inférieurs, chirurgie urologique par voie endoscopique ou par voie abdominale, chirurgie gynécologique, interventions césariennes, chirurgie abdominale sous-ombilicale.
+
+Source : [BUPIVACAINE VIATRIS 20 mg/4 ml, solution injectable pour voie intra rachidienne en ampoule — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61578015/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 61578015 ; date d'AMM : 1992-03-16 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-bupivacaine-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (relations médicament-maladie, et non texte de notice) : hypertension, insuffisance hépatique, maladie hépatique, maladie rénale, épilepsie, BPCO, insuffisance respiratoire, hypothyroïdie, myxœdème, maladie inflammatoire de l'intestin, diabète et acidocétose diabétique, hyperplasie bénigne de la prostate, fibrillation auriculaire, coronaropathie, infarctus du myocarde, arrêt cardiaque soudain, maladie de la conduction cardiaque, hypotension, hémoglobinopathie, carence en potassium, abus/dépendance de substances, glaucome à angle fermé, entre autres.
@@ -129,11 +141,12 @@ Pour les mises en garde et contre-indications officielles, veuillez consulter la
 
 ## Journal de vérification
 
-Ci-dessous le journal de vérification de cette page. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle) ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Exparel (bupivacaine) prescribing information, Pacira Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bb5a9e59-0f51-11df-8a39-0800200c9a66) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de BUPIVACAINE VIATRIS 20 mg/4 ml, solution injectable pour voie intra rachidienne en ampoule est citée | Section sourcée ajoutée | [BUPIVACAINE VIATRIS 20 mg/4 ml, solution injectable pour voie intra rachidienne en ampoule — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61578015/extrait) |
 
 <!-- review:end log -->
 

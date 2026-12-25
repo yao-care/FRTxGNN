@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 332
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Flucytosine : nouvelle indication prédite, Maladie osseuse de Paget (bone Paget disease) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données d'AMM compilées"
 monitor_inn: "FLUCYTOSINE"
 predicted_indications: ["bone Paget disease"]
@@ -84,6 +84,20 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-flucytosine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ANCOTIL 500 mg, comprimé (code CIS 68758674), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Mycoses systémiques sévères à germes sensibles, en alternative ou en relais de la voie parentérale notamment : les candidoses, les cryptococcoses, les chromomycoses et certaines formes d'aspergilloses.
+> Association à un autre antifongique :
+> Il est indispensable d'utiliser la flucytosine en association pour éviter au maximum la sélection de mutants résistants, notamment dans le traitement des candidoses et des cryptococcoses.
+
+Source : [ANCOTIL 500 mg, comprimé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/68758674/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 68758674 ; date d'AMM : 1998-01-20 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-flucytosine-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (liens médicament-maladie du graphe PrimeKG, et non texte de la notice) : maladie rénale, maladie hépatique, maladie de la vésicule biliaire, pyo-uretère, déficit en potassium, thrombopénie, leucopénie, agranulocytose, neutropénie (y compris formes congénitales et idiopathiques de l'adulte), syndrome de Kostmann, hématopoïèse cyclique, anémie aplasique (acquise et autres formes).
@@ -130,6 +144,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « De plus, les AMM françaises sont toutes annulées et le profil hématologique, rénal et hépatique du médicament appelle à la prudence » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « (AMM annulées) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Ancobon (flucytosine) prescribing information, Bausch Health US LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=aea0df00-a88c-4a16-abcf-750f3ff2004e) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ANCOTIL 500 mg, comprimé est citée | Section sourcée ajoutée | [ANCOTIL 500 mg, comprimé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/68758674/extrait) |
 
 <!-- review:end log -->
 

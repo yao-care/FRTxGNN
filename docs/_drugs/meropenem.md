@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 481
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "meropenem"
 predicted_indications: ["bacterial arthritis", "epiglottitis", "laryngitis", "paratyphoid fever", "Lyme disease", "Ureaplasma urethritis", "gonococcal urethritis"]
 description: "Meropenem : nouvelle indication prédite, Arthrite bactérienne (bacterial arthritis) (niveau de preuve L5). En France, AMM dans la BDPM : 18 (valides : 18)"
@@ -116,6 +116,25 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-meropenem-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de PONAXEM 1 g, poudre pour solution injectable ou pour perfusion (code CIS 60489738), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> PONAXEM 1 g, poudre pour solution injectable ou pour perfusion est indiqué chez l'adulte et l'enfant de plus de 3 mois dans le traitement des infections suivantes (voir rubriques 4.4 et 5.1) :
+> · Pneumonies sévères, y compris les pneumonies acquises à l’hôpital et sous ventilation mécanique,
+> · Infections broncho-pulmonaires en cas de mucoviscidose,
+> · Infections des voies urinaires compliquées,
+> · Infections intra-abdominales compliquées,
+> · Infections intra- et post-partum,
+> · Infections compliquées de la peau et des tissus mous,
+> · Méningites bactériennes aiguës.
+
+Source : [PONAXEM 1 g, poudre pour solution injectable ou pour perfusion — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60489738/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60489738 ; date d'AMM : 2014-05-13 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-meropenem-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions médicamenteuses** : 14 interactions sont recensées. Les interactions de niveau majeur concernent le bupropion, l'iohexol et l'iopamidol. Les autres, de niveau modéré, concernent notamment l'acide picosulfurique, le polyéthylène glycol avec électrolytes, la nitisinone, le sulfate de sodium, le lindane, l'éthinylestradiol, l'alpélisib, l'encorafénib, l'acide mycophénolique, le pémétrexed et le tériflunomide.
@@ -146,6 +165,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: meropenem prescribing information, Civica, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b0075b72-c3cc-f844-e053-2a95a90a417f) |
 | 2026-12-01 | « toutes valides » retiré | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de PONAXEM 1 g, poudre pour solution injectable ou pour perfusion est citée | Section sourcée ajoutée | [PONAXEM 1 g, poudre pour solution injectable ou pour perfusion — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60489738/extrait) |
 
 <!-- review:end log -->
 

@@ -7,7 +7,7 @@ evidence_level: L4
 indication_count: 7
 monitor_inn: "betamethasone"
 predicted_indications: ["alopecia mucinosa", "telogen effluvium", "Quinquaud's folliculitis decalvans", "alopecia antibody deficiency", "hereditary hypotrichosis with recurrent skin vesicles", "alopecia-intellectual disability-hypergonadotropic hypogonadism syndrome", "atrichia with papular lesions"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Betamethasone : nouvelle indication prédite, Alopécie mucineuse (alopecia mucinosa) (niveau de preuve L4). En France, AMM dans la BDPM : au moins 20"
 ---
 
@@ -112,6 +112,21 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-betamethasone-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de BETNESOL 4 mg/1 ml, solution injectable (code CIS 60152607), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> USAGE SYSTEMIQUE
+> Les indications sont :
+> · celles de la corticothérapie générale per os lorsque la voie parentérale est nécessaire en cas d'impossibilité de la voie orale (vomissements, aspiration gastrique, troubles de la conscience) ;
+> · Les affections nécessitant un effet thérapeutique rapide.
+
+Source : [BETNESOL 4 mg/1 ml, solution injectable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60152607/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60152607 ; date d'AMM : 1997-11-20 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-betamethasone-1 -->
+
 ## Considérations de Sécurité
 
 Les mises en garde et contre-indications issues des notices ne sont pas disponibles dans les données compilées. Veuillez consulter la notice pour ces informations.
@@ -145,6 +160,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Sernivo (betamethasone dipropionate) prescribing information, Primus Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b1b3d1b0-da9b-11eb-ad76-0800200c9a66) |
 | 2026-11-24 | Mention du nombre d'AMM affichées dans l'ancien tableau retirée | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de BETNESOL 4 mg/1 ml, solution injectable est citée | Section sourcée ajoutée | [BETNESOL 4 mg/1 ml, solution injectable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60152607/extrait) |
 
 <!-- review:end log -->
 

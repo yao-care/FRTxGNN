@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "AMLODIPINE"
 predicted_indications: ["brain stem infarction", "pulmonary hypertension owing to lung disease and/or hypoxia", "pulmonary hypertension with unclear multifactorial mechanism", "malignant hypertensive renal disease", "cerebral artery occlusion", "Braddock syndrome", "MRI defined brain infarct", "ABri amyloidosis", "intracerebral hemorrhage"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Amlodipine : nouvelle indication prédite, Infarctus du tronc cérébral (brain stem infarction) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20"
 ---
 
@@ -108,6 +108,20 @@ Les données locales recensent de nombreuses AMM pour des spécialités à base 
 
 <!-- review:end fr-lic-20261106-amlodipine-1 -->
 
+<!-- review:begin fr-lsmpc-20261225-amlodipine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de AMLOR 10 mg, gélule (code CIS 61939921), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Hypertension.
+> Angor chronique stable.
+> Angor vasospastique (syndrome de Prinzmetal).
+
+Source : [AMLOR 10 mg, gélule — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61939921/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 61939921 ; date d'AMM : 1990-08-21 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-amlodipine-1 -->
+
 ## Considérations de Sécurité
 
 Les mises en garde et contre-indications issues de la notice ne sont pas disponibles. Veuillez consulter la notice pour les informations de sécurité.
@@ -145,6 +159,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-24 | Supprimé : « Les données de statut sont à interpréter avec prudence : les enregistrements indiquent à la fois un statut global « commercialisé » et des a » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Sdamlo (amlodipine) prescribing information, Pangea Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=886a7f97-60a4-4206-a6c7-5206069ed487) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de AMLOR 10 mg, gélule est citée | Section sourcée ajoutée | [AMLOR 10 mg, gélule — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61939921/extrait) |
 
 <!-- review:end log -->
 

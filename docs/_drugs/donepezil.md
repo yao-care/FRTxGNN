@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 255
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "donepezil"
 predicted_indications: ["psychogenic movement disorders", "chronic tic disorder", "primary orthostatic tremor", "extrapyramidal and movement disease", "benign shuddering attacks", "tremor-nystagmus-duodenal ulcer syndrome", "benign paroxysmal tonic upgaze of childhood with ataxia", "lingual-facial-buccal dyskinesia"]
 description: "Donepezil : nouvelle indication prédite, Psychogenic movement disorders (niveau de preuve L5). En France, AMM dans la BDPM : 24 (valides : 20)"
@@ -119,6 +119,18 @@ Le donépézil dispose d'AMM actives en France (voir le tableau de synthèse ci-
 
 <!-- review:end fr-lic-20261031-donepezil-1 -->
 
+<!-- review:begin fr-lsmpc-20261225-donepezil-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de DONEPEZIL SANDOZ 10 mg, comprimé pelliculé (code CIS 60468103), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Le donépézil est indiqué dans le traitement symptomatique de la maladie d'Alzheimer dans ses formes légères à modérément sévères.
+
+Source : [DONEPEZIL SANDOZ 10 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60468103/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60468103 ; date d'AMM : 2008-09-26 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-donepezil-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (relations médicament-maladie, et non texte de notice) : épilepsie, asthme (y compris asthme intrinsèque et allergique), obstruction du col vésical, ulcère gastroduodénal actif, maladie du sinus, maladie du sinus familiale, bloc auriculo-ventriculaire.
@@ -153,6 +165,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-10-31 | Aucune AMM n'est enregistrée pour le donépézil dans les données compilées pour ce rapport (statut : non commercialisé, 0 AMM). Ce point est | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Aricept (donepezil hydrochloride) prescribing information, Eisai Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=98e451e1-e4d7-4439-a675-c5457ba20975) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de DONEPEZIL SANDOZ 10 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [DONEPEZIL SANDOZ 10 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60468103/extrait) |
 
 <!-- review:end log -->
 

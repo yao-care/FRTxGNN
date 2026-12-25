@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 400
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "insulin degludec"
 predicted_indications: ["autoimmune oophoritis", "opsismodysplasia", "thiamine-responsive dysfunction syndrome", "classic stiff person syndrome", "focal stiff limb syndrome"]
 description: "Insulin Degludec : nouvelle indication prédite, Autoimmune oophoritis (niveau de preuve L5). En France, AMM dans la BDPM : 3 (valides : 3)"
@@ -122,6 +122,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-insulin_degludec-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de TRESIBA FLEXTOUCH 200 unités/ml, solution injectable en stylo prérempli (code CIS 60791754), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Traitement du diabète de l’adulte, de l’adolescent et de l’enfant à partir de l’âge de 1 an.
+
+Source : [TRESIBA FLEXTOUCH 200 unités/ml, solution injectable en stylo prérempli — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/tresiba-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 60791754 ; date d'AMM : 2013-01-21 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-insulin_degludec-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions Médicamenteuses** : 351 interactions sont recensées. Les principales, de niveau modéré, concernent :
@@ -167,6 +179,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « (le statut « annulé » peut refléter un problème de qualité des données ou un changement d'AMM) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Tresiba (insulin degludec) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e8ccd2f4-6ba9-4839-87f8-4742dc9b1c17) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de TRESIBA FLEXTOUCH 200 unités/ml, solution injectable en stylo prérempli est citée | Section sourcée ajoutée | [TRESIBA FLEXTOUCH 200 unités/ml, solution injectable en stylo prérempli — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/tresiba-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

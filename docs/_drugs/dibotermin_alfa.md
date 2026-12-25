@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 236
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Dibotermin Alfa : nouvelle indication prédite, Ésotropie (niveau de preuve L5). Indication d'origine : Trouble dégénératif des disques intervertébraux"
 monitor_inn: "dibotermin alfa"
 predicted_indications: ["esotropia", "HER2 positive breast carcinoma", "normal breast-like subtype of breast carcinoma", "progesterone-receptor positive breast cancer", "breast tumor luminal A or B", "progesterone-receptor negative breast cancer", "non-syndromic esophageal malformation", "multifocal choroiditis", "atypical coarctation of aorta"]
@@ -87,6 +87,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-dibotermin_alfa-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de INDUCTOS 1,5 mg/ml, poudre, solvant et matrice pour matrice implantable (code CIS 60897889), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> InductOs est indiqué en tant qu’alternative à l’autogreffe osseuse pour l’arthrodèse lombaire intersomatique sur un niveau chez les adultes présentant une discopathie dégénérative et ayant suivi un traitement non chirurgical pour cette pathologie pendant au moins 6 mois.
+> InductOs est indiqué dans le traitement des fractures de tibia chez l’adulte, en tant que complément au traitement standard comprenant la réduction de la fracture ouverte et la fixation par enclouage centromédullaire sans alésage.
+
+Source : [INDUCTOS 1,5 mg/ml, poudre, solvant et matrice pour matrice implantable — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/inductos-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 60897889 ; date d'AMM : 2002-09-09 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-dibotermin_alfa-1 -->
+
 ## Considérations de Sécurité
 
 Veuillez consulter la notice pour les informations de sécurité.
@@ -124,6 +137,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « 'unique AMM française est annulée, et l » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé (révisé le 2026-11-20 ; version antérieure conservée dans le journal) | [ChEMBL CHEMBL2109171 (dibotermin alfa): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2109171) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de INDUCTOS 1,5 mg/ml, poudre, solvant et matrice pour matrice implantable est citée | Section sourcée ajoutée | [INDUCTOS 1,5 mg/ml, poudre, solvant et matrice pour matrice implantable — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/inductos-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

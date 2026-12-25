@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 395
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "IMIQUIMOD"
 predicted_indications: ["pre-malignant neoplasm", "benign neoplasm of buccal mucosa", "cervical neuroblastoma", "odontogenic cyst", "benign neoplasm of tongue", "nasopharyngeal teratoma", "cystic neoplasm", "inner ear neoplasm", "neoplasm of major salivary gland", "schwannoma of jugular foramen"]
 description: "Imiquimod : nouvelle indication prédite, Néoplasme prémalin (pre-malignant neoplasm) (niveau de preuve L5). En France, AMM dans la BDPM : 3 (valides : 2)"
@@ -109,6 +109,21 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-imiquimod-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ALDARA 5 %, crème (code CIS 66916232), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Imiquimod crème est indiqué pour le traitement topique des :
+> - Verrues génitales et périanales externes (condylomes acuminés) de l'adulte
+> - Petits carcinomes baso-cellulaires superficiels (CBCs) de l'adulte
+> - Kératoses actiniques cliniquement typiques, non hypertrophiques, non hyperkératosiques du visage ou du cuir chevelu, chez l’adulte immunocompétent lorsque la taille ou le nombre des lésions limite l’efficacité et/ou la tolérance de la cryothérapie et si les autres traitements topiques sont contre-indiqués ou moins appropriés.
+
+Source : [ALDARA 5 %, crème — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/aldara-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 66916232 ; date d'AMM : 1998-09-18 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-imiquimod-1 -->
+
 ## Cytotoxicité
 
 Imiquimod est un immunomodulateur topique, et non un cytotoxique conventionnel ; cette section est donc omise.
@@ -157,6 +172,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « Les deux AMM françaises sont annulées : aucune spécialité n'est actuellement commercialisée en France » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-12-01 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé (révisé le 2026-12-01 ; version antérieure conservée dans le journal) | [ChEMBL CHEMBL1282 (imiquimod): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1282) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ALDARA 5 %, crème est citée | Section sourcée ajoutée | [ALDARA 5 %, crème — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/aldara-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

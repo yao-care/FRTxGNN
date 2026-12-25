@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 682
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "ROTIGOTINE"
 predicted_indications: ["attention deficit-hyperactivity disorder", "schizophrenia", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "faciodigitogenital syndrome", "congenital disorder of glycosylation with defective fucosylation", "retinal dystrophy with or without extraocular anomalies", "myopia X-linked", "atypical glycine encephalopathy", "Charcot-Marie-Tooth disease, demyelinating, type 1G", "myopia 26, X-linked, female-limited"]
 description: "Rotigotine : nouvelle indication prédite, Attention deficit-hyperactivity disorder (niveau de preuve L5). En France, AMM dans la BDPM : 8 (valides : 8)"
@@ -92,6 +92,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-rotigotine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de NEUPRO 6 mg/24 h, dispositif transdermique (code CIS 60200500), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Neupro est indiqué dans le traitement symptomatique du Syndrome des Jambes Sans Repos idiopathique d’intensité modérée à sévère (SJSR) chez l’adulte.
+
+Source : [NEUPRO 6 mg/24 h, dispositif transdermique — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/neupro-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 60200500 ; date d'AMM : 2006-02-15 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-rotigotine-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (liens médicament-maladie, hors texte de notice) : hypertension / trouble hypertensif, atrophie multisystématisée, syndrome de tachycardie orthostatique posturale, hypotension orthostatique, dyskinésie d'origine médicamenteuse.
@@ -131,6 +143,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Neupro (rotigotine) prescribing information, UCB, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=939e28c5-f3a9-42c0-9a2d-8d471d82a6e0) |
 | 2026-11-24 | Nombre d'AMM mis à jour | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de NEUPRO 6 mg/24 h, dispositif transdermique est citée | Section sourcée ajoutée | [NEUPRO 6 mg/24 h, dispositif transdermique — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/neupro-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

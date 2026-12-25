@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 646
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "raloxifene"
 predicted_indications: ["duodenal ulcer (disease)", "hypoalphalipoproteinemia", "duodenal obstruction", "duodenogastric reflux"]
 description: "Raloxifene : nouvelle indication prédite, Ulcère duodénal (duodenal ulcer (disease)) (niveau de preuve L5). En France, AMM dans la BDPM : 10 (valides : 9)"
@@ -91,6 +91,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-raloxifene-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de RALOXIFENE EG 60 mg, comprimé pelliculé (code CIS 61192704), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> RALOXIFENE EG est indiqué dans le traitement et la prévention de l’ostéoporose chez les femmes ménopausées. Une réduction significative de l’incidence des fractures vertébrales, mais non de la hanche, a été démontrée.
+
+Source : [RALOXIFENE EG 60 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61192704/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 61192704 ; date d'AMM : 2012-06-08 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-raloxifene-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (relations médicament-maladie, et non texte de la notice) : hypertension, maladie hépatique, maladie de la vésicule biliaire, fibrillation auriculaire, hypertriglycéridémie, thrombophlébite, maladie coronarienne, accident vasculaire cérébral et troubles cérébrovasculaires, infarctus cérébral, embolie pulmonaire, occlusion de l'artère rétinienne, thrombophilie, insuffisance rénale, accident ischémique transitoire, insuffisance vertébrobasilaire, syndrome des antiphospholipides.
@@ -137,6 +149,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-13 | Tableau : l'AMM 69445593 (OPTRUMA) est active, non annulée | Vérification retirée (2026-11-24 : d'après la BDPM (données du 2026-11-23 ; fiche produit consultée le 2026-11-24), l'AMM 69445593 (OPTRUMA 60 mg) est abrogée depuis le 15-10-2026 ; le texte d'origine est donc exact et la correction est retirée ; auparavant : Corrigé) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Evista (raloxifene hydrochloride) prescribing information, Eli Lilly and Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fcaaa6dc-74e8-4fb8-800c-5574bf0f8de9) |
 | 2026-11-24 | Autres AMM de raloxifène actives dans la BDPM | Vérification retirée (2026-11-24 : les 9 AMM actives de raloxifène (dont EVISTA 67365141) font désormais partie des données compilées (complément par code de substance BDPM, 2026-11-24) ; la note n'est plus nécessaire ; auparavant : Note ajoutée) | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de RALOXIFENE EG 60 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [RALOXIFENE EG 60 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61192704/extrait) |
 
 <!-- review:end log -->
 

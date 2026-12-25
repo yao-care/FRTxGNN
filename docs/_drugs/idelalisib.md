@@ -5,7 +5,7 @@ parent: Preuves modérées (L3-L4)
 nav_order: 388
 evidence_level: L3
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "idelalisib"
 predicted_indications: ["mantle cell lymphoma", "Hodgkins lymphoma", "myeloid leukemia", "chronic myelogenous leukemia, BCR-ABL1 positive", "small intestinal Burkitt lymphoma", "colon adenocarcinoma"]
 description: "Idelalisib : nouvelle indication prédite, Lymphome à cellules du manteau (mantle cell lymphoma) (niveau de preuve L3). En France, AMM dans la BDPM : 2 (valides : 2)"
@@ -113,6 +113,20 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-idelalisib-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ZYDELIG 150 mg, comprimé pelliculé (code CIS 68093737), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Zydelig est indiqué en association au rituximab pour le traitement de patients adultes atteints de leucémie lymphoïde chronique (LLC) :
+> • ayant reçu au moins un traitement antérieur (voir rubrique 4.4), ou
+> • comme traitement de première intention en présence d’une délétion 17p ou d’une mutation TP53 chez les patients qui ne sont éligibles à aucun autre traitement (voir rubrique 4.4).
+
+Source : [ZYDELIG 150 mg, comprimé pelliculé — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/zydelig-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 68093737 ; date d'AMM : 2014-09-18 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-idelalisib-1 -->
+
 ## Cytotoxicité
 
 | Élément | Contenu |
@@ -166,6 +180,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « et les deux AMM françaises sont annulées » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Zydelig (idelalisib) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=efbdafa9-d18c-4e85-b4a2-1e620fc74e50) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ZYDELIG 150 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [ZYDELIG 150 mg, comprimé pelliculé — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/zydelig-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

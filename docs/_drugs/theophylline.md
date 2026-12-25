@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 6
 monitor_inn: "theophylline"
 predicted_indications: ["thrombotic disease", "nasal cavity disease", "laryngotracheitis", "tracheal disease", "pharyngitis", "acute laryngopharyngitis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Theophylline : nouvelle indication prédite, Maladie thrombotique (niveau de preuve L5). Indication d'origine : Asthme"
 ---
 
@@ -104,6 +104,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-theophylline-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de DILATRANE 200 mg, gélule à libération prolongée (code CIS 62481804), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Traitement symptomatique continu de l’asthme persistant et des autres bronchopneumopathies chroniques obstructives.
+> La théophylline n’est pas le traitement de première intention de l’asthme.
+
+Source : [DILATRANE 200 mg, gélule à libération prolongée — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/62481804/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 62481804 ; date d'AMM : 1997-07-07 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-theophylline-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications (relations du graphe de connaissances, non issues de la notice)** : hypertension, insuffisance hépatique et maladies hépatiques, épilepsie, troubles anxieux et psychotiques, porphyries, maladie rénale, ulcère gastroduodénal, glaucome à angle ouvert, hypothyroïdie, diabète et acidocétose diabétique, hyperplasie bénigne de la prostate, thrombopénie, neutropénie et agranulocytose, entre autres. Ces éléments doivent être confirmés avec la notice officielle.
@@ -134,6 +147,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Theo-24 (theophylline anhydrous) prescribing information, ENDO USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7a108fa0-c230-475f-be93-6f864b98a410) |
 | 2026-12-01 | « six AMM valides » → titulaire conservé, renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de DILATRANE 200 mg, gélule à libération prolongée est citée | Section sourcée ajoutée | [DILATRANE 200 mg, gélule à libération prolongée — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/62481804/extrait) |
 
 <!-- review:end log -->
 

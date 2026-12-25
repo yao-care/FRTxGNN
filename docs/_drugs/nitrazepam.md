@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 540
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "nitrazepam"
 predicted_indications: ["Wernicke-Korsakoff syndrome"]
 description: "Nitrazepam : nouvelle indication prédite, Wernicke-Korsakoff syndrome (niveau de preuve L5). En France, AMM dans la BDPM : 1 (valides : 1)"
@@ -108,6 +108,20 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-nitrazepam-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de MOGADON 5 mg, comprimé sécable (code CIS 66205536), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Les indications sont limitées aux troubles sévères du sommeil dans les cas suivants :
+> · insomnie occasionnelle,
+> · insomnie transitoire.
+
+Source : [MOGADON 5 mg, comprimé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/66205536/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 66205536 ; date d'AMM : 1986-10-22 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-nitrazepam-1 -->
+
 ## Considérations de Sécurité
 
 **Interactions Médicamenteuses** : 55 interactions sont recensées, toutes de niveau de gravité non précisé. Parmi elles : morphine, métoclopramide, bupropion, métronidazole, métformine, oméprazole, pantoprazole, lansoprazole, famotidine, dexaméthasone, hydrocortisone, budésonide, acide acétylsalicylique, calcitriol, lopéramide, sucralfate, vancomycine, kanamycine, lactulose et nizatidine.
@@ -154,6 +168,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « De plus, l'unique AMM française est annulée et les données de sécurité officielles manquent » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « (motif de l'annulation de l'AMM) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de MOGADON 5 mg, comprimé sécable est citée | Section sourcée ajoutée | [MOGADON 5 mg, comprimé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/66205536/extrait) |
 
 <!-- review:end log -->
 

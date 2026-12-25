@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 776
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "trabectedin"
 predicted_indications: ["female breast carcinoma"]
 description: "Trabectedin : nouvelle indication prédite, Carcinome du sein féminin (female breast carcinoma) (niveau de preuve L5). En France, AMM dans la BDPM : 12 (valides : 12)"
@@ -116,6 +116,18 @@ Les AMM recensées figurent dans le tableau ci-dessus.
 
 <!-- review:end fr-lic-20261106-trabectedin-1 -->
 
+<!-- review:begin fr-lsmpc-20261225-trabectedin-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de YONDELIS 1 mg, poudre pour solution à diluer pour perfusion (code CIS 60457338), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Yondelis est indiqué chez les adultes atteints de sarcome des tissus mous évolué, après échec de traitements à base d’anthracyclines et d’ifosfamide ou chez les patients ne pouvant pas recevoir ces médicaments. Les données d’efficacité ont principalement été obtenues chez des patients atteints de liposarcome et de léiomyosarcome.
+
+Source : [YONDELIS 1 mg, poudre pour solution à diluer pour perfusion — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/yondelis-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 60457338 ; date d'AMM : 2007-09-17 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-trabectedin-1 -->
+
 ## Cytotoxicité
 
 | Élément | Contenu |
@@ -172,6 +184,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « Vérifier la raison de l'annulation des AMM et le statut commercial réel en France » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Evdi (trabectedin) prescribing information, Apotex Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c1d50f5c-4202-27f3-4798-a9708114ddea) |
 | 2026-11-24 | Nombre d'AMM mis à jour | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de YONDELIS 1 mg, poudre pour solution à diluer pour perfusion est citée | Section sourcée ajoutée | [YONDELIS 1 mg, poudre pour solution à diluer pour perfusion — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/yondelis-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

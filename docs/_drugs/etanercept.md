@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 303
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "etanercept"
 predicted_indications: ["hypermobility of coccyx", "Kummell disease", "vertebral disease"]
 description: "Etanercept : nouvelle indication prédite, Hypermobility of coccyx (niveau de preuve L5). En France, AMM dans la BDPM : 20 (valides : 20)"
@@ -138,6 +138,19 @@ Les AMM recensées figurent dans le tableau ci-dessus.
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-etanercept-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de NEPEXTO 25 mg, solution injectable en seringue préremplie (code CIS 60529218), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Polyarthrite rhumatoïde
+> Nepexto associé au méthotrexate est indiqué pour le traitement de la polyarthrite rhumatoïde modérément à sévèrement active de l’adulte en cas de réponse inadéquate aux traitements de fond, y compris le méthotrexate (sauf contre-indication).
+
+Source : [NEPEXTO 25 mg, solution injectable en seringue préremplie — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/nepexto-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 60529218 ; date d'AMM : 2020-05-20 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-etanercept-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions Médicamenteuses** : 352 interactions sont recensées. Les principales, de niveau majeur, concernent les corticoïdes (hydrocortisone, triamcinolone, dexaméthasone, bétaméthasone, budésonide, prednisone, prednisolone), ainsi que la défériprone, l'iobenguane (I-131), l'ibritumomab tiuxétan et le tositumomab. Des interactions modérées sont signalées avec le métronidazole, le tinidazole, la rosuvastatine et la simvastatine, et mineures avec les sels de zinc.
@@ -178,6 +191,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-24 | Supprimé : « toutes annulées (Enbrel, Benepali, Erelzi, Nepexto) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Enbrel (etanercept) prescribing information, Immunex Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a002b40c-097d-47a5-957f-7a7b1807af7f) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de NEPEXTO 25 mg, solution injectable en seringue préremplie est citée | Section sourcée ajoutée | [NEPEXTO 25 mg, solution injectable en seringue préremplie — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/nepexto-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

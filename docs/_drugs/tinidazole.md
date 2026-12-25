@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 763
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Tinidazole : nouvelle indication prédite, Vaginite atrophique post-ménopausique (niveau de preuve L5). Indication d'origine : Giardiase, vaginose bactérienne, vaginite, vulvite, vulvovaginite…"
 monitor_inn: "TINIDAZOLE"
 predicted_indications: ["postmenopausal atrophic vaginitis", "ulceration of vulva", "vulvar neoplasm", "breast fibrocystic disease", "AIDS", "blunt duct adenosis of breast", "apocrine adenosis of breast", "congenital human immunodeficiency virus", "AIDS related complex", "benign mammary dysplasia"]
@@ -95,6 +95,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-tinidazole-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de FASIGYNE 500 mg, comprimé enrobé (code CIS 66090799), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Elles procèdent de l'activité antiparasitaire et antibactérienne du tinidazole et de ses caractéristiques pharmacocinétiques. Elles tiennent compte à la fois des études cliniques auxquelles a donné lieu ce médicament et de sa place dans l'éventail des produits anti-infectieux actuellement disponibles.
+
+Source : [FASIGYNE 500 mg, comprimé enrobé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/66090799/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 66090799 ; date d'AMM : 1986-05-06 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-tinidazole-1 -->
+
 ## Considérations de Sécurité
 
 - **Maladies associées à une contre-indication ou à une précaution (graphe de connaissances, et non texte de la notice)** : épilepsie, neutropénie, agranulocytose, maladie du système nerveux périphérique, neuropathie périphérique.
@@ -142,6 +154,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « l'AMM étant annulée » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-12 | Tableau : l’AMM 66090799 (FASIGYNE 500 mg) est active, non annulée | Remplacé par le tableau d'AMM généré par programme (auparavant : Corrigé) | [Base de données publique des médicaments (BDPM)](https://base-donnees-publique.medicaments.gouv.fr/) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Tindazole (tinidazole) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=45fa3ebd-52da-4987-82a1-4a64f99785a7) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de FASIGYNE 500 mg, comprimé enrobé est citée | Section sourcée ajoutée | [FASIGYNE 500 mg, comprimé enrobé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/66090799/extrait) |
 
 <!-- review:end log -->
 

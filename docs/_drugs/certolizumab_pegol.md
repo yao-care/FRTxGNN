@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 156
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "certolizumab pegol"
 predicted_indications: ["hypermobility of coccyx", "Kummell disease", "vertebral disease"]
 description: "Certolizumab Pegol : nouvelle indication prédite, Hypermobility of coccyx (niveau de preuve L5). En France, AMM dans la BDPM : 2 (valides : 2)"
@@ -93,6 +93,21 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-certolizumab_pegol-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de CIMZIA 200 mg, solution injectable en stylo prérempli (code CIS 64386835), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Polyarthrite rhumatoïde
+> Cimzia, en association au méthotrexate (MTX), est indiqué dans :
+> • le traitement de la polyarthrite rhumatoïde (PR) active, modérée à sévère, de l’adulte, lorsque la réponse aux traitements de fond (DMARDs), y compris le MTX, est inadéquate. Cimzia peut être administré en monothérapie en cas d’intolérance au MTX ou lorsque la poursuite du traitement par le MTX est inadaptée.
+> • le traitement de la polyarthrite rhumatoïde sévère, active et évolutive chez les adultes non précédemment traités par le MTX ou les autres traitements de fond (DMARDs).
+
+Source : [CIMZIA 200 mg, solution injectable en stylo prérempli — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/cimzia-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 64386835 ; date d'AMM : 2016-09-15 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-certolizumab_pegol-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions médicamenteuses** : 354 interactions sont recensées. Les principales, de niveau majeur, concernent :
@@ -144,6 +159,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « et le statut réglementaire en France est « annulé » pour les deux AMM » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « (AMM annulées) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Cimzia (certolizumab pegol) prescribing information, UCB, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b4c2c9dc-a0bb-4d64-a667-a67ebe88392d) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de CIMZIA 200 mg, solution injectable en stylo prérempli est citée | Section sourcée ajoutée | [CIMZIA 200 mg, solution injectable en stylo prérempli — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/cimzia-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

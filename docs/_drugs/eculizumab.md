@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 269
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "eculizumab"
 predicted_indications: ["cyclic hematopoiesis", "autosomal recessive severe congenital neutropenia due to JAGN1 deficiency", "X-linked severe congenital neutropenia", "congenital neutropenia-myelofibrosis-nephromegaly syndrome", "adult idiopathic neutropenia", "autosomal recessive severe congenital neutropenia due to CXCR2 deficiency", "primary immunodeficiency syndrome due to p14 deficiency", "autosomal recessive severe congenital neutropenia due to CSF3R deficiency", "severe congenital neutropenia", "primary release disorder of platelets"]
 description: "Eculizumab : nouvelle indication prédite, Cyclic hematopoiesis (niveau de preuve L5). En France, AMM dans la BDPM : 3 (valides : 3)"
@@ -98,6 +98,22 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-eculizumab-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de SOLIRIS 300 mg, solution à diluer pour perfusion (code CIS 61969188), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Soliris est indiqué chez l’adulte et l’enfant pour le traitement de :
+> - Hémoglobinurie paroxystique nocturne (HPN).
+> Les preuves du bénéfice clinique ont été démontrées chez les patients qui présentent une hémolyse avec un ou des symptôme(s) clinique(s) indiquant une forte activité de la maladie, indépendamment des antécédents transfusionnels (voir rubrique 5.1).
+> - Syndrome hémolytique et urémique atypique (SHU atypique) (voir rubrique 5.1).
+> - Myasthénie acquise généralisée (MAg) réfractaire chez les patients âgés de 6 ans et plus présentant des anticorps anti-récepteurs de l’acétylcholine (aRach) (voir rubrique 5.1).
+
+Source : [SOLIRIS 300 mg, solution à diluer pour perfusion — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/soliris-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 61969188 ; date d'AMM : 2007-06-20 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-eculizumab-1 -->
+
 ## Considerations de Securite
 
 - **Interactions Medicamenteuses** : 4 interactions de niveau mineur ont ete identifiees, toutes avec des immunoglobulines G humaines (voies intraveineuse, sous-cutanee, intramusculaire, et intraveineuse/sous-cutanee).
@@ -135,6 +151,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « De plus, les trois AMM francaises sont annulees » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de SOLIRIS 300 mg, solution à diluer pour perfusion est citée | Section sourcée ajoutée | [SOLIRIS 300 mg, solution à diluer pour perfusion — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/soliris-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

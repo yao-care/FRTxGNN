@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 188
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "CLONIDINE"
 predicted_indications: ["faciodigitogenital syndrome", "specific developmental disorder", "chondromyxoid fibroma", "trichotillomania", "Tourette syndrome", "obesity disorder", "hypervitaminosis", "proximal 16p11.2 microdeletion syndrome", "migraine disorder", "manic bipolar affective disorder"]
 description: "Clonidine : nouvelle indication prédite, Faciodigitogenital syndrome (niveau de preuve L5). En France, AMM dans la BDPM : 2 (valides : 2)"
@@ -111,6 +111,23 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-clonidine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de CATAPRESSAN 150 microgrammes/1 mL, solution injectable (code CIS 64256681), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Hypertension accompagnée d'une atteinte viscérale menaçant le pronostic vital à très court terme (urgence hypertensive) notamment lors de :
+> · HTA maligne (avec rétinopathie hypertensive stade III),
+> · encéphalopathie hypertensive,
+> · dissection aortique,
+> · décompensation ventriculaire gauche avec œdème pulmonaire,
+> · certaines pré-éclampsies graves mettant en jeu le pronostic vital maternel, l'utilisation de la clonidine est réservée à la seconde intention dans cette indication.
+
+Source : [CATAPRESSAN 150 microgrammes/1 mL, solution injectable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/64256681/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 64256681 ; date d'AMM : 1986-12-01 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-clonidine-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (relations médicament-maladie, ne provenant pas de la notice) : hypotension, infarctus du myocarde et ischémie myocardique, arrêt cardiaque soudain, maladies de la conduction cardiaque, insuffisance hépatique, pancréatite, diabète de type 1 et 2 (dont acidocétose diabétique), lupus érythémateux systémique, troubles anxieux et névrotiques, trouble dysthymique, insuffisance respiratoire, anurie, goutte, troubles de la coagulation, troubles du métabolisme calcique et phosphoré, carence en potassium, hémoglobinopathies, dermatite.
@@ -160,6 +177,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « Le statut réglementaire français est défavorable : la seule AMM, celle d'une forme injectable, est annulée » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « la seule AMM recensée étant une solution injectable annulée » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Qlonilik (clonidine hydrochloride) prescribing information, CMP Pharma, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=826de1dc-378e-4c90-86d1-e33f7a4248cd) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de CATAPRESSAN 150 microgrammes/1 mL, solution injectable est citée | Section sourcée ajoutée | [CATAPRESSAN 150 microgrammes/1 mL, solution injectable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/64256681/extrait) |
 
 <!-- review:end log -->
 

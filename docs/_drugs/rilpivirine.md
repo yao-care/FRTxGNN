@@ -5,7 +5,7 @@ parent: Preuves modérées (L3-L4)
 nav_order: 668
 evidence_level: L4
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "RILPIVIRINE"
 predicted_indications: ["simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
 description: "Rilpivirine : nouvelle indication prédite, Infection par le virus de l'immunodéficience simienne (simian immunodeficiency virus infection) (niveau de preuve L4). Indication d'origine : Non renseignée…"
@@ -100,6 +100,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-rilpivirine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de REKAMBYS 900 mg, suspension injectable à libération prolongée (code CIS 60150638), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> REKAMBYS, en association avec le cabotégravir injectable, est indiqué dans le traitement de l’infection par le virus de l’immunodéficience humaine de type 1 (VIH-1) chez les adultes et les adolescents (âgés d’au moins 12 ans et pesant au moins 35 kg) virologiquement contrôlés (ARN du VIH-1 &lt; 50 copies/mL) sous traitement antirétroviral stable, sans preuve de résistance actuelle ou antérieure et sans antécédent d’échec virologique aux agents de la classe des inhibiteurs non nucléosidiques de la transcriptase inverse (INNTI) et des inhibiteurs d’intégrase (INI) (voir rubriques 4.2, 4.4 et 5.1).
+
+Source : [REKAMBYS 900 mg, suspension injectable à libération prolongée — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/rekambys-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 60150638 ; date d'AMM : 2020-12-17 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-rilpivirine-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (et non du texte de la notice) : syndrome du QT long (y compris familial), torsades de pointes, insuffisance hépatique, maladie hépatique, stéatose hépatique et stéatohépatite non alcoolique, maladie rénale, maladie de la vésicule biliaire, infection chronique par le virus de l'hépatite B, obésité, hypophosphatémie, ostéomalacie, rachitisme, acidose lactique, syndrome de Fanconi.
@@ -138,6 +150,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « et les AMM françaises sont toutes annulées » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Edurant (rilpivirine hydrochloride) prescribing information, Janssen Products, LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=03880372-2c68-45c6-a53a-f420c49541d6) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de REKAMBYS 900 mg, suspension injectable à libération prolongée est citée | Section sourcée ajoutée | [REKAMBYS 900 mg, suspension injectable à libération prolongée — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/rekambys-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

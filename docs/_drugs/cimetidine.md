@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 170
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "cimetidine"
 predicted_indications: ["peptic ulcer perforation", "duodenal obstruction", "acne (disease)", "abnormality of glucagon secretion"]
 description: "Cimetidine : nouvelle indication prédite, Peptic ulcer perforation (niveau de preuve L5). En France, AMM dans la BDPM : 2 (valides : 1)"
@@ -82,6 +82,20 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-cimetidine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de CIMETIDINE ARROW 200 mg, comprimé effervescent (code CIS 68053454), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Chez l'adulte :
+> · traitement symptomatique du reflux gastro-œsophagien,
+> · alcalinisation du liquide gastrique dans le but de prévenir la survenue d'un syndrome de Mendelson, en anesthésie obstétricale.
+
+Source : [CIMETIDINE ARROW 200 mg, comprimé effervescent — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/68053454/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 68053454 ; date d'AMM : 1998-12-07 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-cimetidine-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (non issues de la notice) : maladie hépatique, maladie de la vésicule biliaire, insuffisance rénale, cancer gastrique et néoplasmes gastriques (adénocarcinome gastrique diffus, linite plastique, carcinome gastrique).
@@ -137,6 +151,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « De plus, la cimétidine n'a plus qu'une AMM annulée en France » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: cimetidine prescribing information, Mylan Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=06c0a509-026f-44e0-9975-a94a8de51d43) |
 | 2026-12-01 | « formulation commercialisée » → formulation | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de CIMETIDINE ARROW 200 mg, comprimé effervescent est citée | Section sourcée ajoutée | [CIMETIDINE ARROW 200 mg, comprimé effervescent — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/68053454/extrait) |
 
 <!-- review:end log -->
 

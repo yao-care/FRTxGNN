@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 418
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Itraconazole : nouvelle indication prédite, Pneumocystose (niveau de preuve L5). Indication d'origine : Mycoses systémiques (candidose œsophagienne, candidémie…"
 monitor_inn: "ITRACONAZOLE"
 predicted_indications: ["pneumocystosis"]
@@ -100,6 +100,20 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 Le texte des indications approuvées n'est pas disponible dans les données compilées.
 
+<!-- review:begin fr-lsmpc-20261225-itraconazole-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ITRACONAZOLE VIATRIS 100 mg, gélule (code CIS 60738303), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Mycoses superficielles
+> · Kératites fongiques notamment à Aspergillus.
+> · Dermatomycoses : Pityriasis versicolor, dermatophyties cutanées incluant les zones fortement kératinisées telles que le pied d’athlète (tinea pedis) et le tinea manus palmaire : lorsque ces infections ne peuvent être traitées localement du fait de l'étendue des lésions ou de la résistance aux traitements antifongiques habituels.
+
+Source : [ITRACONAZOLE VIATRIS 100 mg, gélule — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60738303/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60738303 ; date d'AMM : 2006-10-02 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-itraconazole-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (associations médicament-maladie, et non texte de la notice) : syndrome du QT long (y compris familial), torsades de pointes, insuffisance cardiaque congestive, cardiomyopathies, cardiopathie ischémique et maladie coronarienne, valvulopathies, insuffisance rénale, maladie hépatique et atteinte hépatique d'origine médicamenteuse, BPCO, neuropathie périphérique, hypokaliémie, hypercalcémie, trouble de la vue et surdité.
@@ -139,6 +153,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « (AMM toutes annulées) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Sporanox (itraconazole) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a4d555fa-787c-40fb-bb7d-b0d4f7318fd0) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ITRACONAZOLE VIATRIS 100 mg, gélule est citée | Section sourcée ajoutée | [ITRACONAZOLE VIATRIS 100 mg, gélule — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60738303/extrait) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 433
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "LAMOTRIGINE"
 predicted_indications: ["trigeminal nerve neoplasm", "trigeminal neuralgia"]
 description: "Lamotrigine : nouvelle indication prédite, Néoplasme du nerf trijumeau (trigeminal nerve neoplasm) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20"
@@ -127,6 +127,21 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-lamotrigine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de LAMOTRIGINE ARROW LAB 200 mg, comprimé dispersible ou à croquer (code CIS 60038468), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Epilepsie
+> Adultes et adolescents âgés de 13 ans et plus
+> · Traitement en monothérapie ou en association des épilepsies partielles et généralisées, incluant les crises tonico-cloniques.
+> · Crises associées au syndrome de Lennox-Gastaut.
+
+Source : [LAMOTRIGINE ARROW LAB 200 mg, comprimé dispersible ou à croquer — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60038468/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60038468 ; date d'AMM : 2012-02-09 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-lamotrigine-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (relations médicament-maladie, et non texte de notice) : trouble anxieux, trouble névrotique, trouble dysthymique, maladie du foie, maladie de la vésicule biliaire, thrombopénie, neutropénie, agranulocytose, anémie, anémie macrocytaire, pancytopénie, anémie aplasique (dont idiopathique), méningite non infectieuse.
@@ -166,6 +181,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « Toutes sont annulées et aucune n'a de texte d'indication renseigné » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « Toutes les AMM françaises de la lamotrigine sont annulées, ce qui limite aussi la faisabilité réglementaire » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Lamotrigine Kit (lamotrigine) prescribing information, OWP Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=474fb321-575c-4b97-9dbe-080061652ee4) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de LAMOTRIGINE ARROW LAB 200 mg, comprimé dispersible ou à croquer est citée | Section sourcée ajoutée | [LAMOTRIGINE ARROW LAB 200 mg, comprimé dispersible ou à croquer — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60038468/extrait) |
 
 <!-- review:end log -->
 

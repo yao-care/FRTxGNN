@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 552
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "octreotide"
 predicted_indications: ["vulvar inverted follicular keratosis", "seborrheic keratosis"]
 description: "Octreotide : nouvelle indication prédite, Kératose inverse folliculaire vulvaire (vulvar inverted follicular keratosis) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données l…"
@@ -100,6 +100,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-octreotide-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de SIROCTID 0,1 mg/ml, solution injectable ou solution à diluer pour perfusion en seringue préremplie (code CIS 61426655), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Contrôle symptomatique et abaissement des taux plasmatiques de GH (hormone de croissance) et des taux d'IGF-1 chez des patients atteints d'acromégalie qui ne sont pas suffisamment contrôlés par la chirurgie ou la radiothérapie.
+> SIROCTID est également indiqué chez les patients acromégales dont l’état de santé ne permet pas une intervention chirurgicale ou qui la refusent, et pendant la période transitoire précédant la complète efficacité de la radiothérapie.
+
+Source : [SIROCTID 0,1 mg/ml, solution injectable ou solution à diluer pour perfusion en seringue préremplie — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61426655/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 61426655 ; date d'AMM : 2009-08-10 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-octreotide-1 -->
+
 ## Cytotoxicité
 
 Cette section est omise : l'octréotide n'est pas un médicament antinéoplasique cytotoxique. C'est un analogue peptidique de la somatostatine.
@@ -142,6 +155,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Sandostatin (octreotide acetate) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4e2c9856-1836-49f0-9472-4dbeeb408f39) |
 | 2026-12-01 | « 18 AMM sur 18 valides, commercialisé » retiré | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de SIROCTID 0,1 mg/ml, solution injectable ou solution à diluer pour perfusion en seringue préremplie est citée | Section sourcée ajoutée | [SIROCTID 0,1 mg/ml, solution injectable ou solution à diluer pour perfusion en seringue préremplie — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61426655/extrait) |
 
 <!-- review:end log -->
 

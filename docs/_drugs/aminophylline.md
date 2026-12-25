@@ -5,7 +5,7 @@ parent: Preuves modérées (L3-L4)
 nav_order: 57
 evidence_level: L4
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Aminophylline : nouvelle indication prédite, Migraine (migraine disorder) (niveau de preuve L4). Indication d'origine : Non renseignée dans les données d'AMM"
 monitor_inn: "AMINOPHYLLINE"
 predicted_indications: ["migraine disorder", "migraine with brainstem aura", "atrophoderma vermiculata", "ulerythema ophryogenesis", "Prinzmetal angina", "pulmonary hypertension", "sciatic neuropathy", "hyperthyroidism", "kyphoscoliotic heart disease"]
@@ -104,6 +104,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-aminophylline-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de AMINOPHYLLINE RENAUDIN 250 mg/10 ml, solution pour perfusion (code CIS 69586398), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Traitement de l'état de mal asthmatique (asthme aigu grave), uniquement en cas de contrôle insuffisant des symptômes par l'administration d'un béta2mimétique par voie nébulisée ou intraveineuse continue éventuellement associés à un anticholinergique par voie inhalée.
+> Remarque : les bêtamimétiques par voie nébulisée ou intraveineuse, éventuellement associés à un traitement anticholinergique par voie inhalée, exercent un effet bronchodilatateur plus puissant et restent le traitement de première intention de l'asthme aigu grave.
+
+Source : [AMINOPHYLLINE RENAUDIN 250 mg/10 ml, solution pour perfusion — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/69586398/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 69586398 ; date d'AMM : 1998-04-30 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-aminophylline-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions Médicamenteuses** : 100 interactions ont été identifiées dans la base DDInter. Parmi celles listées :
@@ -160,6 +173,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « et la seule AMM française est annulée » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: aminophylline prescribing information, Medical Purchasing Solutions, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=52bbc6cd-4baf-7859-e063-6394a90ac87d) |
 | 2026-12-01 | « commercialisé en France » → figure dans la BDPM | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de AMINOPHYLLINE RENAUDIN 250 mg/10 ml, solution pour perfusion est citée | Section sourcée ajoutée | [AMINOPHYLLINE RENAUDIN 250 mg/10 ml, solution pour perfusion — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/69586398/extrait) |
 
 <!-- review:end log -->
 

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "avelumab"
 predicted_indications: ["human herpesvirus 8-related tumor", "middle ear neuroendocrine tumor", "malignant cutaneous granular cell skin tumor", "ectomesenchymoma", "adenosine deaminase deficiency", "reticular dysgenesis", "Immunoerythromyeloid hypoplasia", "non-severe combined immunodeficiency", "kidney pelvis sarcomatoid transitional cell carcinoma"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Avelumab : nouvelle indication prédite, Tumeur liée à l'herpèsvirus humain 8 (human herpesvirus 8-related tumor) (niveau de preuve L5). En France, AMM dans la BDPM : 1 (valides : 1)"
 ---
 
@@ -82,6 +82,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-avelumab-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de BAVENCIO 20 mg/mL, solution à diluer pour perfusion (code CIS 60199966), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Bavencio est indiqué en monothérapie pour le traitement de patients atteints de carcinome à cellules de Merkel (CCM) métastatique de l’adulte.
+> Bavencio est indiqué en monothérapie pour le traitement d’entretien de première ligne des patients adultes atteints de carcinome urothélial (CU) à un stade localement avancé ou métastatique, dont la maladie n’a pas progressé après la chimiothérapie à base de sel de platine.
+
+Source : [BAVENCIO 20 mg/mL, solution à diluer pour perfusion — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/bavencio-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 60199966 ; date d'AMM : 2017-09-18 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-avelumab-1 -->
+
 ## Considérations de Sécurité
 
 **Interactions médicamenteuses** (niveau majeur) :
@@ -108,11 +121,12 @@ La prédiction repose uniquement sur le score du modèle (0,9997) et un raisonne
 
 ## Journal de vérification
 
-Ci-dessous le journal de vérification de cette page. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle) ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Bavencio (avelumab) prescribing information, EMD Serono, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5cd725a1-2fa4-408a-a651-57a7b84b2118) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de BAVENCIO 20 mg/mL, solution à diluer pour perfusion est citée | Section sourcée ajoutée | [BAVENCIO 20 mg/mL, solution à diluer pour perfusion — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/bavencio-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

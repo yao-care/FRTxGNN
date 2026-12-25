@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 228
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "desonide"
 predicted_indications: ["polyp of vocal cord", "polyp of middle ear", "polyp of external auditory canal", "polyp of frontal sinus", "polyp of ureter", "polyp of vulva", "fibroepithelial polyp", "neoplastic polyp", "epulis", "uterine polyp"]
 description: "Desonide : nouvelle indication prédite, Polyp of vocal cord (niveau de preuve L5). En France, AMM dans la BDPM : 3 (valides : 2)"
@@ -96,6 +96,25 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-desonide-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de LOCATOP 0,1 %, crème (code CIS 62294181), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> LOCATOP est indiqué chez les adultes, les nourrissons, les enfants et les adolescents.
+> 1. Indications privilégiées où la corticothérapie locale est tenue pour le meilleur traitement :
+> · eczéma de contact
+> · dermatite atopique
+> · lichénification
+> 2. Indications où la corticothérapie locale est l’un des traitements habituels :
+> · dermite de stase
+> · psoriasis (à l’exclusion des plaques très étendues)
+
+Source : [LOCATOP 0,1 %, crème — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/62294181/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 62294181 ; date d'AMM : 1995-02-17 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-desonide-1 -->
+
 ## Considerations de Securite
 
 Les informations de la notice (mises en garde, contre-indications) ne sont pas disponibles dans les donnees compilees pour ce rapport ; veuillez consulter la notice pour les informations de securite.
@@ -142,6 +161,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « et toutes les AMM francaises sont annulees » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « Examiner l'interet reel d'une relance, compte tenu de l'annulation de toutes les AMM » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-24 | Tableau : l’AMM 61243216 (LOCAPRED 0) est archivée, non active | Remplacé par le tableau d'AMM généré par programme (auparavant : Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal)) | [Base de données publique des médicaments (BDPM) – fiche 61243216](https://base-donnees-publique.medicaments.gouv.fr/medicament/61243216/extrait) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de LOCATOP 0,1 %, crème est citée | Section sourcée ajoutée | [LOCATOP 0,1 %, crème — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/62294181/extrait) |
 
 <!-- review:end log -->
 

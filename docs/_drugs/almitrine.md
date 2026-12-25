@@ -7,7 +7,7 @@ evidence_level: L3
 indication_count: 1
 monitor_inn: "ALMITRINE"
 predicted_indications: ["bronchitis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Almitrine : nouvelle indication prédite, Bronchite (bronchitis) (niveau de preuve L3). En France, AMM dans la BDPM : 1 (valides : 0)"
 ---
 
@@ -100,6 +100,18 @@ L'autorisation enregistrée (laboratoires Servier) et son statut à jour figuren
 
 <!-- review:end fr-lic-20261201s-almitrine-1 -->
 
+<!-- review:begin fr-lsmpc-20261225-almitrine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de VECTARION INJECTABLE, lyophilisat et solution pour préparation injectable (code CIS 60047143), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Traitement adjuvant à la ventilation mécanique dans les cas les plus graves de syndrome de détresse respiratoire aigüe (SDRA) avec hypoxémie et hypercapnie réfractaires malgré une assistance respiratoire artificielle optimisée (ventilation protectrice, décubitus ventral, etc), et/ou en l'absence d'autre dispositif de suppléance respiratoire adapté accessible (exemples : épuration de CO2, oxygénation veino-veineuse ).
+
+Source : [VECTARION INJECTABLE, lyophilisat et solution pour préparation injectable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60047143/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60047143 ; date d'AMM : 1977-07-25 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-almitrine-1 -->
+
 ## Considérations de Sécurité
 
 Veuillez consulter la notice pour les informations de sécurité.
@@ -136,6 +148,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé (révisé le 2026-11-20 ; version antérieure conservée dans le journal) | [ChEMBL CHEMBL1183717 (almitrine): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1183717) |
 | 2026-12-01 | « unique AMM annulée » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 | 2026-12-01 | prémisse « aucune AMM valide » retirée | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de VECTARION INJECTABLE, lyophilisat et solution pour préparation injectable est citée | Section sourcée ajoutée | [VECTARION INJECTABLE, lyophilisat et solution pour préparation injectable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60047143/extrait) |
 
 <!-- review:end log -->
 

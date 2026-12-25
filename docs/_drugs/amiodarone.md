@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 58
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-25
 monitor_inn: "AMIODARONE"
 predicted_indications: ["catecholaminergic polymorphic ventricular tachycardia", "incessant infant ventricular tachycardia", "obsolete bundle branch block", "rheumatoid arthritis", "brachydactyly-syndactyly syndrome", "heparin cofactor 2 deficiency", "trichotillomania", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "gout"]
 description: "Amiodarone : nouvelle indication prédite, Tachycardie ventriculaire polymorphe catécholaminergique (catecholaminergic polymorphic ventricular tachycardia) (niveau de preuve L5)."
@@ -116,6 +116,22 @@ L'amiodarone est commercialisée en France : le nombre d'AMM et leur statut figu
 
 <!-- review:end fr-lic-20261124-amiodarone-1 -->
 
+<!-- review:begin fr-lsmpc-20261225-amiodarone-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de AMIODARONE EVOLUGEN 200 mg, comprimé sécable (code CIS 60214247), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Prévention des récidives des :
+> · tachycardies ventriculaires menaçant le pronostic vital: le traitement doit être instauré en milieu hospitalier sous monitorage;
+> · tachycardies ventriculaires documentées symptomatiques et invalidantes;
+> · tachycardies supraventriculaires documentées lorsque la nécessité d'un traitement est établie en cas de résistance ou de contre-indication aux autres thérapeutiques;
+> · fibrillations ventriculaires.
+
+Source : [AMIODARONE EVOLUGEN 200 mg, comprimé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60214247/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60214247 ; date d'AMM : 2024-03-05 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-amiodarone-1 -->
+
 ## Considérations de Sécurité
 
 **Interactions médicamenteuses** (100 interactions recensées ; extrait des principales) :
@@ -147,6 +163,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Pacerone (amiodarone hydrochloride) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dcadce9c-d0a0-4235-8ff8-dd93c09e03b3) |
 | 2026-11-24 | Nombre d'AMM mis à jour | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de AMIODARONE EVOLUGEN 200 mg, comprimé sécable est citée | Section sourcée ajoutée | [AMIODARONE EVOLUGEN 200 mg, comprimé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60214247/extrait) |
 
 <!-- review:end log -->
 

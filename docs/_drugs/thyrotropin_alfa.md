@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 757
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Thyrotropin Alfa : nouvelle indication prédite, Migraine (migraine disorder) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données d'AMM disponibles"
 monitor_inn: "thyrotropin alfa"
 predicted_indications: ["migraine disorder", "migraine with brainstem aura", "Raynaud disease", "atrophoderma vermiculata", "ulerythema ophryogenesis", "pulmonary hypertension", "kyphoscoliotic heart disease", "postural orthostatic tachycardia syndrome", "hyperthyroidism"]
@@ -88,6 +88,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 Titulaire : SANOFI WINTHROP INDUSTRIE.
 
+<!-- review:begin fr-lsmpc-20261225-thyrotropin_alfa-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de THYROGEN 0,9 mg, poudre pour solution injectable (code CIS 68937442), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Thyrogen est indiqué pour la préparation à la réalisation du dosage de la thyroglobuline (Tg) sérique associé ou non à la scintigraphie à l’iode radioactif pour la détection de tissu thyroïdien résiduel et de cancer bien différencié de la thyroïde, chez des patients thyroïdectomisés, maintenus sous traitement freinateur par les hormones thyroïdiennes (TFHT).
+
+Source : [THYROGEN 0,9 mg, poudre pour solution injectable — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/thyrogen-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 68937442 ; date d'AMM : 2000-03-09 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-thyrotropin_alfa-1 -->
+
 ## Considérations de Sécurité
 
 **Interactions médicamenteuses** : 45 interactions ont été identifiées, toutes de niveau modéré dans les données compilées. Les 20 premières concernent les médicaments antidiabétiques :
@@ -136,6 +148,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « De plus, la seule AMM française est annulée et les données de sécurité de la notice manquent, ce qui bloque le criblage de sécurité » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-12 | Tableau : l’AMM 68937442 (THYROGEN 0) est active, non annulée | Remplacé par le tableau d'AMM généré par programme (auparavant : Corrigé) | [Base de données publique des médicaments (BDPM)](https://base-donnees-publique.medicaments.gouv.fr/) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Thyrogen (thyrotropin alfa) prescribing information, Genzyme Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b52dfa36-f90b-4e19-9b5e-26db9d04df2b) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de THYROGEN 0,9 mg, poudre pour solution injectable est citée | Section sourcée ajoutée | [THYROGEN 0,9 mg, poudre pour solution injectable — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/thyrogen-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

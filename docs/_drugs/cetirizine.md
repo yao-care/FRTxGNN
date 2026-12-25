@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "cetirizine"
 predicted_indications: ["nasal cavity disease", "rosacea conjunctivitis", "recalcitrant atopic dermatitis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Cetirizine : nouvelle indication prédite, Maladie de la cavité nasale (nasal cavity disease) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20"
 ---
 
@@ -117,6 +117,20 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-cetirizine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de CETIRIZINE EG 10 mg, comprimé pelliculé sécable (code CIS 60807297), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Les comprimés pelliculés de dichlorhydrate de cétirizine 10 mg sont indiqués chez l'adulte et l'enfant de 6 ans et plus :
+> · dans le traitement des symptômes nasaux et oculaires des rhinites allergiques saisonnières et perannuelles ;
+> · dans le traitement des symptômes de l'urticaire chronique idiopathique.
+
+Source : [CETIRIZINE EG 10 mg, comprimé pelliculé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60807297/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60807297 ; date d'AMM : 2003-09-30 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-cetirizine-1 -->
+
 ## Considérations de Sécurité
 
 **Interactions médicamenteuses** : 570 interactions sont recensées dans les données compilées. Les interactions de niveau modéré concernent notamment : bupropion, dronabinol, lopéramide, métoclopramide, morphine (y compris liposomale), nabilone, opium, sibutramine, difénoxine et diphénoxylate. Ces associations relèvent surtout d'un risque d'addition d'effets sédatifs ou sur le système nerveux central. D'autres interactions, de niveau non précisé, concernent par exemple le calcitriol, la vitamine A, la phentermine, le pantoprazole, le glimépiride, la mésalazine, la doxycycline, le clotrimazole et l'acarbose.
@@ -146,6 +160,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Quzyttir (cetirizine hydrochloride) prescribing information, ESTEVE PHARMACEUTICALS, S.A.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=573770f6-b76e-f6ba-e063-6294a90aa54d) |
 | 2026-11-24 | Nombre d'AMM mis à jour | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de CETIRIZINE EG 10 mg, comprimé pelliculé sécable est citée | Section sourcée ajoutée | [CETIRIZINE EG 10 mg, comprimé pelliculé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60807297/extrait) |
 
 <!-- review:end log -->
 

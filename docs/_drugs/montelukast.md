@@ -5,7 +5,7 @@ parent: Preuves modérées (L3-L4)
 nav_order: 514
 evidence_level: L3
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "montelukast"
 predicted_indications: ["bronchitis", "atopic eczema"]
 description: "Montelukast : nouvelle indication prédite, Bronchite (bronchitis) (niveau de preuve L3). En France, AMM dans la BDPM : au moins 20"
@@ -144,6 +144,18 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-montelukast-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de MONTELUKAST TEVA 4 mg, granulés (code CIS 60069339), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> MONTELUKAST TEVA 4 mg, granulés, est indiqué en traitement additif chez les patients âgés de 6 mois à 5 ans présentant un asthme persistant léger à modéré insuffisamment contrôlé par corticothérapie inhalée et chez qui les bêta-2-mimétiques à action immédiate et de courte durée administrés « à la demande » n'apportent pas un contrôle clinique suffisant de l'asthme.
+
+Source : [MONTELUKAST TEVA 4 mg, granulés — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60069339/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60069339 ; date d'AMM : 2012-01-11 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-montelukast-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions médicamenteuses** : 470 interactions sont recensées. Les interactions de niveau modéré concernent notamment la dexaméthasone, le métronidazole, le miconazole, le natéglinide, la nitisinone et la troglitazone.
@@ -177,6 +189,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Singulair (montelukast sodium) prescribing information, Organon LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=482dcc92-b47f-4ea6-854a-f5ac2aea7842) |
 | 2026-12-01 | « 20 AMM valides » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de MONTELUKAST TEVA 4 mg, granulés est citée | Section sourcée ajoutée | [MONTELUKAST TEVA 4 mg, granulés — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60069339/extrait) |
 
 <!-- review:end log -->
 

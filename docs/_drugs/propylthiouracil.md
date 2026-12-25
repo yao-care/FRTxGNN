@@ -5,7 +5,7 @@ parent: Preuves modérées (L3-L4)
 nav_order: 638
 evidence_level: L4
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Propylthiouracil : nouvelle indication prédite, Résistance aux hormones thyroïdiennes due à une mutation du récepteur bêta des hormones thyroïdiennes (niveau de preuve L4). Indication d'origine : Hyperthyroïdie, maladie de Basedow…"
 monitor_inn: "propylthiouracil"
 predicted_indications: ["resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta", "hyperthyroxinemia"]
@@ -88,6 +88,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-propylthiouracil-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de PROPYLEX 50 mg, comprimé (code CIS 61397883), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Hyperthyroïdies.
+
+Source : [PROPYLEX 50 mg, comprimé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61397883/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 61397883 ; date d'AMM : 2001-04-17 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-propylthiouracil-1 -->
+
 ## Cytotoxicité
 
 Le PTU n'est pas un médicament antinéoplasique ; cette section n'est pas applicable.
@@ -138,6 +150,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « e produit n'est plus commercialisé en France (AMM annulée) et l » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: propylthiouracil prescribing information, American Health Packaging](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d819e532-09ac-434a-84a6-636c4204c7aa) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de PROPYLEX 50 mg, comprimé est citée | Section sourcée ajoutée | [PROPYLEX 50 mg, comprimé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61397883/extrait) |
 
 <!-- review:end log -->
 

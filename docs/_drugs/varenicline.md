@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 806
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-25
 description: "Varenicline : nouvelle indication prédite, Trouble migraineux (migraine disorder) (niveau de preuve L5). Indication d'origine : Non renseignee dans les donnees d'AMM compilees (le texte d'indicatio…"
 monitor_inn: "varenicline"
 predicted_indications: ["migraine disorder", "migraine with brainstem aura", "congenital hypotrichosis milia", "hypotrichosis simplex of the scalp", "diffuse alopecia areata", "alopecia", "open-angle glaucoma", "primary hereditary glaucoma", "headache disorder", "pulmonary hypertension"]
@@ -101,6 +101,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-varenicline-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de CHAMPIX 1 mg, comprimé pelliculé (code CIS 60442838), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> CHAMPIX est indiqué dans le sevrage tabagique chez l’adulte.
+
+Source : [CHAMPIX 1 mg, comprimé pelliculé — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/champix-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 60442838 ; date d'AMM : 2006-09-26 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-varenicline-1 -->
+
 ## Considerations de Securite
 
 - **Contre-indications issues du graphe de connaissances (non issues de la notice)** : trouble anxieux, trouble nevrotique, trouble dysthymique, trouble bipolaire, trouble affectif majeur, abus/dependance a une substance, syndrome coronarien aigu, maladie vasculaire peripherique, claudication intermittente, arteriopathie peripherique, schizophrenie.
@@ -147,6 +159,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « Les 3 AMM listees ci-dessous sont toutes **annulees** » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « es AMM francaises sont toutes annulees, et l » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « (AMM annulees) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de CHAMPIX 1 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [CHAMPIX 1 mg, comprimé pelliculé — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/champix-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

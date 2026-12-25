@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "CAPTOPRIL"
 predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension owing to lung disease and/or hypoxia", "pulmonary hypertension with unclear multifactorial mechanism"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Captopril : nouvelle indication prédite, Néphropathie hypertensive maligne (malignant hypertensive renal disease) (niveau de preuve L5). En France, AMM dans la BDPM : 14 (valides : 13)"
 ---
 
@@ -101,6 +101,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 Le captopril est commercialisé en France. Les données réglementaires locales recensent des spécialités sous les formes suivantes : solution buvable, comprimé sécable et comprimé quadrisécable. Ces enregistrements ne comportent pas de texte d'indication.
 
+<!-- review:begin fr-lsmpc-20261225-captopril-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de CAPTOPRIL EG 25 mg, comprimé quadrisécable (code CIS 61665915), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Hypertension : CAPTOPRIL EG est indiqué dans le traitement de l’hypertension.
+> Insuffisance cardiaque : CAPTOPRIL EG est indiqué dans le traitement de l’insuffisance cardiaque chronique avec dysfonctionnement systolique du ventricule gauche, en association avec des diurétiques et, si nécessaire, des digitaliques et des bêta-bloquants.
+
+Source : [CAPTOPRIL EG 25 mg, comprimé quadrisécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61665915/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 61665915 ; date d'AMM : 1998-08-24 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-captopril-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions médicamenteuses** (100 interactions recensées, dont les principales parmi les 20 premières) :
@@ -126,11 +139,12 @@ Pour les mises en garde et les contre-indications, veuillez consulter la notice.
 
 ## Journal de vérification
 
-Ci-dessous le journal de vérification de cette page. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle) ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: captopril prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ccbffd30-4b21-4522-bdb8-abba8d592017) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de CAPTOPRIL EG 25 mg, comprimé quadrisécable est citée | Section sourcée ajoutée | [CAPTOPRIL EG 25 mg, comprimé quadrisécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61665915/extrait) |
 
 <!-- review:end log -->
 

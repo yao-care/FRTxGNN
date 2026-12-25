@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 632
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "pristinamycin"
 predicted_indications: ["disease of retroperitoneum", "lumbar spinal stenosis", "abdominal cystic lymphangioma", "celiac trunk compression syndrome", "abdominal ectopic pregnancy", "disease of uterine broad ligament", "lymph node palisaded myofibroblastoma", "sacrum chordoma", "urethral disease", "pudendal neuralgia"]
 description: "Pristinamycin : nouvelle indication prédite, Disease of retroperitoneum (niveau de preuve L5). En France, AMM dans la BDPM : 2 (valides : 2)"
@@ -87,6 +87,22 @@ Les AMM du tableau ci-dessus sont détenues par SANOFI WINTHROP INDUSTRIE. Le te
 
 <!-- review:end fr-lic-20261201s-pristinamycin-1 -->
 
+<!-- review:begin fr-lsmpc-20261225-pristinamycin-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de PYOSTACINE 500 mg, comprimé pelliculé (code CIS 63728481), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> PYOSTACINE 500 mg comprimé pelliculé est indiqué chez l’adulte et chez l’enfant dans le traitement des infections suivantes (voir rubriques 4.2, 4.4 et 5.1) :
+> · Sinusites maxillaires aiguës (voir rubrique 4.4 « Infections ORL »),
+> · Exacerbations aiguës de bronchites chroniques,
+> · Pneumonies communautaires de gravité légère à modérée (voir rubrique 4.4),
+> · Infections de la peau et des tissus mous (voir rubrique 4.4).
+
+Source : [PYOSTACINE 500 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/63728481/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 63728481 ; date d'AMM : 1983-01-17 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-pristinamycin-1 -->
+
 ## Considérations de Sécurité
 
 Veuillez consulter la notice pour les informations de sécurité. Aucune interaction médicamenteuse n'a été retrouvée dans les données compilées.
@@ -135,6 +151,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « Les AMM françaises sont par ailleurs toutes annulées » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « puisque les AMM sont annulées » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-12-01 | « les deux AMM » → les AMM du tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de PYOSTACINE 500 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [PYOSTACINE 500 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/63728481/extrait) |
 
 <!-- review:end log -->
 

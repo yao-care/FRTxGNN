@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 637
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "PROPRANOLOL"
 predicted_indications: ["distal myopathy, Tateyama type", "congenital myopathy with excess of thin filaments", "chondroma", "cirrhotic cardiomyopathy"]
 description: "Propranolol : nouvelle indication prédite, Myopathie distale de type Tateyama (distal myopathy, Tateyama type) (niveau de preuve L5). En France, AMM dans la BDPM : 10 (valides : 10)"
@@ -105,6 +105,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-propranolol-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de PROPRANOLOL ACETLAB 5 mg/5 mL, solution injectable (code CIS 62403136), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> · Traitement d'urgence sous contrôle ECG de différentes formes de tachycardies sympathico-dépendantes : tachycardies sinusales et jonctionnelles, tachycardie de la fibrillation et du flutter auriculaire, certaines tachycardies d'origine ventriculaire.
+> · Traitement de certains troubles du rythme : supraventriculaires (tachycardies, flutters et fibrillations auriculaires, tachycardies jonctionnelles) ou ventriculaires (extrasystolie ventriculaire, tachycardies ventriculaires).
+
+Source : [PROPRANOLOL ACETLAB 5 mg/5 mL, solution injectable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/62403136/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 62403136 ; date d'AMM : 2018-01-22 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-propranolol-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (et non du texte de la notice) : bronchite, maladie rénale, maladie hépatique, maladie de la vésicule biliaire, pancréatite, diabète et acidocétose diabétique, lupus érythémateux systémique, myopathie et maladies musculaires, myasthénie, paralysie périodique familiale, goutte, hyperparathyroïdie, hypercalcémie, anurie, encéphalopathie hépatique, troubles anxieux, entre autres.
@@ -152,6 +165,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « puisque seules des AMM annulées sont recensées » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Inderal Xl (propranolol hydrochloride) prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ac196ff5-9215-402b-bc57-69aa87f8bade) |
 | 2026-11-24 | Nombre d'AMM mis à jour | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de PROPRANOLOL ACETLAB 5 mg/5 mL, solution injectable est citée | Section sourcée ajoutée | [PROPRANOLOL ACETLAB 5 mg/5 mL, solution injectable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/62403136/extrait) |
 
 <!-- review:end log -->
 

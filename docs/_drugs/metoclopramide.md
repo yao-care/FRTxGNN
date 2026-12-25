@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 491
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "metoclopramide"
 predicted_indications: ["gastroduodenitis", "peptic ulcer perforation"]
 description: "Metoclopramide : nouvelle indication prédite, Gastroduodénite (gastroduodenitis) (niveau de preuve L5). En France, AMM dans la BDPM : 7 (valides : 7)"
@@ -98,6 +98,22 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-metoclopramide-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de PRIMPERAN 10 mg/2 ml, solution injectable en ampoule (code CIS 61729093), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Population adulte
+> PRIMPERAN 10 mg/2 ml, solution injectable en ampoule est indiqué chez l’adulte dans :
+> · la prévention des nausées et vomissements post-opératoires,
+> · le traitement symptomatique des nausées et vomissements, incluant les nausées et vomissements induits par une crise migraineuse,
+> · la prévention des nausées et vomissements induits par une radiothérapie.
+
+Source : [PRIMPERAN 10 mg/2 ml, solution injectable en ampoule — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61729093/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 61729093 ; date d'AMM : 1997-02-03 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-metoclopramide-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions médicamenteuses** : 670 interactions sont recensées. Parmi les principales, des interactions de niveau majeur avec le **tramadol** et l'**amisulpride**, et de niveau modéré avec, entre autres, le fentanyl, la codéine, l'alprazolam, l'amitriptyline, l'éthanol, la cétirizine et l'amantadine.
@@ -126,6 +142,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-10-31 | Supprimé : « Le médicament n'est pas commercialisé en France (Not marketed) » | N'apparaît plus après la régénération du rapport (2026-11-12 : le rapport a été régénéré en novembre 2026 et ne contient plus cette affirmation ; auparavant : Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal)) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Reglan (metoclopramide hydrochloride) prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de55c133-eb08-4a35-91a2-5dc093027397) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de PRIMPERAN 10 mg/2 ml, solution injectable en ampoule est citée | Section sourcée ajoutée | [PRIMPERAN 10 mg/2 ml, solution injectable en ampoule — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61729093/extrait) |
 
 <!-- review:end log -->
 

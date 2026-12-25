@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 283
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "enoxaparin"
 predicted_indications: ["thrombophilia due to protein C deficiency, autosomal recessive"]
 description: "Enoxaparin : nouvelle indication prédite, Thrombophilie due à un déficit en protéine C, autosomique récessif (thrombophilia due to protein C deficiency… (niveau de preuve L5). Indication d'origine : …"
@@ -104,6 +104,23 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-enoxaparin-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de LOVENOX 4 000 UI (40 mg)/0,4 ml, solution injectable en seringue préremplie (code CIS 60782303), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> LOVENOX est indiqué chez l’adulte dans :
+> · Le traitement prophylactique de la maladie thromboembolique veineuse en chirurgie à risque modéré et élevé, en particulier en chirurgie orthopédique ou générale, dont la chirurgie oncologique.
+> · Le traitement prophylactique de la maladie thromboembolique veineuse chez les patients atteints d’une affection médicale aiguë (telle qu’insuffisance cardiaque aiguë, insuffisance respiratoire, infections sévères ou maladies rhumatismales) et dont la mobilité est réduite, à risque thromboembolique veineux augmenté.
+> · Le traitement de la thrombose veineuse profonde (TVP) et de l’embolie pulmonaire (EP), à l’exclusion de l’EP susceptible de relever d’un traitement thrombolytique ou chirurgical.
+> · Le traitement prolongé de la thrombose veineuse profonde (TVP) et de l'embolie pulmonaire (EP) et la prévention de leur(s) récidive(s) chez les patients atteints d'un cancer actif.
+> · La prévention de la formation d’un thrombus dans le circuit de circulation extracorporelle au cours de l’hémodialyse.
+
+Source : [LOVENOX 4 000 UI (40 mg)/0,4 ml, solution injectable en seringue préremplie — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60782303/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60782303 ; date d'AMM : 1987-04-03 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-enoxaparin-1 -->
+
 ## Considérations de Sécurité
 
 Les mises en garde et contre-indications issues de la notice ne sont pas disponibles dans les données compilées ; veuillez consulter la notice pour ces informations.
@@ -150,6 +167,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « Vérifier la situation réglementaire : l'annulation des 20 AMM et l'éventuelle disponibilité de l'énoxaparine sous d'autres autorisations » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Lovenox (enoxaparin sodium) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5017a927-2a24-4f27-89f9-27c805bf7d59) |
 | 2026-12-01 | « commercialisé, 20 AMM valides » retiré | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de LOVENOX 4 000 UI (40 mg)/0,4 ml, solution injectable en seringue préremplie est citée | Section sourcée ajoutée | [LOVENOX 4 000 UI (40 mg)/0,4 ml, solution injectable en seringue préremplie — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60782303/extrait) |
 
 <!-- review:end log -->
 

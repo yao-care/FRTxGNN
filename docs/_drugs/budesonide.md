@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "budesonide"
 predicted_indications: ["atopic eczema", "bronchitis", "dermatitis, atopic", "polyp of vocal cord", "polyp of middle ear", "epulis", "fibroepithelial polyp", "uterine polyp", "polyp of frontal sinus", "polyp of external auditory canal"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Budesonide : nouvelle indication prédite, Eczéma atopique (atopic eczema) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20"
 ---
 
@@ -104,6 +104,19 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 Les données compilées signalent un statut de marché « commercialisé ». Les autorisations de mise sur le marché recensées sont des spécialités à base de budésonide seule, sous plusieurs formes : suspension pour nébuliseur, poudre pour inhalation, solution pour inhalation, spray nasal, comprimé orodispersible, gélules gastro-résistantes ou à libération modifiée et comprimé à libération prolongée. La liste fournie est partielle et ne mentionne pas de formulation cutanée.
 
+<!-- review:begin fr-lsmpc-20261225-budesonide-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de NOVOPULMON NOVOLIZER 200 microgrammes/dose, poudre pour inhalation (code CIS 60468092), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Traitement continu de l’asthme persistant.
+> Remarque : le budésonide n’est pas destiné au traitement des symptômes aigus de l’asthme.
+
+Source : [NOVOPULMON NOVOLIZER 200 microgrammes/dose, poudre pour inhalation — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60468092/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60468092 ; date d'AMM : 2003-10-29 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-budesonide-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions médicamenteuses** : 599 interactions sont recensées. Parmi celles listées, certaines sont de niveau majeur, notamment avec l'adalimumab et le fosamprénavir. D'autres, de niveau modéré, concernent par exemple l'ibuprofène, le kétorolac, la nifédipine, la fluvoxamine et l'isotrétinoïne.
@@ -127,11 +140,12 @@ La prédiction repose uniquement sur le modèle (niveau L5), sans essai ni publi
 
 ## Journal de vérification
 
-Ci-dessous le journal de vérification de cette page. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle) ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Budesonide Inhalation Suspension (budesonide) prescribing information, Cipla USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c52c5382-1400-44b9-95be-a30e1cf706da) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de NOVOPULMON NOVOLIZER 200 microgrammes/dose, poudre pour inhalation est citée | Section sourcée ajoutée | [NOVOPULMON NOVOLIZER 200 microgrammes/dose, poudre pour inhalation — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60468092/extrait) |
 
 <!-- review:end log -->
 

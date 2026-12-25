@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "cholecalciferol"
 predicted_indications: ["acromesomelic dysplasia, Campailla Martinelli type", "craniofacial conodysplasia", "renal osteodystrophy", "renal tubular acidosis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Cholecalciferol : nouvelle indication prédite, Dysplasie acromésomélique de type Campailla-Martinelli (niveau de preuve L5). Indication d'origine : Le texte d'indication n'est pas renseigné dans les …"
 ---
 
@@ -117,6 +117,18 @@ Les autres présentations comprennent des gouttes buvables (ZYMAD 10 000 UI/ml) 
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-cholecalciferol-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de CHOLECALCIFEROL BIOGARAN 200 000 UI, solution buvable en ampoule (code CIS 60722053), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Traitement et/ou prophylaxie de la carence en vitamine D.
+
+Source : [CHOLECALCIFEROL BIOGARAN 200 000 UI, solution buvable en ampoule — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60722053/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60722053 ; date d'AMM : 2022-03-14 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-cholecalciferol-1 -->
+
 ## Considérations de Sécurité
 
 Les mises en garde et contre-indications issues de la notice ne sont pas disponibles dans les données compilées. Veuillez consulter la notice pour ces informations.
@@ -145,11 +157,12 @@ Les mises en garde et contre-indications issues de la notice ne sont pas disponi
 
 ## Journal de vérification
 
-Ci-dessous le journal de vérification de cette page. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle) ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé (révisé le 2026-11-20 ; version antérieure conservée dans le journal) | [ChEMBL CHEMBL1042 (cholecalciferol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1042) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de CHOLECALCIFEROL BIOGARAN 200 000 UI, solution buvable en ampoule est citée | Section sourcée ajoutée | [CHOLECALCIFEROL BIOGARAN 200 000 UI, solution buvable en ampoule — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60722053/extrait) |
 
 <!-- review:end log -->
 

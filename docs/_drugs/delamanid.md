@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 223
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "delamanid"
 predicted_indications: ["allergic urticaria"]
 description: "Delamanid : nouvelle indication prédite, Allergic urticaria (niveau de preuve L5). En France, AMM dans la BDPM : 2 (valides : 2)"
@@ -85,6 +85,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-delamanid-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de DELTYBA 25 mg, comprimés dispersibles (code CIS 62314890), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Deltyba est indiqué dans le cadre d’une association appropriée avec d’autres médicaments dans le traitement de la tuberculose pulmonaire multirésistante (TB-MR) chez les adultes, les adolescents, les enfants et les nourrissons ayant un poids corporel supérieur ou égal à 10 kg, lorsque l’utilisation d’un autre schéma thérapeutique efficace est impossible pour des raisons de résistance ou d’intolérance (voir rubriques 4.2, 4.4 et 5.1).
+> Il convient de tenir compte des recommandations officielles concernant l’utilisation appropriée des antibactériens.
+
+Source : [DELTYBA 25 mg, comprimés dispersibles — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/deltyba-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 62314890 ; date d'AMM : 2021-09-16 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-delamanid-1 -->
+
 ## Considérations de Sécurité
 
 Veuillez consulter la notice pour les informations de sécurité.
@@ -129,6 +142,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « es deux AMM françaises sont annulées et l » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé (révisé le 2026-11-20 ; version antérieure conservée dans le journal) | [ChEMBL CHEMBL218650 (delamanid): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL218650) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de DELTYBA 25 mg, comprimés dispersibles est citée | Section sourcée ajoutée | [DELTYBA 25 mg, comprimés dispersibles — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/deltyba-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

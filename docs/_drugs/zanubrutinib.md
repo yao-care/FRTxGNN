@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 827
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "ZANUBRUTINIB"
 predicted_indications: ["myeloid leukemia", "vertebral anomalies and variable endocrine and T-cell dysfunction", "ganglioneuroblastoma (disease)", "retroperitoneal neoplasm", "Ewing sarcoma", "neuroblastoma"]
 description: "Zanubrutinib : nouvelle indication prédite, Leucémie myéloïde (myeloid leukemia) (niveau de preuve L5). En France, AMM dans la BDPM : 1 (valides : 1)"
@@ -108,6 +108,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-zanubrutinib-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de BRUKINSA 80 mg, gélule (code CIS 65919841), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> BRUKINSA en monothérapie est indiqué pour le traitement de patients adultes atteints de macroglobulinémie de Waldenström (MW) qui ont reçu au moins un traitement antérieur, ou pour un traitement en première intention de patients inéligibles à une chimio-immunothérapie.
+> BRUKINSA en monothérapie est indiqué pour le traitement de patients adultes atteints de lymphome de la zone marginale (LZM) ayant reçu au moins un traitement antérieur à base d’anticorps anti-CD20.
+
+Source : [BRUKINSA 80 mg, gélule — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/brukinsa-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 65919841 ; date d'AMM : 2021-11-22 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-zanubrutinib-1 -->
+
 ## Cytotoxicité
 
 | Élément | Contenu |
@@ -164,6 +177,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « De plus, l'AMM française est annulée et les données de sécurité de la notice sont absentes » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « Évaluation de l'impact du statut annulé de l'AMM en France » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Brukinsa (zanubrutinib) prescribing information, BeOne Medicines USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3e08fe23-d70e-424c-bc51-1222e320f902) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de BRUKINSA 80 mg, gélule est citée | Section sourcée ajoutée | [BRUKINSA 80 mg, gélule — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/brukinsa-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

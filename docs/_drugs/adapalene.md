@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "adapalene"
 predicted_indications: ["zinc, elevated plasma"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Adapalene : nouvelle indication prédite, Zinc plasmatique élevé (zinc, elevated plasma) (niveau de preuve L5). En France, AMM dans la BDPM : 12 (valides : 12)"
 ---
 
@@ -101,6 +101,18 @@ Les données compilées recensent des AMM (tableau ci-dessus) pour des spéciali
 
 <!-- review:end fr-lic-20261124-adapalene-1 -->
 
+<!-- review:begin fr-lsmpc-20261225-adapalene-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de DIFFERINE 0,1 %, gel (code CIS 63066469), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Acné de sévérité moyenne, particulièrement indiqué dans l’acné rétentionnelle.
+
+Source : [DIFFERINE 0,1 %, gel — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/63066469/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 63066469 ; date d'AMM : 1994-09-26 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-adapalene-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications relevées dans les relations de maladies associées au médicament** : photosensibilité (photosensitivity disease), réponse photoparoxystique, dermatite, dermatite exfoliatrice. Il ne s'agit pas du texte de la notice.
@@ -131,6 +143,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Differin (adapalene) prescribing information, Galderma Laboratories, L.P.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a0031324-92a6-4c11-90e2-c2818f7278ec) |
 | 2026-11-24 | Nombre d'AMM mis à jour | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de DIFFERINE 0,1 %, gel est citée | Section sourcée ajoutée | [DIFFERINE 0,1 %, gel — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/63066469/extrait) |
 
 <!-- review:end log -->
 

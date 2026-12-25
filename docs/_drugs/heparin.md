@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 377
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Heparin : nouvelle indication prédite, Thrombophilie par déficit en protéine C, autosomique récessive (niveau de preuve L5). Indication d'origine : Embolie pulmonaire, coagulation intravasculaire dis…"
 monitor_inn: "heparin"
 predicted_indications: ["thrombophilia due to protein C deficiency, autosomal recessive", "primary release disorder of platelets"]
@@ -96,6 +96,20 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 Au total, 11 AMM figurent dans les données, dont 11 valides.
 
+<!-- review:begin fr-lsmpc-20261225-heparin-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de CALCIPARINE SOUS CUTANEE 20 000 UI/0,8 mL, solution injectable (code CIS 60852495), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Cette héparine est une héparine classique, dite non fractionnée. Ses indications sont les suivantes :
+> · Traitement :
+> o Des thromboses veineuses profondes constituées et de l'embolie pulmonaire, à la phase aiguë,
+
+Source : [CALCIPARINE SOUS CUTANEE 20 000 UI/0,8 mL, solution injectable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60852495/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60852495 ; date d'AMM : 1986-06-20 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-heparin-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances (non issues de la notice)** : insuffisance hépatique, thrombopénie, thrombopénie induite par l'héparine, hémophilie, maladies de la coagulation, déficit en antithrombine III, hémorragie intracrânienne ou intracérébrale, ulcère gastroduodénal actif, endocardite infectieuse, rétinopathie diabétique ou hypertensive, ostéoporose, rectocolite hémorragique et maladies inflammatoires chroniques de l'intestin, décollement placentaire, thrombasthénie de Glanzmann, anomalies qualitatives des plaquettes, entre autres.
@@ -141,6 +155,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « les AMM étant toutes annulées » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Heparin Sodium And Dextrose (heparin sodium) prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=eede8a0c-5ae6-4166-84b3-12081405f08e) |
 | 2026-12-01 | « 11 AMM valides » retiré | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de CALCIPARINE SOUS CUTANEE 20 000 UI/0,8 mL, solution injectable est citée | Section sourcée ajoutée | [CALCIPARINE SOUS CUTANEE 20 000 UI/0,8 mL, solution injectable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60852495/extrait) |
 
 <!-- review:end log -->
 

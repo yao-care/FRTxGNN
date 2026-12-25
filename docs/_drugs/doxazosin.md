@@ -5,7 +5,7 @@ parent: Preuves modérées (L3-L4)
 nav_order: 257
 evidence_level: L4
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "doxazosin"
 predicted_indications: ["migraine disorder", "migraine with brainstem aura"]
 description: "Doxazosin : nouvelle indication prédite, Migraine (migraine disorder) (niveau de preuve L4). En France, AMM dans la BDPM : 6 (valides : 6)"
@@ -100,6 +100,18 @@ Le texte d'indication approuvée n'est pas disponible pour ces AMM.
 
 <!-- review:end fr-lic-20261106-doxazosin-1 -->
 
+<!-- review:begin fr-lsmpc-20261225-doxazosin-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de DOXAZOSINE SUBSTIPHARM LP 4 mg, comprimé à libération prolongée (code CIS 61689364), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> DOXAZOSINE SUBSTIPHARM LP 4 mg, comprimé à libération prolongée est indiqué pour le traitement des symptômes de l’hypertrophie bénigne de la prostate.
+
+Source : [DOXAZOSINE SUBSTIPHARM LP 4 mg, comprimé à libération prolongée — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61689364/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 61689364 ; date d'AMM : 2013-07-05 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-doxazosin-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (relations médicament-maladie, et non texte de notice) : atrophie multisystémique, syndrome de tachycardie orthostatique posturale, hypotension orthostatique, insuffisance hépatique, maladie hépatique, maladie de la vésicule biliaire, états hypotensifs, sténose du pylore, priapisme, syndrome de l'iris hypotonique peropératoire, occlusion intestinale.
@@ -139,6 +151,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « Une sixième AMM (Doxazosine Teva LP 4 mg, n° 67970560) est également annulée » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « (AMM annulées) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Cardura (doxazosin) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5e1f5e49-2da1-43ab-9795-228a8bcc5a82) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de DOXAZOSINE SUBSTIPHARM LP 4 mg, comprimé à libération prolongée est citée | Section sourcée ajoutée | [DOXAZOSINE SUBSTIPHARM LP 4 mg, comprimé à libération prolongée — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61689364/extrait) |
 
 <!-- review:end log -->
 

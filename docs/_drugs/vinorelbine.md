@@ -5,7 +5,7 @@ parent: Preuves élevées (L1-L2)
 nav_order: 816
 evidence_level: L2
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Vinorelbine : nouvelle indication prédite, Sarcome d'Ewing (niveau de preuve L2). Indication d'origine : Cancer bronchique non à petites cellules"
 monitor_inn: "vinorelbine"
 predicted_indications: ["Ewing sarcoma", "fibromatosis, gingival", "fibroma of lung", "pulmonary sulcus neoplasm", "lung germ cell tumor", "hamartoma of lung", "lung benign neoplasm", "pulmonary blastoma"]
@@ -112,6 +112,21 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-vinorelbine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de VINORELBINE PIERRE FABRE 20 mg, capsule molle (code CIS 60376637), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> La VINORELBINE PIERRE FABRE orale est indiquée chez les patients adultes dans le traitement du :
+> · Cancer du poumon non à petites cellules avancé en monothérapie ou en association avec d’autres chimiothérapies,
+> · En traitement adjuvant du cancer du poumon non à petites cellules en association avec une chimiothérapie à base de sels de platine,
+> · Cancer du sein avancé en monothérapie ou en association avec d’autres agents.
+
+Source : [VINORELBINE PIERRE FABRE 20 mg, capsule molle — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60376637/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60376637 ; date d'AMM : 2020-01-22 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-vinorelbine-1 -->
+
 ## Cytotoxicité
 
 | Élément | Contenu |
@@ -169,6 +184,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « Toutes les AMM françaises de vinorélbine sont annulées, ce qui complique l'accès local » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « (AMM annulées) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: vinorelbine prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10a70995-e04d-4044-b1dc-c9aa27460397) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de VINORELBINE PIERRE FABRE 20 mg, capsule molle est citée | Section sourcée ajoutée | [VINORELBINE PIERRE FABRE 20 mg, capsule molle — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60376637/extrait) |
 
 <!-- review:end log -->
 

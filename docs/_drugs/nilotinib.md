@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 536
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "NILOTINIB"
 predicted_indications: ["dermatofibrosarcoma protuberans"]
 description: "Nilotinib : nouvelle indication prédite, Dermatofibrosarcome protubérant (dermatofibrosarcoma protuberans) (niveau de preuve L5). En France, AMM dans la BDPM : 7 (valides : 7)"
@@ -90,6 +90,21 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-nilotinib-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de NILOTINIB ACCORD 200 mg, gélule (code CIS 60116714), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Nilotinib Accord est indiqué dans le traitement :
+> - des patients adultes et pédiatriques atteints de leucémie myéloïde chronique (LMC) chromosome Philadelphie positive en phase chronique nouvellement diagnostiquée,
+> - des patients adultes atteints de LMC chromosome Philadelphie positive (Ph+) en phase chronique et en phase accélérée, résistants ou intolérants à un traitement antérieur incluant l’imatinib. Les données d’efficacité chez les patients ayant une LMC en crise blastique ne sont pas disponibles,
+> - des patients pédiatriques atteints de LMC chromosome Philadelphie positive en phase chronique, résistants ou intolérants à un traitement antérieur incluant l’imatinib.
+
+Source : [NILOTINIB ACCORD 200 mg, gélule — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/nilotinib-accord-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 60116714 ; date d'AMM : 2024-08-22 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-nilotinib-1 -->
+
 ## Cytotoxicité
 
 | Élément | Contenu |
@@ -144,6 +159,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « Clarifier la disponibilité réelle du produit en France, compte tenu des AMM annulées » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Cavhanza (nilotinib) prescribing information, Cycle Pharmaceuticals Ltd](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=98b197ea-bca4-427e-8737-97f70a3262bc) |
 | 2026-11-24 | Nombre d'AMM mis à jour | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de NILOTINIB ACCORD 200 mg, gélule est citée | Section sourcée ajoutée | [NILOTINIB ACCORD 200 mg, gélule — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/nilotinib-accord-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

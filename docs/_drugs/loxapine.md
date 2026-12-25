@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 468
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "LOXAPINE"
 predicted_indications: ["retinal dystrophy with or without extraocular anomalies", "hydranencephaly (disease)", "myopia X-linked", "congenital disorder of glycosylation with defective fucosylation", "Charcot-Marie-Tooth disease, demyelinating, type 1G", "myopia 26, X-linked, female-limited", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "syndromic myopia", "atypical glycine encephalopathy"]
 description: "Loxapine : nouvelle indication prédite, Retinal dystrophy with or without extraocular anomalies (niveau de preuve L5). En France, AMM dans la BDPM : 2 (valides : 2)"
@@ -108,6 +108,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-loxapine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de LOXAPAC 50 mg/2 ml, solution injectable en ampoule (IM) (code CIS 69485940), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> LOXAPAC est indiqué chez l'adulte et l'enfant à partir de 15 ans dans le traitement des :
+> · Etats d'agitation, d'agressivité et anxiété associée à des troubles psychotiques ou à certains troubles de la personnalité.
+
+Source : [LOXAPAC 50 mg/2 ml, solution injectable en ampoule (IM) — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/69485940/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 69485940 ; date d'AMM : 1979-08-06 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-loxapine-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances (et non du texte de la notice)** : épilepsie, hyperplasie bénigne de la prostate, abus/dépendance aux substances, carcinome mammaire féminin, maladies cardiovasculaires et cardiaques, glaucome, syndrome malin des neuroleptiques, maladie d'Alzheimer, dyskinésie tardive, dyskinésie linguo-faciale-buccale, hyperprolactinémie (y compris formes familiale, acquise et liée à une tumeur hypophysaire sécrétant de la prolactine).
@@ -158,6 +171,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « La seule MM française recensée est annulée, et a » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « (AMM annulée) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: loxapine prescribing information, Chartwell RX, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3e412c36-66b0-444b-833b-cea79976844e) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de LOXAPAC 50 mg/2 ml, solution injectable en ampoule (IM) est citée | Section sourcée ajoutée | [LOXAPAC 50 mg/2 ml, solution injectable en ampoule (IM) — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/69485940/extrait) |
 
 <!-- review:end log -->
 

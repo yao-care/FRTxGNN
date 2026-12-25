@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 797
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "upadacitinib"
 predicted_indications: ["colobomatous microphthalmia-rhizomelic dysplasia syndrome", "brachydactyly-syndactyly syndrome"]
 description: "Upadacitinib : nouvelle indication prédite, Syndrome de microphtalmie colobomateuse avec dysplasie rhizomélique (colobomatous microphthalmia-rhizomelic dysplasia s… (niveau de preuve L5). Indication …"
@@ -87,6 +87,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 Le titulaire de ces AMM est ABBVIE DEUTSCHLAND (Allemagne).
 
+<!-- review:begin fr-lsmpc-20261225-upadacitinib-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de RINVOQ 30 mg, comprimé à libération prolongée (code CIS 62457931), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Polyarthrite rhumatoïde
+> RINVOQ est indiqué dans le traitement de la polyarthrite rhumatoïde active modérée à sévère chez les patients adultes qui ont présenté une réponse inadéquate ou une intolérance à un ou plusieurs traitements de fond (DMARDs). RINVOQ peut être utilisé en monothérapie ou en association avec le méthotrexate.
+
+Source : [RINVOQ 30 mg, comprimé à libération prolongée — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/rinvoq-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 62457931 ; date d'AMM : 2021-08-20 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-upadacitinib-1 -->
+
 ## Considérations de Sécurité
 
 **Interactions médicamenteuses** : 359 interactions ont été recensées. Parmi les principales :
@@ -125,6 +138,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « (AMM annulées) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Rinvoq (upadacitinib) prescribing information, AbbVie Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2966aec7-2ef0-923c-d8ff-fe1a957bf095) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de RINVOQ 30 mg, comprimé à libération prolongée est citée | Section sourcée ajoutée | [RINVOQ 30 mg, comprimé à libération prolongée — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/rinvoq-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

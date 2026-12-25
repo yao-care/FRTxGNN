@@ -3,7 +3,7 @@ layout: default
 title: Loprazolam
 parent: Usages connus uniquement (aucune nouvelle prédiction)
 nav_order: 462
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Loprazolam : usages connus et statut commercial en France ; actuellement aucune nouvelle indication candidate"
 predicted_indications: []
 indication_count: 0
@@ -81,6 +81,21 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-loprazolam-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de HAVLANE, comprimé sécable (code CIS 69071035), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Loprazolam est indiqué dans le traitement symptomatique de courte durée de l’insomnie chez l’adulte dans les cas suivants :
+> · Insomnie occasionnelle,
+> · Insomnie transitoire.
+> Les benzodiazépines sont indiquées seulement lorsque le trouble est sévère, invalidant ou provoquant chez l’individu une profonde détresse.
+
+Source : [HAVLANE, comprimé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/69071035/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 69071035 ; date d'AMM : 1981-07-10 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-loprazolam-1 -->
+
 ## Considerations de Securite
 
 Les donnees de securite issues de la notice (mises en garde, contre-indications) ne sont pas disponibles, et aucune interaction medicamenteuse n'a ete retrouvee. Veuillez consulter la notice pour les informations de securite.
@@ -90,6 +105,18 @@ Les publications compilees signalent toutefois des risques propres aux hypnotiqu
 - Alteration de l'equilibre et risque de chutes et de fractures de la hanche.
 - Risque d'accidents (circulation notamment) lie aux effets residuels.
 - Recommandation d'une utilisation de courte duree pour les benzodiazepines hypnotiques.
+
+<!-- review:begin log -->
+
+## Journal de vérification
+
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+
+| Date de vérification | Élément | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de HAVLANE, comprimé sécable est citée | Section sourcée ajoutée | [HAVLANE, comprimé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/69071035/extrait) |
+
+<!-- review:end log -->
 
 ## Avertissement
 

@@ -5,7 +5,7 @@ parent: Preuves élevées (L1-L2)
 nav_order: 125
 evidence_level: L1
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Busulfan : nouvelle indication prédite, Syndrome myélodysplasique (niveau de preuve L1). Indication d'origine : Non renseignée dans les données d'AMM compilées"
 monitor_inn: "BUSULFAN"
 predicted_indications: ["myelodysplastic syndrome", "refractory cytopenia of childhood", "unclassified myelodysplastic syndrome", "partial deletion of the long arm of chromosome 5", "aregenerative anemia", "severe congenital hypochromic anemia with ringed sideroblasts", "HIV infectious disease", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "seborrheic keratosis", "simian immunodeficiency virus infection"]
@@ -121,6 +121,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-busulfan-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de BUSULFAN FRESENIUS KABI 6 mg/ml, solution à diluer pour perfusion (code CIS 61737211), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> BUSULFAN FRESENIUS KABI suivi par du cyclophosphamide (BuCy2) est indiqué comme traitement de conditionnement préalable à une greffe conventionnelle de cellules souches hématopoïétiques (CSH) chez l’adulte, lorsque cette association est considérée comme la meilleure option possible.
+> BUSULFAN FRESENIUS KABI administré à la suite de fludarabine (FB) est indiqué comme traitement de conditionnement préalable à une greffe de cellules souches hématopoïétiques (CSH) chez l’adulte éligible à un conditionnement à intensité réduite (RIC).
+
+Source : [BUSULFAN FRESENIUS KABI 6 mg/ml, solution à diluer pour perfusion — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/busulfan-fresenius-kabi-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 61737211 ; date d'AMM : 2014-09-22 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-busulfan-1 -->
+
 ## Cytotoxicité
 
 | Élément | Contenu |
@@ -191,6 +204,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « es quatre AMM françaises sont toutes annulées et l » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « (AMM annulées) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: busulfan prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=086a715e-4958-4bb5-9ebd-86171e6b6203) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de BUSULFAN FRESENIUS KABI 6 mg/ml, solution à diluer pour perfusion est citée | Section sourcée ajoutée | [BUSULFAN FRESENIUS KABI 6 mg/ml, solution à diluer pour perfusion — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/busulfan-fresenius-kabi-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

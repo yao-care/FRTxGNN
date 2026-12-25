@@ -5,7 +5,7 @@ parent: Preuves élevées (L1-L2)
 nav_order: 519
 evidence_level: L2
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "mycophenolate mofetil"
 predicted_indications: ["HIV infectious disease", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "bone Paget disease", "feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "multiple sclerosis", "hemosiderosis", "Heiner syndrome", "African iron overload", "neonatal hemochromatosis"]
 description: "Mycophenolate Mofetil : nouvelle indication prédite, Infection par le VIH (HIV infectious disease) (niveau de preuve L2). En France, AMM dans la BDPM : 13 (valides : 13)"
@@ -124,6 +124,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-mycophenolate_mofetil-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de MYFENAX 500 mg, comprimé pelliculé (code CIS 61673680), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Myfenax est indiqué en association à la ciclosporine et aux corticoïdes pour la prévention des rejets aigüs d’organe chez les patients adultes et pédiatriques (de 1 an à 18 ans) ayant bénéficiés d’une allogreffe rénale, cardiaque ou hépatique.
+
+Source : [MYFENAX 500 mg, comprimé pelliculé — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/myfenax-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 61673680 ; date d'AMM : 2008-02-21 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-mycophenolate_mofetil-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (associations médicament-maladie, et non texte de notice) : maladie hépatique, maladie de la vésicule biliaire, neutropénie, agranulocytose, ulcère gastroduodénal actif, infections par herpès simplex, zona et cytomégalovirus, leucoencéphalopathie multifocale progressive, cancers (dont lymphomes, lymphome primitif du système nerveux central et cancers de la peau) ainsi que diverses aplasies médullaires et anémies constitutionnelles (anémie de Fanconi, anémie de Blackfan-Diamond, syndrome de Shwachman-Diamond, anémie aplasique idiopathique, etc.).
@@ -177,6 +189,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « es 13 AMM françaises sont toutes annulées, et l » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « (AMM toutes annulées) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Myhibbin (mycophenolate mofetil) prescribing information, Azurity Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d9af72d6-7b3e-4c08-94b9-1d8b499cb7f9) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de MYFENAX 500 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [MYFENAX 500 mg, comprimé pelliculé — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/myfenax-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

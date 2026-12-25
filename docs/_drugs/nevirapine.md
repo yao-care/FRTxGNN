@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 533
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "nevirapine"
 predicted_indications: ["feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
 description: "Nevirapine : nouvelle indication prédite, Syndrome d'immunodéficience acquise féline (feline acquired immunodeficiency syndrome) (niveau de preuve L5). Indication d'origine : Non renseignée dans les …"
@@ -114,6 +114,19 @@ Les AMM recensées figurent dans le tableau ci-dessus.
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-nevirapine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de NEVIRAPINE SANDOZ LP 400 mg, comprimé à libération prolongée (code CIS 60433166), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> NEVIRAPINE SANDOZ LP est indiqué, en association à d'autres médicaments antirétroviraux, pour le traitement des adultes, des adolescents et des enfants âgés de trois ans et plus, et en mesure d’avaler des comprimés, infectés par le VIH-1 (voir rubrique 4.2).
+> Les comprimés à libération prolongée ne sont pas adaptés à la période d’initiation de 14 jours chez les patients débutant un traitement par la névirapine.
+
+Source : [NEVIRAPINE SANDOZ LP 400 mg, comprimé à libération prolongée — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60433166/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60433166 ; date d'AMM : 2017-09-11 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-nevirapine-1 -->
+
 ## Cytotoxicité
 
 Cette section est omise : la névirapine est un antirétroviral et non un médicament antinéoplasique.
@@ -167,6 +180,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « toutes annulées » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « t n'a plus d'AMM valide en France e » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: nevirapine prescribing information, Aurobindo Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5f6c3eed-2a5d-46ed-9a7c-59715f338a15) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de NEVIRAPINE SANDOZ LP 400 mg, comprimé à libération prolongée est citée | Section sourcée ajoutée | [NEVIRAPINE SANDOZ LP 400 mg, comprimé à libération prolongée — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60433166/extrait) |
 
 <!-- review:end log -->
 

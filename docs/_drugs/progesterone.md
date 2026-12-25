@@ -5,7 +5,7 @@ parent: Preuves modérées (L3-L4)
 nav_order: 634
 evidence_level: L4
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "progesterone"
 predicted_indications: ["breast fibrocystic disease", "benign mammary dysplasia", "renal hypoplasia, bilateral", "renal hypoplasia (disease)", "blunt duct adenosis of breast", "apocrine adenosis of breast"]
 description: "Progesterone : nouvelle indication prédite, Maladie fibrokystique du sein (breast fibrocystic disease) (niveau de preuve L4). En France, AMM dans la BDPM : 19 (valides : 18)"
@@ -125,6 +125,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-progesterone-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de AMELGEN 400 mg, ovule (code CIS 60880975), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> AMELGEN est indiqué pour la supplémentation de la phase lutéale dans le cadre d’un programme d’assistance médicale à la procréation (AMP) chez la femme.
+
+Source : [AMELGEN 400 mg, ovule — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60880975/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60880975 ; date d'AMM : 2018-08-13 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-progesterone-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications évoquées pour des maladies associées au médicament** : hypertension, insuffisance hépatique, maladie hépatique, épilepsie, porphyrie, maladie rénale, maladie de la vésicule biliaire, diabète et hyperglycémie, asthme, lupus érythémateux systémique, hypothyroïdie, ostéoporose, hypertriglycéridémie, troubles anxieux, abus de substances. Ces éléments ne proviennent pas du texte de la notice et doivent être vérifiés.
@@ -156,6 +168,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Progesterone Vaginal Insert (progesterone) prescribing information, XIROMED, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=473ab609-5b9e-3cb8-68d5-4a459a2ea6c1) |
 | 2026-11-24 | Nombre d'AMM mis à jour | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 | 2026-11-24 | Mention du nombre d'AMM affichées dans l'ancien tableau retirée | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de AMELGEN 400 mg, ovule est citée | Section sourcée ajoutée | [AMELGEN 400 mg, ovule — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60880975/extrait) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 207
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Dabigatran Etexilate : nouvelle indication prédite, Cholangite sclérosante (niveau de preuve L5). Indication d'origine : Non renseignée dans les données d'AMM (texte d'indication vide)"
 monitor_inn: "dabigatran etexilate"
 predicted_indications: ["sclerosing cholangitis", "obsolete familial combined hyperlipidemia", "hypoalphalipoproteinemia", "homozygous familial hypercholesterolemia", "primary release disorder of platelets"]
@@ -111,6 +111,19 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-dabigatran_etexilate-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de DABIGATRAN ETEXILATE BIOGARAN 110 mg, gélule (code CIS 60292648), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Prévention primaire des événements thromboemboliques veineux (ETEV) chez les patients adultes ayant bénéficié d’une chirurgie programmée pour prothèse totale de hanche ou de genou.
+> Prévention de l’accident vasculaire cérébral (AVC) et de l’embolie systémique (ES) chez les patients adultes atteints de fibrillation atriale non valvulaire (FANV) et présentant un ou plusieurs facteurs de risque tels que : antécédent d’AVC ou d’accident ischémique transitoire (AIT) ; âge ≥ 75 ans ; insuffisance cardiaque (classe NYHA ≥ II) ; diabète ; hypertension artérielle.
+
+Source : [DABIGATRAN ETEXILATE BIOGARAN 110 mg, gélule — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60292648/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60292648 ; date d'AMM : 2022-11-24 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-dabigatran_etexilate-1 -->
+
 ## Considérations de sécurité
 
 - **Contre-indications issues du graphe de connaissances** (relations médicament-maladie du graphe PrimeKG, et non texte de notice) : troubles de la coagulation, anémie, anémie macrocytaire, hémorragie intracérébrale.
@@ -156,6 +169,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-12-01 | « 20 AMM valides » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 | 2026-12-01 | « commercialisé, 20 AMM valides » retiré | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 | 2026-12-01 | « raison de l'annulation des AMM » → situation réglementaire | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de DABIGATRAN ETEXILATE BIOGARAN 110 mg, gélule est citée | Section sourcée ajoutée | [DABIGATRAN ETEXILATE BIOGARAN 110 mg, gélule — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60292648/extrait) |
 
 <!-- review:end log -->
 

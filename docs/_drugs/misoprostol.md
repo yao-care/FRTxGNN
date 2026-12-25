@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 505
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Misoprostol : nouvelle indication prédite, Aménorrhée (niveau de preuve L5). Indication d'origine : Non renseignée dans les données d'AMM"
 monitor_inn: "MISOPROSTOL"
 predicted_indications: ["amenorrhea (disease)", "atypical coarctation of aorta"]
@@ -91,6 +91,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-misoprostol-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ANGUSTA 25 microgrammes, comprimé (code CIS 60213914), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> ANGUSTA est indiqué dans le déclenchement du travail.
+
+Source : [ANGUSTA 25 microgrammes, comprimé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60213914/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60213914 ; date d'AMM : 2018-01-19 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-misoprostol-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances (non issues de la notice)** : hypertension, insuffisance hépatique et maladie du foie, atteinte hépatique d'origine médicamenteuse, maladie de la vésicule biliaire, insuffisance cardiaque congestive, maladie cardiovasculaire et cardiopathie, infarctus du myocarde et thrombose coronaire, accident vasculaire cérébral et infarctus cérébral, maladie inflammatoire de l'intestin, asthme (y compris allergique et intrinsèque), ulcère peptique actif, troubles de la coagulation, hémoglobinopathie, anémie, abus ou dépendance à des substances, méningite non infectieuse.
@@ -136,6 +148,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: diclofenac sodium and misoprostol prescribing information, Mylan Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a7701e8c-4e16-4165-8b83-de2c08d5ded3) |
 | 2026-12-01 | « 3 AMM sur 3 valides, commercialisé » retiré | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ANGUSTA 25 microgrammes, comprimé est citée | Section sourcée ajoutée | [ANGUSTA 25 microgrammes, comprimé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60213914/extrait) |
 
 <!-- review:end log -->
 

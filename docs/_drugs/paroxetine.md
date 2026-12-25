@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 580
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "paroxetine"
 predicted_indications: ["Ohdo syndrome and variants"]
 description: "Paroxetine : nouvelle indication prédite, Syndrome d'Ohdo et ses variants (Ohdo syndrome and variants) (niveau de preuve L5). En France, AMM dans la BDPM : 1 (valides : 1)"
@@ -82,6 +82,24 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-paroxetine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de DIVARIUS 20 mg, comprimé pelliculé sécable (code CIS 68085224), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Traitement de :
+> · Episode dépressif majeur,
+> · Troubles Obsessionnels Compulsifs,
+> · Trouble Panique avec ou sans agoraphobie,
+> · Trouble Anxiété Sociale / Phobie sociale,
+> · Trouble Anxiété Généralisée,
+> · Etat de stress post-traumatique.
+
+Source : [DIVARIUS 20 mg, comprimé pelliculé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/68085224/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 68085224 ; date d'AMM : 2002-10-30 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-paroxetine-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (relations médicament-maladie, et non texte de la notice) : épilepsie, trouble bipolaire, trouble affectif majeur, maladie du foie, maladie de la vésicule biliaire, troubles de la coagulation sanguine, syndrome malin des neuroleptiques, syndrome de sécrétion inappropriée d'ADH, syndrome néphrogénique d'antidiurèse inappropriée, syndrome sérotoninergique, akathisie d'origine médicamenteuse.
@@ -118,6 +136,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « De plus, l'AMM française est annulée et les données de sécurité de la notice manquent » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Paxil Cr (paroxetine hydrochloride) prescribing information, Apotex Corp](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=483bd97f-c4d0-4e23-aaa8-6334f4471e0c) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de DIVARIUS 20 mg, comprimé pelliculé sécable est citée | Section sourcée ajoutée | [DIVARIUS 20 mg, comprimé pelliculé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/68085224/extrait) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 729
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "TADALAFIL"
 predicted_indications: ["Ambras type hypertrichosis universalis congenita", "hypertrichosis (disease)", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "familial isolated trichomegaly", "kyphoscoliotic heart disease", "migraine with brainstem aura"]
 description: "Tadalafil : nouvelle indication prédite, Ambras type hypertrichosis universalis congenita (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20"
@@ -121,6 +121,20 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-tadalafil-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de TADALAFIL TEVA 2,5 mg, comprimé pelliculé (code CIS 60433344), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Traitement de la dysfonction érectile chez l’homme adulte.
+> Une stimulation sexuelle est requise pour que tadalafil soit efficace.
+> TADALAFIL TEVA n’est pas indiqué chez la femme.
+
+Source : [TADALAFIL TEVA 2,5 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60433344/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60433344 ; date d'AMM : 2017-05-23 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-tadalafil-1 -->
+
 ## Considerations de Securite
 
 - **Contre-indications issues du graphe de connaissances** (associations du graphe, et non texte de la notice) : insuffisance hepatique, epilepsie, stenose aortique et maladies de la valve aortique, troubles hypotensifs, troubles de la coagulation, syndrome coronarien aigu, drepanocytose et hemoglobinopathies, accident vasculaire cerebral et infarctus cerebral, infarctus du myocarde, myelome multiple, leucemie, priapisme, maladie de La Peyronie, perte auditive, cardiomyopathie hypertrophique.
@@ -158,6 +172,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « Les 20 AMM recensees sont toutes annulees » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-12-01 | Supprimé : « (toutes les AMM annulees) » | Corrigé (révisé le 2026-12-01 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-24 | Mention du nombre d'AMM affichées dans l'ancien tableau retirée | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de TADALAFIL TEVA 2,5 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [TADALAFIL TEVA 2,5 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60433344/extrait) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 222
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Degarelix : nouvelle indication prédite, Hypertrichose (niveau de preuve L5). Indication d'origine : Non renseignée dans les données d'AMM compilées"
 monitor_inn: "degarelix"
 predicted_indications: ["hypertrichosis (disease)", "Ambras type hypertrichosis universalis congenita", "syndrome with a Dandy-Walker malformation as major feature", "malformation syndrome with odontal and/or periodontal component", "isolated genetic hair shaft abnormality", "allergic urticaria", "cold urticaria", "familial male-limited precocious puberty", "centra precocious puberty 1", "familial isolated trichomegaly"]
@@ -86,6 +86,21 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-degarelix-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de FIRMAGON 80 mg, poudre et solvant pour solution injectable (code CIS 63329030), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> FIRMAGON est un antagoniste de l’hormone entraînant la libération de gonadotrophines (GnRH), indiqué :
+> - dans le traitement du cancer de la prostate avancé, hormono-dépendant, chez l’homme adulte ;
+> - dans le traitement du cancer de la prostate hormono-dépendant localisé à haut risque ou localement avancé en association avec une radiothérapie ;
+> - en traitement néoadjuvant à une radiothérapie chez les patients présentant un cancer de la prostate hormono-dépendant localisé à haut risque ou localement avancé.
+
+Source : [FIRMAGON 80 mg, poudre et solvant pour solution injectable — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/firmagon-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 63329030 ; date d'AMM : 2009-02-17 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-degarelix-1 -->
+
 ## Cytotoxicité
 
 Les données compilées ne permettent pas de classer ce médicament comme antinéoplasique (aucune indication d'origine ni catégorie DrugBank disponibles). Cette section est donc omise.
@@ -130,6 +145,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « et les raisons de l'annulation des AMM » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Firmagon (degarelix) prescribing information, Ferring Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ab11dd8a-0fd9-4013-89ab-e114557c7e4b) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de FIRMAGON 80 mg, poudre et solvant pour solution injectable est citée | Section sourcée ajoutée | [FIRMAGON 80 mg, poudre et solvant pour solution injectable — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/firmagon-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

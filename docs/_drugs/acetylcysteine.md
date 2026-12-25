@@ -7,7 +7,7 @@ evidence_level: L1
 indication_count: 10
 monitor_inn: "acetylcysteine"
 predicted_indications: ["thrombotic disease", "closed-angle glaucoma", "nasal cavity disease", "dry eye syndrome", "pharyngitis", "acute laryngopharyngitis", "tracheal disease", "transient ischemic attack (disease)", "laryngotracheitis", "angle-closure glaucoma"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Acetylcysteine : nouvelle indication prédite, Maladie thrombotique (thrombotic disease) (niveau de preuve L1). En France, AMM dans la BDPM : au moins 20"
 ---
 
@@ -121,6 +121,18 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 Des autorisations de mise sur le marché (AMM) pour des spécialités à base d'acétylcystéine seule figurent dans les données locales (liste éventuellement partielle) ; le texte d'indication n'y est pas renseigné. L'acétylcystéine est commercialisée en France.
 
+<!-- review:begin fr-lsmpc-20261225-acetylcysteine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de HIDONAC 5 g/25 ml, solution injectable pour perfusion (code CIS 60513655), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Intoxication aigüe par le paracétamol.
+
+Source : [HIDONAC 5 g/25 ml, solution injectable pour perfusion — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60513655/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60513655 ; date d'AMM : 1987-04-22 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-acetylcysteine-1 -->
+
 ## Considérations de Sécurité
 
 Les mises en garde et contre-indications issues de la notice ne sont pas disponibles dans les données compilées ; veuillez consulter la notice pour ces informations.
@@ -144,11 +156,12 @@ Un essai de Phase 3 terminé (170 patients) et un essai de Phase 2/3 en cours po
 
 ## Journal de vérification
 
-Ci-dessous le journal de vérification de cette page. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle) ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Acetadote (acetylcysteine) prescribing information, Cumberland Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=472f158a-5ab9-4308-8e49-1116e6ea3d39) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de HIDONAC 5 g/25 ml, solution injectable pour perfusion est citée | Section sourcée ajoutée | [HIDONAC 5 g/25 ml, solution injectable pour perfusion — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60513655/extrait) |
 
 <!-- review:end log -->
 

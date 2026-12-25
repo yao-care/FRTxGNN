@@ -5,7 +5,7 @@ parent: Preuves élevées (L1-L2)
 nav_order: 425
 evidence_level: L1
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "ketorolac"
 predicted_indications: ["headache disorder", "rosacea conjunctivitis", "trigeminal autonomic cephalalgia"]
 description: "Ketorolac : nouvelle indication prédite, Headache disorder (niveau de preuve L1). En France, AMM dans la BDPM : 1 (valides : 1)"
@@ -112,6 +112,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-ketorolac-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ACULAR 0,5 %, collyre en solution (code CIS 63866361), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Prévention et traitement de l'inflammation oculaire dans les suites immédiates de la chirurgie de la cataracte avec ou sans mise en place d'un implant.
+> ACULAR est indiqué chez l'adulte.
+
+Source : [ACULAR 0,5 %, collyre en solution — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/63866361/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 63866361 ; date d'AMM : 1991-11-22 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-ketorolac-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications évoquées par le graphe de connaissances** (relations médicament-maladie, et non texte de notice) : hypertension, ulcère gastrique ou duodénal (y compris actif), maladie hépatique, maladie de la vésicule biliaire, polyarthrite rhumatoïde, maladie inflammatoire chronique de l'intestin, asthme (intrinsèque et allergique), diabète et acidocétose diabétique, troubles de la coagulation et hémophilie, accident vasculaire cérébral et maladies cérébrovasculaires, infarctus du myocarde, maladies cardiovasculaires, insuffisance rénale, hémoglobinopathies et anémies, syndrome de l'œil sec.
@@ -154,6 +167,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « alors que la seule AMM française recensée est un collyre annulé » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Toronova Ii Suik (ketorolac tromethamine) prescribing information, Advanced Rx of Tennessee, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=49dd153c-10e8-505b-e063-6394a90a595f) |
 | 2026-12-01 | « collyre commercialisé » → collyre recensé dans la BDPM | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ACULAR 0,5 %, collyre en solution est citée | Section sourcée ajoutée | [ACULAR 0,5 %, collyre en solution — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/63866361/extrait) |
 
 <!-- review:end log -->
 

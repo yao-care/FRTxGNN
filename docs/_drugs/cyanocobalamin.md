@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 201
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Cyanocobalamin : nouvelle indication prédite, Maladie métabolique de la biotine (niveau de preuve L5). Indication d'origine : Carence en vitamine B12 et anémies carentielles (anémie pernicieuse…"
 monitor_inn: "cyanocobalamin"
 predicted_indications: ["biotin metabolic disease"]
@@ -100,6 +100,19 @@ Les AMM recensées figurent dans le tableau ci-dessus.
 
 <!-- review:end fr-lic-20261106-cyanocobalamin-1 -->
 
+<!-- review:begin fr-lsmpc-20261225-cyanocobalamin-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de VITAMINE B12 DELAGRANGE 1000 microgrammes/2 ml, solution injectable (IM) et buvable (code CIS 60423791), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> · Déficits prouvés en vitamine B12 dûs à un défaut d'absorption : maladie de Biermer, gastrectomie totale, résection de l'iléon terminal, maladie d'Imerslund ; par voie injectable intramusculaire.
+> · Anémie par carence d'apport alimentaire en vitamine B12 chez les végétaliens stricts depuis plus de 4 ans ; par voie orale.
+
+Source : [VITAMINE B12 DELAGRANGE 1000 microgrammes/2 ml, solution injectable (IM) et buvable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60423791/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60423791 ; date d'AMM : 1996-12-27 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-cyanocobalamin-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions Médicamenteuses** : 313 interactions sont recensées dans les données compilées pour ce rapport. Parmi les premières entrées :
@@ -141,6 +154,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « De plus, toutes les AMM françaises de la cyanocobalamine sont annulées » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-24 | Tableau : l’AMM 60941894 (VITAMINE B12 LAVOISIER 1000 microgrammes/1 ml) est archivée, non active | Remplacé par le tableau d'AMM généré par programme (auparavant : Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal)) | [Base de données publique des médicaments (BDPM) – fiche 60941894](https://base-donnees-publique.medicaments.gouv.fr/medicament/60941894/extrait) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: cyanocobalamin prescribing information, SOLA Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e559c6c8-2973-77fb-e053-2995a90af43d) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de VITAMINE B12 DELAGRANGE 1000 microgrammes/2 ml, solution injectable (IM) et buvable est citée | Section sourcée ajoutée | [VITAMINE B12 DELAGRANGE 1000 microgrammes/2 ml, solution injectable (IM) et buvable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60423791/extrait) |
 
 <!-- review:end log -->
 

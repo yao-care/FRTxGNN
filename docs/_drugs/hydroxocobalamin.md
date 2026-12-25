@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 382
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "hydroxocobalamin"
 predicted_indications: ["esophageal varices without bleeding", "esophageal varices with bleeding"]
 description: "Hydroxocobalamin : nouvelle indication prédite, Esophageal varices without bleeding (niveau de preuve L5). En France, AMM dans la BDPM : 2 (valides : 2)"
@@ -82,6 +82,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-hydroxocobalamin-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de CYANOKIT 5 g, poudre pour solution pour perfusion (code CIS 60232334), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Traitement des intoxications confirmées ou suspectées au cyanure dans toutes les tranches d’âge.
+> Cyanokit doit être administré en association aux mesures de décontamination et de soutien appropriées (voir rubrique 4.4).
+
+Source : [CYANOKIT 5 g, poudre pour solution pour perfusion — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/cyanokit-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 60232334 ; date d'AMM : 2010-10-07 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-hydroxocobalamin-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (et non du texte de la notice) : hypertension et troubles hypertensifs. Ce point est cohérent avec le risque d'élévation transitoire de la pression artérielle liée au piégeage du NO.
@@ -119,6 +132,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « Les deux AMM françaises sont annulées, et u » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Cyanokit (hydroxocobalamin) prescribing information, BTG INTERNATIONAL INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d56fcc8d-bd64-46ab-b0c0-2124bd745a6b) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de CYANOKIT 5 g, poudre pour solution pour perfusion est citée | Section sourcée ajoutée | [CYANOKIT 5 g, poudre pour solution pour perfusion — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/cyanokit-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

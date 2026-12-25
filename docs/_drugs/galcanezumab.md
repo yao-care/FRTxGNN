@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 355
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Galcanezumab : nouvelle indication prédite, Déficit en cofacteur II de l'héparine (niveau de preuve L5). Indication d'origine : Migraine (avec ou sans aura)"
 monitor_inn: "galcanezumab"
 predicted_indications: ["heparin cofactor 2 deficiency", "antithrombin deficiency type 2", "factor 5 excess with spontaneous thrombosis"]
@@ -81,6 +81,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-galcanezumab-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de EMGALITY 120 mg, solution injectable en stylo pré-rempli (code CIS 69972332), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Emgality est indiqué dans la prophylaxie de la migraine chez l’adulte ayant au moins 4 jours de migraine par mois.
+
+Source : [EMGALITY 120 mg, solution injectable en stylo pré-rempli — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/emgality-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 69972332 ; date d'AMM : 2018-11-14 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-galcanezumab-1 -->
+
 ## Considérations de Sécurité
 
 Veuillez consulter la notice pour les informations de sécurité.
@@ -118,6 +130,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Emgality (galcanezumab-gnlm) prescribing information, Eli Lilly and Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=33a147be-233a-40e8-a55e-e40936e28db0) |
 | 2026-12-01 | « la seule AMM française est valide » retiré | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de EMGALITY 120 mg, solution injectable en stylo pré-rempli est citée | Section sourcée ajoutée | [EMGALITY 120 mg, solution injectable en stylo pré-rempli — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/emgality-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

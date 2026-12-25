@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 349
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "fosinopril"
 predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension with unclear multifactorial mechanism", "pulmonary hypertension owing to lung disease and/or hypoxia", "Braddock syndrome"]
 description: "Fosinopril : nouvelle indication prédite, Maladie rénale hypertensive maligne (malignant hypertensive renal disease) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données loca…"
@@ -113,6 +113,19 @@ Les AMM recensées figurent dans le tableau ci-dessus.
 
 <!-- review:end fr-lic-20261106-fosinopril-1 -->
 
+<!-- review:begin fr-lsmpc-20261225-fosinopril-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de FOSINOPRIL BIOGARAN 20 mg, comprimé (code CIS 61248124), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> · Hypertension artérielle.
+> · Insuffisance cardiaque congestive.
+
+Source : [FOSINOPRIL BIOGARAN 20 mg, comprimé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61248124/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 61248124 ; date d'AMM : 2009-07-24 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-fosinopril-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (et non du texte de la notice) : angiœdème (acquis, héréditaire, induit par les bloqueurs du système rénine-angiotensine), insuffisance rénale, maladie hépatique et encéphalopathie hépatique, pancréatite, maladie de la vésicule biliaire, sténose aortique, hypotension, lupus érythémateux systémique et maladies du tissu conjonctif, diabète et acidocétose diabétique, déficit en potassium, neutropénie et agranulocytose, hyperparathyroïdie, maladies osseuses.
@@ -152,6 +165,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « Une évaluation de la faisabilité réglementaire, compte tenu de l'annulation de toutes les AMM » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-24 | Tableau : l’AMM 60095526 (FOSINOPRIL ZENTIVA 10 mg) est abrogée, non active | Remplacé par le tableau d'AMM généré par programme (auparavant : Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal)) | [Base de données publique des médicaments (BDPM) – fiche 60095526](https://base-donnees-publique.medicaments.gouv.fr/medicament/60095526/extrait) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Fosinopril Sodium (fosinopril) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fc38f1bb-f175-4a81-8ed9-c8701efdea35) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de FOSINOPRIL BIOGARAN 20 mg, comprimé est citée | Section sourcée ajoutée | [FOSINOPRIL BIOGARAN 20 mg, comprimé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61248124/extrait) |
 
 <!-- review:end log -->
 

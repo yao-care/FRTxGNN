@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 7
 monitor_inn: "AZATHIOPRINE"
 predicted_indications: ["colobomatous microphthalmia-rhizomelic dysplasia syndrome", "brachydactyly-syndactyly syndrome", "WHIM syndrome", "granulomatous disease, chronic, autosomal recessive, 5", "osteoarthritis", "granulomatous disease with defect in neutrophil chemotaxis", "acromesomelic dysplasia, Hunter-Thompson type"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Azathioprine : nouvelle indication prédite, Syndrome de microphtalmie colobomateuse-dysplasie rhizomélique (colobomatous microphthalmia-rhizomelic dysplasia syndro… (niveau de preuve L5). Indication …"
 ---
 
@@ -99,6 +99,20 @@ Les AMM recensées figurent dans le tableau ci-dessus.
 
 <!-- review:end fr-lic-20261124-azathioprine-1 -->
 
+<!-- review:begin fr-lsmpc-20261225-azathioprine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de AZATHIOPRINE TEVA 50 mg, comprimé pelliculé (code CIS 60211183), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> · Transplantation d’organes : prévention du rejet du greffon en association avec des corticostéroïdes ou d’autres agents immunodépresseurs.
+> · Maladies dysimmunitaires :
+> o Traitement du lupus érythémateux systémique, polyarthrite rhumatoïde sévère, hépatite autoimmune, (à l’exclusion des maladies virales), purpura thrombopénique idiopathique, anémie hémolytique auto-immune, dermatomyosite, polymyosite, vascularites systémiques (à l’exception des maladies virales), pemphigus. AZATHIOPRINE TEVA est indiqué dans les formes sévères de ces maladies, chez les patients intolérants aux corticoïdes ou corticodépendants ou dont la réponse thérapeutique est insuffisante en dépit de fortes doses de corticoïdes.
+
+Source : [AZATHIOPRINE TEVA 50 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60211183/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60211183 ; date d'AMM : 2006-02-23 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-azathioprine-1 -->
+
 ## Considérations de Sécurité
 
 Les mises en garde et contre-indications issues de la notice ne sont pas disponibles dans les données compilées pour ce rapport ; veuillez consulter la notice pour les informations de sécurité.
@@ -128,6 +142,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé (révisé le 2026-11-20 ; version antérieure conservée dans le journal) | [ChEMBL CHEMBL1542 (azathioprine): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1542) |
 | 2026-11-24 | Nombre d'AMM mis à jour | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de AZATHIOPRINE TEVA 50 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [AZATHIOPRINE TEVA 50 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60211183/extrait) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 635
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "propafenone"
 predicted_indications: ["manic bipolar affective disorder", "periodic paralysis with transient compartment-like syndrome", "Prinzmetal angina", "arrhythmogenic right ventricular cardiomyopathy", "nephrogenic syndrome of inappropriate antidiuresis", "trichotillomania"]
 description: "Propafenone : nouvelle indication prédite, Manic bipolar affective disorder (niveau de preuve L5). En France, AMM dans la BDPM : 3 (valides : 3)"
@@ -98,6 +98,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-propafenone-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de RYTHMOL 300 mg, comprimé pelliculé sécable (code CIS 66843923), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> · Traitement et prévention des récidives des troubles du rythme ventriculaire documentés, symptomatiques et invalidants, en l'absence confirmée d'altération de la fonction ventriculaire gauche et/ou de coronaropathie avérée. Il convient d'initier le traitement avec des posologies faibles et de pratiquer des contrôles ECG.
+
+Source : [RYTHMOL 300 mg, comprimé pelliculé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/66843923/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 66843923 ; date d'AMM : 1983-06-26 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-propafenone-1 -->
+
 ## Considérations de Sécurité
 
 Les données de la notice (mises en garde, contre-indications) ne sont pas disponibles. Les éléments ci-dessous proviennent du graphe de connaissances et ne reflètent pas le texte officiel de la notice.
@@ -162,6 +174,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « et les contre-indications cardiaques (QT long, cardiopathie structurelle, cardiopathie ischémique), ainsi que la faisabilité d'un accès au m » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-12 | Tableau : l’AMM 66843923 (RYTHMOL 300 mg) est active, non annulée | Remplacé par le tableau d'AMM généré par programme (auparavant : Corrigé) | [Base de données publique des médicaments (BDPM)](https://base-donnees-publique.medicaments.gouv.fr/) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: propafenone hydrochloride prescribing information, Northstar Rx LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2ecd6452-ccc3-493f-9a4a-69f0fbf67a42) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de RYTHMOL 300 mg, comprimé pelliculé sécable est citée | Section sourcée ajoutée | [RYTHMOL 300 mg, comprimé pelliculé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/66843923/extrait) |
 
 <!-- review:end log -->
 

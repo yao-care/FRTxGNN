@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 296
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "ertapenem"
 predicted_indications: ["bacterial arthritis"]
 description: "Ertapenem : nouvelle indication prédite, Arthrite bactérienne (bacterial arthritis) (niveau de preuve L5). En France, AMM dans la BDPM : 6 (valides : 6)"
@@ -114,6 +114,23 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-ertapenem-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ERTAPENEM QILU 1 g, poudre pour solution à diluer pour perfusion (code CIS 60926401), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Traitement
+> ERTAPENEM QILU est indiqué chez l’enfant (âgé de 3 mois à 17 ans) et chez l’adulte pour le traitement des infections suivantes lorsqu’elles sont dues à des espèces bactériennes connues pour être sensibles ou possiblement sensibles à l’ertapénème et lorsqu’un traitement parentéral est nécessaire (voir rubriques 4.4 et 5.1) :
+> · Infections intra-abdominales
+> · Pneumonies communautaires
+> · Infections gynécologiques aiguës
+> · Infections de la peau et des tissus mous du pied chez le diabétique (voir rubrique 4.4)
+
+Source : [ERTAPENEM QILU 1 g, poudre pour solution à diluer pour perfusion — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60926401/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60926401 ; date d'AMM : 2024-02-08 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-ertapenem-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (relations médicament-maladie, et non texte de notice) : épilepsie, maladie rénale, pyo-uretère, colite à *Clostridium difficile*, entérocolite nécrosante périnatale.
@@ -154,6 +171,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « Une sixième AMM (60926401, ERTAPENEM QILU 1 g) est également annulée » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « Clarifier la raison de l'annulation des AMM et la disponibilité réelle de l'ertapénème en France » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Invanz (ertapenem sodium) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=33f3b99b-fa82-42e0-26bf-f49891ae3d22) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ERTAPENEM QILU 1 g, poudre pour solution à diluer pour perfusion est citée | Section sourcée ajoutée | [ERTAPENEM QILU 1 g, poudre pour solution à diluer pour perfusion — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60926401/extrait) |
 
 <!-- review:end log -->
 

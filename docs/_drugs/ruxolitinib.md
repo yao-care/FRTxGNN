@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 687
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "ruxolitinib"
 predicted_indications: ["uterine corpus perivascular epithelioid cell tumor", "benign PEComa", "lymphangiomyoma", "lymphangioleiomyomatosis", "liposarcoma", "familial rhabdoid tumor", "lung PEComa", "ovarian myxoid liposarcoma", "acquired hemophagocytic lymphohistiocytosis associated with malignant disease", "hemophagocytic syndrome associated with an infection"]
 description: "Ruxolitinib : nouvelle indication prédite, Uterine corpus perivascular epithelioid cell tumor (niveau de preuve L5). En France, AMM dans la BDPM : 6 (valides : 6)"
@@ -113,6 +113,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-ruxolitinib-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de JAKAVI 15 mg, comprimé (code CIS 60672974), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Myélofibrose (MF)
+> Jakavi est indiqué dans le traitement de la splénomégalie ou des symptômes liés à la maladie chez l’adulte atteint de myélofibrose primitive (appelée également myélofibrose chronique idiopathique), de myélofibrose secondaire à la maladie de Vaquez (polycythémie vraie) ou de myélofibrose secondaire à la thrombocytémie essentielle.
+
+Source : [JAKAVI 15 mg, comprimé — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/jakavi-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 60672974 ; date d'AMM : 2012-08-23 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-ruxolitinib-1 -->
+
 ## Cytotoxicité
 
 | Élément | Contenu |
@@ -179,6 +192,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « Toutes les AMM françaises du ruxolitinib sont annulées » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « (AMM annulées) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Jakafi (ruxolitinib) prescribing information, Incyte Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f1c82580-87ae-11e0-bc84-0002a5d5c51b) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de JAKAVI 15 mg, comprimé est citée | Section sourcée ajoutée | [JAKAVI 15 mg, comprimé — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/jakavi-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

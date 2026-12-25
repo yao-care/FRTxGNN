@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 609
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "pirfenidone"
 predicted_indications: ["extracutaneous mastocytoma", "dermatofibrosarcoma protuberans", "aggressive systemic mastocytosis", "heart fibrosarcoma", "conventional fibrosarcoma", "autosomal recessive familial Mediterranean fever", "kidney fibrosarcoma", "hepatic infarction", "fibroblastic neoplasm", "low grade fibromyxoid sarcoma"]
 description: "Pirfenidone : nouvelle indication prédite, Extracutaneous mastocytoma (niveau de preuve L5). En France, AMM dans la BDPM : 18 (valides : 18)"
@@ -121,6 +121,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-pirfenidone-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de PIRFENIDONE SANDOZ 267 mg, comprimé pelliculé (code CIS 60788605), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> PIRFENIDONE SANDOZ est indiqué chez l’adulte pour le traitement de la fibrose pulmonaire idiopathique (FPI).
+
+Source : [PIRFENIDONE SANDOZ 267 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60788605/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60788605 ; date d'AMM : 2022-04-08 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-pirfenidone-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions Médicamenteuses** : 109 interactions répertoriées. Parmi les principales (niveau modéré) : bupropion, oméprazole, cimétidine, ésoméprazole, lansoprazole, éliglustat, acide obéticholique, naltrexone, miconazole, nitisinone, rolapitant, déférasirox, ticlopidine, luméfantrine, disulfirame, primaquine, thiabendazole, ivacaftor.
@@ -161,6 +173,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « (raisons de l'annulation des 17 AMM) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Esbriet (pirfenidone) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2e8c3537-36d7-4de5-9b5c-7a624b9a9e6e) |
 | 2026-11-24 | Nombre d'AMM mis à jour | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de PIRFENIDONE SANDOZ 267 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [PIRFENIDONE SANDOZ 267 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60788605/extrait) |
 
 <!-- review:end log -->
 

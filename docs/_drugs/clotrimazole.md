@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 191
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "CLOTRIMAZOLE"
 predicted_indications: ["acne (disease)", "postmenopausal atrophic vaginitis"]
 description: "Clotrimazole : nouvelle indication prédite, acné (acne (disease)) (niveau de preuve L5). En France, AMM dans la BDPM : 6 (valides : 6)"
@@ -93,6 +93,19 @@ Le statut à jour des AMM du clotrimazole figure dans l'Aperçu rapide et dans l
 
 <!-- review:end fr-lic-20261201s-clotrimazole-1 -->
 
+<!-- review:begin fr-lsmpc-20261225-clotrimazole-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de MYCOHYDRALIN 500 mg, capsule vaginale (code CIS 60070359), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Traitement local des mycoses vaginales à levures sensibles, notamment à Candida.
+> En cas d’atteinte vulvaire associée, il est recommandé de compléter le traitement vaginal par l’application d’une crème au clotrimazole à 1% sur les lésions.
+
+Source : [MYCOHYDRALIN 500 mg, capsule vaginale — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60070359/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60070359 ; date d'AMM : 2018-05-31 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-clotrimazole-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions médicamenteuses** : 100 interactions sont recensées. Parmi celles de niveau majeur figurent le fentanyl, l'alfentanil, l'amiodarone et l'hydrocodone. Des interactions de niveau modéré concernent notamment l'abémaciclib, le paclitaxel, l'acalabrutinib, la nifédipine, le lévonorgestrel, l'estradiol, l'alprazolam, la noréthistérone, l'amlodipine, l'apixaban et l'aprépitant.
@@ -121,6 +134,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: clotrimazole prescribing information, Rising Pharma Holdings, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=980736aa-751a-4642-ab85-a309435fd02f) |
 | 2026-12-01 | « 6 AMM valides » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de MYCOHYDRALIN 500 mg, capsule vaginale est citée | Section sourcée ajoutée | [MYCOHYDRALIN 500 mg, capsule vaginale — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60070359/extrait) |
 
 <!-- review:end log -->
 

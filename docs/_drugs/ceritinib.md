@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 154
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "ceritinib"
 predicted_indications: ["fibromatosis, gingival", "fibroma of lung", "hamartoma of lung", "lung benign neoplasm", "pulmonary sulcus neoplasm", "lung germ cell tumor", "inclusion body myopathy with early-onset Paget disease with or without frontotemporal dementia", "Leukomelanoderma-infantilism-intellectual disability-hypodontia-hypotrichosis syndrome", "junctional epidermolysis bullosa"]
 description: "Ceritinib : nouvelle indication prédite, Fibromatose gingivale (fibromatosis, gingival) (niveau de preuve L5). En France, AMM dans la BDPM : 1 (valides : 1)"
@@ -81,6 +81,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-ceritinib-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ZYKADIA 150 mg, gélule (code CIS 66958808), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Zykadia en monothérapie est indiqué en première ligne de traitement du cancer bronchique non à petites cellules (CBNPC) avancé avec réarrangement du gène anaplastic lymphoma kinase (ALK- positif) chez les patients adultes.
+> Zykadia en monothérapie est indiqué dans le traitement du cancer bronchique non à petites cellules (CBNPC) avancé avec réarrangement du gène anaplastic lymphoma kinase (ALK-positif) chez les patients adultes préalablement traités par crizotinib.
+
+Source : [ZYKADIA 150 mg, gélule — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/zykadia-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 66958808 ; date d'AMM : 2015-05-06 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-ceritinib-1 -->
+
 ## Cytotoxicité
 
 | Élément | Contenu |
@@ -135,6 +148,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « De plus, l'AMM française est annulée et le profil d'interactions est lourd, ce qui rend difficile de justifier un traitement systémique par  » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « (AMM annulée) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Zykadia (ceritinib) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fff5d805-4ffd-4e8e-8e63-6f129697563e) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ZYKADIA 150 mg, gélule est citée | Section sourcée ajoutée | [ZYKADIA 150 mg, gélule — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/zykadia-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

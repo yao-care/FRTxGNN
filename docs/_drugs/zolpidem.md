@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 831
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "zolpidem"
 predicted_indications: ["benign paroxysmal torticollis of infancy", "agoraphobia"]
 description: "Zolpidem : nouvelle indication prédite, Torticolis paroxystique bénin du nourrisson (benign paroxysmal torticollis of infancy) (niveau de preuve L5)."
@@ -99,6 +99,20 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-zolpidem-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ZOLPIDEM ALMUS 10 mg, comprimé pelliculé sécable (code CIS 61705683), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Les indications sont limitées à un traitement à court-terme des troubles sévères du sommeil chez l’adulte :
+> · insomnie occasionnelle ;
+> · insomnie transitoire.
+
+Source : [ZOLPIDEM ALMUS 10 mg, comprimé pelliculé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61705683/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 61705683 ; date d'AMM : 2004-05-17 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-zolpidem-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions médicamenteuses** : 274 interactions sont recensées. Parmi elles, des interactions de niveau majeur avec la morphine et la morphine liposomale. Plusieurs interactions de niveau modéré, notamment avec le bupropion, l'aprépitant, la dexaméthasone, la cimétidine, la clarithromycine, le métoclopramide, le miconazole et le clotrimazole.
@@ -128,6 +142,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Ambien (zolpidem tartrate) prescribing information, Cosette Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=747949c5-2c91-4909-8a07-71b6826f8e97) |
 | 2026-12-01 | « toutes valides » retiré | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ZOLPIDEM ALMUS 10 mg, comprimé pelliculé sécable est citée | Section sourcée ajoutée | [ZOLPIDEM ALMUS 10 mg, comprimé pelliculé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61705683/extrait) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Preuves modérées (L3-L4)
 nav_order: 503
 evidence_level: L4
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "MINOXIDIL"
 predicted_indications: ["hypotrichosis simplex of the scalp", "congenital hypotrichosis milia", "diffuse alopecia areata", "pseudopelade of Brocq", "pulmonary arterial hypertension", "pulmonary arteriovenous malformation (disease)", "pulmonary arterial hypertension associated with congenital heart disease", "primary hereditary glaucoma", "pulmonary arterial hypertension associated with HIV infection", "pulmonary arterial hypertension associated with schistosomiasis"]
 description: "Minoxidil : nouvelle indication prédite, Hypotrichose simple du cuir chevelu (hypotrichosis simplex of the scalp) (niveau de preuve L4). En France, AMM dans la BDPM : 19 (valides : 17)"
@@ -105,6 +105,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-minoxidil-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de MINOXIDIL COOPER 2 %, solution pour application cutanée en flacon (code CIS 60226897), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Ce médicament est indiqué en cas de chute de cheveux modérée (alopécie androgénétique) de l'adulte, homme ou femme. Il favorise la pousse des cheveux et stabilise le phénomène de chute.
+
+Source : [MINOXIDIL COOPER 2 %, solution pour application cutanée en flacon — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60226897/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60226897 ; date d'AMM : 1987-12-14 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-minoxidil-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions médicamenteuses** : 100 interactions sont recensées. Les principales, de niveau modéré, concernent les corticoïdes (hydrocortisone, triamcinolone, dexaméthasone, bétaméthasone, budésonide, prednisolone, prednisone), le bupropion, la morphine et l'opium, les inhibiteurs du SGLT2 (canagliflozine, dapagliflozine, empagliflozine, ertugliflozine), le dronabinol, la nabilone et la saproptérine.
@@ -134,6 +146,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-13 | AMM valides : 17 → 19 (aucune annulée) | Vérification retirée (2026-11-24 : d'après la BDPM (données du 2026-11-23 ; fiche produit consultée le 2026-11-24), 2 des 19 AMM de minoxidil sont archivées (69871657, 61156302) ; le texte d'origine est donc exact et la correction est retirée ; auparavant : Corrigé) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé (révisé le 2026-11-20 ; version antérieure conservée dans le journal) | [ChEMBL CHEMBL802 (minoxidil): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL802) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de MINOXIDIL COOPER 2 %, solution pour application cutanée en flacon est citée | Section sourcée ajoutée | [MINOXIDIL COOPER 2 %, solution pour application cutanée en flacon — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60226897/extrait) |
 
 <!-- review:end log -->
 

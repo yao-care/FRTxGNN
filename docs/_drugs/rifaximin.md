@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 667
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Rifaximin : nouvelle indication prédite, Candidose buccale (niveau de preuve L5). Indication d'origine : Encéphalopathie hépatique…"
 monitor_inn: "rifaximin"
 predicted_indications: ["oral candidiasis", "commissural lip fistula", "osteoradionecrosis of the mandible", "oral leukoedema", "burning mouth syndrome", "candidiasis"]
@@ -107,6 +107,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-rifaximin-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de TIXTAR 550 mg, comprimé pelliculé (code CIS 63467355), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> TIXTAR est indiqué dans la prévention des rechutes d’épisodes d’encéphalopathie hépatique clinique chez les patients adultes âgés de 18 ans et plus (voir rubrique 5.1).
+> Il convient de tenir compte des recommandations officielles concernant l'utilisation appropriée des antibactériens.
+
+Source : [TIXTAR 550 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/63467355/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 63467355 ; date d'AMM : 2015-02-25 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-rifaximin-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (relations médicament-maladie, et non texte de la notice) : colite à *Clostridium difficile* et entérocolite nécrosante périnatale.
@@ -149,6 +162,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « 'unique AMM française est annulée, et l » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Xifaxan (rifaximin) prescribing information, Cardinal Health 107, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7afafa63-3236-4212-9589-045db6b01c0b) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de TIXTAR 550 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [TIXTAR 550 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/63467355/extrait) |
 
 <!-- review:end log -->
 

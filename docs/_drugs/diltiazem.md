@@ -3,7 +3,7 @@ layout: default
 title: Diltiazem
 parent: Usages connus uniquement (aucune nouvelle prédiction)
 nav_order: 245
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Diltiazem : usages connus et statut commercial en France ; actuellement aucune nouvelle indication candidate"
 predicted_indications: []
 indication_count: 0
@@ -107,6 +107,19 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-diltiazem-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de DILTIAZEM ZENTIVA LAB LP 300 mg, gélule à libération prolongée (code CIS 60319789), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Traitement préventif des crises d'angor stable.
+> Hypertension artérielle.
+
+Source : [DILTIAZEM ZENTIVA LAB LP 300 mg, gélule à libération prolongée — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60319789/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60319789 ; date d'AMM : 2013-04-10 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-diltiazem-1 -->
+
 ## Considérations de Sécurité
 
 Les mises en garde et contre-indications issues de la notice ne sont pas disponibles. Veuillez consulter la notice pour ces informations.
@@ -123,6 +136,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | « Commercialisé (5 sur 5) » → renvoi à la ligne du programme | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de DILTIAZEM ZENTIVA LAB LP 300 mg, gélule à libération prolongée est citée | Section sourcée ajoutée | [DILTIAZEM ZENTIVA LAB LP 300 mg, gélule à libération prolongée — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60319789/extrait) |
 
 <!-- review:end log -->
 

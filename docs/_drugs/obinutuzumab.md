@@ -3,7 +3,7 @@ layout: default
 title: Obinutuzumab
 parent: Usages connus uniquement (aucune nouvelle prédiction)
 nav_order: 550
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Obinutuzumab : usages connus et statut commercial en France ; actuellement aucune nouvelle indication candidate"
 predicted_indications: []
 indication_count: 0
@@ -82,6 +82,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-obinutuzumab-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de GAZYVARO 1000 mg, solution à diluer pour perfusion (code CIS 61042996), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Leucémie lymphoïde chronique (LLC)
+> Gazyvaro est indiqué en association au chlorambucil pour le traitement des patients adultes atteints de LLC non précédemment traités, et présentant des comorbidités les rendant inéligibles à un traitement à base de fludarabine à pleine dose (voir rubrique 5.1).
+
+Source : [GAZYVARO 1000 mg, solution à diluer pour perfusion — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/gazyvaro-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 61042996 ; date d'AMM : 2014-07-23 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-obinutuzumab-1 -->
+
 ## Cytotoxicité
 
 | Élément | Contenu |
@@ -102,6 +115,18 @@ Les mises en garde et contre-indications de la notice ne sont pas disponibles da
   - **Interprétation** : ces interactions concernent surtout des agents myélosuppresseurs ou immunosuppresseurs et des vaccins, ce qui impose une vigilance sur le risque infectieux et hématologique.
 
 Veuillez consulter la notice pour les autres informations de sécurité.
+
+<!-- review:begin log -->
+
+## Journal de vérification
+
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+
+| Date de vérification | Élément | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de GAZYVARO 1000 mg, solution à diluer pour perfusion est citée | Section sourcée ajoutée | [GAZYVARO 1000 mg, solution à diluer pour perfusion — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/gazyvaro-epar-product-information_fr.pdf) |
+
+<!-- review:end log -->
 
 ## Avertissement
 

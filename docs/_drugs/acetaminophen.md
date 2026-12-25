@@ -3,7 +3,7 @@ layout: default
 title: Acetaminophen
 parent: Usages connus uniquement (aucune nouvelle prédiction)
 nav_order: 18
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Acetaminophen : usages connus et statut commercial en France ; actuellement aucune nouvelle indication candidate"
 predicted_indications: []
 indication_count: 0
@@ -101,12 +101,37 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-acetaminophen-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de EFFERALGAN 1000 mg, comprimé pelliculé (code CIS 60025403), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Traitement symptomatique des douleurs légères à modérées et/ou de la fièvre.
+> Adulte et enfant à partir de 50 kg (environ 15 ans).
+
+Source : [EFFERALGAN 1000 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60025403/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60025403 ; date d'AMM : 2004-08-12 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-acetaminophen-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues de la base de connaissances** (relations médicament-maladie, et non texte de notice) : insuffisance hépatique, maladie du foie, maladie de la vésicule biliaire, cirrhose du foie, encéphalopathie hépatique, coma hépatique.
 - **Interactions médicamenteuses** : 277 interactions recensées. Parmi celles listées, les niveaux **modérés** concernent le charbon activé, le phénylbutyrate de glycérol et la naltrexone. Les autres sont mineures (par exemple atropine, cimétidine, ranitidine, métoclopramide, liraglutide, scopolamine et divers anticholinergiques) ou de niveau inconnu (vitamine A, calcitriol).
 
 Veuillez consulter la notice pour les mises en garde et contre-indications officielles.
+
+<!-- review:begin log -->
+
+## Journal de vérification
+
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+
+| Date de vérification | Élément | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de EFFERALGAN 1000 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [EFFERALGAN 1000 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60025403/extrait) |
+
+<!-- review:end log -->
 
 ## Avertissement
 

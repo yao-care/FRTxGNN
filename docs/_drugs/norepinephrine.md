@@ -5,7 +5,7 @@ parent: Preuves modérées (L3-L4)
 nav_order: 545
 evidence_level: L4
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "norepinephrine"
 predicted_indications: ["obstructive lung disease", "respiratory malformation", "Rienhoff syndrome"]
 description: "Norepinephrine : nouvelle indication prédite, Maladie pulmonaire obstructive (obstructive lung disease) (niveau de preuve L4). En France, AMM dans la BDPM : 7 (valides : 7)"
@@ -108,6 +108,21 @@ Les AMM recensées figurent dans le tableau ci-dessus ; leur statut à jour figu
 
 <!-- review:end fr-lic-20261106-norepinephrine-1 -->
 
+<!-- review:begin fr-lsmpc-20261225-norepinephrine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de NORADRENALINE (TARTRATE) RENAUDIN 0,5 mg/mL, solution pour perfusion (code CIS 60181402), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> En perfusion intraveineuse, la noradrénaline est utilisée :
+> · dans le traitement d'urgence du collapsus et pour la restauration et maintien de la pression artérielle.
+> En irrigation locale gastrique, la noradrénaline est utile dans :
+> · le traitement des hémorragies digestives, en complément des traitements habituels (inhibiteurs des récepteurs H2, des pompes à protons ; sclérose endoscopique).
+
+Source : [NORADRENALINE (TARTRATE) RENAUDIN 0,5 mg/mL, solution pour perfusion — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60181402/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60181402 ; date d'AMM : 2013-06-06 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-norepinephrine-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (et non du texte de la notice) : trouble hypertensif, hypertension, maladie thrombotique.
@@ -147,6 +162,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-12-01 | Supprimé : « toutes annulées » | Corrigé (révisé le 2026-12-01 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « (AMM annulées) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Norepinephrine Bitartrate In Dextrose (norepinephrine bitartrate) prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=be3c6f4f-54fc-4cb3-a299-8a022515d396) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de NORADRENALINE (TARTRATE) RENAUDIN 0,5 mg/mL, solution pour perfusion est citée | Section sourcée ajoutée | [NORADRENALINE (TARTRATE) RENAUDIN 0,5 mg/mL, solution pour perfusion — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60181402/extrait) |
 
 <!-- review:end log -->
 

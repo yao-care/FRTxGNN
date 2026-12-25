@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "candesartan cilexetil"
 predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension with unclear multifactorial mechanism", "pulmonary hypertension owing to lung disease and/or hypoxia", "Braddock syndrome"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Candesartan Cilexetil : nouvelle indication prédite, Maladie rénale hypertensive maligne (malignant hypertensive renal disease) (niveau de preuve L5). Indication d'origine : Non renseignée dans les d…"
 ---
 
@@ -108,6 +108,21 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 <!-- review:end fr-lic-20261201p-candesartan_cilexetil-1 -->
 
+<!-- review:begin fr-lsmpc-20261225-candesartan_cilexetil-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de KENZEN 4 mg, comprimé sécable (code CIS 60323969), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> KENZEN est indiqué dans :
+> · Le traitement de l'hypertension artérielle essentielle chez l’adulte.
+> · Le traitement de l’hypertension chez les enfants et les adolescents âgés de 6 à 18 ans.
+> · Le traitement chez l’adulte de l'insuffisance cardiaque avec dysfonction systolique ventriculaire gauche (fraction d'éjection ventriculaire gauche ≤ 40%) en cas d'intolérance aux inhibiteurs de l'enzyme de conversion (IEC) ou en cas d’intolérance aux antagonistes de l’aldostérone, comme traitement additionnel à un traitement par IEC chez des patients symptomatiques, malgré l’utilisation d’une thérapie optimale, (voir rubriques 4.2, 4.4, 4.5 et 5.1).
+
+Source : [KENZEN 4 mg, comprimé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60323969/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60323969 ; date d'AMM : 1998-01-07 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-candesartan_cilexetil-1 -->
+
 ## Considérations de Sécurité
 
 Veuillez consulter la notice pour les informations de sécurité.
@@ -137,6 +152,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Atacand (candesartan cilexetil) prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=94a59260-d2b6-464a-b5b9-bbc599e57e10) |
 | 2026-12-01 | « le tableau présente cinq AMM » supprimé | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de KENZEN 4 mg, comprimé sécable est citée | Section sourcée ajoutée | [KENZEN 4 mg, comprimé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60323969/extrait) |
 
 <!-- review:end log -->
 

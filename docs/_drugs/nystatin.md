@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 549
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "nystatin"
 predicted_indications: ["disease of orbital region", "disease of orbital part of eye adnexa", "cystic teratoma", "spinal cord dermoid cyst", "postmenopausal atrophic vaginitis", "biotin metabolic disease", "vulvitis", "commissural lip fistula", "osteoradionecrosis of the mandible"]
 description: "Nystatin : nouvelle indication prédite, Maladie de la région orbitaire (disease of orbital region) (niveau de preuve L5). En France, AMM dans la BDPM : 5 (valides : 5)"
@@ -94,6 +94,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-nystatin-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de MYCOSTATINE 100 000 UI/ml, suspension buvable (code CIS 62250594), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Ce médicament est destiné à l'administration orale de nystatine chez les nourrissons, les jeunes enfants et les sujets porteurs de candidoses buccales ou pharyngées importantes.
+> · Traitement des candidoses digestives à l'exclusion de la candidose œsophagienne de l'immunodéprimé.
+
+Source : [MYCOSTATINE 100 000 UI/ml, suspension buvable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/62250594/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 62250594 ; date d'AMM : 1999-06-28 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-nystatin-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions médicamenteuses** : 347 interactions sont recensées, mais leur niveau de gravité n'est pas classé (« inconnu »). Parmi les médicaments concernés figurent la ciclosporine, l'octréotide, le fluconazole, l'érythromycine, l'azithromycine, le tramadol, le lorazépam, le bortézomib, la pravastatine, le valsartan, le ramipril et le sildénafil. Ces données ne permettent pas d'évaluer la portée clinique de chaque interaction.
@@ -123,6 +136,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Nystatin Oral Suspension (nystatin) prescribing information, Xttrium Laboratories, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4a670371-d373-1ba6-e063-6394a90a13b6) |
 | 2026-12-01 | « cinq AMM valides » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de MYCOSTATINE 100 000 UI/ml, suspension buvable est citée | Section sourcée ajoutée | [MYCOSTATINE 100 000 UI/ml, suspension buvable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/62250594/extrait) |
 
 <!-- review:end log -->
 

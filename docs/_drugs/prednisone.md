@@ -5,7 +5,7 @@ parent: Preuves modérées (L3-L4)
 nav_order: 626
 evidence_level: L3
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "PREDNISONE"
 predicted_indications: ["alopecia areata", "alopecia mucinosa", "telogen effluvium", "Quinquaud's folliculitis decalvans", "alopecia antibody deficiency", "hereditary hypotrichosis with recurrent skin vesicles", "alopecia-intellectual disability-hypergonadotropic hypogonadism syndrome", "atrichia with papular lesions", "prolapse of lacrimal gland"]
 description: "Prednisone : nouvelle indication prédite, Alopécie areata (alopecia areata) (niveau de preuve L3). En France, AMM dans la BDPM : 17 (valides : 17)"
@@ -117,6 +117,21 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-prednisone-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de CORTANCYL 1 mg, comprimé (code CIS 60118715), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> AFFECTIONS OU MALADIES :
+> · COLLAGENOSES-CONNECTIVITES
+> o Poussées évolutives de maladies systémiques, notamment : lupus érythémateux disséminé, vascularite, polymyosite, sarcoïdose viscérale.
+> · DERMATOLOGIQUES
+
+Source : [CORTANCYL 1 mg, comprimé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60118715/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60118715 ; date d'AMM : 1991-11-13 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-prednisone-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions médicamenteuses** : 100 interactions sont recensées. Parmi celles étudiées, une est de niveau majeur (adalimumab) ; la plupart des autres sont de niveau modéré (par exemple zidovudine, isotrétinoïne, acarbose, acébutolol, acétazolamide, kétorolac, ibuprofène, nifédipine, éthinylestradiol, aldesleukine, alemtuzumab, aliskirène). Formotérol et salbutamol sont de niveau mineur.
@@ -146,6 +161,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Prednisone Delayed Release (prednisone) prescribing information, Dr. Reddys Laboratories Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=01bdc479-1f1f-af94-837c-12e7e861321a) |
 | 2026-12-01 | « 17 autorisations valides » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de CORTANCYL 1 mg, comprimé est citée | Section sourcée ajoutée | [CORTANCYL 1 mg, comprimé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60118715/extrait) |
 
 <!-- review:end log -->
 

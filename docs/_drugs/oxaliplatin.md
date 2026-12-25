@@ -5,7 +5,7 @@ parent: Preuves élevées (L1-L2)
 nav_order: 564
 evidence_level: L2
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "oxaliplatin"
 predicted_indications: ["malignant pleural mesothelioma", "malignant epithelioid mesothelioma", "sarcomatoid mesothelioma", "malignant visceral pleura tumor"]
 description: "Oxaliplatin : nouvelle indication prédite, Mésothéliome pleural malin (malignant pleural mesothelioma) (niveau de preuve L2). En France, AMM dans la BDPM : 10 (valides : 9)"
@@ -114,6 +114,20 @@ Les AMM recensées figurent dans le tableau ci-dessus.
 
 <!-- review:end fr-lic-20261106-oxaliplatin-1 -->
 
+<!-- review:begin fr-lsmpc-20261225-oxaliplatin-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de OXALIPLATINE VIATRIS 5 mg/ml, poudre pour solution pour perfusion (code CIS 62345640), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> L'oxaliplatine en association avec le 5-fluorouracile (5-FU) et l'acide folinique (AF) est indiqué dans:
+> · Le traitement adjuvant du cancer du côlon au stade III (stade C de Dukes) après résection complète de la tumeur initiale.
+> · Le traitement des cancers colorectaux métastatiques.
+
+Source : [OXALIPLATINE VIATRIS 5 mg/ml, poudre pour solution pour perfusion — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/62345640/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 62345640 ; date d'AMM : 2007-02-01 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-oxaliplatin-1 -->
+
 ## Cytotoxicité
 
 | Élément | Contenu |
@@ -165,6 +179,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « toutes annulées » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « (AMM toutes annulées) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: oxaliplatin prescribing information, Gland Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a6f89dc3-a594-4b5b-8728-272e20c1ecb5) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de OXALIPLATINE VIATRIS 5 mg/ml, poudre pour solution pour perfusion est citée | Section sourcée ajoutée | [OXALIPLATINE VIATRIS 5 mg/ml, poudre pour solution pour perfusion — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/62345640/extrait) |
 
 <!-- review:end log -->
 

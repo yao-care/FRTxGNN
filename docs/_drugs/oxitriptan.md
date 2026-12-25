@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 568
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Oxitriptan : nouvelle indication prédite, Insomnie (niveau de preuve L5). Indication d'origine : Non renseignée (le texte d'indication de l'AMM est vide)"
 monitor_inn: "OXITRIPTAN"
 predicted_indications: ["insomnia (disease)"]
@@ -82,6 +82,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-oxitriptan-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de LEVOTONINE 100 mg, gélule (code CIS 62469022), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Syndrome des myoclonies post-anoxiques de Lance et Adams.
+
+Source : [LEVOTONINE 100 mg, gélule — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/62469022/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 62469022 ; date d'AMM : 1981-02-20 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-oxitriptan-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions Médicamenteuses** : 17 interactions sont recensées (source : DDInter).
@@ -120,6 +132,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « L'unique AMM française est annulée et s » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de LEVOTONINE 100 mg, gélule est citée | Section sourcée ajoutée | [LEVOTONINE 100 mg, gélule — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/62469022/extrait) |
 
 <!-- review:end log -->
 

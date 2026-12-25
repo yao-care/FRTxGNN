@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "amikacin"
 predicted_indications: ["paratyphoid fever", "diffuse scleroderma", "punctate epithelial keratoconjunctivitis", "typhoid fever", "epiglottitis", "salmonellosis", "congenital analbuminemia", "hyperamylasemia", "polyclonal hyperviscosity syndrome", "meningococcemia"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Amikacin : nouvelle indication prédite, Fièvre paratyphoïde (paratyphoid fever) (niveau de preuve L5). En France, AMM dans la BDPM : 7 (valides : 7)"
 ---
 
@@ -99,6 +99,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-amikacin-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de AMIKACINE VIATRIS 50 mg/1 ml, solution injectable (code CIS 62000612), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> AMIKACINE VIATRIS 50 mg/1 ml, solution injectable est indiqué chez l’adulte et chez l’enfant (voir rubriques 4.4 et 5.1) en traitement curatif d’infections sévères dues à des espèces bactériennes identifiées ou suspectées, microbiologiquement sensibles à l’amikacine. Dans ces conditions, AMIKACINE VIATRIS 50 mg/1 ml, solution injectable peut être utilisé :
+> · dans les infections suivantes :
+
+Source : [AMIKACINE VIATRIS 50 mg/1 ml, solution injectable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/62000612/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 62000612 ; date d'AMM : 1996-05-20 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-amikacin-1 -->
+
 ## Considerations de Securite
 
 - **Interactions médicamenteuses** : 212 interactions ont été recensées. Les plus sévères (niveau majeur) concernent le **sulfate de magnésium** et le **mannitol**. Des interactions de niveau modéré concernent notamment l'amphotéricine B (toutes formes), la kanamycine, la néomycine, l'acide acétylsalicylique, la mésalazine, l'exénatide et plusieurs inhibiteurs de la pompe à protons (oméprazole, ésoméprazole, lansoprazole, pantoprazole, rabéprazole).
@@ -122,11 +135,12 @@ Aucun essai clinique n'existe et la littérature disponible est indirecte (antib
 
 ## Journal de vérification
 
-Ci-dessous le journal de vérification de cette page. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle) ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: amikacin sulfate prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f260ff2a-76a0-4672-9516-91c344b67890) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de AMIKACINE VIATRIS 50 mg/1 ml, solution injectable est citée | Section sourcée ajoutée | [AMIKACINE VIATRIS 50 mg/1 ml, solution injectable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/62000612/extrait) |
 
 <!-- review:end log -->
 

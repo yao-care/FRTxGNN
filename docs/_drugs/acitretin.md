@@ -5,7 +5,7 @@ parent: Preuves modérées (L3-L4)
 nav_order: 23
 evidence_level: L3
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Acitretin : nouvelle indication prédite, Acné (disease) (niveau de preuve L3). Indication d'origine : Non disponible dans les données d'AMM"
 monitor_inn: "acitretin"
 predicted_indications: ["acne (disease)", "pediatric systemic lupus erythematosus", "fetal erythroblastosis", "familial cutaneous telangiectasia and oropharyngeal predisposition cancer syndrome"]
@@ -110,6 +110,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-acitretin-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de SORIATANE 10 mg, gélule (code CIS 60292349), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> · Formes sévères de psoriasis en monothérapie ou associé à la puvathérapie.
+> · Dermatoses liées à des troubles sévères de la kératinisation (telles que les ichtyoses graves, certaines kératodermies palmoplantaires, la maladie de Darier...).
+
+Source : [SORIATANE 10 mg, gélule — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60292349/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60292349 ; date d'AMM : 1988-09-12 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-acitretin-1 -->
+
 ## Cytotoxicite
 
 Cette section est omise : l'acitrétine est un rétinoïde, et non un médicament antinéoplasique.
@@ -160,6 +173,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « les AMM françaises sont toutes annulées » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-12-01 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé (révisé le 2026-12-01 ; version antérieure conservée dans le journal) | [ChEMBL CHEMBL1131 (acitretin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1131) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de SORIATANE 10 mg, gélule est citée | Section sourcée ajoutée | [SORIATANE 10 mg, gélule — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60292349/extrait) |
 
 <!-- review:end log -->
 

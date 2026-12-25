@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 547
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "norfloxacin"
 predicted_indications: ["hyperamylasemia", "polyclonal hyperviscosity syndrome", "congenital analbuminemia", "blood group incompatibility", "punctate epithelial keratoconjunctivitis", "premalignant hematological system disease", "diffuse scleroderma", "monoclonal gammopathy", "hematological disease associated with an acquired peripheral neuropathy", "septicemic plague"]
 description: "Norfloxacin : nouvelle indication prédite, Hyperamylasémie (hyperamylasemia) (niveau de preuve L5). En France, AMM dans la BDPM : 6 (valides : 4)"
@@ -86,6 +86,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-norfloxacin-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de CHIBROXINE 0,3 POUR CENT, collyre en solution (code CIS 61062600), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Traitement antibactérien local des infections oculaires sévères (conjonctivites sévères, kératites et ulcères cornéens) dues à des germes sensibles à la norfloxacine.
+> Il convient de tenir compte des recommandations officielles concernant l'utilisation appropriée des antibactériens.
+
+Source : [CHIBROXINE 0,3 POUR CENT, collyre en solution — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61062600/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 61062600 ; date d'AMM : 1988-10-06 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-norfloxacin-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (et non du texte de la notice) : syndrome du QT long (y compris familial), torsades de pointes, insuffisance et maladies hépatiques, cirrhose, épilepsie, maladies rénales, thrombocytopénie, anémie, troubles psychiatriques (troubles anxieux, psychotiques, schizo-affectifs), hypokaliémie, tendinite et atteintes tendineuses, rhabdomyolyse, diabète et acidocétose diabétique, neuropathie périphérique, maladies de la vésicule biliaire.
@@ -140,6 +153,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « De plus, toutes les AMM françaises de la norfloxacine sont annulées, et le profil de sécurité comporte de nombreuses contre-indications et i » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé (révisé le 2026-11-20 ; version antérieure conservée dans le journal) | [ChEMBL CHEMBL9 (norfloxacin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL9) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de CHIBROXINE 0,3 POUR CENT, collyre en solution est citée | Section sourcée ajoutée | [CHIBROXINE 0,3 POUR CENT, collyre en solution — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61062600/extrait) |
 
 <!-- review:end log -->
 

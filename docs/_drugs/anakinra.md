@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 66
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "ANAKINRA"
 predicted_indications: ["extracutaneous mastocytoma", "hepatic infarction", "aggressive systemic mastocytosis", "hepatic veno-occlusive disease", "peliosis hepatis", "oligoarticular juvenile idiopathic arthritis with anti-nuclear antibodies", "oligoarticular juvenile idiopathic arthritis without anti-nuclear antibodies", "pyogenic autoinflammatory syndrome", "unclassified autoinflammatory syndrome"]
 description: "Anakinra : nouvelle indication prédite, mastocytome extracutané (extracutaneous mastocytoma) (niveau de preuve L5). En France, AMM dans la BDPM : 1 (valides : 1)"
@@ -93,6 +93,19 @@ Le titulaire figurant dans les données locales est SWEDISH ORPHAN BIOVITRUM INT
 
 <!-- review:end fr-lic-20261201s-anakinra-2 -->
 
+<!-- review:begin fr-lsmpc-20261225-anakinra-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de KINERET 100 mg/0,67 mL, solution injectable en seringue préremplie (code CIS 60663231), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Polyarthrite rhumatoïde (PR)
+> Kineret est indiqué dans le traitement des signes et symptômes de la PR en association avec le méthotrexate, chez les adultes dont la réponse au méthotrexate seul n’est pas satisfaisante.
+
+Source : [KINERET 100 mg/0,67 mL, solution injectable en seringue préremplie — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/kineret-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 60663231 ; date d'AMM : 2013-11-15 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-anakinra-1 -->
+
 ## Considérations de Sécurité
 
 **Interactions médicamenteuses** (100 interactions recensées ; principales ci-dessous) :
@@ -126,6 +139,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Kineret (anakinra) prescribing information, Swedish Orphan Biovitrum AB (publ)](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d9d74915-6606-4570-9c52-c4001d3177de) |
 | 2026-12-01 | « commercialisé sous le nom Kineret » → figure dans la BDPM | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 | 2026-12-01 | « une seule AMM, valide » → titulaire conservé, renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de KINERET 100 mg/0,67 mL, solution injectable en seringue préremplie est citée | Section sourcée ajoutée | [KINERET 100 mg/0,67 mL, solution injectable en seringue préremplie — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/kineret-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

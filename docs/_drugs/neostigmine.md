@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 531
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "neostigmine"
 predicted_indications: ["autoimmune disease of peripheral nervous system", "disease of receptor activity", "hypersplenism (disease)", "atypical hemolytic-uremic syndrome with B factor anomaly", "bronchitis", "fetal akinesia deformation sequence", "myasthenia, congenital, refractory to acetylcholinesterase inhibitors"]
 description: "Neostigmine : nouvelle indication prédite, Autoimmune disease of peripheral nervous system (niveau de preuve L5). En France, AMM dans la BDPM : 2 (valides : 2)"
@@ -95,6 +95,20 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-neostigmine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de PROSTIGMINE 0,5 mg/1 ml, solution injectable (code CIS 61601542), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> · Myasthénie,
+> · Test à la prostigmine pour le diagnostic de la myasthénie,
+> · Décurarisation post-opératoire (après curarisation par curares non dépolarisant).
+
+Source : [PROSTIGMINE 0,5 mg/1 ml, solution injectable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61601542/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 61601542 ; date d'AMM : 1998-03-04 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-neostigmine-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (et non du texte de la notice) : épilepsie, ulcère gastroduodénal, asthme (y compris intrinsèque et allergique), arrêt cardiaque soudain, maladie de la conduction cardiaque, péritonite, hyperthyroïdie (maladie de Basedow, thyrotoxicose), obstruction des voies urinaires, maladie de Hirschsprung et syndromes apparentés (dont le syndrome de Mowat-Wilson).
@@ -148,6 +162,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « 'unique AMM française est annulée et l » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « (AMM annulée, disponibilité d'autres présentations) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: neostigmine prescribing information, Medical Purchasing Solutions, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=95fb1b3d-be9a-fdb4-e053-2a95a90a5e90) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de PROSTIGMINE 0,5 mg/1 ml, solution injectable est citée | Section sourcée ajoutée | [PROSTIGMINE 0,5 mg/1 ml, solution injectable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61601542/extrait) |
 
 <!-- review:end log -->
 

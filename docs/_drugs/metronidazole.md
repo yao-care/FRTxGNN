@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 494
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "metronidazole"
 predicted_indications: ["pneumocystosis", "punctate epithelial keratoconjunctivitis", "ulcerative proctosigmoiditis", "nocardiosis", "postmenopausal atrophic vaginitis", "Cryptococcal meningitis", "papillary conjunctivitis", "myiasis", "cap polyposis", "ulceration of vulva"]
 description: "Metronidazole : nouvelle indication prédite, Pneumocystose (pneumocystosis) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20"
@@ -142,6 +142,25 @@ Les AMM recensées (tableau des informations de marché) comprennent des comprim
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-metronidazole-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de METRONIDAZOLE ARROW 500 mg, comprimé pelliculé sécable (code CIS 60416081), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Le métronidazole est indiqué dans le traitement des infections suivantes chez l’adulte et l’enfant :
+> · traitement des infections dues à des micro-organismes sensibles au métronidazole (péritonite, abcès cérébral, ostéomyélite, fièvre puerpérale, abcès pelvien, infections de plaies chirurgicales) ;
+> · prévention des infections postopératoires dues à des bactéries anaérobies ;
+> · trichomonase urogénitale ;
+> · vaginose bactérienne ;
+> · amibiase ;
+> · lambliase ;
+> · infections parodontales aiguës, notamment gingivite ulcérative aiguë ;
+
+Source : [METRONIDAZOLE ARROW 500 mg, comprimé pelliculé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60416081/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60416081 ; date d'AMM : 2019-08-23 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-metronidazole-1 -->
+
 ## Considerations de Securite
 
 - **Contre-indications issues du graphe de connaissances** (et non du texte de la notice) : insuffisance hépatique et maladies hépatiques, épilepsie, maladies rénales, maladies hématologiques (neutropénie, agranulocytose, leucopénie), troubles de la coagulation, neuropathie périphérique et maladies du système nerveux, maladies cérébrales, névrite optique et atteintes des voies visuelles, insuffisance cardiaque congestive, diabète et acidocétose diabétique, goutte, maladies de la vésicule biliaire, dermatite, méningite non infectieuse, abus de substances.
@@ -184,6 +203,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: metronidazole prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=49360d6f-c8b3-420e-af75-154cf7b05255) |
 | 2026-12-01 | « commercialisé, 20 AMM valides » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 | 2026-12-01 | « commercialisé, 20 AMM valides » retiré | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de METRONIDAZOLE ARROW 500 mg, comprimé pelliculé sécable est citée | Section sourcée ajoutée | [METRONIDAZOLE ARROW 500 mg, comprimé pelliculé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60416081/extrait) |
 
 <!-- review:end log -->
 

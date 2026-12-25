@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 562
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "oxacillin"
 predicted_indications: ["epiglottitis", "laryngitis", "bacterial arthritis", "urinary tract infection (disease)"]
 description: "Oxacillin : nouvelle indication prédite, Épiglottite (epiglottitis) (niveau de preuve L5). En France, AMM dans la BDPM : 2 (valides : 2)"
@@ -85,6 +85,21 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 Le texte de l'indication approuvée n'est pas renseigné pour ces deux AMM.
 
+<!-- review:begin fr-lsmpc-20261225-oxacillin-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ISTOPEN 1 g/5 ml, poudre et solvant pour solution injectable (IV) (code CIS 69443560), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> ISTOPEN 1 g/5 ml, poudre et solvant pour solution injectable (IV) est indiqué chez l’adulte et chez l’enfant:
+> · en traitement curatif
+> o des infections dues à des staphylocoques sensibles (voir la rubrique 5.1):
+> § infections respiratoires,
+
+Source : [ISTOPEN 1 g/5 ml, poudre et solvant pour solution injectable (IV) — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/69443560/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 69443560 ; date d'AMM : 1983-02-01 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-oxacillin-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (relations médicament-maladie, et non texte de notice) : maladie rénale, pyo-uretère, colite à *Clostridium difficile*, entérocolite nécrosante périnatale, mononucléose infectieuse, syndrome d'infection chronique à virus d'Epstein-Barr.
@@ -123,6 +138,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « et les AMM françaises sont toutes annulées » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: oxacillin prescribing information, Baxter Healthcare Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d893e45b-7f18-4c67-b10c-1e2e52a6b3ef) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ISTOPEN 1 g/5 ml, poudre et solvant pour solution injectable (IV) est citée | Section sourcée ajoutée | [ISTOPEN 1 g/5 ml, poudre et solvant pour solution injectable (IV) — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/69443560/extrait) |
 
 <!-- review:end log -->
 

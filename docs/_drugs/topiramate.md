@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 773
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "TOPIRAMATE"
 predicted_indications: ["trigeminal nerve neoplasm"]
 description: "Topiramate : nouvelle indication prédite, Néoplasme du nerf trijumeau (trigeminal nerve neoplasm) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20"
@@ -140,6 +140,19 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-topiramate-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de EPITOMAX 100 mg, comprimé pelliculé (code CIS 61913385), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> En monothérapie chez l’adulte, l’adolescent et l’enfant de plus de 6 ans dans l’épilepsie partielle avec ou sans généralisation secondaire ou dans les crises tonico-cloniques généralisées.
+> En association aux autres antiépileptiques chez l’enfant à partir de 2 ans, l’adolescent et l’adulte dans l’épilepsie partielle avec ou sans généralisation secondaire ou dans les crises tonico-cloniques généralisées, ainsi que dans le traitement des crises associées au syndrome de Lennox-Gastaut.
+
+Source : [EPITOMAX 100 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61913385/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 61913385 ; date d'AMM : 1997-03-11 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-topiramate-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (et non du texte de la notice) : trouble anxieux, trouble névrotique, trouble dysthymique, maladie rénale, pyo-uretère, maladie hépatique, maladie de la vésicule biliaire, maladie diarrhéique, hypertension oculaire, néphrolithiase (dont la susceptibilité liée à SLC26A1), néphropathie uratique aiguë, acidose (dont acidose métabolique), trouble amnésique, amnésie rétrograde.
@@ -176,6 +189,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « es 17 AMM recensées sont toutes annulées ; l » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Trokendi Xr (topiramate) prescribing information, Supernus Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2dc7957e-a3e5-46bb-aa66-f3250f872f5e) |
 | 2026-11-24 | Nombre d'AMM mis à jour | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de EPITOMAX 100 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [EPITOMAX 100 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61913385/extrait) |
 
 <!-- review:end log -->
 

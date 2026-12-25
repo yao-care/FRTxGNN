@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 260
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "doxylamine"
 predicted_indications: ["nasal cavity disease"]
 description: "Doxylamine : nouvelle indication prédite, Nasal cavity disease (niveau de preuve L5). En France, AMM dans la BDPM : 16 (valides : 16)"
@@ -108,6 +108,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-doxylamine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de DOXYLAMINE CRISTERS 15 mg, comprimé pelliculé sécable (code CIS 60019329), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Insomnie occasionnelle chez l'adulte.
+
+Source : [DOXYLAMINE CRISTERS 15 mg, comprimé pelliculé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60019329/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60019329 ; date d'AMM : 2016-12-22 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-doxylamine-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (et non du texte de la notice) : hypertension, insuffisance hépatique et maladie du foie, pancréatite, maladie de la vésicule biliaire, ulcère gastroduodénal, diabète et acidocétose diabétique, hypertrophie bénigne de la prostate, obstruction du col vésical, glaucome à angle fermé et hypertension oculaire, maladie coronarienne, infarctus du myocarde, athérosclérose, tachycardie ventriculaire, hyperthyroïdie (maladie de Basedow), hémoglobinopathie, abus/dépendance de substances, intoxication au paracétamol.
@@ -148,6 +160,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « et la faisabilité réglementaire, compte tenu du statut « annulé » des AMM » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-12-01 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé (révisé le 2026-12-01 ; version antérieure conservée dans le journal) | [ChEMBL CHEMBL1200392 (doxylamine succinate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200392) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de DOXYLAMINE CRISTERS 15 mg, comprimé pelliculé sécable est citée | Section sourcée ajoutée | [DOXYLAMINE CRISTERS 15 mg, comprimé pelliculé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60019329/extrait) |
 
 <!-- review:end log -->
 

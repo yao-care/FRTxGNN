@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 243
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "dihydrocodeine"
 predicted_indications: ["nasal cavity disease", "allergic urticaria", "papillary conjunctivitis", "faucial diphtheria", "cervical disc degenerative disorder", "headache disorder", "cold urticaria", "trigeminal autonomic cephalalgia"]
 description: "Dihydrocodeine : nouvelle indication prédite, Maladie de la cavité nasale (nasal cavity disease) (niveau de preuve L5). En France, AMM dans la BDPM : 1 (valides : 1)"
@@ -101,6 +101,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-dihydrocodeine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de DICODIN L.P. 60 mg, comprimé à libération prolongée (code CIS 67482372), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> DICODIN L.P. 60 mg, comprimé à libération prolongée est indiqué chez l’adulte (à partir de 15 ans) pour le traitement symptomatique des douleurs d’intensité modérée.
+
+Source : [DICODIN L.P. 60 mg, comprimé à libération prolongée — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/67482372/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 67482372 ; date d'AMM : 1989-01-31 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-dihydrocodeine-1 -->
+
 ## Considérations de Sécurité
 
 Les données issues de la notice (mises en garde, contre-indications) ne sont pas disponibles. Veuillez consulter la notice pour les informations de sécurité.
@@ -143,6 +155,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « De plus, la seule AMM française est annulée et les données de sécurité de la notice sont absentes, ce qui bloque l'étape de criblage de sécu » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-12-01 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [ChEMBL CHEMBL2062266 (dihydrocodeine bitartrate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2062266) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de DICODIN L.P. 60 mg, comprimé à libération prolongée est citée | Section sourcée ajoutée | [DICODIN L.P. 60 mg, comprimé à libération prolongée — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/67482372/extrait) |
 
 <!-- review:end log -->
 

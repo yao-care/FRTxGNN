@@ -5,7 +5,7 @@ parent: Preuves modérées (L3-L4)
 nav_order: 566
 evidence_level: L4
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "oxcarbazepine"
 predicted_indications: ["restless legs syndrome"]
 description: "Oxcarbazepine : nouvelle indication prédite, Restless legs syndrome (niveau de preuve L4). En France, AMM dans la BDPM : 10 (valides : 10)"
@@ -103,6 +103,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-oxcarbazepine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de OXCARBAZEPINE VIATRIS 300 mg, comprimé pelliculé (code CIS 60043077), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> OXCARBAZEPINE VIATRIS est indiqué pour le traitement des crises épileptiques partielles avec ou sans crises tonico-cloniques secondairement généralisées.
+> OXCARBAZEPINE VIATRIS est indiqué en monothérapie ou en association à un autre traitement antiépileptique chez l'adulte et l'enfant à partir de 6 ans.
+
+Source : [OXCARBAZEPINE VIATRIS 300 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60043077/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60043077 ; date d'AMM : 2007-04-23 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-oxcarbazepine-1 -->
+
 ## Considerations de Securite
 
 - **Maladies associées à une contre-indication selon le graphe de connaissances** (et non selon la notice) : trouble anxieux, trouble névrotique, trouble dysthymique, insuffisance rénale, syndrome de sécrétion inappropriée d'ADH, syndrome néphrogénique d'antidiurèse inappropriée.
@@ -140,6 +153,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « Clarifier les raisons de l'annulation des AMM en France et la disponibilité actuelle du médicament » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Trileptal (oxcarbazepine) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4c5c86c8-ab7f-4fcf-bc1b-5a0b1fd0691b) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de OXCARBAZEPINE VIATRIS 300 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [OXCARBAZEPINE VIATRIS 300 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60043077/extrait) |
 
 <!-- review:end log -->
 

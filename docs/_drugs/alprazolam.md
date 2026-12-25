@@ -5,7 +5,7 @@ parent: Preuves modérées (L3-L4)
 nav_order: 46
 evidence_level: L4
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Alprazolam : nouvelle indication prédite, Insomnie (niveau de preuve L4). Indication d'origine : Trouble anxieux, anxiété…"
 monitor_inn: "ALPRAZOLAM"
 predicted_indications: ["insomnia (disease)", "benign paroxysmal torticollis of infancy"]
@@ -138,6 +138,19 @@ Le statut à jour des AMM recensées figure dans l'Aperçu rapide et dans le tab
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-alprazolam-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de XANAX 0,50 mg, comprimé sécable (code CIS 60647049), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> XANAX est indiqué dans le traitement symptomatique de courte durée des manifestations anxieuses chez l’adulte.
+> XANAX est indiqué uniquement si les symptômes sont sévères, handicapants ou exposant l’individu à une détresse extrême.
+
+Source : [XANAX 0,50 mg, comprimé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60647049/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60647049 ; date d'AMM : 1982-06-15 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-alprazolam-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances (non issues de la notice)** : trouble anxieux, trouble névrotique, trouble dysthymique, maladie rénale, maladie hépatique, maladie de la vésicule biliaire, glaucome à angle ouvert, glaucome à angle fermé, obésité, syndrome d'apnée du sommeil (dont l'apnée obstructive), syndrome d'hypoventilation centrale congénitale, troubles liés à l'usage de substances et dépendance.
@@ -185,6 +198,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Alprazolam Xr (alprazolam) prescribing information, Mylan Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1338d1c9-7c75-42ed-95f3-9eb1b6fc51d3) |
 | 2026-12-01 | « 20 AMM valides » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 | 2026-12-01 | « commercialisé, 20 AMM valides » retiré | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de XANAX 0,50 mg, comprimé sécable est citée | Section sourcée ajoutée | [XANAX 0,50 mg, comprimé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60647049/extrait) |
 
 <!-- review:end log -->
 

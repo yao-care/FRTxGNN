@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 706
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "simvastatin"
 predicted_indications: ["brain stem infarction", "cholesterol-ester transfer protein deficiency", "HIV infectious disease", "ABri amyloidosis", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
 description: "Simvastatin : nouvelle indication prédite, Brain stem infarction (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20"
@@ -139,6 +139,19 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-simvastatin-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de SIMVASTATINE ALMUS 40 mg, comprimé pelliculé (code CIS 60583269), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Hypercholestérolémies
+> Traitement des hypercholestérolémies primaires ou des dyslipidémies mixtes, en complément du régime, lorsque la réponse au régime et aux autres traitements non pharmacologiques (par exemple, exercice physique, perte de poids) s'avère insuffisante.
+
+Source : [SIMVASTATINE ALMUS 40 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60583269/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60583269 ; date d'AMM : 2005-12-13 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-simvastatin-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (relations médicament-maladie, et non texte de notice) : pancréatite, maladie du foie, maladie de la vésicule biliaire, thrombopénie, hyperglycémie, diabète et acidocétose diabétique, ulcère gastroduodénal, myopathie et maladies musculaires du squelette, rhabdomyolyse, paralysie périodique familiale, hypotension, goutte, trouble de la coagulation, syndrome coronarien aigu, maladie coronarienne et infarctus du myocarde, hémoglobinopathie, hypophosphatémie, abus ou dépendance à des substances.
@@ -169,11 +182,12 @@ Les mises en garde et contre-indications issues de la notice française n'ont pa
 
 ## Journal de vérification
 
-Ci-dessous le journal de vérification de cette page. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle) ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Zocor (simvastatin) prescribing information, Organon LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8f55d5de-5a4f-4a39-8c84-c53976dd6af9) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de SIMVASTATINE ALMUS 40 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [SIMVASTATINE ALMUS 40 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60583269/extrait) |
 
 <!-- review:end log -->
 

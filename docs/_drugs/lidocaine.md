@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "lidocaine"
 predicted_indications: ["punctate epithelial keratoconjunctivitis", "papillary conjunctivitis", "rosacea conjunctivitis", "exposure keratitis", "atopic conjunctivitis", "conjunctival disorder", "nephrotic syndrome", "non-human animal disease", "tinea corporis", "sporadic idiopathic steroid-resistant nephrotic syndrome"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Lidocaine : nouvelle indication prédite, Kératoconjonctivite épithéliale ponctuée (niveau de preuve L5). Indication d'origine : Le texte d'indication des AMM n'est pas renseigné dans les données co…"
 ---
 
@@ -119,6 +119,18 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-lidocaine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de LIDOCAÏNE KABI 20 mg/ml, solution injectable (code CIS 61164434), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Anesthésie locale destinée à l’infiltration pariétale, l’anesthésie régionale (bloc nerveux mineur et majeur), pour les voies péridurales et caudales, l’anesthésie dentaire seule ou en combinaison avec l’adrénaline.
+
+Source : [LIDOCAÏNE KABI 20 mg/ml, solution injectable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61164434/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 61164434 ; date d'AMM : 2018-06-29 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-lidocaine-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications relevées dans le graphe de connaissances** (relations du graphe, et non texte de la notice) : hypertension, insuffisance hépatique, épilepsie, maladie rénale, cirrhose, glaucome à angle ouvert, insuffisance surrénalienne, hypothyroïdie, ostéoporose, troubles psychotiques, infections fongiques, gastrite, entre autres.
@@ -144,11 +156,12 @@ Pour le reste, veuillez consulter la notice : les mises en garde et contre-indic
 
 ## Journal de vérification
 
-Ci-dessous le journal de vérification de cette page. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle) ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Lidocaine Hydrochloride And Dextrose (lidocaine hydrochloride) prescribing information, Baxter Healthcare Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f21512ea-c7c3-4766-b976-b2c0b5616bf0) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de LIDOCAÏNE KABI 20 mg/ml, solution injectable est citée | Section sourcée ajoutée | [LIDOCAÏNE KABI 20 mg/ml, solution injectable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61164434/extrait) |
 
 <!-- review:end log -->
 

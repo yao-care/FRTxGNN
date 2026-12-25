@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 6
 monitor_inn: "ATALUREN"
 predicted_indications: ["benign recurrent intrahepatic cholestasis", "inborn disorder of bilirubin metabolism", "hereditary North American Indian childhood cirrhosis", "familial intrahepatic cholestasis", "severe nonproliferative diabetic retinopathy", "bilirubin metabolism disease"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Ataluren : nouvelle indication prédite, Cholestase intrahépatique récurrente bénigne (benign recurrent intrahepatic cholestasis) (niveau de preuve L5). Indication d'origine : Non renseignée dans les …"
 ---
 
@@ -104,6 +104,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-ataluren-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de TRANSLARNA 250 mg, granulés pour suspension buvable (code CIS 65945882), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Translarna est indiqué pour le traitement de la dystrophie musculaire de Duchenne, résultant d’une ca
+> mutation non-sens dans le gène de la dystrophine, chez les patients ambulatoires âgés de 2 ans ou plus (voir rubrique 5.1).
+
+Source : [TRANSLARNA 250 mg, granulés pour suspension buvable — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/translarna-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 65945882 ; date d'AMM : 2014-07-31 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-ataluren-1 -->
+
 ## Considérations de Sécurité
 
 Veuillez consulter la notice pour les informations de sécurité.
@@ -141,6 +154,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé (révisé le 2026-11-20 ; version antérieure conservée dans le journal) | [ChEMBL CHEMBL256997 (ataluren): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL256997) |
 | 2026-12-01 | « 3 AMM toutes annulées » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 | 2026-12-01 | prémisse « toutes annulées » retirée | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de TRANSLARNA 250 mg, granulés pour suspension buvable est citée | Section sourcée ajoutée | [TRANSLARNA 250 mg, granulés pour suspension buvable — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/translarna-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

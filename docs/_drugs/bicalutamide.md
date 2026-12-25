@@ -7,7 +7,7 @@ evidence_level: L4
 indication_count: 10
 monitor_inn: "BICALUTAMIDE"
 predicted_indications: ["hypertrichosis (disease)", "malformation syndrome with odontal and/or periodontal component", "Ambras type hypertrichosis universalis congenita", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "leprosy", "multiple endocrine neoplasia", "pulmonary hypertension", "female breast carcinoma", "nephrogenic syndrome of inappropriate antidiuresis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Bicalutamide : nouvelle indication prédite, Hypertrichose (hypertrichosis (disease)) (niveau de preuve L4). En France, AMM dans la BDPM : 14 (valides : 13)"
 ---
 
@@ -99,6 +99,21 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 Le bicalutamide est commercialisé en France : 13 AMM sur 14 sont valides et 1 est annulée.
 
+<!-- review:begin fr-lsmpc-20261225-bicalutamide-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de BICALUTAMIDE BIOGARAN 50 mg, comprimé pelliculé (code CIS 61599842), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Cancer de la prostate métastasé
+> Cancer de la prostate métastasé, en association à une castration médicale ou chirurgicale.
+> Cancer de la prostate localement avancé
+> Bicalutamide est indiqué chez les patients atteints d'un cancer de la prostate localement avancé, à haut risque de progression de la maladie, soit en traitement seul soit en traitement adjuvant à la prostatectomie radicale ou à la radiothérapie (voir rubrique 5.1).
+
+Source : [BICALUTAMIDE BIOGARAN 50 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61599842/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 61599842 ; date d'AMM : 2007-02-01 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-bicalutamide-1 -->
+
 ## Cytotoxicité
 
 | Élément | Contenu |
@@ -134,11 +149,12 @@ Le niveau de preuve est L4. La seule référence est une lettre de commentaire s
 
 ## Journal de vérification
 
-Ci-dessous le journal de vérification de cette page. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle) ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Casodex (bicalutamide) prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dfee4fe7-8478-4a3e-925d-00be3cd0ab67) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de BICALUTAMIDE BIOGARAN 50 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [BICALUTAMIDE BIOGARAN 50 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61599842/extrait) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 639
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Prucalopride"
 predicted_indications: ["hypoalphalipoproteinemia", "homozygous familial hypercholesterolemia", "duodenal ulcer (disease)", "oral candidiasis", "obsolete familial combined hyperlipidemia", "amyloidosis (disease)", "strongyloidiasis", "HIV infectious disease", "primary amyloidosis", "acquired amyloid peripheral neuropathy"]
 description: "Prucalopride : nouvelle indication prédite, Hypoalphalipoprotéinémie (hypoalphalipoproteinemia) (niveau de preuve L5). En France, AMM dans la BDPM : 2 (valides : 2)"
@@ -97,6 +97,18 @@ Le statut à jour des AMM figure dans l'Aperçu rapide et dans le tableau ci-des
 
 <!-- review:end fr-lic-20261201s-prucalopride-1 -->
 
+<!-- review:begin fr-lsmpc-20261225-prucalopride-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de RESOLOR 2 mg, comprimé pelliculé (code CIS 63947653), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Resolor est indiqué dans le traitement symptomatique de la constipation chronique chez les adultes pour lesquels les laxatifs n’ont pas les effets escomptés.
+
+Source : [RESOLOR 2 mg, comprimé pelliculé — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/resolor-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 63947653 ; date d'AMM : 2009-10-15 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-prucalopride-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (et non du texte de la notice) : rectocolite hémorragique, maladie inflammatoire chronique de l'intestin, perforation intestinale.
@@ -127,6 +139,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Motegrity (prucalopride) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bca1e4c6-4b2b-4876-8ab3-654629c4ff1b) |
 | 2026-12-01 | « 2 AMM valides sur 2 » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de RESOLOR 2 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [RESOLOR 2 mg, comprimé pelliculé — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/resolor-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "capecitabine"
 predicted_indications: ["gastric adenocarcinoma and proximal polyposis of the stomach"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Capecitabine : nouvelle indication prédite, Adénocarcinome gastrique et polypose proximale de l'estomac (gastric adenocarcinoma and proximal polyposis of the stoma… (niveau de preuve L5). Indication …"
 ---
 
@@ -108,6 +108,23 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-capecitabine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de CAPECITABINE VIATRIS 500 mg, comprimé pelliculé (code CIS 60044987), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> CAPECITABINE VIATRIS est indiqué :
+> · en traitement adjuvant du cancer du côlon de stade III (Stade C de Dukes) après résection (voir rubrique 5.1).
+> · dans le traitement du cancer colorectal métastatique (voir rubrique 5.1).
+> · en première ligne, dans le traitement du cancer gastrique avancé, en association à une chimiothérapie à base de sel de platine (voir rubrique 5.1).
+> · en association avec le docétaxel (voir rubrique 5.1), dans le traitement du cancer du sein localement avancé ou métastatique, après échec à une chimiothérapie cytotoxique. La chimiothérapie antérieure doit avoir comporté une anthracycline.
+> · en monothérapie dans le traitement du cancer du sein localement avancé ou métastatique, après échec aux taxanes et à une chimiothérapie contenant une anthracycline ou lorsqu'une chimiothérapie par anthracycline n’est pas indiquée.
+
+Source : [CAPECITABINE VIATRIS 500 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60044987/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60044987 ; date d'AMM : 2013-09-06 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-capecitabine-1 -->
+
 ## Cytotoxicité
 
 | Élément | Contenu |
@@ -148,6 +165,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Xeloda (capecitabine) prescribing information, H2-Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e702d84d-7162-4751-bf37-d724cc7e45a5) |
 | 2026-12-01 | « toutes valides » retiré | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de CAPECITABINE VIATRIS 500 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [CAPECITABINE VIATRIS 500 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60044987/extrait) |
 
 <!-- review:end log -->
 

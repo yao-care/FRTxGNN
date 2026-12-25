@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 237
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "diclofenac"
 predicted_indications: ["hypotrichosis simplex of the scalp", "acromesomelic dysplasia, Hunter-Thompson type", "pseudoachondroplasia", "brachyolmia", "brachyolmia-amelogenesis imperfecta syndrome", "congenital hypotrichosis milia", "myosclerosis", "diffuse alopecia areata", "juvenile idiopathic arthritis", "WHIM syndrome"]
 description: "Diclofenac : nouvelle indication prédite, Hypotrichosis simplex of the scalp (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20"
@@ -125,6 +125,21 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-diclofenac-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de DICLOFENAC VIATRIS 1 %, gel (code CIS 60158147), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Chez l’adulte (à partir de 15 ans) :
+> · Traitement local de courte durée en cas de traumatisme bénin : entorse (foulure), contusion ;
+> · Traitement local d’appoint des douleurs d’origine musculaire et tendino-ligamentaire ;
+> · Traitement symptomatique des poussées douloureuses de l’arthrose, après au moins un avis médical.
+
+Source : [DICLOFENAC VIATRIS 1 %, gel — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60158147/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60158147 ; date d'AMM : 2008-01-25 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-diclofenac-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (relations médicament-maladie, et non texte de la notice) : hypertension, insuffisance hépatique et maladie du foie, insuffisance cardiaque congestive, ulcère gastroduodénal (dont ulcère actif), maladie inflammatoire chronique de l'intestin, asthme, diabète et acidocétose diabétique, troubles de la coagulation, accident vasculaire cérébral et maladies cérébrovasculaires, infarctus du myocarde et maladies cardiovasculaires, anémies et hémoglobinopathies, atteinte hépatique d'origine médicamenteuse, kératite.
@@ -163,6 +178,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-15 | « La clarification du statut réglementaire (AMM annu » → « La clarification du statut réglementaire (la plupa » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_bdpm.txt); [Base de données publique des médicaments (BDPM) – CIS_COMPO_bdpm](https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_COMPO_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Diclofenac Sodium Delayed Release (diclofenac sodium) prescribing information, Preferred Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bc99e6af-7050-4653-a681-5b252305a970) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de DICLOFENAC VIATRIS 1 %, gel est citée | Section sourcée ajoutée | [DICLOFENAC VIATRIS 1 %, gel — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60158147/extrait) |
 
 <!-- review:end log -->
 

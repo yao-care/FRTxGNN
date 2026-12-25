@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 650
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "RAMUCIRUMAB"
 predicted_indications: ["uterine ligament adenocarcinoma", "endocervical carcinoma", "adenoid cystic carcinoma of the cervix uteri", "uterine ligament serous adenocarcinoma", "signet ring cell variant cervical mucinous adenocarcinoma", "cervical adenosquamous carcinoma, glassy cell variant", "uterine ligament endometrioid adenocarcinoma", "uterine ligament clear cell adenocarcinoma", "uterine ligament mucinous adenocarcinoma", "intestinal variant cervical mucinous adenocarcinoma"]
 description: "Ramucirumab : nouvelle indication prédite, Adénocarcinome du ligament utérin (uterine ligament adenocarcinoma) (niveau de preuve L5). En France, AMM dans la BDPM : 1 (valides : 1)"
@@ -82,6 +82,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-ramucirumab-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de CYRAMZA 10 mg/ml, solution à diluer pour perfusion (code CIS 63848228), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Cancer gastrique
+> Cyramza, en association avec le paclitaxel, est indiqué pour le traitement des patients adultes atteints d’un cancer gastrique ou d’un adénocarcinome de la jonction gastro-œsophagienne avancés dont la maladie a progressé après une chimiothérapie à base de sels de platine et de fluoropyrimidine (voir rubrique 5.1).
+
+Source : [CYRAMZA 10 mg/ml, solution à diluer pour perfusion — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/cyramza-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 63848228 ; date d'AMM : 2014-12-19 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-ramucirumab-1 -->
+
 ## Cytotoxicité
 
 | Élément | Contenu |
@@ -141,6 +154,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « et la seule AMM française est annulée » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « (AMM annulée) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Cyramza (ramucirumab) prescribing information, Eli Lilly and Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c6080942-dee6-423e-b688-1272c2ae90d4) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de CYRAMZA 10 mg/ml, solution à diluer pour perfusion est citée | Section sourcée ajoutée | [CYRAMZA 10 mg/ml, solution à diluer pour perfusion — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/cyramza-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

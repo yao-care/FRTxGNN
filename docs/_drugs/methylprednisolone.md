@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 490
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "methylprednisolone"
 predicted_indications: ["alopecia mucinosa", "telogen effluvium", "Quinquaud's folliculitis decalvans", "alopecia antibody deficiency", "hereditary hypotrichosis with recurrent skin vesicles", "alopecia-intellectual disability-hypergonadotropic hypogonadism syndrome", "atrichia with papular lesions", "alopecia universalis onychodystrophy vitiligo"]
 description: "Methylprednisolone : nouvelle indication prédite, Alopécie mucineuse (alopecia mucinosa) (niveau de preuve L5). En France, AMM dans la BDPM : 17 (valides : 17)"
@@ -104,6 +104,20 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-methylprednisolone-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de MEDROL 100 mg, comprimé (code CIS 60224316), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> · Maladie de Horton, lupus, vascularites.
+> · Affections neurologiques :
+> o œdèmes cérébraux dans le cadre de tumeurs cérébrales, en pré-opératoire pendant 2 à 3 jours,
+
+Source : [MEDROL 100 mg, comprimé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60224316/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60224316 ; date d'AMM : 1996-11-14 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-methylprednisolone-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions médicamenteuses** : 688 interactions sont recensées. Parmi celles de niveau majeur : la **bupropione** et la **clarithromycine**. Plusieurs interactions de niveau modéré concernent les antidiabétiques (acarbose, metformine, pioglitazone, canagliflozine, dapagliflozine, empagliflozine, saxagliptine, alogliptine, dulaglutide, albiglutide, chlorpropamide), l'amphotéricine B, l'aprépitant, l'acide acétylsalicylique, le bisacodyl et l'acide picosulfurique. Une interaction mineure est rapportée avec le sulfate de zinc.
@@ -133,6 +147,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: methylprednisolone prescribing information, American Health Packaging](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=97256c7e-5694-4148-926f-594b9d5c34f4) |
 | 2026-11-24 | Nombre d'AMM mis à jour | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de MEDROL 100 mg, comprimé est citée | Section sourcée ajoutée | [MEDROL 100 mg, comprimé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60224316/extrait) |
 
 <!-- review:end log -->
 

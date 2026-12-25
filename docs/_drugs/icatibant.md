@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 386
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "icatibant"
 predicted_indications: ["serpinopathy with toxic serpin polymerization", "pseudo-von Willebrand disease", "primary release disorder of platelets", "immune-mediated necrotizing myopathy", "antisynthetase syndrome", "Glanzmann thrombasthenia"]
 description: "Icatibant : nouvelle indication prédite, Serpinopathy with toxic serpin polymerization (niveau de preuve L5). En France, AMM dans la BDPM : 7 (valides : 7)"
@@ -130,6 +130,18 @@ Les AMM recensées figurent dans le tableau ci-dessus.
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-icatibant-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ICATIBANT ZENTIVA 30 mg, solution injectable en seringue préremplie (code CIS 62044509), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> ICATIBANT ZENTIVA est indiqué dans le traitement symptomatique des crises aiguës d’angio-œdème héréditaire (AOH) chez les adultes, les adolescents et les enfants âgés de 2 ans et plus présentant une carence en inhibiteur de la C1 estérase.
+
+Source : [ICATIBANT ZENTIVA 30 mg, solution injectable en seringue préremplie — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/62044509/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 62044509 ; date d'AMM : 2021-09-15 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-icatibant-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions médicamenteuses** : 10 interactions de niveau modéré sont recensées avec les inhibiteurs de l'enzyme de conversion (IEC) : bénazépril, captopril, énalapril, périndopril, trandolapril, moexipril, lisinopril, quinapril, ramipril et fosinopril.
@@ -171,6 +183,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « toutes annulées » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « (AMM toutes annulées) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Firazyr (icatibant acetate) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ed6657ca-ab68-477a-9968-e12dc928b540) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ICATIBANT ZENTIVA 30 mg, solution injectable en seringue préremplie est citée | Section sourcée ajoutée | [ICATIBANT ZENTIVA 30 mg, solution injectable en seringue préremplie — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/62044509/extrait) |
 
 <!-- review:end log -->
 

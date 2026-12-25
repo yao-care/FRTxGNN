@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 263
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "duloxetine"
 predicted_indications: ["benign paroxysmal torticollis of infancy", "agoraphobia", "obsessive-compulsive disorder", "schizotypal personality disorder", "histrionic personality disorder (disease)", "schizoid personality disorder", "paranoid personality disorder", "Ohdo syndrome and variants", "ligneous conjunctivitis", "blepharophimosis - intellectual disability syndrome, Ohdo type"]
 description: "Duloxetine : nouvelle indication prédite, Benign paroxysmal torticollis of infancy (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20"
@@ -117,6 +117,21 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-duloxetine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de DULOXETINE ZENTIVA 60 mg, gélule gastro-résistante (code CIS 60287277), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Traitement du trouble dépressif majeur.
+> Traitement de la douleur neuropathique diabétique périphérique.
+> Traitement du trouble anxiété généralisée.
+> Duloxétine Zentiva est indiqué chez l’adulte.
+
+Source : [DULOXETINE ZENTIVA 60 mg, gélule gastro-résistante — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/duloxetine-zentiva-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 60287277 ; date d'AMM : 2015-08-20 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-duloxetine-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (relations médicament-maladie, et non texte de la notice) : hypertension, atrophie multisystématisée, syndrome de tachycardie orthostatique posturale, hypotension orthostatique, épilepsie, trouble bipolaire, maladie hépatique (cirrhose, stéatose, hépatite), maladie de la vésicule biliaire, hyperglycémie, abus ou dépendance aux substances, troubles de la coagulation, glaucome à angle fermé, syndrome malin des neuroleptiques, syndrome de sécrétion inappropriée d'ADH, syndrome sérotoninergique.
@@ -161,6 +176,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « es AMM françaises sont toutes annulées et l » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « (AMM annulées) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Duloxetine Delayed-Release (duloxetine hydrochloride) prescribing information, Golden State Medical Supply, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=00628e5e-4c5b-2573-e063-6294a90a0e3b) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de DULOXETINE ZENTIVA 60 mg, gélule gastro-résistante est citée | Section sourcée ajoutée | [DULOXETINE ZENTIVA 60 mg, gélule gastro-résistante — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/duloxetine-zentiva-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

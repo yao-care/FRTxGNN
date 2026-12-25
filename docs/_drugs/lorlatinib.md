@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 465
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Lorlatinib : nouvelle indication prédite, Fibromatose gingivale (niveau de preuve L5). Indication d'origine : Cancer bronchique non à petites cellules (CBNPC) / cancer du poumon"
 monitor_inn: "LORLATINIB"
 predicted_indications: ["fibromatosis, gingival", "fibroma of lung", "hamartoma of lung", "lung benign neoplasm", "pulmonary sulcus neoplasm", "lung germ cell tumor", "inclusion body myopathy with early-onset Paget disease with or without frontotemporal dementia", "junctional epidermolysis bullosa", "Leukomelanoderma-infantilism-intellectual disability-hypodontia-hypotrichosis syndrome"]
@@ -84,6 +84,21 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-lorlatinib-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de LORVIQUA 25 mg, comprimé pelliculé (code CIS 63776483), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Lorviqua en monothérapie est indiqué dans le traitement des patients adultes atteints d’un cancer du poumon non à petites cellules (CPNPC) ALK (kinase du lymphome anaplasique)-positif avancé non préalablement traité par un inhibiteur de l’ALK.
+> Lorviqua en monothérapie est indiqué dans le traitement des patients adultes atteints d'un CPNPC ALK-positif avancé dont la maladie a progressé après :
+> • alectinib ou céritinib comme premier traitement par un inhibiteur de la tyrosine kinase (ITK) ALK ; ou
+> • crizotinib et au moins un autre ITK ALK.
+
+Source : [LORVIQUA 25 mg, comprimé pelliculé — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/lorviqua-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 63776483 ; date d'AMM : 2019-05-06 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-lorlatinib-1 -->
+
 ## Cytotoxicité
 
 | Élément | Contenu |
@@ -138,6 +153,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « De plus, les AMM françaises sont toutes annulées et les données de sécurité officielles sont absentes » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « (AMM annulées) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Lorbrena (lorlatinib) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2b34d62d-e02a-4af3-bc0d-1571dd4ee76d) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de LORVIQUA 25 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [LORVIQUA 25 mg, comprimé pelliculé — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/lorviqua-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

@@ -3,7 +3,7 @@ layout: default
 title: Pilocarpine
 parent: Usages connus uniquement (aucune nouvelle prédiction)
 nav_order: 603
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Pilocarpine : usages connus et statut commercial en France ; actuellement aucune nouvelle indication candidate"
 predicted_indications: []
 indication_count: 0
@@ -82,12 +82,38 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-pilocarpine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ISOPTO PILOCARPINE 2 POUR CENT, collyre (code CIS 66997501), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> · Glaucome chronique simple.
+> · Crise aiguë du glaucome (par fermeture d’angle).
+> · Diagnostic des causes de mydriase.
+
+Source : [ISOPTO PILOCARPINE 2 POUR CENT, collyre — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/66997501/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 66997501 ; date d'AMM : 1988-05-06 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-pilocarpine-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (relations médicament-maladie, et non le texte de la notice) : glaucome à angle fermé, asthme, bronchopneumopathie chronique obstructive (BPCO), uvéite, iritis, iridocyclite, kératite, kératoconjonctivite, décollement de la rétine, lithiase rénale (néphrolithiase), néphropathie urique aiguë, insuffisance hépatique, lithiase biliaire (cholélithiase, cholécystolithiase, choledocholithiase), cholécystite, maladie des voies biliaires, ictère obstructif et maladie bronchique.
 - **Interactions médicamenteuses** : 100 interactions recensées, dont 13 de niveau modéré, toutes avec des anticholinergiques (effet pharmacologique opposé) : hyoscyamine, atropine (y compris ophtalmique), glycopyrronium (y compris topique), clidinium, dicyclomine, mépenzolate, méthscopolamine, propanthéline, scopolamine (y compris ophtalmique) et trospium. Des interactions de niveau inconnu figurent aussi avec le pantoprazole, le clotrimazole, la morphine, la metformine, l'oméprazole, le lansoprazole et l'épinéphrine.
 
 Les mises en garde et contre-indications officielles de la notice ne sont pas disponibles ; veuillez consulter la notice pour ces informations.
+
+<!-- review:begin log -->
+
+## Journal de vérification
+
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+
+| Date de vérification | Élément | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ISOPTO PILOCARPINE 2 POUR CENT, collyre est citée | Section sourcée ajoutée | [ISOPTO PILOCARPINE 2 POUR CENT, collyre — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/66997501/extrait) |
+
+<!-- review:end log -->
 
 ## Avertissement
 

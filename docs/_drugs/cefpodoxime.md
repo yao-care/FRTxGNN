@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 2
 monitor_inn: "cefpodoxime"
 predicted_indications: ["osteoarthritis", "rheumatoid arthritis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Cefpodoxime : nouvelle indication prédite, Arthrose (niveau de preuve L5). Indication d'origine : Non renseignée dans les textes d'AMM disponibles (antibiotique de la…"
 ---
 
@@ -120,6 +120,24 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-cefpodoxime-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de CEFPODOXIME ZENTIVA 100 mg, comprimé pelliculé (code CIS 61228659), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Elles procèdent de l'activité antibactérienne et des caractéristiques pharmacocinétiques du cefpodoxime.
+> Elles sont limitées chez l'adulte au traitement des infections dues aux germes sensibles, et notamment:
+> · Angines documentées à streptocoque A bêta-hémolytique,
+> · Sinusites aiguës,
+> · Suppurations bronchiques aiguës des sujets à risque (notamment alcooliques, tabagiques, sujets de plus de 65 ans...),
+> · Exacerbations des broncho-pneumopathies chroniques obstructives, en particulier lors de poussées itératives ou chez les sujets à risque,
+> · Pneumopathies bactériennes en particulier chez les sujets à risque.
+
+Source : [CEFPODOXIME ZENTIVA 100 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61228659/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 61228659 ; date d'AMM : 1990-08-02 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-cefpodoxime-1 -->
+
 ## Considérations de Sécurité
 
 **Interactions médicamenteuses** : 78 interactions sont recensées, dont les 20 premières, toutes de niveau modéré, sont disponibles. Elles concernent principalement :
@@ -157,6 +175,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé (révisé le 2026-11-20 ; version antérieure conservée dans le journal) | [ChEMBL CHEMBL1672 (cefpodoxime): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1672) |
 | 2026-12-01 | « 18 AMM valides » → sans nombre ni statut | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de CEFPODOXIME ZENTIVA 100 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [CEFPODOXIME ZENTIVA 100 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61228659/extrait) |
 
 <!-- review:end log -->
 

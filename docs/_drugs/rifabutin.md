@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 665
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "rifabutin"
 predicted_indications: ["HIV infectious disease", "multiple endocrine neoplasia", "sclerosing cholangitis", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "conjunctivitis", "leprosy", "endocarditis", "pneumocystosis", "feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection"]
 description: "Rifabutin : nouvelle indication prédite, Infection par le VIH (HIV infectious disease) (niveau de preuve L5). En France, AMM dans la BDPM : 1 (valides : 1)"
@@ -111,6 +111,19 @@ La rifabutine est présente dans la BDPM (ANSATIPINE) ; le statut à jour des AM
 
 <!-- review:end fr-lic-20261201s-rifabutin-1 -->
 
+<!-- review:begin fr-lsmpc-20261225-rifabutin-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ANSATIPINE 150 mg, gélule (code CIS 67699269), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> · Traitement préventif des infections à mycobactéries dues à M. avium complex (MAC) chez les sujets infectés par le virus VIH et présentant un taux de CD4 inférieur à 100/mm3.
+> · Traitement curatif des infections à mycobactéries dues à M. avium complex (MAC) chez les sujets infectés par le virus VIH dans le cadre d'une polychimiothérapie.
+
+Source : [ANSATIPINE 150 mg, gélule — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/67699269/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 67699269 ; date d'AMM : 1993-02-26 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-rifabutin-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions médicamenteuses** : 163 interactions sont recensées. Parmi elles, une interaction majeure (éliglustat) et de nombreuses interactions modérées (doxycycline, hydrocortisone, dexaméthasone, bétaméthasone, triamcinolone, pioglitazone, aprépitant, morphine, métronidazole, clarithromycine, saxagliptine, linagliptine, calcitriol, entre autres). La rifabutine est un inducteur enzymatique ; des ajustements de dose sont nécessaires avec de nombreux antirétroviraux.
@@ -141,6 +154,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: rifabutin prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=25a60937-cbbe-4a50-994f-2ce15203f589) |
 | 2026-12-01 | « commercialisée, une AMM valide » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ANSATIPINE 150 mg, gélule est citée | Section sourcée ajoutée | [ANSATIPINE 150 mg, gélule — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/67699269/extrait) |
 
 <!-- review:end log -->
 

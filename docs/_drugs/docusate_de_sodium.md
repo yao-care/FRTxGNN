@@ -8,7 +8,7 @@ indication_count: 2
 drugbank_id: DB11089
 monitor_inn: "Docusate"
 predicted_indications: ["Plummer-Vinson syndrome", "vitamin B12- and folate-independent constitutional megaloblastic anemia"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Docusate De Sodium : nouvelle indication prédite, Syndrome de Plummer-Vinson (Plummer-Vinson syndrome) (niveau de preuve L5). En France, AMM dans la BDPM : 2 (valides : 2)"
 ---
 
@@ -86,6 +86,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-docusate_de_sodium-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de NORGALAX, gel rectal en récipient unidose (code CIS 69281980), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> · Traitement symptomatique de la constipation basse, notamment par dyschésie rectale.
+> · Préparation aux examens endoscopiques du rectum.
+
+Source : [NORGALAX, gel rectal en récipient unidose — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/69281980/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 69281980 ; date d'AMM : 1984-03-26 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-docusate_de_sodium-1 -->
+
 ## Considérations de Sécurité
 
 Veuillez consulter la notice pour les informations de sécurité.
@@ -105,6 +118,19 @@ L'anémie mégaloblastique constitutionnelle indépendante de la vitamine B12 et
 - Des données détaillées sur le mécanisme d'action (par exemple via DrugBank)
 - Une recherche ciblée d'arguments précliniques reliant le docusate au syndrome de Plummer-Vinson ; en leur absence, la piste devrait être abandonnée
 - Si la piste était malgré tout poursuivie, une évaluation de l'adéquation de la voie d'administration, en tenant compte de la dysphagie propre à ce syndrome, qui peut gêner la prise de comprimés
+
+<!-- review:begin log -->
+
+## Journal de vérification
+
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+
+| Date de vérification | Élément | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de NORGALAX, gel rectal en récipient unidose est citée | Section sourcée ajoutée | [NORGALAX, gel rectal en récipient unidose — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/69281980/extrait) |
+
+<!-- review:end log -->
+
 ## Avertissement
 
 Ce contenu est uniquement destiné à la recherche et ne constitue pas un avis médical.

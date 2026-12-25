@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 799
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Urofollitropin : nouvelle indication prédite, Trouble migraineux (migraine disorder) (niveau de preuve L5). Indication d'origine : Non renseignee dans les AMM disponibles (usage connu : stimulation o…"
 monitor_inn: "urofollitropin"
 predicted_indications: ["migraine disorder", "migraine with brainstem aura", "cauda equina syndrome", "His bundle tachycardia", "restless legs syndrome", "obsolete neurogenic bladder (disease)", "multifocal atrial tachycardia (disease)", "postural orthostatic tachycardia syndrome", "Raynaud disease"]
@@ -84,6 +84,20 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-urofollitropin-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de FOSTIMONKIT 150 UI, poudre et solvant pour solution injectable (code CIS 60549797), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Stérilité chez la femme :
+> · Anovulation (y compris le syndrome des ovaires polykystiques, SOPK) chez les femmes qui n'ont pas répondu au traitement par citrate de clomifène.
+> · Hyperstimulation ovarienne contrôlée pour induire le développement de follicules multiples dans le cadre des techniques d'assistance médicale à la procréation (AMP) telles que la fécondation in vitro (FIV), le transfert intratubaire de gamètes (GIFT) et le transfert intratubaire de zygotes (ZIFT).
+
+Source : [FOSTIMONKIT 150 UI, poudre et solvant pour solution injectable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60549797/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60549797 ; date d'AMM : 2006-08-09 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-urofollitropin-1 -->
+
 ## Considerations de Securite
 
 - **Interactions Medicamenteuses** : 1 interaction identifiee, de niveau modere, avec le **ganirelix** (source : DDInter).
@@ -126,6 +140,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « De plus, toutes les AMM francaises sont annulees » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « (AMM annulees) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de FOSTIMONKIT 150 UI, poudre et solvant pour solution injectable est citée | Section sourcée ajoutée | [FOSTIMONKIT 150 UI, poudre et solvant pour solution injectable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60549797/extrait) |
 
 <!-- review:end log -->
 

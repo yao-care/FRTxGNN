@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 5
 monitor_inn: "atenolol"
 predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension owing to lung disease and/or hypoxia", "pulmonary hypertension with unclear multifactorial mechanism", "Braddock syndrome", "chronic pulmonary heart disease"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Atenolol : nouvelle indication prédite, Néphropathie hypertensive maligne (malignant hypertensive renal disease) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20"
 ---
 
@@ -109,6 +109,20 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-atenolol-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ATENOLOL EVOLUGEN PHARMA 100 mg, comprimé pelliculé sécable (code CIS 60277920), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> · Hypertension artérielle
+> · Prophylaxie des crises d’angor
+> · Infarctus du myocarde en phase aigüe : relais de la forme injectable IV (l’aténolol réduit la mortalité à la phase aigüe de l’infarctus du myocarde. Le traitement est institué au plus tard avant la 12ème heure)
+
+Source : [ATENOLOL EVOLUGEN PHARMA 100 mg, comprimé pelliculé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60277920/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60277920 ; date d'AMM : 2024-02-16 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-atenolol-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions Médicamenteuses** : 294 interactions ont été recensées dans les données compilées. Parmi les premières listées, plusieurs sont de niveau modéré : épinéphrine, hydrocortisone, hyoscyamine, bupropion, triamcinolone, morphine, acétohexamide, atropine, bétaméthasone, budésonide, ainsi que divers sels de calcium. L'acide acétylsalicylique, l'hydroxyde d'aluminium et l'attapulgite sont de niveau mineur.
@@ -138,6 +152,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Tenormin (atenolol) prescribing information, Upsher-Smith Laboratories, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6e850b1e-28a4-4ff8-8ed7-bb0b29faa28a) |
 | 2026-12-01 | « toutes valides » retiré | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ATENOLOL EVOLUGEN PHARMA 100 mg, comprimé pelliculé sécable est citée | Section sourcée ajoutée | [ATENOLOL EVOLUGEN PHARMA 100 mg, comprimé pelliculé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60277920/extrait) |
 
 <!-- review:end log -->
 

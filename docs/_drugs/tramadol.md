@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 777
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "TRAMADOL"
 predicted_indications: ["acromesomelic dysplasia, Hunter-Thompson type", "brachyolmia-amelogenesis imperfecta syndrome", "myosclerosis", "brachyolmia", "pseudoachondroplasia", "juvenile idiopathic arthritis", "juvenile arthritis due to defect in LACC1", "rheumatoid nodulosis", "rheumatoid factor-positive polyarticular juvenile idiopathic arthritis"]
 description: "Tramadol : nouvelle indication prédite, Dysplasie acromésomélique de type Hunter-Thompson (acromesomelic dysplasia, Hunter-Thompson type) (niveau de preuve L5). Indication d'origine : Non renseignée …"
@@ -104,6 +104,18 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-tramadol-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de TRAMADOL EG L.P. 200 mg, comprimé à libération prolongée (code CIS 60004487), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Traitement des douleurs modérées à sévères.
+
+Source : [TRAMADOL EG L.P. 200 mg, comprimé à libération prolongée — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60004487/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60004487 ; date d'AMM : 2009-09-07 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-tramadol-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (relations médicament-maladie, et non texte de la notice) : hypertension, insuffisance hépatique, maladie hépatique et cirrhose, épilepsie, troubles anxieux, trouble névrotique, trouble dysthymique, maladie de la vésicule biliaire, diabète et acidocétose diabétique, abus ou dépendance aux substances, syndrome de sevrage (dont sevrage alcoolique), hyperlipidémie (dont familiale), insuffisance respiratoire, intoxication au paracétamol, syndrome sérotoninergique, pseudotumeur cérébrale et hypertension intracrânienne, syndrome de Wernicke-Korsakoff, infections du système nerveux central.
@@ -143,6 +155,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « et la seule AMM française est annulée » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Tramadol Hydrochloride Extended-Release (tramadol hydrochloride) prescribing information, Trigen Laboratories, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c0bc7218-3fd0-4646-96f4-25355fc84aa9) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de TRAMADOL EG L.P. 200 mg, comprimé à libération prolongée est citée | Section sourcée ajoutée | [TRAMADOL EG L.P. 200 mg, comprimé à libération prolongée — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60004487/extrait) |
 
 <!-- review:end log -->
 

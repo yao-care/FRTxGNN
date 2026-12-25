@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 2
 monitor_inn: "amifampridine"
 predicted_indications: ["glaucoma", "acute intermittent porphyria"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Amifampridine : nouvelle indication prédite, Glaucome (glaucoma) (niveau de preuve L5). En France, AMM dans la BDPM : 3 (valides : 3)"
 ---
 
@@ -84,6 +84,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-amifampridine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de AMIFAMPRIDINE SUBSTIPHARM 10 mg, comprimé sécable (code CIS 65825598), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Traitement symptomatique du syndrome myasthénique de Lambert-Eaton (SMLE) chez l’adulte.
+
+Source : [AMIFAMPRIDINE SUBSTIPHARM 10 mg, comprimé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/65825598/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 65825598 ; date d'AMM : 2022-04-06 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-amifampridine-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions Médicamenteuses** : 68 interactions sont recensées. Parmi elles, une est de niveau majeur : **bupropion**. Les autres interactions listées sont de niveau modéré, notamment les corticoïdes (hydrocortisone, bétaméthasone, dexaméthasone, prednisolone, prednisone), les anorexigènes et sympathomimétiques (dexfenfluramine, diéthylpropion, éphédrine, fenfluramine, mazindol, phentermine, sibutramine), ainsi que la lévofloxacine, le métoclopramide, la morphine, l'opium et le dronabinol.
@@ -108,11 +120,12 @@ La prédiction repose uniquement sur le score du modèle, sans essai clinique ni
 
 ## Journal de vérification
 
-Ci-dessous le journal de vérification de cette page. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle) ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Firdapse (amifampridine phosphate) prescribing information, Catalyst Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f015fe60-3128-4a43-8c31-19fc6b5def3f) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de AMIFAMPRIDINE SUBSTIPHARM 10 mg, comprimé sécable est citée | Section sourcée ajoutée | [AMIFAMPRIDINE SUBSTIPHARM 10 mg, comprimé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/65825598/extrait) |
 
 <!-- review:end log -->
 

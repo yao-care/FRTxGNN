@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 8
 monitor_inn: "cefazolin"
 predicted_indications: ["infectious otitis media", "bronchitis", "middle ear disease", "chronic otitis media", "suppurative otitis media", "otosalpingitis", "non-suppurative otitis media", "allergic otitis media"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Cefazolin : nouvelle indication prédite, Otite moyenne infectieuse (infectious otitis media) (niveau de preuve L5). En France, AMM dans la BDPM : 10 (valides : 10)"
 ---
 
@@ -102,6 +102,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-cefazolin-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de CEFAZOLINE PANPHARMA 2 g, poudre pour solution injectable/pour perfusion (code CIS 60461151), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> La céfazoline est un antibiotique indiqué pour le traitement des infections suivantes causées par des micro-organismes sensibles à la céfazoline (voir rubrique 5.1) chez les adultes et les enfants à partir de 1 mois (voir rubriques 4.2 et 4.4).
+> · Infections de la peau et des tissus mous
+
+Source : [CEFAZOLINE PANPHARMA 2 g, poudre pour solution injectable/pour perfusion — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60461151/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60461151 ; date d'AMM : 2023-02-28 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-cefazolin-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions médicamenteuses** : 112 interactions sont répertoriées. Les interactions de niveau modéré concernent les aminosides (kanamycine, néomycine, streptomycine) et l'acide picosulfurique. D'autres interactions, de niveau non précisé, concernent par exemple l'amphotéricine B, l'acide acétylsalicylique, l'amoxicilline, la metformine et l'oméprazole.
@@ -131,6 +144,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Cefazolin (cefazolin sodium) prescribing information, Baxter Healthcare Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d91a8d13-99a0-4d87-88dc-71cbd37922b4) |
 | 2026-11-24 | Nombre d'AMM mis à jour | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de CEFAZOLINE PANPHARMA 2 g, poudre pour solution injectable/pour perfusion est citée | Section sourcée ajoutée | [CEFAZOLINE PANPHARMA 2 g, poudre pour solution injectable/pour perfusion — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60461151/extrait) |
 
 <!-- review:end log -->
 

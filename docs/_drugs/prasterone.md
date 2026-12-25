@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 621
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Prasterone : nouvelle indication prédite, Déficience en cofacteur II de l'héparine (niveau de preuve L5). Indication d'origine : Non précisée dans les données d'AMM"
 monitor_inn: "prasterone"
 predicted_indications: ["heparin cofactor 2 deficiency", "factor 5 excess with spontaneous thrombosis", "antithrombin deficiency type 2", "thrombophilia", "severe nonproliferative diabetic retinopathy", "thrombophilia due to protein S deficiency, autosomal recessive", "scleroderma (disease)", "complement component 4a deficiency", "pseudo-von Willebrand disease", "primary release disorder of platelets"]
@@ -81,6 +81,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-prasterone-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de INTRAROSA 6,5 mg, ovule (code CIS 60073960), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Intrarosa est indiqué dans le traitement de l’atrophie vulvo-vaginale chez la femme ménopausée présentant des symptômes modérés à sévères.
+
+Source : [INTRAROSA 6,5 mg, ovule — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/intrarosa-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 60073960 ; date d'AMM : 2018-01-08 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-prasterone-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions et pharmacologie** : une seule entrée a été relevée, concernant le récepteur de la glycine (tous sous-types), sans niveau de gravité précisé.
@@ -118,6 +130,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « Le produit n'a plus d'AMM en vigueur en France » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Intrarosa (prasterone) prescribing information, Millicent US, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ada639d4-bac0-2ad0-e053-2a95a90afce7) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de INTRAROSA 6,5 mg, ovule est citée | Section sourcée ajoutée | [INTRAROSA 6,5 mg, ovule — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/intrarosa-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

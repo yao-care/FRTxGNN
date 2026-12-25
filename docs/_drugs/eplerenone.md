@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 289
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "eplerenone"
 predicted_indications: ["pulmonary hypertension owing to lung disease and/or hypoxia", "pulmonary hypertension with unclear multifactorial mechanism", "malignant hypertensive renal disease", "Braddock syndrome"]
 description: "Eplerenone : nouvelle indication prédite, Pulmonary hypertension owing to lung disease and/or hypoxia (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20"
@@ -117,6 +117,20 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-eplerenone-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de EPLERENONE TEVA 50 mg, comprimé pelliculé (code CIS 60296511), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> L'éplérénone est indiquée :
+> · en complément des traitements standards incluant les bêta-bloquants, pour réduire le risque de morbi-mortalité cardiovasculaire (CV) chez des patients stables présentant une dysfonction ventriculaire gauche (FEVG ≤ 40%) et des signes cliniques d'insuffisance cardiaque après un infarctus du myocarde (IM) récent ;
+> · en complément du traitement optimal standard, pour réduire le risque de morbi-mortalité CV chez les patients adultes atteints d'insuffisance cardiaque de la classe New York Heart Association (NYHA) II (chronique) avec dysfonctionnement systolique ventriculaire gauche (FEVG ≤ 30%) (voir rubrique 5.1).
+
+Source : [EPLERENONE TEVA 50 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60296511/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60296511 ; date d'AMM : 2015-11-10 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-eplerenone-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (relations médicament-maladie, et non texte de notice) : maladie hépatique, maladie de la vésicule biliaire, néphropathie diabétique, insuffisance rénale.
@@ -157,6 +171,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Inspra (eplerenone) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1a52bedc-8e2c-4116-a296-a87770676b4a) |
 | 2026-12-01 | « raisons de l'annulation des AMM » retiré | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de EPLERENONE TEVA 50 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [EPLERENONE TEVA 50 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60296511/extrait) |
 
 <!-- review:end log -->
 

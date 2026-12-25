@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 622
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "PRASUGREL"
 predicted_indications: ["pulmonary hypertension", "migraine disorder", "migraine with brainstem aura", "kyphoscoliotic heart disease", "rheumatoid arthritis", "homozygous familial hypercholesterolemia", "hypoalphalipoproteinemia", "brachydactyly-syndactyly syndrome", "leprosy"]
 description: "Prasugrel : nouvelle indication prédite, Hypertension pulmonaire (pulmonary hypertension) (niveau de preuve L5). En France, AMM dans la BDPM : 6 (valides : 6)"
@@ -100,6 +100,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-prasugrel-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de PRASUGREL EG LABO 10 mg, comprimé pelliculé (code CIS 60330636), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Le prasugrel, en association avec l'acide acétylsalicylique (AAS), est indiqué dans la prévention des événements athérothrombotiques chez les patients adultes avec un syndrome coronaire aigu (c'est-à-dire angor instable, infarctus du myocarde sans sus-décalage du segment ST \[AI/NSTEMI\] ou infarctus du myocarde avec sus-décalage du segment ST \[STEMI\]) traités par une intervention coronaire percutanée (ICP) primaire ou retardée.
+> Pour plus d'informations, voir rubrique 5.1.
+
+Source : [PRASUGREL EG LABO 10 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60330636/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60330636 ; date d'AMM : 2020-06-10 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-prasugrel-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions médicamenteuses** : 100 interactions ont été recensées. Parmi les principales :
@@ -131,6 +144,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Effient (prasugrel hydrochloride) prescribing information, Cosette Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=69ea2d58-5353-4222-b61f-cab976fa7e5e) |
 | 2026-11-24 | Nombre d'AMM mis à jour | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de PRASUGREL EG LABO 10 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [PRASUGREL EG LABO 10 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60330636/extrait) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 346
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "formoterol"
 predicted_indications: ["respiratory malformation", "Rienhoff syndrome"]
 description: "Formoterol : nouvelle indication prédite, Malformation respiratoire (respiratory malformation) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20"
@@ -119,6 +119,19 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-formoterol-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de FORMOAIR 12 microgrammes/dose, solution pour inhalation en flacon pressurisé (code CIS 61963153), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Traitement symptomatique continu de l'asthme persistant, modéré à sévère, chez les patients nécessitant la prise quotidienne de bronchodilatateurs; en association avec un traitement anti-inflammatoire continu (glucocorticoïdes inhalés et/ou oraux).
+> La corticothérapie associée devra être maintenue en prises régulières.
+
+Source : [FORMOAIR 12 microgrammes/dose, solution pour inhalation en flacon pressurisé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61963153/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 61963153 ; date d'AMM : 2005-08-26 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-formoterol-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions médicamenteuses** : 463 interactions sont recensées. Parmi les exemples de niveau modéré : acarbose, famotidine, clarithromycine, cisapride, dolasétron, éphédrine, ainsi que plusieurs antidiabétiques (alogliptine, canagliflozine, dapagliflozine, empagliflozine, chlorpropamide, albiglutide, dulaglutide). Des interactions de niveau mineur existent avec des corticoïdes (béclométasone, bétaméthasone, budésonide, dexaméthasone).
@@ -149,6 +162,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-10-31 | Supprimé : « au vu du statut uniquement annulé » | N'apparaît plus après la régénération du rapport (2026-11-12 : le rapport a été régénéré en novembre 2026 et ne contient plus cette affirmation ; auparavant : Corrigé) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Formoterol Fumarate Inhalation Solution (formoterol fumarate dihydrate) prescribing information, Ritedose Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2d9bf685-8886-4865-834b-2748af124b79) |
 | 2026-12-01 | « 20 AMM valides » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de FORMOAIR 12 microgrammes/dose, solution pour inhalation en flacon pressurisé est citée | Section sourcée ajoutée | [FORMOAIR 12 microgrammes/dose, solution pour inhalation en flacon pressurisé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61963153/extrait) |
 
 <!-- review:end log -->
 

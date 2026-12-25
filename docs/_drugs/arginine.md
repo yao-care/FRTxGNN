@@ -8,7 +8,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "ARGININE"
 predicted_indications: ["gastroparesis (disease)"]
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Arginine : nouvelle indication prédite, Gastroparésie (gastroparesis (disease)) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20"
 ---
 
@@ -123,6 +123,18 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-arginine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de SARGENOR 1 g/5 ml, solution buvable (code CIS 64556465), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Traitement d’appoint de l’asthénie fonctionnelle.
+
+Source : [SARGENOR 1 g/5 ml, solution buvable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/64556465/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 64556465 ; date d'AMM : 1997-12-11 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-arginine-1 -->
+
 ## Considérations de Sécurité
 
 Les mises en garde et contre-indications de la notice ne figurent pas dans les données compilées. Veuillez consulter la notice pour les informations de sécurité.
@@ -152,6 +164,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-12-01 | « 19 valides, 1 annulée » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 | 2026-12-01 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: R-Gene (arginine hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6accf33f-9841-4327-8923-93c42020ef12) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de SARGENOR 1 g/5 ml, solution buvable est citée | Section sourcée ajoutée | [SARGENOR 1 g/5 ml, solution buvable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/64556465/extrait) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 508
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "MIZOLASTINE"
 predicted_indications: ["acute intermittent porphyria", "psychogenic movement disorders", "lingual-facial-buccal dyskinesia", "chronic tic disorder", "benign shuddering attacks", "extrapyramidal and movement disease", "primary orthostatic tremor", "tremor-nystagmus-duodenal ulcer syndrome", "benign paroxysmal tonic upgaze of childhood with ataxia", "carbamoyl phosphate synthetase I deficiency disease"]
 description: "Mizolastine : nouvelle indication prédite, Porphyrie aiguë intermittente (acute intermittent porphyria) (niveau de preuve L5). En France, AMM dans la BDPM : 2 (valides : 2)"
@@ -82,6 +82,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-mizolastine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de MIZOLLEN 10 mg, comprimé à libération modifiée (code CIS 64991179), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> La mizolastine est un anti-histaminique H1 d’action prolongée, indiquée dans le traitement symptomatique de la rhinoconjonctivite allergique saisonnière (rhume des foins), de la rhinoconjonctivite allergique perannuelle et de l'urticaire.
+
+Source : [MIZOLLEN 10 mg, comprimé à libération modifiée — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/64991179/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 64991179 ; date d'AMM : 1997-06-10 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-mizolastine-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions Médicamenteuses** : aucune interaction médicamenteuse cliniquement documentée. La seule entrée disponible concerne la pharmacologie de la cible : mizolastine se lie au récepteur H1 de l'histamine (gène HRH1). Il n'est pas approuvé aux États-Unis.
@@ -125,6 +137,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « De plus, les deux AMM françaises sont annulées et les données de sécurité de la notice sont manquantes » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « les AMM étant toutes annulées » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé (révisé le 2026-11-20 ; version antérieure conservée dans le journal) | [ChEMBL CHEMBL94454 (mizolastine): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL94454) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de MIZOLLEN 10 mg, comprimé à libération modifiée est citée | Section sourcée ajoutée | [MIZOLLEN 10 mg, comprimé à libération modifiée — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/64991179/extrait) |
 
 <!-- review:end log -->
 

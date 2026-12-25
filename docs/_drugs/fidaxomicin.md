@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 325
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "fidaxomicin"
 predicted_indications: ["staphylococcal scalded skin syndrome", "bullous impetigo", "inhalational botulism", "impetigo", "toxin-mediated infectious botulism", "vulvovaginal candidiasis", "hordeolum", "staphylococcus aureus pneumonia", "punctate epithelial keratoconjunctivitis"]
 description: "Fidaxomicin : nouvelle indication prédite, Syndrome de la peau ébouillantée staphylococcique (staphylococcal scalded skin syndrome) (niveau de preuve L5). Indication d'origine : Non renseignée dans l…"
@@ -102,6 +102,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-fidaxomicin-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de DIFICLIR 200 mg, comprimé pelliculé (code CIS 61973350), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> DIFICLIR comprimés pelliculés est indiqué dans le traitement des infections à Clostridioides difficile (ICD), appelées également diarrhées associées à C. difficile (DACD) chez les patients adultes et chez les patients pédiatriques pesant au moins 12,5 kg (voir rubriques 4.2 et 5.1).
+> Il convient de tenir compte des recommandations officielles concernant l’utilisation appropriée des antibactériens.
+
+Source : [DIFICLIR 200 mg, comprimé pelliculé — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/dificlir-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 61973350 ; date d'AMM : 2011-12-05 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-fidaxomicin-1 -->
+
 ## Considérations de Sécurité
 
 **Interactions médicamenteuses** : 79 interactions ont été recensées. Parmi celles listées dans les données compilées :
@@ -141,6 +154,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « De plus, les deux AMM françaises sont annulées » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Dificid (fidaxomicin) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dd966338-c820-4270-b704-09ef75fa3ceb) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de DIFICLIR 200 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [DIFICLIR 200 mg, comprimé pelliculé — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/dificlir-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

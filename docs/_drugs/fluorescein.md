@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 337
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Fluorescein : nouvelle indication prédite, Angor de Prinzmetal (niveau de preuve L5). Indication d'origine : Non renseignée dans les données d'AMM disponibles"
 monitor_inn: "fluorescein"
 predicted_indications: ["Prinzmetal angina", "antithrombin deficiency type 2", "rheumatoid arthritis", "factor 5 excess with spontaneous thrombosis", "hemoglobinopathy", "heparin cofactor 2 deficiency", "thrombophilia", "hyperthyroidism", "partial deletion of the short arm of chromosome 16", "beta-thalassemia with other manifestations"]
@@ -82,6 +82,21 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-fluorescein-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de FLUOCYNE 10 %, solution injectable I.V. (code CIS 63233249), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Angiographie fluorescéinique du fond de l’œil.
+> Dans de rares cas :
+> · fluorométrie du vitré ;
+> · fluorométrie de l’humeur aqueuse.
+
+Source : [FLUOCYNE 10 %, solution injectable I.V. — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/63233249/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 63233249 ; date d'AMM : 1997-09-29 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-fluorescein-1 -->
+
 ## Considérations de Sécurité
 
 Veuillez consulter la notice pour les informations de sécurité.
@@ -116,6 +131,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « es trois AMM françaises sont annulées, et l » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Ak-Fluor (fluorescein) prescribing information, Long Grove Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=73511e79-c050-4dc0-aa2f-a79ed320b5b0) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de FLUOCYNE 10 %, solution injectable I.V. est citée | Section sourcée ajoutée | [FLUOCYNE 10 %, solution injectable I.V. — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/63233249/extrait) |
 
 <!-- review:end log -->
 

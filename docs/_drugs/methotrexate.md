@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 487
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "methotrexate"
 predicted_indications: ["pulmonary blastoma", "primary pulmonary lymphoma", "well-differentiated fetal adenocarcinoma of the lung", "Hodgkins lymphoma", "rhabdomyosarcoma (disease)", "parameningeal embryonal rhabdomyosarcoma", "botryoid-type embryonal rhabdomyosarcoma of the vagina"]
 description: "Methotrexate : nouvelle indication prédite, Pulmonary blastoma (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20"
@@ -146,6 +146,22 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-methotrexate-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de IMETH 25 mg/ml, solution injectable en seringue préremplie (code CIS 60705972), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> IMETH est indiqué dans le traitement :
+> · de la polyarthrite rhumatoïde active de l’adulte,
+> · des formes polyarticulaires actives et sévères de l’arthrite juvénile idiopathique, en cas de réponse inadéquate aux anti-inflammatoires non stéroïdiens (AINS),
+> · du psoriasis vulgaris sévère et invalidant ne répondant pas de manière adéquate aux autres formes de traitements conventionnels telles que la photothérapie, la puvathérapie et les rétinoïdes, et du rhumatisme psoriasique sévère chez l’adulte,
+> · des formes légères à modérées de la maladie de Crohn, utilisé seul ou en association aux corticostéroïdes, chez les patients adultes réfractaires ou intolérants aux thiopurines.
+
+Source : [IMETH 25 mg/ml, solution injectable en seringue préremplie — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60705972/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60705972 ; date d'AMM : 2015-07-21 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-methotrexate-1 -->
+
 ## Cytotoxicité
 
 | Élément | Contenu |
@@ -199,6 +215,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-15 | « Clarifier le statut réglementaire en France (AMM a » → « Clarifier le statut réglementaire en France (la pl » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_bdpm.txt); [Base de données publique des médicaments (BDPM) – CIS_COMPO_bdpm](https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_COMPO_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Jylamvo (methotrexate) prescribing information, SHORLA ONCOLOGY INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=96e931f5-51ae-4bdf-a441-bb0dd26d4c0e) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de IMETH 25 mg/ml, solution injectable en seringue préremplie est citée | Section sourcée ajoutée | [IMETH 25 mg/ml, solution injectable en seringue préremplie — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60705972/extrait) |
 
 <!-- review:end log -->
 

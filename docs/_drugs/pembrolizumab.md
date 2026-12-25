@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 584
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Pembrolizumab : nouvelle indication prédite, Fibromatose gingivale (niveau de preuve L5). Indication d'origine : Cancer du poumon non à petites cellules, cancer du poumon…"
 monitor_inn: "PEMBROLIZUMAB"
 predicted_indications: ["fibromatosis, gingival", "inclusion body myopathy with early-onset Paget disease with or without frontotemporal dementia", "hamartoma of lung", "fibroma of lung", "lung benign neoplasm", "ovarioleukodystrophy", "lung germ cell tumor", "pulmonary sulcus neoplasm", "Leukomelanoderma-infantilism-intellectual disability-hypodontia-hypotrichosis syndrome"]
@@ -93,6 +93,20 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-pembrolizumab-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de KEYTRUDA 25 mg/mL, solution à diluer pour perfusion (code CIS 62689214), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Mélanome
+> KEYTRUDA est indiqué en monothérapie dans le traitement des patients adultes et des adolescents âgés de 12 ans et plus atteints d’un mélanome avancé (non résécable ou métastatique).
+> KEYTRUDA est indiqué en monothérapie dans le traitement adjuvant des patients adultes et des adolescents âgés de 12 ans et plus atteints d’un mélanome de stade IIB, IIC ou III, ayant eu une résection complète (voir rubrique 5.1).
+
+Source : [KEYTRUDA 25 mg/mL, solution à diluer pour perfusion — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/keytruda-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 62689214 ; date d'AMM : 2016-08-18 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-pembrolizumab-1 -->
+
 ## Cytotoxicité
 
 | Élément | Contenu |
@@ -152,6 +166,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « Le produit n'a plus d'AMM valide en France (une seule AMM, annulée) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « (AMM annulée) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Keytruda (pembrolizumab) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9333c79b-d487-4538-a9f0-71b91a02b287) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de KEYTRUDA 25 mg/mL, solution à diluer pour perfusion est citée | Section sourcée ajoutée | [KEYTRUDA 25 mg/mL, solution à diluer pour perfusion — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/keytruda-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

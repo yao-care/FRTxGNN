@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 791
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "trimethoprim"
 predicted_indications: ["punctate epithelial keratoconjunctivitis"]
 description: "Trimethoprim : nouvelle indication prédite, Kératoconjonctivite ponctuée épithéliale (punctate epithelial keratoconjunctivitis) (niveau de preuve L5). Indication d'origine : Non renseignée dans les d…"
@@ -98,6 +98,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-trimethoprim-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de DELPRIM 300 mg, comprimé sécable (code CIS 66142235), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> DELPRIM 300 mg comprimé sécable est indiqué chez la femme adulte et l’adolescente dans le traitement d’infections urinaires.
+> Une attention particulière doit être portée aux informations disponibles sur la sensibilité microbiologique aux antibiotiques des bactéries impliquées dans l’infection et sur la sécurité d’emploi du triméthoprime (voir rubriques 4.2, 4.3, 4.4, 4.8 et 5.1).
+
+Source : [DELPRIM 300 mg, comprimé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/66142235/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 66142235 ; date d'AMM : 1983-03-21 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-trimethoprim-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (et non du texte de la notice) : porphyries, insuffisance rénale, maladie hépatique, maladie de la vésicule biliaire, thrombopénie, neutropénie, agranulocytose, colite à *Clostridium difficile*, entérocolite nécrosante périnatale, déficit en G6PD, glycogénose, cystinurie, galactosémie, anémie par carence en acide folique.
@@ -134,6 +147,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « puisque aucune AMM n'est en vigueur en France » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: trimethoprim prescribing information, SQUARE PHARMACEUTICALS PLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e53ccf1b-315f-4454-824e-f69769908597) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de DELPRIM 300 mg, comprimé sécable est citée | Section sourcée ajoutée | [DELPRIM 300 mg, comprimé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/66142235/extrait) |
 
 <!-- review:end log -->
 

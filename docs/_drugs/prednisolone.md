@@ -5,7 +5,7 @@ parent: Preuves élevées (L1-L2)
 nav_order: 625
 evidence_level: L2
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "PREDNISOLONE"
 predicted_indications: ["alopecia areata", "alopecia mucinosa", "telogen effluvium", "Quinquaud's folliculitis decalvans", "hereditary hypotrichosis with recurrent skin vesicles", "alopecia antibody deficiency", "alopecia-intellectual disability-hypergonadotropic hypogonadism syndrome", "atrichia with papular lesions", "prolapse of lacrimal gland"]
 description: "Prednisolone : nouvelle indication prédite, Pelade (alopecia areata) (niveau de preuve L2). En France, AMM dans la BDPM : au moins 20"
@@ -113,6 +113,22 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-prednisolone-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de PREDNISOLONE ARROW 20 mg, comprimé effervescent sécable (code CIS 61335351), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> AFFECTIONS OU MALADIES :
+> · COLLAGENOSES – CONNECTIVITES :
+> o poussées évolutives de maladies systémiques, notamment : lupus érythémateux disséminé, vascularite, polymyosite, sarcoïdose viscérale.
+> · DERMATOLOGIQUES :
+> o dermatoses bulleuses auto-immunes sévères, en particulier pemphigus et pemphigoïde bulleuse ;
+
+Source : [PREDNISOLONE ARROW 20 mg, comprimé effervescent sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61335351/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 61335351 ; date d'AMM : 2002-11-28 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-prednisolone-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (relations médicament-maladie, et non texte de notice) : hypertension, épilepsie, insuffisance cardiaque congestive, hyperglycémie, porphyries, kératite herpétique, rougeole, déficits hypophysaires et hypogonadisme hypogonadotrope, entre autres.
@@ -164,6 +180,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Orapred Odt (prednisolone sodium phosphate) prescribing information, Advanz Pharma (US) Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e379543-c4cf-4e72-953b-db15b7f0c2a1) |
 | 2026-11-24 | Nombre d'AMM mis à jour | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de PREDNISOLONE ARROW 20 mg, comprimé effervescent sécable est citée | Section sourcée ajoutée | [PREDNISOLONE ARROW 20 mg, comprimé effervescent sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61335351/extrait) |
 
 <!-- review:end log -->
 

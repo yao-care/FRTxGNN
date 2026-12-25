@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 185
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "clomifene"
 predicted_indications: ["46,XY disorder of sex development due to testicular steroidogenesis defect", "transverse vaginal septum", "longitudinal vaginal septum", "symptomatic form of fragile X syndrome in female carrier", "blepharophimosis-epicanthus inversus-ptosis", "blepharophimosis-epicanthus inversus-ptosis due to 3q23 rearrangement syndrome", "partial trisomy/tetrasomy of the short arm of chromosome 18", "partial trisomy/tetrasomy of the short arm of chromosome 5", "partial trisomy/tetrasomy of the short arm of chromosome 12"]
 description: "Clomifene : nouvelle indication prédite, 46,XY disorder of sex development due to testicular steroidogenesis defect (niveau de preuve L5)."
@@ -89,6 +89,20 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-clomifene-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de CLOMID 50 mg, comprimé (code CIS 65338028), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Traitement de la stérilité par anovulation et dysovulalion normoprolactinémiques d'origine haute fonctionnelle :
+> · stérilité par anovulation
+> · stérilité par dysovulalion :
+
+Source : [CLOMID 50 mg, comprimé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/65338028/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 65338028 ; date d'AMM : 1998-02-03 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-clomifene-1 -->
+
 ## Considérations de Sécurité
 
 **Contre-indications et situations à risque** (relations recensées dans les données de pharmacologie, ne provenant pas du texte de la notice) : troubles anxieux et névrotiques, dysthymie, maladie hépatique, maladie de la vésicule biliaire, hypothyroïdie, myxœdème, insuffisance surrénalienne (maladie d'Addison), thrombophlébite, syndrome des ovaires polykystiques, endométriose, cancer de l'endomètre, hyperthyroïdie (maladie de Basedow), tumeurs hypophysaires, kyste ovarien, syndrome d'hyperstimulation ovarienne, troubles de la vision et cécité.
@@ -122,6 +136,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Milophene (clomiphene citrate) prescribing information, Burel Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b56131e5-efc7-43af-ac13-4a2ae918df4e) |
 | 2026-12-01 | « commercialisé, une AMM valide » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de CLOMID 50 mg, comprimé est citée | Section sourcée ajoutée | [CLOMID 50 mg, comprimé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/65338028/extrait) |
 
 <!-- review:end log -->
 

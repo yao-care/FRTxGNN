@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 826
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "zanamivir"
 predicted_indications: ["pyelonephritis", "disorder of tyrosine metabolism"]
 description: "Zanamivir : nouvelle indication prédite, Pyélonéphrite (pyelonephritis) (niveau de preuve L5). En France, AMM dans la BDPM : 1 (valides : 1)"
@@ -83,6 +83,20 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-zanamivir-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de DECTOVA 10 mg/1 mL, solution pour perfusion (code CIS 64427189), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Dectova est indiqué chez l’adulte et l’enfant âgé de 6 mois et plus dans le traitement de l'infection grippale compliquée (virus de la grippe A ou B) et pouvant mettre en jeu le pronostic vital lorsque :
+> • Le virus de la grippe du patient infecté présente une résistance connue ou suspectée aux médicaments antigrippaux autres que zanamivir, et/ou
+> • Les autres médicaments antiviraux indiqués dans le traitement de la grippe, y compris le zanamivir par voie inhalée, ne sont pas appropriés pour le patient.
+
+Source : [DECTOVA 10 mg/1 mL, solution pour perfusion — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/dectova-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 64427189 ; date d'AMM : 2019-04-26 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-zanamivir-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (associations du graphe, et non le texte de la notice) : épilepsie, bronchopneumopathie chronique obstructive (BPCO, y compris les formes précoces sévères), maladie bronchique, délire.
@@ -123,6 +137,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « 'AMM française est annulée et l » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Relenza (zanamivir) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b4e68930-4e6d-4d27-b1f0-abf60d12e28d) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de DECTOVA 10 mg/1 mL, solution pour perfusion est citée | Section sourcée ajoutée | [DECTOVA 10 mg/1 mL, solution pour perfusion — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/dectova-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

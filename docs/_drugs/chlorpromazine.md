@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 164
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "CHLORPROMAZINE"
 predicted_indications: ["retinal dystrophy with or without extraocular anomalies", "congenital disorder of glycosylation with defective fucosylation", "myopia X-linked", "syndromic myopia", "hydranencephaly (disease)", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "myopia 26, X-linked, female-limited", "Charcot-Marie-Tooth disease, demyelinating, type 1G", "atypical glycine encephalopathy"]
 description: "Chlorpromazine : nouvelle indication prédite, Dystrophie rétinienne avec ou sans anomalies extraoculaires (retinal dystrophy with or without extraocular anomalies) (niveau de preuve L5)."
@@ -94,6 +94,19 @@ Le statut des AMM recensées figure dans l'Aperçu rapide et dans le tableau ci-
 
 <!-- review:end fr-lic-20261124-chlorpromazine-1 -->
 
+<!-- review:begin fr-lsmpc-20261225-chlorpromazine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de LARGACTIL 25 mg/5 ml, solution injectable en ampoule (code CIS 62184888), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Traitement de courte durée des états d'agitation et d'agressivité au cours des états psychotiques aigus et chroniques (schizophrénies, délires chroniques non schizophréniques : délires paranoïaques, psychoses hallucinatoires chroniques).
+> Préparation à l'anesthésie, anesthésie potentialisée.
+
+Source : [LARGACTIL 25 mg/5 ml, solution injectable en ampoule — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/62184888/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 62184888 ; date d'AMM : 1988-10-12 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-chlorpromazine-1 -->
+
 ## Cytotoxicité
 
 Non applicable : la chlorpromazine n'est pas un médicament antinéoplasique.
@@ -133,6 +146,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: chlorpromazine prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bd02d051-2a34-4cd3-a137-b965c0381267) |
 | 2026-11-24 | Nombre d'AMM mis à jour | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de LARGACTIL 25 mg/5 ml, solution injectable en ampoule est citée | Section sourcée ajoutée | [LARGACTIL 25 mg/5 ml, solution injectable en ampoule — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/62184888/extrait) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Preuves modérées (L3-L4)
 nav_order: 359
 evidence_level: L4
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "GEMFIBROZIL"
 predicted_indications: ["rheumatoid arthritis", "multiple endocrine neoplasia", "HIV infectious disease", "hypoalphalipoproteinemia", "brachydactyly-syndactyly syndrome", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "methemoglobinemia, alpha type", "sclerosing cholangitis", "methemoglobin reductase deficiency"]
 description: "Gemfibrozil : nouvelle indication prédite, Polyarthrite rhumatoïde (rheumatoid arthritis) (niveau de preuve L4). En France, AMM dans la BDPM : 1 (valides : 1)"
@@ -86,6 +86,21 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-gemfibrozil-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de LIPUR 450 mg, comprimé pelliculé (code CIS 68696386), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> LIPUR 450 mg, comprimé pelliculé est indiqué en complément d’un régime alimentaire adapté et d'autres mesures non pharmacologiques (tels que exercice, perte de poids) dans les cas suivants :
+> · Traitement d’une hypertriglycéridémie sévère associée ou non à un faible taux de HDL-cholestérol.
+> · Hyperlipidémie mixte lorsqu'une statine est contre-indiquée ou non tolérée.
+> · Hypercholestérolémie primaire lorsqu’une statine est contre-indiquée ou non tolérée.
+
+Source : [LIPUR 450 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/68696386/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 68696386 ; date d'AMM : 1982-07-21 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-gemfibrozil-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (et non du texte de la notice) : maladie hépatique, maladie de la vésicule biliaire, lithiase biliaire (cholélithiase, cholécystolithiase, cholédocholithiase), cholangite biliaire primitive, insuffisance rénale, thrombopénie, leucopénie, anémie (dont anémie macrocytaire), syndrome de Reynolds.
@@ -133,6 +148,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « et la seule AMM française est annulée » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: gemfibrozil prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5501438d-5247-4f2a-8e15-085276d01725) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de LIPUR 450 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [LIPUR 450 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/68696386/extrait) |
 
 <!-- review:end log -->
 

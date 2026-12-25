@@ -5,7 +5,7 @@ parent: Preuves modérées (L3-L4)
 nav_order: 423
 evidence_level: L4
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "ketoconazole"
 predicted_indications: ["acne (disease)"]
 description: "Ketoconazole : nouvelle indication prédite, Acné (acne (disease)) (niveau de preuve L4). En France, AMM dans la BDPM : au moins 20"
@@ -113,6 +113,20 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-ketoconazole-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de KETOCONAZOLE BIOGARAN 2 %, gel en sachet-dose (code CIS 60034936), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Ce médicament est indiqué chez l’adulte et l’adolescent à partir de 12 ans, dans :
+> · le traitement de la dermite séborrhéique,
+> · le traitement de Pityriasis versicolor.
+
+Source : [KETOCONAZOLE BIOGARAN 2 %, gel en sachet-dose — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60034936/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60034936 ; date d'AMM : 2008-02-14 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-ketoconazole-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (et non du texte de la notice) : syndrome du QT long (y compris familial), torsades de pointes, maladie du foie, maladie de la vésicule biliaire, insuffisance corticosurrénale (maladie d'Addison), atrophie cutanée, télangiectasies (dont la maladie de Rendu-Osler), maladies capillaires, maladie vasculaire périphérique (claudication intermittente, artériopathie), achlorhydrie.
@@ -157,6 +171,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-15 | « commercialisée en France, compte tenu des AMM annu » → « commercialisée en France » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_bdpm.txt); [Base de données publique des médicaments (BDPM) – CIS_COMPO_bdpm](https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_COMPO_bdpm.txt) |
 | 2026-12-01 | « commercialisé, 20 AMM valides » retiré | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de KETOCONAZOLE BIOGARAN 2 %, gel en sachet-dose est citée | Section sourcée ajoutée | [KETOCONAZOLE BIOGARAN 2 %, gel en sachet-dose — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60034936/extrait) |
 
 <!-- review:end log -->
 

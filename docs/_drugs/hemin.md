@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 376
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "hemin"
 predicted_indications: ["thrombocytopenic purpura", "hemophilia", "C1 inhibitor deficiency", "acquired coagulation factor deficiency", "serpinopathy with toxic serpin polymerization", "hereditary angioedema with C1Inh deficiency", "inherited thrombophilia", "symptomatic form of hemophilia in female carriers", "hereditary von Willebrand disease", "congenital factor XI deficiency"]
 description: "Hemin : nouvelle indication prédite, Purpura thrombopénique (thrombocytopenic purpura) (niveau de preuve L5). En France, AMM dans la BDPM : 1 (valides : 1)"
@@ -83,6 +83,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-hemin-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de NORMOSANG 25 mg/ml, solution à diluer pour perfusion (code CIS 65109937), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Traitement des crises aiguës des porphyries hépatiques (porphyrie aiguë intermittente, porphyrie variegata, coproporphyrie héréditaire).
+
+Source : [NORMOSANG 25 mg/ml, solution à diluer pour perfusion — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/65109937/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 65109937 ; date d'AMM : 1995-05-05 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-hemin-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions Médicamenteuses** : 74 interactions ont été identifiées. Parmi celles listées :
@@ -124,6 +136,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « 'AMM française est annulée et l » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Panhematin (hemin) prescribing information, Recordati Rare Diseases, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9984267a-4d57-4444-9bb5-16bca7dea691) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de NORMOSANG 25 mg/ml, solution à diluer pour perfusion est citée | Section sourcée ajoutée | [NORMOSANG 25 mg/ml, solution à diluer pour perfusion — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/65109937/extrait) |
 
 <!-- review:end log -->
 

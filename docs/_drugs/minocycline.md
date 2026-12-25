@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 502
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "MINOCYCLINE"
 predicted_indications: ["punctate epithelial keratoconjunctivitis", "exposure keratitis"]
 description: "Minocycline : nouvelle indication prédite, Kératoconjonctivite épithéliale ponctuée (punctate epithelial keratoconjunctivitis) (niveau de preuve L5). Indication d'origine : Non renseignée dans les do…"
@@ -91,6 +91,19 @@ Le médicament est commercialisé et ses AMM sont valides (statut des AMM : voir
 
 <!-- review:end fr-lic-20261124-minocycline-1 -->
 
+<!-- review:begin fr-lsmpc-20261225-minocycline-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de MYNOCINE 100 mg, gélule (code CIS 60929447), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Chez l’adulte ou l’enfant de plus de 8 ans
+> Infections microbiologiquement documentées des souches bactériennes résistantes aux autres cyclines et sensibles à la minocycline (voir rubrique 5.1) et pour lesquelles aucun antibiotique par voie orale ne paraît approprié.
+
+Source : [MYNOCINE 100 mg, gélule — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60929447/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60929447 ; date d'AMM : 1982-08-12 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-minocycline-1 -->
+
 ## Considérations de Sécurité
 
 - **Maladies associées à des contre-indications (graphe de connaissances, hors texte de la notice)** : maladie rénale, pyo-uretère, maladie hépatique, maladie de la vésicule biliaire, colite à *Clostridium difficile*, entérocolite nécrosante périnatale, pseudotumeur cérébrale, hypertension intracrânienne, dyskinésie de l'œsophage.
@@ -134,6 +147,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-12 | Tableau : l’AMM 60929447 (MYNOCINE 100 mg) est active, non annulée | Remplacé par le tableau d'AMM généré par programme (auparavant : Corrigé) | [Base de données publique des médicaments (BDPM)](https://base-donnees-publique.medicaments.gouv.fr/) |
 | 2026-12-01 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé (révisé le 2026-12-01 ; version antérieure conservée dans le journal) | [ChEMBL CHEMBL1200881 (minocycline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200881) |
 | 2026-11-24 | Nombre d'AMM mis à jour | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de MYNOCINE 100 mg, gélule est citée | Section sourcée ajoutée | [MYNOCINE 100 mg, gélule — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60929447/extrait) |
 
 <!-- review:end log -->
 

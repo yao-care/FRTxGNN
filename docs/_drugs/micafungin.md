@@ -5,7 +5,7 @@ parent: Preuves modérées (L3-L4)
 nav_order: 497
 evidence_level: L3
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Micafungin : nouvelle indication prédite, Infection des voies urinaires (urinary tract infection) (niveau de preuve L3). Indication d'origine : Candidose œsophagienne, candidémie…"
 monitor_inn: "micafungin"
 predicted_indications: ["urinary tract infection (disease)"]
@@ -108,6 +108,23 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-micafungin-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de MICAFUNGINE VIATRIS 50 mg, poudre pour solution à diluer pour perfusion (code CIS 60754631), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> MICAFUNGINE VIATRIS est indiquée pour :
+> Adulte, adolescent d’âge ≥ 16 ans et personnes âgées :
+> · Traitement de la candidose invasive.
+> · Traitement de la candidose œsophagienne chez les patients pour lesquels un traitement intraveineux est approprié.
+> · Prévention des infections à Candida chez les patients bénéficiant d’une allogreffe de cellules souches hématopoïétiques ou chez les patients chez qui une neutropénie est attendue (taux absolu de neutrophiles Enfant (y compris nouveau-né) et adolescent d’âge · Traitement de la candidose invasive.
+> · Prévention des infections à Candida chez les patients bénéficiant d’une allogreffe de cellules souches hématopoïétiques ou chez les patients chez qui une neutropénie est attendue (taux absolu de neutrophiles La décision d’utiliser MICAFUNGINE VIATRIS doit tenir compte du risque potentiel de développement de tumeurs hépatiques (voir rubrique 4.4). Ainsi, MICAFUNGINE VIATRIS ne doit être utilisée que si l’administration d’autres antifongiques n’est pas appropriée.
+
+Source : [MICAFUNGINE VIATRIS 50 mg, poudre pour solution à diluer pour perfusion — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60754631/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60754631 ; date d'AMM : 2020-06-24 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-micafungin-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (et non du texte de la notice) : maladie rénale, pyo-uretère. Ces éléments sont à interpréter avec prudence, d'autant que la population cible (infection urinaire) peut présenter une atteinte rénale ou des voies urinaires.
@@ -146,6 +163,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « (AMM annulées, indications non renseignées) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Micafungin (micafungin sodium) prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=33e579c1-b315-44cb-a690-e2dd2cdf44ee) |
 | 2026-11-24 | Nombre d'AMM mis à jour | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de MICAFUNGINE VIATRIS 50 mg, poudre pour solution à diluer pour perfusion est citée | Section sourcée ajoutée | [MICAFUNGINE VIATRIS 50 mg, poudre pour solution à diluer pour perfusion — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60754631/extrait) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 316
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "FAMOTIDINE"
 predicted_indications: ["duodenal obstruction", "abnormality of glucagon secretion", "multiple endocrine neoplasia", "acne (disease)"]
 description: "Famotidine : nouvelle indication prédite, Duodenal obstruction (niveau de preuve L5). En France, AMM dans la BDPM : 2 (valides : 2)"
@@ -116,6 +116,21 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-famotidine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de FAMOTIDINE EG 20 mg, comprimé pelliculé (code CIS 60005856), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> · Prévention des récidives de l'ulcère duodénal
+> · Ulcère duodénal
+> · Ulcère gastrique bénin
+> · Syndrome de Zollinger-Ellison
+
+Source : [FAMOTIDINE EG 20 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60005856/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60005856 ; date d'AMM : 1999-12-22 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-famotidine-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (associations du graphe, et non texte de la notice) : maladie rénale, insuffisance rénale, maladie hépatique, maladie de la vésicule biliaire, lithiase rénale, néphrocalcinose, hypercalcémie, hyperparathyroïdie, sarcoïdose, diarrhée, constipation, cancer gastrique (adénocarcinome, linite plastique). Ces éléments doivent être confirmés par la notice officielle.
@@ -162,6 +177,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « Les deux AMM sont annulées (laboratoire EG Labo) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « puisque les deux AMM sont annulées » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Pepcid (famotidine) prescribing information, Bausch Health US LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a06502d9-7903-4f37-833e-e5763d502def) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de FAMOTIDINE EG 20 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [FAMOTIDINE EG 20 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60005856/extrait) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 227
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "desogestrel"
 predicted_indications: ["amenorrhea (disease)", "apocrine adenosis of breast", "blunt duct adenosis of breast", "acne (disease)", "fat necrosis of breast", "breast abscess", "lactation disease", "breast adenosis", "primary ovarian failure", "symptomatic form of fragile X syndrome in female carrier"]
 description: "Desogestrel : nouvelle indication prédite, Aménorrhée (amenorrhea (disease)) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20"
@@ -127,6 +127,18 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-desogestrel-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de DESOGESTREL SANDOZ 75 microgrammes, comprimé pelliculé (code CIS 61106705), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Contraception.
+
+Source : [DESOGESTREL SANDOZ 75 microgrammes, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61106705/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 61106705 ; date d'AMM : 2018-03-27 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-desogestrel-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances (TxGNN/PrimeKG, hors texte de notice)** : hypertension, épilepsie, porphyries, maladie du foie ou de la vésicule biliaire, hyperglycémie et diabète (dont acidocétose diabétique), hypertriglycéridémie, hypercalcémie, hypothyroïdie, lupus érythémateux systémique, asthme, thrombophlébite, carcinome du sein chez la femme, léiomyome utérin, troubles anxieux et dysthymiques.
@@ -174,6 +186,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-15 | « Une clarification de la situation réglementaire (A » → « Une clarification de la situation réglementaire (l » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_bdpm.txt); [Base de données publique des médicaments (BDPM) – CIS_COMPO_bdpm](https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_COMPO_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé (révisé le 2026-11-20 ; version antérieure conservée dans le journal) | [ChEMBL CHEMBL1533 (desogestrel): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1533) |
 | 2026-12-01 | phrase « 17 AMM valides » supprimée | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de DESOGESTREL SANDOZ 75 microgrammes, comprimé pelliculé est citée | Section sourcée ajoutée | [DESOGESTREL SANDOZ 75 microgrammes, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61106705/extrait) |
 
 <!-- review:end log -->
 

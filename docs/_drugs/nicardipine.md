@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 534
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "NICARDIPINE"
 predicted_indications: ["pulmonary hypertension with unclear multifactorial mechanism", "pulmonary hypertension owing to lung disease and/or hypoxia", "malignant hypertensive renal disease", "Braddock syndrome"]
 description: "Nicardipine : nouvelle indication prédite, Pulmonary hypertension with unclear multifactorial mechanism (niveau de preuve L5). En France, AMM dans la BDPM : 5 (valides : 5)"
@@ -97,6 +97,21 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-nicardipine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de LOXEN 10 mg/10 mL, solution injectable (I.V.) (code CIS 60718902), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> La nicardipine par voie intraveineuse LOXEN (I.V.) est indiquée dans l’urgence hypertensive menaçant le pronostic vital en particulier en cas de :
+> · Hypertension artérielle maligne/Encéphalopathie hypertensive,
+> · Dissection aortique, quand le traitement par des bêta-bloquants à courte durée d’action n’est pas approprié, ou en association avec un bêta-bloquant quand le blocage des récepteurs bêta seul n’est pas efficace,
+> · Pré-éclampsie sévère, quand d’autres agents antihypertenseurs administrés par voie intraveineuse ne sont pas recommandés ou sont contre-indiqués.
+
+Source : [LOXEN 10 mg/10 mL, solution injectable (I.V.) — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60718902/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60718902 ; date d'AMM : 1988-06-22 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-nicardipine-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (relations médicament-maladie, et non texte de notice) : maladie hépatique, maladie de la vésicule biliaire, hypotension, insuffisance rénale, hémorragie intracérébrale, infarctus cérébral, accident vasculaire cérébral ischémique, maladie cérébrovasculaire, occlusion d'artère cérébrale, infarctus du tronc cérébral.
@@ -134,6 +149,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « es AMM françaises sont toutes annulées et l » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Nicardipine Hydrochloride In Sodium Chloride (nicardipine hydrochloride) prescribing information, WG Critical Care, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9ffe6b6f-b8bc-413f-9bec-7639e9d71d3d) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de LOXEN 10 mg/10 mL, solution injectable (I.V.) est citée | Section sourcée ajoutée | [LOXEN 10 mg/10 mL, solution injectable (I.V.) — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60718902/extrait) |
 
 <!-- review:end log -->
 

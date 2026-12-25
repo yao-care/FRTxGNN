@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 225
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "DESLORATADINE"
 predicted_indications: ["nasal cavity disease", "recalcitrant atopic dermatitis", "IgE responsiveness, atopic", "rosacea conjunctivitis"]
 description: "Desloratadine : nouvelle indication prédite, Nasal cavity disease (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20"
@@ -117,6 +117,20 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 Les formes disponibles dans l'ensemble des AMM sont le comprimé pelliculé (5 mg) et la solution buvable (0,5 mg/ml).
 
+<!-- review:begin fr-lsmpc-20261225-desloratadine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de DESLORATADINE ARROW CONSEIL 5 mg, comprimé pelliculé (code CIS 60604546), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> DESLORATADINE ARROW CONSEIL est indiqué chez les adultes pour le traitement symptomatique de :
+> · la rhinite allergique,
+> · l’urticaire chronique idiopathique après diagnostic établi par un médecin.
+
+Source : [DESLORATADINE ARROW CONSEIL 5 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60604546/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60604546 ; date d'AMM : 2018-10-16 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-desloratadine-1 -->
+
 ## Considérations de Sécurité
 
 **Contre-indications issues du graphe de connaissances** (relations médicament-maladie, et non texte de la notice) : hypertension, maladie rénale, maladie hépatique, maladie de la vésicule biliaire, diabète et acidocétose diabétique, hyperplasie bénigne de la prostate, maladie coronarienne et athérosclérose, glaucome à angle fermé, hyperthyroïdie (maladie de Basedow, thyrotoxicose), pyoureter.
@@ -143,11 +157,12 @@ Elles reposent uniquement sur la prédiction du modèle (L5), sans essai cliniqu
 
 ## Journal de vérification
 
-Ci-dessous le journal de vérification de cette page. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle) ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Desloratadine Oral Solution (desloratadine) prescribing information, INA Pharmaceutics, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=41d5e0d4-6188-847b-e063-6294a90a2e2f) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de DESLORATADINE ARROW CONSEIL 5 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [DESLORATADINE ARROW CONSEIL 5 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60604546/extrait) |
 
 <!-- review:end log -->
 

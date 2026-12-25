@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 2
 monitor_inn: "vincristine"
 predicted_indications: ["vertebral anomalies and variable endocrine and T-cell dysfunction", "retroperitoneal neoplasm"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Vincristine : nouvelle indication prédite, Anomalies vertébrales avec dysfonction endocrinienne et lymphocytaire T variable (niveau de preuve L5). Indication d'origine : Non précisée dans les textes d'AMM disp…"
 ---
 
@@ -92,6 +92,21 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-vincristine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de VINCRISTINE HOSPIRA 2 mg/2 ml, solution injectable (code CIS 60219803), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Monochimiothérapie :
+> · leucémies aiguës lymphoblastiques (en association avec des corticoïdes),
+> · purpura thrombopénique idiopathique résistant aux traitements usuels.
+> La vincristine ne doit jamais être utilisée comme traitement de première intention et en l'absence de réponse après 3 à 6 semaines, il est inutile de poursuivre le traitement.
+
+Source : [VINCRISTINE HOSPIRA 2 mg/2 ml, solution injectable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60219803/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60219803 ; date d'AMM : 1997-08-18 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-vincristine-1 -->
+
 ## Cytotoxicité
 
 Informations établies à partir de la classe pharmacologique (alcaloïde de la pervenche). Elles ne proviennent pas de données de toxicité compilées pour ce rapport.
@@ -140,6 +155,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | « 3 AMM valides » → sans nombre ni statut | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de VINCRISTINE HOSPIRA 2 mg/2 ml, solution injectable est citée | Section sourcée ajoutée | [VINCRISTINE HOSPIRA 2 mg/2 ml, solution injectable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60219803/extrait) |
 
 <!-- review:end log -->
 

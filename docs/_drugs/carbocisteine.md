@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 141
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Carbocisteine : nouvelle indication prédite, Goutte (niveau de preuve L5). Indication d'origine : Non renseignée dans les données compilées (les textes d'indication de…"
 monitor_inn: "carbocisteine"
 predicted_indications: ["gout"]
@@ -120,6 +120,18 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-carbocisteine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de CARBOCISTEINE CLARIX 750 mg/10 ml ADULTES, solution buvable en sachet édulcorée à la saccharine sodique, au sorbitol et au maltitol liquide (code CIS 63183351), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Ce médicament est indiqué chez l'adulte et l'enfant de plus de 15 ans en cas d'affection respiratoire récente avec difficulté d'expectoration (difficulté à rejeter en crachant les sécrétions bronchiques).
+
+Source : [CARBOCISTEINE CLARIX 750 mg/10 ml ADULTES, solution buvable en sachet édulcorée à la saccharine sodique, au sorbitol et au maltitol liquide — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/63183351/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 63183351 ; date d'AMM : 2010-01-22 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-carbocisteine-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indication issue du graphe de connaissances** (relation médicament-maladie du graphe PrimeKG, et non texte de notice) : ulcère gastroduodénal actif.
@@ -166,6 +178,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « toutes annulées » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « et la pertinence d'une réintroduction, étant donné le statut annulé des AMM » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-12-01 | phrase « 18 AMM valides » supprimée | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de CARBOCISTEINE CLARIX 750 mg/10 ml ADULTES, solution buvable en sachet édulcorée à la saccharine sodique, au sorbitol et au maltitol liquide est citée | Section sourcée ajoutée | [CARBOCISTEINE CLARIX 750 mg/10 ml ADULTES, solution buvable en sachet édulcorée à la saccharine sodique, au sorbitol et au maltitol liquide — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/63183351/extrait) |
 
 <!-- review:end log -->
 

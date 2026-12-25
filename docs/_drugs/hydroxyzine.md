@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 383
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "HYDROXYZINE"
 predicted_indications: ["rosacea conjunctivitis"]
 description: "Hydroxyzine : nouvelle indication prédite, Rosacea conjunctivitis (niveau de preuve L5). En France, AMM dans la BDPM : 12 (valides : 11)"
@@ -101,6 +101,21 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-hydroxyzine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de HYDROXYZINE TEVA 25 mg, comprimé pelliculé sécable (code CIS 60322461), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> · manifestations mineures de l'anxiété chez l’adulte ;
+> · prémédication à l'anesthésie générale ;
+> · traitement symptomatique du prurit ;
+> · chez l'enfant de plus de 6 ans, traitement de deuxième intention des insomnies d'endormissement liées à un état d'hyper-éveil (vigilance accrue liée à des manifestations anxieuses au coucher), après échec des mesures comportementales seules.
+
+Source : [HYDROXYZINE TEVA 25 mg, comprimé pelliculé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60322461/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60322461 ; date d'AMM : 2015-01-16 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-hydroxyzine-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (relations médicament-maladie, et non texte de notice) : maladies cardiovasculaires (hypertension, coronaropathie, infarctus du myocarde, arrêt cardiaque soudain, troubles de la conduction cardiaque), glaucome (à angle ouvert et à angle fermé), hyperplasie bénigne de la prostate, épilepsie, maladie hépatique et de la vésicule biliaire, troubles thyroïdiens (hypothyroïdie, myxœdème, hyperthyroïdie), ulcère gastroduodénal, troubles psychotiques et mentaux, diabète et acidocétose diabétique, abus ou dépendance aux substances, hémoglobinopathie.
@@ -146,6 +161,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « es deux AMM françaises sont annulées et l » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: hydroxyzine hydrochloride prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1a3e389f-391d-4f37-9e34-ce3c6f5fe8c1) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de HYDROXYZINE TEVA 25 mg, comprimé pelliculé sécable est citée | Section sourcée ajoutée | [HYDROXYZINE TEVA 25 mg, comprimé pelliculé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60322461/extrait) |
 
 <!-- review:end log -->
 

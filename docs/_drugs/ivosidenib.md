@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 421
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "ivosidenib"
 predicted_indications: ["bulbar polio"]
 description: "Ivosidenib : nouvelle indication prédite, Poliomyélite bulbaire (bulbar polio) (niveau de preuve L5). En France, AMM dans la BDPM : 1 (valides : 1)"
@@ -100,6 +100,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-ivosidenib-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de TIBSOVO 250 mg,  comprimé pelliculé (code CIS 63239234), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Tibsovo en association avec l'azacitidine est indiqué dans le traitement des patients adultes ayant une leucémie aiguë myéloïde (LAM) nouvellement diagnostiquée avec une mutation de l’isocitrate déshydrogénase 1 (IDH1) R132, non éligibles à la chimiothérapie d’induction standard (voir rubrique 5.1).
+> Tibsovo en monothérapie est indiqué dans le traitement des patients adultes ayant un cholangiocarcinome localement avancé ou métastatique avec une mutation IDH1 R132 et précédemment traités avec au moins une ligne de traitement systémique (voir rubrique 5.1).
+
+Source : [TIBSOVO 250 mg,  comprimé pelliculé — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/tibsovo-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 63239234 ; date d'AMM : 2023-05-04 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-ivosidenib-1 -->
+
 ## Cytotoxicité
 
 | Élément | Contenu |
@@ -166,6 +179,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « L'AMM française est de plus annulée » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-12 | Tableau : l’AMM 63239234 (TIBSOVO 250 mg) est active, non annulée | Remplacé par le tableau d'AMM généré par programme (auparavant : Corrigé) | [Base de données publique des médicaments (BDPM)](https://base-donnees-publique.medicaments.gouv.fr/) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Tibsovo (ivosidenib) prescribing information, Servier Pharmaceutical LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=65d254c0-67ad-42c4-b972-ad463b755b2d) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de TIBSOVO 250 mg,  comprimé pelliculé est citée | Section sourcée ajoutée | [TIBSOVO 250 mg,  comprimé pelliculé — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/tibsovo-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

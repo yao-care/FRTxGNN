@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 456
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "lomitapide"
 predicted_indications: ["marcothrombocytopenia with mitral valve insufficiency", "hereditary thrombocytopenia with normal platelets", "dense granule disease", "transient neonatal thrombocytopenia", "thrombocytopenia", "primary release disorder of platelets", "pseudo-von Willebrand disease", "Glanzmann thrombasthenia", "platelet storage pool deficiency"]
 description: "Lomitapide : nouvelle indication prédite, Marcothrombocytopenia with mitral valve insufficiency (niveau de preuve L5). En France, AMM dans la BDPM : 3 (valides : 3)"
@@ -100,6 +100,19 @@ La disponibilité réelle du produit en France doit donc être vérifiée.
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-lomitapide-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de LOJUXTA 10 mg, gélules (code CIS 69243759), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Lojuxta est indiqué en complément d’un régime alimentaire pauvre en graisses et d’autres médicaments hypolipémiants, avec ou sans aphérèse des lipoprotéines de basse densité (LDL), pour le traitement de l’hypercholestérolémie familiale homozygote (HFHo) chez les patients adultes et les patients pédiatriques âgés de 5 ans et plus.
+> L’HFHo doit être confirmée par un test génétique dans toute la mesure du possible. D’autres formes d’hyperlipoprotéinémies primaires et les causes secondaires d’hypercholestérolémie (syndrome néphrotique, hypothyroïdisme, par exemple) doivent être exclues.
+
+Source : [LOJUXTA 10 mg, gélules — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/lojuxta-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 69243759 ; date d'AMM : 2013-07-31 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-lomitapide-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions Médicamenteuses** : 206 interactions sont recensées, ce qui représente une charge d'interactions élevée. Parmi les principales :
@@ -147,6 +160,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « et les AMM françaises sont toutes annulées » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « La confirmation de la disponibilité réelle du produit en France, compte tenu de l'annulation des AMM » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Juxtapid (lomitapide mesylate) prescribing information, Chiesi USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=61a0be9d-ee58-43e0-b5cb-141011835081) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de LOJUXTA 10 mg, gélules est citée | Section sourcée ajoutée | [LOJUXTA 10 mg, gélules — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/lojuxta-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 174
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Cisatracurium : nouvelle indication prédite, Syndrome de la queue de cheval (niveau de preuve L5). Indication d'origine : Non renseignée dans les données d'AMM"
 monitor_inn: "cisatracurium"
 predicted_indications: ["cauda equina syndrome", "preeclampsia", "obsolete neurogenic bladder (disease)", "migraine disorder", "thrombotic disease", "irritable bowel syndrome", "migraine with brainstem aura", "mild pre-eclampsia", "severe pre-eclampsia", "neurocirculatory asthenia"]
@@ -128,6 +128,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-cisatracurium-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de NIMBEX 5 mg/ml, solution injectable/pour perfusion (code CIS 60224800), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Le cisatracurium est un curare non dépolarisant de durée d’action intermédiaire pour administration intraveineuse.
+> NIMBEX est indiqué au cours des interventions chirurgicales, chez l'adulte et l'enfant âgé de 1 mois et plus. NIMBEX est aussi indiqué chez les adultes nécessitant des soins intensifs. Il peut être utilisé comme adjuvant de l’anesthésie générale, ou de la sédation en Unité de Soins Intensifs (USI) pour relâcher les muscles striés, faciliter l’intubation trachéale et la ventilation assistée.
+
+Source : [NIMBEX 5 mg/ml, solution injectable/pour perfusion — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60224800/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60224800 ; date d'AMM : 1996-04-30 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-cisatracurium-1 -->
+
 ## Considérations de Sécurité
 
 Les mises en garde et contre-indications issues de la notice ne sont pas disponibles. Veuillez consulter la notice pour ces informations.
@@ -166,6 +179,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « es 10 AMM identifiées sont toutes annulées ; l » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: cisatracurium besylate prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=67908e20-044d-454d-9c51-bf106e817bd0) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de NIMBEX 5 mg/ml, solution injectable/pour perfusion est citée | Section sourcée ajoutée | [NIMBEX 5 mg/ml, solution injectable/pour perfusion — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60224800/extrait) |
 
 <!-- review:end log -->
 

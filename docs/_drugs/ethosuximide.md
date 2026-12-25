@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 305
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "ethosuximide"
 predicted_indications: ["nephrogenic syndrome of inappropriate antidiuresis"]
 description: "Ethosuximide : nouvelle indication prédite, Syndrome néphrogénique d'antidiurèse inappropriée (nephrogenic syndrome of inappropriate antidiuresis) (niveau de preuve L5). Indication d'origine : Non re…"
@@ -93,6 +93,21 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-ethosuximide-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ZARONTIN 250 mg/5 ml, sirop (code CIS 68481191), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Chez l’adulte :
+> · soit en monothérapie,
+> · soit en association à un autre traitement antiépileptique:
+> o traitement des épilepsies généralisées: absences, crises myocloniques et atoniques.
+
+Source : [ZARONTIN 250 mg/5 ml, sirop — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/68481191/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 68481191 ; date d'AMM : 1988-07-27 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-ethosuximide-1 -->
+
 ## Considérations de Sécurité
 
 Les mises en garde et contre-indications issues de la notice ne sont pas disponibles dans les données compilées. Veuillez consulter la notice pour ces informations.
@@ -133,6 +148,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « 'unique AMM française est annulée, et l » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Zarontin (ethosuximide) prescribing information, Parke-Davis Div of Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0e008f33-70a1-4bc6-b3a0-d45214418ab6) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ZARONTIN 250 mg/5 ml, sirop est citée | Section sourcée ajoutée | [ZARONTIN 250 mg/5 ml, sirop — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/68481191/extrait) |
 
 <!-- review:end log -->
 

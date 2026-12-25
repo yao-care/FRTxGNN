@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 830
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "ZOLMITRIPTAN"
 predicted_indications: ["atrophoderma vermiculata", "ulerythema ophryogenesis"]
 description: "Zolmitriptan : nouvelle indication prédite, Atrophoderma vermiculata (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20"
@@ -123,6 +123,18 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-zolmitriptan-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ZOLMITRIPTAN ZYDUS FRANCE 2,5 mg, comprimé orodispersible (code CIS 60294713), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Traitement de la phase céphalalgique de la crise de migraine.
+
+Source : [ZOLMITRIPTAN ZYDUS FRANCE 2,5 mg, comprimé orodispersible — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60294713/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60294713 ; date d'AMM : 2010-07-19 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-zolmitriptan-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications associées dans le graphe de connaissances** (et non issues de la notice) : hypertension, maladie coronarienne, infarctus du myocarde, accident vasculaire cérébral et accident ischémique transitoire, maladie vasculaire périphérique, maladie de Raynaud, ischémie mésentérique (colite ischémique), syndrome de Wolff-Parkinson-White, insuffisance rénale et hépatique, ainsi que la **migraine hémiplégique familiale ou sporadique**. Cette dernière est particulièrement pertinente pour un sous-type à aura du tronc cérébral.
@@ -164,6 +176,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « Les 20 AMM compilées sont annulées » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « Clarifier les motifs de l'annulation des AMM et la disponibilité réelle du produit en France » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Zolmiptriptan (zolmitriptan) prescribing information, Glenmark Pharmaceuticals Inc., USA](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a734b368-6008-441c-ab44-5634e46be9a4) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ZOLMITRIPTAN ZYDUS FRANCE 2,5 mg, comprimé orodispersible est citée | Section sourcée ajoutée | [ZOLMITRIPTAN ZYDUS FRANCE 2,5 mg, comprimé orodispersible — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60294713/extrait) |
 
 <!-- review:end log -->
 

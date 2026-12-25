@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 692
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "salmeterol"
 predicted_indications: ["respiratory malformation", "Rienhoff syndrome", "atopic eczema"]
 description: "Salmeterol : nouvelle indication prédite, Malformation respiratoire (respiratory malformation) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20"
@@ -130,6 +130,20 @@ Le tableau comprend aussi des associations fluticasone/salmétérol ; leurs AMM 
 
 <!-- review:end fr-lic-20261201p-salmeterol-2 -->
 
+<!-- review:begin fr-lsmpc-20261225-salmeterol-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de SEREVENT 25 microgrammes/dose, suspension pour inhalation en flacon pressurisé (code CIS 67274478), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> · Traitement symptomatique continu de l'asthme :
+> - chez des patients nécessitant des prises quotidiennes de bêta-2 agonistes à action rapide et de courte durée ;
+> - et/ou en cas de symptômes nocturnes ;
+
+Source : [SEREVENT 25 microgrammes/dose, suspension pour inhalation en flacon pressurisé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/67274478/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 67274478 ; date d'AMM : 1991-12-30 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-salmeterol-1 -->
+
 ## Considérations de Sécurité
 
 Aucune mise en garde ni contre-indication issue de la notice n'est disponible dans les données compilées. Veuillez consulter la notice pour ces informations.
@@ -164,6 +178,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-12-01 | « toutes valides » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 | 2026-12-01 | « les AMM du salmétérol seul sont les suivantes » supprimé | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 | 2026-12-01 | « associations non détaillées ici » → le tableau les comprend | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de SEREVENT 25 microgrammes/dose, suspension pour inhalation en flacon pressurisé est citée | Section sourcée ajoutée | [SEREVENT 25 microgrammes/dose, suspension pour inhalation en flacon pressurisé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/67274478/extrait) |
 
 <!-- review:end log -->
 

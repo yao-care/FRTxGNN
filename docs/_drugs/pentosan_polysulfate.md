@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 588
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "pentosan polysulfate"
 predicted_indications: ["primary release disorder of platelets", "Glanzmann thrombasthenia", "pseudo-von Willebrand disease"]
 description: "Pentosan Polysulfate : nouvelle indication prédite, Trouble primaire de la libération plaquettaire (primary release disorder of platelets) (niveau de preuve L5). Indication d'origine : Non renseignée…"
@@ -105,6 +105,18 @@ Le produit est fabriqué par BENE-ARZNEIMITTEL (Allemagne). Il est commercialis�
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-pentosan_polysulfate-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ELMIRON 100 mg, gélule (code CIS 60027685), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> elmiron est indiqué dans le traitement du syndrome de la vessie douloureuse caractérisé par des glomérulations ou bien des ulcères de Hunner chez les adultes souffrant de douleurs modérées à importantes, d’impériosité urinaire et de pollakiurie (voir rubrique 4.4).
+
+Source : [ELMIRON 100 mg, gélule — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/elmiron-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 60027685 ; date d'AMM : 2017-06-02 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-pentosan_polysulfate-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (associations médicament-maladie, et non texte de la notice) : maladie du foie, maladie de la vésicule biliaire, thrombopénie, trouble de la coagulation sanguine, hémophilie, thrombopénie induite par l'héparine.
@@ -149,6 +161,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « L'AMM française est en outre annulée » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Elmiron (pentosan polysulfate sodium) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f0ba651e-3d8a-11df-8fbe-119855d89593) |
 | 2026-11-24 | Nombre d'AMM mis à jour | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ELMIRON 100 mg, gélule est citée | Section sourcée ajoutée | [ELMIRON 100 mg, gélule — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/elmiron-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

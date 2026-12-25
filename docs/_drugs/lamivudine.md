@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 432
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "LAMIVUDINE"
 predicted_indications: ["feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "obsolete familial combined hyperlipidemia", "chronic hepatitis C virus infection"]
 description: "Lamivudine : nouvelle indication prédite, Syndrome d'immunodéficience acquise féline (feline acquired immunodeficiency syndrome) (niveau de preuve L5). Indication d'origine : Non renseignée dans les …"
@@ -120,6 +120,18 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-lamivudine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de LAMIVUDINE VIATRIS 150 mg, comprimé pelliculé sécable (code CIS 61482173), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> LAMIVUDINE VIATRIS est indiqué dans le cadre d’associations antirétrovirales, pour le traitement de l’infection par le Virus de l'Immunodéficience Humaine (VIH), chez l’adulte et l’enfant.
+
+Source : [LAMIVUDINE VIATRIS 150 mg, comprimé pelliculé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61482173/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 61482173 ; date d'AMM : 2012-08-01 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-lamivudine-1 -->
+
 ## Considérations de Sécurité
 
 - **Maladies associées à une contre-indication ou à une prudence dans le graphe de connaissances** (il ne s'agit pas du texte de la notice) : insuffisance hépatique, maladie hépatique, stéatose hépatique et stéatohépatite non alcoolique, maladie rénale, pancréatite, maladie de la vésicule biliaire, myopathie et myosite (dont dermatomyosite), neutropénie, agranulocytose, anémie (dont macrocytaire), hypertriglycéridémie, acidose lactique, obésité.
@@ -157,6 +169,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-24 | Tableau : l’AMM 62822230 (LAMIVUDINE SANDOZ 150 mg) est abrogée, non active | Remplacé par le tableau d'AMM généré par programme (auparavant : Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal)) | [Base de données publique des médicaments (BDPM) – fiche 62822230](https://base-donnees-publique.medicaments.gouv.fr/medicament/62822230/extrait) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Epivir (lamivudine) prescribing information, ViiV Healthcare Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=89226149-47fa-4f7d-bb1f-1aa7034486b8) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de LAMIVUDINE VIATRIS 150 mg, comprimé pelliculé sécable est citée | Section sourcée ajoutée | [LAMIVUDINE VIATRIS 150 mg, comprimé pelliculé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61482173/extrait) |
 
 <!-- review:end log -->
 

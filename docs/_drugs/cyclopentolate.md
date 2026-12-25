@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 202
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "CYCLOPENTOLATE"
 predicted_indications: ["cauda equina syndrome", "obsolete neurogenic bladder (disease)", "irritable bowel syndrome"]
 description: "Cyclopentolate : nouvelle indication prédite, Syndrome de la queue de cheval (cauda equina syndrome) (niveau de preuve L5). En France, AMM dans la BDPM : 1 (valides : 1)"
@@ -89,6 +89,21 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-cyclopentolate-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de SKIACOL 0,5 POUR CENT, collyre (code CIS 69255195), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Chez l’adulte et l’enfant de 1 an et plus :
+> · Cycloplégie et mydriase avant les mesures de réfraction.
+> · Diagnostic des ésotropies post-chirurgicales.
+> · Dilatation pré-opératoire pour cataracte, photocoagulation.
+
+Source : [SKIACOL 0,5 POUR CENT, collyre — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/69255195/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 69255195 ; date d'AMM : 1988-03-01 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-cyclopentolate-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (relations médicament-maladie du graphe, et non texte de la notice) : hypertension, diabète et acidocétose diabétique, hyperplasie bénigne de la prostate, maladies cardiovasculaires (cardiopathie, maladie coronarienne, arrêt cardiaque soudain, troubles de la conduction cardiaque, artériosclérose, athérosclérose), glaucome à angle fermé, hyperthyroïdie (maladie de Basedow, thyrotoxicose), lésions ou maladies cérébrales, syndrome de Down.
@@ -127,6 +142,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « et le produit n'est plus commercialisé en France (AMM annulée) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Cyclogyl (cyclopentolate hydrochloride) prescribing information, Alcon Laboratories, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1d008c76-7210-4ace-90fa-7cd22762e12e) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de SKIACOL 0,5 POUR CENT, collyre est citée | Section sourcée ajoutée | [SKIACOL 0,5 POUR CENT, collyre — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/69255195/extrait) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Preuves modérées (L3-L4)
 nav_order: 620
 evidence_level: L4
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "PRAMIPEXOLE"
 predicted_indications: ["attention deficit-hyperactivity disorder", "faciodigitogenital syndrome", "attention deficit hyperactivity disorder, inattentive type", "specific developmental disorder", "chondromyxoid fibroma", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "congenital disorder of glycosylation with defective fucosylation", "retinal dystrophy with or without extraocular anomalies", "schizophrenia", "atypical glycine encephalopathy"]
 description: "Pramipexole : nouvelle indication prédite, Attention deficit-hyperactivity disorder (niveau de preuve L4). En France, AMM dans la BDPM : au moins 20"
@@ -123,6 +123,19 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-pramipexole-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de SIFROL 1,05 mg, comprimé à libération prolongée (code CIS 60267171), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> SIFROL est indiqué chez les adultes pour le traitement des symptômes et signes de la maladie de Parkinson idiopathique, en monothérapie (sans lévodopa) ou en association à la lévodopa, quand lorsqu’au cours de l’évolution de la maladie, au stade avancé, l’effet de la lévodopa s’épuise ou devient inconstant et que des fluctuations de l’effet thérapeutique apparaissent (fluctuations de type fin de dose ou effets « on-off »).
+> SIFROL est indiqué chez les adultes pour le traitement symptomatique du syndrome idiopathique des jambes sans repos modéré à sévère à des doses allant jusqu’à 0,54 mg de la forme base (0,75 mg de la forme sel) (voir rubrique 4.2.).
+
+Source : [SIFROL 1,05 mg, comprimé à libération prolongée — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/sifrol-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 60267171 ; date d'AMM : 2009-10-08 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-pramipexole-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances (non issues de la notice)** : atrophie multisystématisée, syndrome de tachycardie orthostatique posturale, hypotension orthostatique, dyskinésie d'origine médicamenteuse, maladie rénale, troubles psychotiques, schizophrénie et troubles apparentés (trouble schizophréniforme, trouble schizo-affectif), troubles mentaux, mélanome, syndrome d'apnée du sommeil (obstructive ou non), syndrome d'hypoventilation centrale congénitale, narcolepsie (avec ou sans cataplexie), maladies du système nerveux central, sclérose concentrique de Balo, adrénoleucodystrophie liée à l'X.
@@ -172,6 +185,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « (AMM annulées) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: pramipexole dihydrochloride prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=29b639e3-25a5-4c2f-b4ea-a119db79fe0c) |
 | 2026-11-24 | Nombre d'AMM mis à jour | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de SIFROL 1,05 mg, comprimé à libération prolongée est citée | Section sourcée ajoutée | [SIFROL 1,05 mg, comprimé à libération prolongée — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/sifrol-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

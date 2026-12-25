@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 542
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Nitrofurantoin : nouvelle indication prédite, Polyarthrite rhumatoïde (niveau de preuve L5). Indication d'origine : Non renseignée dans les AMM compilées"
 monitor_inn: "nitrofurantoin"
 predicted_indications: ["rheumatoid arthritis", "autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome", "brain small vessel disease 1 with or without ocular anomalies", "diabetic nephropathy", "brachydactyly-syndactyly syndrome", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "sclerosing cholangitis", "methemoglobinemia, alpha type", "gout", "methemoglobinemia"]
@@ -94,6 +94,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-nitrofurantoin-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de FURADANTINE 50 mg, gélule (code CIS 62013296), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> FURADANTINE 50 mg, gélule est indiqué dans le traitement curatif de la cystite documentée due à des germes sensibles chez la femme adulte, l’adolescente et la petite fille à partir de l’âge de 6 ans, lorsqu’aucun autre antibiotique présentant un meilleur rapport bénéfice-risque ne peut être utilisé par voie orale.
+> Une attention particulière doit être portée aux informations disponibles sur la sensibilité microbiologique aux antibiotiques des bactéries impliquées dans l’infection et sur la sécurité d’emploi de la nitrofurantoïne incluant une information sur l’utilisation de cet antibiotique en traitement probabiliste (voir rubriques 4.2, 4.3, 4.4, 4.8 et 5.1).
+
+Source : [FURADANTINE 50 mg, gélule — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/62013296/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 62013296 ; date d'AMM : 1998-02-05 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-nitrofurantoin-1 -->
+
 ## Considérations de Sécurité
 
 Les données compilées ne contiennent pas de mises en garde ni de contre-indications issues de la notice. Les éléments suivants proviennent du graphe de connaissances et non du texte de la notice :
@@ -133,6 +146,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « L'AMM française est de plus annulée » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: nitrofurantoin prescribing information, Somerset Therapeutics, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dd99ba40-edff-47c3-9ee4-7e5b7774e5b5) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de FURADANTINE 50 mg, gélule est citée | Section sourcée ajoutée | [FURADANTINE 50 mg, gélule — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/62013296/extrait) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 707
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "SIROLIMUS"
 predicted_indications: ["liposarcoma", "ovarian myxoid liposarcoma", "uterine corpus perivascular epithelioid cell tumor", "benign PEComa", "lung PEComa", "vulva sarcoma"]
 description: "Sirolimus : nouvelle indication prédite, Liposarcome (liposarcoma) (niveau de preuve L5). En France, AMM dans la BDPM : 4 (valides : 4)"
@@ -100,6 +100,18 @@ Le statut à jour des AMM du sirolimus figure dans l'Aperçu rapide et dans le t
 
 <!-- review:end fr-lic-20261201s-sirolimus-1 -->
 
+<!-- review:begin fr-lsmpc-20261225-sirolimus-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de RAPAMUNE 1 mg/ml, solution buvable (code CIS 61752409), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Rapamune est indiqué chez les patients adultes présentant un risque immunologique faible à modéré recevant une transplantation rénale, en prévention du rejet d’organe. Il est recommandé d’initier le traitement par Rapamune en association avec la ciclosporine microémulsion et les corticoïdes pendant 2 à 3 mois. Rapamune peut être poursuivi en traitement d’entretien avec des corticoïdes seulement si la ciclosporine microémulsion peut être arrêtée progressivement (voir rubriques 4.2 et 5.1).
+
+Source : [RAPAMUNE 1 mg/ml, solution buvable — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/rapamune-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 61752409 ; date d'AMM : 2001-03-13 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-sirolimus-1 -->
+
 ## Cytotoxicité
 
 | Élément | Contenu |
@@ -141,6 +153,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Fyarro (sirolimus) prescribing information, Aadi Bioscience, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0f9bb784-53e2-46f9-a65d-1c6c2a230eaf) |
 | 2026-12-01 | « les quatre AMM valides » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de RAPAMUNE 1 mg/ml, solution buvable est citée | Section sourcée ajoutée | [RAPAMUNE 1 mg/ml, solution buvable — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/rapamune-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Preuves élevées (L1-L2)
 nav_order: 657
 evidence_level: L2
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "regorafenib"
 predicted_indications: ["liposarcoma", "ovarian myxoid liposarcoma", "clear cell renal carcinoma", "unclassified renal cell carcinoma", "renal cell carcinoma associated with Xp11.2 translocations/TFE3 gene fusions", "renal cell carcinoma associated with neuroblastoma", "childhood kidney cell carcinoma", "vulva sarcoma"]
 description: "Regorafenib : nouvelle indication prédite, Liposarcome (liposarcoma) (niveau de preuve L2). En France, AMM dans la BDPM : 1 (valides : 1)"
@@ -100,6 +100,21 @@ Le régorafénib est présent dans la BDPM (STIVARGA, titulaire : BAYER AG, Alle
 
 <!-- review:end fr-lic-20261201s-regorafenib-1 -->
 
+<!-- review:begin fr-lsmpc-20261225-regorafenib-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de STIVARGA 40 mg, comprimé pelliculé (code CIS 69548508), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Stivarga est indiqué en monothérapie dans le traitement des patients adultes atteints :
+> - d’un cancer colorectal (CCR) métastatique qui ont été traités antérieurement ou qui ne sont pas éligibles aux traitements disponibles, notamment une chimiothérapie à base de fluoropyrimidine, un traitement par anti-VEGF et un traitement par anti-EGFR (voir rubrique 5.1).
+> - de tumeurs stromales gastro-intestinales (GIST) non résécables ou métastatiques ayant progressé lors d’un traitement antérieur par imatinib et sunitinib ou en cas d’intolérance à ces traitements.
+> - d’un carcinome hépatocellulaire (CHC) qui ont été traités antérieurement par sorafénib.
+
+Source : [STIVARGA 40 mg, comprimé pelliculé — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/stivarga-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 69548508 ; date d'AMM : 2013-08-26 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-regorafenib-1 -->
+
 ## Cytotoxicité
 
 | Élément | Contenu |
@@ -140,6 +155,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Stivarga (regorafenib) prescribing information, Bayer HealthCare Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=824f19c9-0546-4a8a-8d8f-c4055c04f7c7) |
 | 2026-12-01 | « commercialisé, 1 AMM valide » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de STIVARGA 40 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [STIVARGA 40 mg, comprimé pelliculé — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/stivarga-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Preuves élevées (L1-L2)
 nav_order: 192
 evidence_level: L2
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "CLOZAPINE"
 predicted_indications: ["manic bipolar affective disorder", "Tourette syndrome", "trichotillomania", "schizophreniform disorder", "bipolar disorder", "major affective disorder", "attention deficit-hyperactivity disorder", "attention deficit hyperactivity disorder, inattentive type", "Malan overgrowth syndrome"]
 description: "Clozapine : nouvelle indication prédite, Trouble affectif bipolaire de type maniaque (manic bipolar affective disorder) (niveau de preuve L2)."
@@ -118,6 +118,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-clozapine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de CLOZAPINE TEVA 100 mg, comprimé sécable (code CIS 61247556), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Schizophrénie résistante au traitement
+> La clozapine est indiquée chez les patients schizophrènes résistants au traitement et chez les patients schizophrènes présentant des effets indésirables neurologiques sévères et impossibles à corriger avec les autres agents antipsychotiques, y compris les antipsychotiques atypiques.
+
+Source : [CLOZAPINE TEVA 100 mg, comprimé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61247556/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 61247556 ; date d'AMM : 2017-10-17 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-clozapine-1 -->
+
 ## Cytotoxicité
 
 Non applicable : la clozapine n'est pas un médicament antinéoplasique.
@@ -153,6 +166,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Versacloz (clozapine) prescribing information, TruPharma LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2592c9a8-fd74-4e0d-a895-b07b014cf355) |
 | 2026-12-01 | « 18 AMM toutes valides » → sans nombre ni statut | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de CLOZAPINE TEVA 100 mg, comprimé sécable est citée | Section sourcée ajoutée | [CLOZAPINE TEVA 100 mg, comprimé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61247556/extrait) |
 
 <!-- review:end log -->
 

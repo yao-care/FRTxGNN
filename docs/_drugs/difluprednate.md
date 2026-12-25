@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 240
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "DIFLUPREDNATE"
 predicted_indications: ["familial adrenal hypoplasia with absent pituitary luteinizing hormone", "seborrheic keratosis", "PAGOD syndrome", "vulvar inverted follicular keratosis", "adrenocortical insufficiency", "seborrheic dermatitis", "46,XY disorder of sex development", "necrobiosis lipoidica", "nephrotic syndrome", "iris disease"]
 description: "Difluprednate : nouvelle indication prédite, Familial adrenal hypoplasia with absent pituitary luteinizing hormone (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locale"
@@ -93,6 +93,22 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-difluprednate-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de EPITOPIC 0,05 POUR CENT, crème (code CIS 63588061), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> · Indications privilégiées où la corticothérapie locale est tenue pour le meilleur traitement :
+> o eczéma de contact
+> o dermatite atopique
+> o lichénification
+> · Indications où la corticothérapie locale est l'un des traitements habituels :
+
+Source : [EPITOPIC 0,05 POUR CENT, crème — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/63588061/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 63588061 ; date d'AMM : 1995-09-07 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-difluprednate-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (liens médicament-maladie du graphe PrimeKG, et non texte de notice) : hypertension oculaire, kératite herpétique (virus HSV), tuberculose oculaire, ulcère cornéen mycosique.
@@ -132,6 +148,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « La seule AMM française recensée (une crème dermatologique) est aujourd'hui annulée et ne mentionne aucune indication » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « et le produit n'est plus commercialisé en France (AMM annulée) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Durezol (difluprednate) prescribing information, Sandoz Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ea520a27-f569-4b31-8bad-a25ad54b2caa) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de EPITOPIC 0,05 POUR CENT, crème est citée | Section sourcée ajoutée | [EPITOPIC 0,05 POUR CENT, crème — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/63588061/extrait) |
 
 <!-- review:end log -->
 

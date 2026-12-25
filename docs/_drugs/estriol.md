@@ -5,7 +5,7 @@ parent: Preuves modérées (L3-L4)
 nav_order: 302
 evidence_level: L3
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Estriol : nouvelle indication prédite, Aménorrhée (niveau de preuve L3). Indication d'origine : Non renseignée dans les données d'AMM"
 monitor_inn: "ESTRIOL"
 predicted_indications: ["amenorrhea (disease)"]
@@ -102,6 +102,20 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-estriol-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de PHYSIOGINE 0,5 mg, ovule (code CIS 60239706), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Affections vulvo-vaginales dues au déficit œstrogénique de la post-ménopause naturelle ou chirurgicale :
+> · Traitement des symptômes vaginaux liés à une déficience en œstrogènes :
+> o Traitement symptomatique de l'atrophie vaginale liée à une déficience en œstrogènes chez la femme post-ménopausée.
+
+Source : [PHYSIOGINE 0,5 mg, ovule — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60239706/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60239706 ; date d'AMM : 1987-06-09 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-estriol-1 -->
+
 ## Considerations de Securite
 
 **Interactions Medicamenteuses / Pharmacologie :** les données disponibles décrivent uniquement les cibles pharmacologiques de l'estriol (récepteurs aux œstrogènes alpha et bêta), sans interaction médicamenteuse cliniquement classée.
@@ -140,6 +154,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « Deux autres AMM annulées existent (PHYSIOGINE 0,5 mg ovule ; TROPHIGIL gélule vaginale) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « et les raisons de l'annulation des AMM » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé (révisé le 2026-11-20 ; version antérieure conservée dans le journal) | [ChEMBL CHEMBL193482 (estriol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL193482) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de PHYSIOGINE 0,5 mg, ovule est citée | Section sourcée ajoutée | [PHYSIOGINE 0,5 mg, ovule — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60239706/extrait) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Preuves modérées (L3-L4)
 nav_order: 217
 evidence_level: L4
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "DARUNAVIR"
 predicted_indications: ["simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "obsolete familial combined hyperlipidemia"]
 description: "Darunavir : nouvelle indication prédite, Infection par le virus de l'immunodéficience simienne (simian immunodeficiency virus infection) (niveau de preuve L4). Indication d'origine : Non renseignée d…"
@@ -124,6 +124,19 @@ Les AMM recensées (tableau ci-dessus) sont des génériques à base de darunavi
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-darunavir-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de DARUNAVIR ZENTIVA 400 mg, comprimé pelliculé (code CIS 60803434), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> DARUNAVIR ZENTIVA, co-administré avec une faible dose de ritonavir est indiqué en association avec d’autres médicaments antirétroviraux, pour le traitement des patients infectés par le virus de l’immunodéficience humaine (VIH-1).
+> DARUNAVIR ZENTIVA, co-administré avec le cobicistat, est indiqué en association avec d’autres médicaments antirétroviraux, pour le traitement de l’infection par le virus de l'immunodéficience humaine (VIH-1) chez les adultes et les adolescents (à partir de 12 ans, pesant au moins 40 kg) (voir rubrique 4.2).
+
+Source : [DARUNAVIR ZENTIVA 400 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60803434/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60803434 ; date d'AMM : 2018-02-19 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-darunavir-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications associées dans le graphe de connaissances** (et non issues de la notice) : insuffisance hépatique, maladie du foie, cirrhose, maladie de la vésicule biliaire, hyperglycémie, diabète, acidocétose diabétique, hépatite C chronique ou aiguë, hépatite B chronique, hypertriglycéridémie, hémophilie.
@@ -158,6 +171,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-24 | Supprimé : « toutes au statut annulé » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Prezista (darunavir) prescribing information, Janssen Products LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=814301f9-c990-46a5-b481-2879a521a16f) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de DARUNAVIR ZENTIVA 400 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [DARUNAVIR ZENTIVA 400 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60803434/extrait) |
 
 <!-- review:end log -->
 

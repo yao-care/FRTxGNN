@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 68
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-25
 monitor_inn: "APIXABAN"
 predicted_indications: ["migraine disorder"]
 description: "Apixaban : nouvelle indication prédite, Trouble migraineux (migraine disorder) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20"
@@ -109,6 +109,20 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-apixaban-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ELIQUIS 2 mg, granulés enrobés en sachet (code CIS 61425336), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Adultes
+> Prévention des évènements thromboemboliques veineux (ETEV) chez les patients adultes ayant bénéficié d’une chirurgie programmée pour prothèse totale de hanche ou de genou.
+> Prévention de l’accident vasculaire cérébral (AVC) et de l’embolie systémique chez les patients adultes atteints de fibrillation atriale non valvulaire (FANV) et présentant un ou plusieurs facteur(s) de risque tels que : antécédent d’AVC ou d’accident ischémique transitoire (AIT) ; âge ≥ 75 ans ;
+
+Source : [ELIQUIS 2 mg, granulés enrobés en sachet — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/eliquis-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 61425336 ; date d'AMM : 2024-07-26 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-apixaban-1 -->
+
 ## Considérations de sécurité
 
 - **Interactions médicamenteuses** : 100 interactions sont recensées dans les données compilées ; parmi les principales, de niveau **majeur** : acide acétylsalicylique, cobicistat, déférasirox, ibritumomab tiuxétan, tositumomab (y compris marqué à l'iode 131). Interactions de niveau **modéré** : aprépitant, clarithromycine, clotrimazole, dexaméthasone, miconazole, rolapitant, fenfluramine, dexfenfluramine, sibutramine, éliglustat, troglitazone, sugammadex, iodure I-123 et I-131.
@@ -132,11 +146,12 @@ Pour les mises en garde et contre-indications, veuillez consulter la notice.
 
 ## Journal de vérification
 
-Ci-dessous le journal de vérification de cette page. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle) ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Eliquis (apixaban) prescribing information, Aphena Pharma Solutions - Tennessee, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=41a133ef-e461-48ad-8221-b735bdd0ec25) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ELIQUIS 2 mg, granulés enrobés en sachet est citée | Section sourcée ajoutée | [ELIQUIS 2 mg, granulés enrobés en sachet — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/eliquis-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

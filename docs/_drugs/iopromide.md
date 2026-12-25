@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "IOPROMIDE"
 predicted_indications: ["osteoarthritis", "rheumatoid arthritis", "brachyolmia", "acromesomelic dysplasia, Hunter-Thompson type", "brachyolmia-amelogenesis imperfecta syndrome", "alopecia", "myosclerosis", "hemoglobinopathy", "pseudoachondroplasia"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Iopromide : nouvelle indication prédite, Arthrose (osteoarthritis) (niveau de preuve L5). En France, AMM dans la BDPM : 4 (valides : 3)"
 ---
 
@@ -93,6 +93,25 @@ Les AMM du tableau ci-dessus, détenues par Bayer Healthcare, concernent le méd
 
 <!-- review:end fr-lic-20261201s-iopromide-1 -->
 
+<!-- review:begin fr-lsmpc-20261225-iopromide-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ULTRAVIST 370 (370 mg d'Iode/mL), solution injectable (code CIS 62729413), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Ce médicament est à usage diagnostique uniquement.
+> Produit de contraste destiné à être utilisé pour :
+> · urographie intraveineuse ;
+> · tomodensitométrie ;
+> · angiographie par voie artérielle et veineuse ;
+> · aortographie par voie artérielle ;
+> · coronaroventriculographie ;
+> · angiomammographie avec rehaussement de contraste : chez la femme adulte pour évaluer et détecter les lésions connues ou suspectées du sein, en complément de la mammographie (avec ou sans échographie) ou en alternative à l'imagerie par résonance magnétique (IRM) lorsque l'IRM est contre-indiquée ou indisponible.
+
+Source : [ULTRAVIST 370 (370 mg d'Iode/mL), solution injectable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/62729413/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 62729413 ; date d'AMM : 1988-05-06 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-iopromide-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions médicamenteuses** : 100 interactions sont recensées. Parmi les premières, les interactions de niveau majeur concernent notamment :
@@ -131,6 +150,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Ultravist (iopromide) prescribing information, Bayer HealthCare Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=df917c3a-59a2-4ed1-8470-8a5394c73325) |
 | 2026-12-01 | « quatre AMM valides » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ULTRAVIST 370 (370 mg d'Iode/mL), solution injectable est citée | Section sourcée ajoutée | [ULTRAVIST 370 (370 mg d'Iode/mL), solution injectable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/62729413/extrait) |
 
 <!-- review:end log -->
 

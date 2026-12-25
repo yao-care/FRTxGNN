@@ -6,7 +6,7 @@ nav_order: 31
 drugbank_id: DB00160
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Alanine : nouvelle indication prédite, Gastroparésie (niveau de preuve L5). Indication d'origine : Non précisée dans les données d'AMM"
 monitor_inn: "ALANINE"
 predicted_indications: ["gastroparesis (disease)"]
@@ -135,6 +135,18 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-alanine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ABUFENE 400 mg, comprimé (code CIS 64728712), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Utilisé dans les bouffées de chaleur de la ménopause.
+
+Source : [ABUFENE 400 mg, comprimé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/64728712/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 64728712 ; date d'AMM : 1991-09-23 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-alanine-1 -->
+
 ## Considerations de Securite
 
 - **Contre-indications issues du graphe de connaissances** (liaisons médicament-maladie, et non texte de notice) : maladie rénale, insuffisance rénale chronique et terminale, néphrolithiase, néphrocalcinose, hypercalcémie, sarcoïdose, maladies cardiaques et cardiovasculaires, intoxication digitalique, fibrillation ventriculaire, phénylcétonurie et troubles du métabolisme de la phénylalanine, néphropathie urique aiguë, pyourètre, troubles du métabolisme du phosphore.
@@ -176,6 +188,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « (aujourd'hui tous annulés) » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « Les 20 AMM sont annulées » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-12-01 | « 19 AMM valides, commercialisé » retiré | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ABUFENE 400 mg, comprimé est citée | Section sourcée ajoutée | [ABUFENE 400 mg, comprimé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/64728712/extrait) |
 
 <!-- review:end log -->
 

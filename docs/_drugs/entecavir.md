@@ -5,7 +5,7 @@ parent: Preuves modérées (L3-L4)
 nav_order: 285
 evidence_level: L4
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Entecavir : nouvelle indication prédite, Infection chronique par le virus de l'hépatite C (niveau de preuve L4). Indication d'origine : Infection chronique par le virus de l'hépatite B"
 monitor_inn: "entecavir"
 predicted_indications: ["chronic hepatitis C virus infection", "HIV infectious disease", "hepatitis C virus infection", "feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "hepatitis, viral, animal", "hepatitis E virus infection", "hepatitis A virus infection"]
@@ -141,6 +141,20 @@ Une présentation en solution buvable (BARACLUDE 0,05 mg/ml) figure également p
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-entecavir-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ENTECAVIR ACCORD 0,5 mg, comprimé pelliculé (code CIS 60110896), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Entecavir Accord est indiqué dans le traitement des patients adultes atteints d'une infection chronique par le virus de l'hépatite B (VHB) (voir rubrique 5.1) présentant:
+> • une maladie hépatique compensée avec la mise en évidence d'une réplication virale active, une élévation persistante des taux sériques d'alanine aminotransférase (ALAT), une inflammation hépatique active et/ou une fibrose histologiquement prouvées.
+> • une maladie hépatique décompensée (voir rubrique 4.4).
+
+Source : [ENTECAVIR ACCORD 0,5 mg, comprimé pelliculé — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/entecavir-accord-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 60110896 ; date d'AMM : 2017-09-26 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-entecavir-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (et non du texte de la notice) : insuffisance rénale, stéatose hépatique, stéatohépatite non alcoolique, acidose lactique.
@@ -183,6 +197,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-12-01 | « Une présentation en solution buvable (BARACLUDE 0, » → « Une présentation en solution buvable (BARACLUDE 0, » | Corrigé (révisé le 2026-12-01 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_bdpm.txt); [Base de données publique des médicaments (BDPM) – CIS_COMPO_bdpm](https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_COMPO_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Baraclude (entecavir) prescribing information, E.R. Squibb & Sons, L.L.C.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=046e61c9-9298-4b2e-b76e-b26b81fecd20) |
 | 2026-12-01 | prémisse « 20 AMM valides » retirée | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ENTECAVIR ACCORD 0,5 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [ENTECAVIR ACCORD 0,5 mg, comprimé pelliculé — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/entecavir-accord-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

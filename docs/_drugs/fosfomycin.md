@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 8
 monitor_inn: "fosfomycin"
 predicted_indications: ["uterine inflammatory disease", "xanthogranulomatous pyelonephritis", "epiglottitis", "urogenital tuberculosis", "laryngitis", "polyclonal hyperviscosity syndrome", "hyperamylasemia", "pyelitis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Fosfomycin : nouvelle indication prédite, Uterine inflammatory disease (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20"
 ---
 
@@ -127,6 +127,19 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-fosfomycin-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de FOSFOMYCINE TEVA SANTE ADULTES 3 g, granulés pour solution buvable en sachet (code CIS 61334559), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> FOSFOMYCINE TEVA SANTE ADULTES est indiqué dans le traitement de la cystite aiguë non compliquée chez les femmes et les adolescentes (voir rubrique 5.1).
+> Il convient de tenir compte des recommandations officielles concernant l’utilisation appropriée des antibactériens.
+
+Source : [FOSFOMYCINE TEVA SANTE ADULTES 3 g, granulés pour solution buvable en sachet — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61334559/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 61334559 ; date d'AMM : 2009-11-04 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-fosfomycin-1 -->
+
 ## Considérations de sécurité
 
 - **Contre-indications issues du graphe de connaissances** (relations du graphe, pas le texte de la notice) : maladie rénale, pyo-uretère, colite à *Clostridium difficile*, entérocolite nécrosante périnatale.
@@ -162,6 +175,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Contepo (fosfomycin disodium) prescribing information, Meitheal Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=855574f2-39f8-43bc-a3d2-79dbb578cb94) |
 | 2026-12-01 | « 19 AMM valides » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de FOSFOMYCINE TEVA SANTE ADULTES 3 g, granulés pour solution buvable en sachet est citée | Section sourcée ajoutée | [FOSFOMYCINE TEVA SANTE ADULTES 3 g, granulés pour solution buvable en sachet — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61334559/extrait) |
 
 <!-- review:end log -->
 

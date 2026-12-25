@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 436
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "LANSOPRAZOLE"
 predicted_indications: ["duodenal obstruction"]
 description: "Lansoprazole : nouvelle indication prédite, Duodenal obstruction (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20"
@@ -118,6 +118,21 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-lansoprazole-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de LANSOPRAZOLE ZYDUS FRANCE 30 mg, gélule gastro-résistante (code CIS 60316818), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> LANSOPRAZOLE ZYDUS FRANCE 30 mg, gélule gastro-résistante est indiqué chez les adultes.
+> · Traitement de l'ulcère duodénal et de l'ulcère gastrique,
+> · Traitement de l'œsophagite par reflux,
+> · Prévention de l'œsophagite par reflux,
+
+Source : [LANSOPRAZOLE ZYDUS FRANCE 30 mg, gélule gastro-résistante — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60316818/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60316818 ; date d'AMM : 2013-02-23 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-lansoprazole-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (relations médicament-maladie du graphe, et non texte de la notice) : hypertension, syndrome du QT long et torsades de pointes, insuffisance hépatique et maladies hépatiques, porphyries, maladie rénale, insuffisance cardiaque congestive, ostéoporose (dont postménopausique), infarctus du myocarde, accident vasculaire cérébral et infarctus cérébral, troubles de la coagulation, anémies et hémoglobinopathies, colite à *Clostridium difficile*, entérocolite nécrosante périnatale, myasthénie, abus/dépendance à des substances, maladie de la vésicule biliaire. Ces éléments sont à interpréter avec prudence et à confirmer avec la notice officielle.
@@ -156,6 +171,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « (AMM toutes annulées) » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Prevacid (lansoprazole) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=71ba78cb-7e46-43eb-9425-fa130f537f84) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de LANSOPRAZOLE ZYDUS FRANCE 30 mg, gélule gastro-résistante est citée | Section sourcée ajoutée | [LANSOPRAZOLE ZYDUS FRANCE 30 mg, gélule gastro-résistante — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60316818/extrait) |
 
 <!-- review:end log -->
 

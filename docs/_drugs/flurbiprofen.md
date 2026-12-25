@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 341
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "flurbiprofen"
 predicted_indications: ["acromesomelic dysplasia, Hunter-Thompson type", "brachydactyly-syndactyly syndrome", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "brachyolmia-amelogenesis imperfecta syndrome", "myosclerosis", "brachyolmia", "pseudoachondroplasia", "hypermobility of coccyx"]
 description: "Flurbiprofen : nouvelle indication prédite, Dysplasie acromésomélique de type Hunter-Thompson (acromesomelic dysplasia, Hunter-Thompson type) (niveau de preuve L5)."
@@ -117,6 +117,21 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-flurbiprofen-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ANTADYS 100 mg, comprimé pelliculé (code CIS 61032482), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Elles procèdent de l'activité anti-inflammatoire du flurbiprofène, de l'importance des manifestations d'intolérance auxquelles le médicament donne lieu, et de sa place dans l'éventail des produits anti-inflammatoires actuellement disponibles.
+> Elles sont limitées, chez l'adulte et l'enfant à partir de 15 ans, au :
+> · Traitement symptomatique au long cours :
+> o des rhumatismes inflammatoires chroniques, notamment polyarthrite rhumatoïde, spondylarthrite ankylosante ou syndromes apparentés, tels que syndrome de Fiessinger-Leroy-Reiter et rhumatisme psoriasique ;
+
+Source : [ANTADYS 100 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61032482/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 61032482 ; date d'AMM : 1984-03-30 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-flurbiprofen-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications (issues du graphe de connaissances, et non du texte de la notice)** : hypertension artérielle, maladie rénale, maladie hépatique, maladie de la vésicule biliaire, ulcère gastroduodénal (y compris évolutif), infarctus du myocarde, thrombose coronaire, maladie cardiovasculaire et cardiopathie, troubles de la coagulation, hémoglobinopathie, abus ou dépendance à des substances.
@@ -157,6 +172,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « Deux autres AMM annulées ne figurent pas dans ce tableau : STREFEN 8,75 mg orange sans sucre (pastille) et CEBUTID LP 200 mg (gélule à libér » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « es AMM françaises sont toutes annulées, et l » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Lurbiro (flurbiprofen) prescribing information, IPG Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7ebf7427-eaae-4035-a6b2-0ea6381e8763) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ANTADYS 100 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [ANTADYS 100 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61032482/extrait) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 833
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "ZUCLOPENTHIXOL"
 predicted_indications: ["retinal dystrophy with or without extraocular anomalies", "hydranencephaly (disease)", "congenital disorder of glycosylation with defective fucosylation", "Charcot-Marie-Tooth disease, demyelinating, type 1G", "myopia X-linked", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "syndromic myopia", "myopia 26, X-linked, female-limited", "atypical glycine encephalopathy"]
 description: "Zuclopenthixol : nouvelle indication prédite, Dystrophie rétinienne avec ou sans anomalies extra-oculaires (retinal dystrophy with or without extraocular anomalies) (niveau de preuve L5). Indication …"
@@ -96,6 +96,19 @@ Le texte d'indication approuvée n'est pas renseigné pour ces AMM.
 
 <!-- review:end fr-lic-20261106-zuclopenthixol-1 -->
 
+<!-- review:begin fr-lsmpc-20261225-zuclopenthixol-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de CLOPIXOL 2 POUR CENT, solution buvable en gouttes (code CIS 60209937), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Etats psychotiques chroniques (schizophrénies, délires chroniques non schizophréniques : délires paranoïaques, psychoses hallucinatoires chroniques).
+> Traitement de courte durée des états d'agitation et d'agressivité au cours des états psychotiques aigus et chroniques (schizophrénies, délires chroniques non schizophréniques : délires paranoïaques, psychoses hallucinatoires chroniques).
+
+Source : [CLOPIXOL 2 POUR CENT, solution buvable en gouttes — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60209937/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60209937 ; date d'AMM : 1987-04-23 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-zuclopenthixol-1 -->
+
 ## Considérations de Sécurité
 
 Veuillez consulter la notice pour les informations de sécurité.
@@ -132,6 +145,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « Une sixième AMM annulée existe (n° 69902540, Clopixol Action Prolongée 200 mg/1 ml, Difarmed, Espagne) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-24 | Nombre d'AMM mis à jour | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de CLOPIXOL 2 POUR CENT, solution buvable en gouttes est citée | Section sourcée ajoutée | [CLOPIXOL 2 POUR CENT, solution buvable en gouttes — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60209937/extrait) |
 
 <!-- review:end log -->
 

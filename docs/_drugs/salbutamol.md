@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 690
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-25
 monitor_inn: "SALBUTAMOL"
 predicted_indications: ["papillary conjunctivitis", "nasal cavity disease", "pharyngitis", "acute laryngopharyngitis", "anaphylaxis", "common cold", "atopic conjunctivitis", "anorectal stricture"]
 description: "Salbutamol : nouvelle indication prédite, Conjonctivite papillaire (papillary conjunctivitis) (niveau de preuve L5). En France, AMM dans la BDPM : 26 (valides : 23)"
@@ -117,6 +117,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-salbutamol-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de SALBUTAMOL TEVA 5 mg/2,5 mL, solution pour inhalation par nébuliseur en récipient unidose (code CIS 63196690), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Traitement symptomatique de la bronchoconstriction réversible, notamment chez les asthmatiques, dans les cas où l'utilisation d'un inhalateur doseur en flacon pressurisé ou d'un inhalateur doseur de poudre sèche est inefficace ou impossible.
+> Remarque : SALBUTAMOL TEVA 5 mg/2,5 mL, solution pour inhalation par nébuliseur utilisé pour le traitement de la crise d’asthme aiguë grave doit être associé à une oxygénothérapie et une corticothérapie par voie systémique.
+
+Source : [SALBUTAMOL TEVA 5 mg/2,5 mL, solution pour inhalation par nébuliseur en récipient unidose — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/63196690/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 63196690 ; date d'AMM : 2009-03-11 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-salbutamol-1 -->
+
 ## Considérations de sécurité
 
 Les notices de l'ANSM n'ont pas pu être exploitées : les mises en garde et contre-indications officielles ne sont donc pas disponibles. Veuillez consulter la notice pour ces informations.
@@ -150,11 +163,12 @@ Les notices de l'ANSM n'ont pas pu être exploitées : les mises en garde et con
 
 ## Journal de vérification
 
-Ci-dessous le journal de vérification de cette page. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle) ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Albuterol Sulfate Inhalation (albuterol sulfate) prescribing information, Amneal Pharmaceuticals NY LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2e449282-ee58-4e36-b983-85c4e6f0864d) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de SALBUTAMOL TEVA 5 mg/2,5 mL, solution pour inhalation par nébuliseur en récipient unidose est citée | Section sourcée ajoutée | [SALBUTAMOL TEVA 5 mg/2,5 mL, solution pour inhalation par nébuliseur en récipient unidose — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/63196690/extrait) |
 
 <!-- review:end log -->
 

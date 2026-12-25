@@ -5,7 +5,7 @@ parent: Preuves modérées (L3-L4)
 nav_order: 581
 evidence_level: L3
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "PAZOPANIB"
 predicted_indications: ["liposarcoma", "ovarian myxoid liposarcoma", "heart fibrosarcoma", "fibroblastic neoplasm", "kidney fibrosarcoma", "dermatofibrosarcoma protuberans"]
 description: "Pazopanib : nouvelle indication prédite, Liposarcoma (niveau de preuve L3). En France, AMM dans la BDPM : 14 (valides : 14)"
@@ -101,6 +101,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-pazopanib-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de PAZOPANIB ZENTIVA 400 mg, comprimé pelliculé (code CIS 62086522), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Cancer du rein (Renal Cell Carcinoma - RCC)
+> PAZOPANIB ZENTIVA est indiqué chez l’adulte en traitement de première ligne du cancer du rein (RCC) avancé et chez les patients préalablement traités par des cytokines à un stade avancé de leur maladie.
+
+Source : [PAZOPANIB ZENTIVA 400 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/62086522/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 62086522 ; date d'AMM : 2024-02-02 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-pazopanib-1 -->
+
 ## Cytotoxicité
 
 | Élément | Contenu |
@@ -165,6 +178,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « es AMM françaises étant toutes annulées, l » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « (AMM annulées, génériques éventuels) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Votrient (pazopanib hydrochloride) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=eeaaaf38-fb86-4d9f-a19d-0f61daac2fd7) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de PAZOPANIB ZENTIVA 400 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [PAZOPANIB ZENTIVA 400 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/62086522/extrait) |
 
 <!-- review:end log -->
 

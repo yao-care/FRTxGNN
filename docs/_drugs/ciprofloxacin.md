@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 173
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "ciprofloxacin"
 predicted_indications: ["diffuse scleroderma", "hyperamylasemia", "polyclonal hyperviscosity syndrome", "congenital analbuminemia", "blood group incompatibility", "premalignant hematological system disease", "punctate epithelial keratoconjunctivitis", "monoclonal gammopathy", "hematological disease associated with an acquired peripheral neuropathy"]
 description: "Ciprofloxacin : nouvelle indication prédite, Sclérodermie diffuse (diffuse scleroderma) (niveau de preuve L5). En France, AMM dans la BDPM : 10 (valides : 10)"
@@ -102,6 +102,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-ciprofloxacin-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de CIPROFLOXACINE PANPHARMA 200 mg/100 mL, solution pour perfusion (code CIS 60921386), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> La ciprofloxacine est indiquée dans le traitement des infections suivantes (voir les rubriques 4.4 et 5.1). Une attention particulière doit être portée aux informations disponibles sur la résistance bactérienne à la ciprofloxacine avant d’initier le traitement.
+
+Source : [CIPROFLOXACINE PANPHARMA 200 mg/100 mL, solution pour perfusion — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60921386/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60921386 ; date d'AMM : 2006-12-04 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-ciprofloxacin-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions médicamenteuses** : 417 interactions sont recensées. Parmi celles de niveau majeur figurent l'hydrocortisone, le bupropion, la triamcinolone, la dexaméthasone et la bétaméthasone. Des interactions de niveau modéré existent notamment avec l'acarbose, la famotidine, la metformine, la pioglitazone, l'alosétron, le lopéramide, l'aprépitant et l'acide acétylsalicylique.
@@ -131,6 +143,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Ciprofloxacin In Dextrose (ciprofloxacin) prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cbbbf939-3219-4515-a48e-ca264daa4d07) |
 | 2026-12-01 | « dix autorisations toutes valides » → sans nombre ni statut | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de CIPROFLOXACINE PANPHARMA 200 mg/100 mL, solution pour perfusion est citée | Section sourcée ajoutée | [CIPROFLOXACINE PANPHARMA 200 mg/100 mL, solution pour perfusion — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60921386/extrait) |
 
 <!-- review:end log -->
 

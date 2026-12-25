@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 8
 monitor_inn: "ARIPIPRAZOLE"
 predicted_indications: ["gaze palsy, familial horizontal, with progressive scoliosis", "Phelan-McDermid syndrome", "amelocerebrohypohidrotic syndrome", "distal 17p13.3 microdeletion syndrome", "trichotillomania", "Malan overgrowth syndrome", "retinal dystrophy with or without extraocular anomalies", "hydranencephaly (disease)"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Aripiprazole : nouvelle indication prédite, Gaze palsy, familial horizontal, with progressive scoliosis (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20"
 ---
 
@@ -126,6 +126,19 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-aripiprazole-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ARIPIPRAZOLE SANDOZ 15 mg, comprimé (code CIS 60136439), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Aripiprazole Sandoz est indiqué dans le traitement de la schizophrénie chez les adultes et les adolescents âgé de 15 ans ou plus.
+> Aripiprazole Sandoz est indiqué dans le traitement des épisodes maniaques modérés à sévères des troubles bipolaires de type I et dans la prévention de récidives d’épisodes maniaques chez l'adulte ayant présenté des épisodes à prédominance maniaque et pour qui les épisodes maniaques ont répondu à un traitement par aripiprazole (voir rubrique 5.1).
+
+Source : [ARIPIPRAZOLE SANDOZ 15 mg, comprimé — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/aripiprazole-sandoz-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 60136439 ; date d'AMM : 2015-08-20 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-aripiprazole-1 -->
+
 ## Cytotoxicité
 
 Non applicable : l'aripiprazole n'est pas un médicament antinéoplasique.
@@ -154,11 +167,12 @@ Plusieurs essais de phase 3 randomisés, en double aveugle et contre placebo, ai
 
 ## Journal de vérification
 
-Ci-dessous le journal de vérification de cette page. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle) ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Abilify Asimtufii (aripiprazole) prescribing information, Otsuka America Pharmaceutical, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=da4c07fd-1130-4341-bb44-63acfa4162be) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ARIPIPRAZOLE SANDOZ 15 mg, comprimé est citée | Section sourcée ajoutée | [ARIPIPRAZOLE SANDOZ 15 mg, comprimé — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/aripiprazole-sandoz-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

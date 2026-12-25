@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 538
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "niraparib"
 predicted_indications: ["epiglottis neoplasm", "cystic neoplasm", "benign neoplasm of hypopharynx", "benign neoplasm of tongue", "benign neoplasm of floor of mouth", "cervical neuroblastoma", "tumor of testis and paratestis", "inner ear neoplasm", "pre-malignant neoplasm", "schwannoma of jugular foramen"]
 description: "Niraparib : nouvelle indication prédite, Epiglottis neoplasm (niveau de preuve L5). En France, AMM dans la BDPM : 3 (valides : 3)"
@@ -92,6 +92,20 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-niraparib-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ZEJULA 100 mg, comprimé pelliculé (code CIS 61096104), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Zejula est indiqué :
+> • en monothérapie pour le traitement d’entretien de patientes adultes atteintes d’un cancer épithélial avancé (stades FIGO III et IV) de haut grade de l’ovaire, des trompes de Fallope ou péritonéal primitif, qui sont en réponse (réponse complète ou partielle) à une première ligne de chimiothérapie à base de platine
+> • en monothérapie pour le traitement d’entretien de patientes adultes atteintes d’un cancer épithélial séreux de haut grade de l’ovaire, des trompes de Fallope ou péritonéal primitif, sensible au platine et récidivant, qui sont en réponse (réponse complète ou partielle) à une chimiothérapie à base de platine.
+
+Source : [ZEJULA 100 mg, comprimé pelliculé — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/zejula-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 61096104 ; date d'AMM : 2022-05-30 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-niraparib-1 -->
+
 ## Cytotoxicité
 
 | Élément | Contenu |
@@ -152,6 +166,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « Les AMM françaises sont toutes annulées » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « Clarifier la situation réglementaire : les AMM sont annulées » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Zejula (niraparib) prescribing information, GlaxoSmithKline LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b7f675e2-159c-490c-b6f4-3f16d9492b7d) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ZEJULA 100 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [ZEJULA 100 mg, comprimé pelliculé — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/zejula-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

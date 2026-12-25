@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 808
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "venetoclax"
 predicted_indications: ["Hodgkins lymphoma", "chronic myelogenous leukemia, BCR-ABL1 positive", "Ewing sarcoma", "follicular lymphoma", "metastatic neoplasm", "malignant spiradenoma"]
 description: "Venetoclax : nouvelle indication prédite, Hodgkins lymphoma (niveau de preuve L5). En France, AMM dans la BDPM : 3 (valides : 3)"
@@ -86,6 +86,21 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-venetoclax-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de VENCLYXTO 10 mg, comprimé pelliculé (code CIS 62598280), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Venclyxto est indiqué pour le traitement des patients adultes atteints d’une leucémie lymphoïde chronique (LLC) non précédemment traités :
+> • en association avec l’acalabrutinib avec ou sans obinutuzumab
+> • en association avec l’obinutuzumab (voir rubrique 5.1)
+> • en association avec l’ibrutinib
+
+Source : [VENCLYXTO 10 mg, comprimé pelliculé — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/venclyxto-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 62598280 ; date d'AMM : 2016-12-05 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-venetoclax-1 -->
+
 ## Cytotoxicité
 
 | Élément | Contenu |
@@ -154,6 +169,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « (AMM toutes annulées) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « (AMM annulées) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Venclexta (venetoclax) prescribing information, AbbVie Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b118a40d-6b56-cee3-10f6-ded821a97018) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de VENCLYXTO 10 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [VENCLYXTO 10 mg, comprimé pelliculé — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/venclyxto-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

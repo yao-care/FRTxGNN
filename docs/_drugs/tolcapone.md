@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 771
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "TOLCAPONE"
 predicted_indications: ["Rasmussen subacute encephalitis", "myelitis", "PLA2G6-associated neurodegeneration", "transaldolase deficiency", "fructose-1,6-bisphosphatase deficiency", "Lewy body dementia", "X-linked intellectual disability-ataxia-apraxia syndrome", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "X-linked intellectual disability-cerebellar hypoplasia syndrome", "paralysis agitans, juvenile, of Hunt"]
 description: "Tolcapone : nouvelle indication prédite, Encéphalite subaiguë de Rasmussen (Rasmussen subacute encephalitis) (niveau de preuve L5). En France, AMM dans la BDPM : 1 (valides : 1)"
@@ -87,6 +87,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-tolcapone-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de TASMAR 100 mg, comprimé pelliculé (code CIS 67077388), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Tasmar est indiqué en association à la lévodopa/bensérazide ou à la lévodopa/carbidopa dans le traitement de la maladie de Parkinson idiopathique avec des fluctuations motrices répondant à la lévodopa, et qui n'ont pas répondu ou ont été intolérants à d'autres inhibiteurs de la catéchol-O- méthyltransférase COMT (voir rubrique 5.1). En raison du risque d'insuffisance hépatique aiguë, potentiellement mortelle, Tasmar ne doit pas être considéré comme un traitement d’appoint de la lévodopa/bensérazide ou de la lévodopa/carbidopa de première intention (voir rubriques 4.4 et 4.8).
+
+Source : [TASMAR 100 mg, comprimé pelliculé — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/tasmar-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 67077388 ; date d'AMM : 1997-08-27 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-tolcapone-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (et non du texte de la notice) : maladie du foie, maladie de la vésicule biliaire, mélanome, troubles hypotensifs, rhabdomyolyse, fasciite nodulaire, dyskinésie tardive, dyskinésie linguo-faciale-buccale.
@@ -128,6 +140,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « et le produit n'est plus commercialisé en France (AMM annulée) avec un risque hépatique connu » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Tasmar (tolcapone) prescribing information, Bausch Health US LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a0e47a9d-78e7-4523-983a-aa259f221736) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de TASMAR 100 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [TASMAR 100 mg, comprimé pelliculé — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/tasmar-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Preuves modérées (L3-L4)
 nav_order: 805
 evidence_level: L3
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "vandetanib"
 predicted_indications: ["renal cell carcinoma (disease)", "renal cell carcinoma associated with neuroblastoma", "unclassified renal cell carcinoma", "renal cell carcinoma associated with Xp11.2 translocations/TFE3 gene fusions", "renal pelvis carcinoma", "clear cell renal carcinoma", "childhood kidney cell carcinoma", "renal carcinoma", "angiolipoma", "familial spontaneous pneumothorax"]
 description: "Vandetanib : nouvelle indication prédite, Carcinome à cellules rénales (renal cell carcinoma (disease)) (niveau de preuve L3). En France, AMM dans la BDPM : 2 (valides : 2)"
@@ -101,6 +101,19 @@ Le statut à jour des AMM du vandétanib figure dans l'Aperçu rapide et dans le
 
 <!-- review:end fr-lic-20261201s-vandetanib-1 -->
 
+<!-- review:begin fr-lsmpc-20261225-vandetanib-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de CAPRELSA 100 mg, comprimé pelliculé (code CIS 65808531), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Caprelsa est indiqué dans le traitement du cancer médullaire de la thyroïde (CMT) agressif et symptomatique avec mutation du gène RET (REarrangement pendant la Transfection) chez les patients avec une maladie localement avancée non opérable ou métastatique.
+> Caprelsa est indiqué pour les adultes, les adolescents et les enfants âgés de 5 ans et plus.
+
+Source : [CAPRELSA 100 mg, comprimé pelliculé — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/caprelsa-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 65808531 ; date d'AMM : 2012-02-14 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-vandetanib-1 -->
+
 ## Cytotoxicité
 
 | Élément | Contenu |
@@ -142,6 +155,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Caprelsa (vandetanib) prescribing information, Genzyme Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e5721cb8-4185-47b9-bbb3-1c587e558a03) |
 | 2026-12-01 | « les deux AMM valides » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de CAPRELSA 100 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [CAPRELSA 100 mg, comprimé pelliculé — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/caprelsa-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

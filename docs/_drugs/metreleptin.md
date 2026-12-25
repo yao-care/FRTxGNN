@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 493
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "metreleptin"
 predicted_indications: ["familial generalized lentiginosis", "gastrocutaneous syndrome", "Moynahan syndrome", "rhabdoid tumor", "osteopathia striata-pigmentary dermopathy-white forelock syndrome", "acromelanosis", "congenital multiple café-au-lait macules-increased sister chromatid exchange syndrome", "leukonychia totalis-acanthosis-nigricans-like lesions-abnormal hair syndrome", "benign neoplasm of adrenal gland", "peripheral nerve schwannoma"]
 description: "Metreleptin : nouvelle indication prédite, Lentiginose généralisée familiale (familial generalized lentiginosis) (niveau de preuve L5). En France, AMM dans la BDPM : 3 (valides : 3)"
@@ -99,6 +99,20 @@ Titulaire : CHIESI FARMACEUTICI.
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-metreleptin-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de MYALEPTA 3 mg, poudre pour solution injectable (code CIS 60446726), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Myalepta est indiqué en complément d’un régime alimentaire comme traitement substitutif pour traiter les complications associées à un déficit en leptine chez les patients atteints de lipodystrophie (LD) :
+> • avec une LD généralisée congénitale (syndrome de Berardinelli-Seip) ou acquise (syndrome de Lawrence) confirmée chez les adultes ou enfants âgés de 2 ans et plus ;
+> • avec une LD partielle familiale ou acquise (syndrome de Barraquer-Simons) confirmée chez les adultes ou enfants âgés de 12 ans et plus et chez lesquels les traitements standard n’ont pas permis d’obtenir un contrôle métabolique suffisant.
+
+Source : [MYALEPTA 3 mg, poudre pour solution injectable — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/myalepta-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 60446726 ; date d'AMM : 2019-09-23 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-metreleptin-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions médicamenteuses** : 145 interactions ont été recensées. Les principales, de niveau modéré, concernent notamment l'abémaciclib, le fentanyl, l'acalabrutinib, l'éthinylestradiol, l'alfentanil, l'alpélisib, la noréthistérone, le désogestrel, l'avapritinib, le bictégravir, le brigatinib, la buspirone, le cabozantinib, le capmatinib, la cariprazine, le céritinib et le chlorpropamide. L'interaction avec le bortézomib est de niveau mineur.
@@ -143,6 +157,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « (AMM annulées) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Myalept (metreleptin) prescribing information, Chiesi USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d3b50bbd-140b-425c-b5ec-d4682aad62bc) |
 | 2026-12-01 | « 3 AMM sur 3 valides, commercialisé » retiré | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de MYALEPTA 3 mg, poudre pour solution injectable est citée | Section sourcée ajoutée | [MYALEPTA 3 mg, poudre pour solution injectable — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/myalepta-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

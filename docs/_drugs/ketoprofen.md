@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 424
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "ketoprofen"
 predicted_indications: ["acromesomelic dysplasia, Hunter-Thompson type", "brachyolmia-amelogenesis imperfecta syndrome", "myosclerosis", "brachyolmia", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "brachydactyly-syndactyly syndrome", "pseudoachondroplasia", "WHIM syndrome", "juvenile arthritis due to defect in LACC1"]
 description: "Ketoprofen : nouvelle indication prédite, Acromesomelic dysplasia, Hunter-Thompson type (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20"
@@ -121,6 +121,21 @@ Le kétoprofène existe aussi sous forme injectable, suppositoire, gélule, solu
 
 <!-- review:end fr-lic-20261115-ketoprofen-1 -->
 
+<!-- review:begin fr-lsmpc-20261225-ketoprofen-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de KETOPROFENE ZENTIVA LP 100 mg, comprimé sécable à libération prolongée (code CIS 60494614), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Elles procèdent de l'activité antalgique et anti-inflammatoire du kétoprofène, de l'importance des manifestations d'intolérance auxquelles le médicament donne lieu, et de sa place dans l'éventail des produits anti-inflammatoires actuellement disponibles.
+> Elles sont limitées, chez l'adulte et l'enfant à partir de 15 ans, au :
+> · Traitement symptomatique au long cours :
+> o des rhumatismes inflammatoires chroniques, notamment polyarthrite rhumatoïde, spondylarthrite ankylosante (ou syndromes apparentés, tels que syndrome de Fiessinger-Leroy-Reiter et rhumatisme psoriasique),
+
+Source : [KETOPROFENE ZENTIVA LP 100 mg, comprimé sécable à libération prolongée — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60494614/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60494614 ; date d'AMM : 2010-02-15 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-ketoprofen-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (et non du texte de la notice) : hypertension et troubles hypertensifs, insuffisance hépatique, maladie rénale, ulcère gastroduodénal (y compris actif), troubles de la coagulation, infarctus du myocarde, thrombose coronaire, maladie cardiovasculaire et cardiopathie, hémoglobinopathie, pyouretère.
@@ -169,6 +184,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-15 | « solution pour perfusion et gel topique (AMM annulé » → « solution pour perfusion et gel topique. » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_bdpm.txt); [Base de données publique des médicaments (BDPM) – CIS_COMPO_bdpm](https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_COMPO_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Orudis (ketoprofen) prescribing information, Allegis Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=47d0b808-7142-c7a9-e063-6394a90a6e0d) |
 | 2026-12-01 | prémisse « 20 AMM valides » retirée | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de KETOPROFENE ZENTIVA LP 100 mg, comprimé sécable à libération prolongée est citée | Section sourcée ajoutée | [KETOPROFENE ZENTIVA LP 100 mg, comprimé sécable à libération prolongée — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60494614/extrait) |
 
 <!-- review:end log -->
 

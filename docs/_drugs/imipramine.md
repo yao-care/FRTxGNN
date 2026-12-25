@@ -5,7 +5,7 @@ parent: Preuves modérées (L3-L4)
 nav_order: 394
 evidence_level: L3
 indication_count: 7
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "IMIPRAMINE"
 predicted_indications: ["attention deficit-hyperactivity disorder", "attention deficit hyperactivity disorder, inattentive type", "faciodigitogenital syndrome", "specific developmental disorder", "chondromyxoid fibroma", "benign paroxysmal torticollis of infancy", "obsessive-compulsive disorder"]
 description: "Imipramine : nouvelle indication prédite, Attention deficit-hyperactivity disorder (niveau de preuve L3). En France, AMM dans la BDPM : 2 (valides : 2)"
@@ -96,6 +96,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-imipramine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de TOFRANIL 25 mg, comprimé enrobé (code CIS 67117128), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> · Episodes dépressifs majeurs (c’est-à-dire caractérisés).
+> · Douleurs neuropathiques de l’adulte.
+
+Source : [TOFRANIL 25 mg, comprimé enrobé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/67117128/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 67117128 ; date d'AMM : 1988-07-27 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-imipramine-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (et non du texte de la notice) : épilepsie, maladie rénale, maladie hépatique, maladie de la vésicule biliaire, trouble bipolaire, thrombopénie, neutropénie, agranulocytose, hypertrophie bénigne de la prostate, glaucome à angle fermé, hypertension oculaire, iléus et occlusion intestinale, maladie coronarienne, AVC et maladies cérébrovasculaires, arrêt cardiaque soudain, troubles de la conduction cardiaque, maladies cardiovasculaires, hyperthyroïdie (maladie de Basedow), abus ou dépendance aux substances.
@@ -134,6 +147,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: imipramine hydrochloride prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bcd3b62a-88d4-49eb-b0aa-71e28cf40919) |
 | 2026-12-01 | prémisse « 2 AMM sur 2 valides » retirée | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de TOFRANIL 25 mg, comprimé enrobé est citée | Section sourcée ajoutée | [TOFRANIL 25 mg, comprimé enrobé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/67117128/extrait) |
 
 <!-- review:end log -->
 

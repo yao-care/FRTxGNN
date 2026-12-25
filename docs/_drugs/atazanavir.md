@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "ATAZANAVIR"
 predicted_indications: ["feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "obsolete familial combined hyperlipidemia"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Atazanavir : nouvelle indication prédite, Syndrome d'immunodéficience acquise féline (feline acquired immunodeficiency syndrome) (niveau de preuve L5). Indication d'origine : Non renseignée dans les …"
 ---
 
@@ -99,6 +99,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-atazanavir-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ATAZANAVIR VIATRIS 150 mg, gélule (code CIS 60542735), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Atazanavir Viatris, co-administré avec le ritonavir à faible dose, est indiqué, en association avec d'autres agents antirétroviraux, dans le traitement de l'infection par le VIH-1 chez l'adulte, l’adolescent et l’enfant âgé de 6 ans ou plus (Voir rubrique 4.2).
+> Sur la base des données virologiques et cliniques disponibles chez le patient adulte, aucun bénéfice n'est attendu chez les patients ayant des souches virales multi résistantes aux inhibiteurs de protéase (≥ 4 mutations).
+
+Source : [ATAZANAVIR VIATRIS 150 mg, gélule — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/atazanavir-viatris-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 60542735 ; date d'AMM : 2016-08-22 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-atazanavir-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications relevées dans les données compilées** (hors texte de la notice, à confirmer) : insuffisance hépatique, maladie hépatique, maladie de la vésicule biliaire, hyperglycémie, diabète, acidocétose diabétique, hépatite C chronique, hépatite B chronique, hémophilie, hyperbilirubinémie (dont syndrome de Gilbert), néphrolithiase, néphropathie urique aiguë, bloc auriculo-ventriculaire, acidose lactique.
@@ -123,11 +136,12 @@ La prédiction repose uniquement sur le modèle, sans essai ni publication, et i
 
 ## Journal de vérification
 
-Ci-dessous le journal de vérification de cette page. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle) ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Reyataz (atazanavir) prescribing information, E.R. Squibb & Sons, L.L.C.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=165cff62-b284-4a27-a65d-9ec8a5bfcdd8) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ATAZANAVIR VIATRIS 150 mg, gélule est citée | Section sourcée ajoutée | [ATAZANAVIR VIATRIS 150 mg, gélule — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/atazanavir-viatris-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

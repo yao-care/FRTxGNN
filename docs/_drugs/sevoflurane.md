@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 702
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Sevoflurane : nouvelle indication prédite, Angor de Prinzmetal (niveau de preuve L5). Indication d'origine : Non renseignée dans l'AMM (anesthésie générale par inhalation d'après…"
 monitor_inn: "sevoflurane"
 predicted_indications: ["Prinzmetal angina", "Tourette syndrome", "fibromyalgia", "tendinitis", "myositis fibrosa", "idiopathic granulomatous myositis", "nephrogenic syndrome of inappropriate antidiuresis", "trichotillomania", "migraine disorder", "inclusion body myositis"]
@@ -97,6 +97,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-sevoflurane-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de SOJOURN 100%, liquide pour inhalation par vapeur (code CIS 60654271), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Induction et entretien d’une anesthésie générale chez l’adulte et l’enfant de tout âge, y compris le nouveau-né à terme (voir rubrique 4.2 pour les détails relatifs à l’âge).
+
+Source : [SOJOURN 100%, liquide pour inhalation par vapeur — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60654271/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60654271 ; date d'AMM : 2019-11-12 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-sevoflurane-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (relations médicament-maladie de PrimeKG, et non texte de notice) : épilepsie, maladie rénale, pyo-uretère, maladie hépatique, maladie de la vésicule biliaire, troubles hypotensifs, hyperthermie maligne de l'anesthésie, hyperthermie maligne d'effort, pseudotumeur cérébrale, hypertension intracrânienne, dystrophie musculaire de Duchenne, dystrophie musculaire (dont Becker) et protéinurie.
@@ -149,6 +161,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « l'AMM française est annulée » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « (AMM annulée) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé (révisé le 2026-11-20 ; version antérieure conservée dans le journal) | [ChEMBL CHEMBL1200694 (sevoflurane): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200694) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de SOJOURN 100%, liquide pour inhalation par vapeur est citée | Section sourcée ajoutée | [SOJOURN 100%, liquide pour inhalation par vapeur — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60654271/extrait) |
 
 <!-- review:end log -->
 

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "Acyclovir"
 predicted_indications: ["punctate epithelial keratoconjunctivitis", "common wart", "post-infectious neuralgia", "hepatitis C induced liver cirrhosis", "eosinophilic pustular folliculitis", "sequela of COVID-19", "vulvovaginal candidiasis", "papular urticaria", "disease of orbital region", "epidemic keratoconjunctivitis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Acyclovir : nouvelle indication prédite, Kératoconjonctivite épithéliale ponctuée (punctate epithelial keratoconjunctivitis) (niveau de preuve L5). Indication d'origine : Non renseignée dans les donn…"
 ---
 
@@ -109,6 +109,19 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 Les formes disponibles comprennent des crèmes, comprimés, une suspension buvable et des poudres pour solution injectable ou pour perfusion.
 
+<!-- review:begin fr-lsmpc-20261225-acyclovir-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ACICLOVIR ARROW 800 mg, comprimé (code CIS 60111197), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> ACICLOVIR ARROW est indiqué pour le traitement des infections causées par la varicelle (lorsque cela est cliniquement pertinent) et pour le traitement des infections à Herpes zoster (zona), voir rubrique 5.1. « Propriétés pharmacodynamiques ».
+> ACICLOVIR ARROW est indiqué pour la prévention des complications oculaires du zona ophtalmique, en administration précoce, chez l’adulte.
+
+Source : [ACICLOVIR ARROW 800 mg, comprimé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60111197/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60111197 ; date d'AMM : 2002-07-09 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-acyclovir-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions Médicamenteuses** (niveau modéré) : balsalazide, mésalazine, olsalazine, sulfasalazine, trospium. D'autres interactions de niveau non précisé sont aussi signalées (par exemple amphotéricine B, mannitol, métformine, morphine).
@@ -134,11 +147,12 @@ Les mises en garde et contre-indications issues de la notice ne sont pas disponi
 
 ## Journal de vérification
 
-Ci-dessous le journal de vérification de cette page. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle) ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: acyclovir prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=499c6a98-0614-4ded-8526-909942bae8a4) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ACICLOVIR ARROW 800 mg, comprimé est citée | Section sourcée ajoutée | [ACICLOVIR ARROW 800 mg, comprimé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60111197/extrait) |
 
 <!-- review:end log -->
 

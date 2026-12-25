@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 379
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Hexetidine : nouvelle indication prédite, Anévrisme du septum interventriculaire (niveau de preuve L5). Indication d'origine : Non renseignée dans les données d'AMM (antiseptique buccal local)"
 monitor_inn: "hexetidine"
 predicted_indications: ["interventricular septum aneurysm", "pulmonary valve disease", "orofacial clefting syndrome", "Laubry-Pezzi syndrome", "genetic syndromic Pierre Robin syndrome", "disorder of fucoglycosan synthesis", "partial deletion of the long arm of chromosome 22", "Pierre Robin syndrome associated with a chromosomal anomaly", "partial deletion of the long arm of chromosome 7", "Jeune syndrome situs inversus"]
@@ -99,6 +99,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-hexetidine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de HEXETIDINE EG LABO CONSEIL 0,1 %, solution pour bain de bouche (code CIS 61455112), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Traitement local d'appoint des affections de la cavité buccale et soins post-opératoires en stomatologie.
+
+Source : [HEXETIDINE EG LABO CONSEIL 0,1 %, solution pour bain de bouche — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61455112/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 61455112 ; date d'AMM : 2012-04-19 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-hexetidine-1 -->
+
 ## Considérations de Sécurité
 
 Veuillez consulter la notice pour les informations de sécurité.
@@ -128,6 +140,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « Deux autres AMM annulées existent au total (7 au total), dont Hextril 0,1 pour cent en pâte dentifrice et Hexetidine Teva Conseil 0,1 % » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de HEXETIDINE EG LABO CONSEIL 0,1 %, solution pour bain de bouche est citée | Section sourcée ajoutée | [HEXETIDINE EG LABO CONSEIL 0,1 %, solution pour bain de bouche — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61455112/extrait) |
 
 <!-- review:end log -->
 

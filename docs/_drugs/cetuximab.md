@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 159
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "cetuximab"
 predicted_indications: ["bronchial adenomas/carcinoids childhood", "chondroid hamartoma", "ductal or ductular proliferation", "non-seminomatous lesion", "tumor of testis and paratestis", "odontogenic cyst", "thyroglossal duct cyst", "cystic neoplasm", "epiglottis neoplasm", "pre-malignant neoplasm"]
 description: "Cetuximab : nouvelle indication prédite, Bronchial adenomas/carcinoids childhood (niveau de preuve L5). En France, AMM dans la BDPM : 1 (valides : 1)"
@@ -116,6 +116,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-cetuximab-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ERBITUX 5 mg/ml, solution pour perfusion (code CIS 66843357), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Erbitux est indiqué dans le traitement des patients présentant un cancer colorectal métastatique avec gène RAS de type sauvage exprimant le récepteur du facteur de croissance épidermique (EGFR)
+> • en association avec une chimiothérapie à base d’irinotecan,
+
+Source : [ERBITUX 5 mg/ml, solution pour perfusion — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/erbitux-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 66843357 ; date d'AMM : 2007-02-20 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-cetuximab-1 -->
+
 ## Cytotoxicité
 
 | Élément | Contenu |
@@ -176,6 +189,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « Par ailleurs, la seule AMM française recensée est annulée » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « (AMM annulée) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Erbitux (cetuximab) prescribing information, ImClone LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bc6397e-4bd8-4d37-a007-a327e4da34d9) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ERBITUX 5 mg/ml, solution pour perfusion est citée | Section sourcée ajoutée | [ERBITUX 5 mg/ml, solution pour perfusion — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/erbitux-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

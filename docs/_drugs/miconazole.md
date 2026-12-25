@@ -5,7 +5,7 @@ parent: Preuves modérées (L3-L4)
 nav_order: 498
 evidence_level: L4
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "MICONAZOLE"
 predicted_indications: ["acne (disease)"]
 description: "Miconazole : nouvelle indication prédite, acné (acne (disease)) (niveau de preuve L4). En France, AMM dans la BDPM : 2 (valides : 2)"
@@ -96,6 +96,18 @@ Les autorisations du tableau ci-dessus concernent des spécialités à base de m
 
 <!-- review:end fr-lic-20261201s-miconazole-1 -->
 
+<!-- review:begin fr-lsmpc-20261225-miconazole-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de DAKTARIN 2 %, gel buccal (code CIS 69184289), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> DAKTARIN 2 %, gel buccal est indiqué dans le traitement des mycoses de la cavité buccale de l’adulte et de l’enfant âgé de 4 mois et plus (voir rubriques 4.3 et 4.4) : muguet, perlèche, glossites, gingivites, stomatites.
+
+Source : [DAKTARIN 2 %, gel buccal — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/69184289/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 69184289 ; date d'AMM : 1984-05-04 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-miconazole-1 -->
+
 ## Considérations de sécurité
 
 **Interactions médicamenteuses** : 100 interactions sont recensées. Parmi celles de niveau modéré figurent le paclitaxel, le fentanyl, l'acalabrutinib, la nifédipine, l'éthinylestradiol, l'estradiol, l'alfentanil, l'alfuzosine, l'aliskiren, l'alosétron, l'alprazolam, l'amiodarone, l'amitriptyline, l'amlodipine et l'hydrocodone. Des interactions mineures existent notamment avec le dolutégravir, la loratadine, l'amphotéricine B et l'ambrisentan.
@@ -125,6 +137,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Oravig (miconazole) prescribing information, Galt Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dc2427ff-e566-4b48-b289-9e51c011250a) |
 | 2026-12-01 | « les deux autorisations valides » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de DAKTARIN 2 %, gel buccal est citée | Section sourcée ajoutée | [DAKTARIN 2 %, gel buccal — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/69184289/extrait) |
 
 <!-- review:end log -->
 

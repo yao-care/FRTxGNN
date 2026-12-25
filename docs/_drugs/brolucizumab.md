@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 118
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Brolucizumab : nouvelle indication prédite, Trouble de la phosphorylation oxydative mitochondriale dû à des anomalies de l'ADN nucléaire (niveau de preuve L5). Indication d'origine : Dégénérescence maculaire (texte d'indi…"
 monitor_inn: "BROLUCIZUMAB"
 predicted_indications: ["mitochondrial oxidative phosphorylation disorder due to nuclear DNA anomalies", "esophageal varices with bleeding", "esophageal varices without bleeding", "exocrine pancreatic insufficiency"]
@@ -82,6 +82,20 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-brolucizumab-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de BEOVU 120 mg/ml, solution injectable en seringue préremplie (code CIS 65607585), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Beovu est indiqué chez l’adulte dans le traitement de
+> • la forme néovasculaire (humide) de la dégénérescence maculaire liée à l'âge (DMLA) (voir rubrique 5.1),
+> • la baisse visuelle due à l’œdème maculaire diabétique (OMD) (voir rubrique 5.1).
+
+Source : [BEOVU 120 mg/ml, solution injectable en seringue préremplie — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/beovu-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 65607585 ; date d'AMM : 2020-02-13 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-brolucizumab-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (liens médicament-maladie du graphe, et non texte de la notice) : uvéite, maladie de l'iris, maladie du corps ciliaire, panuvéite, maladie infectieuse oculaire, conjonctivite.
@@ -134,6 +148,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « 'AMM française est annulée, et l » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « (AMM annulée) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Beovu (brolucizumab) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5d1dc1fa-a2d3-46ed-9e9a-c1a036590d3d) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de BEOVU 120 mg/ml, solution injectable en seringue préremplie est citée | Section sourcée ajoutée | [BEOVU 120 mg/ml, solution injectable en seringue préremplie — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/beovu-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

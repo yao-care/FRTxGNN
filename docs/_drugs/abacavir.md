@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "ABACAVIR"
 predicted_indications: ["simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Abacavir : nouvelle indication prédite, Infection par le virus de l'immunodéficience simienne (simian immunodeficiency virus infection) (niveau de preuve L5). Indication d'origine : Non renseignée da…"
 ---
 
@@ -99,6 +99,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-abacavir-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ABACAVIR ARROW 300 mg, comprimé pelliculé sécable (code CIS 61876780), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> ABACAVIR ARROW est indiqué, en association à d’autres agents antirétroviraux, dans le traitement de l’infection par le Virus de l’Immunodéficience Humaine (VIH) chez les adultes, adolescents et enfants (voir rubriques 4.4 et 5.1).
+> La démonstration du bénéfice de l’abacavir est principalement basée sur les résultats d’études conduites chez des patients adultes n’ayant jamais reçu d’antirétroviraux et traités selon un schéma posologique en 2 prises par jour (voir rubrique 5.1).
+
+Source : [ABACAVIR ARROW 300 mg, comprimé pelliculé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61876780/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 61876780 ; date d'AMM : 2019-10-22 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-abacavir-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications ou maladies à surveiller (données de relations médicament-maladie, hors texte de notice)** : insuffisance hépatique, maladie hépatique, maladie rénale, pancréatite, maladie de la vésicule biliaire, myopathie et myosite, neutropénie, agranulocytose, anémie, hypertriglycéridémie, stéatose hépatique, acidose lactique.
@@ -123,11 +136,12 @@ Seule une étude in vitro indirecte soutient cette prédiction, sans essai clini
 
 ## Journal de vérification
 
-Ci-dessous le journal de vérification de cette page. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle) ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé (révisé le 2026-12-01 ; version antérieure conservée dans le journal) | [ChEMBL CHEMBL4303288 (abacavir sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4303288) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ABACAVIR ARROW 300 mg, comprimé pelliculé sécable est citée | Section sourcée ajoutée | [ABACAVIR ARROW 300 mg, comprimé pelliculé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61876780/extrait) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Preuves modérées (L3-L4)
 nav_order: 444
 evidence_level: L3
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "lenvatinib"
 predicted_indications: ["liposarcoma", "ovarian myxoid liposarcoma", "angiolipoma", "familial spontaneous pneumothorax", "endocrine-cerebro-osteodysplasia syndrome"]
 description: "Lenvatinib : nouvelle indication prédite, Liposarcome (liposarcoma) (niveau de preuve L3). En France, AMM dans la BDPM : 4 (valides : 4)"
@@ -94,6 +94,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-lenvatinib-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de LENVIMA 4 mg, gélule (code CIS 62093424), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Carcinome thyroïdien différencié (CTD)
+> LENVIMA en monothérapie est indiqué dans le traitement des patients adultes atteints de carcinome thyroïdien différencié (papillaire, folliculaire, à cellules de Hürthle) localement avancé ou métastatique, réfractaire à l’iode radioactif (IRA) et progressif.
+
+Source : [LENVIMA 4 mg, gélule — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/lenvima-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 62093424 ; date d'AMM : 2015-05-28 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-lenvatinib-1 -->
+
 ## Cytotoxicité
 
 | Élément | Contenu |
@@ -127,11 +140,12 @@ Le seul élément clinique direct est une étude de phase Ib/II à un seul bras,
 
 ## Journal de vérification
 
-Ci-dessous le journal de vérification de cette page. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle) ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Lenvima (lenvatinib) prescribing information, Eisai Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f4bedd21-efde-44c6-9d9c-b48b78d7ed1e) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de LENVIMA 4 mg, gélule est citée | Section sourcée ajoutée | [LENVIMA 4 mg, gélule — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/lenvima-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

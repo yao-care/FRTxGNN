@@ -190,3 +190,65 @@ gate（licenses.py 的 page_problems 第 5 項）擋「公開頁快照有程式�
 - 量測（2026-12-02 本機：搜尋跑一輪 60 詞＋既有來源）：新聞 89 則、對到 17 則；新聞頁 藥物 52、適應症 8；關鍵字 1163 個（有預測藥物 1160、有原適應症藥物 28；太寬的詞 19 個）。新聞頁由每小時排程產生，本機產生的頁沒有提交。gate exit 0。
 - 異常追蹤（2026-12-03 用戶決定「每個 repo 固定一個 issue」）：news-monitor.yml 最後一步 `scripts/news_health.py`（`if: always()`，不論前面成敗都跑）。異常＝本次有步驟失敗，或某個新聞來源（data/news/*.json 裡有 fetched_at 與筆數的檔，例如 google_rss、google_search、本站 *_news）連續 3 次排程收 0 則或沒更新（google_search 全部查詢失敗也算 0 則；單次 0 則可能剛好沒新聞，不算）。異常時重開本 repo 唯一的 `news-health` issue（標題「新聞排程異常追蹤（自動）」）並留言，同樣的異常不重複留言；恢復時留言並關閉。issue 不另開，歷次重開與留言就是反覆發生的紀錄；各來源連續次數存在 issue 內文的隱藏註解，不寫進 repo。google_search.py 連線失敗或回錯誤頁（feedparser 不丟例外）改算查詢失敗。
 - 來源修正（2026-12-03，用戶要求檢查 CH、FR 的 google_rss 0 則與 Tw 的慈濟嘉義來源）：`scripts/process_news.py`（30 站同一份）以前只讀來源檔的 `news` 欄，存在 `articles`／`items`（Ca／Hk／Sg 是 `{"articles": {"all": [...]}}`）的來源（多站的 google_rss.json、Ca／Hk／Sg／Eu／Th 的在地新聞）一直沒被讀到；改由 `source_items()` 轉成統一格式（日期解析不了用來源檔 fetched_at），已是統一格式的不動。`scripts/fetchers/google_rss.py` 加 `parse_with_retry`（Google News 偶爾整次回空或錯誤頁，最多試 3 次、間隔 20 秒）。`scripts/news_health.py` 來源檔從 repo 移除後不再追蹤。
+
+## 在地仿單（RCP）區塊：BDPM 的 4.1 Indications thérapeutiques 原文節錄（2026-12-25）
+
+用戶 2026-12-25 決定（NlTxGNN 試點後推來的第二批，另一站是 ESTxGNN）：藥物頁差異化改做**在地資料**。
+既有的作用機轉區塊取自**美國仿單**，各站逐字相同、反而加重跨站重複；法國核准的適應症是本站獨有的事實，
+頁面原本沒有（快速總覽的原適應症格寫「Non renseignée dans les données locales」，BDPM 的 CIS 清單只有品名與狀態）。
+
+### 架構（母 repo 共用、本站只放薄殼）
+
+| 層 | 檔案 | 內容 |
+|----|------|------|
+| 共用 | 母 repo `.claude/local_smpc_lib.py`＋adapter `.claude/local_smpc_bdpm.py` → `tools/txgnn/.claude/`（sync_site_tools.py 同步） | 索引、取文件、切段、節錄、區塊產生、紀錄寫入、gate、CLI |
+| 薄殼 | `scripts/build_local_smpc_reviews.py` | 只有一份 `CFG`：adapter 名（`bdpm`）、語言（fr）、段落字樣、從快照取哪個欄位當鍵、頁面文字 |
+
+### 取哪一節：4.1 Indications thérapeutiques（不是 5.1）
+
+頁面已經有一個取自美國仿單的作用機轉區塊，5.1 講的也是藥效學，加上去是重複；4.1 是「這個藥在法國核准治什麼」，
+頁面上原本沒有，而且各國不一樣。**不翻譯**：原文本來就是法文，所以 2026-11-19 的「在地語言摘要＋英文原文」
+與 `auto_translate`、譯文 gate 一律不跑，這條線也不相依 claude CLI。
+
+### 來源、鍵與挑選規則
+
+- 索引：`CIS_bdpm.txt`（15,884 列）＋`CIS_COMPO_bdpm.txt`（成分與 numéro de liaison，用來判單方／複方）。
+- 內文：BDPM 產品頁 `https://base-donnees-publique.medicaments.gouv.fr/medicament/<CIS>/extrait`。
+  **歐盟集中許可的藥品，BDPM 的 `/extrait` 不放 RCP 全文**，只在 `id="lien_indication_thera"` 連到 EMA 的
+  法文產品資訊 PDF；adapter 就跟著 BDPM 自己指的那份走（同 Nl 試點：CBG 的索引也把集中許可的列指向 EMA 荷蘭文 PDF），
+  出處與 regulator 改寫成「EMA — document lié depuis la BDPM de l'ANSM」，不說成 ANSM 發布的文件。
+- 鍵：`snapshots/fr_licenses.json.gz` 的 `own`（CIS 代碼）→ `CIS_bdpm.txt` **完全比對**；對不到就列待查，
+  **不做名稱比對**（母 CLAUDE.md「讀不到資料就停」）。
+- 只用**單一活性成分**的品項（CIS_COMPO 的 numéro de liaison 只有一組）：複方的 4.1 講的是複方的適應症。
+  候選排序：有效→AMM active→已上市→CIS（確定性的）。
+- 節錄：照原文 1～4 句、不改寫、不跳句。本站在 CFG 另設三個選用參數（共用程式預設值不變、別站行為不變）：
+  `min_len` 200、`min_page_len` 200（EMA 法文 PI 常在 4.1 的適應症小標後就換頁，第一頁只有小標）、
+  `tail_heading_max` 80（節錄不要停在「下一個適應症小標」上，例「… (voir rubrique 5.1). / Polypose naso-sinusienne」）。
+  EMA PDF 用 `pdftotext -layout`，Wingdings 的項目符號（U+F0A7 等私用區字元）換成「- 」。
+
+### 紀錄與 gate
+
+- 紀錄走既有的 `action: section`（id `fr-lsmpc-<日期>-<藥>-1`），由 `scripts/apply_drug_reviews.py` 套用。
+  切段結果（整段 4.1 原文＋來源檔 sha256）存 `config/local_smpc_sections.json`，gate 用同一支節錄程式重切並重組整個區塊，跟紀錄與頁面逐字比。
+- gate（`scripts/check_seo_docs.py` 最後一項，函式 `build_local_smpc_reviews.gate_errors`）四條：
+  (1) 紀錄的 CIS 不在本藥快照的 `own` 裡就擋；(2) 區塊 ≠ 依紀錄的 url＋段落重算的結果就擋；
+  (3) 公開頁沒有區塊也沒列待查就擋；(4) 同一頁兩個同名標題就擋。六種假資料實測都會擋
+  （改編號、手改頁面、改紀錄 markdown、刪紀錄與區塊、插第二個標題、移走段落原文檔）。
+- 查不到的進 `docs/_data/drug_reviews_uncertain.json`（source＝`local smpc`），`searched` 逐筆寫明試過哪些 CIS。
+
+### 2026-12-25 結果
+
+公開藥物頁 814：**新區塊 706（86.7%）**、**列待查 108**（706＋108＝814）。
+待查原因：沒有單方品項（只有複方）95、快照沒有 CIS 代碼 10、找到的 RCP 沒有可用的 4.1 3。
+鍵命中率：814 頁裡 804 頁有 CIS，800 頁（98.3%）至少一個 CIS 對得到 `CIS_bdpm.txt`。
+
+驗證：全量跑不抽樣；另寫一支規則不同的獨立偵測全量掃（引文是否逐字在快取的原始文件的 4.1 段裡、CIS 是否屬本頁快照、
+是否只引到小標、該有區塊卻沒有、列待查但其實切得出可用的 4.1，單方判定另用「CIS_COMPO 的相異成分名只有一個」這套不同規則）
+→ 編號不屬本藥 0、沒區塊也沒待查 0、列待查但其實切得出 0；引文比對剩 2 筆（almitrine、ethinylestradiol）的差異
+只是原文裡的控制碼 U+0085 被 `normalize_section` 的 `strip_ctrl` 去掉（Jekyll 讀 `_data/*.json` 會因控制碼整個建置失敗），
+逐字比對去掉控制碼後 0 筆不符；只引到小標剩 3 筆都是誤中（本來就是逐條列出的適應症清單）。
+`--verify` 對原始文件重新切段 706 筆不符 0（另清 15 份快取真的重新下載，也是 0）；抽樣讀 5 頁法文成品；
+`scripts/check_seo_docs.py` exit 0；母目錄 `full_check.sh FRTxGNN` checker 0、skipped 0、row-status 0。
+
+資料更新後：`SMPC_SLEEP=1.5 python3 scripts/build_local_smpc_reviews.py --cache <目錄>`（只補還沒有區塊、也還沒列待查的頁）→
+`python3 scripts/apply_drug_reviews.py` → `python3 scripts/check_seo_docs.py`。

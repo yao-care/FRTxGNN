@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 619
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "POVIDONE"
 predicted_indications: ["congenital ichthyosiform erythroderma"]
 description: "Povidone : nouvelle indication prédite, Érythrodermie ichtyosiforme congénitale (congenital ichthyosiform erythroderma) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données l…"
@@ -105,6 +105,18 @@ Deux autres AMM actives (FLUIDABAK 1,5 % et REFRESH) figurent également dans le
 
 <!-- review:end fr-lic-20261113-povidone-1 -->
 
+<!-- review:begin fr-lsmpc-20261225-povidone-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de DULCILARMES 1,5 %, collyre en solution (code CIS 63734630), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Traitement symptomatique du syndrome de l’œil sec chez l’adulte.
+
+Source : [DULCILARMES 1,5 %, collyre en solution — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/63734630/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 63734630 ; date d'AMM : 2017-01-19 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-povidone-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (relations médicament-maladie du graphe, et non texte de notice) : épilepsie, maladie hépatique, maladie de la vésicule biliaire, insuffisance respiratoire, dissociation auriculo-ventriculaire, bloc auriculo-ventriculaire, bloc cardiaque. Ces éléments sont à interpréter avec prudence, car ils ne proviennent pas de la notice et semblent peu cohérents avec un usage en collyre.
@@ -134,6 +146,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-24 | AMM valides : 6 → 5 sur 7 | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 | 2026-11-13 | FLUIDABAK 1,5 % et REFRESH : annulées → actives | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de DULCILARMES 1,5 %, collyre en solution est citée | Section sourcée ajoutée | [DULCILARMES 1,5 %, collyre en solution — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/63734630/extrait) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 287
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "epinephrine"
 predicted_indications: ["obstructive lung disease", "Rienhoff syndrome", "respiratory malformation"]
 description: "Epinephrine : nouvelle indication prédite, Maladie pulmonaire obstructive (obstructive lung disease) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20"
@@ -126,6 +126,20 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-epinephrine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ADRENALINE AGUETTANT 1 mg/ml, solution injectable en ampoule (code CIS 61072758), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> · Traitement de l’arrêt cardiovasculaire.
+> · Traitement du choc anaphylactique.
+> · Traitement des détresses cardio-circulatoires avec états de choc anaphylactique, hémorragique, traumatique, infectieux ou secondaire à la chirurgie cardiaque.
+
+Source : [ADRENALINE AGUETTANT 1 mg/ml, solution injectable en ampoule — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61072758/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 61072758 ; date d'AMM : 1989-01-10 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-epinephrine-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (et non du texte de la notice) : hypertension, maladies cardiovasculaires et cardiaques (infarctus du myocarde, maladie coronarienne, fibrillation auriculaire, troubles de la conduction, arrêt cardiaque soudain), glaucome à angle fermé, hyperthyroïdie, diabète et acidocétose diabétique, insuffisance hépatique, maladie rénale, épilepsie, hyperplasie bénigne de la prostate, insuffisance respiratoire, myasthénie grave, entre autres.
@@ -163,6 +177,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Auvi-Q (epinephrine) prescribing information, Sportpharm LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5f40988b-8365-4f7b-84d1-b88e053725cf) |
 | 2026-12-01 | prémisse « 20 AMM valides » retirée | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ADRENALINE AGUETTANT 1 mg/ml, solution injectable en ampoule est citée | Section sourcée ajoutée | [ADRENALINE AGUETTANT 1 mg/ml, solution injectable en ampoule — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61072758/extrait) |
 
 <!-- review:end log -->
 

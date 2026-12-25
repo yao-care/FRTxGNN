@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 723
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "SULPIRIDE"
 predicted_indications: ["retinal dystrophy with or without extraocular anomalies", "hydranencephaly (disease)", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "Charcot-Marie-Tooth disease, demyelinating, type 1G", "myopia X-linked", "congenital disorder of glycosylation with defective fucosylation", "myopia 26, X-linked, female-limited", "syndromic myopia", "atypical glycine encephalopathy"]
 description: "Sulpiride : nouvelle indication prédite, Dystrophie rétinienne avec ou sans anomalies extraoculaires (retinal dystrophy with or without extraocular anomalies) (niveau de preuve L5). Indication d'orig…"
@@ -100,6 +100,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-sulpiride-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de SULPIRIDE TEVA 50 mg, gélule (code CIS 61055303), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> · Traitement symptomatique de courte durée de l'anxiété de l'adulte en cas d'échec des thérapeutiques habituelles.
+> · Troubles graves du comportement (agitation, automutilations, stéréotypies) chez l'enfant de plus de 6 ans notamment dans le cadre des syndromes autistiques.
+
+Source : [SULPIRIDE TEVA 50 mg, gélule — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61055303/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 61055303 ; date d'AMM : 1993-12-24 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-sulpiride-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions et cibles pharmacologiques** : le sulpiride cible les récepteurs D2 et D3 (effet recherché) et interagit avec les anhydrases carboniques 1, 7 et 12. Aucune interaction médicamenteuse avec niveau de gravité n'est disponible.
@@ -130,6 +143,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « es six AMM sont annulées ; l » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé (révisé le 2026-11-20 ; version antérieure conservée dans le journal) | [ChEMBL CHEMBL26 (sulpiride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL26) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de SULPIRIDE TEVA 50 mg, gélule est citée | Section sourcée ajoutée | [SULPIRIDE TEVA 50 mg, gélule — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61055303/extrait) |
 
 <!-- review:end log -->
 

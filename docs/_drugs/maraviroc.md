@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 474
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "MARAVIROC"
 predicted_indications: ["multiple endocrine neoplasia", "acne (disease)", "primary cutaneous T-cell lymphoma", "pediatric systemic lupus erythematosus", "primary cutaneous T-cell non-Hodgkin lymphoma", "primary cutaneous B-cell lymphoma", "candidiasis", "complement component 4a deficiency", "cytomegalovirus infection", "HER2 positive breast carcinoma"]
 description: "Maraviroc : nouvelle indication prédite, Néoplasie endocrinienne multiple (multiple endocrine neoplasia) (niveau de preuve L5). En France, AMM dans la BDPM : 7 (valides : 7)"
@@ -122,6 +122,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-maraviroc-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de CELSENTRI 300 mg, comprimé pelliculé (code CIS 61182724), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> CELSENTRI comprimés pelliculés, en association avec d’autres médicaments antirétroviraux, est indiqué dans le traitement de l’infection par le VIH-1 à tropisme détecté uniquement CCR5 chez l’adulte, l’adolescent et l’enfant pesant au moins 30 kg, prétraités par des antirétroviraux (voir rubriques 4.2 et 5.1).
+
+Source : [CELSENTRI 300 mg, comprimé pelliculé — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/celsentri-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 61182724 ; date d'AMM : 2007-09-18 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-maraviroc-1 -->
+
 ## Considerations de Securite
 
 - **Contre-indications issues du graphe de connaissances** (liens médicament-maladie du graphe PrimeKG, et non le texte de la notice) : atrophie multisystématisée, syndrome de tachycardie orthostatique posturale, hypotension orthostatique, maladie rénale (dont insuffisance rénale chronique et terminale), maladie hépatique (dont atteinte hépatique d'origine médicamenteuse), maladie de la vésicule biliaire, hépatite B chronique, hépatite C, maladie coronarienne, infarctus du myocarde, thrombose coronarienne, ischémie myocardique, hémoglobinopathie, pyo-uretère et maladies infectieuses.
@@ -160,6 +172,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « (AMM annulées) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Selzentry (maraviroc) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3c52dddd-0457-41cd-99e0-d30d4fd00ec5) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de CELSENTRI 300 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [CELSENTRI 300 mg, comprimé pelliculé — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/celsentri-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

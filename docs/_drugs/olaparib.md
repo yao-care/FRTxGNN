@@ -3,7 +3,7 @@ layout: default
 title: Olaparib
 parent: Usages connus uniquement (aucune nouvelle prédiction)
 nav_order: 556
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Olaparib : usages connus et statut commercial en France ; actuellement aucune nouvelle indication candidate"
 predicted_indications: []
 indication_count: 0
@@ -83,6 +83,21 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-olaparib-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de LYNPARZA 150 mg, comprimés pelliculés (code CIS 60058620), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Cancer de l’ovaire
+> Lynparza est indiqué en monothérapie pour le :
+> • traitement d’entretien des patientes adultes atteintes d’un cancer épithélial avancé (stades FIGO III et IV) de haut grade de l'ovaire, des trompes de Fallope ou péritonéal primitif avec mutation des gènes BRCA1/2 (germinale et/ou somatique) et qui sont en réponse partielle ou complète à une première ligne de chimiothérapie à base de platine.
+> • traitement d'entretien des patientes adultes atteintes d’un cancer épithélial de haut grade de l'ovaire, des trompes de Fallope ou péritonéal primitif, récidivant et sensible au platine et qui sont en réponse (complète ou partielle) à une chimiothérapie à base de platine.
+
+Source : [LYNPARZA 150 mg, comprimés pelliculés — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/lynparza-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 60058620 ; date d'AMM : 2018-05-08 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-olaparib-1 -->
+
 ## Cytotoxicité
 
 | Élément | Contenu |
@@ -100,6 +115,18 @@ Ces éléments reposent sur les connaissances pharmacologiques générales et no
 - **Interactions Médicamenteuses** : 100 interactions ont été recensées. Parmi celles d'intensité **majeure** : aprépitant, dexaméthasone et clarithromycine. Interactions **modérées** notamment : metformine, bupropion, cimétidine, miconazole, ondansétron, répaglinide, rosuvastatine, simvastatine, glibenclamide et cisapride. L'interaction avec la prucalopride est mineure.
 
 Les mises en garde et contre-indications officielles n'étant pas disponibles, veuillez consulter la notice pour ces informations.
+
+<!-- review:begin log -->
+
+## Journal de vérification
+
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+
+| Date de vérification | Élément | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de LYNPARZA 150 mg, comprimés pelliculés est citée | Section sourcée ajoutée | [LYNPARZA 150 mg, comprimés pelliculés — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/lynparza-epar-product-information_fr.pdf) |
+
+<!-- review:end log -->
 
 ## Avertissement
 

@@ -5,7 +5,7 @@ parent: Preuves élevées (L1-L2)
 nav_order: 183
 evidence_level: L1
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "CLOFARABINE"
 predicted_indications: ["myeloid leukemia", "ganglioneuroblastoma (disease)", "neuroblastoma", "vertebral anomalies and variable endocrine and T-cell dysfunction", "retroperitoneal neoplasm", "blast phase chronic myelogenous leukemia, BCR-ABL1 positive", "chronic lymphocytic leukemia/small lymphocytic lymphoma with immunoglobulin heavy chain variable-region gene somatic hypermutation", "pregerminal center chronic lymphocytic leukemia/small lymphocytic lymphoma"]
 description: "Clofarabine : nouvelle indication prédite, Leucémie myéloïde (myeloid leukemia) (niveau de preuve L1). En France, AMM dans la BDPM : 5 (valides : 4)"
@@ -111,6 +111,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-clofarabine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de CLOFARABINE ACCORD 1 mg/ml, solution à diluer pour perfusion (code CIS 63053030), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Traitement de la leucémie aiguë lymphoblastique (LAL) chez des patients pédiatriques en rechute ou réfractaires après au moins deux lignes de traitement et pour lesquels aucune alternative thérapeutique ne permet d’envisager une réponse durable. La sécurité et l’efficacité ont été évaluées au cours d’études incluant des patients de ≤ 21 ans au moment du diagnostic initial (voir rubrique 5.1).
+
+Source : [CLOFARABINE ACCORD 1 mg/ml, solution à diluer pour perfusion — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/63053030/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 63053030 ; date d'AMM : 2019-08-21 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-clofarabine-1 -->
+
 ## Cytotoxicité
 
 | Élément | Contenu |
@@ -156,11 +168,12 @@ Les mises en garde et contre-indications officielles de la notice de l'ANSM n'on
 
 ## Journal de vérification
 
-Ci-dessous le journal de vérification de cette page. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle) ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: clofarabine prescribing information, Novadoz Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=26b2de66-6518-49ab-820e-492454cbc873) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de CLOFARABINE ACCORD 1 mg/ml, solution à diluer pour perfusion est citée | Section sourcée ajoutée | [CLOFARABINE ACCORD 1 mg/ml, solution à diluer pour perfusion — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/63053030/extrait) |
 
 <!-- review:end log -->
 

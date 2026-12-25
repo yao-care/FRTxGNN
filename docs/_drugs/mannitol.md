@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 472
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "MANNITOL"
 predicted_indications: ["nephrogenic syndrome of inappropriate antidiuresis", "acute pulmonary heart disease", "exercise-induced malignant hyperthermia", "familial periodic paralysis", "hypokalemic periodic paralysis", "congenital multicore myopathy with external ophthalmoplegia", "moderate multiminicore disease with hand involvement", "nephrogenic diabetes insipidus", "central core myopathy"]
 description: "Mannitol : nouvelle indication prédite, Syndrome néphrogénique d'antidiurèse inappropriée (nephrogenic syndrome of inappropriate antidiuresis) (niveau de preuve L5). Indication d'origine : Non rensei…"
@@ -111,6 +111,20 @@ Les AMM recensées figurent dans le tableau ci-dessus.
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-mannitol-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de MANNITOL 20 % AGUETTANT, solution pour perfusion (code CIS 60329242), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> · Oligo-anuries d'étiologies diverses et d'installation récente.
+> · Réduction de certains œdèmes cérébraux.
+> · Hypertension intraoculaire.
+
+Source : [MANNITOL 20 % AGUETTANT, solution pour perfusion — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60329242/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60329242 ; date d'AMM : 1994-12-05 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-mannitol-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (relations médicament-maladie, et non texte de notice) : insuffisance hépatique, maladie hépatique, encéphalopathie et coma hépatiques, anurie, altération de la fonction rénale, œdème pulmonaire, hémorragie intracrânienne, porphyries, thrombopénie, neutropénie, agranulocytose, anémies, syndromes d'apnée du sommeil, maladies de la vésicule biliaire, troubles liés à l'usage de substances et troubles anxieux ou névrotiques.
@@ -157,6 +171,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « toutes annulées » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Osmitrol (mannitol) prescribing information, Baxter Healthcare Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0d914965-7001-45cb-ba51-d7c5964b05bc) |
 | 2026-12-01 | « 9 AMM valides, commercialisé » retiré | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de MANNITOL 20 % AGUETTANT, solution pour perfusion est citée | Section sourcée ajoutée | [MANNITOL 20 % AGUETTANT, solution pour perfusion — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60329242/extrait) |
 
 <!-- review:end log -->
 

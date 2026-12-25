@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 65
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Anagrelide : nouvelle indication prédite, Thrombocytose réactive (niveau de preuve L5). Indication d'origine : Thrombocythémie…"
 monitor_inn: "anagrelide"
 predicted_indications: ["reactive thrombocytosis", "inverse Klippel-Trenaunay syndrome"]
@@ -101,6 +101,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-anagrelide-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ANAGRELIDE BIOGARAN 0,5 mg, gélule (code CIS 62015062), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> ANAGRELIDE BIOGARAN est indiqué pour la réduction du nombre élevé de plaquettes chez les patients à risque atteints de thrombocytémie essentielle (TE), présentant une intolérance à leur traitement actuel ou dont le nombre élevé de plaquettes n’est pas réduit à un niveau acceptable par leur traitement actuel.
+
+Source : [ANAGRELIDE BIOGARAN 0,5 mg, gélule — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/62015062/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 62015062 ; date d'AMM : 2017-12-28 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-anagrelide-1 -->
+
 ## Cytotoxicité
 
 | Élément | Contenu |
@@ -159,6 +171,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « Le profil de sécurité (nombreuses contre-indications cardiovasculaires dans le graphe, interactions majeures) et l'AMM française annulée ren » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « (AMM annulée) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Agrylin (anagrelide hydrochloride) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cb960074-99c1-4a73-941f-f0644a7ec219) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ANAGRELIDE BIOGARAN 0,5 mg, gélule est citée | Section sourcée ajoutée | [ANAGRELIDE BIOGARAN 0,5 mg, gélule — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/62015062/extrait) |
 
 <!-- review:end log -->
 

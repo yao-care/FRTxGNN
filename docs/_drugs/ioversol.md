@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "IOVERSOL"
 predicted_indications: ["osteoarthritis", "rheumatoid arthritis", "brachyolmia", "hemoglobinopathy", "brachyolmia-amelogenesis imperfecta syndrome", "acromesomelic dysplasia, Hunter-Thompson type", "myosclerosis", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "alopecia"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Ioversol : nouvelle indication prédite, Arthrose (niveau de preuve L5). Indication d'origine : Non précisée dans les données compilées (les textes d'indication des…"
 ---
 
@@ -94,6 +94,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-ioversol-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de OPTIJECT 350 mg d'I/mL, solution injectable ou pour perfusion (code CIS 62823503), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Ce médicament est à usage diagnostique uniquement.
+> OPTIJECT 350 est un produit de contraste radiologique non ionique indiqué chez l’adulte pour la réalisation d'examens artériographiques portant sur l'ensemble de l'appareil cardiovasculaire: coronarographies, artériographies périphériques, viscérales et rénales, aortographies, ventriculographies gauches. OPTIJECT 350 peut également être utilisé chez l’adulte pour la réalisation de tomodensitométries crâniennes et du corps entier, d'urographies intraveineuses, de phlébographies et d'angiographies numérisées avec soustraction par voies artérielle et veineuse (IA-DSA et IV-DSA).
+
+Source : [OPTIJECT 350 mg d'I/mL, solution injectable ou pour perfusion — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/62823503/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 62823503 ; date d'AMM : 1996-03-28 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-ioversol-1 -->
+
 ## Considérations de sécurité
 
 - **Interactions médicamenteuses** : 100 interactions ont été recensées. Les principales, de niveau majeur, concernent :
@@ -131,6 +144,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Optiray 320 (ioversol) prescribing information, Liebel-Flarsheim Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6cb6ca5f-b249-49b0-a9eb-8aa583da7c74) |
 | 2026-12-01 | « 4 AMM valides » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de OPTIJECT 350 mg d'I/mL, solution injectable ou pour perfusion est citée | Section sourcée ajoutée | [OPTIJECT 350 mg d'I/mL, solution injectable ou pour perfusion — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/62823503/extrait) |
 
 <!-- review:end log -->
 

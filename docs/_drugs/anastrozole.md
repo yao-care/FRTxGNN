@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 5
 monitor_inn: "ANASTROZOLE"
 predicted_indications: ["neuroblastoma", "vertebral anomalies and variable endocrine and T-cell dysfunction", "ganglioneuroblastoma (disease)", "retroperitoneal neoplasm", "monocytic leukemia"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Anastrozole : nouvelle indication prédite, Neuroblastome (neuroblastoma) (niveau de preuve L5). En France, AMM dans la BDPM : 20 (valides : 16)"
 ---
 
@@ -109,6 +109,21 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-anastrozole-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ANASTROZOLE ACCORD 1 mg, comprimé pelliculé (code CIS 60002283), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> ANASTROZOLE ACCORD est indiqué dans le :
+> · Traitement du cancer du sein avancé à récepteurs hormonaux positifs chez la femme ménopausée ;
+> · Traitement adjuvant du cancer du sein invasif à récepteurs hormonaux positifs à un stade précoce chez la femme ménopausée ;
+> · Traitement adjuvant du cancer du sein invasif à récepteurs hormonaux positifs à un stade précoce chez la femme ménopausée ayant reçu un traitement adjuvant par le tamoxifène pendant 2 à 3 ans.
+
+Source : [ANASTROZOLE ACCORD 1 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60002283/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60002283 ; date d'AMM : 2010-10-28 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-anastrozole-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications relevées dans les données de relations médicament-maladie (hors texte de notice)** : ischémie myocardique, maladie coronarienne. Ces éléments ne proviennent pas d'une notice et doivent être vérifiés.
@@ -139,6 +154,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Arimidex (anastrozole) prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=acbfaaa9-503c-4691-9828-76a7146ed6de) |
 | 2026-11-24 | Nombre d'AMM mis à jour | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ANASTROZOLE ACCORD 1 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [ANASTROZOLE ACCORD 1 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60002283/extrait) |
 
 <!-- review:end log -->
 

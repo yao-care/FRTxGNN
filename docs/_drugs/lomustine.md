@@ -5,7 +5,7 @@ parent: Preuves modérées (L3-L4)
 nav_order: 457
 evidence_level: L4
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "LOMUSTINE"
 predicted_indications: ["lymphosarcoma", "malignant tumor of meninges", "spinal cord cancer"]
 description: "Lomustine : nouvelle indication prédite, Lymphosarcome (lymphosarcoma) (niveau de preuve L4). En France, AMM dans la BDPM : 2 (valides : 1)"
@@ -113,6 +113,23 @@ Le statut à jour des AMM de la lomustine figure dans l'Aperçu rapide et dans l
 
 <!-- review:end fr-lic-20261201s-lomustine-1 -->
 
+<!-- review:begin fr-lsmpc-20261225-lomustine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de LOMUSTINE MEDAC 40 mg, gélule (code CIS 66274639), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Traitement palliatif ou d’appoint des affections suivantes, habituellement utilisé en association avec une radiothérapie et/ou la chirurgie dans le cadre d’une polychimiothérapie :
+> · Tumeurs cérébrales (primitives ou métastatiques)
+> · Cancer bronchique à petites cellules
+> · Maladie de Hodgkin (résistante à la chimiothérapie combinée conventionnelle)
+> · Mélanome malin (métastatique)
+> · Lymphome non hodgkinien
+
+Source : [LOMUSTINE MEDAC 40 mg, gélule — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/66274639/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 66274639 ; date d'AMM : 2022-12-08 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-lomustine-1 -->
+
 ## Cytotoxicité
 
 | Élément | Contenu |
@@ -153,6 +170,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Gleostine (lomustine) prescribing information, Azurity Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3529fe2f-3c23-4862-bb20-b48026957082) |
 | 2026-12-01 | « une valide, une annulée » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de LOMUSTINE MEDAC 40 mg, gélule est citée | Section sourcée ajoutée | [LOMUSTINE MEDAC 40 mg, gélule — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/66274639/extrait) |
 
 <!-- review:end log -->
 

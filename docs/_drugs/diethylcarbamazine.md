@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 239
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Diethylcarbamazine : nouvelle indication prédite, Lymphœdème syndromique (niveau de preuve L5). Indication d'origine : Filariose lymphatique, éléphantiasis, loase…"
 monitor_inn: "diethylcarbamazine"
 predicted_indications: ["syndromic lymphedema", "primary lymphedema"]
@@ -89,6 +89,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-diethylcarbamazine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de NOTEZINE 100 mg, comprimé sécable (code CIS 63411794), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Traitement des filarioses à Wüchereria bancrofti, Brugia malayi, Brugia timori, Loa loa,
+
+Source : [NOTEZINE 100 mg, comprimé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/63411794/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 63411794 ; date d'AMM : 1997-05-02 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-diethylcarbamazine-1 -->
+
 ## Considérations de Sécurité
 
 Veuillez consulter la notice pour les informations de sécurité.
@@ -131,6 +143,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « et l'AMM française est annulée » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « l'AMM étant annulée et sans indication renseignée » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-12-01 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [ChEMBL CHEMBL937 (diethylcarbamazine citrate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL937) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de NOTEZINE 100 mg, comprimé sécable est citée | Section sourcée ajoutée | [NOTEZINE 100 mg, comprimé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/63411794/extrait) |
 
 <!-- review:end log -->
 

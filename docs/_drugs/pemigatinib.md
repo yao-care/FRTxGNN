@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 586
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Pemigatinib : nouvelle indication prédite, Néoplasie endocrinienne multiple (niveau de preuve L5). Indication d'origine : Non renseignée dans les données d'AMM disponibles"
 monitor_inn: "pemigatinib"
 predicted_indications: ["multiple endocrine neoplasia", "amenorrhea (disease)", "HER2 positive breast carcinoma", "cytomegalovirus infection", "infectious bovine rhinotracheitis", "malignant catarrh", "amyotrophic lateral sclerosis", "amyotrohpic lateral sclerosis type 22", "axial spondylometaphyseal dysplasia"]
@@ -97,6 +97,18 @@ Les AMM du tableau ci-dessus sont détenues par Incyte Biosciences Distribution 
 
 <!-- review:end fr-lic-20261201s-pemigatinib-2 -->
 
+<!-- review:begin fr-lsmpc-20261225-pemigatinib-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de PEMAZYRE 9 mg, comprimé (code CIS 61156252), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Pemazyre est indiqué en monothérapie pour le traitement des adultes atteints d’un cholangiocarcinome localement avancé ou métastatique avec fusion ou réarrangement du gène du récepteur 2 du facteur de croissance des fibroblastes (FGFR2), dont la maladie a progressé après au moins une ligne de traitement systémique antérieure.
+
+Source : [PEMAZYRE 9 mg, comprimé — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/pemazyre-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 61156252 ; date d'AMM : 2021-03-26 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-pemigatinib-1 -->
+
 ## Cytotoxicité
 
 | Élément | Contenu |
@@ -172,6 +184,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Pemazyre (pemigatinib) prescribing information, Incyte Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9e1f2222-1d89-4e63-989c-ccebe2ab1eb4) |
 | 2026-12-01 | « 3 AMM sur 3 valides, commercialisé » retiré | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 | 2026-12-01 | « les trois AMM » → les AMM du tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de PEMAZYRE 9 mg, comprimé est citée | Section sourcée ajoutée | [PEMAZYRE 9 mg, comprimé — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/pemazyre-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

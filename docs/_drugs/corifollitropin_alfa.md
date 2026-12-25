@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 198
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Corifollitropin Alfa : nouvelle indication prédite, Gastroduodénite (niveau de preuve L5). Indication d'origine : Non renseignée dans les données compilées (texte d'indication vide po…"
 monitor_inn: "corifollitropin alfa"
 predicted_indications: ["gastroduodenitis", "migraine disorder", "peptic ulcer disease", "migraine with brainstem aura", "Raynaud disease", "pulmonary hypertension", "kyphoscoliotic heart disease"]
@@ -92,6 +92,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 Titulaire : ORGANON (Pays-Bas).
 
+<!-- review:begin fr-lsmpc-20261225-corifollitropin_alfa-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ELONVA 150 microgrammes, solution injectable (code CIS 64036190), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Elonva est indiqué dans la stimulation ovarienne contrôlée (SOC) en association avec un antagoniste de la Gonadotrophin Releasing Hormone (GnRH) pour induire le développement de follicules multiples chez les femmes traitées dans le cadre d’un programme d’assistance médicale à la procréation (AMP).
+> Elonva est indiqué pour le traitement des hommes adolescents (âgés de 14 ans et plus) atteints d’hypogonadisme hypogonadotrope (HH), en association avec la Gonadotrophine Chorionique humaine (hCG).
+
+Source : [ELONVA 150 microgrammes, solution injectable — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/elonva-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 64036190 ; date d'AMM : 2010-01-25 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-corifollitropin_alfa-1 -->
+
 ## Considérations de Sécurité
 
 Veuillez consulter la notice pour les informations de sécurité. Aucune interaction médicamenteuse n'a été retrouvée dans les données compilées.
@@ -128,6 +141,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « es deux AMM françaises sont annulées et l » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé (révisé le 2026-11-20 ; version antérieure conservée dans le journal) | [ChEMBL CHEMBL2108185 (corifollitropin alfa): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2108185) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ELONVA 150 microgrammes, solution injectable est citée | Section sourcée ajoutée | [ELONVA 150 microgrammes, solution injectable — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/elonva-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

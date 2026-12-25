@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "ezetimibe"
 predicted_indications: ["cholesterol-ester transfer protein deficiency"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Ezetimibe : nouvelle indication prédite, Déficit en protéine de transfert des esters de cholestérol (niveau de preuve L5). Indication d'origine : Hyperlipidémie"
 ---
 
@@ -115,6 +115,19 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-ezetimibe-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de EZETIMIBE ALMUS 10 mg, comprimé (code CIS 60887592), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Hypercholestérolémie primaire
+> EZETIMIBE ALMUS en association avec un inhibiteur de l'HMG-CoA réductase (statine) est indiqué comme traitement adjuvant au régime chez les patients ayant une hypercholestérolémie primaire (familiale hétérozygote et non familiale) et qui ne sont pas contrôlés de façon appropriée par une statine seule.
+
+Source : [EZETIMIBE ALMUS 10 mg, comprimé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60887592/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60887592 ; date d'AMM : 2019-01-17 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-ezetimibe-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications relevées dans le graphe de connaissances** (relations médicament-maladie, et non texte de la notice) : pancréatite, maladie du foie, maladie de la vésicule biliaire, myopathie, maladie musculaire, maladie du muscle squelettique, paralysie périodique familiale, abus/dépendance à une substance, rhabdomyolyse, fasciite nodulaire.
@@ -145,6 +158,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-12-01 | AMM compilées : 19 valides et 1 archivée, pas toutes valides | Corrigé (révisé le 2026-12-01 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: ezetimibe prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c37c695b-fb40-423c-9b73-d1aa58a34db9) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de EZETIMIBE ALMUS 10 mg, comprimé est citée | Section sourcée ajoutée | [EZETIMIBE ALMUS 10 mg, comprimé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60887592/extrait) |
 
 <!-- review:end log -->
 

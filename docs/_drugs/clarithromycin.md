@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 177
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "clarithromycin"
 predicted_indications: ["polyclonal hyperviscosity syndrome", "hyperamylasemia", "congenital analbuminemia", "punctate epithelial keratoconjunctivitis", "blood group incompatibility"]
 description: "Clarithromycin : nouvelle indication prédite, Syndrome d'hyperviscosité polyclonale (polyclonal hyperviscosity syndrome) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données …"
@@ -109,6 +109,18 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-clarithromycin-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de CLARITHROMYCINE ARROW 500 mg, comprimé pelliculé à libération modifiée (code CIS 60726518), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Elles procèdent de l'activité antibactérienne et des caractéristiques pharmacocinétiques de la clarithromycine. Elles tiennent compte à la fois des études cliniques auxquelles a donné lieu ce médicament et de sa place dans l'éventail des produits antibactériens actuellement disponibles.
+
+Source : [CLARITHROMYCINE ARROW 500 mg, comprimé pelliculé à libération modifiée — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60726518/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60726518 ; date d'AMM : 2009-12-14 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-clarithromycin-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (relations médicament-maladie, et non le texte de la notice) : syndrome du QT long, torsades de pointes, tachycardie ventriculaire, insuffisance hépatique et maladies hépatiques, cholestase, porphyries, maladie rénale, maladie de la vésicule biliaire, ostéoporose et fractures, colite à *Clostridium difficile*, entérocolite nécrosante périnatale, myasthénie grave et maladies de la jonction neuromusculaire, mononucléose infectieuse.
@@ -147,6 +159,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « Les 20 AMM recensées sont annulées » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: clarithromycin prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ba216276-b0bd-420a-9e0d-090bdfcc2460) |
 | 2026-12-01 | « raisons de l'annulation des AMM » → renvoi à l'Aperçu rapide | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de CLARITHROMYCINE ARROW 500 mg, comprimé pelliculé à libération modifiée est citée | Section sourcée ajoutée | [CLARITHROMYCINE ARROW 500 mg, comprimé pelliculé à libération modifiée — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60726518/extrait) |
 
 <!-- review:end log -->
 

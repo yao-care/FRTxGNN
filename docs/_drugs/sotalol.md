@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 711
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "SOTALOL"
 predicted_indications: ["sick sinus syndrome 2, autosomal dominant", "Wildervanck syndrome", "sarcoglycanopathy", "stroke disorder", "manic bipolar affective disorder", "macrocephaly, dysmorphic facies, and psychomotor retardation"]
 description: "Sotalol : nouvelle indication prédite, Syndrome du sinus malade, forme autosomique dominante 2 (sick sinus syndrome 2, autosomal dominant) (niveau de preuve L5). Indication d'origine : Non renseignée…"
@@ -112,6 +112,21 @@ Le texte de l'indication approuvée n'est pas renseigné pour ces AMM.
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-sotalol-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de SOTALOL CRISTERS 80 mg, comprimé sécable (code CIS 60291941), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Prévention des récidives des :
+> · Tachycardies ventriculaires menaçant le pronostic vital : le traitement doit être instauré en milieu hospitalier sous monitorage ;
+> · Tachycardies ventriculaires documentées symptomatiques et invalidantes en l'absence d'insuffisance cardiaque non contrôlée ;
+> · Tachycardies supra-ventriculaires documentées en l'absence d'insuffisance cardiaque non contrôlée lorsque la nécessité d'un traitement est établie.
+
+Source : [SOTALOL CRISTERS 80 mg, comprimé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60291941/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60291941 ; date d'AMM : 2000-09-21 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-sotalol-1 -->
+
 ## Considérations de Sécurité
 
 Les données issues de la notice n'étant pas disponibles, les éléments ci-dessous proviennent du graphe de connaissances et des bases d'interactions.
@@ -156,6 +171,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Betapace (sotalol hydrochloride) prescribing information, Legacy Pharma USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a6a7702f-36c9-45db-b640-453dc324baee) |
 | 2026-11-24 | Nombre d'AMM mis à jour | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de SOTALOL CRISTERS 80 mg, comprimé sécable est citée | Section sourcée ajoutée | [SOTALOL CRISTERS 80 mg, comprimé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60291941/extrait) |
 
 <!-- review:end log -->
 

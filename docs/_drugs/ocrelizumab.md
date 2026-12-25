@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 551
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "ocrelizumab"
 predicted_indications: ["HER2 positive breast carcinoma", "progesterone-receptor positive breast cancer", "normal breast-like subtype of breast carcinoma", "breast tumor luminal A or B", "progesterone-receptor negative breast cancer"]
 description: "Ocrelizumab : nouvelle indication prédite, Carcinome mammaire HER2 positif (HER2 positive breast carcinoma) (niveau de preuve L5). En France, AMM dans la BDPM : 2 (valides : 2)"
@@ -84,6 +84,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-ocrelizumab-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de OCREVUS 920 mg, solution injectable (code CIS 62251899), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Ocrevus est indiqué dans le traitement des patients adultes et des patients pédiatriques âgés de 10 ans et plus atteints de formes actives de sclérose en plaques récurrente (SEP-R) définies par des paramètres cliniques ou d’imagerie (voir rubrique 5.1).
+> Ocrevus est indiqué dans le traitement des patients adultes atteints de sclérose en plaques primaire progressive (SEP-PP) à un stade précoce en termes de durée de la maladie et de niveau du handicap, associé à des données d’imagerie caractéristiques d’une activité inflammatoire (voir rubrique 5.1).
+
+Source : [OCREVUS 920 mg, solution injectable — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/ocrevus-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 62251899 ; date d'AMM : 2024-06-20 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-ocrelizumab-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions Médicamenteuses** : 280 interactions ont été recensées. Parmi celles listées :
@@ -123,6 +136,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « (AMM annulées) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Ocrevus (ocrelizumab) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9da42362-3bb5-4b83-b4bb-b59fd4e55f0d) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de OCREVUS 920 mg, solution injectable est citée | Section sourcée ajoutée | [OCREVUS 920 mg, solution injectable — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/ocrevus-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

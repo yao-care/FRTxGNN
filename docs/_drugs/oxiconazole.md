@@ -3,7 +3,7 @@ layout: default
 title: Oxiconazole
 parent: Usages connus uniquement (aucune nouvelle prédiction)
 nav_order: 567
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Oxiconazole : usages connus et statut commercial en France ; actuellement aucune nouvelle indication candidate"
 predicted_indications: []
 indication_count: 0
@@ -81,12 +81,37 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-oxiconazole-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de FONX 1 %, crème en tube (code CIS 60797376), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> 1°) Candidoses :
+> Les candidoses rencontrées en clinique humaine sont habituellement dues à Candida albicans. Cependant, la mise en évidence d’un candida sur la peau ne peut constituer en soi une indication ;
+
+Source : [FONX 1 %, crème en tube — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60797376/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60797376 ; date d'AMM : 1991-06-18 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-oxiconazole-1 -->
+
 ## Considerations de Securite
 
 - **Contre-indication issue de la base de connaissances** : dermatite (relation médicament-maladie du graphe de connaissances, et non texte de la notice).
 - **Interactions médicamenteuses** : aucune interaction retrouvée dans les données consultées.
 
 Veuillez consulter la notice pour les mises en garde et contre-indications officielles.
+
+<!-- review:begin log -->
+
+## Journal de vérification
+
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+
+| Date de vérification | Élément | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de FONX 1 %, crème en tube est citée | Section sourcée ajoutée | [FONX 1 %, crème en tube — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60797376/extrait) |
+
+<!-- review:end log -->
 
 ## Avertissement
 

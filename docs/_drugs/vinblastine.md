@@ -5,7 +5,7 @@ parent: Preuves modérées (L3-L4)
 nav_order: 813
 evidence_level: L4
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "vinblastine"
 predicted_indications: ["rhabdomyosarcoma (disease)", "botryoid-type embryonal rhabdomyosarcoma of the vagina", "parameningeal embryonal rhabdomyosarcoma", "embryonal extrahepatic bile duct rhabdomyosarcoma", "prostate embryonal rhabdomyosarcoma", "extrahepatic bile duct rhabdomyosarcoma", "liver sarcoma", "monocytic leukemia", "neuroblastoma", "ganglioneuroblastoma (disease)"]
 description: "Vinblastine : nouvelle indication prédite, Rhabdomyosarcoma (disease) (niveau de preuve L4). En France, AMM dans la BDPM : 1 (valides : 1)"
@@ -91,6 +91,21 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-vinblastine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de VELBE 10 mg, poudre pour solution injectable I.V. (code CIS 68875332), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> · Maladie de Hodgkin et lymphomes non hodgkiniens ;
+> · Cancer du testicule ;
+> · Sarcome de Kaposi ;
+> · Choriocarcinomes ;
+
+Source : [VELBE 10 mg, poudre pour solution injectable I.V. — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/68875332/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 68875332 ; date d'AMM : 1997-12-30 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-vinblastine-1 -->
+
 ## Cytotoxicite
 
 | Element | Contenu |
@@ -145,6 +160,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « a seule AMM francaise est annulee, et l » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « Evaluer la disponibilite actuelle du produit en France, compte tenu de l'annulation de l'AMM » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de VELBE 10 mg, poudre pour solution injectable I.V. est citée | Section sourcée ajoutée | [VELBE 10 mg, poudre pour solution injectable I.V. — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/68875332/extrait) |
 
 <!-- review:end log -->
 

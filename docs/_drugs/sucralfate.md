@@ -5,7 +5,7 @@ parent: Preuves modérées (L3-L4)
 nav_order: 717
 evidence_level: L3
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "SUCRALFATE"
 predicted_indications: ["duodenogastric reflux", "duodenal obstruction"]
 description: "Sucralfate : nouvelle indication prédite, Reflux duodéno-gastrique (duodenogastric reflux) (niveau de preuve L3). En France, AMM dans la BDPM : 4 (valides : 4)"
@@ -106,6 +106,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-sucralfate-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de KEAL 2 g, suspension buvable en sachet (code CIS 60602431), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> · traitement de l'ulcère duodénal évolutif ;
+> · traitement d'entretien des ulcères duodénaux chez les patients non infectés par Helicobacter pylori ou chez qui l'éradication n'a pas été possible.
+
+Source : [KEAL 2 g, suspension buvable en sachet — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60602431/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60602431 ; date d'AMM : 1991-06-24 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-sucralfate-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (non issues d'une notice) : hyperglycémie, maladie rénale chronique, insuffisance rénale chronique, insuffisance rénale terminale.
@@ -158,6 +171,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « (AMM annulées) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Sucralfate Oral Suspension (sucralfate) prescribing information, Glenmark Pharmaceuticals Inc., USA](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e595c2a-edd0-43f7-a2db-69553b9557d9) |
 | 2026-12-01 | « 4 AMM valides, commercialisé » retiré | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de KEAL 2 g, suspension buvable en sachet est citée | Section sourcée ajoutée | [KEAL 2 g, suspension buvable en sachet — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60602431/extrait) |
 
 <!-- review:end log -->
 

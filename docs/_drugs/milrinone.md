@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 501
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Milrinone : nouvelle indication prédite, Alopécie (niveau de preuve L5). Indication d'origine : Non renseignée dans les données d'AMM (les textes d'indication sont v…"
 monitor_inn: "MILRINONE"
 predicted_indications: ["alopecia", "hypotrichosis simplex of the scalp", "congenital hypotrichosis milia", "diffuse alopecia areata", "headache disorder", "migraine disorder", "migraine with brainstem aura", "trigeminal autonomic cephalalgia", "acute pulmonary heart disease"]
@@ -112,6 +112,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-milrinone-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de MILRINONE TILLOMED 1 mg/mL, solution injectable/pour perfusion (code CIS 61412965), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Adultes
+> Traitement de courte durée (jusqu’à 48 heures) de l’insuffisance cardiaque sévère, qui ne peut être traitée de manière satisfaisante avec le schéma thérapeutique habituel (glycosides cardiaques, diurétiques, vasodilatateurs et inhibiteurs de l’enzyme de conversion de l’angiotensine (ECA)).
+
+Source : [MILRINONE TILLOMED 1 mg/mL, solution injectable/pour perfusion — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61412965/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 61412965 ; date d'AMM : 2022-10-05 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-milrinone-1 -->
+
 ## Considérations de sécurité
 
 - **Contre-indications issues du graphe de connaissances** (liens médicament-maladie, et non texte de la notice) : maladie rénale, hypotension, infarctus du myocarde et thrombose coronaire, arrêt cardiaque soudain, maladies de la conduction cardiaque, sténose valvulaire pulmonaire, cardiomyopathie hypertrophique (y compris familiale), hémoglobinopathie, pyo-uretère.
@@ -151,6 +164,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « toutes annulées en France » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Milrinone Lactate In Dextrose (milrinone lactate) prescribing information, Gland Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=838da14b-c070-4c09-b088-99e7c64d9964) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de MILRINONE TILLOMED 1 mg/mL, solution injectable/pour perfusion est citée | Section sourcée ajoutée | [MILRINONE TILLOMED 1 mg/mL, solution injectable/pour perfusion — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61412965/extrait) |
 
 <!-- review:end log -->
 

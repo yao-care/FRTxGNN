@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 591
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "perampanel"
 predicted_indications: ["beta-ketothiolase deficiency"]
 description: "Perampanel : nouvelle indication prédite, Beta-ketothiolase deficiency (niveau de preuve L5). En France, AMM dans la BDPM : 7 (valides : 7)"
@@ -116,6 +116,20 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-perampanel-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de FYCOMPA 12 mg, comprimé pelliculé (code CIS 61849146), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Fycompa (pérampanel) est indiqué en association dans le traitement des :
+> - crises d’épilepsie partielles avec ou sans généralisation secondaire chez les patients âgés de 4 ans et plus ;
+> - crises généralisées tonicocloniques primaires (GTCP) chez les patients âgés de 7 ans et plus atteints d’épilepsie généralisée idiopathique (EGI).
+
+Source : [FYCOMPA 12 mg, comprimé pelliculé — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/fycompa-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 61849146 ; date d'AMM : 2012-07-23 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-perampanel-1 -->
+
 ## Considérations de Sécurité
 
 **Interactions médicamenteuses** : 56 interactions ont été recensées. Parmi celles listées, la plupart sont de niveau modéré, notamment avec :
@@ -177,6 +191,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « es AMM françaises sont toutes annulées et l » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « Clarifier la raison de l'annulation des AMM et la disponibilité actuelle du produit en France » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Fycompa (perampanel) prescribing information, Eisai Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=71cf3309-e182-473c-8b0b-280cabd0e122) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de FYCOMPA 12 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [FYCOMPA 12 mg, comprimé pelliculé — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/fycompa-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

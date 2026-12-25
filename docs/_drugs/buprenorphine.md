@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 6
 monitor_inn: "buprenorphine"
 predicted_indications: ["acute intermittent porphyria", "lingual-facial-buccal dyskinesia", "chronic tic disorder", "continuous spikes and waves during sleep", "benign shuddering attacks", "extrapyramidal and movement disease"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Buprenorphine : nouvelle indication prédite, Porphyrie aiguë intermittente (acute intermittent porphyria) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20"
 ---
 
@@ -112,6 +112,19 @@ La buprénorphine est commercialisée en France. Les données locales recensent 
 
 <!-- review:end fr-lic-20261124-buprenorphine-1 -->
 
+<!-- review:begin fr-lsmpc-20261225-buprenorphine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de BUPRENORPHINE ARROW 6 mg, comprimé sublingual (code CIS 60204573), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Traitement substitutif de la pharmacodépendance aux opioïdes, dans le cadre d’une thérapeutique globale de prise en charge médicale, sociale et psychologique.
+> Le traitement est réservé aux adultes et adolescents de plus de 15 ans, volontaires pour recevoir un traitement de la dépendance aux opioïdes.
+
+Source : [BUPRENORPHINE ARROW 6 mg, comprimé sublingual — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60204573/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60204573 ; date d'AMM : 2008-04-25 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-buprenorphine-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions médicamenteuses** : 264 interactions sont recensées. Parmi les interactions majeures figurent l'alvimopan, le bupropion, la morphine, le cisapride et le dolasétron. De nombreuses interactions modérées sont également signalées (famotidine, hyoscyamine, lopéramide, aprépitant, atropine, dexaméthasone, clarithromycine, cimétidine, entre autres).
@@ -141,6 +154,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Sublocade (buprenorphine) prescribing information, Indivior Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6189fb21-9432-45f8-8481-0bfaf3ccde95) |
 | 2026-11-24 | Nombre d'AMM mis à jour | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de BUPRENORPHINE ARROW 6 mg, comprimé sublingual est citée | Section sourcée ajoutée | [BUPRENORPHINE ARROW 6 mg, comprimé sublingual — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60204573/extrait) |
 
 <!-- review:end log -->
 

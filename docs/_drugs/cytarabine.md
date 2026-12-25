@@ -5,7 +5,7 @@ parent: Preuves modérées (L3-L4)
 nav_order: 206
 evidence_level: L4
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "CYTARABINE"
 predicted_indications: ["small cell lung carcinoma", "primary pulmonary lymphoma", "well-differentiated fetal adenocarcinoma of the lung", "pulmonary blastoma", "upper aerodigestive tract neoplasm", "ganglioneuroblastoma (disease)", "vertebral anomalies and variable endocrine and T-cell dysfunction", "retroperitoneal neoplasm", "neuroblastoma"]
 description: "Cytarabine : nouvelle indication prédite, Small cell lung carcinoma (niveau de preuve L4). En France, AMM dans la BDPM : 12 (valides : 10)"
@@ -119,6 +119,20 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-cytarabine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ARACYTINE 1 g, poudre pour solution pour perfusion (I.V.) (code CIS 60375001), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> · Leucémies aiguës myéloblastiques notamment en rechute.
+> · Leucémies aiguës myéloblastiques dites réfractaires (rechutant en cours de traitement).
+> · Leucémies aiguës lymphoblastiques en rechute, et leucémies secondaires.
+
+Source : [ARACYTINE 1 g, poudre pour solution pour perfusion (I.V.) — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60375001/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60375001 ; date d'AMM : 1987-09-24 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-cytarabine-1 -->
+
 ## Cytotoxicité
 
 | Élément | Contenu |
@@ -170,6 +184,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « Ces 5 AMM sont annulées, comme les 6 autres (11 au total, y compris VYXEOS LIPOSOMAL, CYTARABINE KABI, CYTARABINE ACCORD 100 mg/ml, ARACYTIN » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: cytarabine prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e3a8c0e9-19ed-49b7-8464-11e8806f47fd) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ARACYTINE 1 g, poudre pour solution pour perfusion (I.V.) est citée | Section sourcée ajoutée | [ARACYTINE 1 g, poudre pour solution pour perfusion (I.V.) — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60375001/extrait) |
 
 <!-- review:end log -->
 

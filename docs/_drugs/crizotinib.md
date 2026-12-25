@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 200
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-25
 monitor_inn: "CRIZOTINIB"
 predicted_indications: ["fibromatosis, gingival", "fibroma of lung", "hamartoma of lung", "lung benign neoplasm", "pulmonary sulcus neoplasm", "lung germ cell tumor", "inclusion body myopathy with early-onset Paget disease with or without frontotemporal dementia", "junctional epidermolysis bullosa", "Leukomelanoderma-infantilism-intellectual disability-hypodontia-hypotrichosis syndrome"]
 description: "Crizotinib : nouvelle indication prédite, Fibromatose gingivale (fibromatosis, gingival) (niveau de preuve L5). En France, AMM dans la BDPM : 5 (valides : 5)"
@@ -95,6 +95,23 @@ Les AMM du tableau ci-dessus sont détenues par PFIZER EUROPE MA EEIG (Belgique)
 
 <!-- review:end fr-lic-20261201s-crizotinib-1 -->
 
+<!-- review:begin fr-lsmpc-20261225-crizotinib-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de XALKORI 250 mg, gélule (code CIS 61506083), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> XALKORI est indiqué en monothérapie :
+> - En première ligne de traitement des patients adultes ayant un cancer du poumon non à petites cellules (CPNPC) anaplastic lymphoma kinase (ALK)-positif et avancé.
+> - Dans le traitement des patients adultes ayant reçu au moins un traitement antérieur pour un cancer du poumon non à petites cellules (CPNPC) anaplastic lymphoma kinase (ALK)-positif et avancé.
+> - Dans le traitement des patients adultes ayant un cancer du poumon non à petites cellules (CPNPC) ROS1(Proto-Oncogene 1, Receptor Tyrosine Kinase)-positif et avancé.
+> - Dans le traitement des patients pédiatriques (âgés de ≥ 1 à &lt; 18 ans) ayant un lymphome anaplasique à grandes cellules (LAGC) anaplastic lymphoma kinase (ALK)-positif systémique en rechute ou réfractaire.
+> - Dans le traitement des patients pédiatriques (âgés de ≥ 1 à &lt; 18 ans) ayant une tumeur myofibroblastique inflammatoire (TMI) anaplastic lymphoma kinase (ALK)-positive non résécable en rechute ou réfractaire.
+
+Source : [XALKORI 250 mg, gélule — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/xalkori-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 61506083 ; date d'AMM : 2012-10-23 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-crizotinib-1 -->
+
 ## Cytotoxicité
 
 | Élément | Contenu |
@@ -145,6 +162,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « (AMM annulées) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Xalkori (crizotinib) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2a51b0de-47d6-455e-a94c-d2c737b04ff7) |
 | 2026-12-01 | « les deux AMM valides » → titulaire conservé, renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de XALKORI 250 mg, gélule est citée | Section sourcée ajoutée | [XALKORI 250 mg, gélule — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/xalkori-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

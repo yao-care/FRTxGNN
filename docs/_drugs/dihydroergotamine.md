@@ -3,7 +3,7 @@ layout: default
 title: Dihydroergotamine
 parent: Usages connus uniquement (aucune nouvelle prédiction)
 nav_order: 244
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Dihydroergotamine : usages connus et statut commercial en France ; actuellement aucune nouvelle indication candidate"
 predicted_indications: []
 indication_count: 0
@@ -81,6 +81,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-dihydroergotamine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de DIERGOSPRAY 4 mg/ml, solution pour pulvérisation nasale (code CIS 62455371), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Traitement des crises de migraine avec ou sans aura.
+
+Source : [DIERGOSPRAY 4 mg/ml, solution pour pulvérisation nasale — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/62455371/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 62455371 ; date d'AMM : 1998-06-02 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-dihydroergotamine-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications (associations médicament–maladie du graphe de connaissances, hors texte de la notice)** : hypertension artérielle, insuffisance hépatique, porphyries (porphyrie héréditaire et troubles du métabolisme des porphyrines), maladie coronarienne, angor de Prinzmetal, artériopathie périphérique, claudication intermittente.
@@ -88,6 +100,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 - **Point d'attention propre à l'indication** : risque ischémique théorique des vasoconstricteurs dans la migraine avec aura du tronc cérébral.
 
 Les mises en garde et contre-indications de la notice ANSM ne sont pas disponibles ; veuillez consulter la notice pour les informations de sécurité complètes.
+
+<!-- review:begin log -->
+
+## Journal de vérification
+
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+
+| Date de vérification | Élément | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de DIERGOSPRAY 4 mg/ml, solution pour pulvérisation nasale est citée | Section sourcée ajoutée | [DIERGOSPRAY 4 mg/ml, solution pour pulvérisation nasale — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/62455371/extrait) |
+
+<!-- review:end log -->
 
 ## Avertissement
 

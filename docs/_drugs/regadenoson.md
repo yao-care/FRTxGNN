@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 656
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Regadenoson : nouvelle indication prédite, Anaphylaxie (niveau de preuve L5). Indication d'origine : Non renseignée dans les données d'AMM (usage connu : agent de stress…"
 monitor_inn: "regadenoson"
 predicted_indications: ["anaphylaxis", "food-dependent exercise-induced anaphylaxis", "esotropia", "pseudoallergy"]
@@ -89,6 +89,21 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-regadenoson-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de RAPISCAN 400 microgrammes, solution injectable (code CIS 69075222), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Ce médicament est à usage diagnostique uniquement.
+> Rapiscan est un vasodilatateur coronarien sélectif destiné à être utilisé chez les adultes comme agent de stress pharmacologique pour :
+> • l’imagerie de perfusion myocardique (IPM) chez les patients adultes ne pouvant réaliser une épreuve d’effort adéquate.
+> • la mesure de la fraction du flux de réserve (FFR) de la sténose d’une artère coronaire unique pendant une angiographie coronaire invasive, quand des mesures répétées de la FFR ne sont pas prévues (voir rubriques 4.2 et 5.1).
+
+Source : [RAPISCAN 400 microgrammes, solution injectable — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/rapiscan-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 69075222 ; date d'AMM : 2010-09-06 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-regadenoson-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (relations médicament-maladie du graphe PrimeKG, et non texte de notice) :
@@ -118,11 +133,12 @@ Les mises en garde et contre-indications issues de la notice ANSM n'ont pas pu �
 
 ## Journal de vérification
 
-Ci-dessous le journal de vérification de cette page. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle) ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Lexiscan (regadenoson) prescribing information, Astellas Pharma US, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=057289f4-2e18-4c1e-bed4-6c1858e2ef16) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de RAPISCAN 400 microgrammes, solution injectable est citée | Section sourcée ajoutée | [RAPISCAN 400 microgrammes, solution injectable — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/rapiscan-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 233
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "dextromethorphan"
 predicted_indications: ["nasal cavity disease", "faucial diphtheria", "trigeminal autonomic cephalalgia", "cervical disc degenerative disorder", "allergic urticaria"]
 description: "Dextromethorphan : nouvelle indication prédite, Maladie de la cavité nasale (nasal cavity disease) (niveau de preuve L5). En France, AMM dans la BDPM : 7 (valides : 6)"
@@ -107,6 +107,18 @@ Le texte des indications approuvées n'est pas renseigné.
 
 <!-- review:end fr-lic-20261106-dextromethorphan-1 -->
 
+<!-- review:begin fr-lsmpc-20261225-dextromethorphan-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de TUSSIDANE 30 mg, comprimé pelliculé sécable (code CIS 60133432), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Traitement de courte durée des toux sèches et des toux d'irritation chez l'adulte et l'adolescent de plus de 15 ans.
+
+Source : [TUSSIDANE 30 mg, comprimé pelliculé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60133432/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60133432 ; date d'AMM : 2011-04-04 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-dextromethorphan-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (et non du texte de la notice) : hypertension, syndrome du QT long (y compris familial), torsades de pointes, insuffisance hépatique, épilepsie, bronchopneumopathie chronique obstructive, bronchite, ulcère gastrique ou peptique, maladie rénale, pancréatite, maladie hépatique, maladie de la vésicule biliaire, thrombocytopénie, insuffisance surrénalienne (maladie d'Addison), hypothyroïdie, maladie inflammatoire de l'intestin, diabète et acidocétose diabétique, hyperplasie bénigne de la prostate, trouble hypotensif, entre autres.
@@ -145,6 +157,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « Deux autres AMM annulées existent (NODEX ADULTES, sirop unidose ; TUSSIDANE 30 mg, comprimé pelliculé sécable) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « Par ailleurs, le médicament est commercialisé en France : 7 AMM valides sur 7 » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Auvelity (dextromethorphan hydrobromide, bupropion hydrochloride) prescribing information, Axsome Therapeutics, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dcefda7c-9a68-278e-e053-2995a90aec79) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de TUSSIDANE 30 mg, comprimé pelliculé sécable est citée | Section sourcée ajoutée | [TUSSIDANE 30 mg, comprimé pelliculé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60133432/extrait) |
 
 <!-- review:end log -->
 

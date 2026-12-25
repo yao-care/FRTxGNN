@@ -2882,6 +2882,1693 @@
     "ChEMBL drug mechanism"
    ],
    "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'sodium acetate' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named ''"
+  },
+  {
+   "file": "acetic_acid.md",
+   "drug": "acetic_acid",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 67698943",
+    "code CIS (BDPM): 68976484",
+    "code CIS (BDPM): 69773711"
+   ],
+   "reason": "aucun des 3 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "adefovir_dipivoxil.md",
+   "drug": "adefovir_dipivoxil",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): （geen）"
+   ],
+   "reason": "aucun code CIS (BDPM) pour ce médicament dans fr_licenses.json.gz"
+  },
+  {
+   "file": "alpelisib.md",
+   "drug": "alpelisib",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 62444026",
+    "code CIS (BDPM): 62801026",
+    "code CIS (BDPM): 69009763"
+   ],
+   "reason": "aucun des 3 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "alverine.md",
+   "drug": "alverine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 60252027",
+    "code CIS (BDPM): 61204836"
+   ],
+   "reason": "aucun des 2 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "ammonium_chloride.md",
+   "drug": "ammonium_chloride",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 62083608",
+    "code CIS (BDPM): 63262521",
+    "code CIS (BDPM): 67678175",
+    "code CIS (BDPM): 68575185"
+   ],
+   "reason": "aucun des 4 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "ampicillin.md",
+   "drug": "ampicillin",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 61392249",
+    "code CIS (BDPM): 64892672",
+    "code CIS (BDPM): 69057530"
+   ],
+   "reason": "aucun des 3 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "amylmetacresol.md",
+   "drug": "amylmetacresol",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 61052442",
+    "code CIS (BDPM): 61966199",
+    "code CIS (BDPM): 62009928",
+    "code CIS (BDPM): 62471347",
+    "code CIS (BDPM): 63530827",
+    "code CIS (BDPM): 64495973",
+    "code CIS (BDPM): 64653964",
+    "code CIS (BDPM): 65179483",
+    "code CIS (BDPM): 65431016",
+    "code CIS (BDPM): 66166122",
+    "code CIS (BDPM): 67569927",
+    "code CIS (BDPM): 67591507",
+    "code CIS (BDPM): 68139273",
+    "code CIS (BDPM): 68466734",
+    "code CIS (BDPM): 69742210",
+    "code CIS (BDPM): 69841984"
+   ],
+   "reason": "aucun des 16 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "artemether.md",
+   "drug": "artemether",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 65574434"
+   ],
+   "reason": "aucun des 1 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "articaine.md",
+   "drug": "articaine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 66862795",
+    "code CIS (BDPM): 69602201"
+   ],
+   "reason": "aucun des 2 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "avibactam.md",
+   "drug": "avibactam",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 68544663",
+    "code CIS (BDPM): 69979273"
+   ],
+   "reason": "aucun des 2 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "bacitracin.md",
+   "drug": "bacitracin",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 64835493"
+   ],
+   "reason": "aucun des 1 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "bendroflumethiazide.md",
+   "drug": "bendroflumethiazide",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 61977014"
+   ],
+   "reason": "aucun des 1 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "benzocaine.md",
+   "drug": "benzocaine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 64835493",
+    "code CIS (BDPM): 66400454",
+    "code CIS (BDPM): 66426495"
+   ],
+   "reason": "aucun des 3 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "benzoic_acid.md",
+   "drug": "benzoic_acid",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 67013695",
+    "code CIS (BDPM): 67434502",
+    "code CIS (BDPM): 69376909",
+    "code CIS (BDPM): 69736225"
+   ],
+   "reason": "aucun des 4 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "benzydamine.md",
+   "drug": "benzydamine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): （geen）"
+   ],
+   "reason": "aucun code CIS (BDPM) pour ce médicament dans fr_licenses.json.gz"
+  },
+  {
+   "file": "bictegravir.md",
+   "drug": "bictegravir",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 60246298",
+    "code CIS (BDPM): 62844771"
+   ],
+   "reason": "aucun des 2 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "camphor.md",
+   "drug": "camphor",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 64991955",
+    "code CIS (BDPM): 66386652",
+    "code CIS (BDPM): 68197173"
+   ],
+   "reason": "aucun des 3 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "ceftolozane.md",
+   "drug": "ceftolozane",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 65166404"
+   ],
+   "reason": "aucun des 1 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "chlordiazepoxide.md",
+   "drug": "chlordiazepoxide",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 66803576",
+    "code CIS (BDPM): 67627992"
+   ],
+   "reason": "aucun des 2 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "chlorobutanol.md",
+   "drug": "chlorobutanol",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 60529613",
+    "code CIS (BDPM): 61709240",
+    "code CIS (BDPM): 63231675",
+    "code CIS (BDPM): 64397575",
+    "code CIS (BDPM): 65294293",
+    "code CIS (BDPM): 65450408",
+    "code CIS (BDPM): 65572846",
+    "code CIS (BDPM): 65602182",
+    "code CIS (BDPM): 66226772",
+    "code CIS (BDPM): 68375131",
+    "code CIS (BDPM): 68574610",
+    "code CIS (BDPM): 68783058",
+    "code CIS (BDPM): 69564537"
+   ],
+   "reason": "aucun des 13 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "chloroquine.md",
+   "drug": "chloroquine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): （geen）"
+   ],
+   "reason": "aucun code CIS (BDPM) pour ce médicament dans fr_licenses.json.gz"
+  },
+  {
+   "file": "chlorthalidone.md",
+   "drug": "chlorthalidone",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 62980497"
+   ],
+   "reason": "aucun des 1 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "cilastatin.md",
+   "drug": "cilastatin",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 62866789",
+    "code CIS (BDPM): 63848121",
+    "code CIS (BDPM): 64326051",
+    "code CIS (BDPM): 65140320",
+    "code CIS (BDPM): 65172663",
+    "code CIS (BDPM): 65336568",
+    "code CIS (BDPM): 65465495",
+    "code CIS (BDPM): 67697019",
+    "code CIS (BDPM): 69426034"
+   ],
+   "reason": "aucun des 9 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "cinchocaine.md",
+   "drug": "cinchocaine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 63394747",
+    "code CIS (BDPM): 65569519"
+   ],
+   "reason": "aucun des 2 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "clidinium.md",
+   "drug": "clidinium",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 66803576",
+    "code CIS (BDPM): 67627992"
+   ],
+   "reason": "aucun des 2 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "clioquinol.md",
+   "drug": "clioquinol",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 64835493"
+   ],
+   "reason": "aucun des 1 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "cobicistat.md",
+   "drug": "cobicistat",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 65453475",
+    "code CIS (BDPM): 65768058"
+   ],
+   "reason": "aucun des 2 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "cortisone.md",
+   "drug": "cortisone",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 67948172"
+   ],
+   "reason": "aucun des 1 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "cysteine.md",
+   "drug": "cysteine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 60208447",
+    "code CIS (BDPM): 62789435",
+    "code CIS (BDPM): 64743130",
+    "code CIS (BDPM): 64875819",
+    "code CIS (BDPM): 66490117",
+    "code CIS (BDPM): 66743613",
+    "code CIS (BDPM): 69278991",
+    "code CIS (BDPM): 69985493"
+   ],
+   "reason": "aucun des 8 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "dapsone.md",
+   "drug": "dapsone",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 67654911"
+   ],
+   "reason": "aucun des 1 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "dimercaprol.md",
+   "drug": "dimercaprol",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 62727889"
+   ],
+   "reason": "aucun des 1 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "elbasvir.md",
+   "drug": "elbasvir",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 66198173"
+   ],
+   "reason": "aucun des 1 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "elvitegravir.md",
+   "drug": "elvitegravir",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 65453475",
+    "code CIS (BDPM): 65768058"
+   ],
+   "reason": "aucun des 2 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "estramustine.md",
+   "drug": "estramustine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): （geen）"
+   ],
+   "reason": "aucun code CIS (BDPM) pour ce médicament dans fr_licenses.json.gz"
+  },
+  {
+   "file": "fenoterol.md",
+   "drug": "fenoterol",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 62652340"
+   ],
+   "reason": "aucun des 1 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "fosamprenavir.md",
+   "drug": "fosamprenavir",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): （geen）"
+   ],
+   "reason": "aucun code CIS (BDPM) pour ce médicament dans fr_licenses.json.gz"
+  },
+  {
+   "file": "framycetin.md",
+   "drug": "framycetin",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 60814943",
+    "code CIS (BDPM): 65164218",
+    "code CIS (BDPM): 66586731",
+    "code CIS (BDPM): 67644148"
+   ],
+   "reason": "aucun des 4 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "gemeprost.md",
+   "drug": "gemeprost",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): （geen）"
+   ],
+   "reason": "aucun code CIS (BDPM) pour ce médicament dans fr_licenses.json.gz"
+  },
+  {
+   "file": "ginseng.md",
+   "drug": "ginseng",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 62760800"
+   ],
+   "reason": "aucun des 1 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "glecaprevir.md",
+   "drug": "glecaprevir",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 62685529",
+    "code CIS (BDPM): 63052124"
+   ],
+   "reason": "aucun des 2 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "glycerin.md",
+   "drug": "glycerin",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 61749306"
+   ],
+   "reason": "aucun des 1 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "glycine.md",
+   "drug": "glycine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 60274212",
+    "code CIS (BDPM): 60715870",
+    "code CIS (BDPM): 60840614",
+    "code CIS (BDPM): 61117445",
+    "code CIS (BDPM): 61786735",
+    "code CIS (BDPM): 61960303",
+    "code CIS (BDPM): 61983743",
+    "code CIS (BDPM): 62789435",
+    "code CIS (BDPM): 62932118",
+    "code CIS (BDPM): 62947013",
+    "code CIS (BDPM): 63183821",
+    "code CIS (BDPM): 63740918",
+    "code CIS (BDPM): 64743130",
+    "code CIS (BDPM): 65461618",
+    "code CIS (BDPM): 66743613",
+    "code CIS (BDPM): 67592324",
+    "code CIS (BDPM): 67972077",
+    "code CIS (BDPM): 69063120",
+    "code CIS (BDPM): 69667989",
+    "code CIS (BDPM): 69985493"
+   ],
+   "reason": "aucun des 20 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "grazoprevir.md",
+   "drug": "grazoprevir",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 66198173"
+   ],
+   "reason": "aucun des 1 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "histidine.md",
+   "drug": "histidine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 60274212",
+    "code CIS (BDPM): 61117445",
+    "code CIS (BDPM): 61786735",
+    "code CIS (BDPM): 61960303",
+    "code CIS (BDPM): 61983743",
+    "code CIS (BDPM): 62789435",
+    "code CIS (BDPM): 62932118",
+    "code CIS (BDPM): 62947013",
+    "code CIS (BDPM): 63183821",
+    "code CIS (BDPM): 63740918",
+    "code CIS (BDPM): 64743130",
+    "code CIS (BDPM): 65461618",
+    "code CIS (BDPM): 65635346",
+    "code CIS (BDPM): 66534581",
+    "code CIS (BDPM): 66743613",
+    "code CIS (BDPM): 67592324",
+    "code CIS (BDPM): 67972077",
+    "code CIS (BDPM): 68491709",
+    "code CIS (BDPM): 69063120",
+    "code CIS (BDPM): 69667989"
+   ],
+   "reason": "aucun des 20 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "imipenem.md",
+   "drug": "imipenem",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 62866789",
+    "code CIS (BDPM): 63848121",
+    "code CIS (BDPM): 64326051",
+    "code CIS (BDPM): 65140320",
+    "code CIS (BDPM): 65172663",
+    "code CIS (BDPM): 65336568",
+    "code CIS (BDPM): 65465495",
+    "code CIS (BDPM): 67697019",
+    "code CIS (BDPM): 69426034"
+   ],
+   "reason": "aucun des 9 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "iobenguane.md",
+   "drug": "iobenguane",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 64886840"
+   ],
+   "reason": "aucun des 1 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "isoleucine.md",
+   "drug": "isoleucine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 60274212",
+    "code CIS (BDPM): 60420681",
+    "code CIS (BDPM): 60715870",
+    "code CIS (BDPM): 61117445",
+    "code CIS (BDPM): 61786735",
+    "code CIS (BDPM): 61960303",
+    "code CIS (BDPM): 61983743",
+    "code CIS (BDPM): 62789435",
+    "code CIS (BDPM): 62932118",
+    "code CIS (BDPM): 62947013",
+    "code CIS (BDPM): 63183821",
+    "code CIS (BDPM): 63740918",
+    "code CIS (BDPM): 64743130",
+    "code CIS (BDPM): 65461618",
+    "code CIS (BDPM): 66743613",
+    "code CIS (BDPM): 67592324",
+    "code CIS (BDPM): 67972077",
+    "code CIS (BDPM): 69063120",
+    "code CIS (BDPM): 69667989",
+    "code CIS (BDPM): 69985493"
+   ],
+   "reason": "aucun des 20 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "l-lysine.md",
+   "drug": "l-lysine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 62789435",
+    "code CIS (BDPM): 65461618"
+   ],
+   "reason": "aucun des 2 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "lactic_acid.md",
+   "drug": "lactic_acid",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 61120110",
+    "code CIS (BDPM): 62740203",
+    "code CIS (BDPM): 67698943"
+   ],
+   "reason": "aucun des 3 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "ledipasvir.md",
+   "drug": "ledipasvir",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 64426906"
+   ],
+   "reason": "aucun des 1 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "levodopa.md",
+   "drug": "levodopa",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 60092590",
+    "code CIS (BDPM): 60485953",
+    "code CIS (BDPM): 60660790",
+    "code CIS (BDPM): 60701582",
+    "code CIS (BDPM): 60793381",
+    "code CIS (BDPM): 60914000",
+    "code CIS (BDPM): 61721132",
+    "code CIS (BDPM): 62892111",
+    "code CIS (BDPM): 64275824",
+    "code CIS (BDPM): 64470678",
+    "code CIS (BDPM): 64757532",
+    "code CIS (BDPM): 64786092",
+    "code CIS (BDPM): 64793585",
+    "code CIS (BDPM): 65065736",
+    "code CIS (BDPM): 65122219",
+    "code CIS (BDPM): 66384181",
+    "code CIS (BDPM): 66749235",
+    "code CIS (BDPM): 66818261",
+    "code CIS (BDPM): 66867148",
+    "code CIS (BDPM): 69606865"
+   ],
+   "reason": "aucun des 20 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "liothyronine.md",
+   "drug": "liothyronine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 69081937"
+   ],
+   "reason": "aucun des 1 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "lopinavir.md",
+   "drug": "lopinavir",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 61708715",
+    "code CIS (BDPM): 64629002",
+    "code CIS (BDPM): 67969992",
+    "code CIS (BDPM): 69474926",
+    "code CIS (BDPM): 69831794"
+   ],
+   "reason": "aucun des 5 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "lumacaftor.md",
+   "drug": "lumacaftor",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 61962699",
+    "code CIS (BDPM): 64733894",
+    "code CIS (BDPM): 65639871",
+    "code CIS (BDPM): 66209488",
+    "code CIS (BDPM): 66352529"
+   ],
+   "reason": "aucun des 5 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "methionine.md",
+   "drug": "methionine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 60274212",
+    "code CIS (BDPM): 60715870",
+    "code CIS (BDPM): 61117445",
+    "code CIS (BDPM): 61786735",
+    "code CIS (BDPM): 61960303",
+    "code CIS (BDPM): 61983743",
+    "code CIS (BDPM): 62789435",
+    "code CIS (BDPM): 62932118",
+    "code CIS (BDPM): 62947013",
+    "code CIS (BDPM): 63183821",
+    "code CIS (BDPM): 63337059",
+    "code CIS (BDPM): 63740918",
+    "code CIS (BDPM): 64743130",
+    "code CIS (BDPM): 65461618",
+    "code CIS (BDPM): 66743613",
+    "code CIS (BDPM): 67592324",
+    "code CIS (BDPM): 67972077",
+    "code CIS (BDPM): 69063120",
+    "code CIS (BDPM): 69667989",
+    "code CIS (BDPM): 69985493"
+   ],
+   "reason": "aucun des 20 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "naphazoline.md",
+   "drug": "naphazoline",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 62545178",
+    "code CIS (BDPM): 67338728",
+    "code CIS (BDPM): 69345098"
+   ],
+   "reason": "aucun des 3 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "netarsudil.md",
+   "drug": "netarsudil",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 64224662"
+   ],
+   "reason": "aucun des 1 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "nordazepam.md",
+   "drug": "nordazepam",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 61056483",
+    "code CIS (BDPM): 67581406"
+   ],
+   "reason": "aucun des 2 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "norelgestromin.md",
+   "drug": "norelgestromin",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 69729088"
+   ],
+   "reason": "aucun des 1 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "norethisterone.md",
+   "drug": "norethisterone",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 62210849",
+    "code CIS (BDPM): 64049405",
+    "code CIS (BDPM): 64725221",
+    "code CIS (BDPM): 68216773",
+    "code CIS (BDPM): 68778431"
+   ],
+   "reason": "aucun des 5 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "norgestimate.md",
+   "drug": "norgestimate",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 65464991",
+    "code CIS (BDPM): 66449857",
+    "code CIS (BDPM): 67592737",
+    "code CIS (BDPM): 68322762",
+    "code CIS (BDPM): 69090320",
+    "code CIS (BDPM): 69140061",
+    "code CIS (BDPM): 69274060"
+   ],
+   "reason": "aucun des 7 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "oxalic_acid.md",
+   "drug": "oxalic_acid",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 62153864",
+    "code CIS (BDPM): 62743726",
+    "code CIS (BDPM): 64922966"
+   ],
+   "reason": "aucun des 3 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "oxytetracycline.md",
+   "drug": "oxytetracycline",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 66592652",
+    "code CIS (BDPM): 69497177"
+   ],
+   "reason": "aucun des 2 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "papaverine.md",
+   "drug": "papaverine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 61774341"
+   ],
+   "reason": "aucun des 1 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "pheniramine.md",
+   "drug": "pheniramine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 60759678",
+    "code CIS (BDPM): 61541629",
+    "code CIS (BDPM): 61697350",
+    "code CIS (BDPM): 66238760",
+    "code CIS (BDPM): 66418648",
+    "code CIS (BDPM): 66947007",
+    "code CIS (BDPM): 69241765",
+    "code CIS (BDPM): 69329731",
+    "code CIS (BDPM): 69738404"
+   ],
+   "reason": "aucun des 9 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "phenol.md",
+   "drug": "phenol",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 63599951",
+    "code CIS (BDPM): 65026434",
+    "code CIS (BDPM): 67066573"
+   ],
+   "reason": "aucun des 3 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "phentolamine.md",
+   "drug": "phentolamine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): （geen）"
+   ],
+   "reason": "aucun code CIS (BDPM) pour ce médicament dans fr_licenses.json.gz"
+  },
+  {
+   "file": "phenylalanine.md",
+   "drug": "phenylalanine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 60274212",
+    "code CIS (BDPM): 60715870",
+    "code CIS (BDPM): 61117445",
+    "code CIS (BDPM): 61786735",
+    "code CIS (BDPM): 61960303",
+    "code CIS (BDPM): 61983743",
+    "code CIS (BDPM): 62789435",
+    "code CIS (BDPM): 62932118",
+    "code CIS (BDPM): 62947013",
+    "code CIS (BDPM): 63183821",
+    "code CIS (BDPM): 63363997",
+    "code CIS (BDPM): 63740918",
+    "code CIS (BDPM): 64743130",
+    "code CIS (BDPM): 65461618",
+    "code CIS (BDPM): 66743613",
+    "code CIS (BDPM): 67592324",
+    "code CIS (BDPM): 67972077",
+    "code CIS (BDPM): 69063120",
+    "code CIS (BDPM): 69667989",
+    "code CIS (BDPM): 69985493"
+   ],
+   "reason": "aucun des 20 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "pibrentasvir.md",
+   "drug": "pibrentasvir",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 62685529",
+    "code CIS (BDPM): 63052124"
+   ],
+   "reason": "aucun des 2 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "piperaquine.md",
+   "drug": "piperaquine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 62434676"
+   ],
+   "reason": "aucun des 1 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "polymyxin_b.md",
+   "drug": "polymyxin_b",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 60798567",
+    "code CIS (BDPM): 61605665",
+    "code CIS (BDPM): 62067340",
+    "code CIS (BDPM): 66085108",
+    "code CIS (BDPM): 66129490",
+    "code CIS (BDPM): 66586731",
+    "code CIS (BDPM): 66592652",
+    "code CIS (BDPM): 68039248",
+    "code CIS (BDPM): 68739115"
+   ],
+   "reason": "aucun des 9 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "polysorbate_80.md",
+   "drug": "polysorbate_80",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 63520562"
+   ],
+   "reason": "aucun des 1 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "prilocaine.md",
+   "drug": "prilocaine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 60355340",
+    "code CIS (BDPM): 60647444",
+    "code CIS (BDPM): 63085761",
+    "code CIS (BDPM): 63396602",
+    "code CIS (BDPM): 63794766",
+    "code CIS (BDPM): 64053510",
+    "code CIS (BDPM): 64746219",
+    "code CIS (BDPM): 65151893",
+    "code CIS (BDPM): 65934455",
+    "code CIS (BDPM): 67099299",
+    "code CIS (BDPM): 67458460",
+    "code CIS (BDPM): 67973040"
+   ],
+   "reason": "aucun des 12 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "pseudoephedrine.md",
+   "drug": "pseudoephedrine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 69445376"
+   ],
+   "reason": "aucun des 1 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "quinidine.md",
+   "drug": "quinidine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 66182379"
+   ],
+   "reason": "aucun des 1 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "relebactam.md",
+   "drug": "relebactam",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 65172663"
+   ],
+   "reason": "aucun des 1 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "reserpine.md",
+   "drug": "reserpine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 61977014"
+   ],
+   "reason": "aucun des 1 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "resorcinol.md",
+   "drug": "resorcinol",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 62223316",
+    "code CIS (BDPM): 67679220"
+   ],
+   "reason": "aucun des 2 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "ribavirin.md",
+   "drug": "ribavirin",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): （geen）"
+   ],
+   "reason": "aucun code CIS (BDPM) pour ce médicament dans fr_licenses.json.gz"
+  },
+  {
+   "file": "rutin.md",
+   "drug": "rutin",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 68245006"
+   ],
+   "reason": "aucun des 1 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "salicylic_acid.md",
+   "drug": "salicylic_acid",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 64614242",
+    "code CIS (BDPM): 65711534"
+   ],
+   "reason": "aucun des 2 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "selinexor.md",
+   "drug": "selinexor",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 64317942 → https://www.ema.europa.eu/fr/documents/product-information/nexpovio-epar-product-information_fr.pdf (pas de rubrique 4.1 Indications thérapeutiques dans ce document)"
+   ],
+   "reason": "les RCP trouvés dans la BDPM ne contiennent pas de rubrique 4.1 Indications thérapeutiques exploitable"
+  },
+  {
+   "file": "serine.md",
+   "drug": "serine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 60274212",
+    "code CIS (BDPM): 60715870",
+    "code CIS (BDPM): 61117445",
+    "code CIS (BDPM): 61786735",
+    "code CIS (BDPM): 61960303",
+    "code CIS (BDPM): 61983743",
+    "code CIS (BDPM): 62789435",
+    "code CIS (BDPM): 62932118",
+    "code CIS (BDPM): 62947013",
+    "code CIS (BDPM): 63183821",
+    "code CIS (BDPM): 63337059",
+    "code CIS (BDPM): 63740918",
+    "code CIS (BDPM): 64743130",
+    "code CIS (BDPM): 65461618",
+    "code CIS (BDPM): 66743613",
+    "code CIS (BDPM): 67592324",
+    "code CIS (BDPM): 67972077",
+    "code CIS (BDPM): 69063120",
+    "code CIS (BDPM): 69667989",
+    "code CIS (BDPM): 69985493"
+   ],
+   "reason": "aucun des 20 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "serotonin.md",
+   "drug": "serotonin",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 63553427 → https://base-donnees-publique.medicaments.gouv.fr/medicament/63553427/extrait (pas de rubrique 4.1 Indications thérapeutiques dans ce document)"
+   ],
+   "reason": "les RCP trouvés dans la BDPM ne contiennent pas de rubrique 4.1 Indications thérapeutiques exploitable"
+  },
+  {
+   "file": "streptomycin.md",
+   "drug": "streptomycin",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 68691827"
+   ],
+   "reason": "aucun des 1 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "succinic_acid.md",
+   "drug": "succinic_acid",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 62799283"
+   ],
+   "reason": "aucun des 1 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "sulbactam.md",
+   "drug": "sulbactam",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 64892672",
+    "code CIS (BDPM): 69057530"
+   ],
+   "reason": "aucun des 2 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "sulfamethoxazole.md",
+   "drug": "sulfamethoxazole",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 64121235",
+    "code CIS (BDPM): 65181349",
+    "code CIS (BDPM): 65880598",
+    "code CIS (BDPM): 67891013",
+    "code CIS (BDPM): 69233327",
+    "code CIS (BDPM): 69464049"
+   ],
+   "reason": "aucun des 6 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "talc.md",
+   "drug": "talc",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 62744504"
+   ],
+   "reason": "aucun des 1 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "tazobactam.md",
+   "drug": "tazobactam",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 60445784",
+    "code CIS (BDPM): 60606515",
+    "code CIS (BDPM): 61008378",
+    "code CIS (BDPM): 61249272",
+    "code CIS (BDPM): 62380285",
+    "code CIS (BDPM): 62405443",
+    "code CIS (BDPM): 63012514",
+    "code CIS (BDPM): 63455004",
+    "code CIS (BDPM): 63803382",
+    "code CIS (BDPM): 64130978",
+    "code CIS (BDPM): 64554051",
+    "code CIS (BDPM): 65166404",
+    "code CIS (BDPM): 65844666",
+    "code CIS (BDPM): 66252571",
+    "code CIS (BDPM): 66739814",
+    "code CIS (BDPM): 67101191",
+    "code CIS (BDPM): 67726780",
+    "code CIS (BDPM): 67873780",
+    "code CIS (BDPM): 67909536",
+    "code CIS (BDPM): 69320440"
+   ],
+   "reason": "aucun des 20 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "tenofovir_alafenamide.md",
+   "drug": "tenofovir_alafenamide",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 60246298",
+    "code CIS (BDPM): 62844771",
+    "code CIS (BDPM): 64689693",
+    "code CIS (BDPM): 65453475",
+    "code CIS (BDPM): 66325208",
+    "code CIS (BDPM): 69342796"
+   ],
+   "reason": "aucun des 6 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "tertatolol.md",
+   "drug": "tertatolol",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): （geen）"
+   ],
+   "reason": "aucun code CIS (BDPM) pour ce médicament dans fr_licenses.json.gz"
+  },
+  {
+   "file": "tezacaftor.md",
+   "drug": "tezacaftor",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 62104529",
+    "code CIS (BDPM): 62984481",
+    "code CIS (BDPM): 66594621",
+    "code CIS (BDPM): 66848831",
+    "code CIS (BDPM): 67875361",
+    "code CIS (BDPM): 69275098"
+   ],
+   "reason": "aucun des 6 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "thiamine.md",
+   "drug": "thiamine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 66824638"
+   ],
+   "reason": "aucun des 1 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "threonine.md",
+   "drug": "threonine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 60274212",
+    "code CIS (BDPM): 60715870",
+    "code CIS (BDPM): 61117445",
+    "code CIS (BDPM): 61786735",
+    "code CIS (BDPM): 61960303",
+    "code CIS (BDPM): 61983743",
+    "code CIS (BDPM): 62789435",
+    "code CIS (BDPM): 62932118",
+    "code CIS (BDPM): 62947013",
+    "code CIS (BDPM): 63183821",
+    "code CIS (BDPM): 63740918",
+    "code CIS (BDPM): 64743130",
+    "code CIS (BDPM): 65461618",
+    "code CIS (BDPM): 66534581",
+    "code CIS (BDPM): 66743613",
+    "code CIS (BDPM): 67592324",
+    "code CIS (BDPM): 67972077",
+    "code CIS (BDPM): 69063120",
+    "code CIS (BDPM): 69667989",
+    "code CIS (BDPM): 69985493"
+   ],
+   "reason": "aucun des 20 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "thymol.md",
+   "drug": "thymol",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 61989408",
+    "code CIS (BDPM): 64072763",
+    "code CIS (BDPM): 64424727"
+   ],
+   "reason": "aucun des 3 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "ticarcillin.md",
+   "drug": "ticarcillin",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 67557120",
+    "code CIS (BDPM): 67951898"
+   ],
+   "reason": "aucun des 2 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "triamcinolone.md",
+   "drug": "triamcinolone",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 65539860",
+    "code CIS (BDPM): 66108628"
+   ],
+   "reason": "aucun des 2 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "triamterene.md",
+   "drug": "triamterene",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 63870751"
+   ],
+   "reason": "aucun des 1 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "tryptophan.md",
+   "drug": "tryptophan",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 60274212",
+    "code CIS (BDPM): 60715870",
+    "code CIS (BDPM): 61117445",
+    "code CIS (BDPM): 61786735",
+    "code CIS (BDPM): 61960303",
+    "code CIS (BDPM): 61983743",
+    "code CIS (BDPM): 62789435",
+    "code CIS (BDPM): 62932118",
+    "code CIS (BDPM): 62947013",
+    "code CIS (BDPM): 63183821",
+    "code CIS (BDPM): 63740918",
+    "code CIS (BDPM): 64743130",
+    "code CIS (BDPM): 65461618",
+    "code CIS (BDPM): 66534581",
+    "code CIS (BDPM): 66743613",
+    "code CIS (BDPM): 67592324",
+    "code CIS (BDPM): 67972077",
+    "code CIS (BDPM): 68491709",
+    "code CIS (BDPM): 69063120",
+    "code CIS (BDPM): 69667989"
+   ],
+   "reason": "aucun des 20 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "tyrosine.md",
+   "drug": "tyrosine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 60420681",
+    "code CIS (BDPM): 60715870",
+    "code CIS (BDPM): 61117445",
+    "code CIS (BDPM): 61786735",
+    "code CIS (BDPM): 61960303",
+    "code CIS (BDPM): 61983743",
+    "code CIS (BDPM): 62789435",
+    "code CIS (BDPM): 62947013",
+    "code CIS (BDPM): 63183821",
+    "code CIS (BDPM): 63337059",
+    "code CIS (BDPM): 63740918",
+    "code CIS (BDPM): 64743130",
+    "code CIS (BDPM): 65461618",
+    "code CIS (BDPM): 66534581",
+    "code CIS (BDPM): 66743613",
+    "code CIS (BDPM): 67592324",
+    "code CIS (BDPM): 67972077",
+    "code CIS (BDPM): 69063120",
+    "code CIS (BDPM): 69667989",
+    "code CIS (BDPM): 69985493"
+   ],
+   "reason": "aucun des 20 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "uric_acid.md",
+   "drug": "uric_acid",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 61517329",
+    "code CIS (BDPM): 61992596"
+   ],
+   "reason": "aucun des 2 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "valine.md",
+   "drug": "valine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 60274212",
+    "code CIS (BDPM): 60715870",
+    "code CIS (BDPM): 61117445",
+    "code CIS (BDPM): 61786735",
+    "code CIS (BDPM): 61960303",
+    "code CIS (BDPM): 61983743",
+    "code CIS (BDPM): 62789435",
+    "code CIS (BDPM): 62932118",
+    "code CIS (BDPM): 62947013",
+    "code CIS (BDPM): 63183821",
+    "code CIS (BDPM): 63363997",
+    "code CIS (BDPM): 63740918",
+    "code CIS (BDPM): 64743130",
+    "code CIS (BDPM): 65461618",
+    "code CIS (BDPM): 66743613",
+    "code CIS (BDPM): 67592324",
+    "code CIS (BDPM): 67972077",
+    "code CIS (BDPM): 69063120",
+    "code CIS (BDPM): 69667989",
+    "code CIS (BDPM): 69985493"
+   ],
+   "reason": "aucun des 20 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "velpatasvir.md",
+   "drug": "velpatasvir",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 60348342",
+    "code CIS (BDPM): 60704272",
+    "code CIS (BDPM): 61932485",
+    "code CIS (BDPM): 63434686",
+    "code CIS (BDPM): 68425495"
+   ],
+   "reason": "aucun des 5 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "vestronidase_alfa.md",
+   "drug": "vestronidase_alfa",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 61759695"
+   ],
+   "reason": "aucun des 1 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "vitamin_a.md",
+   "drug": "vitamin_a",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 60238376"
+   ],
+   "reason": "aucun des 1 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
+  },
+  {
+   "file": "voxelotor.md",
+   "drug": "voxelotor",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): （geen）"
+   ],
+   "reason": "aucun code CIS (BDPM) pour ce médicament dans fr_licenses.json.gz"
+  },
+  {
+   "file": "voxilaprevir.md",
+   "drug": "voxilaprevir",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Aucune rubrique 4.1 d'un RCP français (BDPM) trouvée pour cette page",
+   "searched": [
+    "code CIS (BDPM): 61932485"
+   ],
+   "reason": "aucun des 1 codes CIS de ce médicament ne correspond à une spécialité à substance active unique dans CIS_bdpm.txt (les associations à plusieurs substances actives ne sont pas utilisées : leur rubrique 4.1 décrit l'association, pas cette substance)"
   }
  ]
 }

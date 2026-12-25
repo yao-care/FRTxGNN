@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 32
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "ALBENDAZOLE"
 predicted_indications: ["coenurosis"]
 description: "Albendazole : nouvelle indication prédite, Cénurose (coenurosis) (niveau de preuve L5). En France, AMM dans la BDPM : 3 (valides : 3)"
@@ -100,6 +100,21 @@ Le statut à jour des AMM de l'albendazole figure dans l'Aperçu rapide et dans 
 
 <!-- review:end fr-lic-20261201s-albendazole-1 -->
 
+<!-- review:begin fr-lsmpc-20261225-albendazole-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ZENTEL 400 mg, comprimé (code CIS 65565944), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Infections intestinales et cutanées
+> · oxyurose (Enterobius vermicularis),
+> · ascaridiose (Ascaris lumbricoïdes),
+> · ankylostomose (Ankylostoma duodenale, Necator americanus),
+
+Source : [ZENTEL 400 mg, comprimé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/65565944/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 65565944 ; date d'AMM : 2005-05-24 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-albendazole-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions médicamenteuses** : 96 interactions sont recensées. Parmi les premières listées, plusieurs sont de niveau modéré : aprépitant, cobicistat, défératirox, iodure I-123, iodure I-131, fostamatinib, alemtuzumab, amprénavir, anagrélide, apalutamide, bendamustine, bexarotène, binimétinib, bocéprévir et bosentan. Les interactions de niveau mineur incluent la cimétidine, la dexaméthasone, la lidocaïne et l'armodafinil.
@@ -130,6 +145,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Albenza (albendazole) prescribing information, Amneal Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1977a867-0ee1-44c0-8da3-fe59c48699f5) |
 | 2026-12-01 | « commercialisé, 3 AMM valides » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ZENTEL 400 mg, comprimé est citée | Section sourcée ajoutée | [ZENTEL 400 mg, comprimé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/65565944/extrait) |
 
 <!-- review:end log -->
 

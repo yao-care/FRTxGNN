@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 229
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "dexamethasone"
 predicted_indications: ["alopecia mucinosa", "telogen effluvium", "Quinquaud's folliculitis decalvans", "alopecia antibody deficiency", "hereditary hypotrichosis with recurrent skin vesicles", "alopecia-intellectual disability-hypergonadotropic hypogonadism syndrome", "atrichia with papular lesions", "alopecia universalis onychodystrophy vitiligo", "prolapse of lacrimal gland"]
 description: "Dexamethasone : nouvelle indication prédite, Alopécie mucineuse (alopecia mucinosa) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20"
@@ -116,6 +116,18 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-dexamethasone-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de AFLAVIS 1 mg/mL, collyre en solution (code CIS 60833559), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Traitement des états inflammatoires non infectieux du segment antérieur de l’œil.
+
+Source : [AFLAVIS 1 mg/mL, collyre en solution — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60833559/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60833559 ; date d'AMM : 2019-02-25 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-dexamethasone-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions médicamenteuses** : 913 interactions sont recensées pour la dexaméthasone. Parmi celles de niveau **majeur** figurent le fentanyl et l'adalimumab. Plusieurs interactions de niveau **modéré** concernent notamment le paclitaxel, l'isotrétinoïne, la nifédipine, l'ibuprofène, le kétorolac, l'acétazolamide, l'acarbose, l'acébutolol, la codéine, la dihydrocodéine, la zidovudine, l'abémaciclib et l'acalabrutinib.
@@ -147,6 +159,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Hemady (dexamethasone) prescribing information, Edenbridge Pharmaceuticals LLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6b9cf32c-6d60-4853-bbfd-2304ffc2c129) |
 | 2026-11-24 | Mention du nombre d'AMM affichées dans l'ancien tableau retirée | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 | 2026-12-01 | « 19 valides, 1 annulée » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de AFLAVIS 1 mg/mL, collyre en solution est citée | Section sourcée ajoutée | [AFLAVIS 1 mg/mL, collyre en solution — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60833559/extrait) |
 
 <!-- review:end log -->
 

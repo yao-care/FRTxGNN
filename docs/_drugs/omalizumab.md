@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 559
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "OMALIZUMAB"
 predicted_indications: ["bronchitis", "atopic eczema", "dermatitis", "bronchial neoplasm (disease)", "acne keloid", "acrodermatitis chronica atrophicans", "hydroa vacciniforme, familial", "neonatal dermatomyositis", "secondary interstitial lung disease specific to childhood associated with a connective tissue disease"]
 description: "Omalizumab : nouvelle indication prédite, Bronchite (bronchitis) (niveau de preuve L5). En France, AMM dans la BDPM : 12 (valides : 12)"
@@ -110,6 +110,20 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-omalizumab-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de OMLYCLO 75 mg, solution injectable en stylo prérempli (code CIS 60909042), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Asthme allergique
+> Omlyclo est indiqué chez les adultes, adolescents et enfants (âgés de 6 ans à moins de 12 ans).
+> Le traitement par Omlyclo ne doit être envisagé que chez les patients présentant un asthme dont la dépendance aux IgE (immunoglobulines E) a été établie sur des critères probants (voir rubrique 4.2).
+
+Source : [OMLYCLO 75 mg, solution injectable en stylo prérempli — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/omlyclo-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 60909042 ; date d'AMM : 2025-09-11 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-omalizumab-1 -->
+
 ## Considérations de sécurité
 
 - **Interactions médicamenteuses** : 8 interactions ont été recensées. L'une est de niveau modéré (omacétaxine mépésuccinate). Les autres sont de niveau mineur (sulfate, acétate, gluconate et chlorure de zinc, échinacée, vitamine E), ainsi que la liaison à sa cible, la chaîne lourde epsilon de l'immunoglobuline.
@@ -138,6 +152,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Omlyclo (omalizumab-igec) prescribing information, CELLTRION USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dbd8709f-1636-45d9-ba94-5a3bc5f22f84) |
 | 2026-11-24 | Nombre d'AMM mis à jour | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de OMLYCLO 75 mg, solution injectable en stylo prérempli est citée | Section sourcée ajoutée | [OMLYCLO 75 mg, solution injectable en stylo prérempli — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/omlyclo-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

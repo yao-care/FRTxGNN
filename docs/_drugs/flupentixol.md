@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 340
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "flupentixol"
 predicted_indications: ["retinal dystrophy with or without extraocular anomalies", "Charcot-Marie-Tooth disease, demyelinating, type 1G", "congenital disorder of glycosylation with defective fucosylation", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "hydranencephaly (disease)", "myopia X-linked", "syndromic myopia", "myopia 26, X-linked, female-limited", "atypical glycine encephalopathy"]
 description: "Flupentixol : nouvelle indication prédite, Dystrophie rétinienne avec ou sans anomalies extraoculaires (retinal dystrophy with or without extraocular anomalies) (niveau de preuve L5). Indication d'or…"
@@ -82,6 +82,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-flupentixol-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de FLUANXOL LP 100 mg/1 ml, solution injectable (IM) (code CIS 69804637), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Traitement au long cours des états psychotiques chroniques (schizophrénies, délires chroniques non schizophréniques : délires paranoïaques, psychoses hallucinatoires chroniques).
+
+Source : [FLUANXOL LP 100 mg/1 ml, solution injectable (IM) — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/69804637/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 69804637 ; date d'AMM : 1983-03-01 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-flupentixol-1 -->
+
 ## Considérations de Sécurité
 
 **Interactions médicamenteuses / pharmacologie :** les données compilées ne rapportent aucune interaction médicamenteuse classée par niveau de gravité. Elles décrivent uniquement les cibles pharmacologiques du flupentixol : récepteurs dopaminergiques D1, D2, D3 et D5.
@@ -125,6 +137,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « 'AMM française est annulée et l » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « et la faisabilité de la formulation, au vu de l'AMM annulée » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de FLUANXOL LP 100 mg/1 ml, solution injectable (IM) est citée | Section sourcée ajoutée | [FLUANXOL LP 100 mg/1 ml, solution injectable (IM) — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/69804637/extrait) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 399
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "insulin aspart"
 predicted_indications: ["autoimmune oophoritis", "opsismodysplasia", "thiamine-responsive dysfunction syndrome", "classic stiff person syndrome", "focal stiff limb syndrome", "pancreatic agenesis", "drug-induced localized lipodystrophy", "centrifugal lipodystrophy"]
 description: "Insulin Aspart : nouvelle indication prédite, Autoimmune oophoritis (niveau de preuve L5). En France, AMM dans la BDPM : 11 (valides : 11)"
@@ -126,6 +126,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-insulin_aspart-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de FIASP PENFILL 100 unités/ml, solution injectable en cartouche (code CIS 60810891), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Traitement du diabète de l’adulte, des adolescents et des enfants âgés de 1 an et plus.
+
+Source : [FIASP PENFILL 100 unités/ml, solution injectable en cartouche — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/fiasp-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 60810891 ; date d'AMM : 2017-01-09 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-insulin_aspart-1 -->
+
 ## Considérations de Sécurité
 
 Veuillez consulter la notice pour les informations de sécurité.
@@ -170,6 +182,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « et les 11 AMM françaises sont toutes annulées : la validation réglementaire et de sécurité doit précéder toute avancée » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « les AMM annulées ne couvrant plus aucun produit commercialisé » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Novolog Mix 70/30 (insulin aspart) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=66da64f7-ca50-47d2-95fa-de37005eef85) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de FIASP PENFILL 100 unités/ml, solution injectable en cartouche est citée | Section sourcée ajoutée | [FIASP PENFILL 100 unités/ml, solution injectable en cartouche — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/fiasp-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

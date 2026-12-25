@@ -5,7 +5,7 @@ parent: Preuves modérées (L3-L4)
 nav_order: 204
 evidence_level: L4
 indication_count: 7
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "cyclosporine"
 predicted_indications: ["granulomatous disease, chronic, autosomal recessive", "brain aneurysm", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "congenital ichthyosiform erythroderma", "fetal erythroblastosis", "brachydactyly-syndactyly syndrome", "prolapse of lacrimal gland"]
 description: "Cyclosporine : nouvelle indication prédite, Granulomatose septique chronique, autosomique récessive (granulomatous disease, chronic, autosomal recessive) (niveau de preuve L4). Indication d'origine :…"
@@ -104,6 +104,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-cyclosporine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de VEVIZYE 1 mg/mL, collyre en solution (code CIS 62478758), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Traitement de la kératoconjonctivite sèche chez les patients adultes présentant une sécheresse oculaire modérée à sévère qui ne s’améliore pas malgré l’utilisation de substituts lacrymaux (voir rubrique 5.1).
+
+Source : [VEVIZYE 1 mg/mL, collyre en solution — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/vevizye-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 62478758 ; date d'AMM : 2024-09-19 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-cyclosporine-1 -->
+
 ## Considérations de Sécurité
 
 Les mises en garde et contre-indications issues de la notice ne sont pas disponibles dans les données compilées. Veuillez consulter la notice pour ces informations.
@@ -159,6 +171,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Cyclosporine, Modfied (cyclosporine) prescribing information, Apotex Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5baaf78c-90f6-abcf-52c8-814490f3cf9f) |
 | 2026-11-24 | Nombre d'AMM mis à jour | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 | 2026-11-24 | Nombre d'AMM mis à jour | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de VEVIZYE 1 mg/mL, collyre en solution est citée | Section sourcée ajoutée | [VEVIZYE 1 mg/mL, collyre en solution — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/vevizye-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

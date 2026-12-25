@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 804
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "vancomycin"
 predicted_indications: ["diffuse scleroderma", "paratyphoid fever", "salmonellosis", "congenital analbuminemia", "polyclonal hyperviscosity syndrome", "hyperamylasemia", "typhoid fever", "blood group incompatibility", "streptococcal pneumonia", "premalignant hematological system disease"]
 description: "Vancomycin : nouvelle indication prédite, Sclérodermie diffuse (diffuse scleroderma) (niveau de preuve L5). En France, AMM dans la BDPM : 12 (valides : 12)"
@@ -107,6 +107,25 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-vancomycin-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de VANCOMYCINE VIATRIS 125 mg, poudre pour solution à diluer pour perfusion (code CIS 60033510), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Administration intraveineuse
+> La vancomycine est indiquée pour tous les groupes d'âges pour le traitement des infections suivantes (voir rubriques 4.2, 4.4 et 5.1) :
+> · Infections compliquées de la peau et des tissus mous (ICPTM)
+> · Infections des os et des articulations
+> · Pneumonies communautaires (PC)
+> · Pneumonies nosocomiales (PN), y compris pneumonies acquises sous ventilation mécanique (PAVM)
+> · Endocardites infectieuses
+> · Méningites bactériennes aiguës
+
+Source : [VANCOMYCINE VIATRIS 125 mg, poudre pour solution à diluer pour perfusion — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60033510/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60033510 ; date d'AMM : 1996-07-31 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-vancomycin-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (associations médicament-maladie, et non texte de la notice) : maladie rénale, pyourètre, neutropénie, agranulocytose, troubles de l'audition et maladies du système auditif.
@@ -149,6 +168,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « 'AMM française est annulée, et l » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Tyzavan (vancomycin) prescribing information, Hikma Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=72e9c5e2-07cc-4a8b-ba64-b2e7619ea560) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de VANCOMYCINE VIATRIS 125 mg, poudre pour solution à diluer pour perfusion est citée | Section sourcée ajoutée | [VANCOMYCINE VIATRIS 125 mg, poudre pour solution à diluer pour perfusion — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60033510/extrait) |
 
 <!-- review:end log -->
 

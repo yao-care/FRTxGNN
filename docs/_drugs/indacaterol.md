@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 396
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "indacaterol"
 predicted_indications: ["nephrogenic syndrome of inappropriate antidiuresis", "headache disorder", "trigeminal autonomic cephalalgia", "paratenonitis", "calcific tendinitis", "hypertrichosis (disease)", "bronchial disease", "myositis", "anaphylaxis", "Ambras type hypertrichosis universalis congenita"]
 description: "Indacaterol : nouvelle indication prédite, Nephrogenic syndrome of inappropriate antidiuresis (niveau de preuve L5). En France, AMM dans la BDPM : 7 (valides : 7)"
@@ -131,6 +131,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-indacaterol-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ONBREZ BREEZHALER 300 microgrammes, poudre pour inhalation en gélule (code CIS 62036213), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Onbrez Breezhaler est indiqué en traitement bronchodilatateur continu de l’obstruction des voies respiratoires chez les patients adultes atteints de broncho-pneumopathie chronique obstructive (BPCO).
+
+Source : [ONBREZ BREEZHALER 300 microgrammes, poudre pour inhalation en gélule — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/onbrez-breezhaler-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 62036213 ; date d'AMM : 2009-11-30 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-indacaterol-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances (pas du texte de la notice)** : hypertension, syndrome du QT long (y compris familial), épilepsie, hyperglycémie, diabète et acidocétose diabétique, carence en potassium, arrêt cardiaque soudain, maladie de la conduction cardiaque, thyrotoxicose/hyperthyroïdie/maladie de Basedow, maladie coronarienne.
@@ -173,6 +185,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « Les sept MM recensées sont toutes annulées ; a » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « (AMM annulées) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-12-01 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [ChEMBL CHEMBL1789842 (indacaterol maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1789842) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ONBREZ BREEZHALER 300 microgrammes, poudre pour inhalation en gélule est citée | Section sourcée ajoutée | [ONBREZ BREEZHALER 300 microgrammes, poudre pour inhalation en gélule — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/onbrez-breezhaler-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

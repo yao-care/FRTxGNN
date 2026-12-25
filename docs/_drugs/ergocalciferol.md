@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 5
 monitor_inn: "ergocalciferol"
 predicted_indications: ["acromesomelic dysplasia, Campailla Martinelli type", "renal tubular acidosis", "craniofacial conodysplasia", "renal osteodystrophy", "calcium-alkali syndrome"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Ergocalciferol : nouvelle indication prédite, Dysplasie acromésomélique de type Campailla-Martinelli (acromesomelic dysplasia, Campailla Martinelli type) (niveau de preuve L5)."
 ---
 
@@ -94,6 +94,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-ergocalciferol-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de STEROGYL 2 000 000 UI/100 ml, solution buvable en gouttes (code CIS 62457493), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Prophylaxie et/ou traitement de la carence en vitamine D.
+
+Source : [STEROGYL 2 000 000 UI/100 ml, solution buvable en gouttes — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/62457493/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 62457493 ; date d'AMM : 1997-03-21 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-ergocalciferol-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions médicamenteuses** : 55 interactions recensées. Les interactions de niveau majeur concernent d'autres dérivés de la vitamine D : cholécalciférol, calcifédiol, calcitriol et doxercalciférol (risque d'addition d'effets et d'hypercalcémie). Des interactions modérées sont signalées, entre autres, avec l'hydrochlorothiazide, la chlorothiazide, la chlortalidone, la digoxine, la carbamazépine, l'amobarbital, le butalbital, la rifabutine, la cholestyramine, le colesevelam, le colestipol, le sévélamer et l'oxyde de magnésium. Une interaction mineure est signalée avec la cimétidine.
@@ -122,6 +134,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Vitamin D (ergocalciferol) prescribing information, Preferred Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ba2076ef-1650-45e1-b092-a4c449dd6210) |
 | 2026-12-01 | « 7 AMM valides, aucune annulée » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de STEROGYL 2 000 000 UI/100 ml, solution buvable en gouttes est citée | Section sourcée ajoutée | [STEROGYL 2 000 000 UI/100 ml, solution buvable en gouttes — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/62457493/extrait) |
 
 <!-- review:end log -->
 

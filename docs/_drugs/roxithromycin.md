@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 684
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "roxithromycin"
 predicted_indications: ["leprosy", "hypertrichosis (disease)", "malformation syndrome with odontal and/or periodontal component", "Ambras type hypertrichosis universalis congenita", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "nephrogenic syndrome of inappropriate antidiuresis", "pulmonary hypertension"]
 description: "Roxithromycin : nouvelle indication prédite, Lèpre (leprosy) (niveau de preuve L5). En France, AMM dans la BDPM : 10 (valides : 10)"
@@ -105,6 +105,19 @@ Les AMM recensées figurent dans le tableau ci-dessus.
 
 <!-- review:end fr-lic-20261106-roxithromycin-1 -->
 
+<!-- review:begin fr-lsmpc-20261225-roxithromycin-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ROXITHROMYCINE TEVA 150 mg, comprimé pelliculé (code CIS 60526880), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Elles procèdent de l'activité antibactérienne et des caractéristiques pharmacocinétiques de la roxithromycine.
+> Elles tiennent compte à la fois des études cliniques auxquelles a donné lieu ce médicament et de sa place dans l'éventail des produits antibactériens actuellement disponibles.
+
+Source : [ROXITHROMYCINE TEVA 150 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60526880/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60526880 ; date d'AMM : 2003-01-23 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-roxithromycin-1 -->
+
 ## Considérations de Sécurité
 
 Veuillez consulter la notice pour les informations de sécurité.
@@ -134,6 +147,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « toutes annulées » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ROXITHROMYCINE TEVA 150 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [ROXITHROMYCINE TEVA 150 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60526880/extrait) |
 
 <!-- review:end log -->
 

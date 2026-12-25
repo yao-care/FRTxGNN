@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 412
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "irbesartan"
 predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension with unclear multifactorial mechanism", "pulmonary hypertension owing to lung disease and/or hypoxia"]
 description: "Irbesartan : nouvelle indication prédite, Malignant hypertensive renal disease (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20"
@@ -117,6 +117,19 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-irbesartan-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de IRBESARTAN CRISTERS PHARMA 300 mg, comprimé pelliculé (code CIS 60938446), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> IRBESARTAN CRISTERS PHARMA est indiqué chez l’adulte, dans le traitement de l'hypertension artérielle essentielle.
+> Il est également indiqué dans le traitement de l'atteinte rénale chez les patients adultes hypertendus diabétiques de type 2, dans le cadre de la prise en charge par un médicament antihypertenseur (voir rubriques 4.3, 4.4, 4.5 et 5.1).
+
+Source : [IRBESARTAN CRISTERS PHARMA 300 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60938446/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60938446 ; date d'AMM : 2009-06-02 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-irbesartan-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (relations médicament-maladie, et non texte de notice) : angio-œdème (dont héréditaire et induit par les bloqueurs du SRAA), pancréatite, lupus érythémateux systémique, myopathie et rhabdomyolyse, diabète et acidocétose diabétique, hypotension, anurie, sténose/obstruction de l'artère rénale, encéphalopathie hépatique, hyperparathyroïdie, hypercalcémie, goutte et hyperuricémie, carence en potassium, ictère néonatal, néphrocalcinose.
@@ -147,6 +160,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-24 | Tableau : l’AMM 69985835 (IRBESARTAN CRISTERS 75 mg) est archivée, non active | Remplacé par le tableau d'AMM généré par programme (auparavant : Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal)) | [Base de données publique des médicaments (BDPM) – fiche 69985835](https://base-donnees-publique.medicaments.gouv.fr/medicament/69985835/extrait) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Avapro (irbesartan) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7885b2a8-be4e-48ab-8113-4e6ab791eb98) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de IRBESARTAN CRISTERS PHARMA 300 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [IRBESARTAN CRISTERS PHARMA 300 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60938446/extrait) |
 
 <!-- review:end log -->
 

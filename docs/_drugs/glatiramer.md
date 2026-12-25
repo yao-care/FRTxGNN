@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 363
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Glatiramer : nouvelle indication prédite, Hémoglobinopathie (niveau de preuve L5). Indication d'origine : Non renseignée dans les données d'AMM compilées (usage connu : scléro…"
 monitor_inn: "glatiramer"
 predicted_indications: ["hemoglobinopathy"]
@@ -91,6 +91,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-glatiramer-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de COPAXONE 20 mg/ml, solution injectable en seringue préremplie (code CIS 60082062), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> COPAXONE est indiqué dans le traitement des formes rémittentes de sclérose en plaques (SEP) (voir rubrique 5.1 pour les informations importantes concernant la population dans laquelle l’efficacité a été établie).
+> COPAXONE n'est pas indiqué dans le traitement des formes progressives d'emblée ou secondairement progressives de sclérose en plaques.
+
+Source : [COPAXONE 20 mg/ml, solution injectable en seringue préremplie — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60082062/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60082062 ; date d'AMM : 2017-07-03 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-glatiramer-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions Médicamenteuses** : une interaction de niveau **majeur** est rapportée avec le **natalizumab** (source : DDInter).
@@ -127,6 +140,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « Les quatre AMM ont le statut « annulée » » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « (AMM annulées) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Glatopa (glatiramer acetate) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0679689e-8930-4d6a-b922-5125082b2716) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de COPAXONE 20 mg/ml, solution injectable en seringue préremplie est citée | Section sourcée ajoutée | [COPAXONE 20 mg/ml, solution injectable en seringue préremplie — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60082062/extrait) |
 
 <!-- review:end log -->
 

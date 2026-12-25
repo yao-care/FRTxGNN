@@ -3,7 +3,7 @@ layout: default
 title: Rabeprazole
 parent: Usages connus uniquement (aucune nouvelle prédiction)
 nav_order: 645
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Rabeprazole : usages connus et statut commercial en France ; actuellement aucune nouvelle indication candidate"
 predicted_indications: []
 indication_count: 0
@@ -108,6 +108,25 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-rabeprazole-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de RABEPRAZOLE CRISTERS PHARMA 10 mg, comprimé gastro-résistant (code CIS 61212982), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Les comprimés de RABEPRAZOLE CRISTERS PHARMA sont indiqués dans le traitement :
+> · de l'ulcère duodénal évolutif,
+> · de l'ulcère gastrique évolutif bénin,
+> · de l'œsophagite érosive ou ulcérative symptomatique par reflux gastro-œsophagien (RGO),
+> · d’entretien du reflux gastro-œsophagien (entretien RGO),
+> · symptomatique du reflux gastro-œsophagien modéré à très sévère (RGO symptomatique),
+> · du syndrome de Zollinger Ellison,
+> · de l'éradication de Helicobacter pylori en cas de maladie ulcéreuse gastro-duodénale, en association à une antibiothérapie adaptée. Voir rubrique 4.2
+
+Source : [RABEPRAZOLE CRISTERS PHARMA 10 mg, comprimé gastro-résistant — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61212982/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 61212982 ; date d'AMM : 2012-10-31 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-rabeprazole-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (et non du texte de la notice) : maladie hépatique, maladie de la vésicule biliaire, ostéoporose, ostéoporose post-ménopausique, fracture osseuse.
@@ -129,6 +148,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | « au moins 19 valides » → renvoi à la ligne du programme | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de RABEPRAZOLE CRISTERS PHARMA 10 mg, comprimé gastro-résistant est citée | Section sourcée ajoutée | [RABEPRAZOLE CRISTERS PHARMA 10 mg, comprimé gastro-résistant — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61212982/extrait) |
 
 <!-- review:end log -->
 

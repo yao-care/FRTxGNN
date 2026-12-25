@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 526
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "NARATRIPTAN"
 predicted_indications: ["atrophoderma vermiculata", "ulerythema ophryogenesis"]
 description: "Naratriptan : nouvelle indication prédite, Atrophoderma vermiculata (niveau de preuve L5). En France, AMM dans la BDPM : 9 (valides : 9)"
@@ -103,6 +103,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-naratriptan-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de NARATRIPTAN VIATRIS 2,5 mg, comprimé pelliculé (code CIS 64876127), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Traitement de la phase céphalalgique de la crise de migraine avec ou sans aura.
+
+Source : [NARATRIPTAN VIATRIS 2,5 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/64876127/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 64876127 ; date d'AMM : 2011-07-28 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-naratriptan-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (liées au graphe, et non au texte de la notice) : hypertension, insuffisance hépatique, diabète et acidocétose diabétique, coronaropathie, obésité, accident vasculaire cérébral et maladies cérébrovasculaires, infarctus du myocarde, thrombose coronaire, ischémie myocardique, angor de Prinzmetal, accident ischémique transitoire, insuffisance vertébrobasilaire, maladie vasculaire périphérique et claudication intermittente, hémoglobinopathie, **migraine hémiplégique familiale ou sporadique**.
@@ -153,6 +165,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « et l'AMM française est annulée » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « l'AMM étant annulée » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: naratriptan prescribing information, ASCLEMED USA INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=63ea356f-0895-4540-b242-8e611eacd938) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de NARATRIPTAN VIATRIS 2,5 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [NARATRIPTAN VIATRIS 2,5 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/64876127/extrait) |
 
 <!-- review:end log -->
 

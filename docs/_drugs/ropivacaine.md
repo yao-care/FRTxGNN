@@ -5,7 +5,7 @@ parent: Preuves modérées (L3-L4)
 nav_order: 680
 evidence_level: L3
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Ropivacaine : nouvelle indication prédite, Migraine (migraine disorder) (niveau de preuve L3). Indication d'origine : Non disponible (le texte de l'indication de l'AMM est vide)"
 monitor_inn: "ropivacaine"
 predicted_indications: ["migraine disorder", "migraine with brainstem aura", "nephrogenic syndrome of inappropriate antidiuresis", "dysthymic disorder"]
@@ -104,6 +104,21 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-ropivacaine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ROPIVACAINE NORIDEM 5 mg/mL, solution injectable (code CIS 60914235), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> ROPIVACAINE NORIDEM 5 mg/mL, solution injectable est indiqué chez l’adulte :
+> · en administration rachidienne (intrathécale) pour anesthésie chirurgicale.
+> Chez les nourrissons à partir de 1 an et les enfants jusqu’à 12 ans inclus pour la prise en charge de la douleur aiguë (per et post opératoire) :
+> · Bloc nerveux périphérique unique.
+
+Source : [ROPIVACAINE NORIDEM 5 mg/mL, solution injectable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60914235/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60914235 ; date d'AMM : 2019-04-15 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-ropivacaine-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (relations médicament-maladie, et non texte de la notice) : bronchopneumopathie chronique obstructive, insuffisance respiratoire, cœur pulmonaire, asthme, maladies cardiovasculaires et cardiaques, maladie rénale, maladie hépatique, maladies des voies biliaires et ictère obstructif, myasthénie grave et maladies de la jonction neuromusculaire, déficit en butyrylcholinestérase, iléus paralytique, occlusion intestinale, maladie inflammatoire de l'intestin, hyperplasie bénigne de la prostate, rétrécissement urétral, hypertension intracrânienne, troubles liés à l'usage de substances. Ces éléments sont indicatifs et doivent être confirmés par la notice.
@@ -142,6 +157,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « De plus, la seule AMM française est annulée et les données de sécurité de la notice sont absentes, ce qui bloque le passage au criblage de s » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Naropin (ropivacaine hydrochloride) prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cb6583ff-cde4-4280-aa5b-0bea2b844792) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ROPIVACAINE NORIDEM 5 mg/mL, solution injectable est citée | Section sourcée ajoutée | [ROPIVACAINE NORIDEM 5 mg/mL, solution injectable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60914235/extrait) |
 
 <!-- review:end log -->
 

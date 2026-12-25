@@ -5,7 +5,7 @@ parent: Preuves modérées (L3-L4)
 nav_order: 182
 evidence_level: L3
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Clobetasol : nouvelle indication prédite, Lymphome cutané primitif à cellules T (niveau de preuve L3). Indication d'origine : Non renseignée dans les données d'AMM"
 monitor_inn: "clobetasol"
 predicted_indications: ["primary cutaneous T-cell lymphoma"]
@@ -112,6 +112,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-clobetasol-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de CLARELUX 500 microgrammes/g, mousse pour application cutanée en flacon pressurisé (code CIS 60021312), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> CLARELUX est indiqué chez l’adulte et l’adolescent de plus de 12 ans en traitement de courte durée des dermatoses du cuir chevelu sensibles aux corticostéroïdes, telles que le psoriasis, ne répondant pas de manière satisfaisante à des corticostéroïdes moins forts.
+
+Source : [CLARELUX 500 microgrammes/g, mousse pour application cutanée en flacon pressurisé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60021312/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60021312 ; date d'AMM : 2012-04-17 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-clobetasol-1 -->
+
 ## Considérations de Sécurité
 
 - **Effets indésirables locaux (selon la littérature)** : atrophie cutanée, vergetures et, en cas d'application étendue, freination de l'axe hypothalamo-hypophyso-surrénalien.
@@ -149,6 +161,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « es 9 AMM recensées sont toutes valides et l » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « Statut réglementaire : médicament commercialisé, avec 9 AMM valides sur 9 ; vérifier la disponibilité actuelle des spécialités concernées » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Clobetasol Propionate (Emollient) (clobetasol propionate) prescribing information, The J. Molner Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=26ccb1d8-c466-e238-e063-6394a90a0069) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de CLARELUX 500 microgrammes/g, mousse pour application cutanée en flacon pressurisé est citée | Section sourcée ajoutée | [CLARELUX 500 microgrammes/g, mousse pour application cutanée en flacon pressurisé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60021312/extrait) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 189
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "CLOPIDOGREL"
 predicted_indications: ["migraine with brainstem aura", "migraine disorder", "osteoarthritis", "tendinitis", "myositis fibrosa", "idiopathic granulomatous myositis", "rheumatoid arthritis"]
 description: "Clopidogrel : nouvelle indication prédite, Migraine with brainstem aura (niveau de preuve L5). En France, AMM dans la BDPM : 18 (valides : 16)"
@@ -119,6 +119,21 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-clopidogrel-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de CLOPIDOGREL ZF 75 mg, comprimé pelliculé (code CIS 60124999), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Prévention secondaire des événements athérothrombotiques
+> Le clopidogrel est indiqué :
+> · chez les patients adultes souffrant d’un infarctus du myocarde (datant de quelques jours à moins de 35 jours), d’un accident vasculaire cérébral ischémique (datant de plus de 7 jours et de moins de 6 mois) ou d’une artériopathie oblitérante des membres inférieurs établie ;
+> · chez les patients adultes souffrant d’un syndrome coronaire aigu :
+
+Source : [CLOPIDOGREL ZF 75 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60124999/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60124999 ; date d'AMM : 2012-07-24 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-clopidogrel-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (et non du texte de la notice) : insuffisance hépatique aiguë, hépatite, trouble de la coagulation, traumatisme, purpura thrombopénique, ulcère gastroduodénal actif, hémorragie intracrânienne.
@@ -169,6 +184,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « (AMM annulées) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Plavix (clopidogrel) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de8b0b67-eb25-4684-83b5-7ad785314227) |
 | 2026-11-24 | Nombre d'AMM mis à jour | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de CLOPIDOGREL ZF 75 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [CLOPIDOGREL ZF 75 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60124999/extrait) |
 
 <!-- review:end log -->
 

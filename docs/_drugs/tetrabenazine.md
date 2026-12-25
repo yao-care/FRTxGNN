@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 748
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "tetrabenazine"
 predicted_indications: ["polycystic kidney disease 3 with or without polycystic liver disease", "renal-hepatic-pancreatic dysplasia", "Joubert syndrome with renal defect", "karyomegalic interstitial nephritis", "thoracic malformation", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "acute intermittent porphyria", "adult familial nephronophthisis-spastic quadriparesia syndrome", "atypical glycine encephalopathy", "congenital disorder of glycosylation with defective fucosylation"]
 description: "Tetrabenazine : nouvelle indication prédite, Polycystic kidney disease 3 with or without polycystic liver disease (niveau de preuve L5). En France, AMM dans la BDPM : 2 (valides : 2)"
@@ -83,6 +83,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-tetrabenazine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de XENAZINE 25 mg, comprimé sécable (code CIS 62463044), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Mouvements anormaux liés à la maladie de Huntington.
+
+Source : [XENAZINE 25 mg, comprimé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/62463044/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 62463044 ; date d'AMM : 2005-07-28 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-tetrabenazine-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (relations médicament-maladie, et non texte de la notice) : atrophie multisystématisée, syndrome de tachycardie orthostatique posturale, hypotension orthostatique et troubles hypotensifs, syndrome du QT long (y compris familial) et torsades de pointes, troubles anxieux, troubles névrotiques et dysthymie, maladie hépatique, maladie de la vésicule biliaire, dyskinésie tardive et dyskinésie linguo-faciale-buccale, syndrome parkinsonien et maladie de Parkinson, akathisie induite par les médicaments, hyperprolactinémie (y compris familiale ou acquise) et tumeur hypophysaire sécrétant de la prolactine.
@@ -123,6 +135,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « (AMM annulées) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Xenazine (tetrabenazine) prescribing information, Lundbeck Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ac768bab-8afa-4446-bc7f-caeeffec0cda) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de XENAZINE 25 mg, comprimé sécable est citée | Section sourcée ajoutée | [XENAZINE 25 mg, comprimé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/62463044/extrait) |
 
 <!-- review:end log -->
 

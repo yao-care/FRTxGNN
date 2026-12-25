@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 404
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "insulin lispro"
 predicted_indications: ["autoimmune oophoritis", "thiamine-responsive dysfunction syndrome", "classic stiff person syndrome", "focal stiff limb syndrome", "opsismodysplasia", "drug-induced localized lipodystrophy", "pancreatic agenesis", "centrifugal lipodystrophy", "pressure-induced localized lipoatrophy"]
 description: "Insulin Lispro : nouvelle indication prédite, Ovarite auto-immune (autoimmune oophoritis) (niveau de preuve L5). En France, AMM dans la BDPM : 13 (valides : 13)"
@@ -118,6 +118,18 @@ Les AMM (HUMALOG, LYUMJEV) sont détenues par ELI LILLY NEDERLAND BV.
 
 <!-- review:end fr-lic-20261106-insulin_lispro-1 -->
 
+<!-- review:begin fr-lsmpc-20261225-insulin_lispro-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de HUMALOG MIX25 100 UI/ml KWIKPEN, suspension injectable (code CIS 61872223), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Traitement des adultes et enfants atteints de diabète nécessitant un traitement par insuline pour maintenir un équilibre glycémique normal. Humalog est également indiqué pour la stabilisation initiale du diabète.
+
+Source : [HUMALOG MIX25 100 UI/ml KWIKPEN, suspension injectable — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/humalog-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 61872223 ; date d'AMM : 2008-01-31 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-insulin_lispro-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions Médicamenteuses** : 352 interactions sont recensées. Celles affichées dans les données compilées sont surtout de niveau modéré :
@@ -168,6 +180,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « (raisons de l'annulation des AMM) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Admelog (insulin lispro) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=12ec9e3f-e2ac-43a1-b334-8b6538cf2bb0) |
 | 2026-11-24 | Nombre d'AMM mis à jour | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de HUMALOG MIX25 100 UI/ml KWIKPEN, suspension injectable est citée | Section sourcée ajoutée | [HUMALOG MIX25 100 UI/ml KWIKPEN, suspension injectable — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/humalog-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

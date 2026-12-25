@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 2
 monitor_inn: "bexarotene"
 predicted_indications: ["primary cutaneous B-cell lymphoma", "lymphosarcoma"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Bexarotene : nouvelle indication prédite, Lymphome cutané primitif à cellules B (primary cutaneous B-cell lymphoma) (niveau de preuve L5)."
 ---
 
@@ -103,6 +103,18 @@ Le statut à jour des AMM du bexarotène figure dans l'Aperçu rapide et dans le
 
 <!-- review:end fr-lic-20261201s-bexarotene-1 -->
 
+<!-- review:begin fr-lsmpc-20261225-bexarotene-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de BEXAROTENE CIPLA 75 mg, capsule molle (code CIS 65407392), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> BEXAROTENE CIPLA est indiqué pour le traitement des manifestations cutanées des lymphomes cutanés T épidermotropes (LCT) de l’adulte, au stade avancé et réfractaires à au moins un traitement systémique.
+
+Source : [BEXAROTENE CIPLA 75 mg, capsule molle — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/65407392/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 65407392 ; date d'AMM : 2021-10-27 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-bexarotene-1 -->
+
 ## Cytotoxicité
 
 | Élément | Contenu |
@@ -147,6 +159,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Targretin (bexarotene) prescribing information, Bausch Health US, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1d056725-0576-4338-8089-6336e768ccdc) |
 | 2026-12-01 | « les deux AMM valides » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de BEXAROTENE CIPLA 75 mg, capsule molle est citée | Section sourcée ajoutée | [BEXAROTENE CIPLA 75 mg, capsule molle — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/65407392/extrait) |
 
 <!-- review:end log -->
 

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 6
 monitor_inn: "atezolizumab"
 predicted_indications: ["uterine ligament adenocarcinoma", "endocervical carcinoma", "adenoid cystic carcinoma of the cervix uteri", "uterine ligament serous adenocarcinoma", "signet ring cell variant cervical mucinous adenocarcinoma", "intestinal variant cervical mucinous adenocarcinoma"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Atezolizumab : nouvelle indication prédite, Adénocarcinome du ligament utérin (niveau de preuve L5). Indication d'origine : Carcinome urothélial"
 ---
 
@@ -121,6 +121,21 @@ L'atézolizumab est commercialisé en France (titulaire : Roche Registration, Al
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-atezolizumab-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de TECENTRIQ 1200 mg, solution à diluer pour perfusion (code CIS 60345905), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Carcinome urothélial
+> Tecentriq en monothérapie est indiqué dans le traitement des patients adultes atteints d'un carcinome urothélial localement avancé ou métastatique :
+> • après une chimiothérapie antérieure à base de platine, ou
+> • considérés inéligibles au cisplatine et dont les tumeurs présentent une expression de PD-L1 ≥ 5 % (voir rubrique 5.1).
+
+Source : [TECENTRIQ 1200 mg, solution à diluer pour perfusion — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/tecentriq-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 60345905 ; date d'AMM : 2017-09-21 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-atezolizumab-1 -->
+
 ## Cytotoxicité
 
 | Élément | Contenu |
@@ -162,11 +177,12 @@ Ces interactions concernent surtout les immunosuppresseurs et les vaccins vivant
 
 ## Journal de vérification
 
-Ci-dessous le journal de vérification de cette page. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle) ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Tecentriq (atezolizumab) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6fa682c9-a312-4932-9831-f286908660ee) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de TECENTRIQ 1200 mg, solution à diluer pour perfusion est citée | Section sourcée ajoutée | [TECENTRIQ 1200 mg, solution à diluer pour perfusion — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/tecentriq-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

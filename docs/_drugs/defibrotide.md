@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 221
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "defibrotide"
 predicted_indications: ["pseudo-von Willebrand disease", "primary release disorder of platelets", "Glanzmann thrombasthenia", "thrombotic thrombocytopenic purpura", "Scott syndrome", "bleeding diathesis due to a collagen receptor defect", "hemorrhagic disorder due to a constitutional thrombocytopenia", "congenital factor V deficiency", "fetal and neonatal alloimmune thrombocytopenia", "thrombocytopenic purpura"]
 description: "Defibrotide : nouvelle indication prédite, Pseudo-maladie de von Willebrand (rang 1) (niveau de preuve L5). En France, AMM dans la BDPM : 1 (valides : 1)"
@@ -104,6 +104,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-defibrotide-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de DEFITELIO 80 mg/mL solution à diluer pour perfusion (code CIS 69439245), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Defitelio est indiqué pour le traitement de la maladie veino-occlusive (MVO) hépatique sévère, également appelée syndrome d’obstruction sinusoïdale (SOS) dans le cadre de la transplantation de cellules souches hématopoïétiques (TCSH).
+> Il est indiqué chez les adultes et les adolescents, les enfants et les nourrissons âgés de plus d’un mois.
+
+Source : [DEFITELIO 80 mg/mL solution à diluer pour perfusion — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/defitelio-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 69439245 ; date d'AMM : 2013-10-18 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-defibrotide-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions médicamenteuses** : 130 interactions ont été recensées. Parmi les principales, de niveau **majeur** : acide acétylsalicylique, abciximab, acalabrutinib, alteplase, fondaparinux, anagrélide, déférasirox, ibritumomab tiuxétan et tositumomab (y compris marqué à l'iode 131). De niveau **modéré** : AINS (ibuprofène, kétorolac, célécoxib, diclofénac topique), fluvoxamine, oméga-3, ainsi que fenfluramine, dexfenfluramine et sibutramine. La plupart de ces associations concernent des agents antiagrégants, anticoagulants ou thrombolytiques et majorent le risque hémorragique.
@@ -152,6 +165,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « 'AMM française est annulée et l » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « (AMM annulée) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Defitelio (defibrotide sodium) prescribing information, Jazz Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2c3db989-d7ad-41ed-9ebf-698dcf6c24ec) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de DEFITELIO 80 mg/mL solution à diluer pour perfusion est citée | Section sourcée ajoutée | [DEFITELIO 80 mg/mL solution à diluer pour perfusion — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/defitelio-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

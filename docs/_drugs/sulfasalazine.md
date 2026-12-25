@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 721
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "SULFASALAZINE"
 predicted_indications: ["brachydactyly-syndactyly syndrome", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "congenital hypotrichosis with juvenile macular dystrophy", "osteoarthritis", "WHIM syndrome", "acromesomelic dysplasia, Hunter-Thompson type", "brachyolmia-amelogenesis imperfecta syndrome", "myosclerosis"]
 description: "Sulfasalazine : nouvelle indication prédite, Brachydactyly-syndactyly syndrome (niveau de preuve L5). En France, AMM dans la BDPM : 1 (valides : 1)"
@@ -96,6 +96,22 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-sulfasalazine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de SALAZOPYRINE 500 mg, comprimé enrobé gastro-résistant (code CIS 67124724), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> En gastro-entérologie :
+> · Rectocolite hémorragique : traitement d'attaque des poussées et prévention des rechutes.
+> · Maladie de Crohn dans sa localisation colique.
+> En rhumatologie :
+> Polyarthrite rhumatoïde.
+
+Source : [SALAZOPYRINE 500 mg, comprimé enrobé gastro-résistant — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/67124724/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 67124724 ; date d'AMM : 1992-03-31 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-sulfasalazine-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications (issues du graphe de connaissances, et non du texte de la notice)** : porphyries (héréditaire et métabolisme des porphyrines), maladie rénale, maladie hépatique, maladie de la vésicule biliaire, asthme (intrinsèque et allergique), neutropénie, agranulocytose, anémie aplasique (dont idiopathique), acétylation lente, déficit en G6PD, glycogénose, cystinurie, galactosémie, obstruction des voies urinaires, pyourètre.
@@ -133,6 +149,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « et la seule AMM française est annulée » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Azulfidine En-Tabs (sulfasalazine) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b9ef541a-93c8-4428-ba45-398aa0b327d1) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de SALAZOPYRINE 500 mg, comprimé enrobé gastro-résistant est citée | Section sourcée ajoutée | [SALAZOPYRINE 500 mg, comprimé enrobé gastro-résistant — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/67124724/extrait) |
 
 <!-- review:end log -->
 

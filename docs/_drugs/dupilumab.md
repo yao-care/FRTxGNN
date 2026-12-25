@@ -5,7 +5,7 @@ parent: Preuves modérées (L3-L4)
 nav_order: 264
 evidence_level: L3
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "DUPILUMAB"
 predicted_indications: ["bronchitis", "acne keloid", "exanthem (disease)", "neonatal dermatomyositis", "acrodermatitis chronica atrophicans", "amyopathic dermatomyositis", "secondary interstitial lung disease specific to childhood associated with a connective tissue disease", "hydroa vacciniforme, familial", "severe nonproliferative diabetic retinopathy"]
 description: "Dupilumab : nouvelle indication prédite, Bronchite (bronchitis) (niveau de preuve L3). En France, AMM dans la BDPM : 4 (valides : 4)"
@@ -111,6 +111,20 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-dupilumab-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de DUPIXENT 300 mg, solution injectable en stylo prérempli (code CIS 64039311), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Dermatite atopique
+> Adultes et adolescents
+> Dupixent est indiqué dans le traitement de la dermatite atopique modérée à sévère de l’adulte et de l’adolescent âgé de 12 ans et plus qui nécessitent un traitement systémique.
+
+Source : [DUPIXENT 300 mg, solution injectable en stylo prérempli — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/dupixent-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 64039311 ; date d'AMM : 2020-06-25 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-dupilumab-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions Médicamenteuses** : 53 interactions sont recensées. Parmi celles listées :
@@ -169,6 +183,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « es AMM françaises sont toutes annulées, et l » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « (AMM annulées) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de DUPIXENT 300 mg, solution injectable en stylo prérempli est citée | Section sourcée ajoutée | [DUPIXENT 300 mg, solution injectable en stylo prérempli — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/dupixent-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

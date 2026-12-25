@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 5
 monitor_inn: "ceftriaxone"
 predicted_indications: ["polyclonal hyperviscosity syndrome", "hyperamylasemia", "congenital analbuminemia", "blood group incompatibility", "chronic otitis media"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Ceftriaxone : nouvelle indication prédite, Syndrome d'hyperviscosité polyclonale (polyclonal hyperviscosity syndrome) (niveau de preuve L5)."
 ---
 
@@ -109,6 +109,25 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-ceftriaxone-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de CEFTRIAXONE VIATRIS 500 mg/5 ml, poudre et solvant pour solution injectable (IV) (code CIS 60235330), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Ce médicament est indiqué dans le traitement des infections suivantes chez l’adulte et l’enfant, y compris le nouveau-né à terme (à partir de la naissance) :
+> · Méningite bactérienne
+> · Pneumonie communautaire
+> · Pneumonie nosocomiale
+> · Otite moyenne aiguë
+> · Infections intra-abdominales
+> · Infections urinaires compliquées (pyélonéphrite incluse)
+> · Infections des os et des articulations
+
+Source : [CEFTRIAXONE VIATRIS 500 mg/5 ml, poudre et solvant pour solution injectable (IV) — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60235330/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60235330 ; date d'AMM : 2000-10-19 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-ceftriaxone-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications à prendre en compte** : les données compilées signalent des maladies pour lesquelles la prudence est de mise : maladie hépatique, maladie de la vésicule biliaire, ictère néonatal, colite à *Clostridium difficile*, entérocolite nécrosante périnatale et anémie hémolytique.
@@ -139,6 +158,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Ceftriaxone And Dextrose (ceftriaxone) prescribing information, B. Braun Medical Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=67153914-16bc-490d-82d7-638061618467) |
 | 2026-12-01 | « toutes valides » retiré | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de CEFTRIAXONE VIATRIS 500 mg/5 ml, poudre et solvant pour solution injectable (IV) est citée | Section sourcée ajoutée | [CEFTRIAXONE VIATRIS 500 mg/5 ml, poudre et solvant pour solution injectable (IV) — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60235330/extrait) |
 
 <!-- review:end log -->
 

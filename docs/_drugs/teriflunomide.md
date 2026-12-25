@@ -3,7 +3,7 @@ layout: default
 title: Teriflunomide
 parent: Usages connus uniquement (aucune nouvelle prédiction)
 nav_order: 744
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Teriflunomide : usages connus et statut commercial en France ; actuellement aucune nouvelle indication candidate"
 predicted_indications: []
 indication_count: 0
@@ -94,11 +94,35 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-teriflunomide-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de TERIFLUNOMIDE ZYDUS 14 mg, comprimé pelliculé (code CIS 60399504), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> TERIFLUNOMIDE ZYDUS est indiqué dans le traitement des patients adultes et des patients enfants âgés de 10 ans et plus atteints de formes récurrentes rémittentes de sclérose en plaques (SEP-RR). Voir la rubrique 5.1 qui contient des informations importantes sur la population pour laquelle l’efficacité a été établie.
+
+Source : [TERIFLUNOMIDE ZYDUS 14 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60399504/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60399504 ; date d'AMM : 2023-01-27 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-teriflunomide-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions Médicamenteuses** : 561 interactions sont recensées. Parmi les principales, de niveau majeur : acarbose, hydrocortisone, pioglitazone, bupropion, triamcinolone, acide acétylsalicylique, dexaméthasone, bétaméthasone, budésonide, acide chénodésoxycholique, clarithromycine, minocycline, oxandrolone et oxymétholone. Interactions de niveau modéré : alosétron, cimétidine, empagliflozine, sitagliptine.
 
 Pour les mises en garde et contre-indications, veuillez consulter la notice.
+
+<!-- review:begin log -->
+
+## Journal de vérification
+
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+
+| Date de vérification | Élément | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de TERIFLUNOMIDE ZYDUS 14 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [TERIFLUNOMIDE ZYDUS 14 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60399504/extrait) |
+
+<!-- review:end log -->
 
 ## Avertissement
 

@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 304
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 monitor_inn: "ethinylestradiol"
 predicted_indications: ["zinc, elevated plasma"]
 description: "Ethinylestradiol : nouvelle indication prédite, Élévation du zinc plasmatique (zinc, elevated plasma) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20"
@@ -109,6 +109,19 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-ethinylestradiol-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ETHINYLOESTRADIOL EFFIK 50 microgrammes, comprimé (code CIS 61997052), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> · Préparation cervicale à certains examens complémentaires gynécologiques (colposcopie, hystéroscopie)
+> · Amélioration de la glaire cervicale dans le cadre d’un traitement d’hypofertilité.
+
+Source : [ETHINYLOESTRADIOL EFFIK 50 microgrammes, comprimé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61997052/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 61997052 ; date d'AMM : 1997-06-02 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-ethinylestradiol-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (relations médicament-maladie, et non texte de notice) : hypertension, épilepsie, troubles anxieux et névrotiques, trouble dysthymique, porphyries, maladie rénale, maladie hépatique, maladie de la vésicule biliaire, hyperglycémie, diabète (dont acidocétose diabétique), insuffisance cardiaque congestive, hypercalcémie (dont hypercalcémie humorale d'origine maligne), insuffisance surrénalienne (maladie d'Addison), hypothyroïdie (dont myxœdème et forme congénitale), lupus érythémateux systémique, asthme, hyperplasie bénigne de la prostate, pyouretère.
@@ -140,6 +153,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-12-01 | « commercialisé, 20 AMM valides » retiré | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 | 2026-12-01 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé (révisé le 2026-12-01 ; version antérieure conservée dans le journal) | [ChEMBL CHEMBL691 (ethinyl estradiol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL691) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ETHINYLOESTRADIOL EFFIK 50 microgrammes, comprimé est citée | Section sourcée ajoutée | [ETHINYLOESTRADIOL EFFIK 50 microgrammes, comprimé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61997052/extrait) |
 
 <!-- review:end log -->
 

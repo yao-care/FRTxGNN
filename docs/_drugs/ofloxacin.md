@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 554
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "ofloxacin"
 predicted_indications: ["polyclonal hyperviscosity syndrome", "hyperamylasemia", "congenital analbuminemia", "blood group incompatibility", "premalignant hematological system disease", "monoclonal gammopathy", "hematological disease associated with an acquired peripheral neuropathy", "septicemic plague", "congenital hematological disorder", "punctate epithelial keratoconjunctivitis"]
 description: "Ofloxacin : nouvelle indication prédite, Syndrome d'hyperviscosité polyclonale (polyclonal hyperviscosity syndrome) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données local…"
@@ -130,6 +130,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 Les autres formes recensées comprennent des solutions auriculaires, des collyres (par exemple QUINOFREE, MONOOX, EXOCINE), une solution pour perfusion et des comprimés (OFLOCET, MONOFLOCET).
 
+<!-- review:begin fr-lsmpc-20261225-ofloxacin-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de OFLOXACINE BIOGARAN 200 mg, comprimé pelliculé sécable (code CIS 60151697), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> OFLOXACINE BIOGARAN est indiqué dans le traitement des infections bactériennes suivantes (voir rubriques 4.4 et 5.1). Une attention particulière doit être portée aux informations disponibles sur la résistance bactérienne à l’ofloxacine avant d'initier le traitement.
+
+Source : [OFLOXACINE BIOGARAN 200 mg, comprimé pelliculé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60151697/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60151697 ; date d'AMM : 2003-04-25 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-ofloxacin-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (et non du texte de la notice) : syndrome du QT long (y compris familial), torsades de pointes, insuffisance et maladies hépatiques, lésions hépatiques d'origine médicamenteuse, épilepsie, maladies et insuffisance rénales, tendinite et périarthrite, neuropathie périphérique, myasthénie grave et maladies de la jonction neuromusculaire, rhabdomyolyse, diabète et acidocétose diabétique, carence en potassium, thrombocytopénie, leucopénie, anémie, colite à *Clostridium difficile*, entérocolite nécrosante périnatale.
@@ -162,6 +174,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « Les 19 AMM recensées sont annulées » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Ofloxacin Otic (ofloxacin) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=42366170-e536-46a1-9735-d76e5820a9de) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de OFLOXACINE BIOGARAN 200 mg, comprimé pelliculé sécable est citée | Section sourcée ajoutée | [OFLOXACINE BIOGARAN 200 mg, comprimé pelliculé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60151697/extrait) |
 
 <!-- review:end log -->
 

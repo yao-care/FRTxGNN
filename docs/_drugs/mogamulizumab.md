@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 511
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "MOGAMULIZUMAB"
 predicted_indications: ["prostatic urethra urothelial carcinoma", "kidney pelvis sarcomatoid transitional cell carcinoma", "infiltrating bladder urothelial carcinoma sarcomatoid variant", "renal pelvis papillary urothelial carcinoma", "human herpesvirus 8-related tumor", "ectomesenchymoma", "malignant cutaneous granular cell skin tumor"]
 description: "Mogamulizumab : nouvelle indication prédite, Carcinome urothélial de l'urètre prostatique (prostatic urethra urothelial carcinoma) (niveau de preuve L5). Indication d'origine : Non renseignée dans le…"
@@ -94,6 +94,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-mogamulizumab-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de POTELIGEO 4 mg/mL, solution à diluer pour perfusion (code CIS 62292771), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> POTELIGEO est indiqué dans le traitement des patients adultes présentant un mycosis fongoïde (MF) ou un syndrome de Sézary (SS) qui ont reçu au moins un traitement systémique antérieur.
+
+Source : [POTELIGEO 4 mg/mL, solution à diluer pour perfusion — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/poteligeo-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 62292771 ; date d'AMM : 2018-11-22 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-mogamulizumab-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions Médicamenteuses** : 83 interactions répertoriées. Parmi celles présentées, les plus importantes sont de niveau **majeur** avec le défériprone, le samarium (153Sm) lexidronam, l'adalimumab et le baricitinib. Des interactions de niveau modéré concernent notamment l'alemtuzumab, l'azathioprine, l'anakinra, le canakinumab, l'alefacept, le roflumilast, le chloramphénicol, la zidovudine, le chlorure de strontium Sr-89 et certains vaccins (anthrax, anatoxine tétanique). Les interactions avec les sels de zinc sont de niveau mineur. Globalement, il s'agit surtout d'associations avec des immunosuppresseurs ou des agents myélosuppresseurs.
@@ -140,6 +152,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « 'AMM française est annulée et l » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « (AMM annulée) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Poteligeo (mogamulizumab-kpkc) prescribing information, Kyowa Kirin, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e53960ab-42a1-40d1-9c7d-eb013fe7f18f) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de POTELIGEO 4 mg/mL, solution à diluer pour perfusion est citée | Section sourcée ajoutée | [POTELIGEO 4 mg/mL, solution à diluer pour perfusion — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/poteligeo-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

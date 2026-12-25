@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 516
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "MORPHINE"
 predicted_indications: ["myofascial pain syndrome", "manic bipolar affective disorder", "Tourette syndrome", "restless legs syndrome", "attention deficit hyperactivity disorder, inattentive type", "migraine disorder", "trichotillomania", "methemoglobinemia", "migraine with brainstem aura", "specific developmental disorder"]
 description: "Morphine : nouvelle indication prédite, Syndrome myofascial douloureux (myofascial pain syndrome) (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20"
@@ -116,6 +116,18 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-morphine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ACTISKENAN 5 mg, comprimé orodispersible (code CIS 60328261), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Douleurs sévères qui ne peuvent être correctement traitées que par des opioïdes.
+
+Source : [ACTISKENAN 5 mg, comprimé orodispersible — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60328261/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60328261 ; date d'AMM : 2021-07-21 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-morphine-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications relevées dans les données compilées** (hors texte de notice) : hypertension, hypotension orthostatique, syndrome du QT long, torsades de pointes, insuffisance hépatique, épilepsie, bronchopneumopathie chronique obstructive, ulcère gastrique, maladie rénale, pancréatite, maladie de la vésicule biliaire, hypothyroïdie, troubles psychotiques et mentaux, carence en potassium.
@@ -146,6 +158,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Ms Contin (morphine sulfate) prescribing information, Rhodes Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c354b3bf-86c0-4bb8-8b1f-be2164942698) |
 | 2026-12-01 | « commercialisé sous forme de comprimés LP (MOSCONTIN) » → plusieurs formes, dont MOSCONTIN | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ACTISKENAN 5 mg, comprimé orodispersible est citée | Section sourcée ajoutée | [ACTISKENAN 5 mg, comprimé orodispersible — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60328261/extrait) |
 
 <!-- review:end log -->
 

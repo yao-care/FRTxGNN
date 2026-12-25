@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 614
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "plerixafor"
 predicted_indications: ["CMM7", "pediatric leptomeningeal melanoma", "epithelioid cell uveal melanoma", "bronchitis", "vulvar melanoma (disease)", "myeloid leukemia"]
 description: "Plerixafor : nouvelle indication prédite, CMM7 (niveau de preuve L5). En France, AMM dans la BDPM : 7 (valides : 7)"
@@ -87,6 +87,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-plerixafor-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de MOZOBIL 20 mg/ml, solution pour injection (code CIS 60148167), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Patients adultes
+> Mozobil est indiqué en association avec le facteur de croissance de la lignée granulocytaire (G-CSF) pour la mobilisation des cellules souches hématopoïétiques dans le sang périphérique avant leur collecte en vue d’une autogreffe chez les patients adultes atteints de lymphome ou de myélome multiple dont les cellules se mobilisent mal (voir rubrique 4.2).
+
+Source : [MOZOBIL 20 mg/ml, solution pour injection — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/mozobil-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 60148167 ; date d'AMM : 2009-07-31 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-plerixafor-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (relations médicament-maladie, et non texte de notice) : thrombopénie, insuffisance rénale, leucémie.
@@ -124,6 +137,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « Les 7 AMM associées au plerixafor (solution injectable) sont annulées » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « (AMM annulées) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de MOZOBIL 20 mg/ml, solution pour injection est citée | Section sourcée ajoutée | [MOZOBIL 20 mg/ml, solution pour injection — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/mozobil-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

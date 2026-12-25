@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 5
 monitor_inn: "cemiplimab"
 predicted_indications: ["gallbladder adenosquamous carcinoma", "rectal cloacogenic carcinoma", "adenosquamous prostate carcinoma", "urethral verrucous carcinoma", "pancreatic adenosquamous carcinoma"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Cemiplimab : nouvelle indication prédite, Carcinome adénosquameux de la vésicule biliaire (gallbladder adenosquamous carcinoma) (niveau de preuve L5)."
 ---
 
@@ -94,6 +94,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-cemiplimab-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de LIBTAYO 350 mg, solution à diluer pour perfusion (code CIS 61660291), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Carcinome épidermoïde cutané
+> LIBTAYO est indiqué en monothérapie pour le traitement de patients adultes atteints d’un carcinome épidermoïde cutané métastatique ou localement avancé (CECm ou CECla) qui ne sont pas candidats à une chirurgie curative ni à une radiothérapie curative.
+
+Source : [LIBTAYO 350 mg, solution à diluer pour perfusion — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/libtayo-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 61660291 ; date d'AMM : 2019-06-28 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-cemiplimab-1 -->
+
 ## Cytotoxicité
 
 | Élément | Contenu |
@@ -134,6 +147,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-12-01 | « commercialisé en France » → figure dans la BDPM | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 | 2026-12-01 | « une AMM valide » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de LIBTAYO 350 mg, solution à diluer pour perfusion est citée | Section sourcée ajoutée | [LIBTAYO 350 mg, solution à diluer pour perfusion — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/libtayo-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

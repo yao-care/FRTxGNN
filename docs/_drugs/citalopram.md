@@ -5,7 +5,7 @@ parent: Preuves élevées (L1-L2)
 nav_order: 175
 evidence_level: L2
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "CITALOPRAM"
 predicted_indications: ["obsessive-compulsive disorder", "paranoid personality disorder", "schizotypal personality disorder", "schizoid personality disorder", "histrionic personality disorder (disease)"]
 description: "Citalopram : nouvelle indication prédite, Trouble obsessionnel-compulsif (obsessive-compulsive disorder) (niveau de preuve L2). En France, AMM dans la BDPM : 15 (valides : 13)"
@@ -123,6 +123,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-citalopram-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de CITALOPRAM SANDOZ 20 mg, comprimé pelliculé sécable (code CIS 61874594), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> · Episodes dépressifs majeurs (c'est-à-dire caractérisés).
+> · Prévention des attaques de panique avec ou sans agoraphobie.
+
+Source : [CITALOPRAM SANDOZ 20 mg, comprimé pelliculé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61874594/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 61874594 ; date d'AMM : 2004-03-16 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-citalopram-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (non issues du texte de la notice) : syndrome du QT long (y compris familial), torsades de pointes, épilepsie, trouble bipolaire et trouble affectif majeur, maladie hépatique, maladie de la vésicule biliaire, hypokaliémie, troubles de la coagulation, maladie cardiaque et cardiovasculaire, syndrome malin des neuroleptiques, syndrome de sécrétion inappropriée d'ADH (y compris néphrogénique), syndrome sérotoninergique.
@@ -171,6 +184,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « et la seule AMM française est annulée » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « (AMM annulée) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Celexa (citalopram) prescribing information, Allergan, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4259d9b1-de34-43a4-85a8-41dd214e9177) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de CITALOPRAM SANDOZ 20 mg, comprimé pelliculé sécable est citée | Section sourcée ajoutée | [CITALOPRAM SANDOZ 20 mg, comprimé pelliculé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61874594/extrait) |
 
 <!-- review:end log -->
 

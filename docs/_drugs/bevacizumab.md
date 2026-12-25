@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "bevacizumab"
 predicted_indications: ["epiglottis neoplasm", "benign neoplasm of tongue", "tumor of testis and paratestis", "benign neoplasm of hypopharynx", "benign neoplasm of floor of mouth", "cervical neuroblastoma", "cystic neoplasm", "nasal cavity inverting papilloma", "mesenchymoma", "schwannoma of jugular foramen"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Bevacizumab : nouvelle indication prédite, Tumeur de l'épiglotte (epiglottis neoplasm) (niveau de preuve L5). En France, AMM dans la BDPM : 8 (valides : 8)"
 ---
 
@@ -89,6 +89,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-bevacizumab-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de AVASTIN 25 mg/ml, solution à diluer pour perfusion (code CIS 60391646), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Bevacizumab en association à une chimiothérapie à base de fluoropyrimidine, est indiqué chez les patients adultes atteints de cancer colorectal métastatique.
+> Bevacizumab en association au paclitaxel, est indiqué en traitement de première ligne, chez des patients adultes atteints de cancer du sein métastatique. Pour une information complémentaire concernant le statut du récepteur 2 du facteur de croissance épidermique humain (HER2), référez-vous à la rubrique 5.1.
+
+Source : [AVASTIN 25 mg/ml, solution à diluer pour perfusion — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/avastin-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 60391646 ; date d'AMM : 2005-01-12 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-bevacizumab-1 -->
+
 ## Cytotoxicité
 
 | Élément | Contenu |
@@ -129,11 +142,12 @@ La prédiction pour la tumeur de l'épiglotte repose uniquement sur le score du 
 
 ## Journal de vérification
 
-Ci-dessous le journal de vérification de cette page. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle) ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Vegzelma (bevacizumab-adcd) prescribing information, CELLTRION USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4cdcccda-7b9a-49d0-ac50-f4605a3c0ebe) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de AVASTIN 25 mg/ml, solution à diluer pour perfusion est citée | Section sourcée ajoutée | [AVASTIN 25 mg/ml, solution à diluer pour perfusion — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/avastin-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

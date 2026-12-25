@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 224
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "denosumab"
 predicted_indications: ["severe nonproliferative diabetic retinopathy", "diabetic retinopathy"]
 description: "Denosumab : nouvelle indication prédite, Rétinopathie diabétique non proliférante sévère (severe nonproliferative diabetic retinopathy) (niveau de preuve L5). Indication d'origine : Non renseignée da…"
@@ -115,6 +115,19 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-denosumab-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ENWYLMA 120 mg, solution injectable (code CIS 60203521), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Prévention des complications osseuses (fractures pathologiques, irradiation osseuse, compression médullaire ou chirurgie orthopédique) chez des patients adultes présentant une affection maligne avancée avec atteinte osseuse (voir rubrique 5.1).
+> Traitement des adultes et des adolescents à maturité squelettique atteints de tumeurs osseuses à cellules géantes, non résécables ou pour lesquels la résection chirurgicale est susceptible d’entraîner une morbidité sévère.
+
+Source : [ENWYLMA 120 mg, solution injectable — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/enwylma-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 60203521 ; date d'AMM : 2025-06-26 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-denosumab-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions Médicamenteuses** : 193 interactions sont recensées. Les principales, de niveau modéré (source : DDInter), concernent :
@@ -157,6 +170,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Conexxence (denosumab) prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=39a0a789-778f-4695-b3a9-61643e6396cd) |
 | 2026-11-24 | Nombre d'AMM mis à jour | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ENWYLMA 120 mg, solution injectable est citée | Section sourcée ajoutée | [ENWYLMA 120 mg, solution injectable — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/enwylma-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

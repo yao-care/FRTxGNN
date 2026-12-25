@@ -5,7 +5,7 @@ parent: Preuves modérées (L3-L4)
 nav_order: 318
 evidence_level: L4
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "FELBAMATE"
 predicted_indications: ["trigeminal nerve neoplasm", "trigeminal neuralgia"]
 description: "Felbamate : nouvelle indication prédite, Trigeminal nerve neoplasm (niveau de preuve L4). En France, AMM dans la BDPM : 2 (valides : 2)"
@@ -89,6 +89,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-felbamate-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de TALOXA 600 mg, comprimé (code CIS 60223278), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Le felbamate n'est pas indiqué comme traitement antiépileptique de première intention. Le felbamate peut être prescrit dans l'indication suivante après une évaluation soigneuse du rapport risque/bénéfice prenant en compte le risque de toxicité hématologique, en particulier d'aplasie médullaire, et d'hépatotoxicité sévère. Le risque potentiel lié à l'utilisation du felbamate doit être mis en balance avec les risques associés à l'absence de traitement médical approprié.
+
+Source : [TALOXA 600 mg, comprimé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60223278/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60223278 ; date d'AMM : 1994-05-16 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-felbamate-1 -->
+
 ## Considerations de Securite
 
 - **Contre-indications issues du graphe de connaissances** (non issues de la notice) : syndrome du QT long (y compris familial), torsades de pointes, insuffisance hépatique et maladie du foie, anémie aplasique (dont idiopathique), maladies hématologiques, maladie rénale, porphyries (dont porphyries héréditaires), maladie de la vésicule biliaire, pyo-uretère, troubles anxieux, troubles névrotiques et dysthymie.
@@ -133,6 +145,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « et toutes ses AMM françaises sont annulées » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « Vérifier la disponibilité réelle du produit en France, compte tenu de l'annulation des AMM » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Felbatol (felbamate) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2f522701-397a-11de-8a39-0800200c9a66) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de TALOXA 600 mg, comprimé est citée | Section sourcée ajoutée | [TALOXA 600 mg, comprimé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60223278/extrait) |
 
 <!-- review:end log -->
 

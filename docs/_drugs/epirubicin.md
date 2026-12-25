@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 288
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "epirubicin"
 predicted_indications: ["primary pulmonary lymphoma", "well-differentiated fetal adenocarcinoma of the lung", "small cell lung carcinoma", "pulmonary blastoma", "lung mixed small cell and squamous cell carcinoma", "myeloid leukemia", "upper aerodigestive tract neoplasm"]
 description: "Epirubicin : nouvelle indication prédite, Lymphome pulmonaire primitif (primary pulmonary lymphoma) (niveau de preuve L5). En France, AMM dans la BDPM : 8 (valides : 7)"
@@ -106,6 +106,22 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-epirubicin-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de EPIRUBICINE HIKMA 2 mg/ml, solution intravésicale/solution injectable (code CIS 60042349), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> L’épirubicine est utilisé dans le traitement d’une catégorie d’affections néoplasiques, incluant :
+> · carcinome du sein,
+> · Cancer de l'ovaire avancé
+> · carcinome de l'estomac.
+> · Cancer du poumon à petites cellules
+
+Source : [EPIRUBICINE HIKMA 2 mg/ml, solution intravésicale/solution injectable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60042349/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60042349 ; date d'AMM : 2020-03-04 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-epirubicin-1 -->
+
 ## Cytotoxicité
 
 | Élément | Contenu |
@@ -147,6 +163,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Ellence (epirubicin hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0a03c798-a652-4895-b29c-3b521a89ba42) |
 | 2026-11-24 | Nombre d'AMM mis à jour | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de EPIRUBICINE HIKMA 2 mg/ml, solution intravésicale/solution injectable est citée | Section sourcée ajoutée | [EPIRUBICINE HIKMA 2 mg/ml, solution intravésicale/solution injectable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60042349/extrait) |
 
 <!-- review:end log -->
 

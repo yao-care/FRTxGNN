@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 309
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "etoricoxib"
 predicted_indications: ["migraine disorder", "migraine with brainstem aura", "atrophoderma vermiculata", "ulerythema ophryogenesis", "pulmonary hypertension", "benign prostatic hyperplasia (disease)", "kyphoscoliotic heart disease", "headache disorder", "trigeminal autonomic cephalalgia"]
 description: "Etoricoxib : nouvelle indication prédite, Migraine (migraine disorder) (niveau de preuve L5). En France, AMM dans la BDPM : 14 (valides : 14)"
@@ -121,6 +121,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-etoricoxib-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ETORICOXIB ARROW 30 mg, comprimé pelliculé (code CIS 60661561), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> ETORICOXIB ARROW est indiqué, chez les adultes et adolescents âgés de 16 ans et plus, dans le traitement symptomatique de l’arthrose.
+> La décision de prescrire un inhibiteur sélectif de la COX‑2 doit être basée sur l’évaluation de l’ensemble des risques spécifiques à chaque patient (voir rubriques 4.3 et 4.4).
+
+Source : [ETORICOXIB ARROW 30 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60661561/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60661561 ; date d'AMM : 2017-07-10 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-etoricoxib-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions médicamenteuses** : une seule entrée, de nature pharmacologique, correspondant à la cible COX-2 (PTGS2) de l'étoricoxib ; aucun niveau de gravité n'est précisé.
@@ -170,6 +183,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « es produits n'ont plus d'AMM valide en France, et l » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « Élucider les raisons de l'annulation des 14 AMM, et v » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé (révisé le 2026-11-20 ; version antérieure conservée dans le journal) | [ChEMBL CHEMBL416146 (etoricoxib): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL416146) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ETORICOXIB ARROW 30 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [ETORICOXIB ARROW 30 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60661561/extrait) |
 
 <!-- review:end log -->
 

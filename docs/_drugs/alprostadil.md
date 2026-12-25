@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "ALPROSTADIL"
 predicted_indications: ["aortic malformation", "congenital tricuspid stenosis", "congenital valvular dysplasia", "straddling or overriding tricuspid valve", "tricuspid valve prolapse (disease)", "anomaly of the tricuspid subvalvular apparatus", "double outlet right ventricle with atrioventricular septal defect, pulmonary stenosis, heterotaxy", "heart septal defect", "endemic goiter"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Alprostadil : nouvelle indication prédite, Malformation aortique (aortic malformation) (niveau de preuve L5). En France, AMM dans la BDPM : 7 (valides : 7)"
 ---
 
@@ -99,6 +99,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-alprostadil-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de VITAROS 300 microgrammes, crème (code CIS 60731732), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Chez les hommes à partir de 18 ans, traitement de la dysfonction érectile, définie par l’incapacité à atteindre ou à maintenir une érection suffisante du pénis pour permettre une activité sexuelle satisfaisante.
+
+Source : [VITAROS 300 microgrammes, crème — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60731732/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60731732 ; date d'AMM : 2013-12-16 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-alprostadil-1 -->
+
 ## Considérations de sécurité
 
 - **Interactions médicamenteuses** : 59 interactions sont recensées. Les plus notables, de niveau modéré, concernent la canagliflozine, la dapagliflozine, l'empagliflozine, l'ertugliflozine, la lorcasérine et la saproptérine.
@@ -122,11 +134,12 @@ Aucune étude citée n'évalue directement l'alprostadil dans la malformation ao
 
 ## Journal de vérification
 
-Ci-dessous le journal de vérification de cette page. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle) ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Caverject (alprostadil) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a295fc1e-d82c-4f44-bc2d-a552bf594c98) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de VITAROS 300 microgrammes, crème est citée | Section sourcée ajoutée | [VITAROS 300 microgrammes, crème — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60731732/extrait) |
 
 <!-- review:end log -->
 

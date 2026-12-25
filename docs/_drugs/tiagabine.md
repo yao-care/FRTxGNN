@@ -3,7 +3,7 @@ layout: default
 title: Tiagabine
 parent: Usages connus uniquement (aucune nouvelle prédiction)
 nav_order: 758
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Tiagabine : usages connus et statut commercial en France ; actuellement aucune nouvelle indication candidate"
 predicted_indications: []
 indication_count: 0
@@ -83,6 +83,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-tiagabine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de GABITRIL 10 mg, comprimé pelliculé (code CIS 60058517), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Traitement des épilepsies partielles avec ou sans crises secondairement généralisées en addition aux autres antiépileptiques lorsque ceux-ci sont insuffisamment efficaces.
+> Ce médicament est réservé à l'adulte et à l'adolescent de plus de 12 ans.
+
+Source : [GABITRIL 10 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60058517/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60058517 ; date d'AMM : 1996-06-14 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-tiagabine-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances (et non du texte de la notice)** : trouble anxieux, trouble névrotique, trouble dysthymique, maladie hépatique, maladie de la vésicule biliaire.
@@ -90,6 +103,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 - **Sécurité visuelle** : la littérature rapporte des anomalies du champ visuel avec les antiépileptiques GABAergiques. Elles sont à considérer avec une attention particulière dans cette population.
 
 Les mises en garde et contre-indications de la notice officielle n'ont pas pu être consultées. Veuillez consulter la notice pour ces informations.
+
+<!-- review:begin log -->
+
+## Journal de vérification
+
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+
+| Date de vérification | Élément | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de GABITRIL 10 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [GABITRIL 10 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60058517/extrait) |
+
+<!-- review:end log -->
 
 ## Avertissement
 

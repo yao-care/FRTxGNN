@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 767
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Tixocortol : nouvelle indication prédite, Lymphome T cutané primitif (niveau de preuve L5). Indication d'origine : Non précisée dans les données compilées pour ce rapport"
 monitor_inn: "TIXOCORTOL"
 predicted_indications: ["primary cutaneous T-cell lymphoma", "acute lymphoblastic leukemia (disease)"]
@@ -92,6 +92,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-tixocortol-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de TIXOCORTOL ZENTIVA 1 %, suspension nasale (code CIS 62509748), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Manifestations inflammatoires et allergiques du rhino-pharynx: rhinites allergiques, rhinites saisonnières, rhinites congestives aiguës et chroniques, rhinites vaso-motrices.
+
+Source : [TIXOCORTOL ZENTIVA 1 %, suspension nasale — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/62509748/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 62509748 ; date d'AMM : 2018-12-27 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-tixocortol-1 -->
+
 ## Considérations de Sécurité
 
 Veuillez consulter la notice pour les informations de sécurité.
@@ -132,6 +144,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « es deux AMM françaises sont annulées, et l » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « Justification de l'intérêt d'un médicament dont les AMM sont annulées par rapport aux alternatives disponibles » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de TIXOCORTOL ZENTIVA 1 %, suspension nasale est citée | Section sourcée ajoutée | [TIXOCORTOL ZENTIVA 1 %, suspension nasale — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/62509748/extrait) |
 
 <!-- review:end log -->
 

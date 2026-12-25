@@ -3,7 +3,7 @@ layout: default
 title: Erenumab
 parent: Usages connus uniquement (aucune nouvelle prédiction)
 nav_order: 293
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Erenumab : usages connus et statut commercial en France ; actuellement aucune nouvelle indication candidate"
 predicted_indications: []
 indication_count: 0
@@ -82,6 +82,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-erenumab-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de AIMOVIG 140 mg, solution injectable en stylo prérempli (code CIS 63401330), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Aimovig est indiqué dans la prophylaxie de la migraine chez l’adulte ayant au moins 4 jours de migraine par mois.
+
+Source : [AIMOVIG 140 mg, solution injectable en stylo prérempli — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/aimovig-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 63401330 ; date d'AMM : 2019-04-26 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-erenumab-1 -->
+
 ## Considérations de Sécurité
 
 Les données de la notice (mises en garde, contre-indications) ne sont pas disponibles dans le dossier compilé. Veuillez consulter la notice pour les informations de sécurité.
@@ -91,6 +103,18 @@ Les données de la notice (mises en garde, contre-indications) ne sont pas dispo
 - **Tolérance en vie réelle** : une étude rétrospective sur 12 mois a examiné les événements indésirables, et une étude de changement de traitement a évalué le passage d'erenumab à fremanezumab après intolérance.
 - **Signal à surveiller** : une étude de cohorte multinationale (2026) a étudié le risque de glaucome associé aux inhibiteurs du CGRP.
 - **Interactions médicamenteuses** : aucune interaction médicamenteuse classique n'est documentée. La seule entrée concerne la cible pharmacologique (récepteur du CGRP).
+
+<!-- review:begin log -->
+
+## Journal de vérification
+
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+
+| Date de vérification | Élément | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de AIMOVIG 140 mg, solution injectable en stylo prérempli est citée | Section sourcée ajoutée | [AIMOVIG 140 mg, solution injectable en stylo prérempli — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/aimovig-epar-product-information_fr.pdf) |
+
+<!-- review:end log -->
 
 ## Avertissement
 

@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 482
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "mesalazine"
 predicted_indications: ["congenital hypotrichosis with juvenile macular dystrophy", "osteoarthritis", "rheumatoid arthritis", "seborrheic keratosis", "vulvar inverted follicular keratosis", "pseudoachondroplasia"]
 description: "Mesalazine : nouvelle indication prédite, Hypotrichose congénitale avec dystrophie maculaire juvénile (congenital hypotrichosis with juvenile macular dystrophy) (niveau de preuve L5). Indication d'or…"
@@ -125,6 +125,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-mesalazine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de FIVASA 500 mg, suppositoire (code CIS 60080218), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Rectocolite hémorragique : traitement d'attaque des localisations rectales ou rectosigmoïdiennes basses (jusqu’à 20 cm de la marge anale) dans les formes d’intensité légères à modérées.
+
+Source : [FIVASA 500 mg, suppositoire — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60080218/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60080218 ; date d'AMM : 2001-08-06 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-mesalazine-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (et non du texte de la notice) : maladie rénale, pyourétère, maladie hépatique, maladie de la vésicule biliaire, neutropénie, agranulocytose, anémie (dont anémie macrocytaire), sténose du pylore, néphrose lipoïdique, néphrite interstitielle.
@@ -169,6 +181,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « es 19 AMM recensées sont toutes annulées ; l » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « es AMM françaises sont toutes annulées et l » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Lialda (mesalamine) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3098a080-be86-4265-9818-7fc4beab77b7) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de FIVASA 500 mg, suppositoire est citée | Section sourcée ajoutée | [FIVASA 500 mg, suppositoire — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60080218/extrait) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 184
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "CLOFAZIMINE"
 predicted_indications: ["pneumocystosis", "malaria", "gastrin secretion abnormality"]
 description: "Clofazimine : nouvelle indication prédite, Pneumocystose (pneumocystosis) (niveau de preuve L5). En France, AMM dans la BDPM : 2 (valides : 2)"
@@ -98,6 +98,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-clofazimine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de LAMPRENE 50 mg, capsule molle (code CIS 62768220), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> LAMPRENE 50 mg, capsule molle est indiqué chez les adultes, adolescents (âgés de 15 ans et plus), enfants (âgés de 10 à 14 ans et âgés de moins de 10 ans).
+> Traitement des formes multibacillaires de la lèpre (maladie de Hansen) en association avec la dapsone et la rifampicine : index bacillaire ≥ 1+, soit 1 à 10 bacilles ou plus dans 100 champs à l’examen microscopique d’un prélèvement cutané ou, présence de plus de 5 lésions cutanées spécifiques.
+
+Source : [LAMPRENE 50 mg, capsule molle — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/62768220/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 62768220 ; date d'AMM : 1997-03-28 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-clofazimine-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (relations médicament-maladie, et non texte de la notice) : maladie hépatique, maladie de la vésicule biliaire, maladie diarrhéique, ulcère gastroduodénal actif, maladie du système digestif, maladie intestinale, infarctus splénique, maladie splénique, hypersplénisme.
@@ -142,6 +155,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « et les AMM françaises sont toutes annulées » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Lamprene (clofazimine) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2e07448f-f888-4747-80ab-570c1b621250) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de LAMPRENE 50 mg, capsule molle est citée | Section sourcée ajoutée | [LAMPRENE 50 mg, capsule molle — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/62768220/extrait) |
 
 <!-- review:end log -->
 

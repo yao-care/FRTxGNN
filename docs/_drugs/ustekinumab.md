@@ -5,7 +5,7 @@ parent: Preuves élevées (L1-L2)
 nav_order: 800
 evidence_level: L2
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "ustekinumab"
 predicted_indications: ["dermatitis", "neonatal dermatomyositis", "acne keloid", "acrodermatitis chronica atrophicans", "amyopathic dermatomyositis", "secondary interstitial lung disease specific to childhood associated with a connective tissue disease", "hydroa vacciniforme, familial", "severe nonproliferative diabetic retinopathy", "pityriasis lichenoides", "acute lichenoid pityriasis"]
 description: "Ustekinumab : nouvelle indication prédite, Dermatite (dermatitis) (niveau de preuve L2). En France, AMM dans la BDPM : au moins 20"
@@ -112,6 +112,19 @@ Les AMM recensées (tableau ci-dessus) concernent Stelara et plusieurs biosimila
 
 <!-- review:end fr-lic-20261106-ustekinumab-1 -->
 
+<!-- review:begin fr-lsmpc-20261225-ustekinumab-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de PYZCHIVA 45 mg, solution injectable en seringue préremplie (code CIS 60101438), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Maladie de Crohn chez l’adulte
+> Pyzchiva est indiqué dans le traitement de la maladie de Crohn active modérée à sévère chez les patients adultes présentant une réponse insuffisante, une perte de réponse ou une intolérance à un traitement conventionnel ou par anti-TNFα.
+
+Source : [PYZCHIVA 45 mg, solution injectable en seringue préremplie — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/pyzchiva-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 60101438 ; date d'AMM : 2024-04-19 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-ustekinumab-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions Médicamenteuses** : 333 interactions sont recensées. Les principales, de niveau modéré, concernent les corticoïdes (hydrocortisone, triamcinolone, dexaméthasone, bétaméthasone, budésonide, prednisone, prednisolone), la simvastatine, les anticoagulants (apixaban, warfarine, rivaroxaban, dicoumarol) et des radiopharmaceutiques (iobenguane I-131, ibritumomab tiuxétan, tositumomab). Les sels de zinc présentent des interactions mineures.
@@ -156,6 +169,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « les AMM françaises sont toutes annulées » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-15 | « Clarification du statut réglementaire actuel en Fr » → « Clarification du statut réglementaire actuel en Fr » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_bdpm.txt); [Base de données publique des médicaments (BDPM) – CIS_COMPO_bdpm](https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_COMPO_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Selarsdi (ustekinumab-aekn) prescribing information, Teva Pharmaceuticals USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=87f75b59-e48b-47c7-a4c0-5fe5965660e7) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de PYZCHIVA 45 mg, solution injectable en seringue préremplie est citée | Section sourcée ajoutée | [PYZCHIVA 45 mg, solution injectable en seringue préremplie — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/pyzchiva-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

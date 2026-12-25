@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 6
 monitor_inn: "DIPYRIDAMOLE"
 predicted_indications: ["sick sinus syndrome 2, autosomal dominant", "sarcoglycanopathy", "Wildervanck syndrome", "macrocephaly, dysmorphic facies, and psychomotor retardation", "cavernous sinus thrombosis", "lateral sinus thrombosis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Dipyridamole : nouvelle indication prédite, Sick sinus syndrome 2, autosomal dominant (niveau de preuve L5). En France, AMM dans la BDPM : 2 (valides : 2)"
 ---
 
@@ -91,6 +91,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-dipyridamole-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de PERSANTINE 75 mg, comprimé enrobé (code CIS 60021216), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Prévention des accidents thrombo-emboliques systémiques :
+> En association avec les anticoagulants oraux chez les patients porteurs de prothèses valvulaires.
+
+Source : [PERSANTINE 75 mg, comprimé enrobé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60021216/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60021216 ; date d'AMM : 1988-04-25 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-dipyridamole-1 -->
+
 ## Considérations de sécurité
 
 - **Mises en garde et contre-indications** : les données de la notice ne sont pas disponibles dans les informations compilées. Veuillez consulter la notice pour ces informations.
@@ -125,6 +138,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: dipyridamole prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=226099e2-70bb-4b9b-bb52-c20fbca2aec5) |
 | 2026-12-01 | « les deux AMM valides » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de PERSANTINE 75 mg, comprimé enrobé est citée | Section sourcée ajoutée | [PERSANTINE 75 mg, comprimé enrobé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60021216/extrait) |
 
 <!-- review:end log -->
 

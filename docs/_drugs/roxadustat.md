@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 683
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "ROXADUSTAT"
 predicted_indications: ["dry eye syndrome", "bone Paget disease", "dentinogenesis imperfecta", "squamous cell carcinoma"]
 description: "Roxadustat : nouvelle indication prédite, Syndrome de l'œil sec (dry eye syndrome) (niveau de preuve L5). En France, AMM dans la BDPM : 5 (valides : 5)"
@@ -101,6 +101,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-roxadustat-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de EVRENZO 100 mg, comprimé pelliculé (code CIS 63274908), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Evrenzo est indiqué dans le traitement des patients adultes présentant une anémie symptomatique associée à une maladie rénale chronique (MRC).
+
+Source : [EVRENZO 100 mg, comprimé pelliculé — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/evrenzo-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 63274908 ; date d'AMM : 2021-08-18 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-roxadustat-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions et pharmacologie** : une interaction pharmacologique est répertoriée avec la cible EGLN2 (egl-9 family hypoxia inducible factor 2), cohérente avec le mécanisme d'inhibition des HIF-prolyl-hydroxylases. Aucun niveau de gravité n'est précisé.
@@ -132,6 +144,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « Les 5 AMM du produit EVRENZO (Astellas Pharma Europe, Pays-Bas) sont toutes annulées » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé (révisé le 2026-11-20 ; version antérieure conservée dans le journal) | [ChEMBL CHEMBL2338329 (roxadustat): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2338329) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de EVRENZO 100 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [EVRENZO 100 mg, comprimé pelliculé — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/evrenzo-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

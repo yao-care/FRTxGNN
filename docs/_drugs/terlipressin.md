@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 746
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "terlipressin"
 predicted_indications: ["open-angle glaucoma", "primary hereditary glaucoma", "pulmonary hypertension", "kyphoscoliotic heart disease", "esotropia", "glaucoma 1, open angle", "headache disorder"]
 description: "Terlipressin : nouvelle indication prédite, Open-angle glaucoma (niveau de preuve L5). En France, AMM dans la BDPM : 5 (valides : 4)"
@@ -99,6 +99,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-terlipressin-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de GLYPRESSINE 1 mg/5 mL, poudre et solvant pour solution injectable (I.V.) (code CIS 61929560), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Traitement d’urgence des hémorragies digestives par rupture des varices œsophagiennes, en l’attente d’un traitement endoscopique.
+> Traitement du syndrome hépatorénal de type 1, caractérisé par une insuffisance rénale aiguë et spontanée, chez les malades atteints d’une cirrhose sévère, avec ascite (cf. rubrique 4.4).
+
+Source : [GLYPRESSINE 1 mg/5 mL, poudre et solvant pour solution injectable (I.V.) — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61929560/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 61929560 ; date d'AMM : 1987-12-17 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-terlipressin-1 -->
+
 ## Considérations de Sécurité
 
 Les données de sécurité issues de la notice (mises en garde, contre-indications) ne sont pas disponibles, et aucune interaction médicamenteuse n'a été retrouvée. Veuillez consulter la notice pour les informations de sécurité.
@@ -123,11 +136,12 @@ Les données de sécurité issues de la notice (mises en garde, contre-indicatio
 
 ## Journal de vérification
 
-Ci-dessous le journal de vérification de cette page. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle) ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Terlivaz (terlipressin) prescribing information, Keenova Hospital Products Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3a35b86c-f451-4fac-8499-43019e4da354) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de GLYPRESSINE 1 mg/5 mL, poudre et solvant pour solution injectable (I.V.) est citée | Section sourcée ajoutée | [GLYPRESSINE 1 mg/5 mL, poudre et solvant pour solution injectable (I.V.) — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61929560/extrait) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Preuves élevées (L1-L2)
 nav_order: 422
 evidence_level: L1
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Ketamine : nouvelle indication prédite, Céphalée (headache disorder) (niveau de preuve L1). Indication d'origine : Non renseignée dans les AMM disponibles"
 monitor_inn: "ketamine"
 predicted_indications: ["headache disorder"]
@@ -107,6 +107,23 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-ketamine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de KETAMINE PANPHARMA 10 mg/mL, solution injectable (I.V.-I.M.) (code CIS 62768665), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> EN ANESTHESIE :
+> Générales :
+> La kétamine peut être utilisée :
+> · soit comme agent anesthésique unique : particulièrement adapté aux interventions de courte durée, il permet également, grâce à des injections répétées ou à son utilisation en perfusion intraveineuse, d’obtenir une anesthésie prolongée durant plusieurs heures ;
+> · soit comme inducteur d’anesthésie avant l’administration d’autres agents anesthésiques ;
+> · soit comme potentialisateur d’agents anesthésiques de faible puissance, tel le protoxyde d’azote.
+
+Source : [KETAMINE PANPHARMA 10 mg/mL, solution injectable (I.V.-I.M.) — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/62768665/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 62768665 ; date d'AMM : 1988-01-26 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-ketamine-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances (à confirmer avec la notice)** : hypertension artérielle, hypertension intracrânienne et pseudotumeur cérébrale, hypertension oculaire, accident vasculaire cérébral et maladies cérébrovasculaires, infarctus du myocarde et ischémie myocardique, maladie coronarienne, insuffisance respiratoire, hyperthyroïdie (dont maladie de Basedow), délire, abus ou dépendance aux substances, hémoglobinopathies.
@@ -152,6 +169,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « De plus, les AMM françaises sont toutes annulées et les données de sécurité issues de la notice manquent (lacune bloquante), ce qui empêche  » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « (AMM annulées) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Ketalar (ketamine hydrochloride) prescribing information, Par Health USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=14e8f864-8b8a-4e7e-8439-e510d3107063) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de KETAMINE PANPHARMA 10 mg/mL, solution injectable (I.V.-I.M.) est citée | Section sourcée ajoutée | [KETAMINE PANPHARMA 10 mg/mL, solution injectable (I.V.-I.M.) — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/62768665/extrait) |
 
 <!-- review:end log -->
 

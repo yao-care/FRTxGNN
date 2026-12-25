@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 486
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Methocarbamol : nouvelle indication prédite, Syndrome de la queue de cheval (niveau de preuve L5). Indication d'origine : Non précisée dans les données d'AMM compilées (texte d'indication vid…"
 monitor_inn: "methocarbamol"
 predicted_indications: ["cauda equina syndrome", "irritable bowel syndrome", "panuveitis (disease)", "anaphylaxis", "iris disease", "uveitis", "ventricular tachycardia", "food-dependent exercise-induced anaphylaxis", "conjunctivitis", "obsolete bundle branch block"]
@@ -83,6 +83,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-methocarbamol-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de METHOCARBAMOL ARROW 500 mg, comprimé pelliculé (code CIS 60665015), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> METHOCARBAMOL ARROW est indiqué chez l’adulte et l’enfant de plus de 15 ans dans le traitement des contractures musculaires douloureuses lorsque la réponse aux traitements non médicamenteux et médicamenteux de première intention s’avère insuffisante.
+
+Source : [METHOCARBAMOL ARROW 500 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60665015/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60665015 ; date d'AMM : 2023-05-03 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-methocarbamol-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (liens médicament-maladie du graphe PrimeKG, et non texte de la notice) : épilepsie, maladie rénale, maladie hépatique, maladie de la vésicule biliaire, thrombocytopénie, purpura thrombopénique, ulcère gastroduodénal (y compris actif), gastrite, goutte, abus/dépendance aux substances, hémophilie, anémie (y compris macrocytaire), déficit congénital en prothrombine, maladie hémorragique par carence en vitamine K, maladie de von Willebrand, polype nasal, syndrome de Reye, maladie d'Alzheimer, maladie de Pick, dégénérescence cérébelleuse.
@@ -127,6 +139,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « (AMM annulées) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Methocarbamol Tablets, Usp, 500 Mg (methocarbamol) prescribing information, Marlex Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d2e38ac9-1cf3-14ca-e053-2a95a90a8522) |
 | 2026-11-24 | Nombre d'AMM mis à jour | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de METHOCARBAMOL ARROW 500 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [METHOCARBAMOL ARROW 500 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60665015/extrait) |
 
 <!-- review:end log -->
 

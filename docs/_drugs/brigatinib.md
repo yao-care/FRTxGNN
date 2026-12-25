@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "BRIGATINIB"
 predicted_indications: ["fibromatosis, gingival", "fibroma of lung", "hamartoma of lung", "lung benign neoplasm", "inclusion body myopathy with early-onset Paget disease with or without frontotemporal dementia", "pulmonary sulcus neoplasm", "lung germ cell tumor", "junctional epidermolysis bullosa", "Leukomelanoderma-infantilism-intellectual disability-hypodontia-hypotrichosis syndrome"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Brigatinib : nouvelle indication prédite, Fibromatose gingivale (fibromatosis, gingival) (niveau de preuve L5). En France, AMM dans la BDPM : 4 (valides : 4)"
 ---
 
@@ -84,6 +84,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-brigatinib-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ALUNBRIG 90 mg, comprimé pelliculé (code CIS 60648770), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Alunbrig est indiqué en monothérapie pour le traitement des patients adultes atteints d’un cancer bronchique non à petites cellules (CBNPC) avancé présentant un réarrangement du gène ALK (ALK-positif) non précédemment traités par un inhibiteur de tyrosine kinase ciblant la mutation ALK+.
+
+Source : [ALUNBRIG 90 mg, comprimé pelliculé — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/alunbrig-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 60648770 ; date d'AMM : 2018-11-22 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-brigatinib-1 -->
+
 ## Cytotoxicité
 
 | Élément | Contenu |
@@ -116,11 +128,12 @@ La prédiction repose uniquement sur le modèle, sans essai clinique ni publicat
 
 ## Journal de vérification
 
-Ci-dessous le journal de vérification de cette page. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle) ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Alunbrig (brigatinib) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0fe9ff20-d402-41f3-bc1e-7002ea7007db) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ALUNBRIG 90 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [ALUNBRIG 90 mg, comprimé pelliculé — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/alunbrig-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

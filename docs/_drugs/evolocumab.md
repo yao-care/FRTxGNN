@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 312
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "evolocumab"
 predicted_indications: ["symptomatic form of hemophilia in female carriers", "familial apolipoprotein C-II deficiency", "thrombocytopenic purpura", "factor XI deficiency", "hemophilia A with vascular abnormality", "disease of catalytic activity"]
 description: "Evolocumab : nouvelle indication prédite, Forme symptomatique de l'hémophilie chez les porteuses (symptomatic form of hemophilia in female carriers) (niveau de preuve L5). Indication d'origine : Non …"
@@ -93,6 +93,21 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-evolocumab-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de REPATHA 140 mg, solution injectable en stylo prérempli (code CIS 60966449), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Hypercholestérolémie et dyslipidémie mixte
+> Repatha est indiqué chez l’adulte présentant une hypercholestérolémie primaire (hétérozygote familiale et non familiale) ou une dyslipidémie mixte, et chez les patients pédiatriques à partir de 10 ans présentant une hypercholestérolémie familiale hétérozygote, en complément d’un régime alimentaire :
+> • en association avec une statine seule ou une statine avec d’autres thérapies hypolipémiantes chez les patients ne pouvant atteindre les objectifs de LDL-C, sous statine à dose maximale tolérée ou,
+> • seul ou en association avec d’autres thérapies hypolipémiantes chez les patients intolérants aux statines, ou chez qui les statines sont contre-indiquées.
+
+Source : [REPATHA 140 mg, solution injectable en stylo prérempli — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/repatha-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 60966449 ; date d'AMM : 2015-07-17 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-evolocumab-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions Médicamenteuses** : une seule entrée de pharmacologie est enregistrée, correspondant à la cible d'evolocumab, la protéine PCSK9 (proprotein convertase subtilisin/kexin type 9). Il s'agit de l'interaction avec sa cible et non d'une interaction médicamenteuse cliniquement significative ; aucun niveau de gravité n'est précisé.
@@ -130,6 +145,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « De plus, la seule AMM française recensée est annulée » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Repatha (evolocumab) prescribing information, Amgen USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cd61e902-166d-4aa6-9f3c-a18c1008d07e) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de REPATHA 140 mg, solution injectable en stylo prérempli est citée | Section sourcée ajoutée | [REPATHA 140 mg, solution injectable en stylo prérempli — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/repatha-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

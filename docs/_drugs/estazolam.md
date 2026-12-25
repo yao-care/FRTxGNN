@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 300
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "ESTAZOLAM"
 predicted_indications: ["visual epilepsy", "alcohol withdrawal delirium", "restless legs syndrome", "myofascial pain syndrome", "eating seizures", "orgasm-induced seizures", "audiogenic seizures", "startle epilepsy", "thinking seizures"]
 description: "Estazolam : nouvelle indication prédite, Visual epilepsy (niveau de preuve L5). En France, AMM dans la BDPM : 1 (valides : 1)"
@@ -104,6 +104,20 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 Le titulaire est CHEPLAPHARM ARZNEIMITTEL (Allemagne).
 
+<!-- review:begin fr-lsmpc-20261225-estazolam-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de NUCTALON 2 mg, comprimé (code CIS 69888457), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Les indications sont limitées aux troubles sévères du sommeil dans les cas suivants :
+> Insomnie occasionnelle,
+> Insomnie transitoire.
+
+Source : [NUCTALON 2 mg, comprimé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/69888457/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 69888457 ; date d'AMM : 1977-12-19 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-estazolam-1 -->
+
 ## Considérations de Sécurité
 
 **Contre-indications issues du graphe de connaissances (pas du texte de la notice) :** le graphe de connaissances signale notamment les maladies suivantes :
@@ -152,6 +166,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « et le produit n'a plus d'AMM valide en France » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-12 | Tableau : l’AMM 69888457 (NUCTALON 2 mg) est active, non annulée | Remplacé par le tableau d'AMM généré par programme (auparavant : Corrigé) | [Base de données publique des médicaments (BDPM)](https://base-donnees-publique.medicaments.gouv.fr/) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de NUCTALON 2 mg, comprimé est citée | Section sourcée ajoutée | [NUCTALON 2 mg, comprimé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/69888457/extrait) |
 
 <!-- review:end log -->
 

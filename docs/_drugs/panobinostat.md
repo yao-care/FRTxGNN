@@ -5,7 +5,7 @@ parent: Preuves élevées (L1-L2)
 nav_order: 576
 evidence_level: L2
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "panobinostat"
 predicted_indications: ["myeloid leukemia"]
 description: "Panobinostat : nouvelle indication prédite, Leucémie myéloïde (myeloid leukemia) (niveau de preuve L2). En France, AMM dans la BDPM : 3 (valides : 3)"
@@ -116,6 +116,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-panobinostat-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de FARYDAK 15 mg, gélule (code CIS 60937038), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Farydak, en association avec le bortézomib et la dexaméthasone, est indiqué pour le traitement des patients adultes atteints de myélome multiple en rechute et/ou réfractaire ayant déjà reçu au moins deux lignes de traitement antérieur incluant du bortézomib et un agent immunomodulateur.
+
+Source : [FARYDAK 15 mg, gélule — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/farydak-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 60937038 ; date d'AMM : 2015-08-28 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-panobinostat-1 -->
+
 ## Cytotoxicité
 
 | Élément | Contenu |
@@ -169,6 +181,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « Par ailleurs, les trois AMM françaises sont annulées et les données de sécurité de la notice sont absentes, ce qui bloque le criblage de séc » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-12 | Supprimé : « (AMM annulées) » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-12-01 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [ChEMBL CHEMBL3545368 (panobinostat lactate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3545368) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de FARYDAK 15 mg, gélule est citée | Section sourcée ajoutée | [FARYDAK 15 mg, gélule — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/farydak-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

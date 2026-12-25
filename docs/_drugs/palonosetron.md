@@ -5,7 +5,7 @@ parent: Preuves modérées (L3-L4)
 nav_order: 574
 evidence_level: L4
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Palonosetron : nouvelle indication prédite, Migraine (« migraine disorder ») (niveau de preuve L4). Indication d'origine : Non renseignée dans les données d'AMM compilées"
 monitor_inn: "palonosetron"
 predicted_indications: ["migraine disorder", "migraine with brainstem aura", "atrophoderma vermiculata", "ulerythema ophryogenesis"]
@@ -101,6 +101,20 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-palonosetron-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de PALONOSETRON REIG JOFRE 250 microgrammes, solution injectable (code CIS 67044648), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> PALONOSETRON REIG JOFRE est indiqué chez l’adulte dans :
+> · la prévention des nausées et vomissements aigus associés aux chimiothérapies anticancéreuses hautement émétisantes,
+> · la prévention des nausées et vomissements associés aux chimiothérapies anticancéreuses modérément émétisantes.
+
+Source : [PALONOSETRON REIG JOFRE 250 microgrammes, solution injectable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/67044648/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 67044648 ; date d'AMM : 2023-08-17 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-palonosetron-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions médicamenteuses** : 398 interactions sont recensées. Parmi celles affichées, plusieurs sont de niveau **majeur** :
@@ -154,6 +168,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « es AMM françaises sont toutes annulées, et l » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « (AMM annulées) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Posfrea (palonosetron) prescribing information, Avyxa Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=13a201ba-c86d-48c5-a0e1-a3e0b4e6a2a7) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de PALONOSETRON REIG JOFRE 250 microgrammes, solution injectable est citée | Section sourcée ajoutée | [PALONOSETRON REIG JOFRE 250 microgrammes, solution injectable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/67044648/extrait) |
 
 <!-- review:end log -->
 

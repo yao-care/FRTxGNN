@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 506
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "mitomycin"
 predicted_indications: ["solid pseudopapillary carcinoma of pancreas", "osteoclastic giant cell tumor of pancreas", "pancreatic carcinoma with mixed differentiation", "mixed ductal-endocrine carcinoma of pancreas", "undifferentiated pancreatic carcinoma", "pancreatic intraductal papillary-mucinous neoplasm", "pancreatic acinar cell cystadenocarcinoma"]
 description: "Mitomycin : nouvelle indication prédite, Carcinome pseudopapillaire solide du pancréas (solid pseudopapillary carcinoma of pancreas) (niveau de preuve L5)."
@@ -93,6 +93,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-mitomycin-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de MITOMYCINE SUBSTIPHARM 20 mg, poudre pour solution injectable/perfusion ou voie intravésicale (code CIS 63017696), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Administration par voies intraveineuse, intra-artérielle (artère hépatique), et locale (intraséreuse) pour le traitement des adénocarcinomes de l'estomac, du pancréas, du côlon, du rectum, du sein et leurs métastases.
+> Administration par voie intravésicale pour la prévention des récidives dans le cancer superficiel de la vessie après une résection transurétrale.
+
+Source : [MITOMYCINE SUBSTIPHARM 20 mg, poudre pour solution injectable/perfusion ou voie intravésicale — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/63017696/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 63017696 ; date d'AMM : 2019-08-01 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-mitomycin-1 -->
+
 ## Cytotoxicité
 
 | Élément | Contenu |
@@ -133,6 +146,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Mutamycin (mitomycin) prescribing information, Accord BioPharma Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cbf0f6ba-3a53-4791-9a85-5c6b271eeb8e) |
 | 2026-12-01 | « toutes valides » retiré | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de MITOMYCINE SUBSTIPHARM 20 mg, poudre pour solution injectable/perfusion ou voie intravésicale est citée | Section sourcée ajoutée | [MITOMYCINE SUBSTIPHARM 20 mg, poudre pour solution injectable/perfusion ou voie intravésicale — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/63017696/extrait) |
 
 <!-- review:end log -->
 

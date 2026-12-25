@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 779
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "TRASTUZUMAB"
 predicted_indications: ["malignant cutaneous granular cell skin tumor", "ectomesenchymoma", "human herpesvirus 8-related tumor", "middle ear neuroendocrine tumor", "kidney pelvis sarcomatoid transitional cell carcinoma", "prostatic urethra urothelial carcinoma"]
 description: "Trastuzumab : nouvelle indication prédite, Malignant cutaneous granular cell skin tumor (niveau de preuve L5). En France, AMM dans la BDPM : 16 (valides : 16)"
@@ -135,6 +135,23 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-trastuzumab-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ZERCEPAC 150 mg, poudre pour solution à diluer pour perfusion (code CIS 60924642), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Cancer du sein métastatique
+> Zercepac est indiqué dans le traitement de patients adultes atteints d’un cancer du sein métastatique HER2 positif :
+> - en monothérapie, chez les patients déjà pré-traités par au moins deux protocoles de chimiothérapie pour leur maladie métastatique. Les chimiothérapies précédentes doivent au moins inclure une anthracycline et un taxane, à moins que ces traitements ne conviennent pas aux patients. Les patients répondeurs à l'hormonothérapie doivent également être en échec à l'hormonothérapie, à moins que ces traitements ne leur conviennent pas.
+> - en association avec le paclitaxel, chez les patients non pré-traités par chimiothérapie pour leur maladie métastatique et chez lesquels le traitement par anthracyclines ne peut pas être envisagé.
+> - en association avec le docétaxel, chez les patients non pré-traités par chimiothérapie pour leur maladie métastatique.
+> - en association à un inhibiteur de l’aromatase, chez les patientes ménopausées ayant des récepteurs hormonaux positifs, non traitées précédemment par trastuzumab.
+
+Source : [ZERCEPAC 150 mg, poudre pour solution à diluer pour perfusion — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/zercepac-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 60924642 ; date d'AMM : 2020-07-27 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-trastuzumab-1 -->
+
 ## Cytotoxicité
 
 | Élément | Contenu |
@@ -203,6 +220,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « es autorisations françaises recensées sont toutes annulées, et l » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « (AMM annulées, produits éventuellement autorisés par procédure centralisée européenne) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Ogivri (trastuzumab-dkst) prescribing information, Biocon Biologics Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b6465b44-a6dd-f99c-d009-6851cf05169c) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ZERCEPAC 150 mg, poudre pour solution à diluer pour perfusion est citée | Section sourcée ajoutée | [ZERCEPAC 150 mg, poudre pour solution à diluer pour perfusion — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/zercepac-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

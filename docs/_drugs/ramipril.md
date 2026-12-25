@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 649
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "RAMIPRIL"
 predicted_indications: ["pulmonary hypertension owing to lung disease and/or hypoxia", "pulmonary hypertension with unclear multifactorial mechanism", "malignant hypertensive renal disease", "Braddock syndrome", "brain stem infarction", "Prinzmetal angina", "intracerebral hemorrhage", "ABri amyloidosis", "cerebral artery occlusion"]
 description: "Ramipril : nouvelle indication prédite, Pulmonary hypertension owing to lung disease and/or hypoxia (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20"
@@ -130,6 +130,20 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-ramipril-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de RAMIPRIL SANDOZ 10 mg, comprimé sécable (code CIS 60180720), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> · Traitement de l'hypertension
+> · Prévention cardiovasculaire : réduction de la morbidité et de la mortalité cardiovasculaires chez les patients présentant :
+> o une maladie cardiovasculaire athérothrombotique manifeste (antécédents de maladie coronaire ou d'accident vasculaire cérébral, ou artériopathie périphérique) ou
+
+Source : [RAMIPRIL SANDOZ 10 mg, comprimé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60180720/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60180720 ; date d'AMM : 2005-04-05 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-ramipril-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (relations médicament-maladie, et non texte de notice) : maladie rénale, maladie hépatique, maladie de la vésicule biliaire, pyourètre, lupus érythémateux systémique (y compris pédiatrique), neutropénie, agranulocytose, angiœdème héréditaire (y compris avec déficit en C1-inhibiteur), hypotension, maladies du tissu conjonctif, maladies osseuses et cartilagineuses, obstruction de l'artère rénale, sclérodermie (localisée et systémique).
@@ -164,6 +178,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « Les 20 AMM recensées sont annulées » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: ramipril prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=245d3580-77c6-4c0f-b324-c8514b792c59) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de RAMIPRIL SANDOZ 10 mg, comprimé sécable est citée | Section sourcée ajoutée | [RAMIPRIL SANDOZ 10 mg, comprimé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60180720/extrait) |
 
 <!-- review:end log -->
 

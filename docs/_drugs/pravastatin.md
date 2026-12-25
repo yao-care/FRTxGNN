@@ -5,7 +5,7 @@ parent: Preuves modérées (L3-L4)
 nav_order: 623
 evidence_level: L4
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "pravastatin"
 predicted_indications: ["HIV infectious disease", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "hypoalphalipoproteinemia", "cholesterol-ester transfer protein deficiency"]
 description: "Pravastatin : nouvelle indication prédite, HIV infectious disease (niveau de preuve L4). En France, AMM dans la BDPM : au moins 20"
@@ -127,6 +127,19 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-pravastatin-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de PRAVASTATINE ARROW 10 mg, comprimé sécable (code CIS 60097203), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Hypercholestérolémie
+> Traitement des hypercholestérolémies primaires ou des dyslipidémies mixtes, en complément d'un régime, quand la réponse au régime et aux autres traitements non pharmacologiques (par exemple, exercice, perte de poids) est insuffisante.
+
+Source : [PRAVASTATINE ARROW 10 mg, comprimé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60097203/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60097203 ; date d'AMM : 2012-12-18 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-pravastatin-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications (relations du graphe de connaissances, hors texte de la notice)** : maladie rénale, maladie hépatique, maladie de la vésicule biliaire, thrombopénie, ulcère gastroduodénal, myopathie et maladies musculaires, rhabdomyolyse, goutte, hémophilie, anémie, entre autres. Ces éléments sont à confirmer avec la notice officielle.
@@ -174,6 +187,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « Les AMM françaises sont toutes annulées » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-15 | « Clarification du statut réglementaire en France (A » → « Clarification du statut réglementaire en France (l » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_bdpm.txt); [Base de données publique des médicaments (BDPM) – CIS_COMPO_bdpm](https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_COMPO_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: pravastatin sodium prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=be592e98-8a17-4c18-99b8-0f3a67000e2d) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de PRAVASTATINE ARROW 10 mg, comprimé sécable est citée | Section sourcée ajoutée | [PRAVASTATINE ARROW 10 mg, comprimé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60097203/extrait) |
 
 <!-- review:end log -->
 

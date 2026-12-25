@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 731
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "tamoxifen"
 predicted_indications: ["mammary Paget disease", "Ehrlich tumor carcinoma", "botryoid-type embryonal rhabdomyosarcoma of the vagina"]
 description: "Tamoxifen : nouvelle indication prédite, Mammary Paget disease (niveau de preuve L5). En France, AMM dans la BDPM : 14 (valides : 14)"
@@ -131,6 +131,21 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-tamoxifen-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de TAMOXIFENE BIOGARAN 20 mg, comprimé (code CIS 60230550), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Traitement du carcinome mammaire :
+> · soit en traitement adjuvant (traitement préventif des récidives) ;
+> · soit des formes évoluées avec progression locale et/ou métastatique.
+> L'efficacité de cette thérapeutique est plus importante chez les femmes dont la tumeur contient des récepteurs de l'estradiol et/ou de la progestérone.
+
+Source : [TAMOXIFENE BIOGARAN 20 mg, comprimé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60230550/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60230550 ; date d'AMM : 1998-03-20 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-tamoxifen-1 -->
+
 ## Cytotoxicité
 
 | Élément | Contenu |
@@ -188,6 +203,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « Les 14 AMM françaises sont toutes annulées, ce qui constitue un frein réglementaire important » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « (raisons de l'annulation des AMM, éventuelles autres présentations disponibles) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Soltamox (tamoxifen citrate) prescribing information, Mayne Pharma](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e6ff055-590c-41e6-9530-1fdf04cdbd02) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de TAMOXIFENE BIOGARAN 20 mg, comprimé est citée | Section sourcée ajoutée | [TAMOXIFENE BIOGARAN 20 mg, comprimé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60230550/extrait) |
 
 <!-- review:end log -->
 

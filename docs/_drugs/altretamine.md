@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 6
 monitor_inn: "altretamine"
 predicted_indications: ["female breast carcinoma", "rectum mucinous adenocarcinoma", "colon mucinous adenocarcinoma", "gallbladder mucinous adenocarcinoma", "cervical mucinous adenocarcinoma", "extrahepatic bile duct mucinous adenocarcinoma"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Altretamine : nouvelle indication prédite, Carcinome du sein chez la femme (female breast carcinoma) (niveau de preuve L5). En France, AMM dans la BDPM : 1 (valides : 1)"
 ---
 
@@ -86,6 +86,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-altretamine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de HEXASTAT, gélule (code CIS 69985098), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> HEXASTAT est indiqué en traitement de 2ème ligne du cancer de l’ovaire et du cancer bronchique à petites cellules.
+
+Source : [HEXASTAT, gélule — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/69985098/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 69985098 ; date d'AMM : 1979-01-22 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-altretamine-1 -->
+
 ## Cytotoxicité
 
 | Élément | Contenu |
@@ -118,11 +130,12 @@ La prédiction est portée par un score TxGNN élevé, mais aucun essai clinique
 
 ## Journal de vérification
 
-Ci-dessous le journal de vérification de cette page. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle) ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé (révisé le 2026-11-20 ; version antérieure conservée dans le journal) | [ChEMBL CHEMBL1455 (altretamine): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1455) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de HEXASTAT, gélule est citée | Section sourcée ajoutée | [HEXASTAT, gélule — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/69985098/extrait) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 345
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Fomepizole : nouvelle indication prédite, Cholangite sclérosante (niveau de preuve L5). Indication d'origine : Non renseignée dans l'AMM (texte d'indication vide)"
 monitor_inn: "fomepizole"
 predicted_indications: ["sclerosing cholangitis"]
@@ -93,6 +93,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-fomepizole-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de FOMEPIZOLE AP-HP 5 mg/mL, solution à diluer pour perfusion (code CIS 63945150), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Le sulfate de fomépizole est un antidote utilisé dans le traitement des intoxications aiguës par l’éthylène glycol et des intoxications aiguës par le méthanol.
+> L’intoxication par l’éthylène glycol se traduit, dans ses formes sévères, par une acidose métabolique (trou anionique > 16mmol/l), un coma convulsif et une insuffisance rénale.
+
+Source : [FOMEPIZOLE AP-HP 5 mg/mL, solution à diluer pour perfusion — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/63945150/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 63945150 ; date d'AMM : 1999-05-06 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-fomepizole-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (relations médicament-maladie de PrimeKG, et non texte de la notice) : maladie rénale, pyourètre (pus dans l'uretère), maladie hépatique, maladie de la vésicule biliaire. Ces éléments sont à interpréter avec prudence : la maladie hépatobiliaire concerne directement la nouvelle indication visée.
@@ -140,6 +153,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « De plus, l'unique AMM française est annulée et les données de sécurité officielles sont absentes, ce qui bloque l'évaluation de sécurité » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « (AMM annulée) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: fomepizole prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1dea37fd-ec17-416e-b28e-980a87d49e1a) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de FOMEPIZOLE AP-HP 5 mg/mL, solution à diluer pour perfusion est citée | Section sourcée ajoutée | [FOMEPIZOLE AP-HP 5 mg/mL, solution à diluer pour perfusion — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/63945150/extrait) |
 
 <!-- review:end log -->
 

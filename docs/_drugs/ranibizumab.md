@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 651
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-25
 monitor_inn: "RANIBIZUMAB"
 predicted_indications: ["immature cataract", "mature cataract", "tetanic cataract", "craniostenosis cataract", "diabetes mellitus type 2 associated cataract", "nuclear senile cataract", "cortical cataract", "senile cataract", "hemorrhagic disease of newborn"]
 description: "Ranibizumab : nouvelle indication prédite, Immature cataract (niveau de preuve L5). En France, AMM dans la BDPM : 8 (valides : 8)"
@@ -105,6 +105,23 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-ranibizumab-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de RIMMYRAH 10 mg/ml, solution injectable (code CIS 61190863), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Rimmyrah est indiquéchez les adultes dans :
+> • Le traitement de la forme néovasculaire (humide) de la dégénérescence maculaire liée àl’âge (DMLA).
+> • Le traitement de la baisse visuelle due à l’œdème maculaire diabétique (OMD).
+> • Le traitement de la rétinopathie diabétique proliférante (RDP).
+> • Le traitement de la baisse visuelle due à l’œdème maculaire secondaire à une occlusion de branche veineuse rétinienne (OBVR) ou de la veine centrale de la rétine (OVCR).
+> • Le traitement de la baisse visuelle due àune néovascularisation choroïdienne (NVC).
+
+Source : [RIMMYRAH 10 mg/ml, solution injectable — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/rimmyrah-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 61190863 ; date d'AMM : 2024-01-05 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-ranibizumab-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (et non du texte de la notice) : infection oculaire, conjonctivite.
@@ -145,6 +162,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « Une sixième AMM annulée existe (RIMMYRAH 10 mg/ml, solution injectable, n° 61190863) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « (AMM annulées ; autres procédures éventuelles) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Nufymco (ranibizumab-leyk) prescribing information, Zydus Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=05ed75bc-ae21-480b-9be4-cbc51689dd8a) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de RIMMYRAH 10 mg/ml, solution injectable est citée | Section sourcée ajoutée | [RIMMYRAH 10 mg/ml, solution injectable — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/rimmyrah-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

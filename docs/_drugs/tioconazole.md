@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 764
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "TIOCONAZOLE"
 predicted_indications: ["vulvitis", "postmenopausal atrophic vaginitis"]
 description: "Tioconazole : nouvelle indication prédite, Vulvite (vulvitis) (niveau de preuve L5). En France, AMM dans la BDPM : 2 (valides : 2)"
@@ -100,6 +100,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-tioconazole-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de GYNO TROSYD 300 mg, ovule (code CIS 67466927), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Traitement local des mycoses vaginales, notamment à candida.
+
+Source : [GYNO TROSYD 300 mg, ovule — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/67466927/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 67466927 ; date d'AMM : 1985-06-11 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-tioconazole-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions médicamenteuses** : 2 interactions recensées. L'interaction avec l'oméprazole est de niveau non précisé. Le tioconazole inhibe par ailleurs l'enzyme humaine CYP8B1 (voie de synthèse des acides biliaires), sans niveau de gravité défini.
@@ -129,6 +141,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé (révisé le 2026-11-20 ; version antérieure conservée dans le journal) | [ChEMBL CHEMBL1200438 (tioconazole): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200438) |
 | 2026-12-01 | « les deux AMM valides » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de GYNO TROSYD 300 mg, ovule est citée | Section sourcée ajoutée | [GYNO TROSYD 300 mg, ovule — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/67466927/extrait) |
 
 <!-- review:end log -->
 

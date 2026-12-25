@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 155
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Cerliponase Alfa : nouvelle indication prédite, Syndrome de Scheie (niveau de preuve L5). Indication d'origine : Lipofuscinose neuronale céroïde (dont la forme infantile)"
 monitor_inn: "CERLIPONASE ALFA"
 predicted_indications: ["Scheie syndrome", "Hurler syndrome", "lysosomal storage disease with skeletal involvement", "cholesteryl ester storage disease", "Gaucher disease", "familial encephalopathy with neuroserpin inclusion bodies", "Wolman disease with hypolipoproteinemia and acanthocytosis", "proximal myopathy with extrapyramidal signs", "autosomal ichthyosis syndrome with fatal disease course"]
@@ -84,6 +84,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-cerliponase_alfa-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de BRINEURA 150 mg, solution pour perfusion (code CIS 65808346), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Brineura est indiqué pour le traitement de la céroïde lipofuscinose neuronale de type 2 (CLN2), également appelée déficit en tripeptidyl peptidase-1 (TPP1).
+
+Source : [BRINEURA 150 mg, solution pour perfusion — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/brineura-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 65808346 ; date d'AMM : 2017-05-30 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-cerliponase_alfa-1 -->
+
 ## Considérations de sécurité
 
 Veuillez consulter la notice pour les informations de sécurité. Aucune interaction médicamenteuse n'a été retrouvée dans les données compilées.
@@ -119,6 +131,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « e seul produit autorisé en France (Brineura) a une AMM annulée, et l » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Brineura (cerliponase alfa) prescribing information, BioMarin Pharmaceutical Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=485ab3c5-0359-4878-872f-2fe1e7df4047) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de BRINEURA 150 mg, solution pour perfusion est citée | Section sourcée ajoutée | [BRINEURA 150 mg, solution pour perfusion — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/brineura-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

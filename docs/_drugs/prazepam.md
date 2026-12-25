@@ -3,7 +3,7 @@ layout: default
 title: Prazepam
 parent: Usages connus uniquement (aucune nouvelle prédiction)
 nav_order: 624
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Prazepam : usages connus et statut commercial en France ; actuellement aucune nouvelle indication candidate"
 predicted_indications: []
 indication_count: 0
@@ -86,6 +86,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-prazepam-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de LYSANXIA 15 mg/ml, solution buvable en gouttes (code CIS 60534076), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> · Traitement symptomatique des manifestations anxieuses sévères et/ou invalidantes ;
+> · Prévention et traitement du delirium tremens et des autres manifestations du sevrage alcoolique.
+
+Source : [LYSANXIA 15 mg/ml, solution buvable en gouttes — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60534076/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60534076 ; date d'AMM : 1988-06-22 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-prazepam-1 -->
+
 ## Considérations de Sécurité
 
 Les données issues des notices (mises en garde, contre-indications) ne sont pas disponibles, et aucune interaction médicamenteuse n'a été retrouvée. Veuillez consulter la notice pour les informations de sécurité.
@@ -97,6 +110,18 @@ Les données issues des notices (mises en garde, contre-indications) ne sont pas
 - **Autres** : porphyries
 
 Le graphe liste aussi les troubles anxieux, névrotiques et dysthymiques, ce qui reste à clarifier au regard des indications d'origine.
+
+<!-- review:begin log -->
+
+## Journal de vérification
+
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+
+| Date de vérification | Élément | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de LYSANXIA 15 mg/ml, solution buvable en gouttes est citée | Section sourcée ajoutée | [LYSANXIA 15 mg/ml, solution buvable en gouttes — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60534076/extrait) |
+
+<!-- review:end log -->
 
 ## Avertissement
 

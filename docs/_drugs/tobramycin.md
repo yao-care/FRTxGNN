@@ -5,7 +5,7 @@ parent: Preuves modérées (L3-L4)
 nav_order: 768
 evidence_level: L4
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "tobramycin"
 predicted_indications: ["exposure keratitis", "non-human animal disease", "otitis externa", "postinfectious vasculitis", "post-bacterial disorder", "post-infectious syndrome", "infective urethral stricture", "Chagas cardiomyopathy", "infection-related hemolytic uremic syndrome", "epidemic keratoconjunctivitis"]
 description: "Tobramycin : nouvelle indication prédite, Kératite d'exposition (exposure keratitis) (niveau de preuve L4). En France, AMM dans la BDPM : 12 (valides : 12)"
@@ -129,6 +129,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-tobramycin-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de TOBI PODHALER 28 mg, poudre pour inhalation en gélule (code CIS 60565723), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> TOBI Podhaler est indiqué pour le traitement des infections pulmonaires chroniques dues à Pseudomonas aeruginosa chez les adultes et les enfants âgés de 6 ans et plus, atteints de mucoviscidose.
+> Voir rubriques 4.4 et 5.1 pour les données concernant les différents groupes d'âge.
+
+Source : [TOBI PODHALER 28 mg, poudre pour inhalation en gélule — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/tobi-podhaler-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 60565723 ; date d'AMM : 2011-07-20 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-tobramycin-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (elles ne proviennent pas d'un texte de notice) : maladie rénale, glaucome et hypertension oculaire, kératite herpétique, infections oculaires virales, fongiques ou tuberculeuses, zona ophtalmique, myasthénie et maladies de la jonction neuromusculaire, maladie de Parkinson, colite à *Clostridium difficile*, entérocolite nécrosante périnatale, diabète et acidocétose diabétique, hypercalcémie, néphrocalcinose.
@@ -166,6 +179,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « Les 7 autres AMM annulées concernent des formes injectables (NEBCINE) et inhalées (TOBI, TOBI PODHALER, génériques Zentiva et Sun) » | Corrigé (révisé le 2026-12-01 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Tobi Podhaler (tobramycin) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c4b5bb1f-e158-4ac1-9c35-e98a416c743a) |
 | 2026-12-01 | « 12 AMM valides sur 12 » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de TOBI PODHALER 28 mg, poudre pour inhalation en gélule est citée | Section sourcée ajoutée | [TOBI PODHALER 28 mg, poudre pour inhalation en gélule — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/tobi-podhaler-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

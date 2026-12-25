@@ -5,7 +5,7 @@ parent: Preuves élevées (L1-L2)
 nav_order: 618
 evidence_level: L1
 indication_count: 5
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Potassium : nouvelle indication prédite, Trouble hypertensif (hypertension artérielle) (niveau de preuve L1). Indication d'origine : Non renseignée dans les données d'AMM"
 monitor_inn: "POTASSIUM"
 predicted_indications: ["hypertensive disorder", "pulmonary hypertension with unclear multifactorial mechanism", "pulmonary hypertension owing to lung disease and/or hypoxia", "malignant hypertensive renal disease", "malignant renovascular hypertension"]
@@ -131,6 +131,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-potassium-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de CHLORURE DE POTASSIUM LAVOISIER 20 % (0,20 g/ml) , solution à diluer pour perfusion (code CIS 61334096), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> · Apports de potassium pour assurer les besoins quotidiens du malade lors de l’alimentation par voie parentérale.
+> · Traitement d'une hypokaliémie et correction d'une déplétion potassique lors de désordres sévères ou lorsque les apports, par voie entérale, sont impossibles ou insuffisants.
+
+Source : [CHLORURE DE POTASSIUM LAVOISIER 20 % (0,20 g/ml) , solution à diluer pour perfusion — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61334096/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 61334096 ; date d'AMM : 1987-06-12 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-potassium-1 -->
+
 ## Considérations de Sécurité
 
 Aucune donnée de sécurité issue de la notice n'est disponible (mises en garde, contre-indications), et aucune interaction médicamenteuse n'a été retrouvée dans les données compilées. Veuillez consulter la notice pour les informations de sécurité.
@@ -172,6 +185,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « Les 19 AMM recensées sont annulées » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-12-01 | phrase « 19 AMM toutes valides » supprimée | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 | 2026-12-01 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Potassium Chloride Extended-Release (potassium chloride) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bae6f0f-58ca-490f-a725-8ec4bc6ba514) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de CHLORURE DE POTASSIUM LAVOISIER 20 % (0,20 g/ml) , solution à diluer pour perfusion est citée | Section sourcée ajoutée | [CHLORURE DE POTASSIUM LAVOISIER 20 % (0,20 g/ml) , solution à diluer pour perfusion — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61334096/extrait) |
 
 <!-- review:end log -->
 

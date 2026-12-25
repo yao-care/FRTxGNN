@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 275
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "eletriptan"
 predicted_indications: ["atrophoderma vermiculata", "ulerythema ophryogenesis", "sciatic neuropathy"]
 description: "Eletriptan : nouvelle indication prédite, Atrophoderma vermiculata (niveau de preuve L5). En France, AMM dans la BDPM : 16 (valides : 16)"
@@ -131,6 +131,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-eletriptan-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de ELETRIPTAN BGR 20 mg, comprimé pelliculé (code CIS 60715272), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> ELETRIPTAN BGR est indiqué chez l’adulte dans le traitement de la phase céphalalgique de la crise de migraine avec ou sans aura.
+
+Source : [ELETRIPTAN BGR 20 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60715272/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60715272 ; date d'AMM : 2015-09-11 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-eletriptan-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (relations médicament-maladie, et non texte de la notice) : hypertension, insuffisance et maladie hépatiques, maladie coronarienne, infarctus du myocarde, accident vasculaire cérébral et accident ischémique transitoire, ischémie cérébrale, artériopathie périphérique, maladie de Raynaud, angor de Prinzmetal, ischémie intestinale, syndrome sérotoninergique, migraine hémiplégique familiale ou sporadique, diabète, acidocétose diabétique, obésité, maladie de la vésicule biliaire, hémoglobinopathie.
@@ -171,6 +183,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « Les 16 MM sont annulées, et a » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « Clarifier les raisons de l'annulation des AMM françaises et la disponibilité réelle du produit » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Relpax (eletriptan hydrobromide) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2a501dbd-3ea8-47e4-9fcb-07035b8c8c9e) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de ELETRIPTAN BGR 20 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [ELETRIPTAN BGR 20 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60715272/extrait) |
 
 <!-- review:end log -->
 

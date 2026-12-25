@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 630
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Primaquine : nouvelle indication prédite, Myiase (niveau de preuve L5). Indication d'origine : Paludisme à Plasmodium vivax"
 monitor_inn: "primaquine"
 predicted_indications: ["myiasis", "furuncular myiasis", "wound myiasis", "creeping myiasis", "toxoplasmosis", "nocardiosis", "pneumocystosis"]
@@ -94,6 +94,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-primaquine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de PRIMAQUINE SANOFI 15 mg, comprimé pelliculé (code CIS 62907143), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> PRIMAQUINE SANOFI est indiqué chez l’adulte et l’enfant pesant 50 kg ou plus dans le traitement radical (prévention des rechutes) du paludisme à Plasmodium vivax et Plasmodium ovale à la suite d’un traitement schizonticide érythrocytaire (voir rubrique 4.2).
+> Il est nécessaire, lors de la prescription d'antipaludiques en général, de prendre en compte les recommandations des autorités sanitaires nationales et internationales concernant l'évolution des chimiorésistances.
+
+Source : [PRIMAQUINE SANOFI 15 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/62907143/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 62907143 ; date d'AMM : 2024-05-27 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-primaquine-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications (issues du graphe de connaissances, et non du texte de la notice)** : neutropénie, agranulocytose, déficit en G6PD, anémie hémolytique, méthémoglobinémie par déficit en méthémoglobine réductase, galactosémie, cystinurie, glycogénose, déficit en pyruvate déshydrogénase E3. Le déficit en G6PD et le risque hémolytique sont les points les plus critiques pour cette molécule.
@@ -148,6 +161,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « l'AMM étant abrogée » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-12-01 | La primaquine a une AMM active en France | Corrigé (révisé le 2026-12-01 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: primaquine phosphate prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1bfbf4ae-81b8-4160-a00d-6322aadd4b59) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de PRIMAQUINE SANOFI 15 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [PRIMAQUINE SANOFI 15 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/62907143/extrait) |
 
 <!-- review:end log -->
 

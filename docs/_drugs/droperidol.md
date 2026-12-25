@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 262
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "droperidol"
 predicted_indications: ["Tourette syndrome", "trichotillomania", "manic bipolar affective disorder", "attention deficit hyperactivity disorder, inattentive type", "nephrogenic syndrome of inappropriate antidiuresis", "attention deficit-hyperactivity disorder", "headache disorder", "common cold", "hypertrichosis (disease)", "specific developmental disorder"]
 description: "Droperidol : nouvelle indication prédite, Syndrome de Gilles de la Tourette (Tourette syndrome) (niveau de preuve L5). En France, AMM dans la BDPM : 12 (valides : 9)"
@@ -152,6 +152,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-droperidol-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de DROLEPTAN 1,25 mg/2,5 ml, solution injectable (code CIS 61646847), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Prévention et traitement des nausées et vomissement postopératoires (NVPO) chez les adultes, et en seconde intention chez les enfants (âgés de 2 à 11 ans) et les adolescents (âgés de 12 à 18 ans).
+> Prévention des nausées et vomissements induits par les morphiniques en analgésie auto-contrôlée, en post-opératoire, chez l'adulte (PCA).
+
+Source : [DROLEPTAN 1,25 mg/2,5 ml, solution injectable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61646847/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 61646847 ; date d'AMM : 2012-01-16 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-droperidol-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (associations médicament-maladie, et non texte de la notice) :
@@ -192,6 +205,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « Les 10 AMM identifiées sont toutes annulées » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé (révisé le 2026-11-20 ; version antérieure conservée dans le journal) | [ChEMBL CHEMBL1108 (droperidol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1108) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de DROLEPTAN 1,25 mg/2,5 ml, solution injectable est citée | Section sourcée ajoutée | [DROLEPTAN 1,25 mg/2,5 ml, solution injectable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61646847/extrait) |
 
 <!-- review:end log -->
 

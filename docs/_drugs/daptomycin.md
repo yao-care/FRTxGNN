@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 215
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Daptomycin : nouvelle indication prédite, Arthrose (osteoarthritis) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données d'AMM compilées (les textes d'indicat…"
 monitor_inn: "daptomycin"
 predicted_indications: ["osteoarthritis", "rheumatoid arthritis", "gout", "pseudoachondroplasia", "acromesomelic dysplasia, Hunter-Thompson type", "brachyolmia", "brachydactyly-syndactyly syndrome", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "brachyolmia-amelogenesis imperfecta syndrome"]
@@ -140,6 +140,19 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-daptomycin-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de DAPTOMYCINE XELLIA 500 mg, poudre pour solution injectable/pour perfusion (code CIS 60618229), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> DAPTOMYCINE XELLIA est indiqué dans le traitement des infections suivantes (voir rubriques 4.4 et 5.1).
+> · Chez l’adulte et l’enfant (âgé de 1 à 17 ans) présentant des infections compliquées de la peau et des tissus mous (IcPTM).
+
+Source : [DAPTOMYCINE XELLIA 500 mg, poudre pour solution injectable/pour perfusion — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60618229/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60618229 ; date d'AMM : 2018-08-16 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-daptomycin-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (associations du graphe TxGNN/PrimeKG, et non le texte de la notice) : myopathie, maladie musculaire, maladie du muscle squelettique, paralysie périodique familiale, maladies diarrhéiques, colite à *Clostridium difficile*, entérocolite nécrosante périnatale, pneumonie à éosinophiles, éosinophilie pulmonaire, neuropathie périphérique, maladie du système nerveux périphérique.
@@ -184,6 +197,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « es 20 AMM recensées sont toutes **annulées** ; l » | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Dapzura Rt (daptomycin) prescribing information, Baxter Healthcare Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cb1283e1-35b8-425c-b338-d9ac0c7161f8) |
 | 2026-12-01 | prémisse « 20 AMM valides » retirée | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de DAPTOMYCINE XELLIA 500 mg, poudre pour solution injectable/pour perfusion est citée | Section sourcée ajoutée | [DAPTOMYCINE XELLIA 500 mg, poudre pour solution injectable/pour perfusion — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60618229/extrait) |
 
 <!-- review:end log -->
 

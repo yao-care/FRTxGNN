@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 259
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "DOXYCYCLINE"
 predicted_indications: ["punctate epithelial keratoconjunctivitis", "otitis externa", "postinfectious vasculitis", "post-bacterial disorder", "post-infectious syndrome", "infective urethral stricture", "Chagas cardiomyopathy", "infection-related hemolytic uremic syndrome", "exposure keratitis", "chronic gingivitis"]
 description: "Doxycycline : nouvelle indication prédite, Kératoconjonctivite épithéliale ponctuée (punctate epithelial keratoconjunctivitis) (niveau de preuve L5)."
@@ -91,6 +91,25 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 La doxycycline est commercialisée en France.
 
+<!-- review:begin fr-lsmpc-20261225-doxycycline-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de VIBRAVEINEUSE, solution injectable pour voie IV et perfusion (code CIS 60650789), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> VIBRAVEINEUSE, solution injectable pour voie IV et perfusion est indiqué chez l’adulte et chez l’enfant à partir de l’âge de 8 ans dans le traitement des infections suivantes (voir rubriques 4.4 et 5.1) :
+> · brucellose,
+> · pasteurelloses,
+> · infections pulmonaires, génito-urinaires et ophtalmiques à Chlamydiae,
+> · infections pulmonaires et génito-urinaires à mycoplasmes,
+> · rickettsioses,
+> · Coxiella burnetii (fièvre Q),
+> · gonococcie,
+
+Source : [VIBRAVEINEUSE, solution injectable pour voie IV et perfusion — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60650789/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60650789 ; date d'AMM : 1982-07-22 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-doxycycline-1 -->
+
 ## Considérations de Sécurité
 
 **Contre-indications signalées dans les données compilées (hors texte de la notice)** : colite à *Clostridium difficile*, entérocolite nécrosante périnatale, dyskinésie de l'œsophage.
@@ -130,6 +149,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Doxycyclate Hyclate (doxycycline hyclate) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4dc319c1-b7ef-40e4-9e66-fb24cfdefea8) |
 | 2026-12-01 | « seule forme commercialisée injectable » → formes du tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de VIBRAVEINEUSE, solution injectable pour voie IV et perfusion est citée | Section sourcée ajoutée | [VIBRAVEINEUSE, solution injectable pour voie IV et perfusion — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60650789/extrait) |
 
 <!-- review:end log -->
 

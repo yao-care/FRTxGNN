@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 464
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "lorazepam"
 predicted_indications: ["trigeminal nerve neoplasm"]
 description: "Lorazepam : nouvelle indication prédite, Tumeur du nerf trijumeau (trigeminal nerve neoplasm) (niveau de preuve L5). En France, AMM dans la BDPM : 8 (valides : 8)"
@@ -120,6 +120,19 @@ Des AMM sont valides (statut des AMM : voir l'Aperçu rapide) : le médicament e
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-lorazepam-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de LORAZEPAM ARROW 1 mg, comprimé sécable (code CIS 60642671), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> · Traitement symptomatique à court terme de l’anxiété et de l’insomnie causée par des troubles anxieux, lorsque les manifestations anxieuses sont sévères, invalidantes ou qu’elles entraînent une détresse intolérable pour le patient.
+> · Prémédication avant les interventions chirurgicales ou avant les procédures de diagnostic.
+
+Source : [LORAZEPAM ARROW 1 mg, comprimé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60642671/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60642671 ; date d'AMM : 2025-05-27 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-lorazepam-1 -->
+
 ## Considérations de sécurité
 
 - **Contre-indications issues du graphe de connaissances** (et non du texte de la notice) : insuffisance hépatique, maladie hépatique, encéphalopathie hépatique et coma hépatique, insuffisance respiratoire, syndrome d'apnée du sommeil (dont obstructif), syndrome d'hypoventilation centrale congénitale, glaucome à angle fermé et à angle ouvert, porphyries, maladie rénale, maladie de la vésicule biliaire, troubles liés à l'usage de substances (abus/dépendance).
@@ -168,6 +181,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « (AMM annulées, raisons et possibilités de réactivation) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Loreev Xr (lorazepam) prescribing information, Almatica Pharma LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=227734c1-bf01-9607-73ea-5a1f38a89bd9) |
 | 2026-11-24 | Nombre d'AMM mis à jour | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de LORAZEPAM ARROW 1 mg, comprimé sécable est citée | Section sourcée ajoutée | [LORAZEPAM ARROW 1 mg, comprimé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60642671/extrait) |
 
 <!-- review:end log -->
 

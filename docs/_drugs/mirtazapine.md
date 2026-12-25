@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 504
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "MIRTAZAPINE"
 predicted_indications: ["Ohdo syndrome and variants", "blepharophimosis - intellectual disability syndrome, Ohdo type", "benign paroxysmal torticollis of infancy"]
 description: "Mirtazapine : nouvelle indication prédite, Syndrome d'Ohdo et variantes (Ohdo syndrome and variants) (niveau de preuve L5). En France, AMM dans la BDPM : 15 (valides : 15)"
@@ -116,6 +116,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-mirtazapine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de MIRTAZAPINE BIOGARAN 15 mg, comprimé pelliculé sécable (code CIS 60015882), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> MIRTAZAPINE BIOGARAN est indiqué chez les adultes dans le traitement des épisodes dépressifs majeurs.
+
+Source : [MIRTAZAPINE BIOGARAN 15 mg, comprimé pelliculé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60015882/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60015882 ; date d'AMM : 2023-09-20 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-mirtazapine-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (relations médicament-maladie, et non texte de notice) : atrophie multisystématisée, syndrome de tachycardie orthostatique posturale, hypotension orthostatique, épilepsie, trouble bipolaire de type maniaque, maladie hépatique, maladie de la vésicule biliaire, neutropénie, agranulocytose, hypotension, hypertriglycéridémie, obésité (y compris monogénique), accident vasculaire cérébral et troubles cérébrovasculaires, infarctus cérébral, infarctus du myocarde, thrombose coronarienne, hémoglobinopathie, insuffisance rénale, syndrome sérotoninergique, akathisie d'origine médicamenteuse.
@@ -162,6 +174,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-06 | Supprimé : « De plus, les 15 AMM françaises sont annulées, et les données de sécurité officielles sont manquantes » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-06 | Supprimé : « (AMM annulées) » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Remeronsoltab (mirtazapine) prescribing information, Organon LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=98ad1917-a094-44f5-a28f-a64a8cfcd887) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de MIRTAZAPINE BIOGARAN 15 mg, comprimé pelliculé sécable est citée | Section sourcée ajoutée | [MIRTAZAPINE BIOGARAN 15 mg, comprimé pelliculé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60015882/extrait) |
 
 <!-- review:end log -->
 

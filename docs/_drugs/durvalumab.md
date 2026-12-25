@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 6
 monitor_inn: "DURVALUMAB"
 predicted_indications: ["uterine ligament adenocarcinoma", "endocervical carcinoma", "adenoid cystic carcinoma of the cervix uteri", "uterine ligament serous adenocarcinoma", "signet ring cell variant cervical mucinous adenocarcinoma", "intestinal variant cervical mucinous adenocarcinoma"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Durvalumab : nouvelle indication prédite, Adénocarcinome du ligament utérin (prédiction de rang 1) (niveau de preuve L5). Indication d'origine : Carcinome à cellules transitionnelles"
 ---
 
@@ -96,6 +96,19 @@ Le durvalumab est présent dans la BDPM (IMFINZI, titulaire : AstraZeneca AB) ; 
 
 <!-- review:end fr-lic-20261201s-durvalumab-1 -->
 
+<!-- review:begin fr-lsmpc-20261225-durvalumab-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de IMFINZI 50 mg/ml, solution à diluer pour perfusion (code CIS 63690956), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Cancer bronchique non à petites cellules (CBNPC)
+> IMFINZI, en association avec une chimiothérapie à base de platine en traitement néoadjuvant, suivi d'IMFINZI en monothérapie en traitement adjuvant, est indiqué dans le traitement des patients adultes atteints d'un cancer bronchique non à petites cellules (CBNPC) résécable, à haut risque de récidive et sans mutations de l'EGFR ni réarrangements ALK (pour les critères de sélection, voir rubrique 5.1).
+
+Source : [IMFINZI 50 mg/ml, solution à diluer pour perfusion — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/imfinzi-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 63690956 ; date d'AMM : 2018-09-21 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-durvalumab-1 -->
+
 ## Cytotoxicite
 
 | Element | Contenu |
@@ -139,6 +152,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Imfinzi (durvalumab) prescribing information, AstraZeneca Pharmaceuticals LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8baba4ea-2855-42fa-9bd9-5a7548d4cec3) |
 | 2026-12-01 | « commercialisé, 1 AMM valide » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de IMFINZI 50 mg/ml, solution à diluer pour perfusion est citée | Section sourcée ajoutée | [IMFINZI 50 mg/ml, solution à diluer pour perfusion — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/imfinzi-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 824
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "warfarin"
 predicted_indications: ["heparin cofactor 2 deficiency", "factor 5 excess with spontaneous thrombosis", "antithrombin deficiency type 2", "thrombophilia", "rheumatoid arthritis", "breast fibrocystic disease", "benign mammary dysplasia"]
 description: "Warfarin : nouvelle indication prédite, Déficit en cofacteur II de l'héparine (heparin cofactor 2 deficiency) (niveau de preuve L5). En France, AMM dans la BDPM : 4 (valides : 3)"
@@ -103,6 +103,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-warfarin-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de COUMADINE 5 mg, comprimé sécable (code CIS 63245753), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> · Cardiopathies emboligènes: prévention des complications thrombo-emboliques en rapport avec certains troubles du rythme auriculaire (fibrillations auriculaires, flutter, tachycardie atriale), certaines valvulopathies mitrales, les prothèses valvulaires.
+> · Prévention des complications thrombo-emboliques des infarctus du myocarde compliqués: thrombus mural, dysfonction ventriculaire gauche sévère, dyskinésie emboligène..., en relais de l'héparine.
+
+Source : [COUMADINE 5 mg, comprimé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/63245753/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 63245753 ; date d'AMM : 2001-05-02 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-warfarin-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (et non du texte de la notice) : hypertension, insuffisance ou maladie hépatique, maladie de la vésicule biliaire, insuffisance cardiaque congestive, hypothyroïdie/myxœdème, syndrome néphrotique, troubles psychotiques et mentaux, maladies du tissu conjonctif, maladies osseuses et cartilagineuses, abus de substances, troubles de la coagulation, hyperlipidémie, anémie, insuffisance rénale, cholestase, diarrhée chronique.
@@ -142,6 +155,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « Toutes les AMM françaises de la warfarine (Coumadine) sont annulées, et l » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Jantoven (warfarin sodium) prescribing information, Upsher-Smith Laboratories, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=19a69a72-ac5d-45d5-a94d-a5aaecbe4730) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de COUMADINE 5 mg, comprimé sécable est citée | Section sourcée ajoutée | [COUMADINE 5 mg, comprimé sécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/63245753/extrait) |
 
 <!-- review:end log -->
 

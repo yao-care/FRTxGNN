@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 792
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "triptorelin"
 predicted_indications: ["hypertrichosis (disease)", "Ambras type hypertrichosis universalis congenita", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "allergic urticaria", "familial male-limited precocious puberty", "familial isolated trichomegaly", "aromatase excess syndrome"]
 description: "Triptorelin : nouvelle indication prédite, hypertrichose (hypertrichosis (disease)) (niveau de preuve L5). En France, AMM dans la BDPM : 18 (valides : 14)"
@@ -107,6 +107,19 @@ La liste ci-dessus présente les AMM recensées ; le nombre d'AMM et leur statut
 
 <!-- review:end fr-lic-20261124-triptorelin-1 -->
 
+<!-- review:begin fr-lsmpc-20261225-triptorelin-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de DECAPEPTYL 0,1 mg, poudre et solvant pour solution injectable (S.C.) (code CIS 62842966), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Cancer de la prostate avec métastases (traitement d'attaque, avant utilisation de la forme à libération prolongée).
+> Un effet favorable du médicament est d'autant plus net et plus fréquent que le patient n'a pas reçu auparavant un autre traitement hormonal.
+
+Source : [DECAPEPTYL 0,1 mg, poudre et solvant pour solution injectable (S.C.) — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/62842966/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 62842966 ; date d'AMM : 1986-03-05 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-triptorelin-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions Médicamenteuses** : 262 interactions sont recensées. Une interaction de niveau majeur est signalée avec la dolasétron. Plusieurs interactions de niveau modéré concernent notamment des antidiabétiques (metformine, pioglitazone, acarbose, glimépiride, inhibiteurs de SGLT2, inhibiteurs de DPP-4, agonistes du GLP-1), ainsi que la clarithromycine, le famotidine, le lopéramide, le bisacodyl et le palonosétron.
@@ -137,6 +150,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-13 | AMM valides : 14 → 15 (aucune annulée) | Vérification retirée (2026-11-24 : d'après la BDPM (données du 2026-11-23 ; fiche produit consultée le 2026-11-24), 1 des 15 AMM de triptoréline est abrogée (60928199) ; le texte d'origine est donc exact et la correction est retirée ; auparavant : Corrigé) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Trelstar (triptorelin pamoate) prescribing information, Verity Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b1b84d62-a369-a4b7-5c41-dd1f553a18f3) |
 | 2026-11-24 | Nombre d'AMM mis à jour | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de DECAPEPTYL 0,1 mg, poudre et solvant pour solution injectable (S.C.) est citée | Section sourcée ajoutée | [DECAPEPTYL 0,1 mg, poudre et solvant pour solution injectable (S.C.) — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/62842966/extrait) |
 
 <!-- review:end log -->
 

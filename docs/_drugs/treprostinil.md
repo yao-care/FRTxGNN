@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 784
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "treprostinil"
 predicted_indications: ["pulmonary arteriovenous malformation (disease)", "hypotrichosis simplex of the scalp", "congenital hypotrichosis milia", "malformation syndrome with odontal and/or periodontal component", "Ambras type hypertrichosis universalis congenita"]
 description: "Treprostinil : nouvelle indication prédite, Pulmonary arteriovenous malformation (disease) (niveau de preuve L5). En France, AMM dans la BDPM : 16 (valides : 16)"
@@ -111,6 +111,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-treprostinil-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de TREPOSUVI 2,5 mg/ml, solution pour perfusion (code CIS 60856579), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Traitement de l’hypertension artérielle pulmonaire idiopathique ou à transmission héréditaire dans le but d’améliorer la tolérance à l’effort et les symptômes de la maladie chez les patients en classe fonctionnelle III selon la New York Heart Association (NYHA).
+
+Source : [TREPOSUVI 2,5 mg/ml, solution pour perfusion — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60856579/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60856579 ; date d'AMM : 2021-01-13 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-treprostinil-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (associations prédites, et non texte de notice) : maladie rénale, maladie hépatique, maladie de la vésicule biliaire, troubles hypotenseurs, troubles de la coagulation, maladie pulmonaire, pyo-uretère.
@@ -148,6 +160,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-06 | Supprimé : « et clarifier la raison de l'annulation des AMM » | Corrigé (révisé le 2026-11-24 ; version antérieure conservée dans le journal) | [Base de données publique des médicaments (BDPM) – CIS_bdpm](https://base-donnees-publique.medicaments.gouv.fr/index.php/download/file/CIS_bdpm.txt) |
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Tyvaso (treprostinil) prescribing information, United Therapeutics Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cbc31ab1-a80f-4b50-a3b1-39910b0fb609) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de TREPOSUVI 2,5 mg/ml, solution pour perfusion est citée | Section sourcée ajoutée | [TREPOSUVI 2,5 mg/ml, solution pour perfusion — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60856579/extrait) |
 
 <!-- review:end log -->
 

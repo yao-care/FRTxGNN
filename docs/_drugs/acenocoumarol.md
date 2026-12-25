@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "acenocoumarol"
 predicted_indications: ["heparin cofactor 2 deficiency", "factor 5 excess with spontaneous thrombosis", "antithrombin deficiency type 2"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Acenocoumarol : nouvelle indication prédite, Déficit en cofacteur II de l'héparine (heparin cofactor 2 deficiency) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données locale"
 ---
 
@@ -83,6 +83,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-acenocoumarol-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de SINTROM 4 mg, comprimé quadrisécable (code CIS 61510352), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> · Cardiopathies emboligènes : prévention des complications thrombo-emboliques en rapport avec certains troubles du rythme auriculaire (fibrillations auriculaires, flutter, tachycardie atriale), certaines valvulopathies mitrales, les prothèses valvulaires.
+> · Prévention des complications thrombo-emboliques des infarctus du myocarde compliqués : thrombus mural, dysfonction ventriculaire gauche sévère, dyskinésie emboligène, en relais de l’héparine.
+
+Source : [SINTROM 4 mg, comprimé quadrisécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61510352/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 61510352 ; date d'AMM : 1990-12-06 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-acenocoumarol-1 -->
+
 ## Considérations de Sécurité
 
 - **Interactions Médicamenteuses** : 117 interactions connues sont recensées, dont le niveau de gravité n'est pas précisé. Parmi elles : calcitriol, pantoprazole, morphine, metformine, oméprazole, lansoprazole, vancomycine, prednisone, hydrocortisone, métronidazole, acide acétylsalicylique, dexaméthasone et simvastatine.
@@ -107,11 +120,12 @@ La prédiction repose uniquement sur le score du modèle (0.9984), sans essai cl
 
 ## Journal de vérification
 
-Ci-dessous le journal de vérification de cette page. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle) ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de la base de données ChEMBL | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé (révisé le 2026-11-20 ; version antérieure conservée dans le journal) | [ChEMBL CHEMBL397420 (acenocoumarol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL397420) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de SINTROM 4 mg, comprimé quadrisécable est citée | Section sourcée ajoutée | [SINTROM 4 mg, comprimé quadrisécable — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/61510352/extrait) |
 
 <!-- review:end log -->
 

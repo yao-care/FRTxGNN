@@ -5,7 +5,7 @@ parent: Preuves modérées (L3-L4)
 nav_order: 480
 evidence_level: L3
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "MERCAPTOPURINE"
 predicted_indications: ["myeloid leukemia", "pregerminal center chronic lymphocytic leukemia/small lymphocytic lymphoma", "chronic lymphocytic leukemia/small lymphocytic lymphoma with immunoglobulin heavy chain variable-region gene somatic hypermutation", "pulmonary blastoma", "Hodgkins lymphoma", "primary pulmonary lymphoma", "small cell lung carcinoma", "well-differentiated fetal adenocarcinoma of the lung"]
 description: "Mercaptopurine : nouvelle indication prédite, Leucémie myéloïde (myeloid leukemia) (niveau de preuve L3). En France, AMM dans la BDPM : 3 (valides : 2)"
@@ -110,6 +110,21 @@ Le statut à jour des AMM de la mercaptopurine figure dans l'Aperçu rapide et d
 
 <!-- review:end fr-lic-20261201s-mercaptopurine-1 -->
 
+<!-- review:begin fr-lsmpc-20261225-mercaptopurine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de PURINETHOL 50 mg, comprimé (code CIS 63377491), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> PURINETHOL est indiqué dans le traitement de la leucémie aiguë chez l'adulte, l'adolescent et l'enfant.
+> Il peut être utilisé dans les indications suivantes :
+> · leucémies aiguës lymphoblastiques (LAL)
+> · leucémies aiguës myéloblastiques (LAM).
+
+Source : [PURINETHOL 50 mg, comprimé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/63377491/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 63377491 ; date d'AMM : 1997-12-10 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-mercaptopurine-1 -->
+
 ## Cytotoxicité
 
 | Élément | Contenu |
@@ -150,6 +165,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: mercaptopurine prescribing information, Hikma Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0a366cf3-91f0-4aa4-8f34-a7a27cad8f15) |
 | 2026-12-01 | « une AMM valide (Aspen) » → renvoi au tableau | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de PURINETHOL 50 mg, comprimé est citée | Section sourcée ajoutée | [PURINETHOL 50 mg, comprimé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/63377491/extrait) |
 
 <!-- review:end log -->
 

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 5
 monitor_inn: "AMILORIDE"
 predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension with unclear multifactorial mechanism", "pulmonary hypertension owing to lung disease and/or hypoxia", "Braddock syndrome", "chronic pulmonary heart disease"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Amiloride : nouvelle indication prédite, Maladie rénale hypertensive maligne (malignant hypertensive renal disease) (niveau de preuve L5). Indication d'origine : Non renseignée dans les données local…"
 ---
 
@@ -84,6 +84,21 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-amiloride-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de MODAMIDE 5 mg, comprimé (code CIS 63371015), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> · Œdèmes d'origine cardiaque
+> · Ascite et œdèmes des cirrhotiques
+> MODAMIDE est essentiellement indiqué en association avec les thiazidiques ou d'autres diurétiques hypokaliémiants.
+> · Hypertension artérielle
+
+Source : [MODAMIDE 5 mg, comprimé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/63371015/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 63371015 ; date d'AMM : 1991-01-08 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-amiloride-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications** : les données compilées ne contiennent pas de texte de notice. À titre indicatif uniquement (relations de contre-indication issues de bases de données, et non du libellé officiel), des situations telles que l'insuffisance rénale, l'anurie, les maladies hépatiques, le diabète, la déficience en potassium, l'acidose et la goutte sont signalées comme à risque.
@@ -109,11 +124,12 @@ La prédiction repose uniquement sur le modèle (niveau L5), sans essai clinique
 
 ## Journal de vérification
 
-Ci-dessous le journal de vérification de cette page. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle) ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: amiloride hydrochloride prescribing information, Kesin Pharma Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5eedadbd-9be9-b920-e063-6394a90afa68) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de MODAMIDE 5 mg, comprimé est citée | Section sourcée ajoutée | [MODAMIDE 5 mg, comprimé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/63371015/extrait) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 281
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "EMTRICITABINE"
 predicted_indications: ["feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
 description: "Emtricitabine : nouvelle indication prédite, Syndrome d'immunodéficience acquise féline (feline acquired immunodeficiency syndrome) (niveau de preuve L5). Indication d'origine : Non renseignée dans l…"
@@ -107,6 +107,19 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-emtricitabine-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de EMTRIVA 200 mg, gélule (code CIS 61294762), publié par l'Agence européenne des médicaments (EMA) — document lié depuis la BDPM de l'ANSM. Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Emtriva est indiqué en association avec d’autres médicaments antirétroviraux pour le traitement des adultes et des enfants âgés de 4 mois et plus infectés par le virus de l’immunodéficience humaine de type 1 (VIH-1).
+> Cette indication est basée sur des études conduites chez des patients naïfs de traitement antirétroviral et des patients prétraités ayant une charge virale contrôlée. On ne dispose d’aucune expérience de l’utilisation d’Emtriva chez des patients en échec de leur traitement en cours ou en échec de plusieurs lignes de traitement antirétroviral (voir rubrique 5.1).
+
+Source : [EMTRIVA 200 mg, gélule — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/emtriva-epar-product-information_fr.pdf), rubrique 4.1 Indications thérapeutiques ; code CIS 61294762 ; date d'AMM : 2003-10-24 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-emtricitabine-1 -->
+
 ## Considérations de Sécurité
 
 **Interactions médicamenteuses** (20 interactions recensées ; principales) :
@@ -135,11 +148,12 @@ Les mises en garde et contre-indications issues de la notice n'ont pas pu être 
 
 ## Journal de vérification
 
-Ci-dessous le journal de vérification de cette page. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle) ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Emtriva (emtricitabine) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d6599395-3944-44f9-97f2-e0424c6b6a1f) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de EMTRIVA 200 mg, gélule est citée | Section sourcée ajoutée | [EMTRIVA 200 mg, gélule — information produit en français (EMA)](https://www.ema.europa.eu/fr/documents/product-information/emtriva-epar-product-information_fr.pdf) |
 
 <!-- review:end log -->
 

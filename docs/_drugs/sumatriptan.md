@@ -3,7 +3,7 @@ layout: default
 title: Sumatriptan
 parent: Usages connus uniquement (aucune nouvelle prédiction)
 nav_order: 725
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Sumatriptan : usages connus et statut commercial en France ; actuellement aucune nouvelle indication candidate"
 predicted_indications: []
 indication_count: 0
@@ -90,6 +90,19 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 
 <!-- licenses:end -->
 
+<!-- review:begin fr-lsmpc-20261225-sumatriptan-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de SUMATRIPTAN SUN 6 mg/0,5 ml, solution injectable en seringue préremplie (voie SC) (code CIS 60486090), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Le sumatriptan administré par voie sous-cutanée est indiqué dans le traitement de la crise de migraine, avec ou sans aura, et dans le traitement de la crise d'algie vasculaire de la face.
+> SUMATRIPTAN SUN doit être utilisé uniquement quand le diagnostic de migraine ou d'algie vasculaire de la face est bien établi.
+
+Source : [SUMATRIPTAN SUN 6 mg/0,5 ml, solution injectable en seringue préremplie (voie SC) — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60486090/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60486090 ; date d'AMM : 2010-07-13 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-sumatriptan-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (relations médicament-maladie, et non texte de la notice) : maladies cardiovasculaires (maladie coronarienne, infarctus du myocarde, insuffisance cardiaque congestive, cardiopathies, maladie vasculaire périphérique, claudication intermittente), accident vasculaire cérébral et maladies cérébrovasculaires (infarctus cérébral), hypertension, insuffisance hépatique et maladies hépatiques, maladie rénale, épilepsie, diabète et acidocétose diabétique, troubles de la coagulation, obésité, maladies de la vésicule biliaire, hémoglobinopathies et anémies, abus ou dépendance aux substances.
@@ -100,6 +113,18 @@ Source : Base de données publique des médicaments (BDPM), statut administratif
 - **Préoccupation spécifique à l'indication** : la prudence historique des triptans dans la migraine avec aura du tronc cérébral (risque théorique d'ischémie du territoire vertébrobasilaire) est détaillée plus haut.
 
 Veuillez consulter la notice pour les mises en garde et contre-indications officielles, non disponibles dans les données compilées.
+
+<!-- review:begin log -->
+
+## Journal de vérification
+
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+
+| Date de vérification | Élément | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de SUMATRIPTAN SUN 6 mg/0,5 ml, solution injectable en seringue préremplie (voie SC) est citée | Section sourcée ajoutée | [SUMATRIPTAN SUN 6 mg/0,5 ml, solution injectable en seringue préremplie (voie SC) — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60486090/extrait) |
+
+<!-- review:end log -->
 
 ## Avertissement
 

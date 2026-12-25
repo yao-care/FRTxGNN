@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 327
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "finasteride"
 predicted_indications: ["Ambras type hypertrichosis universalis congenita", "hypertrichosis (disease)", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "familial isolated trichomegaly"]
 description: "Finasteride : nouvelle indication prédite, Hypertrichose universelle congénitale de type Ambras (Ambras type hypertrichosis universalis congenita) (niveau de preuve L5). Indication d'origine : Non re…"
@@ -138,6 +138,20 @@ Parmi l'ensemble des AMM figure aussi une présentation topique (FINCREZO 2,275 
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-finasteride-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de FINASTERIDE ACCORD 5 mg, comprimé pelliculé (code CIS 60123363), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> FINASTERIDE ACCORD est indiqué dans le traitement et le contrôle de l'hypertrophie bénigne de la prostate (HBP) afin de:
+> · réduire l'hypertrophie prostatique, améliorer le débit urinaire ainsi que les symptômes associés à l'HBP.
+> · réduire l'incidence des rétentions aiguës d'urine et des interventions chirurgicales, notamment les résections transurétrales de la prostate (RTUP) et les prostatectomies.
+
+Source : [FINASTERIDE ACCORD 5 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60123363/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60123363 ; date d'AMM : 2009-01-20 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-finasteride-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (et non du texte de la notice) : maladie hépatique, maladie de la vésicule biliaire.
@@ -186,6 +200,7 @@ Voici le journal de vérification de cette page : affirmations contrôlées à p
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Proscar (finasteride) prescribing information, Organon LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6f988153-fc74-4ca4-b29a-111f750c4a4b) |
 | 2026-12-01 | « commercialisé, 20 AMM valides » retiré | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
 | 2026-12-01 | prémisse « 20 AMM valides » retirée | Corrigé | [Base de données publique des médicaments (BDPM) – CIS_bdpm.txt et CIS_COMPO_bdpm.txt](https://base-donnees-publique.medicaments.gouv.fr/telechargement) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de FINASTERIDE ACCORD 5 mg, comprimé pelliculé est citée | Section sourcée ajoutée | [FINASTERIDE ACCORD 5 mg, comprimé pelliculé — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60123363/extrait) |
 
 <!-- review:end log -->
 

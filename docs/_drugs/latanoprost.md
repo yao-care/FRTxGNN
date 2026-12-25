@@ -5,7 +5,7 @@ parent: Prédiction du modèle uniquement (L5)
 nav_order: 439
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "LATANOPROST"
 predicted_indications: ["visceral calciphylaxis", "hypotrichosis simplex of the scalp", "arterial thoracic outlet syndrome", "venous thoracic outlet syndrome", "neurogenic thoracic outlet syndrome", "congenital hypotrichosis milia", "angiodysplasia of stomach", "blue toe syndrome", "lymphangiectasis"]
 description: "Latanoprost : nouvelle indication prédite, Visceral calciphylaxis (niveau de preuve L5). En France, AMM dans la BDPM : au moins 20"
@@ -116,6 +116,19 @@ Les données ne contiennent qu'une partie des autorisations ; la liste peut êtr
 
 ---
 
+<!-- review:begin fr-lsmpc-20261225-latanoprost-1 -->
+
+## Indications autorisées en France
+
+Le texte ci-dessous est repris littéralement de la rubrique 4.1 Indications thérapeutiques du résumé des caractéristiques du produit (RCP) français de XALATAN 50 microgrammes/mL, collyre en solution (code CIS 60047271), publié par l'ANSM (Base de données publique des médicaments). Il s'agit de l'indication autorisée en France de ce médicament lui-même, et non d'une prédiction de cette page. D'autres médicaments contenant la même substance active peuvent avoir une indication autorisée différente.
+
+> Réduction de la pression intraoculaire élevée (PIO) chez les patients atteints de glaucome à angle ouvert et d’hypertonie intraoculaire chez l’adulte (y compris le sujet âgé).
+> Réduction de la PIO élevée chez les patients pédiatriques ayant une PIO élevée et souffrant de glaucome pédiatrique.
+
+Source : [XALATAN 50 microgrammes/mL, collyre en solution — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60047271/extrait), rubrique 4.1 Indications thérapeutiques ; code CIS 60047271 ; date d'AMM : 1997-07-24 ; consulté le 2026-12-25.
+
+<!-- review:end fr-lsmpc-20261225-latanoprost-1 -->
+
 ## Considérations de Sécurité
 
 - **Contre-indications issues du graphe de connaissances** (relations médicament-maladie, et non texte de la notice) : uvéite, maladie de l'iris, maladie du corps ciliaire, panuvéite, œdème maculaire rétinien, œdème maculaire cystoïde, iritis, conjonctivite (dont conjonctivite contagieuse aiguë).
@@ -159,11 +172,12 @@ Les autres pistes prédites présentent des scores TxGNN élevés (0,9967 à 0,9
 
 ## Journal de vérification
 
-Ci-dessous le journal de vérification de cette page. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle) ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits.
+Voici le journal de vérification de cette page : affirmations contrôlées à partir des données officielles d'AMM (Base de données publique des médicaments (BDPM)). Les corrections se limitent aux faits de base ; les prédictions du modèle, les niveaux de preuve et les conclusions n'ont pas été réécrits. La phrase indiquant que les données sur le mécanisme d'action n'étaient pas disponibles a été remplacée par un extrait des informations de prescription officielles ou de la base de données citées (avec traduction non officielle).
 
 | Date de vérification | Élément | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | Phrase « données sur le mécanisme d'action non disponibles » remplacée par un extrait de l'étiquetage américain | Phrase indiquant l'absence de données sur le mécanisme d'action remplacée par un extrait sourcé | [DailyMed: Xelpros (latanoprost) prescribing information, Sun Pharmaceutical Industries, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=34ad5cf6-4df0-4104-bddd-4c7631133ded) |
+| 2026-12-25 | La rubrique 4.1 Indications thérapeutiques du RCP français de XALATAN 50 microgrammes/mL, collyre en solution est citée | Section sourcée ajoutée | [XALATAN 50 microgrammes/mL, collyre en solution — RCP (ANSM — BDPM)](https://base-donnees-publique.medicaments.gouv.fr/medicament/60047271/extrait) |
 
 <!-- review:end log -->
 
