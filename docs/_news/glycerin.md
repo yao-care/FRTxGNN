@@ -54,6 +54,46 @@ Source: [Le Journal de Montréal](https://news.google.com/rss/articles/CBMi6wFBV
 
 ---
 
+### [Une canette de Coca-Cola pour calmer une migraine ? Ce que dit la science sur cette étonnante astuce - Passeport Santé](https://news.google.com/rss/articles/CBMihwFBVV95cUxNVXZjUWQ1bzZPSzVDWkFFYnFGWHpvMEtqWGZXU1FOMVhiUkRxeldsSWVHV2d3b0FReElTNElKelI1S0RQMDEta0Q1WmZIVGNhQ0t5WlAybm9aU3pYaEFLMGE0SzZ6eEhmY1RTeURUZzFfNWJfdl9pRG5CNEpYWjhLaU5nT2VUSkE?oc=5)
+
+2026-12-25 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [Passeport Santé](https://news.google.com/rss/articles/CBMihwFBVV95cUxNVXZjUWQ1bzZPSzVDWkFFYnFGWHpvMEtqWGZXU1FOMVhiUkRxeldsSWVHV2d3b0FReElTNElKelI1S0RQMDEta0Q1WmZIVGNhQ0t5WlAybm9aU3pYaEFLMGE0SzZ6eEhmY1RTeURUZzFfNWJfdl9pRG5CNEpYWjhLaU5nT2VUSkE?oc=5)
+
+---
+
+### [Prévenir le migraine menstruelle : stratégies médicales et hormonales - Daily Beirut](https://news.google.com/rss/articles/CBMitwFBVV95cUxNYnA4Q3o0QW9hcms5T1lacG5oVlE0MkowWDJ3UEQ5UVcxdXdFX1VYU1VrYW56T3hvZkloM0UyTWJWLXFLNlI0anVoYzZibEYxbENuODdEcjlvM0pXVGZCVnQ0VDFRcU52eFpvZGZ4Tzg0RFYtQUdTbVQ2S0ZZMVF0QUp1QmhkWVVuLWJrNnFuZXBOcmRkOTB6azRQSW45U1FGLUNiXzJLT21kYmt0SXdSenJxLW9ISm8?oc=5)
+
+2026-12-25 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [Daily Beirut](https://news.google.com/rss/articles/CBMitwFBVV95cUxNYnA4Q3o0QW9hcms5T1lacG5oVlE0MkowWDJ3UEQ5UVcxdXdFX1VYU1VrYW56T3hvZkloM0UyTWJWLXFLNlI0anVoYzZibEYxbENuODdEcjlvM0pXVGZCVnQ0VDFRcU52eFpvZGZ4Tzg0RFYtQUdTbVQ2S0ZZMVF0QUp1QmhkWVVuLWJrNnFuZXBOcmRkOTB6azRQSW45U1FGLUNiXzJLT21kYmt0SXdSenJxLW9ISm8?oc=5)
+
+---
+
+### [Lendemain de réveillon : la « crise de foie » est une indigestion ou une migraine, le foie lui-même n'a rien à voir](https://news.google.com/rss/articles/CBMivgFBVV95cUxQVDdyX3hUdmJxMEZJZ1ZnSDB4SkNTNFdVeHRMTHc4Tl8tVEZJVUFiZ25FWHJpa0hQamE3b1JBUUZXZkZDVGhJV3BVcW93VHhqVzdRelM0VkdSQUZnOGRVQWJPSE5DQ1BjVTBMeEVfRC1JWUU3WnQ0Uk85VzBBMDJvQWRMRGZQdjRNMnVYc1d0djFHVmxPSUVFS3BDSWxOdGNNZkpmOEVJV3J1Q0JBaDVVWnNBTWx1LVlXR3NaVHhB?oc=5)
+
+2026-12-25 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [JeChange](https://news.google.com/rss/articles/CBMivgFBVV95cUxQVDdyX3hUdmJxMEZJZ1ZnSDB4SkNTNFdVeHRMTHc4Tl8tVEZJVUFiZ25FWHJpa0hQamE3b1JBUUZXZkZDVGhJV3BVcW93VHhqVzdRelM0VkdSQUZnOGRVQWJPSE5DQ1BjVTBMeEVfRC1JWUU3WnQ0Uk85VzBBMDJvQWRMRGZQdjRNMnVYc1d0djFHVmxPSUVFS3BDSWxOdGNNZkpmOEVJV3J1Q0JBaDVVWnNBTWx1LVlXR3NaVHhB?oc=5)
+
+---
+
+### [Migraine à Noël, les gestes simples qui peuvent éviter la crise](https://news.google.com/rss/articles/CBMimgFBVV95cUxNTENkYXZUWXJicEc1NHc3bWNHLVEzWFlVSWJTNGZkdWpBT0Z1YWZ4QWhvN2V0MkdPd1FtdU9uVXJIbUhjVlpkV0otQjBEZHFqcl8temFnck4yUHVQbTFIVlZBdmY3R2Juc3hxZ0NSZGFtMDZDSFZBR3JPc3dWSXFQS2RYN3lLUHdmQ2dBamJOcjktM1I3M3VtNEx3?oc=5)
+
+2026-12-24 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [24matins](https://news.google.com/rss/articles/CBMimgFBVV95cUxNTENkYXZUWXJicEc1NHc3bWNHLVEzWFlVSWJTNGZkdWpBT0Z1YWZ4QWhvN2V0MkdPd1FtdU9uVXJIbUhjVlpkV0otQjBEZHFqcl8temFnck4yUHVQbTFIVlZBdmY3R2Juc3hxZ0NSZGFtMDZDSFZBR3JPc3dWSXFQS2RYN3lLUHdmQ2dBamJOcjktM1I3M3VtNEx3?oc=5)
+
+---
+
 ### [Perdre ses cheveux et prothèses capillaires | Vivre avec l'alopécie: «Chaque petit pas est tellement une victoire - 98.5 Montréal](https://news.google.com/rss/articles/CBMioAFBVV95cUxPeXRDUWVncVdPV3NXdTk4REZwc3BBRUNWTE4tbHNXemtiWG10SGRlQnJoMzJaaWstNUhkUUhnNVBPeXAwblg0QmtmblZISVoxUjRaVjFRdGoxdmI5Y1ByZFpIYW11OGo5Mkt2ekVSWGxDajlQcVBtSUh6N0szUXZqTkZGTHVFWVQ1SS1BdHp4dmZ1blNyZFJyaXVySy1sYXhF?oc=5)
 
 2026-12-23 <span class="news-indication-tag">Alopécie</span>
@@ -61,6 +101,16 @@ Source: [Le Journal de Montréal](https://news.google.com/rss/articles/CBMi6wFBV
 <span class="news-basis">Lien: “Alopécie” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L5)</span>
 
 Source: [98.5 Montréal](https://news.google.com/rss/articles/CBMioAFBVV95cUxPeXRDUWVncVdPV3NXdTk4REZwc3BBRUNWTE4tbHNXemtiWG10SGRlQnJoMzJaaWstNUhkUUhnNVBPeXAwblg0QmtmblZISVoxUjRaVjFRdGoxdmI5Y1ByZFpIYW11OGo5Mkt2ekVSWGxDajlQcVBtSUh6N0szUXZqTkZGTHVFWVQ1SS1BdHp4dmZ1blNyZFJyaXVySy1sYXhF?oc=5)
+
+---
+
+### [Yvelines : le projet d’hôtel de luxe donne la migraine aux élus, c’est plus complexe que prévu](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNamZ4eERYWUJRMDBaSGc4M1VoVTFqQ1RvVWVpVlRyVlZVaHFVa2FEcDZfSzE5d3JTTUNkSm9rMHNQMVFLeEJyZ3RweVR3ZXVRVWE1RHZYdGRhSkRia1hUeVB3eC13NmluNm5GdFV6NlN5ZFVYbHdqM3NkMjV6X1g0RXdiNl9ab1h5MmdOaWdmUWs2azNMLVM4TTRveVlqNEpiTkdsRk5DOWN4cGFITUZYR3pua3d2ZnFvM2ZSWkRkdkQzWGdzYllfWUxjWmZkLUYzMVhkdnpVVUVQZWsxQUZySlM5SzRVNjJNRlE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [Actu.fr](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNamZ4eERYWUJRMDBaSGc4M1VoVTFqQ1RvVWVpVlRyVlZVaHFVa2FEcDZfSzE5d3JTTUNkSm9rMHNQMVFLeEJyZ3RweVR3ZXVRVWE1RHZYdGRhSkRia1hUeVB3eC13NmluNm5GdFV6NlN5ZFVYbHdqM3NkMjV6X1g0RXdiNl9ab1h5MmdOaWdmUWs2azNMLVM4TTRveVlqNEpiTkdsRk5DOWN4cGFITUZYR3pua3d2ZnFvM2ZSWkRkdkQzWGdzYllfWUxjWmZkLUYzMVhkdnpVVUVQZWsxQUZySlM5SzRVNjJNRlE?oc=5)
 
 ---
 
@@ -491,56 +541,6 @@ Source: [Bourse Direct](https://news.google.com/rss/articles/CBMikAJBVV95cUxOXzd
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [Boursier.com](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQc0QyLTBHaTJidGxfdDgyNWxQLXBLdWxGVEJyMjlMWWNyblRUclRtYVQzOEFZOHUyWWRrVm5EYm9DNVpNRkpBdUxYZldzUE5FS2x0VmEtaml3aXRoVV9sbUEtbzlydDRFRk9GUDltNFFpcElRalVvU1BtRE9OazV2cmhFZ0JPckJIOUZXX0VRUlhtZmNCYUJJdGJtUXQ0aGRmcFhTSks5X1NsX2NPTHBFSHRtUzlKMEhOV1RrYjVjbU1tWXlDU3AwWld1LTFFNE1NaGxv?oc=5)
-
----
-
-### [Chute de cheveux due au stress causé par la pandémie - Bota Sot](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTzRpb3Vjcm5LaU4xSTNobFpsNGhpcWVyN0MtUUZUdGxRcXVHUmlFTkRvNml3Y0F4azBYYmNvdm1ra2IwY2FKY3pNbkFHMWx3Qk1nRnBQcU5JQmZQNWJqYm9HUTFsMkNoc01YNVZVcjFMUUpLY3M4UEY1aFdPUjV1T01fLTRzdFJUX2ZFQlY5dzFwN3djUlFmTDdsZGZ6REdoak1ydU9OMTYtc09IbjdUN19kNTc2Q003?oc=5)
-
-2026-12-08 <span class="news-indication-tag">chute de cheveux</span>
-
-<span class="news-basis">Lien: “chute de cheveux” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L5)</span>
-
-Source: [Bota Sot](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTzRpb3Vjcm5LaU4xSTNobFpsNGhpcWVyN0MtUUZUdGxRcXVHUmlFTkRvNml3Y0F4azBYYmNvdm1ra2IwY2FKY3pNbkFHMWx3Qk1nRnBQcU5JQmZQNWJqYm9HUTFsMkNoc01YNVZVcjFMUUpLY3M4UEY1aFdPUjV1T01fLTRzdFJUX2ZFQlY5dzFwN3djUlFmTDdsZGZ6REdoak1ydU9OMTYtc09IbjdUN19kNTc2Q003?oc=5)
-
----
-
-### [Clinique sur la nourriture et la digestion | Le syndrome du côlon irritable plus répandu qu’on ne le pense - 98.5 Montréal](https://news.google.com/rss/articles/CBMimwFBVV95cUxNWTZEWDdPVDM2aU9Dcklhd2lyUmtSYmVuT2MxOGduUElXM0lrQ0FiWG02NUZlQUg3bUlCTWNHcEtfWW9UWXpGTkdKVnVDTTR6M2xmS08zT0RLUFp4dy02dDB1ZnRFblpiRmNqLUdWRkZZNHY2c1ZoWXdGdWZXZ2tSc2dIS2RXY3FsZHhhbmR6bEJYTUJEaUVhTElDYw?oc=5)
-
-2026-12-07 <span class="news-indication-tag">syndrome du côlon irritable</span>
-
-<span class="news-basis">Lien: “syndrome du côlon irritable” → indication prédite «&nbsp;Syndrome de l'intestin irritable (irritable bowel syndrome)&nbsp;» (L5)</span>
-
-Source: [98.5 Montréal](https://news.google.com/rss/articles/CBMimwFBVV95cUxNWTZEWDdPVDM2aU9Dcklhd2lyUmtSYmVuT2MxOGduUElXM0lrQ0FiWG02NUZlQUg3bUlCTWNHcEtfWW9UWXpGTkdKVnVDTTR6M2xmS08zT0RLUFp4dy02dDB1ZnRFblpiRmNqLUdWRkZZNHY2c1ZoWXdGdWZXZ2tSc2dIS2RXY3FsZHhhbmR6bEJYTUJEaUVhTElDYw?oc=5)
-
----
-
-### [En proie aux migraines ? Ce neurologue révèle la règle d’or pour éviter les crises et retrouver un quotidien plus serein](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPcXVBLXdlT3VERmJqY0cxY01uc3pQendYZXM3VlRGdVRuWWlDdG40YmRfM3FDdjlYd2JTclhjVWJhQ2V5U0xpR3dUSTZhYmFfaE5VWGFvd3NlY3NEMG8xcEFvZEt5MU0xLWYzcktTZl94YWdWYU9UNnVReVdnVEZfbHdNeUdiak94MFN0VE1iMHNXRTEtZzNJUExuQVpVVmVrMUFmT09TeUF4MzN6Tm9MTEJDclJmNFU2ajdvUENnVnFqazFlbE1rZGVSbWZ0Y21oZjJfUUdjV2gzczF1OVVFWC1tZGdsYlRsVVNyZFBVTl91bC1tdEE?oc=5)
-
-2026-12-06 <span class="news-indication-tag">migraines</span>
-
-<span class="news-basis">Lien: “migraines” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Gala](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPcXVBLXdlT3VERmJqY0cxY01uc3pQendYZXM3VlRGdVRuWWlDdG40YmRfM3FDdjlYd2JTclhjVWJhQ2V5U0xpR3dUSTZhYmFfaE5VWGFvd3NlY3NEMG8xcEFvZEt5MU0xLWYzcktTZl94YWdWYU9UNnVReVdnVEZfbHdNeUdiak94MFN0VE1iMHNXRTEtZzNJUExuQVpVVmVrMUFmT09TeUF4MzN6Tm9MTEJDclJmNFU2ajdvUENnVnFqazFlbE1rZGVSbWZ0Y21oZjJfUUdjV2gzczF1OVVFWC1tZGdsYlRsVVNyZFBVTl91bC1tdEE?oc=5)
-
----
-
-### [Migraine chronique et MDPH : quel taux d’incapacité, quelle AAH, quelle RQTH et quel recours en cas de refus - Hassan KOHEN](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbmJxemJtQ3BfZ1JkMTNWSERWMlJYTnM5bmUwcnE3RGhzYTFoWVdmQ0xEMTA3OS1OS2o3N2tlLW5nRVNQOEZpWEo1SUN3SnhGQkE0b0FRbHNpTk9tWi1lVHFBMEg5cFV3YnVhT2pYemk0SUtsVGE4T2dJemFEbngzakQzY2RFZHdkNzFYeGdSUDZlUQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbmJxemJtQ3BfZ1JkMTNWSERWMlJYTnM5bmUwcnE3RGhzYTFoWVdmQ0xEMTA3OS1OS2o3N2tlLW5nRVNQOEZpWEo1SUN3SnhGQkE0b0FRbHNpTk9tWi1lVHFBMEg5cFV3YnVhT2pYemk0SUtsVGE4T2dJemFEbngzakQzY2RFZHdkNzFYeGdSUDZlUQ?oc=5)
-
----
-
-### [Le biofeedback sur application réduit les jours de migraine, selon un essai norvégien - Actualités et statistiques](https://news.google.com/rss/articles/CBMiowFBVV95cUxNUjVjRXNUVjlHZ1hsaFBPOGx1cHVHMDVuekFiQklNY3NtYW5GNWl3UnR1SHRUZEsxQ2IwZi1zLWpUcm5FQ3B5MWdyNzdfVndyVXVTa2prRm5SYTI2TkYwcEwyVlJGNDM0N2tQN3F1YU1sYmtEMU5yQlVWZ0k3OGpYV2dLV19EbzVWTXp0Zzk2N1c1R25vSEtjY1hCNmpubW5LMVFZ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [IndexBox](https://news.google.com/rss/articles/CBMiowFBVV95cUxNUjVjRXNUVjlHZ1hsaFBPOGx1cHVHMDVuekFiQklNY3NtYW5GNWl3UnR1SHRUZEsxQ2IwZi1zLWpUcm5FQ3B5MWdyNzdfVndyVXVTa2prRm5SYTI2TkYwcEwyVlJGNDM0N2tQN3F1YU1sYmtEMU5yQlVWZ0k3OGpYV2dLV19EbzVWTXp0Zzk2N1c1R25vSEtjY1hCNmpubW5LMVFZ?oc=5)
 
 ---
 

@@ -44,6 +44,16 @@ Cette page associe les indications prédites par l’IA pour Varenicline aux der
 
 ## Actualités associées (50)
 
+### [Gueule de bois du Nouvel An : comment éviter les maux de tête ou les soulager](https://news.google.com/rss/articles/CBMitAFBVV95cUxNa2ZadmR2QzQ4QWlSOUZDckJWVjFwNzRsS3ZYaTNNMlZCYnNhY3hYeXI3WmZlY0wyMXhPSV9ZdVV1d09Cdy1UZjFxQWNXWnNTZkd5eWl5X01kRmtCUENXMVJhaFhtaDZqRUxmRTlpLXhLaHNDZmpRZXdndWN2MG1RWTJranlxQXVka1NxdEs5aFNfdElBc3JKcUxBY2dUZURiWjkxQ3JBeVg1SDJIYXhJR2gwbi0?oc=5)
+
+2026-12-26 <span class="news-indication-tag">maux de tête</span>
+
+<span class="news-basis">Lien: “maux de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L5)</span>
+
+Source: [www.epochtimes.fr](https://news.google.com/rss/articles/CBMitAFBVV95cUxNa2ZadmR2QzQ4QWlSOUZDckJWVjFwNzRsS3ZYaTNNMlZCYnNhY3hYeXI3WmZlY0wyMXhPSV9ZdVV1d09Cdy1UZjFxQWNXWnNTZkd5eWl5X01kRmtCUENXMVJhaFhtaDZqRUxmRTlpLXhLaHNDZmpRZXdndWN2MG1RWTJranlxQXVka1NxdEs5aFNfdElBc3JKcUxBY2dUZURiWjkxQ3JBeVg1SDJIYXhJR2gwbi0?oc=5)
+
+---
+
 ### [Les médicaments contre la calvitie de plus en plus populaires chez les femmes malgré les risques pour la santé - Le Journal de Montréal](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNcGJSWEVtazRGaVlLUVlxWDlIUlhSSkNDZTZFMmNJRjhXSDVVUGI2QjFCOTJFbUg5WWF5blFqeWlxaG1jbEluSlJfSlFmajZfQjhlaTUxOWMwcldXN21XU3NUUy00ZVdoME83cG5SYTlCTkVtQkJNb2RIWGpGdFZqd3ZFa1VEeXJ4X0xLYUNmUHhBUUxCNzNFVTFNSjJzU1JwYlBjYnFhOTJvTjRhSklXV0VTR01NeGxBZktydDRadXhDNHotZi1yVE5SY3ZGV3BlZDBrT2hBSmM1bllxZ0Zta2Q1RHNIaXpoWlo4?oc=5)
 
 2026-12-26 <span class="news-indication-tag">calvitie</span>
@@ -54,6 +64,46 @@ Source: [Le Journal de Montréal](https://news.google.com/rss/articles/CBMi6wFBV
 
 ---
 
+### [Une canette de Coca-Cola pour calmer une migraine ? Ce que dit la science sur cette étonnante astuce - Passeport Santé](https://news.google.com/rss/articles/CBMihwFBVV95cUxNVXZjUWQ1bzZPSzVDWkFFYnFGWHpvMEtqWGZXU1FOMVhiUkRxeldsSWVHV2d3b0FReElTNElKelI1S0RQMDEta0Q1WmZIVGNhQ0t5WlAybm9aU3pYaEFLMGE0SzZ6eEhmY1RTeURUZzFfNWJfdl9pRG5CNEpYWjhLaU5nT2VUSkE?oc=5)
+
+2026-12-25 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [Passeport Santé](https://news.google.com/rss/articles/CBMihwFBVV95cUxNVXZjUWQ1bzZPSzVDWkFFYnFGWHpvMEtqWGZXU1FOMVhiUkRxeldsSWVHV2d3b0FReElTNElKelI1S0RQMDEta0Q1WmZIVGNhQ0t5WlAybm9aU3pYaEFLMGE0SzZ6eEhmY1RTeURUZzFfNWJfdl9pRG5CNEpYWjhLaU5nT2VUSkE?oc=5)
+
+---
+
+### [Prévenir le migraine menstruelle : stratégies médicales et hormonales - Daily Beirut](https://news.google.com/rss/articles/CBMitwFBVV95cUxNYnA4Q3o0QW9hcms5T1lacG5oVlE0MkowWDJ3UEQ5UVcxdXdFX1VYU1VrYW56T3hvZkloM0UyTWJWLXFLNlI0anVoYzZibEYxbENuODdEcjlvM0pXVGZCVnQ0VDFRcU52eFpvZGZ4Tzg0RFYtQUdTbVQ2S0ZZMVF0QUp1QmhkWVVuLWJrNnFuZXBOcmRkOTB6azRQSW45U1FGLUNiXzJLT21kYmt0SXdSenJxLW9ISm8?oc=5)
+
+2026-12-25 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [Daily Beirut](https://news.google.com/rss/articles/CBMitwFBVV95cUxNYnA4Q3o0QW9hcms5T1lacG5oVlE0MkowWDJ3UEQ5UVcxdXdFX1VYU1VrYW56T3hvZkloM0UyTWJWLXFLNlI0anVoYzZibEYxbENuODdEcjlvM0pXVGZCVnQ0VDFRcU52eFpvZGZ4Tzg0RFYtQUdTbVQ2S0ZZMVF0QUp1QmhkWVVuLWJrNnFuZXBOcmRkOTB6azRQSW45U1FGLUNiXzJLT21kYmt0SXdSenJxLW9ISm8?oc=5)
+
+---
+
+### [Lendemain de réveillon : la « crise de foie » est une indigestion ou une migraine, le foie lui-même n'a rien à voir](https://news.google.com/rss/articles/CBMivgFBVV95cUxQVDdyX3hUdmJxMEZJZ1ZnSDB4SkNTNFdVeHRMTHc4Tl8tVEZJVUFiZ25FWHJpa0hQamE3b1JBUUZXZkZDVGhJV3BVcW93VHhqVzdRelM0VkdSQUZnOGRVQWJPSE5DQ1BjVTBMeEVfRC1JWUU3WnQ0Uk85VzBBMDJvQWRMRGZQdjRNMnVYc1d0djFHVmxPSUVFS3BDSWxOdGNNZkpmOEVJV3J1Q0JBaDVVWnNBTWx1LVlXR3NaVHhB?oc=5)
+
+2026-12-25 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [JeChange](https://news.google.com/rss/articles/CBMivgFBVV95cUxQVDdyX3hUdmJxMEZJZ1ZnSDB4SkNTNFdVeHRMTHc4Tl8tVEZJVUFiZ25FWHJpa0hQamE3b1JBUUZXZkZDVGhJV3BVcW93VHhqVzdRelM0VkdSQUZnOGRVQWJPSE5DQ1BjVTBMeEVfRC1JWUU3WnQ0Uk85VzBBMDJvQWRMRGZQdjRNMnVYc1d0djFHVmxPSUVFS3BDSWxOdGNNZkpmOEVJV3J1Q0JBaDVVWnNBTWx1LVlXR3NaVHhB?oc=5)
+
+---
+
+### [Migraine à Noël, les gestes simples qui peuvent éviter la crise](https://news.google.com/rss/articles/CBMimgFBVV95cUxNTENkYXZUWXJicEc1NHc3bWNHLVEzWFlVSWJTNGZkdWpBT0Z1YWZ4QWhvN2V0MkdPd1FtdU9uVXJIbUhjVlpkV0otQjBEZHFqcl8temFnck4yUHVQbTFIVlZBdmY3R2Juc3hxZ0NSZGFtMDZDSFZBR3JPc3dWSXFQS2RYN3lLUHdmQ2dBamJOcjktM1I3M3VtNEx3?oc=5)
+
+2026-12-24 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [24matins](https://news.google.com/rss/articles/CBMimgFBVV95cUxNTENkYXZUWXJicEc1NHc3bWNHLVEzWFlVSWJTNGZkdWpBT0Z1YWZ4QWhvN2V0MkdPd1FtdU9uVXJIbUhjVlpkV0otQjBEZHFqcl8temFnck4yUHVQbTFIVlZBdmY3R2Juc3hxZ0NSZGFtMDZDSFZBR3JPc3dWSXFQS2RYN3lLUHdmQ2dBamJOcjktM1I3M3VtNEx3?oc=5)
+
+---
+
 ### [Perdre ses cheveux et prothèses capillaires | Vivre avec l'alopécie: «Chaque petit pas est tellement une victoire - 98.5 Montréal](https://news.google.com/rss/articles/CBMioAFBVV95cUxPeXRDUWVncVdPV3NXdTk4REZwc3BBRUNWTE4tbHNXemtiWG10SGRlQnJoMzJaaWstNUhkUUhnNVBPeXAwblg0QmtmblZISVoxUjRaVjFRdGoxdmI5Y1ByZFpIYW11OGo5Mkt2ekVSWGxDajlQcVBtSUh6N0szUXZqTkZGTHVFWVQ1SS1BdHp4dmZ1blNyZFJyaXVySy1sYXhF?oc=5)
 
 2026-12-23 <span class="news-indication-tag">Alopécie</span>
@@ -61,6 +111,26 @@ Source: [Le Journal de Montréal](https://news.google.com/rss/articles/CBMi6wFBV
 <span class="news-basis">Lien: “Alopécie” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L5)</span>
 
 Source: [98.5 Montréal](https://news.google.com/rss/articles/CBMioAFBVV95cUxPeXRDUWVncVdPV3NXdTk4REZwc3BBRUNWTE4tbHNXemtiWG10SGRlQnJoMzJaaWstNUhkUUhnNVBPeXAwblg0QmtmblZISVoxUjRaVjFRdGoxdmI5Y1ByZFpIYW11OGo5Mkt2ekVSWGxDajlQcVBtSUh6N0szUXZqTkZGTHVFWVQ1SS1BdHp4dmZ1blNyZFJyaXVySy1sYXhF?oc=5)
+
+---
+
+### [FNB Momentum: profiter des rendements sans maux de tête - Les Affaires](https://news.google.com/rss/articles/CBMilAFBVV95cUxQaWVfLXo5RV95aE9jUFNLZUwxaHdFVW5ZNUdRM2dzRjkzdXlmTFdEX1JzUC1VUF9VSkU1MUFrcWZTa0tsYUZXazVpQXFlMUd4RC1rWHhISGNHRzd3ODZZQ1ZLNER5eEgxeHV0UmNDbUFObzQyMlczNnFkbGVYNjduTTJVb25sc2k4dWpVYTBkYl96cGgz?oc=5)
+
+2026-12-23 <span class="news-indication-tag">maux de tête</span>
+
+<span class="news-basis">Lien: “maux de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L5)</span>
+
+Source: [Les Affaires](https://news.google.com/rss/articles/CBMilAFBVV95cUxQaWVfLXo5RV95aE9jUFNLZUwxaHdFVW5ZNUdRM2dzRjkzdXlmTFdEX1JzUC1VUF9VSkU1MUFrcWZTa0tsYUZXazVpQXFlMUd4RC1rWHhISGNHRzd3ODZZQ1ZLNER5eEgxeHV0UmNDbUFObzQyMlczNnFkbGVYNjduTTJVb25sc2k4dWpVYTBkYl96cGgz?oc=5)
+
+---
+
+### [Yvelines : le projet d’hôtel de luxe donne la migraine aux élus, c’est plus complexe que prévu](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNamZ4eERYWUJRMDBaSGc4M1VoVTFqQ1RvVWVpVlRyVlZVaHFVa2FEcDZfSzE5d3JTTUNkSm9rMHNQMVFLeEJyZ3RweVR3ZXVRVWE1RHZYdGRhSkRia1hUeVB3eC13NmluNm5GdFV6NlN5ZFVYbHdqM3NkMjV6X1g0RXdiNl9ab1h5MmdOaWdmUWs2azNMLVM4TTRveVlqNEpiTkdsRk5DOWN4cGFITUZYR3pua3d2ZnFvM2ZSWkRkdkQzWGdzYllfWUxjWmZkLUYzMVhkdnpVVUVQZWsxQUZySlM5SzRVNjJNRlE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [Actu.fr](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNamZ4eERYWUJRMDBaSGc4M1VoVTFqQ1RvVWVpVlRyVlZVaHFVa2FEcDZfSzE5d3JTTUNkSm9rMHNQMVFLeEJyZ3RweVR3ZXVRVWE1RHZYdGRhSkRia1hUeVB3eC13NmluNm5GdFV6NlN5ZFVYbHdqM3NkMjV6X1g0RXdiNl9ab1h5MmdOaWdmUWs2azNMLVM4TTRveVlqNEpiTkdsRk5DOWN4cGFITUZYR3pua3d2ZnFvM2ZSWkRkdkQzWGdzYllfWUxjWmZkLUYzMVhkdnpVVUVQZWsxQUZySlM5SzRVNjJNRlE?oc=5)
 
 ---
 
@@ -111,16 +181,6 @@ Source: [Yahoo Life France](https://news.google.com/rss/articles/CBMihAFBVV95cUx
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOG9RdHV0WV9FX1c4VGcySnVHaV9VZVFJVURiUVQ2ZE9mVDEydm9JSXppUWdhTi1Fbm5ZR3prWHVsR01kWGlBNTkwVkp3LXd6UUpubjV6NjFQQUdJZUs2cTQ2SXQxLXo5d09BcXBMQm4xN1l2MzdxX0xJY2RJUGtlVFlJTTFyMHRnT0k1eVcxTF9pd25sV2tXdzBxWFRUb19IWUZ1UVFMb0VfT3BOWHlJNUFhcGlZNTV0SlFYTy1mTVY3UkNsNHhfV18taUM5YmtCSEFYZzlBbkVCMlQ4Wmd5TmZlMU5uMkNqRHZPS2JRbWxmb1ZoUkJSRzNn?oc=5)
-
----
-
-### [FNB Momentum: profiter des rendements sans maux de tête - Les Affaires](https://news.google.com/rss/articles/CBMilAFBVV95cUxQaWVfLXo5RV95aE9jUFNLZUwxaHdFVW5ZNUdRM2dzRjkzdXlmTFdEX1JzUC1VUF9VSkU1MUFrcWZTa0tsYUZXazVpQXFlMUd4RC1rWHhISGNHRzd3ODZZQ1ZLNER5eEgxeHV0UmNDbUFObzQyMlczNnFkbGVYNjduTTJVb25sc2k4dWpVYTBkYl96cGgz?oc=5)
-
-2026-12-18 <span class="news-indication-tag">maux de tête</span>
-
-<span class="news-basis">Lien: “maux de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L5)</span>
-
-Source: [Les Affaires](https://news.google.com/rss/articles/CBMilAFBVV95cUxQaWVfLXo5RV95aE9jUFNLZUwxaHdFVW5ZNUdRM2dzRjkzdXlmTFdEX1JzUC1VUF9VSkU1MUFrcWZTa0tsYUZXazVpQXFlMUd4RC1rWHhISGNHRzd3ODZZQ1ZLNER5eEgxeHV0UmNDbUFObzQyMlczNnFkbGVYNjduTTJVb25sc2k4dWpVYTBkYl96cGgz?oc=5)
 
 ---
 
@@ -481,66 +541,6 @@ Source: [BFM Bourse](https://news.google.com/rss/articles/CBMi3wJBVV95cUxOOHpOYW
 <span class="news-basis">Lien: “migraines” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [BFM](https://news.google.com/rss/articles/CBMi4AJBVV95cUxPQzdjVXRJSUpGVTk2X2xsMUlkZXhkQll1QTFIZGRFc3R6ZVAyNGExZ19DVzY0U0JFRTJCRXdHamZrN1ZhQnFuOG1rUnhlVV9HRndBQ0lEaDVIVzB0aUd2SHVYbUhqdEdiTS0yd3E5R3NqMHZQdGxOOWtYOXJtS1dndF96WWV0N3dOZDNUeWZkRTdWdDZWc0FRRUdNdUx1b1dqTU5UYU5pUVhQUkU2d2swLW80eHEtakFlaVlUeUpIZi0tbFd5WFcxQU9WcnVRRVlwaDZvNTZYbTRkekp3VTN5MkxaVVNvV2lnY21QSUZzS05nSmk0SWdBMEtFZGM0WHViV3dxWHFtNWFzNVRCMXl6YTJxVFVGbFF4TzJ3MjZhZ0JEZDZ2b3QyVEVpa1h3ejlGNzRGd0dqbERvdG5mR3YyZG40TUwyY2V4UXhzaFlXNmo3WEZ2ZVhmVERTcHFRWDdI?oc=5)
-
----
-
-### [MacBook Pro PROLED : le meilleur écran du marché donne la migraine à certains clients, Apple enquête](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbVhmbFdXZjVWc1ZoM3h6Wjh2THBBRDFHcHdNX0M2Z0NtWE10Mld1ZEJha18tRGVFTGZHUTdXbThWV3JxT0R2R0tTQm5wVHVyWWRFMnBqeS14NVJaNktFZTBram1sTjZwLU5OeDMzYV9NMGhZT1Q4Nkx4ZTlBRFJ1V09KZHVmUlZQdEEweEpQN0N5Qk9FQTgxVjRXZlV4dWxhU0tXcWQ3UmF3X2xMZzNxUkNoUlRhdlR6amIyWVBvYnJsbXZMTk5GVEhJTm8xMFVDU0ZrVE51WjhsUWh1QkE?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Frandroid](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbVhmbFdXZjVWc1ZoM3h6Wjh2THBBRDFHcHdNX0M2Z0NtWE10Mld1ZEJha18tRGVFTGZHUTdXbThWV3JxT0R2R0tTQm5wVHVyWWRFMnBqeS14NVJaNktFZTBram1sTjZwLU5OeDMzYV9NMGhZT1Q4Nkx4ZTlBRFJ1V09KZHVmUlZQdEEweEpQN0N5Qk9FQTgxVjRXZlV4dWxhU0tXcWQ3UmF3X2xMZzNxUkNoUlRhdlR6amIyWVBvYnJsbXZMTk5GVEhJTm8xMFVDU0ZrVE51WjhsUWh1QkE?oc=5)
-
----
-
-### [Maux de tête, vertiges, fatigue visuelle : Apple se pencherait sur les plaintes de propriétaires du MacBook Pro tactile](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOdE51V013aWxIeTdNQlFtaEp2SkF0UkswU2Q1d3ZLRFVRVi1tNFFVVkZhVEh6V1NOVUVlRHVWZUhjdWpmTVEwdmYyZnRDMmhFdGtIeVNWOEIwWU1uT0llQjJCMURJd0l0b0tZOXJ1ajRWRGFaVTI0SUtfa1BzMjVYNGg4NkMzOEktN1JaUGl4cVMxT29KUGdIU09ua3ZBbnFQbjcwX09BX1JQa1dqNkNuWUZRbm5OSVVuNXZyMFJSU0JjbjV2ZXFjU3U2RkhOckpCaWo2aGIyRUVpaUlOMXZ5LVVSaTlmdm5PYXpZckZmOHB1dw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">maux de tête</span>
-
-<span class="news-basis">Lien: “maux de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L5)</span>
-
-Source: [Clubic.com](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOdE51V013aWxIeTdNQlFtaEp2SkF0UkswU2Q1d3ZLRFVRVi1tNFFVVkZhVEh6V1NOVUVlRHVWZUhjdWpmTVEwdmYyZnRDMmhFdGtIeVNWOEIwWU1uT0llQjJCMURJd0l0b0tZOXJ1ajRWRGFaVTI0SUtfa1BzMjVYNGg4NkMzOEktN1JaUGl4cVMxT29KUGdIU09ua3ZBbnFQbjcwX09BX1JQa1dqNkNuWUZRbm5OSVVuNXZyMFJSU0JjbjV2ZXFjU3U2RkhOckpCaWo2aGIyRUVpaUlOMXZ5LVVSaTlmdm5PYXpZckZmOHB1dw?oc=5)
-
----
-
-### [Les analystes restent prudents sur Ipsen après des données sur le traitement préventif de la migraine - Zonebourse Suisse](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQTmU5NlVRakFxZW03UXJEaF9qa0pGUVcyUWwxaVYzZXNCSWJGTWIzaXh1QnU0Xy1uWGxkeGwtM0V6QjdhX2NjZzc2OXZYMlVSWnFqemQ3TDJzdWlMQU45WTNHV25oRGhEWHRjbmxfXzU4YmNIWkNURGJwT1NueTJQUWs5ZXluQW85V1J4bE8xY0I0ZGptSTY5MXdzQWNQTW5Jd2ZaRVp0djVpR0t0VEpXSjlwWlU3YlJCYXVlZVE5Rzh4TXFkai1JdVJVY1JLT1h1ZldHN2tKTG1qeXVpek10aHJXdVZGZi1zN0VMT0U5WE9EUQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Zonebourse Suisse](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQTmU5NlVRakFxZW03UXJEaF9qa0pGUVcyUWwxaVYzZXNCSWJGTWIzaXh1QnU0Xy1uWGxkeGwtM0V6QjdhX2NjZzc2OXZYMlVSWnFqemQ3TDJzdWlMQU45WTNHV25oRGhEWHRjbmxfXzU4YmNIWkNURGJwT1NueTJQUWs5ZXluQW85V1J4bE8xY0I0ZGptSTY5MXdzQWNQTW5Jd2ZaRVp0djVpR0t0VEpXSjlwWlU3YlJCYXVlZVE5Rzh4TXFkai1JdVJVY1JLT1h1ZldHN2tKTG1qeXVpek10aHJXdVZGZi1zN0VMT0U5WE9EUQ?oc=5)
-
----
-
-### [Migraine : une nouvelle toxine botulique aux portes de l'autorisation de mise sur le marché](https://news.google.com/rss/articles/CBMixwFBVV95cUxQNFZIMVVRTnctZVljcDRWelUtaWRVREUzblJwcmlFYzhFanNmTF9PSmJjUWp5SlAtM3FFRl9hR0h5OG9TS0xyN0Q4YWFldzZTd0FMR3RLbVk0Tk1yYXNaZVVzbDZCTEZ5ekFCc1RlajNnR1VYU2ZpMS1vdWtaa3ByLUtrdWo3TkJnd2F5OHI2c1dyb3h0dE04NVRVdnRTNTV5WG5nU1lIRWsyVEJKT3ZrZDcwUl8zdUpXTi1Pek1ieGRKV0ZpTC1B?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Whatsupdoc](https://news.google.com/rss/articles/CBMixwFBVV95cUxQNFZIMVVRTnctZVljcDRWelUtaWRVREUzblJwcmlFYzhFanNmTF9PSmJjUWp5SlAtM3FFRl9hR0h5OG9TS0xyN0Q4YWFldzZTd0FMR3RLbVk0Tk1yYXNaZVVzbDZCTEZ5ekFCc1RlajNnR1VYU2ZpMS1vdWtaa3ByLUtrdWo3TkJnd2F5OHI2c1dyb3h0dE04NVRVdnRTNTV5WG5nU1lIRWsyVEJKT3ZrZDcwUl8zdUpXTi1Pek1ieGRKV0ZpTC1B?oc=5)
-
----
-
-### [AbbVie publie des résultats complets positifs de phase 3 pour Aquipta dans la prévention de la migraine menstruelle - Zonebourse Suisse](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQdjhTWVR5TG9MMVFHMnN1NG9OSE9INU9oeDVwcUU5dVZXRHdmOEhPTHZkUXRNQ01rUWViUFVfaFB1eWZ2ejBsVHdSSFhsQ3dxVFJGMHJIc2JPZEp6OU1OYkxTMTF4M3dyQUFBV0Z6aWpUeFQ2TDdOR1g4UkhGaTJMcHNzZm9ycFBHUWJHbVIzM0h3U2o3dV90cXpURGZRMFZ5Wm1IU2gteV90SW1LNWdzUGt0clJ3Q3lkeEF0dGxrUmpOUWpTb1hYd0N4cWFyVURQdWFadldXR2ZNcW0zbGlBbFRRNW0zU0ZMNFJYUTRPam5qQQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Zonebourse Suisse](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQdjhTWVR5TG9MMVFHMnN1NG9OSE9INU9oeDVwcUU5dVZXRHdmOEhPTHZkUXRNQ01rUWViUFVfaFB1eWZ2ejBsVHdSSFhsQ3dxVFJGMHJIc2JPZEp6OU1OYkxTMTF4M3dyQUFBV0Z6aWpUeFQ2TDdOR1g4UkhGaTJMcHNzZm9ycFBHUWJHbVIzM0h3U2o3dV90cXpURGZRMFZ5Wm1IU2gteV90SW1LNWdzUGt0clJ3Q3lkeEF0dGxrUmpOUWpTb1hYd0N4cWFyVURQdWFadldXR2ZNcW0zbGlBbFRRNW0zU0ZMNFJYUTRPam5qQQ?oc=5)
-
----
-
-### [Avec sa toxine botulique, Ipsen démontre l'efficacité de son traitement contre les migraines - Les Echos](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPQkoyNkd4Z0k5RlNHX0NWSDJ5c0txRndxS3NqTEJ5dlBfNzJ0bm5xS00wQ2JsbTBqeVFwNlhEZ1dRcTV3bVFKWTdfc3pEa0pzQUJpaHYtSjI0czB0VHliYUkwMzVkQkx3c1FOOFg4UV80TE9wQXJxVVBFS3M3S29SODdFXzdvOHBzYjI0Z1liVVVSTjJOam5GbkhCdHlhVXdYOXJwR2xBRkJZM2tkMHR1YklVNWJOOEVSV3p0ZHJXSHVucXc1NXk5NVc0bVcyaF9tV1QxMFlLNUtqR0FndC1uaUxpUERKOHNJRnpZcURB?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraines</span>
-
-<span class="news-basis">Lien: “migraines” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Les Echos](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPQkoyNkd4Z0k5RlNHX0NWSDJ5c0txRndxS3NqTEJ5dlBfNzJ0bm5xS00wQ2JsbTBqeVFwNlhEZ1dRcTV3bVFKWTdfc3pEa0pzQUJpaHYtSjI0czB0VHliYUkwMzVkQkx3c1FOOFg4UV80TE9wQXJxVVBFS3M3S29SODdFXzdvOHBzYjI0Z1liVVVSTjJOam5GbkhCdHlhVXdYOXJwR2xBRkJZM2tkMHR1YklVNWJOOEVSV3p0ZHJXSHVucXc1NXk5NVc0bVcyaF9tV1QxMFlLNUtqR0FndC1uaUxpUERKOHNJRnpZcURB?oc=5)
 
 ---
 

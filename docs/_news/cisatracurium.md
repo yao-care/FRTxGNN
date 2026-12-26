@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Cisatracurium ?">
-<strong>Cisatracurium</strong> compte actuellement <strong>48 articles d’actualité</strong> et 10 indications prédites.
+<strong>Cisatracurium</strong> compte actuellement <strong>50 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ Cette page associe les indications prédites par l’IA pour Cisatracurium aux d
 <p><a href="{{ '/drugs/cisatracurium/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (48)
+## Actualités associées (50)
+
+### [Une canette de Coca-Cola pour calmer une migraine ? Ce que dit la science sur cette étonnante astuce - Passeport Santé](https://news.google.com/rss/articles/CBMihwFBVV95cUxNVXZjUWQ1bzZPSzVDWkFFYnFGWHpvMEtqWGZXU1FOMVhiUkRxeldsSWVHV2d3b0FReElTNElKelI1S0RQMDEta0Q1WmZIVGNhQ0t5WlAybm9aU3pYaEFLMGE0SzZ6eEhmY1RTeURUZzFfNWJfdl9pRG5CNEpYWjhLaU5nT2VUSkE?oc=5)
+
+2026-12-25 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [Passeport Santé](https://news.google.com/rss/articles/CBMihwFBVV95cUxNVXZjUWQ1bzZPSzVDWkFFYnFGWHpvMEtqWGZXU1FOMVhiUkRxeldsSWVHV2d3b0FReElTNElKelI1S0RQMDEta0Q1WmZIVGNhQ0t5WlAybm9aU3pYaEFLMGE0SzZ6eEhmY1RTeURUZzFfNWJfdl9pRG5CNEpYWjhLaU5nT2VUSkE?oc=5)
+
+---
+
+### [Prévenir le migraine menstruelle : stratégies médicales et hormonales - Daily Beirut](https://news.google.com/rss/articles/CBMitwFBVV95cUxNYnA4Q3o0QW9hcms5T1lacG5oVlE0MkowWDJ3UEQ5UVcxdXdFX1VYU1VrYW56T3hvZkloM0UyTWJWLXFLNlI0anVoYzZibEYxbENuODdEcjlvM0pXVGZCVnQ0VDFRcU52eFpvZGZ4Tzg0RFYtQUdTbVQ2S0ZZMVF0QUp1QmhkWVVuLWJrNnFuZXBOcmRkOTB6azRQSW45U1FGLUNiXzJLT21kYmt0SXdSenJxLW9ISm8?oc=5)
+
+2026-12-25 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [Daily Beirut](https://news.google.com/rss/articles/CBMitwFBVV95cUxNYnA4Q3o0QW9hcms5T1lacG5oVlE0MkowWDJ3UEQ5UVcxdXdFX1VYU1VrYW56T3hvZkloM0UyTWJWLXFLNlI0anVoYzZibEYxbENuODdEcjlvM0pXVGZCVnQ0VDFRcU52eFpvZGZ4Tzg0RFYtQUdTbVQ2S0ZZMVF0QUp1QmhkWVVuLWJrNnFuZXBOcmRkOTB6azRQSW45U1FGLUNiXzJLT21kYmt0SXdSenJxLW9ISm8?oc=5)
+
+---
+
+### [Lendemain de réveillon : la « crise de foie » est une indigestion ou une migraine, le foie lui-même n'a rien à voir](https://news.google.com/rss/articles/CBMivgFBVV95cUxQVDdyX3hUdmJxMEZJZ1ZnSDB4SkNTNFdVeHRMTHc4Tl8tVEZJVUFiZ25FWHJpa0hQamE3b1JBUUZXZkZDVGhJV3BVcW93VHhqVzdRelM0VkdSQUZnOGRVQWJPSE5DQ1BjVTBMeEVfRC1JWUU3WnQ0Uk85VzBBMDJvQWRMRGZQdjRNMnVYc1d0djFHVmxPSUVFS3BDSWxOdGNNZkpmOEVJV3J1Q0JBaDVVWnNBTWx1LVlXR3NaVHhB?oc=5)
+
+2026-12-25 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [JeChange](https://news.google.com/rss/articles/CBMivgFBVV95cUxQVDdyX3hUdmJxMEZJZ1ZnSDB4SkNTNFdVeHRMTHc4Tl8tVEZJVUFiZ25FWHJpa0hQamE3b1JBUUZXZkZDVGhJV3BVcW93VHhqVzdRelM0VkdSQUZnOGRVQWJPSE5DQ1BjVTBMeEVfRC1JWUU3WnQ0Uk85VzBBMDJvQWRMRGZQdjRNMnVYc1d0djFHVmxPSUVFS3BDSWxOdGNNZkpmOEVJV3J1Q0JBaDVVWnNBTWx1LVlXR3NaVHhB?oc=5)
+
+---
 
 ### [Grossesse et prééclampsie : pourquoi il faut faire attention à la glycémie - Pourquoi Docteur](https://news.google.com/rss/articles/CBMitAFBVV95cUxNSFJLS0xMbkFyVVRhcHBPMzFyNzlQSjZfLVlrT1hVbEtPbkxKOTM0S3lvSV8tQjBicmd6ekdlZjg1aXdiV3F6d210aGE2TDBqMW5ZSmo4ZDNBYVRuQzRESURhU3I2eXpibVh5ZG1lZ3ZncmdXZlJkT0g5MlNvSEJVOVUxWFNrVUphZFNlRE9ELW14YWVJMzN4N3lfbHJULTJCejVrd05kRmZaYXBjOVlYcEJ1cHQ?oc=5)
 
@@ -51,6 +81,26 @@ Cette page associe les indications prédites par l’IA pour Cisatracurium aux d
 <span class="news-basis">Lien: “prééclampsie” → indication prédite «&nbsp;preeclampsia&nbsp;» (L5)</span>
 
 Source: [Pourquoi Docteur](https://news.google.com/rss/articles/CBMitAFBVV95cUxNSFJLS0xMbkFyVVRhcHBPMzFyNzlQSjZfLVlrT1hVbEtPbkxKOTM0S3lvSV8tQjBicmd6ekdlZjg1aXdiV3F6d210aGE2TDBqMW5ZSmo4ZDNBYVRuQzRESURhU3I2eXpibVh5ZG1lZ3ZncmdXZlJkT0g5MlNvSEJVOVUxWFNrVUphZFNlRE9ELW14YWVJMzN4N3lfbHJULTJCejVrd05kRmZaYXBjOVlYcEJ1cHQ?oc=5) · [Yahoo Actualités](https://news.google.com/rss/articles/CBMimAFBVV95cUxPV1kwQ0xMN2FkVXBKb0J6X09JbkxSY25iUjd0RGpZQVN5cjBXZXlsV2dzaHBLcU9PQXQ5eUpDT29nUUoyWXpCX3d2Znpob0xpWDNueGN5QVBkQjNsLWszdWVXdkVzM3RPcjZhQUtzeV9KZDNRZ2pmbEJBWDZtTTJUWC1oOEFqZlBaVjJJWi1xYUZnOHo1RHpHaA?oc=5)
+
+---
+
+### [Migraine à Noël, les gestes simples qui peuvent éviter la crise](https://news.google.com/rss/articles/CBMimgFBVV95cUxNTENkYXZUWXJicEc1NHc3bWNHLVEzWFlVSWJTNGZkdWpBT0Z1YWZ4QWhvN2V0MkdPd1FtdU9uVXJIbUhjVlpkV0otQjBEZHFqcl8temFnck4yUHVQbTFIVlZBdmY3R2Juc3hxZ0NSZGFtMDZDSFZBR3JPc3dWSXFQS2RYN3lLUHdmQ2dBamJOcjktM1I3M3VtNEx3?oc=5)
+
+2026-12-24 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [24matins](https://news.google.com/rss/articles/CBMimgFBVV95cUxNTENkYXZUWXJicEc1NHc3bWNHLVEzWFlVSWJTNGZkdWpBT0Z1YWZ4QWhvN2V0MkdPd1FtdU9uVXJIbUhjVlpkV0otQjBEZHFqcl8temFnck4yUHVQbTFIVlZBdmY3R2Juc3hxZ0NSZGFtMDZDSFZBR3JPc3dWSXFQS2RYN3lLUHdmQ2dBamJOcjktM1I3M3VtNEx3?oc=5)
+
+---
+
+### [Yvelines : le projet d’hôtel de luxe donne la migraine aux élus, c’est plus complexe que prévu](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNamZ4eERYWUJRMDBaSGc4M1VoVTFqQ1RvVWVpVlRyVlZVaHFVa2FEcDZfSzE5d3JTTUNkSm9rMHNQMVFLeEJyZ3RweVR3ZXVRVWE1RHZYdGRhSkRia1hUeVB3eC13NmluNm5GdFV6NlN5ZFVYbHdqM3NkMjV6X1g0RXdiNl9ab1h5MmdOaWdmUWs2azNMLVM4TTRveVlqNEpiTkdsRk5DOWN4cGFITUZYR3pua3d2ZnFvM2ZSWkRkdkQzWGdzYllfWUxjWmZkLUYzMVhkdnpVVUVQZWsxQUZySlM5SzRVNjJNRlE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [Actu.fr](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNamZ4eERYWUJRMDBaSGc4M1VoVTFqQ1RvVWVpVlRyVlZVaHFVa2FEcDZfSzE5d3JTTUNkSm9rMHNQMVFLeEJyZ3RweVR3ZXVRVWE1RHZYdGRhSkRia1hUeVB3eC13NmluNm5GdFV6NlN5ZFVYbHdqM3NkMjV6X1g0RXdiNl9ab1h5MmdOaWdmUWs2azNMLVM4TTRveVlqNEpiTkdsRk5DOWN4cGFITUZYR3pua3d2ZnFvM2ZSWkRkdkQzWGdzYllfWUxjWmZkLUYzMVhkdnpVVUVQZWsxQUZySlM5SzRVNjJNRlE?oc=5)
 
 ---
 
@@ -491,36 +541,6 @@ Source: [franceinfo](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVUZWOX
 <span class="news-basis">Lien: “migraines” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [Mutualité Française Occitanie](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRk1mNU9KVXlOQURsOWNjX2d0X0ZVS3IzWTd1WHQtZ2gtZEcwZjBhdDlqWHdzV0xnNmo0OENGc2ZrUmFTWVl6Q3Z1X29QV2wtYXF4X2FTc3FOcDgta01feEhYM0EzMTBwU2NHWTZqRkVQcHY2YXQzMXR0Y1VxRFNVMmkzTzd4YUxqZnVyMC01UG9QMkplMHJwRUp4ZmJnQlZVWWJkRVpBNkVUa0Z0WDl1RFNCVmlRSnBMTHJjeXVTNWhPcEFKamR2ZWNDTXhaR2JNYXg4Qk1EdmRlcEFPekE?oc=5)
-
----
-
-### [Ocular Migraine (2023)](https://news.google.com/rss/articles/CBMidEFVX3lxTE51ZlNmTE1iYW5NYVJudDI5MTAzaW9QQmpjRkpZZ2dMQ25qQWhLYWFMVm9ERkF3VjFoUjlaWWUxeDF6anA5cFY2SGhSOTBXaTdvUHhSUklNdlZpZV8wU0pUQkU3dGFtN25zRG1tYS1XN3R3QWhS?oc=5)
-
-2026-12-04 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [IMDb](https://news.google.com/rss/articles/CBMidEFVX3lxTE51ZlNmTE1iYW5NYVJudDI5MTAzaW9QQmpjRkpZZ2dMQ25qQWhLYWFMVm9ERkF3VjFoUjlaWWUxeDF6anA5cFY2SGhSOTBXaTdvUHhSUklNdlZpZV8wU0pUQkU3dGFtN25zRG1tYS1XN3R3QWhS?oc=5)
-
----
-
-### [L’experte souligne le rôle essentiel des soins infirmiers dans la migraine, avec un soutien technique et émotionnel au patient](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNZzdGSEtqajRXanZkTktheFMzUGl0ckNfNmsyV2V2U0RLSlEwV3BCOEM5QllLa2hRXzFpUVhmZk1FRlp2dlNueklUV1FXUTB2SWtWWFhxUXp6LUtlM0ZSTDRnWktjcnZIRXJIRW41b25oWE1wc05MU0g1NHNVSnJTXzBIS2Zkb1JST24wa1FmaDBlOG5yUGpDUm0zZm9IRThpdUo2SVYzdE82T05kR21fWW5nWjhhREdvTVUwa0lFaWlWVVl1RmVrZ0Z6d05ENlZXZFRfdlZDRXA4UWJnLVJuSVRzT2NINVFKdG50UEF6YWZjWldYV2kw0gH3AUFVX3lxTE1nN0ZIS2pqNFdqdmROS2F4UzNQaXRyQ182azJXZXZTREtKUTBXcEI4QzlCWUtraFFfMWlRWGZmTUVGWnZ2U256SVRXUVdRMHZJa1ZYWHFRenotS2UzRlJMNGdaS2NydkhFckhFbjVvbmhYTXBzTkxTSDU0c1VKclNfMEhLZmRvUlJPbjBrUWZoMGU4bnJQakNSbTNmb0hFOGl1SjZJVjN0TzZPTmRHbV9ZbmdaOGFER29NVTBrSUVpaVZVWXVGZWtnRnp3TkQ2VldkVF92VkNFcDhRYmctUm5JVHNPY0g1UUp0bnRQQXphZmNaV1hXaTA?oc=5)
-
-2026-12-03 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Demócrata](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNZzdGSEtqajRXanZkTktheFMzUGl0ckNfNmsyV2V2U0RLSlEwV3BCOEM5QllLa2hRXzFpUVhmZk1FRlp2dlNueklUV1FXUTB2SWtWWFhxUXp6LUtlM0ZSTDRnWktjcnZIRXJIRW41b25oWE1wc05MU0g1NHNVSnJTXzBIS2Zkb1JST24wa1FmaDBlOG5yUGpDUm0zZm9IRThpdUo2SVYzdE82T05kR21fWW5nWjhhREdvTVUwa0lFaWlWVVl1RmVrZ0Z6d05ENlZXZFRfdlZDRXA4UWJnLVJuSVRzT2NINVFKdG50UEF6YWZjWldYV2kw0gH3AUFVX3lxTE1nN0ZIS2pqNFdqdmROS2F4UzNQaXRyQ182azJXZXZTREtKUTBXcEI4QzlCWUtraFFfMWlRWGZmTUVGWnZ2U256SVRXUVdRMHZJa1ZYWHFRenotS2UzRlJMNGdaS2NydkhFckhFbjVvbmhYTXBzTkxTSDU0c1VKclNfMEhLZmRvUlJPbjBrUWZoMGU4bnJQakNSbTNmb0hFOGl1SjZJVjN0TzZPTmRHbV9ZbmdaOGFER29NVTBrSUVpaVZVWXVGZWtnRnp3TkQ2VldkVF92VkNFcDhRYmctUm5JVHNPY0g1UUp0bnRQQXphZmNaV1hXaTA?oc=5)
-
----
-
-### [AbbVie Reports Rapid Symptom Relief For Depression Candidate Bretisilocin And Positive Migraine Data](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNTk5tVUZ0ek16eERfTjNIZUFiNF84ZjhXc3RfOWtWNUp2alp4SV9JZEg0cWtDcG5mNnBGYkwzT3ZUNTJmS0NuLUFPSThRd2d2UmRKSWI4RUstc2NheGphYnZtTkI4WU0zR1dCM00zcmtVWk5aM1Q2MXFCeUh6OVJYbDJQd2tyQk9UbGFfTGtSTkhraUw3N2ttX01RMFUtdklFNzFTVUtjYzdMNmpIUUJGMGdrdXBfTTZCaUZGZ1lHak9pQnI5MG1NQ1ZtRm9WVW5xajJxQUhQU3dCMllPamFwa1l0aS1kOXpWN0hZZmdMUQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [TradingView](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNTk5tVUZ0ek16eERfTjNIZUFiNF84ZjhXc3RfOWtWNUp2alp4SV9JZEg0cWtDcG5mNnBGYkwzT3ZUNTJmS0NuLUFPSThRd2d2UmRKSWI4RUstc2NheGphYnZtTkI4WU0zR1dCM00zcmtVWk5aM1Q2MXFCeUh6OVJYbDJQd2tyQk9UbGFfTGtSTkhraUw3N2ttX01RMFUtdklFNzFTVUtjYzdMNmpIUUJGMGdrdXBfTTZCaUZGZ1lHak9pQnI5MG1NQ1ZtRm9WVW5xajJxQUhQU3dCMllPamFwa1l0aS1kOXpWN0hZZmdMUQ?oc=5)
 
 ---
 

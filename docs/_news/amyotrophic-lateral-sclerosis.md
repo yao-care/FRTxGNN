@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur maladie de Charcot (amyotrophic lateral sclerosis)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur maladie de Charcot (amyotrophic lateral sclerosis). 16 articles, 4 médicaments associés."
+description: "Actualités santé sur maladie de Charcot (amyotrophic lateral sclerosis). 18 articles, 4 médicaments associés."
 permalink: /news/amyotrophic-lateral-sclerosis/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-26
 ---
 
 # Actualités sur maladie de Charcot (amyotrophic lateral sclerosis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent maladie de Charcot (amyotrophic lateral sclerosis) ?">
-<strong>maladie de Charcot (amyotrophic lateral sclerosis)</strong> compte actuellement <strong>16 articles d’actualité</strong> et 4 médicaments associés.
+<strong>maladie de Charcot (amyotrophic lateral sclerosis)</strong> compte actuellement <strong>18 articles d’actualité</strong> et 4 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,23 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;maladie de Ch
 </ul>
 </div>
 
-## Actualités associées (16)
+## Actualités associées (18)
+
+### [VIDEO. "C'est merveilleux, j'ai vu le coucher du soleil" : atteinte de la maladie de Charcot, Nathalie réalise son rêve le plus cher grâce à un élan de solidarité - Outre-mer La 1ère](https://news.google.com/rss/articles/CBMisgJBVV95cUxQZjRMUXh1eFZCcm5yeXd0bjViUGVkVGw1RW1IUEdEQW1BaHRSN2lmY0Vhb3BLb2pvUnpCbjNVNllZNHkzWGwwdXByYjdFYVVzeVE1amJ4cXBrSXJ6X3U0ZUVZTUl0bk9MVWdZYjdLbzNLSzh3cktTLXZkMk00dDdFcV82YWQyb1lVQXVVSW5zOXdKa0tMaDduLTJLLWpINTdSMm9qcEdwdjVOX3l3cWRiN0I5cmp1a253dDROWWVxbGNNbXRhcE5QUjNHemZmSTU3WmxkWTk2VXN1ZC11Y2piLUdFanlCdzFmTTNlU2FsLUgtZkdjU1I2dGhMdHI0TW5NRDYySXBSandDRmM3WG5hektCa2dDT29LeHZmYkVTeVMxbnZUZE9iQkJtUnBnaE9oMUE?oc=5)
+
+2026-12-25
+
+Source: [Outre-mer La 1ère](https://news.google.com/rss/articles/CBMisgJBVV95cUxQZjRMUXh1eFZCcm5yeXd0bjViUGVkVGw1RW1IUEdEQW1BaHRSN2lmY0Vhb3BLb2pvUnpCbjNVNllZNHkzWGwwdXByYjdFYVVzeVE1amJ4cXBrSXJ6X3U0ZUVZTUl0bk9MVWdZYjdLbzNLSzh3cktTLXZkMk00dDdFcV82YWQyb1lVQXVVSW5zOXdKa0tMaDduLTJLLWpINTdSMm9qcEdwdjVOX3l3cWRiN0I5cmp1a253dDROWWVxbGNNbXRhcE5QUjNHemZmSTU3WmxkWTk2VXN1ZC11Y2piLUdFanlCdzFmTTNlU2FsLUgtZkdjU1I2dGhMdHI0TW5NRDYySXBSandDRmM3WG5hektCa2dDT29LeHZmYkVTeVMxbnZUZE9iQkJtUnBnaE9oMUE?oc=5)
+
+---
+
+### [Augmentation des cas de maladie de Charcot, effet du vaccin Covid : le vrai du faux - Pourquoi Docteur](https://news.google.com/rss/articles/CBMirwFBVV95cUxQWWVaNjZPYmVBcGw0Mi1JcEg0bzR5VFBLM3E4X1BwTkdLTFNPU0ZtbWRaVWtvWVJiQTBvZ2NuakVKQmYyWXE2cU9TUmtaY01EUE50bHY1VlFCVGg4aGdQeGZKbnlZT3RNb0plaV9KVXhmMHRMV0NYUEhGNDlpbW5ZRmtLaERNUnF5b1E3X0xkbTNWc1FuYnNHamg2OU5rMl9DeGZ0Ui1VaUVSanRMTTUw?oc=5)
+
+2026-12-23
+
+Source: [Pourquoi Docteur](https://news.google.com/rss/articles/CBMirwFBVV95cUxQWWVaNjZPYmVBcGw0Mi1JcEg0bzR5VFBLM3E4X1BwTkdLTFNPU0ZtbWRaVWtvWVJiQTBvZ2NuakVKQmYyWXE2cU9TUmtaY01EUE50bHY1VlFCVGg4aGdQeGZKbnlZT3RNb0plaV9KVXhmMHRMV0NYUEhGNDlpbW5ZRmtLaERNUnF5b1E3X0xkbTNWc1FuYnNHamg2OU5rMl9DeGZ0Ui1VaUVSanRMTTUw?oc=5)
+
+---
 
 ### [L'heure des Pros 2 replay du 22/12/2026 : Quand l'amour est plus fort que la maladie de Charcot](https://news.google.com/rss/articles/CBMixwFBVV95cUxOMjFpOVpCMUp2Q0t2d2dLM3BDSXhzQ1NNNjZBdE51TWJsN3RkeHVvV3ZrdFNTTS1QNFZBVEplandiZXkycXhkZnRvS2p5SUhhN1l3NTVhZVpCWHZtWTdpQ1JlZHNvZ1lWV2lYU3VIcmRlNXFITlhKZFNmS0U5eEJyN1JCN1ViWU5PSzRRS09TdVRHX0paUmhiN3ptYmxKM1hpTFBJejFSVzBJSHRJbEhKZEh2eXVGZ3V0enAzTUFoeGlRdS12RS1J?oc=5)
 

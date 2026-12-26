@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Prasugrel. 9 indications prédites."
 permalink: /news/prasugrel/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # Actualités sur Prasugrel
@@ -42,6 +42,56 @@ Cette page associe les indications prédites par l’IA pour Prasugrel aux derni
 </div>
 
 ## Actualités associées (50)
+
+### [Une canette de Coca-Cola pour calmer une migraine ? Ce que dit la science sur cette étonnante astuce - Passeport Santé](https://news.google.com/rss/articles/CBMihwFBVV95cUxNVXZjUWQ1bzZPSzVDWkFFYnFGWHpvMEtqWGZXU1FOMVhiUkRxeldsSWVHV2d3b0FReElTNElKelI1S0RQMDEta0Q1WmZIVGNhQ0t5WlAybm9aU3pYaEFLMGE0SzZ6eEhmY1RTeURUZzFfNWJfdl9pRG5CNEpYWjhLaU5nT2VUSkE?oc=5)
+
+2026-12-25 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [Passeport Santé](https://news.google.com/rss/articles/CBMihwFBVV95cUxNVXZjUWQ1bzZPSzVDWkFFYnFGWHpvMEtqWGZXU1FOMVhiUkRxeldsSWVHV2d3b0FReElTNElKelI1S0RQMDEta0Q1WmZIVGNhQ0t5WlAybm9aU3pYaEFLMGE0SzZ6eEhmY1RTeURUZzFfNWJfdl9pRG5CNEpYWjhLaU5nT2VUSkE?oc=5)
+
+---
+
+### [Prévenir le migraine menstruelle : stratégies médicales et hormonales - Daily Beirut](https://news.google.com/rss/articles/CBMitwFBVV95cUxNYnA4Q3o0QW9hcms5T1lacG5oVlE0MkowWDJ3UEQ5UVcxdXdFX1VYU1VrYW56T3hvZkloM0UyTWJWLXFLNlI0anVoYzZibEYxbENuODdEcjlvM0pXVGZCVnQ0VDFRcU52eFpvZGZ4Tzg0RFYtQUdTbVQ2S0ZZMVF0QUp1QmhkWVVuLWJrNnFuZXBOcmRkOTB6azRQSW45U1FGLUNiXzJLT21kYmt0SXdSenJxLW9ISm8?oc=5)
+
+2026-12-25 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [Daily Beirut](https://news.google.com/rss/articles/CBMitwFBVV95cUxNYnA4Q3o0QW9hcms5T1lacG5oVlE0MkowWDJ3UEQ5UVcxdXdFX1VYU1VrYW56T3hvZkloM0UyTWJWLXFLNlI0anVoYzZibEYxbENuODdEcjlvM0pXVGZCVnQ0VDFRcU52eFpvZGZ4Tzg0RFYtQUdTbVQ2S0ZZMVF0QUp1QmhkWVVuLWJrNnFuZXBOcmRkOTB6azRQSW45U1FGLUNiXzJLT21kYmt0SXdSenJxLW9ISm8?oc=5)
+
+---
+
+### [Lendemain de réveillon : la « crise de foie » est une indigestion ou une migraine, le foie lui-même n'a rien à voir](https://news.google.com/rss/articles/CBMivgFBVV95cUxQVDdyX3hUdmJxMEZJZ1ZnSDB4SkNTNFdVeHRMTHc4Tl8tVEZJVUFiZ25FWHJpa0hQamE3b1JBUUZXZkZDVGhJV3BVcW93VHhqVzdRelM0VkdSQUZnOGRVQWJPSE5DQ1BjVTBMeEVfRC1JWUU3WnQ0Uk85VzBBMDJvQWRMRGZQdjRNMnVYc1d0djFHVmxPSUVFS3BDSWxOdGNNZkpmOEVJV3J1Q0JBaDVVWnNBTWx1LVlXR3NaVHhB?oc=5)
+
+2026-12-25 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [JeChange](https://news.google.com/rss/articles/CBMivgFBVV95cUxQVDdyX3hUdmJxMEZJZ1ZnSDB4SkNTNFdVeHRMTHc4Tl8tVEZJVUFiZ25FWHJpa0hQamE3b1JBUUZXZkZDVGhJV3BVcW93VHhqVzdRelM0VkdSQUZnOGRVQWJPSE5DQ1BjVTBMeEVfRC1JWUU3WnQ0Uk85VzBBMDJvQWRMRGZQdjRNMnVYc1d0djFHVmxPSUVFS3BDSWxOdGNNZkpmOEVJV3J1Q0JBaDVVWnNBTWx1LVlXR3NaVHhB?oc=5)
+
+---
+
+### [Migraine à Noël, les gestes simples qui peuvent éviter la crise](https://news.google.com/rss/articles/CBMimgFBVV95cUxNTENkYXZUWXJicEc1NHc3bWNHLVEzWFlVSWJTNGZkdWpBT0Z1YWZ4QWhvN2V0MkdPd1FtdU9uVXJIbUhjVlpkV0otQjBEZHFqcl8temFnck4yUHVQbTFIVlZBdmY3R2Juc3hxZ0NSZGFtMDZDSFZBR3JPc3dWSXFQS2RYN3lLUHdmQ2dBamJOcjktM1I3M3VtNEx3?oc=5)
+
+2026-12-24 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [24matins](https://news.google.com/rss/articles/CBMimgFBVV95cUxNTENkYXZUWXJicEc1NHc3bWNHLVEzWFlVSWJTNGZkdWpBT0Z1YWZ4QWhvN2V0MkdPd1FtdU9uVXJIbUhjVlpkV0otQjBEZHFqcl8temFnck4yUHVQbTFIVlZBdmY3R2Juc3hxZ0NSZGFtMDZDSFZBR3JPc3dWSXFQS2RYN3lLUHdmQ2dBamJOcjktM1I3M3VtNEx3?oc=5)
+
+---
+
+### [Yvelines : le projet d’hôtel de luxe donne la migraine aux élus, c’est plus complexe que prévu](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNamZ4eERYWUJRMDBaSGc4M1VoVTFqQ1RvVWVpVlRyVlZVaHFVa2FEcDZfSzE5d3JTTUNkSm9rMHNQMVFLeEJyZ3RweVR3ZXVRVWE1RHZYdGRhSkRia1hUeVB3eC13NmluNm5GdFV6NlN5ZFVYbHdqM3NkMjV6X1g0RXdiNl9ab1h5MmdOaWdmUWs2azNMLVM4TTRveVlqNEpiTkdsRk5DOWN4cGFITUZYR3pua3d2ZnFvM2ZSWkRkdkQzWGdzYllfWUxjWmZkLUYzMVhkdnpVVUVQZWsxQUZySlM5SzRVNjJNRlE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
+
+Source: [Actu.fr](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNamZ4eERYWUJRMDBaSGc4M1VoVTFqQ1RvVWVpVlRyVlZVaHFVa2FEcDZfSzE5d3JTTUNkSm9rMHNQMVFLeEJyZ3RweVR3ZXVRVWE1RHZYdGRhSkRia1hUeVB3eC13NmluNm5GdFV6NlN5ZFVYbHdqM3NkMjV6X1g0RXdiNl9ab1h5MmdOaWdmUWs2azNMLVM4TTRveVlqNEpiTkdsRk5DOWN4cGFITUZYR3pua3d2ZnFvM2ZSWkRkdkQzWGdzYllfWUxjWmZkLUYzMVhkdnpVVUVQZWsxQUZySlM5SzRVNjJNRlE?oc=5)
+
+---
 
 ### [La lèpre à Madagascar (2011)](https://news.google.com/rss/articles/CBMihgFBVV95cUxPMzNhZFQzM0tELWlLSWNnQ21DTGpRVEp2dUxrNTJIOE5SYnc5NFBGc0t2b3UwS0ZVZVJwNEpYVGpwNkg3MHJ1QWJJSG8xYVhlcXRrZkIxN2hxaUxMb21HeDJSRzVaampxY2JxdVNoOUhfNVctcFZJaHM2a2lWYzFFMkk0VEJrdw?oc=5)
 
@@ -490,56 +540,6 @@ Source: [IMDb](https://news.google.com/rss/articles/CBMidEFVX3lxTE51ZlNmTE1iYW5N
 <span class="news-basis">Lien: “Lèpre” → indication prédite «&nbsp;Lèpre (leprosy)&nbsp;» (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxOSFpBNzFTVFBOeTlGZ2p6QWZiNWRUQXE3dHE3bUY5NDJkWEY0R1hJbHJHc3pKNk1mNG9nUHpESlE3Q21GVUkwQmVZUXZYZDBabHIxX2g0c21zQUNUQTE3bFBpVy1yUmRsNkM1TGlJemh0TXNxU1MxZURpUVpLTzZPYWltb2J1UElHUVE?oc=5)
-
----
-
-### [Un homme qui présentait une éruption cutanée depuis deux ans a été diagnostiqué comme atteint de la lèpre après avoir consulté de nombreux médecins.](https://news.google.com/rss/articles/CBMioAFBVV95cUxNVGVjdi1vdVZVZG1hOFBTUjFhSGlTVzhYbmNjZDlJUUlhMDRvR0JwaGNpZjhOZk56eWFrNFp4VTRLVTBvZFVsQllaV1VlV3lacGp0d3JmQ2NKMHRPWWZyRFptUVlObDdMd3U1WG5jUEFJR2hZWExoSWt3dXRHa2JTaGdUMHVONmg1bDdwdkEwODl3X1FRRlBvNk5vZmhiQkQz?oc=5)
-
-2026-12-04 <span class="news-indication-tag">Lèpre</span>
-
-<span class="news-basis">Lien: “Lèpre” → indication prédite «&nbsp;Lèpre (leprosy)&nbsp;» (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxNVGVjdi1vdVZVZG1hOFBTUjFhSGlTVzhYbmNjZDlJUUlhMDRvR0JwaGNpZjhOZk56eWFrNFp4VTRLVTBvZFVsQllaV1VlV3lacGp0d3JmQ2NKMHRPWWZyRFptUVlObDdMd3U1WG5jUEFJR2hZWExoSWt3dXRHa2JTaGdUMHVONmg1bDdwdkEwODl3X1FRRlBvNk5vZmhiQkQz?oc=5)
-
----
-
-### [L’experte souligne le rôle essentiel des soins infirmiers dans la migraine, avec un soutien technique et émotionnel au patient](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNZzdGSEtqajRXanZkTktheFMzUGl0ckNfNmsyV2V2U0RLSlEwV3BCOEM5QllLa2hRXzFpUVhmZk1FRlp2dlNueklUV1FXUTB2SWtWWFhxUXp6LUtlM0ZSTDRnWktjcnZIRXJIRW41b25oWE1wc05MU0g1NHNVSnJTXzBIS2Zkb1JST24wa1FmaDBlOG5yUGpDUm0zZm9IRThpdUo2SVYzdE82T05kR21fWW5nWjhhREdvTVUwa0lFaWlWVVl1RmVrZ0Z6d05ENlZXZFRfdlZDRXA4UWJnLVJuSVRzT2NINVFKdG50UEF6YWZjWldYV2kw0gH3AUFVX3lxTE1nN0ZIS2pqNFdqdmROS2F4UzNQaXRyQ182azJXZXZTREtKUTBXcEI4QzlCWUtraFFfMWlRWGZmTUVGWnZ2U256SVRXUVdRMHZJa1ZYWHFRenotS2UzRlJMNGdaS2NydkhFckhFbjVvbmhYTXBzTkxTSDU0c1VKclNfMEhLZmRvUlJPbjBrUWZoMGU4bnJQakNSbTNmb0hFOGl1SjZJVjN0TzZPTmRHbV9ZbmdaOGFER29NVTBrSUVpaVZVWXVGZWtnRnp3TkQ2VldkVF92VkNFcDhRYmctUm5JVHNPY0g1UUp0bnRQQXphZmNaV1hXaTA?oc=5)
-
-2026-12-03 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Demócrata](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNZzdGSEtqajRXanZkTktheFMzUGl0ckNfNmsyV2V2U0RLSlEwV3BCOEM5QllLa2hRXzFpUVhmZk1FRlp2dlNueklUV1FXUTB2SWtWWFhxUXp6LUtlM0ZSTDRnWktjcnZIRXJIRW41b25oWE1wc05MU0g1NHNVSnJTXzBIS2Zkb1JST24wa1FmaDBlOG5yUGpDUm0zZm9IRThpdUo2SVYzdE82T05kR21fWW5nWjhhREdvTVUwa0lFaWlWVVl1RmVrZ0Z6d05ENlZXZFRfdlZDRXA4UWJnLVJuSVRzT2NINVFKdG50UEF6YWZjWldYV2kw0gH3AUFVX3lxTE1nN0ZIS2pqNFdqdmROS2F4UzNQaXRyQ182azJXZXZTREtKUTBXcEI4QzlCWUtraFFfMWlRWGZmTUVGWnZ2U256SVRXUVdRMHZJa1ZYWHFRenotS2UzRlJMNGdaS2NydkhFckhFbjVvbmhYTXBzTkxTSDU0c1VKclNfMEhLZmRvUlJPbjBrUWZoMGU4bnJQakNSbTNmb0hFOGl1SjZJVjN0TzZPTmRHbV9ZbmdaOGFER29NVTBrSUVpaVZVWXVGZWtnRnp3TkQ2VldkVF92VkNFcDhRYmctUm5JVHNPY0g1UUp0bnRQQXphZmNaV1hXaTA?oc=5)
-
----
-
-### [Enseigner l’inclusion, construire l’appartenance : l’éducation inclusive pour lutter contre la stigmatisation liée à la lèpre (maladie de Hansen) - Education International](https://news.google.com/rss/articles/CBMigwJBVV95cUxOaWk4VVdNaFpMZDZETmN6SWs4Q3FjS1VHdmtQZUkwNmFjMk9WdTE5ZnNoQXlqQUxyVGtOVTg3NmVEek1LQk54ZC1VdEFoMVRSY09LUERLalZ4Y21hSHY1R1p3NGRKWmE0U3g1Q25DN1ItaXhJUzR0TG9jMERBVF8xN3pKSnBERFp6R0pReHlITXBmNU1nZEhjV3dhaG1jbnVTcm9Fd25xeHNXS2RQeE9CemlsRzVfNmxDenZrYThabnlQbmdwZDhZRFowRU1KYlFybjNkRG1uS1h4UDM1aXg0RWMyT21iSXBTMHdzdEZfWU0yWjNJdmRiTk8yOTRyanJfZGtv?oc=5)
-
-2026-12-03 <span class="news-indication-tag">Lèpre</span>
-
-<span class="news-basis">Lien: “Lèpre” → indication prédite «&nbsp;Lèpre (leprosy)&nbsp;» (L5)</span>
-
-Source: [Education International](https://news.google.com/rss/articles/CBMigwJBVV95cUxOaWk4VVdNaFpMZDZETmN6SWs4Q3FjS1VHdmtQZUkwNmFjMk9WdTE5ZnNoQXlqQUxyVGtOVTg3NmVEek1LQk54ZC1VdEFoMVRSY09LUERLalZ4Y21hSHY1R1p3NGRKWmE0U3g1Q25DN1ItaXhJUzR0TG9jMERBVF8xN3pKSnBERFp6R0pReHlITXBmNU1nZEhjV3dhaG1jbnVTcm9Fd25xeHNXS2RQeE9CemlsRzVfNmxDenZrYThabnlQbmdwZDhZRFowRU1KYlFybjNkRG1uS1h4UDM1aXg0RWMyT21iSXBTMHdzdEZfWU0yWjNJdmRiTk8yOTRyanJfZGtv?oc=5)
-
----
-
-### [La lèpre a été diagnostiquée deux ans après l'apparition de plaques rouges sur la peau.](https://news.google.com/rss/articles/CBMijAFBVV95cUxPaXFLVkx1dDdIcDVWTEJaOXkxTnRZSmN1SWR6S2FuNE91cHZnSHZ2SmhSMkVxQ0NzZ3pKZWtSYy1lSzBoTTE0NnA3NjZhV2dILU9fME4waXp6VkhZSzVEN2tlcGdKb2FYNFd3eGRBUlI0V2t1SjJkdnQ5R3ZObmhCcTR5RG5yamtXQ21sSQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">Lèpre</span>
-
-<span class="news-basis">Lien: “Lèpre” → indication prédite «&nbsp;Lèpre (leprosy)&nbsp;» (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxPaXFLVkx1dDdIcDVWTEJaOXkxTnRZSmN1SWR6S2FuNE91cHZnSHZ2SmhSMkVxQ0NzZ3pKZWtSYy1lSzBoTTE0NnA3NjZhV2dILU9fME4waXp6VkhZSzVEN2tlcGdKb2FYNFd3eGRBUlI0V2t1SjJkdnQ5R3ZObmhCcTR5RG5yamtXQ21sSQ?oc=5)
-
----
-
-### [AbbVie Reports Rapid Symptom Relief For Depression Candidate Bretisilocin And Positive Migraine Data](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNTk5tVUZ0ek16eERfTjNIZUFiNF84ZjhXc3RfOWtWNUp2alp4SV9JZEg0cWtDcG5mNnBGYkwzT3ZUNTJmS0NuLUFPSThRd2d2UmRKSWI4RUstc2NheGphYnZtTkI4WU0zR1dCM00zcmtVWk5aM1Q2MXFCeUh6OVJYbDJQd2tyQk9UbGFfTGtSTkhraUw3N2ttX01RMFUtdklFNzFTVUtjYzdMNmpIUUJGMGdrdXBfTTZCaUZGZ1lHak9pQnI5MG1NQ1ZtRm9WVW5xajJxQUhQU3dCMllPamFwa1l0aS1kOXpWN0hZZmdMUQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [TradingView](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNTk5tVUZ0ek16eERfTjNIZUFiNF84ZjhXc3RfOWtWNUp2alp4SV9JZEg0cWtDcG5mNnBGYkwzT3ZUNTJmS0NuLUFPSThRd2d2UmRKSWI4RUstc2NheGphYnZtTkI4WU0zR1dCM00zcmtVWk5aM1Q2MXFCeUh6OVJYbDJQd2tyQk9UbGFfTGtSTkhraUw3N2ttX01RMFUtdklFNzFTVUtjYzdMNmpIUUJGMGdrdXBfTTZCaUZGZ1lHak9pQnI5MG1NQ1ZtRm9WVW5xajJxQUhQU3dCMllPamFwa1l0aS1kOXpWN0hZZmdMUQ?oc=5)
 
 ---
 

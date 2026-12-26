@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Tenoxicam ?">
-<strong>Tenoxicam</strong> compte actuellement <strong>30 articles d’actualité</strong> et 8 indications prédites.
+<strong>Tenoxicam</strong> compte actuellement <strong>31 articles d’actualité</strong> et 8 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Cette page associe les indications prédites par l’IA pour Tenoxicam aux derni
 <p><a href="{{ '/drugs/tenoxicam/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (30)
+## Actualités associées (31)
+
+### [Gueule de bois du Nouvel An : comment éviter les maux de tête ou les soulager](https://news.google.com/rss/articles/CBMitAFBVV95cUxNa2ZadmR2QzQ4QWlSOUZDckJWVjFwNzRsS3ZYaTNNMlZCYnNhY3hYeXI3WmZlY0wyMXhPSV9ZdVV1d09Cdy1UZjFxQWNXWnNTZkd5eWl5X01kRmtCUENXMVJhaFhtaDZqRUxmRTlpLXhLaHNDZmpRZXdndWN2MG1RWTJranlxQXVka1NxdEs5aFNfdElBc3JKcUxBY2dUZURiWjkxQ3JBeVg1SDJIYXhJR2gwbi0?oc=5)
+
+2026-12-26 <span class="news-indication-tag">maux de tête</span>
+
+<span class="news-basis">Lien: “maux de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L5)</span>
+
+Source: [www.epochtimes.fr](https://news.google.com/rss/articles/CBMitAFBVV95cUxNa2ZadmR2QzQ4QWlSOUZDckJWVjFwNzRsS3ZYaTNNMlZCYnNhY3hYeXI3WmZlY0wyMXhPSV9ZdVV1d09Cdy1UZjFxQWNXWnNTZkd5eWl5X01kRmtCUENXMVJhaFhtaDZqRUxmRTlpLXhLaHNDZmpRZXdndWN2MG1RWTJranlxQXVka1NxdEs5aFNfdElBc3JKcUxBY2dUZURiWjkxQ3JBeVg1SDJIYXhJR2gwbi0?oc=5)
+
+---
 
 ### [Les médicaments contre la calvitie de plus en plus populaires chez les femmes malgré les risques pour la santé - Le Journal de Montréal](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNcGJSWEVtazRGaVlLUVlxWDlIUlhSSkNDZTZFMmNJRjhXSDVVUGI2QjFCOTJFbUg5WWF5blFqeWlxaG1jbEluSlJfSlFmajZfQjhlaTUxOWMwcldXN21XU3NUUy00ZVdoME83cG5SYTlCTkVtQkJNb2RIWGpGdFZqd3ZFa1VEeXJ4X0xLYUNmUHhBUUxCNzNFVTFNSjJzU1JwYlBjYnFhOTJvTjRhSklXV0VTR01NeGxBZktydDRadXhDNHotZi1yVE5SY3ZGV3BlZDBrT2hBSmM1bllxZ0Zta2Q1RHNIaXpoWlo4?oc=5)
 
@@ -59,6 +69,16 @@ Source: [Le Journal de Montréal](https://news.google.com/rss/articles/CBMi6wFBV
 <span class="news-basis">Lien: “Alopécie” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L5)</span>
 
 Source: [98.5 Montréal](https://news.google.com/rss/articles/CBMioAFBVV95cUxPeXRDUWVncVdPV3NXdTk4REZwc3BBRUNWTE4tbHNXemtiWG10SGRlQnJoMzJaaWstNUhkUUhnNVBPeXAwblg0QmtmblZISVoxUjRaVjFRdGoxdmI5Y1ByZFpIYW11OGo5Mkt2ekVSWGxDajlQcVBtSUh6N0szUXZqTkZGTHVFWVQ1SS1BdHp4dmZ1blNyZFJyaXVySy1sYXhF?oc=5)
+
+---
+
+### [FNB Momentum: profiter des rendements sans maux de tête - Les Affaires](https://news.google.com/rss/articles/CBMilAFBVV95cUxQaWVfLXo5RV95aE9jUFNLZUwxaHdFVW5ZNUdRM2dzRjkzdXlmTFdEX1JzUC1VUF9VSkU1MUFrcWZTa0tsYUZXazVpQXFlMUd4RC1rWHhISGNHRzd3ODZZQ1ZLNER5eEgxeHV0UmNDbUFObzQyMlczNnFkbGVYNjduTTJVb25sc2k4dWpVYTBkYl96cGgz?oc=5)
+
+2026-12-23 <span class="news-indication-tag">maux de tête</span>
+
+<span class="news-basis">Lien: “maux de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L5)</span>
+
+Source: [Les Affaires](https://news.google.com/rss/articles/CBMilAFBVV95cUxQaWVfLXo5RV95aE9jUFNLZUwxaHdFVW5ZNUdRM2dzRjkzdXlmTFdEX1JzUC1VUF9VSkU1MUFrcWZTa0tsYUZXazVpQXFlMUd4RC1rWHhISGNHRzd3ODZZQ1ZLNER5eEgxeHV0UmNDbUFObzQyMlczNnFkbGVYNjduTTJVb25sc2k4dWpVYTBkYl96cGgz?oc=5)
 
 ---
 
@@ -89,16 +109,6 @@ Source: [Investing.com France](https://news.google.com/rss/articles/CBMiyAFBVV95
 <span class="news-basis">Lien: “chute de cheveux” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L5)</span>
 
 Source: [aufeminin.com](https://news.google.com/rss/articles/CBMijwJBVV95cUxPQ3c1S0EyY3Z0ekdTN2pTSmVGX0piQ3hpRlQ3dG5ZRXJsU3R5bDFTN0c1VEhULVhWbHlYNjNSbURlS1R2cDZOQmZaTm9TZXVrdFA1LTNCSWN1QjZPWElCTmxCWGpMaVB2Q3B2YVhHUmpfd1hpZE5FR3hUMXlJT2Z1UUxBRTM2ak9RdzB2UkpPbi1vTjRBRmxzOHdOQ3FHcUJmMkNXdTFGbmV0M1JGRFdoakxfNEVZeEVYVzZKTXF5T0hoU2Z5M3doeHY4TmFsQVVINGRnTmNid0ZBUWZtSTJMMzZmbUNRM19IV0wxT1JQZjNwbnlSZFp0WE1EVnd5T1pYMFVhVFh2eDlqRkVSV0pZ?oc=5)
-
----
-
-### [FNB Momentum: profiter des rendements sans maux de tête - Les Affaires](https://news.google.com/rss/articles/CBMilAFBVV95cUxQaWVfLXo5RV95aE9jUFNLZUwxaHdFVW5ZNUdRM2dzRjkzdXlmTFdEX1JzUC1VUF9VSkU1MUFrcWZTa0tsYUZXazVpQXFlMUd4RC1rWHhISGNHRzd3ODZZQ1ZLNER5eEgxeHV0UmNDbUFObzQyMlczNnFkbGVYNjduTTJVb25sc2k4dWpVYTBkYl96cGgz?oc=5)
-
-2026-12-18 <span class="news-indication-tag">maux de tête</span>
-
-<span class="news-basis">Lien: “maux de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L5)</span>
-
-Source: [Les Affaires](https://news.google.com/rss/articles/CBMilAFBVV95cUxQaWVfLXo5RV95aE9jUFNLZUwxaHdFVW5ZNUdRM2dzRjkzdXlmTFdEX1JzUC1VUF9VSkU1MUFrcWZTa0tsYUZXazVpQXFlMUd4RC1rWHhISGNHRzd3ODZZQ1ZLNER5eEgxeHV0UmNDbUFObzQyMlczNnFkbGVYNjduTTJVb25sc2k4dWpVYTBkYl96cGgz?oc=5)
 
 ---
 

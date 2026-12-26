@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur hypertension"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur hypertension. 13 articles, 1 médicaments associés."
+description: "Actualités santé sur hypertension. 15 articles, 1 médicaments associés."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-26
 ---
 
 # Actualités sur hypertension
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent hypertension ?">
-<strong>hypertension</strong> compte actuellement <strong>13 articles d’actualité</strong> et 1 médicaments associés.
+<strong>hypertension</strong> compte actuellement <strong>15 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;hypertension&
 </ul>
 </div>
 
-## Actualités associées (13)
+## Actualités associées (15)
+
+### [Afrique du Sud : un médicament contre l'hypertension rappelé en urgence après des falsifications](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPalNoZEp6MjJrM3V1QjcxOVY0THozanBwM1ljS2c5VDZCLTZaMi1ESVVmWmpDVlhJUktVUER3czBWek4tWm9McWgycEZjQWU0ZldxeVhtY1drNUItT3lXT0JwOXN1dHNmM1lXblk3cWZ0dW91Tk1Pd1ZLNVFOeXpydkIwNWVlNjNwcG5uMk9wMzZzRU5yb18wUjdWdG8wSFVEdHJvMG1jZWRJdWllVTRIWDIyREdqdzRqNXpjLVo0clJfSHI2YmNxY3dURlpPT1RydzlBWjBJNU9QNmx0UDNNbmotNk1EcWFOOFZ5VmZ6cEdYQ2E5OS1MdkR6cw?oc=5)
+
+2026-12-26
+
+Source: [Koaci](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPalNoZEp6MjJrM3V1QjcxOVY0THozanBwM1ljS2c5VDZCLTZaMi1ESVVmWmpDVlhJUktVUER3czBWek4tWm9McWgycEZjQWU0ZldxeVhtY1drNUItT3lXT0JwOXN1dHNmM1lXblk3cWZ0dW91Tk1Pd1ZLNVFOeXpydkIwNWVlNjNwcG5uMk9wMzZzRU5yb18wUjdWdG8wSFVEdHJvMG1jZWRJdWllVTRIWDIyREdqdzRqNXpjLVo0clJfSHI2YmNxY3dURlpPT1RydzlBWjBJNU9QNmx0UDNNbmotNk1EcWFOOFZ5VmZ6cEdYQ2E5OS1MdkR6cw?oc=5)
+
+---
+
+### [Lancement d'un camp médical caritatif pour les patients atteints de maladies cardiaques et d'hypertension artérielle à Dhamar - وكالة سبأ](https://news.google.com/rss/articles/CBMiT0FVX3lxTE96eVZCWkJzcktCTzl4bjBfNDU3QjZFT19iX2FXakxBWTZNYnVNelVOaDNCbXJiOVI1cExZWkpmNENhZE5mUjNtblBVMkVubDg?oc=5)
+
+2026-12-22
+
+Source: [وكالة سبأ](https://news.google.com/rss/articles/CBMiT0FVX3lxTE96eVZCWkJzcktCTzl4bjBfNDU3QjZFT19iX2FXakxBWTZNYnVNelVOaDNCbXJiOVI1cExZWkpmNENhZE5mUjNtblBVMkVubDg?oc=5)
+
+---
 
 ### [Le déjeuner que les personnes souffrant d'hypertension artérielle devraient privilégier](https://news.google.com/rss/articles/CBMijAFBVV95cUxQRmxYeVc2bnd1V2w3dmpMcVRTSmdNTG1WdkxfMmk3N0xNODUyYV9KWDhGbU1iTkRXVW5nSVBnUzVxWHI4THZlODhSWDlnZE42WU42dldWX2RrQktnSFdWMmxYOEpqUEhHNXhpNzlVamxfUU93ZWd1dWRjQzdZWjhiem5Fay1uVGQtSWpJcw?oc=5)
 

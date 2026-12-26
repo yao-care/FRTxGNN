@@ -44,6 +44,16 @@ Cette page associe les indications prédites par l’IA pour Droperidol aux dern
 
 ## Actualités associées (50)
 
+### [Gueule de bois du Nouvel An : comment éviter les maux de tête ou les soulager](https://news.google.com/rss/articles/CBMitAFBVV95cUxNa2ZadmR2QzQ4QWlSOUZDckJWVjFwNzRsS3ZYaTNNMlZCYnNhY3hYeXI3WmZlY0wyMXhPSV9ZdVV1d09Cdy1UZjFxQWNXWnNTZkd5eWl5X01kRmtCUENXMVJhaFhtaDZqRUxmRTlpLXhLaHNDZmpRZXdndWN2MG1RWTJranlxQXVka1NxdEs5aFNfdElBc3JKcUxBY2dUZURiWjkxQ3JBeVg1SDJIYXhJR2gwbi0?oc=5)
+
+2026-12-26 <span class="news-indication-tag">maux de tête</span>
+
+<span class="news-basis">Lien: “maux de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L3)</span>
+
+Source: [www.epochtimes.fr](https://news.google.com/rss/articles/CBMitAFBVV95cUxNa2ZadmR2QzQ4QWlSOUZDckJWVjFwNzRsS3ZYaTNNMlZCYnNhY3hYeXI3WmZlY0wyMXhPSV9ZdVV1d09Cdy1UZjFxQWNXWnNTZkd5eWl5X01kRmtCUENXMVJhaFhtaDZqRUxmRTlpLXhLaHNDZmpRZXdndWN2MG1RWTJranlxQXVka1NxdEs5aFNfdElBc3JKcUxBY2dUZURiWjkxQ3JBeVg1SDJIYXhJR2gwbi0?oc=5)
+
+---
+
 ### [Dans la tête d’une personne atteinte de TDAH - Courrier international](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQk1JbTFNZTY4SHJSb0NPTlhtWXM1YzlnaFQtMmo1RXBZR256aXRDZUFxMU90QmZDdlotTHNYeVlLV1pSOXBaWGZJMjFCSFo3Z21lZHhKOE12ZTFGMjVOOWFjbTZucjd1SlpSMUJaRkJra1RHcDg5MC0wQUVyQlo0aEM3b1FHcUp4T1d6TGc5ZDRqS3dfSGlEUi1oV2RYZUpSV3hjcW5tVDU?oc=5)
 
 2026-12-25 <span class="news-indication-tag">TDAH</span>
@@ -101,6 +111,16 @@ Source: [Pourquoi Docteur](https://news.google.com/rss/articles/CBMiqwFBVV95cUxO
 <span class="news-basis">Lien: “rhume” → indication prédite «&nbsp;common cold&nbsp;» (L5)</span>
 
 Source: [Charente Libre](https://news.google.com/rss/articles/CBMiggFBVV95cUxNQkd4SEw4TGoyeWh4RVRDNVNaZEdEZ2JzYVU2ekdrUlV2cTFrZ3dTeUUxa0dYdEZoX2hLd1F3cDM3OXBPa0dwWVFkLXVhTE1EWnRWbWdrSXc0b2RWTFNJNmo4ZWUyWXpmVm11N0tpQzA5Q0FPdE9FNERsbDVUa1hyZmNn?oc=5)
+
+---
+
+### [FNB Momentum: profiter des rendements sans maux de tête - Les Affaires](https://news.google.com/rss/articles/CBMilAFBVV95cUxQaWVfLXo5RV95aE9jUFNLZUwxaHdFVW5ZNUdRM2dzRjkzdXlmTFdEX1JzUC1VUF9VSkU1MUFrcWZTa0tsYUZXazVpQXFlMUd4RC1rWHhISGNHRzd3ODZZQ1ZLNER5eEgxeHV0UmNDbUFObzQyMlczNnFkbGVYNjduTTJVb25sc2k4dWpVYTBkYl96cGgz?oc=5)
+
+2026-12-23 <span class="news-indication-tag">maux de tête</span>
+
+<span class="news-basis">Lien: “maux de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L3)</span>
+
+Source: [Les Affaires](https://news.google.com/rss/articles/CBMilAFBVV95cUxQaWVfLXo5RV95aE9jUFNLZUwxaHdFVW5ZNUdRM2dzRjkzdXlmTFdEX1JzUC1VUF9VSkU1MUFrcWZTa0tsYUZXazVpQXFlMUd4RC1rWHhISGNHRzd3ODZZQ1ZLNER5eEgxeHV0UmNDbUFObzQyMlczNnFkbGVYNjduTTJVb25sc2k4dWpVYTBkYl96cGgz?oc=5)
 
 ---
 
@@ -281,16 +301,6 @@ Source: [FrenchBreaches](https://news.google.com/rss/articles/CBMiowFBVV95cUxQMz
 <span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
 
 Source: [FrenchBreaches](https://news.google.com/rss/articles/CBMinAFBVV95cUxNNnl5bDVvclN6a01SNGJFSmZaMXRkRURfMk9JLTZqOEprZjM0OUN6cXBIZzZjYjJEa0Rkd2RxZ3NQdUM2OUkzRExFQWxJZTlZekdrU2FrUEtpUXhCWFNhbWRPUFMzLWVSRm4yb3hhbkx4cUFYb3lyaVJoQnRqZjA2SUhlZ3pYN2JWOGtoZ3dCMEltZkZnckdIb2tNZlQ?oc=5)
-
----
-
-### [FNB Momentum: profiter des rendements sans maux de tête - Les Affaires](https://news.google.com/rss/articles/CBMilAFBVV95cUxQaWVfLXo5RV95aE9jUFNLZUwxaHdFVW5ZNUdRM2dzRjkzdXlmTFdEX1JzUC1VUF9VSkU1MUFrcWZTa0tsYUZXazVpQXFlMUd4RC1rWHhISGNHRzd3ODZZQ1ZLNER5eEgxeHV0UmNDbUFObzQyMlczNnFkbGVYNjduTTJVb25sc2k4dWpVYTBkYl96cGgz?oc=5)
-
-2026-12-18 <span class="news-indication-tag">maux de tête</span>
-
-<span class="news-basis">Lien: “maux de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L3)</span>
-
-Source: [Les Affaires](https://news.google.com/rss/articles/CBMilAFBVV95cUxQaWVfLXo5RV95aE9jUFNLZUwxaHdFVW5ZNUdRM2dzRjkzdXlmTFdEX1JzUC1VUF9VSkU1MUFrcWZTa0tsYUZXazVpQXFlMUd4RC1rWHhISGNHRzd3ODZZQ1ZLNER5eEgxeHV0UmNDbUFObzQyMlczNnFkbGVYNjduTTJVb25sc2k4dWpVYTBkYl96cGgz?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [Science et vie](https://news.google.com/rss/articles/CBMijAJBVV95cUxQQX
 <span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
 
 Source: [Doctissimo](https://news.google.com/rss/articles/CBMizAFBVV95cUxNRjlLUGxETTJMTUFJYnFrbVRUVUxBdHJONnNrWDdzc0lCY2xKUldNMG1paVJkc1JweTZISkxJMW1RbmdGUV9OeERzLVRRemlFMUotQWU0QTdySzFJQkRTMmxpYUF3MUpqeWlyRDJiZVo0cWFwWWo0VGlWTlVyQXQ1eVR1TXNWTU5tcDNpdWxjVGVsSkZLbmtEendJdHhSck9qaG8tWEtLSGQ4VVBwUWl6SGVESS04T2pydEhJNDdoN0otM1BmV25SSm0ybUs?oc=5)
-
----
-
-### [Dolomieu. 120 personnes pour parler de l'autisme et du TDAH - Le Dauphiné Libéré](https://news.google.com/rss/articles/CBMimwFBVV95cUxPdlg3Q0dzSjZRbFQ3Mml6dEFHOVAxVlBtd0tZVlRPaHdvQ0IwMzZRY1JWT2llUWdtVTYxRHR2VFgyd2pNU1ZPeVhHWWtoRWZ5RWR2djdRSGhIaDBrcW5lOHhDdnFmY01mOGNDUWwwZ1lDcnFfYThSWjhOSTF2bTV1SFQ3TUcyUENWb05mTzJaQ01QdWpJQkU5Q2pDOA?oc=5)
-
-2026-12-06 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
-
-Source: [Le Dauphiné Libéré](https://news.google.com/rss/articles/CBMimwFBVV95cUxPdlg3Q0dzSjZRbFQ3Mml6dEFHOVAxVlBtd0tZVlRPaHdvQ0IwMzZRY1JWT2llUWdtVTYxRHR2VFgyd2pNU1ZPeVhHWWtoRWZ5RWR2djdRSGhIaDBrcW5lOHhDdnFmY01mOGNDUWwwZ1lDcnFfYThSWjhOSTF2bTV1SFQ3TUcyUENWb05mTzJaQ01QdWpJQkU5Q2pDOA?oc=5)
 
 ---
 

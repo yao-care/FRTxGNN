@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Methadone. 7 indications prédites."
 permalink: /news/methadone/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Actualités sur Methadone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Methadone ?">
-<strong>Methadone</strong> compte actuellement <strong>36 articles d’actualité</strong> et 7 indications prédites.
+<strong>Methadone</strong> compte actuellement <strong>37 articles d’actualité</strong> et 7 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Cette page associe les indications prédites par l’IA pour Methadone aux derni
 <p><a href="{{ '/drugs/methadone/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (36)
+## Actualités associées (37)
+
+### [Gueule de bois du Nouvel An : comment éviter les maux de tête ou les soulager](https://news.google.com/rss/articles/CBMitAFBVV95cUxNa2ZadmR2QzQ4QWlSOUZDckJWVjFwNzRsS3ZYaTNNMlZCYnNhY3hYeXI3WmZlY0wyMXhPSV9ZdVV1d09Cdy1UZjFxQWNXWnNTZkd5eWl5X01kRmtCUENXMVJhaFhtaDZqRUxmRTlpLXhLaHNDZmpRZXdndWN2MG1RWTJranlxQXVka1NxdEs5aFNfdElBc3JKcUxBY2dUZURiWjkxQ3JBeVg1SDJIYXhJR2gwbi0?oc=5)
+
+2026-12-26 <span class="news-indication-tag">maux de tête</span>
+
+<span class="news-basis">Lien: “maux de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L5)</span>
+
+Source: [www.epochtimes.fr](https://news.google.com/rss/articles/CBMitAFBVV95cUxNa2ZadmR2QzQ4QWlSOUZDckJWVjFwNzRsS3ZYaTNNMlZCYnNhY3hYeXI3WmZlY0wyMXhPSV9ZdVV1d09Cdy1UZjFxQWNXWnNTZkd5eWl5X01kRmtCUENXMVJhaFhtaDZqRUxmRTlpLXhLaHNDZmpRZXdndWN2MG1RWTJranlxQXVka1NxdEs5aFNfdElBc3JKcUxBY2dUZURiWjkxQ3JBeVg1SDJIYXhJR2gwbi0?oc=5)
+
+---
 
 ### [Harmattan en Guinée : toux, rhume… Les conseils pratiques du Dr Ben Youssouf Keita](https://news.google.com/rss/articles/CBMirAFBVV95cUxNUEtqeXZDYWw2QXlNS2pkSm0xSEcxQWFDTkZscWRRZE5NeVRDeGpVU0xYa3NEVUgxclc1QVFfT2gySlF4WDB3U3RFSE53R2JYbXlfRS1XeUhiampBcVVDOFUyVll1MVhCc2NWOENPMG05TFpsc3Y5eE5WeF9HREd3czI0MFVDRnpCX1pnY1dVSVpBQjNUZUIzYnRpY094Yk1JWnctV3ltakZWZkkx?oc=5)
 
@@ -68,6 +78,16 @@ Source: [Top Santé](https://news.google.com/rss/articles/CBMiugFBVV95cUxQTndIUn
 <span class="news-basis">Lien: “rhume” → indication prédite «&nbsp;common cold&nbsp;» (L5)</span>
 
 Source: [Charente Libre](https://news.google.com/rss/articles/CBMiggFBVV95cUxNQkd4SEw4TGoyeWh4RVRDNVNaZEdEZ2JzYVU2ekdrUlV2cTFrZ3dTeUUxa0dYdEZoX2hLd1F3cDM3OXBPa0dwWVFkLXVhTE1EWnRWbWdrSXc0b2RWTFNJNmo4ZWUyWXpmVm11N0tpQzA5Q0FPdE9FNERsbDVUa1hyZmNn?oc=5)
+
+---
+
+### [FNB Momentum: profiter des rendements sans maux de tête - Les Affaires](https://news.google.com/rss/articles/CBMilAFBVV95cUxQaWVfLXo5RV95aE9jUFNLZUwxaHdFVW5ZNUdRM2dzRjkzdXlmTFdEX1JzUC1VUF9VSkU1MUFrcWZTa0tsYUZXazVpQXFlMUd4RC1rWHhISGNHRzd3ODZZQ1ZLNER5eEgxeHV0UmNDbUFObzQyMlczNnFkbGVYNjduTTJVb25sc2k4dWpVYTBkYl96cGgz?oc=5)
+
+2026-12-23 <span class="news-indication-tag">maux de tête</span>
+
+<span class="news-basis">Lien: “maux de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L5)</span>
+
+Source: [Les Affaires](https://news.google.com/rss/articles/CBMilAFBVV95cUxQaWVfLXo5RV95aE9jUFNLZUwxaHdFVW5ZNUdRM2dzRjkzdXlmTFdEX1JzUC1VUF9VSkU1MUFrcWZTa0tsYUZXazVpQXFlMUd4RC1rWHhISGNHRzd3ODZZQ1ZLNER5eEgxeHV0UmNDbUFObzQyMlczNnFkbGVYNjduTTJVb25sc2k4dWpVYTBkYl96cGgz?oc=5)
 
 ---
 
@@ -158,16 +178,6 @@ Source: [Var Actu](https://news.google.com/rss/articles/CBMinwFBVV95cUxPZjFSOURw
 <span class="news-basis">Lien: “rhume” → indication prédite «&nbsp;common cold&nbsp;» (L5)</span>
 
 Source: [JeChange](https://news.google.com/rss/articles/CBMiygFBVV95cUxOUzdiZnd0VlkyYnBWQkRLNXdaZ1JueXc0b08tamN5Um43RTlQWVpxbGZya2pmUWhzV3JBVDdQNGg5WGNQZW1IRk1uMGhIOWhYUjlvTk5ZWXhMaUw0ZE5ubmtZRy14QjVRa2JwYTNXRm9qWTRJUDk2bks5VGVZeWJhN2tFZERpUlJneWg0bEFZNXBUQWk4MjJRYTI4Wk1uWTNvdk52QlZHU3ZwRTh2RThSTTVJU0o5N2xFcWdfRVFGMkt6QzRERW5SY0pR?oc=5)
-
----
-
-### [FNB Momentum: profiter des rendements sans maux de tête - Les Affaires](https://news.google.com/rss/articles/CBMilAFBVV95cUxQaWVfLXo5RV95aE9jUFNLZUwxaHdFVW5ZNUdRM2dzRjkzdXlmTFdEX1JzUC1VUF9VSkU1MUFrcWZTa0tsYUZXazVpQXFlMUd4RC1rWHhISGNHRzd3ODZZQ1ZLNER5eEgxeHV0UmNDbUFObzQyMlczNnFkbGVYNjduTTJVb25sc2k4dWpVYTBkYl96cGgz?oc=5)
-
-2026-12-18 <span class="news-indication-tag">maux de tête</span>
-
-<span class="news-basis">Lien: “maux de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L5)</span>
-
-Source: [Les Affaires](https://news.google.com/rss/articles/CBMilAFBVV95cUxQaWVfLXo5RV95aE9jUFNLZUwxaHdFVW5ZNUdRM2dzRjkzdXlmTFdEX1JzUC1VUF9VSkU1MUFrcWZTa0tsYUZXazVpQXFlMUd4RC1rWHhISGNHRzd3ODZZQ1ZLNER5eEgxeHV0UmNDbUFObzQyMlczNnFkbGVYNjduTTJVb25sc2k4dWpVYTBkYl96cGgz?oc=5)
 
 ---
 

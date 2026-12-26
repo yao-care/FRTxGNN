@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Actualités sur insuffisance cardiaque (heart disease)"
+title: "Actualités sur maladie cardiaque (heart disease)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur insuffisance cardiaque (heart disease). 28 articles, 3 médicaments associés."
+description: "Actualités santé sur maladie cardiaque (heart disease). 34 articles, 3 médicaments associés."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
-# Actualités sur insuffisance cardiaque (heart disease)
+# Actualités sur maladie cardiaque (heart disease)
 
 [← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Quelles actualités concernent insuffisance cardiaque (heart disease) ?">
-<strong>insuffisance cardiaque (heart disease)</strong> compte actuellement <strong>28 articles d’actualité</strong> et 3 médicaments associés.
+<p class="key-answer" data-question="Quelles actualités concernent maladie cardiaque (heart disease) ?">
+<strong>maladie cardiaque (heart disease)</strong> compte actuellement <strong>34 articles d’actualité</strong> et 3 médicaments associés.
 </p>
 
 <div class="key-takeaway">
-Cette page rassemble les dernières actualités santé sur «&nbsp;insuffisance cardiaque&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
+Cette page rassemble les dernières actualités santé sur «&nbsp;maladie cardiaque&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
 </div>
 
 <div class="related-drugs-card">
@@ -32,13 +32,61 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;insuffisance 
 </ul>
 </div>
 
-## Actualités associées (28)
+## Actualités associées (34)
+
+### [Titre de séjour refusé malgré une maladie cardiaque (insuffisance cardiaque, valve, défibrillateur) : contester l'avis de l'Ofii et obtenir la carte - Hassan KOHEN](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZTN0V3huMkhweGtXeTRNY1Z4Z1ZxS2Z5Y00weng2b0RQOE1YVEVPR0kyUUdJS01nZ0NhYUg5dnU5SlNsRlBXdnptT3U0eU1IYnBPNEpzMUNVZW8ydHZZVmJRZFMxcVBRdExkUThOMkhRSUNxZlh1NjBvR3BMeFZ2Q0dSWnNVZnhIb1UtSzVBR2lhVXFjWC0tQWFZb043RnRwckNvS0RiOC1uZ00?oc=5)
+
+2026-12-26
+
+Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZTN0V3huMkhweGtXeTRNY1Z4Z1ZxS2Z5Y00weng2b0RQOE1YVEVPR0kyUUdJS01nZ0NhYUg5dnU5SlNsRlBXdnptT3U0eU1IYnBPNEpzMUNVZW8ydHZZVmJRZFMxcVBRdExkUThOMkhRSUNxZlh1NjBvR3BMeFZ2Q0dSWnNVZnhIb1UtSzVBR2lhVXFjWC0tQWFZb043RnRwckNvS0RiOC1uZ00?oc=5)
+
+---
 
 ### [AAH ou pension d'invalidité refusée après un infarctus ou pour une insuffisance cardiaque : contester le taux et obtenir ses droits - Hassan KOHEN](https://news.google.com/rss/articles/CBMirgFBVV95cUxQSVZCS3JuTjE1cGFQSTBlaFNZbzF2dTcyOGZrcF9XdmE0b2tLMF9tRF93Z2xqUk1rU2VEelJnUWFWaHJFX3I5ZE1CN0I0TmVpMkpvOTFqWkRYVTkxN1NQMkd4MTltSWc0NHI5dGlqQkhWQlR2Y0RfMFNnMkh4NDg5ZTJLeGJuWUp0WU1jMnBuLXNDeTJqR0p6SkVZcUFNYWFxUWt2MC1CMTExVGxlR0E?oc=5)
 
 2026-12-24
 
 Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMirgFBVV95cUxQSVZCS3JuTjE1cGFQSTBlaFNZbzF2dTcyOGZrcF9XdmE0b2tLMF9tRF93Z2xqUk1rU2VEelJnUWFWaHJFX3I5ZE1CN0I0TmVpMkpvOTFqWkRYVTkxN1NQMkd4MTltSWc0NHI5dGlqQkhWQlR2Y0RfMFNnMkh4NDg5ZTJLeGJuWUp0WU1jMnBuLXNDeTJqR0p6SkVZcUFNYWFxUWt2MC1CMTExVGxlR0E?oc=5)
+
+---
+
+### [Étude : les statines protègent les jeunes à risque des maladies cardiaques - وكالة سوا الإخبارية](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb1Bnd3E5WGh2d2lLRmxvU1FhWkRNTFVJNGNRbFB1Rjh2M012aFRldzdvbjh0djdHNy1ndkhaWGwzRTZ3MnpEY0RuZnFmZFRzMy1DOHlUazZORDV2bnpJaktDMEQ1VDdJY001ekJiWmlSMzFDWDZtZ3lpc3JOUmxTX3AtSW1fNWxyWDJQdUN5UVFnWlhaWUs2T3hQUU9PcExuc2k4LV9Gbm1NOFVGQ2JsOWRneERIOXNP?oc=5)
+
+2026-12-24
+
+Source: [وكالة سوا الإخبارية](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb1Bnd3E5WGh2d2lLRmxvU1FhWkRNTFVJNGNRbFB1Rjh2M012aFRldzdvbjh0djdHNy1ndkhaWGwzRTZ3MnpEY0RuZnFmZFRzMy1DOHlUazZORDV2bnpJaktDMEQ1VDdJY001ekJiWmlSMzFDWDZtZ3lpc3JOUmxTX3AtSW1fNWxyWDJQdUN5UVFnWlhaWUs2T3hQUU9PcExuc2k4LV9Gbm1NOFVGQ2JsOWRneERIOXNP?oc=5)
+
+---
+
+### [Les aliments ultra-transformés doublent le risque d'insuffisance cardiaque incurable.](https://news.google.com/rss/articles/CBMikAFBVV95cUxOZWlQU3FGQXN4YVhvcmlsYms2V21iQmNpREtHenhCMmtBRF80R1JQeFFEQkNuZ0t1ajhIOV9MWnBmanN2RGFtWE1RTERpSW0xZ3lOUER1X2s1X3lJaHJfS184SWg5TF9qbjNFRU5XOTZXSThOcENBa0JFaS1VRG9WWVNSbXl6TnN6cEM3Z1VpcVA?oc=5)
+
+2026-12-24
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxOZWlQU3FGQXN4YVhvcmlsYms2V21iQmNpREtHenhCMmtBRF80R1JQeFFEQkNuZ0t1ajhIOV9MWnBmanN2RGFtWE1RTERpSW0xZ3lOUER1X2s1X3lJaHJfS184SWg5TF9qbjNFRU5XOTZXSThOcENBa0JFaS1VRG9WWVNSbXl6TnN6cEM3Z1VpcVA?oc=5)
+
+---
+
+### [Maurice accueillera en octobre 2027 la 2e Conférence internationale sur les maladies cardiaques, rénales et métaboliques](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZlVBUW51TFVhTlFYWFl3S1NXWHlFN2hMeWZUb2Vla000OXhrZkVEbE5mOVJRbTNKamZJWVpPcVpENlZjVV9YTVRiN0NWQkRfMGN0X04wU1N1X3llUktmdW4xdWQxcmExUVBtRk5IVjBqVTVFTFBCbjdabFpOQ1B1S0dyZWUyNWs5QXI1Ri1ROG8tWEM3MlZBZHdKaTA0RjBDeVJkZkVPU0J3VFZ0ZjRnNk9vUHZ3eVY4ZnJxY1MwTDRWaUV5YXNFSmJfM1Mwd2xYbTNRcmdn?oc=5)
+
+2026-12-23
+
+Source: [ionnews](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZlVBUW51TFVhTlFYWFl3S1NXWHlFN2hMeWZUb2Vla000OXhrZkVEbE5mOVJRbTNKamZJWVpPcVpENlZjVV9YTVRiN0NWQkRfMGN0X04wU1N1X3llUktmdW4xdWQxcmExUVBtRk5IVjBqVTVFTFBCbjdabFpOQ1B1S0dyZWUyNWs5QXI1Ri1ROG8tWEM3MlZBZHdKaTA0RjBDeVJkZkVPU0J3VFZ0ZjRnNk9vUHZ3eVY4ZnJxY1MwTDRWaUV5YXNFSmJfM1Mwd2xYbTNRcmdn?oc=5)
+
+---
+
+### [Lancement d'un camp médical caritatif pour les patients atteints de maladies cardiaques et d'hypertension artérielle à Dhamar - وكالة سبأ](https://news.google.com/rss/articles/CBMiT0FVX3lxTE96eVZCWkJzcktCTzl4bjBfNDU3QjZFT19iX2FXakxBWTZNYnVNelVOaDNCbXJiOVI1cExZWkpmNENhZE5mUjNtblBVMkVubDg?oc=5)
+
+2026-12-22
+
+Source: [وكالة سبأ](https://news.google.com/rss/articles/CBMiT0FVX3lxTE96eVZCWkJzcktCTzl4bjBfNDU3QjZFT19iX2FXakxBWTZNYnVNelVOaDNCbXJiOVI1cExZWkpmNENhZE5mUjNtblBVMkVubDg?oc=5)
+
+---
+
+### [Un lien entre la dépression et les maladies cardiaques?](https://news.google.com/rss/articles/CBMijwFBVV95cUxONXJ4dW94X1ZQa2U0QkhaUTZWaTg2MzhES04zWkJCNXYtZlBmTDlQWERpbUhJaFBTem9lQlkzNzh6a2hKZzk2Ym5SXzJOQm56M1M0WC1VX08ydXpxNXJpVVptYzc1TXVjSUh1TlhuX1M5cDhXT0syWkF1T004WmhhVjdzSmFOclJGU0tCNkNiVQ?oc=5)
+
+2026-12-21
+
+Source: [Avantages](https://news.google.com/rss/articles/CBMijwFBVV95cUxONXJ4dW94X1ZQa2U0QkhaUTZWaTg2MzhES04zWkJCNXYtZlBmTDlQWERpbUhJaFBTem9lQlkzNzh6a2hKZzk2Ym5SXzJOQm56M1M0WC1VX08ydXpxNXJpVVptYzc1TXVjSUh1TlhuX1M5cDhXT0syWkF1T004WmhhVjdzSmFOclJGU0tCNkNiVQ?oc=5)
 
 ---
 

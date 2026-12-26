@@ -39,6 +39,56 @@ Cette page associe les indications prédites par l’IA pour Sunitinib aux derni
 
 ## Actualités associées (50)
 
+### [Cancer du pancréas : le médicament miracle pourrait arriver en France début janvier](https://news.google.com/rss/articles/CBMivAFBVV95cUxOb2ZHQWNpVDd6ejNKLVB0N3FRdTBnWVFqakdlejNfTmdGblZiaXVyWjZHMTA4cHJiLW5qNVFzbkFGRkV2ZEpNRFlvdUY1bHNNcnl1V29XaUJRMENlV244dkhHWEFrLXZqNzV2amJlVVZJNDdQMk1jOXJrQ21lMktSSmJBelp5c1FzdG9ER3hXQ0c1RGNvaUZjZndPaHhKZjRnSnI4ODZjU292NWdpdnJLSTd0T1QzNlZnUzlNMQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Dermatofibrosarcome protubérant (dermatofibrosarcoma protuberans)&nbsp;» (L3)</span>
+
+Source: [L'Humanité](https://news.google.com/rss/articles/CBMivAFBVV95cUxOb2ZHQWNpVDd6ejNKLVB0N3FRdTBnWVFqakdlejNfTmdGblZiaXVyWjZHMTA4cHJiLW5qNVFzbkFGRkV2ZEpNRFlvdUY1bHNNcnl1V29XaUJRMENlV244dkhHWEFrLXZqNzV2amJlVVZJNDdQMk1jOXJrQ21lMktSSmJBelp5c1FzdG9ER3hXQ0c1RGNvaUZjZndPaHhKZjRnSnI4ODZjU292NWdpdnJLSTd0T1QzNlZnUzlNMQ?oc=5)
+
+---
+
+### [Cancer du pancréas : la ministre de la Santé assure que le Rasonque sera disponible « début janvier » si la Haute Autorité de Santé donne « son feu vert » - Head Topics](https://news.google.com/rss/articles/CBMinAFBVV95cUxOa0V4LTZ2QVJQZ2RNcTQ5d01MaXQycGxFc21zVVc3V21tZVVrNG1aVG1HaktNOVJ1cDd3R3FvNWNtVFNOMGhnT1RZZ0NNMHJNb2UxUzlfMVowODY5YlctcDVYRmIyTmpfTFRBcG80QkNpdXRJZ204N3lLS3VqbHpwdWM4VEQ0Mng0UEJDVVFRbl9DSFcyZ2cwVGlBcV8?oc=5)
+
+2026-12-26 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Dermatofibrosarcome protubérant (dermatofibrosarcoma protuberans)&nbsp;» (L3)</span>
+
+Source: [Head Topics](https://news.google.com/rss/articles/CBMinAFBVV95cUxOa0V4LTZ2QVJQZ2RNcTQ5d01MaXQycGxFc21zVVc3V21tZVVrNG1aVG1HaktNOVJ1cDd3R3FvNWNtVFNOMGhnT1RZZ0NNMHJNb2UxUzlfMVowODY5YlctcDVYRmIyTmpfTFRBcG80QkNpdXRJZ204N3lLS3VqbHpwdWM4VEQ0Mng0UEJDVVFRbl9DSFcyZ2cwVGlBcV8?oc=5)
+
+---
+
+### [Cancer du pancréas : le Rasonque est attendu en France dès janvier, mais votre proche malade devra remplir trois conditions pour le recevoir](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOam03NGVDNm1vRjh2Rjl5cllxWmFlcGg3ZWl2X3lKTC1aVEExSjNQYVRaZEpwby1PZEwzdEJxbjhrZnpqWFBZVlNoTjJMcHdrU3RzajdtQ280YkRKbFRacXBuUlphM2o5Zm51dVNGVXhqdmNMQk42TzRaQy0wOF9VOW03c1VOMUUtZ2xFX3BRMkNiU3NMQm50elpaMzBZSDRyTzhMZWJ5TFpiNzh0QjNhWTY1R0R3d0FxdlZGcjh0ZTU5ZkFLQVd2NlUxODZGd1Y3MnJUSFRuMDFQMXVWOGNqU0ZR?oc=5)
+
+2026-12-26 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Dermatofibrosarcome protubérant (dermatofibrosarcoma protuberans)&nbsp;» (L3)</span>
+
+Source: [SeniorActu](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOam03NGVDNm1vRjh2Rjl5cllxWmFlcGg3ZWl2X3lKTC1aVEExSjNQYVRaZEpwby1PZEwzdEJxbjhrZnpqWFBZVlNoTjJMcHdrU3RzajdtQ280YkRKbFRacXBuUlphM2o5Zm51dVNGVXhqdmNMQk42TzRaQy0wOF9VOW03c1VOMUUtZ2xFX3BRMkNiU3NMQm50elpaMzBZSDRyTzhMZWJ5TFpiNzh0QjNhWTY1R0R3d0FxdlZGcjh0ZTU5ZkFLQVd2NlUxODZGd1Y3MnJUSFRuMDFQMXVWOGNqU0ZR?oc=5)
+
+---
+
+### [France : l'accès à un traitement contre le cancer du pancréas attendu début janvier sous réserve de l'avis de la HAS - Anadolu Ajansı](https://news.google.com/rss/articles/CBMihwJBVV95cUxQVXJBbjNIM3B1azV1Y2VQSlNSOEp4UVJwaEd2VGRCdGRaaFFBS2VabmlOcm5LbHJpMUJPZ0hHbXdmTWdmM2NjOGVpU1lxMlBxRFVITnVEYm0ycEtqY1VfYmNYSVJKSmNmUnFDeHpBbHpMZmdVN0EzM21mSVNCSm1tMzZxM28ydmpmaEdnUGRyNXBaeTVPUEdIU01RWUVjMG0weXR3ekhhSmotc3VmSTJzSlE4cXdyaV9mU0NLajMxeEhlYVVnTDBVLU1meWQ5NTVucjJvZFhqR1F0V0NXRko2NkdJbC1oTGpRWEtPNnllXzN5MWxDeW9NVENKWjFEbHdJNTByUEwxRQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Dermatofibrosarcome protubérant (dermatofibrosarcoma protuberans)&nbsp;» (L3)</span>
+
+Source: [Anadolu Ajansı](https://news.google.com/rss/articles/CBMihwJBVV95cUxQVXJBbjNIM3B1azV1Y2VQSlNSOEp4UVJwaEd2VGRCdGRaaFFBS2VabmlOcm5LbHJpMUJPZ0hHbXdmTWdmM2NjOGVpU1lxMlBxRFVITnVEYm0ycEtqY1VfYmNYSVJKSmNmUnFDeHpBbHpMZmdVN0EzM21mSVNCSm1tMzZxM28ydmpmaEdnUGRyNXBaeTVPUEdIU01RWUVjMG0weXR3ekhhSmotc3VmSTJzSlE4cXdyaV9mU0NLajMxeEhlYVVnTDBVLU1meWQ5NTVucjJvZFhqR1F0V0NXRko2NkdJbC1oTGpRWEtPNnllXzN5MWxDeW9NVENKWjFEbHdJNTByUEwxRQ?oc=5)
+
+---
+
+### [Cancer du sein et maladies cardiovasculaires : attention, les risques peuvent être sous-estimés - Pourquoi Docteur](https://news.google.com/rss/articles/CBMiywFBVV95cUxOVi1Kbm92S3NXWmlaaUVtdDh5TWJVbjVzNFBuZWpUTm1kLUFoMEZGdFdlc0pwRFJXUjl2WFBZSFFpQllCMW53VFcyREUxSGR6S1JaSWxVS0NYQUN0ZjZ3T0FXdC1FRVMyMnNWZTFsY2hYazFNNTl6SnF5QlZwZThMVW1DdmRXWm9qZlNkY1FCdVZzUFFiVHJwSkZBWVdzUmkxY2ZGRkcteEIxVHgyZTlWREFkRzI4eGFnWkFyMWJQYXhYZkx2NkpvQnBNbw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Dermatofibrosarcome protubérant (dermatofibrosarcoma protuberans)&nbsp;» (L3)</span>
+
+Source: [Pourquoi Docteur](https://news.google.com/rss/articles/CBMiywFBVV95cUxOVi1Kbm92S3NXWmlaaUVtdDh5TWJVbjVzNFBuZWpUTm1kLUFoMEZGdFdlc0pwRFJXUjl2WFBZSFFpQllCMW53VFcyREUxSGR6S1JaSWxVS0NYQUN0ZjZ3T0FXdC1FRVMyMnNWZTFsY2hYazFNNTl6SnF5QlZwZThMVW1DdmRXWm9qZlNkY1FCdVZzUFFiVHJwSkZBWVdzUmkxY2ZGRkcteEIxVHgyZTlWREFkRzI4eGFnWkFyMWJQYXhYZkx2NkpvQnBNbw?oc=5)
+
+---
+
 ### [Cancer de la vessie : un nouveau traitement à diffusion prolongée pourrait permettre de mieux combattre les tumeurs](https://news.google.com/rss/articles/CBMioAFBVV95cUxPVkIzSEdIN24wVURpWlAzOXgzY2NpUTMwbmhzdmtRaWdQYUs1b295cUJWN0wxRlRmQVBGRFFaaGNyZDVSeHYxYTg4T2NzeUJaMk1QZEdKWWpDU3dhc3hXX2tiTXJHV1lkNzd3YjZTMFZNTVI2eDZEdUJLVVEzWVdiUVl5eTE4RkFZVnFKZVhqLWtmejNfLUY4WHhqYU90dl9y?oc=5)
 
 2026-12-26 <span class="news-indication-tag">cancer</span>
@@ -46,6 +96,16 @@ Cette page associe les indications prédites par l’IA pour Sunitinib aux derni
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Dermatofibrosarcome protubérant (dermatofibrosarcoma protuberans)&nbsp;» (L3)</span>
 
 Source: [Entrevue.fr](https://news.google.com/rss/articles/CBMioAFBVV95cUxPVkIzSEdIN24wVURpWlAzOXgzY2NpUTMwbmhzdmtRaWdQYUs1b295cUJWN0wxRlRmQVBGRFFaaGNyZDVSeHYxYTg4T2NzeUJaMk1QZEdKWWpDU3dhc3hXX2tiTXJHV1lkNzd3YjZTMFZNTVI2eDZEdUJLVVEzWVdiUVl5eTE4RkFZVnFKZVhqLWtmejNfLUY4WHhqYU90dl9y?oc=5)
+
+---
+
+### [Charlotte Poppe (29 ans) a survécu à une tumeur cérébrale, mais en garde des séquelles psychologiques : « On dit trop vite : “Tu t’en es sortie” - De Standaard](https://news.google.com/rss/articles/CBMiigJBVV95cUxQMUFEb05KZXhaREliLU9LdXJBMWJWN2pqa2JQMkJMQjVPVFZWWXhTdDFxazVWNUh2TzV2QTVaT0NnbkltaWFleFhqM2JRNnh3OHhGUjU4VE81MFZUTFA4cGRHNGxFR3Nqb3FIa25peU52VGp1UjV4eGhkeE1jbGZad0otZG5Wa1hUYnV2alY4S2NPaDhLQUtwOS1fcHMxX29kMHd0bVd0UWJqYTRrSWJHQkttNTRtNVVmMUJTU2RSdVBwUnk0OWdqNGFqRm5LQjlaUlRnRGY1LXJjNDlSZ280MjE5dkF0TDY0c1FJSjdfcVp3cF9EaWtlS2JFVURtS2dJZ2tuQkxIZmtLQQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">tumeur</span>
+
+<span class="news-basis">Lien: “tumeur” → indication prédite «&nbsp;Dermatofibrosarcome protubérant (dermatofibrosarcoma protuberans)&nbsp;» (L3)</span>
+
+Source: [De Standaard](https://news.google.com/rss/articles/CBMiigJBVV95cUxQMUFEb05KZXhaREliLU9LdXJBMWJWN2pqa2JQMkJMQjVPVFZWWXhTdDFxazVWNUh2TzV2QTVaT0NnbkltaWFleFhqM2JRNnh3OHhGUjU4VE81MFZUTFA4cGRHNGxFR3Nqb3FIa25peU52VGp1UjV4eGhkeE1jbGZad0otZG5Wa1hUYnV2alY4S2NPaDhLQUtwOS1fcHMxX29kMHd0bVd0UWJqYTRrSWJHQkttNTRtNVVmMUJTU2RSdVBwUnk0OWdqNGFqRm5LQjlaUlRnRGY1LXJjNDlSZ280MjE5dkF0TDY0c1FJSjdfcVp3cF9EaWtlS2JFVURtS2dJZ2tuQkxIZmtLQQ?oc=5)
 
 ---
 
@@ -349,16 +409,6 @@ Source: [www.lamarseillaise.fr](https://news.google.com/rss/articles/CBMiwgFBVV9
 
 ---
 
-### [Cancer du pancréas : Emmanuel Macron annonce "l’engagement pour un accès accéléré" au nouveau traitement Rasonque](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPV0NUX1kxdDh1RXc2VHhnUkgydWRWLUl6SGU3R1NoSGxzanhzTE9nbEo0bkpnZHVibklUZDlaazBYYlhNcHRSbWNlOXU0T2h5aTJxRDNibEs0QjI5TGVpel8ySHMydWVYZG9YMGN1Wk16anJ1NkV3bW5zY2VTdTNVNjJrVEJJUmN4c2Rvakw5MWplNzVweHJ6b3QtbFF3RHFzQVhQSlZLeDEyaHFfa2pGeVJEYlZ6YXdVLXI2Q0dBRjhBWFJtQmZnbDE1dldyNUlBRUg0eXo4TFFPQ0dkWGdxRDNXanZVRWFjUVpJNVo3aklQMEFHcFRxdGt3ODR0Z0stRWpIR3MxdkY?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Dermatofibrosarcome protubérant (dermatofibrosarcoma protuberans)&nbsp;» (L3)</span>
-
-Source: [ici.fr](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPV0NUX1kxdDh1RXc2VHhnUkgydWRWLUl6SGU3R1NoSGxzanhzTE9nbEo0bkpnZHVibklUZDlaazBYYlhNcHRSbWNlOXU0T2h5aTJxRDNibEs0QjI5TGVpel8ySHMydWVYZG9YMGN1Wk16anJ1NkV3bW5zY2VTdTNVNjJrVEJJUmN4c2Rvakw5MWplNzVweHJ6b3QtbFF3RHFzQVhQSlZLeDEyaHFfa2pGeVJEYlZ6YXdVLXI2Q0dBRjhBWFJtQmZnbDE1dldyNUlBRUg0eXo4TFFPQ0dkWGdxRDNXanZVRWFjUVpJNVo3aklQMEFHcFRxdGt3ODR0Z0stRWpIR3MxdkY?oc=5)
-
----
-
 ### [Cancer du pancréas : un accord trouvé pour "un accès accéléré" au nouveau traitement Rasonque en France - Corse Matin](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNLTQxQzlPZm9fRnZVYXBYa1R2MUtLMHJCWGducVNwTWMwNDExSEZib3FUcHFwZE1KZ3hQZklRc01oX2plTjFaZERpU01zYlZQVHctZTNWVFdlNkFEaHNxWm94NENZQTkyUmZpVi1Td09ILVpoMlJSSEtYOTE3aTQ5OTRNanlPN2F3MmVrbG5Ha1pIWE5oMzJpQkF5R3pxSDZxU3FQSk5JYVRieFNlMDU0a2lpcE5hVVB1dlBHU2R6WkhxZGpjUVg3NF94cW5tbjQyclJ3U2lNTFJiRUszcXEzWmVOSWdOdHBmRGlwRXNidXQ3Q0E?oc=5)
 
 2026-12-24 <span class="news-indication-tag">cancer</span>
@@ -419,13 +469,13 @@ Source: [RTL](https://news.google.com/rss/articles/CBMijgJBVV95cUxPeTF1NkIyQzhiS
 
 ---
 
-### [Cancer du pancréas : Emmanuel Macron annonce un accord pour « un accès accéléré » au médicament Rasonque en France - Le Monde.fr](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPTnJmcUYxQWRYZ2NwQno4QllQa2stNVZwbHJ6eWRfdHRuTmllNnpRMDc0enU3WWpKSDROTjdUbUQtYlUtMWcyU2FJYXhJb3kyR1g3dWM1aFU4dWV4cm50STJhR3dyMnd5ZHNibDY5VWcwS2l1Nkt4c2Yza1M0blVXamtGdjBfUGlNRndtTFlEaTk4bkhlNjMtb2VsLWUtYzV3ZUNFT21ZWXRabVFieGJaMVVENW1EWW93YUJObm1TOVN2NUR3N3VfZUtMSDhuWmtrOXlGS3hPTVhhR2I4NnVOSUhRcmtfaFlUbW5QaEhqek1lM3FOSmE0a2VyWDlWeDVHc2JrdGVoOXY?oc=5)
+### [Cancer du pancréas : Emmanuel Macron annonce "l’engagement pour un accès accéléré" au nouveau traitement Rasonque](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPV0NUX1kxdDh1RXc2VHhnUkgydWRWLUl6SGU3R1NoSGxzanhzTE9nbEo0bkpnZHVibklUZDlaazBYYlhNcHRSbWNlOXU0T2h5aTJxRDNibEs0QjI5TGVpel8ySHMydWVYZG9YMGN1Wk16anJ1NkV3bW5zY2VTdTNVNjJrVEJJUmN4c2Rvakw5MWplNzVweHJ6b3QtbFF3RHFzQVhQSlZLeDEyaHFfa2pGeVJEYlZ6YXdVLXI2Q0dBRjhBWFJtQmZnbDE1dldyNUlBRUg0eXo4TFFPQ0dkWGdxRDNXanZVRWFjUVpJNVo3aklQMEFHcFRxdGt3ODR0Z0stRWpIR3MxdkY?oc=5)
 
 2026-12-24 <span class="news-indication-tag">cancer</span>
 
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Dermatofibrosarcome protubérant (dermatofibrosarcoma protuberans)&nbsp;» (L3)</span>
 
-Source: [Le Monde.fr](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPTnJmcUYxQWRYZ2NwQno4QllQa2stNVZwbHJ6eWRfdHRuTmllNnpRMDc0enU3WWpKSDROTjdUbUQtYlUtMWcyU2FJYXhJb3kyR1g3dWM1aFU4dWV4cm50STJhR3dyMnd5ZHNibDY5VWcwS2l1Nkt4c2Yza1M0blVXamtGdjBfUGlNRndtTFlEaTk4bkhlNjMtb2VsLWUtYzV3ZUNFT21ZWXRabVFieGJaMVVENW1EWW93YUJObm1TOVN2NUR3N3VfZUtMSDhuWmtrOXlGS3hPTVhhR2I4NnVOSUhRcmtfaFlUbW5QaEhqek1lM3FOSmE0a2VyWDlWeDVHc2JrdGVoOXY?oc=5) · [Le Figaro Santé](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOYWxTbzlIVndSYzBVTWk2QkRWWldQZzJCeTRDaUFlbW1rekNpSXlXLS10NXlhb2JBUTJxcXpSeHh0XzBlOHAzS04yYmdiYkM3NS1tXzJlbU1lY3E4N0tUMndIcXllTl9oSkVtSklNQ0otRGNjX2ZDd2xOaFZVcVotNnVpUjRYZnRFT3RGN0FhazRBQmNrOGhzaTJlQWtDNzd4bGRFZ0UxLTg1V1NFQUtHWEt4SG5udFJ3R1E0eWh1U1hnLXpLUGZpWC0wdTdaZk9NMmtqX1hKREhSY2YyM05XZGpLang3YzFkUi05MFhBeThSZw?oc=5)
+Source: [ici.fr](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPV0NUX1kxdDh1RXc2VHhnUkgydWRWLUl6SGU3R1NoSGxzanhzTE9nbEo0bkpnZHVibklUZDlaazBYYlhNcHRSbWNlOXU0T2h5aTJxRDNibEs0QjI5TGVpel8ySHMydWVYZG9YMGN1Wk16anJ1NkV3bW5zY2VTdTNVNjJrVEJJUmN4c2Rvakw5MWplNzVweHJ6b3QtbFF3RHFzQVhQSlZLeDEyaHFfa2pGeVJEYlZ6YXdVLXI2Q0dBRjhBWFJtQmZnbDE1dldyNUlBRUg0eXo4TFFPQ0dkWGdxRDNXanZVRWFjUVpJNVo3aklQMEFHcFRxdGt3ODR0Z0stRWpIR3MxdkY?oc=5) · [Le Figaro Santé](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOYWxTbzlIVndSYzBVTWk2QkRWWldQZzJCeTRDaUFlbW1rekNpSXlXLS10NXlhb2JBUTJxcXpSeHh0XzBlOHAzS04yYmdiYkM3NS1tXzJlbU1lY3E4N0tUMndIcXllTl9oSkVtSklNQ0otRGNjX2ZDd2xOaFZVcVotNnVpUjRYZnRFT3RGN0FhazRBQmNrOGhzaTJlQWtDNzd4bGRFZ0UxLTg1V1NFQUtHWEt4SG5udFJ3R1E0eWh1U1hnLXpLUGZpWC0wdTdaZk9NMmtqX1hKREhSY2YyM05XZGpLang3YzFkUi05MFhBeThSZw?oc=5)
 
 ---
 
@@ -486,56 +536,6 @@ Source: [ici.fr](https://news.google.com/rss/articles/CBMingJBVV95cUxPbmMwd1UtNU
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Dermatofibrosarcome protubérant (dermatofibrosarcoma protuberans)&nbsp;» (L3)</span>
 
 Source: [RMC](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPR0NWUFdMRVhVYWU3aWl2M0FIWUlva1pjVmJUSTVwVmozR3hpbFVOZHVwZEd4NG9HLWlNQWxoSzY4cWZnVFptQVloOUNfM1QyOGE2VGR1Z0lRTkFWLUpiTVF2RUZTMDJvZEI4QjZOeEZ3TG1XTWdMQnRoV0VYS0ZvYmVzc0R2c3ZsWW1YYUdIOTZSeUdaTXpvQ05pNWNybWR2SnVIdlFaak15V0gwekJGWXJtUHdfT2N1WnVzN29zNmtPVUVNajBOT2J2QkIwVUNraFBQX3l0cG5OWlZ5eTZ1Y2NOTWFYeXJ3TEtnd0V2N0cyR3IzUzI2NC0xTnV0Zw?oc=5)
-
----
-
-### [Rasonque : pourquoi ce traitement contre le cancer reste inaccessible en France](https://news.google.com/rss/articles/CBMipAFBVV95cUxNWWFERlUxQ2hRaE1KdldzYV94REVxb2twVF9rYmRlYkRGVUdMTE1QbHFpNjBVT0NKRmRXSU1SSnlod3BwODltUnhtckV4QmF6OUtiUmo4bHZLMHQ1allpUHJRSWZOazBfRDFtZ3FpTVB4Tk1EV1hPRG5NaUlvSno0VVBsaTdSdzVLb2RIQXlKem02bnFTeVNtZWRxbUh6NmlwQXdOMQ?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Dermatofibrosarcome protubérant (dermatofibrosarcoma protuberans)&nbsp;» (L3)</span>
-
-Source: [Vibration.fr](https://news.google.com/rss/articles/CBMipAFBVV95cUxNWWFERlUxQ2hRaE1KdldzYV94REVxb2twVF9rYmRlYkRGVUdMTE1QbHFpNjBVT0NKRmRXSU1SSnlod3BwODltUnhtckV4QmF6OUtiUmo4bHZLMHQ1allpUHJRSWZOazBfRDFtZ3FpTVB4Tk1EV1hPRG5NaUlvSno0VVBsaTdSdzVLb2RIQXlKem02bnFTeVNtZWRxbUh6NmlwQXdOMQ?oc=5)
-
----
-
-### [Cancer de la langue, de la bouche ou de la gorge découvert trop tard, pris pour un aphte ou une infection : prouver la faute et obtenir réparation - Hassan KOHEN](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVFRSa2ZFb19MVWR1N1hKdWlKQ3IxZnluNkZtcjVrelVHZTdDSVVpTkttTElCU202Uk5aNF9reWh4VzhvNE5ncE9hWTBsZ0pIZ3ZFUllzMGlCX0hIcEtkc3MxbnpFbXN6LXNNZGpVZFgxdHp2UG4waHFSeUFiTWsyVEFmM0NPSWNlRFItckE5d29URDAtb3JHZmFXR2FycnhreUtTV2ZvYUdGQQ?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">aphte</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Dermatofibrosarcome protubérant (dermatofibrosarcoma protuberans)&nbsp;» (L3)</span>
-
-Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVFRSa2ZFb19MVWR1N1hKdWlKQ3IxZnluNkZtcjVrelVHZTdDSVVpTkttTElCU202Uk5aNF9reWh4VzhvNE5ncE9hWTBsZ0pIZ3ZFUllzMGlCX0hIcEtkc3MxbnpFbXN6LXNNZGpVZFgxdHp2UG4waHFSeUFiTWsyVEFmM0NPSWNlRFItckE5d29URDAtb3JHZmFXR2FycnhreUtTV2ZvYUdGQQ?oc=5)
-
----
-
-### [10 percées scientifiques en 2026 : de la révolution de l’IA en mathématiques aux traitements contre le cancer.](https://news.google.com/rss/articles/CBMitAFBVV95cUxQRVJoV3psVmh6amFOVUh5UTM4ZlRDbTI1SVNwdE05ejNNV3NLUnJFaFlqaWI3TkpWQTlCOFlCVGdHNzJoUDBHTjF3SkNIWVp0MUIzeDVfTWVjczdtdnJwOXhnN1RmUFZVUmZlemV1VWwzRE44a0NuWDVJdTJ5NnVRRTNqblFFbmhKUTM3MGxZUzJsNDdWSU5KNjdVbW5vV1RlZWF3VEYtLVAtRjUzUjRoV3FlMV8?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Dermatofibrosarcome protubérant (dermatofibrosarcoma protuberans)&nbsp;» (L3)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMitAFBVV95cUxQRVJoV3psVmh6amFOVUh5UTM4ZlRDbTI1SVNwdE05ejNNV3NLUnJFaFlqaWI3TkpWQTlCOFlCVGdHNzJoUDBHTjF3SkNIWVp0MUIzeDVfTWVjczdtdnJwOXhnN1RmUFZVUmZlemV1VWwzRE44a0NuWDVJdTJ5NnVRRTNqblFFbmhKUTM3MGxZUzJsNDdWSU5KNjdVbW5vV1RlZWF3VEYtLVAtRjUzUjRoV3FlMV8?oc=5)
-
----
-
-### [Cancer du pancréas : un traitement novateur bloqué en France](https://news.google.com/rss/articles/CBMipgFBVV95cUxNbm0wRDluNjVKQmhGZUNBbHpheXRIV1FKaERpcXZkRDdXYWppZU16bmdBY3JyQVN2ajhiVE5kVGJSY1VZNlpMQndIMGVPTDRaeWRZQW1JSUFJcDRONE1jc05lUExkREJZbERNbEphRXVrVWc5akZwTnY4T0FzUWdjcGgtUGNHVi1YQU8xbnZoVV9IWG5zUDdvT09JaEd0d1lObHZPWjVB?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Dermatofibrosarcome protubérant (dermatofibrosarcoma protuberans)&nbsp;» (L3)</span>
-
-Source: [franceinfo](https://news.google.com/rss/articles/CBMipgFBVV95cUxNbm0wRDluNjVKQmhGZUNBbHpheXRIV1FKaERpcXZkRDdXYWppZU16bmdBY3JyQVN2ajhiVE5kVGJSY1VZNlpMQndIMGVPTDRaeWRZQW1JSUFJcDRONE1jc05lUExkREJZbERNbEphRXVrVWc5akZwTnY4T0FzUWdjcGgtUGNHVi1YQU8xbnZoVV9IWG5zUDdvT09JaEd0d1lObHZPWjVB?oc=5)
-
----
-
-### [Marta Lloret est morte d'un cancer de l'endomètre à 45 ans](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTlFoUXFjcjZIcVhsZ1ZzcE82R3VvZk5vbUE1M1F2Q2pBVDF6NGduamh2clZ3Vk5YN0JmY1hhcEY3aFlReW53dENQWl9wT2s5cFZ4allFVXZQNnJMYm5sT0lzbkdZbTdYNjMtSFFUQ2VzTkd0NGJ3OFdhWFVyRzMwNk9BaWdVSHlabkFYR3hQTWx6OFF3RFpIQnpPZ1pHSU00a1F6LW9aYUpwczY5Z3BLbmNhVk9ha3BGeUpRTXpCZTg3Ykk?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Dermatofibrosarcome protubérant (dermatofibrosarcoma protuberans)&nbsp;» (L3)</span>
-
-Source: [KarloBag.eu](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTlFoUXFjcjZIcVhsZ1ZzcE82R3VvZk5vbUE1M1F2Q2pBVDF6NGduamh2clZ3Vk5YN0JmY1hhcEY3aFlReW53dENQWl9wT2s5cFZ4allFVXZQNnJMYm5sT0lzbkdZbTdYNjMtSFFUQ2VzTkd0NGJ3OFdhWFVyRzMwNk9BaWdVSHlabkFYR3hQTWx6OFF3RFpIQnpPZ1pHSU00a1F6LW9aYUpwczY5Z3BLbmNhVk9ha3BGeUpRTXpCZTg3Ykk?oc=5)
 
 ---
 
