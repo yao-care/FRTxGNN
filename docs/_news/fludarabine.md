@@ -44,6 +44,16 @@ Cette page associe les indications prédites par l’IA pour Fludarabine aux der
 
 ## Actualités associées (50)
 
+### [Cancer de la vessie : un nouveau traitement à diffusion prolongée pourrait permettre de mieux combattre les tumeurs](https://news.google.com/rss/articles/CBMioAFBVV95cUxPVkIzSEdIN24wVURpWlAzOXgzY2NpUTMwbmhzdmtRaWdQYUs1b295cUJWN0wxRlRmQVBGRFFaaGNyZDVSeHYxYTg4T2NzeUJaMk1QZEdKWWpDU3dhc3hXX2tiTXJHV1lkNzd3YjZTMFZNTVI2eDZEdUJLVVEzWVdiUVl5eTE4RkFZVnFKZVhqLWtmejNfLUY4WHhqYU90dl9y?oc=5)
+
+2026-12-26 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Myélome multiple (plasmocytome) (plasma cell myeloma)&nbsp;» (L2)</span>
+
+Source: [Entrevue.fr](https://news.google.com/rss/articles/CBMioAFBVV95cUxPVkIzSEdIN24wVURpWlAzOXgzY2NpUTMwbmhzdmtRaWdQYUs1b295cUJWN0wxRlRmQVBGRFFaaGNyZDVSeHYxYTg4T2NzeUJaMk1QZEdKWWpDU3dhc3hXX2tiTXJHV1lkNzd3YjZTMFZNTVI2eDZEdUJLVVEzWVdiUVl5eTE4RkFZVnFKZVhqLWtmejNfLUY4WHhqYU90dl9y?oc=5)
+
+---
+
 ### [« C’est la vie, et on se bat pour elle ! » : l’annonce de l’arrivée en France d’un traitement contre le cancer du pancréas crée un immense espoir - Le Parisien](https://news.google.com/rss/articles/CBMiugJBVV95cUxPV2FZVTVKNnZwR3ZRdVNuclBhWVFhNDF5LVY3QWFRNmRoQlUtU3JQMkhvVk82MmtVdkk5S3ZtWFNRNTJQRXRDblJhZFl0QWZhcVdOVjdDNUIxajlFa2Fkd043MXZSZmJ4NmdCT293Nkw4Um9sM2Qtdk9GVURNOVJEcnV6NU5YZ2d6WlM1SWYyRzljb1l6ZTBGanZyZlhkOEhmQmYxZjZGOHhRUUowdDNqeVVNY2dIVGw2cThGMnI5dHRVMEFCc1RWYkpCcUpxLUlaZ1lDX3J4bHU3SmhBemdPUjYwTUpkU0h1Q1FqYkRvdHBadE1ZZ1V6RkJnMm5XZFBnNTgzdzU4dXhrdGczeG83RzZYZEhYY2lVV2RYN2JDalpCdWdpd0ZDVWpMNE8xSEJaaldxaEFBczRldw?oc=5)
 
 2026-12-25 <span class="news-indication-tag">cancer</span>
@@ -111,6 +121,16 @@ Source: [Paris Normandie](https://news.google.com/rss/articles/CBMizwFBVV95cUxPe
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Myélome multiple (plasmocytome) (plasma cell myeloma)&nbsp;» (L2)</span>
 
 Source: [BFM](https://news.google.com/rss/articles/CBMijgJBVV95cUxNUy1ULVRFamZlQTIxcXp1N0d3eWRBWG1nZjN4eGlIQWMxRUVmSFdGUHdQa1k2Z3FId2lKeHJ2T2s1Nmx3MDQ4R0xwcmZkRkxHT3NnQ3plS2RrUm5SN0pyVHV6TDNyUjFSb2VGcWlmOTA5d1NzbWIwOWhEOTJNQkF2ckswU0l5aHpCZ2N0S1MtMlUyc2RrV3BhV0t2Wm5ZSFJWWWNlbTJTZGp2Q3NaaUxwUTlURVlWRkFkTE1ZaUx5YnFJSHVFTjN4UFVxX1A0Z2tXNlRZbzVKRkpfTkZOZWJmMm5mNFA4bFdGWkpyak9jMWtQdmpQQmtEZFE2a3FiSmliWHFTcHV6Z2prRDBOd0E?oc=5)
+
+---
+
+### [Cancer du pancréas : le Rasonque, à 40 000 euros par mois, devrait être pris en charge par la Sécu dès janvier](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQMm4zLU5lVjdiS3lvSDhjTUJZcUVPVXZGQUxQX2NkT09uZm85MHBINlNlVXlxLUpPcXdmUzV0YXloUHBIQmE5WExpdHpuQnhPNDBsMG1FQ1FlNnN0bVIzLVVNbE9HeDZhanN5TWRRMk4wcVhNTkhvS3JpYVAzMGY5bTlDVlhPcl95dVd6R28yRjUxSVVrUzBub3RnTUxjbGZmVGJQZWQ1eG84bEs3OG53ZmVuamI4cXVLTURZal9qbzRBTm5HN29ib0JkdExqMVdIdmpkM1l2d2xIOEl4NEdhS1o3RkZGUDh2Nlg4Qg?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Myélome multiple (plasmocytome) (plasma cell myeloma)&nbsp;» (L2)</span>
+
+Source: [Capital.fr](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQMm4zLU5lVjdiS3lvSDhjTUJZcUVPVXZGQUxQX2NkT09uZm85MHBINlNlVXlxLUpPcXdmUzV0YXloUHBIQmE5WExpdHpuQnhPNDBsMG1FQ1FlNnN0bVIzLVVNbE9HeDZhanN5TWRRMk4wcVhNTkhvS3JpYVAzMGY5bTlDVlhPcl95dVd6R28yRjUxSVVrUzBub3RnTUxjbGZmVGJQZWQ1eG84bEs3OG53ZmVuamI4cXVLTURZal9qbzRBTm5HN29ib0JkdExqMVdIdmpkM1l2d2xIOEl4NEdhS1o3RkZGUDh2Nlg4Qg?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [franceinfo](https://news.google.com/rss/articles/CBMipgFBVV95cUxNbm0wRD
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Myélome multiple (plasmocytome) (plasma cell myeloma)&nbsp;» (L2)</span>
 
 Source: [KarloBag.eu](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTlFoUXFjcjZIcVhsZ1ZzcE82R3VvZk5vbUE1M1F2Q2pBVDF6NGduamh2clZ3Vk5YN0JmY1hhcEY3aFlReW53dENQWl9wT2s5cFZ4allFVXZQNnJMYm5sT0lzbkdZbTdYNjMtSFFUQ2VzTkd0NGJ3OFdhWFVyRzMwNk9BaWdVSHlabkFYR3hQTWx6OFF3RFpIQnpPZ1pHSU00a1F6LW9aYUpwczY5Z3BLbmNhVk9ha3BGeUpRTXpCZTg3Ykk?oc=5)
-
----
-
-### [Cancer colorectal : pourquoi des chercheurs s’intéressent à certaines huiles de cuisson - Top Santé](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQTFZ3VGpHRVllZHRheGdRN1Z1Y09CWXFlamlsdEhfTTZsUkkwVWtGOFZOaUJLVUU4YW45YUFweGl2VFFLOFRrSDVFYURVNzhzd3QybTBEMEh1TlNZR0dUNE1EVTFrX1lORGdvUG5sVzA3a2xWc3hlbU9SWnAxMlR0V2NtVzR6NjZJM0o0b3psNXFnTjRjTjh1RU81eUUtVm9mZ25va1NfN1l5QWt3WDgzWGliak5RdGIyc3JpSV9UNG9oWG5USmhMcWJDMlVoNzdYTThwaXRFZjdBSkxZTXllQlVXQV95OWc?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Myélome multiple (plasmocytome) (plasma cell myeloma)&nbsp;» (L2)</span>
-
-Source: [Top Santé](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQTFZ3VGpHRVllZHRheGdRN1Z1Y09CWXFlamlsdEhfTTZsUkkwVWtGOFZOaUJLVUU4YW45YUFweGl2VFFLOFRrSDVFYURVNzhzd3QybTBEMEh1TlNZR0dUNE1EVTFrX1lORGdvUG5sVzA3a2xWc3hlbU9SWnAxMlR0V2NtVzR6NjZJM0o0b3psNXFnTjRjTjh1RU81eUUtVm9mZ25va1NfN1l5QWt3WDgzWGliak5RdGIyc3JpSV9UNG9oWG5USmhMcWJDMlVoNzdYTThwaXRFZjdBSkxZTXllQlVXQV95OWc?oc=5)
-
----
-
-### ["Ne nous laissez pas mourir" : une Varoise atteinte du cancer du pancréas porte plainte pour obtenir un traitement encore indisponible en France - France 3 Régions](https://news.google.com/rss/articles/CBMizgJBVV95cUxNQVlMdWRtcU1hajBMVVo5ODFMbTg4c0tRYXBMMnpxNk1QVDE5cGU3eUZTZTFnVjB5RE9WZFE5azJqbU9yc2k3TDE0ajk1dDFZMnNhVzJEOHVaY2lsZjU0UVd5UXNuZFFtWlR6VS1idm1UY1gyTG5IM1VuZFZyTUFLaWlaZTVuWERMeFdad2hwamd6VUNZNjJaTzJHb3JvNGx1OGY4NTFvMnRNWEQ3aFlEVG50ZFJ1bk1Dckc5MUJ6dkhtZW45WmRGWXdQN1ZkVjRMZXBmYXU3RkpmWWw0enNyN3h1Q2NZVUV1dC1lT0xHRjVud0l4QWFEUmIwd3JNRHgwZElMbENsOUJUbjNZUmVMejNFQS1iTTI1LUthS2wzamszQXRtdmo2cWFRNFRQd2NWUVpHWWk3OHpualZSSVl6V0pjdnhlSVgtRy1qbUVB?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Myélome multiple (plasmocytome) (plasma cell myeloma)&nbsp;» (L2)</span>
-
-Source: [France 3 Régions](https://news.google.com/rss/articles/CBMizgJBVV95cUxNQVlMdWRtcU1hajBMVVo5ODFMbTg4c0tRYXBMMnpxNk1QVDE5cGU3eUZTZTFnVjB5RE9WZFE5azJqbU9yc2k3TDE0ajk1dDFZMnNhVzJEOHVaY2lsZjU0UVd5UXNuZFFtWlR6VS1idm1UY1gyTG5IM1VuZFZyTUFLaWlaZTVuWERMeFdad2hwamd6VUNZNjJaTzJHb3JvNGx1OGY4NTFvMnRNWEQ3aFlEVG50ZFJ1bk1Dckc5MUJ6dkhtZW45WmRGWXdQN1ZkVjRMZXBmYXU3RkpmWWw0enNyN3h1Q2NZVUV1dC1lT0xHRjVud0l4QWFEUmIwd3JNRHgwZElMbENsOUJUbjNZUmVMejNFQS1iTTI1LUthS2wzamszQXRtdmo2cWFRNFRQd2NWUVpHWWk3OHpualZSSVl6V0pjdnhlSVgtRy1qbUVB?oc=5)
 
 ---
 

@@ -1,7 +1,7 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-26T09:02:45.596036+00:00",
-  "count": 89,
+  "fetched_at": "2026-12-26T09:46:56.265637+00:00",
+  "count": 88,
   "queries": [
     "Syndrome d'immunodéficience acquise féline",
     "Syndrome de Gilles de la Tourette",
@@ -158,6 +158,19 @@
       "query": "Syndrome de Sanfilippo"
     },
     {
+      "id": "eba3c256d48e",
+      "title": "Coronavirus : les réponses aux questions que l'on se pose sur la Covid-19 - Marie Claire",
+      "published": "2026-12-26T06:30:35+00:00",
+      "summary": "Coronavirus : les réponses aux questions que l'on se pose sur la Covid-19&nbsp;&nbsp;Marie Claire",
+      "sources": [
+        {
+          "name": "Marie Claire",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORFV1SW5GMWw3by02ZlhpY2xjeUNVbEl1dHZ6ZXQ2NDVTY0pOQnVqZkNjdTlRSGprQmJIb3h6LUVMRVlJNTB5Q0E2LXVEVlBmRXY0VDhLOTVlY3pXaW9ySFFxb05PWWZ2akwzLWk3dTRobE1GQ2tsd0pNb0FjaG8ycE9jWjNfNnFWejZnaHY0X0lNdV9KOTBwelRkWUt1TXhNVGNF?oc=5"
+        }
+      ],
+      "query": "Syndrome de l'intestin irritable"
+    },
+    {
       "id": "6ea9b80d5734",
       "title": "La durée pendant laquelle les déchets restent dans les intestins a un impact considérable sur la santé. - Vietnam.vn",
       "published": "2026-12-25T00:56:06+00:00",
@@ -257,19 +270,6 @@
         {
           "name": "Ma Clinique",
           "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZnM2VzZxRGRGbkxSV0NLZlVJazBiVmN0Vk8yTkNCdE5id1Z5R0hnNE5Ed3hYd0QwdWVEQm1BODVoc3ZyRERndW1LMVJ5SmhHaEJIQW5PNFlVUXpRRnN4dVZBb0dsaEw4a1IxZkVnMzk1SF9vZzBteHloLU5Pb2VDZ2VsakZhbEN3b1dzNWpUalpJUnJTbVpQYWVES2p1TkM0blVKbzJRYkw1T3J5VFdj?oc=5"
-        }
-      ],
-      "query": "Syndrome de l'intestin irritable"
-    },
-    {
-      "id": "fa3a7ff25ef4",
-      "title": "Vos selles tardent à sortir ? Votre santé pourrait en subir les conséquences, alertent des chercheurs - Futura, le média qui explore le monde",
-      "published": "2026-12-21T04:28:00+00:00",
-      "summary": "Vos selles tardent à sortir ? Votre santé pourrait en subir les conséquences, alertent des chercheurs&nbsp;&nbsp;Futura, le média qui explore le monde",
-      "sources": [
-        {
-          "name": "Futura, le média qui explore le monde",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOckRmTXpBc19zR0hMb0FGNUJ5UUg0Z3dja3NULS1fTXVVNldxc3dzTzNueXczNlJvM3QzMnNxVk8wOVpCbU9TMk1kdWNxaUdVU3lQQUtDZ0I0Tm9zMEs5UUhsLUlHeVZCX1JiYWpld3RFcUg1bGQxMzdOclpzREpyTnV4WHJDcGRodjZxNzJpMXlZSE9Uck9OMmpWbzNSQ2pqX0hqRHREM1lXWHN1X04ydElSQkl5SmNpT1J4ZnhxTjdONlV4amoyaEFldlJlcDBTUzhaWWV3NTU0QzN3alhJVThZbGlzclE?oc=5"
         }
       ],
       "query": "Syndrome de l'intestin irritable"
@@ -912,19 +912,6 @@
       "query": "accident vasculaire cérébral"
     },
     {
-      "id": "be6ac86fb79d",
-      "title": "Sources de transmission du MERS-CoV et voies de transmission à surveiller - Laodong.vn",
-      "published": "2026-12-26T03:00:00+00:00",
-      "summary": "Sources de transmission du MERS-CoV et voies de transmission à surveiller&nbsp;&nbsp;Laodong.vn",
-      "sources": [
-        {
-          "name": "Laodong.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaG9TNEgxRTRYQ2hYQ1lobENjajk1LVBvS0prTW9obWQtLUFXU2kwTG1uZU14T0o3dy12UmowMjBXZHJzcTBhZkF5dlQtQXF5eVFhNmFISkJZSUIzU3oyRDE4SERQQ1VvaXE2V1JmZzFYYnJGYldjR0NGNmNzQ3loZmtjSm5wMDdKOW1jS2pPWHY1aXF1NURUOVZ1LUtKUVE?oc=5"
-        }
-      ],
-      "query": "accident vasculaire cérébral"
-    },
-    {
       "id": "9370e2c542ae",
       "title": "Des médecins mettent en garde contre une maladie provoquant une défiguration faciale soudaine. - Vietnam.vn",
       "published": "2026-12-26T01:20:20+00:00",
@@ -1029,6 +1016,19 @@
       "query": "accident vasculaire cérébral"
     },
     {
+      "id": "1869a927b5ab",
+      "title": "L'hôpital général de Vinh Long réalise avec succès sa première thrombectomie cérébrale. - Vietnam.vn",
+      "published": "2026-12-23T13:48:43+00:00",
+      "summary": "L'hôpital général de Vinh Long réalise avec succès sa première thrombectomie cérébrale.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPa3pyejFpVjBIcGVEVjRfckdKWTdaVV9KdWgyT2JkLWZIRFhtU3V0dHRfalRYTFpRd1p2UVA2Snh3a1JyRTdaT2lxOVZkMzY1Zk5VcXRKeUZWakstLVd5V1lDbEZtTmU0d2pWVzBaeVBMcUZJcHc0TUYyME5LVUtPUFpRRkNaZWdvMVpDdFZPZGZKZWE5R09jbF9UMEo5c2RWTXozbWtQV2FIUQ?oc=5"
+        }
+      ],
+      "query": "accident vasculaire cérébral"
+    },
+    {
       "id": "3a26fb5de806",
       "title": "Course contre la montre en cas d'urgences neurologiques - Vietnam.vn",
       "published": "2026-12-26T04:04:09+00:00",
@@ -1063,19 +1063,6 @@
         {
           "name": "Belga Share",
           "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOWUFja0NlVV9tYWZZSElKNHlmSVZ5VXlraTRGX2xXbExEQk9nNUkyYUFXSVFuV1pabGtfSHFJdTh0dWVOQWFjaXRNZGNISHdnQUE0UnhWQnRfQU5Hb1pIWnUtckgtbEdQbDFBN3l0Slhldms1WHJDdjN0RDJnX2dlbWNiVFVIU2FaTzJtUGxJdHVqT3FwZGtROVMzOUlLalpLV1NjNENtMUFhY2V1OTRfQ2VueVZESnNTMXpkSnZXWHI4ZzBhMlBfWENacEFzNGxLRFlYS3lzVFZtMG1jSEtmc3VsTTdtbFhzdUhOZHpqMkUwdkJQRXl3OVRPUzczSHM4VXFHNnA2UW9qRGdTNjBPeUdyZk9jVmVnQl80QmdjOWpyQVFWMlE?oc=5"
-        }
-      ],
-      "query": "accident vasculaire cérébral ischémique"
-    },
-    {
-      "id": "1869a927b5ab",
-      "title": "L'hôpital général de Vinh Long réalise avec succès sa première thrombectomie cérébrale. - Vietnam.vn",
-      "published": "2026-12-23T13:48:43+00:00",
-      "summary": "L'hôpital général de Vinh Long réalise avec succès sa première thrombectomie cérébrale.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPa3pyejFpVjBIcGVEVjRfckdKWTdaVV9KdWgyT2JkLWZIRFhtU3V0dHRfalRYTFpRd1p2UVA2Snh3a1JyRTdaT2lxOVZkMzY1Zk5VcXRKeUZWakstLVd5V1lDbEZtTmU0d2pWVzBaeVBMcUZJcHc0TUYyME5LVUtPUFpRRkNaZWdvMVpDdFZPZGZKZWE5R09jbF9UMEo5c2RWTXozbWtQV2FIUQ?oc=5"
         }
       ],
       "query": "accident vasculaire cérébral ischémique"
@@ -1120,14 +1107,14 @@
       "query": "accident vasculaire cérébral ischémique"
     },
     {
-      "id": "4b804c504e46",
-      "title": "Accident vasculaire cérébral par temps froid : 7 choses à faire pour protéger votre cerveau et votre système cardiovasculaire. - Vietnam.vn",
-      "published": "2026-12-23T03:09:29+00:00",
-      "summary": "Accident vasculaire cérébral par temps froid : 7 choses à faire pour protéger votre cerveau et votre système cardiovasculaire.&nbsp;&nbsp;Vietnam.vn",
+      "id": "c75c1146f9a2",
+      "title": "Avec le froid, les personnes âgées doivent être attentives aux risques de complications de santé. - Vietnam.vn",
+      "published": "2026-12-22T05:30:18+00:00",
+      "summary": "Avec le froid, les personnes âgées doivent être attentives aux risques de complications de santé.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZzJGdnV0eVRDT3k1Z250LUw2M0xlQ2VSNVFCRFNtc1ZiOXZ0T3BiWUJGb0hCVHo0VE5Oc2M4azYySXI5MElBeU9uNklrNXkwTjRaRXNlU3BmZjBGZks0b3VlNURQRGpXZGVKcWhFSzlTQnlncXZ1aUdtQ0JxTkFScDYzZWpHbUR4OHlF?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOXVydmxFc0hxcDNPOG1SUnZFWWdyQUxSY1ZXYlFXX0NlSE5KRGdnemVjYkJHTWR4OU51UU5nTmFzUHNrUm42U3l1WDRnVTFwa2FFblZpSFJsY2ZPUzhaV1dIX0QzLWtpZzh4X2c2bkUtYWhQbHdEWlhtZTNhVTUweFMxM0g1QlRPMVdGWG13?oc=5"
         }
       ],
       "query": "accident vasculaire cérébral ischémique"

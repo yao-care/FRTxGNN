@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-26T09:06:20.384982+00:00",
-  "total_count": 1159,
-  "matched_count": 1052,
+  "last_updated": "2026-12-26T09:50:10.327090+00:00",
+  "total_count": 1158,
+  "matched_count": 1054,
   "news": [
     {
       "id": "2986aa93490a",
@@ -51,6 +51,19 @@
         {
           "name": "Le Cannabiste",
           "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbmZOQy1qaENjeXgydTg2ZDVGVW52RHhpVDlyOXlVbENFWW9TN053ZEZ2RVM3SHdKc1FQcDA5dHZQaFd4aUtiY2JqemtCdGRZbUdUVnQ2TWY5S01IQTQxOWtQZFFubF9qekF6cERqbVpjNkhZazN2ZEhIMjl5T0lUb2d5TXpiWXdXMmw4OTQ5SQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "eba3c256d48e",
+      "title": "Coronavirus : les réponses aux questions que l'on se pose sur la Covid-19 - Marie Claire",
+      "published": "2026-12-26T06:30:35+00:00",
+      "summary": "Coronavirus : les réponses aux questions que l'on se pose sur la Covid-19&nbsp;&nbsp;Marie Claire",
+      "sources": [
+        {
+          "name": "Marie Claire",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORFV1SW5GMWw3by02ZlhpY2xjeUNVbEl1dHZ6ZXQ2NDVTY0pOQnVqZkNjdTlRSGprQmJIb3h6LUVMRVlJNTB5Q0E2LXVEVlBmRXY0VDhLOTVlY3pXaW9ySFFxb05PWWZ2akwzLWk3dTRobE1GQ2tsd0pNb0FjaG8ycE9jWjNfNnFWejZnaHY0X0lNdV9KOTBwelRkWUt1TXhNVGNF?oc=5"
         }
       ],
       "matched_keywords": []
@@ -133,8 +146,8 @@
       "matched_keywords": []
     },
     {
-      "id": "cf80914f8ffe",
-      "title": "Un traitement innovant à diffusion prolongée pour cibler les tumeurs de la vessie",
+      "id": "ef6d274e6782",
+      "title": "Cancer de la vessie : un nouveau traitement à diffusion prolongée pourrait permettre de mieux combattre les tumeurs",
       "published": "2026-12-26T03:21:00+00:00",
       "summary": "",
       "sources": [
@@ -143,20 +156,13 @@
           "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVkIzSEdIN24wVURpWlAzOXgzY2NpUTMwbmhzdmtRaWdQYUs1b295cUJWN0wxRlRmQVBGRFFaaGNyZDVSeHYxYTg4T2NzeUJaMk1QZEdKWWpDU3dhc3hXX2tiTXJHV1lkNzd3YjZTMFZNTVI2eDZEdUJLVVEzWVdiUVl5eTE4RkFZVnFKZVhqLWtmejNfLUY4WHhqYU90dl9y?oc=5"
         }
       ],
-      "matched_keywords": []
-    },
-    {
-      "id": "be6ac86fb79d",
-      "title": "Sources de transmission du MERS-CoV et voies de transmission à surveiller",
-      "published": "2026-12-26T03:00:00+00:00",
-      "summary": "Sources de transmission du MERS-CoV et voies de transmission à surveiller&nbsp;&nbsp;Laodong.vn",
-      "sources": [
+      "matched_keywords": [
         {
-          "name": "Laodong.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaG9TNEgxRTRYQ2hYQ1lobENjajk1LVBvS0prTW9obWQtLUFXU2kwTG1uZU14T0o3dy12UmowMjBXZHJzcTBhZkF5dlQtQXF5eVFhNmFISkJZSUIzU3oyRDE4SERQQ1VvaXE2V1JmZzFYYnJGYldjR0NGNmNzQ3loZmtjSm5wMDdKOW1jS2pPWHY1aXF1NURUOVZ1LUtKUVE?oc=5"
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer"
         }
-      ],
-      "matched_keywords": []
+      ]
     },
     {
       "id": "9370e2c542ae",
@@ -225,44 +231,6 @@
         {
           "name": "franceinfo",
           "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNdEpocmNkaHluVkdmaHNsQmQ0empfWjRnVjdHS0dmR0VKZU9hcVI5NFhrdnhJcHk1OU1scTM1Qk5Nbk5ZdGlyOVZZSXlsWnZ6MG1mY0l3STVHbWt3TUdrcmhER3EwTnhNaVp6V3N1VDNnRHhOTmVHNWMtNjhEd19RajR5bWFyWEE4Z3J2Tzh6Qlg3MzJlS29wckVlZ2RjTTRlc3VSdUh4bXlDemJrQ3ZramxuSTZHNTJRd05UZG1Lb2VYWC1NYzl2emJ1bHFNWTVvV0tuQ1cxZGUzNFlFdlNWbVY5anctVzMxek5LWURXaENyZ2lxME0zTzVCc3NwMEM5bmF3TzR0T0xiZG9JbzlLUDVLanpjN0FoV2YyeXp1VHBmSHNaSWNjSHluRUxBYlZHZEttLS1fQ1JQODBYMXJyNlpQQXhpeExKcnRTVGJB?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer"
-        }
-      ]
-    },
-    {
-      "id": "40d987c17e0e",
-      "title": "\"Le plus beau cadeau de Noël\" : le remboursement annoncé du Rasonque, une victoire pour les patients atteints d’un cancer du pancréas",
-      "published": "2026-12-25T17:43:43+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "lanouvellerepublique.fr",
-          "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOQ29qUEQzUGg5cGdBQ0VpeDQzWERwYWtlOVRTUDUtU3Z4YzQ4eF9fWEVRRVk1bXpzcnlZVmFsRlZJaXZUMUtsZ05xVmNDMjFTUmE4VDY0cUhRR0daOHhzZzFwSnkzcDNKdm5iRTFSYXVzZ2VtaUMzMEQtdjJqMDJKNm5WbGNmLU11Y0M3ZGcyTjgxU0J5enNubnk3VXpHcFRVQ1VrZl92eTNKRFFJYlljbVNUeUpfSkhWOFlpMUhtVGVhWXVsSVpTSFlPR0VIMHRnSG1DNUNqY3ZNZHB6Sk5aMzBtTTVOWmZOOUd6VWtoTldUa3BHRlJGcXFTQWo0TlV1ZVJUZGhPWnJjMTJVTTk1clZR?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer"
-        }
-      ]
-    },
-    {
-      "id": "d969f46191bc",
-      "title": "\"Garder espoir\" : une Drômoise atteinte du cancer du pancréas lance une cagnotte pour accéder au médicament Rasonque",
-      "published": "2026-12-25T17:31:13+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "ici.fr",
-          "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOTjU4VFF6bHdDTXpzTUo4RjRDMndsUFBhSU9hMVlrMGRvNjQ3LUJacGh5ZnZaNGNHQVR5bHFmWGZwbFoyaUQzbHhzLVAtbjM5b2RlaW42UDcxLV9nbjlPcW5sUFZZSENGZnQ4TzQwOVNiR0tIRi04OTZoSkl1UTN0a1RRZDlxZEVsWTVfMV9yWHJCTnh6aHJrN1V2M05wOVdHSDFFUVJfYVhib2REVXZ3QWhFcnc3b2Iwam5yU1BEclV6YzJfa3p5NU9uOVhNT3hJaFYwZGcwZlc5VmhJQUNvb3I4SjRmZG91cEw3M0FkemZVb3MxNS1JbkVHNl9wcnFhNm94U2lwUzdhaklXUk8w?oc=5"
         }
       ],
       "matched_keywords": [
@@ -370,6 +338,25 @@
           "type": "indication",
           "name": "attention deficit-hyperactivity disorder",
           "keyword": "TDAH"
+        }
+      ]
+    },
+    {
+      "id": "0579300fc4ec",
+      "title": "Cancer du pancréas : le Rasonque, à 40 000 euros par mois, devrait être pris en charge par la Sécu dès janvier",
+      "published": "2026-12-25T12:52:58+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Capital.fr",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQMm4zLU5lVjdiS3lvSDhjTUJZcUVPVXZGQUxQX2NkT09uZm85MHBINlNlVXlxLUpPcXdmUzV0YXloUHBIQmE5WExpdHpuQnhPNDBsMG1FQ1FlNnN0bVIzLVVNbE9HeDZhanN5TWRRMk4wcVhNTkhvS3JpYVAzMGY5bTlDVlhPcl95dVd6R28yRjUxSVVrUzBub3RnTUxjbGZmVGJQZWQ1eG84bEs3OG53ZmVuamI4cXVLTURZal9qbzRBTm5HN29ib0JkdExqMVdIdmpkM1l2d2xIOEl4NEdhS1o3RkZGUDh2Nlg4Qg?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer"
         }
       ]
     },
@@ -674,6 +661,25 @@
       "matched_keywords": []
     },
     {
+      "id": "ae4547cbf1e7",
+      "title": "Cancer du pancréas : ce traitement qui a presque doublé la survie des patients pourrait arriver en France dès janvier - Le Point",
+      "published": "2026-12-24T17:54:14+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Le Point",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNSXFXVTJtZGJuUDUycDZyT3RZNjdKZE5ZbE0tSGRzME0wT0g1M0pNb2tsT0puQnNtYnV2Uy1mSm9WWDNlRUhpZWVzZG8zT251S052MXZaVExrTEl2dEI4TDQ3WThOcVFlblJQYkM3bl9kemtqdGlGYjQtNUdNbUJzbV85NXlPcTQ5d3RMU3lGRFYwSHNjSTcxWm51NGhTOTZyYmpmRkU0X0l4dzYxSE01cmtTVlJLVDlyUUIwSU1xSUFOOGdqVjdaMmlPaDVvMnB6ZEgzaUE2VTg1bGFkQW9qY3l6Z2dybWN2?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer"
+        }
+      ]
+    },
+    {
       "id": "543c14bebb37",
       "title": "Atteint d'une démence infantile, Tate, 6 ans, voit sa maladie exploitée par des escrocs : 100 000 livres détournées avant Noël - Le Tribunal du Net",
       "published": "2026-12-24T17:43:00+00:00",
@@ -946,19 +952,6 @@
       "matched_keywords": []
     },
     {
-      "id": "c6cf67a1b72f",
-      "title": "Don du sang : quel est le profil des donneurs ? - Pourquoi Docteur",
-      "published": "2026-12-24T12:25:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Pourquoi Docteur",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUlZGR0ZPbUJ1amc4a29kYUZtajRfQ0dOR3kwZVRBUmxqbDJQbW5BdUExQ2Q0N1B2Q2lCWlZqcGhOSkRSTnhLT2RBY3JmLW91Rmo5WGI2QWNlOWRJWlY2S2EyNVRybERZbks4OTBfSXVwaXVhRVFJSld6VnM4QzNwdTFma0RRVkN3SEprZnVSUQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "a37789a15693",
       "title": "Soyez vigilant face aux signes neurologiques par temps froid.",
       "published": "2026-12-24T11:12:03+00:00",
@@ -1116,19 +1109,6 @@
         {
           "name": "QUB Radio",
           "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaWFDWjJqOF96RFE0S3dRdl9QT2JuX2x6LUdfc0dLV2ZnUXVSSHpxOGRrclUwaV9JTm9MSU54cl91YWJib1BvNXlNQlZhT3dxZ056WUN2UDh2SDhWR2xGY3R4dkZxWFlmM3ZOZXpKUVFJQTBNRW90V0pBSEpzMWluQWtVZw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "9c5a83523d37",
-      "title": "Une étude établit un lien entre les médicaments GLP-1 et la réduction des risques de crise cardiaque chez les adultes atteints d'une maladie hépatique stéatosique - Ma Clinique",
-      "published": "2026-12-23T20:20:21+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Ma Clinique",
-          "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQYnVMUTk4aUhldHdsSXpfQl83dE9CSmNWbGl3UWFJS0hBelU4QjlNWUxqS2lvR3BDVk91Zm9XS2pJUmMtLVlJUGxXQ3E3TWFaZU5PTUZrUEVIX0ljV0dXTThDVFZGcXBKSVZFeDRqWFMxd1FwRVpKTVNBNWlPLXZvbHlWWU82ZWE1MDJjWGF2dG9OLV9sanlQMmE4VnV0MHBYSmFSU1dHcGtpSV9RSTEtLWJKSlM0QWplYTJyMVpSeGNudHdNa0I5R2RsdHRRZjlXOXJpMDR0OUpzTnc3QnVad3plLW5nVW1WVUdxeW1BaFRERDJsajI2dFBzWk9LaHRXNlgzZkd3SEFSQ2RDUTlYTHNB?oc=5"
         }
       ],
       "matched_keywords": []
@@ -1663,25 +1643,6 @@
       ]
     },
     {
-      "id": "4b804c504e46",
-      "title": "Accident vasculaire cérébral par temps froid : 7 choses à faire pour protéger votre cerveau et votre système cardiovasculaire.",
-      "published": "2026-12-23T03:09:29+00:00",
-      "summary": "Accident vasculaire cérébral par temps froid : 7 choses à faire pour protéger votre cerveau et votre système cardiovasculaire.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZzJGdnV0eVRDT3k1Z250LUw2M0xlQ2VSNVFCRFNtc1ZiOXZ0T3BiWUJGb0hCVHo0VE5Oc2M4azYySXI5MElBeU9uNklrNXkwTjRaRXNlU3BmZjBGZks0b3VlNURQRGpXZGVKcWhFSzlTQnlncXZ1aUdtQ0JxTkFScDYzZWpHbUR4OHlF?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "accident vasculaire cérébral"
-        }
-      ]
-    },
-    {
       "id": "4bf420e470aa",
       "title": "Vanessa Demouy atteinte de TDAH : le témoignage poignant de l'actrice sur son diagnostic tardif",
       "published": "2026-12-22T21:08:00+00:00",
@@ -1983,6 +1944,19 @@
       "matched_keywords": []
     },
     {
+      "id": "c75c1146f9a2",
+      "title": "Avec le froid, les personnes âgées doivent être attentives aux risques de complications de santé.",
+      "published": "2026-12-22T05:30:18+00:00",
+      "summary": "Avec le froid, les personnes âgées doivent être attentives aux risques de complications de santé.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOXVydmxFc0hxcDNPOG1SUnZFWWdyQUxSY1ZXYlFXX0NlSE5KRGdnemVjYkJHTWR4OU51UU5nTmFzUHNrUm42U3l1WDRnVTFwa2FFblZpSFJsY2ZPUzhaV1dIX0QzLWtpZzh4X2c2bkUtYWhQbHdEWlhtZTNhVTUweFMxM0g1QlRPMVdGWG13?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "af4bbeda4b9c",
       "title": "La vérité sur l'affirmation selon laquelle les bébés issus de la FIV sont plus sujets à l'autisme : il ne faut pas se fier uniquement à la manière dont le bébé a été conçu.",
       "published": "2026-12-22T05:08:01+00:00",
@@ -2166,19 +2140,6 @@
         {
           "name": "Le Télégramme",
           "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOOTJabU1PN2NQNUhiMHNSRGdOUHBPdVh5djU4aTlaVWlvUW9mQ0d6OGdTSTM1YkcwRWpHSWpYX0xRbUhGYkZHUmdjY1RrMENOb05TV1ZUcWY1bnpYMGJockYwVkw1S2p5ZkVOd3VIMThRdkRJNXhYYTBRT1Qza3JJSWNEb0VSeERPQUlncmNLelA5UTFzbDJ4OW9lcXRwM0ZzYUtnM1g2eUFQeEQ3ZFhsR1hkVm05Y1NpN3VhR1o1T0JfSWhYVzI2ZHRLV3dLb0ZfczRENkhFam5PMEhGM21kSi1KQkFIdFFVRWRvQWctcUVtZWlLUGJpTzVwSUJRdWtLdkNXMm1SSjgtVHhvNWg2d3c1ZFpSUFZBOWlVOGJLZzQ0REJxTC1IUmZR?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "fa3a7ff25ef4",
-      "title": "Vos selles tardent à sortir ? Votre santé pourrait en subir les conséquences, alertent des chercheurs - Futura, le média qui explore le monde",
-      "published": "2026-12-21T04:28:00+00:00",
-      "summary": "Vos selles tardent à sortir ? Votre santé pourrait en subir les conséquences, alertent des chercheurs&nbsp;&nbsp;Futura, le média qui explore le monde",
-      "sources": [
-        {
-          "name": "Futura, le média qui explore le monde",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOckRmTXpBc19zR0hMb0FGNUJ5UUg0Z3dja3NULS1fTXVVNldxc3dzTzNueXczNlJvM3QzMnNxVk8wOVpCbU9TMk1kdWNxaUdVU3lQQUtDZ0I0Tm9zMEs5UUhsLUlHeVZCX1JiYWpld3RFcUg1bGQxMzdOclpzREpyTnV4WHJDcGRodjZxNzJpMXlZSE9Uck9OMmpWbzNSQ2pqX0hqRHREM1lXWHN1X04ydElSQkl5SmNpT1J4ZnhxTjdONlV4amoyaEFldlJlcDBTUzhaWWV3NTU0QzN3alhJVThZbGlzclE?oc=5"
         }
       ],
       "matched_keywords": []
@@ -2435,6 +2396,63 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "40d987c17e0e",
+      "title": "\"Le plus beau cadeau de Noël\" : le remboursement annoncé du Rasonque, une victoire pour les patients atteints d’un cancer du pancréas",
+      "published": "2026-12-25T17:43:43+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "lanouvellerepublique.fr",
+          "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOQ29qUEQzUGg5cGdBQ0VpeDQzWERwYWtlOVRTUDUtU3Z4YzQ4eF9fWEVRRVk1bXpzcnlZVmFsRlZJaXZUMUtsZ05xVmNDMjFTUmE4VDY0cUhRR0daOHhzZzFwSnkzcDNKdm5iRTFSYXVzZ2VtaUMzMEQtdjJqMDJKNm5WbGNmLU11Y0M3ZGcyTjgxU0J5enNubnk3VXpHcFRVQ1VrZl92eTNKRFFJYlljbVNUeUpfSkhWOFlpMUhtVGVhWXVsSVpTSFlPR0VIMHRnSG1DNUNqY3ZNZHB6Sk5aMzBtTTVOWmZOOUd6VWtoTldUa3BHRlJGcXFTQWo0TlV1ZVJUZGhPWnJjMTJVTTk1clZR?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer"
+        }
+      ]
+    },
+    {
+      "id": "d969f46191bc",
+      "title": "\"Garder espoir\" : une Drômoise atteinte du cancer du pancréas lance une cagnotte pour accéder au médicament Rasonque",
+      "published": "2026-12-25T17:31:13+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "ici.fr",
+          "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOTjU4VFF6bHdDTXpzTUo4RjRDMndsUFBhSU9hMVlrMGRvNjQ3LUJacGh5ZnZaNGNHQVR5bHFmWGZwbFoyaUQzbHhzLVAtbjM5b2RlaW42UDcxLV9nbjlPcW5sUFZZSENGZnQ4TzQwOVNiR0tIRi04OTZoSkl1UTN0a1RRZDlxZEVsWTVfMV9yWHJCTnh6aHJrN1V2M05wOVdHSDFFUVJfYVhib2REVXZ3QWhFcnc3b2Iwam5yU1BEclV6YzJfa3p5NU9uOVhNT3hJaFYwZGcwZlc5VmhJQUNvb3I4SjRmZG91cEw3M0FkemZVb3MxNS1JbkVHNl9wcnFhNm94U2lwUzdhaklXUk8w?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer"
+        }
+      ]
+    },
+    {
+      "id": "4b804c504e46",
+      "title": "Accident vasculaire cérébral par temps froid : 7 choses à faire pour protéger votre cerveau et votre système cardiovasculaire.",
+      "published": "2026-12-23T03:09:29+00:00",
+      "summary": "Accident vasculaire cérébral par temps froid : 7 choses à faire pour protéger votre cerveau et votre système cardiovasculaire.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZzJGdnV0eVRDT3k1Z250LUw2M0xlQ2VSNVFCRFNtc1ZiOXZ0T3BiWUJGb0hCVHo0VE5Oc2M4azYySXI5MElBeU9uNklrNXkwTjRaRXNlU3BmZjBGZks0b3VlNURQRGpXZGVKcWhFSzlTQnlncXZ1aUdtQ0JxTkFScDYzZWpHbUR4OHlF?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "accident vasculaire cérébral"
+        }
+      ]
     },
     {
       "id": "c7ce9234eaaa",
@@ -3186,25 +3204,6 @@
           "type": "indication",
           "name": "anxiety",
           "keyword": "anxiété"
-        }
-      ]
-    },
-    {
-      "id": "ae4547cbf1e7",
-      "title": "Cancer du pancréas : ce traitement qui a presque doublé la survie des patients pourrait arriver en France dès janvier - Le Point",
-      "published": "2026-12-24T17:54:14+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Le Point",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNSXFXVTJtZGJuUDUycDZyT3RZNjdKZE5ZbE0tSGRzME0wT0g1M0pNb2tsT0puQnNtYnV2Uy1mSm9WWDNlRUhpZWVzZG8zT251S052MXZaVExrTEl2dEI4TDQ3WThOcVFlblJQYkM3bl9kemtqdGlGYjQtNUdNbUJzbV85NXlPcTQ5d3RMU3lGRFYwSHNjSTcxWm51NGhTOTZyYmpmRkU0X0l4dzYxSE01cmtTVlJLVDlyUUIwSU1xSUFOOGdqVjdaMmlPaDVvMnB6ZEgzaUE2VTg1bGFkQW9qY3l6Z2dybWN2?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer"
         }
       ]
     },
