@@ -102,6 +102,16 @@ Source: [Entrevue.fr](https://news.google.com/rss/articles/CBMioAFBVV95cUxPVkIzS
 
 ---
 
+### [Cancer du pancréas : pourquoi le Rasonque tarde en France](https://news.google.com/rss/articles/CBMif0FVX3lxTFB0UFoxUmF3bmpSSHdrYUhicUpOazlRVkxyMEp1QXI1MF9WTVg0MmloTjA1b3I2dWZrcGFTa0NSSjFWOWJSdlhGNzRpX2kybVM0NHRLYlN1bXdESFZiaGlMMGZsV0tQcVJ3aU1tMDlmYUpDRzg4NHBvSmdxN1IyWW8?oc=5)
+
+2026-12-26 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Liposarcome (liposarcoma)&nbsp;» (L2)</span>
+
+Source: [laclepublique.fr](https://news.google.com/rss/articles/CBMif0FVX3lxTFB0UFoxUmF3bmpSSHdrYUhicUpOazlRVkxyMEp1QXI1MF9WTVg0MmloTjA1b3I2dWZrcGFTa0NSSjFWOWJSdlhGNzRpX2kybVM0NHRLYlN1bXdESFZiaGlMMGZsV0tQcVJ3aU1tMDlmYUpDRzg4NHBvSmdxN1IyWW8?oc=5)
+
+---
+
 ### [Charlotte Poppe (29 ans) a survécu à une tumeur cérébrale, mais en garde des séquelles psychologiques : « On dit trop vite : “Tu t’en es sortie” - De Standaard](https://news.google.com/rss/articles/CBMiigJBVV95cUxQMUFEb05KZXhaREliLU9LdXJBMWJWN2pqa2JQMkJMQjVPVFZWWXhTdDFxazVWNUh2TzV2QTVaT0NnbkltaWFleFhqM2JRNnh3OHhGUjU4VE81MFZUTFA4cGRHNGxFR3Nqb3FIa25peU52VGp1UjV4eGhkeE1jbGZad0otZG5Wa1hUYnV2alY4S2NPaDhLQUtwOS1fcHMxX29kMHd0bVd0UWJqYTRrSWJHQkttNTRtNVVmMUJTU2RSdVBwUnk0OWdqNGFqRm5LQjlaUlRnRGY1LXJjNDlSZ280MjE5dkF0TDY0c1FJSjdfcVp3cF9EaWtlS2JFVURtS2dJZ2tuQkxIZmtLQQ?oc=5)
 
 2026-12-25 <span class="news-indication-tag">tumeur</span>
@@ -322,6 +332,16 @@ Source: [Actu.fr](https://news.google.com/rss/articles/CBMilwJBVV95cUxPb2VoOGVse
 
 ---
 
+### [Comment la lumière pourrait vaincre le papillomavirus responsable du cancer du col](https://news.google.com/rss/articles/CBMimgFBVV95cUxPdlFNamtDOXctQ3VrSE44MkZfcWk0Y2JqemVMVWU1UWl6NnJvRW9uLTlQQnZUT0poZVhQdzkxQV9laWJtYUZMQ1pLNmJsYVRJZ1JHUk42cGJ0cjhKT0N6SGZxWEhobG55UlpSaTRDaXVlajg5T0QzNFhuRGlrZGliMzY5ZTY2c0FPcjltQ3JFbEF5V2RHRU15NUpR?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Liposarcome (liposarcoma)&nbsp;» (L2)</span>
+
+Source: [Entrevue.fr](https://news.google.com/rss/articles/CBMimgFBVV95cUxPdlFNamtDOXctQ3VrSE44MkZfcWk0Y2JqemVMVWU1UWl6NnJvRW9uLTlQQnZUT0poZVhQdzkxQV9laWJtYUZMQ1pLNmJsYVRJZ1JHUk42cGJ0cjhKT0N6SGZxWEhobG55UlpSaTRDaXVlajg5T0QzNFhuRGlrZGliMzY5ZTY2c0FPcjltQ3JFbEF5V2RHRU15NUpR?oc=5)
+
+---
+
 ### [Cancer du pancréas : ce traitement qui a presque doublé la survie des patients pourrait arriver en France dès janvier - Le Point](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNSXFXVTJtZGJuUDUycDZyT3RZNjdKZE5ZbE0tSGRzME0wT0g1M0pNb2tsT0puQnNtYnV2Uy1mSm9WWDNlRUhpZWVzZG8zT251S052MXZaVExrTEl2dEI4TDQ3WThOcVFlblJQYkM3bl9kemtqdGlGYjQtNUdNbUJzbV85NXlPcTQ5d3RMU3lGRFYwSHNjSTcxWm51NGhTOTZyYmpmRkU0X0l4dzYxSE01cmtTVlJLVDlyUUIwSU1xSUFOOGdqVjdaMmlPaDVvMnB6ZEgzaUE2VTg1bGFkQW9qY3l6Z2dybWN2?oc=5)
 
 2026-12-24 <span class="news-indication-tag">cancer</span>
@@ -492,6 +512,16 @@ Source: [franceinfo](https://news.google.com/rss/articles/CBMitgJBVV95cUxNbDJ5S0
 
 ---
 
+### [Cancer du sein : les soutiens-gorge adaptés après une mastectomie seront remboursables dès janvier 2027](https://news.google.com/rss/articles/CBMingFBVV95cUxONmZ5bURva1ZCeGtCU1JOUmFKZlRiWkRlY251TFItcGVMOHZkejNNa2R3bGRhY2JyVmsxaGxuTnFMZ2RGd0lIZ1NYVm9NX0cxeUxPMkQyZ3VZOXg2aERrdEEtSzk5OHdNb2lld1VPRE04dEYzMDZISzdaaXgtTjVITUR5VU1taXdMSHMzODR5akhwdmxHRXI5NlZOaDhnZw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Liposarcome (liposarcoma)&nbsp;» (L2)</span>
+
+Source: [Entrevue.fr](https://news.google.com/rss/articles/CBMingFBVV95cUxONmZ5bURva1ZCeGtCU1JOUmFKZlRiWkRlY251TFItcGVMOHZkejNNa2R3bGRhY2JyVmsxaGxuTnFMZ2RGd0lIZ1NYVm9NX0cxeUxPMkQyZ3VZOXg2aERrdEEtSzk5OHdNb2lld1VPRE04dEYzMDZISzdaaXgtTjVITUR5VU1taXdMSHMzODR5akhwdmxHRXI5NlZOaDhnZw?oc=5)
+
+---
+
 ### [Quel est le lien entre la vitamine D et le taux de survie des patients atteints de cancer ?](https://news.google.com/rss/articles/CBMilgFBVV95cUxPMURsN0FxVGYyY3BGUklVenN4VFM4RGdjZl9wZTZIc2xMbjAyeG1xbmV0SkdWNnRMRWV5NlJJc0lyLXJJYnpDU1dhTVFjWDdsZl9Obm1uTU4wd0g5cGlGc0dvMmdmR3ZxM3BPV0pCNXBCeENtRUt1ZjMtdlRJaGx0bU1WRjMxM3hOckRtVjhNVF9jT3NYa3c?oc=5)
 
 2026-12-24 <span class="news-indication-tag">cancer</span>
@@ -509,36 +539,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxPMURsN0
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Liposarcome (liposarcoma)&nbsp;» (L2)</span>
 
 Source: [TIME France](https://news.google.com/rss/articles/CBMixgFBVV95cUxNMm0xZkZYWTVzU0htRUlJMFVmN0tDcjVPcGFGZDhGenlZTlhIRkZQN19QZWRfSk4wSnRBdl9uMlJNdThQekJKQmhhNzdMVnR1MDFlOHl1Z1MxRC1DYW9ZZVVhNl9lSEVrM3FGU3JKVVZaeHVOVUppLVg1NVpEREJVQi1TdGltWnljbWRRZGx1VDBXU2xkNy12YU9yajBzaWQ4NWFlN1B5U3paODZvYTZIU09qQU1BZEQxVzRLbmFTOFQ0N3pfMGc?oc=5)
-
----
-
-### [Les analogues du GLP-1 pourraient-ils empêcher la récidive du cancer du sein ? - National Geographic](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOU3hyZ1gzTnJ1MUZnY1JvcFRRU3Y2LXFBUHh2OWlyVkFPYTNrTUFWMnJydnUtaXRXZUV3a3JqMkRPODN1NGtvT2wzV0pMazIwZUlJR21SeE9SQnZjeno0b0tfeWZZMEdzZVBiVFRyVlQzenpxUi0ySUxkRFYxUGxsQUxDc0xEdXB1enhFTXJVNTA4MVJ4alVSbjhkcU04VHJrV0FDQ3g0WnEycFJlSzN1d0NxbmZlcks5cVFOVUwzZHZtRVdhT3lJMUZ4S0FOOW9zVWxOS3VsVkYxVG13dnJlNDkxdw?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Liposarcome (liposarcoma)&nbsp;» (L2)</span>
-
-Source: [National Geographic](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOU3hyZ1gzTnJ1MUZnY1JvcFRRU3Y2LXFBUHh2OWlyVkFPYTNrTUFWMnJydnUtaXRXZUV3a3JqMkRPODN1NGtvT2wzV0pMazIwZUlJR21SeE9SQnZjeno0b0tfeWZZMEdzZVBiVFRyVlQzenpxUi0ySUxkRFYxUGxsQUxDc0xEdXB1enhFTXJVNTA4MVJ4alVSbjhkcU04VHJrV0FDQ3g0WnEycFJlSzN1d0NxbmZlcks5cVFOVUwzZHZtRVdhT3lJMUZ4S0FOOW9zVWxOS3VsVkYxVG13dnJlNDkxdw?oc=5)
-
----
-
-### [Cancer du pancréas : le sénateur Pierre-Jean Rochette va à l'étranger acheter du Daraxonrasib pour un proche malade](https://news.google.com/rss/articles/CBMingJBVV95cUxPbmMwd1UtNU9NR0Fqa0V3cHFMeUFqVFFCWXJuM0RLaFVwaWM0NnpEUURoR2NGRVpZWVJISGxnMGNFbS1UVFVjdGREUHdqSkdhRU5WWUhLTG5tWjRjMmREOWE4XzJDSjVPRkt5ODNUN0JzT1U5RTF5UUlTejVjaFFpNjRvSi0xT2QyM1pyWHpUYzJxeHExREtEZS04dEpHXzZDTWVLMlZnbnRmM1hDZWFFVk00RVNRTDV0SzNnMnh3MlN3QmJSRzdycWNrMXJ0RTF6T2h0NW9tN3NSRmdxdHRZQUhEeUZ4b0pOYU5LNk1pUGgyQ2FSSEI3Y0lMR19ENU52Rmt0Y1lVV0d3QkFvRC1xbjF1V3kxa2YwSzZLeU5R?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Liposarcome (liposarcoma)&nbsp;» (L2)</span>
-
-Source: [ici.fr](https://news.google.com/rss/articles/CBMingJBVV95cUxPbmMwd1UtNU9NR0Fqa0V3cHFMeUFqVFFCWXJuM0RLaFVwaWM0NnpEUURoR2NGRVpZWVJISGxnMGNFbS1UVFVjdGREUHdqSkdhRU5WWUhLTG5tWjRjMmREOWE4XzJDSjVPRkt5ODNUN0JzT1U5RTF5UUlTejVjaFFpNjRvSi0xT2QyM1pyWHpUYzJxeHExREtEZS04dEpHXzZDTWVLMlZnbnRmM1hDZWFFVk00RVNRTDV0SzNnMnh3MlN3QmJSRzdycWNrMXJ0RTF6T2h0NW9tN3NSRmdxdHRZQUhEeUZ4b0pOYU5LNk1pUGgyQ2FSSEI3Y0lMR19ENU52Rmt0Y1lVV0d3QkFvRC1xbjF1V3kxa2YwSzZLeU5R?oc=5)
-
----
-
-### [[Podcasts] La consultation gratuite : Cancer du sein, l'espoir d'un traitement sans chimiothérapie ? - 24/12](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPR0NWUFdMRVhVYWU3aWl2M0FIWUlva1pjVmJUSTVwVmozR3hpbFVOZHVwZEd4NG9HLWlNQWxoSzY4cWZnVFptQVloOUNfM1QyOGE2VGR1Z0lRTkFWLUpiTVF2RUZTMDJvZEI4QjZOeEZ3TG1XTWdMQnRoV0VYS0ZvYmVzc0R2c3ZsWW1YYUdIOTZSeUdaTXpvQ05pNWNybWR2SnVIdlFaak15V0gwekJGWXJtUHdfT2N1WnVzN29zNmtPVUVNajBOT2J2QkIwVUNraFBQX3l0cG5OWlZ5eTZ1Y2NOTWFYeXJ3TEtnd0V2N0cyR3IzUzI2NC0xTnV0Zw?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Liposarcome (liposarcoma)&nbsp;» (L2)</span>
-
-Source: [RMC](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPR0NWUFdMRVhVYWU3aWl2M0FIWUlva1pjVmJUSTVwVmozR3hpbFVOZHVwZEd4NG9HLWlNQWxoSzY4cWZnVFptQVloOUNfM1QyOGE2VGR1Z0lRTkFWLUpiTVF2RUZTMDJvZEI4QjZOeEZ3TG1XTWdMQnRoV0VYS0ZvYmVzc0R2c3ZsWW1YYUdIOTZSeUdaTXpvQ05pNWNybWR2SnVIdlFaak15V0gwekJGWXJtUHdfT2N1WnVzN29zNmtPVUVNajBOT2J2QkIwVUNraFBQX3l0cG5OWlZ5eTZ1Y2NOTWFYeXJ3TEtnd0V2N0cyR3IzUzI2NC0xTnV0Zw?oc=5)
 
 ---
 
