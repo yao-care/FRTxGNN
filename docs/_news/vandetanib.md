@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Vandetanib. 10 indications prédites."
 permalink: /news/vandetanib/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Actualités sur Vandetanib
@@ -70,7 +70,17 @@ Source: [rts.ch](https://news.google.com/rss/articles/CBMitAFBVV95cUxPaS0td1N2M2
 
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Carcinome à cellules rénales (renal cell carcinoma (disease))&nbsp;» (L3)</span>
 
-Source: [Franceinfo](https://news.google.com/rss/articles/CBMizgJBVV95cUxNdEpocmNkaHluVkdmaHNsQmQ0empfWjRnVjdHS0dmR0VKZU9hcVI5NFhrdnhJcHk1OU1scTM1Qk5Nbk5ZdGlyOVZZSXlsWnZ6MG1mY0l3STVHbWt3TUdrcmhER3EwTnhNaVp6V3N1VDNnRHhOTmVHNWMtNjhEd19RajR5bWFyWEE4Z3J2Tzh6Qlg3MzJlS29wckVlZ2RjTTRlc3VSdUh4bXlDemJrQ3ZramxuSTZHNTJRd05UZG1Lb2VYWC1NYzl2emJ1bHFNWTVvV0tuQ1cxZGUzNFlFdlNWbVY5anctVzMxek5LWURXaENyZ2lxME0zTzVCc3NwMEM5bmF3TzR0T0xiZG9JbzlLUDVLanpjN0FoV2YyeXp1VHBmSHNaSWNjSHluRUxBYlZHZEttLS1fQ1JQODBYMXJyNlpQQXhpeExKcnRTVGJB?oc=5)
+Source: [franceinfo](https://news.google.com/rss/articles/CBMizgJBVV95cUxNdEpocmNkaHluVkdmaHNsQmQ0empfWjRnVjdHS0dmR0VKZU9hcVI5NFhrdnhJcHk1OU1scTM1Qk5Nbk5ZdGlyOVZZSXlsWnZ6MG1mY0l3STVHbWt3TUdrcmhER3EwTnhNaVp6V3N1VDNnRHhOTmVHNWMtNjhEd19RajR5bWFyWEE4Z3J2Tzh6Qlg3MzJlS29wckVlZ2RjTTRlc3VSdUh4bXlDemJrQ3ZramxuSTZHNTJRd05UZG1Lb2VYWC1NYzl2emJ1bHFNWTVvV0tuQ1cxZGUzNFlFdlNWbVY5anctVzMxek5LWURXaENyZ2lxME0zTzVCc3NwMEM5bmF3TzR0T0xiZG9JbzlLUDVLanpjN0FoV2YyeXp1VHBmSHNaSWNjSHluRUxBYlZHZEttLS1fQ1JQODBYMXJyNlpQQXhpeExKcnRTVGJB?oc=5)
+
+---
+
+### ["Le plus beau cadeau de Noël" : le remboursement annoncé du Rasonque, une victoire pour les patients atteints d’un cancer du pancréas](https://news.google.com/rss/articles/CBMikgJBVV95cUxOQ29qUEQzUGg5cGdBQ0VpeDQzWERwYWtlOVRTUDUtU3Z4YzQ4eF9fWEVRRVk1bXpzcnlZVmFsRlZJaXZUMUtsZ05xVmNDMjFTUmE4VDY0cUhRR0daOHhzZzFwSnkzcDNKdm5iRTFSYXVzZ2VtaUMzMEQtdjJqMDJKNm5WbGNmLU11Y0M3ZGcyTjgxU0J5enNubnk3VXpHcFRVQ1VrZl92eTNKRFFJYlljbVNUeUpfSkhWOFlpMUhtVGVhWXVsSVpTSFlPR0VIMHRnSG1DNUNqY3ZNZHB6Sk5aMzBtTTVOWmZOOUd6VWtoTldUa3BHRlJGcXFTQWo0TlV1ZVJUZGhPWnJjMTJVTTk1clZR?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Carcinome à cellules rénales (renal cell carcinoma (disease))&nbsp;» (L3)</span>
+
+Source: [lanouvellerepublique.fr](https://news.google.com/rss/articles/CBMikgJBVV95cUxOQ29qUEQzUGg5cGdBQ0VpeDQzWERwYWtlOVRTUDUtU3Z4YzQ4eF9fWEVRRVk1bXpzcnlZVmFsRlZJaXZUMUtsZ05xVmNDMjFTUmE4VDY0cUhRR0daOHhzZzFwSnkzcDNKdm5iRTFSYXVzZ2VtaUMzMEQtdjJqMDJKNm5WbGNmLU11Y0M3ZGcyTjgxU0J5enNubnk3VXpHcFRVQ1VrZl92eTNKRFFJYlljbVNUeUpfSkhWOFlpMUhtVGVhWXVsSVpTSFlPR0VIMHRnSG1DNUNqY3ZNZHB6Sk5aMzBtTTVOWmZOOUd6VWtoTldUa3BHRlJGcXFTQWo0TlV1ZVJUZGhPWnJjMTJVTTk1clZR?oc=5)
 
 ---
 
@@ -370,7 +380,7 @@ Source: [RTL](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQTXRYT1hURUZVN
 
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Carcinome à cellules rénales (renal cell carcinoma (disease))&nbsp;» (L3)</span>
 
-Source: [Franceinfo](https://news.google.com/rss/articles/CBMi0wJBVV95cUxNRkhuU0t6WUZUdkx4WVViNnFXdkxSVlVHLWs2UW0zbEhLeHN2NnZ3b0h6am9ncXVYZ3BBZmZhM3VQM0Iyem5SNWhJdXhSdnBFVk5NT2MtZHc5azIxM2JQbjIxVy1KVm1tU21OTnNWeklnN2NyZjNIaVVYUGFBQTlycm5UYkxQOW1qUmtvd0VOejliQ0I0cFdtYkF3dFlXVWRMT2JXT1RqOUp3SGRRbDNKN1JQczd5c3ZuT0tDSmZmRlZQdDl0aF9VS2tVZGhNWVBLaEEzMGsyUTZFZG1hNjlFZ0FRNVZ4TVUwM1pHOU1PMDZPUi1RV1c0cXMwa0YzejVlYkNKdzAyN05PdHRMcGozTlBwaWNfNnA0SW1kdlktZ2kxSUdabWJCTVppU0pXMnIzRndSV0VZa3I2Rnd5dXA4eEVjSjl0cUdrckh1OEVTTVlsV28?oc=5)
+Source: [franceinfo](https://news.google.com/rss/articles/CBMi0wJBVV95cUxNRkhuU0t6WUZUdkx4WVViNnFXdkxSVlVHLWs2UW0zbEhLeHN2NnZ3b0h6am9ncXVYZ3BBZmZhM3VQM0Iyem5SNWhJdXhSdnBFVk5NT2MtZHc5azIxM2JQbjIxVy1KVm1tU21OTnNWeklnN2NyZjNIaVVYUGFBQTlycm5UYkxQOW1qUmtvd0VOejliQ0I0cFdtYkF3dFlXVWRMT2JXT1RqOUp3SGRRbDNKN1JQczd5c3ZuT0tDSmZmRlZQdDl0aF9VS2tVZGhNWVBLaEEzMGsyUTZFZG1hNjlFZ0FRNVZ4TVUwM1pHOU1PMDZPUi1RV1c0cXMwa0YzejVlYkNKdzAyN05PdHRMcGozTlBwaWNfNnA0SW1kdlktZ2kxSUdabWJCTVppU0pXMnIzRndSV0VZa3I2Rnd5dXA4eEVjSjl0cUdrckh1OEVTTVlsV28?oc=5)
 
 ---
 
@@ -381,6 +391,16 @@ Source: [Franceinfo](https://news.google.com/rss/articles/CBMi0wJBVV95cUxNRkhuU0
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Carcinome à cellules rénales (renal cell carcinoma (disease))&nbsp;» (L3)</span>
 
 Source: [RTL](https://news.google.com/rss/articles/CBMijgJBVV95cUxPeTF1NkIyQzhiSjBWQzdBNHRudmV0c2l1aHMxTnlId3hhRG1oQ1duTnNUcjEtbUVieW1oZGV4cXI4NTk2aU5nNFlBREVLRUZteXNlSzBvUl9PMnRKalAwU1ZyRG5KakVOblVNTy1YVm1aM2dUS3VGWE9BcFl3YWtYcUYtZTd3Skl0ZlM5M2NoX3ZqZnhRR1Y0MUUta2lvZ2F4ZVRjalQxeTZUanZ6V1NXZW0xZllYX3ZkVkRMcVdVUElUTFVRaFZWRmU3ZWItYm1vSjlGNDd5SUNERkhSZ1NJc2J5cDVodUczSGtuZUkwOUxmWGV6dWxfMWkwbnBVaG5tV0pxWHFnMUx5TmVIWmc?oc=5)
+
+---
+
+### [Cancer du pancréas : Emmanuel Macron annonce un accord pour « un accès accéléré » au médicament Rasonque en France - Le Monde.fr](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPTnJmcUYxQWRYZ2NwQno4QllQa2stNVZwbHJ6eWRfdHRuTmllNnpRMDc0enU3WWpKSDROTjdUbUQtYlUtMWcyU2FJYXhJb3kyR1g3dWM1aFU4dWV4cm50STJhR3dyMnd5ZHNibDY5VWcwS2l1Nkt4c2Yza1M0blVXamtGdjBfUGlNRndtTFlEaTk4bkhlNjMtb2VsLWUtYzV3ZUNFT21ZWXRabVFieGJaMVVENW1EWW93YUJObm1TOVN2NUR3N3VfZUtMSDhuWmtrOXlGS3hPTVhhR2I4NnVOSUhRcmtfaFlUbW5QaEhqek1lM3FOSmE0a2VyWDlWeDVHc2JrdGVoOXY?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Carcinome à cellules rénales (renal cell carcinoma (disease))&nbsp;» (L3)</span>
+
+Source: [Le Monde.fr](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPTnJmcUYxQWRYZ2NwQno4QllQa2stNVZwbHJ6eWRfdHRuTmllNnpRMDc0enU3WWpKSDROTjdUbUQtYlUtMWcyU2FJYXhJb3kyR1g3dWM1aFU4dWV4cm50STJhR3dyMnd5ZHNibDY5VWcwS2l1Nkt4c2Yza1M0blVXamtGdjBfUGlNRndtTFlEaTk4bkhlNjMtb2VsLWUtYzV3ZUNFT21ZWXRabVFieGJaMVVENW1EWW93YUJObm1TOVN2NUR3N3VfZUtMSDhuWmtrOXlGS3hPTVhhR2I4NnVOSUhRcmtfaFlUbW5QaEhqek1lM3FOSmE0a2VyWDlWeDVHc2JrdGVoOXY?oc=5) · [Le Figaro Santé](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOYWxTbzlIVndSYzBVTWk2QkRWWldQZzJCeTRDaUFlbW1rekNpSXlXLS10NXlhb2JBUTJxcXpSeHh0XzBlOHAzS04yYmdiYkM3NS1tXzJlbU1lY3E4N0tUMndIcXllTl9oSkVtSklNQ0otRGNjX2ZDd2xOaFZVcVotNnVpUjRYZnRFT3RGN0FhazRBQmNrOGhzaTJlQWtDNzd4bGRFZ0UxLTg1V1NFQUtHWEt4SG5udFJ3R1E0eWh1U1hnLXpLUGZpWC0wdTdaZk9NMmtqX1hKREhSY2YyM05XZGpLang3YzFkUi05MFhBeThSZw?oc=5)
 
 ---
 
@@ -480,7 +500,7 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMitAFBVV95cUxQRVJoV3
 
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Carcinome à cellules rénales (renal cell carcinoma (disease))&nbsp;» (L3)</span>
 
-Source: [Franceinfo](https://news.google.com/rss/articles/CBMipgFBVV95cUxNbm0wRDluNjVKQmhGZUNBbHpheXRIV1FKaERpcXZkRDdXYWppZU16bmdBY3JyQVN2ajhiVE5kVGJSY1VZNlpMQndIMGVPTDRaeWRZQW1JSUFJcDRONE1jc05lUExkREJZbERNbEphRXVrVWc5akZwTnY4T0FzUWdjcGgtUGNHVi1YQU8xbnZoVV9IWG5zUDdvT09JaEd0d1lObHZPWjVB?oc=5)
+Source: [franceinfo](https://news.google.com/rss/articles/CBMipgFBVV95cUxNbm0wRDluNjVKQmhGZUNBbHpheXRIV1FKaERpcXZkRDdXYWppZU16bmdBY3JyQVN2ajhiVE5kVGJSY1VZNlpMQndIMGVPTDRaeWRZQW1JSUFJcDRONE1jc05lUExkREJZbERNbEphRXVrVWc5akZwTnY4T0FzUWdjcGgtUGNHVi1YQU8xbnZoVV9IWG5zUDdvT09JaEd0d1lObHZPWjVB?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [France 3 Régions](https://news.google.com/rss/articles/CBMizgJBVV95cUx
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Carcinome à cellules rénales (renal cell carcinoma (disease))&nbsp;» (L3)</span>
 
 Source: [JIM.fr](https://news.google.com/rss/articles/CBMiowFBVV95cUxOY0dKbUhkRHF0Yzk3UXJVREE0NTJWM2VlX1lTNTQ1ZWNoMjRlT1lHbGJCaWdsZ1ZwazJMa08wWVJrbHB2cC00aG9zUktReHkyajNOSkQ2bEphb19qbkJQV3RROVV4UVM3SGpoWXJ0cWt2MllValBCdTJGR3RhaFI4eXQ2VTRCelZSX1FFNXNPQjVxajNqelYyUFhjelJrSjd0eUxB?oc=5)
-
----
-
-### [Santé | Cancer : l’ARS Nouvelle-Aquitaine dévoile sa nouvelle feuille de route - Le Sillon](https://news.google.com/rss/articles/CBMimAFBVV95cUxOeFRkVlNIOWEyVjN5NTExdmY1bUtkSVFONUpIRkZtUThBMUdFWld5NGpFNHdPd3JoaHdpakNXYXNtR0Y0NWZIa0RWdEVjcW5JT3NuazdhcEJBRy15NFdocDhuN3FIdkhnaTFiWW9BWFhMbjZQUGVQdl9IS0szY2ZyQmhycnJVeldxR2RLZVpDUTI1MTQyYXFJNQ?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Carcinome à cellules rénales (renal cell carcinoma (disease))&nbsp;» (L3)</span>
-
-Source: [Le Sillon](https://news.google.com/rss/articles/CBMimAFBVV95cUxOeFRkVlNIOWEyVjN5NTExdmY1bUtkSVFONUpIRkZtUThBMUdFWld5NGpFNHdPd3JoaHdpakNXYXNtR0Y0NWZIa0RWdEVjcW5JT3NuazdhcEJBRy15NFdocDhuN3FIdkhnaTFiWW9BWFhMbjZQUGVQdl9IS0szY2ZyQmhycnJVeldxR2RLZVpDUTI1MTQyYXFJNQ?oc=5)
-
----
-
-### [« Face au cancer, la bonne voix » : De la vocation à la transmission - Gustave Roussy](https://news.google.com/rss/articles/CBMiogFBVV95cUxONEstbEFDMjJ2MlQ5Q3owUEd6b2hCZUpyYUdnTHFRNDh6MkVtTnRpYkhhSnlDcUNpSENiTW0zUmFoTjRUZWY0S0ZjejNldXBlNWR4eHAtdzhlQTNqUV9hbExsSVFwX05Ub19oVmhjQlFkTkt3WnIzcU53S2lxdjlNMUJqMVJtX1ZTSDNJekQweDRvTXAwU3NJclVZcEpJZEg5aGc?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Carcinome à cellules rénales (renal cell carcinoma (disease))&nbsp;» (L3)</span>
-
-Source: [Gustave Roussy](https://news.google.com/rss/articles/CBMiogFBVV95cUxONEstbEFDMjJ2MlQ5Q3owUEd6b2hCZUpyYUdnTHFRNDh6MkVtTnRpYkhhSnlDcUNpSENiTW0zUmFoTjRUZWY0S0ZjejNldXBlNWR4eHAtdzhlQTNqUV9hbExsSVFwX05Ub19oVmhjQlFkTkt3WnIzcU53S2lxdjlNMUJqMVJtX1ZTSDNJekQweDRvTXAwU3NJclVZcEpJZEg5aGc?oc=5)
 
 ---
 

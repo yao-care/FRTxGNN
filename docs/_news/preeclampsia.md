@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur prééclampsie (preeclampsia)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur prééclampsie (preeclampsia). 3 articles, 2 médicaments associés."
+description: "Actualités santé sur prééclampsie (preeclampsia). 5 articles, 2 médicaments associés."
 permalink: /news/preeclampsia/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # Actualités sur prééclampsie (preeclampsia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent prééclampsie (preeclampsia) ?">
-<strong>prééclampsie (preeclampsia)</strong> compte actuellement <strong>3 articles d’actualité</strong> et 2 médicaments associés.
+<strong>prééclampsie (preeclampsia)</strong> compte actuellement <strong>5 articles d’actualité</strong> et 2 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;prééclampsi
 </ul>
 </div>
 
-## Actualités associées (3)
+## Actualités associées (5)
+
+### [Grossesse et prééclampsie : pourquoi il faut faire attention à la glycémie - Pourquoi Docteur](https://news.google.com/rss/articles/CBMitAFBVV95cUxNSFJLS0xMbkFyVVRhcHBPMzFyNzlQSjZfLVlrT1hVbEtPbkxKOTM0S3lvSV8tQjBicmd6ekdlZjg1aXdiV3F6d210aGE2TDBqMW5ZSmo4ZDNBYVRuQzRESURhU3I2eXpibVh5ZG1lZ3ZncmdXZlJkT0g5MlNvSEJVOVUxWFNrVUphZFNlRE9ELW14YWVJMzN4N3lfbHJULTJCejVrd05kRmZaYXBjOVlYcEJ1cHQ?oc=5)
+
+2026-12-24
+
+Source: [Pourquoi Docteur](https://news.google.com/rss/articles/CBMitAFBVV95cUxNSFJLS0xMbkFyVVRhcHBPMzFyNzlQSjZfLVlrT1hVbEtPbkxKOTM0S3lvSV8tQjBicmd6ekdlZjg1aXdiV3F6d210aGE2TDBqMW5ZSmo4ZDNBYVRuQzRESURhU3I2eXpibVh5ZG1lZ3ZncmdXZlJkT0g5MlNvSEJVOVUxWFNrVUphZFNlRE9ELW14YWVJMzN4N3lfbHJULTJCejVrd05kRmZaYXBjOVlYcEJ1cHQ?oc=5) · [Yahoo Actualités](https://news.google.com/rss/articles/CBMimAFBVV95cUxPV1kwQ0xMN2FkVXBKb0J6X09JbkxSY25iUjd0RGpZQVN5cjBXZXlsV2dzaHBLcU9PQXQ5eUpDT29nUUoyWXpCX3d2Znpob0xpWDNueGN5QVBkQjNsLWszdWVXdkVzM3RPcjZhQUtzeV9KZDNRZ2pmbEJBWDZtTTJUWC1oOEFqZlBaVjJJWi1xYUZnOHo1RHpHaA?oc=5)
+
+---
+
+### [Une prise de sang précoce pourrait mieux repérer le risque de prééclampsie](https://news.google.com/rss/articles/CBMirgFBVV95cUxPNlJ6MFFFMW9oT0FFd3BqUXZZeDc0NFJRZy1iR2pkNnh0dm5rdlJWOFhzd3gxN3pteXhocDUwQmNIOEhOclFtcjBiZnJvajBXNFVFSmdXREh3WTJBblh0TkpvVnVfaVh5b200dmV0V3RsNUFOcUtEOHpXRlhHOWEtOEwzcjdFeURrOFU0aHpJMlBzeGRsUWZxXzNHZm1Id0RfQlltOXZrUVdzV3oxamc?oc=5)
+
+2026-12-22
+
+Source: [Euronews.com](https://news.google.com/rss/articles/CBMirgFBVV95cUxPNlJ6MFFFMW9oT0FFd3BqUXZZeDc0NFJRZy1iR2pkNnh0dm5rdlJWOFhzd3gxN3pteXhocDUwQmNIOEhOclFtcjBiZnJvajBXNFVFSmdXREh3WTJBblh0TkpvVnVfaVh5b200dmV0V3RsNUFOcUtEOHpXRlhHOWEtOEwzcjdFeURrOFU0aHpJMlBzeGRsUWZxXzNHZm1Id0RfQlltOXZrUVdzV3oxamc?oc=5)
+
+---
 
 ### [Une prise de sang précoce pourrait mieux repérer le risque de prééclampsie - Yahoo Actualités](https://news.google.com/rss/articles/CBMihgFBVV95cUxOamdYN0xMMVJSdGNZNzlqYS1Ja1NFcG5venF3cDZ1bUI0THRnejFIb1VwS3hidElFRk1Tb2lndzJrTlNHbWtJVkhKZnNNenZPTmdvbC13ZldSQTlDZVB5SWg4RGxPdk9uZmNpNjhvVy1PYzFWai14ck1abk45V3puTEo5WVZzQQ?oc=5)
 

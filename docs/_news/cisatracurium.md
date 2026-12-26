@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Cisatracurium. 10 indications prédites."
 permalink: /news/cisatracurium/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # Actualités sur Cisatracurium
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Cisatracurium ?">
-<strong>Cisatracurium</strong> compte actuellement <strong>46 articles d’actualité</strong> et 10 indications prédites.
+<strong>Cisatracurium</strong> compte actuellement <strong>48 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Cette page associe les indications prédites par l’IA pour Cisatracurium aux d
 <p><a href="{{ '/drugs/cisatracurium/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (46)
+## Actualités associées (48)
+
+### [Grossesse et prééclampsie : pourquoi il faut faire attention à la glycémie - Pourquoi Docteur](https://news.google.com/rss/articles/CBMitAFBVV95cUxNSFJLS0xMbkFyVVRhcHBPMzFyNzlQSjZfLVlrT1hVbEtPbkxKOTM0S3lvSV8tQjBicmd6ekdlZjg1aXdiV3F6d210aGE2TDBqMW5ZSmo4ZDNBYVRuQzRESURhU3I2eXpibVh5ZG1lZ3ZncmdXZlJkT0g5MlNvSEJVOVUxWFNrVUphZFNlRE9ELW14YWVJMzN4N3lfbHJULTJCejVrd05kRmZaYXBjOVlYcEJ1cHQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">prééclampsie</span>
+
+<span class="news-basis">Lien: “prééclampsie” → indication prédite «&nbsp;preeclampsia&nbsp;» (L5)</span>
+
+Source: [Pourquoi Docteur](https://news.google.com/rss/articles/CBMitAFBVV95cUxNSFJLS0xMbkFyVVRhcHBPMzFyNzlQSjZfLVlrT1hVbEtPbkxKOTM0S3lvSV8tQjBicmd6ekdlZjg1aXdiV3F6d210aGE2TDBqMW5ZSmo4ZDNBYVRuQzRESURhU3I2eXpibVh5ZG1lZ3ZncmdXZlJkT0g5MlNvSEJVOVUxWFNrVUphZFNlRE9ELW14YWVJMzN4N3lfbHJULTJCejVrd05kRmZaYXBjOVlYcEJ1cHQ?oc=5) · [Yahoo Actualités](https://news.google.com/rss/articles/CBMimAFBVV95cUxPV1kwQ0xMN2FkVXBKb0J6X09JbkxSY25iUjd0RGpZQVN5cjBXZXlsV2dzaHBLcU9PQXQ5eUpDT29nUUoyWXpCX3d2Znpob0xpWDNueGN5QVBkQjNsLWszdWVXdkVzM3RPcjZhQUtzeV9KZDNRZ2pmbEJBWDZtTTJUWC1oOEFqZlBaVjJJWi1xYUZnOHo1RHpHaA?oc=5)
+
+---
+
+### [Une prise de sang précoce pourrait mieux repérer le risque de prééclampsie](https://news.google.com/rss/articles/CBMirgFBVV95cUxPNlJ6MFFFMW9oT0FFd3BqUXZZeDc0NFJRZy1iR2pkNnh0dm5rdlJWOFhzd3gxN3pteXhocDUwQmNIOEhOclFtcjBiZnJvajBXNFVFSmdXREh3WTJBblh0TkpvVnVfaVh5b200dmV0V3RsNUFOcUtEOHpXRlhHOWEtOEwzcjdFeURrOFU0aHpJMlBzeGRsUWZxXzNHZm1Id0RfQlltOXZrUVdzV3oxamc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">prééclampsie</span>
+
+<span class="news-basis">Lien: “prééclampsie” → indication prédite «&nbsp;preeclampsia&nbsp;» (L5)</span>
+
+Source: [Euronews.com](https://news.google.com/rss/articles/CBMirgFBVV95cUxPNlJ6MFFFMW9oT0FFd3BqUXZZeDc0NFJRZy1iR2pkNnh0dm5rdlJWOFhzd3gxN3pteXhocDUwQmNIOEhOclFtcjBiZnJvajBXNFVFSmdXREh3WTJBblh0TkpvVnVfaVh5b200dmV0V3RsNUFOcUtEOHpXRlhHOWEtOEwzcjdFeURrOFU0aHpJMlBzeGRsUWZxXzNHZm1Id0RfQlltOXZrUVdzV3oxamc?oc=5)
+
+---
 
 ### [Une prise de sang précoce pourrait mieux repérer le risque de prééclampsie - Yahoo Actualités](https://news.google.com/rss/articles/CBMihgFBVV95cUxOamdYN0xMMVJSdGNZNzlqYS1Ja1NFcG5venF3cDZ1bUI0THRnejFIb1VwS3hidElFRk1Tb2lndzJrTlNHbWtJVkhKZnNNenZPTmdvbC13ZldSQTlDZVB5SWg4RGxPdk9uZmNpNjhvVy1PYzFWai14ck1abk45V3puTEo5WVZzQQ?oc=5)
 
