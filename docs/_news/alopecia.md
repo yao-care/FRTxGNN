@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Actualités sur Alopécie (alopecia)"
+title: "Actualités sur calvitie (alopecia)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur Alopécie (alopecia). 15 articles, 17 médicaments associés."
+description: "Actualités santé sur calvitie (alopecia). 16 articles, 17 médicaments associés."
 permalink: /news/alopecia/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
-# Actualités sur Alopécie (alopecia)
+# Actualités sur calvitie (alopecia)
 
 [← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Quelles actualités concernent Alopécie (alopecia) ?">
-<strong>Alopécie (alopecia)</strong> compte actuellement <strong>15 articles d’actualité</strong> et 17 médicaments associés.
+<p class="key-answer" data-question="Quelles actualités concernent calvitie (alopecia) ?">
+<strong>calvitie (alopecia)</strong> compte actuellement <strong>16 articles d’actualité</strong> et 17 médicaments associés.
 </p>
 
 <div class="key-takeaway">
-Cette page rassemble les dernières actualités santé sur «&nbsp;Alopécie&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
+Cette page rassemble les dernières actualités santé sur «&nbsp;calvitie&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
 </div>
 
 <div class="related-drugs-card">
@@ -46,7 +46,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;Alopécie&nbs
 </ul>
 </div>
 
-## Actualités associées (15)
+## Actualités associées (16)
+
+### [Les médicaments contre la calvitie de plus en plus populaires chez les femmes malgré les risques pour la santé - Le Journal de Montréal](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNcGJSWEVtazRGaVlLUVlxWDlIUlhSSkNDZTZFMmNJRjhXSDVVUGI2QjFCOTJFbUg5WWF5blFqeWlxaG1jbEluSlJfSlFmajZfQjhlaTUxOWMwcldXN21XU3NUUy00ZVdoME83cG5SYTlCTkVtQkJNb2RIWGpGdFZqd3ZFa1VEeXJ4X0xLYUNmUHhBUUxCNzNFVTFNSjJzU1JwYlBjYnFhOTJvTjRhSklXV0VTR01NeGxBZktydDRadXhDNHotZi1yVE5SY3ZGV3BlZDBrT2hBSmM1bllxZ0Zta2Q1RHNIaXpoWlo4?oc=5)
+
+2026-12-26
+
+Source: [Le Journal de Montréal](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNcGJSWEVtazRGaVlLUVlxWDlIUlhSSkNDZTZFMmNJRjhXSDVVUGI2QjFCOTJFbUg5WWF5blFqeWlxaG1jbEluSlJfSlFmajZfQjhlaTUxOWMwcldXN21XU3NUUy00ZVdoME83cG5SYTlCTkVtQkJNb2RIWGpGdFZqd3ZFa1VEeXJ4X0xLYUNmUHhBUUxCNzNFVTFNSjJzU1JwYlBjYnFhOTJvTjRhSklXV0VTR01NeGxBZktydDRadXhDNHotZi1yVE5SY3ZGV3BlZDBrT2hBSmM1bllxZ0Zta2Q1RHNIaXpoWlo4?oc=5)
+
+---
 
 ### [Perdre ses cheveux et prothèses capillaires | Vivre avec l'alopécie: «Chaque petit pas est tellement une victoire - 98.5 Montréal](https://news.google.com/rss/articles/CBMioAFBVV95cUxPeXRDUWVncVdPV3NXdTk4REZwc3BBRUNWTE4tbHNXemtiWG10SGRlQnJoMzJaaWstNUhkUUhnNVBPeXAwblg0QmtmblZISVoxUjRaVjFRdGoxdmI5Y1ByZFpIYW11OGo5Mkt2ekVSWGxDajlQcVBtSUh6N0szUXZqTkZGTHVFWVQ1SS1BdHp4dmZ1blNyZFJyaXVySy1sYXhF?oc=5)
 

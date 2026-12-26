@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Droperidol. 10 indications prédites."
 permalink: /news/droperidol/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Actualités sur Droperidol
@@ -44,6 +44,26 @@ Cette page associe les indications prédites par l’IA pour Droperidol aux dern
 
 ## Actualités associées (50)
 
+### [Dans la tête d’une personne atteinte de TDAH - Courrier international](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQk1JbTFNZTY4SHJSb0NPTlhtWXM1YzlnaFQtMmo1RXBZR256aXRDZUFxMU90QmZDdlotTHNYeVlLV1pSOXBaWGZJMjFCSFo3Z21lZHhKOE12ZTFGMjVOOWFjbTZucjd1SlpSMUJaRkJra1RHcDg5MC0wQUVyQlo0aEM3b1FHcUp4T1d6TGc5ZDRqS3dfSGlEUi1oV2RYZUpSV3hjcW5tVDU?oc=5)
+
+2026-12-25 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
+
+Source: [Courrier international](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQk1JbTFNZTY4SHJSb0NPTlhtWXM1YzlnaFQtMmo1RXBZR256aXRDZUFxMU90QmZDdlotTHNYeVlLV1pSOXBaWGZJMjFCSFo3Z21lZHhKOE12ZTFGMjVOOWFjbTZucjd1SlpSMUJaRkJra1RHcDg5MC0wQUVyQlo0aEM3b1FHcUp4T1d6TGc5ZDRqS3dfSGlEUi1oV2RYZUpSV3hjcW5tVDU?oc=5)
+
+---
+
+### [Webinaire gratuit – TDAH, TSA, troubles dys : contribuer au repérage précoce chez le jeune enfant - Les pros de la petite enfance](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNd090OWd2eHMwX2ljUXR1Zm5PMTh5Z0RVbE5IOXE5ZjE5SlVEVEhaNWh3dl9wR2ZlVWI5eHFjaGhGemxDVVdFZ1BmdzdPWkpRUkFlMWJoX3drMVVBSE5kV3JLQ0Jfamx0N3BmX2JpTzQtOGs1X2RxT3NWZDRhdGNCWmh0UDRMYW1YVHQ3X0ZScHdiQmNjbThTZ0wyNXc5endjcFNDcVlWYm1UdHpuQUY1SmVsU2dfcXRkZmFzblctVGhid3lMOXAyQTVaNXo3My1mcmFDRDVSMA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
+
+Source: [Les pros de la petite enfance](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNd090OWd2eHMwX2ljUXR1Zm5PMTh5Z0RVbE5IOXE5ZjE5SlVEVEhaNWh3dl9wR2ZlVWI5eHFjaGhGemxDVVdFZ1BmdzdPWkpRUkFlMWJoX3drMVVBSE5kV3JLQ0Jfamx0N3BmX2JpTzQtOGs1X2RxT3NWZDRhdGNCWmh0UDRMYW1YVHQ3X0ZScHdiQmNjbThTZ0wyNXc5endjcFNDcVlWYm1UdHpuQUY1SmVsU2dfcXRkZmFzblctVGhid3lMOXAyQTVaNXo3My1mcmFDRDVSMA?oc=5)
+
+---
+
 ### [Harmattan en Guinée : toux, rhume… Les conseils pratiques du Dr Ben Youssouf Keita](https://news.google.com/rss/articles/CBMirAFBVV95cUxNUEtqeXZDYWw2QXlNS2pkSm0xSEcxQWFDTkZscWRRZE5NeVRDeGpVU0xYa3NEVUgxclc1QVFfT2gySlF4WDB3U3RFSE53R2JYbXlfRS1XeUhiampBcVVDOFUyVll1MVhCc2NWOENPMG05TFpsc3Y5eE5WeF9HREd3czI0MFVDRnpCX1pnY1dVSVpBQjNUZUIzYnRpY094Yk1JWnctV3ltakZWZkkx?oc=5)
 
 2026-12-24 <span class="news-indication-tag">rhume</span>
@@ -61,6 +81,16 @@ Source: [Africaguinee.com](https://news.google.com/rss/articles/CBMirAFBVV95cUxN
 <span class="news-basis">Lien: “rhume” → indication prédite «&nbsp;common cold&nbsp;» (L5)</span>
 
 Source: [Top Santé](https://news.google.com/rss/articles/CBMiugFBVV95cUxQTndIUnAySTRxNk85dGlHb3AzWWVHeW9ObVZxOEUxUjN0cGxpQXBxaFBVajRUVExKTkE2RTJDbjBua3dJeDhCaXBGa2xqUnRiZmpZTDc5bHBudzdLMF9pVWJuNUxHM2Q4QV9DNGhqSUZqX2VyV3NiMFI3SFBudHp3azVCcEliaW9HOTZReXRPV0dLTVJYWTBJMzVJUkZoTXpMUVhkREtRd1R1bmxlb3FjQWo1RHpSczdQMGc?oc=5)
+
+---
+
+### [Pourquoi les enfants avec un TDAH ont-ils plus d'accidents que les autres ? - Pourquoi Docteur](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUXE1ejFpM2o3VlRZcEE0aHpUaEV4Vzl1cVhxZDgtemd3dk5LV0ZLVExoWldibTd1QmliYXpIYUpmSnVNVkxIM3F0bXVBOXpkYnZvUkJXNzFlM0tuQlhlcUhIU2pXTWw1a0o3UzNEcGwwa1BQMHQzWDE2dTd4Ui01am9YWWhSRTFzNnhfXzBzNjBwWXZBbnV0R1d2SEx6dDhYcXRVRkNqMkFzTzQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
+
+Source: [Pourquoi Docteur](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUXE1ejFpM2o3VlRZcEE0aHpUaEV4Vzl1cVhxZDgtemd3dk5LV0ZLVExoWldibTd1QmliYXpIYUpmSnVNVkxIM3F0bXVBOXpkYnZvUkJXNzFlM0tuQlhlcUhIU2pXTWw1a0o3UzNEcGwwa1BQMHQzWDE2dTd4Ui01am9YWWhSRTFzNnhfXzBzNjBwWXZBbnV0R1d2SEx6dDhYcXRVRkNqMkFzTzQ?oc=5)
 
 ---
 
@@ -111,6 +141,16 @@ Source: [ici.fr](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdW9ibGZMNi
 <span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
 
 Source: [RTBF](https://news.google.com/rss/articles/CBMisAFBVV95cUxQVU12eXRVTWxGUnRPZXQzNW5XdnRYSF80NTdvVmxYN01wNFBxNjRsb012alN6Z1FXUmVGcUl3Z3hFZlJzQ09XdFZ3Q1hoSFFGTmxFTkJxLTJUenFzeUpFcklYVTZsWVlXZm5VZWRUelFrZjZDXzdKRHRaRW9OUEVDdXp1VE1NRGIwQnZJWlExRjdXTnVwVHI0NU5zVTFNMi16MkZJcnBIMVd5OEdJUEdBaA?oc=5)
+
+---
+
+### [Vanessa Demouy atteinte de TDAH : le témoignage poignant de l'actrice sur son diagnostic tardif](https://news.google.com/rss/articles/CBMihwJBVV95cUxOLTB1eElHOEQ2QnZJV1FXX1FKeHNoVVowUnNEVWw5YTI4am1LRWdXSVhhR0tCR1JkQmFpVGc4UlZKZ0pNWVlBMk5iM2dNLWpWLVNBeUdmcXFhU0dCUWJwOG9pTHJqRlFEZ0Y4X2Yzb3RKX05ZcXdyTEtodDVOZkVkV3FIOFpnVTluUkp3Slp3WC1Cdm1TbzY3Vmh3OFRHRjAtdTNSVXBaMFJXTzdXZjd1VHhVRXNhMDBYc3dVUm5QcVJXc3NJNGhySjJDV19sQmY3Z3BORkV3eXhCeGNyLVVyRnZTcmRVQkJYM1gycnFOUUo3OFNLLThlZEpnVUNqc2FOanh0ak5GOA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
+
+Source: [Purepeople](https://news.google.com/rss/articles/CBMihwJBVV95cUxOLTB1eElHOEQ2QnZJV1FXX1FKeHNoVVowUnNEVWw5YTI4am1LRWdXSVhhR0tCR1JkQmFpVGc4UlZKZ0pNWVlBMk5iM2dNLWpWLVNBeUdmcXFhU0dCUWJwOG9pTHJqRlFEZ0Y4X2Yzb3RKX05ZcXdyTEtodDVOZkVkV3FIOFpnVTluUkp3Slp3WC1Cdm1TbzY3Vmh3OFRHRjAtdTNSVXBaMFJXTzdXZjd1VHhVRXNhMDBYc3dVUm5QcVJXc3NJNGhySjJDV19sQmY3Z3BORkV3eXhCeGNyLVVyRnZTcmRVQkJYM1gycnFOUUo3OFNLLThlZEpnVUNqc2FOanh0ak5GOA?oc=5)
 
 ---
 
@@ -501,46 +541,6 @@ Source: [Doctissimo](https://news.google.com/rss/articles/CBMizAFBVV95cUxNRjlLUG
 <span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
 
 Source: [Le Dauphiné Libéré](https://news.google.com/rss/articles/CBMimwFBVV95cUxPdlg3Q0dzSjZRbFQ3Mml6dEFHOVAxVlBtd0tZVlRPaHdvQ0IwMzZRY1JWT2llUWdtVTYxRHR2VFgyd2pNU1ZPeVhHWWtoRWZ5RWR2djdRSGhIaDBrcW5lOHhDdnFmY01mOGNDUWwwZ1lDcnFfYThSWjhOSTF2bTV1SFQ3TUcyUENWb05mTzJaQ01QdWpJQkU5Q2pDOA?oc=5)
-
----
-
-### [Commentez sur l'article "Le Trégor - TDAH, autisme ou hypersensibilité : pause cocooning pour les enfants avec Magalie Petitbon près de Lannion"](https://news.google.com/rss/articles/CBMiygFBVV95cUxNQWxHVkIxZjRBNDRORG1HODdyQ0oteWVIYVB2QkwwNFhGOTc5WEdMT3RySVdCUU9vTXhra0c3V2h1R0x3cDc3VGFWdXMwNnNxSnpGdTktdFYya1Q1TWRaY2tVRFUzWk1CSkY4SzdCYnBtdHhtVEljUk9jaE9jNkVDSHA3b0pKd1RJQVRtRjQzOXdXNGlUUWZPLWFBTmd1OVhWeDVBMU8xcG95dXc1N2lBRERIWG9vSHIxVjVGcTBfTm42LUVGdDJ3MWt3?oc=5)
-
-2026-12-06 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
-
-Source: [Actu.fr](https://news.google.com/rss/articles/CBMiygFBVV95cUxNQWxHVkIxZjRBNDRORG1HODdyQ0oteWVIYVB2QkwwNFhGOTc5WEdMT3RySVdCUU9vTXhra0c3V2h1R0x3cDc3VGFWdXMwNnNxSnpGdTktdFYya1Q1TWRaY2tVRFUzWk1CSkY4SzdCYnBtdHhtVEljUk9jaE9jNkVDSHA3b0pKd1RJQVRtRjQzOXdXNGlUUWZPLWFBTmd1OVhWeDVBMU8xcG95dXc1N2lBRERIWG9vSHIxVjVGcTBfTm42LUVGdDJ3MWt3?oc=5) · [Actu.fr](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMXR4cnFIb3U3YWlELXpoTGtNQXo1X2FWVmJlQlo4ZHZrdGh4bnFBRFpwRnhlSmhnRFZfQzZJb1gzb0JxbG5mUDdhNndsZlF1X25EUTVzd0lTQUQ4dDJEN2ZrYjVDQjhzQzI4anN4WENLNGlJVlJjV1pQTHZXajVfeThlSFJKQk9rcWM2NzNhcDVFRUpTWkkyZXJuZ0lIQmJvRkI3OFpGN0xOVGJ0Qm1WODcwSVprQ0J0QmxETmphQzN6VWlZYjgya3dCc2ZWX25FNlRqd29CcVhwVmJxbEdBZ05PU2llSkFlMXZjOUlCVQ?oc=5)
-
----
-
-### [Rhume, reflux, douleurs : quels sont ces médicaments dangereux ou inefficaces à éviter en 2027 - Centre Presse Aveyron](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQclpIdGNzRGptLVpwWEJfbVJIX3ZJUTJBdUV5NHcxVmhtVWplWWpCQzItWWlsN3VKZW1lazQ4M1lSV2IxaGRqbTVmenBCZHgtRjQ1TThaS2tiajlaU0xabXlJeGNuYVoxdDIwWHhtZzI5TGRlbUpZdWhfcTJVRU13QUJ3WUtfT19aUHVpdWhSTlFkRWowcEJ2RjNkdlFlM0o5dzBhYkhPeE90RWNIVnRKZVpXMlNrNzgtdmxYNmJub25YS0hoNV84SGhBcVFuaVpjQnJFYUdVMlpDRFlrc25vRWFNQQ?oc=5)
-
-2026-12-06 <span class="news-indication-tag">rhume</span>
-
-<span class="news-basis">Lien: “rhume” → indication prédite «&nbsp;common cold&nbsp;» (L5)</span>
-
-Source: [Centre Presse Aveyron](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQclpIdGNzRGptLVpwWEJfbVJIX3ZJUTJBdUV5NHcxVmhtVWplWWpCQzItWWlsN3VKZW1lazQ4M1lSV2IxaGRqbTVmenBCZHgtRjQ1TThaS2tiajlaU0xabXlJeGNuYVoxdDIwWHhtZzI5TGRlbUpZdWhfcTJVRU13QUJ3WUtfT19aUHVpdWhSTlFkRWowcEJ2RjNkdlFlM0o5dzBhYkhPeE90RWNIVnRKZVpXMlNrNzgtdmxYNmJub25YS0hoNV84SGhBcVFuaVpjQnJFYUdVMlpDRFlrc25vRWFNQQ?oc=5)
-
----
-
-### [Maux de tête persistants chez les jeunes : attention aux tumeurs cérébrales et aux infections fongiques dangereuses.](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMno1X1pMdTBlWmhhS3ZzQkxCZHNqanNOci1SemQzUGR4QUlRVXhmc1ZFZ1JJOWdTRjIwUnRWX2hZZldnaE5seTlBTEE1VHJQdVVsMjZ1blRzdnJzUzRlQldPczdJZVNaUE9FYW1QcFA3Q2x5UXBxdGdfRHlidG10R2Jrb0JrVFNtdkpmcTR0cGlFVjg?oc=5)
-
-2026-12-06 <span class="news-indication-tag">maux de tête</span>
-
-<span class="news-basis">Lien: “maux de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L3)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMno1X1pMdTBlWmhhS3ZzQkxCZHNqanNOci1SemQzUGR4QUlRVXhmc1ZFZ1JJOWdTRjIwUnRWX2hZZldnaE5seTlBTEE1VHJQdVVsMjZ1blRzdnJzUzRlQldPczdJZVNaUE9FYW1QcFA3Q2x5UXBxdGdfRHlidG10R2Jrb0JrVFNtdkpmcTR0cGlFVjg?oc=5)
-
----
-
-### [Les médecins déconseillent de prendre à la légère les maux de tête persistants.](https://news.google.com/rss/articles/CBMikgFBVV95cUxPckl1cjdhR2tLRHdIbzNxa1pqT3pHckN0eW9hZGNLSlpSMzhwbjc4MjVCT1VqOGN4ejhfd281alNRZEdEd29GYzU5OS1fV3ZvSkVBeDYtcWxZOHdSUGdyb2xLcTZiRDRuNzMyaDRtc3pOMW9rYm5ndHJfRmVKUURZT0VEcW83VV9Ga0FXTVNDUjEzdw?oc=5)
-
-2026-12-05 <span class="news-indication-tag">maux de tête</span>
-
-<span class="news-basis">Lien: “maux de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L3)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxPckl1cjdhR2tLRHdIbzNxa1pqT3pHckN0eW9hZGNLSlpSMzhwbjc4MjVCT1VqOGN4ejhfd281alNRZEdEd29GYzU5OS1fV3ZvSkVBeDYtcWxZOHdSUGdyb2xLcTZiRDRuNzMyaDRtc3pOMW9rYm5ndHJfRmVKUURZT0VEcW83VV9Ga0FXTVNDUjEzdw?oc=5)
 
 ---
 

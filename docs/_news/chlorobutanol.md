@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Chlorobutanol. 9 indications prédites."
 permalink: /news/chlorobutanol/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Actualités sur Chlorobutanol
@@ -43,6 +43,16 @@ Cette page associe les indications prédites par l’IA pour Chlorobutanol aux d
 
 ## Actualités associées (50)
 
+### [Dans la tête d’une personne atteinte de TDAH - Courrier international](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQk1JbTFNZTY4SHJSb0NPTlhtWXM1YzlnaFQtMmo1RXBZR256aXRDZUFxMU90QmZDdlotTHNYeVlLV1pSOXBaWGZJMjFCSFo3Z21lZHhKOE12ZTFGMjVOOWFjbTZucjd1SlpSMUJaRkJra1RHcDg5MC0wQUVyQlo0aEM3b1FHcUp4T1d6TGc5ZDRqS3dfSGlEUi1oV2RYZUpSV3hjcW5tVDU?oc=5)
+
+2026-12-25 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
+
+Source: [Courrier international](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQk1JbTFNZTY4SHJSb0NPTlhtWXM1YzlnaFQtMmo1RXBZR256aXRDZUFxMU90QmZDdlotTHNYeVlLV1pSOXBaWGZJMjFCSFo3Z21lZHhKOE12ZTFGMjVOOWFjbTZucjd1SlpSMUJaRkJra1RHcDg5MC0wQUVyQlo0aEM3b1FHcUp4T1d6TGc5ZDRqS3dfSGlEUi1oV2RYZUpSV3hjcW5tVDU?oc=5)
+
+---
+
 ### [Budget 2027 : la France face au prix de l’impuissance](https://news.google.com/rss/articles/CBMiuAJBVV95cUxOckI1SHpQQS1YUmVmZDcwWDNKOUlTUGdhWkRzUEw2d1B5dmk5cEV6WXA4R3pqTGFWalJvOW9kbmk1SkRSTUljSnJpWndaQkZaUER1NUtlWk5uM2Ffek1zbDN3YVdfWldscTl2QTlKd3h5cU9IaTVmUjlBT0JodVB1bDAzd0ZfSmVGUDctZGV3UVdUMlBUTlhxMGpFOEJvQXBFRzFCSGZZRVNYMk9tcHJYUVQ5UThza2d2SFZZSjJkU1R5RzY0a3ZaZFhGUkRZcnVKWnpUQWpPM1BEZlJGdmpZeTZubk9nUDUwdngyNDRfVV9TQ1F5MFN4Q0dqdV9kUlpiYVZndExXNGJ2cDQ5Sm4yNFFNTXk1N0pYVVJCdUFfVXdnbE1VcS1GaWVzZXJVUWxZRXZzclhaa1M?oc=5)
 
 2026-12-25 <span class="news-indication-tag">impuissance</span>
@@ -53,6 +63,16 @@ Source: [Atlantico](https://news.google.com/rss/articles/CBMiuAJBVV95cUxOckI1SHp
 
 ---
 
+### [Webinaire gratuit – TDAH, TSA, troubles dys : contribuer au repérage précoce chez le jeune enfant - Les pros de la petite enfance](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNd090OWd2eHMwX2ljUXR1Zm5PMTh5Z0RVbE5IOXE5ZjE5SlVEVEhaNWh3dl9wR2ZlVWI5eHFjaGhGemxDVVdFZ1BmdzdPWkpRUkFlMWJoX3drMVVBSE5kV3JLQ0Jfamx0N3BmX2JpTzQtOGs1X2RxT3NWZDRhdGNCWmh0UDRMYW1YVHQ3X0ZScHdiQmNjbThTZ0wyNXc5endjcFNDcVlWYm1UdHpuQUY1SmVsU2dfcXRkZmFzblctVGhid3lMOXAyQTVaNXo3My1mcmFDRDVSMA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
+
+Source: [Les pros de la petite enfance](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNd090OWd2eHMwX2ljUXR1Zm5PMTh5Z0RVbE5IOXE5ZjE5SlVEVEhaNWh3dl9wR2ZlVWI5eHFjaGhGemxDVVdFZ1BmdzdPWkpRUkFlMWJoX3drMVVBSE5kV3JLQ0Jfamx0N3BmX2JpTzQtOGs1X2RxT3NWZDRhdGNCWmh0UDRMYW1YVHQ3X0ZScHdiQmNjbThTZ0wyNXc5endjcFNDcVlWYm1UdHpuQUY1SmVsU2dfcXRkZmFzblctVGhid3lMOXAyQTVaNXo3My1mcmFDRDVSMA?oc=5)
+
+---
+
 ### ["Banalisation de la violence" et "aveu d'impuissance totale" : la "garantie émeutes" pointée du doigt par Nicolas Doze - TF1 Info](https://news.google.com/rss/articles/CBMikgJBVV95cUxPNDFXcVlranYwajJIYlV5NjNVWFhtRTBJYjVvTVRxOGZQMGpWU1dtNWQxY0N4N29ZdHBSQTg3cVBWSlp3ODcxTVR2TC12RVNwSkZjbkpJZEMwOXRlOFlQT0hRUkdJOVVjS1pKVGJpWVhDV0twazFSOV9lQzZwb1c3c09tczBpeW1KTlVGUVJFMnMtal81NnZVdzRQNWtDd1NjYjZaTWtyMGtyLUNuUTZKODlrT1VrVlExaU9CSXB6bjZaNGNvVnNPUHp1Ty1zcFYyLW5NNTdtTjcxbnNodGtIWHhHRzFucXE4ZjZ3eTFDTndlQmdmUHhuNmN3MENrWmtwN2lnNXB2OXF6eFRaVHB6ZVV3?oc=5)
 
 2026-12-24 <span class="news-indication-tag">impuissance</span>
@@ -60,6 +80,16 @@ Source: [Atlantico](https://news.google.com/rss/articles/CBMiuAJBVV95cUxOckI1SHp
 <span class="news-basis">Lien: “impuissance” → indication prédite «&nbsp;Dysfonction érectile (erectile dysfunction (disease))&nbsp;» (L5)</span>
 
 Source: [TF1 Info](https://news.google.com/rss/articles/CBMikgJBVV95cUxPNDFXcVlranYwajJIYlV5NjNVWFhtRTBJYjVvTVRxOGZQMGpWU1dtNWQxY0N4N29ZdHBSQTg3cVBWSlp3ODcxTVR2TC12RVNwSkZjbkpJZEMwOXRlOFlQT0hRUkdJOVVjS1pKVGJpWVhDV0twazFSOV9lQzZwb1c3c09tczBpeW1KTlVGUVJFMnMtal81NnZVdzRQNWtDd1NjYjZaTWtyMGtyLUNuUTZKODlrT1VrVlExaU9CSXB6bjZaNGNvVnNPUHp1Ty1zcFYyLW5NNTdtTjcxbnNodGtIWHhHRzFucXE4ZjZ3eTFDTndlQmdmUHhuNmN3MENrWmtwN2lnNXB2OXF6eFRaVHB6ZVV3?oc=5)
+
+---
+
+### [Pourquoi les enfants avec un TDAH ont-ils plus d'accidents que les autres ? - Pourquoi Docteur](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUXE1ejFpM2o3VlRZcEE0aHpUaEV4Vzl1cVhxZDgtemd3dk5LV0ZLVExoWldibTd1QmliYXpIYUpmSnVNVkxIM3F0bXVBOXpkYnZvUkJXNzFlM0tuQlhlcUhIU2pXTWw1a0o3UzNEcGwwa1BQMHQzWDE2dTd4Ui01am9YWWhSRTFzNnhfXzBzNjBwWXZBbnV0R1d2SEx6dDhYcXRVRkNqMkFzTzQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
+
+Source: [Pourquoi Docteur](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUXE1ejFpM2o3VlRZcEE0aHpUaEV4Vzl1cVhxZDgtemd3dk5LV0ZLVExoWldibTd1QmliYXpIYUpmSnVNVkxIM3F0bXVBOXpkYnZvUkJXNzFlM0tuQlhlcUhIU2pXTWw1a0o3UzNEcGwwa1BQMHQzWDE2dTd4Ui01am9YWWhSRTFzNnhfXzBzNjBwWXZBbnV0R1d2SEx6dDhYcXRVRkNqMkFzTzQ?oc=5)
 
 ---
 
@@ -100,6 +130,16 @@ Source: [ici.fr](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdW9ibGZMNi
 <span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
 
 Source: [RTBF](https://news.google.com/rss/articles/CBMisAFBVV95cUxQVU12eXRVTWxGUnRPZXQzNW5XdnRYSF80NTdvVmxYN01wNFBxNjRsb012alN6Z1FXUmVGcUl3Z3hFZlJzQ09XdFZ3Q1hoSFFGTmxFTkJxLTJUenFzeUpFcklYVTZsWVlXZm5VZWRUelFrZjZDXzdKRHRaRW9OUEVDdXp1VE1NRGIwQnZJWlExRjdXTnVwVHI0NU5zVTFNMi16MkZJcnBIMVd5OEdJUEdBaA?oc=5)
+
+---
+
+### [Vanessa Demouy atteinte de TDAH : le témoignage poignant de l'actrice sur son diagnostic tardif](https://news.google.com/rss/articles/CBMihwJBVV95cUxOLTB1eElHOEQ2QnZJV1FXX1FKeHNoVVowUnNEVWw5YTI4am1LRWdXSVhhR0tCR1JkQmFpVGc4UlZKZ0pNWVlBMk5iM2dNLWpWLVNBeUdmcXFhU0dCUWJwOG9pTHJqRlFEZ0Y4X2Yzb3RKX05ZcXdyTEtodDVOZkVkV3FIOFpnVTluUkp3Slp3WC1Cdm1TbzY3Vmh3OFRHRjAtdTNSVXBaMFJXTzdXZjd1VHhVRXNhMDBYc3dVUm5QcVJXc3NJNGhySjJDV19sQmY3Z3BORkV3eXhCeGNyLVVyRnZTcmRVQkJYM1gycnFOUUo3OFNLLThlZEpnVUNqc2FOanh0ak5GOA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
+
+Source: [Purepeople](https://news.google.com/rss/articles/CBMihwJBVV95cUxOLTB1eElHOEQ2QnZJV1FXX1FKeHNoVVowUnNEVWw5YTI4am1LRWdXSVhhR0tCR1JkQmFpVGc4UlZKZ0pNWVlBMk5iM2dNLWpWLVNBeUdmcXFhU0dCUWJwOG9pTHJqRlFEZ0Y4X2Yzb3RKX05ZcXdyTEtodDVOZkVkV3FIOFpnVTluUkp3Slp3WC1Cdm1TbzY3Vmh3OFRHRjAtdTNSVXBaMFJXTzdXZjd1VHhVRXNhMDBYc3dVUm5QcVJXc3NJNGhySjJDV19sQmY3Z3BORkV3eXhCeGNyLVVyRnZTcmRVQkJYM1gycnFOUUo3OFNLLThlZEpnVUNqc2FOanh0ak5GOA?oc=5)
 
 ---
 
@@ -500,46 +540,6 @@ Source: [ici.fr](https://news.google.com/rss/articles/CBMipgFBVV95cUxOZFNta1QwQV
 <span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
 
 Source: [Sud Ouest](https://news.google.com/rss/articles/CBMiiwJBVV95cUxPVmxtNHB3Z0hUUGdBWkpsSUJ1Q2JGc3oxa0dOaHZWODQ0RGJ2ZTJJQkhUNnNfRk9vb3VxSGRzb1RUOFktVDYzSkZUS2QtOEc5cUFMVEtJdEg5OEFYUjdkdHNSU1hRM29fQ3FFT2hOY2swUG92YnlIeGZ1M2NMN1hxV2NXeXBzekNsUW9Pc3BpQkhxeTNaYjdUeDBQR2pvY1VPN3VaTVVJWXNmUHdmNl9laV82QzhtZUlOei1jQTZHM1Zzd295QUhJLUlqTkdaa05SWU56cUx1Z2ZjOGpSNDVJUDgxMzhBMGZaQnc5MWRqbThKcFE2NTI1Q3ZkNlNYbHF2WUxXVjNjZ1laOVk?oc=5)
-
----
-
-### [Migraine : cette stimulation magnétique du cerveau pourrait aider les patients qui ne répondent plus aux traitements](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPUU9xcnFoa1k5dW1GQmQ1ckx1ZnliYnBXUGdVeFJIVXlDVk1xTnloY3M0eXRwV19Zdmc4QVFhOXlwelg1Y1B3cm80X3ZEOWdDRHFWQnE2SVhrU2R5cXBobDI2eVh5UU5vSkVHQTQxVDF5ZGRkdU9CYVA0QnE0cDRiel9ISkN5TjhhY1F5cVQwTUhMVHBRa0Rrc3RCMVlTM3RIajZ6WktyOUs2UzlFenVFcmx3aTh1Qm9RWHlfeWMyZW9tR180YnVuWUg3dWM4Q3ZlWFBnNFpIYTd4SlZUaS1jLUc2eVl4OXB2VzNyVUFUc1hGYWNHalRkWlN5YTI?oc=5)
-
-2026-12-11 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Doctissimo](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPUU9xcnFoa1k5dW1GQmQ1ckx1ZnliYnBXUGdVeFJIVXlDVk1xTnloY3M0eXRwV19Zdmc4QVFhOXlwelg1Y1B3cm80X3ZEOWdDRHFWQnE2SVhrU2R5cXBobDI2eVh5UU5vSkVHQTQxVDF5ZGRkdU9CYVA0QnE0cDRiel9ISkN5TjhhY1F5cVQwTUhMVHBRa0Rrc3RCMVlTM3RIajZ6WktyOUs2UzlFenVFcmx3aTh1Qm9RWHlfeWMyZW9tR180YnVuWUg3dWM4Q3ZlWFBnNFpIYTd4SlZUaS1jLUc2eVl4OXB2VzNyVUFUc1hGYWNHalRkWlN5YTI?oc=5)
-
----
-
-### [Pourquoi les migraines peuvent-elles s’intensifier en hiver ? - Femmes du Maroc](https://news.google.com/rss/articles/CBMipgFBVV95cUxNN011ZWVnT0JCaWdNbGlWRDNQVTFjeWgwMVhQcGpmQ2xETjJRVFdxSWszUmVrOVNlMHhhV01sU0lZdVdJYjctaDFmTHBzRXBkVTVfbFBiRGJqcE9jNGFnUVRGeEdkUWtOZ3NaWldObzlobGt6RFhwTE92T3puR3NKUTdIRG8tcmE0Zkl3ZG5FOGZ6TU96X3B5aDBRV0ZWNllzOElUYTBR?oc=5)
-
-2026-12-10 <span class="news-indication-tag">migraines</span>
-
-<span class="news-basis">Lien: “migraines” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Femmes du Maroc](https://news.google.com/rss/articles/CBMipgFBVV95cUxNN011ZWVnT0JCaWdNbGlWRDNQVTFjeWgwMVhQcGpmQ2xETjJRVFdxSWszUmVrOVNlMHhhV01sU0lZdVdJYjctaDFmTHBzRXBkVTVfbFBiRGJqcE9jNGFnUVRGeEdkUWtOZ3NaWldObzlobGt6RFhwTE92T3puR3NKUTdIRG8tcmE0Zkl3ZG5FOGZ6TU96X3B5aDBRV0ZWNllzOElUYTBR?oc=5)
-
----
-
-### [Migraine et tabac : le risque d’AVC serait plus élevé chez les femmes qui cumulent les deux](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNYnA5ZjB4aTVqTGROWUxJaThDbHpWcXNRTFZ3M1o1YXZfVmVCSERYd2l5bVNKSjVEWEtDM1NFWDZPSUl1Nm1VVTVDRF9fcGtwMGtJVGhleGtmOVZqQW9xcHVfS1E0cUJyUjNoZWZQZmNYWVhURUxMOUYzcUVTTGpiRVNlVVBWMnhaUmVEZVNhVUF1QVowd2g2SlJQZFpQaTV0T2V5MTlUWE5oQWV4V25OQzF0V29yUG83NWxscmFQUFVCa2c5UHpZZVlQUGtOamdkYTFuRWp6ZTc1QQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Doctissimo](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNYnA5ZjB4aTVqTGROWUxJaThDbHpWcXNRTFZ3M1o1YXZfVmVCSERYd2l5bVNKSjVEWEtDM1NFWDZPSUl1Nm1VVTVDRF9fcGtwMGtJVGhleGtmOVZqQW9xcHVfS1E0cUJyUjNoZWZQZmNYWVhURUxMOUYzcUVTTGpiRVNlVVBWMnhaUmVEZVNhVUF1QVowd2g2SlJQZFpQaTV0T2V5MTlUWE5oQWV4V25OQzF0V29yUG83NWxscmFQUFVCa2c5UHpZZVlQUGtOamdkYTFuRWp6ZTc1QQ?oc=5)
-
----
-
-### [Traitements pour le TDAH ou l'Alzheimer, Smecta, Toplexil... Ces médicaments "à écarter" selon la revue Prescrire](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNV2ZSeEc0cVZoVC14NkVVMkd0clVmWER6ekgwZEJFdlVKaHpHUGo5ejNCOFRjTi1mTlViRWhBd21YSG9RVGRUbFB0MU1WSmxCQmo5dWdIV3l1dko1c1FabXQxY0tkRENPcElsTjBwOWpVQWhnYzFHVFFRSGhPcEZNN25PZnR5MTZLRFBhWXRiRzh4XzNNX1RnSnFXNVZHalBCRHE2emJXLTdDSDBDZm1aV19CeWlsZXM1ZWFlM2dTSzZtSWY3QWJIWDZacDJQLU8xWWRBT1Q3bDhEd1ZOUXE4UGVNaHplNWoyaDhv?oc=5)
-
-2026-12-09 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
-
-Source: [BFM](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNV2ZSeEc0cVZoVC14NkVVMkd0clVmWER6ekgwZEJFdlVKaHpHUGo5ejNCOFRjTi1mTlViRWhBd21YSG9RVGRUbFB0MU1WSmxCQmo5dWdIV3l1dko1c1FabXQxY0tkRENPcElsTjBwOWpVQWhnYzFHVFFRSGhPcEZNN25PZnR5MTZLRFBhWXRiRzh4XzNNX1RnSnFXNVZHalBCRHE2emJXLTdDSDBDZm1aV19CeWlsZXM1ZWFlM2dTSzZtSWY3QWJIWDZacDJQLU8xWWRBT1Q3bDhEd1ZOUXE4UGVNaHplNWoyaDhv?oc=5)
 
 ---
 

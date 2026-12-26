@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Naftidrofuryl. 1 indications prédites."
 permalink: /news/naftidrofuryl/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Actualités sur Naftidrofuryl
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Naftidrofuryl ?">
-<strong>Naftidrofuryl</strong> compte actuellement <strong>16 articles d’actualité</strong> et 1 indications prédites.
+<strong>Naftidrofuryl</strong> compte actuellement <strong>21 articles d’actualité</strong> et 1 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Cette page associe les indications prédites par l’IA pour Naftidrofuryl aux d
 <p><a href="{{ '/drugs/naftidrofuryl/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (16)
+## Actualités associées (21)
+
+### [Paralysie faciale par temps froid : un symptôme facilement confondu avec un accident vasculaire cérébral.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZWVwd2prYjFXVmxfLTZuWXdKT3JOUTJYYzAwTXB5ajh1Z0tlUTFrUDJnaWpKTVRHbWdYdXJPaDUwTkFpRTdReWx3UlFnMUdSRDhGRE5hbEd3TnVidGdaa21rWWFDUkhJMGlnbzZZMURkTDREU3psblBvQ3BkRkllMEo3R3hQZ0dU?oc=5)
+
+2026-12-25 <span class="news-indication-tag">accident vasculaire cérébral</span>
+
+<span class="news-basis">Lien: “accident vasculaire cérébral” → indication prédite «&nbsp;Accident vasculaire cérébral (stroke disorder)&nbsp;» (L2)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZWVwd2prYjFXVmxfLTZuWXdKT3JOUTJYYzAwTXB5ajh1Z0tlUTFrUDJnaWpKTVRHbWdYdXJPaDUwTkFpRTdReWx3UlFnMUdSRDhGRE5hbEd3TnVidGdaa21rWWFDUkhJMGlnbzZZMURkTDREU3psblBvQ3BkRkllMEo3R3hQZ0dU?oc=5)
+
+---
 
 ### [Les signes d'accident vasculaire cérébral facilement confondus avec un coup de vent](https://news.google.com/rss/articles/CBMilAFBVV95cUxOaENxakl4OTlqLUZEZnFKWnJiczdyaGZZa09JbVBXUkQtalcwYmFheXk4OWYzUXFLc2tYOEFyU044Z2dUZzlnb0pKU3U2RjhiNWJyWWVvaGxncklRbk9YcHlMbVJLWk1wR0lzVjdzME5oWl9lRnFGaVE5ZHFnNkNLdjRDZWhRTndhQ2ZlVXA3aXctSXVZ?oc=5)
 
@@ -42,6 +52,36 @@ Cette page associe les indications prédites par l’IA pour Naftidrofuryl aux d
 <span class="news-basis">Lien: “accident vasculaire cérébral” → indication prédite «&nbsp;Accident vasculaire cérébral (stroke disorder)&nbsp;» (L2)</span>
 
 Source: [Laodong.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxOaENxakl4OTlqLUZEZnFKWnJiczdyaGZZa09JbVBXUkQtalcwYmFheXk4OWYzUXFLc2tYOEFyU044Z2dUZzlnb0pKU3U2RjhiNWJyWWVvaGxncklRbk9YcHlMbVJLWk1wR0lzVjdzME5oWl9lRnFGaVE5ZHFnNkNLdjRDZWhRTndhQ2ZlVXA3aXctSXVZ?oc=5)
+
+---
+
+### [Résultats des IQSS - Prise en charge d’un accident vasculaire cérébral (AVC) récent en Soins Médicaux et de Réadaptation (SMR) - Haute Autorité de Santé](https://news.google.com/rss/articles/CBMi0wJBVV95cUxOMXpNalpIOWVDR0VjUXBjZWJmQjhoV2NlNHZWd3QtWjg0ZThkVUd6ZDNjTzNGenhVTW9uOElYSGtkT1pyMXgyYkQ0SkF1akkzTnFxRmd5TTI1NjBNY2lkYzVWanVleUtEZ0tRWDVsVTJwZnhEOEpLTTZJbXpiaWFJSGFtMXZyVFdqekVuSndSWVNBZGZ4RS1YajJCMVFDamRVWExlUmsyUmNrYjEtZUh6MUY5RExPU09WZ1NmNWdadWw0VlJBVzBnV21hZEZ1eE4wVkJjT0hDTWNPQThkcENEQmUwOGJMRk5JNTh2QmVaaEJMZ3VlSGNqbFZRcTd3LTZFajg0Slc4VzZ5dkFZMW9kSG1kbmxpUFczOVFORGZyaHk3UEpOU3czeklPSng2TE1GTzV3WWkxVFp1YTlkYTBHMGYtaEdkeHNZRnhvczNwYko2UEU?oc=5)
+
+2026-12-25 <span class="news-indication-tag">accident vasculaire cérébral</span>
+
+<span class="news-basis">Lien: “accident vasculaire cérébral” → indication prédite «&nbsp;Accident vasculaire cérébral (stroke disorder)&nbsp;» (L2)</span>
+
+Source: [Haute Autorité de Santé](https://news.google.com/rss/articles/CBMi0wJBVV95cUxOMXpNalpIOWVDR0VjUXBjZWJmQjhoV2NlNHZWd3QtWjg0ZThkVUd6ZDNjTzNGenhVTW9uOElYSGtkT1pyMXgyYkQ0SkF1akkzTnFxRmd5TTI1NjBNY2lkYzVWanVleUtEZ0tRWDVsVTJwZnhEOEpLTTZJbXpiaWFJSGFtMXZyVFdqekVuSndSWVNBZGZ4RS1YajJCMVFDamRVWExlUmsyUmNrYjEtZUh6MUY5RExPU09WZ1NmNWdadWw0VlJBVzBnV21hZEZ1eE4wVkJjT0hDTWNPQThkcENEQmUwOGJMRk5JNTh2QmVaaEJMZ3VlSGNqbFZRcTd3LTZFajg0Slc4VzZ5dkFZMW9kSG1kbmxpUFczOVFORGZyaHk3UEpOU3czeklPSng2TE1GTzV3WWkxVFp1YTlkYTBHMGYtaEdkeHNZRnhvczNwYko2UEU?oc=5)
+
+---
+
+### [Alerte aux erreurs lors des premiers secours aux victimes d'un accident vasculaire cérébral](https://news.google.com/rss/articles/CBMilAFBVV95cUxNX08tdGsxVHUydDJGSWotT2NKTjhKaUdKbkxva25rTk9fN3VJenZwSkRUcXpGbk9fZmZCMEI2LWVzOHN4U1h3cGV3V3YyS29xdzF5eVVOcG1DQ1Qyb1YycnJuR2hCOE13S2xSb0tPX1dMaWxXR0c2dlQ4QTZqMzMtR1Z3bUFybDNMeUJsRTZURVphSHFP?oc=5)
+
+2026-12-24 <span class="news-indication-tag">accident vasculaire cérébral</span>
+
+<span class="news-basis">Lien: “accident vasculaire cérébral” → indication prédite «&nbsp;Accident vasculaire cérébral (stroke disorder)&nbsp;» (L2)</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxNX08tdGsxVHUydDJGSWotT2NKTjhKaUdKbkxva25rTk9fN3VJenZwSkRUcXpGbk9fZmZCMEI2LWVzOHN4U1h3cGV3V3YyS29xdzF5eVVOcG1DQ1Qyb1YycnJuR2hCOE13S2xSb0tPX1dMaWxXR0c2dlQ4QTZqMzMtR1Z3bUFybDNMeUJsRTZURVphSHFP?oc=5)
+
+---
+
+### [Ribo dépose une demande d'essai clinique de phase 2 dans l'UE pour le siRNA anti-FXI RBD1119 en prévention secondaire de l'AVC (ORBIT-XI-Stroke) - Belga Share](https://news.google.com/rss/articles/CBMipgJBVV95cUxOWUFja0NlVV9tYWZZSElKNHlmSVZ5VXlraTRGX2xXbExEQk9nNUkyYUFXSVFuV1pabGtfSHFJdTh0dWVOQWFjaXRNZGNISHdnQUE0UnhWQnRfQU5Hb1pIWnUtckgtbEdQbDFBN3l0Slhldms1WHJDdjN0RDJnX2dlbWNiVFVIU2FaTzJtUGxJdHVqT3FwZGtROVMzOUlLalpLV1NjNENtMUFhY2V1OTRfQ2VueVZESnNTMXpkSnZXWHI4ZzBhMlBfWENacEFzNGxLRFlYS3lzVFZtMG1jSEtmc3VsTTdtbFhzdUhOZHpqMkUwdkJQRXl3OVRPUzczSHM4VXFHNnA2UW9qRGdTNjBPeUdyZk9jVmVnQl80QmdjOWpyQVFWMlE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Lien: “stroke” → indication prédite «&nbsp;Accident vasculaire cérébral (stroke disorder)&nbsp;» (L2)</span>
+
+Source: [Belga Share](https://news.google.com/rss/articles/CBMipgJBVV95cUxOWUFja0NlVV9tYWZZSElKNHlmSVZ5VXlraTRGX2xXbExEQk9nNUkyYUFXSVFuV1pabGtfSHFJdTh0dWVOQWFjaXRNZGNISHdnQUE0UnhWQnRfQU5Hb1pIWnUtckgtbEdQbDFBN3l0Slhldms1WHJDdjN0RDJnX2dlbWNiVFVIU2FaTzJtUGxJdHVqT3FwZGtROVMzOUlLalpLV1NjNENtMUFhY2V1OTRfQ2VueVZESnNTMXpkSnZXWHI4ZzBhMlBfWENacEFzNGxLRFlYS3lzVFZtMG1jSEtmc3VsTTdtbFhzdUhOZHpqMkUwdkJQRXl3OVRPUzczSHM4VXFHNnA2UW9qRGdTNjBPeUdyZk9jVmVnQl80QmdjOWpyQVFWMlE?oc=5)
 
 ---
 
@@ -72,6 +112,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTEdCYX
 <span class="news-basis">Lien: “accident vasculaire cérébral” → indication prédite «&nbsp;Accident vasculaire cérébral (stroke disorder)&nbsp;» (L2)</span>
 
 Source: [Laodong.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxQaXlOWlJPQXAzOElrMkh5dG53ZV9KTnZUSW9CblR4bExhd2pDYUpqc1JBQlBHUHIxMlVlUU51MGtVYkd6dkM1a1pJOWhHRkRjN0FGdUxCZXgwTERhdHVGbjJ2cXpQcmhxNGNaR1M5dXVQNU0yQ1Y1aGRyUnpMeXpBY0VLNGhnX2drNV9Sd2RBbERBS3l5?oc=5)
+
+---
+
+### [Accident vasculaire cérébral par temps froid : 7 choses à faire pour protéger votre cerveau et votre système cardiovasculaire.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZzJGdnV0eVRDT3k1Z250LUw2M0xlQ2VSNVFCRFNtc1ZiOXZ0T3BiWUJGb0hCVHo0VE5Oc2M4azYySXI5MElBeU9uNklrNXkwTjRaRXNlU3BmZjBGZks0b3VlNURQRGpXZGVKcWhFSzlTQnlncXZ1aUdtQ0JxTkFScDYzZWpHbUR4OHlF?oc=5)
+
+2026-12-23 <span class="news-indication-tag">accident vasculaire cérébral</span>
+
+<span class="news-basis">Lien: “accident vasculaire cérébral” → indication prédite «&nbsp;Accident vasculaire cérébral (stroke disorder)&nbsp;» (L2)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZzJGdnV0eVRDT3k1Z250LUw2M0xlQ2VSNVFCRFNtc1ZiOXZ0T3BiWUJGb0hCVHo0VE5Oc2M4azYySXI5MElBeU9uNklrNXkwTjRaRXNlU3BmZjBGZks0b3VlNURQRGpXZGVKcWhFSzlTQnlncXZ1aUdtQ0JxTkFScDYzZWpHbUR4OHlF?oc=5)
 
 ---
 

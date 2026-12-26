@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Benralizumab. 5 indications prédites."
 permalink: /news/benralizumab/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Actualités sur Benralizumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Benralizumab ?">
-<strong>Benralizumab</strong> compte actuellement <strong>6 articles d’actualité</strong> et 5 indications prédites.
+<strong>Benralizumab</strong> compte actuellement <strong>7 articles d’actualité</strong> et 5 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Cette page associe les indications prédites par l’IA pour Benralizumab aux de
 <p><a href="{{ '/drugs/benralizumab/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (6)
+## Actualités associées (7)
+
+### [Mesures de traitement pour maintenir et limiter la récidive de la dermatite atopique](https://news.google.com/rss/articles/CBMipAFBVV95cUxOdUVwYVg0cS1va2laRnhhSHpWT3NwODRnbXlqNFpBU2ZoTlhPLUZsbTR0SXBMemJmV1JjcXhCeG1EbXZGYm9Gd0pEdHZnVmVxV19iQ3R5LUpjczhSaTlMMmVYY2RoYXpSWFhNSTZJb3g1YzhSMU5nX2Z3cloxYnFTMWUzdDRMVmlyWUhmaV92VmtackVCOXpiRG93T3VBVGRfSmN5MQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Dermatite</span>
+
+<span class="news-basis">Lien: “Dermatite” → indication prédite «&nbsp;Dermatite (dermatitis)&nbsp;» (L5)</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxOdUVwYVg0cS1va2laRnhhSHpWT3NwODRnbXlqNFpBU2ZoTlhPLUZsbTR0SXBMemJmV1JjcXhCeG1EbXZGYm9Gd0pEdHZnVmVxV19iQ3R5LUpjczhSaTlMMmVYY2RoYXpSWFhNSTZJb3g1YzhSMU5nX2Z3cloxYnFTMWUzdDRMVmlyWUhmaV92VmtackVCOXpiRG93T3VBVGRfSmN5MQ?oc=5)
+
+---
 
 ### [Dermatite atopique : une alternative thérapeutique avec un anticorps monoclonal - Fréquence médicale](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQS2NieC1zQjdZUW5JcG5TLUs2NWdBRl8yUFB1U3JCVC04TGZvMGxrZjZhRC1ES1RReEFVcGJHOHNQVV8zalE3Yloxd2s1V1YxemhiZml5NUFleDc4T2hwVkJSRlRLQURZWEs5eExZLVNyZzNqdktBQmhrNUNfRHljOHNyS3UxSjRBdUdfeXViaGhpSmE1WVRKaUZwenhxUllUdlM3NllrcUhmNW1RTmJ5VGhSaFRScWxNbkdHWFd1d2FhUEwyZEFSd2g4dDZFaWI0UXZR?oc=5)
 

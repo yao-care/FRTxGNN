@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Clomipramine. 8 indications prédites."
 permalink: /news/clomipramine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # Actualités sur Clomipramine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Clomipramine ?">
-<strong>Clomipramine</strong> compte actuellement <strong>31 articles d’actualité</strong> et 8 indications prédites.
+<strong>Clomipramine</strong> compte actuellement <strong>35 articles d’actualité</strong> et 8 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,37 @@ Cette page associe les indications prédites par l’IA pour Clomipramine aux de
 <p><a href="{{ '/drugs/clomipramine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (31)
+## Actualités associées (35)
+
+### [Dans la tête d’une personne atteinte de TDAH - Courrier international](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQk1JbTFNZTY4SHJSb0NPTlhtWXM1YzlnaFQtMmo1RXBZR256aXRDZUFxMU90QmZDdlotTHNYeVlLV1pSOXBaWGZJMjFCSFo3Z21lZHhKOE12ZTFGMjVOOWFjbTZucjd1SlpSMUJaRkJra1RHcDg5MC0wQUVyQlo0aEM3b1FHcUp4T1d6TGc5ZDRqS3dfSGlEUi1oV2RYZUpSV3hjcW5tVDU?oc=5)
+
+2026-12-25 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
+
+Source: [Courrier international](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQk1JbTFNZTY4SHJSb0NPTlhtWXM1YzlnaFQtMmo1RXBZR256aXRDZUFxMU90QmZDdlotTHNYeVlLV1pSOXBaWGZJMjFCSFo3Z21lZHhKOE12ZTFGMjVOOWFjbTZucjd1SlpSMUJaRkJra1RHcDg5MC0wQUVyQlo0aEM3b1FHcUp4T1d6TGc5ZDRqS3dfSGlEUi1oV2RYZUpSV3hjcW5tVDU?oc=5)
+
+---
+
+### [Webinaire gratuit – TDAH, TSA, troubles dys : contribuer au repérage précoce chez le jeune enfant - Les pros de la petite enfance](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNd090OWd2eHMwX2ljUXR1Zm5PMTh5Z0RVbE5IOXE5ZjE5SlVEVEhaNWh3dl9wR2ZlVWI5eHFjaGhGemxDVVdFZ1BmdzdPWkpRUkFlMWJoX3drMVVBSE5kV3JLQ0Jfamx0N3BmX2JpTzQtOGs1X2RxT3NWZDRhdGNCWmh0UDRMYW1YVHQ3X0ZScHdiQmNjbThTZ0wyNXc5endjcFNDcVlWYm1UdHpuQUY1SmVsU2dfcXRkZmFzblctVGhid3lMOXAyQTVaNXo3My1mcmFDRDVSMA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
+
+Source: [Les pros de la petite enfance](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNd090OWd2eHMwX2ljUXR1Zm5PMTh5Z0RVbE5IOXE5ZjE5SlVEVEhaNWh3dl9wR2ZlVWI5eHFjaGhGemxDVVdFZ1BmdzdPWkpRUkFlMWJoX3drMVVBSE5kV3JLQ0Jfamx0N3BmX2JpTzQtOGs1X2RxT3NWZDRhdGNCWmh0UDRMYW1YVHQ3X0ZScHdiQmNjbThTZ0wyNXc5endjcFNDcVlWYm1UdHpuQUY1SmVsU2dfcXRkZmFzblctVGhid3lMOXAyQTVaNXo3My1mcmFDRDVSMA?oc=5)
+
+---
+
+### [Pourquoi les enfants avec un TDAH ont-ils plus d'accidents que les autres ? - Pourquoi Docteur](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUXE1ejFpM2o3VlRZcEE0aHpUaEV4Vzl1cVhxZDgtemd3dk5LV0ZLVExoWldibTd1QmliYXpIYUpmSnVNVkxIM3F0bXVBOXpkYnZvUkJXNzFlM0tuQlhlcUhIU2pXTWw1a0o3UzNEcGwwa1BQMHQzWDE2dTd4Ui01am9YWWhSRTFzNnhfXzBzNjBwWXZBbnV0R1d2SEx6dDhYcXRVRkNqMkFzTzQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
+
+Source: [Pourquoi Docteur](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUXE1ejFpM2o3VlRZcEE0aHpUaEV4Vzl1cVhxZDgtemd3dk5LV0ZLVExoWldibTd1QmliYXpIYUpmSnVNVkxIM3F0bXVBOXpkYnZvUkJXNzFlM0tuQlhlcUhIU2pXTWw1a0o3UzNEcGwwa1BQMHQzWDE2dTd4Ui01am9YWWhSRTFzNnhfXzBzNjBwWXZBbnV0R1d2SEx6dDhYcXRVRkNqMkFzTzQ?oc=5)
+
+---
 
 ### [Tensions sur la clomipramine : pas de nouvelle initiation de traitement - Le Moniteur des pharmacies](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTk5YaXRDaGJIOFN6cDhQVFhUSmtqYWJ5NzRmRVFDMjNLWGZabkhoQ0JmTjd3dWpxQ0pRTktGRjFfa3UwNHUzT2IxT1JJYnF1ZzFya0Q2UGlQbUhTRERxQlRBTGxWa1AzSkRMZVVBbUJyZ1FIV3VVTk4wZEVjQkwtZ2dsV1JMNmhsRHBmMXIxWU5rS0RLS1hubFdYemE3V2hOM1E3N0FKZVFRbDEwVENsN1VWVDhnM2RZbllGWkljUDEtOGVFS25wUDV5ZFFlcm9IYlhjMFM1c3ZnTm1INFZHT2Jpaw?oc=5)
 
@@ -79,6 +109,16 @@ Source: [ici.fr](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdW9ibGZMNi
 <span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
 
 Source: [RTBF](https://news.google.com/rss/articles/CBMisAFBVV95cUxQVU12eXRVTWxGUnRPZXQzNW5XdnRYSF80NTdvVmxYN01wNFBxNjRsb012alN6Z1FXUmVGcUl3Z3hFZlJzQ09XdFZ3Q1hoSFFGTmxFTkJxLTJUenFzeUpFcklYVTZsWVlXZm5VZWRUelFrZjZDXzdKRHRaRW9OUEVDdXp1VE1NRGIwQnZJWlExRjdXTnVwVHI0NU5zVTFNMi16MkZJcnBIMVd5OEdJUEdBaA?oc=5)
+
+---
+
+### [Vanessa Demouy atteinte de TDAH : le témoignage poignant de l'actrice sur son diagnostic tardif](https://news.google.com/rss/articles/CBMihwJBVV95cUxOLTB1eElHOEQ2QnZJV1FXX1FKeHNoVVowUnNEVWw5YTI4am1LRWdXSVhhR0tCR1JkQmFpVGc4UlZKZ0pNWVlBMk5iM2dNLWpWLVNBeUdmcXFhU0dCUWJwOG9pTHJqRlFEZ0Y4X2Yzb3RKX05ZcXdyTEtodDVOZkVkV3FIOFpnVTluUkp3Slp3WC1Cdm1TbzY3Vmh3OFRHRjAtdTNSVXBaMFJXTzdXZjd1VHhVRXNhMDBYc3dVUm5QcVJXc3NJNGhySjJDV19sQmY3Z3BORkV3eXhCeGNyLVVyRnZTcmRVQkJYM1gycnFOUUo3OFNLLThlZEpnVUNqc2FOanh0ak5GOA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
+
+Source: [Purepeople](https://news.google.com/rss/articles/CBMihwJBVV95cUxOLTB1eElHOEQ2QnZJV1FXX1FKeHNoVVowUnNEVWw5YTI4am1LRWdXSVhhR0tCR1JkQmFpVGc4UlZKZ0pNWVlBMk5iM2dNLWpWLVNBeUdmcXFhU0dCUWJwOG9pTHJqRlFEZ0Y4X2Yzb3RKX05ZcXdyTEtodDVOZkVkV3FIOFpnVTluUkp3Slp3WC1Cdm1TbzY3Vmh3OFRHRjAtdTNSVXBaMFJXTzdXZjd1VHhVRXNhMDBYc3dVUm5QcVJXc3NJNGhySjJDV19sQmY3Z3BORkV3eXhCeGNyLVVyRnZTcmRVQkJYM1gycnFOUUo3OFNLLThlZEpnVUNqc2FOanh0ak5GOA?oc=5)
 
 ---
 

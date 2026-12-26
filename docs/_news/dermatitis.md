@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur Dermatite (dermatitis)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur Dermatite (dermatitis). 6 articles, 5 médicaments associés."
+description: "Actualités santé sur Dermatite (dermatitis). 7 articles, 5 médicaments associés."
 permalink: /news/dermatitis/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Actualités sur Dermatite (dermatitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Dermatite (dermatitis) ?">
-<strong>Dermatite (dermatitis)</strong> compte actuellement <strong>6 articles d’actualité</strong> et 5 médicaments associés.
+<strong>Dermatite (dermatitis)</strong> compte actuellement <strong>7 articles d’actualité</strong> et 5 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;Dermatite&nbs
 </ul>
 </div>
 
-## Actualités associées (6)
+## Actualités associées (7)
+
+### [Mesures de traitement pour maintenir et limiter la récidive de la dermatite atopique](https://news.google.com/rss/articles/CBMipAFBVV95cUxOdUVwYVg0cS1va2laRnhhSHpWT3NwODRnbXlqNFpBU2ZoTlhPLUZsbTR0SXBMemJmV1JjcXhCeG1EbXZGYm9Gd0pEdHZnVmVxV19iQ3R5LUpjczhSaTlMMmVYY2RoYXpSWFhNSTZJb3g1YzhSMU5nX2Z3cloxYnFTMWUzdDRMVmlyWUhmaV92VmtackVCOXpiRG93T3VBVGRfSmN5MQ?oc=5)
+
+2026-12-26
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxOdUVwYVg0cS1va2laRnhhSHpWT3NwODRnbXlqNFpBU2ZoTlhPLUZsbTR0SXBMemJmV1JjcXhCeG1EbXZGYm9Gd0pEdHZnVmVxV19iQ3R5LUpjczhSaTlMMmVYY2RoYXpSWFhNSTZJb3g1YzhSMU5nX2Z3cloxYnFTMWUzdDRMVmlyWUhmaV92VmtackVCOXpiRG93T3VBVGRfSmN5MQ?oc=5)
+
+---
 
 ### [Dermatite atopique : une alternative thérapeutique avec un anticorps monoclonal - Fréquence médicale](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQS2NieC1zQjdZUW5JcG5TLUs2NWdBRl8yUFB1U3JCVC04TGZvMGxrZjZhRC1ES1RReEFVcGJHOHNQVV8zalE3Yloxd2s1V1YxemhiZml5NUFleDc4T2hwVkJSRlRLQURZWEs5eExZLVNyZzNqdktBQmhrNUNfRHljOHNyS3UxSjRBdUdfeXViaGhpSmE1WVRKaUZwenhxUllUdlM3NllrcUhmNW1RTmJ5VGhSaFRScWxNbkdHWFd1d2FhUEwyZEFSd2g4dDZFaWI0UXZR?oc=5)
 

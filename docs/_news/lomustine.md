@@ -117,6 +117,16 @@ Source: [CNews](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbi16QVV4TU4
 
 ---
 
+### [Qu’est-ce que le Rasonque, ce médicament contre le cancer du pancréas tant attendu en France et bientôt disponible ? - Le HuffPost](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQY2MxOF9ra1pGSG1vQTRrbW5YQ25wbm1aTFJ5b3VDQUx1RHJwTzhBN0VQMXBlN1g1TWFMM1MteXJGNG1tSDR5Y0pMMFZQSVdBak1hS2NsRVdqZW1sQjRwdUxWeGdTYTQ2a28taUpoMS1YZkxQN0VycE1DZnpoOVAzbTczd0JLR2E1LThfN3ZyeWtOM0R3bzIzLUR1UFpwby1UbE5BZHlUSXRvd1NuQ3JKTjdGMXdQNHp6NTNDbUJ3b1N4OTdQMGREOEJLZ3dMcTNEY1k4bG9ub05jSnl2RHNuWmd5d3I5dXRLNEUxYmR5ZVROMkM1SzItODVUUQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Lymphosarcome (lymphosarcoma)&nbsp;» (L4)</span>
+
+Source: [Le HuffPost](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQY2MxOF9ra1pGSG1vQTRrbW5YQ25wbm1aTFJ5b3VDQUx1RHJwTzhBN0VQMXBlN1g1TWFMM1MteXJGNG1tSDR5Y0pMMFZQSVdBak1hS2NsRVdqZW1sQjRwdUxWeGdTYTQ2a28taUpoMS1YZkxQN0VycE1DZnpoOVAzbTczd0JLR2E1LThfN3ZyeWtOM0R3bzIzLUR1UFpwby1UbE5BZHlUSXRvd1NuQ3JKTjdGMXdQNHp6NTNDbUJ3b1N4OTdQMGREOEJLZ3dMcTNEY1k4bG9ub05jSnl2RHNuWmd5d3I5dXRLNEUxYmR5ZVROMkM1SzItODVUUQ?oc=5)
+
+---
+
 ### [Cancer du pancréas : le révolutionnaire Rasonque pourrait être disponible dès janvier - Les Echos](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZy1CRFo3elM2WUptSnlDVEQ5a3IwOTVPNGNfeTdvZkJUQjBBREwzWGVFMHhrcExkdmFlOVY1TzROeG1jalZIZmpQMnZhT2FWaU81WXFmZ2Jnd19Td0xvS3ZNb0VHeGIyV1pVelllQmY4ZTYxSFBoR3VYbFRhMlFRR1dtWEJYWXgzTF9Xczd1bU9tbEtFeUxYWV9HLVMwYkdqZHdTTk1OSWZiTEpMQ3FWRkhWR2NJQWZQRzlMM1BLUFNzX3B5SVpIT19sS3pYZ3oySWtMMUJjTmJQUDZQQkZ1a1RtWVg?oc=5)
 
 2026-12-25 <span class="news-indication-tag">cancer</span>
@@ -327,13 +337,13 @@ Source: [ici.fr](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPV0NUX1kxdD
 
 ---
 
-### [Cancer du pancréas : un accord a été trouvé pour « un accès accéléré » au nouveau traitement Rasonque « dès janvier » - La Voix du Nord](https://news.google.com/rss/articles/CBMizwFBVV95cUxNZzl3cGtSVE5ocmt4SjdLclJPMENkVkszV3Rsb2ttX3o1bGJqUDNkU3pTeHJ5NlJxUkpZTkh2eFlzTFdCM0pBOVhDYllqWjdHVlBGNlVZNEVueTJmQnFUYXhwdEh2Z2pHNUlWRnYzMklxUzNLa05Kb3hsLWh0OEN4aElKWEUzOFd5bmhnR05weGVuUXNReWhOM3JnN0xLQ1lTMFNfOWRSclUwdi1XOWxhUnV3N0hsakV4SGwtRFJpcFpZX21CMWlxMWIwek5iWEU?oc=5)
+### [Cancer du pancréas : un accord trouvé pour "un accès accéléré" au nouveau traitement Rasonque en France - Corse Matin](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNLTQxQzlPZm9fRnZVYXBYa1R2MUtLMHJCWGducVNwTWMwNDExSEZib3FUcHFwZE1KZ3hQZklRc01oX2plTjFaZERpU01zYlZQVHctZTNWVFdlNkFEaHNxWm94NENZQTkyUmZpVi1Td09ILVpoMlJSSEtYOTE3aTQ5OTRNanlPN2F3MmVrbG5Ha1pIWE5oMzJpQkF5R3pxSDZxU3FQSk5JYVRieFNlMDU0a2lpcE5hVVB1dlBHU2R6WkhxZGpjUVg3NF94cW5tbjQyclJ3U2lNTFJiRUszcXEzWmVOSWdOdHBmRGlwRXNidXQ3Q0E?oc=5)
 
 2026-12-24 <span class="news-indication-tag">cancer</span>
 
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Lymphosarcome (lymphosarcoma)&nbsp;» (L4)</span>
 
-Source: [La Voix du Nord](https://news.google.com/rss/articles/CBMizwFBVV95cUxNZzl3cGtSVE5ocmt4SjdLclJPMENkVkszV3Rsb2ttX3o1bGJqUDNkU3pTeHJ5NlJxUkpZTkh2eFlzTFdCM0pBOVhDYllqWjdHVlBGNlVZNEVueTJmQnFUYXhwdEh2Z2pHNUlWRnYzMklxUzNLa05Kb3hsLWh0OEN4aElKWEUzOFd5bmhnR05weGVuUXNReWhOM3JnN0xLQ1lTMFNfOWRSclUwdi1XOWxhUnV3N0hsakV4SGwtRFJpcFpZX21CMWlxMWIwek5iWEU?oc=5) · [Corse Matin](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNLTQxQzlPZm9fRnZVYXBYa1R2MUtLMHJCWGducVNwTWMwNDExSEZib3FUcHFwZE1KZ3hQZklRc01oX2plTjFaZERpU01zYlZQVHctZTNWVFdlNkFEaHNxWm94NENZQTkyUmZpVi1Td09ILVpoMlJSSEtYOTE3aTQ5OTRNanlPN2F3MmVrbG5Ha1pIWE5oMzJpQkF5R3pxSDZxU3FQSk5JYVRieFNlMDU0a2lpcE5hVVB1dlBHU2R6WkhxZGpjUVg3NF94cW5tbjQyclJ3U2lNTFJiRUszcXEzWmVOSWdOdHBmRGlwRXNidXQ3Q0E?oc=5)
+Source: [Corse Matin](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNLTQxQzlPZm9fRnZVYXBYa1R2MUtLMHJCWGducVNwTWMwNDExSEZib3FUcHFwZE1KZ3hQZklRc01oX2plTjFaZERpU01zYlZQVHctZTNWVFdlNkFEaHNxWm94NENZQTkyUmZpVi1Td09ILVpoMlJSSEtYOTE3aTQ5OTRNanlPN2F3MmVrbG5Ha1pIWE5oMzJpQkF5R3pxSDZxU3FQSk5JYVRieFNlMDU0a2lpcE5hVVB1dlBHU2R6WkhxZGpjUVg3NF94cW5tbjQyclJ3U2lNTFJiRUszcXEzWmVOSWdOdHBmRGlwRXNidXQ3Q0E?oc=5)
 
 ---
 
@@ -524,16 +534,6 @@ Source: [Top Santé](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQTFZ3VG
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Lymphosarcome (lymphosarcoma)&nbsp;» (L4)</span>
 
 Source: [France 3 Régions](https://news.google.com/rss/articles/CBMizgJBVV95cUxNQVlMdWRtcU1hajBMVVo5ODFMbTg4c0tRYXBMMnpxNk1QVDE5cGU3eUZTZTFnVjB5RE9WZFE5azJqbU9yc2k3TDE0ajk1dDFZMnNhVzJEOHVaY2lsZjU0UVd5UXNuZFFtWlR6VS1idm1UY1gyTG5IM1VuZFZyTUFLaWlaZTVuWERMeFdad2hwamd6VUNZNjJaTzJHb3JvNGx1OGY4NTFvMnRNWEQ3aFlEVG50ZFJ1bk1Dckc5MUJ6dkhtZW45WmRGWXdQN1ZkVjRMZXBmYXU3RkpmWWw0enNyN3h1Q2NZVUV1dC1lT0xHRjVud0l4QWFEUmIwd3JNRHgwZElMbENsOUJUbjNZUmVMejNFQS1iTTI1LUthS2wzamszQXRtdmo2cWFRNFRQd2NWUVpHWWk3OHpualZSSVl6V0pjdnhlSVgtRy1qbUVB?oc=5)
-
----
-
-### [Les campagnes plus vulnérables face au cancer colorectal](https://news.google.com/rss/articles/CBMiowFBVV95cUxOY0dKbUhkRHF0Yzk3UXJVREE0NTJWM2VlX1lTNTQ1ZWNoMjRlT1lHbGJCaWdsZ1ZwazJMa08wWVJrbHB2cC00aG9zUktReHkyajNOSkQ2bEphb19qbkJQV3RROVV4UVM3SGpoWXJ0cWt2MllValBCdTJGR3RhaFI4eXQ2VTRCelZSX1FFNXNPQjVxajNqelYyUFhjelJrSjd0eUxB?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Lymphosarcome (lymphosarcoma)&nbsp;» (L4)</span>
-
-Source: [JIM.fr](https://news.google.com/rss/articles/CBMiowFBVV95cUxOY0dKbUhkRHF0Yzk3UXJVREE0NTJWM2VlX1lTNTQ1ZWNoMjRlT1lHbGJCaWdsZ1ZwazJMa08wWVJrbHB2cC00aG9zUktReHkyajNOSkQ2bEphb19qbkJQV3RROVV4UVM3SGpoWXJ0cWt2MllValBCdTJGR3RhaFI4eXQ2VTRCelZSX1FFNXNPQjVxajNqelYyUFhjelJrSjd0eUxB?oc=5)
 
 ---
 

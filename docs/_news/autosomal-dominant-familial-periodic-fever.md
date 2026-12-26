@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur TRAPS (autosomal dominant familial periodic fever)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur TRAPS (autosomal dominant familial periodic fever). 4 articles, 1 médicaments associés."
+description: "Actualités santé sur TRAPS (autosomal dominant familial periodic fever). 6 articles, 1 médicaments associés."
 permalink: /news/autosomal-dominant-familial-periodic-fever/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-26
 ---
 
 # Actualités sur TRAPS (autosomal dominant familial periodic fever)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent TRAPS (autosomal dominant familial periodic fever) ?">
-<strong>TRAPS (autosomal dominant familial periodic fever)</strong> compte actuellement <strong>4 articles d’actualité</strong> et 1 médicaments associés.
+<strong>TRAPS (autosomal dominant familial periodic fever)</strong> compte actuellement <strong>6 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;TRAPS&nbsp;»
 </ul>
 </div>
 
-## Actualités associées (4)
+## Actualités associées (6)
+
+### [Aidez-moi à faire avancer ce combat : Tarn : stop aux « ball-traps » sur canards d'élevage au domaine de Sabournac](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNW9EQWdFQ3lJZEhha3hxZHg2bFBkR3J2Qzd6X3Nsd2pIbDF6MFd3RVlBUHFwX21VZml4VENEZ2ZteHlESmVUcDdockE1N1hHWElsSU9aTk9TYVpSYUJBaDBudnJJSHRtdV9yNkQxT0Nac0xkSkktZWg5cnpSSU1HblFxTkRPWjcwX3pN?oc=5)
+
+2026-12-24
+
+Source: [MyPetition.org](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNW9EQWdFQ3lJZEhha3hxZHg2bFBkR3J2Qzd6X3Nsd2pIbDF6MFd3RVlBUHFwX21VZml4VENEZ2ZteHlESmVUcDdockE1N1hHWElsSU9aTk9TYVpSYUJBaDBudnJJSHRtdV9yNkQxT0Nac0xkSkktZWg5cnpSSU1HblFxTkRPWjcwX3pN?oc=5)
+
+---
+
+### [Thiès - 300,000 FCFA and an obscene video call demanded: a young woman traps a cybersecurity student](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQTGw3UjZDZlZkNGxLQ29peFl6Z004Si1qTjI0RmRaUW53MkhFTC1XaW1JMF9DS3hjaURDUzZmSTFaVDF5Y1hnRkR4U2JIbWk4SjRkdnJkZHRhdDgzb0RtaWEtNnJWdU5Ub19NaG1GZGxuMFlNSnhqNXVEcGNFSWlTdXNaRm1PVU4zZDBfZDFEUUtvdmhTdUtOaHJCU09IQXRfalp6emVibWV5eTczRkxLWE1yMmQ1M3lyYlprMWJ0X3k5aHllX09nQktqR25tMy1ya2RfYjVFN2VvY2pSc3UxU0kwZ0lGWnhlQUc5UERoU0dIdF93aWhV?oc=5)
+
+2026-12-23
+
+Source: [Seneweb](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQTGw3UjZDZlZkNGxLQ29peFl6Z004Si1qTjI0RmRaUW53MkhFTC1XaW1JMF9DS3hjaURDUzZmSTFaVDF5Y1hnRkR4U2JIbWk4SjRkdnJkZHRhdDgzb0RtaWEtNnJWdU5Ub19NaG1GZGxuMFlNSnhqNXVEcGNFSWlTdXNaRm1PVU4zZDBfZDFEUUtvdmhTdUtOaHJCU09IQXRfalp6emVibWV5eTczRkxLWE1yMmQ1M3lyYlprMWJ0X3k5aHllX09nQktqR25tMy1ya2RfYjVFN2VvY2pSc3UxU0kwZ0lGWnhlQUc5UERoU0dIdF93aWhV?oc=5)
+
+---
 
 ### [« Ball-traps sur canards », « parc d’attractions pour chasseurs »… Un domaine accusé d’actes de cruauté dans le Tarn](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOY3lDSTJhbU0zSktCZWxWU3ZUSlE0NjIydlBCRGRBRnlkZFlIa0JGQnZjZXY3V3dIUV9CTmdhZjJTeUhoR1NLV0VDdTFNVXVwY2pWYlVjblo4NVQzbjBkMXJkeDg5Z0FYbWo2WDFWTkFxSmYwb2xyNDhCOVl6Yzl4a1ptcUpiSFNLemp6d1B1N0VGNFB2aXBvdmRDNjV3U1Y1RFFrYUEybTZrZlVEVDJ3ZUZaVWRRRkE4WlhGWVdMdzhFQ3FyOUNzTGhGT1ZiVWNpeUJ3MFJIUWtUY2x4Y2xHR3EwN2FlaEx0MW5LbVZrYW5FdzA?oc=5)
 
