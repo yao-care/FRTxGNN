@@ -94,6 +94,16 @@ Source: [24matins](https://news.google.com/rss/articles/CBMimgFBVV95cUxNTENkYXZU
 
 ---
 
+### [Fibromyalgie dans la fonction publique, congé de longue maladie ou imputabilité au service refusés : contester et récupérer son traitement - Hassan KOHEN](https://news.google.com/rss/articles/CBMirAFBVV95cUxOMnlpVmJrcXR3aUxYajBPNzFlMDJBMGRmZGFXSTBWV2x3VlJKd1VFZXYwWkY3WXhubDVjTVlfY1FnaHp4NWhnMWs4SEFYUGloTFFlTXYwNk5FeUdJSUY1YlNIaUh4Q3JVM3cwMlVXOVZrd3daaGdsX2FRcm14ZG5SMVl4YTNfT240T3YxbzlEcGNval9mTU5vaXVaa3lzNllhTmVtV29mZmIwamFC?oc=5)
+
+2026-12-24 <span class="news-indication-tag">fibromyalgie</span>
+
+<span class="news-basis">Lien: “fibromyalgie” → indication prédite «&nbsp;fibromyalgia&nbsp;» (L5)</span>
+
+Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMirAFBVV95cUxOMnlpVmJrcXR3aUxYajBPNzFlMDJBMGRmZGFXSTBWV2x3VlJKd1VFZXYwWkY3WXhubDVjTVlfY1FnaHp4NWhnMWs4SEFYUGloTFFlTXYwNk5FeUdJSUY1YlNIaUh4Q3JVM3cwMlVXOVZrd3daaGdsX2FRcm14ZG5SMVl4YTNfT240T3YxbzlEcGNval9mTU5vaXVaa3lzNllhTmVtV29mZmIwamFC?oc=5)
+
+---
+
 ### [FNB Momentum: profiter des rendements sans maux de tête - Les Affaires](https://news.google.com/rss/articles/CBMilAFBVV95cUxQaWVfLXo5RV95aE9jUFNLZUwxaHdFVW5ZNUdRM2dzRjkzdXlmTFdEX1JzUC1VUF9VSkU1MUFrcWZTa0tsYUZXazVpQXFlMUd4RC1rWHhISGNHRzd3ODZZQ1ZLNER5eEgxeHV0UmNDbUFObzQyMlczNnFkbGVYNjduTTJVb25sc2k4dWpVYTBkYl96cGgz?oc=5)
 
 2026-12-23 <span class="news-indication-tag">maux de tête</span>
@@ -121,6 +131,26 @@ Source: [Actu.fr](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNamZ4eERYW
 <span class="news-basis">Lien: “tendinite” → indication prédite «&nbsp;tendinitis&nbsp;» (L5)</span>
 
 Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMinAFBVV95cUxPQXdnSkdwbHR3SWVrZ0VSeDhYaW9NRW0wbUpLSXpwWUZFQThWbkhHQmtEXzdDYWhHM2hoVVhkN2xpQWJ3MDVKYTJPZV9Fdmhwd3FHNjNRdzZuemtQckVhRlJhVTFyMHhPV1lPRFdSVlRNT1pGS2xIRlZsTGhFT3BERjdPQlhpRE15aHpuWTVEbURSRjJTRS1ILUhLcE0?oc=5)
+
+---
+
+### [Fibromyalgie, l'assurance de prêt refuse de payer : contester l'exclusion et obtenir la prise en charge du crédit - Hassan KOHEN](https://news.google.com/rss/articles/CBMijwFBVV95cUxPMllSWWUtSDZ3Y3dBUnR3a0N1ZDBFSmpuV09SVVVkU3ZOSWNDRWFOVmRncGxfV3lnelRLM001bU5HMWl3dUpiRi15Uy1DbUw2WVJ6b2syUEVPU2xXeGNnSHhvZ0hKaEZLZjJRODNjUm1vSnhQOHcwcFlRM0c2VG53RXJfX01jRDNUb3IwZUdpdw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">fibromyalgie</span>
+
+<span class="news-basis">Lien: “fibromyalgie” → indication prédite «&nbsp;fibromyalgia&nbsp;» (L5)</span>
+
+Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMijwFBVV95cUxPMllSWWUtSDZ3Y3dBUnR3a0N1ZDBFSmpuV09SVVVkU3ZOSWNDRWFOVmRncGxfV3lnelRLM001bU5HMWl3dUpiRi15Uy1DbUw2WVJ6b2syUEVPU2xXeGNnSHhvZ0hKaEZLZjJRODNjUm1vSnhQOHcwcFlRM0c2VG53RXJfX01jRDNUb3IwZUdpdw?oc=5)
+
+---
+
+### [« Cette maladie, c’est l’enfer jour et nuit » : depuis dix ans, l’association Fibromyalgie Aube rompt l’isolement des malades - L'Est éclair](https://news.google.com/rss/articles/CBMizwFBVV95cUxQa3FUSXBWel9acGRXOUVCR2RITkxNd0VoQWhKVkRackVpbkJ5YnduWU5jaGF3WS00OXlGMWQ3QXNDenI0cXloaU5qVUNuSWM0WmxyQnBHREw2bGFwTXczVWZ5YzBEemlRMGlpWFJtaFpGQ0YtVm1JejdNSi1TZUNWdFI3Yno2TjZERDVCRmRLSVpQLUpwQm9jS19paDFVUmM4aU1HUy12WGF3ZTdyRHJNV2tXSmhnSnM3Ql9zVzFUcGlnTHktZExiRWxZc1hmSEE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">fibromyalgie</span>
+
+<span class="news-basis">Lien: “fibromyalgie” → indication prédite «&nbsp;fibromyalgia&nbsp;» (L5)</span>
+
+Source: [L'Est éclair](https://news.google.com/rss/articles/CBMizwFBVV95cUxQa3FUSXBWel9acGRXOUVCR2RITkxNd0VoQWhKVkRackVpbkJ5YnduWU5jaGF3WS00OXlGMWQ3QXNDenI0cXloaU5qVUNuSWM0WmxyQnBHREw2bGFwTXczVWZ5YzBEemlRMGlpWFJtaFpGQ0YtVm1JejdNSi1TZUNWdFI3Yno2TjZERDVCRmRLSVpQLUpwQm9jS19paDFVUmM4aU1HUy12WGF3ZTdyRHJNV2tXSmhnSnM3Ql9zVzFUcGlnTHktZExiRWxZc1hmSEE?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ Source: [Clubic.com](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOdE51V0
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [Zonebourse Suisse](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQTmU5NlVRakFxZW03UXJEaF9qa0pGUVcyUWwxaVYzZXNCSWJGTWIzaXh1QnU0Xy1uWGxkeGwtM0V6QjdhX2NjZzc2OXZYMlVSWnFqemQ3TDJzdWlMQU45WTNHV25oRGhEWHRjbmxfXzU4YmNIWkNURGJwT1NueTJQUWs5ZXluQW85V1J4bE8xY0I0ZGptSTY5MXdzQWNQTW5Jd2ZaRVp0djVpR0t0VEpXSjlwWlU3YlJCYXVlZVE5Rzh4TXFkai1JdVJVY1JLT1h1ZldHN2tKTG1qeXVpek10aHJXdVZGZi1zN0VMT0U5WE9EUQ?oc=5)
-
----
-
-### [Fibromyalgie : un nouvel espoir pour les patients - Midi Libre](https://news.google.com/rss/articles/CBMinAFBVV95cUxNa3oxbHlnZHFPcXV3d29sYWJyXzc1cmo3ZXNUbXJ1SjFTSXJHTE15TUZwRk4xYlFKRVBlbU0yaE00WFBtTi1abm1BbDlJWDFLQ2cyTkNMNERTbGppbS1DdldNWEdSWTVoZW5WM1ZNYjFzTnR0ZXI1RUdsNHNyUnRrVUQyX01IQUxSM2F0RHhtSHNiQ2RsdjB6Y2tpOW0?oc=5)
-
-2026-12-08 <span class="news-indication-tag">fibromyalgie</span>
-
-<span class="news-basis">Lien: “fibromyalgie” → indication prédite «&nbsp;fibromyalgia&nbsp;» (L5)</span>
-
-Source: [Midi Libre](https://news.google.com/rss/articles/CBMinAFBVV95cUxNa3oxbHlnZHFPcXV3d29sYWJyXzc1cmo3ZXNUbXJ1SjFTSXJHTE15TUZwRk4xYlFKRVBlbU0yaE00WFBtTi1abm1BbDlJWDFLQ2cyTkNMNERTbGppbS1DdldNWEdSWTVoZW5WM1ZNYjFzTnR0ZXI1RUdsNHNyUnRrVUQyX01IQUxSM2F0RHhtSHNiQ2RsdjB6Y2tpOW0?oc=5)
-
----
-
-### [Migraine : une nouvelle toxine botulique aux portes de l'autorisation de mise sur le marché](https://news.google.com/rss/articles/CBMixwFBVV95cUxQNFZIMVVRTnctZVljcDRWelUtaWRVREUzblJwcmlFYzhFanNmTF9PSmJjUWp5SlAtM3FFRl9hR0h5OG9TS0xyN0Q4YWFldzZTd0FMR3RLbVk0Tk1yYXNaZVVzbDZCTEZ5ekFCc1RlajNnR1VYU2ZpMS1vdWtaa3ByLUtrdWo3TkJnd2F5OHI2c1dyb3h0dE04NVRVdnRTNTV5WG5nU1lIRWsyVEJKT3ZrZDcwUl8zdUpXTi1Pek1ieGRKV0ZpTC1B?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Whatsupdoc](https://news.google.com/rss/articles/CBMixwFBVV95cUxQNFZIMVVRTnctZVljcDRWelUtaWRVREUzblJwcmlFYzhFanNmTF9PSmJjUWp5SlAtM3FFRl9hR0h5OG9TS0xyN0Q4YWFldzZTd0FMR3RLbVk0Tk1yYXNaZVVzbDZCTEZ5ekFCc1RlajNnR1VYU2ZpMS1vdWtaa3ByLUtrdWo3TkJnd2F5OHI2c1dyb3h0dE04NVRVdnRTNTV5WG5nU1lIRWsyVEJKT3ZrZDcwUl8zdUpXTi1Pek1ieGRKV0ZpTC1B?oc=5)
-
----
-
-### [AbbVie publie des résultats complets positifs de phase 3 pour Aquipta dans la prévention de la migraine menstruelle - Zonebourse Suisse](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQdjhTWVR5TG9MMVFHMnN1NG9OSE9INU9oeDVwcUU5dVZXRHdmOEhPTHZkUXRNQ01rUWViUFVfaFB1eWZ2ejBsVHdSSFhsQ3dxVFJGMHJIc2JPZEp6OU1OYkxTMTF4M3dyQUFBV0Z6aWpUeFQ2TDdOR1g4UkhGaTJMcHNzZm9ycFBHUWJHbVIzM0h3U2o3dV90cXpURGZRMFZ5Wm1IU2gteV90SW1LNWdzUGt0clJ3Q3lkeEF0dGxrUmpOUWpTb1hYd0N4cWFyVURQdWFadldXR2ZNcW0zbGlBbFRRNW0zU0ZMNFJYUTRPam5qQQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Zonebourse Suisse](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQdjhTWVR5TG9MMVFHMnN1NG9OSE9INU9oeDVwcUU5dVZXRHdmOEhPTHZkUXRNQ01rUWViUFVfaFB1eWZ2ejBsVHdSSFhsQ3dxVFJGMHJIc2JPZEp6OU1OYkxTMTF4M3dyQUFBV0Z6aWpUeFQ2TDdOR1g4UkhGaTJMcHNzZm9ycFBHUWJHbVIzM0h3U2o3dV90cXpURGZRMFZ5Wm1IU2gteV90SW1LNWdzUGt0clJ3Q3lkeEF0dGxrUmpOUWpTb1hYd0N4cWFyVURQdWFadldXR2ZNcW0zbGlBbFRRNW0zU0ZMNFJYUTRPam5qQQ?oc=5)
 
 ---
 

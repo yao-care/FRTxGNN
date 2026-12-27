@@ -508,6 +508,16 @@ Source: [Futura, le média qui explore le monde](https://news.google.com/rss/art
 
 ---
 
+### [Cancer du pancréas : Emmanuel Macron annonce un accord pour « un accès accéléré » au médicament Rasonque en France - Le Monde.fr](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPTnJmcUYxQWRYZ2NwQno4QllQa2stNVZwbHJ6eWRfdHRuTmllNnpRMDc0enU3WWpKSDROTjdUbUQtYlUtMWcyU2FJYXhJb3kyR1g3dWM1aFU4dWV4cm50STJhR3dyMnd5ZHNibDY5VWcwS2l1Nkt4c2Yza1M0blVXamtGdjBfUGlNRndtTFlEaTk4bkhlNjMtb2VsLWUtYzV3ZUNFT21ZWXRabVFieGJaMVVENW1EWW93YUJObm1TOVN2NUR3N3VfZUtMSDhuWmtrOXlGS3hPTVhhR2I4NnVOSUhRcmtfaFlUbW5QaEhqek1lM3FOSmE0a2VyWDlWeDVHc2JrdGVoOXY?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Leucémie myéloïde (myeloid leukemia)&nbsp;» (L4)</span>
+
+Source: [Le Monde.fr](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPTnJmcUYxQWRYZ2NwQno4QllQa2stNVZwbHJ6eWRfdHRuTmllNnpRMDc0enU3WWpKSDROTjdUbUQtYlUtMWcyU2FJYXhJb3kyR1g3dWM1aFU4dWV4cm50STJhR3dyMnd5ZHNibDY5VWcwS2l1Nkt4c2Yza1M0blVXamtGdjBfUGlNRndtTFlEaTk4bkhlNjMtb2VsLWUtYzV3ZUNFT21ZWXRabVFieGJaMVVENW1EWW93YUJObm1TOVN2NUR3N3VfZUtMSDhuWmtrOXlGS3hPTVhhR2I4NnVOSUhRcmtfaFlUbW5QaEhqek1lM3FOSmE0a2VyWDlWeDVHc2JrdGVoOXY?oc=5)
+
+---
+
 ### [Cancer du pancréas : le cri de la varoise Valérie Paecht entendu par l’Élysée](https://news.google.com/rss/articles/CBMiwgFBVV95cUxONEJtdkdDXzNlLU5ic0ZYWFA3eVFqeTFRZzJGV3JfSkNINU5DanhBWHFyMFZjYWdZdWtVLUZDMHpjRFRQdGRjWlpYRFVPc1lJTFVDbGF5UDlQR0dUcVl0R05VTTZOelhRZjVlM3ZuQldMZnAyMGVkSDBYQkgzSDh3eVI1aVo1QUJBYzlHN2NvSlZZZ2JjMkV5Y253eWJkZmpjalIzRktSVDJlcU9Pbnc1RkFDNmY5UWV6NDUwRDJ3T0RuUQ?oc=5)
 
 2026-12-24 <span class="news-indication-tag">cancer</span>
@@ -525,16 +535,6 @@ Source: [www.lamarseillaise.fr](https://news.google.com/rss/articles/CBMiwgFBVV9
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Leucémie myéloïde (myeloid leukemia)&nbsp;» (L4)</span>
 
 Source: [ici.fr](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPV0NUX1kxdDh1RXc2VHhnUkgydWRWLUl6SGU3R1NoSGxzanhzTE9nbEo0bkpnZHVibklUZDlaazBYYlhNcHRSbWNlOXU0T2h5aTJxRDNibEs0QjI5TGVpel8ySHMydWVYZG9YMGN1Wk16anJ1NkV3bW5zY2VTdTNVNjJrVEJJUmN4c2Rvakw5MWplNzVweHJ6b3QtbFF3RHFzQVhQSlZLeDEyaHFfa2pGeVJEYlZ6YXdVLXI2Q0dBRjhBWFJtQmZnbDE1dldyNUlBRUg0eXo4TFFPQ0dkWGdxRDNXanZVRWFjUVpJNVo3aklQMEFHcFRxdGt3ODR0Z0stRWpIR3MxdkY?oc=5)
-
----
-
-### [Cancer du pancréas : un accord trouvé pour "un accès accéléré" au nouveau traitement Rasonque en France - Corse Matin](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNLTQxQzlPZm9fRnZVYXBYa1R2MUtLMHJCWGducVNwTWMwNDExSEZib3FUcHFwZE1KZ3hQZklRc01oX2plTjFaZERpU01zYlZQVHctZTNWVFdlNkFEaHNxWm94NENZQTkyUmZpVi1Td09ILVpoMlJSSEtYOTE3aTQ5OTRNanlPN2F3MmVrbG5Ha1pIWE5oMzJpQkF5R3pxSDZxU3FQSk5JYVRieFNlMDU0a2lpcE5hVVB1dlBHU2R6WkhxZGpjUVg3NF94cW5tbjQyclJ3U2lNTFJiRUszcXEzWmVOSWdOdHBmRGlwRXNidXQ3Q0E?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Leucémie myéloïde (myeloid leukemia)&nbsp;» (L4)</span>
-
-Source: [Corse Matin](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNLTQxQzlPZm9fRnZVYXBYa1R2MUtLMHJCWGducVNwTWMwNDExSEZib3FUcHFwZE1KZ3hQZklRc01oX2plTjFaZERpU01zYlZQVHctZTNWVFdlNkFEaHNxWm94NENZQTkyUmZpVi1Td09ILVpoMlJSSEtYOTE3aTQ5OTRNanlPN2F3MmVrbG5Ha1pIWE5oMzJpQkF5R3pxSDZxU3FQSk5JYVRieFNlMDU0a2lpcE5hVVB1dlBHU2R6WkhxZGpjUVg3NF94cW5tbjQyclJ3U2lNTFJiRUszcXEzWmVOSWdOdHBmRGlwRXNidXQ3Q0E?oc=5)
 
 ---
 
