@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Volanesorsen. 10 indications prédites."
 permalink: /news/volanesorsen/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Actualités sur Volanesorsen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Volanesorsen ?">
-<strong>Volanesorsen</strong> compte actuellement <strong>26 articles d’actualité</strong> et 10 indications prédites.
+<strong>Volanesorsen</strong> compte actuellement <strong>27 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Cette page associe les indications prédites par l’IA pour Volanesorsen aux de
 <p><a href="{{ '/drugs/volanesorsen/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (26)
+## Actualités associées (27)
+
+### [Regeneron indique que l’association de cemdisiran et de pozelimab atteint les principaux objectifs d’un essai de phase avancée dans l’hémoglobinurie paroxystique nocturne](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOLXJibFR2aUZnbG5yMUJKX1l4ZUd2S3pUT3dXYUZoa3BLYlFjVlQ2cXVaSXBweW9CQmJKX1Y1OXBjeUtPWkstTWg4aUdsMmVPSkpMMDNUdTlXZXFsTG5sdmVlVzVzMGtUYmM3emVtZkVncUVNLTJiS3Fndi1fbG4zdFF5b2NZMUY2ckZYanZTWEJQbF95S01HVHpBb2VPaGt0LVBGeTR0d3IyeXlyc2lONjFJcENrSWhFdXk4d0ZPYllKeEdNUWFmWTN5SXJ2RS0xTkRKcWR3RGtITFprYWZoODlBaUtiRFM4dFozWmxUNjQzQQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hémoglobinurie paroxystique nocturne</span>
+
+<span class="news-basis">Lien: “hémoglobinurie paroxystique nocturne” → indication prédite «&nbsp;paroxysmal nocturnal hemoglobinuria&nbsp;» (L5)</span>
+
+Source: [Zonebourse](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOLXJibFR2aUZnbG5yMUJKX1l4ZUd2S3pUT3dXYUZoa3BLYlFjVlQ2cXVaSXBweW9CQmJKX1Y1OXBjeUtPWkstTWg4aUdsMmVPSkpMMDNUdTlXZXFsTG5sdmVlVzVzMGtUYmM3emVtZkVncUVNLTJiS3Fndi1fbG4zdFF5b2NZMUY2ckZYanZTWEJQbF95S01HVHpBb2VPaGt0LVBGeTR0d3IyeXlyc2lONjFJcENrSWhFdXk4d0ZPYllKeEdNUWFmWTN5SXJ2RS0xTkRKcWR3RGtITFprYWZoODlBaUtiRFM4dFozWmxUNjQzQQ?oc=5)
+
+---
 
 ### [Regeneron indique que l’association de cemdisiran et de pozelimab atteint les principaux objectifs d’un essai de phase avancée dans l’hémoglobinurie paroxystique nocturne - Zonebourse Suisse](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNTW9CRUVJRHlkNmwtNHJoZTZYLXhabWp4M255SUNWTXZyNnhjRkk2Y2d0b2s0YzFka0RBQlJBdUFtSi1DaDZpMTFVSEZiWlJxeGU5ZnVzem5qSURqbmZFcWFxbDVEcXlsZ2wtS3BMZDZHWjd3cFJ2aGVvQ0pxMWpldTdFSWxLOHEybjlWdGZuQlRSUXdwcXo0Z04zWFBQaVVLQkpNT2diZTBLZmJzOHRkTEl6RXhwbll3SnhNWUJsLU11Q0VydEt1SkstYTAyWTJZRXRabWZObTNjdlVhZlBhdC1EQUFBLWplMUtyand2dkc?oc=5)
 

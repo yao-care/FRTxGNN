@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur hypertension"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur hypertension. 15 articles, 1 médicaments associés."
+description: "Actualités santé sur hypertension. 16 articles, 1 médicaments associés."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Actualités sur hypertension
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent hypertension ?">
-<strong>hypertension</strong> compte actuellement <strong>15 articles d’actualité</strong> et 1 médicaments associés.
+<strong>hypertension</strong> compte actuellement <strong>16 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;hypertension&
 </ul>
 </div>
 
-## Actualités associées (15)
+## Actualités associées (16)
 
 ### [Afrique du Sud : un médicament contre l'hypertension rappelé en urgence après des falsifications](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPalNoZEp6MjJrM3V1QjcxOVY0THozanBwM1ljS2c5VDZCLTZaMi1ESVVmWmpDVlhJUktVUER3czBWek4tWm9McWgycEZjQWU0ZldxeVhtY1drNUItT3lXT0JwOXN1dHNmM1lXblk3cWZ0dW91Tk1Pd1ZLNVFOeXpydkIwNWVlNjNwcG5uMk9wMzZzRU5yb18wUjdWdG8wSFVEdHJvMG1jZWRJdWllVTRIWDIyREdqdzRqNXpjLVo0clJfSHI2YmNxY3dURlpPT1RydzlBWjBJNU9QNmx0UDNNbmotNk1EcWFOOFZ5VmZ6cEdYQ2E5OS1MdkR6cw?oc=5)
 
@@ -45,6 +45,14 @@ Source: [Koaci](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPalNoZEp6MjJ
 2026-12-22
 
 Source: [وكالة سبأ](https://news.google.com/rss/articles/CBMiT0FVX3lxTE96eVZCWkJzcktCTzl4bjBfNDU3QjZFT19iX2FXakxBWTZNYnVNelVOaDNCbXJiOVI1cExZWkpmNENhZE5mUjNtblBVMkVubDg?oc=5)
+
+---
+
+### [Mineralys bondit après l'autorisation d'un médicament contre l'hypertension aux États-Unis](https://news.google.com/rss/articles/CBMi_AFBVV95cUxONWNxOVh5dTRibmZQc2ZOcG5qTEV1UVd2QlItSWpkTkItY1lxWEZRWnlnUUVKeWp3VDlGbDI0MTJVUFo4cUVLTlhNZGZfcjIzdGZ2MXRwZ3M5bEljV3Foa0hjc3pVZS14SHMxWVE5U0hqNjZGYV8tZWRnR1BSYjEwWnpNV0xubFZ2VzZWV0hLLXZkX2J5UXRZOHlXemI2V05rcGt5MFVJYkxCWWc0WkhpYWFxWUJvZEt0bWpUbzI5WjNPb1JJUzhWSEZ6dEFJMnAyTUF6LTlrNnZkUUxFOTlFUk95cmktT05maVZiNExCUEdIR0p6M2E4ZVd4TzfSAYICQVVfeXFMTzlQNXNPT1JjR3ZWVWE0ckxkMmx0YmxYMFpiMS1vaDdnOTJTb2RHMFc5UXlwVGZ2UTNFOWJlSS1FaVlxQ2lpN05wcE1qbkxhaWRXQjVqdWJRS01EaV9VNkJvTnNnbGdPNnlON2dYMHByTExLQ2hWbTk4QU4xQkl5Q2xjOFh3U2hCYWZKNm5aQnhGT3NHdU94X1R2WFRMRzgzX0hqNXFEeTQ0MEFDM1M3Rk5WaTV1cUlXOXR6cVFDTzJsT0N0TEhKT1hDakRnbGxYdzU0ejVWRzdhcWQ2ZmMwTGFjTGVyMFFKUjRwZ01kUkdMbHhrekRUSVlrRGszYU1wRDBR?oc=5)
+
+2026-12-21
+
+Source: [Boursorama](https://news.google.com/rss/articles/CBMi_AFBVV95cUxONWNxOVh5dTRibmZQc2ZOcG5qTEV1UVd2QlItSWpkTkItY1lxWEZRWnlnUUVKeWp3VDlGbDI0MTJVUFo4cUVLTlhNZGZfcjIzdGZ2MXRwZ3M5bEljV3Foa0hjc3pVZS14SHMxWVE5U0hqNjZGYV8tZWRnR1BSYjEwWnpNV0xubFZ2VzZWV0hLLXZkX2J5UXRZOHlXemI2V05rcGt5MFVJYkxCWWc0WkhpYWFxWUJvZEt0bWpUbzI5WjNPb1JJUzhWSEZ6dEFJMnAyTUF6LTlrNnZkUUxFOTlFUk95cmktT05maVZiNExCUEdIR0p6M2E4ZVd4TzfSAYICQVVfeXFMTzlQNXNPT1JjR3ZWVWE0ckxkMmx0YmxYMFpiMS1vaDdnOTJTb2RHMFc5UXlwVGZ2UTNFOWJlSS1FaVlxQ2lpN05wcE1qbkxhaWRXQjVqdWJRS01EaV9VNkJvTnNnbGdPNnlON2dYMHByTExLQ2hWbTk4QU4xQkl5Q2xjOFh3U2hCYWZKNm5aQnhGT3NHdU94X1R2WFRMRzgzX0hqNXFEeTQ0MEFDM1M3Rk5WaTV1cUlXOXR6cVFDTzJsT0N0TEhKT1hDakRnbGxYdzU0ejVWRzdhcWQ2ZmMwTGFjTGVyMFFKUjRwZ01kUkdMbHhrekRUSVlrRGszYU1wRDBR?oc=5)
 
 ---
 

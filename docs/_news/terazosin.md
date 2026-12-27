@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Terazosin. 10 indications prédites."
 permalink: /news/terazosin/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Actualités sur Terazosin
@@ -161,6 +161,16 @@ Source: [وكالة سبأ](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9
 <span class="news-basis">Lien: “Alopécie” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L5)</span>
 
 Source: [Investing.com France](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOTg4ZkQtUU0zaEszb1ZsSlZtYXRoNWhGLWpDTld1Njdibm1fT09oQUFYYjV5aFljdWFLN0hXeEFlWGQ1VUh0TWo5aFpSMVV4d0tNN2ZUa3YzZFdnbk9yT19nSkRtRDMzbGRBUDkyNFEyMkdNc1pTbk9TU3pkelZtdkt3alRVSzFSRGFJaF90SWNGUXBRWWlkRnVoRllSeE02WEZxeGhLSHdTMm0zbm9UV1V5bDY1UXNvcVVyLUxHbjRpaTZVYVltUg?oc=5)
+
+---
+
+### [Mineralys bondit après l'autorisation d'un médicament contre l'hypertension aux États-Unis](https://news.google.com/rss/articles/CBMi_AFBVV95cUxONWNxOVh5dTRibmZQc2ZOcG5qTEV1UVd2QlItSWpkTkItY1lxWEZRWnlnUUVKeWp3VDlGbDI0MTJVUFo4cUVLTlhNZGZfcjIzdGZ2MXRwZ3M5bEljV3Foa0hjc3pVZS14SHMxWVE5U0hqNjZGYV8tZWRnR1BSYjEwWnpNV0xubFZ2VzZWV0hLLXZkX2J5UXRZOHlXemI2V05rcGt5MFVJYkxCWWc0WkhpYWFxWUJvZEt0bWpUbzI5WjNPb1JJUzhWSEZ6dEFJMnAyTUF6LTlrNnZkUUxFOTlFUk95cmktT05maVZiNExCUEdIR0p6M2E4ZVd4TzfSAYICQVVfeXFMTzlQNXNPT1JjR3ZWVWE0ckxkMmx0YmxYMFpiMS1vaDdnOTJTb2RHMFc5UXlwVGZ2UTNFOWJlSS1FaVlxQ2lpN05wcE1qbkxhaWRXQjVqdWJRS01EaV9VNkJvTnNnbGdPNnlON2dYMHByTExLQ2hWbTk4QU4xQkl5Q2xjOFh3U2hCYWZKNm5aQnhGT3NHdU94X1R2WFRMRzgzX0hqNXFEeTQ0MEFDM1M3Rk5WaTV1cUlXOXR6cVFDTzJsT0N0TEhKT1hDakRnbGxYdzU0ejVWRzdhcWQ2ZmMwTGFjTGVyMFFKUjRwZ01kUkdMbHhrekRUSVlrRGszYU1wRDBR?oc=5)
+
+2026-12-21 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Lien: “hypertension” → indication d'origine</span>
+
+Source: [Boursorama](https://news.google.com/rss/articles/CBMi_AFBVV95cUxONWNxOVh5dTRibmZQc2ZOcG5qTEV1UVd2QlItSWpkTkItY1lxWEZRWnlnUUVKeWp3VDlGbDI0MTJVUFo4cUVLTlhNZGZfcjIzdGZ2MXRwZ3M5bEljV3Foa0hjc3pVZS14SHMxWVE5U0hqNjZGYV8tZWRnR1BSYjEwWnpNV0xubFZ2VzZWV0hLLXZkX2J5UXRZOHlXemI2V05rcGt5MFVJYkxCWWc0WkhpYWFxWUJvZEt0bWpUbzI5WjNPb1JJUzhWSEZ6dEFJMnAyTUF6LTlrNnZkUUxFOTlFUk95cmktT05maVZiNExCUEdIR0p6M2E4ZVd4TzfSAYICQVVfeXFMTzlQNXNPT1JjR3ZWVWE0ckxkMmx0YmxYMFpiMS1vaDdnOTJTb2RHMFc5UXlwVGZ2UTNFOWJlSS1FaVlxQ2lpN05wcE1qbkxhaWRXQjVqdWJRS01EaV9VNkJvTnNnbGdPNnlON2dYMHByTExLQ2hWbTk4QU4xQkl5Q2xjOFh3U2hCYWZKNm5aQnhGT3NHdU94X1R2WFRMRzgzX0hqNXFEeTQ0MEFDM1M3Rk5WaTV1cUlXOXR6cVFDTzJsT0N0TEhKT1hDakRnbGxYdzU0ejVWRzdhcWQ2ZmMwTGFjTGVyMFFKUjRwZ01kUkdMbHhrekRUSVlrRGszYU1wRDBR?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [Daily Beirut](https://news.google.com/rss/articles/CBMinAFBVV95cUxQLVNm
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [Actu.fr](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPa0ppTHBSaWVZLWNUVWtZaS1MalhhS2JYbDI0bW5CT2RfOXZOSGN6bjZ0M21LOGJlc1FLQ090OU92dW9xNzVPSmRqUzY3czRUdVhPNzBiX2UtME5oQnRGUjVpOWVKSVA1UjNLX2JPQk0zLVlsMXJZTV9GVmRFN1VieHp5cEpFVVJlUmx1UU1iaXN5SmV5QTBmWUREZHlhdUV0eDRSRVl1bjFIbTBpTlE3aE9ENnJ3Skt5RjFUVTMzcUZQT2NDalBVWTlJYU5NQTBhNVBRZWh6WHNxbUlGa2E4NjZ0OGJsZw?oc=5)
-
----
-
-### [Ipsen : Le traitement d'Ipsen a eu des résultats prometteurs sur les migraines chroniques mais moins sur les formes épisodiques, le laboratoire pharmaceutique recule en Bourse - BFM Bourse](https://news.google.com/rss/articles/CBMi3wJBVV95cUxOOHpOYWJqNUQxLTRmQWFXMU5lR01CWnFWQVk1a3VHSko4VXJKRzAyWXZHZWxVbm8yVVN1UTRRZGRUQW9sWjZuS3ZOMW1YWTJ5WTJkU1dHVjRYXzA2WWN4OTIyWmZiVWR2OHFleHl6NlN3d01Rc3VEOEhJWHplZ0tFcDA3ZERjNGdJWXplaXVuV2o0NHNRN3RIT0FDdHJxcUw3LXN0aWZvQjlNNTVkSVpvcy1LcVRXWmN0ZmpRek01cGM5cW9OdFRqS0czd2E0aTNsMktDcWtIbmM3NWVMdWVLMkhxVEZVRnVKTloxOFc3MUFPZVpyOV9uWmR3bWNGLUdoYTJnUE9GVlFDVUo5Z0tIbFhjLWg4aU5rcml3U3dVMXgyck9MX0NSbU9HR0Y4VWxrdWNYV1g4c0REY2t4SlJRcmhiUTBaclRLWEJlNjdPYmoyQUxibWEtR0ZtSGxlMzg?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraines</span>
-
-<span class="news-basis">Lien: “migraines” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [BFM Bourse](https://news.google.com/rss/articles/CBMi3wJBVV95cUxOOHpOYWJqNUQxLTRmQWFXMU5lR01CWnFWQVk1a3VHSko4VXJKRzAyWXZHZWxVbm8yVVN1UTRRZGRUQW9sWjZuS3ZOMW1YWTJ5WTJkU1dHVjRYXzA2WWN4OTIyWmZiVWR2OHFleHl6NlN3d01Rc3VEOEhJWHplZ0tFcDA3ZERjNGdJWXplaXVuV2o0NHNRN3RIT0FDdHJxcUw3LXN0aWZvQjlNNTVkSVpvcy1LcVRXWmN0ZmpRek01cGM5cW9OdFRqS0czd2E0aTNsMktDcWtIbmM3NWVMdWVLMkhxVEZVRnVKTloxOFc3MUFPZVpyOV9uWmR3bWNGLUdoYTJnUE9GVlFDVUo5Z0tIbFhjLWg4aU5rcml3U3dVMXgyck9MX0NSbU9HR0Y4VWxrdWNYV1g4c0REY2t4SlJRcmhiUTBaclRLWEJlNjdPYmoyQUxibWEtR0ZtSGxlMzg?oc=5)
 
 ---
 

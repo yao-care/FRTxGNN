@@ -42,6 +42,16 @@ Cette page associe les indications prédites par l’IA pour Doxorubicin aux der
 
 ## Actualités associées (50)
 
+### [Le ministère de la Santé a proposé une liste de 310 médicaments destinés au traitement des maladies rares, dont de nombreux traitements contre le cancer.](https://news.google.com/rss/articles/CBMitgFBVV95cUxOQkpDbDhyYXZlbG1Bb1gyUFhRTGtnOHFyenVjYlZMcVR4TlYtVjlBU2Nob2xaMTBPZXhPLXAyRGMyV2hGY3ZockhLMmhSWkJKUjZGT2NmWU11MmZBcFRjb29ReHo5a28teGl3X2ZmalZSbEMwTHRDMlR4Mk4tSWF3TFdjdTRXNmNWMXVpYkstVVNLLWVzR1hTemdFajFQb3JON1dGSElFLUhiLXV1d2U5YzVYeGtndw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L1)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMitgFBVV95cUxOQkpDbDhyYXZlbG1Bb1gyUFhRTGtnOHFyenVjYlZMcVR4TlYtVjlBU2Nob2xaMTBPZXhPLXAyRGMyV2hGY3ZockhLMmhSWkJKUjZGT2NmWU11MmZBcFRjb29ReHo5a28teGl3X2ZmalZSbEMwTHRDMlR4Mk4tSWF3TFdjdTRXNmNWMXVpYkstVVNLLWVzR1hTemdFajFQb3JON1dGSElFLUhiLXV1d2U5YzVYeGtndw?oc=5)
+
+---
+
 ### [Cancer du pancréas : le médicament miracle pourrait arriver en France début janvier](https://news.google.com/rss/articles/CBMivAFBVV95cUxOb2ZHQWNpVDd6ejNKLVB0N3FRdTBnWVFqakdlejNfTmdGblZiaXVyWjZHMTA4cHJiLW5qNVFzbkFGRkV2ZEpNRFlvdUY1bHNNcnl1V29XaUJRMENlV244dkhHWEFrLXZqNzV2amJlVVZJNDdQMk1jOXJrQ21lMktSSmJBelp5c1FzdG9ER3hXQ0c1RGNvaUZjZndPaHhKZjRnSnI4ODZjU292NWdpdnJLSTd0T1QzNlZnUzlNMQ?oc=5)
 
 2026-12-26 <span class="news-indication-tag">cancer</span>
@@ -352,6 +362,16 @@ Source: [Le Matin d'Algérie](https://news.google.com/rss/articles/CBMi5gFBVV95c
 
 ---
 
+### [Un garçon de 11 ans, présentant un abdomen gonflé, a été diagnostiqué d'un cancer ; ses parents ont été stupéfaits en apprenant ses habitudes.](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaUdkQmVGQ2RGZjVKUFhUTUVVU3FMT0hVUTNGSVRsSGFNRm85TzVtRHJUWENsRTROZkZ1a1FvTkdHMUtJM0lCTlBCT1liZFlweWZ2TTZsX3NMRnFVVmd4YzNjaE9adk5FUVBUcDljMUNEZHJUdkRjX1FHemQwWFBiZzZ2cXctcmUwT0tUd1ZpVk5EcjZPSE00Yk4waWpldHBybXp5U284aDNSWUpxWFh0RTdyWXdTNGsy?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L1)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaUdkQmVGQ2RGZjVKUFhUTUVVU3FMT0hVUTNGSVRsSGFNRm85TzVtRHJUWENsRTROZkZ1a1FvTkdHMUtJM0lCTlBCT1liZFlweWZ2TTZsX3NMRnFVVmd4YzNjaE9adk5FUVBUcDljMUNEZHJUdkRjX1FHemQwWFBiZzZ2cXctcmUwT0tUd1ZpVk5EcjZPSE00Yk4waWpldHBybXp5U284aDNSWUpxWFh0RTdyWXdTNGsy?oc=5)
+
+---
+
 ### [Cancer du pancréas : ce traitement qui a presque doublé la survie des patients pourrait arriver en France dès janvier - Le Point](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNSXFXVTJtZGJuUDUycDZyT3RZNjdKZE5ZbE0tSGRzME0wT0g1M0pNb2tsT0puQnNtYnV2Uy1mSm9WWDNlRUhpZWVzZG8zT251S052MXZaVExrTEl2dEI4TDQ3WThOcVFlblJQYkM3bl9kemtqdGlGYjQtNUdNbUJzbV85NXlPcTQ5d3RMU3lGRFYwSHNjSTcxWm51NGhTOTZyYmpmRkU0X0l4dzYxSE01cmtTVlJLVDlyUUIwSU1xSUFOOGdqVjdaMmlPaDVvMnB6ZEgzaUE2VTg1bGFkQW9qY3l6Z2dybWN2?oc=5)
 
 2026-12-24 <span class="news-indication-tag">cancer</span>
@@ -519,26 +539,6 @@ Source: [RTL](https://news.google.com/rss/articles/CBMijgJBVV95cUxPeTF1NkIyQzhiS
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L1)</span>
 
 Source: [Le Monde.fr](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPTnJmcUYxQWRYZ2NwQno4QllQa2stNVZwbHJ6eWRfdHRuTmllNnpRMDc0enU3WWpKSDROTjdUbUQtYlUtMWcyU2FJYXhJb3kyR1g3dWM1aFU4dWV4cm50STJhR3dyMnd5ZHNibDY5VWcwS2l1Nkt4c2Yza1M0blVXamtGdjBfUGlNRndtTFlEaTk4bkhlNjMtb2VsLWUtYzV3ZUNFT21ZWXRabVFieGJaMVVENW1EWW93YUJObm1TOVN2NUR3N3VfZUtMSDhuWmtrOXlGS3hPTVhhR2I4NnVOSUhRcmtfaFlUbW5QaEhqek1lM3FOSmE0a2VyWDlWeDVHc2JrdGVoOXY?oc=5) · [Le Figaro Santé](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOYWxTbzlIVndSYzBVTWk2QkRWWldQZzJCeTRDaUFlbW1rekNpSXlXLS10NXlhb2JBUTJxcXpSeHh0XzBlOHAzS04yYmdiYkM3NS1tXzJlbU1lY3E4N0tUMndIcXllTl9oSkVtSklNQ0otRGNjX2ZDd2xOaFZVcVotNnVpUjRYZnRFT3RGN0FhazRBQmNrOGhzaTJlQWtDNzd4bGRFZ0UxLTg1V1NFQUtHWEt4SG5udFJ3R1E0eWh1U1hnLXpLUGZpWC0wdTdaZk9NMmtqX1hKREhSY2YyM05XZGpLang3YzFkUi05MFhBeThSZw?oc=5)
-
----
-
-### [Le gouvernement accentue sa pression sur le laboratoire producteur du Rasonque pour obtenir un "accès précoce" à ce traitement contre le cancer du pancréas, bloqué en France](https://news.google.com/rss/articles/CBMitgJBVV95cUxNbDJ5S0p6Mk5KU1AzUWoxZ3FOLTgyMHJPSHVUTnpkdVYwM1pjQXV3QUlUU05LNHVyVmZnRTVCRFp2SGZhLXVQZXBSazhhczZkeFRTV0J4TjctWk5PSUF4WjVEeVd1LUpUS3VxMWV4TVBxbW1OOTdKQ2p5M1kyNWZoX2xrZGNKSkJFbGRZU3Z1TFpITFdXdjlSOTJOZFFIWHVZZGMtUVNZMC1oR0NRVDRZQ3p0TXZDd0ptT2N3dEdXSmZxamdQa3BwaWpUZGRRUjgyQ25zVDhxTjRtTVduNVZDOXJSdHRBRFBfZ2YyTVRxY0lMdFAyTnl2cE1qbkpmOHhUemtfVUd0dUxCZkhsZzFvckFNcDRRMHl2WVhxQi1lYlRBRW5WRHFScXh0cGtxOXc2M1V1QWhR?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L1)</span>
-
-Source: [franceinfo](https://news.google.com/rss/articles/CBMitgJBVV95cUxNbDJ5S0p6Mk5KU1AzUWoxZ3FOLTgyMHJPSHVUTnpkdVYwM1pjQXV3QUlUU05LNHVyVmZnRTVCRFp2SGZhLXVQZXBSazhhczZkeFRTV0J4TjctWk5PSUF4WjVEeVd1LUpUS3VxMWV4TVBxbW1OOTdKQ2p5M1kyNWZoX2xrZGNKSkJFbGRZU3Z1TFpITFdXdjlSOTJOZFFIWHVZZGMtUVNZMC1oR0NRVDRZQ3p0TXZDd0ptT2N3dEdXSmZxamdQa3BwaWpUZGRRUjgyQ25zVDhxTjRtTVduNVZDOXJSdHRBRFBfZ2YyTVRxY0lMdFAyTnl2cE1qbkpmOHhUemtfVUd0dUxCZkhsZzFvckFNcDRRMHl2WVhxQi1lYlRBRW5WRHFScXh0cGtxOXc2M1V1QWhR?oc=5)
-
----
-
-### [Cancer du sein : les soutiens-gorge adaptés après une mastectomie seront remboursables dès janvier 2027](https://news.google.com/rss/articles/CBMingFBVV95cUxONmZ5bURva1ZCeGtCU1JOUmFKZlRiWkRlY251TFItcGVMOHZkejNNa2R3bGRhY2JyVmsxaGxuTnFMZ2RGd0lIZ1NYVm9NX0cxeUxPMkQyZ3VZOXg2aERrdEEtSzk5OHdNb2lld1VPRE04dEYzMDZISzdaaXgtTjVITUR5VU1taXdMSHMzODR5akhwdmxHRXI5NlZOaDhnZw?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L1)</span>
-
-Source: [Entrevue.fr](https://news.google.com/rss/articles/CBMingFBVV95cUxONmZ5bURva1ZCeGtCU1JOUmFKZlRiWkRlY251TFItcGVMOHZkejNNa2R3bGRhY2JyVmsxaGxuTnFMZ2RGd0lIZ1NYVm9NX0cxeUxPMkQyZ3VZOXg2aERrdEEtSzk5OHdNb2lld1VPRE04dEYzMDZISzdaaXgtTjVITUR5VU1taXdMSHMzODR5akhwdmxHRXI5NlZOaDhnZw?oc=5)
 
 ---
 
