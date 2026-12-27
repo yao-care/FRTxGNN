@@ -48,6 +48,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMitgFBVV95cUxOQkpDbD
 
 ---
 
+### [Actualités médicales, 27 décembre : Complications cardiovasculaires dangereuses chez les patients atteints de cancer du poumon.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxONzctb3YxX29NekdxaXFGdTdXNS1keWp5R1BHanNhdTNjM1Q0OVE3cEs1U2VDQksxbVpXd1htRkJ3OWgwTDViOFNMejdBTU45TDdwSlptM2F4aVc0QUNlNjBQTFVWNEhLeUVIdUhTbHRTS29pcF9NZnZEd3dDMXVEaU9hLU1NWV9mRE5Ydl90ZVpSYklKVGxtNDJ3Qk1VWFlvaWFsWGtEOVI?oc=5)
+
+2026-12-27 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Leucémie myéloïde (myeloid leukemia)&nbsp;» (L4)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxONzctb3YxX29NekdxaXFGdTdXNS1keWp5R1BHanNhdTNjM1Q0OVE3cEs1U2VDQksxbVpXd1htRkJ3OWgwTDViOFNMejdBTU45TDdwSlptM2F4aVc0QUNlNjBQTFVWNEhLeUVIdUhTbHRTS29pcF9NZnZEd3dDMXVEaU9hLU1NWV9mRE5Ydl90ZVpSYklKVGxtNDJ3Qk1VWFlvaWFsWGtEOVI?oc=5)
+
+---
+
 ### [Cancer du pancréas : le médicament miracle pourrait arriver en France début janvier](https://news.google.com/rss/articles/CBMivAFBVV95cUxOb2ZHQWNpVDd6ejNKLVB0N3FRdTBnWVFqakdlejNfTmdGblZiaXVyWjZHMTA4cHJiLW5qNVFzbkFGRkV2ZEpNRFlvdUY1bHNNcnl1V29XaUJRMENlV244dkhHWEFrLXZqNzV2amJlVVZJNDdQMk1jOXJrQ21lMktSSmJBelp5c1FzdG9ER3hXQ0c1RGNvaUZjZndPaHhKZjRnSnI4ODZjU292NWdpdnJLSTd0T1QzNlZnUzlNMQ?oc=5)
 
 2026-12-26 <span class="news-indication-tag">cancer</span>
@@ -175,6 +185,16 @@ Source: [lanouvellerepublique.fr](https://news.google.com/rss/articles/CBMikgJBV
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Leucémie myéloïde (myeloid leukemia)&nbsp;» (L4)</span>
 
 Source: [ici.fr](https://news.google.com/rss/articles/CBMijwJBVV95cUxOTjU4VFF6bHdDTXpzTUo4RjRDMndsUFBhSU9hMVlrMGRvNjQ3LUJacGh5ZnZaNGNHQVR5bHFmWGZwbFoyaUQzbHhzLVAtbjM5b2RlaW42UDcxLV9nbjlPcW5sUFZZSENGZnQ4TzQwOVNiR0tIRi04OTZoSkl1UTN0a1RRZDlxZEVsWTVfMV9yWHJCTnh6aHJrN1V2M05wOVdHSDFFUVJfYVhib2REVXZ3QWhFcnc3b2Iwam5yU1BEclV6YzJfa3p5NU9uOVhNT3hJaFYwZGcwZlc5VmhJQUNvb3I4SjRmZG91cEw3M0FkemZVb3MxNS1JbkVHNl9wcnFhNm94U2lwUzdhaklXUk8w?oc=5)
+
+---
+
+### [Cancer du pancréas : le Rasonque, médicament innovant et très attendu, espéré « dès janvier » pour les patients français](https://news.google.com/rss/articles/CBMixgFBVV95cUxOeE4xSUgxTEl5RFdQSnBkek1pbzkxbHJ2Tl95d1VmR1poeW9JZHdtMEdubWtTZFhPMTRGQmRJWjhPc2luX25Mckkxc1UwUU9SdWtRbzZWUHlrdXZwemZ2QTRmWTVNQUwxYTRvbkZZaVp0TGx0QnVDRWRubFo4TzNYVktXUGFwLW9zOFpQOHJwam5QMm5OT3lzQUMtNkdPMHZZUUN3cDlZeWdQYjBpaE5NMEMxYmlTcXB4dFVPVFQ2bk1nOHRNenc?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Leucémie myéloïde (myeloid leukemia)&nbsp;» (L4)</span>
+
+Source: [L'Union](https://news.google.com/rss/articles/CBMixgFBVV95cUxOeE4xSUgxTEl5RFdQSnBkek1pbzkxbHJ2Tl95d1VmR1poeW9JZHdtMEdubWtTZFhPMTRGQmRJWjhPc2luX25Mckkxc1UwUU9SdWtRbzZWUHlrdXZwemZ2QTRmWTVNQUwxYTRvbkZZaVp0TGx0QnVDRWRubFo4TzNYVktXUGFwLW9zOFpQOHJwam5QMm5OT3lzQUMtNkdPMHZZUUN3cDlZeWdQYjBpaE5NMEMxYmlTcXB4dFVPVFQ2bk1nOHRNenc?oc=5)
 
 ---
 
@@ -514,27 +534,7 @@ Source: [RTL](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQTXRYT1hURUZVN
 
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Leucémie myéloïde (myeloid leukemia)&nbsp;» (L4)</span>
 
-Source: [franceinfo](https://news.google.com/rss/articles/CBMi0wJBVV95cUxNRkhuU0t6WUZUdkx4WVViNnFXdkxSVlVHLWs2UW0zbEhLeHN2NnZ3b0h6am9ncXVYZ3BBZmZhM3VQM0Iyem5SNWhJdXhSdnBFVk5NT2MtZHc5azIxM2JQbjIxVy1KVm1tU21OTnNWeklnN2NyZjNIaVVYUGFBQTlycm5UYkxQOW1qUmtvd0VOejliQ0I0cFdtYkF3dFlXVWRMT2JXT1RqOUp3SGRRbDNKN1JQczd5c3ZuT0tDSmZmRlZQdDl0aF9VS2tVZGhNWVBLaEEzMGsyUTZFZG1hNjlFZ0FRNVZ4TVUwM1pHOU1PMDZPUi1RV1c0cXMwa0YzejVlYkNKdzAyN05PdHRMcGozTlBwaWNfNnA0SW1kdlktZ2kxSUdabWJCTVppU0pXMnIzRndSV0VZa3I2Rnd5dXA4eEVjSjl0cUdrckh1OEVTTVlsV28?oc=5)
-
----
-
-### ["Accélérer l'accès au Rasonque en France" : le gouvernement met la pression sur le laboratoire de ce traitement contre le cancer du pancréas](https://news.google.com/rss/articles/CBMijgJBVV95cUxPeTF1NkIyQzhiSjBWQzdBNHRudmV0c2l1aHMxTnlId3hhRG1oQ1duTnNUcjEtbUVieW1oZGV4cXI4NTk2aU5nNFlBREVLRUZteXNlSzBvUl9PMnRKalAwU1ZyRG5KakVOblVNTy1YVm1aM2dUS3VGWE9BcFl3YWtYcUYtZTd3Skl0ZlM5M2NoX3ZqZnhRR1Y0MUUta2lvZ2F4ZVRjalQxeTZUanZ6V1NXZW0xZllYX3ZkVkRMcVdVUElUTFVRaFZWRmU3ZWItYm1vSjlGNDd5SUNERkhSZ1NJc2J5cDVodUczSGtuZUkwOUxmWGV6dWxfMWkwbnBVaG5tV0pxWHFnMUx5TmVIWmc?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Leucémie myéloïde (myeloid leukemia)&nbsp;» (L4)</span>
-
-Source: [RTL](https://news.google.com/rss/articles/CBMijgJBVV95cUxPeTF1NkIyQzhiSjBWQzdBNHRudmV0c2l1aHMxTnlId3hhRG1oQ1duTnNUcjEtbUVieW1oZGV4cXI4NTk2aU5nNFlBREVLRUZteXNlSzBvUl9PMnRKalAwU1ZyRG5KakVOblVNTy1YVm1aM2dUS3VGWE9BcFl3YWtYcUYtZTd3Skl0ZlM5M2NoX3ZqZnhRR1Y0MUUta2lvZ2F4ZVRjalQxeTZUanZ6V1NXZW0xZllYX3ZkVkRMcVdVUElUTFVRaFZWRmU3ZWItYm1vSjlGNDd5SUNERkhSZ1NJc2J5cDVodUczSGtuZUkwOUxmWGV6dWxfMWkwbnBVaG5tV0pxWHFnMUx5TmVIWmc?oc=5)
-
----
-
-### [Cancer du pancréas : Emmanuel Macron annonce un accord pour « un accès accéléré » au médicament Rasonque en France - Le Monde.fr](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPTnJmcUYxQWRYZ2NwQno4QllQa2stNVZwbHJ6eWRfdHRuTmllNnpRMDc0enU3WWpKSDROTjdUbUQtYlUtMWcyU2FJYXhJb3kyR1g3dWM1aFU4dWV4cm50STJhR3dyMnd5ZHNibDY5VWcwS2l1Nkt4c2Yza1M0blVXamtGdjBfUGlNRndtTFlEaTk4bkhlNjMtb2VsLWUtYzV3ZUNFT21ZWXRabVFieGJaMVVENW1EWW93YUJObm1TOVN2NUR3N3VfZUtMSDhuWmtrOXlGS3hPTVhhR2I4NnVOSUhRcmtfaFlUbW5QaEhqek1lM3FOSmE0a2VyWDlWeDVHc2JrdGVoOXY?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Leucémie myéloïde (myeloid leukemia)&nbsp;» (L4)</span>
-
-Source: [Le Monde.fr](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPTnJmcUYxQWRYZ2NwQno4QllQa2stNVZwbHJ6eWRfdHRuTmllNnpRMDc0enU3WWpKSDROTjdUbUQtYlUtMWcyU2FJYXhJb3kyR1g3dWM1aFU4dWV4cm50STJhR3dyMnd5ZHNibDY5VWcwS2l1Nkt4c2Yza1M0blVXamtGdjBfUGlNRndtTFlEaTk4bkhlNjMtb2VsLWUtYzV3ZUNFT21ZWXRabVFieGJaMVVENW1EWW93YUJObm1TOVN2NUR3N3VfZUtMSDhuWmtrOXlGS3hPTVhhR2I4NnVOSUhRcmtfaFlUbW5QaEhqek1lM3FOSmE0a2VyWDlWeDVHc2JrdGVoOXY?oc=5) · [Le Figaro Santé](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOYWxTbzlIVndSYzBVTWk2QkRWWldQZzJCeTRDaUFlbW1rekNpSXlXLS10NXlhb2JBUTJxcXpSeHh0XzBlOHAzS04yYmdiYkM3NS1tXzJlbU1lY3E4N0tUMndIcXllTl9oSkVtSklNQ0otRGNjX2ZDd2xOaFZVcVotNnVpUjRYZnRFT3RGN0FhazRBQmNrOGhzaTJlQWtDNzd4bGRFZ0UxLTg1V1NFQUtHWEt4SG5udFJ3R1E0eWh1U1hnLXpLUGZpWC0wdTdaZk9NMmtqX1hKREhSY2YyM05XZGpLang3YzFkUi05MFhBeThSZw?oc=5)
+Source: [Franceinfo](https://news.google.com/rss/articles/CBMi0wJBVV95cUxNRkhuU0t6WUZUdkx4WVViNnFXdkxSVlVHLWs2UW0zbEhLeHN2NnZ3b0h6am9ncXVYZ3BBZmZhM3VQM0Iyem5SNWhJdXhSdnBFVk5NT2MtZHc5azIxM2JQbjIxVy1KVm1tU21OTnNWeklnN2NyZjNIaVVYUGFBQTlycm5UYkxQOW1qUmtvd0VOejliQ0I0cFdtYkF3dFlXVWRMT2JXT1RqOUp3SGRRbDNKN1JQczd5c3ZuT0tDSmZmRlZQdDl0aF9VS2tVZGhNWVBLaEEzMGsyUTZFZG1hNjlFZ0FRNVZ4TVUwM1pHOU1PMDZPUi1RV1c0cXMwa0YzejVlYkNKdzAyN05PdHRMcGozTlBwaWNfNnA0SW1kdlktZ2kxSUdabWJCTVppU0pXMnIzRndSV0VZa3I2Rnd5dXA4eEVjSjl0cUdrckh1OEVTTVlsV28?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Naphazoline. 10 indications prédites."
 permalink: /news/naphazoline/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Actualités sur Naphazoline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Naphazoline ?">
-<strong>Naphazoline</strong> compte actuellement <strong>16 articles d’actualité</strong> et 10 indications prédites.
+<strong>Naphazoline</strong> compte actuellement <strong>15 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Cette page associe les indications prédites par l’IA pour Naphazoline aux der
 <p><a href="{{ '/drugs/naphazoline/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (16)
+## Actualités associées (15)
 
 ### [Les médicaments contre la calvitie de plus en plus populaires chez les femmes malgré les risques pour la santé - Le Journal de Montréal](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNcGJSWEVtazRGaVlLUVlxWDlIUlhSSkNDZTZFMmNJRjhXSDVVUGI2QjFCOTJFbUg5WWF5blFqeWlxaG1jbEluSlJfSlFmajZfQjhlaTUxOWMwcldXN21XU3NUUy00ZVdoME83cG5SYTlCTkVtQkJNb2RIWGpGdFZqd3ZFa1VEeXJ4X0xLYUNmUHhBUUxCNzNFVTFNSjJzU1JwYlBjYnFhOTJvTjRhSklXV0VTR01NeGxBZktydDRadXhDNHotZi1yVE5SY3ZGV3BlZDBrT2hBSmM1bllxZ0Zta2Q1RHNIaXpoWlo4?oc=5)
 
@@ -191,16 +191,6 @@ Source: [Charente Libre](https://news.google.com/rss/articles/CBMilwJBVV95cUxOYW
 <span class="news-basis">Lien: “chute de cheveux” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L5)</span>
 
 Source: [Purepeople](https://news.google.com/rss/articles/CBMibEFVX3lxTFBLVWZLa2wzSTNsS3hOcDJha3RONkUyNWhpdF9tMnhyQ3o4WU91RHMtcGpHaEpnUkFyYzlrc21TTXA3c3RMZHg1d3NsMVlkbWd2SUNEYmhjUDhSNFliaEZPemxUcWJKcklhMHdqcQ?oc=5)
-
----
-
-### [« Vous me changez la vie » : au centre hospitalier de Cherbourg, ce casque limite la chute de cheveux chez les patients atteints du cancer](https://news.google.com/rss/articles/CBMinAJBVV95cUxNX09odWZqeGJSSFdkVHVJMEo3R2FheW54WmhPS0pOay1YYXRaOW5rMkE0Z21jYlVFek1mMU1LYTdDTVJmWVo5dmZzcnBIc2dMY1d1MHdDU3E2dkFmaFFQNUhBN0lrXzJnTFZnU29nZ29ZWkNGN1FOdXpzSUVSUmVZV2otYVlWVnBKUzhYNXQ4MzVURDZIZXpmenRXcHpjTDh3V2xvS1hQWUc2UjBkLTBDVUltU1JTRUh4d2w2Mzd6ZllTbFlyaTMtR3lJRFpwRUJlTjZIN0p2RUpjU0VQZk05SHdSWWoxLURCQW1TdzBNd0ZBRU9McnJtbFhqR1RMNjljTTZKV1dtaHdMYzlsX2FJRWJnazF1WHhwck50dw?oc=5)
-
-2026-11-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">chute de cheveux</span>
-
-<span class="news-basis">Lien: “chute de cheveux” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L5)</span>
-
-Source: [maville.com](https://news.google.com/rss/articles/CBMinAJBVV95cUxNX09odWZqeGJSSFdkVHVJMEo3R2FheW54WmhPS0pOay1YYXRaOW5rMkE0Z21jYlVFek1mMU1LYTdDTVJmWVo5dmZzcnBIc2dMY1d1MHdDU3E2dkFmaFFQNUhBN0lrXzJnTFZnU29nZ29ZWkNGN1FOdXpzSUVSUmVZV2otYVlWVnBKUzhYNXQ4MzVURDZIZXpmenRXcHpjTDh3V2xvS1hQWUc2UjBkLTBDVUltU1JTRUh4d2w2Mzd6ZllTbFlyaTMtR3lJRFpwRUJlTjZIN0p2RUpjU0VQZk05SHdSWWoxLURCQW1TdzBNd0ZBRU9McnJtbFhqR1RMNjljTTZKV1dtaHdMYzlsX2FJRWJnazF1WHhwck50dw?oc=5)
 
 ---
 
