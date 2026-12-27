@@ -53,6 +53,16 @@ Source: [We Demain](https://news.google.com/rss/articles/CBMitwFBVV95cUxNVGZCVzh
 
 ---
 
+### [« On sent la solitude, comme si les lumières des fêtes exacerbaient l’anxiété » : à SOS Amitié, on écoute toutes les détresses](https://news.google.com/rss/articles/CBMipAJBVV95cUxOcmpWS3NXTTZhaU1McUEtVVBjbmdTRlNlRTBiR2ZRdS1PRktjVW9QeEZud0lKeUNEelhKOHM4cllZZ0xFSTExSEM3NTB4NG54ZGx5M1ZWWUtfWnZzVDg3NlNUMmxPNXFhYTV0WkRXVENSdzF5eGZEWlJkWjJuSWpOLU1wYmt4MWMteklQaUJLWUw3THFicS1tMnVIQU9iRGNyU3ozRGdsdVlydG5UWTBsSUtZeFhyeEtVY0Iza0JiaXB2VzVGak1sVlRtV0hiR3F1MDVON1RjOTFrRDdrWFRIcGhiS1U3SG9va1k3ekthREd3TmdEcEdEOUwwRGlqUnVmaXlWMmE2elZhZzJoMWJJdDlZREZYVlY3YUM4X29hNDNuWUJv?oc=5)
+
+2026-12-27 <span class="news-indication-tag">anxiété</span>
+
+<span class="news-basis">Lien: “anxiété” → indication prédite «&nbsp;anxiety&nbsp;» (L5)</span>
+
+Source: [Ouest-France](https://news.google.com/rss/articles/CBMipAJBVV95cUxOcmpWS3NXTTZhaU1McUEtVVBjbmdTRlNlRTBiR2ZRdS1PRktjVW9QeEZud0lKeUNEelhKOHM4cllZZ0xFSTExSEM3NTB4NG54ZGx5M1ZWWUtfWnZzVDg3NlNUMmxPNXFhYTV0WkRXVENSdzF5eGZEWlJkWjJuSWpOLU1wYmt4MWMteklQaUJLWUw3THFicS1tMnVIQU9iRGNyU3ozRGdsdVlydG5UWTBsSUtZeFhyeEtVY0Iza0JiaXB2VzVGak1sVlRtV0hiR3F1MDVON1RjOTFrRDdrWFRIcGhiS1U3SG9va1k3ekthREd3TmdEcEdEOUwwRGlqUnVmaXlWMmE2elZhZzJoMWJJdDlZREZYVlY3YUM4X29hNDNuWUJv?oc=5)
+
+---
+
 ### [AAH refusée pour phobie sociale, agoraphobie, TOC ou trouble anxieux : contester la MDPH et obtenir l'allocation - Hassan KOHEN](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQmpxc0M3NzRTLVFzTlJJQTh2bFVzVERCOFNzNGRMc0s5Vmd6Z29JOFlDVWFub0dFeEpDakE5ekdiakQyNHVDRVhSWDRuYzRUZEt1bzNzNTAwS09mdnpZOWxVa2JPaFlObFhXa2RHbU9PdjVFeXU3cFN4TVRaSzlkZ2pVa2NFR0FxVVZweVRDYlZBdUVpZktNTkdDUExVdHpO?oc=5)
 
 2026-12-27 <span class="news-indication-tag">Agoraphobie</span> <span class="news-indication-tag">Trouble anxieux</span>
@@ -531,16 +541,6 @@ Source: [Zonebourse Suisse](https://news.google.com/rss/articles/CBMi8gFBVV95cUx
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [Whatsupdoc](https://news.google.com/rss/articles/CBMixwFBVV95cUxQNFZIMVVRTnctZVljcDRWelUtaWRVREUzblJwcmlFYzhFanNmTF9PSmJjUWp5SlAtM3FFRl9hR0h5OG9TS0xyN0Q4YWFldzZTd0FMR3RLbVk0Tk1yYXNaZVVzbDZCTEZ5ekFCc1RlajNnR1VYU2ZpMS1vdWtaa3ByLUtrdWo3TkJnd2F5OHI2c1dyb3h0dE04NVRVdnRTNTV5WG5nU1lIRWsyVEJKT3ZrZDcwUl8zdUpXTi1Pek1ieGRKV0ZpTC1B?oc=5)
-
----
-
-### [AbbVie publie des résultats complets positifs de phase 3 pour Aquipta dans la prévention de la migraine menstruelle - Zonebourse Suisse](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQdjhTWVR5TG9MMVFHMnN1NG9OSE9INU9oeDVwcUU5dVZXRHdmOEhPTHZkUXRNQ01rUWViUFVfaFB1eWZ2ejBsVHdSSFhsQ3dxVFJGMHJIc2JPZEp6OU1OYkxTMTF4M3dyQUFBV0Z6aWpUeFQ2TDdOR1g4UkhGaTJMcHNzZm9ycFBHUWJHbVIzM0h3U2o3dV90cXpURGZRMFZ5Wm1IU2gteV90SW1LNWdzUGt0clJ3Q3lkeEF0dGxrUmpOUWpTb1hYd0N4cWFyVURQdWFadldXR2ZNcW0zbGlBbFRRNW0zU0ZMNFJYUTRPam5qQQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Zonebourse Suisse](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQdjhTWVR5TG9MMVFHMnN1NG9OSE9INU9oeDVwcUU5dVZXRHdmOEhPTHZkUXRNQ01rUWViUFVfaFB1eWZ2ejBsVHdSSFhsQ3dxVFJGMHJIc2JPZEp6OU1OYkxTMTF4M3dyQUFBV0Z6aWpUeFQ2TDdOR1g4UkhGaTJMcHNzZm9ycFBHUWJHbVIzM0h3U2o3dV90cXpURGZRMFZ5Wm1IU2gteV90SW1LNWdzUGt0clJ3Q3lkeEF0dGxrUmpOUWpTb1hYd0N4cWFyVURQdWFadldXR2ZNcW0zbGlBbFRRNW0zU0ZMNFJYUTRPam5qQQ?oc=5)
 
 ---
 

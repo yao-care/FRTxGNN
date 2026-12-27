@@ -3,7 +3,7 @@ layout: default
 title: "Actualités sur anxiété (anxiety)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur anxiété (anxiety). 18 articles, 5 médicaments associés."
+description: "Actualités santé sur anxiété (anxiety). 19 articles, 5 médicaments associés."
 permalink: /news/anxiety/
 last_modified_at: 2026-12-27
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent anxiété (anxiety) ?">
-<strong>anxiété (anxiety)</strong> compte actuellement <strong>18 articles d’actualité</strong> et 5 médicaments associés.
+<strong>anxiété (anxiety)</strong> compte actuellement <strong>19 articles d’actualité</strong> et 5 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -41,13 +41,21 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;anxiété&nbs
 </ul>
 </div>
 
-## Actualités associées (18)
+## Actualités associées (19)
 
 ### [Anxiété, dépression, troubles de la mémoire… ce que le sucre fait à notre cerveau - We Demain](https://news.google.com/rss/articles/CBMitwFBVV95cUxNVGZCVzhEM0cxMGVPTEdUdzNoR1ZDUzN5VmMySHZYUVdHamhldU96WG90aklTWHBZcXlSRUZCZGNBZjIxQWhZclBaZFRxVmx3TEFvZXlDY0RuYkpHVmVGYS00bFhuaVh5aTVxS0ZwLVR4M2V3N2dyVUxMeHNkTkc3VGVSZmRuQ0NMbnhDMmNaUlRheEZCd1Q1Vm5ZOTBQdWJHX0xCQVAybmlMX0xMUW16SzVSc2JxZjg?oc=5)
 
 2026-12-27
 
 Source: [We Demain](https://news.google.com/rss/articles/CBMitwFBVV95cUxNVGZCVzhEM0cxMGVPTEdUdzNoR1ZDUzN5VmMySHZYUVdHamhldU96WG90aklTWHBZcXlSRUZCZGNBZjIxQWhZclBaZFRxVmx3TEFvZXlDY0RuYkpHVmVGYS00bFhuaVh5aTVxS0ZwLVR4M2V3N2dyVUxMeHNkTkc3VGVSZmRuQ0NMbnhDMmNaUlRheEZCd1Q1Vm5ZOTBQdWJHX0xCQVAybmlMX0xMUW16SzVSc2JxZjg?oc=5)
+
+---
+
+### [« On sent la solitude, comme si les lumières des fêtes exacerbaient l’anxiété » : à SOS Amitié, on écoute toutes les détresses](https://news.google.com/rss/articles/CBMipAJBVV95cUxOcmpWS3NXTTZhaU1McUEtVVBjbmdTRlNlRTBiR2ZRdS1PRktjVW9QeEZud0lKeUNEelhKOHM4cllZZ0xFSTExSEM3NTB4NG54ZGx5M1ZWWUtfWnZzVDg3NlNUMmxPNXFhYTV0WkRXVENSdzF5eGZEWlJkWjJuSWpOLU1wYmt4MWMteklQaUJLWUw3THFicS1tMnVIQU9iRGNyU3ozRGdsdVlydG5UWTBsSUtZeFhyeEtVY0Iza0JiaXB2VzVGak1sVlRtV0hiR3F1MDVON1RjOTFrRDdrWFRIcGhiS1U3SG9va1k3ekthREd3TmdEcEdEOUwwRGlqUnVmaXlWMmE2elZhZzJoMWJJdDlZREZYVlY3YUM4X29hNDNuWUJv?oc=5)
+
+2026-12-27
+
+Source: [Ouest-France](https://news.google.com/rss/articles/CBMipAJBVV95cUxOcmpWS3NXTTZhaU1McUEtVVBjbmdTRlNlRTBiR2ZRdS1PRktjVW9QeEZud0lKeUNEelhKOHM4cllZZ0xFSTExSEM3NTB4NG54ZGx5M1ZWWUtfWnZzVDg3NlNUMmxPNXFhYTV0WkRXVENSdzF5eGZEWlJkWjJuSWpOLU1wYmt4MWMteklQaUJLWUw3THFicS1tMnVIQU9iRGNyU3ozRGdsdVlydG5UWTBsSUtZeFhyeEtVY0Iza0JiaXB2VzVGak1sVlRtV0hiR3F1MDVON1RjOTFrRDdrWFRIcGhiS1U3SG9va1k3ekthREd3TmdEcEdEOUwwRGlqUnVmaXlWMmE2elZhZzJoMWJJdDlZREZYVlY3YUM4X29hNDNuWUJv?oc=5)
 
 ---
 

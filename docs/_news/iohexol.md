@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Iohexol ?">
-<strong>Iohexol</strong> compte actuellement <strong>18 articles d’actualité</strong> et 2 indications prédites.
+<strong>Iohexol</strong> compte actuellement <strong>19 articles d’actualité</strong> et 2 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Cette page associe les indications prédites par l’IA pour Iohexol aux derniè
 <p><a href="{{ '/drugs/iohexol/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (18)
+## Actualités associées (19)
 
 ### [Anxiété, dépression, troubles de la mémoire… ce que le sucre fait à notre cerveau - We Demain](https://news.google.com/rss/articles/CBMitwFBVV95cUxNVGZCVzhEM0cxMGVPTEdUdzNoR1ZDUzN5VmMySHZYUVdHamhldU96WG90aklTWHBZcXlSRUZCZGNBZjIxQWhZclBaZFRxVmx3TEFvZXlDY0RuYkpHVmVGYS00bFhuaVh5aTVxS0ZwLVR4M2V3N2dyVUxMeHNkTkc3VGVSZmRuQ0NMbnhDMmNaUlRheEZCd1Q1Vm5ZOTBQdWJHX0xCQVAybmlMX0xMUW16SzVSc2JxZjg?oc=5)
 
@@ -43,6 +43,16 @@ Cette page associe les indications prédites par l’IA pour Iohexol aux derniè
 <span class="news-basis">Lien: “anxiété” → indication prédite «&nbsp;anxiety&nbsp;» (L5)</span>
 
 Source: [We Demain](https://news.google.com/rss/articles/CBMitwFBVV95cUxNVGZCVzhEM0cxMGVPTEdUdzNoR1ZDUzN5VmMySHZYUVdHamhldU96WG90aklTWHBZcXlSRUZCZGNBZjIxQWhZclBaZFRxVmx3TEFvZXlDY0RuYkpHVmVGYS00bFhuaVh5aTVxS0ZwLVR4M2V3N2dyVUxMeHNkTkc3VGVSZmRuQ0NMbnhDMmNaUlRheEZCd1Q1Vm5ZOTBQdWJHX0xCQVAybmlMX0xMUW16SzVSc2JxZjg?oc=5)
+
+---
+
+### [« On sent la solitude, comme si les lumières des fêtes exacerbaient l’anxiété » : à SOS Amitié, on écoute toutes les détresses](https://news.google.com/rss/articles/CBMipAJBVV95cUxOcmpWS3NXTTZhaU1McUEtVVBjbmdTRlNlRTBiR2ZRdS1PRktjVW9QeEZud0lKeUNEelhKOHM4cllZZ0xFSTExSEM3NTB4NG54ZGx5M1ZWWUtfWnZzVDg3NlNUMmxPNXFhYTV0WkRXVENSdzF5eGZEWlJkWjJuSWpOLU1wYmt4MWMteklQaUJLWUw3THFicS1tMnVIQU9iRGNyU3ozRGdsdVlydG5UWTBsSUtZeFhyeEtVY0Iza0JiaXB2VzVGak1sVlRtV0hiR3F1MDVON1RjOTFrRDdrWFRIcGhiS1U3SG9va1k3ekthREd3TmdEcEdEOUwwRGlqUnVmaXlWMmE2elZhZzJoMWJJdDlZREZYVlY3YUM4X29hNDNuWUJv?oc=5)
+
+2026-12-27 <span class="news-indication-tag">anxiété</span>
+
+<span class="news-basis">Lien: “anxiété” → indication prédite «&nbsp;anxiety&nbsp;» (L5)</span>
+
+Source: [Ouest-France](https://news.google.com/rss/articles/CBMipAJBVV95cUxOcmpWS3NXTTZhaU1McUEtVVBjbmdTRlNlRTBiR2ZRdS1PRktjVW9QeEZud0lKeUNEelhKOHM4cllZZ0xFSTExSEM3NTB4NG54ZGx5M1ZWWUtfWnZzVDg3NlNUMmxPNXFhYTV0WkRXVENSdzF5eGZEWlJkWjJuSWpOLU1wYmt4MWMteklQaUJLWUw3THFicS1tMnVIQU9iRGNyU3ozRGdsdVlydG5UWTBsSUtZeFhyeEtVY0Iza0JiaXB2VzVGak1sVlRtV0hiR3F1MDVON1RjOTFrRDdrWFRIcGhiS1U3SG9va1k3ekthREd3TmdEcEdEOUwwRGlqUnVmaXlWMmE2elZhZzJoMWJJdDlZREZYVlY3YUM4X29hNDNuWUJv?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Naftidrofuryl. 1 indications prédites."
 permalink: /news/naftidrofuryl/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Actualités sur Naftidrofuryl
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Naftidrofuryl ?">
-<strong>Naftidrofuryl</strong> compte actuellement <strong>21 articles d’actualité</strong> et 1 indications prédites.
+<strong>Naftidrofuryl</strong> compte actuellement <strong>22 articles d’actualité</strong> et 1 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Cette page associe les indications prédites par l’IA pour Naftidrofuryl aux d
 <p><a href="{{ '/drugs/naftidrofuryl/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (21)
+## Actualités associées (22)
+
+### [Signes avant-coureurs d'un accident vasculaire cérébral chez les femmes à ne pas négliger](https://news.google.com/rss/articles/CBMioAFBVV95cUxNTXJWYzdrWS1iTHhmeDlrMjRuSXNzWl9EcVpLMFBKVUtKbXlWVWdIU2l5eHZJQnFBRDU3OXQwdTlOclpQejhCeWRFODhBV21za0EtUV9reUJFbXRJTVdLbWJYMFdNWl9ua1pvNWlaeEtmdjFoT0xBVHNIS0F3Z01qVjVrZ2U5SlBRa2VYOU9INUQ3UGNqUlNzLTBPR1U4TnBJ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">accident vasculaire cérébral</span>
+
+<span class="news-basis">Lien: “accident vasculaire cérébral” → indication prédite «&nbsp;Accident vasculaire cérébral (stroke disorder)&nbsp;» (L2)</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxNTXJWYzdrWS1iTHhmeDlrMjRuSXNzWl9EcVpLMFBKVUtKbXlWVWdIU2l5eHZJQnFBRDU3OXQwdTlOclpQejhCeWRFODhBV21za0EtUV9reUJFbXRJTVdLbWJYMFdNWl9ua1pvNWlaeEtmdjFoT0xBVHNIS0F3Z01qVjVrZ2U5SlBRa2VYOU9INUQ3UGNqUlNzLTBPR1U4TnBJ?oc=5)
+
+---
 
 ### [Paralysie faciale par temps froid : un symptôme facilement confondu avec un accident vasculaire cérébral.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZWVwd2prYjFXVmxfLTZuWXdKT3JOUTJYYzAwTXB5ajh1Z0tlUTFrUDJnaWpKTVRHbWdYdXJPaDUwTkFpRTdReWx3UlFnMUdSRDhGRE5hbEd3TnVidGdaa21rWWFDUkhJMGlnbzZZMURkTDREU3psblBvQ3BkRkllMEo3R3hQZ0dU?oc=5)
 

@@ -42,6 +42,16 @@ Cette page associe les indications prédites par l’IA pour Thiopental aux dern
 
 ## Actualités associées (50)
 
+### [Mareva Georges souhaite la création d'un centre de réhabilitation contre les addiction aux drogues - Outre-mer La 1ère](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQMkQ4XzhtUzVjNlBNSkNFNnc4Z2toNGY5NnRYbGZSQ2Y1dU03RnlUTlRwYm10V0Vkb3lBYXVWRzh5bUZuM2pjYUNFVXRFdDZHZXFwaWp3UnlqNGFHcVhqXzdwSDBaaFdsVzNtU1NTLTdBUDUteVI1NUtCa25FdXgyd2tkd0YtLWU4aXVRTVY5YWRsenlVSG1OcF8yZ2g2Ym9meTZFRFZ2UzBDLTRBVnNjY1RNLTVuT0NrX0xXTEdjTnRtZWd2VzNTcmlGd2twYkQ4R05wbnhZSEQ4S3d4emtoY3RTRjFfczNvRnczNVlmME5DMXZTS0tz?oc=5)
+
+2026-12-26 <span class="news-indication-tag">addiction aux drogues</span>
+
+<span class="news-basis">Lien: “addiction aux drogues” → indication prédite «&nbsp;substance abuse/dependence&nbsp;» (L5)</span>
+
+Source: [Outre-mer La 1ère](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQMkQ4XzhtUzVjNlBNSkNFNnc4Z2toNGY5NnRYbGZSQ2Y1dU03RnlUTlRwYm10V0Vkb3lBYXVWRzh5bUZuM2pjYUNFVXRFdDZHZXFwaWp3UnlqNGFHcVhqXzdwSDBaaFdsVzNtU1NTLTdBUDUteVI1NUtCa25FdXgyd2tkd0YtLWU4aXVRTVY5YWRsenlVSG1OcF8yZ2g2Ym9meTZFRFZ2UzBDLTRBVnNjY1RNLTVuT0NrX0xXTEdjTnRtZWd2VzNTcmlGd2twYkQ4R05wbnhZSEQ4S3d4emtoY3RTRjFfczNvRnczNVlmME5DMXZTS0tz?oc=5)
+
+---
+
 ### [Journée de sensibilisation aux dangers de la toxicomanie à Mascara : Les jeunes mobilisés autour de la prévention](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVkhEVjdzemY3QTJPT1EydVQ4VTlMX0hCNUxvOXVYU20zSXdMTTR4S1N3dmd5bzVFOWJIck5QVWRUVHpxOXJaMDNCeHUtckFRaUZxYUwtcFVBdFBmOHQ3M0FOdHcwS0FhQ0xMeUNoTEhvMmVpbFZyZ29BemdWZHZ5YXRWdEJQTkJ4ZjRRUXdHeEI2VXhZSFBrM3UtUlNZSzV5OHVxSE54ZU1fdG5yM05Bd3NhaWJMZXBiZUktR041RWJiLXBkTnRzcTRtWGhXZmg4dXk5TXFDbUp3bW8?oc=5)
 
 2026-12-26 <span class="news-indication-tag">toxicomanie</span>
@@ -529,16 +539,6 @@ Source: [Bourse Direct](https://news.google.com/rss/articles/CBMikAJBVV95cUxOXzd
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [Boursier.com](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQc0QyLTBHaTJidGxfdDgyNWxQLXBLdWxGVEJyMjlMWWNyblRUclRtYVQzOEFZOHUyWWRrVm5EYm9DNVpNRkpBdUxYZldzUE5FS2x0VmEtaml3aXRoVV9sbUEtbzlydDRFRk9GUDltNFFpcElRalVvU1BtRE9OazV2cmhFZ0JPckJIOUZXX0VRUlhtZmNCYUJJdGJtUXQ0aGRmcFhTSks5X1NsX2NPTHBFSHRtUzlKMEhOV1RrYjVjbU1tWXlDU3AwWld1LTFFNE1NaGxv?oc=5)
-
----
-
-### [En proie aux migraines ? Ce neurologue révèle la règle d’or pour éviter les crises et retrouver un quotidien plus serein](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPcXVBLXdlT3VERmJqY0cxY01uc3pQendYZXM3VlRGdVRuWWlDdG40YmRfM3FDdjlYd2JTclhjVWJhQ2V5U0xpR3dUSTZhYmFfaE5VWGFvd3NlY3NEMG8xcEFvZEt5MU0xLWYzcktTZl94YWdWYU9UNnVReVdnVEZfbHdNeUdiak94MFN0VE1iMHNXRTEtZzNJUExuQVpVVmVrMUFmT09TeUF4MzN6Tm9MTEJDclJmNFU2ajdvUENnVnFqazFlbE1rZGVSbWZ0Y21oZjJfUUdjV2gzczF1OVVFWC1tZGdsYlRsVVNyZFBVTl91bC1tdEE?oc=5)
-
-2026-12-06 <span class="news-indication-tag">migraines</span>
-
-<span class="news-basis">Lien: “migraines” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Gala](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPcXVBLXdlT3VERmJqY0cxY01uc3pQendYZXM3VlRGdVRuWWlDdG40YmRfM3FDdjlYd2JTclhjVWJhQ2V5U0xpR3dUSTZhYmFfaE5VWGFvd3NlY3NEMG8xcEFvZEt5MU0xLWYzcktTZl94YWdWYU9UNnVReVdnVEZfbHdNeUdiak94MFN0VE1iMHNXRTEtZzNJUExuQVpVVmVrMUFmT09TeUF4MzN6Tm9MTEJDclJmNFU2ajdvUENnVnFqazFlbE1rZGVSbWZ0Y21oZjJfUUdjV2gzczF1OVVFWC1tZGdsYlRsVVNyZFBVTl91bC1tdEE?oc=5)
 
 ---
 

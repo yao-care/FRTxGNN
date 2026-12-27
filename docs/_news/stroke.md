@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur accident vasculaire cérébral (stroke)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur accident vasculaire cérébral (stroke). 21 articles, 3 médicaments associés."
+description: "Actualités santé sur accident vasculaire cérébral (stroke). 22 articles, 3 médicaments associés."
 permalink: /news/stroke/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Actualités sur accident vasculaire cérébral (stroke)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent accident vasculaire cérébral (stroke) ?">
-<strong>accident vasculaire cérébral (stroke)</strong> compte actuellement <strong>21 articles d’actualité</strong> et 3 médicaments associés.
+<strong>accident vasculaire cérébral (stroke)</strong> compte actuellement <strong>22 articles d’actualité</strong> et 3 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;accident vasc
 </ul>
 </div>
 
-## Actualités associées (21)
+## Actualités associées (22)
+
+### [Signes avant-coureurs d'un accident vasculaire cérébral chez les femmes à ne pas négliger](https://news.google.com/rss/articles/CBMioAFBVV95cUxNTXJWYzdrWS1iTHhmeDlrMjRuSXNzWl9EcVpLMFBKVUtKbXlWVWdIU2l5eHZJQnFBRDU3OXQwdTlOclpQejhCeWRFODhBV21za0EtUV9reUJFbXRJTVdLbWJYMFdNWl9ua1pvNWlaeEtmdjFoT0xBVHNIS0F3Z01qVjVrZ2U5SlBRa2VYOU9INUQ3UGNqUlNzLTBPR1U4TnBJ?oc=5)
+
+2026-12-27
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxNTXJWYzdrWS1iTHhmeDlrMjRuSXNzWl9EcVpLMFBKVUtKbXlWVWdIU2l5eHZJQnFBRDU3OXQwdTlOclpQejhCeWRFODhBV21za0EtUV9reUJFbXRJTVdLbWJYMFdNWl9ua1pvNWlaeEtmdjFoT0xBVHNIS0F3Z01qVjVrZ2U5SlBRa2VYOU9INUQ3UGNqUlNzLTBPR1U4TnBJ?oc=5)
+
+---
 
 ### [Paralysie faciale par temps froid : un symptôme facilement confondu avec un accident vasculaire cérébral.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZWVwd2prYjFXVmxfLTZuWXdKT3JOUTJYYzAwTXB5ajh1Z0tlUTFrUDJnaWpKTVRHbWdYdXJPaDUwTkFpRTdReWx3UlFnMUdSRDhGRE5hbEd3TnVidGdaa21rWWFDUkhJMGlnbzZZMURkTDREU3psblBvQ3BkRkllMEo3R3hQZ0dU?oc=5)
 

@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Inotersen. 10 indications prédites."
 permalink: /news/inotersen/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Actualités sur Inotersen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Inotersen ?">
-<strong>Inotersen</strong> compte actuellement <strong>40 articles d’actualité</strong> et 10 indications prédites.
+<strong>Inotersen</strong> compte actuellement <strong>43 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ Cette page associe les indications prédites par l’IA pour Inotersen aux derni
 <p><a href="{{ '/drugs/inotersen/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (40)
+## Actualités associées (43)
+
+### [Saudi Pro League - L'entraîneur d'Al Hilal Simone Inzaghi opéré en urgence d'une appendicite - La Libre.be](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQRTdBWFk1TUl3SGU5SGJsOFNkMG5CU1FseVZYTjVOd0hMdWo5Rk9yczQwdzhrcEhmVHJYTkxZTGxJRnJOVVlkcFp4eE8tQ2VISzRvS3NucGJMZmJfX1RPb1diR1M0NzliSjNZalNBOExzM0xGaGZ4T29jOFRSRm5DQnF3OFY2N2d6dVktZWlsMnNfTzQxOHZIRnlNTW51THFmWjdsVjZYUUdBLWZvY3VNU3Z2UC1fc3F2akp5WkhUZVMyLXM5ZTNGRW0yT2tnWnJUT1NQZEl1dWluVDgtYklMc2lwNVdCM2dvMm10X2pGcDAxVWJiSTg3X3kxZHU?oc=5)
+
+2026-12-27 <span class="news-indication-tag">appendicite</span>
+
+<span class="news-basis">Lien: “appendicite” → indication prédite «&nbsp;appendicitis&nbsp;» (L5)</span>
+
+Source: [La Libre.be](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQRTdBWFk1TUl3SGU5SGJsOFNkMG5CU1FseVZYTjVOd0hMdWo5Rk9yczQwdzhrcEhmVHJYTkxZTGxJRnJOVVlkcFp4eE8tQ2VISzRvS3NucGJMZmJfX1RPb1diR1M0NzliSjNZalNBOExzM0xGaGZ4T29jOFRSRm5DQnF3OFY2N2d6dVktZWlsMnNfTzQxOHZIRnlNTW51THFmWjdsVjZYUUdBLWZvY3VNU3Z2UC1fc3F2akp5WkhUZVMyLXM5ZTNGRW0yT2tnWnJUT1NQZEl1dWluVDgtYklMc2lwNVdCM2dvMm10X2pGcDAxVWJiSTg3X3kxZHU?oc=5)
+
+---
+
+### [Simone Inzaghi a été opéré d'une appendicite ; sa femme, Gaia Lucariello, a déclaré : « Il repart en Arabie dans quatre jours. » - LaPresse News](https://news.google.com/rss/articles/CBMi9gFBVV95cUxObGdNSVItOUhBREN6WFVCbEN0RXRGT2x4QkNsUnRmRHBlZjNzc3Jzc3RDRGJkdlFSWjRiOEhnS3pFNHctNUpYeXBoV0Jmc1pzazB2U0I2bGpsVnZ3MHBhZXVqRVZ4WlBSdnJLQTM5YkxlbThCcHlUbUtwWUkxZFliVkFpNG5GWFN6TVVvTDJGekpHYndsMjlnRHJIdTNSUl9IN3ZTRjJlQXRXLWNZZ25ZWUxTN3lQaEUwcU9uNlhkUjlWWjNvQndwSldlcXB1a2czQl9jaTluY0RIMnRfSFAtRHpUUjIyTHRsNDNSX2Q3SUI1VHhLMkE?oc=5)
+
+2026-12-27 <span class="news-indication-tag">appendicite</span>
+
+<span class="news-basis">Lien: “appendicite” → indication prédite «&nbsp;appendicitis&nbsp;» (L5)</span>
+
+Source: [LaPresse News](https://news.google.com/rss/articles/CBMi9gFBVV95cUxObGdNSVItOUhBREN6WFVCbEN0RXRGT2x4QkNsUnRmRHBlZjNzc3Jzc3RDRGJkdlFSWjRiOEhnS3pFNHctNUpYeXBoV0Jmc1pzazB2U0I2bGpsVnZ3MHBhZXVqRVZ4WlBSdnJLQTM5YkxlbThCcHlUbUtwWUkxZFliVkFpNG5GWFN6TVVvTDJGekpHYndsMjlnRHJIdTNSUl9IN3ZTRjJlQXRXLWNZZ25ZWUxTN3lQaEUwcU9uNlhkUjlWWjNvQndwSldlcXB1a2czQl9jaTluY0RIMnRfSFAtRHpUUjIyTHRsNDNSX2Q3SUI1VHhLMkE?oc=5)
+
+---
+
+### [Simone Inzaghi opéré en urgence d'une appendicite](https://news.google.com/rss/articles/CBMinAFBVV95cUxOSjJ4dmhfUFpqRUhuWUxra3ZCZU9NRzFka2ZCRVkzTnU2UmlZb3FhSlNrNXpuSGZ4WWExN1VMQkxVVm03TFNfX0RnM0E1OVNOTldJb1V1bHM2TGNEM2R3ckpjQjZzeVdKQW5zQTR2c0J4cnl2Q3h5VnVrdlA1SUVvOFpyOGlybWNRaUtYSlFhTW9fTW5CSVh4ZmFvbTk?oc=5)
+
+2026-12-26 <span class="news-indication-tag">appendicite</span>
+
+<span class="news-basis">Lien: “appendicite” → indication prédite «&nbsp;appendicitis&nbsp;» (L5)</span>
+
+Source: [Flashscore.fr](https://news.google.com/rss/articles/CBMinAFBVV95cUxOSjJ4dmhfUFpqRUhuWUxra3ZCZU9NRzFka2ZCRVkzTnU2UmlZb3FhSlNrNXpuSGZ4WWExN1VMQkxVVm03TFNfX0RnM0E1OVNOTldJb1V1bHM2TGNEM2R3ckpjQjZzeVdKQW5zQTR2c0J4cnl2Q3h5VnVrdlA1SUVvOFpyOGlybWNRaUtYSlFhTW9fTW5CSVh4ZmFvbTk?oc=5)
+
+---
 
 ### [Ahmed Touba (Le Havre) opéré de l'appendicite : quatre semaines - Tu Futbolero](https://news.google.com/rss/articles/CBMirAFBVV95cUxNSDRRWUc2eVA5Mmp2X2c0ZG1QS3pfeEhvZ25ZRENhanY2U1BReHBQakdlZjdjQWdZOE1KQ2JYci1obng0RU9SaUhUdFMyUklFcmFjTUM1NmI5cWRQaDZXZWpNdURsNEtSOXgyX3RaR25xOS0xb1QweGdjSG53OFN4T1p4Q05ZS3FKVE5DVHpqQ3ZnRC1qamhxWmVFM19BNXRwTTRhZ1pDajRTcEFs?oc=5)
 

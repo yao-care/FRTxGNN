@@ -38,6 +38,16 @@ Cette page associe les indications prédites par l’IA pour Lenalidomide aux de
 
 ## Actualités associées (50)
 
+### [TÉMOIGNAGE. « Ça ouvre un horizon » : son fils malade, ce Manchois réagit après la validation d’un médicament contre le cancer du pancréas](https://news.google.com/rss/articles/CBMipwJBVV95cUxQUy1YRjZqUGMycWMtWElBcTlsYWhwaF9XQjVCQWxoRzg5eDUzVGwyYVJMcXJVRFprN3R3U1pISkctclZyalltNmdJZnFFdWxkLTBoa0RBTkVRczRnMDJycThqS0o0U2JOVzhnbnpEaUYwcGtVVzdHa0VKSGNhMmZKN25GUDEyanFnX3VLb2RyNllMeEUzUTEwem9UZnpJT3BuX1ZoZEtpZ1NaUHJMd3hERFNkSUNpUkxhREk4WWZkMDZuTnFnSzZzdFMtR203WlU2S3Ntd3BsaGttSHA5aGNPVW5UN01MODN3eUpMMFE4U2ZlS3NyYlo0QU5IaGJkclVPeUdmS1FzcVI3VkJkOWljZkp2MHJPQTFnX0hxeXJkeFBrS0J1WmRB?oc=5)
+
+2026-12-27 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Leucémie myéloïde (myeloid leukemia)&nbsp;» (L2)</span>
+
+Source: [Ouest-France](https://news.google.com/rss/articles/CBMipwJBVV95cUxQUy1YRjZqUGMycWMtWElBcTlsYWhwaF9XQjVCQWxoRzg5eDUzVGwyYVJMcXJVRFprN3R3U1pISkctclZyalltNmdJZnFFdWxkLTBoa0RBTkVRczRnMDJycThqS0o0U2JOVzhnbnpEaUYwcGtVVzdHa0VKSGNhMmZKN25GUDEyanFnX3VLb2RyNllMeEUzUTEwem9UZnpJT3BuX1ZoZEtpZ1NaUHJMd3hERFNkSUNpUkxhREk4WWZkMDZuTnFnSzZzdFMtR203WlU2S3Ntd3BsaGttSHA5aGNPVW5UN01MODN3eUpMMFE4U2ZlS3NyYlo0QU5IaGJkclVPeUdmS1FzcVI3VkJkOWljZkp2MHJPQTFnX0hxeXJkeFBrS0J1WmRB?oc=5)
+
+---
+
 ### [Le ministère de la Santé a proposé une liste de 310 médicaments destinés au traitement des maladies rares, dont de nombreux traitements contre le cancer.](https://news.google.com/rss/articles/CBMitgFBVV95cUxOQkpDbDhyYXZlbG1Bb1gyUFhRTGtnOHFyenVjYlZMcVR4TlYtVjlBU2Nob2xaMTBPZXhPLXAyRGMyV2hGY3ZockhLMmhSWkJKUjZGT2NmWU11MmZBcFRjb29ReHo5a28teGl3X2ZmalZSbEMwTHRDMlR4Mk4tSWF3TFdjdTRXNmNWMXVpYkstVVNLLWVzR1hTemdFajFQb3JON1dGSElFLUhiLXV1d2U5YzVYeGtndw?oc=5)
 
 2026-12-27 <span class="news-indication-tag">cancer</span>
@@ -45,6 +55,16 @@ Cette page associe les indications prédites par l’IA pour Lenalidomide aux de
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Leucémie myéloïde (myeloid leukemia)&nbsp;» (L2)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMitgFBVV95cUxOQkpDbDhyYXZlbG1Bb1gyUFhRTGtnOHFyenVjYlZMcVR4TlYtVjlBU2Nob2xaMTBPZXhPLXAyRGMyV2hGY3ZockhLMmhSWkJKUjZGT2NmWU11MmZBcFRjb29ReHo5a28teGl3X2ZmalZSbEMwTHRDMlR4Mk4tSWF3TFdjdTRXNmNWMXVpYkstVVNLLWVzR1hTemdFajFQb3JON1dGSElFLUhiLXV1d2U5YzVYeGtndw?oc=5)
+
+---
+
+### [Améliorer la qualité de vie des patients atteints de cancer.](https://news.google.com/rss/articles/CBMigwFBVV95cUxQY0o3ektxbDZCaFB4VzB5aGVST1ZQc3dGRGRDRlRhUWJDZjhNeHZwTWFVNno5cTJpeld6ekt5N0RmeUo5NVFNOGFOZ1dHVmpIVHQwWjJVeVBEZDhhaHlJendoWF9taDQtdDQ3emJ6SC11azNaZDFFSHFDTUVTSlRyeTdLWQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Leucémie myéloïde (myeloid leukemia)&nbsp;» (L2)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxQY0o3ektxbDZCaFB4VzB5aGVST1ZQc3dGRGRDRlRhUWJDZjhNeHZwTWFVNno5cTJpeld6ekt5N0RmeUo5NVFNOGFOZ1dHVmpIVHQwWjJVeVBEZDhhaHlJendoWF9taDQtdDQ3emJ6SC11azNaZDFFSHFDTUVTSlRyeTdLWQ?oc=5)
 
 ---
 
@@ -515,26 +535,6 @@ Source: [Corse Matin](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNLTQxQ
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Leucémie myéloïde (myeloid leukemia)&nbsp;» (L2)</span>
 
 Source: [Le Parisien](https://news.google.com/rss/articles/CBMiuwJBVV95cUxQUEZ5RUdHQXphU3FHQnNQMGs0QjI3OFZaNDM2UEdQY09CcElGTXkwTThidTBjR01ldjdVMGpLVERvSDVjR21SQmFnNjZLNWttZUVfUEU0QkpKdzFRVU85MjVrX1VvTU9VN0FDc0RiaFF2SEdsdUZJaTFNOEtVZENOSl95cDhZZVZBT0tNZHkydnh0bFFzRkFBYUNlLWw1ajJNSUtaTmNOTUF5X3l3SkhmakltQzRXblU3NVo3NWtEQjcyZEplak1PMDZ2bmtramtOemdzXzVaUFVheHhDTnFkWWNINTdUYWZMQm9zQjFxRmM3Q2JJdHVSU0Y4S0RiUll1ZzVXMjQ1Wjl5NzhCNkI5eG5mT3VKNUZ2b3dOWGRPYndGSi1vVWlTTUNWUjliMGZFaXB6ZkIxdU5pU0U?oc=5)
-
----
-
-### [Cancer du pancréas : Emmanuel Macron promet "un accès accéléré" au Rasonque, traitement novateur au cœur du combat de Valérie Paecht - TF1 Info](https://news.google.com/rss/articles/CBMigAJBVV95cUxObE0zeG5RSHZqUlQyd0FvdGJocVBBaG5YVjBOa1V2RTRIS3FEakRQMk1tSTVDSVZJdTE1LXBBSmtJX2tUR1pQZU42Vm0wNDQ3RHJYTW9lODNkdU82MW8tSlpLTXRjajBORVRxZnBla3IyRXNOLTB0TVNLNF96MHJvX0sySXBSTTI4LW95ZGdhcWlqNzhyeE9IM3hoanQ0bmpDM2ItQmFvQUFlZWJ4MkNhaHVoNm93QmZReDc3OGdUYmluOG9jOE1Cbjk3Nzc2d01nWVRUUkVSQ001UkhIUWwzdHFKcWgtTFpvMmxubmx0SDdjTzh4VDhTNWMzdUNlUG9S?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Leucémie myéloïde (myeloid leukemia)&nbsp;» (L2)</span>
-
-Source: [TF1 Info](https://news.google.com/rss/articles/CBMigAJBVV95cUxObE0zeG5RSHZqUlQyd0FvdGJocVBBaG5YVjBOa1V2RTRIS3FEakRQMk1tSTVDSVZJdTE1LXBBSmtJX2tUR1pQZU42Vm0wNDQ3RHJYTW9lODNkdU82MW8tSlpLTXRjajBORVRxZnBla3IyRXNOLTB0TVNLNF96MHJvX0sySXBSTTI4LW95ZGdhcWlqNzhyeE9IM3hoanQ0bmpDM2ItQmFvQUFlZWJ4MkNhaHVoNm93QmZReDc3OGdUYmluOG9jOE1Cbjk3Nzc2d01nWVRUUkVSQ001UkhIUWwzdHFKcWgtTFpvMmxubmx0SDdjTzh4VDhTNWMzdUNlUG9S?oc=5)
-
----
-
-### [Cancer du pancréas : Emmanuel Macron annonce un accord avec le laboratoire pour "un accès accéléré" au nouveau traitement Rasonque en France](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQTXRYT1hURUZVNnFHV0JMTzBIeWNsR1d0TTQzVWU1RlRDNWZIQkRSZFM2WjJnU3l6eTJPQ2IwV2h4c1ZRQUxLNW5SNC1oX3BDb0cwMVlYT2dmbVo4RU1ZSlVEd2xqUjZFVkJON3cwU1BLSDI3SDlGSXRaT29HQ2pxZ05tdjNFZV9xQmxKaE1sUXZjOXhibGZSR1JaQ2JQS3NJemlNaE5jY3BrcFpLa1E2RU9YX09LMFdZYTlIRVBzc1JzbU9rX3RNOFoyMldYZG42cFNYdFJxUTZBMGZoT0tfOWQ3elhJSUk2Yl8xbHRTajRtQTZnVktwZm54NUN2MjNYdUw4MG9USlA?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Leucémie myéloïde (myeloid leukemia)&nbsp;» (L2)</span>
-
-Source: [RTL](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQTXRYT1hURUZVNnFHV0JMTzBIeWNsR1d0TTQzVWU1RlRDNWZIQkRSZFM2WjJnU3l6eTJPQ2IwV2h4c1ZRQUxLNW5SNC1oX3BDb0cwMVlYT2dmbVo4RU1ZSlVEd2xqUjZFVkJON3cwU1BLSDI3SDlGSXRaT29HQ2pxZ05tdjNFZV9xQmxKaE1sUXZjOXhibGZSR1JaQ2JQS3NJemlNaE5jY3BrcFpLa1E2RU9YX09LMFdZYTlIRVBzc1JzbU9rX3RNOFoyMldYZG42cFNYdFJxUTZBMGZoT0tfOWQ3elhJSUk2Yl8xbHRTajRtQTZnVktwZm54NUN2MjNYdUw4MG9USlA?oc=5)
 
 ---
 

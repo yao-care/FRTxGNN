@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Actualités sur toxicomanie (substance abuse/dependence)"
+title: "Actualités sur addiction aux drogues (substance abuse/dependence)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur toxicomanie (substance abuse/dependence). 13 articles, 1 médicaments associés."
+description: "Actualités santé sur addiction aux drogues (substance abuse/dependence). 14 articles, 1 médicaments associés."
 permalink: /news/substance-abusedependence/
 last_modified_at: 2026-12-27
 ---
 
-# Actualités sur toxicomanie (substance abuse/dependence)
+# Actualités sur addiction aux drogues (substance abuse/dependence)
 
 [← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Quelles actualités concernent toxicomanie (substance abuse/dependence) ?">
-<strong>toxicomanie (substance abuse/dependence)</strong> compte actuellement <strong>13 articles d’actualité</strong> et 1 médicaments associés.
+<p class="key-answer" data-question="Quelles actualités concernent addiction aux drogues (substance abuse/dependence) ?">
+<strong>addiction aux drogues (substance abuse/dependence)</strong> compte actuellement <strong>14 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
-Cette page rassemble les dernières actualités santé sur «&nbsp;toxicomanie&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
+Cette page rassemble les dernières actualités santé sur «&nbsp;addiction aux drogues&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;toxicomanie&n
 </ul>
 </div>
 
-## Actualités associées (13)
+## Actualités associées (14)
+
+### [Mareva Georges souhaite la création d'un centre de réhabilitation contre les addiction aux drogues - Outre-mer La 1ère](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQMkQ4XzhtUzVjNlBNSkNFNnc4Z2toNGY5NnRYbGZSQ2Y1dU03RnlUTlRwYm10V0Vkb3lBYXVWRzh5bUZuM2pjYUNFVXRFdDZHZXFwaWp3UnlqNGFHcVhqXzdwSDBaaFdsVzNtU1NTLTdBUDUteVI1NUtCa25FdXgyd2tkd0YtLWU4aXVRTVY5YWRsenlVSG1OcF8yZ2g2Ym9meTZFRFZ2UzBDLTRBVnNjY1RNLTVuT0NrX0xXTEdjTnRtZWd2VzNTcmlGd2twYkQ4R05wbnhZSEQ4S3d4emtoY3RTRjFfczNvRnczNVlmME5DMXZTS0tz?oc=5)
+
+2026-12-26
+
+Source: [Outre-mer La 1ère](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQMkQ4XzhtUzVjNlBNSkNFNnc4Z2toNGY5NnRYbGZSQ2Y1dU03RnlUTlRwYm10V0Vkb3lBYXVWRzh5bUZuM2pjYUNFVXRFdDZHZXFwaWp3UnlqNGFHcVhqXzdwSDBaaFdsVzNtU1NTLTdBUDUteVI1NUtCa25FdXgyd2tkd0YtLWU4aXVRTVY5YWRsenlVSG1OcF8yZ2g2Ym9meTZFRFZ2UzBDLTRBVnNjY1RNLTVuT0NrX0xXTEdjTnRtZWd2VzNTcmlGd2twYkQ4R05wbnhZSEQ4S3d4emtoY3RTRjFfczNvRnczNVlmME5DMXZTS0tz?oc=5)
+
+---
 
 ### [Journée de sensibilisation aux dangers de la toxicomanie à Mascara : Les jeunes mobilisés autour de la prévention](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVkhEVjdzemY3QTJPT1EydVQ4VTlMX0hCNUxvOXVYU20zSXdMTTR4S1N3dmd5bzVFOWJIck5QVWRUVHpxOXJaMDNCeHUtckFRaUZxYUwtcFVBdFBmOHQ3M0FOdHcwS0FhQ0xMeUNoTEhvMmVpbFZyZ29BemdWZHZ5YXRWdEJQTkJ4ZjRRUXdHeEI2VXhZSFBrM3UtUlNZSzV5OHVxSE54ZU1fdG5yM05Bd3NhaWJMZXBiZUktR041RWJiLXBkTnRzcTRtWGhXZmg4dXk5TXFDbUp3bW8?oc=5)
 
