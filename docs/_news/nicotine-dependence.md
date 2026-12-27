@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur tabagisme (nicotine dependence)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur tabagisme (nicotine dependence). 13 articles, 1 médicaments associés."
+description: "Actualités santé sur tabagisme (nicotine dependence). 18 articles, 1 médicaments associés."
 permalink: /news/nicotine-dependence/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-27
 ---
 
 # Actualités sur tabagisme (nicotine dependence)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent tabagisme (nicotine dependence) ?">
-<strong>tabagisme (nicotine dependence)</strong> compte actuellement <strong>13 articles d’actualité</strong> et 1 médicaments associés.
+<strong>tabagisme (nicotine dependence)</strong> compte actuellement <strong>18 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,55 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;tabagisme&nbs
 </ul>
 </div>
 
-## Actualités associées (13)
+## Actualités associées (18)
+
+### [Tabagisme: Près d’un quart des 11-19 ans fument en Algérie](https://news.google.com/rss/articles/CBMikwFBVV95cUxNbUp1ZTNyYzZlVHFKT3RXZE1QV3dWUW9Jc29ieW9MbGFyQzdGa3VZRVYtdjd4aGh5dWJJa05mVU5VTWdKS3Y5M0hRNUNSZEh2dFY0cFJWcFVEYnFTbFRTUWRKaTJZTkJEWW9xZC1NWUVIZ0FodEIzMjZBeEtrVDMtYkIyalZVdkgxb0V1SGpEb25qakk?oc=5)
+
+2026-12-26
+
+Source: [www.horizons.dz](https://news.google.com/rss/articles/CBMikwFBVV95cUxNbUp1ZTNyYzZlVHFKT3RXZE1QV3dWUW9Jc29ieW9MbGFyQzdGa3VZRVYtdjd4aGh5dWJJa05mVU5VTWdKS3Y5M0hRNUNSZEh2dFY0cFJWcFVEYnFTbFRTUWRKaTJZTkJEWW9xZC1NWUVIZ0FodEIzMjZBeEtrVDMtYkIyalZVdkgxb0V1SGpEb25qakk?oc=5)
+
+---
+
+### [STRASBOURG : Tabagisme - La Suède devient le premier pays sans tabac de l'Union européenne - Presse Agence](https://news.google.com/rss/articles/CBMirwFBVV95cUxNVFMzdGxKa2plTjZQMmFUN085NnltODZNcnlOSDFLbk9TX1Rabl9EZVJqM0xNd2lhSVNFRTBwY0U2V0YwaE1JQjJiU0VZaXEtdXBRQWNCZEstd1RBVmZoM1dpcVM4WFpjdDlrbFFYYjRrdldXX2xjMDZobF9IbXdjTzUwZHh1ODV1WEZ5cmRnQzNtaDIxZTZpNkM4QUtBSUZhTTRDTnAtU3JCdFZVQU5J?oc=5)
+
+2026-12-26
+
+Source: [Presse Agence](https://news.google.com/rss/articles/CBMirwFBVV95cUxNVFMzdGxKa2plTjZQMmFUN085NnltODZNcnlOSDFLbk9TX1Rabl9EZVJqM0xNd2lhSVNFRTBwY0U2V0YwaE1JQjJiU0VZaXEtdXBRQWNCZEstd1RBVmZoM1dpcVM4WFpjdDlrbFFYYjRrdldXX2xjMDZobF9IbXdjTzUwZHh1ODV1WEZ5cmRnQzNtaDIxZTZpNkM4QUtBSUZhTTRDTnAtU3JCdFZVQU5J?oc=5)
+
+---
+
+### [Les conséquences du tabagisme ne doivent pas être prises à la légère.](https://news.google.com/rss/articles/CBMid0FVX3lxTFBvYTVKSGJjR0xfWGEtcEpuM3pMbmFjblcwZlhZQ0tzUFJMUE9lZFZ2YU10MEQ4dmM3R0dmNnhaRDVnUTNWQ1AyMlQxSE5IQWx4S2NLOEo4Tlo2Q3g0TU1lZHZWVmQyTU9EUklMTzlnTmdteld2Z3lN?oc=5)
+
+2026-12-25
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTFBvYTVKSGJjR0xfWGEtcEpuM3pMbmFjblcwZlhZQ0tzUFJMUE9lZFZ2YU10MEQ4dmM3R0dmNnhaRDVnUTNWQ1AyMlQxSE5IQWx4S2NLOEo4Tlo2Q3g0TU1lZHZWVmQyTU9EUklMTzlnTmdteld2Z3lN?oc=5)
+
+---
+
+### [Lutte anti-tabagisme : approche et stratégie pour limiter l'acces aux non-fumeurs - Mosaique FM](https://news.google.com/rss/articles/CBMiY0FVX3lxTE83WUR4QTVZazlCZEJrQlNpUmxwQk9CN1pLNGJpVnlQQjhGVWtYejg2OWJ2QXpwNVJET0xNWkx3MllUbzBpdndYRVlSNWJFLU5HXzF1RlBIalEwbWhiR2hqeW9nMA?oc=5)
+
+2026-12-24
+
+Source: [Mosaique FM](https://news.google.com/rss/articles/CBMiY0FVX3lxTE83WUR4QTVZazlCZEJrQlNpUmxwQk9CN1pLNGJpVnlQQjhGVWtYejg2OWJ2QXpwNVJET0xNWkx3MllUbzBpdndYRVlSNWJFLU5HXzF1RlBIalEwbWhiR2hqeW9nMA?oc=5)
+
+---
+
+### [Le syndicat des journaux, de la radio et de la télévision de Hai Phong a remporté le deuxième prix du concours national de lutte contre le tabagisme.](https://news.google.com/rss/articles/CBMizgFBVV95cUxPOGVDZUx3V1hTYTl1ZDdNUEZ0Y1M5VUZYd3E5Vk9fejRqQzQwVlVEY0pmNlNJZ19RSHpGdUZFWkRwZ1M2THVJN3BZSGJjV1hiZkRVcUpkY1otUUZUNUhkUUZpM3h6SU9tVkpLSXBqTTdJcWJxaGhJX3FxM0o2RVhvMXBfenF1N2VQTnZvdnc4cmhrYkx4XzgyZHRzTktLbEp6Z0xqVmhsOFBsN2NybzluLUNFZmFBc0ZMbnFfT3JBNS0yU0E2Yk5iM1NORlA4QQ?oc=5)
+
+2026-12-24
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMizgFBVV95cUxPOGVDZUx3V1hTYTl1ZDdNUEZ0Y1M5VUZYd3E5Vk9fejRqQzQwVlVEY0pmNlNJZ19RSHpGdUZFWkRwZ1M2THVJN3BZSGJjV1hiZkRVcUpkY1otUUZUNUhkUUZpM3h6SU9tVkpLSXBqTTdJcWJxaGhJX3FxM0o2RVhvMXBfenF1N2VQTnZvdnc4cmhrYkx4XzgyZHRzTktLbEp6Z0xqVmhsOFBsN2NybzluLUNFZmFBc0ZMbnFfT3JBNS0yU0E2Yk5iM1NORlA4QQ?oc=5)
+
+---
+
+### [Prévenir le tabagisme grâce aux cours à l'école.](https://news.google.com/rss/articles/CBMic0FVX3lxTE5uTy1BLXRGMzM5Y2lxa3doNmw0LXVkSDJsZnJicEoxVUN3eVN2Z0tLaE5ObS1LWHBYSVUzRWNYZmUwN3NSNDk4cnZ5cjVKTnpNZ2hlNHFBYlJZaTA4QktKcDBLOE1LT19wMHk2UzVFem04c2M?oc=5)
+
+2026-12-24
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMic0FVX3lxTE5uTy1BLXRGMzM5Y2lxa3doNmw0LXVkSDJsZnJicEoxVUN3eVN2Z0tLaE5ObS1LWHBYSVUzRWNYZmUwN3NSNDk4cnZ5cjVKTnpNZ2hlNHFBYlJZaTA4QktKcDBLOE1LT19wMHk2UzVFem04c2M?oc=5)
+
+---
 
 ### [Lutte contre le tabagisme : Le PNLTA sensibilise les tenanciers de maquis de Yopougon](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdzg4aDJNbjNMd0MwZ054ZEJQZGpBQlNqRXhNVmJaY2Q0MlA0MU1RR0xSNU5zNnliaV9ZM0NmMG9MeXJpVkItaXk2Z01DeVFBUTgtSE1pRHQ4TE5QOEVEZGJoVkVQZ0ZQc3ZsUHllSC1RSmR2NmtIZzFFS2JvdzEwbldna1JkUTQ4SWVXNHY2RDYwMTZtWTBkQlZrRjEySTJHb0Z4NGE2bGRUc3dIT01KQ0ZpNE00V0dBLUhXb1l1ZXIwMlk?oc=5)
 
@@ -117,14 +165,6 @@ Source: [Radio France](https://news.google.com/rss/articles/CBMigwJBVV95cUxQQjZU
 2026-12-03
 
 Source: [La Montagne](https://news.google.com/rss/articles/CBMi8wFBVV95cUxObE1MYl9wVzB0SmtxbVFlaDk3Q1VRWVJ2R0huN01wRUhueVJHaTJxdkpMMTBHU2kwU0QyT3VRcDZaRldLeFpNSEpENk9wTm9Vb0ttMTY5bExsLVQ2aHJRbFpWTDNNSV82eWRIRG05c0NuRnp2ZlZwa3p5ZDBIMEZWcTZhQURUYmk4NERKUDVqOEE5OUlwc2tVU3BubDlZSW1Ya0ZLSUtVajFtUGdfX1l2bkloOWtVVGhxQWVKdzlYNW8xbHQtQ3MyLTBzTTR3OTgtalJNVS0zbTEzT0M2RUloaHM1ODFtdVh4TzJFV2VvbTJJNEE?oc=5)
-
----
-
-### [Tabagisme: Près d’un quart des 11-19 ans fument en Algérie](https://news.google.com/rss/articles/CBMikwFBVV95cUxNbUp1ZTNyYzZlVHFKT3RXZE1QV3dWUW9Jc29ieW9MbGFyQzdGa3VZRVYtdjd4aGh5dWJJa05mVU5VTWdKS3Y5M0hRNUNSZEh2dFY0cFJWcFVEYnFTbFRTUWRKaTJZTkJEWW9xZC1NWUVIZ0FodEIzMjZBeEtrVDMtYkIyalZVdkgxb0V1SGpEb25qakk?oc=5)
-
-2026-12-02
-
-Source: [www.horizons.dz](https://news.google.com/rss/articles/CBMikwFBVV95cUxNbUp1ZTNyYzZlVHFKT3RXZE1QV3dWUW9Jc29ieW9MbGFyQzdGa3VZRVYtdjd4aGh5dWJJa05mVU5VTWdKS3Y5M0hRNUNSZEh2dFY0cFJWcFVEYnFTbFRTUWRKaTJZTkJEWW9xZC1NWUVIZ0FodEIzMjZBeEtrVDMtYkIyalZVdkgxb0V1SGpEb25qakk?oc=5)
 
 ---
 

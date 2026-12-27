@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Dexketoprofen. 10 indications prédites."
 permalink: /news/dexketoprofen/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Actualités sur Dexketoprofen
@@ -27,7 +27,7 @@ Cette page associe les indications prédites par l’IA pour Dexketoprofen aux d
 <ul>
 <li><strong>Niveau de preuve</strong>: L5</li>
 <li><strong>Indications prédites (10)</strong>:<ul>
-<li>tendinitis</li>
+<li class="indication-matched">tendinitis<span class="indication-tag">📰 tendinite</span></li>
 <li class="indication-matched">fibromyalgia<span class="indication-tag">📰 fibromyalgie</span></li>
 <li>myositis fibrosa</li>
 <li>idiopathic granulomatous myositis</li>
@@ -111,6 +111,16 @@ Source: [Les Affaires](https://news.google.com/rss/articles/CBMilAFBVV95cUxQaWVf
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [Actu.fr](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNamZ4eERYWUJRMDBaSGc4M1VoVTFqQ1RvVWVpVlRyVlZVaHFVa2FEcDZfSzE5d3JTTUNkSm9rMHNQMVFLeEJyZ3RweVR3ZXVRVWE1RHZYdGRhSkRia1hUeVB3eC13NmluNm5GdFV6NlN5ZFVYbHdqM3NkMjV6X1g0RXdiNl9ab1h5MmdOaWdmUWs2azNMLVM4TTRveVlqNEpiTkdsRk5DOWN4cGFITUZYR3pua3d2ZnFvM2ZSWkRkdkQzWGdzYllfWUxjWmZkLUYzMVhkdnpVVUVQZWsxQUZySlM5SzRVNjJNRlE?oc=5)
+
+---
+
+### [Tendinite de l'épaule ou arthrose, l'assurance de prêt refuse de payer l'arrêt de travail : contester l'exclusion et obtenir les mensualités - Hassan KOHEN](https://news.google.com/rss/articles/CBMinAFBVV95cUxPQXdnSkdwbHR3SWVrZ0VSeDhYaW9NRW0wbUpLSXpwWUZFQThWbkhHQmtEXzdDYWhHM2hoVVhkN2xpQWJ3MDVKYTJPZV9Fdmhwd3FHNjNRdzZuemtQckVhRlJhVTFyMHhPV1lPRFdSVlRNT1pGS2xIRlZsTGhFT3BERjdPQlhpRE15aHpuWTVEbURSRjJTRS1ILUhLcE0?oc=5)
+
+2026-12-23 <span class="news-indication-tag">arthrose</span> <span class="news-indication-tag">tendinite</span>
+
+<span class="news-basis">Lien: “tendinite” → indication prédite «&nbsp;tendinitis&nbsp;» (L5)</span>
+
+Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMinAFBVV95cUxPQXdnSkdwbHR3SWVrZ0VSeDhYaW9NRW0wbUpLSXpwWUZFQThWbkhHQmtEXzdDYWhHM2hoVVhkN2xpQWJ3MDVKYTJPZV9Fdmhwd3FHNjNRdzZuemtQckVhRlJhVTFyMHhPV1lPRFdSVlRNT1pGS2xIRlZsTGhFT3BERjdPQlhpRE15aHpuWTVEbURSRjJTRS1ILUhLcE0?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [Whatsupdoc](https://news.google.com/rss/articles/CBMixwFBVV95cUxQNFZIMV
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [Zonebourse Suisse](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQdjhTWVR5TG9MMVFHMnN1NG9OSE9INU9oeDVwcUU5dVZXRHdmOEhPTHZkUXRNQ01rUWViUFVfaFB1eWZ2ejBsVHdSSFhsQ3dxVFJGMHJIc2JPZEp6OU1OYkxTMTF4M3dyQUFBV0Z6aWpUeFQ2TDdOR1g4UkhGaTJMcHNzZm9ycFBHUWJHbVIzM0h3U2o3dV90cXpURGZRMFZ5Wm1IU2gteV90SW1LNWdzUGt0clJ3Q3lkeEF0dGxrUmpOUWpTb1hYd0N4cWFyVURQdWFadldXR2ZNcW0zbGlBbFRRNW0zU0ZMNFJYUTRPam5qQQ?oc=5)
-
----
-
-### [Avec sa toxine botulique, Ipsen démontre l'efficacité de son traitement contre les migraines - Les Echos](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPQkoyNkd4Z0k5RlNHX0NWSDJ5c0txRndxS3NqTEJ5dlBfNzJ0bm5xS00wQ2JsbTBqeVFwNlhEZ1dRcTV3bVFKWTdfc3pEa0pzQUJpaHYtSjI0czB0VHliYUkwMzVkQkx3c1FOOFg4UV80TE9wQXJxVVBFS3M3S29SODdFXzdvOHBzYjI0Z1liVVVSTjJOam5GbkhCdHlhVXdYOXJwR2xBRkJZM2tkMHR1YklVNWJOOEVSV3p0ZHJXSHVucXc1NXk5NVc0bVcyaF9tV1QxMFlLNUtqR0FndC1uaUxpUERKOHNJRnpZcURB?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraines</span>
-
-<span class="news-basis">Lien: “migraines” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Les Echos](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPQkoyNkd4Z0k5RlNHX0NWSDJ5c0txRndxS3NqTEJ5dlBfNzJ0bm5xS00wQ2JsbTBqeVFwNlhEZ1dRcTV3bVFKWTdfc3pEa0pzQUJpaHYtSjI0czB0VHliYUkwMzVkQkx3c1FOOFg4UV80TE9wQXJxVVBFS3M3S29SODdFXzdvOHBzYjI0Z1liVVVSTjJOam5GbkhCdHlhVXdYOXJwR2xBRkJZM2tkMHR1YklVNWJOOEVSV3p0ZHJXSHVucXc1NXk5NVc0bVcyaF9tV1QxMFlLNUtqR0FndC1uaUxpUERKOHNJRnpZcURB?oc=5)
 
 ---
 

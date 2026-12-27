@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Bromocriptine. 10 indications prédites."
 permalink: /news/bromocriptine/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Actualités sur Bromocriptine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Bromocriptine ?">
-<strong>Bromocriptine</strong> compte actuellement <strong>13 articles d’actualité</strong> et 10 indications prédites.
+<strong>Bromocriptine</strong> compte actuellement <strong>14 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Cette page associe les indications prédites par l’IA pour Bromocriptine aux d
 <p><a href="{{ '/drugs/bromocriptine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (13)
+## Actualités associées (14)
+
+### [Titre de séjour pour maladie psychiatrique refusé (schizophrénie, trouble bipolaire) : contester l'avis de l'Ofii et obtenir la carte - Hassan KOHEN](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTTZWTVFpVTBYbC1iUHI3WWFRSWU2aGJpaXBnUGJ2NkVuODZYWl96LUkwb0gwM3ZyZVlsSTdTblhhcmpWVjlodk1wdWNabGdWaUtRNnBHdmliT1dVWUZwbGpZVER6bWJqaUNFc0hGdEQ5S3hkb3g1RjZQelN6TjdnMjhTbWNxeVlnd1VGSTV3RlF5bWhBV0NOT0hqZU5sTlFRck56Q28zc1lBMV90WHVhZ2tRVktiNERQaFVn?oc=5)
+
+2026-12-25 <span class="news-indication-tag">schizophrénie</span> <span class="news-indication-tag">trouble bipolaire</span>
+
+<span class="news-basis">Lien: “schizophrénie” → indication prédite «&nbsp;schizophrenia&nbsp;» (L5)</span>
+
+Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTTZWTVFpVTBYbC1iUHI3WWFRSWU2aGJpaXBnUGJ2NkVuODZYWl96LUkwb0gwM3ZyZVlsSTdTblhhcmpWVjlodk1wdWNabGdWaUtRNnBHdmliT1dVWUZwbGpZVER6bWJqaUNFc0hGdEQ5S3hkb3g1RjZQelN6TjdnMjhTbWNxeVlnd1VGSTV3RlF5bWhBV0NOT0hqZU5sTlFRck56Q28zc1lBMV90WHVhZ2tRVktiNERQaFVn?oc=5)
+
+---
 
 ### ["J’ai eu une voix et un flash" : interné à Rennes pour schizophrénie, Florent est devenu soignant à Guillaume-Régnier](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNR0FadXNTVk8td0JfczlxeUxBRXdHQUdsaEZMNUpmOVhmWDdsb2N0NEE2emFnQWVxMmZJTmMtaTRpZUkzT0xsRkViVFdSM20wTFlHSUJtVXZ4TS1qRG5FV3ZOTEdLLUN4QnJVUDhQWll5SHA1VUFvRGlTU05DbUw5clRrc2VMeS1fMmpVakozbURNQ1JsbU5jWEt1aHVQRkZxVVBHc3NmNkZUOXNzbDVrOTVmR001TkEzWENWSE9uZU1KejZsZUM2RllqYUdqWWlTVGlUd0t0TU5VRUdVdHdJVUFmZmdJXy1uSDJ1RXpGcG9TazRKWlkw?oc=5)
 

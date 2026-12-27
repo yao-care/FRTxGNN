@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Clozapine. 9 indications prédites."
 permalink: /news/clozapine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Actualités sur Clozapine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Clozapine ?">
-<strong>Clozapine</strong> compte actuellement <strong>31 articles d’actualité</strong> et 9 indications prédites.
+<strong>Clozapine</strong> compte actuellement <strong>32 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Cette page associe les indications prédites par l’IA pour Clozapine aux derni
 <p><a href="{{ '/drugs/clozapine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (31)
+## Actualités associées (32)
 
 ### [Dans la tête d’une personne atteinte de TDAH - Courrier international](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQk1JbTFNZTY4SHJSb0NPTlhtWXM1YzlnaFQtMmo1RXBZR256aXRDZUFxMU90QmZDdlotTHNYeVlLV1pSOXBaWGZJMjFCSFo3Z21lZHhKOE12ZTFGMjVOOWFjbTZucjd1SlpSMUJaRkJra1RHcDg5MC0wQUVyQlo0aEM3b1FHcUp4T1d6TGc5ZDRqS3dfSGlEUi1oV2RYZUpSV3hjcW5tVDU?oc=5)
 
@@ -50,6 +50,16 @@ Cette page associe les indications prédites par l’IA pour Clozapine aux derni
 <span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;Trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
 
 Source: [Courrier international](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQk1JbTFNZTY4SHJSb0NPTlhtWXM1YzlnaFQtMmo1RXBZR256aXRDZUFxMU90QmZDdlotTHNYeVlLV1pSOXBaWGZJMjFCSFo3Z21lZHhKOE12ZTFGMjVOOWFjbTZucjd1SlpSMUJaRkJra1RHcDg5MC0wQUVyQlo0aEM3b1FHcUp4T1d6TGc5ZDRqS3dfSGlEUi1oV2RYZUpSV3hjcW5tVDU?oc=5)
+
+---
+
+### [Titre de séjour pour maladie psychiatrique refusé (schizophrénie, trouble bipolaire) : contester l'avis de l'Ofii et obtenir la carte - Hassan KOHEN](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTTZWTVFpVTBYbC1iUHI3WWFRSWU2aGJpaXBnUGJ2NkVuODZYWl96LUkwb0gwM3ZyZVlsSTdTblhhcmpWVjlodk1wdWNabGdWaUtRNnBHdmliT1dVWUZwbGpZVER6bWJqaUNFc0hGdEQ5S3hkb3g1RjZQelN6TjdnMjhTbWNxeVlnd1VGSTV3RlF5bWhBV0NOT0hqZU5sTlFRck56Q28zc1lBMV90WHVhZ2tRVktiNERQaFVn?oc=5)
+
+2026-12-25 <span class="news-indication-tag">schizophrénie</span> <span class="news-indication-tag">trouble bipolaire</span>
+
+<span class="news-basis">Lien: “trouble bipolaire” → indication prédite «&nbsp;bipolar disorder&nbsp;» (L5)</span>
+
+Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTTZWTVFpVTBYbC1iUHI3WWFRSWU2aGJpaXBnUGJ2NkVuODZYWl96LUkwb0gwM3ZyZVlsSTdTblhhcmpWVjlodk1wdWNabGdWaUtRNnBHdmliT1dVWUZwbGpZVER6bWJqaUNFc0hGdEQ5S3hkb3g1RjZQelN6TjdnMjhTbWNxeVlnd1VGSTV3RlF5bWhBV0NOT0hqZU5sTlFRck56Q28zc1lBMV90WHVhZ2tRVktiNERQaFVn?oc=5)
 
 ---
 

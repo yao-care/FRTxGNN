@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur trouble bipolaire (bipolar disorder)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur trouble bipolaire (bipolar disorder). 3 articles, 1 médicaments associés."
+description: "Actualités santé sur trouble bipolaire (bipolar disorder). 4 articles, 1 médicaments associés."
 permalink: /news/bipolar-disorder/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-27
 ---
 
 # Actualités sur trouble bipolaire (bipolar disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent trouble bipolaire (bipolar disorder) ?">
-<strong>trouble bipolaire (bipolar disorder)</strong> compte actuellement <strong>3 articles d’actualité</strong> et 1 médicaments associés.
+<strong>trouble bipolaire (bipolar disorder)</strong> compte actuellement <strong>4 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;trouble bipol
 </ul>
 </div>
 
-## Actualités associées (3)
+## Actualités associées (4)
+
+### [Titre de séjour pour maladie psychiatrique refusé (schizophrénie, trouble bipolaire) : contester l'avis de l'Ofii et obtenir la carte - Hassan KOHEN](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTTZWTVFpVTBYbC1iUHI3WWFRSWU2aGJpaXBnUGJ2NkVuODZYWl96LUkwb0gwM3ZyZVlsSTdTblhhcmpWVjlodk1wdWNabGdWaUtRNnBHdmliT1dVWUZwbGpZVER6bWJqaUNFc0hGdEQ5S3hkb3g1RjZQelN6TjdnMjhTbWNxeVlnd1VGSTV3RlF5bWhBV0NOT0hqZU5sTlFRck56Q28zc1lBMV90WHVhZ2tRVktiNERQaFVn?oc=5)
+
+2026-12-25
+
+Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTTZWTVFpVTBYbC1iUHI3WWFRSWU2aGJpaXBnUGJ2NkVuODZYWl96LUkwb0gwM3ZyZVlsSTdTblhhcmpWVjlodk1wdWNabGdWaUtRNnBHdmliT1dVWUZwbGpZVER6bWJqaUNFc0hGdEQ5S3hkb3g1RjZQelN6TjdnMjhTbWNxeVlnd1VGSTV3RlF5bWhBV0NOT0hqZU5sTlFRck56Q28zc1lBMV90WHVhZ2tRVktiNERQaFVn?oc=5)
+
+---
 
 ### [Permis suspendu pour trouble bipolaire ou schizophrénie : contester la décision et récupérer le droit de conduire - Hassan KOHEN](https://news.google.com/rss/articles/CBMimAFBVV95cUxNVGxpelU1YjAwMGg2S1psX0t2VUxPNnItTlZfc0stalpzVFZtZFRsdkF3bkswWVVfUVZMT3ZKQnhqZExYMGozaVdWUUpVbnZFNDB1OFppMHdMemYtRVhsc1dFUkdFazFrNFc5aGpRZWwwbXhzWndwM2liSERpcDJCWS1hamhpcFdxQVoybWtJd281R012Mm5jbw?oc=5)
 

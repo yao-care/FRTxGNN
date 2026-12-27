@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Alverine. 9 indications prédites."
 permalink: /news/alverine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Actualités sur Alverine
@@ -42,6 +42,16 @@ Cette page associe les indications prédites par l’IA pour Alverine aux derni�
 </div>
 
 ## Actualités associées (50)
+
+### [AAH refusée pour phobie sociale, agoraphobie, TOC ou trouble anxieux : contester la MDPH et obtenir l'allocation - Hassan KOHEN](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQmpxc0M3NzRTLVFzTlJJQTh2bFVzVERCOFNzNGRMc0s5Vmd6Z29JOFlDVWFub0dFeEpDakE5ekdiakQyNHVDRVhSWDRuYzRUZEt1bzNzNTAwS09mdnpZOWxVa2JPaFlObFhXa2RHbU9PdjVFeXU3cFN4TVRaSzlkZ2pVa2NFR0FxVVZweVRDYlZBdUVpZktNTkdDUExVdHpO?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Agoraphobie</span> <span class="news-indication-tag">Trouble anxieux</span>
+
+<span class="news-basis">Lien: “Agoraphobie” → indication prédite «&nbsp;Agoraphobie (agoraphobia)&nbsp;» (L5); “Trouble anxieux” → indication prédite «&nbsp;Trouble anxieux (anxiety disorder)&nbsp;» (L5)</span>
+
+Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQmpxc0M3NzRTLVFzTlJJQTh2bFVzVERCOFNzNGRMc0s5Vmd6Z29JOFlDVWFub0dFeEpDakE5ekdiakQyNHVDRVhSWDRuYzRUZEt1bzNzNTAwS09mdnpZOWxVa2JPaFlObFhXa2RHbU9PdjVFeXU3cFN4TVRaSzlkZ2pVa2NFR0FxVVZweVRDYlZBdUVpZktNTkdDUExVdHpO?oc=5)
+
+---
 
 ### [Une canette de Coca-Cola pour calmer une migraine ? Ce que dit la science sur cette étonnante astuce - Passeport Santé](https://news.google.com/rss/articles/CBMihwFBVV95cUxNVXZjUWQ1bzZPSzVDWkFFYnFGWHpvMEtqWGZXU1FOMVhiUkRxeldsSWVHV2d3b0FReElTNElKelI1S0RQMDEta0Q1WmZIVGNhQ0t5WlAybm9aU3pYaEFLMGE0SzZ6eEhmY1RTeURUZzFfNWJfdl9pRG5CNEpYWjhLaU5nT2VUSkE?oc=5)
 
@@ -531,16 +541,6 @@ Source: [Bourse Direct](https://news.google.com/rss/articles/CBMikAJBVV95cUxOXzd
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [Boursier.com](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQc0QyLTBHaTJidGxfdDgyNWxQLXBLdWxGVEJyMjlMWWNyblRUclRtYVQzOEFZOHUyWWRrVm5EYm9DNVpNRkpBdUxYZldzUE5FS2x0VmEtaml3aXRoVV9sbUEtbzlydDRFRk9GUDltNFFpcElRalVvU1BtRE9OazV2cmhFZ0JPckJIOUZXX0VRUlhtZmNCYUJJdGJtUXQ0aGRmcFhTSks5X1NsX2NPTHBFSHRtUzlKMEhOV1RrYjVjbU1tWXlDU3AwWld1LTFFNE1NaGxv?oc=5)
-
----
-
-### [En proie aux migraines ? Ce neurologue révèle la règle d’or pour éviter les crises et retrouver un quotidien plus serein](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPcXVBLXdlT3VERmJqY0cxY01uc3pQendYZXM3VlRGdVRuWWlDdG40YmRfM3FDdjlYd2JTclhjVWJhQ2V5U0xpR3dUSTZhYmFfaE5VWGFvd3NlY3NEMG8xcEFvZEt5MU0xLWYzcktTZl94YWdWYU9UNnVReVdnVEZfbHdNeUdiak94MFN0VE1iMHNXRTEtZzNJUExuQVpVVmVrMUFmT09TeUF4MzN6Tm9MTEJDclJmNFU2ajdvUENnVnFqazFlbE1rZGVSbWZ0Y21oZjJfUUdjV2gzczF1OVVFWC1tZGdsYlRsVVNyZFBVTl91bC1tdEE?oc=5)
-
-2026-12-06 <span class="news-indication-tag">migraines</span>
-
-<span class="news-basis">Lien: “migraines” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Gala](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPcXVBLXdlT3VERmJqY0cxY01uc3pQendYZXM3VlRGdVRuWWlDdG40YmRfM3FDdjlYd2JTclhjVWJhQ2V5U0xpR3dUSTZhYmFfaE5VWGFvd3NlY3NEMG8xcEFvZEt5MU0xLWYzcktTZl94YWdWYU9UNnVReVdnVEZfbHdNeUdiak94MFN0VE1iMHNXRTEtZzNJUExuQVpVVmVrMUFmT09TeUF4MzN6Tm9MTEJDclJmNFU2ajdvUENnVnFqazFlbE1rZGVSbWZ0Y21oZjJfUUdjV2gzczF1OVVFWC1tZGdsYlRsVVNyZFBVTl91bC1tdEE?oc=5)
 
 ---
 

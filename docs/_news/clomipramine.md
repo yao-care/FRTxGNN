@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Clomipramine. 8 indications prédites."
 permalink: /news/clomipramine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Actualités sur Clomipramine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Clomipramine ?">
-<strong>Clomipramine</strong> compte actuellement <strong>35 articles d’actualité</strong> et 8 indications prédites.
+<strong>Clomipramine</strong> compte actuellement <strong>36 articles d’actualité</strong> et 8 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Cette page associe les indications prédites par l’IA pour Clomipramine aux de
 <p><a href="{{ '/drugs/clomipramine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (35)
+## Actualités associées (36)
+
+### [AAH refusée pour phobie sociale, agoraphobie, TOC ou trouble anxieux : contester la MDPH et obtenir l'allocation - Hassan KOHEN](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQmpxc0M3NzRTLVFzTlJJQTh2bFVzVERCOFNzNGRMc0s5Vmd6Z29JOFlDVWFub0dFeEpDakE5ekdiakQyNHVDRVhSWDRuYzRUZEt1bzNzNTAwS09mdnpZOWxVa2JPaFlObFhXa2RHbU9PdjVFeXU3cFN4TVRaSzlkZ2pVa2NFR0FxVVZweVRDYlZBdUVpZktNTkdDUExVdHpO?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Agoraphobie</span> <span class="news-indication-tag">Trouble anxieux</span>
+
+<span class="news-basis">Lien: “Agoraphobie” → indication prédite «&nbsp;Agoraphobie (agoraphobia)&nbsp;» (L5); “Trouble anxieux” → indication prédite «&nbsp;Trouble anxieux (anxiety disorder)&nbsp;» (L5)</span>
+
+Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQmpxc0M3NzRTLVFzTlJJQTh2bFVzVERCOFNzNGRMc0s5Vmd6Z29JOFlDVWFub0dFeEpDakE5ekdiakQyNHVDRVhSWDRuYzRUZEt1bzNzNTAwS09mdnpZOWxVa2JPaFlObFhXa2RHbU9PdjVFeXU3cFN4TVRaSzlkZ2pVa2NFR0FxVVZweVRDYlZBdUVpZktNTkdDUExVdHpO?oc=5)
+
+---
 
 ### [Dans la tête d’une personne atteinte de TDAH - Courrier international](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQk1JbTFNZTY4SHJSb0NPTlhtWXM1YzlnaFQtMmo1RXBZR256aXRDZUFxMU90QmZDdlotTHNYeVlLV1pSOXBaWGZJMjFCSFo3Z21lZHhKOE12ZTFGMjVOOWFjbTZucjd1SlpSMUJaRkJra1RHcDg5MC0wQUVyQlo0aEM3b1FHcUp4T1d6TGc5ZDRqS3dfSGlEUi1oV2RYZUpSV3hjcW5tVDU?oc=5)
 

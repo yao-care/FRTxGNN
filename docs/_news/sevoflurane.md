@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Sevoflurane. 10 indications prédites."
 permalink: /news/sevoflurane/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Actualités sur Sevoflurane
@@ -30,7 +30,7 @@ Cette page associe les indications prédites par l’IA pour Sevoflurane aux der
 <li>Angor de Prinzmetal (Prinzmetal angina)</li>
 <li>Syndrome de Gilles de la Tourette (Tourette syndrome)</li>
 <li class="indication-matched">fibromyalgia<span class="indication-tag">📰 fibromyalgie</span></li>
-<li>tendinitis</li>
+<li class="indication-matched">tendinitis<span class="indication-tag">📰 tendinite</span></li>
 <li>myositis fibrosa</li>
 <li>idiopathic granulomatous myositis</li>
 <li>Syndrome néphrogénique d'antidiurèse inappropriée (nephrogenic syndrome of inappropriate antidiuresis)</li>
@@ -91,6 +91,16 @@ Source: [24matins](https://news.google.com/rss/articles/CBMimgFBVV95cUxNTENkYXZU
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [Actu.fr](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNamZ4eERYWUJRMDBaSGc4M1VoVTFqQ1RvVWVpVlRyVlZVaHFVa2FEcDZfSzE5d3JTTUNkSm9rMHNQMVFLeEJyZ3RweVR3ZXVRVWE1RHZYdGRhSkRia1hUeVB3eC13NmluNm5GdFV6NlN5ZFVYbHdqM3NkMjV6X1g0RXdiNl9ab1h5MmdOaWdmUWs2azNMLVM4TTRveVlqNEpiTkdsRk5DOWN4cGFITUZYR3pua3d2ZnFvM2ZSWkRkdkQzWGdzYllfWUxjWmZkLUYzMVhkdnpVVUVQZWsxQUZySlM5SzRVNjJNRlE?oc=5)
+
+---
+
+### [Tendinite de l'épaule ou arthrose, l'assurance de prêt refuse de payer l'arrêt de travail : contester l'exclusion et obtenir les mensualités - Hassan KOHEN](https://news.google.com/rss/articles/CBMinAFBVV95cUxPQXdnSkdwbHR3SWVrZ0VSeDhYaW9NRW0wbUpLSXpwWUZFQThWbkhHQmtEXzdDYWhHM2hoVVhkN2xpQWJ3MDVKYTJPZV9Fdmhwd3FHNjNRdzZuemtQckVhRlJhVTFyMHhPV1lPRFdSVlRNT1pGS2xIRlZsTGhFT3BERjdPQlhpRE15aHpuWTVEbURSRjJTRS1ILUhLcE0?oc=5)
+
+2026-12-23 <span class="news-indication-tag">arthrose</span> <span class="news-indication-tag">tendinite</span>
+
+<span class="news-basis">Lien: “tendinite” → indication prédite «&nbsp;tendinitis&nbsp;» (L5)</span>
+
+Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMinAFBVV95cUxPQXdnSkdwbHR3SWVrZ0VSeDhYaW9NRW0wbUpLSXpwWUZFQThWbkhHQmtEXzdDYWhHM2hoVVhkN2xpQWJ3MDVKYTJPZV9Fdmhwd3FHNjNRdzZuemtQckVhRlJhVTFyMHhPV1lPRFdSVlRNT1pGS2xIRlZsTGhFT3BERjdPQlhpRE15aHpuWTVEbURSRjJTRS1ILUhLcE0?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbmJx
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [IndexBox](https://news.google.com/rss/articles/CBMiowFBVV95cUxNUjVjRXNUVjlHZ1hsaFBPOGx1cHVHMDVuekFiQklNY3NtYW5GNWl3UnR1SHRUZEsxQ2IwZi1zLWpUcm5FQ3B5MWdyNzdfVndyVXVTa2prRm5SYTI2TkYwcEwyVlJGNDM0N2tQN3F1YU1sYmtEMU5yQlVWZ0k3OGpYV2dLV19EbzVWTXp0Zzk2N1c1R25vSEtjY1hCNmpubW5LMVFZ?oc=5)
-
----
-
-### [Une appli norvégienne de biofeedback réduit les jours de migraine - Yahoo Actualités](https://news.google.com/rss/articles/CBMimAFBVV95cUxNWktOOHY1OVltWUxKVFY2cnkxczRHSGI0VE9ZRXhPa3UxNExodko5NEdjTllqanFWTjBxUWNsQ2VWYzlXa3VkUXhKMmwtZ3Z0WXM5aDhYd21Ta3M0QUt6czFWVURva1BQM2tDVHM5US1RMVpzdjJVbldLM092dHZtRExFbE42OFNQZjNxbXRVdUphSFE0TGlLSQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Yahoo Actualités](https://news.google.com/rss/articles/CBMimAFBVV95cUxNWktOOHY1OVltWUxKVFY2cnkxczRHSGI0VE9ZRXhPa3UxNExodko5NEdjTllqanFWTjBxUWNsQ2VWYzlXa3VkUXhKMmwtZ3Z0WXM5aDhYd21Ta3M0QUt6czFWVURva1BQM2tDVHM5US1RMVpzdjJVbldLM092dHZtRExFbE42OFNQZjNxbXRVdUphSFE0TGlLSQ?oc=5)
 
 ---
 

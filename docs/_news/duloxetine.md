@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Duloxetine. 10 indications prédites."
 permalink: /news/duloxetine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-27
 ---
 
 # Actualités sur Duloxetine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Duloxetine ?">
-<strong>Duloxetine</strong> compte actuellement <strong>2 articles d’actualité</strong> et 10 indications prédites.
+<strong>Duloxetine</strong> compte actuellement <strong>3 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Cette page associe les indications prédites par l’IA pour Duloxetine aux dern
 <p><a href="{{ '/drugs/duloxetine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (2)
+## Actualités associées (3)
+
+### [AAH refusée pour phobie sociale, agoraphobie, TOC ou trouble anxieux : contester la MDPH et obtenir l'allocation - Hassan KOHEN](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQmpxc0M3NzRTLVFzTlJJQTh2bFVzVERCOFNzNGRMc0s5Vmd6Z29JOFlDVWFub0dFeEpDakE5ekdiakQyNHVDRVhSWDRuYzRUZEt1bzNzNTAwS09mdnpZOWxVa2JPaFlObFhXa2RHbU9PdjVFeXU3cFN4TVRaSzlkZ2pVa2NFR0FxVVZweVRDYlZBdUVpZktNTkdDUExVdHpO?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Agoraphobie</span> <span class="news-indication-tag">Trouble anxieux</span>
+
+<span class="news-basis">Lien: “Agoraphobie” → indication prédite «&nbsp;Agoraphobie (agoraphobia)&nbsp;» (L5)</span>
+
+Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQmpxc0M3NzRTLVFzTlJJQTh2bFVzVERCOFNzNGRMc0s5Vmd6Z29JOFlDVWFub0dFeEpDakE5ekdiakQyNHVDRVhSWDRuYzRUZEt1bzNzNTAwS09mdnpZOWxVa2JPaFlObFhXa2RHbU9PdjVFeXU3cFN4TVRaSzlkZ2pVa2NFR0FxVVZweVRDYlZBdUVpZktNTkdDUExVdHpO?oc=5)
+
+---
 
 ### [Le trouble obsessionnel compulsif et ses effets sur les personnes et leurs relations - Mosaique FM](https://news.google.com/rss/articles/CBMib0FVX3lxTFBaakFZVWR4N1dZdTRJMkp5cTc0TWJhNFhDSFVVQ1FQTVVMTXNmSGFnMm9JUFBTTDE3SV9ZSWdTQnFSYVI1S3BEMmpPUi1mUjAzLW5ZTUJnenNsWTdJN29KZUtwY1lOelJlOXJ0dGIzRQ?oc=5)
 

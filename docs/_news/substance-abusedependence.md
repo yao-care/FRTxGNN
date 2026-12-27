@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur toxicomanie (substance abuse/dependence)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur toxicomanie (substance abuse/dependence). 9 articles, 1 médicaments associés."
+description: "Actualités santé sur toxicomanie (substance abuse/dependence). 13 articles, 1 médicaments associés."
 permalink: /news/substance-abusedependence/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-27
 ---
 
 # Actualités sur toxicomanie (substance abuse/dependence)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent toxicomanie (substance abuse/dependence) ?">
-<strong>toxicomanie (substance abuse/dependence)</strong> compte actuellement <strong>9 articles d’actualité</strong> et 1 médicaments associés.
+<strong>toxicomanie (substance abuse/dependence)</strong> compte actuellement <strong>13 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,39 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;toxicomanie&n
 </ul>
 </div>
 
-## Actualités associées (9)
+## Actualités associées (13)
+
+### [Journée de sensibilisation aux dangers de la toxicomanie à Mascara : Les jeunes mobilisés autour de la prévention](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVkhEVjdzemY3QTJPT1EydVQ4VTlMX0hCNUxvOXVYU20zSXdMTTR4S1N3dmd5bzVFOWJIck5QVWRUVHpxOXJaMDNCeHUtckFRaUZxYUwtcFVBdFBmOHQ3M0FOdHcwS0FhQ0xMeUNoTEhvMmVpbFZyZ29BemdWZHZ5YXRWdEJQTkJ4ZjRRUXdHeEI2VXhZSFBrM3UtUlNZSzV5OHVxSE54ZU1fdG5yM05Bd3NhaWJMZXBiZUktR041RWJiLXBkTnRzcTRtWGhXZmg4dXk5TXFDbUp3bW8?oc=5)
+
+2026-12-26
+
+Source: [lecourrier-dalgerie.com](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVkhEVjdzemY3QTJPT1EydVQ4VTlMX0hCNUxvOXVYU20zSXdMTTR4S1N3dmd5bzVFOWJIck5QVWRUVHpxOXJaMDNCeHUtckFRaUZxYUwtcFVBdFBmOHQ3M0FOdHcwS0FhQ0xMeUNoTEhvMmVpbFZyZ29BemdWZHZ5YXRWdEJQTkJ4ZjRRUXdHeEI2VXhZSFBrM3UtUlNZSzV5OHVxSE54ZU1fdG5yM05Bd3NhaWJMZXBiZUktR041RWJiLXBkTnRzcTRtWGhXZmg4dXk5TXFDbUp3bW8?oc=5)
+
+---
+
+### [La prévention contre la toxicomanie à l’ordre du jour d’un séminaire régional - وكالة الأنباء الجزائرية](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTWFkLUxJNTIyYTVnQzZNMTdYM0xRLUZHRFZoYmhLNEF1ck5RaW5leDRsMmw1XzRDamNLcWdPcGxtYmthTzhaNDB2c2dQdzFNcGFGcGVDN1pHX05UcG1DVHBHUFNlUW1Pa0g4NWlOalA0elhlY0d0eFM1MjFBcU5vQ2t0N0pCZ196VVpQSnZBSGYzNFlHZkxMMTZ4TjlQT1hISFN6V2tZOGp6a1EtVjFkYU9zNTNNRmx5b00tMUxoTzkwUQ?oc=5)
+
+2026-12-24
+
+Source: [وكالة الأنباء الجزائرية](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTWFkLUxJNTIyYTVnQzZNMTdYM0xRLUZHRFZoYmhLNEF1ck5RaW5leDRsMmw1XzRDamNLcWdPcGxtYmthTzhaNDB2c2dQdzFNcGFGcGVDN1pHX05UcG1DVHBHUFNlUW1Pa0g4NWlOalA0elhlY0d0eFM1MjFBcU5vQ2t0N0pCZ196VVpQSnZBSGYzNFlHZkxMMTZ4TjlQT1hISFN6V2tZOGp6a1EtVjFkYU9zNTNNRmx5b00tMUxoTzkwUQ?oc=5)
+
+---
+
+### [Nghe An : Construire un rempart contre la toxicomanie en commençant par chaque école.](https://news.google.com/rss/articles/CBMikAFBVV95cUxOVVcxc0hHcEt1NDcwZ0lQRmVtZWRYS2dzWl9IN0F2aW9IalZZc3pYVkNIYmI0WTlhVUFoQ2p3QjJSdi1DbHpKY2JpZUthTk9KdUc4OWllcWFvR2ExdEtCNVFjbEgxQ21RcTZLd3RaZ3RMOS1MNVlSb3RlazJXUVduVnp1RDU5MVhBdTBhMEJMT0Y?oc=5)
+
+2026-12-24
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxOVVcxc0hHcEt1NDcwZ0lQRmVtZWRYS2dzWl9IN0F2aW9IalZZc3pYVkNIYmI0WTlhVUFoQ2p3QjJSdi1DbHpKY2JpZUthTk9KdUc4OWllcWFvR2ExdEtCNVFjbEgxQ21RcTZLd3RaZ3RMOS1MNVlSb3RlazJXUVduVnp1RDU5MVhBdTBhMEJMT0Y?oc=5)
+
+---
+
+### [Une renaissance dans un pays autrefois ravagé par la « mort blanche » (la toxicomanie). - Báo Nghệ An](https://news.google.com/rss/articles/CBMimAFBVV95cUxNdHgwOHZPQlUwc1NkbGNXZk5IN2VhbXZzN3lOd0k5ZVp3bG9kU3NjY3JXRnRNLWRWNHRTWVNTR21LWXpsR3lGOFc4TFJ5WW5NTTlQUmhpYWVfbGo0aEpOSGl1a244SXdMUzk4RjVnNUk1Vm02VnI1R1hUQXBrN1BTYXdVTGk5QkdRVmRMeEtuNnlDY0NaUVZLUA?oc=5)
+
+2026-12-24
+
+Source: [Báo Nghệ An](https://news.google.com/rss/articles/CBMimAFBVV95cUxNdHgwOHZPQlUwc1NkbGNXZk5IN2VhbXZzN3lOd0k5ZVp3bG9kU3NjY3JXRnRNLWRWNHRTWVNTR21LWXpsR3lGOFc4TFJ5WW5NTTlQUmhpYWVfbGo0aEpOSGl1a244SXdMUzk4RjVnNUk1Vm02VnI1R1hUQXBrN1BTYXdVTGk5QkdRVmRMeEtuNnlDY0NaUVZLUA?oc=5)
+
+---
 
 ### [« Faire du porte-à-porte, vérifier chaque maison, identifier chaque individu » pour lutter contre la toxicomanie.](https://news.google.com/rss/articles/CBMimgFBVV95cUxPOUFhTTRQM0pwVVptSTFRNmd3WEVkSWdyUENXWGFSbHJ3R1hKbHNFRDRKTTZRZ1ZmcF83SjV5cXNoLW96eEtyN29KYkxsYTZwV3JhemVyclJQWWxfLWJnNld4ai0yd1lEUDBPdGM1UnhHaGpOWTk0QjZTWFVsZGJlREhpWEhhR1BuZXlTeGlWNEJQYXNVUWxUNmxB?oc=5)
 

@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Thiopental. 8 indications prédites."
 permalink: /news/thiopental/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Actualités sur Thiopental
@@ -42,6 +42,16 @@ Cette page associe les indications prédites par l’IA pour Thiopental aux dern
 
 ## Actualités associées (50)
 
+### [Journée de sensibilisation aux dangers de la toxicomanie à Mascara : Les jeunes mobilisés autour de la prévention](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVkhEVjdzemY3QTJPT1EydVQ4VTlMX0hCNUxvOXVYU20zSXdMTTR4S1N3dmd5bzVFOWJIck5QVWRUVHpxOXJaMDNCeHUtckFRaUZxYUwtcFVBdFBmOHQ3M0FOdHcwS0FhQ0xMeUNoTEhvMmVpbFZyZ29BemdWZHZ5YXRWdEJQTkJ4ZjRRUXdHeEI2VXhZSFBrM3UtUlNZSzV5OHVxSE54ZU1fdG5yM05Bd3NhaWJMZXBiZUktR041RWJiLXBkTnRzcTRtWGhXZmg4dXk5TXFDbUp3bW8?oc=5)
+
+2026-12-26 <span class="news-indication-tag">toxicomanie</span>
+
+<span class="news-basis">Lien: “toxicomanie” → indication prédite «&nbsp;substance abuse/dependence&nbsp;» (L5)</span>
+
+Source: [lecourrier-dalgerie.com](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVkhEVjdzemY3QTJPT1EydVQ4VTlMX0hCNUxvOXVYU20zSXdMTTR4S1N3dmd5bzVFOWJIck5QVWRUVHpxOXJaMDNCeHUtckFRaUZxYUwtcFVBdFBmOHQ3M0FOdHcwS0FhQ0xMeUNoTEhvMmVpbFZyZ29BemdWZHZ5YXRWdEJQTkJ4ZjRRUXdHeEI2VXhZSFBrM3UtUlNZSzV5OHVxSE54ZU1fdG5yM05Bd3NhaWJMZXBiZUktR041RWJiLXBkTnRzcTRtWGhXZmg4dXk5TXFDbUp3bW8?oc=5)
+
+---
+
 ### [Une canette de Coca-Cola pour calmer une migraine ? Ce que dit la science sur cette étonnante astuce - Passeport Santé](https://news.google.com/rss/articles/CBMihwFBVV95cUxNVXZjUWQ1bzZPSzVDWkFFYnFGWHpvMEtqWGZXU1FOMVhiUkRxeldsSWVHV2d3b0FReElTNElKelI1S0RQMDEta0Q1WmZIVGNhQ0t5WlAybm9aU3pYaEFLMGE0SzZ6eEhmY1RTeURUZzFfNWJfdl9pRG5CNEpYWjhLaU5nT2VUSkE?oc=5)
 
 2026-12-25 <span class="news-indication-tag">migraine</span>
@@ -72,6 +82,26 @@ Source: [JeChange](https://news.google.com/rss/articles/CBMivgFBVV95cUxQVDdyX3hU
 
 ---
 
+### [La prévention contre la toxicomanie à l’ordre du jour d’un séminaire régional - وكالة الأنباء الجزائرية](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTWFkLUxJNTIyYTVnQzZNMTdYM0xRLUZHRFZoYmhLNEF1ck5RaW5leDRsMmw1XzRDamNLcWdPcGxtYmthTzhaNDB2c2dQdzFNcGFGcGVDN1pHX05UcG1DVHBHUFNlUW1Pa0g4NWlOalA0elhlY0d0eFM1MjFBcU5vQ2t0N0pCZ196VVpQSnZBSGYzNFlHZkxMMTZ4TjlQT1hISFN6V2tZOGp6a1EtVjFkYU9zNTNNRmx5b00tMUxoTzkwUQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">toxicomanie</span>
+
+<span class="news-basis">Lien: “toxicomanie” → indication prédite «&nbsp;substance abuse/dependence&nbsp;» (L5)</span>
+
+Source: [وكالة الأنباء الجزائرية](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTWFkLUxJNTIyYTVnQzZNMTdYM0xRLUZHRFZoYmhLNEF1ck5RaW5leDRsMmw1XzRDamNLcWdPcGxtYmthTzhaNDB2c2dQdzFNcGFGcGVDN1pHX05UcG1DVHBHUFNlUW1Pa0g4NWlOalA0elhlY0d0eFM1MjFBcU5vQ2t0N0pCZ196VVpQSnZBSGYzNFlHZkxMMTZ4TjlQT1hISFN6V2tZOGp6a1EtVjFkYU9zNTNNRmx5b00tMUxoTzkwUQ?oc=5)
+
+---
+
+### [Nghe An : Construire un rempart contre la toxicomanie en commençant par chaque école.](https://news.google.com/rss/articles/CBMikAFBVV95cUxOVVcxc0hHcEt1NDcwZ0lQRmVtZWRYS2dzWl9IN0F2aW9IalZZc3pYVkNIYmI0WTlhVUFoQ2p3QjJSdi1DbHpKY2JpZUthTk9KdUc4OWllcWFvR2ExdEtCNVFjbEgxQ21RcTZLd3RaZ3RMOS1MNVlSb3RlazJXUVduVnp1RDU5MVhBdTBhMEJMT0Y?oc=5)
+
+2026-12-24 <span class="news-indication-tag">toxicomanie</span>
+
+<span class="news-basis">Lien: “toxicomanie” → indication prédite «&nbsp;substance abuse/dependence&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxOVVcxc0hHcEt1NDcwZ0lQRmVtZWRYS2dzWl9IN0F2aW9IalZZc3pYVkNIYmI0WTlhVUFoQ2p3QjJSdi1DbHpKY2JpZUthTk9KdUc4OWllcWFvR2ExdEtCNVFjbEgxQ21RcTZLd3RaZ3RMOS1MNVlSb3RlazJXUVduVnp1RDU5MVhBdTBhMEJMT0Y?oc=5)
+
+---
+
 ### [Migraine à Noël, les gestes simples qui peuvent éviter la crise](https://news.google.com/rss/articles/CBMimgFBVV95cUxNTENkYXZUWXJicEc1NHc3bWNHLVEzWFlVSWJTNGZkdWpBT0Z1YWZ4QWhvN2V0MkdPd1FtdU9uVXJIbUhjVlpkV0otQjBEZHFqcl8temFnck4yUHVQbTFIVlZBdmY3R2Juc3hxZ0NSZGFtMDZDSFZBR3JPc3dWSXFQS2RYN3lLUHdmQ2dBamJOcjktM1I3M3VtNEx3?oc=5)
 
 2026-12-24 <span class="news-indication-tag">migraine</span>
@@ -79,6 +109,16 @@ Source: [JeChange](https://news.google.com/rss/articles/CBMivgFBVV95cUxQVDdyX3hU
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [24matins](https://news.google.com/rss/articles/CBMimgFBVV95cUxNTENkYXZUWXJicEc1NHc3bWNHLVEzWFlVSWJTNGZkdWpBT0Z1YWZ4QWhvN2V0MkdPd1FtdU9uVXJIbUhjVlpkV0otQjBEZHFqcl8temFnck4yUHVQbTFIVlZBdmY3R2Juc3hxZ0NSZGFtMDZDSFZBR3JPc3dWSXFQS2RYN3lLUHdmQ2dBamJOcjktM1I3M3VtNEx3?oc=5)
+
+---
+
+### [Une renaissance dans un pays autrefois ravagé par la « mort blanche » (la toxicomanie). - Báo Nghệ An](https://news.google.com/rss/articles/CBMimAFBVV95cUxNdHgwOHZPQlUwc1NkbGNXZk5IN2VhbXZzN3lOd0k5ZVp3bG9kU3NjY3JXRnRNLWRWNHRTWVNTR21LWXpsR3lGOFc4TFJ5WW5NTTlQUmhpYWVfbGo0aEpOSGl1a244SXdMUzk4RjVnNUk1Vm02VnI1R1hUQXBrN1BTYXdVTGk5QkdRVmRMeEtuNnlDY0NaUVZLUA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">toxicomanie</span>
+
+<span class="news-basis">Lien: “toxicomanie” → indication prédite «&nbsp;substance abuse/dependence&nbsp;» (L5)</span>
+
+Source: [Báo Nghệ An](https://news.google.com/rss/articles/CBMimAFBVV95cUxNdHgwOHZPQlUwc1NkbGNXZk5IN2VhbXZzN3lOd0k5ZVp3bG9kU3NjY3JXRnRNLWRWNHRTWVNTR21LWXpsR3lGOFc4TFJ5WW5NTTlQUmhpYWVfbGo0aEpOSGl1a244SXdMUzk4RjVnNUk1Vm02VnI1R1hUQXBrN1BTYXdVTGk5QkdRVmRMeEtuNnlDY0NaUVZLUA?oc=5)
 
 ---
 
@@ -499,46 +539,6 @@ Source: [Boursier.com](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQc0Qy
 <span class="news-basis">Lien: “migraines” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [Gala](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPcXVBLXdlT3VERmJqY0cxY01uc3pQendYZXM3VlRGdVRuWWlDdG40YmRfM3FDdjlYd2JTclhjVWJhQ2V5U0xpR3dUSTZhYmFfaE5VWGFvd3NlY3NEMG8xcEFvZEt5MU0xLWYzcktTZl94YWdWYU9UNnVReVdnVEZfbHdNeUdiak94MFN0VE1iMHNXRTEtZzNJUExuQVpVVmVrMUFmT09TeUF4MzN6Tm9MTEJDclJmNFU2ajdvUENnVnFqazFlbE1rZGVSbWZ0Y21oZjJfUUdjV2gzczF1OVVFWC1tZGdsYlRsVVNyZFBVTl91bC1tdEE?oc=5)
-
----
-
-### [Migraine chronique et MDPH : quel taux d’incapacité, quelle AAH, quelle RQTH et quel recours en cas de refus - Hassan KOHEN](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbmJxemJtQ3BfZ1JkMTNWSERWMlJYTnM5bmUwcnE3RGhzYTFoWVdmQ0xEMTA3OS1OS2o3N2tlLW5nRVNQOEZpWEo1SUN3SnhGQkE0b0FRbHNpTk9tWi1lVHFBMEg5cFV3YnVhT2pYemk0SUtsVGE4T2dJemFEbngzakQzY2RFZHdkNzFYeGdSUDZlUQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbmJxemJtQ3BfZ1JkMTNWSERWMlJYTnM5bmUwcnE3RGhzYTFoWVdmQ0xEMTA3OS1OS2o3N2tlLW5nRVNQOEZpWEo1SUN3SnhGQkE0b0FRbHNpTk9tWi1lVHFBMEg5cFV3YnVhT2pYemk0SUtsVGE4T2dJemFEbngzakQzY2RFZHdkNzFYeGdSUDZlUQ?oc=5)
-
----
-
-### [Le biofeedback sur application réduit les jours de migraine, selon un essai norvégien - Actualités et statistiques](https://news.google.com/rss/articles/CBMiowFBVV95cUxNUjVjRXNUVjlHZ1hsaFBPOGx1cHVHMDVuekFiQklNY3NtYW5GNWl3UnR1SHRUZEsxQ2IwZi1zLWpUcm5FQ3B5MWdyNzdfVndyVXVTa2prRm5SYTI2TkYwcEwyVlJGNDM0N2tQN3F1YU1sYmtEMU5yQlVWZ0k3OGpYV2dLV19EbzVWTXp0Zzk2N1c1R25vSEtjY1hCNmpubW5LMVFZ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [IndexBox](https://news.google.com/rss/articles/CBMiowFBVV95cUxNUjVjRXNUVjlHZ1hsaFBPOGx1cHVHMDVuekFiQklNY3NtYW5GNWl3UnR1SHRUZEsxQ2IwZi1zLWpUcm5FQ3B5MWdyNzdfVndyVXVTa2prRm5SYTI2TkYwcEwyVlJGNDM0N2tQN3F1YU1sYmtEMU5yQlVWZ0k3OGpYV2dLV19EbzVWTXp0Zzk2N1c1R25vSEtjY1hCNmpubW5LMVFZ?oc=5)
-
----
-
-### [Une appli norvégienne de biofeedback réduit les jours de migraine - Yahoo Actualités](https://news.google.com/rss/articles/CBMimAFBVV95cUxNWktOOHY1OVltWUxKVFY2cnkxczRHSGI0VE9ZRXhPa3UxNExodko5NEdjTllqanFWTjBxUWNsQ2VWYzlXa3VkUXhKMmwtZ3Z0WXM5aDhYd21Ta3M0QUt6czFWVURva1BQM2tDVHM5US1RMVpzdjJVbldLM092dHZtRExFbE42OFNQZjNxbXRVdUphSFE0TGlLSQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Yahoo Actualités](https://news.google.com/rss/articles/CBMimAFBVV95cUxNWktOOHY1OVltWUxKVFY2cnkxczRHSGI0VE9ZRXhPa3UxNExodko5NEdjTllqanFWTjBxUWNsQ2VWYzlXa3VkUXhKMmwtZ3Z0WXM5aDhYd21Ta3M0QUt6czFWVURva1BQM2tDVHM5US1RMVpzdjJVbldLM092dHZtRExFbE42OFNQZjNxbXRVdUphSFE0TGlLSQ?oc=5)
-
----
-
-### [Migraine : un nouvel espoir de guérison pour les patients qui ne répondent à aucun traitement](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVUZWOXd1QlRBeFJibW1rZmdzaHEwLVJGdS1DQU9haUpJUU1EQVk1Rm5GcmpxcGpodk9XRzI0Q0t3MkJ3YU1QcVB6Y1l4clYwWlczeVA3c0tJemdfdTBPVXlOMWdNdmdMeDRFLVlJWllLSmZ0ME40VW9UUzBocVQ3eFhMY042NF9fZW5jU0szZTdSbDFUMWRqYWtrWDBkNFdyMG1GblNmMUYwVk92MVRFVVZRbFE2Zkw5Y2l4b1R6WkdqcEtvVFdVY2VHSlRLdkl4WFE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [franceinfo](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVUZWOXd1QlRBeFJibW1rZmdzaHEwLVJGdS1DQU9haUpJUU1EQVk1Rm5GcmpxcGpodk9XRzI0Q0t3MkJ3YU1QcVB6Y1l4clYwWlczeVA3c0tJemdfdTBPVXlOMWdNdmdMeDRFLVlJWllLSmZ0ME40VW9UUzBocVQ3eFhMY042NF9fZW5jU0szZTdSbDFUMWRqYWtrWDBkNFdyMG1GblNmMUYwVk92MVRFVVZRbFE2Zkw5Y2l4b1R6WkdqcEtvVFdVY2VHSlRLdkl4WFE?oc=5)
 
 ---
 

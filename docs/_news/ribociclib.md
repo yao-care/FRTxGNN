@@ -28,7 +28,7 @@ Cette page associe les indications prédites par l’IA pour Ribociclib aux dern
 <li><strong>Niveau de preuve</strong>: L4</li>
 <li><strong>Indications prédites (4)</strong>:<ul>
 <li>Leucémie myéloïde (myeloid leukemia)</li>
-<li>thrombocytopenia</li>
+<li class="indication-matched">thrombocytopenia<span class="indication-tag">📰 thrombopénie</span></li>
 <li>marcothrombocytopenia with mitral valve insufficiency</li>
 <li>hereditary thrombocytopenia with normal platelets</li>
 </ul></li>
@@ -45,6 +45,16 @@ Cette page associe les indications prédites par l’IA pour Ribociclib aux dern
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Leucémie myéloïde (myeloid leukemia)&nbsp;» (L4)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMitgFBVV95cUxOQkpDbDhyYXZlbG1Bb1gyUFhRTGtnOHFyenVjYlZMcVR4TlYtVjlBU2Nob2xaMTBPZXhPLXAyRGMyV2hGY3ZockhLMmhSWkJKUjZGT2NmWU11MmZBcFRjb29ReHo5a28teGl3X2ZmalZSbEMwTHRDMlR4Mk4tSWF3TFdjdTRXNmNWMXVpYkstVVNLLWVzR1hTemdFajFQb3JON1dGSElFLUhiLXV1d2U5YzVYeGtndw?oc=5)
+
+---
+
+### [Stella Mil : de la tumeur à la renaissance, le choix de revivre](https://news.google.com/rss/articles/CBMirgFBVV95cUxQZHVSREEyeHpkLXM2bFhDV2hta1Fmb2pWR1RPWFVCd0tPWTJ6Ql84aGNvN2RjWUVIWEFIclBKcHNQZWFOVDBjWHBGbTJKcUtjZDM2OUpMYl9rdExObFUtOV9oT20yTDFhbHJLc0lQcm1YYndzYTJMcHZSMk5ScnhOa3djejlhVk0xVWdjdnM4RGhEamM3RjA1VTJxTU9YZDlSTHhxN0x5SDVwdHlNU1E?oc=5)
+
+2026-12-27 <span class="news-indication-tag">tumeur</span>
+
+<span class="news-basis">Lien: “tumeur” → indication prédite «&nbsp;Leucémie myéloïde (myeloid leukemia)&nbsp;» (L4)</span>
+
+Source: [ladepeche.fr](https://news.google.com/rss/articles/CBMirgFBVV95cUxQZHVSREEyeHpkLXM2bFhDV2hta1Fmb2pWR1RPWFVCd0tPWTJ6Ql84aGNvN2RjWUVIWEFIclBKcHNQZWFOVDBjWHBGbTJKcUtjZDM2OUpMYl9rdExObFUtOV9oT20yTDFhbHJLc0lQcm1YYndzYTJMcHZSMk5ScnhOa3djejlhVk0xVWdjdnM4RGhEamM3RjA1VTJxTU9YZDlSTHhxN0x5SDVwdHlNU1E?oc=5)
 
 ---
 
@@ -145,6 +155,16 @@ Source: [De Standaard](https://news.google.com/rss/articles/CBMiigJBVV95cUxQMUFE
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Leucémie myéloïde (myeloid leukemia)&nbsp;» (L4)</span>
 
 Source: [Le Parisien](https://news.google.com/rss/articles/CBMiugJBVV95cUxPV2FZVTVKNnZwR3ZRdVNuclBhWVFhNDF5LVY3QWFRNmRoQlUtU3JQMkhvVk82MmtVdkk5S3ZtWFNRNTJQRXRDblJhZFl0QWZhcVdOVjdDNUIxajlFa2Fkd043MXZSZmJ4NmdCT293Nkw4Um9sM2Qtdk9GVURNOVJEcnV6NU5YZ2d6WlM1SWYyRzljb1l6ZTBGanZyZlhkOEhmQmYxZjZGOHhRUUowdDNqeVVNY2dIVGw2cThGMnI5dHRVMEFCc1RWYkpCcUpxLUlaZ1lDX3J4bHU3SmhBemdPUjYwTUpkU0h1Q1FqYkRvdHBadE1ZZ1V6RkJnMm5XZFBnNTgzdzU4dXhrdGczeG83RzZYZEhYY2lVV2RYN2JDalpCdWdpd0ZDVWpMNE8xSEJaaldxaEFBczRldw?oc=5)
+
+---
+
+### [Plaquettes basses non surveillées à l'hôpital (thrombopénie, héparine), amputation, AVC ou hémorragie : prouver la faute et obtenir réparation - Hassan KOHEN](https://news.google.com/rss/articles/CBMirAFBVV95cUxPRmUwdzBreS14TklVVGZoUzFKNUNCNGFYU0lpOGtEZzlBWXlwUXFEQXJDQTZCSmJmZmFycGJqSUFjQlFsYVBLaXB1LWtjSm1BUmplMGswZjJTQlNzbDh2Q0c0bmpKVG5BQWxMSnUySDRaRGNxM1dOVXRQc0dvemJCVnNIYl9JeXpRRzVNTGY5bGJjalNlQkhES3oxbnRvWklQSTgyLUh2NmtjMno2?oc=5)
+
+2026-12-25 <span class="news-indication-tag">thrombopénie</span>
+
+<span class="news-basis">Lien: “thrombopénie” → indication prédite «&nbsp;thrombocytopenia&nbsp;» (L5)</span>
+
+Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMirAFBVV95cUxPRmUwdzBreS14TklVVGZoUzFKNUNCNGFYU0lpOGtEZzlBWXlwUXFEQXJDQTZCSmJmZmFycGJqSUFjQlFsYVBLaXB1LWtjSm1BUmplMGswZjJTQlNzbDh2Q0c0bmpKVG5BQWxMSnUySDRaRGNxM1dOVXRQc0dvemJCVnNIYl9JeXpRRzVNTGY5bGJjalNlQkhES3oxbnRvWklQSTgyLUh2NmtjMno2?oc=5)
 
 ---
 
@@ -515,26 +535,6 @@ Source: [Le Parisien](https://news.google.com/rss/articles/CBMiuwJBVV95cUxQUEZ5R
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Leucémie myéloïde (myeloid leukemia)&nbsp;» (L4)</span>
 
 Source: [TF1 Info](https://news.google.com/rss/articles/CBMigAJBVV95cUxObE0zeG5RSHZqUlQyd0FvdGJocVBBaG5YVjBOa1V2RTRIS3FEakRQMk1tSTVDSVZJdTE1LXBBSmtJX2tUR1pQZU42Vm0wNDQ3RHJYTW9lODNkdU82MW8tSlpLTXRjajBORVRxZnBla3IyRXNOLTB0TVNLNF96MHJvX0sySXBSTTI4LW95ZGdhcWlqNzhyeE9IM3hoanQ0bmpDM2ItQmFvQUFlZWJ4MkNhaHVoNm93QmZReDc3OGdUYmluOG9jOE1Cbjk3Nzc2d01nWVRUUkVSQ001UkhIUWwzdHFKcWgtTFpvMmxubmx0SDdjTzh4VDhTNWMzdUNlUG9S?oc=5)
-
----
-
-### [Cancer du pancréas : Emmanuel Macron annonce un accord avec le laboratoire pour "un accès accéléré" au nouveau traitement Rasonque en France](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQTXRYT1hURUZVNnFHV0JMTzBIeWNsR1d0TTQzVWU1RlRDNWZIQkRSZFM2WjJnU3l6eTJPQ2IwV2h4c1ZRQUxLNW5SNC1oX3BDb0cwMVlYT2dmbVo4RU1ZSlVEd2xqUjZFVkJON3cwU1BLSDI3SDlGSXRaT29HQ2pxZ05tdjNFZV9xQmxKaE1sUXZjOXhibGZSR1JaQ2JQS3NJemlNaE5jY3BrcFpLa1E2RU9YX09LMFdZYTlIRVBzc1JzbU9rX3RNOFoyMldYZG42cFNYdFJxUTZBMGZoT0tfOWQ3elhJSUk2Yl8xbHRTajRtQTZnVktwZm54NUN2MjNYdUw4MG9USlA?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Leucémie myéloïde (myeloid leukemia)&nbsp;» (L4)</span>
-
-Source: [RTL](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQTXRYT1hURUZVNnFHV0JMTzBIeWNsR1d0TTQzVWU1RlRDNWZIQkRSZFM2WjJnU3l6eTJPQ2IwV2h4c1ZRQUxLNW5SNC1oX3BDb0cwMVlYT2dmbVo4RU1ZSlVEd2xqUjZFVkJON3cwU1BLSDI3SDlGSXRaT29HQ2pxZ05tdjNFZV9xQmxKaE1sUXZjOXhibGZSR1JaQ2JQS3NJemlNaE5jY3BrcFpLa1E2RU9YX09LMFdZYTlIRVBzc1JzbU9rX3RNOFoyMldYZG42cFNYdFJxUTZBMGZoT0tfOWQ3elhJSUk2Yl8xbHRTajRtQTZnVktwZm54NUN2MjNYdUw4MG9USlA?oc=5)
-
----
-
-### [Emmanuel Macron annonce que le Rasonque, nouveau traitement contre le cancer du pancréas, pourrait être disponible "dès janvier" après l'engagement du laboratoire pour "un accès accéléré"](https://news.google.com/rss/articles/CBMi0wJBVV95cUxNRkhuU0t6WUZUdkx4WVViNnFXdkxSVlVHLWs2UW0zbEhLeHN2NnZ3b0h6am9ncXVYZ3BBZmZhM3VQM0Iyem5SNWhJdXhSdnBFVk5NT2MtZHc5azIxM2JQbjIxVy1KVm1tU21OTnNWeklnN2NyZjNIaVVYUGFBQTlycm5UYkxQOW1qUmtvd0VOejliQ0I0cFdtYkF3dFlXVWRMT2JXT1RqOUp3SGRRbDNKN1JQczd5c3ZuT0tDSmZmRlZQdDl0aF9VS2tVZGhNWVBLaEEzMGsyUTZFZG1hNjlFZ0FRNVZ4TVUwM1pHOU1PMDZPUi1RV1c0cXMwa0YzejVlYkNKdzAyN05PdHRMcGozTlBwaWNfNnA0SW1kdlktZ2kxSUdabWJCTVppU0pXMnIzRndSV0VZa3I2Rnd5dXA4eEVjSjl0cUdrckh1OEVTTVlsV28?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Leucémie myéloïde (myeloid leukemia)&nbsp;» (L4)</span>
-
-Source: [Franceinfo](https://news.google.com/rss/articles/CBMi0wJBVV95cUxNRkhuU0t6WUZUdkx4WVViNnFXdkxSVlVHLWs2UW0zbEhLeHN2NnZ3b0h6am9ncXVYZ3BBZmZhM3VQM0Iyem5SNWhJdXhSdnBFVk5NT2MtZHc5azIxM2JQbjIxVy1KVm1tU21OTnNWeklnN2NyZjNIaVVYUGFBQTlycm5UYkxQOW1qUmtvd0VOejliQ0I0cFdtYkF3dFlXVWRMT2JXT1RqOUp3SGRRbDNKN1JQczd5c3ZuT0tDSmZmRlZQdDl0aF9VS2tVZGhNWVBLaEEzMGsyUTZFZG1hNjlFZ0FRNVZ4TVUwM1pHOU1PMDZPUi1RV1c0cXMwa0YzejVlYkNKdzAyN05PdHRMcGozTlBwaWNfNnA0SW1kdlktZ2kxSUdabWJCTVppU0pXMnIzRndSV0VZa3I2Rnd5dXA4eEVjSjl0cUdrckh1OEVTTVlsV28?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Cysteine. 7 indications prédites."
 permalink: /news/cysteine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-27
 ---
 
 # Actualités sur Cysteine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Cysteine ?">
-<strong>Cysteine</strong> compte actuellement <strong>2 articles d’actualité</strong> et 7 indications prédites.
+<strong>Cysteine</strong> compte actuellement <strong>3 articles d’actualité</strong> et 7 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Cette page associe les indications prédites par l’IA pour Cysteine aux derni�
 <p><a href="{{ '/drugs/cysteine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (2)
+## Actualités associées (3)
+
+### [Grossesse : la sécheresse oculaire peut gêner le port de lentilles](https://news.google.com/rss/articles/CBMiugFBVV95cUxQdUZYWFd3eEp4dHFNdTRDWld4dW1JUzh1V0VDYmlpb1dzVVdSMXJVTTdCZ0I2MXJqTjlNaWFVNFNZU1BfV0hEenVGTTdleVhRajdWMk5nUTI5RVFSMS1ISTc1dTFkM0xmS25mOWw4anpEMjZkNzFQNnhTZWxaMmpFcjV4dmU2aWo2LXNyenJrY3VER25oU3BuTFA4T2lvMjBaVTg1TnNHQ0swVzdjeWItMW0xVUFUbFVjcGc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">sécheresse oculaire</span>
+
+<span class="news-basis">Lien: “sécheresse oculaire” → indication prédite «&nbsp;Syndrome de l'œil sec (dry eye syndrome)&nbsp;» (L4)</span>
+
+Source: [Magicmaman](https://news.google.com/rss/articles/CBMiugFBVV95cUxQdUZYWFd3eEp4dHFNdTRDWld4dW1JUzh1V0VDYmlpb1dzVVdSMXJVTTdCZ0I2MXJqTjlNaWFVNFNZU1BfV0hEenVGTTdleVhRajdWMk5nUTI5RVFSMS1ISTc1dTFkM0xmS25mOWw4anpEMjZkNzFQNnhTZWxaMmpFcjV4dmU2aWo2LXNyenJrY3VER25oU3BuTFA4T2lvMjBaVTg1TnNHQ0swVzdjeWItMW0xVUFUbFVjcGc?oc=5)
+
+---
 
 ### [Voici la technique naturelle la plus efficace pour venir à bout de la sécheresse oculaire - Marie Claire](https://news.google.com/rss/articles/CBMiywFBVV95cUxPRmVTVU8tcGlOYjFPSG5odnFjUEJPVFJBQ1pYai12SVRnS1dFOTg2c3Vyb25uNDJ4MFNvbWluSmVvX1U2QUtPWTQ1VWs5NHI4ZUJXT21QNUlKZmVMQnE1OGNsLWRGME5TdHJIa1ZobkZFQ2EwV1h6R01SYU5SenY3MGM2NnlFMVFGRjFCd1BXX1NmSTFHekU5VnZfU1NMQWpfcC1pTHV4OXVxOXNNMTZGektnbFo0aHlrWXhCS18xTUJoR2QxRXphODVjWQ?oc=5)
 

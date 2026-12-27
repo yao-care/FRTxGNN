@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur tendinite (tendinitis)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur tendinite (tendinitis). 1 articles, 4 médicaments associés."
+description: "Actualités santé sur tendinite (tendinitis). 2 articles, 4 médicaments associés."
 permalink: /news/tendinitis/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-27
 ---
 
 # Actualités sur tendinite (tendinitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent tendinite (tendinitis) ?">
-<strong>tendinite (tendinitis)</strong> compte actuellement <strong>1 articles d’actualité</strong> et 4 médicaments associés.
+<strong>tendinite (tendinitis)</strong> compte actuellement <strong>2 articles d’actualité</strong> et 4 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;tendinite&nbs
 </ul>
 </div>
 
-## Actualités associées (1)
+## Actualités associées (2)
+
+### [Tendinite de l'épaule ou arthrose, l'assurance de prêt refuse de payer l'arrêt de travail : contester l'exclusion et obtenir les mensualités - Hassan KOHEN](https://news.google.com/rss/articles/CBMinAFBVV95cUxPQXdnSkdwbHR3SWVrZ0VSeDhYaW9NRW0wbUpLSXpwWUZFQThWbkhHQmtEXzdDYWhHM2hoVVhkN2xpQWJ3MDVKYTJPZV9Fdmhwd3FHNjNRdzZuemtQckVhRlJhVTFyMHhPV1lPRFdSVlRNT1pGS2xIRlZsTGhFT3BERjdPQlhpRE15aHpuWTVEbURSRjJTRS1ILUhLcE0?oc=5)
+
+2026-12-23
+
+Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMinAFBVV95cUxPQXdnSkdwbHR3SWVrZ0VSeDhYaW9NRW0wbUpLSXpwWUZFQThWbkhHQmtEXzdDYWhHM2hoVVhkN2xpQWJ3MDVKYTJPZV9Fdmhwd3FHNjNRdzZuemtQckVhRlJhVTFyMHhPV1lPRFdSVlRNT1pGS2xIRlZsTGhFT3BERjdPQlhpRE15aHpuWTVEbURSRjJTRS1ILUhLcE0?oc=5)
+
+---
 
 ### [Tendinite de l'épaule ou épicondylite d'un fonctionnaire : faire reconnaître la maladie professionnelle et contester un refus - Hassan KOHEN](https://news.google.com/rss/articles/CBMiugFBVV95cUxQRXpzRlh1VFhhZllYRThPNkRFTms0dHF6WktZX2psS25Pb2xPQ1N6TjlDVzZ2SmRBckwxY2E1Qk10MDY5M0NBVTNrNmc5RmFVZXBpOTB5bi10QjJ2X3ZKTU5jQnFHcE5YZmR1Yzh5Y2JTRTcxcTR5ZFF5QmpyTS1FME52RTZBejlIUlhqZW5NQlplbGxyWDc2YWhzd0lCRHNBNU1JU01rT1lZVkU4NDNITDh3eEF5c29reXc?oc=5)
 

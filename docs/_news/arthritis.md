@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur arthrose (arthritis)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur arthrose (arthritis). 3 articles, 1 médicaments associés."
+description: "Actualités santé sur arthrose (arthritis). 4 articles, 1 médicaments associés."
 permalink: /news/arthritis/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-27
 ---
 
 # Actualités sur arthrose (arthritis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent arthrose (arthritis) ?">
-<strong>arthrose (arthritis)</strong> compte actuellement <strong>3 articles d’actualité</strong> et 1 médicaments associés.
+<strong>arthrose (arthritis)</strong> compte actuellement <strong>4 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;arthrose&nbsp
 </ul>
 </div>
 
-## Actualités associées (3)
+## Actualités associées (4)
+
+### [Tendinite de l'épaule ou arthrose, l'assurance de prêt refuse de payer l'arrêt de travail : contester l'exclusion et obtenir les mensualités - Hassan KOHEN](https://news.google.com/rss/articles/CBMinAFBVV95cUxPQXdnSkdwbHR3SWVrZ0VSeDhYaW9NRW0wbUpLSXpwWUZFQThWbkhHQmtEXzdDYWhHM2hoVVhkN2xpQWJ3MDVKYTJPZV9Fdmhwd3FHNjNRdzZuemtQckVhRlJhVTFyMHhPV1lPRFdSVlRNT1pGS2xIRlZsTGhFT3BERjdPQlhpRE15aHpuWTVEbURSRjJTRS1ILUhLcE0?oc=5)
+
+2026-12-23
+
+Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMinAFBVV95cUxPQXdnSkdwbHR3SWVrZ0VSeDhYaW9NRW0wbUpLSXpwWUZFQThWbkhHQmtEXzdDYWhHM2hoVVhkN2xpQWJ3MDVKYTJPZV9Fdmhwd3FHNjNRdzZuemtQckVhRlJhVTFyMHhPV1lPRFdSVlRNT1pGS2xIRlZsTGhFT3BERjdPQlhpRE15aHpuWTVEbURSRjJTRS1ILUhLcE0?oc=5)
+
+---
 
 ### [Arthrose et froid : pourquoi l'humidité réveille les douleurs ? - Journal des Femmes Santé](https://news.google.com/rss/articles/CBMiywFBVV95cUxQeGc2SWpEZ0EwSGJXNExLbFhTWVU5RlVST0dqX3owMTR6UHJZMDRPUk1uTTFBblRZNmlrNnlla0ZSSXQzTmNQZ2lWRVFQRUNGYURwQUxkQndIMDZKNGxjeV9MQkMyaFFIUGczRnFManp5ZmxtVk56ZUVxb0o2VUhqX1ZTODF0NzZOcEtzZEZKUEhJNndhbHZzRXR0ZEVpT2I3bXlabDRaVEZsNnFVWDUwVDZ3c3lieUVqY1VGWXBfejRFN3pJSkJramJaMA?oc=5)
 

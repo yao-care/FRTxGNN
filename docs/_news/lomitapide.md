@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Lomitapide. 9 indications prédites."
 permalink: /news/lomitapide/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-27
 ---
 
 # Actualités sur Lomitapide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Lomitapide ?">
-<strong>Lomitapide</strong> compte actuellement <strong>5 articles d’actualité</strong> et 9 indications prédites.
+<strong>Lomitapide</strong> compte actuellement <strong>6 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Cette page associe les indications prédites par l’IA pour Lomitapide aux dern
 <p><a href="{{ '/drugs/lomitapide/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (5)
+## Actualités associées (6)
+
+### [Plaquettes basses non surveillées à l'hôpital (thrombopénie, héparine), amputation, AVC ou hémorragie : prouver la faute et obtenir réparation - Hassan KOHEN](https://news.google.com/rss/articles/CBMirAFBVV95cUxPRmUwdzBreS14TklVVGZoUzFKNUNCNGFYU0lpOGtEZzlBWXlwUXFEQXJDQTZCSmJmZmFycGJqSUFjQlFsYVBLaXB1LWtjSm1BUmplMGswZjJTQlNzbDh2Q0c0bmpKVG5BQWxMSnUySDRaRGNxM1dOVXRQc0dvemJCVnNIYl9JeXpRRzVNTGY5bGJjalNlQkhES3oxbnRvWklQSTgyLUh2NmtjMno2?oc=5)
+
+2026-12-25 <span class="news-indication-tag">thrombopénie</span>
+
+<span class="news-basis">Lien: “thrombopénie” → indication prédite «&nbsp;thrombocytopenia&nbsp;» (L5)</span>
+
+Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMirAFBVV95cUxPRmUwdzBreS14TklVVGZoUzFKNUNCNGFYU0lpOGtEZzlBWXlwUXFEQXJDQTZCSmJmZmFycGJqSUFjQlFsYVBLaXB1LWtjSm1BUmplMGswZjJTQlNzbDh2Q0c0bmpKVG5BQWxMSnUySDRaRGNxM1dOVXRQc0dvemJCVnNIYl9JeXpRRzVNTGY5bGJjalNlQkhES3oxbnRvWklQSTgyLUh2NmtjMno2?oc=5)
+
+---
 
 ### [Purpura muqueux et pétéchies chez un homme de 48 ans atteint de thrombopénie immune - CMAJ | Journal](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1heXh0enhMc0ZUYkpFMUg3NmI1MmhkTHhBNkplanozQUV0anR6ZEp5NjFnTlNWVlhraHBHMnVSejZidnRkeVVUSmVMeUQ4Y2pFa1E?oc=5)
 

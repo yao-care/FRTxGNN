@@ -49,6 +49,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMitgFBVV95cUxOQkpDbD
 
 ---
 
+### [Stella Mil : de la tumeur à la renaissance, le choix de revivre](https://news.google.com/rss/articles/CBMirgFBVV95cUxQZHVSREEyeHpkLXM2bFhDV2hta1Fmb2pWR1RPWFVCd0tPWTJ6Ql84aGNvN2RjWUVIWEFIclBKcHNQZWFOVDBjWHBGbTJKcUtjZDM2OUpMYl9rdExObFUtOV9oT20yTDFhbHJLc0lQcm1YYndzYTJMcHZSMk5ScnhOa3djejlhVk0xVWdjdnM4RGhEamM3RjA1VTJxTU9YZDlSTHhxN0x5SDVwdHlNU1E?oc=5)
+
+2026-12-27 <span class="news-indication-tag">tumeur</span>
+
+<span class="news-basis">Lien: “tumeur” → indication prédite «&nbsp;Dermatofibrosarcome protubérant (dermatofibrosarcoma protuberans)&nbsp;» (L3)</span>
+
+Source: [ladepeche.fr](https://news.google.com/rss/articles/CBMirgFBVV95cUxQZHVSREEyeHpkLXM2bFhDV2hta1Fmb2pWR1RPWFVCd0tPWTJ6Ql84aGNvN2RjWUVIWEFIclBKcHNQZWFOVDBjWHBGbTJKcUtjZDM2OUpMYl9rdExObFUtOV9oT20yTDFhbHJLc0lQcm1YYndzYTJMcHZSMk5ScnhOa3djejlhVk0xVWdjdnM4RGhEamM3RjA1VTJxTU9YZDlSTHhxN0x5SDVwdHlNU1E?oc=5)
+
+---
+
 ### [Actualités médicales, 27 décembre : Complications cardiovasculaires dangereuses chez les patients atteints de cancer du poumon.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxONzctb3YxX29NekdxaXFGdTdXNS1keWp5R1BHanNhdTNjM1Q0OVE3cEs1U2VDQksxbVpXd1htRkJ3OWgwTDViOFNMejdBTU45TDdwSlptM2F4aVc0QUNlNjBQTFVWNEhLeUVIdUhTbHRTS29pcF9NZnZEd3dDMXVEaU9hLU1NWV9mRE5Ydl90ZVpSYklKVGxtNDJ3Qk1VWFlvaWFsWGtEOVI?oc=5)
 
 2026-12-27 <span class="news-indication-tag">cancer</span>
@@ -526,16 +536,6 @@ Source: [TF1 Info](https://news.google.com/rss/articles/CBMigAJBVV95cUxObE0zeG5R
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Dermatofibrosarcome protubérant (dermatofibrosarcoma protuberans)&nbsp;» (L3)</span>
 
 Source: [RTL](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQTXRYT1hURUZVNnFHV0JMTzBIeWNsR1d0TTQzVWU1RlRDNWZIQkRSZFM2WjJnU3l6eTJPQ2IwV2h4c1ZRQUxLNW5SNC1oX3BDb0cwMVlYT2dmbVo4RU1ZSlVEd2xqUjZFVkJON3cwU1BLSDI3SDlGSXRaT29HQ2pxZ05tdjNFZV9xQmxKaE1sUXZjOXhibGZSR1JaQ2JQS3NJemlNaE5jY3BrcFpLa1E2RU9YX09LMFdZYTlIRVBzc1JzbU9rX3RNOFoyMldYZG42cFNYdFJxUTZBMGZoT0tfOWQ3elhJSUk2Yl8xbHRTajRtQTZnVktwZm54NUN2MjNYdUw4MG9USlA?oc=5)
-
----
-
-### [Emmanuel Macron annonce que le Rasonque, nouveau traitement contre le cancer du pancréas, pourrait être disponible "dès janvier" après l'engagement du laboratoire pour "un accès accéléré"](https://news.google.com/rss/articles/CBMi0wJBVV95cUxNRkhuU0t6WUZUdkx4WVViNnFXdkxSVlVHLWs2UW0zbEhLeHN2NnZ3b0h6am9ncXVYZ3BBZmZhM3VQM0Iyem5SNWhJdXhSdnBFVk5NT2MtZHc5azIxM2JQbjIxVy1KVm1tU21OTnNWeklnN2NyZjNIaVVYUGFBQTlycm5UYkxQOW1qUmtvd0VOejliQ0I0cFdtYkF3dFlXVWRMT2JXT1RqOUp3SGRRbDNKN1JQczd5c3ZuT0tDSmZmRlZQdDl0aF9VS2tVZGhNWVBLaEEzMGsyUTZFZG1hNjlFZ0FRNVZ4TVUwM1pHOU1PMDZPUi1RV1c0cXMwa0YzejVlYkNKdzAyN05PdHRMcGozTlBwaWNfNnA0SW1kdlktZ2kxSUdabWJCTVppU0pXMnIzRndSV0VZa3I2Rnd5dXA4eEVjSjl0cUdrckh1OEVTTVlsV28?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Dermatofibrosarcome protubérant (dermatofibrosarcoma protuberans)&nbsp;» (L3)</span>
-
-Source: [Franceinfo](https://news.google.com/rss/articles/CBMi0wJBVV95cUxNRkhuU0t6WUZUdkx4WVViNnFXdkxSVlVHLWs2UW0zbEhLeHN2NnZ3b0h6am9ncXVYZ3BBZmZhM3VQM0Iyem5SNWhJdXhSdnBFVk5NT2MtZHc5azIxM2JQbjIxVy1KVm1tU21OTnNWeklnN2NyZjNIaVVYUGFBQTlycm5UYkxQOW1qUmtvd0VOejliQ0I0cFdtYkF3dFlXVWRMT2JXT1RqOUp3SGRRbDNKN1JQczd5c3ZuT0tDSmZmRlZQdDl0aF9VS2tVZGhNWVBLaEEzMGsyUTZFZG1hNjlFZ0FRNVZ4TVUwM1pHOU1PMDZPUi1RV1c0cXMwa0YzejVlYkNKdzAyN05PdHRMcGozTlBwaWNfNnA0SW1kdlktZ2kxSUdabWJCTVppU0pXMnIzRndSV0VZa3I2Rnd5dXA4eEVjSjl0cUdrckh1OEVTTVlsV28?oc=5)
 
 ---
 

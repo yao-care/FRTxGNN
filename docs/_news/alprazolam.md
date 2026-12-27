@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Alprazolam. 2 indications prédites."
 permalink: /news/alprazolam/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Actualités sur Alprazolam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Alprazolam ?">
-<strong>Alprazolam</strong> compte actuellement <strong>21 articles d’actualité</strong> et 2 indications prédites.
+<strong>Alprazolam</strong> compte actuellement <strong>23 articles d’actualité</strong> et 2 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,27 @@ Cette page associe les indications prédites par l’IA pour Alprazolam aux dern
 <p><a href="{{ '/drugs/alprazolam/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (21)
+## Actualités associées (23)
+
+### [Anxiété, dépression, troubles de la mémoire… ce que le sucre fait à notre cerveau - We Demain](https://news.google.com/rss/articles/CBMitwFBVV95cUxNVGZCVzhEM0cxMGVPTEdUdzNoR1ZDUzN5VmMySHZYUVdHamhldU96WG90aklTWHBZcXlSRUZCZGNBZjIxQWhZclBaZFRxVmx3TEFvZXlDY0RuYkpHVmVGYS00bFhuaVh5aTVxS0ZwLVR4M2V3N2dyVUxMeHNkTkc3VGVSZmRuQ0NMbnhDMmNaUlRheEZCd1Q1Vm5ZOTBQdWJHX0xCQVAybmlMX0xMUW16SzVSc2JxZjg?oc=5)
+
+2026-12-27 <span class="news-indication-tag">anxiété</span>
+
+<span class="news-basis">Lien: “anxiété” → indication d'origine</span>
+
+Source: [We Demain](https://news.google.com/rss/articles/CBMitwFBVV95cUxNVGZCVzhEM0cxMGVPTEdUdzNoR1ZDUzN5VmMySHZYUVdHamhldU96WG90aklTWHBZcXlSRUZCZGNBZjIxQWhZclBaZFRxVmx3TEFvZXlDY0RuYkpHVmVGYS00bFhuaVh5aTVxS0ZwLVR4M2V3N2dyVUxMeHNkTkc3VGVSZmRuQ0NMbnhDMmNaUlRheEZCd1Q1Vm5ZOTBQdWJHX0xCQVAybmlMX0xMUW16SzVSc2JxZjg?oc=5)
+
+---
+
+### [AAH refusée pour phobie sociale, agoraphobie, TOC ou trouble anxieux : contester la MDPH et obtenir l'allocation - Hassan KOHEN](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQmpxc0M3NzRTLVFzTlJJQTh2bFVzVERCOFNzNGRMc0s5Vmd6Z29JOFlDVWFub0dFeEpDakE5ekdiakQyNHVDRVhSWDRuYzRUZEt1bzNzNTAwS09mdnpZOWxVa2JPaFlObFhXa2RHbU9PdjVFeXU3cFN4TVRaSzlkZ2pVa2NFR0FxVVZweVRDYlZBdUVpZktNTkdDUExVdHpO?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Agoraphobie</span> <span class="news-indication-tag">Trouble anxieux</span>
+
+<span class="news-basis">Lien: “Trouble anxieux” → indication d'origine</span>
+
+Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQmpxc0M3NzRTLVFzTlJJQTh2bFVzVERCOFNzNGRMc0s5Vmd6Z29JOFlDVWFub0dFeEpDakE5ekdiakQyNHVDRVhSWDRuYzRUZEt1bzNzNTAwS09mdnpZOWxVa2JPaFlObFhXa2RHbU9PdjVFeXU3cFN4TVRaSzlkZ2pVa2NFR0FxVVZweVRDYlZBdUVpZktNTkdDUExVdHpO?oc=5)
+
+---
 
 ### [Le cardinal Chow, évêque de Hong Kong, déclare dans son message de Noël que l’accent mis sur la sécurité nationale génère « anxiété, ressentiment et frustration ».](https://news.google.com/rss/articles/CBMinwJBVV95cUxPSi1yNkNacG1rVFZOSkRPN0hpaExJUS11UFFGRUw5WWNXOVJON3hzMVE1SklfZXJYSDN0R2l2SmM0aXVxdW5WcUt0ZmtCZzBVVEtlWHRWTkU2TllxUGlhM0ZxMnRiOUljd0Y3S1BjS0dic2liV3V0d1psMDhJdzdIeE54VTh6ZEFvZjFoY1laRVI1dzF6T1pHTElYSFc1bHB5MnNiN1RWN3NuNDF5c0pGZXZDQnc4aVNBWHE3aFg2am9ybm9iOV9DYTF2Zmx0UGhuaWVQWS03MV9fT2ZLYTFQVXdfRUYzWGt2NjVYdUoxN1B0ZHZXUHJqYTVNem1qbjdXZGtmODNqNEs3Rk5CRWl2R3p2RzY3M2pZLXFsaDVBOA?oc=5)
 

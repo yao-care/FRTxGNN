@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur schizophrénie (schizophrenia)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur schizophrénie (schizophrenia). 13 articles, 4 médicaments associés."
+description: "Actualités santé sur schizophrénie (schizophrenia). 14 articles, 4 médicaments associés."
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Actualités sur schizophrénie (schizophrenia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent schizophrénie (schizophrenia) ?">
-<strong>schizophrénie (schizophrenia)</strong> compte actuellement <strong>13 articles d’actualité</strong> et 4 médicaments associés.
+<strong>schizophrénie (schizophrenia)</strong> compte actuellement <strong>14 articles d’actualité</strong> et 4 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;schizophréni
 </ul>
 </div>
 
-## Actualités associées (13)
+## Actualités associées (14)
+
+### [Titre de séjour pour maladie psychiatrique refusé (schizophrénie, trouble bipolaire) : contester l'avis de l'Ofii et obtenir la carte - Hassan KOHEN](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTTZWTVFpVTBYbC1iUHI3WWFRSWU2aGJpaXBnUGJ2NkVuODZYWl96LUkwb0gwM3ZyZVlsSTdTblhhcmpWVjlodk1wdWNabGdWaUtRNnBHdmliT1dVWUZwbGpZVER6bWJqaUNFc0hGdEQ5S3hkb3g1RjZQelN6TjdnMjhTbWNxeVlnd1VGSTV3RlF5bWhBV0NOT0hqZU5sTlFRck56Q28zc1lBMV90WHVhZ2tRVktiNERQaFVn?oc=5)
+
+2026-12-25
+
+Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTTZWTVFpVTBYbC1iUHI3WWFRSWU2aGJpaXBnUGJ2NkVuODZYWl96LUkwb0gwM3ZyZVlsSTdTblhhcmpWVjlodk1wdWNabGdWaUtRNnBHdmliT1dVWUZwbGpZVER6bWJqaUNFc0hGdEQ5S3hkb3g1RjZQelN6TjdnMjhTbWNxeVlnd1VGSTV3RlF5bWhBV0NOT0hqZU5sTlFRck56Q28zc1lBMV90WHVhZ2tRVktiNERQaFVn?oc=5)
+
+---
 
 ### ["J’ai eu une voix et un flash" : interné à Rennes pour schizophrénie, Florent est devenu soignant à Guillaume-Régnier](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNR0FadXNTVk8td0JfczlxeUxBRXdHQUdsaEZMNUpmOVhmWDdsb2N0NEE2emFnQWVxMmZJTmMtaTRpZUkzT0xsRkViVFdSM20wTFlHSUJtVXZ4TS1qRG5FV3ZOTEdLLUN4QnJVUDhQWll5SHA1VUFvRGlTU05DbUw5clRrc2VMeS1fMmpVakozbURNQ1JsbU5jWEt1aHVQRkZxVVBHc3NmNkZUOXNzbDVrOTVmR001TkEzWENWSE9uZU1KejZsZUM2RllqYUdqWWlTVGlUd0t0TU5VRUdVdHdJVUFmZmdJXy1uSDJ1RXpGcG9TazRKWlkw?oc=5)
 
