@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Pretomanid. 5 indications prédites."
 permalink: /news/pretomanid/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-27
 ---
 
 # Actualités sur Pretomanid
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Pretomanid ?">
-<strong>Pretomanid</strong> compte actuellement <strong>6 articles d’actualité</strong> et 5 indications prédites.
+<strong>Pretomanid</strong> compte actuellement <strong>7 articles d’actualité</strong> et 5 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Cette page associe les indications prédites par l’IA pour Pretomanid aux dern
 <p><a href="{{ '/drugs/pretomanid/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (6)
+## Actualités associées (7)
+
+### [Son cimetière a disparu : à Montbron, cette chapelle est le dernier vestige de la lèpre et de la peste - Charente Libre](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOeUNvbEF2aEdSTEJKNm95c0tpQVpJeFRabkxPWmJER2RMZmJ0WTZ0bUpxemlpcUdlc1ZMNk14a21IMl9yemNHZVhwUmczTUhrdkgwQUt0dTltUjZMRW4zLWJtOTJXZ01idURPOHZpdWRUZVZHSjV4SldVdEo1akNFRUhTZVN4YkZxV0sxRUpXTHMtbXdod2l3eU1GWHU2ZTNkTWtCV283bFdKeTVEVURTRVJxTUx5VTdvOWlPS0VIWTRYOWRKcHozT2M3SndILTl0VUM5RmxqcWZlVjk4Unh1WExGUk1mbWpMNWEzZWw4MS0?oc=5)
+
+2026-12-24 <span class="news-indication-tag">Lèpre</span>
+
+<span class="news-basis">Lien: “Lèpre” → indication prédite «&nbsp;Lèpre (leprosy)&nbsp;» (L5)</span>
+
+Source: [Charente Libre](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOeUNvbEF2aEdSTEJKNm95c0tpQVpJeFRabkxPWmJER2RMZmJ0WTZ0bUpxemlpcUdlc1ZMNk14a21IMl9yemNHZVhwUmczTUhrdkgwQUt0dTltUjZMRW4zLWJtOTJXZ01idURPOHZpdWRUZVZHSjV4SldVdEo1akNFRUhTZVN4YkZxV0sxRUpXTHMtbXdod2l3eU1GWHU2ZTNkTWtCV283bFdKeTVEVURTRVJxTUx5VTdvOWlPS0VIWTRYOWRKcHozT2M3SndILTl0VUM5RmxqcWZlVjk4Unh1WExGUk1mbWpMNWEzZWw4MS0?oc=5)
+
+---
 
 ### [La lèpre à Madagascar (2011)](https://news.google.com/rss/articles/CBMihgFBVV95cUxPMzNhZFQzM0tELWlLSWNnQ21DTGpRVEp2dUxrNTJIOE5SYnc5NFBGc0t2b3UwS0ZVZVJwNEpYVGpwNkg3MHJ1QWJJSG8xYVhlcXRrZkIxN2hxaUxMb21HeDJSRzVaampxY2JxdVNoOUhfNVctcFZJaHM2a2lWYzFFMkk0VEJrdw?oc=5)
 

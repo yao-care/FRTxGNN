@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Hymecromone. 10 indications prédites."
 permalink: /news/hymecromone/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 
 # Actualités sur Hymecromone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Hymecromone ?">
-<strong>Hymecromone</strong> compte actuellement <strong>4 articles d’actualité</strong> et 10 indications prédites.
+<strong>Hymecromone</strong> compte actuellement <strong>5 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Cette page associe les indications prédites par l’IA pour Hymecromone aux der
 <p><a href="{{ '/drugs/hymecromone/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (4)
+## Actualités associées (5)
+
+### [Cette soirée arrosée a provoqué chez cet homme de 40 ans une crise de goutte aiguë et une altération de sa fonction rénale.](https://news.google.com/rss/articles/CBMinwFBVV95cUxOb1JzX2M3dnlKMkFDYThCSWRWVkg2SHJ1RWViS0ExWURadzZSRWlJd05qRmYybk1FbWFiMHZnQkNXTy1KaDRQbWNsbWRoNURzYk5vTjFsNVo1TUpaVU03VXoyRHpTRnpJSlZ0WUpRamd2dGk1Z3VHQ0lNN25nR3dKM29DMGlZVHNrSXozaklMRXdiQjNzVGhsUnRHbFk3N0U?oc=5)
+
+2026-12-25 <span class="news-indication-tag">crise de goutte</span>
+
+<span class="news-basis">Lien: “crise de goutte” → indication prédite «&nbsp;Goutte (gout)&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxOb1JzX2M3dnlKMkFDYThCSWRWVkg2SHJ1RWViS0ExWURadzZSRWlJd05qRmYybk1FbWFiMHZnQkNXTy1KaDRQbWNsbWRoNURzYk5vTjFsNVo1TUpaVU03VXoyRHpTRnpJSlZ0WUpRamd2dGk1Z3VHQ0lNN25nR3dKM29DMGlZVHNrSXozaklMRXdiQjNzVGhsUnRHbFk3N0U?oc=5)
+
+---
 
 ### [Bronchite hivernale : pourquoi les antibiotiques restent rares - Dosya Haber](https://news.google.com/rss/articles/CBMipgFBVV95cUxPd2ppTWpDSlZxZkpWVUVZRENGX1VkcFRBWmNneDVWZElEQ1pWZ3llTVdBdVVKMnd0THhUNkZhcVp0Y3ZKb1YwMVdFYmotUkN1SzZDb2FrdkRpUTk2TjJpWkE1d0NkNXFxN1RLOXBrUElIQm11LWwxdkRDX3lucDZsWnA2eDJUSEJaanNObm9SMTdMdmdsX3VnSlhkZ2RFSkhjOEdvN0d3?oc=5)
 

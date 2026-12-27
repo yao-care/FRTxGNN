@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Prasugrel. 9 indications prédites."
 permalink: /news/prasugrel/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Actualités sur Prasugrel
@@ -70,6 +70,16 @@ Source: [Daily Beirut](https://news.google.com/rss/articles/CBMitwFBVV95cUxNYnA4
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [JeChange](https://news.google.com/rss/articles/CBMivgFBVV95cUxQVDdyX3hUdmJxMEZJZ1ZnSDB4SkNTNFdVeHRMTHc4Tl8tVEZJVUFiZ25FWHJpa0hQamE3b1JBUUZXZkZDVGhJV3BVcW93VHhqVzdRelM0VkdSQUZnOGRVQWJPSE5DQ1BjVTBMeEVfRC1JWUU3WnQ0Uk85VzBBMDJvQWRMRGZQdjRNMnVYc1d0djFHVmxPSUVFS3BDSWxOdGNNZkpmOEVJV3J1Q0JBaDVVWnNBTWx1LVlXR3NaVHhB?oc=5)
+
+---
+
+### [Son cimetière a disparu : à Montbron, cette chapelle est le dernier vestige de la lèpre et de la peste - Charente Libre](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOeUNvbEF2aEdSTEJKNm95c0tpQVpJeFRabkxPWmJER2RMZmJ0WTZ0bUpxemlpcUdlc1ZMNk14a21IMl9yemNHZVhwUmczTUhrdkgwQUt0dTltUjZMRW4zLWJtOTJXZ01idURPOHZpdWRUZVZHSjV4SldVdEo1akNFRUhTZVN4YkZxV0sxRUpXTHMtbXdod2l3eU1GWHU2ZTNkTWtCV283bFdKeTVEVURTRVJxTUx5VTdvOWlPS0VIWTRYOWRKcHozT2M3SndILTl0VUM5RmxqcWZlVjk4Unh1WExGUk1mbWpMNWEzZWw4MS0?oc=5)
+
+2026-12-24 <span class="news-indication-tag">Lèpre</span>
+
+<span class="news-basis">Lien: “Lèpre” → indication prédite «&nbsp;Lèpre (leprosy)&nbsp;» (L5)</span>
+
+Source: [Charente Libre](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOeUNvbEF2aEdSTEJKNm95c0tpQVpJeFRabkxPWmJER2RMZmJ0WTZ0bUpxemlpcUdlc1ZMNk14a21IMl9yemNHZVhwUmczTUhrdkgwQUt0dTltUjZMRW4zLWJtOTJXZ01idURPOHZpdWRUZVZHSjV4SldVdEo1akNFRUhTZVN4YkZxV0sxRUpXTHMtbXdod2l3eU1GWHU2ZTNkTWtCV283bFdKeTVEVURTRVJxTUx5VTdvOWlPS0VIWTRYOWRKcHozT2M3SndILTl0VUM5RmxqcWZlVjk4Unh1WExGUk1mbWpMNWEzZWw4MS0?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [Mutualité Française Occitanie](https://news.google.com/rss/articles/C
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [IMDb](https://news.google.com/rss/articles/CBMidEFVX3lxTE51ZlNmTE1iYW5NYVJudDI5MTAzaW9QQmpjRkpZZ2dMQ25qQWhLYWFMVm9ERkF3VjFoUjlaWWUxeDF6anA5cFY2SGhSOTBXaTdvUHhSUklNdlZpZV8wU0pUQkU3dGFtN25zRG1tYS1XN3R3QWhS?oc=5)
-
----
-
-### [Ne vous laissez pas aller à la complaisance face à la lèpre, même si le nombre de nouveaux cas a fortement diminué.](https://news.google.com/rss/articles/CBMiigFBVV95cUxOSFpBNzFTVFBOeTlGZ2p6QWZiNWRUQXE3dHE3bUY5NDJkWEY0R1hJbHJHc3pKNk1mNG9nUHpESlE3Q21GVUkwQmVZUXZYZDBabHIxX2g0c21zQUNUQTE3bFBpVy1yUmRsNkM1TGlJemh0TXNxU1MxZURpUVpLTzZPYWltb2J1UElHUVE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">Lèpre</span>
-
-<span class="news-basis">Lien: “Lèpre” → indication prédite «&nbsp;Lèpre (leprosy)&nbsp;» (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxOSFpBNzFTVFBOeTlGZ2p6QWZiNWRUQXE3dHE3bUY5NDJkWEY0R1hJbHJHc3pKNk1mNG9nUHpESlE3Q21GVUkwQmVZUXZYZDBabHIxX2g0c21zQUNUQTE3bFBpVy1yUmRsNkM1TGlJemh0TXNxU1MxZURpUVpLTzZPYWltb2J1UElHUVE?oc=5)
 
 ---
 

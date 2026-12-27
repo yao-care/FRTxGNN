@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Nitrofurantoin. 10 indications prédites."
 permalink: /news/nitrofurantoin/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-27
 ---
 
 # Actualités sur Nitrofurantoin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Nitrofurantoin ?">
-<strong>Nitrofurantoin</strong> compte actuellement <strong>1 articles d’actualité</strong> et 10 indications prédites.
+<strong>Nitrofurantoin</strong> compte actuellement <strong>2 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Cette page associe les indications prédites par l’IA pour Nitrofurantoin aux 
 <p><a href="{{ '/drugs/nitrofurantoin/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (1)
+## Actualités associées (2)
+
+### [Cette soirée arrosée a provoqué chez cet homme de 40 ans une crise de goutte aiguë et une altération de sa fonction rénale.](https://news.google.com/rss/articles/CBMinwFBVV95cUxOb1JzX2M3dnlKMkFDYThCSWRWVkg2SHJ1RWViS0ExWURadzZSRWlJd05qRmYybk1FbWFiMHZnQkNXTy1KaDRQbWNsbWRoNURzYk5vTjFsNVo1TUpaVU03VXoyRHpTRnpJSlZ0WUpRamd2dGk1Z3VHQ0lNN25nR3dKM29DMGlZVHNrSXozaklMRXdiQjNzVGhsUnRHbFk3N0U?oc=5)
+
+2026-12-25 <span class="news-indication-tag">crise de goutte</span>
+
+<span class="news-basis">Lien: “crise de goutte” → indication prédite «&nbsp;Goutte (gout)&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxOb1JzX2M3dnlKMkFDYThCSWRWVkg2SHJ1RWViS0ExWURadzZSRWlJd05qRmYybk1FbWFiMHZnQkNXTy1KaDRQbWNsbWRoNURzYk5vTjFsNVo1TUpaVU03VXoyRHpTRnpJSlZ0WUpRamd2dGk1Z3VHQ0lNN25nR3dKM29DMGlZVHNrSXozaklMRXdiQjNzVGhsUnRHbFk3N0U?oc=5)
+
+---
 
 ### [Maladie rare du foie : l’espoir renaît avec le feu vert européen pour le Yorlivi contre la cholangite sclérosante](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPZWFyalZ5NVJOMFU0czNxazZTM3RFRVpXRlFkaWlSTXZqdXY5eEI2RzJhUWhBN0VOQlBMcjhZeUNXUjBYWFVXOVdHdmNTRmdNTmhRQUNGRUFxZkxmNG0yM3NKRFJQMTk5eG92SWpLMlU3b2xCVlBET09OcVM2eURHa1hqZHk2SVVzUkZOYUkzdUNNTldyRHhmTUJzSENXcUhMVXBDOHE2ZWV1bUt3SGpMR3o1cng5VjlSd1hnM1dXMGpEUFJiYmpsQ1dIWG4zamItblBSSk5NUXIyX0prYUpXdnNoWmg1QjlZd3lRTC14T1FhLXlPZDJr?oc=5)
 
