@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Hymecromone. 10 indications prédites."
 permalink: /news/hymecromone/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Actualités sur Hymecromone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Hymecromone ?">
-<strong>Hymecromone</strong> compte actuellement <strong>5 articles d’actualité</strong> et 10 indications prédites.
+<strong>Hymecromone</strong> compte actuellement <strong>4 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Cette page associe les indications prédites par l’IA pour Hymecromone aux der
 <li>intrinsic asthma</li>
 <li>Goutte (gout)</li>
 <li>Hémoglobinopathie (hemoglobinopathy)</li>
-<li class="indication-matched">type 1 diabetes mellitus<span class="indication-tag">📰 diabète de type 1</span></li>
+<li>type 1 diabetes mellitus</li>
 <li>bronchite (bronchitis)</li>
 <li>partial deletion of the short arm of chromosome 16</li>
 </ul></li>
@@ -42,7 +42,7 @@ Cette page associe les indications prédites par l’IA pour Hymecromone aux der
 <p><a href="{{ '/drugs/hymecromone/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (5)
+## Actualités associées (4)
 
 ### [Cette soirée arrosée a provoqué chez cet homme de 40 ans une crise de goutte aiguë et une altération de sa fonction rénale.](https://news.google.com/rss/articles/CBMinwFBVV95cUxOb1JzX2M3dnlKMkFDYThCSWRWVkg2SHJ1RWViS0ExWURadzZSRWlJd05qRmYybk1FbWFiMHZnQkNXTy1KaDRQbWNsbWRoNURzYk5vTjFsNVo1TUpaVU03VXoyRHpTRnpJSlZ0WUpRamd2dGk1Z3VHQ0lNN25nR3dKM29DMGlZVHNrSXozaklMRXdiQjNzVGhsUnRHbFk3N0U?oc=5)
 
@@ -81,16 +81,6 @@ Source: [Santé Magazine](https://news.google.com/rss/articles/CBMixAFBVV95cUxPZ
 <span class="news-basis">Lien: “bronchite” → indication prédite «&nbsp;bronchite (bronchitis)&nbsp;» (L5)</span>
 
 Source: [Qare](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1jNGVRYXJFWWNSQUF1OEJZM21TQ21ocUJEWV9vZGlyY2ZEcERONm13cVI4S3pNN0ZtM1VoejFzUWV1UkQxWi1WWFI3cU9nNUd1S0ZBQQ?oc=5)
-
----
-
-### [Espelette : une journée solidaire pour sensibiliser au diabète de type 1 - Sud Ouest](https://news.google.com/rss/articles/CBMi1AFBVV95cUxON1dZSU9lQ2JJT0xVaktGUkRnQkpCcWlyYWNfVm9oT2xXdTltN1JMNGpqMjJ6R2VrMVVBYnp3WjBqZkNxNlZiYzFNVDhEeHI0UHpJQnlqVUVUa2pQWjB3TUtZQjhYMFZHWm82dkxCYjR2WWlZN1ViMnBwdWpzUFE0NEpZekl2OVpBc1BvdVhOQ0NLc0pTVjBEM25RZVpBbkVMa2FubUtRaU5kc3piTzF4MWloQlRPSGJUZGlUdW5aMU9DeGtsUVhmd1MtZUZidk0zLTFFMQ?oc=5)
-
-2026-11-28 <span class="news-indication-tag">diabète de type 1</span>
-
-<span class="news-basis">Lien: “diabète de type 1” → indication prédite «&nbsp;type 1 diabetes mellitus&nbsp;» (L5)</span>
-
-Source: [Sud Ouest](https://news.google.com/rss/articles/CBMi1AFBVV95cUxON1dZSU9lQ2JJT0xVaktGUkRnQkpCcWlyYWNfVm9oT2xXdTltN1JMNGpqMjJ6R2VrMVVBYnp3WjBqZkNxNlZiYzFNVDhEeHI0UHpJQnlqVUVUa2pQWjB3TUtZQjhYMFZHWm82dkxCYjR2WWlZN1ViMnBwdWpzUFE0NEpZekl2OVpBc1BvdVhOQ0NLc0pTVjBEM25RZVpBbkVMa2FubUtRaU5kc3piTzF4MWloQlRPSGJUZGlUdW5aMU9DeGtsUVhmd1MtZUZidk0zLTFFMQ?oc=5)
 
 ---
 

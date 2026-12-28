@@ -1747,6 +1747,13 @@
       "count": 4
     }
   ],
+  "/drugs/fludrocortisone/": [
+    {
+      "url": "/news/fludrocortisone/",
+      "title": "Actualités sur Fludrocortisone",
+      "count": 1
+    }
+  ],
   "/drugs/fluticasone/": [
     {
       "url": "/news/fluticasone/",
@@ -2043,7 +2050,7 @@
     {
       "url": "/news/hymecromone/",
       "title": "Actualités sur Hymecromone",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/bronchitis/",
@@ -2053,11 +2060,6 @@
     {
       "url": "/news/gout/",
       "title": "Actualités sur crise de goutte (gout)",
-      "count": 1
-    },
-    {
-      "url": "/news/type-1-diabetes-mellitus/",
-      "title": "Actualités sur diabète de type 1 (type 1 diabetes mellitus)",
       "count": 1
     }
   ],
