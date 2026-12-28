@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Urofollitropin. 9 indications prédites."
 permalink: /news/urofollitropin/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Actualités sur Urofollitropin
@@ -70,6 +70,16 @@ Source: [Daily Beirut](https://news.google.com/rss/articles/CBMitwFBVV95cUxNYnA4
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [JeChange](https://news.google.com/rss/articles/CBMivgFBVV95cUxQVDdyX3hUdmJxMEZJZ1ZnSDB4SkNTNFdVeHRMTHc4Tl8tVEZJVUFiZ25FWHJpa0hQamE3b1JBUUZXZkZDVGhJV3BVcW93VHhqVzdRelM0VkdSQUZnOGRVQWJPSE5DQ1BjVTBMeEVfRC1JWUU3WnQ0Uk85VzBBMDJvQWRMRGZQdjRNMnVYc1d0djFHVmxPSUVFS3BDSWxOdGNNZkpmOEVJV3J1Q0JBaDVVWnNBTWx1LVlXR3NaVHhB?oc=5)
+
+---
+
+### [Soyez vigilant face aux maladies auto-immunes, notamment au syndrome de Raynaud, qui peut provoquer une gangrène par temps extrêmement froid.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQcEFYOEZlUnpXNEFXOG1pN1EtaXFFNWV5TjR1OHl5Q0p3ZDlTSnFncUNWcjdqYkJiaW00OG1nQzd1aDB3V2JGWTRTUDlWS1ZNX181WThUS2VwMHdkbkJrNTJTdlhTSXlhalQ0NnBYSG1yQ2FvbU5HRUY3R1JYbFVBeU5JalpQRGp4TEJGQ0x6Q3BVc0ZZNjBlSUF3OA?oc=5)
+
+2026-12-25 <span class="news-indication-tag">syndrome de Raynaud</span>
+
+<span class="news-basis">Lien: “syndrome de Raynaud” → indication prédite «&nbsp;Raynaud disease&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQcEFYOEZlUnpXNEFXOG1pN1EtaXFFNWV5TjR1OHl5Q0p3ZDlTSnFncUNWcjdqYkJiaW00OG1nQzd1aDB3V2JGWTRTUDlWS1ZNX181WThUS2VwMHdkbkJrNTJTdlhTSXlhalQ0NnBYSG1yQ2FvbU5HRUY3R1JYbFVBeU5JalpQRGp4TEJGQ0x6Q3BVc0ZZNjBlSUF3OA?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [Les Echos](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPQkoyNkd
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [Idéal Investisseur](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcG13UGh4T2VJbWlXdnc2RHo2Tno1MnY4dy16cG1rclk0TDU2YWtZdWtpVU1qZUpuZnN4WWI5S1g3dmNDVVlnaURTYkNFeXhFeXlPM1FEQ3g1Rm5uejFsQTBXcnRLd2hEcVhNVnRPNUpVaWc3OEpnbDdMdkZrb2t1aXFSU21LemFKUEktcl96aVNKOFF5VEplbU42YlQ1aF82bnlnQ2RaQVMyNG93LWJLRTZpWnFNS3UzUU1ZS2c2Nl9qbkN4Xzk5Wm5uWXZlTlRVczJpRHB4RGE3TnZZZjRWTw?oc=5)
-
----
-
-### [Ipsen: résultats positifs pour le Dysport dans la prévention de la migraine - ABC Bourse](https://news.google.com/rss/articles/CBMitgFBVV95cUxQa2hKdFNDcDNoaWtKcWhZeGwxMTRIWFc2NEl0WVR6NjVrdHNyV05BOVJ0bUZDUkZZOHl0V1pHQVFIeUhuU3FlaGtjQTI3ek1ZNzRqZkUtSGFQYU5mbFVvekJmUVZWYXU2Mm4wWHBpcWxQSHZRa1MxVDZnY3hiWjRVYlEyTU0xQ3JTeHI5VnVXQjctYXhmNnZLZU1vNlEtUjg0dkpXUldnQmNaSmNETGM2ZTlsV0dmZw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [ABC Bourse](https://news.google.com/rss/articles/CBMitgFBVV95cUxQa2hKdFNDcDNoaWtKcWhZeGwxMTRIWFc2NEl0WVR6NjVrdHNyV05BOVJ0bUZDUkZZOHl0V1pHQVFIeUhuU3FlaGtjQTI3ek1ZNzRqZkUtSGFQYU5mbFVvekJmUVZWYXU2Mm4wWHBpcWxQSHZRa1MxVDZnY3hiWjRVYlEyTU0xQ3JTeHI5VnVXQjctYXhmNnZLZU1vNlEtUjg0dkpXUldnQmNaSmNETGM2ZTlsV0dmZw?oc=5)
 
 ---
 

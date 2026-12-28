@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Camphor. 9 indications prédites."
 permalink: /news/camphor/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Actualités sur Camphor
@@ -80,6 +80,16 @@ Source: [Daily Beirut](https://news.google.com/rss/articles/CBMitwFBVV95cUxNYnA4
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [JeChange](https://news.google.com/rss/articles/CBMivgFBVV95cUxQVDdyX3hUdmJxMEZJZ1ZnSDB4SkNTNFdVeHRMTHc4Tl8tVEZJVUFiZ25FWHJpa0hQamE3b1JBUUZXZkZDVGhJV3BVcW93VHhqVzdRelM0VkdSQUZnOGRVQWJPSE5DQ1BjVTBMeEVfRC1JWUU3WnQ0Uk85VzBBMDJvQWRMRGZQdjRNMnVYc1d0djFHVmxPSUVFS3BDSWxOdGNNZkpmOEVJV3J1Q0JBaDVVWnNBTWx1LVlXR3NaVHhB?oc=5)
+
+---
+
+### [Soyez vigilant face aux maladies auto-immunes, notamment au syndrome de Raynaud, qui peut provoquer une gangrène par temps extrêmement froid.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQcEFYOEZlUnpXNEFXOG1pN1EtaXFFNWV5TjR1OHl5Q0p3ZDlTSnFncUNWcjdqYkJiaW00OG1nQzd1aDB3V2JGWTRTUDlWS1ZNX181WThUS2VwMHdkbkJrNTJTdlhTSXlhalQ0NnBYSG1yQ2FvbU5HRUY3R1JYbFVBeU5JalpQRGp4TEJGQ0x6Q3BVc0ZZNjBlSUF3OA?oc=5)
+
+2026-12-25 <span class="news-indication-tag">syndrome de Raynaud</span>
+
+<span class="news-basis">Lien: “syndrome de Raynaud” → indication prédite «&nbsp;Raynaud disease&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQcEFYOEZlUnpXNEFXOG1pN1EtaXFFNWV5TjR1OHl5Q0p3ZDlTSnFncUNWcjdqYkJiaW00OG1nQzd1aDB3V2JGWTRTUDlWS1ZNX181WThUS2VwMHdkbkJrNTJTdlhTSXlhalQ0NnBYSG1yQ2FvbU5HRUY3R1JYbFVBeU5JalpQRGp4TEJGQ0x6Q3BVc0ZZNjBlSUF3OA?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [Santé Magazine](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPd
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [Daily Beirut](https://news.google.com/rss/articles/CBMinAFBVV95cUxQLVNmSk9hencydXRNd1BLQnNGQjRtTTl3RGVKMUlLa3l5Q2JkZ19rVi1ZejA1VHd3aHZiYVI1UEtuQU1nUUZsdHBfY0Ixck1NMDBtMUJ2U05uSlphV0xkQktwSXFnYmxZM2ZRNmtLakVSUVZNUXhQYURFb0ZKZzl3QXI4aDNhaFNSTUUzSHpjbnhwcnNScEt6Y19IOVI?oc=5)
-
----
-
-### [Impuissance sexuelle, quand l'érection devient problématique](https://news.google.com/rss/articles/CBMijgFBVV95cUxOaUxYVlpLN0dRN1NEbnNVclV2alZHMExBWDJ3MlU3dy1YZFVGTE9ubkFJV1dTSWowbnByU1pCTGw5QUR1SHdrRnlKaU9BYWdpWG1hQ0JROXBkUk5hblYyN1ZNZXlCTmpnNllJd3ZrOVN0U0FFcWozTTlZa1hZR3VxeFFadW54Q0dMNk5lMVRR?oc=5)
-
-2026-12-08 <span class="news-indication-tag">impuissance</span>
-
-<span class="news-basis">Lien: “impuissance” → indication prédite «&nbsp;Dysfonction érectile (erectile dysfunction (disease))&nbsp;» (L5)</span>
-
-Source: [DW.com](https://news.google.com/rss/articles/CBMijgFBVV95cUxOaUxYVlpLN0dRN1NEbnNVclV2alZHMExBWDJ3MlU3dy1YZFVGTE9ubkFJV1dTSWowbnByU1pCTGw5QUR1SHdrRnlKaU9BYWdpWG1hQ0JROXBkUk5hblYyN1ZNZXlCTmpnNllJd3ZrOVN0U0FFcWozTTlZa1hZR3VxeFFadW54Q0dMNk5lMVRR?oc=5)
 
 ---
 
