@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Terazosin. 10 indications prédites."
 permalink: /news/terazosin/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Actualités sur Terazosin
@@ -43,6 +43,26 @@ Cette page associe les indications prédites par l’IA pour Terazosin aux derni
 </div>
 
 ## Actualités associées (50)
+
+### ["Un coiffeur irresponsable" : Lizzo raconte son alopécie et sa greffe de cheveux - Marie Claire](https://news.google.com/rss/articles/CBMisgFBVV95cUxQeGtzRGtpYWd3NnR3Z0N0U1UzM0I2TEhfZ1Z1bDlwUkhVRmlCaHJuX2JiTGRFV2dmcFZqa25BMlNBd3A1dUtjMkNoQmlQbWhQeFVpaHBsTlJrSzBxLXF2RE0yblRoT3FGRlptV0Qza3hCZ204VEdocjBORS1TNnJCdUFlSlIxaFVDYTdXT2MwaWZfNUozVkx5aDRtN3JoSWZvYmJOS2ZJUGNkcmJLNjE0YjR3?oc=5)
+
+2026-12-28 <span class="news-indication-tag">Alopécie</span>
+
+<span class="news-basis">Lien: “Alopécie” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L5)</span>
+
+Source: [Marie Claire](https://news.google.com/rss/articles/CBMisgFBVV95cUxQeGtzRGtpYWd3NnR3Z0N0U1UzM0I2TEhfZ1Z1bDlwUkhVRmlCaHJuX2JiTGRFV2dmcFZqa25BMlNBd3A1dUtjMkNoQmlQbWhQeFVpaHBsTlJrSzBxLXF2RE0yblRoT3FGRlptV0Qza3hCZ204VEdocjBORS1TNnJCdUFlSlIxaFVDYTdXT2MwaWZfNUozVkx5aDRtN3JoSWZvYmJOS2ZJUGNkcmJLNjE0YjR3?oc=5)
+
+---
+
+### [La Chine accepte la demande d’autorisation de mise sur le marché de Kintor Pharma pour son traitement proposé contre l’alopécie masculine ; l’action recule de 4 - Zonebourse Suisse](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPQnBqcXFGZkFhdFZ5eXBWS2ltYlJwRlhkbS1qVjlGcmJEcnZkQnBOTjlVUjY5YkxXMG1ha2N3TUE5emhOMVpfX0txU0RMOG9QSzdPRlUycnpLM2RsWU5aZnpKdEt5clVqMXNjeUVrWWdBeWFDaVRrcDBFLUxkMW1vTkluWmhoM2FMbVZoSjIwQ3VGUWFqUmpIVlM5RDNXclpOeklxQXVLYW56dkM0aFd5Yy1fZ2V0YjVhQkdGS1JRMThlTGdkTTVydHdaSjVsbVp5TzIxSEFJcE1BeWVMOVRCdUk1enRLTEZYQVVXR05ZREY?oc=5)
+
+2026-12-28 <span class="news-indication-tag">Alopécie</span>
+
+<span class="news-basis">Lien: “Alopécie” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L5)</span>
+
+Source: [Zonebourse Suisse](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPQnBqcXFGZkFhdFZ5eXBWS2ltYlJwRlhkbS1qVjlGcmJEcnZkQnBOTjlVUjY5YkxXMG1ha2N3TUE5emhOMVpfX0txU0RMOG9QSzdPRlUycnpLM2RsWU5aZnpKdEt5clVqMXNjeUVrWWdBeWFDaVRrcDBFLUxkMW1vTkluWmhoM2FMbVZoSjIwQ3VGUWFqUmpIVlM5RDNXclpOeklxQXVLYW56dkM0aFd5Yy1fZ2V0YjVhQkdGS1JRMThlTGdkTTVydHdaSjVsbVp5TzIxSEFJcE1BeWVMOVRCdUk1enRLTEZYQVVXR05ZREY?oc=5)
+
+---
 
 ### [Afrique du Sud : un médicament contre l'hypertension rappelé en urgence après des falsifications](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPalNoZEp6MjJrM3V1QjcxOVY0THozanBwM1ljS2c5VDZCLTZaMi1ESVVmWmpDVlhJUktVUER3czBWek4tWm9McWgycEZjQWU0ZldxeVhtY1drNUItT3lXT0JwOXN1dHNmM1lXblk3cWZ0dW91Tk1Pd1ZLNVFOeXpydkIwNWVlNjNwcG5uMk9wMzZzRU5yb18wUjdWdG8wSFVEdHJvMG1jZWRJdWllVTRIWDIyREdqdzRqNXpjLVo0clJfSHI2YmNxY3dURlpPT1RydzlBWjBJNU9QNmx0UDNNbmotNk1EcWFOOFZ5VmZ6cEdYQ2E5OS1MdkR6cw?oc=5)
 
@@ -521,26 +541,6 @@ Source: [Doctissimo](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNYnA5Zj
 <span class="news-basis">Lien: “hypertension” → indication d'origine</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMidkFVX3lxTE16cGxfZ2Y3cFNpS3dhcS1BS3FyY2FiRDJfQVZBYzlZTUlhYTZKNER2Ql95YTdCNTZDVDFtM2VMcWhoNTAwSHMxU2RpUUJfWmkzNWlSME5QVmU1a1R5VkFNbVlXQWNDNERrRTR4dmktaW1TRUFYZmc?oc=5)
-
----
-
-### [Ce qu'il faut savoir sur ce traitement expérimental contre la migraine - Santé Magazine](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdW5qazRvb0pta3JJRWhucDljNERvUnVvX3B6ZU41eTN2N3hkVS00S1NORzhRdDNPOHN5ZjJZazZvamFmQTBpQ3ZXTmFWQ0pJa3cxNTlLdVU2OVZVcVl6SU5GTUV1UTRCb3hPdmduTERZb1U2YTg5TnVEaVJfUWNSYTZOMWRSbXo0NVJsS3FINHhVaEVMNEZ1ZVhUZmR0SGQzU3N2a1VfMUpLUnJPRm9xLW9zWm03QUdTSGt4dFB4ZngtZGpCZlpkcmVNeEZmbHJFMWhYbjJn?oc=5)
-
-2026-12-09 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Santé Magazine](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdW5qazRvb0pta3JJRWhucDljNERvUnVvX3B6ZU41eTN2N3hkVS00S1NORzhRdDNPOHN5ZjJZazZvamFmQTBpQ3ZXTmFWQ0pJa3cxNTlLdVU2OVZVcVl6SU5GTUV1UTRCb3hPdmduTERZb1U2YTg5TnVEaVJfUWNSYTZOMWRSbXo0NVJsS3FINHhVaEVMNEZ1ZVhUZmR0SGQzU3N2a1VfMUpLUnJPRm9xLW9zWm03QUdTSGt4dFB4ZngtZGpCZlpkcmVNeEZmbHJFMWhYbjJn?oc=5)
-
----
-
-### [Tabac et migraine : risque d'AVC précoce x3,6 chez les femmes - Daily Beirut](https://news.google.com/rss/articles/CBMinAFBVV95cUxQLVNmSk9hencydXRNd1BLQnNGQjRtTTl3RGVKMUlLa3l5Q2JkZ19rVi1ZejA1VHd3aHZiYVI1UEtuQU1nUUZsdHBfY0Ixck1NMDBtMUJ2U05uSlphV0xkQktwSXFnYmxZM2ZRNmtLakVSUVZNUXhQYURFb0ZKZzl3QXI4aDNhaFNSTUUzSHpjbnhwcnNScEt6Y19IOVI?oc=5)
-
-2026-12-09 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Daily Beirut](https://news.google.com/rss/articles/CBMinAFBVV95cUxQLVNmSk9hencydXRNd1BLQnNGQjRtTTl3RGVKMUlLa3l5Q2JkZ19rVi1ZejA1VHd3aHZiYVI1UEtuQU1nUUZsdHBfY0Ixck1NMDBtMUJ2U05uSlphV0xkQktwSXFnYmxZM2ZRNmtLakVSUVZNUXhQYURFb0ZKZzl3QXI4aDNhaFNSTUUzSHpjbnhwcnNScEt6Y19IOVI?oc=5)
 
 ---
 

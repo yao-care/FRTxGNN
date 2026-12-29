@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Naphazoline. 10 indications prédites."
 permalink: /news/naphazoline/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Actualités sur Naphazoline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Naphazoline ?">
-<strong>Naphazoline</strong> compte actuellement <strong>15 articles d’actualité</strong> et 10 indications prédites.
+<strong>Naphazoline</strong> compte actuellement <strong>17 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Cette page associe les indications prédites par l’IA pour Naphazoline aux der
 <p><a href="{{ '/drugs/naphazoline/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (15)
+## Actualités associées (17)
+
+### ["Un coiffeur irresponsable" : Lizzo raconte son alopécie et sa greffe de cheveux - Marie Claire](https://news.google.com/rss/articles/CBMisgFBVV95cUxQeGtzRGtpYWd3NnR3Z0N0U1UzM0I2TEhfZ1Z1bDlwUkhVRmlCaHJuX2JiTGRFV2dmcFZqa25BMlNBd3A1dUtjMkNoQmlQbWhQeFVpaHBsTlJrSzBxLXF2RE0yblRoT3FGRlptV0Qza3hCZ204VEdocjBORS1TNnJCdUFlSlIxaFVDYTdXT2MwaWZfNUozVkx5aDRtN3JoSWZvYmJOS2ZJUGNkcmJLNjE0YjR3?oc=5)
+
+2026-12-28 <span class="news-indication-tag">Alopécie</span>
+
+<span class="news-basis">Lien: “Alopécie” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L5)</span>
+
+Source: [Marie Claire](https://news.google.com/rss/articles/CBMisgFBVV95cUxQeGtzRGtpYWd3NnR3Z0N0U1UzM0I2TEhfZ1Z1bDlwUkhVRmlCaHJuX2JiTGRFV2dmcFZqa25BMlNBd3A1dUtjMkNoQmlQbWhQeFVpaHBsTlJrSzBxLXF2RE0yblRoT3FGRlptV0Qza3hCZ204VEdocjBORS1TNnJCdUFlSlIxaFVDYTdXT2MwaWZfNUozVkx5aDRtN3JoSWZvYmJOS2ZJUGNkcmJLNjE0YjR3?oc=5)
+
+---
+
+### [La Chine accepte la demande d’autorisation de mise sur le marché de Kintor Pharma pour son traitement proposé contre l’alopécie masculine ; l’action recule de 4 - Zonebourse Suisse](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPQnBqcXFGZkFhdFZ5eXBWS2ltYlJwRlhkbS1qVjlGcmJEcnZkQnBOTjlVUjY5YkxXMG1ha2N3TUE5emhOMVpfX0txU0RMOG9QSzdPRlUycnpLM2RsWU5aZnpKdEt5clVqMXNjeUVrWWdBeWFDaVRrcDBFLUxkMW1vTkluWmhoM2FMbVZoSjIwQ3VGUWFqUmpIVlM5RDNXclpOeklxQXVLYW56dkM0aFd5Yy1fZ2V0YjVhQkdGS1JRMThlTGdkTTVydHdaSjVsbVp5TzIxSEFJcE1BeWVMOVRCdUk1enRLTEZYQVVXR05ZREY?oc=5)
+
+2026-12-28 <span class="news-indication-tag">Alopécie</span>
+
+<span class="news-basis">Lien: “Alopécie” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L5)</span>
+
+Source: [Zonebourse Suisse](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPQnBqcXFGZkFhdFZ5eXBWS2ltYlJwRlhkbS1qVjlGcmJEcnZkQnBOTjlVUjY5YkxXMG1ha2N3TUE5emhOMVpfX0txU0RMOG9QSzdPRlUycnpLM2RsWU5aZnpKdEt5clVqMXNjeUVrWWdBeWFDaVRrcDBFLUxkMW1vTkluWmhoM2FMbVZoSjIwQ3VGUWFqUmpIVlM5RDNXclpOeklxQXVLYW56dkM0aFd5Yy1fZ2V0YjVhQkdGS1JRMThlTGdkTTVydHdaSjVsbVp5TzIxSEFJcE1BeWVMOVRCdUk1enRLTEZYQVVXR05ZREY?oc=5)
+
+---
 
 ### [Les médicaments contre la calvitie de plus en plus populaires chez les femmes malgré les risques pour la santé - Le Journal de Montréal](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNcGJSWEVtazRGaVlLUVlxWDlIUlhSSkNDZTZFMmNJRjhXSDVVUGI2QjFCOTJFbUg5WWF5blFqeWlxaG1jbEluSlJfSlFmajZfQjhlaTUxOWMwcldXN21XU3NUUy00ZVdoME83cG5SYTlCTkVtQkJNb2RIWGpGdFZqd3ZFa1VEeXJ4X0xLYUNmUHhBUUxCNzNFVTFNSjJzU1JwYlBjYnFhOTJvTjRhSklXV0VTR01NeGxBZktydDRadXhDNHotZi1yVE5SY3ZGV3BlZDBrT2hBSmM1bllxZ0Zta2Q1RHNIaXpoWlo4?oc=5)
 

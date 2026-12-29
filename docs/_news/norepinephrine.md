@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Norepinephrine. 3 indications prédites."
 permalink: /news/norepinephrine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-29
 ---
 
 # Actualités sur Norepinephrine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Norepinephrine ?">
-<strong>Norepinephrine</strong> compte actuellement <strong>21 articles d’actualité</strong> et 3 indications prédites.
+<strong>Norepinephrine</strong> compte actuellement <strong>22 articles d’actualité</strong> et 3 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ Cette page associe les indications prédites par l’IA pour Norepinephrine aux 
 <p><a href="{{ '/drugs/norepinephrine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (21)
+## Actualités associées (22)
+
+### [AAH, carte ou pension d'invalidité refusée malgré une BPCO ou un emphysème : contester le taux et obtenir vos droits - Hassan KOHEN](https://news.google.com/rss/articles/CBMingFBVV95cUxNNE0tRnNkZUtGVndUNF9zWWp1SE1TUlo3eXVTd19Hdm5IYVA0eWdVRFNRelhfUXhXVExVXzJSOVRUR2pTRDFPRXI2WmJhNnJ6WW5TazhwRWJpS3ZadExsMzJiR3o5WFhmZF9vY25fckNWTFlKby1EWXVobDZoT1U3aFljWDlHOXZULWZjd2dWRGoyYjRCQUtHOWs4LWJlQQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">BPCO</span>
+
+<span class="news-basis">Lien: “BPCO” → indication prédite «&nbsp;Maladie pulmonaire obstructive (obstructive lung disease)&nbsp;» (L4)</span>
+
+Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMingFBVV95cUxNNE0tRnNkZUtGVndUNF9zWWp1SE1TUlo3eXVTd19Hdm5IYVA0eWdVRFNRelhfUXhXVExVXzJSOVRUR2pTRDFPRXI2WmJhNnJ6WW5TazhwRWJpS3ZadExsMzJiR3o5WFhmZF9vY25fckNWTFlKby1EWXVobDZoT1U3aFljWDlHOXZULWZjd2dWRGoyYjRCQUtHOWs4LWJlQQ?oc=5)
+
+---
 
 ### [Asthme, BPCO, emphysème… 7 conseils pour mieux vivre avec une maladie respiratoire chronique](https://news.google.com/rss/articles/CBMiyAFBVV95cUxORHBYUWFuTjgzeU5iaVQ4dVd5VnY0cWlHVzl1TGxUcGhxLUJvN0tMaUx5Q3hSbnVaYXQ1RnZIUFVuem5hUWlzT3IxTjlRQVBpVU1mRXhXaWlRU25BMVA3S2taeExJMUVtLVZBejBEUEJRanV2ZVdCY2NFYUxpX0FSWFpacGVSN042eXZubG9RYW5GNTJLaVpsYXNabFB3RW42YmxHbXpRM28xR3p6U25NQjN1OG8wU28tTURLWnZvOVR4RFN3SnVDYw?oc=5)
 

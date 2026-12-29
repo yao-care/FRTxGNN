@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur varicelle (chickenpox)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur varicelle (chickenpox). 2 articles, 1 médicaments associés."
+description: "Actualités santé sur varicelle (chickenpox). 4 articles, 1 médicaments associés."
 permalink: /news/chickenpox/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-29
 ---
 
 # Actualités sur varicelle (chickenpox)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent varicelle (chickenpox) ?">
-<strong>varicelle (chickenpox)</strong> compte actuellement <strong>2 articles d’actualité</strong> et 1 médicaments associés.
+<strong>varicelle (chickenpox)</strong> compte actuellement <strong>4 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;varicelle&nbs
 </ul>
 </div>
 
-## Actualités associées (2)
+## Actualités associées (4)
+
+### [Réactivation du virus de la varicelle | Vaccination contre le zona: faut-il élargir la gratuité dès 50 ans? - 98.5 Montréal](https://news.google.com/rss/articles/CBMioAFBVV95cUxNQ2swNmJTZmw3ZG1SU1cySU9zUm9uTFJILTlFM0NBSjlia3hITHRZbk0tSlNhLTh4ZlFIRFpNSWdiek1CMnpMVFAzMDctS3V2MDRSWkxZWkJadjlaTGNXX0kyZ3dHR29PNUpJcjBvaS1jc0JBbHhrdlBZZTFROHdfOUh4ZTZGcFp0MFBTX1NPa1FlYS0tUXJubUhTbmtPNzRX?oc=5)
+
+2026-12-28
+
+Source: [98.5 Montréal](https://news.google.com/rss/articles/CBMioAFBVV95cUxNQ2swNmJTZmw3ZG1SU1cySU9zUm9uTFJILTlFM0NBSjlia3hITHRZbk0tSlNhLTh4ZlFIRFpNSWdiek1CMnpMVFAzMDctS3V2MDRSWkxZWkJadjlaTGNXX0kyZ3dHR29PNUpJcjBvaS1jc0JBbHhrdlBZZTFROHdfOUh4ZTZGcFp0MFBTX1NPa1FlYS0tUXJubUhTbmtPNzRX?oc=5)
+
+---
+
+### [Miami-Dade diminue ses cas de varicelle de 50 % tandis que la Floride envisage de supprimer le vaccin obligatoire dans les écoles](https://news.google.com/rss/articles/CBMivgFBVV95cUxObGtFZV8yeEViejBTTGkwcWVrTUNVN1JoTWhnelFGb3NDZ3FqR1pjTG04ckJ5Rk91QVRWaGVmSV82Qmc0OEN6VXFJYU1oLXlRZ1BfeURnenV3ZW1kTmRPR19FUDlJanR2ZGtnUkVESl90WlNBdGEyRy0tbGloMVJfLUJQUm92d3M1bEJpYmE3ZkVBSkY5RWJyX2JzaGpxQkdieVZzeFFhd0s4XzZEOEk2MVYtSG9tTWYwMGdpRGZB?oc=5)
+
+2026-12-23
+
+Source: [CiberCuba](https://news.google.com/rss/articles/CBMivgFBVV95cUxObGtFZV8yeEViejBTTGkwcWVrTUNVN1JoTWhnelFGb3NDZ3FqR1pjTG04ckJ5Rk91QVRWaGVmSV82Qmc0OEN6VXFJYU1oLXlRZ1BfeURnenV3ZW1kTmRPR19FUDlJanR2ZGtnUkVESl90WlNBdGEyRy0tbGloMVJfLUJQUm92d3M1bEJpYmE3ZkVBSkY5RWJyX2JzaGpxQkdieVZzeFFhd0s4XzZEOEk2MVYtSG9tTWYwMGdpRGZB?oc=5)
+
+---
 
 ### [Varicelle, scarlatine, grippe : le casse-tête des enfants malades à l'école - Imaz Press](https://news.google.com/rss/articles/CBMimgFBVV95cUxPMTZybms5UFh4VHE2VWpRbDJDNXhtc09VTkNveUVualVESnFLSl9YeDlKR251UUIzRW55eTR4RVNjQ1V4bTNScE9PTlMtUGw3VWZDZGdqTElEMWZtSEhYbWY1eVk3VlRjVnpoYzk5SHZneWdpMmVid1dxMzVTUHBDVkMyMUFrTTNVaFRSNDZvckxwcWZYa0NsNHVn?oc=5)
 

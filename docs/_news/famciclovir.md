@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Famciclovir. 9 indications prédites."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-29
 ---
 
 # Actualités sur Famciclovir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Famciclovir ?">
-<strong>Famciclovir</strong> compte actuellement <strong>20 articles d’actualité</strong> et 9 indications prédites.
+<strong>Famciclovir</strong> compte actuellement <strong>22 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Cette page associe les indications prédites par l’IA pour Famciclovir aux der
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (20)
+## Actualités associées (22)
+
+### [Réactivation du virus de la varicelle | Vaccination contre le zona: faut-il élargir la gratuité dès 50 ans? - 98.5 Montréal](https://news.google.com/rss/articles/CBMioAFBVV95cUxNQ2swNmJTZmw3ZG1SU1cySU9zUm9uTFJILTlFM0NBSjlia3hITHRZbk0tSlNhLTh4ZlFIRFpNSWdiek1CMnpMVFAzMDctS3V2MDRSWkxZWkJadjlaTGNXX0kyZ3dHR29PNUpJcjBvaS1jc0JBbHhrdlBZZTFROHdfOUh4ZTZGcFp0MFBTX1NPa1FlYS0tUXJubUhTbmtPNzRX?oc=5)
+
+2026-12-28 <span class="news-indication-tag">varicelle</span>
+
+<span class="news-basis">Lien: “varicelle” → indication prédite «&nbsp;chickenpox&nbsp;» (L5)</span>
+
+Source: [98.5 Montréal](https://news.google.com/rss/articles/CBMioAFBVV95cUxNQ2swNmJTZmw3ZG1SU1cySU9zUm9uTFJILTlFM0NBSjlia3hITHRZbk0tSlNhLTh4ZlFIRFpNSWdiek1CMnpMVFAzMDctS3V2MDRSWkxZWkJadjlaTGNXX0kyZ3dHR29PNUpJcjBvaS1jc0JBbHhrdlBZZTFROHdfOUh4ZTZGcFp0MFBTX1NPa1FlYS0tUXJubUhTbmtPNzRX?oc=5)
+
+---
 
 ### [Vaccination, covid long, variants… l’OMS fait le point sur la lutte contre le covid - Le Soir](https://news.google.com/rss/articles/CBMixgFBVV95cUxQd0QxdFk5d2JxTkF4cjVUS0toZ2tDV1dudlBGXzVicUVGRWdrZG84MU5mTDIzejQtVTJIb09mbzhDYUM1SXR2TWlndm45SHdNbEtxY05fcmNtWmg2a1Nuclh4dHQ2UUhBNzRZZGctSGlMR2RfbXBCWTlDTHowSzNDVFl4OUo5eWVxLVJuVTI1WE5MZVNQMWFMaGtJWkQ0Ml84R0k1b1VxWEFIUXV2ZGR3cEdYWEJqeEJwODc1X3dadGhOT0I3b3c?oc=5)
 
@@ -50,6 +60,16 @@ Cette page associe les indications prédites par l’IA pour Famciclovir aux der
 <span class="news-basis">Lien: “covid long” → indication prédite «&nbsp;sequela of COVID-19&nbsp;» (L5)</span>
 
 Source: [Le Soir](https://news.google.com/rss/articles/CBMixgFBVV95cUxQd0QxdFk5d2JxTkF4cjVUS0toZ2tDV1dudlBGXzVicUVGRWdrZG84MU5mTDIzejQtVTJIb09mbzhDYUM1SXR2TWlndm45SHdNbEtxY05fcmNtWmg2a1Nuclh4dHQ2UUhBNzRZZGctSGlMR2RfbXBCWTlDTHowSzNDVFl4OUo5eWVxLVJuVTI1WE5MZVNQMWFMaGtJWkQ0Ml84R0k1b1VxWEFIUXV2ZGR3cEdYWEJqeEJwODc1X3dadGhOT0I3b3c?oc=5)
+
+---
+
+### [Miami-Dade diminue ses cas de varicelle de 50 % tandis que la Floride envisage de supprimer le vaccin obligatoire dans les écoles](https://news.google.com/rss/articles/CBMivgFBVV95cUxObGtFZV8yeEViejBTTGkwcWVrTUNVN1JoTWhnelFGb3NDZ3FqR1pjTG04ckJ5Rk91QVRWaGVmSV82Qmc0OEN6VXFJYU1oLXlRZ1BfeURnenV3ZW1kTmRPR19FUDlJanR2ZGtnUkVESl90WlNBdGEyRy0tbGloMVJfLUJQUm92d3M1bEJpYmE3ZkVBSkY5RWJyX2JzaGpxQkdieVZzeFFhd0s4XzZEOEk2MVYtSG9tTWYwMGdpRGZB?oc=5)
+
+2026-12-23 <span class="news-indication-tag">varicelle</span>
+
+<span class="news-basis">Lien: “varicelle” → indication prédite «&nbsp;chickenpox&nbsp;» (L5)</span>
+
+Source: [CiberCuba](https://news.google.com/rss/articles/CBMivgFBVV95cUxObGtFZV8yeEViejBTTGkwcWVrTUNVN1JoTWhnelFGb3NDZ3FqR1pjTG04ckJ5Rk91QVRWaGVmSV82Qmc0OEN6VXFJYU1oLXlRZ1BfeURnenV3ZW1kTmRPR19FUDlJanR2ZGtnUkVESl90WlNBdGEyRy0tbGloMVJfLUJQUm92d3M1bEJpYmE3ZkVBSkY5RWJyX2JzaGpxQkdieVZzeFFhd0s4XzZEOEk2MVYtSG9tTWYwMGdpRGZB?oc=5)
 
 ---
 

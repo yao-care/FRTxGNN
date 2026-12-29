@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Milrinone. 9 indications prédites."
 permalink: /news/milrinone/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
 # Actualités sur Milrinone
@@ -42,6 +42,26 @@ Cette page associe les indications prédites par l’IA pour Milrinone aux derni
 </div>
 
 ## Actualités associées (50)
+
+### ["Un coiffeur irresponsable" : Lizzo raconte son alopécie et sa greffe de cheveux - Marie Claire](https://news.google.com/rss/articles/CBMisgFBVV95cUxQeGtzRGtpYWd3NnR3Z0N0U1UzM0I2TEhfZ1Z1bDlwUkhVRmlCaHJuX2JiTGRFV2dmcFZqa25BMlNBd3A1dUtjMkNoQmlQbWhQeFVpaHBsTlJrSzBxLXF2RE0yblRoT3FGRlptV0Qza3hCZ204VEdocjBORS1TNnJCdUFlSlIxaFVDYTdXT2MwaWZfNUozVkx5aDRtN3JoSWZvYmJOS2ZJUGNkcmJLNjE0YjR3?oc=5)
+
+2026-12-28 <span class="news-indication-tag">Alopécie</span>
+
+<span class="news-basis">Lien: “Alopécie” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L5)</span>
+
+Source: [Marie Claire](https://news.google.com/rss/articles/CBMisgFBVV95cUxQeGtzRGtpYWd3NnR3Z0N0U1UzM0I2TEhfZ1Z1bDlwUkhVRmlCaHJuX2JiTGRFV2dmcFZqa25BMlNBd3A1dUtjMkNoQmlQbWhQeFVpaHBsTlJrSzBxLXF2RE0yblRoT3FGRlptV0Qza3hCZ204VEdocjBORS1TNnJCdUFlSlIxaFVDYTdXT2MwaWZfNUozVkx5aDRtN3JoSWZvYmJOS2ZJUGNkcmJLNjE0YjR3?oc=5)
+
+---
+
+### [La Chine accepte la demande d’autorisation de mise sur le marché de Kintor Pharma pour son traitement proposé contre l’alopécie masculine ; l’action recule de 4 - Zonebourse Suisse](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPQnBqcXFGZkFhdFZ5eXBWS2ltYlJwRlhkbS1qVjlGcmJEcnZkQnBOTjlVUjY5YkxXMG1ha2N3TUE5emhOMVpfX0txU0RMOG9QSzdPRlUycnpLM2RsWU5aZnpKdEt5clVqMXNjeUVrWWdBeWFDaVRrcDBFLUxkMW1vTkluWmhoM2FMbVZoSjIwQ3VGUWFqUmpIVlM5RDNXclpOeklxQXVLYW56dkM0aFd5Yy1fZ2V0YjVhQkdGS1JRMThlTGdkTTVydHdaSjVsbVp5TzIxSEFJcE1BeWVMOVRCdUk1enRLTEZYQVVXR05ZREY?oc=5)
+
+2026-12-28 <span class="news-indication-tag">Alopécie</span>
+
+<span class="news-basis">Lien: “Alopécie” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L5)</span>
+
+Source: [Zonebourse Suisse](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPQnBqcXFGZkFhdFZ5eXBWS2ltYlJwRlhkbS1qVjlGcmJEcnZkQnBOTjlVUjY5YkxXMG1ha2N3TUE5emhOMVpfX0txU0RMOG9QSzdPRlUycnpLM2RsWU5aZnpKdEt5clVqMXNjeUVrWWdBeWFDaVRrcDBFLUxkMW1vTkluWmhoM2FMbVZoSjIwQ3VGUWFqUmpIVlM5RDNXclpOeklxQXVLYW56dkM0aFd5Yy1fZ2V0YjVhQkdGS1JRMThlTGdkTTVydHdaSjVsbVp5TzIxSEFJcE1BeWVMOVRCdUk1enRLTEZYQVVXR05ZREY?oc=5)
+
+---
 
 ### [Gueule de bois du Nouvel An : comment éviter les maux de tête ou les soulager](https://news.google.com/rss/articles/CBMitAFBVV95cUxNa2ZadmR2QzQ4QWlSOUZDckJWVjFwNzRsS3ZYaTNNMlZCYnNhY3hYeXI3WmZlY0wyMXhPSV9ZdVV1d09Cdy1UZjFxQWNXWnNTZkd5eWl5X01kRmtCUENXMVJhaFhtaDZqRUxmRTlpLXhLaHNDZmpRZXdndWN2MG1RWTJranlxQXVka1NxdEs5aFNfdElBc3JKcUxBY2dUZURiWjkxQ3JBeVg1SDJIYXhJR2gwbi0?oc=5)
 
@@ -520,26 +540,6 @@ Source: [BFM Bourse](https://news.google.com/rss/articles/CBMi3wJBVV95cUxOOHpOYW
 <span class="news-basis">Lien: “migraines” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [BFM](https://news.google.com/rss/articles/CBMi4AJBVV95cUxPQzdjVXRJSUpGVTk2X2xsMUlkZXhkQll1QTFIZGRFc3R6ZVAyNGExZ19DVzY0U0JFRTJCRXdHamZrN1ZhQnFuOG1rUnhlVV9HRndBQ0lEaDVIVzB0aUd2SHVYbUhqdEdiTS0yd3E5R3NqMHZQdGxOOWtYOXJtS1dndF96WWV0N3dOZDNUeWZkRTdWdDZWc0FRRUdNdUx1b1dqTU5UYU5pUVhQUkU2d2swLW80eHEtakFlaVlUeUpIZi0tbFd5WFcxQU9WcnVRRVlwaDZvNTZYbTRkekp3VTN5MkxaVVNvV2lnY21QSUZzS05nSmk0SWdBMEtFZGM0WHViV3dxWHFtNWFzNVRCMXl6YTJxVFVGbFF4TzJ3MjZhZ0JEZDZ2b3QyVEVpa1h3ejlGNzRGd0dqbERvdG5mR3YyZG40TUwyY2V4UXhzaFlXNmo3WEZ2ZVhmVERTcHFRWDdI?oc=5)
-
----
-
-### [MacBook Pro PROLED : le meilleur écran du marché donne la migraine à certains clients, Apple enquête](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbVhmbFdXZjVWc1ZoM3h6Wjh2THBBRDFHcHdNX0M2Z0NtWE10Mld1ZEJha18tRGVFTGZHUTdXbThWV3JxT0R2R0tTQm5wVHVyWWRFMnBqeS14NVJaNktFZTBram1sTjZwLU5OeDMzYV9NMGhZT1Q4Nkx4ZTlBRFJ1V09KZHVmUlZQdEEweEpQN0N5Qk9FQTgxVjRXZlV4dWxhU0tXcWQ3UmF3X2xMZzNxUkNoUlRhdlR6amIyWVBvYnJsbXZMTk5GVEhJTm8xMFVDU0ZrVE51WjhsUWh1QkE?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Frandroid](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbVhmbFdXZjVWc1ZoM3h6Wjh2THBBRDFHcHdNX0M2Z0NtWE10Mld1ZEJha18tRGVFTGZHUTdXbThWV3JxT0R2R0tTQm5wVHVyWWRFMnBqeS14NVJaNktFZTBram1sTjZwLU5OeDMzYV9NMGhZT1Q4Nkx4ZTlBRFJ1V09KZHVmUlZQdEEweEpQN0N5Qk9FQTgxVjRXZlV4dWxhU0tXcWQ3UmF3X2xMZzNxUkNoUlRhdlR6amIyWVBvYnJsbXZMTk5GVEhJTm8xMFVDU0ZrVE51WjhsUWh1QkE?oc=5)
-
----
-
-### [Maux de tête, vertiges, fatigue visuelle : Apple se pencherait sur les plaintes de propriétaires du MacBook Pro tactile](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOdE51V013aWxIeTdNQlFtaEp2SkF0UkswU2Q1d3ZLRFVRVi1tNFFVVkZhVEh6V1NOVUVlRHVWZUhjdWpmTVEwdmYyZnRDMmhFdGtIeVNWOEIwWU1uT0llQjJCMURJd0l0b0tZOXJ1ajRWRGFaVTI0SUtfa1BzMjVYNGg4NkMzOEktN1JaUGl4cVMxT29KUGdIU09ua3ZBbnFQbjcwX09BX1JQa1dqNkNuWUZRbm5OSVVuNXZyMFJSU0JjbjV2ZXFjU3U2RkhOckpCaWo2aGIyRUVpaUlOMXZ5LVVSaTlmdm5PYXpZckZmOHB1dw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">maux de tête</span>
-
-<span class="news-basis">Lien: “maux de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L5)</span>
-
-Source: [Clubic.com](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOdE51V013aWxIeTdNQlFtaEp2SkF0UkswU2Q1d3ZLRFVRVi1tNFFVVkZhVEh6V1NOVUVlRHVWZUhjdWpmTVEwdmYyZnRDMmhFdGtIeVNWOEIwWU1uT0llQjJCMURJd0l0b0tZOXJ1ajRWRGFaVTI0SUtfa1BzMjVYNGg4NkMzOEktN1JaUGl4cVMxT29KUGdIU09ua3ZBbnFQbjcwX09BX1JQa1dqNkNuWUZRbm5OSVVuNXZyMFJSU0JjbjV2ZXFjU3U2RkhOckpCaWo2aGIyRUVpaUlOMXZ5LVVSaTlmdm5PYXpZckZmOHB1dw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Mercaptopurine. 8 indications prédites."
 permalink: /news/mercaptopurine/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Actualités sur Mercaptopurine
@@ -42,6 +42,26 @@ Cette page associe les indications prédites par l’IA pour Mercaptopurine aux 
 
 ## Actualités associées (50)
 
+### [Cancer du pancréas : après l'annonce d'un accès au daraxonrasib dès janvier, Valérie Paecht retire sa plainte - Santé Magazine](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOd0Y1b2MzUlB0WXp0VXNyNWFRNGE3WWo1c1pqQkxXU0JyQWU0cGtVSWEzbUxVX2tNdk9LUTJMQURaaXVHSjNubTJiX1BaX1FBTGpobWNOem01VU02TUYwM2FrRlVRZzVNTllBQmFuTkx3a1FjUVcteUVjOElXX21BX2RaZTZZems4THFYSkxYLXlLSUtvZ2NMNlpEZ0VWN3RfM2JncW80amRKa2NiQV9zOWNVZWY2R01VYl9aaUNlWlI4OTlwNGdLcjFydWVKRk9XeEVQUVhKSG1qaVl5U01kRFBRMlJhUmVxaERIXw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;leucémie myéloïde (myeloid leukemia)&nbsp;» (L3)</span>
+
+Source: [Santé Magazine](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOd0Y1b2MzUlB0WXp0VXNyNWFRNGE3WWo1c1pqQkxXU0JyQWU0cGtVSWEzbUxVX2tNdk9LUTJMQURaaXVHSjNubTJiX1BaX1FBTGpobWNOem01VU02TUYwM2FrRlVRZzVNTllBQmFuTkx3a1FjUVcteUVjOElXX21BX2RaZTZZems4THFYSkxYLXlLSUtvZ2NMNlpEZ0VWN3RfM2JncW80amRKa2NiQV9zOWNVZWY2R01VYl9aaUNlWlI4OTlwNGdLcjFydWVKRk9XeEVQUVhKSG1qaVl5U01kRFBRMlJhUmVxaERIXw?oc=5)
+
+---
+
+### [« C’était vraiment un cadeau de Noël » : un nouveau traitement redonne espoir aux malades du cancer du pancréas - La Montagne](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQVU5CcjhZZXI5Q2pRZlNmbVBnVGFyelBZTGtnUWI2d3gyUFFTRm5QU1I2WFQxM2RMUmVWUVBqaHROTndoWVRFdWxpeWduTEEyczFIdXgwVU1HMWNIQ0hwRHRrb2ZST1pwY3Z2S2ZqZU9WM01KOEdjTHpYX2xFVHNuM0tZZHVNNVRJakVsb3JrUUxUbUlJRUFtcDdpNmdqNlNPYWx6cHNCeVZTQzVRN2dRYjhDeEl1TXMyTFFPQlNtbDByMUhXMTdITkxqNmxrMTBlOU1IVXRFYV92WHRRV1pzQnpYSEhvd3FIRXhMS09oLXNoWGVPLWN3?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;leucémie myéloïde (myeloid leukemia)&nbsp;» (L3)</span>
+
+Source: [La Montagne](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQVU5CcjhZZXI5Q2pRZlNmbVBnVGFyelBZTGtnUWI2d3gyUFFTRm5QU1I2WFQxM2RMUmVWUVBqaHROTndoWVRFdWxpeWduTEEyczFIdXgwVU1HMWNIQ0hwRHRrb2ZST1pwY3Z2S2ZqZU9WM01KOEdjTHpYX2xFVHNuM0tZZHVNNVRJakVsb3JrUUxUbUlJRUFtcDdpNmdqNlNPYWx6cHNCeVZTQzVRN2dRYjhDeEl1TXMyTFFPQlNtbDByMUhXMTdITkxqNmxrMTBlOU1IVXRFYV92WHRRV1pzQnpYSEhvd3FIRXhMS09oLXNoWGVPLWN3?oc=5)
+
+---
+
 ### [« C’était vraiment un cadeau de Noël » : un nouveau traitement redonne espoir aux malades du cancer du pancréas - L’Éveil de la Haute](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQeVprYUxUTXRLQjFxaXpUc3p6UllWYmdWd1hvQXM0a2Voc3pHU2I3TFBCNWRNTk1hRmhOTEJFMms0dF8tVmdCVDNIQ1lYMmwyLUVxb0lIQi11TlpkYjcwc3dSVDhIamtqZDRFUmZONXAzQ1hUTmFPd3g4bVRFWXE4NTZzVFc3X2ZNWVFTMzd4VlNlRk9icEdobW9sQjRJTmpWLVNrWVNXQnJOVFFBVVYtRWdvWGJTYlhRMlRNSVY1YnU4NG9uWENsUVdMaU9IMjJINzl3SXZpM0R4Z3RiVlhqVHFJMm45VUR6cFV4ZnVKMTc4UQ?oc=5)
 
 2026-12-28 <span class="news-indication-tag">cancer</span>
@@ -52,6 +72,16 @@ Source: [L’Éveil de la Haute-Loire](https://news.google.com/rss/articles/CBMi
 
 ---
 
+### [Signes avant-coureurs d'un cancer du pénis : petites lésions persistantes.](https://news.google.com/rss/articles/CBMihAFBVV95cUxOTHA1QlZPRkd1TTdRRkVyTVdPblV1OVQxeGc5SXRwQlUxRU85RWJUdHptSVFGRkJuQUFzVEZKV1ZONEZsOVg0Y3YxX3prSFZoZHhFX2pROHczUlFGS3lieTlEdDZDNHZjTzVLZmpaMURMSDV6ck56bHhuWkNuNjVoOTdWWnA?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;leucémie myéloïde (myeloid leukemia)&nbsp;» (L3)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxOTHA1QlZPRkd1TTdRRkVyTVdPblV1OVQxeGc5SXRwQlUxRU85RWJUdHptSVFGRkJuQUFzVEZKV1ZONEZsOVg0Y3YxX3prSFZoZHhFX2pROHczUlFGS3lieTlEdDZDNHZjTzVLZmpaMURMSDV6ck56bHhuWkNuNjVoOTdWWnA?oc=5)
+
+---
+
 ### [Cancer du pancréas : vers un accès au Rasonque en janvier ? Les conditions pour bénéficier de ce traitement](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNWm1YcXdycFZjbUY5VFpMQWJOZ3FSV2hfZjJjYVFYTTZxTkpxaUxXQ2RrUHVVMkZXQllEVVVrUnVyMlpaTHNKTVh6TTVpNXpDMXliZnVWblRXMnlSZUlQQVFRb1o2WVM0RVVuZGtQd1J5b1NDSTFSWlJhak1jYkJjV0NvYjBKNl8yUWVhSjQzZEpfOVUzNUpoOUcyeTF4OEtmSzVvVmlsOWVvcGRkYXExODlHZzgxWElubEN5S1MyVnNUanpibUU1SWQzRGo4LW5SRFIxSVBieE5sUXg4Q29wdElISFI3Nks2dWsxaFBR?oc=5)
 
 2026-12-28 <span class="news-indication-tag">cancer</span>
@@ -59,6 +89,16 @@ Source: [L’Éveil de la Haute-Loire](https://news.google.com/rss/articles/CBMi
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;leucémie myéloïde (myeloid leukemia)&nbsp;» (L3)</span>
 
 Source: [Doctissimo](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNWm1YcXdycFZjbUY5VFpMQWJOZ3FSV2hfZjJjYVFYTTZxTkpxaUxXQ2RrUHVVMkZXQllEVVVrUnVyMlpaTHNKTVh6TTVpNXpDMXliZnVWblRXMnlSZUlQQVFRb1o2WVM0RVVuZGtQd1J5b1NDSTFSWlJhak1jYkJjV0NvYjBKNl8yUWVhSjQzZEpfOVUzNUpoOUcyeTF4OEtmSzVvVmlsOWVvcGRkYXExODlHZzgxWElubEN5S1MyVnNUanpibUU1SWQzRGo4LW5SRFIxSVBieE5sUXg4Q29wdElISFI3Nks2dWsxaFBR?oc=5)
+
+---
+
+### [Le HPV provoque le cancer chez les hommes et les femmes, de nombreux parents restent négligents](https://news.google.com/rss/articles/CBMioAFBVV95cUxOWDdvRWZvRmZFSTVUVmJOcktoMF91eS02M01DRmR6WUozY05XckhQOWxOdWlSUTduZ0dFVENBQVd5SGNQT2NXMnRXcEpIMUY4bzkxbE9rZEFRZGVMcGtEMFI4STN0RE44YkpDNndQeS1oLU53bDR1VWxWdDZJV1RxZUdrNTkwVlpudGlTaUdjbHlOaWdhdmY2WkVzU3BoUUxF?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;leucémie myéloïde (myeloid leukemia)&nbsp;» (L3)</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxOWDdvRWZvRmZFSTVUVmJOcktoMF91eS02M01DRmR6WUozY05XckhQOWxOdWlSUTduZ0dFVENBQVd5SGNQT2NXMnRXcEpIMUY4bzkxbE9rZEFRZGVMcGtEMFI4STN0RE44YkpDNndQeS1oLU53bDR1VWxWdDZJV1RxZUdrNTkwVlpudGlTaUdjbHlOaWdhdmY2WkVzU3BoUUxF?oc=5)
 
 ---
 
@@ -302,16 +342,6 @@ Source: [Capital.fr](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQMm4zLU
 
 ---
 
-### [Qu’est-ce que le Rasonque, ce médicament contre le cancer du pancréas tant attendu en France et bientôt disponible ? - Le HuffPost](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQY2MxOF9ra1pGSG1vQTRrbW5YQ25wbm1aTFJ5b3VDQUx1RHJwTzhBN0VQMXBlN1g1TWFMM1MteXJGNG1tSDR5Y0pMMFZQSVdBak1hS2NsRVdqZW1sQjRwdUxWeGdTYTQ2a28taUpoMS1YZkxQN0VycE1DZnpoOVAzbTczd0JLR2E1LThfN3ZyeWtOM0R3bzIzLUR1UFpwby1UbE5BZHlUSXRvd1NuQ3JKTjdGMXdQNHp6NTNDbUJ3b1N4OTdQMGREOEJLZ3dMcTNEY1k4bG9ub05jSnl2RHNuWmd5d3I5dXRLNEUxYmR5ZVROMkM1SzItODVUUQ?oc=5)
-
-2026-12-25 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;leucémie myéloïde (myeloid leukemia)&nbsp;» (L3)</span>
-
-Source: [Le HuffPost](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQY2MxOF9ra1pGSG1vQTRrbW5YQ25wbm1aTFJ5b3VDQUx1RHJwTzhBN0VQMXBlN1g1TWFMM1MteXJGNG1tSDR5Y0pMMFZQSVdBak1hS2NsRVdqZW1sQjRwdUxWeGdTYTQ2a28taUpoMS1YZkxQN0VycE1DZnpoOVAzbTczd0JLR2E1LThfN3ZyeWtOM0R3bzIzLUR1UFpwby1UbE5BZHlUSXRvd1NuQ3JKTjdGMXdQNHp6NTNDbUJ3b1N4OTdQMGREOEJLZ3dMcTNEY1k4bG9ub05jSnl2RHNuWmd5d3I5dXRLNEUxYmR5ZVROMkM1SzItODVUUQ?oc=5)
-
----
-
 ### [Tout savoir sur la Rasonque, ce traitement innovant contre le cancer du pancréas qui doit être disponible en France dès janvier](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbi16QVV4TU43aGZHdlhrQy0xZlpSbE0zLTFoVzFTY0VDNXZhWlF0b2pxY21MR2xTR29wX0RBbTlhTWVLNEUycENIMjEwcjVBQkNQM1VScFRhVXg5TzJvVlVzdVJHRGVxdGkwYmswM2FLbU5BTmtYZU5LVkNpTnBVMmZuVXJsZTBhdUZLZElWVmlMSVdnUk4yb052clVpamNEMnhFNEJEQ25xeXRCcFJWRW9MTXVGTEE4?oc=5)
 
 2026-12-25 <span class="news-indication-tag">cancer</span>
@@ -319,6 +349,16 @@ Source: [Le HuffPost](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQY2MxO
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;leucémie myéloïde (myeloid leukemia)&nbsp;» (L3)</span>
 
 Source: [CNews](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbi16QVV4TU43aGZHdlhrQy0xZlpSbE0zLTFoVzFTY0VDNXZhWlF0b2pxY21MR2xTR29wX0RBbTlhTWVLNEUycENIMjEwcjVBQkNQM1VScFRhVXg5TzJvVlVzdVJHRGVxdGkwYmswM2FLbU5BTmtYZU5LVkNpTnBVMmZuVXJsZTBhdUZLZElWVmlMSVdnUk4yb052clVpamNEMnhFNEJEQ25xeXRCcFJWRW9MTXVGTEE4?oc=5)
+
+---
+
+### [Qu’est-ce que le Rasonque, ce médicament contre le cancer du pancréas tant attendu en France et bientôt disponible ? - Le HuffPost](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQY2MxOF9ra1pGSG1vQTRrbW5YQ25wbm1aTFJ5b3VDQUx1RHJwTzhBN0VQMXBlN1g1TWFMM1MteXJGNG1tSDR5Y0pMMFZQSVdBak1hS2NsRVdqZW1sQjRwdUxWeGdTYTQ2a28taUpoMS1YZkxQN0VycE1DZnpoOVAzbTczd0JLR2E1LThfN3ZyeWtOM0R3bzIzLUR1UFpwby1UbE5BZHlUSXRvd1NuQ3JKTjdGMXdQNHp6NTNDbUJ3b1N4OTdQMGREOEJLZ3dMcTNEY1k4bG9ub05jSnl2RHNuWmd5d3I5dXRLNEUxYmR5ZVROMkM1SzItODVUUQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;leucémie myéloïde (myeloid leukemia)&nbsp;» (L3)</span>
+
+Source: [Le HuffPost](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQY2MxOF9ra1pGSG1vQTRrbW5YQ25wbm1aTFJ5b3VDQUx1RHJwTzhBN0VQMXBlN1g1TWFMM1MteXJGNG1tSDR5Y0pMMFZQSVdBak1hS2NsRVdqZW1sQjRwdUxWeGdTYTQ2a28taUpoMS1YZkxQN0VycE1DZnpoOVAzbTczd0JLR2E1LThfN3ZyeWtOM0R3bzIzLUR1UFpwby1UbE5BZHlUSXRvd1NuQ3JKTjdGMXdQNHp6NTNDbUJ3b1N4OTdQMGREOEJLZ3dMcTNEY1k4bG9ub05jSnl2RHNuWmd5d3I5dXRLNEUxYmR5ZVROMkM1SzItODVUUQ?oc=5)
 
 ---
 
@@ -499,46 +539,6 @@ Source: [La Croix](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNeHRNZlNI
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;leucémie myéloïde (myeloid leukemia)&nbsp;» (L3)</span>
 
 Source: [Sud Ouest](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNS3RJZ0lrelB4dmxrbGhqXzNiMWExOWNmRzQ5RmhGZ3N2NURWWGE0a2VSaERTNmZxOE5TSUduN082RUY3OFVpcUxWSjFpZEpOM21sWDNvSHBKRnBjUy1ad0liUnZmTmVaS3hBelE4OTZpNVZHN3BTclhRb0FhZEQzUlplUkRpekRPTkJuQ1Exd2hzU2EtRW1zamdiUkhhS3BaaUt6TU5ZX0d1R3l5enhkRVFoZFUyem9vQVBTLVdBd1hyaFYzcm9Ed1l3amE3WkctZlVnYWNCZUl2cmlNSWc?oc=5)
-
----
-
-### [Rasonque : ce traitement du cancer du pancréas pourrait être remboursé en janvier - Stéphane Larue News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX1pzY0lqWC1oQVdoVk5vNm8tNmVScXE0aXExQXpNakgwWFZIWVg2OXVWcVY0VUtfQUlXaW5pZWNlMk5ld1dqbnJQa2NPeXdHMmFzMXQ2RDdIUjdiUndWQTMwcjI0bkx3WXRQVWlKNVFSME5tbFlJT0x1MDI5aEwzQUpscFAzS3J5Y2J2TDN4czVXYkw5amc1VXlRczR1a1JDOW5GWG9fcTREZw?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;leucémie myéloïde (myeloid leukemia)&nbsp;» (L3)</span>
-
-Source: [Stéphane Larue News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX1pzY0lqWC1oQVdoVk5vNm8tNmVScXE0aXExQXpNakgwWFZIWVg2OXVWcVY0VUtfQUlXaW5pZWNlMk5ld1dqbnJQa2NPeXdHMmFzMXQ2RDdIUjdiUndWQTMwcjI0bkx3WXRQVWlKNVFSME5tbFlJT0x1MDI5aEwzQUpscFAzS3J5Y2J2TDN4czVXYkw5amc1VXlRczR1a1JDOW5GWG9fcTREZw?oc=5)
-
----
-
-### [Cancer du pancréas : la France obtient un "accès accéléré" au médicament Rasonque - France 24](https://news.google.com/rss/articles/CBMilAJBVV95cUxQc0xpRGZ3bHZhVE1CQXhUVnJ0YjdpSjY3b29FaHBHTnRxelR0LXZiM0R5N1VEc25EcnZLSEJ0dkd2OGN6VUllZDdxX1lmU1kzSUFPeHR5OEpMNUtVZ1h4ZmRJdmxZUkRzNlpnejRDTzI1NmxaOUk5aldsTGpoLTJsQ2QxU1R0YlVXR1RwaVh3WkQyQlE3aWViLXZTOTdLanZ0OWluRlF3OTMybzY5eXFhb1N4dnJpeTZYdTJFRmlZN19telZ3WXZ6UC1waDVqajhacHlNZ1A4MF9ydEMzdlJ4eEJjOWpuY294Z002THpYUzdqeTU0aDEwRG5YbGlGTmJjRWUwVE5lRjcteHRjX2pmZ3QtZzA?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;leucémie myéloïde (myeloid leukemia)&nbsp;» (L3)</span>
-
-Source: [France 24](https://news.google.com/rss/articles/CBMilAJBVV95cUxQc0xpRGZ3bHZhVE1CQXhUVnJ0YjdpSjY3b29FaHBHTnRxelR0LXZiM0R5N1VEc25EcnZLSEJ0dkd2OGN6VUllZDdxX1lmU1kzSUFPeHR5OEpMNUtVZ1h4ZmRJdmxZUkRzNlpnejRDTzI1NmxaOUk5aldsTGpoLTJsQ2QxU1R0YlVXR1RwaVh3WkQyQlE3aWViLXZTOTdLanZ0OWluRlF3OTMybzY5eXFhb1N4dnJpeTZYdTJFRmlZN19telZ3WXZ6UC1waDVqajhacHlNZ1A4MF9ydEMzdlJ4eEJjOWpuY294Z002THpYUzdqeTU0aDEwRG5YbGlGTmJjRWUwVE5lRjcteHRjX2pmZ3QtZzA?oc=5)
-
----
-
-### [Cancer du pancréas : Revolution Medicines s’engage à ouvrir l’accès au Rasonque - Sud Radio](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdndON2lXTEVRSjgtd2lDalZwdWJreVlhMTZyRG5vRU5rdTNwdGdSekQ4R3g5UDJRdk9rTmw5QnI3VGpGTFgzRTBmLWZiNU9ZWHZldEI0VG1KN2VKS0VZMThKYlVwVXNUcmJFdkVIdHpSVy16NHJBRkJwVTBfWUNYZHRGVDVLVnZhMXd4aEtyS3pUbC10OWdoampqdGtFS2M2TXA5YU14bnl2NlVrMC1GTmh4dEpVSF9LMzNzWTItY0gwa0ZyXy1fMXVreHhPRmtkUkc3T2lidEJRVzA0UDVVZGdB?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;leucémie myéloïde (myeloid leukemia)&nbsp;» (L3)</span>
-
-Source: [Sud Radio](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdndON2lXTEVRSjgtd2lDalZwdWJreVlhMTZyRG5vRU5rdTNwdGdSekQ4R3g5UDJRdk9rTmw5QnI3VGpGTFgzRTBmLWZiNU9ZWHZldEI0VG1KN2VKS0VZMThKYlVwVXNUcmJFdkVIdHpSVy16NHJBRkJwVTBfWUNYZHRGVDVLVnZhMXd4aEtyS3pUbC10OWdoampqdGtFS2M2TXA5YU14bnl2NlVrMC1GTmh4dEpVSF9LMzNzWTItY0gwa0ZyXy1fMXVreHhPRmtkUkc3T2lidEJRVzA0UDVVZGdB?oc=5)
-
----
-
-### [Cancer de l'endomètre : un nouveau médicament « missile » réduit de 32 % le risque de décès dans un grand essai - Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWWRmUnJHWjZzeTFaVDgyazlCaHNXeUFSSlhsc295Wk5NR2l3MDF6ckplaEZuN3Vjd0hndzExR3pYQ1E0MlVkSmtMQmMxcDNDb09XbWxlTExrZXBFSlI1WWt5MEQ3b2pmZUlrMm9yb20zdGwwa0JnUFhqSVNpUGxqcFBfUGhRd2NIZUFVX2I4WVVNSEI1U1Vib2dUUDlzMFhLTFZJMTlJa2pSQVgwVUV0SzNFcVBTa0ZBWFdxaU9LVVVucm40ck9iYU41eS1vNENXYTZBWm9mNkQwdlN4VjE4dA?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;leucémie myéloïde (myeloid leukemia)&nbsp;» (L3)</span>
-
-Source: [Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWWRmUnJHWjZzeTFaVDgyazlCaHNXeUFSSlhsc295Wk5NR2l3MDF6ckplaEZuN3Vjd0hndzExR3pYQ1E0MlVkSmtMQmMxcDNDb09XbWxlTExrZXBFSlI1WWt5MEQ3b2pmZUlrMm9yb20zdGwwa0JnUFhqSVNpUGxqcFBfUGhRd2NIZUFVX2I4WVVNSEI1U1Vib2dUUDlzMFhLTFZJMTlJa2pSQVgwVUV0SzNFcVBTa0ZBWFdxaU9LVVVucm40ck9iYU41eS1vNENXYTZBWm9mNkQwdlN4VjE4dA?oc=5)
 
 ---
 

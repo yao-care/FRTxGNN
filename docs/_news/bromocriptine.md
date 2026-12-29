@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Bromocriptine. 10 indications prédites."
 permalink: /news/bromocriptine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Actualités sur Bromocriptine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Bromocriptine ?">
-<strong>Bromocriptine</strong> compte actuellement <strong>14 articles d’actualité</strong> et 10 indications prédites.
+<strong>Bromocriptine</strong> compte actuellement <strong>13 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Cette page associe les indications prédites par l’IA pour Bromocriptine aux d
 <p><a href="{{ '/drugs/bromocriptine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (14)
+## Actualités associées (13)
 
 ### [Titre de séjour pour maladie psychiatrique refusé (schizophrénie, trouble bipolaire) : contester l'avis de l'Ofii et obtenir la carte - Hassan KOHEN](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTTZWTVFpVTBYbC1iUHI3WWFRSWU2aGJpaXBnUGJ2NkVuODZYWl96LUkwb0gwM3ZyZVlsSTdTblhhcmpWVjlodk1wdWNabGdWaUtRNnBHdmliT1dVWUZwbGpZVER6bWJqaUNFc0hGdEQ5S3hkb3g1RjZQelN6TjdnMjhTbWNxeVlnd1VGSTV3RlF5bWhBV0NOT0hqZU5sTlFRck56Q28zc1lBMV90WHVhZ2tRVktiNERQaFVn?oc=5)
 
@@ -171,16 +171,6 @@ Source: [NeoTeo](https://news.google.com/rss/articles/CBMigwFBVV95cUxPWU1yc3RCQk
 <span class="news-basis">Lien: “schizophrénie” → indication prédite «&nbsp;schizophrenia&nbsp;» (L5)</span>
 
 Source: [Les Dernières Nouvelles d'Alsace](https://news.google.com/rss/articles/CBMitgFBVV95cUxPUUZxWVNJeDF2TURidmpGd1dhU05xWnlHN3VxRHBmMHpvWUxtenFWQzhiZmNJV3ktVzRyUEYxVHZuaFJsZEpvV0hCdTNFYWFaamYxb0J4LVVzbG1wLXJzbWp3RG5TQjFkUnlPaExadFdGeEhTX2I5SU9PMThiV0JXZHc2dUYyQ084X3k3VjlPVlEtcWRfa28yVmRMQk8wRkFDNF92SkRkRjI1Sm1WT3dXbHBmVExyUQ?oc=5)
-
----
-
-### [Chats et schizophrénie, ce que disent vraiment les études](https://news.google.com/rss/articles/CBMimAFBVV95cUxONXFxZzB0Y3pXREE3Z2I5Qm14N3dmYXBtZWtxTVppaXdONFNyWmlRWDlLOElOeC1fc3lqT3RpYklCbVFQekk1dXlUaTRTeFNyWnZlOWFzYjFzaXJxWWJoWnpacVVtMnRDVlc2blMyOC1VU0FxbVRWTHpwam9TNWllclBUdWN1N1BWdnRGY012MkNONHJOUTRocg?oc=5)
-
-2026-11-28 <span class="news-indication-tag">schizophrénie</span>
-
-<span class="news-basis">Lien: “schizophrénie” → indication prédite «&nbsp;schizophrenia&nbsp;» (L5)</span>
-
-Source: [Actusante.net](https://news.google.com/rss/articles/CBMimAFBVV95cUxONXFxZzB0Y3pXREE3Z2I5Qm14N3dmYXBtZWtxTVppaXdONFNyWmlRWDlLOElOeC1fc3lqT3RpYklCbVFQekk1dXlUaTRTeFNyWnZlOWFzYjFzaXJxWWJoWnpacVVtMnRDVlc2blMyOC1VU0FxbVRWTHpwam9TNWllclBUdWN1N1BWdnRGY012MkNONHJOUTRocg?oc=5)
 
 ---
 

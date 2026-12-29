@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Ropinirole. 10 indications prédites."
 permalink: /news/ropinirole/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Actualités sur Ropinirole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Ropinirole ?">
-<strong>Ropinirole</strong> compte actuellement <strong>42 articles d’actualité</strong> et 10 indications prédites.
+<strong>Ropinirole</strong> compte actuellement <strong>41 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Cette page associe les indications prédites par l’IA pour Ropinirole aux dern
 <p><a href="{{ '/drugs/ropinirole/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (42)
+## Actualités associées (41)
 
 ### [Dans la tête d’une personne atteinte de TDAH - Courrier international](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQk1JbTFNZTY4SHJSb0NPTlhtWXM1YzlnaFQtMmo1RXBZR256aXRDZUFxMU90QmZDdlotTHNYeVlLV1pSOXBaWGZJMjFCSFo3Z21lZHhKOE12ZTFGMjVOOWFjbTZucjd1SlpSMUJaRkJra1RHcDg5MC0wQUVyQlo0aEM3b1FHcUp4T1d6TGc5ZDRqS3dfSGlEUi1oV2RYZUpSV3hjcW5tVDU?oc=5)
 
@@ -451,16 +451,6 @@ Source: [Le Media Social](https://news.google.com/rss/articles/CBMipAFBVV95cUxOd
 <span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L3)</span>
 
 Source: [Université de Montréal](https://news.google.com/rss/articles/CBMiygFBVV95cUxOTjFTQzMtV1FFNmNPaW9tczhBNU5hVDE5cjUxRjZ1VUZ3ZFFGRHZncHZkaDRZSXg2WmxrSHVCdi11a1ZpcVkzVW1rbXpRMjFtY21fblg3TWJiYTE2SzdzcThjR2NrcEMxRzJCMHJEU0s3ek1qSEdXZEVHa1l5OE1XeHZwazVVLVQ4bU9GMHdmeXc2Tk56LVoxSEtGaVFySTE2VGdvc0I5c0pPcHhvYmVodGRMMkVuYmJoSmloWE9iLVllYk9lOVhaYTNB?oc=5)
-
----
-
-### [Chats et schizophrénie, ce que disent vraiment les études](https://news.google.com/rss/articles/CBMimAFBVV95cUxONXFxZzB0Y3pXREE3Z2I5Qm14N3dmYXBtZWtxTVppaXdONFNyWmlRWDlLOElOeC1fc3lqT3RpYklCbVFQekk1dXlUaTRTeFNyWnZlOWFzYjFzaXJxWWJoWnpacVVtMnRDVlc2blMyOC1VU0FxbVRWTHpwam9TNWllclBUdWN1N1BWdnRGY012MkNONHJOUTRocg?oc=5)
-
-2026-11-28 <span class="news-indication-tag">schizophrénie</span>
-
-<span class="news-basis">Lien: “schizophrénie” → indication prédite «&nbsp;schizophrenia&nbsp;» (L5)</span>
-
-Source: [Actusante.net](https://news.google.com/rss/articles/CBMimAFBVV95cUxONXFxZzB0Y3pXREE3Z2I5Qm14N3dmYXBtZWtxTVppaXdONFNyWmlRWDlLOElOeC1fc3lqT3RpYklCbVFQekk1dXlUaTRTeFNyWnZlOWFzYjFzaXJxWWJoWnpacVVtMnRDVlc2blMyOC1VU0FxbVRWTHpwam9TNWllclBUdWN1N1BWdnRGY012MkNONHJOUTRocg?oc=5)
 
 ---
 

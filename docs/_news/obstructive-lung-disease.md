@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur BPCO (obstructive lung disease)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur BPCO (obstructive lung disease). 21 articles, 2 médicaments associés."
+description: "Actualités santé sur BPCO (obstructive lung disease). 22 articles, 2 médicaments associés."
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-29
 ---
 
 # Actualités sur BPCO (obstructive lung disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent BPCO (obstructive lung disease) ?">
-<strong>BPCO (obstructive lung disease)</strong> compte actuellement <strong>21 articles d’actualité</strong> et 2 médicaments associés.
+<strong>BPCO (obstructive lung disease)</strong> compte actuellement <strong>22 articles d’actualité</strong> et 2 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;BPCO&nbsp;» 
 </ul>
 </div>
 
-## Actualités associées (21)
+## Actualités associées (22)
+
+### [AAH, carte ou pension d'invalidité refusée malgré une BPCO ou un emphysème : contester le taux et obtenir vos droits - Hassan KOHEN](https://news.google.com/rss/articles/CBMingFBVV95cUxNNE0tRnNkZUtGVndUNF9zWWp1SE1TUlo3eXVTd19Hdm5IYVA0eWdVRFNRelhfUXhXVExVXzJSOVRUR2pTRDFPRXI2WmJhNnJ6WW5TazhwRWJpS3ZadExsMzJiR3o5WFhmZF9vY25fckNWTFlKby1EWXVobDZoT1U3aFljWDlHOXZULWZjd2dWRGoyYjRCQUtHOWs4LWJlQQ?oc=5)
+
+2026-12-25
+
+Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMingFBVV95cUxNNE0tRnNkZUtGVndUNF9zWWp1SE1TUlo3eXVTd19Hdm5IYVA0eWdVRFNRelhfUXhXVExVXzJSOVRUR2pTRDFPRXI2WmJhNnJ6WW5TazhwRWJpS3ZadExsMzJiR3o5WFhmZF9vY25fckNWTFlKby1EWXVobDZoT1U3aFljWDlHOXZULWZjd2dWRGoyYjRCQUtHOWs4LWJlQQ?oc=5)
+
+---
 
 ### [Asthme, BPCO, emphysème… 7 conseils pour mieux vivre avec une maladie respiratoire chronique](https://news.google.com/rss/articles/CBMiyAFBVV95cUxORHBYUWFuTjgzeU5iaVQ4dVd5VnY0cWlHVzl1TGxUcGhxLUJvN0tMaUx5Q3hSbnVaYXQ1RnZIUFVuem5hUWlzT3IxTjlRQVBpVU1mRXhXaWlRU25BMVA3S2taeExJMUVtLVZBejBEUEJRanV2ZVdCY2NFYUxpX0FSWFpacGVSN042eXZubG9RYW5GNTJLaVpsYXNabFB3RW42YmxHbXpRM28xR3p6U25NQjN1OG8wU28tTURLWnZvOVR4RFN3SnVDYw?oc=5)
 

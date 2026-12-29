@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Miconazole. 1 indications prédites."
 permalink: /news/miconazole/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-29
 ---
 
 # Actualités sur Miconazole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Miconazole ?">
-<strong>Miconazole</strong> compte actuellement <strong>17 articles d’actualité</strong> et 1 indications prédites.
+<strong>Miconazole</strong> compte actuellement <strong>18 articles d’actualité</strong> et 1 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Cette page associe les indications prédites par l’IA pour Miconazole aux dern
 <p><a href="{{ '/drugs/miconazole/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (17)
+## Actualités associées (18)
+
+### [Une femme achète une crème anti-acné dans un salon de coiffure et son visage se couvre d'acné.](https://news.google.com/rss/articles/CBMihwFBVV95cUxOUlkteG1wOHZid241THlsNHl1U1ExWmpYMzh0dW5HZmE2bnJXNzJKNngtRGFDQW5yTzRqNWgwa1d0bUlSTUNjcDBkdGo0SExkUU9ZOW8zV0tJT3FVU1ZYb19heDJ3cFRUejlNczlfV0ZNRTM0UmZJTk1iNlFONDRZMHZOTTltbEE?oc=5)
+
+2026-12-28 <span class="news-indication-tag">Acné</span>
+
+<span class="news-basis">Lien: “Acné” → indication prédite «&nbsp;acné (acne (disease))&nbsp;» (L4)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxOUlkteG1wOHZid241THlsNHl1U1ExWmpYMzh0dW5HZmE2bnJXNzJKNngtRGFDQW5yTzRqNWgwa1d0bUlSTUNjcDBkdGo0SExkUU9ZOW8zV0tJT3FVU1ZYb19heDJ3cFRUejlNczlfV0ZNRTM0UmZJTk1iNlFONDRZMHZOTTltbEE?oc=5)
+
+---
 
 ### [Almirall cède les droits de sa crème contre l’acné pour 30 millions de dollars - Zonebourse Suisse](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZ3VaMmUyMW53VnZLd3MwYXU3NVFNUWpWZG9jWWJMdC13Q3VleXhtT0tOc3ZSOGdpd3p1VVRNQjg0ZW1Pd21rWk0zandrRVFsQVBEc2ZaNlF3RjU5cVJTUjFveU9ZaktVSlZhcEZfMy1sTXc5S0NEMTdrQk90VkVaODRiUjA4OGdfb2t6d0duV05BeXE4aEE1cWp6OGJacVVrQWt0a0VzaWctZDlQYW1aV3o2ZmkxZExjRnVlYWhXVEpwUkF0U0VRQ0JUZG1WR08yVEdFWndn?oc=5)
 
