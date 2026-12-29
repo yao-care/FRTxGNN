@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Regadenoson. 4 indications prédites."
 permalink: /news/regadenoson/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-29
 ---
 
 # Actualités sur Regadenoson
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Regadenoson ?">
-<strong>Regadenoson</strong> compte actuellement <strong>7 articles d’actualité</strong> et 4 indications prédites.
+<strong>Regadenoson</strong> compte actuellement <strong>6 articles d’actualité</strong> et 4 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ Cette page associe les indications prédites par l’IA pour Regadenoson aux der
 <p><a href="{{ '/drugs/regadenoson/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (7)
+## Actualités associées (6)
 
 ### [AEPNAA cherche que davantage de communautés approuvent des mesures scolaires face à l’anaphylaxie en 2027](https://news.google.com/rss/articles/CBMi1wFBVV95cUxORWZObUxhbnpZSHpzM0drSW1zenNCRFN1dXJmVk1RekFRdjhZaVlCLXNmczdpN3pqbFNINVdFaXotVDA1WV93bGJMZ3d5RWc1MlFNLVBndjNfSGY1cXFMZnNNMkk2ei1yYm5yMzdYazFBTEJsU3BqcXMyLUxtcXRJNUxUb3pGdnNrakpsNW1EQnlNd1JjM25KeVVpRTJhWnRMdkkwU2sxZWI3cnhNTlEwRGZiOG5tVmY4R3F5WnRYNG03dnU4bUY2b3puNVpzaEhjdHJNZXFvONIB3AFBVV95cUxOeFlvVk8xYXAyYmtET1NfZkIteUZPLTljYkEwd01nMnZ4dmdYell2Mm8tR2pqWEdyQlBpSVJaUDNYTTlBQ3dfQS1Mank4OG1NT1NSYVpLY1hkM2FveVBDb0VISE1pOGQ0Y1JMU1VfT0pMdk95WTVIZFdGR3FKX3lNemYxbXk3NnF1WmFDb2VNWU1sLXFoeUM3SE9oanIzRXpsMTFMdnVmdjVHV1hXWTRsdi1ZenMtd0FNeU12MUJENDhJMFpjRzYyQWhDcHJLek1VVXhqcXJGTi13VzU4?oc=5)
 
@@ -95,16 +95,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE00MlpZRG
 <span class="news-basis">Lien: “choc anaphylactique” → indication prédite «&nbsp;Anaphylaxie (anaphylaxis)&nbsp;» (L5)</span>
 
 Source: [Ouest-France](https://news.google.com/rss/articles/CBMixAJBVV95cUxOdjlvczZxZ1lCa3ZSeFV5VHJWdlZNWW1WSWJ2MndSekJ1SlN1ampuVUxCS1pZYm50UFllUFRHTDAyRXJsN1JYQ1Q0MTNsRUdIV1oxTVNZT2U5NEMwU0JqdTNxYVJmNTVfRWZTTDduUmlBYkFGc1owS0xLamk2ZEhwS0M5RURLQXNIYjl5bXRhdDBkVHR0SWhBSWRYaW5XOExPQjY2X0p6S3NSRnZrRXFlSVVkVnZjQUZSWkJEX0lVQXkxSjFaaW9BYlo3ci1uQldHNDA1ZmFWQnRtN2hvMUh0bXhCRUZnSHRyVng4U0h4RnZEbzBrRjMxUEtydmEwVmZHZk1fUm5nMXZhYnJBZl9wYk5ubnpzTlpFWllOWTBMWVhzN3BsUnBVc2Nsd1RvZ0R0d1FUb2lXbVJJbmN4c05pWEdGU0Y?oc=5)
-
----
-
-### [Tragédie à Naples : une adolescente succombe à un choc anaphylactique - Il Mattino](https://news.google.com/rss/articles/CBMirAFBVV95cUxObkJpUmhlX0p6T0tEcTF6RmlmWUhud3Jzd0NJZmF6U2hmWHNxOEpUeTZwRjI2MnktTnVIQ05Za3k0VWFUcHFDRFpOR1FQX25uZXlQREl5M0QwWGxXaFVDeEt1MnUwM014MHJRdC1WVzh5TTBaVTR3QXdxblBxRThoUklxTGVXUXp2OEtJenNjUUQ0Y1hnRHVXVElKWE9GbldIb2ZrZHVYLU1QdkFM0gGyAUFVX3lxTE5lRXJRc0d2TXAxQVNHWkZFaHdJQ09naXVsSkFDdWxDc2RKdGk1RXpfYlM4dTZxVkZrTUo1M1ZwZ0hERlBxWk1xYlk0YzE0czJiOU1CVkh1dGVWWGQ4MkViUDJHRW1tdjlGUHR3R3VGZlhFM1NsRzVuNUE3OFJDUk83ZHhEWXl2WlMtalNSeEVpLVJyeDlZUzNnQ1lPMmtENzEtYVA4MmtnTE11RzQwNUJMTHc?oc=5)
-
-2026-11-29 <span class="news-indication-tag">choc anaphylactique</span>
-
-<span class="news-basis">Lien: “choc anaphylactique” → indication prédite «&nbsp;Anaphylaxie (anaphylaxis)&nbsp;» (L5)</span>
-
-Source: [Il Mattino](https://news.google.com/rss/articles/CBMirAFBVV95cUxObkJpUmhlX0p6T0tEcTF6RmlmWUhud3Jzd0NJZmF6U2hmWHNxOEpUeTZwRjI2MnktTnVIQ05Za3k0VWFUcHFDRFpOR1FQX25uZXlQREl5M0QwWGxXaFVDeEt1MnUwM014MHJRdC1WVzh5TTBaVTR3QXdxblBxRThoUklxTGVXUXp2OEtJenNjUUQ0Y1hnRHVXVElKWE9GbldIb2ZrZHVYLU1QdkFM0gGyAUFVX3lxTE5lRXJRc0d2TXAxQVNHWkZFaHdJQ09naXVsSkFDdWxDc2RKdGk1RXpfYlM4dTZxVkZrTUo1M1ZwZ0hERlBxWk1xYlk0YzE0czJiOU1CVkh1dGVWWGQ4MkViUDJHRW1tdjlGUHR3R3VGZlhFM1NsRzVuNUE3OFJDUk83ZHhEWXl2WlMtalNSeEVpLVJyeDlZUzNnQ1lPMmtENzEtYVA4MmtnTE11RzQwNUJMTHc?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé sur anxiété (anxiety). 19 articles, 5 médicaments associés."
 permalink: /news/anxiety/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Actualités sur anxiété (anxiety)
@@ -43,11 +43,11 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;anxiété&nbs
 
 ## Actualités associées (19)
 
-### [Anxiété, dépression, troubles de la mémoire… ce que le sucre fait à notre cerveau - We Demain](https://news.google.com/rss/articles/CBMitwFBVV95cUxNVGZCVzhEM0cxMGVPTEdUdzNoR1ZDUzN5VmMySHZYUVdHamhldU96WG90aklTWHBZcXlSRUZCZGNBZjIxQWhZclBaZFRxVmx3TEFvZXlDY0RuYkpHVmVGYS00bFhuaVh5aTVxS0ZwLVR4M2V3N2dyVUxMeHNkTkc3VGVSZmRuQ0NMbnhDMmNaUlRheEZCd1Q1Vm5ZOTBQdWJHX0xCQVAybmlMX0xMUW16SzVSc2JxZjg?oc=5)
+### [Anxiété, dépression, troubles de la mémoire… ce que le sucre fait à notre cerveau - we demain](https://news.google.com/rss/articles/CBMitwFBVV95cUxNVGZCVzhEM0cxMGVPTEdUdzNoR1ZDUzN5VmMySHZYUVdHamhldU96WG90aklTWHBZcXlSRUZCZGNBZjIxQWhZclBaZFRxVmx3TEFvZXlDY0RuYkpHVmVGYS00bFhuaVh5aTVxS0ZwLVR4M2V3N2dyVUxMeHNkTkc3VGVSZmRuQ0NMbnhDMmNaUlRheEZCd1Q1Vm5ZOTBQdWJHX0xCQVAybmlMX0xMUW16SzVSc2JxZjg?oc=5)
 
 2026-12-27
 
-Source: [We Demain](https://news.google.com/rss/articles/CBMitwFBVV95cUxNVGZCVzhEM0cxMGVPTEdUdzNoR1ZDUzN5VmMySHZYUVdHamhldU96WG90aklTWHBZcXlSRUZCZGNBZjIxQWhZclBaZFRxVmx3TEFvZXlDY0RuYkpHVmVGYS00bFhuaVh5aTVxS0ZwLVR4M2V3N2dyVUxMeHNkTkc3VGVSZmRuQ0NMbnhDMmNaUlRheEZCd1Q1Vm5ZOTBQdWJHX0xCQVAybmlMX0xMUW16SzVSc2JxZjg?oc=5)
+Source: [we demain](https://news.google.com/rss/articles/CBMitwFBVV95cUxNVGZCVzhEM0cxMGVPTEdUdzNoR1ZDUzN5VmMySHZYUVdHamhldU96WG90aklTWHBZcXlSRUZCZGNBZjIxQWhZclBaZFRxVmx3TEFvZXlDY0RuYkpHVmVGYS00bFhuaVh5aTVxS0ZwLVR4M2V3N2dyVUxMeHNkTkc3VGVSZmRuQ0NMbnhDMmNaUlRheEZCd1Q1Vm5ZOTBQdWJHX0xCQVAybmlMX0xMUW16SzVSc2JxZjg?oc=5)
 
 ---
 

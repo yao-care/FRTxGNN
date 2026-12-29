@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Actualités sur impuissance (erectile dysfunction)"
+title: "Actualités sur troubles de l'érection (erectile dysfunction)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur impuissance (erectile dysfunction). 26 articles, 2 médicaments associés."
+description: "Actualités santé sur troubles de l'érection (erectile dysfunction). 28 articles, 2 médicaments associés."
 permalink: /news/erectile-dysfunction/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-29
 ---
 
-# Actualités sur impuissance (erectile dysfunction)
+# Actualités sur troubles de l'érection (erectile dysfunction)
 
 [← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Quelles actualités concernent impuissance (erectile dysfunction) ?">
-<strong>impuissance (erectile dysfunction)</strong> compte actuellement <strong>26 articles d’actualité</strong> et 2 médicaments associés.
+<p class="key-answer" data-question="Quelles actualités concernent troubles de l'érection (erectile dysfunction) ?">
+<strong>troubles de l'érection (erectile dysfunction)</strong> compte actuellement <strong>28 articles d’actualité</strong> et 2 médicaments associés.
 </p>
 
 <div class="key-takeaway">
-Cette page rassemble les dernières actualités santé sur «&nbsp;impuissance&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
+Cette page rassemble les dernières actualités santé sur «&nbsp;troubles de l'érection&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,23 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;impuissance&n
 </ul>
 </div>
 
-## Actualités associées (26)
+## Actualités associées (28)
+
+### [Troubles de l'érection : à Rouen, un traitement original à base d'ondes pour ce mal qui touche près d'un homme sur trois](https://news.google.com/rss/articles/CBMi_gFBVV95cUxOTnBUWGI0VnY3cGZ6eWp0MFF5RlkyZEdtbEx0ZlNRRVVWUFFWMGM4VldzN2tGNnBiUHdtRzZ4cS10T0pKY216eDRRZjI4M05CQ1ZaTExLb0JYeksxVlZVR0JmMllXQjNYbWpudjNoUWxwaGg3cmhKVzNNeTFNcVAzcHl5TDEybnVnc0oxY2RpTWNpc0tXbmRib2RaYWV4TkxwNFB5enVGdVVnZXhBQnNKSmZjbjNCbGQ3aURkak95WktnYTZDczRxS2VDNllJYVA5bmFJU2VyQ1NXUG45WnFRVEdtODJVMzBGTkllMkw0cVJyejhEYTVkNmpCOVhTQQ?oc=5)
+
+2026-12-29
+
+Source: [Actu.fr](https://news.google.com/rss/articles/CBMi_gFBVV95cUxOTnBUWGI0VnY3cGZ6eWp0MFF5RlkyZEdtbEx0ZlNRRVVWUFFWMGM4VldzN2tGNnBiUHdtRzZ4cS10T0pKY216eDRRZjI4M05CQ1ZaTExLb0JYeksxVlZVR0JmMllXQjNYbWpudjNoUWxwaGg3cmhKVzNNeTFNcVAzcHl5TDEybnVnc0oxY2RpTWNpc0tXbmRib2RaYWV4TkxwNFB5enVGdVVnZXhBQnNKSmZjbjNCbGQ3aURkak95WktnYTZDczRxS2VDNllJYVA5bmFJU2VyQ1NXUG45WnFRVEdtODJVMzBGTkllMkw0cVJyejhEYTVkNmpCOVhTQQ?oc=5)
+
+---
+
+### [Santé des hommes : troubles de l'érection et sperme faible, ces signes qui peuvent annoncer un infarctus 2 à 5 ans avant](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQb2x5RVRtdWJwZEo3SnZKczV1eVBXc0R3VzVFLVBvd25LOE5DNnYtcDRZNVRfXzZIV28yVGFsQ2FtS29HYVZ2VVNfQjdLVFF6c205VDI1SUd2WnhzdExYSkFzUzJpYndhUDd2V3VyNWR3QThSaUZEc09xOTRna2ZFTGVLNWRCRExmLWR4bk5JN3ZCeEVrMmc4S2xCWGF1azkwR2pRSjluREQ1aXltY281RnRKdVIzdURRQ011WGw2S05ZMmxoQklfRWJJZDlkX0gx?oc=5)
+
+2026-12-27
+
+Source: [yutina.com](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQb2x5RVRtdWJwZEo3SnZKczV1eVBXc0R3VzVFLVBvd25LOE5DNnYtcDRZNVRfXzZIV28yVGFsQ2FtS29HYVZ2VVNfQjdLVFF6c205VDI1SUd2WnhzdExYSkFzUzJpYndhUDd2V3VyNWR3QThSaUZEc09xOTRna2ZFTGVLNWRCRExmLWR4bk5JN3ZCeEVrMmc4S2xCWGF1azkwR2pRSjluREQ1aXltY281RnRKdVIzdURRQ011WGw2S05ZMmxoQklfRWJJZDlkX0gx?oc=5)
+
+---
 
 ### [Budget 2027 : la France face au prix de l’impuissance](https://news.google.com/rss/articles/CBMiuAJBVV95cUxOckI1SHpQQS1YUmVmZDcwWDNKOUlTUGdhWkRzUEw2d1B5dmk5cEV6WXA4R3pqTGFWalJvOW9kbmk1SkRSTUljSnJpWndaQkZaUER1NUtlWk5uM2Ffek1zbDN3YVdfWldscTl2QTlKd3h5cU9IaTVmUjlBT0JodVB1bDAzd0ZfSmVGUDctZGV3UVdUMlBUTlhxMGpFOEJvQXBFRzFCSGZZRVNYMk9tcHJYUVQ5UThza2d2SFZZSjJkU1R5RzY0a3ZaZFhGUkRZcnVKWnpUQWpPM1BEZlJGdmpZeTZubk9nUDUwdngyNDRfVV9TQ1F5MFN4Q0dqdV9kUlpiYVZndExXNGJ2cDQ5Sm4yNFFNTXk1N0pYVVJCdUFfVXdnbE1VcS1GaWVzZXJVUWxZRXZzclhaa1M?oc=5)
 

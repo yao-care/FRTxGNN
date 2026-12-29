@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur trouble bipolaire (bipolar disorder)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur trouble bipolaire (bipolar disorder). 4 articles, 1 médicaments associés."
+description: "Actualités santé sur trouble bipolaire (bipolar disorder). 6 articles, 1 médicaments associés."
 permalink: /news/bipolar-disorder/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Actualités sur trouble bipolaire (bipolar disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent trouble bipolaire (bipolar disorder) ?">
-<strong>trouble bipolaire (bipolar disorder)</strong> compte actuellement <strong>4 articles d’actualité</strong> et 1 médicaments associés.
+<strong>trouble bipolaire (bipolar disorder)</strong> compte actuellement <strong>6 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;trouble bipol
 </ul>
 </div>
 
-## Actualités associées (4)
+## Actualités associées (6)
+
+### [Trouble bipolaire ou schizophrénie, l'assurance de prêt refuse de payer ou annule le contrat : contester le refus et faire prendre en charge le crédit - Hassan KOHEN](https://news.google.com/rss/articles/CBMizgFBVV95cUxOUXpZMm9DcHF5TnM5WE12bEd4RVI5WXdtaHdNMTRfS29wS2w4Z1FWMy1OT2Jxc19HU2NSTGFDVXV2aDBxYTZrbGctY0hJWkV6TngzV3J1VHg0OThLRzVRU3NqVllmZkdLSHl2YVZodnR3U3lTMlhzazAyV2R1d0hzRS02V1pkMjB1Tkd3LV9IbkZBbDI4MUdSSkN4OVpkOThGVnFKd0FuSmNjbWRKYVoyRDR3UWs3dG4wNGFfZWNxaU0yT1ppb1ZyejRhdkVQdw?oc=5)
+
+2026-12-28
+
+Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMizgFBVV95cUxOUXpZMm9DcHF5TnM5WE12bEd4RVI5WXdtaHdNMTRfS29wS2w4Z1FWMy1OT2Jxc19HU2NSTGFDVXV2aDBxYTZrbGctY0hJWkV6TngzV3J1VHg0OThLRzVRU3NqVllmZkdLSHl2YVZodnR3U3lTMlhzazAyV2R1d0hzRS02V1pkMjB1Tkd3LV9IbkZBbDI4MUdSSkN4OVpkOThGVnFKd0FuSmNjbWRKYVoyRDR3UWs3dG4wNGFfZWNxaU0yT1ppb1ZyejRhdkVQdw?oc=5)
+
+---
+
+### [Schizophrénie, bouffée délirante ou trouble bipolaire après un accident, l'assureur refuse tout lien : contester l'expertise psychiatrique et être indemnisé - Hassan KOHEN](https://news.google.com/rss/articles/CBMivgFBVV95cUxNUDh5c19NclhTQnVIOWk2b0NBZTE2QVNUM1E3M01VUEZJZzJDMl9VVlNqaDR0TXNfYzNaUFg3cXlNUFQyY0RvZ1JrNDhxRmxzTThmMExOajlHb3cyQ3NkQjJzaEpBWlJEWWhHUjNua1p0LTFtLVdkLVZnTTVxQkpuZW5KVE1CeWl3TTVJV0NtdGZTZnRLY19qWUZzaHc0QVNMcHl3LWdlTEpiZWJVTElUd0o2MGpjWno1MkxIbTdn?oc=5)
+
+2026-12-27
+
+Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMivgFBVV95cUxNUDh5c19NclhTQnVIOWk2b0NBZTE2QVNUM1E3M01VUEZJZzJDMl9VVlNqaDR0TXNfYzNaUFg3cXlNUFQyY0RvZ1JrNDhxRmxzTThmMExOajlHb3cyQ3NkQjJzaEpBWlJEWWhHUjNua1p0LTFtLVdkLVZnTTVxQkpuZW5KVE1CeWl3TTVJV0NtdGZTZnRLY19qWUZzaHc0QVNMcHl3LWdlTEpiZWJVTElUd0o2MGpjWno1MkxIbTdn?oc=5)
+
+---
 
 ### [Titre de séjour pour maladie psychiatrique refusé (schizophrénie, trouble bipolaire) : contester l'avis de l'Ofii et obtenir la carte - Hassan KOHEN](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTTZWTVFpVTBYbC1iUHI3WWFRSWU2aGJpaXBnUGJ2NkVuODZYWl96LUkwb0gwM3ZyZVlsSTdTblhhcmpWVjlodk1wdWNabGdWaUtRNnBHdmliT1dVWUZwbGpZVER6bWJqaUNFc0hGdEQ5S3hkb3g1RjZQelN6TjdnMjhTbWNxeVlnd1VGSTV3RlF5bWhBV0NOT0hqZU5sTlFRck56Q28zc1lBMV90WHVhZ2tRVktiNERQaFVn?oc=5)
 

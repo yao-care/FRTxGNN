@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Chlorobutanol. 9 indications prédites."
 permalink: /news/chlorobutanol/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
 # Actualités sur Chlorobutanol
@@ -42,6 +42,26 @@ Cette page associe les indications prédites par l’IA pour Chlorobutanol aux d
 </div>
 
 ## Actualités associées (50)
+
+### [Troubles de l'érection : à Rouen, un traitement original à base d'ondes pour ce mal qui touche près d'un homme sur trois](https://news.google.com/rss/articles/CBMi_gFBVV95cUxOTnBUWGI0VnY3cGZ6eWp0MFF5RlkyZEdtbEx0ZlNRRVVWUFFWMGM4VldzN2tGNnBiUHdtRzZ4cS10T0pKY216eDRRZjI4M05CQ1ZaTExLb0JYeksxVlZVR0JmMllXQjNYbWpudjNoUWxwaGg3cmhKVzNNeTFNcVAzcHl5TDEybnVnc0oxY2RpTWNpc0tXbmRib2RaYWV4TkxwNFB5enVGdVVnZXhBQnNKSmZjbjNCbGQ3aURkak95WktnYTZDczRxS2VDNllJYVA5bmFJU2VyQ1NXUG45WnFRVEdtODJVMzBGTkllMkw0cVJyejhEYTVkNmpCOVhTQQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">troubles de l'érection</span>
+
+<span class="news-basis">Lien: “troubles de l'érection” → indication prédite «&nbsp;Dysfonction érectile (erectile dysfunction (disease))&nbsp;» (L5)</span>
+
+Source: [Actu.fr](https://news.google.com/rss/articles/CBMi_gFBVV95cUxOTnBUWGI0VnY3cGZ6eWp0MFF5RlkyZEdtbEx0ZlNRRVVWUFFWMGM4VldzN2tGNnBiUHdtRzZ4cS10T0pKY216eDRRZjI4M05CQ1ZaTExLb0JYeksxVlZVR0JmMllXQjNYbWpudjNoUWxwaGg3cmhKVzNNeTFNcVAzcHl5TDEybnVnc0oxY2RpTWNpc0tXbmRib2RaYWV4TkxwNFB5enVGdVVnZXhBQnNKSmZjbjNCbGQ3aURkak95WktnYTZDczRxS2VDNllJYVA5bmFJU2VyQ1NXUG45WnFRVEdtODJVMzBGTkllMkw0cVJyejhEYTVkNmpCOVhTQQ?oc=5)
+
+---
+
+### [Santé des hommes : troubles de l'érection et sperme faible, ces signes qui peuvent annoncer un infarctus 2 à 5 ans avant](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQb2x5RVRtdWJwZEo3SnZKczV1eVBXc0R3VzVFLVBvd25LOE5DNnYtcDRZNVRfXzZIV28yVGFsQ2FtS29HYVZ2VVNfQjdLVFF6c205VDI1SUd2WnhzdExYSkFzUzJpYndhUDd2V3VyNWR3QThSaUZEc09xOTRna2ZFTGVLNWRCRExmLWR4bk5JN3ZCeEVrMmc4S2xCWGF1azkwR2pRSjluREQ1aXltY281RnRKdVIzdURRQ011WGw2S05ZMmxoQklfRWJJZDlkX0gx?oc=5)
+
+2026-12-27 <span class="news-indication-tag">troubles de l'érection</span>
+
+<span class="news-basis">Lien: “troubles de l'érection” → indication prédite «&nbsp;Dysfonction érectile (erectile dysfunction (disease))&nbsp;» (L5)</span>
+
+Source: [yutina.com](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQb2x5RVRtdWJwZEo3SnZKczV1eVBXc0R3VzVFLVBvd25LOE5DNnYtcDRZNVRfXzZIV28yVGFsQ2FtS29HYVZ2VVNfQjdLVFF6c205VDI1SUd2WnhzdExYSkFzUzJpYndhUDd2V3VyNWR3QThSaUZEc09xOTRna2ZFTGVLNWRCRExmLWR4bk5JN3ZCeEVrMmc4S2xCWGF1azkwR2pRSjluREQ1aXltY281RnRKdVIzdURRQ011WGw2S05ZMmxoQklfRWJJZDlkX0gx?oc=5)
+
+---
 
 ### [Une canette de Coca-Cola pour calmer une migraine ? Ce que dit la science sur cette étonnante astuce - Passeport Santé](https://news.google.com/rss/articles/CBMihwFBVV95cUxNVXZjUWQ1bzZPSzVDWkFFYnFGWHpvMEtqWGZXU1FOMVhiUkRxeldsSWVHV2d3b0FReElTNElKelI1S0RQMDEta0Q1WmZIVGNhQ0t5WlAybm9aU3pYaEFLMGE0SzZ6eEhmY1RTeURUZzFfNWJfdl9pRG5CNEpYWjhLaU5nT2VUSkE?oc=5)
 
@@ -520,26 +540,6 @@ Source: [Goal.com](https://news.google.com/rss/articles/CBMihgJBVV95cUxNN1dGMVF3
 <span class="news-basis">Lien: “impuissance” → indication prédite «&nbsp;Dysfonction érectile (erectile dysfunction (disease))&nbsp;» (L5)</span>
 
 Source: [21News](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQanNXcGVOdWh6T0tjd0tUN1NxQXJQWl9sSzZLcTdmSERFVk5LRjNEVUIwSU1BRjhNekpmVkQycWlwejUwcWFIaFFaU01qVnFEd2xLaUZJUFpqWFpMVlN1Ym5Nb20tbGtuQmlWQ3NEc1JIUWhrMEtVZWpUNUtKWmJiejd1emVCRVd2VjZfSVNsUkpNdzk2YkRRdHlkSEFyckRESktKRFVaNHJCaUtsX1JkUE5vbC1xeEFRVThfRThRMk11b1NVdUVpVUtPRXBuOWo5eUp0cnhoZzBPYk1uclJrRWhQMW90N3NWMVB1OTljeGFhRVp2?oc=5)
-
----
-
-### [Le ciblage des civils témoigne de l'impuissance saoudienne et constitue une tentative de dissimuler les défaites humiliantes de Ben Salmane : rapport - وكالة سبأ](https://news.google.com/rss/articles/CBMiT0FVX3lxTFA3OHRsdFhDYndTWXkyN0Z4eDZzOUVmNUZSZUZsWTBfTXY4MktyMkQ0dEw1XzhWaTR0ZVZYeXVsTHVTOUY0Ylo5MXgtTFo1WTA?oc=5)
-
-2026-12-13 <span class="news-indication-tag">impuissance</span>
-
-<span class="news-basis">Lien: “impuissance” → indication prédite «&nbsp;Dysfonction érectile (erectile dysfunction (disease))&nbsp;» (L5)</span>
-
-Source: [وكالة سبأ](https://news.google.com/rss/articles/CBMiT0FVX3lxTFA3OHRsdFhDYndTWXkyN0Z4eDZzOUVmNUZSZUZsWTBfTXY4MktyMkQ0dEw1XzhWaTR0ZVZYeXVsTHVTOUY0Ylo5MXgtTFo1WTA?oc=5)
-
----
-
-### [Ipsen évalue Dysport pour prévenir les migraines](https://news.google.com/rss/articles/CBMimgFBVV95cUxQN3RKdXlpTmtONUhNSHVlMGJkM0R0UTQySjZ4ekFreUZmdURMMG11UXVRcjlJZG5xVXlvOUoxNDhCUWRmeWpwQnVhNUpYWERFRjhQWlNjd19DSks3a2V4Sk5rQlFlb3VfVGVUc1VuY3RuMURac3ViLVhmZi10cEsxZzNxMUhEdktMblEteWthcXZjeFctLXg0cXVR?oc=5)
-
-2026-12-12 <span class="news-indication-tag">migraines</span>
-
-<span class="news-basis">Lien: “migraines” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [www.prudencia.media](https://news.google.com/rss/articles/CBMimgFBVV95cUxQN3RKdXlpTmtONUhNSHVlMGJkM0R0UTQySjZ4ekFreUZmdURMMG11UXVRcjlJZG5xVXlvOUoxNDhCUWRmeWpwQnVhNUpYWERFRjhQWlNjd19DSks3a2V4Sk5rQlFlb3VfVGVUc1VuY3RuMURac3ViLVhmZi10cEsxZzNxMUhEdktMblEteWthcXZjeFctLXg0cXVR?oc=5)
 
 ---
 

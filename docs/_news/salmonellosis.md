@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur salmonelle (salmonellosis)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur salmonelle (salmonellosis). 29 articles, 4 médicaments associés."
+description: "Actualités santé sur salmonelle (salmonellosis). 28 articles, 4 médicaments associés."
 permalink: /news/salmonellosis/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-29
 ---
 
 # Actualités sur salmonelle (salmonellosis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent salmonelle (salmonellosis) ?">
-<strong>salmonelle (salmonellosis)</strong> compte actuellement <strong>29 articles d’actualité</strong> et 4 médicaments associés.
+<strong>salmonelle (salmonellosis)</strong> compte actuellement <strong>28 articles d’actualité</strong> et 4 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;salmonelle&nb
 </ul>
 </div>
 
-## Actualités associées (29)
+## Actualités associées (28)
 
 ### [Salmonelle : des rôtis de volaille rappelés dans toute la France - Orange Actualités](https://news.google.com/rss/articles/CBMizwFBVV95cUxNdjFJOGhPZ1BRU1hUcDFHcmVUZU5jb25jY3NUdDJNOERPejhVVzBla2R3MklOYzctZzh5VDZIYVlUMUowY0JNUHV1Tl81WXBMTnlyLTVnUXZWTVFPT24wSWZ2cEp3MlFDU2FST0IzMDc1bjZZdUQ5UmdyS3RYaVd1Q01kSUhheERpbWtjakZ5aGVYTTdEUjZ3Y3kzUDFmUEhySjN2NGJZREo3bnBRSG5oSHpBNG95b2t3TUp4MG9kVXlpdC1BTHd5YW1XMWFqRnM?oc=5)
 
@@ -256,14 +256,6 @@ Source: [Passeport Santé](https://news.google.com/rss/articles/CBMitAFBVV95cUxN
 2026-11-30
 
 Source: [Passeport Santé](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVXhDZE5uV0lZdVNoWnY5RXI4R3ZsTHVTSWZ2WHVnWE9jMl92N3BkdFllSVJiVXlxY0wzNUpRRzNwTGJzQVBQNDBzNS10RGFyY2dVYW11VXNiTkJZdFFYZmE1ZEttdEE2ZXh2YUdDbHBvZUI1dk51VDhOLVZ4cTBxVTAwVHJPODZWM2dsSVItNkVMaTlWQ1VXSzR5eS03ZGZ3elBLTFY5YThwRmt2cXd1cW5xMTMxVkRmSUdUZDE2S2N4cm82U2dxQUJQd2g4dGk0dVE?oc=5)
-
----
-
-### [Éclosion de salmonellose | Les défaillances d’importateurs de pistaches ont retardé l’enquête - La Presse](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVHdCQV9wdXEzQms3ZUhaQXdNdzdSRVF5X25Ja2liZHJVaVlzYVNOeHNBOWFQOVhMaXZyU0NsdmRFbFlYZjdWX1Z1TWFHNnp6cVljcGx5T3hmWmY5Y05TQUFyUEpCdEJiTmkxS2ZHdDdKRkdHcGEzTV9LOHJ4Y0xTT19pTElQRjdqQ05Fb0p6UDFBeUhRSGVvWjA1MXNsSXpHeWp0cmpWMkdSVlJud2RTTmZBMWt6dUFiYk4tOWlOU1BlRHd3dVVxRF9YMXhseV84ZHM0S2lYNm1OT3BJTVh4dQ?oc=5)
-
-2026-11-29
-
-Source: [La Presse](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVHdCQV9wdXEzQms3ZUhaQXdNdzdSRVF5X25Ja2liZHJVaVlzYVNOeHNBOWFQOVhMaXZyU0NsdmRFbFlYZjdWX1Z1TWFHNnp6cVljcGx5T3hmWmY5Y05TQUFyUEpCdEJiTmkxS2ZHdDdKRkdHcGEzTV9LOHJ4Y0xTT19pTElQRjdqQ05Fb0p6UDFBeUhRSGVvWjA1MXNsSXpHeWp0cmpWMkdSVlJud2RTTmZBMWt6dUFiYk4tOWlOU1BlRHd3dVVxRF9YMXhseV84ZHM0S2lYNm1OT3BJTVh4dQ?oc=5)
 
 ---
 

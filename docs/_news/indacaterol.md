@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Indacaterol. 10 indications prédites."
 permalink: /news/indacaterol/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
 # Actualités sur Indacaterol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Indacaterol ?">
-<strong>Indacaterol</strong> compte actuellement <strong>23 articles d’actualité</strong> et 10 indications prédites.
+<strong>Indacaterol</strong> compte actuellement <strong>22 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Cette page associe les indications prédites par l’IA pour Indacaterol aux der
 <p><a href="{{ '/drugs/indacaterol/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (23)
+## Actualités associées (22)
 
 ### [Gueule de bois du Nouvel An : comment éviter les maux de tête ou les soulager](https://news.google.com/rss/articles/CBMitAFBVV95cUxNa2ZadmR2QzQ4QWlSOUZDckJWVjFwNzRsS3ZYaTNNMlZCYnNhY3hYeXI3WmZlY0wyMXhPSV9ZdVV1d09Cdy1UZjFxQWNXWnNTZkd5eWl5X01kRmtCUENXMVJhaFhtaDZqRUxmRTlpLXhLaHNDZmpRZXdndWN2MG1RWTJranlxQXVka1NxdEs5aFNfdElBc3JKcUxBY2dUZURiWjkxQ3JBeVg1SDJIYXhJR2gwbi0?oc=5)
 
@@ -261,16 +261,6 @@ Source: [Ouest-France](https://news.google.com/rss/articles/CBMixAJBVV95cUxOdjlv
 <span class="news-basis">Lien: “maux de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L5)</span>
 
 Source: [Ouest-France](https://news.google.com/rss/articles/CBMizwJBVV95cUxQcjYwQnhWcVJhTWFXSnB4aFVsY1NSbS1sdlpHY1Jscnlhd1o1VHhaUmtBb052SGJSZWV4V09uMWhEQmNQaFFvd0oybVNMdnVrcGxPM01ZUTdDbHZFNlhsWkFZTURlYmd2MUh0dlBOZHJ4clJNcVc1ZW5pT3pGR2JRV19NdmY5Z0k2SVdlZWc0NXFHRmZJWHdUc2tTdlZwc3FfT1A1U1BjRFBHMkg4NUNaRTBFWDVmanBkelBnYzJQMGVEVlBVUDI5bzlRcGR6OTFXSDhLMzAyMXJpMjAzRkg3eFNjbVB0X1dxdDc0SmNpLTlXOFpTYkVVN2x2UG9VUzl1UTBsemRXMDhSWlVtcGFDcmUtMU9FQ05kb1pYeGxVNF9vdkVoenVpX2Q3YXVMVkFRZ1l1RU9uaUFGRi05ZzdIeU5iQU8xeFBSNkNxeHJhOA?oc=5)
-
----
-
-### [Tragédie à Naples : une adolescente succombe à un choc anaphylactique - Il Mattino](https://news.google.com/rss/articles/CBMirAFBVV95cUxObkJpUmhlX0p6T0tEcTF6RmlmWUhud3Jzd0NJZmF6U2hmWHNxOEpUeTZwRjI2MnktTnVIQ05Za3k0VWFUcHFDRFpOR1FQX25uZXlQREl5M0QwWGxXaFVDeEt1MnUwM014MHJRdC1WVzh5TTBaVTR3QXdxblBxRThoUklxTGVXUXp2OEtJenNjUUQ0Y1hnRHVXVElKWE9GbldIb2ZrZHVYLU1QdkFM0gGyAUFVX3lxTE5lRXJRc0d2TXAxQVNHWkZFaHdJQ09naXVsSkFDdWxDc2RKdGk1RXpfYlM4dTZxVkZrTUo1M1ZwZ0hERlBxWk1xYlk0YzE0czJiOU1CVkh1dGVWWGQ4MkViUDJHRW1tdjlGUHR3R3VGZlhFM1NsRzVuNUE3OFJDUk83ZHhEWXl2WlMtalNSeEVpLVJyeDlZUzNnQ1lPMmtENzEtYVA4MmtnTE11RzQwNUJMTHc?oc=5)
-
-2026-11-29 <span class="news-indication-tag">choc anaphylactique</span>
-
-<span class="news-basis">Lien: “choc anaphylactique” → indication prédite «&nbsp;Anaphylaxie (anaphylaxis)&nbsp;» (L5)</span>
-
-Source: [Il Mattino](https://news.google.com/rss/articles/CBMirAFBVV95cUxObkJpUmhlX0p6T0tEcTF6RmlmWUhud3Jzd0NJZmF6U2hmWHNxOEpUeTZwRjI2MnktTnVIQ05Za3k0VWFUcHFDRFpOR1FQX25uZXlQREl5M0QwWGxXaFVDeEt1MnUwM014MHJRdC1WVzh5TTBaVTR3QXdxblBxRThoUklxTGVXUXp2OEtJenNjUUQ0Y1hnRHVXVElKWE9GbldIb2ZrZHVYLU1QdkFM0gGyAUFVX3lxTE5lRXJRc0d2TXAxQVNHWkZFaHdJQ09naXVsSkFDdWxDc2RKdGk1RXpfYlM4dTZxVkZrTUo1M1ZwZ0hERlBxWk1xYlk0YzE0czJiOU1CVkh1dGVWWGQ4MkViUDJHRW1tdjlGUHR3R3VGZlhFM1NsRzVuNUE3OFJDUk83ZHhEWXl2WlMtalNSeEVpLVJyeDlZUzNnQ1lPMmtENzEtYVA4MmtnTE11RzQwNUJMTHc?oc=5)
 
 ---
 

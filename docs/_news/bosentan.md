@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Bosentan. 8 indications prédites."
 permalink: /news/bosentan/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Actualités sur Bosentan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Bosentan ?">
-<strong>Bosentan</strong> compte actuellement <strong>1 articles d’actualité</strong> et 8 indications prédites.
+<strong>Bosentan</strong> compte actuellement <strong>2 articles d’actualité</strong> et 8 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Cette page associe les indications prédites par l’IA pour Bosentan aux derni�
 <p><a href="{{ '/drugs/bosentan/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (1)
+## Actualités associées (2)
+
+### [Actualité - Tensions en bosentan : amélioration de la disponibilité du 125 mg](https://news.google.com/rss/articles/CBMinAFBVV95cUxNZWVDOVBpZFN1cVExZV9xZm1XYk52clBaSnBfMnhFVXZJei01a2VuS2JWR2J6T3dMaWthUzhVeDhuMTZzT0hjN1BTUzBfQlVMeFBLQk1zN0E4NkRNcGE0QTlFR0M1QU5LYkJjZXRVZUhUNU8wMi1CTHFZZkVUb0JWeHJXOXlneWdQUkxOVEp5SzU0Z0J6eDY3VXozWEY?oc=5)
+
+2026-12-29 <span class="news-drug-tag">Bosentan</span>
+
+<span class="news-basis">Lien: “bosentan” → l'article mentionne ce médicament</span>
+
+Source: [ANSM](https://news.google.com/rss/articles/CBMinAFBVV95cUxNZWVDOVBpZFN1cVExZV9xZm1XYk52clBaSnBfMnhFVXZJei01a2VuS2JWR2J6T3dMaWthUzhVeDhuMTZzT0hjN1BTUzBfQlVMeFBLQk1zN0E4NkRNcGE0QTlFR0M1QU5LYkJjZXRVZUhUNU8wMi1CTHFZZkVUb0JWeHJXOXlneWdQUkxOVEp5SzU0Z0J6eDY3VXozWEY?oc=5)
+
+---
 
 ### [Cette soirée arrosée a provoqué chez cet homme de 40 ans une crise de goutte aiguë et une altération de sa fonction rénale.](https://news.google.com/rss/articles/CBMinwFBVV95cUxOb1JzX2M3dnlKMkFDYThCSWRWVkg2SHJ1RWViS0ExWURadzZSRWlJd05qRmYybk1FbWFiMHZnQkNXTy1KaDRQbWNsbWRoNURzYk5vTjFsNVo1TUpaVU03VXoyRHpTRnpJSlZ0WUpRamd2dGk1Z3VHQ0lNN25nR3dKM29DMGlZVHNrSXozaklMRXdiQjNzVGhsUnRHbFk3N0U?oc=5)
 

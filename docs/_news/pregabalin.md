@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Pregabalin. 6 indications prédites."
 permalink: /news/pregabalin/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Actualités sur Pregabalin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Pregabalin ?">
-<strong>Pregabalin</strong> compte actuellement <strong>49 articles d’actualité</strong> et 6 indications prédites.
+<strong>Pregabalin</strong> compte actuellement <strong>48 articles d’actualité</strong> et 6 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ Cette page associe les indications prédites par l’IA pour Pregabalin aux dern
 <p><a href="{{ '/drugs/pregabalin/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (49)
+## Actualités associées (48)
 
 ### [Une canette de Coca-Cola pour calmer une migraine ? Ce que dit la science sur cette étonnante astuce - Passeport Santé](https://news.google.com/rss/articles/CBMihwFBVV95cUxNVXZjUWQ1bzZPSzVDWkFFYnFGWHpvMEtqWGZXU1FOMVhiUkRxeldsSWVHV2d3b0FReElTNElKelI1S0RQMDEta0Q1WmZIVGNhQ0t5WlAybm9aU3pYaEFLMGE0SzZ6eEhmY1RTeURUZzFfNWJfdl9pRG5CNEpYWjhLaU5nT2VUSkE?oc=5)
 
@@ -517,16 +517,6 @@ Source: [Demócrata](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNZzdGSE
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L2)</span>
 
 Source: [TradingView](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNTk5tVUZ0ek16eERfTjNIZUFiNF84ZjhXc3RfOWtWNUp2alp4SV9JZEg0cWtDcG5mNnBGYkwzT3ZUNTJmS0NuLUFPSThRd2d2UmRKSWI4RUstc2NheGphYnZtTkI4WU0zR1dCM00zcmtVWk5aM1Q2MXFCeUh6OVJYbDJQd2tyQk9UbGFfTGtSTkhraUw3N2ttX01RMFUtdklFNzFTVUtjYzdMNmpIUUJGMGdrdXBfTTZCaUZGZ1lHak9pQnI5MG1NQ1ZtRm9WVW5xajJxQUhQU3dCMllPamFwa1l0aS1kOXpWN0hZZmdMUQ?oc=5)
-
----
-
-### [Tendinite de l'épaule ou épicondylite d'un fonctionnaire : faire reconnaître la maladie professionnelle et contester un refus - Hassan KOHEN](https://news.google.com/rss/articles/CBMiugFBVV95cUxQRXpzRlh1VFhhZllYRThPNkRFTms0dHF6WktZX2psS25Pb2xPQ1N6TjlDVzZ2SmRBckwxY2E1Qk10MDY5M0NBVTNrNmc5RmFVZXBpOTB5bi10QjJ2X3ZKTU5jQnFHcE5YZmR1Yzh5Y2JTRTcxcTR5ZFF5QmpyTS1FME52RTZBejlIUlhqZW5NQlplbGxyWDc2YWhzd0lCRHNBNU1JU01rT1lZVkU4NDNITDh3eEF5c29reXc?oc=5)
-
-2026-11-29 <span class="news-indication-tag">tendinite</span>
-
-<span class="news-basis">Lien: “tendinite” → indication prédite «&nbsp;tendinitis&nbsp;» (L5)</span>
-
-Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMiugFBVV95cUxQRXpzRlh1VFhhZllYRThPNkRFTms0dHF6WktZX2psS25Pb2xPQ1N6TjlDVzZ2SmRBckwxY2E1Qk10MDY5M0NBVTNrNmc5RmFVZXBpOTB5bi10QjJ2X3ZKTU5jQnFHcE5YZmR1Yzh5Y2JTRTcxcTR5ZFF5QmpyTS1FME52RTZBejlIUlhqZW5NQlplbGxyWDc2YWhzd0lCRHNBNU1JU01rT1lZVkU4NDNITDh3eEF5c29reXc?oc=5)
 
 ---
 

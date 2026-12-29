@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Amikacin. 10 indications prédites."
 permalink: /news/amikacin/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-29
 ---
 
 # Actualités sur Amikacin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Amikacin ?">
-<strong>Amikacin</strong> compte actuellement <strong>31 articles d’actualité</strong> et 10 indications prédites.
+<strong>Amikacin</strong> compte actuellement <strong>30 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Cette page associe les indications prédites par l’IA pour Amikacin aux derni�
 <li>Kératoconjonctivite épithéliale ponctuée (punctate epithelial keratoconjunctivitis)</li>
 <li class="indication-matched">typhoid fever<span class="indication-tag">📰 fièvre typhoïde</span></li>
 <li>Épiglottite (epiglottitis)</li>
-<li class="indication-matched">salmonellosis<span class="indication-tag">📰 salmonellose</span></li>
+<li class="indication-matched">salmonellosis<span class="indication-tag">📰 salmonelle</span></li>
 <li>congenital analbuminemia</li>
 <li>hyperamylasémie (hyperamylasemia)</li>
 <li>Syndrome d'hyperviscosité polyclonale (polyclonal hyperviscosity syndrome)</li>
@@ -42,7 +42,7 @@ Cette page associe les indications prédites par l’IA pour Amikacin aux derni�
 <p><a href="{{ '/drugs/amikacin/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (31)
+## Actualités associées (30)
 
 ### [Salmonelle : des rôtis de volaille rappelés dans toute la France - Orange Actualités](https://news.google.com/rss/articles/CBMizwFBVV95cUxNdjFJOGhPZ1BRU1hUcDFHcmVUZU5jb25jY3NUdDJNOERPejhVVzBla2R3MklOYzctZzh5VDZIYVlUMUowY0JNUHV1Tl81WXBMTnlyLTVnUXZWTVFPT24wSWZ2cEp3MlFDU2FST0IzMDc1bjZZdUQ5UmdyS3RYaVd1Q01kSUhheERpbWtjakZ5aGVYTTdEUjZ3Y3kzUDFmUEhySjN2NGJZREo3bnBRSG5oSHpBNG95b2t3TUp4MG9kVXlpdC1BTHd5YW1XMWFqRnM?oc=5)
 
@@ -341,16 +341,6 @@ Source: [Passeport Santé](https://news.google.com/rss/articles/CBMitAFBVV95cUxN
 <span class="news-basis">Lien: “salmonelle” → indication prédite «&nbsp;salmonellosis&nbsp;» (L5)</span>
 
 Source: [Passeport Santé](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVXhDZE5uV0lZdVNoWnY5RXI4R3ZsTHVTSWZ2WHVnWE9jMl92N3BkdFllSVJiVXlxY0wzNUpRRzNwTGJzQVBQNDBzNS10RGFyY2dVYW11VXNiTkJZdFFYZmE1ZEttdEE2ZXh2YUdDbHBvZUI1dk51VDhOLVZ4cTBxVTAwVHJPODZWM2dsSVItNkVMaTlWQ1VXSzR5eS03ZGZ3elBLTFY5YThwRmt2cXd1cW5xMTMxVkRmSUdUZDE2S2N4cm82U2dxQUJQd2g4dGk0dVE?oc=5)
-
----
-
-### [Éclosion de salmonellose | Les défaillances d’importateurs de pistaches ont retardé l’enquête - La Presse](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVHdCQV9wdXEzQms3ZUhaQXdNdzdSRVF5X25Ja2liZHJVaVlzYVNOeHNBOWFQOVhMaXZyU0NsdmRFbFlYZjdWX1Z1TWFHNnp6cVljcGx5T3hmWmY5Y05TQUFyUEpCdEJiTmkxS2ZHdDdKRkdHcGEzTV9LOHJ4Y0xTT19pTElQRjdqQ05Fb0p6UDFBeUhRSGVvWjA1MXNsSXpHeWp0cmpWMkdSVlJud2RTTmZBMWt6dUFiYk4tOWlOU1BlRHd3dVVxRF9YMXhseV84ZHM0S2lYNm1OT3BJTVh4dQ?oc=5)
-
-2026-11-29 <span class="news-indication-tag">salmonellose</span>
-
-<span class="news-basis">Lien: “salmonellose” → indication prédite «&nbsp;salmonellosis&nbsp;» (L5)</span>
-
-Source: [La Presse](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVHdCQV9wdXEzQms3ZUhaQXdNdzdSRVF5X25Ja2liZHJVaVlzYVNOeHNBOWFQOVhMaXZyU0NsdmRFbFlYZjdWX1Z1TWFHNnp6cVljcGx5T3hmWmY5Y05TQUFyUEpCdEJiTmkxS2ZHdDdKRkdHcGEzTV9LOHJ4Y0xTT19pTElQRjdqQ05Fb0p6UDFBeUhRSGVvWjA1MXNsSXpHeWp0cmpWMkdSVlJud2RTTmZBMWt6dUFiYk4tOWlOU1BlRHd3dVVxRF9YMXhseV84ZHM0S2lYNm1OT3BJTVh4dQ?oc=5)
 
 ---
 

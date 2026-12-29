@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Salbutamol ?">
-<strong>Salbutamol</strong> compte actuellement <strong>31 articles d’actualité</strong> et 8 indications prédites.
+<strong>Salbutamol</strong> compte actuellement <strong>30 articles d’actualité</strong> et 8 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Cette page associe les indications prédites par l’IA pour Salbutamol aux dern
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (31)
+## Actualités associées (30)
 
 ### [Territoire de Belfort. Avorter à 21 ans : « Une IVG ça ne s’efface pas comme un rhume » - L'Est Républicain](https://news.google.com/rss/articles/CBMitAFBVV95cUxQcUlKbjB2aks4dmEtRFd5WXgzSDk3RE9KWXNoSU5rejFtR3FuT01jYUV2T1dQVUxYV2l2TmJVeklTYkRCN01XUUF0MTFWLVJackxWUFViOTBkZVpScUFoWVdHaHV3UUk0d090WVNzNUlGN2lfZFFvRC1FVnBTSTRUX29qLXhfbE96SHg1YWZwelBuSTM0aWFKd21jcTVWWUZYbTJQam5BT28ya3RUZkRHdEVJUDM?oc=5)
 
@@ -339,16 +339,6 @@ Source: [Sud Ouest](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNOGJpTEZ
 <span class="news-basis">Lien: “choc anaphylactique” → indication prédite «&nbsp;Anaphylaxie (anaphylaxis)&nbsp;» (L5)</span>
 
 Source: [Ouest-France](https://news.google.com/rss/articles/CBMixAJBVV95cUxOdjlvczZxZ1lCa3ZSeFV5VHJWdlZNWW1WSWJ2MndSekJ1SlN1ampuVUxCS1pZYm50UFllUFRHTDAyRXJsN1JYQ1Q0MTNsRUdIV1oxTVNZT2U5NEMwU0JqdTNxYVJmNTVfRWZTTDduUmlBYkFGc1owS0xLamk2ZEhwS0M5RURLQXNIYjl5bXRhdDBkVHR0SWhBSWRYaW5XOExPQjY2X0p6S3NSRnZrRXFlSVVkVnZjQUZSWkJEX0lVQXkxSjFaaW9BYlo3ci1uQldHNDA1ZmFWQnRtN2hvMUh0bXhCRUZnSHRyVng4U0h4RnZEbzBrRjMxUEtydmEwVmZHZk1fUm5nMXZhYnJBZl9wYk5ubnpzTlpFWllOWTBMWVhzN3BsUnBVc2Nsd1RvZ0R0d1FUb2lXbVJJbmN4c05pWEdGU0Y?oc=5)
-
----
-
-### [Tragédie à Naples : une adolescente succombe à un choc anaphylactique - Il Mattino](https://news.google.com/rss/articles/CBMirAFBVV95cUxObkJpUmhlX0p6T0tEcTF6RmlmWUhud3Jzd0NJZmF6U2hmWHNxOEpUeTZwRjI2MnktTnVIQ05Za3k0VWFUcHFDRFpOR1FQX25uZXlQREl5M0QwWGxXaFVDeEt1MnUwM014MHJRdC1WVzh5TTBaVTR3QXdxblBxRThoUklxTGVXUXp2OEtJenNjUUQ0Y1hnRHVXVElKWE9GbldIb2ZrZHVYLU1QdkFM0gGyAUFVX3lxTE5lRXJRc0d2TXAxQVNHWkZFaHdJQ09naXVsSkFDdWxDc2RKdGk1RXpfYlM4dTZxVkZrTUo1M1ZwZ0hERlBxWk1xYlk0YzE0czJiOU1CVkh1dGVWWGQ4MkViUDJHRW1tdjlGUHR3R3VGZlhFM1NsRzVuNUE3OFJDUk83ZHhEWXl2WlMtalNSeEVpLVJyeDlZUzNnQ1lPMmtENzEtYVA4MmtnTE11RzQwNUJMTHc?oc=5)
-
-2026-11-29 <span class="news-indication-tag">choc anaphylactique</span>
-
-<span class="news-basis">Lien: “choc anaphylactique” → indication prédite «&nbsp;Anaphylaxie (anaphylaxis)&nbsp;» (L5)</span>
-
-Source: [Il Mattino](https://news.google.com/rss/articles/CBMirAFBVV95cUxObkJpUmhlX0p6T0tEcTF6RmlmWUhud3Jzd0NJZmF6U2hmWHNxOEpUeTZwRjI2MnktTnVIQ05Za3k0VWFUcHFDRFpOR1FQX25uZXlQREl5M0QwWGxXaFVDeEt1MnUwM014MHJRdC1WVzh5TTBaVTR3QXdxblBxRThoUklxTGVXUXp2OEtJenNjUUQ0Y1hnRHVXVElKWE9GbldIb2ZrZHVYLU1QdkFM0gGyAUFVX3lxTE5lRXJRc0d2TXAxQVNHWkZFaHdJQ09naXVsSkFDdWxDc2RKdGk1RXpfYlM4dTZxVkZrTUo1M1ZwZ0hERlBxWk1xYlk0YzE0czJiOU1CVkh1dGVWWGQ4MkViUDJHRW1tdjlGUHR3R3VGZlhFM1NsRzVuNUE3OFJDUk83ZHhEWXl2WlMtalNSeEVpLVJyeDlZUzNnQ1lPMmtENzEtYVA4MmtnTE11RzQwNUJMTHc?oc=5)
 
 ---
 

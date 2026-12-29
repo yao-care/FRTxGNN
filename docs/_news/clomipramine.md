@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Clomipramine. 8 indications prédites."
 permalink: /news/clomipramine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Actualités sur Clomipramine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Clomipramine ?">
-<strong>Clomipramine</strong> compte actuellement <strong>36 articles d’actualité</strong> et 8 indications prédites.
+<strong>Clomipramine</strong> compte actuellement <strong>38 articles d’actualité</strong> et 8 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Cette page associe les indications prédites par l’IA pour Clomipramine aux de
 <p><a href="{{ '/drugs/clomipramine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (36)
+## Actualités associées (38)
 
 ### [AAH refusée pour phobie sociale, agoraphobie, TOC ou trouble anxieux : contester la MDPH et obtenir l'allocation - Hassan KOHEN](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQmpxc0M3NzRTLVFzTlJJQTh2bFVzVERCOFNzNGRMc0s5Vmd6Z29JOFlDVWFub0dFeEpDakE5ekdiakQyNHVDRVhSWDRuYzRUZEt1bzNzNTAwS09mdnpZOWxVa2JPaFlObFhXa2RHbU9PdjVFeXU3cFN4TVRaSzlkZ2pVa2NFR0FxVVZweVRDYlZBdUVpZktNTkdDUExVdHpO?oc=5)
 
@@ -82,6 +82,16 @@ Source: [Pourquoi Docteur](https://news.google.com/rss/articles/CBMiqwFBVV95cUxO
 
 ---
 
+### [La clomipramine, un traitement prescrit notamment contre la dépression majeure, touché par des difficultés d'approvisionnement, prévient l'agence du médicament - Jean-Marc Morandini](https://news.google.com/rss/articles/CBMitAJBVV95cUxOMEhSVjR6Z3hoMGlfQ00zTXN0blhzQnZCRHBULVRDTl8zZmdSX2xTdUQ1NW9OakM1dHpoQnh5VnZoSVlvZHVrNEdreVdQaVk3bkNScDY2cG5nd2ZYMDNwejN4Qk5TZlVvUk5RbFliZ3JfN2RqaWs2Mjk2YXVCc1Byc2dTTUlPS2Joc1ZPbzd6V1FuaGkzT2Y0aTVHREdzME1lZW5CZWJsNVF2XzhuS2tXQUd2NTJkNnJpYVVjNGdrZ01WOXE1R213RENpWjAzSUMyLWdPNGhMQjRiU0dFWHFzdTQ2MTN1elJHRUJXVzg3ZG9xMDlRcjZmTFJabWFPUGVsT29BVHpwX1k5WE9NcnRBSkloRWlSWl9Mc25mc1FMZlR3N3NHRkx6QUp3TFdMaGlTZGNMSg?oc=5)
+
+2026-12-23 <span class="news-drug-tag">Clomipramine</span>
+
+<span class="news-basis">Lien: “clomipramine” → l'article mentionne ce médicament</span>
+
+Source: [Jean-Marc Morandini](https://news.google.com/rss/articles/CBMitAJBVV95cUxOMEhSVjR6Z3hoMGlfQ00zTXN0blhzQnZCRHBULVRDTl8zZmdSX2xTdUQ1NW9OakM1dHpoQnh5VnZoSVlvZHVrNEdreVdQaVk3bkNScDY2cG5nd2ZYMDNwejN4Qk5TZlVvUk5RbFliZ3JfN2RqaWs2Mjk2YXVCc1Byc2dTTUlPS2Joc1ZPbzd6V1FuaGkzT2Y0aTVHREdzME1lZW5CZWJsNVF2XzhuS2tXQUd2NTJkNnJpYVVjNGdrZ01WOXE1R213RENpWjAzSUMyLWdPNGhMQjRiU0dFWHFzdTQ2MTN1elJHRUJXVzg3ZG9xMDlRcjZmTFJabWFPUGVsT29BVHpwX1k5WE9NcnRBSkloRWlSWl9Mc25mc1FMZlR3N3NHRkx6QUp3TFdMaGlTZGNMSg?oc=5)
+
+---
+
 ### [Tensions sur la clomipramine : pas de nouvelle initiation de traitement - Le Moniteur des pharmacies](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTk5YaXRDaGJIOFN6cDhQVFhUSmtqYWJ5NzRmRVFDMjNLWGZabkhoQ0JmTjd3dWpxQ0pRTktGRjFfa3UwNHUzT2IxT1JJYnF1ZzFya0Q2UGlQbUhTRERxQlRBTGxWa1AzSkRMZVVBbUJyZ1FIV3VVTk4wZEVjQkwtZ2dsV1JMNmhsRHBmMXIxWU5rS0RLS1hubFdYemE3V2hOM1E3N0FKZVFRbDEwVENsN1VWVDhnM2RZbllGWkljUDEtOGVFS25wUDV5ZFFlcm9IYlhjMFM1c3ZnTm1INFZHT2Jpaw?oc=5)
 
 2026-12-23 <span class="news-drug-tag">Clomipramine</span>
@@ -99,6 +109,16 @@ Source: [Le Moniteur des pharmacies](https://news.google.com/rss/articles/CBMi4w
 <span class="news-basis">Lien: “clomipramine” → l'article mentionne ce médicament</span>
 
 Source: [ANSM](https://news.google.com/rss/articles/CBMimgFBVV95cUxOYmR1SVlUalpxNXoyUndKYXlQLUhfMG9yN04ydk1XUnBmLWc2T2hleGYtOV9rVEw1MlA2OTRnaXYtNjVELUc1MzlYd1BhcVQyQ0hjcDRNVWJFRV9ZMEhEUDdYWVktNFpXZkdBdllNNzRDV3o4MGRlZ3lFS1NVSXBRSV9TTFdKUXVNdWt2ZjF3RFplTHRzdUJFdmFB?oc=5)
+
+---
+
+### [Tensions en clomipramine : évitez les initiations de traitement - Ordre National des Pharmaciens](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZnlGeEJDTGIyQjlTUEphcnhYSHNQZGZTUDV5VGNvNHBXc2dQNkUtRWdaTVBvaFlOMGxxYkM1UHA4aXpQeXNUMjhCNW9jTnJoMlVnY2x6eHQtSmZnVmRVOTliekEwZHFfWFBDU3ZzNXZCTXBfb0VmbXd3RVBJbmxfNlhYOW15dUY0NmJEVV92RGFCaXVrU0pPZkhhemhQUkxnVk53QVRGc0FoTERoVm1ya3NveGFmVW5EUkZUR1phbXI2dGczT1hyVnhzbEFuWE44cEI4?oc=5)
+
+2026-12-23 <span class="news-drug-tag">Clomipramine</span>
+
+<span class="news-basis">Lien: “clomipramine” → l'article mentionne ce médicament</span>
+
+Source: [Ordre National des Pharmaciens](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZnlGeEJDTGIyQjlTUEphcnhYSHNQZGZTUDV5VGNvNHBXc2dQNkUtRWdaTVBvaFlOMGxxYkM1UHA4aXpQeXNUMjhCNW9jTnJoMlVnY2x6eHQtSmZnVmRVOTliekEwZHFfWFBDU3ZzNXZCTXBfb0VmbXd3RVBJbmxfNlhYOW15dUY0NmJEVV92RGFCaXVrU0pPZkhhemhQUkxnVk53QVRGc0FoTERoVm1ya3NveGFmVW5EUkZUR1phbXI2dGczT1hyVnhzbEFuWE44cEI4?oc=5)
 
 ---
 

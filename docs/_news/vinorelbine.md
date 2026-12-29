@@ -42,6 +42,36 @@ Cette page associe les indications prédites par l’IA pour Vinorelbine aux der
 
 ## Actualités associées (50)
 
+### [Elle devait se faire retirer une tumeur du sein détectée à un stade précoce, l’opération vire à la catastrophe cette Italienne - Midi Libre](https://news.google.com/rss/articles/CBMigwJBVV95cUxPMU5oc0NiWXlOVEZ1RUJrcVY1ejBHTmNIOFgxUkl3RFE5V2piUWRTMmxlRzQtNEF4MF9ibXBZQnV0ZmNySXJ4Mm1Fc2kxUDFnNjJLMzhValVINmRWelVlQXktcHVGVGluZE9MZVhrWWstcGZCSGtLQWV4OG9FNnJscHNOX0pYeWQ0Q0hHSkdNc2NpN3JlOHMzT3FETG1zbWh0RTJ5VHRZVDhMbHRHaVJEQTFBaXNyUzd0LUVBX2s3VmtvUUVDMC0xazlaRXAwVTRSbFVTVWpublVvMFZhSUVQZzA0TEJfeGNMOHYtS2dWeUp5UnUyWW1IOW5RdV9YNmxEb29Z?oc=5)
+
+2026-12-29 <span class="news-indication-tag">tumeur</span>
+
+<span class="news-basis">Lien: “tumeur” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L2)</span>
+
+Source: [Midi Libre](https://news.google.com/rss/articles/CBMigwJBVV95cUxPMU5oc0NiWXlOVEZ1RUJrcVY1ejBHTmNIOFgxUkl3RFE5V2piUWRTMmxlRzQtNEF4MF9ibXBZQnV0ZmNySXJ4Mm1Fc2kxUDFnNjJLMzhValVINmRWelVlQXktcHVGVGluZE9MZVhrWWstcGZCSGtLQWV4OG9FNnJscHNOX0pYeWQ0Q0hHSkdNc2NpN3JlOHMzT3FETG1zbWh0RTJ5VHRZVDhMbHRHaVJEQTFBaXNyUzd0LUVBX2s3VmtvUUVDMC0xazlaRXAwVTRSbFVTVWpublVvMFZhSUVQZzA0TEJfeGNMOHYtS2dWeUp5UnUyWW1IOW5RdV9YNmxEb29Z?oc=5)
+
+---
+
+### [Cancer du pancréas : de 6,7 à 13,2 mois de survie médiane avec le nouveau comprimé attendu en France dès janvier](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcXhXY2hJU0RoRVNTMDk4ZXkydHFacjRnNGdhUV9aeVNlSUpJYXQ4UzVyZWxQbjlocVBSeWlHMDVtaXpDbjZXb0lfOWJKWXpkUEhMT25MSS0xWlFIUlBkUUxvMDZsZXJxMHFvZmNaZ3NZa2pyQ0pnaVROZnFVcGxwVU5sSFVFaElWWld0YkwtNGNpRmpjWjB0dTZJYS0zOUNBVEwxV3d1T3FWeERITGZyWVk5anZ1NjZhajBLVVA3X2FBQQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L2)</span>
+
+Source: [JeChange](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcXhXY2hJU0RoRVNTMDk4ZXkydHFacjRnNGdhUV9aeVNlSUpJYXQ4UzVyZWxQbjlocVBSeWlHMDVtaXpDbjZXb0lfOWJKWXpkUEhMT25MSS0xWlFIUlBkUUxvMDZsZXJxMHFvZmNaZ3NZa2pyQ0pnaVROZnFVcGxwVU5sSFVFaElWWld0YkwtNGNpRmpjWjB0dTZJYS0zOUNBVEwxV3d1T3FWeERITGZyWVk5anZ1NjZhajBLVVA3X2FBQQ?oc=5)
+
+---
+
+### [On le croyait chaotique : ce cancer du cerveau suit en fait des trajectoires prévisibles, montrent des chercheurs - Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi_wFBVV95cUxOVzc5TC0yX3Y5WWltaGJjaWQ2QTdpYU40NXh2R2diY0x2VW5KNmpMRS10MGgzRnpsZTRKaEhMWVVyYTNNcjVwZElvekVESGxlM2tucGNSNzgtclhLZ0tPNFVUTDNuUV9vdTFwaGcwbmpYNEZabGlfV1dTSV9xSTJTSUhVODB4VE01WlZqQlc2Szd6WUlSTS1BZ0U0YUVhOW5BcmtXUVJLay1RSTlaVVB1M0tPRXZYXzJucjJZcGdUMVdkV3Q2OVlJNVZkTVl4SXR1U0ktakpZNEpPcFdMVjNQN3RLclpRd1BETDZTLTdQUkRudmR0UDhkUDBkcDd0WUU?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L2)</span>
+
+Source: [Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi_wFBVV95cUxOVzc5TC0yX3Y5WWltaGJjaWQ2QTdpYU40NXh2R2diY0x2VW5KNmpMRS10MGgzRnpsZTRKaEhMWVVyYTNNcjVwZElvekVESGxlM2tucGNSNzgtclhLZ0tPNFVUTDNuUV9vdTFwaGcwbmpYNEZabGlfV1dTSV9xSTJTSUhVODB4VE01WlZqQlc2Szd6WUlSTS1BZ0U0YUVhOW5BcmtXUVJLay1RSTlaVVB1M0tPRXZYXzJucjJZcGdUMVdkV3Q2OVlJNVZkTVl4SXR1U0ktakpZNEpPcFdMVjNQN3RLclpRd1BETDZTLTdQUkRudmR0UDhkUDBkcDd0WUU?oc=5)
+
+---
+
 ### [Santé. Médicament-espoir contre le cancer du pancréas](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUFpQZi1ubzZ2V09xbWthOWw0cWZ5RmRRc0Q3OHJ0bVV3dWNqRGNENlZVRlpWQ0I0NjFqa1daUjBLM0EzRE96LTc0RUxJOHNPUXowRHJZbDBaZGUzZllRT09EMDlpX1FWUmVjNGd5VXBkMk9WaGFRVTA1UDZ1Nzk4LWdVNVpCanBidUxlYVdJSUhVMUVUTE5QdklaSHo1SVl3?oc=5)
 
 2026-12-29 <span class="news-indication-tag">cancer</span>
@@ -49,6 +79,16 @@ Cette page associe les indications prédites par l’IA pour Vinorelbine aux der
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L2)</span>
 
 Source: [lamanchelibre.fr](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUFpQZi1ubzZ2V09xbWthOWw0cWZ5RmRRc0Q3OHJ0bVV3dWNqRGNENlZVRlpWQ0I0NjFqa1daUjBLM0EzRE96LTc0RUxJOHNPUXowRHJZbDBaZGUzZllRT09EMDlpX1FWUmVjNGd5VXBkMk9WaGFRVTA1UDZ1Nzk4LWdVNVpCanBidUxlYVdJSUhVMUVUTE5QdklaSHo1SVl3?oc=5)
+
+---
+
+### [En 2017, des médecins soupçonnaient un cancer du poumon : ils ont trouvé un jouet inhalé 40 ans plus tôt - Science et vie](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPdXJ6eTRLZ0F1OVlMYmFEVzNKYmZYNjEyVTZxNllWcVJkZkxzNjZaN0gya1VXTDM5X0NtLTJ6OUEzLVh3SUFoejhSR0FjSGhGM0VTNktQbmlSRE9hczRJZFVneTNoY0gwNjFEUkw0LW14SGM5WW51N1BXOXVhVjZfRW1iVm5FRXNBLVp4cnAycExJOXlCcFlQdXE0TXRsT0l3TWcxcVBKeVpac0FPWTM5ZDloS254Q3RpNXdXSjdkbk9sZXFSYU92RTJHUVU3VTNOUS1heTNWN3F1c0tWVnVMakJOOUI4c0k?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L2)</span>
+
+Source: [Science et vie](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPdXJ6eTRLZ0F1OVlMYmFEVzNKYmZYNjEyVTZxNllWcVJkZkxzNjZaN0gya1VXTDM5X0NtLTJ6OUEzLVh3SUFoejhSR0FjSGhGM0VTNktQbmlSRE9hczRJZFVneTNoY0gwNjFEUkw0LW14SGM5WW51N1BXOXVhVjZfRW1iVm5FRXNBLVp4cnAycExJOXlCcFlQdXE0TXRsT0l3TWcxcVBKeVpac0FPWTM5ZDloS254Q3RpNXdXSjdkbk9sZXFSYU92RTJHUVU3VTNOUS1heTNWN3F1c0tWVnVMakJOOUI4c0k?oc=5)
 
 ---
 
@@ -62,13 +102,13 @@ Source: [Santé Magazine](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOd
 
 ---
 
-### [« C’était vraiment un cadeau de Noël » : un nouveau traitement redonne espoir aux malades du cancer du pancréas - La Montagne](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQVU5CcjhZZXI5Q2pRZlNmbVBnVGFyelBZTGtnUWI2d3gyUFFTRm5QU1I2WFQxM2RMUmVWUVBqaHROTndoWVRFdWxpeWduTEEyczFIdXgwVU1HMWNIQ0hwRHRrb2ZST1pwY3Z2S2ZqZU9WM01KOEdjTHpYX2xFVHNuM0tZZHVNNVRJakVsb3JrUUxUbUlJRUFtcDdpNmdqNlNPYWx6cHNCeVZTQzVRN2dRYjhDeEl1TXMyTFFPQlNtbDByMUhXMTdITkxqNmxrMTBlOU1IVXRFYV92WHRRV1pzQnpYSEhvd3FIRXhMS09oLXNoWGVPLWN3?oc=5)
+### [« C’était vraiment un cadeau de Noël » : un nouveau traitement redonne espoir aux malades du cancer du pancréas - La République du Centre](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPLVUtaG9zZkk4SjloSkt5MDBLYi1UaG5hd2RheGg4STFLVHlwZ0ZrSVUtMndPTU11WlljcTdrTk5XR0pEMjd1NnFQWVBlZ2k0bmtRcnZqVm1MRndLX1doS1RPUzRIRTNIYmpGWHQ3TkszTFAzeVRfbGxQVU9NUkV1UnFDRWp4SDdISFFCVnhJUlBSVW9KaG1SX2wyYUZjbERTT0ZaaS1VWUxBSV9Ra1RYTmdCSm5wOFdDWDFlM3cyd21McjhhTkl2WTU2cHJraFdaRWNqRVN2RlFPZWJ3T2dXUTJCN05XN0xIOXhPTEx5OVA?oc=5)
 
 2026-12-28 <span class="news-indication-tag">cancer</span>
 
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L2)</span>
 
-Source: [La Montagne](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQVU5CcjhZZXI5Q2pRZlNmbVBnVGFyelBZTGtnUWI2d3gyUFFTRm5QU1I2WFQxM2RMUmVWUVBqaHROTndoWVRFdWxpeWduTEEyczFIdXgwVU1HMWNIQ0hwRHRrb2ZST1pwY3Z2S2ZqZU9WM01KOEdjTHpYX2xFVHNuM0tZZHVNNVRJakVsb3JrUUxUbUlJRUFtcDdpNmdqNlNPYWx6cHNCeVZTQzVRN2dRYjhDeEl1TXMyTFFPQlNtbDByMUhXMTdITkxqNmxrMTBlOU1IVXRFYV92WHRRV1pzQnpYSEhvd3FIRXhMS09oLXNoWGVPLWN3?oc=5)
+Source: [La République du Centre](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPLVUtaG9zZkk4SjloSkt5MDBLYi1UaG5hd2RheGg4STFLVHlwZ0ZrSVUtMndPTU11WlljcTdrTk5XR0pEMjd1NnFQWVBlZ2k0bmtRcnZqVm1MRndLX1doS1RPUzRIRTNIYmpGWHQ3TkszTFAzeVRfbGxQVU9NUkV1UnFDRWp4SDdISFFCVnhJUlBSVW9KaG1SX2wyYUZjbERTT0ZaaS1VWUxBSV9Ra1RYTmdCSm5wOFdDWDFlM3cyd21McjhhTkl2WTU2cHJraFdaRWNqRVN2RlFPZWJ3T2dXUTJCN05XN0xIOXhPTEx5OVA?oc=5) · [La Montagne](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQVU5CcjhZZXI5Q2pRZlNmbVBnVGFyelBZTGtnUWI2d3gyUFFTRm5QU1I2WFQxM2RMUmVWUVBqaHROTndoWVRFdWxpeWduTEEyczFIdXgwVU1HMWNIQ0hwRHRrb2ZST1pwY3Z2S2ZqZU9WM01KOEdjTHpYX2xFVHNuM0tZZHVNNVRJakVsb3JrUUxUbUlJRUFtcDdpNmdqNlNPYWx6cHNCeVZTQzVRN2dRYjhDeEl1TXMyTFFPQlNtbDByMUhXMTdITkxqNmxrMTBlOU1IVXRFYV92WHRRV1pzQnpYSEhvd3FIRXhMS09oLXNoWGVPLWN3?oc=5)
 
 ---
 
@@ -82,6 +122,26 @@ Source: [L’Éveil de la Haute-Loire](https://news.google.com/rss/articles/CBMi
 
 ---
 
+### [Kim In-kwon confie avoir perdu sa mère : "Je l'ai perdue à cause d'une tumeur au cerveau à l'âge de 17 ans"](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MRS00LUlJbkdTdTZoZUhtY1haT19NbkJ3a1VyaGphS0JKNTZUNmpiU0V0VE1BWGtORnBWQl9kQ185MXE0a3ExZC1JODczbkxETktRMXZEM0FnTzhBdzNqSw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">tumeur</span>
+
+<span class="news-basis">Lien: “tumeur” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L2)</span>
+
+Source: [재경일보](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MRS00LUlJbkdTdTZoZUhtY1haT19NbkJ3a1VyaGphS0JKNTZUNmpiU0V0VE1BWGtORnBWQl9kQ185MXE0a3ExZC1JODczbkxETktRMXZEM0FnTzhBdzNqSw?oc=5)
+
+---
+
+### [Opéré d’une tumeur à la tête, Nathan Schreurs ne devait sans doute jamais remarcher et pourtant, à 11 ans, il se bat en karting sur les circuits du Benelux : « Ce sport donne un sens à sa vie »](https://news.google.com/rss/articles/CBMiywFBVV95cUxQSjcyUFlKZU1MY0s2TENCeDAtVkE5eng5bXFaZ2EwYTBSc2JQOEF2UjlueHZDUDJVQXdCZS1TQ2lhTmpFSjdhOXVVY3JKRldVUG1MUXBFV1lBRXpDcHRFSjFrUGhSNkp5dHJRWV96X3VIZEJLRWNKWmxjUHdxTGFwOWxJcmlpMzRfLWlXZGY0OEQyRGprYjc2Q0x3XzA0NzRSR2pYd0FVdVVkUHZud25zZjdwcEk1N0tWYWFCVEZ6VkxDb3RYYTBJRXVZOA?oc=5)
+
+2026-12-28 <span class="news-indication-tag">tumeur</span>
+
+<span class="news-basis">Lien: “tumeur” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L2)</span>
+
+Source: [Sudinfo](https://news.google.com/rss/articles/CBMiywFBVV95cUxQSjcyUFlKZU1MY0s2TENCeDAtVkE5eng5bXFaZ2EwYTBSc2JQOEF2UjlueHZDUDJVQXdCZS1TQ2lhTmpFSjdhOXVVY3JKRldVUG1MUXBFV1lBRXpDcHRFSjFrUGhSNkp5dHJRWV96X3VIZEJLRWNKWmxjUHdxTGFwOWxJcmlpMzRfLWlXZGY0OEQyRGprYjc2Q0x3XzA0NzRSR2pYd0FVdVVkUHZud25zZjdwcEk1N0tWYWFCVEZ6VkxDb3RYYTBJRXVZOA?oc=5)
+
+---
+
 ### [Signes avant-coureurs d'un cancer du pénis : petites lésions persistantes.](https://news.google.com/rss/articles/CBMihAFBVV95cUxOTHA1QlZPRkd1TTdRRkVyTVdPblV1OVQxeGc5SXRwQlUxRU85RWJUdHptSVFGRkJuQUFzVEZKV1ZONEZsOVg0Y3YxX3prSFZoZHhFX2pROHczUlFGS3lieTlEdDZDNHZjTzVLZmpaMURMSDV6ck56bHhuWkNuNjVoOTdWWnA?oc=5)
 
 2026-12-28 <span class="news-indication-tag">cancer</span>
@@ -89,6 +149,16 @@ Source: [L’Éveil de la Haute-Loire](https://news.google.com/rss/articles/CBMi
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L2)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxOTHA1QlZPRkd1TTdRRkVyTVdPblV1OVQxeGc5SXRwQlUxRU85RWJUdHptSVFGRkJuQUFzVEZKV1ZONEZsOVg0Y3YxX3prSFZoZHhFX2pROHczUlFGS3lieTlEdDZDNHZjTzVLZmpaMURMSDV6ck56bHhuWkNuNjVoOTdWWnA?oc=5)
+
+---
+
+### [Chirurgie robotique au KFSH de Djeddah : un patient quitte l’hôpital huit heures après l’ablation d’une tumeur - وكالة الأنباء السعودية](https://news.google.com/rss/articles/CBMiSkFVX3lxTE4zNnd2bGo4dVpXSkk4ZFNwYWZWd3hSRV9QbW4wTjVhOUhENVNURDM2TnFhdEF0UGJJVENDMC00d2tvcG1CRHhyWkhn?oc=5)
+
+2026-12-28 <span class="news-indication-tag">tumeur</span>
+
+<span class="news-basis">Lien: “tumeur” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L2)</span>
+
+Source: [وكالة الأنباء السعودية](https://news.google.com/rss/articles/CBMiSkFVX3lxTE4zNnd2bGo4dVpXSkk4ZFNwYWZWd3hSRV9QbW4wTjVhOUhENVNURDM2TnFhdEF0UGJJVENDMC00d2tvcG1CRHhyWkhn?oc=5)
 
 ---
 
@@ -129,6 +199,16 @@ Source: [Aladom](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPX293YS0yY3
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L2)</span>
 
 Source: [Breizh-info.com](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPY2RMcGtoTVBoaVVFR1NvS0NUdGpUNzVuLWp4ekZGVk1xMU1ncjVpaHVXVGN6MkhDX0ZnajBWMHltTV9SMndNNlRMTkU2UjhybTlRWXRsSEpWVkVOaDNfSmU4cFFwWEtFYWVOVGVvTmVBVUZhSkZWWjVrR2RqUFhtcmVqQzREVkp5NEpkR3ZTNmxmSVFLMFJHNmdsSjNjZHlkbHJPWW5xUzMwUldIbzk5VVVBVURiVEVxblk0WVNBWlhERTJGdDM1VDNxTjhJekcyeDhWcQ?oc=5)
+
+---
+
+### [Des symptômes inhabituels ont persisté pendant 3 mois, amenant l'homme à découvrir qu'il était atteint d'un cancer.](https://news.google.com/rss/articles/CBMimgFBVV95cUxQcnQ4aVF0bERILUcxS0sxcmNTZGM4N2U3ZzI1ODU0SlIydEtmVGdXRy1QZmc4czdkcWk5SlYtdFVBS0c5SkxFckE1ak5xU0FiT2JLRlJ6WkZLUUN0Mjhqbnd2UzNqclYwRXlJLUVhOWRMbUtzV2RBencwQW5HTU45b2JTeFlmUlZsMmlCbEQ5Z0xFOTlxal91NC1B?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L2)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxQcnQ4aVF0bERILUcxS0sxcmNTZGM4N2U3ZzI1ODU0SlIydEtmVGdXRy1QZmc4czdkcWk5SlYtdFVBS0c5SkxFckE1ak5xU0FiT2JLRlJ6WkZLUUN0Mjhqbnd2UzNqclYwRXlJLUVhOWRMbUtzV2RBencwQW5HTU45b2JTeFlmUlZsMmlCbEQ5Z0xFOTlxal91NC1B?oc=5)
 
 ---
 
@@ -459,86 +539,6 @@ Source: [Radio France](https://news.google.com/rss/articles/CBMioAJBVV95cUxObWQ5
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L2)</span>
 
 Source: [ici.fr](https://news.google.com/rss/articles/CBMinAJBVV95cUxOeXIwdFBJbExyeU0zckRMenA1XzkwbGtUN2dmRk0tblQ2dnZOaWFNNm1idDZqTmhKSWFlT3dnRTVUVm9TZGlJVEQteHNDR3NnUndqNmFabDN1dkFvZHgxbWdGdUYxVGc1cjNSNE9kUjlBMWhJMkdsR1pmZDhfeTl2YWl3SVgwVHM0Mm5tanVIZGRFNVJrWnM2dnNDbDFPb0dwTHNkZ1VadzhzVER0YzdWSXByeS04UjE4eTF6bXNGbzViZHZ6bHh4UTFhY01RVDU1SkNpT0VYQ2ZIOVdCdTJiN2c1YU90S0pBa2NJODE1S184aFQtbTdSMzh4cU9BWWlmRE5Gbmlna0ItclgtTUtnckhjNmY1cXZLQ0xxMQ?oc=5)
-
----
-
-### [« C’est le plus beau cadeau de Noël » : Valérie Paecht salue l’accès accéléré au Rasonque contre le cancer du pancréas et retire sa plainte](https://news.google.com/rss/articles/CBMiswJBVV95cUxOUDJvZ1h6MmZGTHVTaU52SFAzZjdsUkw1ZTNMQzZYemhEZzJoRVJBcC1FaEZTQWJWZXNpUWdsR0FOTkxTX053M1BZVmdtSWRRZl9KdTBwTXBuVFgwR2dHTVRMZ0JVaDFzSkE0ejdWc2tldUJfNmpBSkc5bEhSWFhRbHFaZGRGck1fMlBUZTg5VmxnQ1ZZQkV0blZpSVNJakZBajVRZmNWVW50OHRyd0dsOU03c2FPa1dGVDhuTUt6aFllVFVJSExsRTB0LVBKWVBEMC03aXhwVzBwY0I1MUEzMGFVZDZnb3RxOUVLUnF1cGxIYk1fNlhWbzYzX05yT0k5Y3RGNEpETWYzNEJ1Z3psNHBNLWxxWHdzUlF0UUEwcmhIdEh6cmdDRTVFN2dyY3VrVDc4?oc=5)
-
-2026-12-25 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L2)</span>
-
-Source: [Ouest-France](https://news.google.com/rss/articles/CBMiswJBVV95cUxOUDJvZ1h6MmZGTHVTaU52SFAzZjdsUkw1ZTNMQzZYemhEZzJoRVJBcC1FaEZTQWJWZXNpUWdsR0FOTkxTX053M1BZVmdtSWRRZl9KdTBwTXBuVFgwR2dHTVRMZ0JVaDFzSkE0ejdWc2tldUJfNmpBSkc5bEhSWFhRbHFaZGRGck1fMlBUZTg5VmxnQ1ZZQkV0blZpSVNJakZBajVRZmNWVW50OHRyd0dsOU03c2FPa1dGVDhuTUt6aFllVFVJSExsRTB0LVBKWVBEMC03aXhwVzBwY0I1MUEzMGFVZDZnb3RxOUVLUnF1cGxIYk1fNlhWbzYzX05yT0k5Y3RGNEpETWYzNEJ1Z3psNHBNLWxxWHdzUlF0UUEwcmhIdEh6cmdDRTVFN2dyY3VrVDc4?oc=5)
-
----
-
-### [Cancer du pancréas : à La Seyne-sur-Mer, elle porte plainte contre le gouvernement pour accéder à un traitement](https://news.google.com/rss/articles/CBMilwJBVV95cUxPb2VoOGVseHVIeW1BSHdUWHZsZlM5b0dRYkdER3poUmNVemIxeklLWTg0eFQ3Y2JTeDNRRk9fRU1zSFNWX3JoWERtU1Q5U25KVWI3RzhIeXpyRTdqLWNnVDRucnl4bkJtSUdCVXoxLWpiamtlNUtxYUlQbHJIZi1BN2FiWEp6ZF9FVnF3WVNpMGM3Um5Ldk9HaHV6eTJ0Zm53YkJYbTBVNEVGdURhemhSLUJVRzVzdDVPNUNCcE9DZEx3MFBiTjZYWWNVQUFtVWVldEpiM1FmZWx1T3BUMUw4d21PUFFIanlsVlkxTDFtX2hJX3gyWDNNWFVyRUFoSVVLREFWQ0I0dlIzaHRpRUVLelljV3Bnc3M?oc=5)
-
-2026-12-25 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L2)</span>
-
-Source: [Actu.fr](https://news.google.com/rss/articles/CBMilwJBVV95cUxPb2VoOGVseHVIeW1BSHdUWHZsZlM5b0dRYkdER3poUmNVemIxeklLWTg0eFQ3Y2JTeDNRRk9fRU1zSFNWX3JoWERtU1Q5U25KVWI3RzhIeXpyRTdqLWNnVDRucnl4bkJtSUdCVXoxLWpiamtlNUtxYUlQbHJIZi1BN2FiWEp6ZF9FVnF3WVNpMGM3Um5Ldk9HaHV6eTJ0Zm53YkJYbTBVNEVGdURhemhSLUJVRzVzdDVPNUNCcE9DZEx3MFBiTjZYWWNVQUFtVWVldEpiM1FmZWx1T3BUMUw4d21PUFFIanlsVlkxTDFtX2hJX3gyWDNNWFVyRUFoSVVLREFWQ0I0dlIzaHRpRUVLelljV3Bnc3M?oc=5)
-
----
-
-### [Comment la lumière pourrait vaincre le papillomavirus responsable du cancer du col](https://news.google.com/rss/articles/CBMimgFBVV95cUxPdlFNamtDOXctQ3VrSE44MkZfcWk0Y2JqemVMVWU1UWl6NnJvRW9uLTlQQnZUT0poZVhQdzkxQV9laWJtYUZMQ1pLNmJsYVRJZ1JHUk42cGJ0cjhKT0N6SGZxWEhobG55UlpSaTRDaXVlajg5T0QzNFhuRGlrZGliMzY5ZTY2c0FPcjltQ3JFbEF5V2RHRU15NUpR?oc=5)
-
-2026-12-25 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L2)</span>
-
-Source: [Entrevue.fr](https://news.google.com/rss/articles/CBMimgFBVV95cUxPdlFNamtDOXctQ3VrSE44MkZfcWk0Y2JqemVMVWU1UWl6NnJvRW9uLTlQQnZUT0poZVhQdzkxQV9laWJtYUZMQ1pLNmJsYVRJZ1JHUk42cGJ0cjhKT0N6SGZxWEhobG55UlpSaTRDaXVlajg5T0QzNFhuRGlrZGliMzY5ZTY2c0FPcjltQ3JFbEF5V2RHRU15NUpR?oc=5)
-
----
-
-### [France : Macron annonce que le Rasonque, nouveau traitement contre le cancer du pancréas, pourrait être disponible « dès janvier » - Le Matin d'Algérie](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOeEpTdUNGbkkwU3U5RlhBdmdmS3B4LVJIeVNpYUZrTjVyUHMtY1o4X3FmdUsxQlFUVTR0bko4UDkzQU52VDV3aU1HLXJKOUFtWTB1V3c2cEZrNU5DWXd2THlTSjV1Q3hGUjNTM180dGIzMlpQMFJWdkg2amlULTNJamhvUzNPLXcwaGJBUFVWZWIxbDVuX0tpZERqa3lxMFliV1pEZXJlRTlpOGFiZWRVaUotdkFCVHBXVGdCNHhOUXZmODZNT1lmN1NaWTEwY1Zmek5UWUhkaTNNcUhDYXViQUZmZHNBd9IB7gFBVV95cUxQRWVzU2l1V0VrZ3hUb0o0d0Zwd0dZSllGcUxJMkQ5SThGUmxxTFhLOTlWcXJmYTVoaklkNWEtR2NhNzFCZ0ZuVTdlZHhHUjJpT1Zqd0g1d21XN1Y1a0RtTmNmeWVsbzF3SG9VX1hTeDZEOHVHZ2lQTlZaUjk2OEF5NHhvXzd4aDhDRlo1czY3ekRNV3dmZlJ2VDFPZVpjNDFyRk5wNzhjUHRWWHBPeFNESWRwY2l0Y3RnSVNGWnduLVNLQV9Ga2wza21qWXk4dEtNSHhuZVE5bnNfbHM4QjFuTmpKblBieEN0QzJkSlpn?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L2)</span>
-
-Source: [Le Matin d'Algérie](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOeEpTdUNGbkkwU3U5RlhBdmdmS3B4LVJIeVNpYUZrTjVyUHMtY1o4X3FmdUsxQlFUVTR0bko4UDkzQU52VDV3aU1HLXJKOUFtWTB1V3c2cEZrNU5DWXd2THlTSjV1Q3hGUjNTM180dGIzMlpQMFJWdkg2amlULTNJamhvUzNPLXcwaGJBUFVWZWIxbDVuX0tpZERqa3lxMFliV1pEZXJlRTlpOGFiZWRVaUotdkFCVHBXVGdCNHhOUXZmODZNT1lmN1NaWTEwY1Zmek5UWUhkaTNNcUhDYXViQUZmZHNBd9IB7gFBVV95cUxQRWVzU2l1V0VrZ3hUb0o0d0Zwd0dZSllGcUxJMkQ5SThGUmxxTFhLOTlWcXJmYTVoaklkNWEtR2NhNzFCZ0ZuVTdlZHhHUjJpT1Zqd0g1d21XN1Y1a0RtTmNmeWVsbzF3SG9VX1hTeDZEOHVHZ2lQTlZaUjk2OEF5NHhvXzd4aDhDRlo1czY3ekRNV3dmZlJ2VDFPZVpjNDFyRk5wNzhjUHRWWHBPeFNESWRwY2l0Y3RnSVNGWnduLVNLQV9Ga2wza21qWXk4dEtNSHhuZVE5bnNfbHM4QjFuTmpKblBieEN0QzJkSlpn?oc=5)
-
----
-
-### [Un garçon de 11 ans, présentant un abdomen gonflé, a été diagnostiqué d'un cancer ; ses parents ont été stupéfaits en apprenant ses habitudes.](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaUdkQmVGQ2RGZjVKUFhUTUVVU3FMT0hVUTNGSVRsSGFNRm85TzVtRHJUWENsRTROZkZ1a1FvTkdHMUtJM0lCTlBCT1liZFlweWZ2TTZsX3NMRnFVVmd4YzNjaE9adk5FUVBUcDljMUNEZHJUdkRjX1FHemQwWFBiZzZ2cXctcmUwT0tUd1ZpVk5EcjZPSE00Yk4waWpldHBybXp5U284aDNSWUpxWFh0RTdyWXdTNGsy?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L2)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaUdkQmVGQ2RGZjVKUFhUTUVVU3FMT0hVUTNGSVRsSGFNRm85TzVtRHJUWENsRTROZkZ1a1FvTkdHMUtJM0lCTlBCT1liZFlweWZ2TTZsX3NMRnFVVmd4YzNjaE9adk5FUVBUcDljMUNEZHJUdkRjX1FHemQwWFBiZzZ2cXctcmUwT0tUd1ZpVk5EcjZPSE00Yk4waWpldHBybXp5U284aDNSWUpxWFh0RTdyWXdTNGsy?oc=5)
-
----
-
-### [Cancer du pancréas : ce traitement qui a presque doublé la survie des patients pourrait arriver en France dès janvier - Le Point](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNSXFXVTJtZGJuUDUycDZyT3RZNjdKZE5ZbE0tSGRzME0wT0g1M0pNb2tsT0puQnNtYnV2Uy1mSm9WWDNlRUhpZWVzZG8zT251S052MXZaVExrTEl2dEI4TDQ3WThOcVFlblJQYkM3bl9kemtqdGlGYjQtNUdNbUJzbV85NXlPcTQ5d3RMU3lGRFYwSHNjSTcxWm51NGhTOTZyYmpmRkU0X0l4dzYxSE01cmtTVlJLVDlyUUIwSU1xSUFOOGdqVjdaMmlPaDVvMnB6ZEgzaUE2VTg1bGFkQW9qY3l6Z2dybWN2?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L2)</span>
-
-Source: [Le Point](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNSXFXVTJtZGJuUDUycDZyT3RZNjdKZE5ZbE0tSGRzME0wT0g1M0pNb2tsT0puQnNtYnV2Uy1mSm9WWDNlRUhpZWVzZG8zT251S052MXZaVExrTEl2dEI4TDQ3WThOcVFlblJQYkM3bl9kemtqdGlGYjQtNUdNbUJzbV85NXlPcTQ5d3RMU3lGRFYwSHNjSTcxWm51NGhTOTZyYmpmRkU0X0l4dzYxSE01cmtTVlJLVDlyUUIwSU1xSUFOOGdqVjdaMmlPaDVvMnB6ZEgzaUE2VTg1bGFkQW9qY3l6Z2dybWN2?oc=5)
-
----
-
-### [Ce médicament contre le cancer du pancréas sera bientôt en France](https://news.google.com/rss/articles/CBMivgFBVV95cUxNNjJkMGktWEpTSkNjUHZfOGFsckd6azhTRU1mZ1lWNEc3RDRBOXB3cGpFaW1rTVZqNXNCWnA5SmJvNnh0NjRpeXpaeHRIdC1mTTVlUl9PNXdiOXo3TGJsbUxNQS1pM3lPdmVSZFY0VnhMdE9aRDVIOThXYlpsT2VVVXp3aTNqcUtIcEpVeWJJNVREbmhFT0xPTHFWbEJLN3RXeEU2LWlhaTRNanpiM05RcHVQODRJS3NsS0lBekt3?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L2)</span>
-
-Source: [Watson](https://news.google.com/rss/articles/CBMivgFBVV95cUxNNjJkMGktWEpTSkNjUHZfOGFsckd6azhTRU1mZ1lWNEc3RDRBOXB3cGpFaW1rTVZqNXNCWnA5SmJvNnh0NjRpeXpaeHRIdC1mTTVlUl9PNXdiOXo3TGJsbUxNQS1pM3lPdmVSZFY0VnhMdE9aRDVIOThXYlpsT2VVVXp3aTNqcUtIcEpVeWJJNVREbmhFT0xPTHFWbEJLN3RXeEU2LWlhaTRNanpiM05RcHVQODRJS3NsS0lBekt3?oc=5)
-
----
-
-### [Cancer du pancréas : Emmanuel Macron annonce l’arrivée prochaine du Rasonque en France - La Croix](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNeHRNZlNISHF1WGpiYk80eWRFcHJjNllsR2VxMXdWcExIS2pseHZJVXZjS0VDQXUzaEN3ZzlOc3BsMHYwMGlwSzlkRmp2UVpMQlpwN2lJd3JWYUhTTHJZRUtwRzFzX3pLRUVwVEVCV0tZaUpMUndHRzAwNFRQUE56cnF1bWZ1Y05kMjR3Z0pjY2JGaEM1cE9rdWV2WUZDZlc0bGROVnEtYU01TmhpV3B3dDZEQW9IRm1OVVBIOXM0Sm5ZdlgxallHT3UtWTcwOHExQXBYOVd0ODJ0WXFiMGt3MGJ1X01KQQ?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L2)</span>
-
-Source: [La Croix](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNeHRNZlNISHF1WGpiYk80eWRFcHJjNllsR2VxMXdWcExIS2pseHZJVXZjS0VDQXUzaEN3ZzlOc3BsMHYwMGlwSzlkRmp2UVpMQlpwN2lJd3JWYUhTTHJZRUtwRzFzX3pLRUVwVEVCV0tZaUpMUndHRzAwNFRQUE56cnF1bWZ1Y05kMjR3Z0pjY2JGaEM1cE9rdWV2WUZDZlc0bGROVnEtYU01TmhpV3B3dDZEQW9IRm1OVVBIOXM0Sm5ZdlgxallHT3UtWTcwOHExQXBYOVd0ODJ0WXFiMGt3MGJ1X01KQQ?oc=5)
 
 ---
 
