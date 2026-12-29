@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Droperidol. 10 indications prédites."
 permalink: /news/droperidol/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
 # Actualités sur Droperidol
@@ -43,6 +43,16 @@ Cette page associe les indications prédites par l’IA pour Droperidol aux dern
 </div>
 
 ## Actualités associées (50)
+
+### [Territoire de Belfort. Avorter à 21 ans : « Une IVG ça ne s’efface pas comme un rhume » - L'Est Républicain](https://news.google.com/rss/articles/CBMitAFBVV95cUxQcUlKbjB2aks4dmEtRFd5WXgzSDk3RE9KWXNoSU5rejFtR3FuT01jYUV2T1dQVUxYV2l2TmJVeklTYkRCN01XUUF0MTFWLVJackxWUFViOTBkZVpScUFoWVdHaHV3UUk0d090WVNzNUlGN2lfZFFvRC1FVnBTSTRUX29qLXhfbE96SHg1YWZwelBuSTM0aWFKd21jcTVWWUZYbTJQam5BT28ya3RUZkRHdEVJUDM?oc=5)
+
+2026-12-29 <span class="news-indication-tag">rhume</span>
+
+<span class="news-basis">Lien: “rhume” → indication prédite «&nbsp;common cold&nbsp;» (L5)</span>
+
+Source: [L'Est Républicain](https://news.google.com/rss/articles/CBMitAFBVV95cUxQcUlKbjB2aks4dmEtRFd5WXgzSDk3RE9KWXNoSU5rejFtR3FuT01jYUV2T1dQVUxYV2l2TmJVeklTYkRCN01XUUF0MTFWLVJackxWUFViOTBkZVpScUFoWVdHaHV3UUk0d090WVNzNUlGN2lfZFFvRC1FVnBTSTRUX29qLXhfbE96SHg1YWZwelBuSTM0aWFKd21jcTVWWUZYbTJQam5BT28ya3RUZkRHdEVJUDM?oc=5)
+
+---
 
 ### [Gueule de bois du Nouvel An : comment éviter les maux de tête ou les soulager](https://news.google.com/rss/articles/CBMitAFBVV95cUxNa2ZadmR2QzQ4QWlSOUZDckJWVjFwNzRsS3ZYaTNNMlZCYnNhY3hYeXI3WmZlY0wyMXhPSV9ZdVV1d09Cdy1UZjFxQWNXWnNTZkd5eWl5X01kRmtCUENXMVJhaFhtaDZqRUxmRTlpLXhLaHNDZmpRZXdndWN2MG1RWTJranlxQXVka1NxdEs5aFNfdElBc3JKcUxBY2dUZURiWjkxQ3JBeVg1SDJIYXhJR2gwbi0?oc=5)
 
@@ -531,16 +541,6 @@ Source: [Handicap.fr](https://news.google.com/rss/articles/CBMipwFBVV95cUxOQWRCR
 <span class="news-basis">Lien: “maux de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L3)</span>
 
 Source: [Science et vie](https://news.google.com/rss/articles/CBMijAJBVV95cUxQQXdrLXl6RVlvZ0ZzS09zMG5HSmtrRk9RdXJ5YmFZempDc2FWOW43cDRrcjA3RGZyY0FjekszOVdEUUd0VGUzalNaekM3XzhGMy1hUGdMX05mMDZ0eUMxQVdXek1BRnNvR3l1YVBwSDZVbnhDQmZ5TExDX3dvSUZMTnJkZlRyN1VYeWc1eHQ4OGNaTV91S0hSSDBPQ050ZmhRUUJrXzdIUncxUTFvblVBcVJ5azJzSVI4ZDZaVkZDeW1nZEFwTERhOEJuWHM5ZGN5X0JzeVBHQVpkdFE3VUZXTllYUUdHUlRhTWxpWlU4NllCZl9wRTVvV2hva0J1bHFuN3lsaGtrRG41cWNk?oc=5)
-
----
-
-### [Grossesse et TDAH : faut-il arrêter son traitement après un test positif ?](https://news.google.com/rss/articles/CBMizAFBVV95cUxNRjlLUGxETTJMTUFJYnFrbVRUVUxBdHJONnNrWDdzc0lCY2xKUldNMG1paVJkc1JweTZISkxJMW1RbmdGUV9OeERzLVRRemlFMUotQWU0QTdySzFJQkRTMmxpYUF3MUpqeWlyRDJiZVo0cWFwWWo0VGlWTlVyQXQ1eVR1TXNWTU5tcDNpdWxjVGVsSkZLbmtEendJdHhSck9qaG8tWEtLSGQ4VVBwUWl6SGVESS04T2pydEhJNDdoN0otM1BmV25SSm0ybUs?oc=5)
-
-2026-12-06 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
-
-Source: [Doctissimo](https://news.google.com/rss/articles/CBMizAFBVV95cUxNRjlLUGxETTJMTUFJYnFrbVRUVUxBdHJONnNrWDdzc0lCY2xKUldNMG1paVJkc1JweTZISkxJMW1RbmdGUV9OeERzLVRRemlFMUotQWU0QTdySzFJQkRTMmxpYUF3MUpqeWlyRDJiZVo0cWFwWWo0VGlWTlVyQXQ1eVR1TXNWTU5tcDNpdWxjVGVsSkZLbmtEendJdHhSck9qaG8tWEtLSGQ4VVBwUWl6SGVESS04T2pydEhJNDdoN0otM1BmV25SSm0ybUs?oc=5)
 
 ---
 

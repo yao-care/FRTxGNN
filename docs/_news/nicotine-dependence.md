@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur tabagisme (nicotine dependence)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur tabagisme (nicotine dependence). 18 articles, 1 médicaments associés."
+description: "Actualités santé sur tabagisme (nicotine dependence). 17 articles, 1 médicaments associés."
 permalink: /news/nicotine-dependence/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Actualités sur tabagisme (nicotine dependence)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent tabagisme (nicotine dependence) ?">
-<strong>tabagisme (nicotine dependence)</strong> compte actuellement <strong>18 articles d’actualité</strong> et 1 médicaments associés.
+<strong>tabagisme (nicotine dependence)</strong> compte actuellement <strong>17 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;tabagisme&nbs
 </ul>
 </div>
 
-## Actualités associées (18)
+## Actualités associées (17)
 
 ### [Tabagisme: Près d’un quart des 11-19 ans fument en Algérie](https://news.google.com/rss/articles/CBMikwFBVV95cUxNbUp1ZTNyYzZlVHFKT3RXZE1QV3dWUW9Jc29ieW9MbGFyQzdGa3VZRVYtdjd4aGh5dWJJa05mVU5VTWdKS3Y5M0hRNUNSZEh2dFY0cFJWcFVEYnFTbFRTUWRKaTJZTkJEWW9xZC1NWUVIZ0FodEIzMjZBeEtrVDMtYkIyalZVdkgxb0V1SGpEb25qakk?oc=5)
 
@@ -165,14 +165,6 @@ Source: [Radio France](https://news.google.com/rss/articles/CBMigwJBVV95cUxQQjZU
 2026-12-03
 
 Source: [La Montagne](https://news.google.com/rss/articles/CBMi8wFBVV95cUxObE1MYl9wVzB0SmtxbVFlaDk3Q1VRWVJ2R0huN01wRUhueVJHaTJxdkpMMTBHU2kwU0QyT3VRcDZaRldLeFpNSEpENk9wTm9Vb0ttMTY5bExsLVQ2aHJRbFpWTDNNSV82eWRIRG05c0NuRnp2ZlZwa3p5ZDBIMEZWcTZhQURUYmk4NERKUDVqOEE5OUlwc2tVU3BubDlZSW1Ya0ZLSUtVajFtUGdfX1l2bkloOWtVVGhxQWVKdzlYNW8xbHQtQ3MyLTBzTTR3OTgtalJNVS0zbTEzT0M2RUloaHM1ODFtdVh4TzJFV2VvbTJJNEE?oc=5)
-
----
-
-### [Tabagisme : les yeux, victimes méconnues de la cigarette - Charente Libre](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOenJfRlFsRjBNNVVEVVhkb2RCVXN6a1I4OE9zQXJoNDlicWZDaXNhelZnTnNYdFdjbHFQSnJXVVJEZXlmaXc1ZUlyWHpwajR5UzJaczJvaW0tZ2pyb1ZsX3FkYjlzd0xXNWJfVm8ydE5BY1htTjM3MFdnd3dtOTZsaXZSZE45UE5icEZsREFKSUxIOWFYb2ZVSFVzNnRwX2dTRlJ6bnZ0VGVkZDQ?oc=5)
-
-2026-11-29
-
-Source: [Charente Libre](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOenJfRlFsRjBNNVVEVVhkb2RCVXN6a1I4OE9zQXJoNDlicWZDaXNhelZnTnNYdFdjbHFQSnJXVVJEZXlmaXc1ZUlyWHpwajR5UzJaczJvaW0tZ2pyb1ZsX3FkYjlzd0xXNWJfVm8ydE5BY1htTjM3MFdnd3dtOTZsaXZSZE45UE5icEZsREFKSUxIOWFYb2ZVSFVzNnRwX2dTRlJ6bnZ0VGVkZDQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Fluvoxamine. 9 indications prédites."
 permalink: /news/fluvoxamine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Actualités sur Fluvoxamine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Fluvoxamine ?">
-<strong>Fluvoxamine</strong> compte actuellement <strong>7 articles d’actualité</strong> et 9 indications prédites.
+<strong>Fluvoxamine</strong> compte actuellement <strong>6 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -35,13 +35,13 @@ Cette page associe les indications prédites par l’IA pour Fluvoxamine aux der
 <li>Agoraphobie (agoraphobia)</li>
 <li>torticolis paroxystique bénin du nourrisson (benign paroxysmal torticollis of infancy)</li>
 <li>dependent personality disorder</li>
-<li class="indication-matched">narcissistic personality disorder<span class="indication-tag">📰 pervers narcissique</span></li>
+<li>narcissistic personality disorder</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/fluvoxamine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (7)
+## Actualités associées (6)
 
 ### [AAH refusée pour phobie sociale, agoraphobie, TOC ou trouble anxieux : contester la MDPH et obtenir l'allocation - Hassan KOHEN](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQmpxc0M3NzRTLVFzTlJJQTh2bFVzVERCOFNzNGRMc0s5Vmd6Z29JOFlDVWFub0dFeEpDakE5ekdiakQyNHVDRVhSWDRuYzRUZEt1bzNzNTAwS09mdnpZOWxVa2JPaFlObFhXa2RHbU9PdjVFeXU3cFN4TVRaSzlkZ2pVa2NFR0FxVVZweVRDYlZBdUVpZktNTkdDUExVdHpO?oc=5)
 
@@ -101,16 +101,6 @@ Source: [Le Progrès](https://news.google.com/rss/articles/CBMiwgFBVV95cUxONE5Da
 <span class="news-basis">Lien: “troubles anxieux” → indication prédite «&nbsp;Trouble anxieux (anxiety disorder)&nbsp;» (L5)</span>
 
 Source: [Ouest-France](https://news.google.com/rss/articles/CBMirAJBVV95cUxOSnlHWHBSRVA5ZG9IUGlQN3BHNlVZNFMwR2k1TmsyTWd3LVdWTXppV2kwQkhDNGZZS2d0UVZNWS1xSWRiMUxTY1REZ2NhTVk5MDRRUG1jYzlzUlZZUmVsak1CWmt1akszcVdoSUZJaWVzbTYwWl9la2F5T18wclhicEtORUZBb3gwM2pqdkhNOE9YSnRqQ19HbVlhbmg2NkJ5eTJUUW1KYkF6azVaaFlCNEtGSnE5ZnUyWmUzci1vQ3dzOVFORjJvdFJVUDg4dEV2ZjZtT2lxSElTeEFzTzZJX3R5ZUJuMHV2cHZkSWRIOFk1Vk53QXlzNHNsem5pSURSajRRYmV4UVduUnl6VjJtaEp6UGRCOGJxV0FwcGVHZXMxYnR0eVJQNmp5Wl8?oc=5)
-
----
-
-### [«Il y a des rôles qui nous traversent le corps» : Monia Chokri incarne une femme sous l’emprise d’un pervers narcissique dans «Si tu penses bien» - Le Journal de Montréal](https://news.google.com/rss/articles/CBMikAJBVV95cUxQMVg4bkVsZWUxdEpsMVBhNVF1MU5LMWlxSFZ0NU13WnllM0Y2SHBlWXJNUmU4LV9jNHRnUF9yWjNqNGxTTVRDOS1vdU1wUXVGcXFwcTdkN2l0Y0xvbE5ISHBBMS11dzBKV2JxSVNnU2JzdTRZX1FlSlljdERkNXJPeGs2cWhTekl6ZnpMcEY3R3hJbTQ4aXY0dl8xT09Xei1MZlp3aV9XeDJQVjlkSDlkaXNLc3hOV0hzSU05ZEhKZEcxcmtieDdXcG94YWlYUHVJbUhvVFpGWGpPY3pWOHd0eDdSeDlYZ2p0VTZYSml4czBFejRoVzJTMDZiUlAtcjdxRHo2emc1UmdvRW1fYmFQRQ?oc=5)
-
-2026-11-29 <span class="news-indication-tag">pervers narcissique</span>
-
-<span class="news-basis">Lien: “pervers narcissique” → indication prédite «&nbsp;narcissistic personality disorder&nbsp;» (L5)</span>
-
-Source: [Le Journal de Montréal](https://news.google.com/rss/articles/CBMikAJBVV95cUxQMVg4bkVsZWUxdEpsMVBhNVF1MU5LMWlxSFZ0NU13WnllM0Y2SHBlWXJNUmU4LV9jNHRnUF9yWjNqNGxTTVRDOS1vdU1wUXVGcXFwcTdkN2l0Y0xvbE5ISHBBMS11dzBKV2JxSVNnU2JzdTRZX1FlSlljdERkNXJPeGs2cWhTekl6ZnpMcEY3R3hJbTQ4aXY0dl8xT09Xei1MZlp3aV9XeDJQVjlkSDlkaXNLc3hOV0hzSU05ZEhKZEcxcmtieDdXcG94YWlYUHVJbUhvVFpGWGpPY3pWOHd0eDdSeDlYZ2p0VTZYSml4czBFejRoVzJTMDZiUlAtcjdxRHo2emc1UmdvRW1fYmFQRQ?oc=5)
 
 ---
 

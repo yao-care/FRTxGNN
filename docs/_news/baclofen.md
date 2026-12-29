@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Baclofen. 2 indications prédites."
 permalink: /news/baclofen/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Actualités sur Baclofen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Baclofen ?">
-<strong>Baclofen</strong> compte actuellement <strong>46 articles d’actualité</strong> et 2 indications prédites.
+<strong>Baclofen</strong> compte actuellement <strong>45 articles d’actualité</strong> et 2 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Cette page associe les indications prédites par l’IA pour Baclofen aux derni�
 <p><a href="{{ '/drugs/baclofen/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (46)
+## Actualités associées (45)
 
 ### [Tabagisme: Près d’un quart des 11-19 ans fument en Algérie](https://news.google.com/rss/articles/CBMikwFBVV95cUxNbUp1ZTNyYzZlVHFKT3RXZE1QV3dWUW9Jc29ieW9MbGFyQzdGa3VZRVYtdjd4aGh5dWJJa05mVU5VTWdKS3Y5M0hRNUNSZEh2dFY0cFJWcFVEYnFTbFRTUWRKaTJZTkJEWW9xZC1NWUVIZ0FodEIzMjZBeEtrVDMtYkIyalZVdkgxb0V1SGpEb25qakk?oc=5)
 
@@ -483,16 +483,6 @@ Source: [La Montagne](https://news.google.com/rss/articles/CBMi8wFBVV95cUxObE1MY
 <span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
 
 Source: [Université de Montréal](https://news.google.com/rss/articles/CBMiygFBVV95cUxOTjFTQzMtV1FFNmNPaW9tczhBNU5hVDE5cjUxRjZ1VUZ3ZFFGRHZncHZkaDRZSXg2WmxrSHVCdi11a1ZpcVkzVW1rbXpRMjFtY21fblg3TWJiYTE2SzdzcThjR2NrcEMxRzJCMHJEU0s3ek1qSEdXZEVHa1l5OE1XeHZwazVVLVQ4bU9GMHdmeXc2Tk56LVoxSEtGaVFySTE2VGdvc0I5c0pPcHhvYmVodGRMMkVuYmJoSmloWE9iLVllYk9lOVhaYTNB?oc=5)
-
----
-
-### [Tabagisme : les yeux, victimes méconnues de la cigarette - Charente Libre](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOenJfRlFsRjBNNVVEVVhkb2RCVXN6a1I4OE9zQXJoNDlicWZDaXNhelZnTnNYdFdjbHFQSnJXVVJEZXlmaXc1ZUlyWHpwajR5UzJaczJvaW0tZ2pyb1ZsX3FkYjlzd0xXNWJfVm8ydE5BY1htTjM3MFdnd3dtOTZsaXZSZE45UE5icEZsREFKSUxIOWFYb2ZVSFVzNnRwX2dTRlJ6bnZ0VGVkZDQ?oc=5)
-
-2026-11-29 <span class="news-indication-tag">tabagisme</span>
-
-<span class="news-basis">Lien: “tabagisme” → indication prédite «&nbsp;nicotine dependence&nbsp;» (L5)</span>
-
-Source: [Charente Libre](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOenJfRlFsRjBNNVVEVVhkb2RCVXN6a1I4OE9zQXJoNDlicWZDaXNhelZnTnNYdFdjbHFQSnJXVVJEZXlmaXc1ZUlyWHpwajR5UzJaczJvaW0tZ2pyb1ZsX3FkYjlzd0xXNWJfVm8ydE5BY1htTjM3MFdnd3dtOTZsaXZSZE45UE5icEZsREFKSUxIOWFYb2ZVSFVzNnRwX2dTRlJ6bnZ0VGVkZDQ?oc=5)
 
 ---
 

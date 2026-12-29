@@ -38,6 +38,16 @@ Cette page associe les indications prédites par l’IA pour Ribociclib aux dern
 
 ## Actualités associées (50)
 
+### [Santé. Médicament-espoir contre le cancer du pancréas](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUFpQZi1ubzZ2V09xbWthOWw0cWZ5RmRRc0Q3OHJ0bVV3dWNqRGNENlZVRlpWQ0I0NjFqa1daUjBLM0EzRE96LTc0RUxJOHNPUXowRHJZbDBaZGUzZllRT09EMDlpX1FWUmVjNGd5VXBkMk9WaGFRVTA1UDZ1Nzk4LWdVNVpCanBidUxlYVdJSUhVMUVUTE5QdklaSHo1SVl3?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Leucémie myéloïde (myeloid leukemia)&nbsp;» (L4)</span>
+
+Source: [lamanchelibre.fr](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUFpQZi1ubzZ2V09xbWthOWw0cWZ5RmRRc0Q3OHJ0bVV3dWNqRGNENlZVRlpWQ0I0NjFqa1daUjBLM0EzRE96LTc0RUxJOHNPUXowRHJZbDBaZGUzZllRT09EMDlpX1FWUmVjNGd5VXBkMk9WaGFRVTA1UDZ1Nzk4LWdVNVpCanBidUxlYVdJSUhVMUVUTE5QdklaSHo1SVl3?oc=5)
+
+---
+
 ### [Cancer du pancréas : après l'annonce d'un accès au daraxonrasib dès janvier, Valérie Paecht retire sa plainte - Santé Magazine](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOd0Y1b2MzUlB0WXp0VXNyNWFRNGE3WWo1c1pqQkxXU0JyQWU0cGtVSWEzbUxVX2tNdk9LUTJMQURaaXVHSjNubTJiX1BaX1FBTGpobWNOem01VU02TUYwM2FrRlVRZzVNTllBQmFuTkx3a1FjUVcteUVjOElXX21BX2RaZTZZems4THFYSkxYLXlLSUtvZ2NMNlpEZ0VWN3RfM2JncW80amRKa2NiQV9zOWNVZWY2R01VYl9aaUNlWlI4OTlwNGdLcjFydWVKRk9XeEVQUVhKSG1qaVl5U01kRFBRMlJhUmVxaERIXw?oc=5)
 
 2026-12-28 <span class="news-indication-tag">cancer</span>
@@ -525,16 +535,6 @@ Source: [Le Point](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNSXFXVTJt
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Leucémie myéloïde (myeloid leukemia)&nbsp;» (L4)</span>
 
 Source: [Watson](https://news.google.com/rss/articles/CBMivgFBVV95cUxNNjJkMGktWEpTSkNjUHZfOGFsckd6azhTRU1mZ1lWNEc3RDRBOXB3cGpFaW1rTVZqNXNCWnA5SmJvNnh0NjRpeXpaeHRIdC1mTTVlUl9PNXdiOXo3TGJsbUxNQS1pM3lPdmVSZFY0VnhMdE9aRDVIOThXYlpsT2VVVXp3aTNqcUtIcEpVeWJJNVREbmhFT0xPTHFWbEJLN3RXeEU2LWlhaTRNanpiM05RcHVQODRJS3NsS0lBekt3?oc=5)
-
----
-
-### [Cancer du pancréas : Emmanuel Macron annonce l’arrivée prochaine du Rasonque en France - La Croix](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNeHRNZlNISHF1WGpiYk80eWRFcHJjNllsR2VxMXdWcExIS2pseHZJVXZjS0VDQXUzaEN3ZzlOc3BsMHYwMGlwSzlkRmp2UVpMQlpwN2lJd3JWYUhTTHJZRUtwRzFzX3pLRUVwVEVCV0tZaUpMUndHRzAwNFRQUE56cnF1bWZ1Y05kMjR3Z0pjY2JGaEM1cE9rdWV2WUZDZlc0bGROVnEtYU01TmhpV3B3dDZEQW9IRm1OVVBIOXM0Sm5ZdlgxallHT3UtWTcwOHExQXBYOVd0ODJ0WXFiMGt3MGJ1X01KQQ?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Leucémie myéloïde (myeloid leukemia)&nbsp;» (L4)</span>
-
-Source: [La Croix](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNeHRNZlNISHF1WGpiYk80eWRFcHJjNllsR2VxMXdWcExIS2pseHZJVXZjS0VDQXUzaEN3ZzlOc3BsMHYwMGlwSzlkRmp2UVpMQlpwN2lJd3JWYUhTTHJZRUtwRzFzX3pLRUVwVEVCV0tZaUpMUndHRzAwNFRQUE56cnF1bWZ1Y05kMjR3Z0pjY2JGaEM1cE9rdWV2WUZDZlc0bGROVnEtYU01TmhpV3B3dDZEQW9IRm1OVVBIOXM0Sm5ZdlgxallHT3UtWTcwOHExQXBYOVd0ODJ0WXFiMGt3MGJ1X01KQQ?oc=5)
 
 ---
 
