@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Nicorandil ?">
-<strong>Nicorandil</strong> compte actuellement <strong>18 articles d’actualité</strong> et 6 indications prédites.
+<strong>Nicorandil</strong> compte actuellement <strong>20 articles d’actualité</strong> et 6 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ Cette page associe les indications prédites par l’IA pour Nicorandil aux dern
 <p><a href="{{ '/drugs/nicorandil/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (18)
+## Actualités associées (20)
+
+### [De plus en plus de jeunes consultent un médecin pour des problèmes de chute de cheveux et de calvitie.](https://news.google.com/rss/articles/CBMihgFBVV95cUxNTDVFREZXbGtSbFNMNnhUTmhoZUJjNzh1a0drTVdxQ24xUExaSzA4dnJlcUx4RXJ2SXRYQWxWN2RMbUV3VWVRY0F6R2NWS2ZLaG9YcDBoSFN0Wjl4dHBScHhRZkY3bE1uQmJfRTliSW5jODRvTTFSVkdEM1ZTTExScVhud1UwQQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">calvitie</span>
+
+<span class="news-basis">Lien: “calvitie” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxNTDVFREZXbGtSbFNMNnhUTmhoZUJjNzh1a0drTVdxQ24xUExaSzA4dnJlcUx4RXJ2SXRYQWxWN2RMbUV3VWVRY0F6R2NWS2ZLaG9YcDBoSFN0Wjl4dHBScHhRZkY3bE1uQmJfRTliSW5jODRvTTFSVkdEM1ZTTExScVhud1UwQQ?oc=5)
+
+---
 
 ### ["Un coiffeur irresponsable" : Lizzo raconte son alopécie et sa greffe de cheveux - Marie Claire](https://news.google.com/rss/articles/CBMisgFBVV95cUxQeGtzRGtpYWd3NnR3Z0N0U1UzM0I2TEhfZ1Z1bDlwUkhVRmlCaHJuX2JiTGRFV2dmcFZqa25BMlNBd3A1dUtjMkNoQmlQbWhQeFVpaHBsTlJrSzBxLXF2RE0yblRoT3FGRlptV0Qza3hCZ204VEdocjBORS1TNnJCdUFlSlIxaFVDYTdXT2MwaWZfNUozVkx5aDRtN3JoSWZvYmJOS2ZJUGNkcmJLNjE0YjR3?oc=5)
 
@@ -67,6 +77,16 @@ Source: [Zonebourse Suisse](https://news.google.com/rss/articles/CBMi8AFBVV95cUx
 <span class="news-basis">Lien: “calvitie” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L5)</span>
 
 Source: [Le Journal de Montréal](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNcGJSWEVtazRGaVlLUVlxWDlIUlhSSkNDZTZFMmNJRjhXSDVVUGI2QjFCOTJFbUg5WWF5blFqeWlxaG1jbEluSlJfSlFmajZfQjhlaTUxOWMwcldXN21XU3NUUy00ZVdoME83cG5SYTlCTkVtQkJNb2RIWGpGdFZqd3ZFa1VEeXJ4X0xLYUNmUHhBUUxCNzNFVTFNSjJzU1JwYlBjYnFhOTJvTjRhSklXV0VTR01NeGxBZktydDRadXhDNHotZi1yVE5SY3ZGV3BlZDBrT2hBSmM1bllxZ0Zta2Q1RHNIaXpoWlo4?oc=5)
+
+---
+
+### [Bonne nouvelle pour ceux qui souffrent de calvitie : ce peigne électrique pourrait bientôt faire repousser les cheveux des hommes dégarnis - Midi Libre](https://news.google.com/rss/articles/CBMikwJBVV95cUxPdHVMNFpmNHhfQkZqX1FBYTBQbVdnM0h0V2hEX28xdWRjVDlJRnJCelg3cm04b2c1MmtQZU9feF9MZmpzM3UxU2tiaVNJdm5ZWGZTV2pWZEVBQ25uRG5EU0pwNDZNNWdvdi1SSnBFT1R4NkZsUUpTc3pSMFNMVXRKX1R0NFpfVUlUUDRZV2N6X1FmX3F3eWl1VldRWWxZNDZKOExnTDhlb2JxMnZrcVZjeVRYWnA3SU9RbUZabmtkRDhMRlhMcThvN3dJS0dsM2ZmbmZObVVOREpkd2FDWHBYdkx6QjdoZ1F5WThVbEpvRnE5WW1ybEZXUVBFSTYyckpNM2h6S3FTSWRlelZDTVk4NVNNTQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">calvitie</span>
+
+<span class="news-basis">Lien: “calvitie” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L5)</span>
+
+Source: [Midi Libre](https://news.google.com/rss/articles/CBMikwJBVV95cUxPdHVMNFpmNHhfQkZqX1FBYTBQbVdnM0h0V2hEX28xdWRjVDlJRnJCelg3cm04b2c1MmtQZU9feF9MZmpzM3UxU2tiaVNJdm5ZWGZTV2pWZEVBQ25uRG5EU0pwNDZNNWdvdi1SSnBFT1R4NkZsUUpTc3pSMFNMVXRKX1R0NFpfVUlUUDRZV2N6X1FmX3F3eWl1VldRWWxZNDZKOExnTDhlb2JxMnZrcVZjeVRYWnA3SU9RbUZabmtkRDhMRlhMcThvN3dJS0dsM2ZmbmZObVVOREpkd2FDWHBYdkx6QjdoZ1F5WThVbEpvRnE5WW1ybEZXUVBFSTYyckpNM2h6S3FTSWRlelZDTVk4NVNNTQ?oc=5)
 
 ---
 

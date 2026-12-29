@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Alprazolam ?">
-<strong>Alprazolam</strong> compte actuellement <strong>24 articles d’actualité</strong> et 2 indications prédites.
+<strong>Alprazolam</strong> compte actuellement <strong>26 articles d’actualité</strong> et 2 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,27 @@ Cette page associe les indications prédites par l’IA pour Alprazolam aux dern
 <p><a href="{{ '/drugs/alprazolam/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (24)
+## Actualités associées (26)
+
+### [Le soutien des familles à leurs adolescents trans réduit les risques d'anxiété et de dépression sévères et persistantes](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPR0o0V18tdHRScEJOQ0FyczVzcGdIMVFTTWJRZnYtNWk3TWVUZTZQa1gzcXN2RW55MEQ3RWNiT2JhdW55RzdyN3VqS1BxaW9yZmVOMUF4SEUyRUxFb3RjeW0zNzVXeXd6WllSdXVySTd1N3B2ME9OcHlUQjR4RDJWRDFYb2JRZTlTVFpVendlbDNBNm9oZ3B2dDh2ZEstLW9QeGx0MGRfQVE5WjNTMlNpZWNUNld2N3dOeG9qdVcwWF9BWnd0U2k4SS1IM01NY09MWlpDMm5xUQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">anxiété</span>
+
+<span class="news-basis">Lien: “anxiété” → indication d'origine</span>
+
+Source: [Gayvox](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPR0o0V18tdHRScEJOQ0FyczVzcGdIMVFTTWJRZnYtNWk3TWVUZTZQa1gzcXN2RW55MEQ3RWNiT2JhdW55RzdyN3VqS1BxaW9yZmVOMUF4SEUyRUxFb3RjeW0zNzVXeXd6WllSdXVySTd1N3B2ME9OcHlUQjR4RDJWRDFYb2JRZTlTVFpVendlbDNBNm9oZ3B2dDh2ZEstLW9QeGx0MGRfQVE5WjNTMlNpZWNUNld2N3dOeG9qdVcwWF9BWnd0U2k4SS1IM01NY09MWlpDMm5xUQ?oc=5)
+
+---
+
+### [« Le contact avec la nature permet de diminuer l’anxiété et le stress » : à Braine-l’Alleud, un hôpital psychiatrique développe un jardin thérapeutique - RTL Info](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQR1lyYnQ2M21WdHRoUHE0TjdwcDR2bldCLWpSdHp1eElqRXVRYXpLemkyZzZpZllLNUtET0J5Rkw4YnEzZGFwcGtHaEpOQkpuUUpOSHIxTDFLNGxaVUdCVUFldnFBakJhQXlrcHF6REhsY0dIVnBQTXpudF85cVJBaGFCWERHWTl5c1NsdXo5dkVQTkI2SWxtS2dtQVpROGtUQjdrd0t6cWY3dlFQbEs4by1BelZIRTRkRUpPOElDWktsY0MxTWNvRmtLZ0ZRZ0lGWllJUm5YZXl1SmtqeEFZ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">anxiété</span>
+
+<span class="news-basis">Lien: “anxiété” → indication d'origine</span>
+
+Source: [RTL Info](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQR1lyYnQ2M21WdHRoUHE0TjdwcDR2bldCLWpSdHp1eElqRXVRYXpLemkyZzZpZllLNUtET0J5Rkw4YnEzZGFwcGtHaEpOQkpuUUpOSHIxTDFLNGxaVUdCVUFldnFBakJhQXlrcHF6REhsY0dIVnBQTXpudF85cVJBaGFCWERHWTl5c1NsdXo5dkVQTkI2SWxtS2dtQVpROGtUQjdrd0t6cWY3dlFQbEs4by1BelZIRTRkRUpPOElDWktsY0MxTWNvRmtLZ0ZRZ0lGWllJUm5YZXl1SmtqeEFZ?oc=5)
+
+---
 
 ### [Anxiété, dépression, troubles de la mémoire… ce que le sucre fait à notre cerveau - we demain](https://news.google.com/rss/articles/CBMitwFBVV95cUxNVGZCVzhEM0cxMGVPTEdUdzNoR1ZDUzN5VmMySHZYUVdHamhldU96WG90aklTWHBZcXlSRUZCZGNBZjIxQWhZclBaZFRxVmx3TEFvZXlDY0RuYkpHVmVGYS00bFhuaVh5aTVxS0ZwLVR4M2V3N2dyVUxMeHNkTkc3VGVSZmRuQ0NMbnhDMmNaUlRheEZCd1Q1Vm5ZOTBQdWJHX0xCQVAybmlMX0xMUW16SzVSc2JxZjg?oc=5)
 

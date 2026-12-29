@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Famciclovir ?">
-<strong>Famciclovir</strong> compte actuellement <strong>22 articles d’actualité</strong> et 9 indications prédites.
+<strong>Famciclovir</strong> compte actuellement <strong>21 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Cette page associe les indications prédites par l’IA pour Famciclovir aux der
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (22)
+## Actualités associées (21)
 
 ### [Réactivation du virus de la varicelle | Vaccination contre le zona: faut-il élargir la gratuité dès 50 ans? - 98.5 Montréal](https://news.google.com/rss/articles/CBMioAFBVV95cUxNQ2swNmJTZmw3ZG1SU1cySU9zUm9uTFJILTlFM0NBSjlia3hITHRZbk0tSlNhLTh4ZlFIRFpNSWdiek1CMnpMVFAzMDctS3V2MDRSWkxZWkJadjlaTGNXX0kyZ3dHR29PNUpJcjBvaS1jc0JBbHhrdlBZZTFROHdfOUh4ZTZGcFp0MFBTX1NPa1FlYS0tUXJubUhTbmtPNzRX?oc=5)
 
@@ -250,16 +250,6 @@ Source: [Politis.fr](https://news.google.com/rss/articles/CBMipgFBVV95cUxQdHprUn
 <span class="news-basis">Lien: “covid long” → indication prédite «&nbsp;sequela of COVID-19&nbsp;» (L5)</span>
 
 Source: [Politis.fr](https://news.google.com/rss/articles/CBMimAFBVV95cUxQYk5PMS1ETllKNHdBZlF3ay1GeVZHaG5PdXYyUmZncXByOHVBbDZuRlczekdnMWdScjBuQ0dwQlJlNDFGLXhrLWFudWZRaUhyUEdHa0I5S1lSNWprUlJyNDhxOW1BazVqWXhNOVRESFM3aUd6NEdZa29nckt1QzlGZE9mMkhfQWk4dkpMdlJYWHVfMGFFSXFESA?oc=5)
-
----
-
-### [Covid long : quatre ans après l’infection, un adulte sur deux souffre encore de difficultés respiratoires](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdWhoN1dYYlNnYmZyck1GZ0Y1T0x0bERpMXdUcmFrUmlYSTJmUGFEN25iOEQteDhNQXE2NEpOQ2dia0pocHRXUGxrTTUzTF9ZSnlKT1JveWd0V2wxeGM0NGluZ1RoalNMVXYteEw1UktTVlZhcGVTeFZxZktjZXRlVnZJUGVzcHdOd05CLW8xNEcxdHk3dmkxMGZiNVdWUmFvLV9mVUpNYXFnVEVheDlybmFCSFNjeU5VOGNBaklzUWpEMzByTFp5X2Z1U2FyVjJqN293NXc2eE5SX2xUclZmWE1BZXQwQkY0bFdv?oc=5)
-
-2026-11-29 <span class="news-indication-tag">covid long</span>
-
-<span class="news-basis">Lien: “covid long” → indication prédite «&nbsp;sequela of COVID-19&nbsp;» (L5)</span>
-
-Source: [Doctissimo](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdWhoN1dYYlNnYmZyck1GZ0Y1T0x0bERpMXdUcmFrUmlYSTJmUGFEN25iOEQteDhNQXE2NEpOQ2dia0pocHRXUGxrTTUzTF9ZSnlKT1JveWd0V2wxeGM0NGluZ1RoalNMVXYteEw1UktTVlZhcGVTeFZxZktjZXRlVnZJUGVzcHdOd05CLW8xNEcxdHk3dmkxMGZiNVdWUmFvLV9mVUpNYXFnVEVheDlybmFCSFNjeU5VOGNBaklzUWpEMzByTFp5X2Z1U2FyVjJqN293NXc2eE5SX2xUclZmWE1BZXQwQkY0bFdv?oc=5)
 
 ---
 

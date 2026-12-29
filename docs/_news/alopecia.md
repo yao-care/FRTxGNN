@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Actualités sur Alopécie (alopecia)"
+title: "Actualités sur calvitie (alopecia)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur Alopécie (alopecia). 17 articles, 17 médicaments associés."
+description: "Actualités santé sur calvitie (alopecia). 19 articles, 17 médicaments associés."
 permalink: /news/alopecia/
 last_modified_at: 2026-12-29
 ---
 
-# Actualités sur Alopécie (alopecia)
+# Actualités sur calvitie (alopecia)
 
 [← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Quelles actualités concernent Alopécie (alopecia) ?">
-<strong>Alopécie (alopecia)</strong> compte actuellement <strong>17 articles d’actualité</strong> et 17 médicaments associés.
+<p class="key-answer" data-question="Quelles actualités concernent calvitie (alopecia) ?">
+<strong>calvitie (alopecia)</strong> compte actuellement <strong>19 articles d’actualité</strong> et 17 médicaments associés.
 </p>
 
 <div class="key-takeaway">
-Cette page rassemble les dernières actualités santé sur «&nbsp;Alopécie&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
+Cette page rassemble les dernières actualités santé sur «&nbsp;calvitie&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
 </div>
 
 <div class="related-drugs-card">
@@ -46,7 +46,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;Alopécie&nbs
 </ul>
 </div>
 
-## Actualités associées (17)
+## Actualités associées (19)
+
+### [De plus en plus de jeunes consultent un médecin pour des problèmes de chute de cheveux et de calvitie.](https://news.google.com/rss/articles/CBMihgFBVV95cUxNTDVFREZXbGtSbFNMNnhUTmhoZUJjNzh1a0drTVdxQ24xUExaSzA4dnJlcUx4RXJ2SXRYQWxWN2RMbUV3VWVRY0F6R2NWS2ZLaG9YcDBoSFN0Wjl4dHBScHhRZkY3bE1uQmJfRTliSW5jODRvTTFSVkdEM1ZTTExScVhud1UwQQ?oc=5)
+
+2026-12-29
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxNTDVFREZXbGtSbFNMNnhUTmhoZUJjNzh1a0drTVdxQ24xUExaSzA4dnJlcUx4RXJ2SXRYQWxWN2RMbUV3VWVRY0F6R2NWS2ZLaG9YcDBoSFN0Wjl4dHBScHhRZkY3bE1uQmJfRTliSW5jODRvTTFSVkdEM1ZTTExScVhud1UwQQ?oc=5)
+
+---
 
 ### ["Un coiffeur irresponsable" : Lizzo raconte son alopécie et sa greffe de cheveux - Marie Claire](https://news.google.com/rss/articles/CBMisgFBVV95cUxQeGtzRGtpYWd3NnR3Z0N0U1UzM0I2TEhfZ1Z1bDlwUkhVRmlCaHJuX2JiTGRFV2dmcFZqa25BMlNBd3A1dUtjMkNoQmlQbWhQeFVpaHBsTlJrSzBxLXF2RE0yblRoT3FGRlptV0Qza3hCZ204VEdocjBORS1TNnJCdUFlSlIxaFVDYTdXT2MwaWZfNUozVkx5aDRtN3JoSWZvYmJOS2ZJUGNkcmJLNjE0YjR3?oc=5)
 
@@ -69,6 +77,14 @@ Source: [Zonebourse Suisse](https://news.google.com/rss/articles/CBMi8AFBVV95cUx
 2026-12-26
 
 Source: [Le Journal de Montréal](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNcGJSWEVtazRGaVlLUVlxWDlIUlhSSkNDZTZFMmNJRjhXSDVVUGI2QjFCOTJFbUg5WWF5blFqeWlxaG1jbEluSlJfSlFmajZfQjhlaTUxOWMwcldXN21XU3NUUy00ZVdoME83cG5SYTlCTkVtQkJNb2RIWGpGdFZqd3ZFa1VEeXJ4X0xLYUNmUHhBUUxCNzNFVTFNSjJzU1JwYlBjYnFhOTJvTjRhSklXV0VTR01NeGxBZktydDRadXhDNHotZi1yVE5SY3ZGV3BlZDBrT2hBSmM1bllxZ0Zta2Q1RHNIaXpoWlo4?oc=5)
+
+---
+
+### [Bonne nouvelle pour ceux qui souffrent de calvitie : ce peigne électrique pourrait bientôt faire repousser les cheveux des hommes dégarnis - Midi Libre](https://news.google.com/rss/articles/CBMikwJBVV95cUxPdHVMNFpmNHhfQkZqX1FBYTBQbVdnM0h0V2hEX28xdWRjVDlJRnJCelg3cm04b2c1MmtQZU9feF9MZmpzM3UxU2tiaVNJdm5ZWGZTV2pWZEVBQ25uRG5EU0pwNDZNNWdvdi1SSnBFT1R4NkZsUUpTc3pSMFNMVXRKX1R0NFpfVUlUUDRZV2N6X1FmX3F3eWl1VldRWWxZNDZKOExnTDhlb2JxMnZrcVZjeVRYWnA3SU9RbUZabmtkRDhMRlhMcThvN3dJS0dsM2ZmbmZObVVOREpkd2FDWHBYdkx6QjdoZ1F5WThVbEpvRnE5WW1ybEZXUVBFSTYyckpNM2h6S3FTSWRlelZDTVk4NVNNTQ?oc=5)
+
+2026-12-24
+
+Source: [Midi Libre](https://news.google.com/rss/articles/CBMikwJBVV95cUxPdHVMNFpmNHhfQkZqX1FBYTBQbVdnM0h0V2hEX28xdWRjVDlJRnJCelg3cm04b2c1MmtQZU9feF9MZmpzM3UxU2tiaVNJdm5ZWGZTV2pWZEVBQ25uRG5EU0pwNDZNNWdvdi1SSnBFT1R4NkZsUUpTc3pSMFNMVXRKX1R0NFpfVUlUUDRZV2N6X1FmX3F3eWl1VldRWWxZNDZKOExnTDhlb2JxMnZrcVZjeVRYWnA3SU9RbUZabmtkRDhMRlhMcThvN3dJS0dsM2ZmbmZObVVOREpkd2FDWHBYdkx6QjdoZ1F5WThVbEpvRnE5WW1ybEZXUVBFSTYyckpNM2h6S3FTSWRlelZDTVk4NVNNTQ?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Clozapine ?">
-<strong>Clozapine</strong> compte actuellement <strong>34 articles d’actualité</strong> et 9 indications prédites.
+<strong>Clozapine</strong> compte actuellement <strong>35 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Cette page associe les indications prédites par l’IA pour Clozapine aux derni
 <p><a href="{{ '/drugs/clozapine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (34)
+## Actualités associées (35)
+
+### [« Je les lis tous » : ces centaines de messages reçus par Nicolas Demorand après avoir révélé sa bipolarité](https://news.google.com/rss/articles/CBMiogFBVV95cUxOZnpZMVNVZzhNLVRxWFBlY3V3dEk5U19MbXNhZTBwSXF2WThkR3hvZVdkX3RHcldPbEVPaXQ1M0ptajYyWlNDaUg1ZFVUZUlvNXd4OVZoY1lhZGhyeERHUjc4ay12WVNWSDNXOGZGUTFLd0ZtUXJrYi1fR0dseUY3Nkc4blBtbDNQWURoSDR4bXNCTUtqRWhianFUeGd6UkNaeGc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">bipolarité</span>
+
+<span class="news-basis">Lien: “bipolarité” → indication prédite «&nbsp;bipolar disorder&nbsp;» (L5)</span>
+
+Source: [Legossip.net](https://news.google.com/rss/articles/CBMiogFBVV95cUxOZnpZMVNVZzhNLVRxWFBlY3V3dEk5U19MbXNhZTBwSXF2WThkR3hvZVdkX3RHcldPbEVPaXQ1M0ptajYyWlNDaUg1ZFVUZUlvNXd4OVZoY1lhZGhyeERHUjc4ay12WVNWSDNXOGZGUTFLd0ZtUXJrYi1fR0dseUY3Nkc4blBtbDNQWURoSDR4bXNCTUtqRWhianFUeGd6UkNaeGc?oc=5)
+
+---
 
 ### [Trouble bipolaire ou schizophrénie, l'assurance de prêt refuse de payer ou annule le contrat : contester le refus et faire prendre en charge le crédit - Hassan KOHEN](https://news.google.com/rss/articles/CBMizgFBVV95cUxOUXpZMm9DcHF5TnM5WE12bEd4RVI5WXdtaHdNMTRfS29wS2w4Z1FWMy1OT2Jxc19HU2NSTGFDVXV2aDBxYTZrbGctY0hJWkV6TngzV3J1VHg0OThLRzVRU3NqVllmZkdLSHl2YVZodnR3U3lTMlhzazAyV2R1d0hzRS02V1pkMjB1Tkd3LV9IbkZBbDI4MUdSSkN4OVpkOThGVnFKd0FuSmNjbWRKYVoyRDR3UWs3dG4wNGFfZWNxaU0yT1ppb1ZyejRhdkVQdw?oc=5)
 

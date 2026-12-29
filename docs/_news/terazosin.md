@@ -44,6 +44,16 @@ Cette page associe les indications prédites par l’IA pour Terazosin aux derni
 
 ## Actualités associées (50)
 
+### [De plus en plus de jeunes consultent un médecin pour des problèmes de chute de cheveux et de calvitie.](https://news.google.com/rss/articles/CBMihgFBVV95cUxNTDVFREZXbGtSbFNMNnhUTmhoZUJjNzh1a0drTVdxQ24xUExaSzA4dnJlcUx4RXJ2SXRYQWxWN2RMbUV3VWVRY0F6R2NWS2ZLaG9YcDBoSFN0Wjl4dHBScHhRZkY3bE1uQmJfRTliSW5jODRvTTFSVkdEM1ZTTExScVhud1UwQQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">calvitie</span>
+
+<span class="news-basis">Lien: “calvitie” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxNTDVFREZXbGtSbFNMNnhUTmhoZUJjNzh1a0drTVdxQ24xUExaSzA4dnJlcUx4RXJ2SXRYQWxWN2RMbUV3VWVRY0F6R2NWS2ZLaG9YcDBoSFN0Wjl4dHBScHhRZkY3bE1uQmJfRTliSW5jODRvTTFSVkdEM1ZTTExScVhud1UwQQ?oc=5)
+
+---
+
 ### ["Un coiffeur irresponsable" : Lizzo raconte son alopécie et sa greffe de cheveux - Marie Claire](https://news.google.com/rss/articles/CBMisgFBVV95cUxQeGtzRGtpYWd3NnR3Z0N0U1UzM0I2TEhfZ1Z1bDlwUkhVRmlCaHJuX2JiTGRFV2dmcFZqa25BMlNBd3A1dUtjMkNoQmlQbWhQeFVpaHBsTlJrSzBxLXF2RE0yblRoT3FGRlptV0Qza3hCZ204VEdocjBORS1TNnJCdUFlSlIxaFVDYTdXT2MwaWZfNUozVkx5aDRtN3JoSWZvYmJOS2ZJUGNkcmJLNjE0YjR3?oc=5)
 
 2026-12-28 <span class="news-indication-tag">Alopécie</span>
@@ -131,6 +141,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQcEFYOE
 <span class="news-basis">Lien: “syndrome de Raynaud” → indication prédite «&nbsp;Raynaud disease&nbsp;» (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxONmY4TGZuOE5nM0ZLLXRJN0sta2t4a1JrdGdOdlEzcnBDVU1URmZpMTQtTDR0YTRaZVFnRDhTSzZvSHlvMXZvX3hWMmZ5WHpnTnUwM193LXo1Um83UERfLWJMSHM2WkxnQ0F2azg1UjZVVGV2QTdYU240enYyZUlDQ2k2dnBzT2YwVDN6alZiZUNzek1Yd2RCdTVIT1hlV0ND?oc=5)
+
+---
+
+### [Bonne nouvelle pour ceux qui souffrent de calvitie : ce peigne électrique pourrait bientôt faire repousser les cheveux des hommes dégarnis - Midi Libre](https://news.google.com/rss/articles/CBMikwJBVV95cUxPdHVMNFpmNHhfQkZqX1FBYTBQbVdnM0h0V2hEX28xdWRjVDlJRnJCelg3cm04b2c1MmtQZU9feF9MZmpzM3UxU2tiaVNJdm5ZWGZTV2pWZEVBQ25uRG5EU0pwNDZNNWdvdi1SSnBFT1R4NkZsUUpTc3pSMFNMVXRKX1R0NFpfVUlUUDRZV2N6X1FmX3F3eWl1VldRWWxZNDZKOExnTDhlb2JxMnZrcVZjeVRYWnA3SU9RbUZabmtkRDhMRlhMcThvN3dJS0dsM2ZmbmZObVVOREpkd2FDWHBYdkx6QjdoZ1F5WThVbEpvRnE5WW1ybEZXUVBFSTYyckpNM2h6S3FTSWRlelZDTVk4NVNNTQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">calvitie</span>
+
+<span class="news-basis">Lien: “calvitie” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L5)</span>
+
+Source: [Midi Libre](https://news.google.com/rss/articles/CBMikwJBVV95cUxPdHVMNFpmNHhfQkZqX1FBYTBQbVdnM0h0V2hEX28xdWRjVDlJRnJCelg3cm04b2c1MmtQZU9feF9MZmpzM3UxU2tiaVNJdm5ZWGZTV2pWZEVBQ25uRG5EU0pwNDZNNWdvdi1SSnBFT1R4NkZsUUpTc3pSMFNMVXRKX1R0NFpfVUlUUDRZV2N6X1FmX3F3eWl1VldRWWxZNDZKOExnTDhlb2JxMnZrcVZjeVRYWnA3SU9RbUZabmtkRDhMRlhMcThvN3dJS0dsM2ZmbmZObVVOREpkd2FDWHBYdkx6QjdoZ1F5WThVbEpvRnE5WW1ybEZXUVBFSTYyckpNM2h6S3FTSWRlelZDTVk4NVNNTQ?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [Business Wire](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tWjB
 <span class="news-basis">Lien: “migraines” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [Femmes du Maroc](https://news.google.com/rss/articles/CBMipgFBVV95cUxNN011ZWVnT0JCaWdNbGlWRDNQVTFjeWgwMVhQcGpmQ2xETjJRVFdxSWszUmVrOVNlMHhhV01sU0lZdVdJYjctaDFmTHBzRXBkVTVfbFBiRGJqcE9jNGFnUVRGeEdkUWtOZ3NaWldObzlobGt6RFhwTE92T3puR3NKUTdIRG8tcmE0Zkl3ZG5FOGZ6TU96X3B5aDBRV0ZWNllzOElUYTBR?oc=5)
-
----
-
-### [Migraine et tabac : le risque d’AVC serait plus élevé chez les femmes qui cumulent les deux](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNYnA5ZjB4aTVqTGROWUxJaThDbHpWcXNRTFZ3M1o1YXZfVmVCSERYd2l5bVNKSjVEWEtDM1NFWDZPSUl1Nm1VVTVDRF9fcGtwMGtJVGhleGtmOVZqQW9xcHVfS1E0cUJyUjNoZWZQZmNYWVhURUxMOUYzcUVTTGpiRVNlVVBWMnhaUmVEZVNhVUF1QVowd2g2SlJQZFpQaTV0T2V5MTlUWE5oQWV4V25OQzF0V29yUG83NWxscmFQUFVCa2c5UHpZZVlQUGtOamdkYTFuRWp6ZTc1QQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Doctissimo](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNYnA5ZjB4aTVqTGROWUxJaThDbHpWcXNRTFZ3M1o1YXZfVmVCSERYd2l5bVNKSjVEWEtDM1NFWDZPSUl1Nm1VVTVDRF9fcGtwMGtJVGhleGtmOVZqQW9xcHVfS1E0cUJyUjNoZWZQZmNYWVhURUxMOUYzcUVTTGpiRVNlVVBWMnhaUmVEZVNhVUF1QVowd2g2SlJQZFpQaTV0T2V5MTlUWE5oQWV4V25OQzF0V29yUG83NWxscmFQUFVCa2c5UHpZZVlQUGtOamdkYTFuRWp6ZTc1QQ?oc=5)
-
----
-
-### [Médicaments contre l'hypertension : 4 idées reçues dangereuses](https://news.google.com/rss/articles/CBMidkFVX3lxTE16cGxfZ2Y3cFNpS3dhcS1BS3FyY2FiRDJfQVZBYzlZTUlhYTZKNER2Ql95YTdCNTZDVDFtM2VMcWhoNTAwSHMxU2RpUUJfWmkzNWlSME5QVmU1a1R5VkFNbVlXQWNDNERrRTR4dmktaW1TRUFYZmc?oc=5)
-
-2026-12-09 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Lien: “hypertension” → indication d'origine</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMidkFVX3lxTE16cGxfZ2Y3cFNpS3dhcS1BS3FyY2FiRDJfQVZBYzlZTUlhYTZKNER2Ql95YTdCNTZDVDFtM2VMcWhoNTAwSHMxU2RpUUJfWmkzNWlSME5QVmU1a1R5VkFNbVlXQWNDNERrRTR4dmktaW1TRUFYZmc?oc=5)
 
 ---
 

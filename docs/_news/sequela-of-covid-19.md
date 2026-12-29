@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur covid long (sequela of covid-19)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur covid long (sequela of covid-19). 18 articles, 2 médicaments associés."
+description: "Actualités santé sur covid long (sequela of covid-19). 17 articles, 2 médicaments associés."
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-29
 ---
 
 # Actualités sur covid long (sequela of covid-19)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent covid long (sequela of covid-19) ?">
-<strong>covid long (sequela of covid-19)</strong> compte actuellement <strong>18 articles d’actualité</strong> et 2 médicaments associés.
+<strong>covid long (sequela of covid-19)</strong> compte actuellement <strong>17 articles d’actualité</strong> et 2 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;covid long&nb
 </ul>
 </div>
 
-## Actualités associées (18)
+## Actualités associées (17)
 
 ### [Vaccination, covid long, variants… l’OMS fait le point sur la lutte contre le covid - Le Soir](https://news.google.com/rss/articles/CBMixgFBVV95cUxQd0QxdFk5d2JxTkF4cjVUS0toZ2tDV1dudlBGXzVicUVGRWdrZG84MU5mTDIzejQtVTJIb09mbzhDYUM1SXR2TWlndm45SHdNbEtxY05fcmNtWmg2a1Nuclh4dHQ2UUhBNzRZZGctSGlMR2RfbXBCWTlDTHowSzNDVFl4OUo5eWVxLVJuVTI1WE5MZVNQMWFMaGtJWkQ0Ml84R0k1b1VxWEFIUXV2ZGR3cEdYWEJqeEJwODc1X3dadGhOT0I3b3c?oc=5)
 
@@ -166,14 +166,6 @@ Source: [Politis.fr](https://news.google.com/rss/articles/CBMipgFBVV95cUxQdHprUn
 2026-12-01
 
 Source: [Politis.fr](https://news.google.com/rss/articles/CBMimAFBVV95cUxQYk5PMS1ETllKNHdBZlF3ay1GeVZHaG5PdXYyUmZncXByOHVBbDZuRlczekdnMWdScjBuQ0dwQlJlNDFGLXhrLWFudWZRaUhyUEdHa0I5S1lSNWprUlJyNDhxOW1BazVqWXhNOVRESFM3aUd6NEdZa29nckt1QzlGZE9mMkhfQWk4dkpMdlJYWHVfMGFFSXFESA?oc=5)
-
----
-
-### [Covid long : quatre ans après l’infection, un adulte sur deux souffre encore de difficultés respiratoires](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdWhoN1dYYlNnYmZyck1GZ0Y1T0x0bERpMXdUcmFrUmlYSTJmUGFEN25iOEQteDhNQXE2NEpOQ2dia0pocHRXUGxrTTUzTF9ZSnlKT1JveWd0V2wxeGM0NGluZ1RoalNMVXYteEw1UktTVlZhcGVTeFZxZktjZXRlVnZJUGVzcHdOd05CLW8xNEcxdHk3dmkxMGZiNVdWUmFvLV9mVUpNYXFnVEVheDlybmFCSFNjeU5VOGNBaklzUWpEMzByTFp5X2Z1U2FyVjJqN293NXc2eE5SX2xUclZmWE1BZXQwQkY0bFdv?oc=5)
-
-2026-11-29
-
-Source: [Doctissimo](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdWhoN1dYYlNnYmZyck1GZ0Y1T0x0bERpMXdUcmFrUmlYSTJmUGFEN25iOEQteDhNQXE2NEpOQ2dia0pocHRXUGxrTTUzTF9ZSnlKT1JveWd0V2wxeGM0NGluZ1RoalNMVXYteEw1UktTVlZhcGVTeFZxZktjZXRlVnZJUGVzcHdOd05CLW8xNEcxdHk3dmkxMGZiNVdWUmFvLV9mVUpNYXFnVEVheDlybmFCSFNjeU5VOGNBaklzUWpEMzByTFp5X2Z1U2FyVjJqN293NXc2eE5SX2xUclZmWE1BZXQwQkY0bFdv?oc=5)
 
 ---
 

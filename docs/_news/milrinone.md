@@ -43,6 +43,16 @@ Cette page associe les indications prédites par l’IA pour Milrinone aux derni
 
 ## Actualités associées (50)
 
+### [De plus en plus de jeunes consultent un médecin pour des problèmes de chute de cheveux et de calvitie.](https://news.google.com/rss/articles/CBMihgFBVV95cUxNTDVFREZXbGtSbFNMNnhUTmhoZUJjNzh1a0drTVdxQ24xUExaSzA4dnJlcUx4RXJ2SXRYQWxWN2RMbUV3VWVRY0F6R2NWS2ZLaG9YcDBoSFN0Wjl4dHBScHhRZkY3bE1uQmJfRTliSW5jODRvTTFSVkdEM1ZTTExScVhud1UwQQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">calvitie</span>
+
+<span class="news-basis">Lien: “calvitie” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxNTDVFREZXbGtSbFNMNnhUTmhoZUJjNzh1a0drTVdxQ24xUExaSzA4dnJlcUx4RXJ2SXRYQWxWN2RMbUV3VWVRY0F6R2NWS2ZLaG9YcDBoSFN0Wjl4dHBScHhRZkY3bE1uQmJfRTliSW5jODRvTTFSVkdEM1ZTTExScVhud1UwQQ?oc=5)
+
+---
+
 ### ["Un coiffeur irresponsable" : Lizzo raconte son alopécie et sa greffe de cheveux - Marie Claire](https://news.google.com/rss/articles/CBMisgFBVV95cUxQeGtzRGtpYWd3NnR3Z0N0U1UzM0I2TEhfZ1Z1bDlwUkhVRmlCaHJuX2JiTGRFV2dmcFZqa25BMlNBd3A1dUtjMkNoQmlQbWhQeFVpaHBsTlJrSzBxLXF2RE0yblRoT3FGRlptV0Qza3hCZ204VEdocjBORS1TNnJCdUFlSlIxaFVDYTdXT2MwaWZfNUozVkx5aDRtN3JoSWZvYmJOS2ZJUGNkcmJLNjE0YjR3?oc=5)
 
 2026-12-28 <span class="news-indication-tag">Alopécie</span>
@@ -110,6 +120,16 @@ Source: [Daily Beirut](https://news.google.com/rss/articles/CBMitwFBVV95cUxNYnA4
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [JeChange](https://news.google.com/rss/articles/CBMivgFBVV95cUxQVDdyX3hUdmJxMEZJZ1ZnSDB4SkNTNFdVeHRMTHc4Tl8tVEZJVUFiZ25FWHJpa0hQamE3b1JBUUZXZkZDVGhJV3BVcW93VHhqVzdRelM0VkdSQUZnOGRVQWJPSE5DQ1BjVTBMeEVfRC1JWUU3WnQ0Uk85VzBBMDJvQWRMRGZQdjRNMnVYc1d0djFHVmxPSUVFS3BDSWxOdGNNZkpmOEVJV3J1Q0JBaDVVWnNBTWx1LVlXR3NaVHhB?oc=5)
+
+---
+
+### [Bonne nouvelle pour ceux qui souffrent de calvitie : ce peigne électrique pourrait bientôt faire repousser les cheveux des hommes dégarnis - Midi Libre](https://news.google.com/rss/articles/CBMikwJBVV95cUxPdHVMNFpmNHhfQkZqX1FBYTBQbVdnM0h0V2hEX28xdWRjVDlJRnJCelg3cm04b2c1MmtQZU9feF9MZmpzM3UxU2tiaVNJdm5ZWGZTV2pWZEVBQ25uRG5EU0pwNDZNNWdvdi1SSnBFT1R4NkZsUUpTc3pSMFNMVXRKX1R0NFpfVUlUUDRZV2N6X1FmX3F3eWl1VldRWWxZNDZKOExnTDhlb2JxMnZrcVZjeVRYWnA3SU9RbUZabmtkRDhMRlhMcThvN3dJS0dsM2ZmbmZObVVOREpkd2FDWHBYdkx6QjdoZ1F5WThVbEpvRnE5WW1ybEZXUVBFSTYyckpNM2h6S3FTSWRlelZDTVk4NVNNTQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">calvitie</span>
+
+<span class="news-basis">Lien: “calvitie” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L5)</span>
+
+Source: [Midi Libre](https://news.google.com/rss/articles/CBMikwJBVV95cUxPdHVMNFpmNHhfQkZqX1FBYTBQbVdnM0h0V2hEX28xdWRjVDlJRnJCelg3cm04b2c1MmtQZU9feF9MZmpzM3UxU2tiaVNJdm5ZWGZTV2pWZEVBQ25uRG5EU0pwNDZNNWdvdi1SSnBFT1R4NkZsUUpTc3pSMFNMVXRKX1R0NFpfVUlUUDRZV2N6X1FmX3F3eWl1VldRWWxZNDZKOExnTDhlb2JxMnZrcVZjeVRYWnA3SU9RbUZabmtkRDhMRlhMcThvN3dJS0dsM2ZmbmZObVVOREpkd2FDWHBYdkx6QjdoZ1F5WThVbEpvRnE5WW1ybEZXUVBFSTYyckpNM2h6S3FTSWRlelZDTVk4NVNNTQ?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ Source: [mobidevices.com](https://news.google.com/rss/articles/CBMibkFVX3lxTE5mc
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [Actu.fr](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPa0ppTHBSaWVZLWNUVWtZaS1MalhhS2JYbDI0bW5CT2RfOXZOSGN6bjZ0M21LOGJlc1FLQ090OU92dW9xNzVPSmRqUzY3czRUdVhPNzBiX2UtME5oQnRGUjVpOWVKSVA1UjNLX2JPQk0zLVlsMXJZTV9GVmRFN1VieHp5cEpFVVJlUmx1UU1iaXN5SmV5QTBmWUREZHlhdUV0eDRSRVl1bjFIbTBpTlE3aE9ENnJ3Skt5RjFUVTMzcUZQT2NDalBVWTlJYU5NQTBhNVBRZWh6WHNxbUlGa2E4NjZ0OGJsZw?oc=5)
-
----
-
-### [Ipsen : Le traitement d'Ipsen a eu des résultats prometteurs sur les migraines chroniques mais moins sur les formes épisodiques, le laboratoire pharmaceutique recule en Bourse - BFM Bourse](https://news.google.com/rss/articles/CBMi3wJBVV95cUxOOHpOYWJqNUQxLTRmQWFXMU5lR01CWnFWQVk1a3VHSko4VXJKRzAyWXZHZWxVbm8yVVN1UTRRZGRUQW9sWjZuS3ZOMW1YWTJ5WTJkU1dHVjRYXzA2WWN4OTIyWmZiVWR2OHFleHl6NlN3d01Rc3VEOEhJWHplZ0tFcDA3ZERjNGdJWXplaXVuV2o0NHNRN3RIT0FDdHJxcUw3LXN0aWZvQjlNNTVkSVpvcy1LcVRXWmN0ZmpRek01cGM5cW9OdFRqS0czd2E0aTNsMktDcWtIbmM3NWVMdWVLMkhxVEZVRnVKTloxOFc3MUFPZVpyOV9uWmR3bWNGLUdoYTJnUE9GVlFDVUo5Z0tIbFhjLWg4aU5rcml3U3dVMXgyck9MX0NSbU9HR0Y4VWxrdWNYV1g4c0REY2t4SlJRcmhiUTBaclRLWEJlNjdPYmoyQUxibWEtR0ZtSGxlMzg?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraines</span>
-
-<span class="news-basis">Lien: “migraines” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [BFM Bourse](https://news.google.com/rss/articles/CBMi3wJBVV95cUxOOHpOYWJqNUQxLTRmQWFXMU5lR01CWnFWQVk1a3VHSko4VXJKRzAyWXZHZWxVbm8yVVN1UTRRZGRUQW9sWjZuS3ZOMW1YWTJ5WTJkU1dHVjRYXzA2WWN4OTIyWmZiVWR2OHFleHl6NlN3d01Rc3VEOEhJWHplZ0tFcDA3ZERjNGdJWXplaXVuV2o0NHNRN3RIT0FDdHJxcUw3LXN0aWZvQjlNNTVkSVpvcy1LcVRXWmN0ZmpRek01cGM5cW9OdFRqS0czd2E0aTNsMktDcWtIbmM3NWVMdWVLMkhxVEZVRnVKTloxOFc3MUFPZVpyOV9uWmR3bWNGLUdoYTJnUE9GVlFDVUo5Z0tIbFhjLWg4aU5rcml3U3dVMXgyck9MX0NSbU9HR0Y4VWxrdWNYV1g4c0REY2t4SlJRcmhiUTBaclRLWEJlNjdPYmoyQUxibWEtR0ZtSGxlMzg?oc=5)
-
----
-
-### [L'espoir d'une révolution pour les millions de Français souffrant de migraines? Un laboratoire publie les résultats encourageants d'un traitement préventif, qui semble diviser le nombre d'épisodes](https://news.google.com/rss/articles/CBMi4AJBVV95cUxPQzdjVXRJSUpGVTk2X2xsMUlkZXhkQll1QTFIZGRFc3R6ZVAyNGExZ19DVzY0U0JFRTJCRXdHamZrN1ZhQnFuOG1rUnhlVV9HRndBQ0lEaDVIVzB0aUd2SHVYbUhqdEdiTS0yd3E5R3NqMHZQdGxOOWtYOXJtS1dndF96WWV0N3dOZDNUeWZkRTdWdDZWc0FRRUdNdUx1b1dqTU5UYU5pUVhQUkU2d2swLW80eHEtakFlaVlUeUpIZi0tbFd5WFcxQU9WcnVRRVlwaDZvNTZYbTRkekp3VTN5MkxaVVNvV2lnY21QSUZzS05nSmk0SWdBMEtFZGM0WHViV3dxWHFtNWFzNVRCMXl6YTJxVFVGbFF4TzJ3MjZhZ0JEZDZ2b3QyVEVpa1h3ejlGNzRGd0dqbERvdG5mR3YyZG40TUwyY2V4UXhzaFlXNmo3WEZ2ZVhmVERTcHFRWDdI?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraines</span>
-
-<span class="news-basis">Lien: “migraines” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [BFM](https://news.google.com/rss/articles/CBMi4AJBVV95cUxPQzdjVXRJSUpGVTk2X2xsMUlkZXhkQll1QTFIZGRFc3R6ZVAyNGExZ19DVzY0U0JFRTJCRXdHamZrN1ZhQnFuOG1rUnhlVV9HRndBQ0lEaDVIVzB0aUd2SHVYbUhqdEdiTS0yd3E5R3NqMHZQdGxOOWtYOXJtS1dndF96WWV0N3dOZDNUeWZkRTdWdDZWc0FRRUdNdUx1b1dqTU5UYU5pUVhQUkU2d2swLW80eHEtakFlaVlUeUpIZi0tbFd5WFcxQU9WcnVRRVlwaDZvNTZYbTRkekp3VTN5MkxaVVNvV2lnY21QSUZzS05nSmk0SWdBMEtFZGM0WHViV3dxWHFtNWFzNVRCMXl6YTJxVFVGbFF4TzJ3MjZhZ0JEZDZ2b3QyVEVpa1h3ejlGNzRGd0dqbERvdG5mR3YyZG40TUwyY2V4UXhzaFlXNmo3WEZ2ZVhmVERTcHFRWDdI?oc=5)
 
 ---
 

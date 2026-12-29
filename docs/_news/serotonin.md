@@ -43,6 +43,26 @@ Cette page associe les indications prédites par l’IA pour Serotonin aux derni
 
 ## Actualités associées (50)
 
+### [Le soutien des familles à leurs adolescents trans réduit les risques d'anxiété et de dépression sévères et persistantes](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPR0o0V18tdHRScEJOQ0FyczVzcGdIMVFTTWJRZnYtNWk3TWVUZTZQa1gzcXN2RW55MEQ3RWNiT2JhdW55RzdyN3VqS1BxaW9yZmVOMUF4SEUyRUxFb3RjeW0zNzVXeXd6WllSdXVySTd1N3B2ME9OcHlUQjR4RDJWRDFYb2JRZTlTVFpVendlbDNBNm9oZ3B2dDh2ZEstLW9QeGx0MGRfQVE5WjNTMlNpZWNUNld2N3dOeG9qdVcwWF9BWnd0U2k4SS1IM01NY09MWlpDMm5xUQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">anxiété</span>
+
+<span class="news-basis">Lien: “anxiété” → indication prédite «&nbsp;anxiety&nbsp;» (L5)</span>
+
+Source: [Gayvox](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPR0o0V18tdHRScEJOQ0FyczVzcGdIMVFTTWJRZnYtNWk3TWVUZTZQa1gzcXN2RW55MEQ3RWNiT2JhdW55RzdyN3VqS1BxaW9yZmVOMUF4SEUyRUxFb3RjeW0zNzVXeXd6WllSdXVySTd1N3B2ME9OcHlUQjR4RDJWRDFYb2JRZTlTVFpVendlbDNBNm9oZ3B2dDh2ZEstLW9QeGx0MGRfQVE5WjNTMlNpZWNUNld2N3dOeG9qdVcwWF9BWnd0U2k4SS1IM01NY09MWlpDMm5xUQ?oc=5)
+
+---
+
+### [« Le contact avec la nature permet de diminuer l’anxiété et le stress » : à Braine-l’Alleud, un hôpital psychiatrique développe un jardin thérapeutique - RTL Info](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQR1lyYnQ2M21WdHRoUHE0TjdwcDR2bldCLWpSdHp1eElqRXVRYXpLemkyZzZpZllLNUtET0J5Rkw4YnEzZGFwcGtHaEpOQkpuUUpOSHIxTDFLNGxaVUdCVUFldnFBakJhQXlrcHF6REhsY0dIVnBQTXpudF85cVJBaGFCWERHWTl5c1NsdXo5dkVQTkI2SWxtS2dtQVpROGtUQjdrd0t6cWY3dlFQbEs4by1BelZIRTRkRUpPOElDWktsY0MxTWNvRmtLZ0ZRZ0lGWllJUm5YZXl1SmtqeEFZ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">anxiété</span>
+
+<span class="news-basis">Lien: “anxiété” → indication prédite «&nbsp;anxiety&nbsp;» (L5)</span>
+
+Source: [RTL Info](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQR1lyYnQ2M21WdHRoUHE0TjdwcDR2bldCLWpSdHp1eElqRXVRYXpLemkyZzZpZllLNUtET0J5Rkw4YnEzZGFwcGtHaEpOQkpuUUpOSHIxTDFLNGxaVUdCVUFldnFBakJhQXlrcHF6REhsY0dIVnBQTXpudF85cVJBaGFCWERHWTl5c1NsdXo5dkVQTkI2SWxtS2dtQVpROGtUQjdrd0t6cWY3dlFQbEs4by1BelZIRTRkRUpPOElDWktsY0MxTWNvRmtLZ0ZRZ0lGWllJUm5YZXl1SmtqeEFZ?oc=5)
+
+---
+
 ### [Anxiété, dépression, troubles de la mémoire… ce que le sucre fait à notre cerveau - we demain](https://news.google.com/rss/articles/CBMitwFBVV95cUxNVGZCVzhEM0cxMGVPTEdUdzNoR1ZDUzN5VmMySHZYUVdHamhldU96WG90aklTWHBZcXlSRUZCZGNBZjIxQWhZclBaZFRxVmx3TEFvZXlDY0RuYkpHVmVGYS00bFhuaVh5aTVxS0ZwLVR4M2V3N2dyVUxMeHNkTkc3VGVSZmRuQ0NMbnhDMmNaUlRheEZCd1Q1Vm5ZOTBQdWJHX0xCQVAybmlMX0xMUW16SzVSc2JxZjg?oc=5)
 
 2026-12-27 <span class="news-indication-tag">anxiété</span>
@@ -521,26 +541,6 @@ Source: [BFM](https://news.google.com/rss/articles/CBMi4AJBVV95cUxPQzdjVXRJSUpGV
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [Frandroid](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbVhmbFdXZjVWc1ZoM3h6Wjh2THBBRDFHcHdNX0M2Z0NtWE10Mld1ZEJha18tRGVFTGZHUTdXbThWV3JxT0R2R0tTQm5wVHVyWWRFMnBqeS14NVJaNktFZTBram1sTjZwLU5OeDMzYV9NMGhZT1Q4Nkx4ZTlBRFJ1V09KZHVmUlZQdEEweEpQN0N5Qk9FQTgxVjRXZlV4dWxhU0tXcWQ3UmF3X2xMZzNxUkNoUlRhdlR6amIyWVBvYnJsbXZMTk5GVEhJTm8xMFVDU0ZrVE51WjhsUWh1QkE?oc=5)
-
----
-
-### [Les analystes restent prudents sur Ipsen après des données sur le traitement préventif de la migraine - Zonebourse Suisse](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQTmU5NlVRakFxZW03UXJEaF9qa0pGUVcyUWwxaVYzZXNCSWJGTWIzaXh1QnU0Xy1uWGxkeGwtM0V6QjdhX2NjZzc2OXZYMlVSWnFqemQ3TDJzdWlMQU45WTNHV25oRGhEWHRjbmxfXzU4YmNIWkNURGJwT1NueTJQUWs5ZXluQW85V1J4bE8xY0I0ZGptSTY5MXdzQWNQTW5Jd2ZaRVp0djVpR0t0VEpXSjlwWlU3YlJCYXVlZVE5Rzh4TXFkai1JdVJVY1JLT1h1ZldHN2tKTG1qeXVpek10aHJXdVZGZi1zN0VMT0U5WE9EUQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Zonebourse Suisse](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQTmU5NlVRakFxZW03UXJEaF9qa0pGUVcyUWwxaVYzZXNCSWJGTWIzaXh1QnU0Xy1uWGxkeGwtM0V6QjdhX2NjZzc2OXZYMlVSWnFqemQ3TDJzdWlMQU45WTNHV25oRGhEWHRjbmxfXzU4YmNIWkNURGJwT1NueTJQUWs5ZXluQW85V1J4bE8xY0I0ZGptSTY5MXdzQWNQTW5Jd2ZaRVp0djVpR0t0VEpXSjlwWlU3YlJCYXVlZVE5Rzh4TXFkai1JdVJVY1JLT1h1ZldHN2tKTG1qeXVpek10aHJXdVZGZi1zN0VMT0U5WE9EUQ?oc=5)
-
----
-
-### [Migraine : une nouvelle toxine botulique aux portes de l'autorisation de mise sur le marché](https://news.google.com/rss/articles/CBMixwFBVV95cUxQNFZIMVVRTnctZVljcDRWelUtaWRVREUzblJwcmlFYzhFanNmTF9PSmJjUWp5SlAtM3FFRl9hR0h5OG9TS0xyN0Q4YWFldzZTd0FMR3RLbVk0Tk1yYXNaZVVzbDZCTEZ5ekFCc1RlajNnR1VYU2ZpMS1vdWtaa3ByLUtrdWo3TkJnd2F5OHI2c1dyb3h0dE04NVRVdnRTNTV5WG5nU1lIRWsyVEJKT3ZrZDcwUl8zdUpXTi1Pek1ieGRKV0ZpTC1B?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Whatsupdoc](https://news.google.com/rss/articles/CBMixwFBVV95cUxQNFZIMVVRTnctZVljcDRWelUtaWRVREUzblJwcmlFYzhFanNmTF9PSmJjUWp5SlAtM3FFRl9hR0h5OG9TS0xyN0Q4YWFldzZTd0FMR3RLbVk0Tk1yYXNaZVVzbDZCTEZ5ekFCc1RlajNnR1VYU2ZpMS1vdWtaa3ByLUtrdWo3TkJnd2F5OHI2c1dyb3h0dE04NVRVdnRTNTV5WG5nU1lIRWsyVEJKT3ZrZDcwUl8zdUpXTi1Pek1ieGRKV0ZpTC1B?oc=5)
 
 ---
 

@@ -3,7 +3,7 @@ layout: default
 title: "Actualités sur anxiété (anxiety)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur anxiété (anxiety). 19 articles, 5 médicaments associés."
+description: "Actualités santé sur anxiété (anxiety). 21 articles, 5 médicaments associés."
 permalink: /news/anxiety/
 last_modified_at: 2026-12-29
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent anxiété (anxiety) ?">
-<strong>anxiété (anxiety)</strong> compte actuellement <strong>19 articles d’actualité</strong> et 5 médicaments associés.
+<strong>anxiété (anxiety)</strong> compte actuellement <strong>21 articles d’actualité</strong> et 5 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,23 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;anxiété&nbs
 </ul>
 </div>
 
-## Actualités associées (19)
+## Actualités associées (21)
+
+### [Le soutien des familles à leurs adolescents trans réduit les risques d'anxiété et de dépression sévères et persistantes](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPR0o0V18tdHRScEJOQ0FyczVzcGdIMVFTTWJRZnYtNWk3TWVUZTZQa1gzcXN2RW55MEQ3RWNiT2JhdW55RzdyN3VqS1BxaW9yZmVOMUF4SEUyRUxFb3RjeW0zNzVXeXd6WllSdXVySTd1N3B2ME9OcHlUQjR4RDJWRDFYb2JRZTlTVFpVendlbDNBNm9oZ3B2dDh2ZEstLW9QeGx0MGRfQVE5WjNTMlNpZWNUNld2N3dOeG9qdVcwWF9BWnd0U2k4SS1IM01NY09MWlpDMm5xUQ?oc=5)
+
+2026-12-29
+
+Source: [Gayvox](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPR0o0V18tdHRScEJOQ0FyczVzcGdIMVFTTWJRZnYtNWk3TWVUZTZQa1gzcXN2RW55MEQ3RWNiT2JhdW55RzdyN3VqS1BxaW9yZmVOMUF4SEUyRUxFb3RjeW0zNzVXeXd6WllSdXVySTd1N3B2ME9OcHlUQjR4RDJWRDFYb2JRZTlTVFpVendlbDNBNm9oZ3B2dDh2ZEstLW9QeGx0MGRfQVE5WjNTMlNpZWNUNld2N3dOeG9qdVcwWF9BWnd0U2k4SS1IM01NY09MWlpDMm5xUQ?oc=5)
+
+---
+
+### [« Le contact avec la nature permet de diminuer l’anxiété et le stress » : à Braine-l’Alleud, un hôpital psychiatrique développe un jardin thérapeutique - RTL Info](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQR1lyYnQ2M21WdHRoUHE0TjdwcDR2bldCLWpSdHp1eElqRXVRYXpLemkyZzZpZllLNUtET0J5Rkw4YnEzZGFwcGtHaEpOQkpuUUpOSHIxTDFLNGxaVUdCVUFldnFBakJhQXlrcHF6REhsY0dIVnBQTXpudF85cVJBaGFCWERHWTl5c1NsdXo5dkVQTkI2SWxtS2dtQVpROGtUQjdrd0t6cWY3dlFQbEs4by1BelZIRTRkRUpPOElDWktsY0MxTWNvRmtLZ0ZRZ0lGWllJUm5YZXl1SmtqeEFZ?oc=5)
+
+2026-12-29
+
+Source: [RTL Info](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQR1lyYnQ2M21WdHRoUHE0TjdwcDR2bldCLWpSdHp1eElqRXVRYXpLemkyZzZpZllLNUtET0J5Rkw4YnEzZGFwcGtHaEpOQkpuUUpOSHIxTDFLNGxaVUdCVUFldnFBakJhQXlrcHF6REhsY0dIVnBQTXpudF85cVJBaGFCWERHWTl5c1NsdXo5dkVQTkI2SWxtS2dtQVpROGtUQjdrd0t6cWY3dlFQbEs4by1BelZIRTRkRUpPOElDWktsY0MxTWNvRmtLZ0ZRZ0lGWllJUm5YZXl1SmtqeEFZ?oc=5)
+
+---
 
 ### [Anxiété, dépression, troubles de la mémoire… ce que le sucre fait à notre cerveau - we demain](https://news.google.com/rss/articles/CBMitwFBVV95cUxNVGZCVzhEM0cxMGVPTEdUdzNoR1ZDUzN5VmMySHZYUVdHamhldU96WG90aklTWHBZcXlSRUZCZGNBZjIxQWhZclBaZFRxVmx3TEFvZXlDY0RuYkpHVmVGYS00bFhuaVh5aTVxS0ZwLVR4M2V3N2dyVUxMeHNkTkc3VGVSZmRuQ0NMbnhDMmNaUlRheEZCd1Q1Vm5ZOTBQdWJHX0xCQVAybmlMX0xMUW16SzVSc2JxZjg?oc=5)
 

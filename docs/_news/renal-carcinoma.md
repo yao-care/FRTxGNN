@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur cancer du rein (renal carcinoma)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur cancer du rein (renal carcinoma). 7 articles, 2 médicaments associés."
+description: "Actualités santé sur cancer du rein (renal carcinoma). 8 articles, 2 médicaments associés."
 permalink: /news/renal-carcinoma/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-29
 ---
 
 # Actualités sur cancer du rein (renal carcinoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent cancer du rein (renal carcinoma) ?">
-<strong>cancer du rein (renal carcinoma)</strong> compte actuellement <strong>7 articles d’actualité</strong> et 2 médicaments associés.
+<strong>cancer du rein (renal carcinoma)</strong> compte actuellement <strong>8 articles d’actualité</strong> et 2 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;cancer du rei
 </ul>
 </div>
 
-## Actualités associées (7)
+## Actualités associées (8)
+
+### [Cancer du rein : l'hôpital de Roanne opère avec l'aide d'un robot](https://news.google.com/rss/articles/CBMilwFBVV95cUxOaXl3QXVjdjVpbGs3WnlHQlgwQldIdFhILXlfdndhMll1YWRBaGt4V1k5czgwenpkd1ZpUzZ4VnFSMEVWTkdBTVYyTGl6WFR5dGc1QjVwaUxGbllsU0dBZnV3Sm1tS2ZDQWduY3JhdE5MUFFMb094VG5VYTdqMlVYOW1aVGZ0OXNRUnJ5bWllRUR3Mk9vVWtV?oc=5)
+
+2026-12-29
+
+Source: [TL7](https://news.google.com/rss/articles/CBMilwFBVV95cUxOaXl3QXVjdjVpbGs3WnlHQlgwQldIdFhILXlfdndhMll1YWRBaGt4V1k5czgwenpkd1ZpUzZ4VnFSMEVWTkdBTVYyTGl6WFR5dGc1QjVwaUxGbllsU0dBZnV3Sm1tS2ZDQWduY3JhdE5MUFFMb094VG5VYTdqMlVYOW1aVGZ0OXNRUnJ5bWllRUR3Mk9vVWtV?oc=5)
+
+---
 
 ### [Suite à deux symptômes inhabituels, la jeune fille a consulté un médecin et a découvert qu'elle avait un cancer du rein.](https://news.google.com/rss/articles/CBMijAFBVV95cUxPcUJTLW15QjdyX29ydWFwUGtVMWFCd1B2UDJnUVlpc0dkc0FsUDJ5MzU5TnNQQzNwZHZNc1dlb2trbWFab0c1NktvZ29LLU13cjBLVE9qZDd1UWRBdXRQamxmd3NaZmVLdEdUQ20tMmxoaDIyWlpWTWt3VnVob19CYzZnclU1RkcwTng2Sw?oc=5)
 

@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Temsirolimus. 3 indications prédites."
 permalink: /news/temsirolimus/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-29
 ---
 
 # Actualités sur Temsirolimus
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Temsirolimus ?">
-<strong>Temsirolimus</strong> compte actuellement <strong>7 articles d’actualité</strong> et 3 indications prédites.
+<strong>Temsirolimus</strong> compte actuellement <strong>8 articles d’actualité</strong> et 3 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ Cette page associe les indications prédites par l’IA pour Temsirolimus aux de
 <p><a href="{{ '/drugs/temsirolimus/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (7)
+## Actualités associées (8)
+
+### [Cancer du rein : l'hôpital de Roanne opère avec l'aide d'un robot](https://news.google.com/rss/articles/CBMilwFBVV95cUxOaXl3QXVjdjVpbGs3WnlHQlgwQldIdFhILXlfdndhMll1YWRBaGt4V1k5czgwenpkd1ZpUzZ4VnFSMEVWTkdBTVYyTGl6WFR5dGc1QjVwaUxGbllsU0dBZnV3Sm1tS2ZDQWduY3JhdE5MUFFMb094VG5VYTdqMlVYOW1aVGZ0OXNRUnJ5bWllRUR3Mk9vVWtV?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">cancer du rein</span>
+
+<span class="news-basis">Lien: “cancer du rein” → indication d'origine</span>
+
+Source: [TL7](https://news.google.com/rss/articles/CBMilwFBVV95cUxOaXl3QXVjdjVpbGs3WnlHQlgwQldIdFhILXlfdndhMll1YWRBaGt4V1k5czgwenpkd1ZpUzZ4VnFSMEVWTkdBTVYyTGl6WFR5dGc1QjVwaUxGbllsU0dBZnV3Sm1tS2ZDQWduY3JhdE5MUFFMb094VG5VYTdqMlVYOW1aVGZ0OXNRUnJ5bWllRUR3Mk9vVWtV?oc=5)
+
+---
 
 ### [Suite à deux symptômes inhabituels, la jeune fille a consulté un médecin et a découvert qu'elle avait un cancer du rein.](https://news.google.com/rss/articles/CBMijAFBVV95cUxPcUJTLW15QjdyX29ydWFwUGtVMWFCd1B2UDJnUVlpc0dkc0FsUDJ5MzU5TnNQQzNwZHZNc1dlb2trbWFab0c1NktvZ29LLU13cjBLVE9qZDd1UWRBdXRQamxmd3NaZmVLdEdUQ20tMmxoaDIyWlpWTWt3VnVob19CYzZnclU1RkcwTng2Sw?oc=5)
 
