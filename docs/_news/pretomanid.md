@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Pretomanid. 5 indications prédites."
 permalink: /news/pretomanid/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # Actualités sur Pretomanid
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Pretomanid ?">
-<strong>Pretomanid</strong> compte actuellement <strong>7 articles d’actualité</strong> et 5 indications prédites.
+<strong>Pretomanid</strong> compte actuellement <strong>8 articles d’actualité</strong> et 5 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -30,14 +30,24 @@ Cette page associe les indications prédites par l’IA pour Pretomanid aux dern
 <li>Candidose (candidiasis)</li>
 <li>Lèpre (leprosy)</li>
 <li>Maladie coronarienne (coronary artery disease)</li>
-<li>myocardial ischemia</li>
+<li class="indication-matched">myocardial ischemia<span class="indication-tag">📰 ischémie myocardique</span></li>
 <li>anomalous left coronary artery from the pulmonary artery</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/pretomanid/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (7)
+## Actualités associées (8)
+
+### [Des douleurs thoraciques et un essoufflement doivent être observés chez les patients souffrant d'insuffisance cardiaque ou d'ischémie myocardique, ce qui fait suspecter un choc cardiogénique.](https://news.google.com/rss/articles/CBMimAFBVV95cUxPcXF1cHRZSkV1VW9HbXNqNVJ5M1I5ZmJtT1lKdkdIYmtOOEZjOTVzZWlONHF3MWEtTFg4NFotNVRkclNCZ3FRczlCakIzQWY3NldxcmVmdWI5clJyVHBQT3hmY1RnREV1Z1VEdENXeHlxdXp4NHRQdEIxa2hKMmZ6dkVYRUF4T3VmMFFXR1hlRWhmdk10dTN4Mw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">insuffisance cardiaque</span> <span class="news-indication-tag">ischémie myocardique</span>
+
+<span class="news-basis">Lien: “ischémie myocardique” → indication prédite «&nbsp;myocardial ischemia&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxPcXF1cHRZSkV1VW9HbXNqNVJ5M1I5ZmJtT1lKdkdIYmtOOEZjOTVzZWlONHF3MWEtTFg4NFotNVRkclNCZ3FRczlCakIzQWY3NldxcmVmdWI5clJyVHBQT3hmY1RnREV1Z1VEdENXeHlxdXp4NHRQdEIxa2hKMmZ6dkVYRUF4T3VmMFFXR1hlRWhmdk10dTN4Mw?oc=5)
+
+---
 
 ### [Son cimetière a disparu : à Montbron, cette chapelle est le dernier vestige de la lèpre et de la peste - Charente Libre](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOeUNvbEF2aEdSTEJKNm95c0tpQVpJeFRabkxPWmJER2RMZmJ0WTZ0bUpxemlpcUdlc1ZMNk14a21IMl9yemNHZVhwUmczTUhrdkgwQUt0dTltUjZMRW4zLWJtOTJXZ01idURPOHZpdWRUZVZHSjV4SldVdEo1akNFRUhTZVN4YkZxV0sxRUpXTHMtbXdod2l3eU1GWHU2ZTNkTWtCV283bFdKeTVEVURTRVJxTUx5VTdvOWlPS0VIWTRYOWRKcHozT2M3SndILTl0VUM5RmxqcWZlVjk4Unh1WExGUk1mbWpMNWEzZWw4MS0?oc=5)
 

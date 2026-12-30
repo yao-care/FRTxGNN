@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur mélanome (melanoma)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur mélanome (melanoma). 15 articles, 2 médicaments associés."
+description: "Actualités santé sur mélanome (melanoma). 16 articles, 2 médicaments associés."
 permalink: /news/melanoma/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-30
 ---
 
 # Actualités sur mélanome (melanoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent mélanome (melanoma) ?">
-<strong>mélanome (melanoma)</strong> compte actuellement <strong>15 articles d’actualité</strong> et 2 médicaments associés.
+<strong>mélanome (melanoma)</strong> compte actuellement <strong>16 articles d’actualité</strong> et 2 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;mélanome&nbs
 </ul>
 </div>
 
-## Actualités associées (15)
+## Actualités associées (16)
+
+### [Cancer du pancréas, mélanome et hépatite B marquent les avancées sanitaires de 2026](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdTVTRFVMODRQVHZjdFd6ancyUDFFd1VvUnNLdGZDRlE0RVNTMDUzM1pwQjZDdVFTOHlkeWxIMDJuUHRrdDMyS3BIUE0wMmE5dTVDWEo3a1pwTUp2U1NydmFkRjhlTkctM21KWlJjTHQtZXFmaUZucDFrVnRfcG9QWWxQck5DZnVEZzhCQnpqN095ckdvSU9JVmV6LTU2QnR5VGY5MlNfRllDYVVUZjY5NmdXU0NvZFQw0gG-AUFVX3lxTE1MbmUtVFdnTXRodG5jODJ3M3REX3B2cVhBbEg4RGZWUmEtZlQ1NlpvSGNjQTQ3T0JNWVNnYnhTajcwLWw3LVpTSk80TDdMRjRSQWxHU0tYS0lmVXUwWk1XcW81NXJRaGZvck5rblpESlZ5X0pqMV9CdnRCTHFoLXo1d2tMRzN3VGxpbGY4dzVNTy0wUC00V1BvTFQ4Q0FQOHZ4T2FuRnZGUTRtS1lpUkx3VHZUTW5ZTDI4S0hFVWc?oc=5)
+
+2026-12-30
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdTVTRFVMODRQVHZjdFd6ancyUDFFd1VvUnNLdGZDRlE0RVNTMDUzM1pwQjZDdVFTOHlkeWxIMDJuUHRrdDMyS3BIUE0wMmE5dTVDWEo3a1pwTUp2U1NydmFkRjhlTkctM21KWlJjTHQtZXFmaUZucDFrVnRfcG9QWWxQck5DZnVEZzhCQnpqN095ckdvSU9JVmV6LTU2QnR5VGY5MlNfRllDYVVUZjY5NmdXU0NvZFQw0gG-AUFVX3lxTE1MbmUtVFdnTXRodG5jODJ3M3REX3B2cVhBbEg4RGZWUmEtZlQ1NlpvSGNjQTQ3T0JNWVNnYnhTajcwLWw3LVpTSk80TDdMRjRSQWxHU0tYS0lmVXUwWk1XcW81NXJRaGZvck5rblpESlZ5X0pqMV9CdnRCTHFoLXo1d2tMRzN3VGxpbGY4dzVNTy0wUC00V1BvTFQ4Q0FQOHZ4T2FuRnZGUTRtS1lpUkx3VHZUTW5ZTDI4S0hFVWc?oc=5)
+
+---
 
 ### [Merck et Moderna obtiennent un examen prioritaire dans le mélanome - Zonebourse Suisse](https://news.google.com/rss/articles/CBMixAFBVV95cUxNTHBOV0hOR0VEa1kzVmVHZ0xZSW9lWEVmdUN3Nmp3Wm9fUm1uV2Fhc0dZbTc1dUhmbVVPNWdBYy1QVDUyOWkxX0UycVFGTjRsOE0wcnFMT3BWbTRxSEVhZGZNcmVZUWFSQkhmTUNSY2lQSzh1akYtLUdUcndRcTVVX1dfUU9OX25vNWFjRTZSM1lsUnBkWUhDVVN5dnNRelpkRnNBNTUwaXFXdHAxcVBpXzJ4WGZ1ZU5aQlVsX3JWOW52dFN6?oc=5)
 

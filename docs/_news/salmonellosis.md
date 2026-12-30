@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur salmonelle (salmonellosis)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur salmonelle (salmonellosis). 28 articles, 4 médicaments associés."
+description: "Actualités santé sur salmonelle (salmonellosis). 27 articles, 4 médicaments associés."
 permalink: /news/salmonellosis/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Actualités sur salmonelle (salmonellosis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent salmonelle (salmonellosis) ?">
-<strong>salmonelle (salmonellosis)</strong> compte actuellement <strong>28 articles d’actualité</strong> et 4 médicaments associés.
+<strong>salmonelle (salmonellosis)</strong> compte actuellement <strong>27 articles d’actualité</strong> et 4 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;salmonelle&nb
 </ul>
 </div>
 
-## Actualités associées (28)
+## Actualités associées (27)
 
 ### [Salmonelle : des rôtis de volaille rappelés dans toute la France - Orange Actualités](https://news.google.com/rss/articles/CBMizwFBVV95cUxNdjFJOGhPZ1BRU1hUcDFHcmVUZU5jb25jY3NUdDJNOERPejhVVzBla2R3MklOYzctZzh5VDZIYVlUMUowY0JNUHV1Tl81WXBMTnlyLTVnUXZWTVFPT24wSWZ2cEp3MlFDU2FST0IzMDc1bjZZdUQ5UmdyS3RYaVd1Q01kSUhheERpbWtjakZ5aGVYTTdEUjZ3Y3kzUDFmUEhySjN2NGJZREo3bnBRSG5oSHpBNG95b2t3TUp4MG9kVXlpdC1BTHd5YW1XMWFqRnM?oc=5)
 
@@ -248,14 +248,6 @@ Source: [www.reussir.fr](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQV
 2026-12-01
 
 Source: [Passeport Santé](https://news.google.com/rss/articles/CBMitAFBVV95cUxNbU1jLVBEV19ETFctWmRqNllxOVJiMG9ubjB4aXhaQV8zYm13Tkc5QkdBRUhIa0ViUVZsaTliVUlOWFg5cU1vOWhWamIwa2hiTTNvUFFhR0J6UjhpSU5MdmRETXVRUVVULXQ2UE9md2lLRHZ4bEN4V3pmOTJmSkdpcUU2VlhER1QzNlVyaU4xYWc0c0dqSE5pMTlxSTU1amtneFJnclR2TEdlUVlBQ0gxdmVWV2Y?oc=5)
-
----
-
-### [Rappel : araignée de porc marinée contaminée à la salmonelle à Saint-Étienne-de-Tulmont - Passeport Santé](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVXhDZE5uV0lZdVNoWnY5RXI4R3ZsTHVTSWZ2WHVnWE9jMl92N3BkdFllSVJiVXlxY0wzNUpRRzNwTGJzQVBQNDBzNS10RGFyY2dVYW11VXNiTkJZdFFYZmE1ZEttdEE2ZXh2YUdDbHBvZUI1dk51VDhOLVZ4cTBxVTAwVHJPODZWM2dsSVItNkVMaTlWQ1VXSzR5eS03ZGZ3elBLTFY5YThwRmt2cXd1cW5xMTMxVkRmSUdUZDE2S2N4cm82U2dxQUJQd2g4dGk0dVE?oc=5)
-
-2026-11-30
-
-Source: [Passeport Santé](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVXhDZE5uV0lZdVNoWnY5RXI4R3ZsTHVTSWZ2WHVnWE9jMl92N3BkdFllSVJiVXlxY0wzNUpRRzNwTGJzQVBQNDBzNS10RGFyY2dVYW11VXNiTkJZdFFYZmE1ZEttdEE2ZXh2YUdDbHBvZUI1dk51VDhOLVZ4cTBxVTAwVHJPODZWM2dsSVItNkVMaTlWQ1VXSzR5eS03ZGZ3elBLTFY5YThwRmt2cXd1cW5xMTMxVkRmSUdUZDE2S2N4cm82U2dxQUJQd2g4dGk0dVE?oc=5)
 
 ---
 

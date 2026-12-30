@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Ropinirole. 10 indications prédites."
 permalink: /news/ropinirole/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Actualités sur Ropinirole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Ropinirole ?">
-<strong>Ropinirole</strong> compte actuellement <strong>43 articles d’actualité</strong> et 10 indications prédites.
+<strong>Ropinirole</strong> compte actuellement <strong>42 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Cette page associe les indications prédites par l’IA pour Ropinirole aux dern
 <p><a href="{{ '/drugs/ropinirole/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (43)
+## Actualités associées (42)
 
 ### [Trouble bipolaire ou schizophrénie, l'assurance de prêt refuse de payer ou annule le contrat : contester le refus et faire prendre en charge le crédit - Hassan KOHEN](https://news.google.com/rss/articles/CBMizgFBVV95cUxOUXpZMm9DcHF5TnM5WE12bEd4RVI5WXdtaHdNMTRfS29wS2w4Z1FWMy1OT2Jxc19HU2NSTGFDVXV2aDBxYTZrbGctY0hJWkV6TngzV3J1VHg0OThLRzVRU3NqVllmZkdLSHl2YVZodnR3U3lTMlhzazAyV2R1d0hzRS02V1pkMjB1Tkd3LV9IbkZBbDI4MUdSSkN4OVpkOThGVnFKd0FuSmNjbWRKYVoyRDR3UWs3dG4wNGFfZWNxaU0yT1ppb1ZyejRhdkVQdw?oc=5)
 
@@ -461,16 +461,6 @@ Source: [Doctissimo](https://news.google.com/rss/articles/CBMixgFBVV95cUxNSkhVbV
 <span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L3)</span>
 
 Source: [Le Media Social](https://news.google.com/rss/articles/CBMipAFBVV95cUxOdEVLcFBYRDROTjMwZGZaMGdmdUU3VnNXN0wyVHFhdDdETXEtY2tMMXV6dnhWaDlmSFRVeWZ6ZHV1S05QdnFKMUljdG8yMFBvdWFxVGFmR0N5Y0RBb1Z0NjhNa0xHX19GR0xjcnJlWURiR1VhU2I5bUdaSlZWa2ViWi1LTHdUbVRFVmtoVVRVamRUQlk0LWk1dXRWYkdER3FSNmJ2dg?oc=5)
-
----
-
-### [L'usage des médicaments contre le TDAH s'est stabilisé chez les jeunes Québécois - Université de Montréal](https://news.google.com/rss/articles/CBMiygFBVV95cUxOTjFTQzMtV1FFNmNPaW9tczhBNU5hVDE5cjUxRjZ1VUZ3ZFFGRHZncHZkaDRZSXg2WmxrSHVCdi11a1ZpcVkzVW1rbXpRMjFtY21fblg3TWJiYTE2SzdzcThjR2NrcEMxRzJCMHJEU0s3ek1qSEdXZEVHa1l5OE1XeHZwazVVLVQ4bU9GMHdmeXc2Tk56LVoxSEtGaVFySTE2VGdvc0I5c0pPcHhvYmVodGRMMkVuYmJoSmloWE9iLVllYk9lOVhaYTNB?oc=5)
-
-2026-11-30 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L3)</span>
-
-Source: [Université de Montréal](https://news.google.com/rss/articles/CBMiygFBVV95cUxOTjFTQzMtV1FFNmNPaW9tczhBNU5hVDE5cjUxRjZ1VUZ3ZFFGRHZncHZkaDRZSXg2WmxrSHVCdi11a1ZpcVkzVW1rbXpRMjFtY21fblg3TWJiYTE2SzdzcThjR2NrcEMxRzJCMHJEU0s3ek1qSEdXZEVHa1l5OE1XeHZwazVVLVQ4bU9GMHdmeXc2Tk56LVoxSEtGaVFySTE2VGdvc0I5c0pPcHhvYmVodGRMMkVuYmJoSmloWE9iLVllYk9lOVhaYTNB?oc=5)
 
 ---
 

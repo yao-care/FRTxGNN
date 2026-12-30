@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur hémorragie cérébrale (intracerebral hemorrhage)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur hémorragie cérébrale (intracerebral hemorrhage). 3 articles, 3 médicaments associés."
+description: "Actualités santé sur hémorragie cérébrale (intracerebral hemorrhage). 4 articles, 3 médicaments associés."
 permalink: /news/intracerebral-hemorrhage/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-30
 ---
 
 # Actualités sur hémorragie cérébrale (intracerebral hemorrhage)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent hémorragie cérébrale (intracerebral hemorrhage) ?">
-<strong>hémorragie cérébrale (intracerebral hemorrhage)</strong> compte actuellement <strong>3 articles d’actualité</strong> et 3 médicaments associés.
+<strong>hémorragie cérébrale (intracerebral hemorrhage)</strong> compte actuellement <strong>4 articles d’actualité</strong> et 3 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;hémorragie c
 </ul>
 </div>
 
-## Actualités associées (3)
+## Actualités associées (4)
+
+### [Un séminariste victime d’une hémorragie cérébrale quelques jours après une audience avec le pape Léon XIV](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbF9uNVlFUXY5LTdsWjJCWTNoeVFORWhIbjRDNGhGSGNMZnBTN0dqdTU3elJld0lRc256X0NjRzJoQi1FNnpsN21ueVc2Y0ZfWE5SRW4zZXNuQ1RaT19oLW13NHRpTUx0WkxTTVRqWGh1aDRseG94dUo5RU5KYXMzeHl0QUxVelRpa2d5U2JtZGhqZHJnWE5Ja3lBdXkzSTh5VmI2cFROVUN4R3M?oc=5)
+
+2026-12-27
+
+Source: [Periskopi](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbF9uNVlFUXY5LTdsWjJCWTNoeVFORWhIbjRDNGhGSGNMZnBTN0dqdTU3elJld0lRc256X0NjRzJoQi1FNnpsN21ueVc2Y0ZfWE5SRW4zZXNuQ1RaT19oLW13NHRpTUx0WkxTTVRqWGh1aDRseG94dUo5RU5KYXMzeHl0QUxVelRpa2d5U2JtZGhqZHJnWE5Ja3lBdXkzSTh5VmI2cFROVUN4R3M?oc=5)
+
+---
 
 ### [Un policier mobile fait don de plaquettes pour sauver un patient dans un état critique suite à une hémorragie cérébrale.](https://news.google.com/rss/articles/CBMirAFBVV95cUxNTldwandsc0dROVhudlJlUTlVNEw0eE5Uekg1NzNrWFV6NkRDZlVZbWhPbEVhZkhWaVg2UHpGUU1VSWFnaEEtaTFidE1QTEdqdHEtdFNlcWQxNG5lSzBUUkFQeVo3VjZuNTI2VTZSQ1hqNXRBUVFTcElkai04cG5pMXRaYlZOZDR2RHFkWHZuWUVMS2trcFlMZTE4NUp0ejlXV1JySnBiZEV5eHot?oc=5)
 

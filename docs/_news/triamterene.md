@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Triamterene ?">
-<strong>Triamterene</strong> compte actuellement <strong>36 articles d’actualité</strong> et 5 indications prédites.
+<strong>Triamterene</strong> compte actuellement <strong>38 articles d’actualité</strong> et 5 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ Cette page associe les indications prédites par l’IA pour Triamterene aux der
 <p><a href="{{ '/drugs/triamterene/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (36)
+## Actualités associées (38)
+
+### [La graisse abdominale augmente directement le risque de maladies cardiovasculaires et d'insuffisance cardiaque - Presse Santé](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNGNjalZVUGFqb1lxMjF0RFhJc1hyc1ZabjJrTU1KWE9pN0VwNGxJLXB5cDRKSm1oQ2R1UkFzN2p4LTBpcjI3N3NyQXhMUUlXZmR4UUZqMWtHR1RDaFRmUDFwOVBHbGVwbTh3dFU4LW5CQ29LWVcxMm0xX3M3anRtank3Y3djTlMwaTVINHhTY2d2Ty0xTVhwTmJaQ2c5MVdEbTZaT3BLWWlxZ1dxd0s4elE1UDVwX0pjWHViUnIwWTRxem9mOWp6ZjhMMDdxWDBqRlpfaA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">insuffisance cardiaque</span>
+
+<span class="news-basis">Lien: “insuffisance cardiaque” → indication prédite «&nbsp;chronic pulmonary heart disease&nbsp;» (L4)</span>
+
+Source: [Presse Santé](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNGNjalZVUGFqb1lxMjF0RFhJc1hyc1ZabjJrTU1KWE9pN0VwNGxJLXB5cDRKSm1oQ2R1UkFzN2p4LTBpcjI3N3NyQXhMUUlXZmR4UUZqMWtHR1RDaFRmUDFwOVBHbGVwbTh3dFU4LW5CQ29LWVcxMm0xX3M3anRtank3Y3djTlMwaTVINHhTY2d2Ty0xTVhwTmJaQ2c5MVdEbTZaT3BLWWlxZ1dxd0s4elE1UDVwX0pjWHViUnIwWTRxem9mOWp6ZjhMMDdxWDBqRlpfaA?oc=5)
+
+---
+
+### [Des douleurs thoraciques et un essoufflement doivent être observés chez les patients souffrant d'insuffisance cardiaque ou d'ischémie myocardique, ce qui fait suspecter un choc cardiogénique.](https://news.google.com/rss/articles/CBMimAFBVV95cUxPcXF1cHRZSkV1VW9HbXNqNVJ5M1I5ZmJtT1lKdkdIYmtOOEZjOTVzZWlONHF3MWEtTFg4NFotNVRkclNCZ3FRczlCakIzQWY3NldxcmVmdWI5clJyVHBQT3hmY1RnREV1Z1VEdENXeHlxdXp4NHRQdEIxa2hKMmZ6dkVYRUF4T3VmMFFXR1hlRWhmdk10dTN4Mw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">insuffisance cardiaque</span> <span class="news-indication-tag">ischémie myocardique</span>
+
+<span class="news-basis">Lien: “insuffisance cardiaque” → indication prédite «&nbsp;chronic pulmonary heart disease&nbsp;» (L4)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxPcXF1cHRZSkV1VW9HbXNqNVJ5M1I5ZmJtT1lKdkdIYmtOOEZjOTVzZWlONHF3MWEtTFg4NFotNVRkclNCZ3FRczlCakIzQWY3NldxcmVmdWI5clJyVHBQT3hmY1RnREV1Z1VEdENXeHlxdXp4NHRQdEIxa2hKMmZ6dkVYRUF4T3VmMFFXR1hlRWhmdk10dTN4Mw?oc=5)
+
+---
 
 ### [Insuffisance cardiaque ou œdème du poumon découvert trop tard ou mal soigné, état aggravé ou décès : prouver la faute et être indemnisé - Hassan KOHEN](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbi00dWVLbVpmeE5GUGJMa3JFYVotWmNGQ3ZSaDEyOGhfU3pRbnNEb19fdU1MbzhKQ1ctQkdrMWRaREZ5QkZJdFNZYUNCQ01YOXUweVdMdG9yM0JOQ3AzalB0aEhHcl9XRmt0eGF6cVl4ZkdMSmRVZVNVNUZTVm1pcDhBeGpjbXVOSVpOaWVNMldvYVNGSm40V3BuQ0tmeFUyRUZqRGFMcG9GUkJIRWVzWGM2cDJDc2lH?oc=5)
 

@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Amikacin. 10 indications prédites."
 permalink: /news/amikacin/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Actualités sur Amikacin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Amikacin ?">
-<strong>Amikacin</strong> compte actuellement <strong>30 articles d’actualité</strong> et 10 indications prédites.
+<strong>Amikacin</strong> compte actuellement <strong>29 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Cette page associe les indications prédites par l’IA pour Amikacin aux derni�
 <li>Kératoconjonctivite épithéliale ponctuée (punctate epithelial keratoconjunctivitis)</li>
 <li class="indication-matched">typhoid fever<span class="indication-tag">📰 fièvre typhoïde</span></li>
 <li>Épiglottite (epiglottitis)</li>
-<li class="indication-matched">salmonellosis<span class="indication-tag">📰 salmonelle</span></li>
+<li class="indication-matched">salmonellosis<span class="indication-tag">📰 salmonellose</span></li>
 <li>congenital analbuminemia</li>
 <li>hyperamylasémie (hyperamylasemia)</li>
 <li>Syndrome d'hyperviscosité polyclonale (polyclonal hyperviscosity syndrome)</li>
@@ -42,7 +42,7 @@ Cette page associe les indications prédites par l’IA pour Amikacin aux derni�
 <p><a href="{{ '/drugs/amikacin/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (30)
+## Actualités associées (29)
 
 ### [Salmonelle : des rôtis de volaille rappelés dans toute la France - Orange Actualités](https://news.google.com/rss/articles/CBMizwFBVV95cUxNdjFJOGhPZ1BRU1hUcDFHcmVUZU5jb25jY3NUdDJNOERPejhVVzBla2R3MklOYzctZzh5VDZIYVlUMUowY0JNUHV1Tl81WXBMTnlyLTVnUXZWTVFPT24wSWZ2cEp3MlFDU2FST0IzMDc1bjZZdUQ5UmdyS3RYaVd1Q01kSUhheERpbWtjakZ5aGVYTTdEUjZ3Y3kzUDFmUEhySjN2NGJZREo3bnBRSG5oSHpBNG95b2t3TUp4MG9kVXlpdC1BTHd5YW1XMWFqRnM?oc=5)
 
@@ -331,16 +331,6 @@ Source: [www.reussir.fr](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQV
 <span class="news-basis">Lien: “salmonellose” → indication prédite «&nbsp;salmonellosis&nbsp;» (L5)</span>
 
 Source: [Passeport Santé](https://news.google.com/rss/articles/CBMitAFBVV95cUxNbU1jLVBEV19ETFctWmRqNllxOVJiMG9ubjB4aXhaQV8zYm13Tkc5QkdBRUhIa0ViUVZsaTliVUlOWFg5cU1vOWhWamIwa2hiTTNvUFFhR0J6UjhpSU5MdmRETXVRUVVULXQ2UE9md2lLRHZ4bEN4V3pmOTJmSkdpcUU2VlhER1QzNlVyaU4xYWc0c0dqSE5pMTlxSTU1amtneFJnclR2TEdlUVlBQ0gxdmVWV2Y?oc=5)
-
----
-
-### [Rappel : araignée de porc marinée contaminée à la salmonelle à Saint-Étienne-de-Tulmont - Passeport Santé](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVXhDZE5uV0lZdVNoWnY5RXI4R3ZsTHVTSWZ2WHVnWE9jMl92N3BkdFllSVJiVXlxY0wzNUpRRzNwTGJzQVBQNDBzNS10RGFyY2dVYW11VXNiTkJZdFFYZmE1ZEttdEE2ZXh2YUdDbHBvZUI1dk51VDhOLVZ4cTBxVTAwVHJPODZWM2dsSVItNkVMaTlWQ1VXSzR5eS03ZGZ3elBLTFY5YThwRmt2cXd1cW5xMTMxVkRmSUdUZDE2S2N4cm82U2dxQUJQd2g4dGk0dVE?oc=5)
-
-2026-11-30 <span class="news-indication-tag">salmonelle</span>
-
-<span class="news-basis">Lien: “salmonelle” → indication prédite «&nbsp;salmonellosis&nbsp;» (L5)</span>
-
-Source: [Passeport Santé](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVXhDZE5uV0lZdVNoWnY5RXI4R3ZsTHVTSWZ2WHVnWE9jMl92N3BkdFllSVJiVXlxY0wzNUpRRzNwTGJzQVBQNDBzNS10RGFyY2dVYW11VXNiTkJZdFFYZmE1ZEttdEE2ZXh2YUdDbHBvZUI1dk51VDhOLVZ4cTBxVTAwVHJPODZWM2dsSVItNkVMaTlWQ1VXSzR5eS03ZGZ3elBLTFY5YThwRmt2cXd1cW5xMTMxVkRmSUdUZDE2S2N4cm82U2dxQUJQd2g4dGk0dVE?oc=5)
 
 ---
 

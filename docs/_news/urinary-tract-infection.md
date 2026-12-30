@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur infection urinaire (urinary tract infection)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur infection urinaire (urinary tract infection). 4 articles, 3 médicaments associés."
+description: "Actualités santé sur infection urinaire (urinary tract infection). 5 articles, 3 médicaments associés."
 permalink: /news/urinary-tract-infection/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-30
 ---
 
 # Actualités sur infection urinaire (urinary tract infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent infection urinaire (urinary tract infection) ?">
-<strong>infection urinaire (urinary tract infection)</strong> compte actuellement <strong>4 articles d’actualité</strong> et 3 médicaments associés.
+<strong>infection urinaire (urinary tract infection)</strong> compte actuellement <strong>5 articles d’actualité</strong> et 3 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;infection uri
 </ul>
 </div>
 
-## Actualités associées (4)
+## Actualités associées (5)
+
+### [Infection urinaire ou pyélonéphrite mal soignée (septicémie, rein perdu, amputation) : prouver la faute et obtenir réparation - Hassan KOHEN](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUlRuT0pDWDItRENJQUZzWVZPb3RraUlSM3ZMTTd5WkxYN2xGMW1aNWtrdWxMU2RKSENoZXBLek42N25lYWczbEhYck5Xc0dJUnFrcGJ4Wm5nYmJ3M0JaanI2RTUwYUVaQjFETnFTN2pqc3JVajJZR3B3Um4wNkJ4VnBZbmJ5bVowVTJZcHFBT2FFem04eEJQOVpvZzR5eGJ0aFlkTFIwRWFLbjltYTJ4d1JGQTRuekVXV1ZVeFZ4dHRhLXM?oc=5)
+
+2026-12-27
+
+Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUlRuT0pDWDItRENJQUZzWVZPb3RraUlSM3ZMTTd5WkxYN2xGMW1aNWtrdWxMU2RKSENoZXBLek42N25lYWczbEhYck5Xc0dJUnFrcGJ4Wm5nYmJ3M0JaanI2RTUwYUVaQjFETnFTN2pqc3JVajJZR3B3Um4wNkJ4VnBZbmJ5bVowVTJZcHFBT2FFem04eEJQOVpvZzR5eGJ0aFlkTFIwRWFLbjltYTJ4d1JGQTRuekVXV1ZVeFZ4dHRhLXM?oc=5)
+
+---
 
 ### [Au secours, j'ai une infection urinaire ! - Marie Claire](https://news.google.com/rss/articles/CBMizgFBVV95cUxOVHJxdUs4dmFQcnBxY2FRbjhSY21FSUtDZWc0bVJ5cWVOTUtsYk1yRU5HeUtYdWJWVkRDUDZxSmxXNWNITWtBNklaR1JsWWU1REt6cEVYUlRzU1pfckQtdUN0Mk1uRm5wVl9UMVNqdmZ4UVhOUnB1bm54UDNfOFdLQ182R0huQ2NhcDU0ZmRHbVdHa0g4SlRrTmtlRkNaMzZyNElUdGtKNTBkSkdYTGt3QWxrWmNmQnJkVl9aRTNLejQ2NWpPVEVvbFBudWJiZw?oc=5)
 

@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Camphor. 9 indications prédites."
 permalink: /news/camphor/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Actualités sur Camphor
@@ -42,6 +42,16 @@ Cette page associe les indications prédites par l’IA pour Camphor aux derniè
 </div>
 
 ## Actualités associées (50)
+
+### [Disparition de Zalafa près de Moulins : l'angoisse et l'impuissance des proches](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQ1NvUHpMZFlfMHpaeUJVSE1Kd3BBRW9Dd2xhZWNyTlF6Zl9HWDhRUE9RNEtzVFc0eTNIX29uT3U5OFB5dUpWT28zdjhkNGkwcjd0MXpJUzN3bU05X2hnd2dvMW5Xd21ZNHhCOVBneTdjdklZVEFoanh0QUQ2SzQ4VTNLREgzWHB0UVB1N3ZQV3o4TzdCYXVoVUxRMDU1c3FZeWZrVWM3aEVjWm9adVRSM0lpTXdEUU9qTGdHZGlsUTA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">impuissance</span>
+
+<span class="news-basis">Lien: “impuissance” → indication prédite «&nbsp;Dysfonction érectile (erectile dysfunction (disease))&nbsp;» (L5)</span>
+
+Source: [mesinfos](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQ1NvUHpMZFlfMHpaeUJVSE1Kd3BBRW9Dd2xhZWNyTlF6Zl9HWDhRUE9RNEtzVFc0eTNIX29uT3U5OFB5dUpWT28zdjhkNGkwcjd0MXpJUzN3bU05X2hnd2dvMW5Xd21ZNHhCOVBneTdjdklZVEFoanh0QUQ2SzQ4VTNLREgzWHB0UVB1N3ZQV3o4TzdCYXVoVUxRMDU1c3FZeWZrVWM3aEVjWm9adVRSM0lpTXdEUU9qTGdHZGlsUTA?oc=5)
+
+---
 
 ### [Troubles de l'érection : à Rouen, un traitement original à base d'ondes pour ce mal qui touche près d'un homme sur trois](https://news.google.com/rss/articles/CBMi_gFBVV95cUxOTnBUWGI0VnY3cGZ6eWp0MFF5RlkyZEdtbEx0ZlNRRVVWUFFWMGM4VldzN2tGNnBiUHdtRzZ4cS10T0pKY216eDRRZjI4M05CQ1ZaTExLb0JYeksxVlZVR0JmMllXQjNYbWpudjNoUWxwaGg3cmhKVzNNeTFNcVAzcHl5TDEybnVnc0oxY2RpTWNpc0tXbmRib2RaYWV4TkxwNFB5enVGdVVnZXhBQnNKSmZjbjNCbGQ3aURkak95WktnYTZDczRxS2VDNllJYVA5bmFJU2VyQ1NXUG45WnFRVEdtODJVMzBGTkllMkw0cVJyejhEYTVkNmpCOVhTQQ?oc=5)
 
@@ -530,16 +540,6 @@ Source: [Doctissimo](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPUU9xcn
 <span class="news-basis">Lien: “migraines” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [Femmes du Maroc](https://news.google.com/rss/articles/CBMipgFBVV95cUxNN011ZWVnT0JCaWdNbGlWRDNQVTFjeWgwMVhQcGpmQ2xETjJRVFdxSWszUmVrOVNlMHhhV01sU0lZdVdJYjctaDFmTHBzRXBkVTVfbFBiRGJqcE9jNGFnUVRGeEdkUWtOZ3NaWldObzlobGt6RFhwTE92T3puR3NKUTdIRG8tcmE0Zkl3ZG5FOGZ6TU96X3B5aDBRV0ZWNllzOElUYTBR?oc=5)
-
----
-
-### [Migraine et tabac : le risque d’AVC serait plus élevé chez les femmes qui cumulent les deux](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNYnA5ZjB4aTVqTGROWUxJaThDbHpWcXNRTFZ3M1o1YXZfVmVCSERYd2l5bVNKSjVEWEtDM1NFWDZPSUl1Nm1VVTVDRF9fcGtwMGtJVGhleGtmOVZqQW9xcHVfS1E0cUJyUjNoZWZQZmNYWVhURUxMOUYzcUVTTGpiRVNlVVBWMnhaUmVEZVNhVUF1QVowd2g2SlJQZFpQaTV0T2V5MTlUWE5oQWV4V25OQzF0V29yUG83NWxscmFQUFVCa2c5UHpZZVlQUGtOamdkYTFuRWp6ZTc1QQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Doctissimo](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNYnA5ZjB4aTVqTGROWUxJaThDbHpWcXNRTFZ3M1o1YXZfVmVCSERYd2l5bVNKSjVEWEtDM1NFWDZPSUl1Nm1VVTVDRF9fcGtwMGtJVGhleGtmOVZqQW9xcHVfS1E0cUJyUjNoZWZQZmNYWVhURUxMOUYzcUVTTGpiRVNlVVBWMnhaUmVEZVNhVUF1QVowd2g2SlJQZFpQaTV0T2V5MTlUWE5oQWV4V25OQzF0V29yUG83NWxscmFQUFVCa2c5UHpZZVlQUGtOamdkYTFuRWp6ZTc1QQ?oc=5)
 
 ---
 

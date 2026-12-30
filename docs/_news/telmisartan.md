@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Telmisartan. 9 indications prédites."
 permalink: /news/telmisartan/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-30
 ---
 
 # Actualités sur Telmisartan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Telmisartan ?">
-<strong>Telmisartan</strong> compte actuellement <strong>3 articles d’actualité</strong> et 9 indications prédites.
+<strong>Telmisartan</strong> compte actuellement <strong>4 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Cette page associe les indications prédites par l’IA pour Telmisartan aux der
 <p><a href="{{ '/drugs/telmisartan/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (3)
+## Actualités associées (4)
+
+### [Un séminariste victime d’une hémorragie cérébrale quelques jours après une audience avec le pape Léon XIV](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbF9uNVlFUXY5LTdsWjJCWTNoeVFORWhIbjRDNGhGSGNMZnBTN0dqdTU3elJld0lRc256X0NjRzJoQi1FNnpsN21ueVc2Y0ZfWE5SRW4zZXNuQ1RaT19oLW13NHRpTUx0WkxTTVRqWGh1aDRseG94dUo5RU5KYXMzeHl0QUxVelRpa2d5U2JtZGhqZHJnWE5Ja3lBdXkzSTh5VmI2cFROVUN4R3M?oc=5)
+
+2026-12-27 <span class="news-indication-tag">hémorragie cérébrale</span>
+
+<span class="news-basis">Lien: “hémorragie cérébrale” → indication prédite «&nbsp;intracerebral hemorrhage&nbsp;» (L5)</span>
+
+Source: [Periskopi](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbF9uNVlFUXY5LTdsWjJCWTNoeVFORWhIbjRDNGhGSGNMZnBTN0dqdTU3elJld0lRc256X0NjRzJoQi1FNnpsN21ueVc2Y0ZfWE5SRW4zZXNuQ1RaT19oLW13NHRpTUx0WkxTTVRqWGh1aDRseG94dUo5RU5KYXMzeHl0QUxVelRpa2d5U2JtZGhqZHJnWE5Ja3lBdXkzSTh5VmI2cFROVUN4R3M?oc=5)
+
+---
 
 ### [Un policier mobile fait don de plaquettes pour sauver un patient dans un état critique suite à une hémorragie cérébrale.](https://news.google.com/rss/articles/CBMirAFBVV95cUxNTldwandsc0dROVhudlJlUTlVNEw0eE5Uekg1NzNrWFV6NkRDZlVZbWhPbEVhZkhWaVg2UHpGUU1VSWFnaEEtaTFidE1QTEdqdHEtdFNlcWQxNG5lSzBUUkFQeVo3VjZuNTI2VTZSQ1hqNXRBUVFTcElkai04cG5pMXRaYlZOZDR2RHFkWHZuWUVMS2trcFlMZTE4NUp0ejlXV1JySnBiZEV5eHot?oc=5)
 

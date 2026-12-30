@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Chlorobutanol. 9 indications prédites."
 permalink: /news/chlorobutanol/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Actualités sur Chlorobutanol
@@ -42,6 +42,16 @@ Cette page associe les indications prédites par l’IA pour Chlorobutanol aux d
 </div>
 
 ## Actualités associées (50)
+
+### [Disparition de Zalafa près de Moulins : l'angoisse et l'impuissance des proches](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQ1NvUHpMZFlfMHpaeUJVSE1Kd3BBRW9Dd2xhZWNyTlF6Zl9HWDhRUE9RNEtzVFc0eTNIX29uT3U5OFB5dUpWT28zdjhkNGkwcjd0MXpJUzN3bU05X2hnd2dvMW5Xd21ZNHhCOVBneTdjdklZVEFoanh0QUQ2SzQ4VTNLREgzWHB0UVB1N3ZQV3o4TzdCYXVoVUxRMDU1c3FZeWZrVWM3aEVjWm9adVRSM0lpTXdEUU9qTGdHZGlsUTA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">impuissance</span>
+
+<span class="news-basis">Lien: “impuissance” → indication prédite «&nbsp;Dysfonction érectile (erectile dysfunction (disease))&nbsp;» (L5)</span>
+
+Source: [mesinfos](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQ1NvUHpMZFlfMHpaeUJVSE1Kd3BBRW9Dd2xhZWNyTlF6Zl9HWDhRUE9RNEtzVFc0eTNIX29uT3U5OFB5dUpWT28zdjhkNGkwcjd0MXpJUzN3bU05X2hnd2dvMW5Xd21ZNHhCOVBneTdjdklZVEFoanh0QUQ2SzQ4VTNLREgzWHB0UVB1N3ZQV3o4TzdCYXVoVUxRMDU1c3FZeWZrVWM3aEVjWm9adVRSM0lpTXdEUU9qTGdHZGlsUTA?oc=5)
+
+---
 
 ### [Troubles de l'érection : à Rouen, un traitement original à base d'ondes pour ce mal qui touche près d'un homme sur trois](https://news.google.com/rss/articles/CBMi_gFBVV95cUxOTnBUWGI0VnY3cGZ6eWp0MFF5RlkyZEdtbEx0ZlNRRVVWUFFWMGM4VldzN2tGNnBiUHdtRzZ4cS10T0pKY216eDRRZjI4M05CQ1ZaTExLb0JYeksxVlZVR0JmMllXQjNYbWpudjNoUWxwaGg3cmhKVzNNeTFNcVAzcHl5TDEybnVnc0oxY2RpTWNpc0tXbmRib2RaYWV4TkxwNFB5enVGdVVnZXhBQnNKSmZjbjNCbGQ3aURkak95WktnYTZDczRxS2VDNllJYVA5bmFJU2VyQ1NXUG45WnFRVEdtODJVMzBGTkllMkw0cVJyejhEYTVkNmpCOVhTQQ?oc=5)
 
@@ -530,16 +540,6 @@ Source: [La patrie news](https://news.google.com/rss/articles/CBMirwFBVV95cUxPYW
 <span class="news-basis">Lien: “impuissance” → indication prédite «&nbsp;Dysfonction érectile (erectile dysfunction (disease))&nbsp;» (L5)</span>
 
 Source: [Goal.com](https://news.google.com/rss/articles/CBMihgJBVV95cUxNN1dGMVF3NldKLWtVVkxlQUtIWmtWVjhBYVVRZEdnZnRVUnV5LU0zWjZQN0RjRU5mdWZPS3FwUTBhWXVWSl9sNDdOYmdFaWhUajYxcjZJWHBtTkpSWnhjaWdkY0Q4UlJjNE9rWDMtOW16RE5sYTJLZE9QTUU4VlVPNTR2UlNxcWJXR3VrNG9naUx0ZFJISHd5YjNXbzgyZURlbHI0dG1pSUpqV0xRU3h5WC1wRnMzb0I2U3RkajFGdTJtSG9MRFpzNW9ZRjhCTzFFRWtJOW8yVDd5U3UtQk4tNnRsNm0wN0lqdXdfYzhHbUtpWkxUR3hvRlllZ0dKTG9jR2tWWlp3?oc=5)
-
----
-
-### [« À force de vouloir faire le bien, on a fini par renoncer à faire le nécessaire » : Julia de Funès dénonce les ressorts de l’impuissance politique](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQanNXcGVOdWh6T0tjd0tUN1NxQXJQWl9sSzZLcTdmSERFVk5LRjNEVUIwSU1BRjhNekpmVkQycWlwejUwcWFIaFFaU01qVnFEd2xLaUZJUFpqWFpMVlN1Ym5Nb20tbGtuQmlWQ3NEc1JIUWhrMEtVZWpUNUtKWmJiejd1emVCRVd2VjZfSVNsUkpNdzk2YkRRdHlkSEFyckRESktKRFVaNHJCaUtsX1JkUE5vbC1xeEFRVThfRThRMk11b1NVdUVpVUtPRXBuOWo5eUp0cnhoZzBPYk1uclJrRWhQMW90N3NWMVB1OTljeGFhRVp2?oc=5)
-
-2026-12-13 <span class="news-indication-tag">impuissance</span>
-
-<span class="news-basis">Lien: “impuissance” → indication prédite «&nbsp;Dysfonction érectile (erectile dysfunction (disease))&nbsp;» (L5)</span>
-
-Source: [21News](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQanNXcGVOdWh6T0tjd0tUN1NxQXJQWl9sSzZLcTdmSERFVk5LRjNEVUIwSU1BRjhNekpmVkQycWlwejUwcWFIaFFaU01qVnFEd2xLaUZJUFpqWFpMVlN1Ym5Nb20tbGtuQmlWQ3NEc1JIUWhrMEtVZWpUNUtKWmJiejd1emVCRVd2VjZfSVNsUkpNdzk2YkRRdHlkSEFyckRESktKRFVaNHJCaUtsX1JkUE5vbC1xeEFRVThfRThRMk11b1NVdUVpVUtPRXBuOWo5eUp0cnhoZzBPYk1uclJrRWhQMW90N3NWMVB1OTljeGFhRVp2?oc=5)
 
 ---
 

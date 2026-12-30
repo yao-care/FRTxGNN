@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Cilastatin. 9 indications prédites."
 permalink: /news/cilastatin/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Actualités sur Cilastatin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Cilastatin ?">
-<strong>Cilastatin</strong> compte actuellement <strong>34 articles d’actualité</strong> et 9 indications prédites.
+<strong>Cilastatin</strong> compte actuellement <strong>33 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -35,13 +35,13 @@ Cette page associe les indications prédites par l’IA pour Cilastatin aux dern
 <li>Fièvre paratyphoïde (paratyphoid fever)</li>
 <li>bronchite (bronchitis)</li>
 <li>Sclérodermie diffuse (diffuse scleroderma)</li>
-<li class="indication-matched">salmonellosis<span class="indication-tag">📰 salmonelle</span></li>
+<li class="indication-matched">salmonellosis<span class="indication-tag">📰 salmonellose</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/cilastatin/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (34)
+## Actualités associées (33)
 
 ### [Salmonelle : des rôtis de volaille rappelés dans toute la France - Orange Actualités](https://news.google.com/rss/articles/CBMizwFBVV95cUxNdjFJOGhPZ1BRU1hUcDFHcmVUZU5jb25jY3NUdDJNOERPejhVVzBla2R3MklOYzctZzh5VDZIYVlUMUowY0JNUHV1Tl81WXBMTnlyLTVnUXZWTVFPT24wSWZ2cEp3MlFDU2FST0IzMDc1bjZZdUQ5UmdyS3RYaVd1Q01kSUhheERpbWtjakZ5aGVYTTdEUjZ3Y3kzUDFmUEhySjN2NGJZREo3bnBRSG5oSHpBNG95b2t3TUp4MG9kVXlpdC1BTHd5YW1XMWFqRnM?oc=5)
 
@@ -370,16 +370,6 @@ Source: [Laodong.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxOREQ3bU
 <span class="news-basis">Lien: “salmonellose” → indication prédite «&nbsp;salmonellosis&nbsp;» (L5)</span>
 
 Source: [Passeport Santé](https://news.google.com/rss/articles/CBMitAFBVV95cUxNbU1jLVBEV19ETFctWmRqNllxOVJiMG9ubjB4aXhaQV8zYm13Tkc5QkdBRUhIa0ViUVZsaTliVUlOWFg5cU1vOWhWamIwa2hiTTNvUFFhR0J6UjhpSU5MdmRETXVRUVVULXQ2UE9md2lLRHZ4bEN4V3pmOTJmSkdpcUU2VlhER1QzNlVyaU4xYWc0c0dqSE5pMTlxSTU1amtneFJnclR2TEdlUVlBQ0gxdmVWV2Y?oc=5)
-
----
-
-### [Rappel : araignée de porc marinée contaminée à la salmonelle à Saint-Étienne-de-Tulmont - Passeport Santé](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVXhDZE5uV0lZdVNoWnY5RXI4R3ZsTHVTSWZ2WHVnWE9jMl92N3BkdFllSVJiVXlxY0wzNUpRRzNwTGJzQVBQNDBzNS10RGFyY2dVYW11VXNiTkJZdFFYZmE1ZEttdEE2ZXh2YUdDbHBvZUI1dk51VDhOLVZ4cTBxVTAwVHJPODZWM2dsSVItNkVMaTlWQ1VXSzR5eS03ZGZ3elBLTFY5YThwRmt2cXd1cW5xMTMxVkRmSUdUZDE2S2N4cm82U2dxQUJQd2g4dGk0dVE?oc=5)
-
-2026-11-30 <span class="news-indication-tag">salmonelle</span>
-
-<span class="news-basis">Lien: “salmonelle” → indication prédite «&nbsp;salmonellosis&nbsp;» (L5)</span>
-
-Source: [Passeport Santé](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVXhDZE5uV0lZdVNoWnY5RXI4R3ZsTHVTSWZ2WHVnWE9jMl92N3BkdFllSVJiVXlxY0wzNUpRRzNwTGJzQVBQNDBzNS10RGFyY2dVYW11VXNiTkJZdFFYZmE1ZEttdEE2ZXh2YUdDbHBvZUI1dk51VDhOLVZ4cTBxVTAwVHJPODZWM2dsSVItNkVMaTlWQ1VXSzR5eS03ZGZ3elBLTFY5YThwRmt2cXd1cW5xMTMxVkRmSUdUZDE2S2N4cm82U2dxQUJQd2g4dGk0dVE?oc=5)
 
 ---
 

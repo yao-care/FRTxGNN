@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Indacaterol ?">
-<strong>Indacaterol</strong> compte actuellement <strong>24 articles d’actualité</strong> et 10 indications prédites.
+<strong>Indacaterol</strong> compte actuellement <strong>23 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Cette page associe les indications prédites par l’IA pour Indacaterol aux der
 <p><a href="{{ '/drugs/indacaterol/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (24)
+## Actualités associées (23)
 
 ### [Avertissement concernant le risque d'anaphylaxie lié à un plat spécial.](https://news.google.com/rss/articles/CBMid0FVX3lxTE5FVTVoS2R6c1NObGpENUtSbUhlcTlDN2huTktCVEoyU2N1bmpzUVQ2VVBzMU1qYkR6YVFjSkhxUU9KTWt6TFlCdmMtRkhzbWtwSk0zaThPa0dPZWM4cnlrVWh2c19ubkVDbGRiMjZaelFSQlh5Y213?oc=5)
 
@@ -271,16 +271,6 @@ Source: [Laodong.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxOREQ3bU
 <span class="news-basis">Lien: “choc anaphylactique” → indication prédite «&nbsp;Anaphylaxie (anaphylaxis)&nbsp;» (L5)</span>
 
 Source: [Ouest-France](https://news.google.com/rss/articles/CBMixAJBVV95cUxOdjlvczZxZ1lCa3ZSeFV5VHJWdlZNWW1WSWJ2MndSekJ1SlN1ampuVUxCS1pZYm50UFllUFRHTDAyRXJsN1JYQ1Q0MTNsRUdIV1oxTVNZT2U5NEMwU0JqdTNxYVJmNTVfRWZTTDduUmlBYkFGc1owS0xLamk2ZEhwS0M5RURLQXNIYjl5bXRhdDBkVHR0SWhBSWRYaW5XOExPQjY2X0p6S3NSRnZrRXFlSVVkVnZjQUZSWkJEX0lVQXkxSjFaaW9BYlo3ci1uQldHNDA1ZmFWQnRtN2hvMUh0bXhCRUZnSHRyVng4U0h4RnZEbzBrRjMxUEtydmEwVmZHZk1fUm5nMXZhYnJBZl9wYk5ubnpzTlpFWllOWTBMWVhzN3BsUnBVc2Nsd1RvZ0R0d1FUb2lXbVJJbmN4c05pWEdGU0Y?oc=5)
-
----
-
-### [Maux de tête et irritations… 40 enfants et adolescents pris en charge après un dégagement de chlore dans une piscine de Montpellier](https://news.google.com/rss/articles/CBMizwJBVV95cUxQcjYwQnhWcVJhTWFXSnB4aFVsY1NSbS1sdlpHY1Jscnlhd1o1VHhaUmtBb052SGJSZWV4V09uMWhEQmNQaFFvd0oybVNMdnVrcGxPM01ZUTdDbHZFNlhsWkFZTURlYmd2MUh0dlBOZHJ4clJNcVc1ZW5pT3pGR2JRV19NdmY5Z0k2SVdlZWc0NXFHRmZJWHdUc2tTdlZwc3FfT1A1U1BjRFBHMkg4NUNaRTBFWDVmanBkelBnYzJQMGVEVlBVUDI5bzlRcGR6OTFXSDhLMzAyMXJpMjAzRkg3eFNjbVB0X1dxdDc0SmNpLTlXOFpTYkVVN2x2UG9VUzl1UTBsemRXMDhSWlVtcGFDcmUtMU9FQ05kb1pYeGxVNF9vdkVoenVpX2Q3YXVMVkFRZ1l1RU9uaUFGRi05ZzdIeU5iQU8xeFBSNkNxeHJhOA?oc=5)
-
-2026-11-30 <span class="news-indication-tag">maux de tête</span>
-
-<span class="news-basis">Lien: “maux de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L5)</span>
-
-Source: [Ouest-France](https://news.google.com/rss/articles/CBMizwJBVV95cUxQcjYwQnhWcVJhTWFXSnB4aFVsY1NSbS1sdlpHY1Jscnlhd1o1VHhaUmtBb052SGJSZWV4V09uMWhEQmNQaFFvd0oybVNMdnVrcGxPM01ZUTdDbHZFNlhsWkFZTURlYmd2MUh0dlBOZHJ4clJNcVc1ZW5pT3pGR2JRV19NdmY5Z0k2SVdlZWc0NXFHRmZJWHdUc2tTdlZwc3FfT1A1U1BjRFBHMkg4NUNaRTBFWDVmanBkelBnYzJQMGVEVlBVUDI5bzlRcGR6OTFXSDhLMzAyMXJpMjAzRkg3eFNjbVB0X1dxdDc0SmNpLTlXOFpTYkVVN2x2UG9VUzl1UTBsemRXMDhSWlVtcGFDcmUtMU9FQ05kb1pYeGxVNF9vdkVoenVpX2Q3YXVMVkFRZ1l1RU9uaUFGRi05ZzdIeU5iQU8xeFBSNkNxeHJhOA?oc=5)
 
 ---
 

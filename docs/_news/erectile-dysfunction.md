@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Actualités sur troubles de l'érection (erectile dysfunction)"
+title: "Actualités sur impuissance (erectile dysfunction)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur troubles de l'érection (erectile dysfunction). 28 articles, 2 médicaments associés."
+description: "Actualités santé sur impuissance (erectile dysfunction). 29 articles, 2 médicaments associés."
 permalink: /news/erectile-dysfunction/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
-# Actualités sur troubles de l'érection (erectile dysfunction)
+# Actualités sur impuissance (erectile dysfunction)
 
 [← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Quelles actualités concernent troubles de l'érection (erectile dysfunction) ?">
-<strong>troubles de l'érection (erectile dysfunction)</strong> compte actuellement <strong>28 articles d’actualité</strong> et 2 médicaments associés.
+<p class="key-answer" data-question="Quelles actualités concernent impuissance (erectile dysfunction) ?">
+<strong>impuissance (erectile dysfunction)</strong> compte actuellement <strong>29 articles d’actualité</strong> et 2 médicaments associés.
 </p>
 
 <div class="key-takeaway">
-Cette page rassemble les dernières actualités santé sur «&nbsp;troubles de l'érection&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
+Cette page rassemble les dernières actualités santé sur «&nbsp;impuissance&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;troubles de l
 </ul>
 </div>
 
-## Actualités associées (28)
+## Actualités associées (29)
+
+### [Disparition de Zalafa près de Moulins : l'angoisse et l'impuissance des proches](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQ1NvUHpMZFlfMHpaeUJVSE1Kd3BBRW9Dd2xhZWNyTlF6Zl9HWDhRUE9RNEtzVFc0eTNIX29uT3U5OFB5dUpWT28zdjhkNGkwcjd0MXpJUzN3bU05X2hnd2dvMW5Xd21ZNHhCOVBneTdjdklZVEFoanh0QUQ2SzQ4VTNLREgzWHB0UVB1N3ZQV3o4TzdCYXVoVUxRMDU1c3FZeWZrVWM3aEVjWm9adVRSM0lpTXdEUU9qTGdHZGlsUTA?oc=5)
+
+2026-12-29
+
+Source: [mesinfos](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQ1NvUHpMZFlfMHpaeUJVSE1Kd3BBRW9Dd2xhZWNyTlF6Zl9HWDhRUE9RNEtzVFc0eTNIX29uT3U5OFB5dUpWT28zdjhkNGkwcjd0MXpJUzN3bU05X2hnd2dvMW5Xd21ZNHhCOVBneTdjdklZVEFoanh0QUQ2SzQ4VTNLREgzWHB0UVB1N3ZQV3o4TzdCYXVoVUxRMDU1c3FZeWZrVWM3aEVjWm9adVRSM0lpTXdEUU9qTGdHZGlsUTA?oc=5)
+
+---
 
 ### [Troubles de l'érection : à Rouen, un traitement original à base d'ondes pour ce mal qui touche près d'un homme sur trois](https://news.google.com/rss/articles/CBMi_gFBVV95cUxOTnBUWGI0VnY3cGZ6eWp0MFF5RlkyZEdtbEx0ZlNRRVVWUFFWMGM4VldzN2tGNnBiUHdtRzZ4cS10T0pKY216eDRRZjI4M05CQ1ZaTExLb0JYeksxVlZVR0JmMllXQjNYbWpudjNoUWxwaGg3cmhKVzNNeTFNcVAzcHl5TDEybnVnc0oxY2RpTWNpc0tXbmRib2RaYWV4TkxwNFB5enVGdVVnZXhBQnNKSmZjbjNCbGQ3aURkak95WktnYTZDczRxS2VDNllJYVA5bmFJU2VyQ1NXUG45WnFRVEdtODJVMzBGTkllMkw0cVJyejhEYTVkNmpCOVhTQQ?oc=5)
 

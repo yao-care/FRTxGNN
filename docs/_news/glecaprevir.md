@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Glecaprevir. 10 indications prédites."
 permalink: /news/glecaprevir/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-30
 ---
 
 # Actualités sur Glecaprevir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Glecaprevir ?">
-<strong>Glecaprevir</strong> compte actuellement <strong>15 articles d’actualité</strong> et 10 indications prédites.
+<strong>Glecaprevir</strong> compte actuellement <strong>16 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Cette page associe les indications prédites par l’IA pour Glecaprevir aux der
 <p><a href="{{ '/drugs/glecaprevir/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (15)
+## Actualités associées (16)
+
+### [Cancer du pancréas, mélanome et hépatite B marquent les avancées sanitaires de 2026](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdTVTRFVMODRQVHZjdFd6ancyUDFFd1VvUnNLdGZDRlE0RVNTMDUzM1pwQjZDdVFTOHlkeWxIMDJuUHRrdDMyS3BIUE0wMmE5dTVDWEo3a1pwTUp2U1NydmFkRjhlTkctM21KWlJjTHQtZXFmaUZucDFrVnRfcG9QWWxQck5DZnVEZzhCQnpqN095ckdvSU9JVmV6LTU2QnR5VGY5MlNfRllDYVVUZjY5NmdXU0NvZFQw0gG-AUFVX3lxTE1MbmUtVFdnTXRodG5jODJ3M3REX3B2cVhBbEg4RGZWUmEtZlQ1NlpvSGNjQTQ3T0JNWVNnYnhTajcwLWw3LVpTSk80TDdMRjRSQWxHU0tYS0lmVXUwWk1XcW81NXJRaGZvck5rblpESlZ5X0pqMV9CdnRCTHFoLXo1d2tMRzN3VGxpbGY4dzVNTy0wUC00V1BvTFQ4Q0FQOHZ4T2FuRnZGUTRtS1lpUkx3VHZUTW5ZTDI4S0hFVWc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">mélanome</span> <span class="news-indication-tag">hépatite B</span>
+
+<span class="news-basis">Lien: “hépatite B” → indication prédite «&nbsp;Infection par le virus de l'hépatite B (hepatitis B virus infection)&nbsp;» (L5)</span>
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdTVTRFVMODRQVHZjdFd6ancyUDFFd1VvUnNLdGZDRlE0RVNTMDUzM1pwQjZDdVFTOHlkeWxIMDJuUHRrdDMyS3BIUE0wMmE5dTVDWEo3a1pwTUp2U1NydmFkRjhlTkctM21KWlJjTHQtZXFmaUZucDFrVnRfcG9QWWxQck5DZnVEZzhCQnpqN095ckdvSU9JVmV6LTU2QnR5VGY5MlNfRllDYVVUZjY5NmdXU0NvZFQw0gG-AUFVX3lxTE1MbmUtVFdnTXRodG5jODJ3M3REX3B2cVhBbEg4RGZWUmEtZlQ1NlpvSGNjQTQ3T0JNWVNnYnhTajcwLWw3LVpTSk80TDdMRjRSQWxHU0tYS0lmVXUwWk1XcW81NXJRaGZvck5rblpESlZ5X0pqMV9CdnRCTHFoLXo1d2tMRzN3VGxpbGY4dzVNTy0wUC00V1BvTFQ4Q0FQOHZ4T2FuRnZGUTRtS1lpUkx3VHZUTW5ZTDI4S0hFVWc?oc=5)
+
+---
 
 ### [Titre de séjour pour soins refusé avec une hépatite B : prouver que le traitement est inaccessible au pays et faire annuler le refus - Hassan KOHEN](https://news.google.com/rss/articles/CBMipwFBVV95cUxPR2xDY3hZSjhQeU8tTjhiWjJDRWV2ZFIwREloY1c0bThfcDVza2VfcTJPYi1QbWVmckQ5X2htVTBQRnJiVVZpMVMyTXlWV0w5R0ZrZ0drYXpVcTdPb2I5cDc2cTB1RU9kRllUQ2tVcDdzWDY0WmRsYk1MVlVydVlybVRuYnJtbFNQdHFCRE5GY09td0ZZdG1pOE1BWjhMV3ZhREVpRXVsZw?oc=5)
 
@@ -54,7 +64,7 @@ Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMipwFBVV95cUxPR2xD
 
 ---
 
-### [Maîtrisez l'hépatite B avant qu'il ne soit trop tard.](https://news.google.com/rss/articles/CBMic0FVX3lxTE00ZnJFZ0Ruclk1ZU1uVFA1ZEtxcjVEWk42SUpNVDB3OVFpTGF3VVJMMi1kVDRuWHRwZjN6VjJpdkp4RUx3djA0SllQTHJyMUNGMlBMWlo0RHFJSkZYRGo3SVlHNkFyUHZLQVVLN0htclV6aWc?oc=5)
+### [Contrôlez l'hépatite B avant qu'il ne soit trop tard.](https://news.google.com/rss/articles/CBMic0FVX3lxTE00ZnJFZ0Ruclk1ZU1uVFA1ZEtxcjVEWk42SUpNVDB3OVFpTGF3VVJMMi1kVDRuWHRwZjN6VjJpdkp4RUx3djA0SllQTHJyMUNGMlBMWlo0RHFJSkZYRGo3SVlHNkFyUHZLQVVLN0htclV6aWc?oc=5)
 
 2026-12-24 <span class="news-indication-tag">hépatite B</span>
 

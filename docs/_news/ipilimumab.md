@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Ipilimumab. 1 indications prédites."
 permalink: /news/ipilimumab/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-30
 ---
 
 # Actualités sur Ipilimumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Ipilimumab ?">
-<strong>Ipilimumab</strong> compte actuellement <strong>15 articles d’actualité</strong> et 1 indications prédites.
+<strong>Ipilimumab</strong> compte actuellement <strong>16 articles d’actualité</strong> et 1 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Cette page associe les indications prédites par l’IA pour Ipilimumab aux dern
 <p><a href="{{ '/drugs/ipilimumab/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (15)
+## Actualités associées (16)
+
+### [Cancer du pancréas, mélanome et hépatite B marquent les avancées sanitaires de 2026](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdTVTRFVMODRQVHZjdFd6ancyUDFFd1VvUnNLdGZDRlE0RVNTMDUzM1pwQjZDdVFTOHlkeWxIMDJuUHRrdDMyS3BIUE0wMmE5dTVDWEo3a1pwTUp2U1NydmFkRjhlTkctM21KWlJjTHQtZXFmaUZucDFrVnRfcG9QWWxQck5DZnVEZzhCQnpqN095ckdvSU9JVmV6LTU2QnR5VGY5MlNfRllDYVVUZjY5NmdXU0NvZFQw0gG-AUFVX3lxTE1MbmUtVFdnTXRodG5jODJ3M3REX3B2cVhBbEg4RGZWUmEtZlQ1NlpvSGNjQTQ3T0JNWVNnYnhTajcwLWw3LVpTSk80TDdMRjRSQWxHU0tYS0lmVXUwWk1XcW81NXJRaGZvck5rblpESlZ5X0pqMV9CdnRCTHFoLXo1d2tMRzN3VGxpbGY4dzVNTy0wUC00V1BvTFQ4Q0FQOHZ4T2FuRnZGUTRtS1lpUkx3VHZUTW5ZTDI4S0hFVWc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">mélanome</span> <span class="news-indication-tag">hépatite B</span>
+
+<span class="news-basis">Lien: “mélanome” → indication d'origine</span>
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdTVTRFVMODRQVHZjdFd6ancyUDFFd1VvUnNLdGZDRlE0RVNTMDUzM1pwQjZDdVFTOHlkeWxIMDJuUHRrdDMyS3BIUE0wMmE5dTVDWEo3a1pwTUp2U1NydmFkRjhlTkctM21KWlJjTHQtZXFmaUZucDFrVnRfcG9QWWxQck5DZnVEZzhCQnpqN095ckdvSU9JVmV6LTU2QnR5VGY5MlNfRllDYVVUZjY5NmdXU0NvZFQw0gG-AUFVX3lxTE1MbmUtVFdnTXRodG5jODJ3M3REX3B2cVhBbEg4RGZWUmEtZlQ1NlpvSGNjQTQ3T0JNWVNnYnhTajcwLWw3LVpTSk80TDdMRjRSQWxHU0tYS0lmVXUwWk1XcW81NXJRaGZvck5rblpESlZ5X0pqMV9CdnRCTHFoLXo1d2tMRzN3VGxpbGY4dzVNTy0wUC00V1BvTFQ4Q0FQOHZ4T2FuRnZGUTRtS1lpUkx3VHZUTW5ZTDI4S0hFVWc?oc=5)
+
+---
 
 ### [Merck et Moderna obtiennent un examen prioritaire dans le mélanome - Zonebourse Suisse](https://news.google.com/rss/articles/CBMixAFBVV95cUxNTHBOV0hOR0VEa1kzVmVHZ0xZSW9lWEVmdUN3Nmp3Wm9fUm1uV2Fhc0dZbTc1dUhmbVVPNWdBYy1QVDUyOWkxX0UycVFGTjRsOE0wcnFMT3BWbTRxSEVhZGZNcmVZUWFSQkhmTUNSY2lQSzh1akYtLUdUcndRcTVVX1dfUU9OX25vNWFjRTZSM1lsUnBkWUhDVVN5dnNRelpkRnNBNTUwaXFXdHAxcVBpXzJ4WGZ1ZU5aQlVsX3JWOW52dFN6?oc=5)
 

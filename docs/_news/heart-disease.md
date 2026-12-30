@@ -3,7 +3,7 @@ layout: default
 title: "Actualités sur insuffisance cardiaque (heart disease)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur insuffisance cardiaque (heart disease). 36 articles, 3 médicaments associés."
+description: "Actualités santé sur insuffisance cardiaque (heart disease). 38 articles, 3 médicaments associés."
 permalink: /news/heart-disease/
 last_modified_at: 2026-12-30
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent insuffisance cardiaque (heart disease) ?">
-<strong>insuffisance cardiaque (heart disease)</strong> compte actuellement <strong>36 articles d’actualité</strong> et 3 médicaments associés.
+<strong>insuffisance cardiaque (heart disease)</strong> compte actuellement <strong>38 articles d’actualité</strong> et 3 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,23 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;insuffisance 
 </ul>
 </div>
 
-## Actualités associées (36)
+## Actualités associées (38)
+
+### [La graisse abdominale augmente directement le risque de maladies cardiovasculaires et d'insuffisance cardiaque - Presse Santé](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNGNjalZVUGFqb1lxMjF0RFhJc1hyc1ZabjJrTU1KWE9pN0VwNGxJLXB5cDRKSm1oQ2R1UkFzN2p4LTBpcjI3N3NyQXhMUUlXZmR4UUZqMWtHR1RDaFRmUDFwOVBHbGVwbTh3dFU4LW5CQ29LWVcxMm0xX3M3anRtank3Y3djTlMwaTVINHhTY2d2Ty0xTVhwTmJaQ2c5MVdEbTZaT3BLWWlxZ1dxd0s4elE1UDVwX0pjWHViUnIwWTRxem9mOWp6ZjhMMDdxWDBqRlpfaA?oc=5)
+
+2026-12-30
+
+Source: [Presse Santé](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNGNjalZVUGFqb1lxMjF0RFhJc1hyc1ZabjJrTU1KWE9pN0VwNGxJLXB5cDRKSm1oQ2R1UkFzN2p4LTBpcjI3N3NyQXhMUUlXZmR4UUZqMWtHR1RDaFRmUDFwOVBHbGVwbTh3dFU4LW5CQ29LWVcxMm0xX3M3anRtank3Y3djTlMwaTVINHhTY2d2Ty0xTVhwTmJaQ2c5MVdEbTZaT3BLWWlxZ1dxd0s4elE1UDVwX0pjWHViUnIwWTRxem9mOWp6ZjhMMDdxWDBqRlpfaA?oc=5)
+
+---
+
+### [Des douleurs thoraciques et un essoufflement doivent être observés chez les patients souffrant d'insuffisance cardiaque ou d'ischémie myocardique, ce qui fait suspecter un choc cardiogénique.](https://news.google.com/rss/articles/CBMimAFBVV95cUxPcXF1cHRZSkV1VW9HbXNqNVJ5M1I5ZmJtT1lKdkdIYmtOOEZjOTVzZWlONHF3MWEtTFg4NFotNVRkclNCZ3FRczlCakIzQWY3NldxcmVmdWI5clJyVHBQT3hmY1RnREV1Z1VEdENXeHlxdXp4NHRQdEIxa2hKMmZ6dkVYRUF4T3VmMFFXR1hlRWhmdk10dTN4Mw?oc=5)
+
+2026-12-30
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxPcXF1cHRZSkV1VW9HbXNqNVJ5M1I5ZmJtT1lKdkdIYmtOOEZjOTVzZWlONHF3MWEtTFg4NFotNVRkclNCZ3FRczlCakIzQWY3NldxcmVmdWI5clJyVHBQT3hmY1RnREV1Z1VEdENXeHlxdXp4NHRQdEIxa2hKMmZ6dkVYRUF4T3VmMFFXR1hlRWhmdk10dTN4Mw?oc=5)
+
+---
 
 ### [Insuffisance cardiaque ou œdème du poumon découvert trop tard ou mal soigné, état aggravé ou décès : prouver la faute et être indemnisé - Hassan KOHEN](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbi00dWVLbVpmeE5GUGJMa3JFYVotWmNGQ3ZSaDEyOGhfU3pRbnNEb19fdU1MbzhKQ1ctQkdrMWRaREZ5QkZJdFNZYUNCQ01YOXUweVdMdG9yM0JOQ3AzalB0aEhHcl9XRmt0eGF6cVl4ZkdMSmRVZVNVNUZTVm1pcDhBeGpjbXVOSVpOaWVNMldvYVNGSm40V3BuQ0tmeFUyRUZqRGFMcG9GUkJIRWVzWGM2cDJDc2lH?oc=5)
 
