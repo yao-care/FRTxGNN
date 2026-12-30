@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Difluprednate. 10 indications prédites."
 permalink: /news/difluprednate/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-30
 ---
 
 # Actualités sur Difluprednate
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Difluprednate ?">
-<strong>Difluprednate</strong> compte actuellement <strong>3 articles d’actualité</strong> et 10 indications prédites.
+<strong>Difluprednate</strong> compte actuellement <strong>4 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Cette page associe les indications prédites par l’IA pour Difluprednate aux d
 <p><a href="{{ '/drugs/difluprednate/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (3)
+## Actualités associées (4)
+
+### [Une jeune fille a développé une insuffisance surrénalienne aiguë après avoir abusé de produits de beauté aux ingrédients inconnus.](https://news.google.com/rss/articles/CBMipwFBVV95cUxQejBibHdVLXlNZ3JPeDZBUFQ4dDdTcHY2cVgwek1SY3c0NVNqc1hRem9DclRNazFKYjdiZUpzbnVVZG1LUnJCS28wTFExR1JlNWgtY3c0WTdpVUN6YU10RHVTaEREZ19HclBtV0o0X3JfdUhJSzM5ZkdUTFdnUnRmUVRuUllrNXBnMF93T2sxbHlYOFZfd1d5TDBQazl3UmRIQnZEemQ2Yw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">insuffisance surrénalienne</span>
+
+<span class="news-basis">Lien: “insuffisance surrénalienne” → indication prédite «&nbsp;adrenocortical insufficiency&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMipwFBVV95cUxQejBibHdVLXlNZ3JPeDZBUFQ4dDdTcHY2cVgwek1SY3c0NVNqc1hRem9DclRNazFKYjdiZUpzbnVVZG1LUnJCS28wTFExR1JlNWgtY3c0WTdpVUN6YU10RHVTaEREZ19HclBtV0o0X3JfdUhJSzM5ZkdUTFdnUnRmUVRuUllrNXBnMF93T2sxbHlYOFZfd1d5TDBQazl3UmRIQnZEemQ2Yw?oc=5)
+
+---
 
 ### [Insuffisance surrénalienne due à un abus d'analgésiques.](https://news.google.com/rss/articles/CBMif0FVX3lxTE5zeVRUUExraG5nczBiMTVLUjZZNDgzcExzaVBtWVVHR2dvLVBSTVJxTE1adTNzTDJQS1dZQ2ZiLVQ5dG9EUkxpMHBXaTFvV1F1UmJzOUhNN2tqb01hLWpUSld0eVpmejlkQ3JNZmpzMkFVcEpOUS01NmdvZG1RZUE?oc=5)
 

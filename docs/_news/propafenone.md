@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Propafenone. 6 indications prédites."
 permalink: /news/propafenone/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-30
 ---
 
 # Actualités sur Propafenone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Propafenone ?">
-<strong>Propafenone</strong> compte actuellement <strong>34 articles d’actualité</strong> et 6 indications prédites.
+<strong>Propafenone</strong> compte actuellement <strong>36 articles d’actualité</strong> et 6 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,27 @@ Cette page associe les indications prédites par l’IA pour Propafenone aux der
 <p><a href="{{ '/drugs/propafenone/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (34)
+## Actualités associées (36)
+
+### [Insuffisance cardiaque ou œdème du poumon découvert trop tard ou mal soigné, état aggravé ou décès : prouver la faute et être indemnisé - Hassan KOHEN](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbi00dWVLbVpmeE5GUGJMa3JFYVotWmNGQ3ZSaDEyOGhfU3pRbnNEb19fdU1MbzhKQ1ctQkdrMWRaREZ5QkZJdFNZYUNCQ01YOXUweVdMdG9yM0JOQ3AzalB0aEhHcl9XRmt0eGF6cVl4ZkdMSmRVZVNVNUZTVm1pcDhBeGpjbXVOSVpOaWVNMldvYVNGSm40V3BuQ0tmeFUyRUZqRGFMcG9GUkJIRWVzWGM2cDJDc2lH?oc=5)
+
+2026-12-29 <span class="news-indication-tag">insuffisance cardiaque</span>
+
+<span class="news-basis">Lien: “insuffisance cardiaque” → indication prédite «&nbsp;arrhythmogenic right ventricular cardiomyopathy&nbsp;» (L4)</span>
+
+Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbi00dWVLbVpmeE5GUGJMa3JFYVotWmNGQ3ZSaDEyOGhfU3pRbnNEb19fdU1MbzhKQ1ctQkdrMWRaREZ5QkZJdFNZYUNCQ01YOXUweVdMdG9yM0JOQ3AzalB0aEhHcl9XRmt0eGF6cVl4ZkdMSmRVZVNVNUZTVm1pcDhBeGpjbXVOSVpOaWVNMldvYVNGSm40V3BuQ0tmeFUyRUZqRGFMcG9GUkJIRWVzWGM2cDJDc2lH?oc=5)
+
+---
+
+### [Vous prenez peut-être ce somnifère naturel : il pourrait presque doubler le risque d’insuffisance cardiaque - Head Topics](https://news.google.com/rss/articles/CBMimAFBVV95cUxPSGRmSmpmYlZkLVBSYnZ0U3Zwa3lxaE16RnpuUFdjbmt2VHBmb3l3LWcwSVhiQUt4LUowXzlhbXUwdS1pM1ppMmZQMDk3YUY2WGpyVmhNc25ZMjBHcTYwcktvRTFrc3VQajZXbTAtN0NTZlN6MVFOSV81b1VZLXZialJ4Q0N0aURBZU43UUVoVTNTVjRIWC1RVg?oc=5)
+
+2026-12-28 <span class="news-indication-tag">insuffisance cardiaque</span>
+
+<span class="news-basis">Lien: “insuffisance cardiaque” → indication prédite «&nbsp;arrhythmogenic right ventricular cardiomyopathy&nbsp;» (L4)</span>
+
+Source: [Head Topics](https://news.google.com/rss/articles/CBMimAFBVV95cUxPSGRmSmpmYlZkLVBSYnZ0U3Zwa3lxaE16RnpuUFdjbmt2VHBmb3l3LWcwSVhiQUt4LUowXzlhbXUwdS1pM1ppMmZQMDk3YUY2WGpyVmhNc25ZMjBHcTYwcktvRTFrc3VQajZXbTAtN0NTZlN6MVFOSV81b1VZLXZialJ4Q0N0aURBZU43UUVoVTNTVjRIWC1RVg?oc=5) · [Doctissimo](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZHo0QzQzYkUyMXFoM2ZwdVlNcjB4a0NQQTh4ZnhoZEVPc19SOVdoSGVEX25ZNnlweC1kWVgtd3VITnZULWdxVDdGakhEYnQyNnpQU3k4aGEwdjNYekRkSWh0VUxDTE5DbTV0a25ES01Bd3hfa1pkMGVqSFFQQlAwS0NnOTM3MFZyX29YZ01UNmRjUW91UWdNd1hyRzMtdG1kRzFmTEthUkFLWUtFNXZBMDRVV3I4NThFTmlMelhIN296UnZVWWdSb013VFhlNjB3YnVpQ2dLZDE1T1FRcHpPcTNtQ29qQjZYTWwyT2hWNA?oc=5)
+
+---
 
 ### [Titre de séjour refusé malgré une maladie cardiaque (insuffisance cardiaque, valve, défibrillateur) : contester l'avis de l'Ofii et obtenir la carte - Hassan KOHEN](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZTN0V3huMkhweGtXeTRNY1Z4Z1ZxS2Z5Y00weng2b0RQOE1YVEVPR0kyUUdJS01nZ0NhYUg5dnU5SlNsRlBXdnptT3U0eU1IYnBPNEpzMUNVZW8ydHZZVmJRZFMxcVBRdExkUThOMkhRSUNxZlh1NjBvR3BMeFZ2Q0dSWnNVZnhIb1UtSzVBR2lhVXFjWC0tQWFZb043RnRwckNvS0RiOC1uZ00?oc=5)
 

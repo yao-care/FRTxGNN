@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Milrinone. 9 indications prédites."
 permalink: /news/milrinone/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Actualités sur Milrinone
@@ -70,6 +70,16 @@ Source: [Marie Claire](https://news.google.com/rss/articles/CBMisgFBVV95cUxQeGtz
 <span class="news-basis">Lien: “Alopécie” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L5)</span>
 
 Source: [Zonebourse Suisse](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPQnBqcXFGZkFhdFZ5eXBWS2ltYlJwRlhkbS1qVjlGcmJEcnZkQnBOTjlVUjY5YkxXMG1ha2N3TUE5emhOMVpfX0txU0RMOG9QSzdPRlUycnpLM2RsWU5aZnpKdEt5clVqMXNjeUVrWWdBeWFDaVRrcDBFLUxkMW1vTkluWmhoM2FMbVZoSjIwQ3VGUWFqUmpIVlM5RDNXclpOeklxQXVLYW56dkM0aFd5Yy1fZ2V0YjVhQkdGS1JRMThlTGdkTTVydHdaSjVsbVp5TzIxSEFJcE1BeWVMOVRCdUk1enRLTEZYQVVXR05ZREY?oc=5)
+
+---
+
+### [La tension artérielle monte encore par temps glacial, même sans mal de tête.](https://news.google.com/rss/articles/CBMihwFBVV95cUxNQk5jNWZENjU5RWNJYlB5VU9LdnRYTWl2a0lYV2g5T0FjVU5IZkFqY0FBUjlDeDJ2b3dQUndjeTljRGZrbHZyazRrZk5wek1qbHg3LXJGS1BaaXdLdlRiYURfMkRsYmxyM3J4TGw4WnNaT1hXSVk4MC1CNHhQdDh5MkU1Tl9SX3M?oc=5)
+
+2026-12-27 <span class="news-indication-tag">mal de tête</span>
+
+<span class="news-basis">Lien: “mal de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxNQk5jNWZENjU5RWNJYlB5VU9LdnRYTWl2a0lYV2g5T0FjVU5IZkFqY0FBUjlDeDJ2b3dQUndjeTljRGZrbHZyazRrZk5wek1qbHg3LXJGS1BaaXdLdlRiYURfMkRsYmxyM3J4TGw4WnNaT1hXSVk4MC1CNHhQdDh5MkU1Tl9SX3M?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [Daily Beirut](https://news.google.com/rss/articles/CBMinAFBVV95cUxQLVNm
 <span class="news-basis">Lien: “maux de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L5)</span>
 
 Source: [mobidevices.com](https://news.google.com/rss/articles/CBMibkFVX3lxTE5mcFczdmZ3T2diUEVHZ2xaM0xMVVh3U3pnOHotMW9TR000elhVWWF4MFg5ZlFmaDNfbExvNXp4SldZaC1BRjkxN3B3ZjZCSk01OEdQZmU2R19jNGVRdTY5LUNtaVNWRElwaW5TNk5n?oc=5)
-
----
-
-### [Migraine : un traitement expérimental donne des résultats prometteurs, un nouvel espoir pour 12 millions de Français ?](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPa0ppTHBSaWVZLWNUVWtZaS1MalhhS2JYbDI0bW5CT2RfOXZOSGN6bjZ0M21LOGJlc1FLQ090OU92dW9xNzVPSmRqUzY3czRUdVhPNzBiX2UtME5oQnRGUjVpOWVKSVA1UjNLX2JPQk0zLVlsMXJZTV9GVmRFN1VieHp5cEpFVVJlUmx1UU1iaXN5SmV5QTBmWUREZHlhdUV0eDRSRVl1bjFIbTBpTlE3aE9ENnJ3Skt5RjFUVTMzcUZQT2NDalBVWTlJYU5NQTBhNVBRZWh6WHNxbUlGa2E4NjZ0OGJsZw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Actu.fr](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPa0ppTHBSaWVZLWNUVWtZaS1MalhhS2JYbDI0bW5CT2RfOXZOSGN6bjZ0M21LOGJlc1FLQ090OU92dW9xNzVPSmRqUzY3czRUdVhPNzBiX2UtME5oQnRGUjVpOWVKSVA1UjNLX2JPQk0zLVlsMXJZTV9GVmRFN1VieHp5cEpFVVJlUmx1UU1iaXN5SmV5QTBmWUREZHlhdUV0eDRSRVl1bjFIbTBpTlE3aE9ENnJ3Skt5RjFUVTMzcUZQT2NDalBVWTlJYU5NQTBhNVBRZWh6WHNxbUlGa2E4NjZ0OGJsZw?oc=5)
 
 ---
 

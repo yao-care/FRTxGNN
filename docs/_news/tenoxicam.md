@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Tenoxicam. 8 indications prédites."
 permalink: /news/tenoxicam/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Actualités sur Tenoxicam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Tenoxicam ?">
-<strong>Tenoxicam</strong> compte actuellement <strong>34 articles d’actualité</strong> et 8 indications prédites.
+<strong>Tenoxicam</strong> compte actuellement <strong>35 articles d’actualité</strong> et 8 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Cette page associe les indications prédites par l’IA pour Tenoxicam aux derni
 <p><a href="{{ '/drugs/tenoxicam/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (34)
+## Actualités associées (35)
 
 ### [De plus en plus de jeunes consultent un médecin pour des problèmes de chute de cheveux et de calvitie.](https://news.google.com/rss/articles/CBMihgFBVV95cUxNTDVFREZXbGtSbFNMNnhUTmhoZUJjNzh1a0drTVdxQ24xUExaSzA4dnJlcUx4RXJ2SXRYQWxWN2RMbUV3VWVRY0F6R2NWS2ZLaG9YcDBoSFN0Wjl4dHBScHhRZkY3bE1uQmJfRTliSW5jODRvTTFSVkdEM1ZTTExScVhud1UwQQ?oc=5)
 
@@ -69,6 +69,16 @@ Source: [Marie Claire](https://news.google.com/rss/articles/CBMisgFBVV95cUxQeGtz
 <span class="news-basis">Lien: “Alopécie” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L5)</span>
 
 Source: [Zonebourse Suisse](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPQnBqcXFGZkFhdFZ5eXBWS2ltYlJwRlhkbS1qVjlGcmJEcnZkQnBOTjlVUjY5YkxXMG1ha2N3TUE5emhOMVpfX0txU0RMOG9QSzdPRlUycnpLM2RsWU5aZnpKdEt5clVqMXNjeUVrWWdBeWFDaVRrcDBFLUxkMW1vTkluWmhoM2FMbVZoSjIwQ3VGUWFqUmpIVlM5RDNXclpOeklxQXVLYW56dkM0aFd5Yy1fZ2V0YjVhQkdGS1JRMThlTGdkTTVydHdaSjVsbVp5TzIxSEFJcE1BeWVMOVRCdUk1enRLTEZYQVVXR05ZREY?oc=5)
+
+---
+
+### [La tension artérielle monte encore par temps glacial, même sans mal de tête.](https://news.google.com/rss/articles/CBMihwFBVV95cUxNQk5jNWZENjU5RWNJYlB5VU9LdnRYTWl2a0lYV2g5T0FjVU5IZkFqY0FBUjlDeDJ2b3dQUndjeTljRGZrbHZyazRrZk5wek1qbHg3LXJGS1BaaXdLdlRiYURfMkRsYmxyM3J4TGw4WnNaT1hXSVk4MC1CNHhQdDh5MkU1Tl9SX3M?oc=5)
+
+2026-12-27 <span class="news-indication-tag">mal de tête</span>
+
+<span class="news-basis">Lien: “mal de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxNQk5jNWZENjU5RWNJYlB5VU9LdnRYTWl2a0lYV2g5T0FjVU5IZkFqY0FBUjlDeDJ2b3dQUndjeTljRGZrbHZyazRrZk5wek1qbHg3LXJGS1BaaXdLdlRiYURfMkRsYmxyM3J4TGw4WnNaT1hXSVk4MC1CNHhQdDh5MkU1Tl9SX3M?oc=5)
 
 ---
 

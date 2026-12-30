@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Varenicline. 10 indications prédites."
 permalink: /news/varenicline/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Actualités sur Varenicline
@@ -71,6 +71,16 @@ Source: [Marie Claire](https://news.google.com/rss/articles/CBMisgFBVV95cUxQeGtz
 <span class="news-basis">Lien: “Alopécie” → indication prédite «&nbsp;Alopécie (alopecia)&nbsp;» (L5)</span>
 
 Source: [Zonebourse Suisse](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPQnBqcXFGZkFhdFZ5eXBWS2ltYlJwRlhkbS1qVjlGcmJEcnZkQnBOTjlVUjY5YkxXMG1ha2N3TUE5emhOMVpfX0txU0RMOG9QSzdPRlUycnpLM2RsWU5aZnpKdEt5clVqMXNjeUVrWWdBeWFDaVRrcDBFLUxkMW1vTkluWmhoM2FMbVZoSjIwQ3VGUWFqUmpIVlM5RDNXclpOeklxQXVLYW56dkM0aFd5Yy1fZ2V0YjVhQkdGS1JRMThlTGdkTTVydHdaSjVsbVp5TzIxSEFJcE1BeWVMOVRCdUk1enRLTEZYQVVXR05ZREY?oc=5)
+
+---
+
+### [La tension artérielle monte encore par temps glacial, même sans mal de tête.](https://news.google.com/rss/articles/CBMihwFBVV95cUxNQk5jNWZENjU5RWNJYlB5VU9LdnRYTWl2a0lYV2g5T0FjVU5IZkFqY0FBUjlDeDJ2b3dQUndjeTljRGZrbHZyazRrZk5wek1qbHg3LXJGS1BaaXdLdlRiYURfMkRsYmxyM3J4TGw4WnNaT1hXSVk4MC1CNHhQdDh5MkU1Tl9SX3M?oc=5)
+
+2026-12-27 <span class="news-indication-tag">mal de tête</span>
+
+<span class="news-basis">Lien: “mal de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxNQk5jNWZENjU5RWNJYlB5VU9LdnRYTWl2a0lYV2g5T0FjVU5IZkFqY0FBUjlDeDJ2b3dQUndjeTljRGZrbHZyazRrZk5wek1qbHg3LXJGS1BaaXdLdlRiYURfMkRsYmxyM3J4TGw4WnNaT1hXSVk4MC1CNHhQdDh5MkU1Tl9SX3M?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [Doctissimo](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNYnA5Zj
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [Santé Magazine](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdW5qazRvb0pta3JJRWhucDljNERvUnVvX3B6ZU41eTN2N3hkVS00S1NORzhRdDNPOHN5ZjJZazZvamFmQTBpQ3ZXTmFWQ0pJa3cxNTlLdVU2OVZVcVl6SU5GTUV1UTRCb3hPdmduTERZb1U2YTg5TnVEaVJfUWNSYTZOMWRSbXo0NVJsS3FINHhVaEVMNEZ1ZVhUZmR0SGQzU3N2a1VfMUpLUnJPRm9xLW9zWm03QUdTSGt4dFB4ZngtZGpCZlpkcmVNeEZmbHJFMWhYbjJn?oc=5)
-
----
-
-### [Tabac et migraine : risque d'AVC précoce x3,6 chez les femmes - Daily Beirut](https://news.google.com/rss/articles/CBMinAFBVV95cUxQLVNmSk9hencydXRNd1BLQnNGQjRtTTl3RGVKMUlLa3l5Q2JkZ19rVi1ZejA1VHd3aHZiYVI1UEtuQU1nUUZsdHBfY0Ixck1NMDBtMUJ2U05uSlphV0xkQktwSXFnYmxZM2ZRNmtLakVSUVZNUXhQYURFb0ZKZzl3QXI4aDNhaFNSTUUzSHpjbnhwcnNScEt6Y19IOVI?oc=5)
-
-2026-12-09 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Daily Beirut](https://news.google.com/rss/articles/CBMinAFBVV95cUxQLVNmSk9hencydXRNd1BLQnNGQjRtTTl3RGVKMUlLa3l5Q2JkZ19rVi1ZejA1VHd3aHZiYVI1UEtuQU1nUUZsdHBfY0Ixck1NMDBtMUJ2U05uSlphV0xkQktwSXFnYmxZM2ZRNmtLakVSUVZNUXhQYURFb0ZKZzl3QXI4aDNhaFNSTUUzSHpjbnhwcnNScEt6Y19IOVI?oc=5)
 
 ---
 

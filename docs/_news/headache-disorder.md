@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Actualités sur maux de tête (headache disorder)"
+title: "Actualités sur mal de tête (headache disorder)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur maux de tête (headache disorder). 15 articles, 14 médicaments associés."
+description: "Actualités santé sur mal de tête (headache disorder). 16 articles, 14 médicaments associés."
 permalink: /news/headache-disorder/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-30
 ---
 
-# Actualités sur maux de tête (headache disorder)
+# Actualités sur mal de tête (headache disorder)
 
 [← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Quelles actualités concernent maux de tête (headache disorder) ?">
-<strong>maux de tête (headache disorder)</strong> compte actuellement <strong>15 articles d’actualité</strong> et 14 médicaments associés.
+<p class="key-answer" data-question="Quelles actualités concernent mal de tête (headache disorder) ?">
+<strong>mal de tête (headache disorder)</strong> compte actuellement <strong>16 articles d’actualité</strong> et 14 médicaments associés.
 </p>
 
 <div class="key-takeaway">
-Cette page rassemble les dernières actualités santé sur «&nbsp;maux de tête&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
+Cette page rassemble les dernières actualités santé sur «&nbsp;mal de tête&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
 </div>
 
 <div class="related-drugs-card">
@@ -43,7 +43,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;maux de tête
 </ul>
 </div>
 
-## Actualités associées (15)
+## Actualités associées (16)
+
+### [La tension artérielle monte encore par temps glacial, même sans mal de tête.](https://news.google.com/rss/articles/CBMihwFBVV95cUxNQk5jNWZENjU5RWNJYlB5VU9LdnRYTWl2a0lYV2g5T0FjVU5IZkFqY0FBUjlDeDJ2b3dQUndjeTljRGZrbHZyazRrZk5wek1qbHg3LXJGS1BaaXdLdlRiYURfMkRsYmxyM3J4TGw4WnNaT1hXSVk4MC1CNHhQdDh5MkU1Tl9SX3M?oc=5)
+
+2026-12-27
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxNQk5jNWZENjU5RWNJYlB5VU9LdnRYTWl2a0lYV2g5T0FjVU5IZkFqY0FBUjlDeDJ2b3dQUndjeTljRGZrbHZyazRrZk5wek1qbHg3LXJGS1BaaXdLdlRiYURfMkRsYmxyM3J4TGw4WnNaT1hXSVk4MC1CNHhQdDh5MkU1Tl9SX3M?oc=5)
+
+---
 
 ### [Gueule de bois du Nouvel An : comment éviter les maux de tête ou les soulager](https://news.google.com/rss/articles/CBMitAFBVV95cUxNa2ZadmR2QzQ4QWlSOUZDckJWVjFwNzRsS3ZYaTNNMlZCYnNhY3hYeXI3WmZlY0wyMXhPSV9ZdVV1d09Cdy1UZjFxQWNXWnNTZkd5eWl5X01kRmtCUENXMVJhaFhtaDZqRUxmRTlpLXhLaHNDZmpRZXdndWN2MG1RWTJranlxQXVka1NxdEs5aFNfdElBc3JKcUxBY2dUZURiWjkxQ3JBeVg1SDJIYXhJR2gwbi0?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur maladie de Charcot (amyotrophic lateral sclerosis)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur maladie de Charcot (amyotrophic lateral sclerosis). 18 articles, 4 médicaments associés."
+description: "Actualités santé sur maladie de Charcot (amyotrophic lateral sclerosis). 22 articles, 4 médicaments associés."
 permalink: /news/amyotrophic-lateral-sclerosis/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-30
 ---
 
 # Actualités sur maladie de Charcot (amyotrophic lateral sclerosis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent maladie de Charcot (amyotrophic lateral sclerosis) ?">
-<strong>maladie de Charcot (amyotrophic lateral sclerosis)</strong> compte actuellement <strong>18 articles d’actualité</strong> et 4 médicaments associés.
+<strong>maladie de Charcot (amyotrophic lateral sclerosis)</strong> compte actuellement <strong>22 articles d’actualité</strong> et 4 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,39 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;maladie de Ch
 </ul>
 </div>
 
-## Actualités associées (18)
+## Actualités associées (22)
+
+### [Une raclette géante organisée à l’hippodrome de Caen au profit de la lutte contre la maladie de Charcot](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNUEZrYUpZQWk3MlJtYVF1MXd1d05vWHpaYmlRcjQ2NlZFd0hSRGZ5bHJTT0N2TmVLandnUEJIVl9qQk9aaERfbzd1ZEhFQkVEMkZJNDNhVDJrQmo0RU5nVTV0LUpfUmw5S1c5djFxR2xZdTZmdlVnZC1zanlhOTZzSnhpY3lIWVJzaVUtTU5SU2x5STZYcF9iU05LeDZwcW41VnZLUDY3eFlxdVFCUzhOU1RMS2h5MVJEVkNULVZqanFsR1FkQkNTelMzS0Jhd08tSTZIVGZLYTl2b1JWNTVlV3FGOXZISF9hRUFEZVpXT1pYbW5sT1E?oc=5)
+
+2026-12-28
+
+Source: [maville.com](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNUEZrYUpZQWk3MlJtYVF1MXd1d05vWHpaYmlRcjQ2NlZFd0hSRGZ5bHJTT0N2TmVLandnUEJIVl9qQk9aaERfbzd1ZEhFQkVEMkZJNDNhVDJrQmo0RU5nVTV0LUpfUmw5S1c5djFxR2xZdTZmdlVnZC1zanlhOTZzSnhpY3lIWVJzaVUtTU5SU2x5STZYcF9iU05LeDZwcW41VnZLUDY3eFlxdVFCUzhOU1RMS2h5MVJEVkNULVZqanFsR1FkQkNTelMzS0Jhd08tSTZIVGZLYTl2b1JWNTVlV3FGOXZISF9hRUFEZVpXT1pYbW5sT1E?oc=5) · [Ouest-France](https://news.google.com/rss/articles/CBMilgJBVV95cUxOaWs1X09rXzhSdFpmekIzNkh4cHdiNnRZYlVsUlgzbHFzcnYzNGFTTFlpV1ZDMjhvZXA5WFc0VXlaR1JERFVPWTI4QmMyQXJmRWtFaW1aSEFGU096ZlhwNzRLb3kwLXU0VjZzcnJ6RzZrRnduM19VSzh5cXd2OUhwRVNnS1oxV01vRDJXMVBsUWJ3TVJCbjNjek5CWEN1VTVmemxlMlE0X0E1Nl9NQll5Y3JlRVE4X1NjakpobHpLcjdfZW9QcnlsQlhtVk91Mm9jM2tlLWpObDZ1eWpjTlRQSmM5QlhlZHRQMS1OZDBDZXBHelR6aXVKbm96d0VVOWJaZUx1TEQzNUZFUzhDTEFnQnJjdWhOUQ?oc=5)
+
+---
+
+### ["L'aidant a une grosse pression" : immersion dans une famille touchée par la maladie de Charcot - France 3 Régions](https://news.google.com/rss/articles/CBMiigJBVV95cUxNZEZKUnNfMzU2YldaanBvd2Z1OWlIVFVVQkROcU9xRF94WmpJblJ1ZWdOSFpHWlJhMXRJUTl3Mk9KQUpjamduU3JCc1dBNWdNb3BIY185d0FPWUJlV0VHYTloWHRrczRFazJsVS15a1Y5RG1SOXNvQ2pzWXVYQXVkYkEwQUdIUUtjRGt3U2xIem9LOF9NSWkxaGVPRjZreW5wZU96YXFLQ2FDa1NpbEJtMXFXVXNnMEpyelBucktwV3FYRlF0X2o4bHJDeWhSaDJrTXZWV0xkRXplRlM5SEJiQm9lR004SlpfU3M2Mnp1cUVFOWNDUTFXRnVwNTJTWk90dVFUZWdKYWFQQQ?oc=5)
+
+2026-12-28
+
+Source: [France 3 Régions](https://news.google.com/rss/articles/CBMiigJBVV95cUxNZEZKUnNfMzU2YldaanBvd2Z1OWlIVFVVQkROcU9xRF94WmpJblJ1ZWdOSFpHWlJhMXRJUTl3Mk9KQUpjamduU3JCc1dBNWdNb3BIY185d0FPWUJlV0VHYTloWHRrczRFazJsVS15a1Y5RG1SOXNvQ2pzWXVYQXVkYkEwQUdIUUtjRGt3U2xIem9LOF9NSWkxaGVPRjZreW5wZU96YXFLQ2FDa1NpbEJtMXFXVXNnMEpyelBucktwV3FYRlF0X2o4bHJDeWhSaDJrTXZWV0xkRXplRlM5SEJiQm9lR004SlpfU3M2Mnp1cUVFOWNDUTFXRnVwNTJTWk90dVFUZWdKYWFQQQ?oc=5)
+
+---
+
+### ["C'est comme si je n’avais rien" : atteint de la maladie de Charcot, ce Bastiais rêve des Jeux Paralympiques - France 3 Régions](https://news.google.com/rss/articles/CBMiiwJBVV95cUxNRkx5djd0UnNSU0lOZ2tUakNpejVoYVpwbVRlNU9XcVJiN0taNlN5OU1jNkk4QnI3UzdPT2NmOFRhZjRzc0Q4ZTY1YmZyY0tROVp4cXF2VjQxQU1jVzNmQVNDTXBqd3lWRFprSkxBeHVOd1ZnMDYzbjVCc3ZOU2hPX29sUFlpUzhoZzNGWlh1dV9qMXAwOTdjNGR2dWdwaGdNbUNLTjE3TG5YY1d3aWswazRTbGwwdjJzOHRqZlNDQWdnSGZuRFlkdk5OX0d6NzFYRnBLTzlVN2pHVzdITm5qS3FpcDg3b0xFaWxDS0o1SnFyNzRkX0FwcDdWVEJkRTZieWljTkVReXJDMWM?oc=5)
+
+2026-12-27
+
+Source: [France 3 Régions](https://news.google.com/rss/articles/CBMiiwJBVV95cUxNRkx5djd0UnNSU0lOZ2tUakNpejVoYVpwbVRlNU9XcVJiN0taNlN5OU1jNkk4QnI3UzdPT2NmOFRhZjRzc0Q4ZTY1YmZyY0tROVp4cXF2VjQxQU1jVzNmQVNDTXBqd3lWRFprSkxBeHVOd1ZnMDYzbjVCc3ZOU2hPX29sUFlpUzhoZzNGWlh1dV9qMXAwOTdjNGR2dWdwaGdNbUNLTjE3TG5YY1d3aWswazRTbGwwdjJzOHRqZlNDQWdnSGZuRFlkdk5OX0d6NzFYRnBLTzlVN2pHVzdITm5qS3FpcDg3b0xFaWxDS0o1SnFyNzRkX0FwcDdWVEJkRTZieWljTkVReXJDMWM?oc=5)
+
+---
+
+### [Gérardmer – Une munstiflette géante pour faire la fête et soutenir la recherche contre la maladie de Charcot samedi 16 janvier 2027 - Remiremont Vallées](https://news.google.com/rss/articles/CBMigAJBVV95cUxPUUNvczMwdHZIRkp1c1lPWDgwWVpUUnd2WG5FSnJxZHZsY001cWw4ekZRTDRmVU9tSGpCQUY1Z0ozclRfMkMzVGxGbUowbVZJRHZJZER6bHdJZGRIZ0JyaFBFRW5MTkRJNTRFa3A4TGVnTkRJdkltUlh6UzgxTXdWd21LTnhaZkxMMUNFX2dlMlNRZDd6SU9lSU5DbVFOWmszcTFqcjFybEMyTlJlbEk1ZXpNaTdVUlVxV003NnNRbjg3bXZQUF9qNE8xcGFwQmNvdGZ4dWtKUGJJMng5TkRrMFZJUWdVOEtSdjI0UGFrbnhZMlo4SzRMRjgzcE1BY1FJ?oc=5)
+
+2026-12-27
+
+Source: [Remiremont Vallées](https://news.google.com/rss/articles/CBMigAJBVV95cUxPUUNvczMwdHZIRkp1c1lPWDgwWVpUUnd2WG5FSnJxZHZsY001cWw4ekZRTDRmVU9tSGpCQUY1Z0ozclRfMkMzVGxGbUowbVZJRHZJZER6bHdJZGRIZ0JyaFBFRW5MTkRJNTRFa3A4TGVnTkRJdkltUlh6UzgxTXdWd21LTnhaZkxMMUNFX2dlMlNRZDd6SU9lSU5DbVFOWmszcTFqcjFybEMyTlJlbEk1ZXpNaTdVUlVxV003NnNRbjg3bXZQUF9qNE8xcGFwQmNvdGZ4dWtKUGJJMng5TkRrMFZJUWdVOEtSdjI0UGFrbnhZMlo4SzRMRjgzcE1BY1FJ?oc=5)
+
+---
 
 ### [VIDEO. "C'est merveilleux, j'ai vu le coucher du soleil" : atteinte de la maladie de Charcot, Nathalie réalise son rêve le plus cher grâce à un élan de solidarité - Outre-mer La 1ère](https://news.google.com/rss/articles/CBMisgJBVV95cUxQZjRMUXh1eFZCcm5yeXd0bjViUGVkVGw1RW1IUEdEQW1BaHRSN2lmY0Vhb3BLb2pvUnpCbjNVNllZNHkzWGwwdXByYjdFYVVzeVE1amJ4cXBrSXJ6X3U0ZUVZTUl0bk9MVWdZYjdLbzNLSzh3cktTLXZkMk00dDdFcV82YWQyb1lVQXVVSW5zOXdKa0tMaDduLTJLLWpINTdSMm9qcEdwdjVOX3l3cWRiN0I5cmp1a253dDROWWVxbGNNbXRhcE5QUjNHemZmSTU3WmxkWTk2VXN1ZC11Y2piLUdFanlCdzFmTTNlU2FsLUgtZkdjU1I2dGhMdHI0TW5NRDYySXBSandDRmM3WG5hektCa2dDT29LeHZmYkVTeVMxbnZUZE9iQkJtUnBnaE9oMUE?oc=5)
 

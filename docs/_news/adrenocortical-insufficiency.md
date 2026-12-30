@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur insuffisance surrénalienne (adrenocortical insufficiency)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur insuffisance surrénalienne (adrenocortical insufficiency). 3 articles, 1 médicaments associés."
+description: "Actualités santé sur insuffisance surrénalienne (adrenocortical insufficiency). 4 articles, 1 médicaments associés."
 permalink: /news/adrenocortical-insufficiency/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-30
 ---
 
 # Actualités sur insuffisance surrénalienne (adrenocortical insufficiency)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent insuffisance surrénalienne (adrenocortical insufficiency) ?">
-<strong>insuffisance surrénalienne (adrenocortical insufficiency)</strong> compte actuellement <strong>3 articles d’actualité</strong> et 1 médicaments associés.
+<strong>insuffisance surrénalienne (adrenocortical insufficiency)</strong> compte actuellement <strong>4 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;insuffisance 
 </ul>
 </div>
 
-## Actualités associées (3)
+## Actualités associées (4)
+
+### [Une jeune fille a développé une insuffisance surrénalienne aiguë après avoir abusé de produits de beauté aux ingrédients inconnus.](https://news.google.com/rss/articles/CBMipwFBVV95cUxQejBibHdVLXlNZ3JPeDZBUFQ4dDdTcHY2cVgwek1SY3c0NVNqc1hRem9DclRNazFKYjdiZUpzbnVVZG1LUnJCS28wTFExR1JlNWgtY3c0WTdpVUN6YU10RHVTaEREZ19HclBtV0o0X3JfdUhJSzM5ZkdUTFdnUnRmUVRuUllrNXBnMF93T2sxbHlYOFZfd1d5TDBQazl3UmRIQnZEemQ2Yw?oc=5)
+
+2026-12-30
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMipwFBVV95cUxQejBibHdVLXlNZ3JPeDZBUFQ4dDdTcHY2cVgwek1SY3c0NVNqc1hRem9DclRNazFKYjdiZUpzbnVVZG1LUnJCS28wTFExR1JlNWgtY3c0WTdpVUN6YU10RHVTaEREZ19HclBtV0o0X3JfdUhJSzM5ZkdUTFdnUnRmUVRuUllrNXBnMF93T2sxbHlYOFZfd1d5TDBQazl3UmRIQnZEemQ2Yw?oc=5)
+
+---
 
 ### [Insuffisance surrénalienne due à un abus d'analgésiques.](https://news.google.com/rss/articles/CBMif0FVX3lxTE5zeVRUUExraG5nczBiMTVLUjZZNDgzcExzaVBtWVVHR2dvLVBSTVJxTE1adTNzTDJQS1dZQ2ZiLVQ5dG9EUkxpMHBXaTFvV1F1UmJzOUhNN2tqb01hLWpUSld0eVpmejlkQ3JNZmpzMkFVcEpOUS01NmdvZG1RZUE?oc=5)
 
