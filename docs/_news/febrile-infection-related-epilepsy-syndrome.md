@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur FIRES (febrile infection-related epilepsy syndrome)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur FIRES (febrile infection-related epilepsy syndrome). 20 articles, 1 médicaments associés."
+description: "Actualités santé sur FIRES (febrile infection-related epilepsy syndrome). 21 articles, 1 médicaments associés."
 permalink: /news/febrile-infection-related-epilepsy-syndrome/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # Actualités sur FIRES (febrile infection-related epilepsy syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent FIRES (febrile infection-related epilepsy syndrome) ?">
-<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> compte actuellement <strong>20 articles d’actualité</strong> et 1 médicaments associés.
+<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> compte actuellement <strong>21 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;FIRES&nbsp;»
 </ul>
 </div>
 
-## Actualités associées (20)
+## Actualités associées (21)
+
+### [‘Bitcoin Has No Future’: Peter Schiff Fires Back at Crypto Bulls, Asks If ‘Confirmation Bias’ Prevents Them From Understanding Gold](https://news.google.com/rss/articles/CBMikAJBVV95cUxONHdyd0xvcmdmX3llVGhKVC14VU1wcUNBSkNGZnp3NFVqSXJZajMwVFNtUnZKNjllbzJ6Zl9ucUVfQWFXVU5pSktDdmtJRnJwcmhFSTdjU05ZODBfVGVYQnNLUzNyVzl5QmxYX1ltd3JoNU5jRzB2WWJid2VCd0ZsZzNHeTgxVExZMVRMYTBxVXlHcEdxVm5SRTlIaUc0TER4cG5sMWRXY3lqMEVQOEh2XzlNQ2FfZlBIRHphYWQ2NDZJWlIxNXkzRjlxaTVqTWpBb29rd1k4ZEV5ZU93ZkE2bXBoZG1XYmhNcU5SRUd6ZWFPN1BQLW8xRWtDZDRpLUl5Y2MxRlBGMFUzb3BCeUgxdA?oc=5)
+
+2026-12-27
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMikAJBVV95cUxONHdyd0xvcmdmX3llVGhKVC14VU1wcUNBSkNGZnp3NFVqSXJZajMwVFNtUnZKNjllbzJ6Zl9ucUVfQWFXVU5pSktDdmtJRnJwcmhFSTdjU05ZODBfVGVYQnNLUzNyVzl5QmxYX1ltd3JoNU5jRzB2WWJid2VCd0ZsZzNHeTgxVExZMVRMYTBxVXlHcEdxVm5SRTlIaUc0TER4cG5sMWRXY3lqMEVQOEh2XzlNQ2FfZlBIRHphYWQ2NDZJWlIxNXkzRjlxaTVqTWpBb29rd1k4ZEV5ZU93ZkE2bXBoZG1XYmhNcU5SRUd6ZWFPN1BQLW8xRWtDZDRpLUl5Y2MxRlBGMFUzb3BCeUgxdA?oc=5)
+
+---
 
 ### [Pitchside: Balogun brace fires Monaco to emphatic 6-0 Coupe de France victory](https://news.google.com/rss/articles/CBMiugFBVV95cUxQbWJzT1d4aDhTSVV2bjFNVnd0R3NqTFQ2SDhzQXgxLVZKeGNGOENtQ0VCQWNBODRnU1B1dTZGSWNDajNtWDZTMDFLeEFya1BsSHZVSG1TUUk4c19KZmFGTDI5ZHQwWVBWa1hGTDdsbWNZaDA0ZUk5TzhoTlktaVJjZHhhTTFQeEpoNjZGYXBVY3FSNDV5ckhFUU5PdWZ2bGVlMG1rSGdKZkpqN0Z5N29MNFczWXJaR2RpVVE?oc=5)
 

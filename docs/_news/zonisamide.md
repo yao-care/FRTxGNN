@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Zonisamide. 9 indications prédites."
 permalink: /news/zonisamide/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # Actualités sur Zonisamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Zonisamide ?">
-<strong>Zonisamide</strong> compte actuellement <strong>13 articles d’actualité</strong> et 9 indications prédites.
+<strong>Zonisamide</strong> compte actuellement <strong>14 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Cette page associe les indications prédites par l’IA pour Zonisamide aux dern
 <p><a href="{{ '/drugs/zonisamide/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (13)
+## Actualités associées (14)
+
+### [Le médecin, le prenant pour une conjonctivite ordinaire, a mis en garde contre le risque d'ulcère cornéen.](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcXFyR29HZjVXazBadXdJNjhHakp3dzFpVzZycGgwOFg3bXhrYXhKdnBoT00xTEh5a2RIbFBWT21ib21pQWFObFUwd2lnWjJ5eVFqWlJfcDZjMjgxSEFJX2hDbzlpMlJENFc2NElZSlpjTlJkX1VYY2xmNUVYU01FS1FaTlJwSUVIQUhVSlM4dy1Bc00tdFZKaA?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Conjonctivite</span>
+
+<span class="news-basis">Lien: “Conjonctivite” → indication prédite «&nbsp;Conjonctivite (conjunctivitis)&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcXFyR29HZjVXazBadXdJNjhHakp3dzFpVzZycGgwOFg3bXhrYXhKdnBoT00xTEh5a2RIbFBWT21ib21pQWFObFUwd2lnWjJ5eVFqWlJfcDZjMjgxSEFJX2hDbzlpMlJENFc2NElZSlpjTlJkX1VYY2xmNUVYU01FS1FaTlJwSUVIQUhVSlM4dy1Bc00tdFZKaA?oc=5)
+
+---
 
 ### [Fibromyalgie dans la fonction publique, congé de longue maladie ou imputabilité au service refusés : contester et récupérer son traitement - Hassan KOHEN](https://news.google.com/rss/articles/CBMirAFBVV95cUxOMnlpVmJrcXR3aUxYajBPNzFlMDJBMGRmZGFXSTBWV2x3VlJKd1VFZXYwWkY3WXhubDVjTVlfY1FnaHp4NWhnMWs4SEFYUGloTFFlTXYwNk5FeUdJSUY1YlNIaUh4Q3JVM3cwMlVXOVZrd3daaGdsX2FRcm14ZG5SMVl4YTNfT240T3YxbzlEcGNval9mTU5vaXVaa3lzNllhTmVtV29mZmIwamFC?oc=5)
 

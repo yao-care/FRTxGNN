@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Ampicillin. 9 indications prédites."
 permalink: /news/ampicillin/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-30
 ---
 
 # Actualités sur Ampicillin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Ampicillin ?">
-<strong>Ampicillin</strong> compte actuellement <strong>2 articles d’actualité</strong> et 9 indications prédites.
+<strong>Ampicillin</strong> compte actuellement <strong>3 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Cette page associe les indications prédites par l’IA pour Ampicillin aux dern
 <p><a href="{{ '/drugs/ampicillin/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (2)
+## Actualités associées (3)
+
+### [Le médecin, le prenant pour une conjonctivite ordinaire, a mis en garde contre le risque d'ulcère cornéen.](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcXFyR29HZjVXazBadXdJNjhHakp3dzFpVzZycGgwOFg3bXhrYXhKdnBoT00xTEh5a2RIbFBWT21ib21pQWFObFUwd2lnWjJ5eVFqWlJfcDZjMjgxSEFJX2hDbzlpMlJENFc2NElZSlpjTlJkX1VYY2xmNUVYU01FS1FaTlJwSUVIQUhVSlM4dy1Bc00tdFZKaA?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Conjonctivite</span>
+
+<span class="news-basis">Lien: “Conjonctivite” → indication prédite «&nbsp;Conjonctivite (conjunctivitis)&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcXFyR29HZjVXazBadXdJNjhHakp3dzFpVzZycGgwOFg3bXhrYXhKdnBoT00xTEh5a2RIbFBWT21ib21pQWFObFUwd2lnWjJ5eVFqWlJfcDZjMjgxSEFJX2hDbzlpMlJENFc2NElZSlpjTlJkX1VYY2xmNUVYU01FS1FaTlJwSUVIQUhVSlM4dy1Bc00tdFZKaA?oc=5)
+
+---
 
 ### [Chroniqueuse sportive Évelyne Audet | 17 heures à l’urgence pour une conjonctivite - 107.7 Estrie](https://news.google.com/rss/articles/CBMihgFBVV95cUxQVWRGZmhaVmxxOEx4NDVDQjRlWVhiN2JuRmJ5RWV3SXBpZzZNWHNrS2lobUdEVldVMHQyNExORkJrRExYY09ONmhVQVhkYnlUNk1ONGZPdXNmS0paamoxNk1hM3U5c0xhU01qR2pRMXJxR3FoeExkTmhUcmpiS0hhU1ZoaTJJdw?oc=5)
 

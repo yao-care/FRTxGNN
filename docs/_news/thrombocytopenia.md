@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur thrombopénie (thrombocytopenia)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur thrombopénie (thrombocytopenia). 6 articles, 3 médicaments associés."
+description: "Actualités santé sur thrombopénie (thrombocytopenia). 5 articles, 3 médicaments associés."
 permalink: /news/thrombocytopenia/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # Actualités sur thrombopénie (thrombocytopenia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent thrombopénie (thrombocytopenia) ?">
-<strong>thrombopénie (thrombocytopenia)</strong> compte actuellement <strong>6 articles d’actualité</strong> et 3 médicaments associés.
+<strong>thrombopénie (thrombocytopenia)</strong> compte actuellement <strong>5 articles d’actualité</strong> et 3 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;thrombopénie
 </ul>
 </div>
 
-## Actualités associées (6)
+## Actualités associées (5)
 
 ### [Plaquettes basses non surveillées à l'hôpital (thrombopénie, héparine), amputation, AVC ou hémorragie : prouver la faute et obtenir réparation - Hassan KOHEN](https://news.google.com/rss/articles/CBMirAFBVV95cUxPRmUwdzBreS14TklVVGZoUzFKNUNCNGFYU0lpOGtEZzlBWXlwUXFEQXJDQTZCSmJmZmFycGJqSUFjQlFsYVBLaXB1LWtjSm1BUmplMGswZjJTQlNzbDh2Q0c0bmpKVG5BQWxMSnUySDRaRGNxM1dOVXRQc0dvemJCVnNIYl9JeXpRRzVNTGY5bGJjalNlQkhES3oxbnRvWklQSTgyLUh2NmtjMno2?oc=5)
 
@@ -71,14 +71,6 @@ Source: [Idéal Investisseur](https://news.google.com/rss/articles/CBMi7gFBVV95c
 2026-12-02
 
 Source: [Fréquence médicale](https://news.google.com/rss/articles/CBMikAJBVV95cUxNTTZtZUljM0h1ZVQ2ak5pNlJZTWFCcldVbjU5U19kQzVlNVZVMHRvTVp6OVZjWVdnbHl4YXdTOUszZFc2WEx3R01YanBWQld4eWM4S2hOSTZOS2l3RlN6eUVKT2g3NVdTRW1YOFowQW5UVXUzSUc1X245Vi1FZGVxeVdpOGJkVmNEZUJsMnk2NWRJV2pmWFdpbDVkQl9GeVI0MXA5Sm0xNlVMRmRyOUFFdVN6Rm5aWlZXSVZ1QURBR2cwMmJUTXNPWVJqd0Y5ci1kUktCQ2N1VXVwLXFiN2NPNXRSajI3OVRueXl4N19zRGZ2N3hwbDA0SlV1NlpfNGhPS0tTcFVUc3I5RnpfSVdOUg?oc=5)
-
----
-
-### [Thrombopénie pendant la grossesse : causes, symptômes et risques pour la mère et le bébé - Yahoo Life France](https://news.google.com/rss/articles/CBMioAFBVV95cUxQNlVQSUNSaHZqZGVLTjNxQllaaG1MMGNFaTNNVVNVUHVsYTRnR2hzZEFtZzRxN2FWc0RMMlE4OFJjXzBBeGQxMjkzZlNzY2VnUUVBVVFOVERhelRMTzVZWWItY2VHNXpJQ2VCczBtX01uMnMtM29DaC1iSFNvOFJlWmRnR3VLNkVPanlLdUhtMjBpaV96Z1BFWjVvWEtQU0tI?oc=5)
-
-2026-11-30
-
-Source: [Yahoo Life France](https://news.google.com/rss/articles/CBMioAFBVV95cUxQNlVQSUNSaHZqZGVLTjNxQllaaG1MMGNFaTNNVVNVUHVsYTRnR2hzZEFtZzRxN2FWc0RMMlE4OFJjXzBBeGQxMjkzZlNzY2VnUUVBVVFOVERhelRMTzVZWWItY2VHNXpJQ2VCczBtX01uMnMtM29DaC1iSFNvOFJlWmRnR3VLNkVPanlLdUhtMjBpaV96Z1BFWjVvWEtQU0tI?oc=5)
 
 ---
 

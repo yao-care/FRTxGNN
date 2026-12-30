@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Indacaterol ?">
-<strong>Indacaterol</strong> compte actuellement <strong>23 articles d’actualité</strong> et 10 indications prédites.
+<strong>Indacaterol</strong> compte actuellement <strong>24 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Cette page associe les indications prédites par l’IA pour Indacaterol aux der
 <p><a href="{{ '/drugs/indacaterol/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (23)
+## Actualités associées (24)
+
+### [Avertissement concernant le risque d'anaphylaxie lié à un plat spécial.](https://news.google.com/rss/articles/CBMid0FVX3lxTE5FVTVoS2R6c1NObGpENUtSbUhlcTlDN2huTktCVEoyU2N1bmpzUVQ2VVBzMU1qYkR6YVFjSkhxUU9KTWt6TFlCdmMtRkhzbWtwSk0zaThPa0dPZWM4cnlrVWh2c19ubkVDbGRiMjZaelFSQlh5Y213?oc=5)
+
+2026-12-29 <span class="news-indication-tag">Anaphylaxie</span>
+
+<span class="news-basis">Lien: “Anaphylaxie” → indication prédite «&nbsp;Anaphylaxie (anaphylaxis)&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE5FVTVoS2R6c1NObGpENUtSbUhlcTlDN2huTktCVEoyU2N1bmpzUVQ2VVBzMU1qYkR6YVFjSkhxUU9KTWt6TFlCdmMtRkhzbWtwSk0zaThPa0dPZWM4cnlrVWh2c19ubkVDbGRiMjZaelFSQlh5Y213?oc=5)
+
+---
 
 ### [La tension artérielle monte encore par temps glacial, même sans mal de tête.](https://news.google.com/rss/articles/CBMihwFBVV95cUxNQk5jNWZENjU5RWNJYlB5VU9LdnRYTWl2a0lYV2g5T0FjVU5IZkFqY0FBUjlDeDJ2b3dQUndjeTljRGZrbHZyazRrZk5wek1qbHg3LXJGS1BaaXdLdlRiYURfMkRsYmxyM3J4TGw4WnNaT1hXSVk4MC1CNHhQdDh5MkU1Tl9SX3M?oc=5)
 

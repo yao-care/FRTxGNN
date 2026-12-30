@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Bupivacaine. 4 indications prédites."
 permalink: /news/bupivacaine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-30
 ---
 
 # Actualités sur Bupivacaine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Bupivacaine ?">
-<strong>Bupivacaine</strong> compte actuellement <strong>7 articles d’actualité</strong> et 4 indications prédites.
+<strong>Bupivacaine</strong> compte actuellement <strong>8 articles d’actualité</strong> et 4 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ Cette page associe les indications prédites par l’IA pour Bupivacaine aux der
 <p><a href="{{ '/drugs/bupivacaine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (7)
+## Actualités associées (8)
+
+### [Enfant atteint de dermatite atopique, joues rouges par temps froid et sec](https://news.google.com/rss/articles/CBMiowFBVV95cUxPd1A1SmRYQllCa1RLYWpaZ294WFpiN2JRNDlrMzRraGJYSGpscnNlNDFxQjZZLWgxRDRtWUhrRm5vMGlrUGs3cGpxSjdCa3AtalJGOTdqRU91dFJLR01fcXQzbzd3TFYxZkdtbFkxejBPQk1zd0xNakZFM1pUUHZIMGJBam9VYU9tVWpxRlBENF9IV2dvRGpVdVZmZHpDUzJLNkhF?oc=5)
+
+2026-12-30 <span class="news-indication-tag">Dermatite</span>
+
+<span class="news-basis">Lien: “Dermatite” → indication d'origine</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxPd1A1SmRYQllCa1RLYWpaZ294WFpiN2JRNDlrMzRraGJYSGpscnNlNDFxQjZZLWgxRDRtWUhrRm5vMGlrUGs3cGpxSjdCa3AtalJGOTdqRU91dFJLR01fcXQzbzd3TFYxZkdtbFkxejBPQk1zd0xNakZFM1pUUHZIMGJBam9VYU9tVWpxRlBENF9IV2dvRGpVdVZmZHpDUzJLNkhF?oc=5)
+
+---
 
 ### [Mesures de traitement pour maintenir et limiter la récidive de la dermatite atopique](https://news.google.com/rss/articles/CBMipAFBVV95cUxOdUVwYVg0cS1va2laRnhhSHpWT3NwODRnbXlqNFpBU2ZoTlhPLUZsbTR0SXBMemJmV1JjcXhCeG1EbXZGYm9Gd0pEdHZnVmVxV19iQ3R5LUpjczhSaTlMMmVYY2RoYXpSWFhNSTZJb3g1YzhSMU5nX2Z3cloxYnFTMWUzdDRMVmlyWUhmaV92VmtackVCOXpiRG93T3VBVGRfSmN5MQ?oc=5)
 

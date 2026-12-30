@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur Dermatite (dermatitis)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur Dermatite (dermatitis). 7 articles, 5 médicaments associés."
+description: "Actualités santé sur Dermatite (dermatitis). 8 articles, 5 médicaments associés."
 permalink: /news/dermatitis/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-30
 ---
 
 # Actualités sur Dermatite (dermatitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Dermatite (dermatitis) ?">
-<strong>Dermatite (dermatitis)</strong> compte actuellement <strong>7 articles d’actualité</strong> et 5 médicaments associés.
+<strong>Dermatite (dermatitis)</strong> compte actuellement <strong>8 articles d’actualité</strong> et 5 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;Dermatite&nbs
 </ul>
 </div>
 
-## Actualités associées (7)
+## Actualités associées (8)
+
+### [Enfant atteint de dermatite atopique, joues rouges par temps froid et sec](https://news.google.com/rss/articles/CBMiowFBVV95cUxPd1A1SmRYQllCa1RLYWpaZ294WFpiN2JRNDlrMzRraGJYSGpscnNlNDFxQjZZLWgxRDRtWUhrRm5vMGlrUGs3cGpxSjdCa3AtalJGOTdqRU91dFJLR01fcXQzbzd3TFYxZkdtbFkxejBPQk1zd0xNakZFM1pUUHZIMGJBam9VYU9tVWpxRlBENF9IV2dvRGpVdVZmZHpDUzJLNkhF?oc=5)
+
+2026-12-30
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxPd1A1SmRYQllCa1RLYWpaZ294WFpiN2JRNDlrMzRraGJYSGpscnNlNDFxQjZZLWgxRDRtWUhrRm5vMGlrUGs3cGpxSjdCa3AtalJGOTdqRU91dFJLR01fcXQzbzd3TFYxZkdtbFkxejBPQk1zd0xNakZFM1pUUHZIMGJBam9VYU9tVWpxRlBENF9IV2dvRGpVdVZmZHpDUzJLNkhF?oc=5)
+
+---
 
 ### [Mesures de traitement pour maintenir et limiter la récidive de la dermatite atopique](https://news.google.com/rss/articles/CBMipAFBVV95cUxOdUVwYVg0cS1va2laRnhhSHpWT3NwODRnbXlqNFpBU2ZoTlhPLUZsbTR0SXBMemJmV1JjcXhCeG1EbXZGYm9Gd0pEdHZnVmVxV19iQ3R5LUpjczhSaTlMMmVYY2RoYXpSWFhNSTZJb3g1YzhSMU5nX2Z3cloxYnFTMWUzdDRMVmlyWUhmaV92VmtackVCOXpiRG93T3VBVGRfSmN5MQ?oc=5)
 

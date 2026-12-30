@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Actualités sur BPCO (obstructive lung disease)"
+title: "Actualités sur bronchopneumopathie chronique obstructive (obstructive lung disease)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur BPCO (obstructive lung disease). 22 articles, 2 médicaments associés."
+description: "Actualités santé sur bronchopneumopathie chronique obstructive (obstructive lung disease). 23 articles, 2 médicaments associés."
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
-# Actualités sur BPCO (obstructive lung disease)
+# Actualités sur bronchopneumopathie chronique obstructive (obstructive lung disease)
 
 [← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Quelles actualités concernent BPCO (obstructive lung disease) ?">
-<strong>BPCO (obstructive lung disease)</strong> compte actuellement <strong>22 articles d’actualité</strong> et 2 médicaments associés.
+<p class="key-answer" data-question="Quelles actualités concernent bronchopneumopathie chronique obstructive (obstructive lung disease) ?">
+<strong>bronchopneumopathie chronique obstructive (obstructive lung disease)</strong> compte actuellement <strong>23 articles d’actualité</strong> et 2 médicaments associés.
 </p>
 
 <div class="key-takeaway">
-Cette page rassemble les dernières actualités santé sur «&nbsp;BPCO&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
+Cette page rassemble les dernières actualités santé sur «&nbsp;bronchopneumopathie chronique obstructive&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,23 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;BPCO&nbsp;» 
 </ul>
 </div>
 
-## Actualités associées (22)
+## Actualités associées (23)
+
+### [La bronchopneumopathie chronique obstructive (BPCO) engendre un fardeau économique de 2,6 billions de VND par an.](https://news.google.com/rss/articles/CBMinwFBVV95cUxNYnFUYmFCLU9OX04xY0xwMWozdWV1SWFHUnNfeUtCTkN4bWZ6R05xWEMtS0R0ZzVEM1NDWkQwWFBFRjZCX3RIMGRJWVZEQmN2QmZpMkx1YWpLcE5vako2SVN5dHhENml5SnFTdEpuX3p5Uy1Xa2JFN1Nna3RrNUF6MUxYQXdkQXBNdEVFc2EzemlPOTA4N2pnTDRHT0VaSzA?oc=5)
+
+2026-12-30
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNYnFUYmFCLU9OX04xY0xwMWozdWV1SWFHUnNfeUtCTkN4bWZ6R05xWEMtS0R0ZzVEM1NDWkQwWFBFRjZCX3RIMGRJWVZEQmN2QmZpMkx1YWpLcE5vako2SVN5dHhENml5SnFTdEpuX3p5Uy1Xa2JFN1Nna3RrNUF6MUxYQXdkQXBNdEVFc2EzemlPOTA4N2pnTDRHT0VaSzA?oc=5)
+
+---
+
+### [BPCO ou insuffisance respiratoire mal soignée à l’hôpital, état aggravé ou décès : prouver la faute et obtenir réparation - Hassan KOHEN](https://news.google.com/rss/articles/CBMivAFBVV95cUxNSUpEUFZOQUtGQmpTeUhEOUdnTzhXNm1ReFFXUDduUjlSaXRfNXZLbFd6bEhJd0FJX0t4UWVRNnpxS19LU0VBZEtNWjg5SWN4QXVrYzdKekxFQ2xHWUZ0ZnpZR3lrRmRUSF9uNjVBaHd5YTl6S184ZFhocS0zQlhKMTNRWG9iZG93N0JGTi1vZWY3M0FBa1RycWdDd0QwWTFYZU9BVHRDSzAyVHV5ckhJVkNhbXc0ai1qYTMtag?oc=5)
+
+2026-12-29
+
+Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMivAFBVV95cUxNSUpEUFZOQUtGQmpTeUhEOUdnTzhXNm1ReFFXUDduUjlSaXRfNXZLbFd6bEhJd0FJX0t4UWVRNnpxS19LU0VBZEtNWjg5SWN4QXVrYzdKekxFQ2xHWUZ0ZnpZR3lrRmRUSF9uNjVBaHd5YTl6S184ZFhocS0zQlhKMTNRWG9iZG93N0JGTi1vZWY3M0FBa1RycWdDd0QwWTFYZU9BVHRDSzAyVHV5ckhJVkNhbXc0ai1qYTMtag?oc=5)
+
+---
 
 ### [AAH, carte ou pension d'invalidité refusée malgré une BPCO ou un emphysème : contester le taux et obtenir vos droits - Hassan KOHEN](https://news.google.com/rss/articles/CBMingFBVV95cUxNNE0tRnNkZUtGVndUNF9zWWp1SE1TUlo3eXVTd19Hdm5IYVA0eWdVRFNRelhfUXhXVExVXzJSOVRUR2pTRDFPRXI2WmJhNnJ6WW5TazhwRWJpS3ZadExsMzJiR3o5WFhmZF9vY25fckNWTFlKby1EWXVobDZoT1U3aFljWDlHOXZULWZjd2dWRGoyYjRCQUtHOWs4LWJlQQ?oc=5)
 
@@ -198,14 +214,6 @@ Source: [Nessma TV](https://news.google.com/rss/articles/CBMisgFBVV95cUxPSkx4d1Y
 2026-12-07
 
 Source: [Informat.ro](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbEh1cE9VNXc1cE83OVVtSjZWRVFsY21ESGF3S1hJUEZyTzhIOVA1QVhvWHl4UlNXSHJ5ZUFfMkh5dld1R2NKWXl6ZnRMOE1La3NFdzJyUnpZd3ZDaVZ4QXZHdllPdmlWYThiVERKZ0M3M1NvLWlfVkttU3VTcGJjcXlIUzRRcTRfUmIwcDM2WjItRFQxZ1o4UGk3U1pZZDVkYjkyZVF1M3ZLV29TSEwtSlNRV3JVb3d1WGNZQ3Ywek00QzM0THVMNlBhdjhvbVVrTXc?oc=5)
-
----
-
-### [Des étudiants de l'UIT publient dans une revue SCIE Q1 un modèle d'IA soutenant le dépistage de la bronchopneumopathie chronique obstructive (BPCO) avec une précision de 92,2 %.](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPWFBqT0dWNC03a3luaHRndXRoUU9yaC1ub1ZnR243NXBkajNzeDdHWkpTNTBieUFHbF9tVjNPUnh3YWh4a2ZIQTBEWHVfMUl4R1BWMXE3R3Uza3YySFU0eWxtZTlJZm0tblRaYUVZSWY4M2J3azYyRkh3bzlfbFZ5Y29TTmtRZHlxU0VIZHd5YVp0dWhsUFdCNGVNODg5VEtzUU83NVdhdEZ2S2dEX2d2SEFaTFZnWVdmSi1sRFFSLTZaaEVLaHZJbE5zT0YtenNmdXNnQXFCcjV0VHYzZlVn?oc=5)
-
-2026-11-30
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPWFBqT0dWNC03a3luaHRndXRoUU9yaC1ub1ZnR243NXBkajNzeDdHWkpTNTBieUFHbF9tVjNPUnh3YWh4a2ZIQTBEWHVfMUl4R1BWMXE3R3Uza3YySFU0eWxtZTlJZm0tblRaYUVZSWY4M2J3azYyRkh3bzlfbFZ5Y29TTmtRZHlxU0VIZHd5YVp0dWhsUFdCNGVNODg5VEtzUU83NVdhdEZ2S2dEX2d2SEFaTFZnWVdmSi1sRFFSLTZaaEVLaHZJbE5zT0YtenNmdXNnQXFCcjV0VHYzZlVn?oc=5)
 
 ---
 

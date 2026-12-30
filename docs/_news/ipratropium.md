@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Ipratropium. 9 indications prédites."
 permalink: /news/ipratropium/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Actualités sur Ipratropium
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Ipratropium ?">
-<strong>Ipratropium</strong> compte actuellement <strong>6 articles d’actualité</strong> et 9 indications prédites.
+<strong>Ipratropium</strong> compte actuellement <strong>7 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Cette page associe les indications prédites par l’IA pour Ipratropium aux der
 <p><a href="{{ '/drugs/ipratropium/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (6)
+## Actualités associées (7)
+
+### [Avertissement concernant le risque d'anaphylaxie lié à un plat spécial.](https://news.google.com/rss/articles/CBMid0FVX3lxTE5FVTVoS2R6c1NObGpENUtSbUhlcTlDN2huTktCVEoyU2N1bmpzUVQ2VVBzMU1qYkR6YVFjSkhxUU9KTWt6TFlCdmMtRkhzbWtwSk0zaThPa0dPZWM4cnlrVWh2c19ubkVDbGRiMjZaelFSQlh5Y213?oc=5)
+
+2026-12-29 <span class="news-indication-tag">Anaphylaxie</span>
+
+<span class="news-basis">Lien: “Anaphylaxie” → indication prédite «&nbsp;Anaphylaxie (anaphylaxis)&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE5FVTVoS2R6c1NObGpENUtSbUhlcTlDN2huTktCVEoyU2N1bmpzUVQ2VVBzMU1qYkR6YVFjSkhxUU9KTWt6TFlCdmMtRkhzbWtwSk0zaThPa0dPZWM4cnlrVWh2c19ubkVDbGRiMjZaelFSQlh5Y213?oc=5)
+
+---
 
 ### [AEPNAA cherche que davantage de communautés approuvent des mesures scolaires face à l’anaphylaxie en 2027](https://news.google.com/rss/articles/CBMi1wFBVV95cUxORWZObUxhbnpZSHpzM0drSW1zenNCRFN1dXJmVk1RekFRdjhZaVlCLXNmczdpN3pqbFNINVdFaXotVDA1WV93bGJMZ3d5RWc1MlFNLVBndjNfSGY1cXFMZnNNMkk2ei1yYm5yMzdYazFBTEJsU3BqcXMyLUxtcXRJNUxUb3pGdnNrakpsNW1EQnlNd1JjM25KeVVpRTJhWnRMdkkwU2sxZWI3cnhNTlEwRGZiOG5tVmY4R3F5WnRYNG03dnU4bUY2b3puNVpzaEhjdHJNZXFvONIB3AFBVV95cUxOeFlvVk8xYXAyYmtET1NfZkIteUZPLTljYkEwd01nMnZ4dmdYell2Mm8tR2pqWEdyQlBpSVJaUDNYTTlBQ3dfQS1Mank4OG1NT1NSYVpLY1hkM2FveVBDb0VISE1pOGQ0Y1JMU1VfT0pMdk95WTVIZFdGR3FKX3lNemYxbXk3NnF1WmFDb2VNWU1sLXFoeUM3SE9oanIzRXpsMTFMdnVmdjVHV1hXWTRsdi1ZenMtd0FNeU12MUJENDhJMFpjRzYyQWhDcHJLek1VVXhqcXJGTi13VzU4?oc=5)
 

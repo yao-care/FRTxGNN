@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Fenoterol. 8 indications prédites."
 permalink: /news/fenoterol/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Actualités sur Fenoterol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Fenoterol ?">
-<strong>Fenoterol</strong> compte actuellement <strong>29 articles d’actualité</strong> et 8 indications prédites.
+<strong>Fenoterol</strong> compte actuellement <strong>28 articles d’actualité</strong> et 8 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Cette page associe les indications prédites par l’IA pour Fenoterol aux derni
 <p><a href="{{ '/drugs/fenoterol/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (29)
+## Actualités associées (28)
 
 ### [Soyez vigilant face aux maladies auto-immunes, notamment au syndrome de Raynaud, qui peut provoquer une gangrène par temps extrêmement froid.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQcEFYOEZlUnpXNEFXOG1pN1EtaXFFNWV5TjR1OHl5Q0p3ZDlTSnFncUNWcjdqYkJiaW00OG1nQzd1aDB3V2JGWTRTUDlWS1ZNX181WThUS2VwMHdkbkJrNTJTdlhTSXlhalQ0NnBYSG1yQ2FvbU5HRUY3R1JYbFVBeU5JalpQRGp4TEJGQ0x6Q3BVc0ZZNjBlSUF3OA?oc=5)
 
@@ -319,16 +319,6 @@ Source: [Ouest-France](https://news.google.com/rss/articles/CBMiqAJBVV95cUxNREtj
 <span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
 
 Source: [L'Avenir](https://news.google.com/rss/articles/CBMivwJBVV95cUxORGxFR0NCdlpIRVFEZlkwdUZPUUhkeC1WeEdKZXhsNDc0cDl4U0ZHSDVpTDRKV09Cd0t3UmRhRDdzYUR3NHExQWpSVl9vVjNZanR1MHkwTTcxWkVwVXROMmFsYmJKRGJzOWQwWF9LanNuVVJuay14enp6RnBwZGZJX0w5TE1wUGcxWlNtWDJxYkFKRFpFdDRPMGZRblBhZ2pDTnRBZVNZM2tGUVN2YnYyNF9UTGNmdkFTekhLTHpGM3l1RjU2N1haZ2t4ZjZERERqa21CNWlkWDdHcjctMWtwNUhxbUM0X3k4UTVwSzZpOVRRZ1h1VUp4cGNLXzNjdGEwamFYZzUwaC1tWFN2QjB2TFlrTUMtbE14YWZJYlFEUzBvR1ZwakdHY21GdWgxY2xiT2JNbFhUcGtma0tieXJz?oc=5)
-
----
-
-### [Syndrome POTS : Bella Hadid témoigne de ce trouble invisible qui rend la station debout épuisante](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQNnZXclVrdm5OLUR0OXJIVU5fekNIbkQ2MDB0NmhRaktTQVNDNWFDOEhVWkh0TDBFaGsta1p2cVY4YmY1R2VnUS1SVDlRbW1NeXpBZU83a1pycjlIdTVUTTk0dDctVHhSNnI3emRETXAwUURVOUhCMFJwR05aWkREQ0s0X2cybTE4Mzk5NVpWRzlRdmJjX1dCX211QWcwcHYwcXFlVm5CWlpOWHRKU3ltWVpHN0pjZWFydk9fSkRwRHRrTFVrWDRJNk9zeHUtVzRTNU9GWUNvMHhLeF9FaFRZbFByRQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">POTS</span>
-
-<span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
-
-Source: [Doctissimo](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQNnZXclVrdm5OLUR0OXJIVU5fekNIbkQ2MDB0NmhRaktTQVNDNWFDOEhVWkh0TDBFaGsta1p2cVY4YmY1R2VnUS1SVDlRbW1NeXpBZU83a1pycjlIdTVUTTk0dDctVHhSNnI3emRETXAwUURVOUhCMFJwR05aWkREQ0s0X2cybTE4Mzk5NVpWRzlRdmJjX1dCX211QWcwcHYwcXFlVm5CWlpOWHRKU3ltWVpHN0pjZWFydk9fSkRwRHRrTFVrWDRJNk9zeHUtVzRTNU9GWUNvMHhLeF9FaFRZbFByRQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Alitretinoin. 10 indications prédites."
 permalink: /news/alitretinoin/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Actualités sur Alitretinoin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Alitretinoin ?">
-<strong>Alitretinoin</strong> compte actuellement <strong>19 articles d’actualité</strong> et 10 indications prédites.
+<strong>Alitretinoin</strong> compte actuellement <strong>20 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Cette page associe les indications prédites par l’IA pour Alitretinoin aux de
 <p><a href="{{ '/drugs/alitretinoin/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (19)
+## Actualités associées (20)
+
+### [Acide hypochloreux : voici le secret de Zendaya pour se débarrasser de son acné - Vogue France](https://news.google.com/rss/articles/CBMidkFVX3lxTE1aVm9Jb2pSS1FvR1NpMTVXT0swNGQzcUN5WGRNbFZ0VVJSbHRZTGRLV2RnS2ZkNVZvb1NiUFhUdWxVRXpyVUhvT3pHWWNST3d2by0xRTJDN1hENWVjNXBMS0ZXZlFBVUxxSkdNUkZvbnlQeHhfd2c?oc=5)
+
+2026-12-29 <span class="news-indication-tag">Acné</span>
+
+<span class="news-basis">Lien: “Acné” → indication prédite «&nbsp;Acné (acne (disease))&nbsp;» (L5)</span>
+
+Source: [Vogue France](https://news.google.com/rss/articles/CBMidkFVX3lxTE1aVm9Jb2pSS1FvR1NpMTVXT0swNGQzcUN5WGRNbFZ0VVJSbHRZTGRLV2RnS2ZkNVZvb1NiUFhUdWxVRXpyVUhvT3pHWWNST3d2by0xRTJDN1hENWVjNXBMS0ZXZlFBVUxxSkdNUkZvbnlQeHhfd2c?oc=5)
+
+---
 
 ### [Une femme achète une crème anti-acné dans un salon de coiffure et son visage se couvre d'acné.](https://news.google.com/rss/articles/CBMihwFBVV95cUxOUlkteG1wOHZid241THlsNHl1U1ExWmpYMzh0dW5HZmE2bnJXNzJKNngtRGFDQW5yTzRqNWgwa1d0bUlSTUNjcDBkdGo0SExkUU9ZOW8zV0tJT3FVU1ZYb19heDJ3cFRUejlNczlfV0ZNRTM0UmZJTk1iNlFONDRZMHZOTTltbEE?oc=5)
 

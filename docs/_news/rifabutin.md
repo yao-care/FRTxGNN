@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Rifabutin. 10 indications prédites."
 permalink: /news/rifabutin/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # Actualités sur Rifabutin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Rifabutin ?">
-<strong>Rifabutin</strong> compte actuellement <strong>10 articles d’actualité</strong> et 10 indications prédites.
+<strong>Rifabutin</strong> compte actuellement <strong>11 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Cette page associe les indications prédites par l’IA pour Rifabutin aux derni
 <p><a href="{{ '/drugs/rifabutin/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (10)
+## Actualités associées (11)
+
+### [Le médecin, le prenant pour une conjonctivite ordinaire, a mis en garde contre le risque d'ulcère cornéen.](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcXFyR29HZjVXazBadXdJNjhHakp3dzFpVzZycGgwOFg3bXhrYXhKdnBoT00xTEh5a2RIbFBWT21ib21pQWFObFUwd2lnWjJ5eVFqWlJfcDZjMjgxSEFJX2hDbzlpMlJENFc2NElZSlpjTlJkX1VYY2xmNUVYU01FS1FaTlJwSUVIQUhVSlM4dy1Bc00tdFZKaA?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Conjonctivite</span>
+
+<span class="news-basis">Lien: “Conjonctivite” → indication prédite «&nbsp;Conjonctivite (conjunctivitis)&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcXFyR29HZjVXazBadXdJNjhHakp3dzFpVzZycGgwOFg3bXhrYXhKdnBoT00xTEh5a2RIbFBWT21ib21pQWFObFUwd2lnWjJ5eVFqWlJfcDZjMjgxSEFJX2hDbzlpMlJENFc2NElZSlpjTlJkX1VYY2xmNUVYU01FS1FaTlJwSUVIQUhVSlM4dy1Bc00tdFZKaA?oc=5)
+
+---
 
 ### [Son cimetière a disparu : à Montbron, cette chapelle est le dernier vestige de la lèpre et de la peste - Charente Libre](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOeUNvbEF2aEdSTEJKNm95c0tpQVpJeFRabkxPWmJER2RMZmJ0WTZ0bUpxemlpcUdlc1ZMNk14a21IMl9yemNHZVhwUmczTUhrdkgwQUt0dTltUjZMRW4zLWJtOTJXZ01idURPOHZpdWRUZVZHSjV4SldVdEo1akNFRUhTZVN4YkZxV0sxRUpXTHMtbXdod2l3eU1GWHU2ZTNkTWtCV283bFdKeTVEVURTRVJxTUx5VTdvOWlPS0VIWTRYOWRKcHozT2M3SndILTl0VUM5RmxqcWZlVjk4Unh1WExGUk1mbWpMNWEzZWw4MS0?oc=5)
 

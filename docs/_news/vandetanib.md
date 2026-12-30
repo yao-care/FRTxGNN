@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Vandetanib. 10 indications prédites."
 permalink: /news/vandetanib/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Actualités sur Vandetanib
@@ -43,6 +43,26 @@ Cette page associe les indications prédites par l’IA pour Vandetanib aux dern
 </div>
 
 ## Actualités associées (50)
+
+### [Cancer du sein : le tatouage réparateur désormais remboursé sur prescription médicale](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbkdrMDFEOWVuZm1tNHpiUDJVdkdYN0FfSHUtVTdHYlpjajl4alFRWHQzTV9BR2J6bmFHQjBxbDhwUUtKQVdoem9aemdyZTZHbUZCUDlGTjc0anBCdGUtdVZXcEl0amdsdWZDMWNLSHFHUS1tbVFycHpXLVFVZURSV0Y2SFhvOEZvczhxR1lIVUhaMkp6R3hGT2t5dUlqeWdwTTFUSzlPX2xNa3pmRGJUVEE0NkVCMktGM0JGNW5ZMHY?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Carcinome à cellules rénales (renal cell carcinoma (disease))&nbsp;» (L3)</span>
+
+Source: [Whatsupdoc](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbkdrMDFEOWVuZm1tNHpiUDJVdkdYN0FfSHUtVTdHYlpjajl4alFRWHQzTV9BR2J6bmFHQjBxbDhwUUtKQVdoem9aemdyZTZHbUZCUDlGTjc0anBCdGUtdVZXcEl0amdsdWZDMWNLSHFHUS1tbVFycHpXLVFVZURSV0Y2SFhvOEZvczhxR1lIVUhaMkp6R3hGT2t5dUlqeWdwTTFUSzlPX2xNa3pmRGJUVEE0NkVCMktGM0JGNW5ZMHY?oc=5)
+
+---
+
+### [Cancer du pancréas: la Haute autorité de Santé doit rendre aujourd’hui un avis très attendu sur le Rasonque - Le Figaro Santé](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNaHhCdXJyNERObHVFWUZfT2cyLXNkWU1sN3JDZk4ydU8wTnZJTFY3dE9NZGprYlBLNTdRNGNPY0pRdnV4Tm9Hb29Fcjkwd0FHWl9iZmdkT2lITUNuS09wM2JjNzY0YVlNNmU3eVZkY0VBRWltYjlHcVExWlNaWW5lNFNMemFNVnItWkhhMF9XSWFreVBaU3Y4TXFSVDdtRjg1VWl5M1BBVmlFZmowNzNsR1BUaVJwU3cwN2pqTG84RzRsMzBwSGNFdEtibnBXYk5Yb0RLX1JyTTJhN2h0cWF3U2pHWEw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Carcinome à cellules rénales (renal cell carcinoma (disease))&nbsp;» (L3)</span>
+
+Source: [Le Figaro Santé](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNaHhCdXJyNERObHVFWUZfT2cyLXNkWU1sN3JDZk4ydU8wTnZJTFY3dE9NZGprYlBLNTdRNGNPY0pRdnV4Tm9Hb29Fcjkwd0FHWl9iZmdkT2lITUNuS09wM2JjNzY0YVlNNmU3eVZkY0VBRWltYjlHcVExWlNaWW5lNFNMemFNVnItWkhhMF9XSWFreVBaU3Y4TXFSVDdtRjg1VWl5M1BBVmlFZmowNzNsR1BUaVJwU3cwN2pqTG84RzRsMzBwSGNFdEtibnBXYk5Yb0RLX1JyTTJhN2h0cWF3U2pHWEw?oc=5)
+
+---
 
 ### [Cancer du pancréas : ce que l’appel de Valérie Paecht entendu par Emmanuel Macron va changer pour les patients](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQU2puN2FCQXpjSDdSMzlhdXFTOEZJTnVCYlpuNkxUcUJtdFllVjVoSG5tYkZSZ29CdmlXY1N1WmtyQnBpWW1jOE4xMDRKa2RqSFU1bjN2UEFmelRyZ1JkNXdOZXl3MXFvVTBITzFqeU5NT2NUZ0hzaVBIeE96OE9HVnBtQTNWOUpiQWlIUGUyMVlLR2NoZEpfZExRb0dyT1VFYnNrZFZDNE9tRkY3b0dzV256ZWJEekpMa1lTLXJibXc5ZlJDT1dZaHFqbnNqN0RkRmpqTWhJQ05jaTMtZTJqbjZRaw?oc=5)
 
@@ -521,26 +541,6 @@ Source: [rts.ch](https://news.google.com/rss/articles/CBMitAFBVV95cUxPaS0td1N2M2
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Carcinome à cellules rénales (renal cell carcinoma (disease))&nbsp;» (L3)</span>
 
 Source: [franceinfo](https://news.google.com/rss/articles/CBMizgJBVV95cUxNdEpocmNkaHluVkdmaHNsQmQ0empfWjRnVjdHS0dmR0VKZU9hcVI5NFhrdnhJcHk1OU1scTM1Qk5Nbk5ZdGlyOVZZSXlsWnZ6MG1mY0l3STVHbWt3TUdrcmhER3EwTnhNaVp6V3N1VDNnRHhOTmVHNWMtNjhEd19RajR5bWFyWEE4Z3J2Tzh6Qlg3MzJlS29wckVlZ2RjTTRlc3VSdUh4bXlDemJrQ3ZramxuSTZHNTJRd05UZG1Lb2VYWC1NYzl2emJ1bHFNWTVvV0tuQ1cxZGUzNFlFdlNWbVY5anctVzMxek5LWURXaENyZ2lxME0zTzVCc3NwMEM5bmF3TzR0T0xiZG9JbzlLUDVLanpjN0FoV2YyeXp1VHBmSHNaSWNjSHluRUxBYlZHZEttLS1fQ1JQODBYMXJyNlpQQXhpeExKcnRTVGJB?oc=5)
-
----
-
-### ["Le plus beau cadeau de Noël" : le remboursement annoncé du Rasonque, une victoire pour les patients atteints d’un cancer du pancréas](https://news.google.com/rss/articles/CBMikgJBVV95cUxOQ29qUEQzUGg5cGdBQ0VpeDQzWERwYWtlOVRTUDUtU3Z4YzQ4eF9fWEVRRVk1bXpzcnlZVmFsRlZJaXZUMUtsZ05xVmNDMjFTUmE4VDY0cUhRR0daOHhzZzFwSnkzcDNKdm5iRTFSYXVzZ2VtaUMzMEQtdjJqMDJKNm5WbGNmLU11Y0M3ZGcyTjgxU0J5enNubnk3VXpHcFRVQ1VrZl92eTNKRFFJYlljbVNUeUpfSkhWOFlpMUhtVGVhWXVsSVpTSFlPR0VIMHRnSG1DNUNqY3ZNZHB6Sk5aMzBtTTVOWmZOOUd6VWtoTldUa3BHRlJGcXFTQWo0TlV1ZVJUZGhPWnJjMTJVTTk1clZR?oc=5)
-
-2026-12-25 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Carcinome à cellules rénales (renal cell carcinoma (disease))&nbsp;» (L3)</span>
-
-Source: [lanouvellerepublique.fr](https://news.google.com/rss/articles/CBMikgJBVV95cUxOQ29qUEQzUGg5cGdBQ0VpeDQzWERwYWtlOVRTUDUtU3Z4YzQ4eF9fWEVRRVk1bXpzcnlZVmFsRlZJaXZUMUtsZ05xVmNDMjFTUmE4VDY0cUhRR0daOHhzZzFwSnkzcDNKdm5iRTFSYXVzZ2VtaUMzMEQtdjJqMDJKNm5WbGNmLU11Y0M3ZGcyTjgxU0J5enNubnk3VXpHcFRVQ1VrZl92eTNKRFFJYlljbVNUeUpfSkhWOFlpMUhtVGVhWXVsSVpTSFlPR0VIMHRnSG1DNUNqY3ZNZHB6Sk5aMzBtTTVOWmZOOUd6VWtoTldUa3BHRlJGcXFTQWo0TlV1ZVJUZGhPWnJjMTJVTTk1clZR?oc=5)
-
----
-
-### ["Garder espoir" : une Drômoise atteinte du cancer du pancréas lance une cagnotte pour accéder au médicament Rasonque](https://news.google.com/rss/articles/CBMijwJBVV95cUxOTjU4VFF6bHdDTXpzTUo4RjRDMndsUFBhSU9hMVlrMGRvNjQ3LUJacGh5ZnZaNGNHQVR5bHFmWGZwbFoyaUQzbHhzLVAtbjM5b2RlaW42UDcxLV9nbjlPcW5sUFZZSENGZnQ4TzQwOVNiR0tIRi04OTZoSkl1UTN0a1RRZDlxZEVsWTVfMV9yWHJCTnh6aHJrN1V2M05wOVdHSDFFUVJfYVhib2REVXZ3QWhFcnc3b2Iwam5yU1BEclV6YzJfa3p5NU9uOVhNT3hJaFYwZGcwZlc5VmhJQUNvb3I4SjRmZG91cEw3M0FkemZVb3MxNS1JbkVHNl9wcnFhNm94U2lwUzdhaklXUk8w?oc=5)
-
-2026-12-25 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Carcinome à cellules rénales (renal cell carcinoma (disease))&nbsp;» (L3)</span>
-
-Source: [ici.fr](https://news.google.com/rss/articles/CBMijwJBVV95cUxOTjU4VFF6bHdDTXpzTUo4RjRDMndsUFBhSU9hMVlrMGRvNjQ3LUJacGh5ZnZaNGNHQVR5bHFmWGZwbFoyaUQzbHhzLVAtbjM5b2RlaW42UDcxLV9nbjlPcW5sUFZZSENGZnQ4TzQwOVNiR0tIRi04OTZoSkl1UTN0a1RRZDlxZEVsWTVfMV9yWHJCTnh6aHJrN1V2M05wOVdHSDFFUVJfYVhib2REVXZ3QWhFcnc3b2Iwam5yU1BEclV6YzJfa3p5NU9uOVhNT3hJaFYwZGcwZlc5VmhJQUNvb3I4SjRmZG91cEw3M0FkemZVb3MxNS1JbkVHNl9wcnFhNm94U2lwUzdhaklXUk8w?oc=5)
 
 ---
 

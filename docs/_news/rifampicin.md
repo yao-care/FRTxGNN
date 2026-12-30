@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Rifampicin. 10 indications prédites."
 permalink: /news/rifampicin/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Actualités sur Rifampicin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Rifampicin ?">
-<strong>Rifampicin</strong> compte actuellement <strong>20 articles d’actualité</strong> et 10 indications prédites.
+<strong>Rifampicin</strong> compte actuellement <strong>22 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Cette page associe les indications prédites par l’IA pour Rifampicin aux dern
 <p><a href="{{ '/drugs/rifampicin/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (20)
+## Actualités associées (22)
+
+### [Acide hypochloreux : voici le secret de Zendaya pour se débarrasser de son acné - Vogue France](https://news.google.com/rss/articles/CBMidkFVX3lxTE1aVm9Jb2pSS1FvR1NpMTVXT0swNGQzcUN5WGRNbFZ0VVJSbHRZTGRLV2RnS2ZkNVZvb1NiUFhUdWxVRXpyVUhvT3pHWWNST3d2by0xRTJDN1hENWVjNXBMS0ZXZlFBVUxxSkdNUkZvbnlQeHhfd2c?oc=5)
+
+2026-12-29 <span class="news-indication-tag">Acné</span>
+
+<span class="news-basis">Lien: “Acné” → indication prédite «&nbsp;Acné (acne (disease))&nbsp;» (L5)</span>
+
+Source: [Vogue France](https://news.google.com/rss/articles/CBMidkFVX3lxTE1aVm9Jb2pSS1FvR1NpMTVXT0swNGQzcUN5WGRNbFZ0VVJSbHRZTGRLV2RnS2ZkNVZvb1NiUFhUdWxVRXpyVUhvT3pHWWNST3d2by0xRTJDN1hENWVjNXBMS0ZXZlFBVUxxSkdNUkZvbnlQeHhfd2c?oc=5)
+
+---
 
 ### [Une femme achète une crème anti-acné dans un salon de coiffure et son visage se couvre d'acné.](https://news.google.com/rss/articles/CBMihwFBVV95cUxOUlkteG1wOHZid241THlsNHl1U1ExWmpYMzh0dW5HZmE2bnJXNzJKNngtRGFDQW5yTzRqNWgwa1d0bUlSTUNjcDBkdGo0SExkUU9ZOW8zV0tJT3FVU1ZYb19heDJ3cFRUejlNczlfV0ZNRTM0UmZJTk1iNlFONDRZMHZOTTltbEE?oc=5)
 
@@ -51,6 +61,16 @@ Cette page associe les indications prédites par l’IA pour Rifampicin aux dern
 <span class="news-basis">Lien: “Acné” → indication prédite «&nbsp;Acné (acne (disease))&nbsp;» (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxOUlkteG1wOHZid241THlsNHl1U1ExWmpYMzh0dW5HZmE2bnJXNzJKNngtRGFDQW5yTzRqNWgwa1d0bUlSTUNjcDBkdGo0SExkUU9ZOW8zV0tJT3FVU1ZYb19heDJ3cFRUejlNczlfV0ZNRTM0UmZJTk1iNlFONDRZMHZOTTltbEE?oc=5)
+
+---
+
+### [Le médecin, le prenant pour une conjonctivite ordinaire, a mis en garde contre le risque d'ulcère cornéen.](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcXFyR29HZjVXazBadXdJNjhHakp3dzFpVzZycGgwOFg3bXhrYXhKdnBoT00xTEh5a2RIbFBWT21ib21pQWFObFUwd2lnWjJ5eVFqWlJfcDZjMjgxSEFJX2hDbzlpMlJENFc2NElZSlpjTlJkX1VYY2xmNUVYU01FS1FaTlJwSUVIQUhVSlM4dy1Bc00tdFZKaA?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Conjonctivite</span>
+
+<span class="news-basis">Lien: “Conjonctivite” → indication prédite «&nbsp;Conjonctivite (conjunctivitis)&nbsp;» (L4)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcXFyR29HZjVXazBadXdJNjhHakp3dzFpVzZycGgwOFg3bXhrYXhKdnBoT00xTEh5a2RIbFBWT21ib21pQWFObFUwd2lnWjJ5eVFqWlJfcDZjMjgxSEFJX2hDbzlpMlJENFc2NElZSlpjTlJkX1VYY2xmNUVYU01FS1FaTlJwSUVIQUhVSlM4dy1Bc00tdFZKaA?oc=5)
 
 ---
 

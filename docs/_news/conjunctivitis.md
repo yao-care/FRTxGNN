@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur Conjonctivite (conjunctivitis)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur Conjonctivite (conjunctivitis). 2 articles, 9 médicaments associés."
+description: "Actualités santé sur Conjonctivite (conjunctivitis). 3 articles, 9 médicaments associés."
 permalink: /news/conjunctivitis/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-30
 ---
 
 # Actualités sur Conjonctivite (conjunctivitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Conjonctivite (conjunctivitis) ?">
-<strong>Conjonctivite (conjunctivitis)</strong> compte actuellement <strong>2 articles d’actualité</strong> et 9 médicaments associés.
+<strong>Conjonctivite (conjunctivitis)</strong> compte actuellement <strong>3 articles d’actualité</strong> et 9 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;Conjonctivite
 </ul>
 </div>
 
-## Actualités associées (2)
+## Actualités associées (3)
+
+### [Le médecin, le prenant pour une conjonctivite ordinaire, a mis en garde contre le risque d'ulcère cornéen.](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcXFyR29HZjVXazBadXdJNjhHakp3dzFpVzZycGgwOFg3bXhrYXhKdnBoT00xTEh5a2RIbFBWT21ib21pQWFObFUwd2lnWjJ5eVFqWlJfcDZjMjgxSEFJX2hDbzlpMlJENFc2NElZSlpjTlJkX1VYY2xmNUVYU01FS1FaTlJwSUVIQUhVSlM4dy1Bc00tdFZKaA?oc=5)
+
+2026-12-27
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcXFyR29HZjVXazBadXdJNjhHakp3dzFpVzZycGgwOFg3bXhrYXhKdnBoT00xTEh5a2RIbFBWT21ib21pQWFObFUwd2lnWjJ5eVFqWlJfcDZjMjgxSEFJX2hDbzlpMlJENFc2NElZSlpjTlJkX1VYY2xmNUVYU01FS1FaTlJwSUVIQUhVSlM4dy1Bc00tdFZKaA?oc=5)
+
+---
 
 ### [Chroniqueuse sportive Évelyne Audet | 17 heures à l’urgence pour une conjonctivite - 107.7 Estrie](https://news.google.com/rss/articles/CBMihgFBVV95cUxQVWRGZmhaVmxxOEx4NDVDQjRlWVhiN2JuRmJ5RWV3SXBpZzZNWHNrS2lobUdEVldVMHQyNExORkJrRExYY09ONmhVQVhkYnlUNk1ONGZPdXNmS0paamoxNk1hM3U5c0xhU01qR2pRMXJxR3FoeExkTmhUcmpiS0hhU1ZoaTJJdw?oc=5)
 

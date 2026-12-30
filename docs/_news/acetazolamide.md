@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Acetazolamide. 10 indications prédites."
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-30
 ---
 
 # Actualités sur Acetazolamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Acetazolamide ?">
-<strong>Acetazolamide</strong> compte actuellement <strong>8 articles d’actualité</strong> et 10 indications prédites.
+<strong>Acetazolamide</strong> compte actuellement <strong>7 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Cette page associe les indications prédites par l’IA pour Acetazolamide aux d
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (8)
+## Actualités associées (7)
 
 ### [Aidons Pasha à se rétablir de sa cardiomyopathie hypertrophique !](https://news.google.com/rss/articles/CBMiowFBVV95cUxNaGc5UUpUcFVYOVBFLW5hbDFGMTZ2c1ZxREwtOUVwOGZRWjRHRkJxblhPcjU4YkctQXBQWU1FV3QtTzk5WUwwdF9LTVNNX2g1RDlXeWtxQVNNd1o0cms4bVFVSEFvWE9jUTZfRGJHWjZaUnFrVFprT1hRa0w5UXpQZ05vU3RpRS1RelRjZkczS2NEQndOYWJoZzhITEVmU1lpaGRV?oc=5)
 
@@ -111,16 +111,6 @@ Source: [Business Wire](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5nSGl
 <span class="news-basis">Lien: “cardiomyopathie hypertrophique” → indication prédite «&nbsp;hypertrophic cardiomyopathy&nbsp;» (L5); “cardiomyopathie” → indication prédite «&nbsp;cardiomyopathy&nbsp;» (L5)</span>
 
 Source: [Bristol Myers Squibb](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc29zSjJaZW1wS0ROWGIyMDlscFZJQkNzWVJzNEVkR05UMlRfMnRlNG52OVZXQlpGYVNqOFhGRXc0cmljOVBBSlNFVGxFcDZBd3pqb1ZXWGJMUFJLN2VjSzVxTEFlMzF5aTF5RFNnekVqck0wT2hJcVdfR3lHRXk2S2pWOF9fUmY5dUp0d0NKaUQ1a2J3b3JTUndQQzd5SXZadWMyUWowanVGVG1fZXp3ZnVVNHdBV3VsVTlubkJwM2E?oc=5)
-
----
-
-### [Signes d’alerte, hérédité : ce qu’il faut savoir sur la cardiomyopathie hypertrophique - Yahoo Life France](https://news.google.com/rss/articles/CBMijAFBVV95cUxPcVF5RVZMVHdrTnFvYndQVWxVVkE5UFg2T1RSYUFpWnNFY0pvS2FrWUNzemR6a0k2Q3FLdm44OGdjMVpEWXV0YWNXdWRESm9qUTRrMHEzZTFXVVVNVjF0REtJaG0xQnh0b1ZQR0ZQbGwySDBEOFlSdzk0MmYzV1ZMcGZuak93LVVSelJUUg?oc=5)
-
-2026-11-30 <span class="news-indication-tag">cardiomyopathie hypertrophique</span> <span class="news-indication-tag">cardiomyopathie</span>
-
-<span class="news-basis">Lien: “cardiomyopathie hypertrophique” → indication prédite «&nbsp;hypertrophic cardiomyopathy&nbsp;» (L5); “cardiomyopathie” → indication prédite «&nbsp;cardiomyopathy&nbsp;» (L5)</span>
-
-Source: [Yahoo Life France](https://news.google.com/rss/articles/CBMijAFBVV95cUxPcVF5RVZMVHdrTnFvYndQVWxVVkE5UFg2T1RSYUFpWnNFY0pvS2FrWUNzemR6a0k2Q3FLdm44OGdjMVpEWXV0YWNXdWRESm9qUTRrMHEzZTFXVVVNVjF0REtJaG0xQnh0b1ZQR0ZQbGwySDBEOFlSdzk0MmYzV1ZMcGZuak93LVVSelJUUg?oc=5)
 
 ---
 

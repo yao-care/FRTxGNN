@@ -1,26 +1,16 @@
 {
-  "fetched_at": "2026-12-30T03:28:19.406548+00:00",
+  "fetched_at": "2026-12-30T11:47:23.352563+00:00",
   "source": "Google News Health RSS",
-  "count": 98,
+  "count": 97,
   "articles": [
     {
       "id": "de607ba29764",
       "title": "Santé. Médicaments, radios, kiné… Ce qui change au 1er janvier pour les patients des médecins non conventionnés - Le Dauphiné Libéré",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPYWsyRWRZT3pfeTJHd2FaYmNYMlJTNS1CeklMVER6THZpWWtOUEFjalA4dWZWc0M3c2hrRVN6YS05SlcwYUQtMjNETm9UNmZER21oQVZScFdUYjUzUFVrTnIxcGNCNl9xcVpVWi1xZWNNLXRRbFd1RHpsQ0JxTHRleDk1YWRUS19SVzdLSWgzY1NDZnF3S296R01QNm5sek9jY2FjUWszMDFQRDcyYU9PNXdiV2xjMGRXSEFyeE9MWTZNa00zOVRFcEhnZ0JkWTl5QXYwZjJWVk9uVmVpWFE?oc=5",
-      "published": "2026-12-29T01:15:55+00:00",
+      "published": "2026-12-29T07:14:01+00:00",
       "source": {
         "name": "Le Dauphiné Libéré",
         "url": "https://www.ledauphine.com"
-      }
-    },
-    {
-      "id": "6cd2af8f2df5",
-      "title": "Les Français dépensent 2 fois plus pour leurs médicaments que les Danois, mais 2 fois moins que les Américains - JeChange",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOakFneWVOTkVCNUJycGtWZ1V5UkRzcDRqMWV0SXpFNVVPX3FLeGxIQlNxUkRFUVItZUtucVRlVjd1NUZTN0RUSkFQNEZDTGZCNVkweFdrZURvMjF3QWQxY0RPcXA0Z1RVWF9tT3NzMjduUDc5U0xYcG9UZlNMREFwLWdEQzljdzkydFZmOE9pTXJ0U21EM1E2R0NraFpiTFc5M0pNXzd0ZEZWOF9YT2JvanhGOGkwMjBKZ1pCMGlGajFFYUF3Y3c2MXU2VTNVUGZR?oc=5",
-      "published": "2026-12-29T16:31:00+00:00",
-      "source": {
-        "name": "JeChange",
-        "url": "https://www.jechange.fr"
       }
     },
     {
@@ -34,23 +24,13 @@
       }
     },
     {
-      "id": "52b2216402e9",
-      "title": "« On pourrait réduire le nombre de médicaments » - Le Populaire du Centre",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaW9VSFhaSnJJNmFpazk0aWxQb2JsYXBVdUZDVl9SUFZoZzJYLW9yN0F2TGk3Zk1LaVZTQkRycjJmVDYwdDRhd0kyNUNIYTZrdkRCTEdqMVQ2ZFc2Ym5sZlpvai1RUS1sV0drcTY2VkU3ajBhQV9QQlR2bDFBTS1EV1ZRUUhhSnYyRUhzSllJNGhaSXE0b3JGQ0l3bVlkV3JvLUFxV21n?oc=5",
-      "published": "2026-12-29T12:07:00+00:00",
+      "id": "6cd2af8f2df5",
+      "title": "Les Français dépensent 2 fois plus pour leurs médicaments que les Danois, mais 2 fois moins que les Américains - JeChange",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOakFneWVOTkVCNUJycGtWZ1V5UkRzcDRqMWV0SXpFNVVPX3FLeGxIQlNxUkRFUVItZUtucVRlVjd1NUZTN0RUSkFQNEZDTGZCNVkweFdrZURvMjF3QWQxY0RPcXA0Z1RVWF9tT3NzMjduUDc5U0xYcG9UZlNMREFwLWdEQzljdzkydFZmOE9pTXJ0U21EM1E2R0NraFpiTFc5M0pNXzd0ZEZWOF9YT2JvanhGOGkwMjBKZ1pCMGlGajFFYUF3Y3c2MXU2VTNVUGZR?oc=5",
+      "published": "2026-12-29T16:31:00+00:00",
       "source": {
-        "name": "Le Populaire du Centre",
-        "url": "https://www.lepopulaire.fr"
-      }
-    },
-    {
-      "id": "dddbb0b07170",
-      "title": "Doliprane, Dafalgan… pourquoi ces médicaments vont coûter plus cher en 2027 ? - La République des Pyrénées",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOdE9wZ0dacWdKdnhGWG1iQS1adXVIamZkUjJCZDhHV0JCWUswVE0yaTRvQUJfRDcyMXJTVFJmdTZWSTdDWTZUcklYREVJalhHMTFxLTdLYUxSX1U1XzFaek4xVG9wQVVwbGFBeVlYbXdpdk1uWF9yVEdvYjJXUUt0dTVMdzNJVmt2cVF4LWpsRU9nSjJheklINGVhVlVJTHJfNWg3N09odEVfZ3g2RnA0eGlVdGtKc1RKWmRzRlNidXc1aVZuOG5tSGdGa3pjQ1V6dFd6XzFpeUdKaEE?oc=5",
-      "published": "2026-12-28T13:30:00+00:00",
-      "source": {
-        "name": "La République des Pyrénées",
-        "url": "https://www.larepubliquedespyrenees.fr"
+        "name": "JeChange",
+        "url": "https://www.jechange.fr"
       }
     },
     {
@@ -74,16 +54,6 @@
       }
     },
     {
-      "id": "e3f5578a7338",
-      "title": "Santé. Médicament-espoir contre le cancer du pancréas - lamanchelibre.fr",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUFpQZi1ubzZ2V09xbWthOWw0cWZ5RmRRc0Q3OHJ0bVV3dWNqRGNENlZVRlpWQ0I0NjFqa1daUjBLM0EzRE96LTc0RUxJOHNPUXowRHJZbDBaZGUzZllRT09EMDlpX1FWUmVjNGd5VXBkMk9WaGFRVTA1UDZ1Nzk4LWdVNVpCanBidUxlYVdJSUhVMUVUTE5QdklaSHo1SVl3?oc=5",
-      "published": "2026-12-29T07:30:00+00:00",
-      "source": {
-        "name": "lamanchelibre.fr",
-        "url": "https://www.lamanchelibre.fr"
-      }
-    },
-    {
       "id": "0e475e21bb28",
       "title": "Santé: médicaments, personnel, hôpitaux… Ce que prépare le gouvernement pour 2027 - Le360 - Le média des actualités du Maroc",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOR1BjTzctX1cwN2tQTEVZOW42d1pkQy1GNjZKT2dtdld5VkR3dEdCa1lYVjNnUWtMdi1ZN3VOWG5nYml6TDJaN21zSnZkcnpTNWY2al9RU1E5X1NlemFGNENpamF2VEluWUNMM1NDU3ZPZEdTSE1iVlVtZVFUUE81ZUJWWk5nbnNjSl8xdkp3UDhHV2RIUkhIQXRLZFpPcFFHT1gyTTQtMk8wRDdLSEJCaGI3UjNZSHNoQmhDcGx2QlBtc1otOEhEN1N4UHdUdw?oc=5",
@@ -94,6 +64,36 @@
       }
     },
     {
+      "id": "dddbb0b07170",
+      "title": "Doliprane, Dafalgan… pourquoi ces médicaments vont coûter plus cher en 2027 ? - La République des Pyrénées",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOdE9wZ0dacWdKdnhGWG1iQS1adXVIamZkUjJCZDhHV0JCWUswVE0yaTRvQUJfRDcyMXJTVFJmdTZWSTdDWTZUcklYREVJalhHMTFxLTdLYUxSX1U1XzFaek4xVG9wQVVwbGFBeVlYbXdpdk1uWF9yVEdvYjJXUUt0dTVMdzNJVmt2cVF4LWpsRU9nSjJheklINGVhVlVJTHJfNWg3N09odEVfZ3g2RnA0eGlVdGtKc1RKWmRzRlNidXc1aVZuOG5tSGdGa3pjQ1V6dFd6XzFpeUdKaEE?oc=5",
+      "published": "2026-12-28T13:30:00+00:00",
+      "source": {
+        "name": "La République des Pyrénées",
+        "url": "https://www.larepubliquedespyrenees.fr"
+      }
+    },
+    {
+      "id": "e3f5578a7338",
+      "title": "Santé. Médicament-espoir contre le cancer du pancréas - lamanchelibre.fr",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUFpQZi1ubzZ2V09xbWthOWw0cWZ5RmRRc0Q3OHJ0bVV3dWNqRGNENlZVRlpWQ0I0NjFqa1daUjBLM0EzRE96LTc0RUxJOHNPUXowRHJZbDBaZGUzZllRT09EMDlpX1FWUmVjNGd5VXBkMk9WaGFRVTA1UDZ1Nzk4LWdVNVpCanBidUxlYVdJSUhVMUVUTE5QdklaSHo1SVl3?oc=5",
+      "published": "2026-12-29T07:30:00+00:00",
+      "source": {
+        "name": "lamanchelibre.fr",
+        "url": "https://www.lamanchelibre.fr"
+      }
+    },
+    {
+      "id": "52b2216402e9",
+      "title": "« On pourrait réduire le nombre de médicaments » - Le Populaire du Centre",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaW9VSFhaSnJJNmFpazk0aWxQb2JsYXBVdUZDVl9SUFZoZzJYLW9yN0F2TGk3Zk1LaVZTQkRycjJmVDYwdDRhd0kyNUNIYTZrdkRCTEdqMVQ2ZFc2Ym5sZlpvai1RUS1sV0drcTY2VkU3ajBhQV9QQlR2bDFBTS1EV1ZRUUhhSnYyRUhzSllJNGhaSXE0b3JGQ0l3bVlkV3JvLUFxV21n?oc=5",
+      "published": "2026-12-29T12:07:00+00:00",
+      "source": {
+        "name": "Le Populaire du Centre",
+        "url": "https://www.lepopulaire.fr"
+      }
+    },
+    {
       "id": "fe4b02f3a5e7",
       "title": "Obésité : un nouveau traitement encore plus efficace autorisé aux États-Unis ? - Santé Magazine",
       "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQM2JNUDF0WTdmdVp4LXpaRkltTTVhNHc2TjNaTGgySXl1MUtadkszeVdNWEZwcF9kNDh5TWg1WlI5MjlIaXNEVVg2VVpXZ0dTY2ZIWEVaclZvSmdseEdaNm1mV1VIai1jS1BGaUI2a1ZITFFMTGY0amttTm9aMUJ0YklkVFVKT2FIeERZLWV3X2Frd2hKd1RRbWNmX3U2R3JiMGVIX3o4RnprY3ZwNl84cUx2UVNtREllQXprX3NzazZGUmktc1FWWURpX0RwcEo3QVUtMWJ5TENkT2lMX1lFUnRuaDNzdVZLUWt3bW81X1FPWEJVblFKRkNqaTU?oc=5",
@@ -101,6 +101,26 @@
       "source": {
         "name": "Santé Magazine",
         "url": "https://www.santemagazine.fr"
+      }
+    },
+    {
+      "id": "1099dec478e7",
+      "title": "1800 médicaments moins remboursés en pharmacie à partir de janvier : liste et prix - Journal des Femmes Santé",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNb0FoNEVXcVpsMFc0dlQtQjl1aFpIOGhVd2Z6Q0ktelV4TWdjSDQwWlR6dl9FTFh5Nmw1ZzFaN1FQdjBNNVVuc0xmRy12YkNQZjlBRzFHN1A3c2RFQWlfb2ZUNmM1N1lVMHgtQTFRcDdtLVRBZU9yR2ppbm1oMnIzNEYydE4teG9xYWpLcE9OaGE2VGZ0RnRHdDhsbnZWS2h5S2UwQnZGWTFBVHZNRkJLZFROb1dtaG1RRzRQOHYzYWRsMVAtY3hqVlNlWEMtcHpp?oc=5",
+      "published": "2026-12-30T11:45:00+00:00",
+      "source": {
+        "name": "Journal des Femmes Santé",
+        "url": "https://sante.journaldesfemmes.fr"
+      }
+    },
+    {
+      "id": "dab44663ff7b",
+      "title": "Spasfon, Gaviscon, Ozempic… Des centaines de médicaments seront moins bien remboursés à partir du 1er janvier - Libération",
+      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNOTRNakFBYmZFeWM5aHhqMUZrOGd2MkFGcVZpaTFoUmtubmtDV3c4UmtsQU9Kbll3T2I3V3o1NEhsaml0cDhFb0xnaVo3SVc2VU5CRy02N0k1cVp6NmVfanA1TGxRaUhNcjNGaHZyUXFOWVN5NHVHRWVaSWsxN0ZWZVExZEJ1bG5Ta2tvTHhSQ1hRQ2V5a3FxejZVbnEwYm85aXlvX2FSZzh4dFJHZ0h1c1JlbGViYzlaSHdpNlROeWk1YUdRZXd4UHJsUG9VUlJ0TGI4cS02b2lKZENrb0NnNUh1MXlLcFlWeTF2QXh4LUpVd0xRU2lCdk5SeHpqWUxnWXRXdXZncW1OelVpYzNqZQ?oc=5",
+      "published": "2026-12-30T05:44:00+00:00",
+      "source": {
+        "name": "Libération",
+        "url": "https://www.liberation.fr"
       }
     },
     {
@@ -124,16 +144,6 @@
       }
     },
     {
-      "id": "a5d63b355f3b",
-      "title": "Santé. Médicaments, radios, kiné… Ce qui change au 1er janvier pour les patients des médecins non conventionnés - Le JSL",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQ0lxMFF5UzBrblZyMWU5QWRUOTI1QnNzd25wcmFzTzBPQXlqckc3VFNmTzFnc1dSWmdhbnE5bkYtNjFDTXY4TndKSFJoaF9waFRzcS1GekVld2NSaDlrUERVR0lva2FkdnhtUUszU1dOTFRCLVZxTjlhWlVTWk9hbGl1M2VRSEx5MWNxZGY4emw2bDhtaEFibmE5MTd1V3VLQllZclMtNnJGUzAzMVVFeGNOdnEwYThtQm5ES0tuYnJCdFkzeFJud2FPd00ydE92djc0LW5IWQ?oc=5",
-      "published": "2026-12-29T13:15:40+00:00",
-      "source": {
-        "name": "Le JSL",
-        "url": "https://www.lejsl.com"
-      }
-    },
-    {
       "id": "e4c469649db2",
       "title": "Médicaments créés par IA, deuxième Terre, nouveaux GLP-1 : les dix avancées scientifiques à suivre en 2027 - L'Express",
       "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQMDEtUFZaUlJHd1E2Vm82dnEwbVpVY1RfUWsyTzN2Q09xYVZVQXcwVmlDQURuQTRZM0tadTNQeFlqSkFGVEhzSzRnX0Q4THI3V0h6LUVzZVo1WXhBcC03NWxleUJOYktXUTkxcmF1bGY4RHhBbHludmpSMGVlZXhJcm45U1UyLUlXa09mTzhYRE80aU9jb0lMM2h5NlYydE42Tk5IZl81SnJnU2p0T3BNN0V5UHVqV1V6YVFWZ0puMHJ1cjViWW1sTE90VDBWUGgzbE5FUHBUYk9GTDR5VDU5aHltV0ZlMUwtd3J3YVhiRjVvbVd1dVdB?oc=5",
@@ -144,13 +154,23 @@
       }
     },
     {
-      "id": "79587a7369c6",
-      "title": "Pourquoi l’accès au cannabis médical est toujours bloqué, trois ans après son inscription dans le droit commun - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOWnVpYXBpOTNlQzVwdDBkUU81UDJ1cWhqYW8zUjJSbnR3aldIQlVQWi1nSXZUSVRucFJ4bnJ0b1JoclExbW9CNjFBWXZPcTV2c3pxWHczUjRuN1BXOXhFcjdvMmdiVE5LN2FLaDI4UXJNMTdVVHRLQlFScXY1MHdCUktvXzJUenVEUkNvNkRGWF9lX1BrMHA0OUpJWlNnZkxzaTQ0MERqNkpQTVNoWjkwWHFrbUllTm9Nc0FwRGhHUFpCNXFPU3NDbmhmSXF3WEFncGZQWldLOWdITnRwZ3FTLWpndHhaWWo4bG5ydm5RZ04tNWJNR0hEZDgyQzEyamw4cXExdlVpaXc?oc=5",
-      "published": "2026-12-29T08:59:52+00:00",
+      "id": "f91aa9088f3c",
+      "title": "Analyse de sang VS, Zoladex, Spasfon en ALD : ce que la Sécu rembourse moins ou ne paie plus - Selectra",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZEhHbTRTZk94LUIwcHI1dXJ6UWtEcGJoa2ttX3RYMEZBRnFXOHo5cUs2emN2cEtLeXNxTHQ5eWY2M3hWdVE2UE1pOTlmLV9BendhWC1tS1QyeWp4QTlKVnR0aExKZ0tqZlB2ZXNJLW90NmhZWW5BQUhmRTJUZy1vVlNwcXRsZUlhZGRXODVZblJuN1dxc0NF?oc=5",
+      "published": "2026-12-30T06:24:02+00:00",
       "source": {
-        "name": "Le Monde.fr",
-        "url": "https://www.lemonde.fr"
+        "name": "Selectra",
+        "url": "https://selectra.info"
+      }
+    },
+    {
+      "id": "a5d63b355f3b",
+      "title": "Santé. Médicaments, radios, kiné… Ce qui change au 1er janvier pour les patients des médecins non conventionnés - Le JSL",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQ0lxMFF5UzBrblZyMWU5QWRUOTI1QnNzd25wcmFzTzBPQXlqckc3VFNmTzFnc1dSWmdhbnE5bkYtNjFDTXY4TndKSFJoaF9waFRzcS1GekVld2NSaDlrUERVR0lva2FkdnhtUUszU1dOTFRCLVZxTjlhWlVTWk9hbGl1M2VRSEx5MWNxZGY4emw2bDhtaEFibmE5MTd1V3VLQllZclMtNnJGUzAzMVVFeGNOdnEwYThtQm5ES0tuYnJCdFkzeFJud2FPd00ydE92djc0LW5IWQ?oc=5",
+      "published": "2026-12-29T13:15:40+00:00",
+      "source": {
+        "name": "Le JSL",
+        "url": "https://www.lejsl.com"
       }
     },
     {
@@ -164,23 +184,13 @@
       }
     },
     {
-      "id": "dfee17d3cf08",
-      "title": "Médicaments, dentiste, transports : ces soins seront moins remboursés par la Sécurité sociale dès le 1er janvier 2027 - E-Sante.fr",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMnRXRWphSlZMMG55amZ2RW54emlLTTZubENLbHE4dm5VREQwZ1ZSbWU5cjJLcWRTdlV5LWFSdWtyMmFaLXJNanNkajlqY2o2eFRjelBhd1Y0cGhrMDZQREI1UTdldDBwTDNjeTN4b0lONVNFbGhsYngyN0VLc2g4dUNTMm9YYkh0U2w1UndPY0xVdXplQThwWTdfR0k4WlZRbUpGc0wtRTNuSVRLdjA5MXRoNWZ3aTI4LVQ3dGQ3ZDV5ZDJHdjNTeE9xTHEyNlRRcG9LbC1LWEV4T3dWcW1mQzc2aFBMRWMw?oc=5",
-      "published": "2026-12-29T18:49:24+00:00",
+      "id": "6a0a3f1f4c28",
+      "title": "CARTE. Dans ces communes, les médicaments prescrits par les médecins ne seront plus remboursés au 1er janvier - Actu.fr",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPN2xxS1A5ZzgxMFkwbGVSYW5UVkc3UjVRWWNDRUEzRnZLLUJ6MzZibWdKU2hkWnJSR0ROQ1FPazFkZUdoR3hnbDN1TjdGS296djYxQlNKNlp2ay16ZXhsTEdUNFFvbFRNUlE2TkpmVUp2MzVGcW9PdXA2STFrdDJHXzQwZEJtUFpCelI0VWpGTWRHUTFNRWxVTkt1M2dQVUdUTkc5eWdTZVhINDY4R01JbXh1QXBUem1QcWlCUzBtTWlYVkRIWWJSOFdleEJDMWtib09xdzVPb0ZrSzVpVGc?oc=5",
+      "published": "2026-12-30T09:35:09+00:00",
       "source": {
-        "name": "E-Sante.fr",
-        "url": "https://www.e-sante.fr"
-      }
-    },
-    {
-      "id": "31c203eaf0b8",
-      "title": "Médicaments : le paracétamol fabriqué en France de retour dans les pharmacies dès juillet 2027, voici ce que l’on sait - Yahoo Life France",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYndwRmgzT2xpTFlLU2dEQjI4VXRKbHVodHVpUnpIM0V1ZFJzYjRyV1l1RnJIeEhhZGhyMjFrcm05RE9NRzhsNVNSeHU5SWYwSW1xSzhPcTlhY2VTVnhwY0xTV25VTEtNc0o4Wkd1Qk9XV3BGSHlXdXhaRXJKQzVxeVBXWndHSjJtS01tZHZOaE5TWFllZU92UTFaYW9BT2gxU3Q4eU13?oc=5",
-      "published": "2026-12-29T16:18:45+00:00",
-      "source": {
-        "name": "Yahoo Life France",
-        "url": "https://fr.style.yahoo.com"
+        "name": "Actu.fr",
+        "url": "https://actu.fr"
       }
     },
     {
@@ -194,43 +204,13 @@
       }
     },
     {
-      "id": "c5498b5706bb",
-      "title": "Sécurité sociale : fin du remboursement des ordonnances des médecins non conventionnés au 1er janvier - Sud Ouest",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNd0xwdTFGemJ2VGRnbFV0aGxERFBVaE5LOXlmUllZaG5wdWNvbW5rLUdDY1gtNXVYU3o2c1hKR2g3NEJfNVRfN2FNcGZoaVE3UUc3ZHBBZHA4N012S0tOeTJ1RmdJV2VuYkxpWlp1UDdGX0FlcFdyZk1ETElkak56MVhWazJuYkh4RGZMczNkNlg0V3ptTEtCYnJEOER4azNUaVp1MUZ2TDF3bjZ1cEI2Y29LVGdtMEgwdWllVDRmQTREQ05JUWVBaXRXYlUyMF81dmpVLXNVbTRXUQ?oc=5",
-      "published": "2026-12-29T11:51:09+00:00",
+      "id": "dc035f9dbd17",
+      "title": "Cancer du sein : le tatouage réparateur désormais remboursé sur prescription médicale - Whatsupdoc",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbkdrMDFEOWVuZm1tNHpiUDJVdkdYN0FfSHUtVTdHYlpjajl4alFRWHQzTV9BR2J6bmFHQjBxbDhwUUtKQVdoem9aemdyZTZHbUZCUDlGTjc0anBCdGUtdVZXcEl0amdsdWZDMWNLSHFHUS1tbVFycHpXLVFVZURSV0Y2SFhvOEZvczhxR1lIVUhaMkp6R3hGT2t5dUlqeWdwTTFUSzlPX2xNa3pmRGJUVEE0NkVCMktGM0JGNW5ZMHY?oc=5",
+      "published": "2026-12-30T08:55:00+00:00",
       "source": {
-        "name": "Sud Ouest",
-        "url": "https://www.sudouest.fr"
-      }
-    },
-    {
-      "id": "f7ed598413fb",
-      "title": "Médecins non conventionnés : ordonnances non remboursées en janvier - Nice-Matin",
-      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQM2JqSktMYmc0UThzUUJDNC15SUR0NFQyc0NiRURVM3IyNmVGamNVa2c3SzNuOUJfcjRGNVMyWFF6TkNiZXIyV25QYWJldHRXbGV3RU5uYk5TdFJRRzNHLVUzaVh3WTcyXzVfaG41RmVGNTdxd1A5b1lfLWREcTZzaFRkM0xoV3puazQzenpxMGdvbnVzaHFqVUphSzU2cmR5OEN4eEhDMDNvU05tMlBIRWExZEc2VW9Sb0pFODlxcTRzWm5xd2hpcndhS3d5STRVek9wd0NXME53a2ZKTUFPcVFPbXNQOGtQeGdLbFZpTkh3bHhuakY4S3pOcWVzbnBFMkNFNWpydHExeldnMkpxY2hzeUVEdFJmN2EydA?oc=5",
-      "published": "2026-12-29T12:00:06+00:00",
-      "source": {
-        "name": "Nice-Matin",
-        "url": "https://www.nicematin.com"
-      }
-    },
-    {
-      "id": "b09dd8c15c20",
-      "title": "Où sont fabriqués les médicaments en France ? Notre carte interactive - 20 Minutes",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSEZRVTZ2WXRzbklTbXpRNncyUjBsdFN3NlBXSjJpQTBDLXhVcnhxVzFZOUI2eS1YYmJrZHNLVEY5UW5zQ0ZwUzNJRl9KLXlZLUVFLUFUeUFwUXNJSVVwVlBUa3pfdXg5aERzMFR0X2k1OEtzblBGYjdfLV9maVFzbmtzUDBzRlkxaUM3dW1BekhOU2hVMlZ3eDB6bjVPdllLU2xwRQ?oc=5",
-      "published": "2026-12-29T05:32:00+00:00",
-      "source": {
-        "name": "20 Minutes",
-        "url": "https://www.20minutes.fr"
-      }
-    },
-    {
-      "id": "1a17d0d7bd92",
-      "title": "Actualité - Tensions en clomipramine : évitez les initiations de traitement - ANSM",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYmR1SVlUalpxNXoyUndKYXlQLUhfMG9yN04ydk1XUnBmLWc2T2hleGYtOV9rVEw1MlA2OTRnaXYtNjVELUc1MzlYd1BhcVQyQ0hjcDRNVWJFRV9ZMEhEUDdYWVktNFpXZkdBdllNNzRDV3o4MGRlZ3lFS1NVSXBRSV9TTFdKUXVNdWt2ZjF3RFplTHRzdUJFdmFB?oc=5",
-      "published": "2026-12-23T11:04:13+00:00",
-      "source": {
-        "name": "ANSM",
-        "url": "https://ansm.sante.fr"
+        "name": "Whatsupdoc",
+        "url": "https://www.whatsupdoc-lemag.fr"
       }
     },
     {
@@ -244,23 +224,23 @@
       }
     },
     {
-      "id": "3c97317920aa",
-      "title": "Santé : Distribution de médicaments et de dispositifs médicaux - L'Economiste",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOWRTTm5zSFFfdXk3VVpBRTFKWW5TWjZUZUpWOHdDLVE4enBoY0k4QnlBa09POWFTZ0gwOWlMZkx0X3FFVWp3Nl9ZRXZEalFrQkdwSEFDVnlmV2x6eWNfMUZuX2VIYlZPSFNlV250d0R2ZFdxbE5XUTJVdWVMSnZuYWhVTzVYRm42cmhkaVRqclVIQ1dGYS1ybkN2djhOQnpEa2RV?oc=5",
-      "published": "2026-12-29T13:34:00+00:00",
+      "id": "dfee17d3cf08",
+      "title": "Médicaments, dentiste, transports : ces soins seront moins remboursés par la Sécurité sociale dès le 1er janvier 2027 - E-Sante.fr",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMnRXRWphSlZMMG55amZ2RW54emlLTTZubENLbHE4dm5VREQwZ1ZSbWU5cjJLcWRTdlV5LWFSdWtyMmFaLXJNanNkajlqY2o2eFRjelBhd1Y0cGhrMDZQREI1UTdldDBwTDNjeTN4b0lONVNFbGhsYngyN0VLc2g4dUNTMm9YYkh0U2w1UndPY0xVdXplQThwWTdfR0k4WlZRbUpGc0wtRTNuSVRLdjA5MXRoNWZ3aTI4LVQ3dGQ3ZDV5ZDJHdjNTeE9xTHEyNlRRcG9LbC1LWEV4T3dWcW1mQzc2aFBMRWMw?oc=5",
+      "published": "2026-12-29T18:49:24+00:00",
       "source": {
-        "name": "L'Economiste",
-        "url": "https://www.leconomiste.com"
+        "name": "E-Sante.fr",
+        "url": "https://www.e-sante.fr"
       }
     },
     {
-      "id": "8ee9a5585f74",
-      "title": "\"C’est une avancée historique pour le médicament le plus utilisé par les Français\" : le paracétamol \"Made in France\" arrivera en pharmacie dès juillet 2027, sans augmentation pour le patient - Centre Presse Aveyron",
-      "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNVG5OX1QwNXJBUEluUTU3clduWWhzYklESm5uSms2aGFfR1dOVGllbEZmYUZXLU9TY0U2SjliLTd2OGlWbDNKeV9SSER5U0lHMG0wdnFtM294djdPOVdPRkpYblNHb2x3ZFFVai1UZms5ckRXNTZUMFpKUkRKcXhtNGtWNlhRWTF6dkdWTnlETUhEZ09ZM3FhUURmSWVPbWp3cDJTVEl2RmVfQ29ZbEJEVlFaVmdVUlBOUWpIc3BTaEs5ZEtOZWsyRnpuTlBfQ0VOYU5BVTdldjdaRWgwQW8wUmotQTFiQ1pxQV82cGhuN2VRcDFpVDM0eFNyYmlMMnYzdmFQWnNuNW9hckZzZjdtZ00xT3BsdnE0SEdXZFFxb1dCOHpCWTh1ZUpvUmRWWG12?oc=5",
-      "published": "2026-12-29T09:30:00+00:00",
+      "id": "79587a7369c6",
+      "title": "Pourquoi l’accès au cannabis médical est toujours bloqué, trois ans après son inscription dans le droit commun - Le Monde.fr",
+      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOWnVpYXBpOTNlQzVwdDBkUU81UDJ1cWhqYW8zUjJSbnR3aldIQlVQWi1nSXZUSVRucFJ4bnJ0b1JoclExbW9CNjFBWXZPcTV2c3pxWHczUjRuN1BXOXhFcjdvMmdiVE5LN2FLaDI4UXJNMTdVVHRLQlFScXY1MHdCUktvXzJUenVEUkNvNkRGWF9lX1BrMHA0OUpJWlNnZkxzaTQ0MERqNkpQTVNoWjkwWHFrbUllTm9Nc0FwRGhHUFpCNXFPU3NDbmhmSXF3WEFncGZQWldLOWdITnRwZ3FTLWpndHhaWWo4bG5ydm5RZ04tNWJNR0hEZDgyQzEyamw4cXExdlVpaXc?oc=5",
+      "published": "2026-12-29T08:59:52+00:00",
       "source": {
-        "name": "Centre Presse Aveyron",
-        "url": "https://www.centrepresseaveyron.fr"
+        "name": "Le Monde.fr",
+        "url": "https://www.lemonde.fr"
       }
     },
     {
@@ -284,13 +264,13 @@
       }
     },
     {
-      "id": "b2b7513c8037",
-      "title": "Cancer du pancréas : de 6,7 à 13,2 mois de survie médiane avec le nouveau comprimé attendu en France dès janvier - JeChange",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcXhXY2hJU0RoRVNTMDk4ZXkydHFacjRnNGdhUV9aeVNlSUpJYXQ4UzVyZWxQbjlocVBSeWlHMDVtaXpDbjZXb0lfOWJKWXpkUEhMT25MSS0xWlFIUlBkUUxvMDZsZXJxMHFvZmNaZ3NZa2pyQ0pnaVROZnFVcGxwVU5sSFVFaElWWld0YkwtNGNpRmpjWjB0dTZJYS0zOUNBVEwxV3d1T3FWeERITGZyWVk5anZ1NjZhajBLVVA3X2FBQQ?oc=5",
-      "published": "2026-12-29T13:38:00+00:00",
+      "id": "1a17d0d7bd92",
+      "title": "Actualité - Tensions en clomipramine : évitez les initiations de traitement - ANSM",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYmR1SVlUalpxNXoyUndKYXlQLUhfMG9yN04ydk1XUnBmLWc2T2hleGYtOV9rVEw1MlA2OTRnaXYtNjVELUc1MzlYd1BhcVQyQ0hjcDRNVWJFRV9ZMEhEUDdYWVktNFpXZkdBdllNNzRDV3o4MGRlZ3lFS1NVSXBRSV9TTFdKUXVNdWt2ZjF3RFplTHRzdUJFdmFB?oc=5",
+      "published": "2026-12-23T11:04:13+00:00",
       "source": {
-        "name": "JeChange",
-        "url": "https://www.jechange.fr"
+        "name": "ANSM",
+        "url": "https://ansm.sante.fr"
       }
     },
     {
@@ -304,53 +284,33 @@
       }
     },
     {
-      "id": "f876b0b34c30",
-      "title": "Cancer du pancréas : ce que l’appel de Valérie Paecht entendu par Emmanuel Macron va changer pour les patients - Nice-Matin",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQU2puN2FCQXpjSDdSMzlhdXFTOEZJTnVCYlpuNkxUcUJtdFllVjVoSG5tYkZSZ29CdmlXY1N1WmtyQnBpWW1jOE4xMDRKa2RqSFU1bjN2UEFmelRyZ1JkNXdOZXl3MXFvVTBITzFqeU5NT2NUZ0hzaVBIeE96OE9HVnBtQTNWOUpiQWlIUGUyMVlLR2NoZEpfZExRb0dyT1VFYnNrZFZDNE9tRkY3b0dzV256ZWJEekpMa1lTLXJibXc5ZlJDT1dZaHFqbnNqN0RkRmpqTWhJQ05jaTMtZTJqbjZRaw?oc=5",
-      "published": "2026-12-29T19:36:21+00:00",
-      "source": {
-        "name": "Nice-Matin",
-        "url": "https://www.nicematin.com"
-      }
-    },
-    {
-      "id": "6219e1c96cda",
-      "title": "Smecta, Spasfon, Vogalène... bientôt moins remboursés - TF1 Info",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdjFCay0yY0piY3llNGh6X1ktT21FZmVTZnhZem0zYnJCTWdHRm5XMEdFSWRPRHI0N2M2c213b1l1ZFdaRGd2aDV1TG8zWEthMjl5ejRaUDdSNWVtZXM2VUNkLVRpaWdEcXlpNGFYQ1RFM0tJa3pPLUdxQklKT09pb3NrQlB4dWJDMGFnRmZvUUpRTkdQa0xnZ2lOTW4wLXRnakV6c3VveTVKTmtQdkE?oc=5",
-      "published": "2026-12-29T13:00:15+00:00",
-      "source": {
-        "name": "TF1 Info",
-        "url": "https://www.tf1info.fr"
-      }
-    },
-    {
-      "id": "e9b7c0440f7c",
-      "title": "Santé. Du paracétamol 100 % français dans les pharmacies en juillet : ce que ça va changer pour les patients - Le Dauphiné Libéré",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOS2tQczJaR0hQYzRHbVlhYlZVdXBselpMTXFRYWhyQThJQjdfNmZ1bHk4TDhsRVMwcGVMckRKU2JGaWQyZU1LdUFlN1FnbEVKMW42ZndVSVZlaGxqZHh4bW4zTmE0VEVrazQ2eXZnNEZza0ZQdmxfb1lyZVJZeXphdVZJT2p3RHNsSzNyVl9OeTRmbFJnZXJtYlMyY3lTSTZlUnBTcVhzZ01McHVwcGpablRPYURHMjM1SEhJWmFJQzhaQy1Mbkk5S0ZGMFFlR0VLbE43dTFVWFZmNUpl?oc=5",
-      "published": "2026-12-29T07:48:00+00:00",
-      "source": {
-        "name": "Le Dauphiné Libéré",
-        "url": "https://www.ledauphine.com"
-      }
-    },
-    {
-      "id": "2932d51a6260",
-      "title": "Des boîtes de paracétamol « Made in France » en pharmacie dès juillet - 20 Minutes",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUVM1WHcyam5PeTI2MFdpTmZ5UE05UnROLWl1dThPbDRVZVczMzY3Sm5sYzQ2TFpxNWUxdmV1UUtJR2dPcnRTUzRqRnFBMGRkd1pIN2NCU2dGT2dIZlp3S1VneFpYeUQ3TEVPaGlmcnA1TlJZRWppOFRNVldJaHkzYnJ6LU11NG0tV01CSU44WUpKNUE5eHpaaHJlUVBpeTd2SGxVRmpIV01mZXRmX2kyX0dlZFR2M3hs?oc=5",
-      "published": "2026-12-28T08:09:00+00:00",
+      "id": "b09dd8c15c20",
+      "title": "Où sont fabriqués les médicaments en France ? Notre carte interactive - 20 Minutes",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSEZRVTZ2WXRzbklTbXpRNncyUjBsdFN3NlBXSjJpQTBDLXhVcnhxVzFZOUI2eS1YYmJrZHNLVEY5UW5zQ0ZwUzNJRl9KLXlZLUVFLUFUeUFwUXNJSVVwVlBUa3pfdXg5aERzMFR0X2k1OEtzblBGYjdfLV9maVFzbmtzUDBzRlkxaUM3dW1BekhOU2hVMlZ3eDB6bjVPdllLU2xwRQ?oc=5",
+      "published": "2026-12-29T05:32:00+00:00",
       "source": {
         "name": "20 Minutes",
         "url": "https://www.20minutes.fr"
       }
     },
     {
-      "id": "c890d4ed9ee7",
-      "title": "Réduire les ruptures de médicaments à moins de 5% en 2027 - www.horizons.dz",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdmRhUHRNT2hzdjRuWTM5MVZ1ZnlwRTJSTGQxUXNpZXBhbE15aWRQNGRSTlZ1QXpQWUtieHRLZENEVDV3a2hiRUdqLUpRUHdTVmswaFJtXzhNQzF1eGFMZDJxeDZCSFhLOUlIdnJyYTJNanhFcFJhTXZleWVudzRtdEFJWTQ1dkpHZExrU3hZaEtFV2c?oc=5",
-      "published": "2026-12-29T19:03:59+00:00",
+      "id": "0c94322c08df",
+      "title": "La question du jour. Seriez-vous prêt à payer plus cher un médicament produit en France ? - Ouest-France",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQaHQyRXl4WUs4UlMyM3gtZEVBaHZIcHVxaDhCTXFjelU5MXNsc0ljbzlFaUFULVFDRGRnQTMtSG9Tb0NmelNSVW1SdUEweEJpOHdiM0NQS0FxQ3R1TXZLYS0zeFVjTTlEWUg0djFsX3l1QnpVa1ZWQ2pESm5yLWtUd1RHdERqNnlFYWp2NnUtTUpZMTRTSEhzTjEzSEV6Vkw3YUpQdXBwX2k3aGdoMFdkTDRQci1QZm1WTmJwNDFGR0k3MFdZLWJVWkUtOV9HaGVfU0oyTmxwSVVKQU5SUmx5QUdpNVlFd1Vua0lmQmpkRFZNVTZ0ZjVr?oc=5",
+      "published": "2026-12-28T15:09:03+00:00",
       "source": {
-        "name": "www.horizons.dz",
-        "url": "https://www.horizons.dz"
+        "name": "Ouest-France",
+        "url": "https://sante.ouest-france.fr"
+      }
+    },
+    {
+      "id": "f052e2043023",
+      "title": "Cancer du pancréas: la Haute autorité de Santé doit rendre aujourd’hui un avis très attendu sur le Rasonque - Le Figaro Santé",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNaHhCdXJyNERObHVFWUZfT2cyLXNkWU1sN3JDZk4ydU8wTnZJTFY3dE9NZGprYlBLNTdRNGNPY0pRdnV4Tm9Hb29Fcjkwd0FHWl9iZmdkT2lITUNuS09wM2JjNzY0YVlNNmU3eVZkY0VBRWltYjlHcVExWlNaWW5lNFNMemFNVnItWkhhMF9XSWFreVBaU3Y4TXFSVDdtRjg1VWl5M1BBVmlFZmowNzNsR1BUaVJwU3cwN2pqTG84RzRsMzBwSGNFdEtibnBXYk5Yb0RLX1JyTTJhN2h0cWF3U2pHWEw?oc=5",
+      "published": "2026-12-30T07:36:00+00:00",
+      "source": {
+        "name": "Le Figaro Santé",
+        "url": "https://sante.lefigaro.fr"
       }
     },
     {
@@ -361,6 +321,16 @@
       "source": {
         "name": "Université de Montpellier",
         "url": "https://www.umontpellier.fr"
+      }
+    },
+    {
+      "id": "c5498b5706bb",
+      "title": "Sécurité sociale : fin du remboursement des ordonnances des médecins non conventionnés au 1er janvier - Sud Ouest",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNd0xwdTFGemJ2VGRnbFV0aGxERFBVaE5LOXlmUllZaG5wdWNvbW5rLUdDY1gtNXVYU3o2c1hKR2g3NEJfNVRfN2FNcGZoaVE3UUc3ZHBBZHA4N012S0tOeTJ1RmdJV2VuYkxpWlp1UDdGX0FlcFdyZk1ETElkak56MVhWazJuYkh4RGZMczNkNlg0V3ptTEtCYnJEOER4azNUaVp1MUZ2TDF3bjZ1cEI2Y29LVGdtMEgwdWllVDRmQTREQ05JUWVBaXRXYlUyMF81dmpVLXNVbTRXUQ?oc=5",
+      "published": "2026-12-29T11:51:09+00:00",
+      "source": {
+        "name": "Sud Ouest",
+        "url": "https://www.sudouest.fr"
       }
     },
     {
@@ -394,23 +364,23 @@
       }
     },
     {
-      "id": "c48abb988a46",
-      "title": "Stéphane Demorand – Les 8 découvertes médicales qui ont fait 2026 - Le Point",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPemV0ak9zMVh1NUM4SUhtYU1KSWNBaHJ3bl9JcG1DYk4tU0pWSE9HQmVSemEwUThrU2JuSHR1aUpBTEZrcUlaZ2JtSTJjaUZuVEx4ZEp6cEJoaUUzS3V6QU5pdEtzdDVGb0VLVFdKQnpobDhtdUlGTmktTm9sU2I3dEwxRGRqT0RTMFoyT3FnQlpCNWVtWjNCX0RucE45ZnFIT2lEdXRjVEFhU2tqcVkzTi02bzE4dFc3VjlrZQ?oc=5",
-      "published": "2026-12-29T13:59:02+00:00",
+      "id": "f7ed598413fb",
+      "title": "Médecins non conventionnés : ordonnances non remboursées en janvier - Nice-Matin",
+      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQM2JqSktMYmc0UThzUUJDNC15SUR0NFQyc0NiRURVM3IyNmVGamNVa2c3SzNuOUJfcjRGNVMyWFF6TkNiZXIyV25QYWJldHRXbGV3RU5uYk5TdFJRRzNHLVUzaVh3WTcyXzVfaG41RmVGNTdxd1A5b1lfLWREcTZzaFRkM0xoV3puazQzenpxMGdvbnVzaHFqVUphSzU2cmR5OEN4eEhDMDNvU05tMlBIRWExZEc2VW9Sb0pFODlxcTRzWm5xd2hpcndhS3d5STRVek9wd0NXME53a2ZKTUFPcVFPbXNQOGtQeGdLbFZpTkh3bHhuakY4S3pOcWVzbnBFMkNFNWpydHExeldnMkpxY2hzeUVEdFJmN2EydA?oc=5",
+      "published": "2026-12-29T12:00:06+00:00",
       "source": {
-        "name": "Le Point",
-        "url": "https://www.lepoint.fr"
+        "name": "Nice-Matin",
+        "url": "https://www.nicematin.com"
       }
     },
     {
-      "id": "b1192ae07299",
-      "title": "Territoire de Belfort. Avorter à 21 ans : « Une IVG ça ne s’efface pas comme un rhume » - L'Est Républicain",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcUlKbjB2aks4dmEtRFd5WXgzSDk3RE9KWXNoSU5rejFtR3FuT01jYUV2T1dQVUxYV2l2TmJVeklTYkRCN01XUUF0MTFWLVJackxWUFViOTBkZVpScUFoWVdHaHV3UUk0d090WVNzNUlGN2lfZFFvRC1FVnBTSTRUX29qLXhfbE96SHg1YWZwelBuSTM0aWFKd21jcTVWWUZYbTJQam5BT28ya3RUZkRHdEVJUDM?oc=5",
-      "published": "2026-12-29T12:47:02+00:00",
+      "id": "3c97317920aa",
+      "title": "Santé : Distribution de médicaments et de dispositifs médicaux - L'Economiste",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOWRTTm5zSFFfdXk3VVpBRTFKWW5TWjZUZUpWOHdDLVE4enBoY0k4QnlBa09POWFTZ0gwOWlMZkx0X3FFVWp3Nl9ZRXZEalFrQkdwSEFDVnlmV2x6eWNfMUZuX2VIYlZPSFNlV250d0R2ZFdxbE5XUTJVdWVMSnZuYWhVTzVYRm42cmhkaVRqclVIQ1dGYS1ybkN2djhOQnpEa2RV?oc=5",
+      "published": "2026-12-29T13:34:00+00:00",
       "source": {
-        "name": "L'Est Républicain",
-        "url": "https://www.estrepublicain.fr"
+        "name": "L'Economiste",
+        "url": "https://www.leconomiste.com"
       }
     },
     {
@@ -424,13 +394,13 @@
       }
     },
     {
-      "id": "22f72fec29ac",
-      "title": "Le paracétamol français arrive bientôt : allez-vous payer plus cher votre boîte de médicament - Capital.fr",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdWhab19rejcyT1pSTUw0TnJQVHpQalNzaldqRG1BVWpoWXpybXhUdS1fQzU2Rk1VMWhEUzhJUHhYWWRvX3g3bmtLcl9lTkVHNy1ETGphZ0hRV2V2MXpkaXRNS1AxOE9Jb3RzS0pveVVCdGVuX01pamxyOEpBMUR2RVpIdEpsQ1lsX0hRd19BdmZJSFA3cVYzNF9MX09VZ2JIQWZjaUxqOC10bDI0Sm5WTlhzdmdBSE1kZVZYcXkxN2dYNUhoOENZ?oc=5",
-      "published": "2026-12-29T06:28:13+00:00",
+      "id": "5e6f6d41dca6",
+      "title": "Déremboursements 2027 : un arrêté baisse à 50 % le remboursement des soins dentaires - putsch.media",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaW9NOTZHSU9mM2QxeFR3RDdHQzZHXzA1dnNtVVhzVXZQQmdaMjVHMDBtYVBHX1FuRERVSGtkUnlzOGR6aF95X2VleDVadGlXME45cmctT05oUjdRWVllYmllZzFSb3lBNHk4NWZfUEhMQmpxVjhvR0x4aVhKUExaSzZfSXBrTmgwdEN3WUxLN0pwZjQ1TlE?oc=5",
+      "published": "2026-12-30T09:00:00+00:00",
       "source": {
-        "name": "Capital.fr",
-        "url": "https://www.capital.fr"
+        "name": "putsch.media",
+        "url": "https://putsch.media"
       }
     },
     {
@@ -444,13 +414,13 @@
       }
     },
     {
-      "id": "73b7336cf01d",
-      "title": "médicaments — Toute l'actualité - InfOccitanie",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9OVWNfeXJTWWo2WlQzdDgwNzlzTUtZZFFyMFB0amt5em9lWG5IXy1kVWIwR2Z3OUhXOVhhMVF6cDZld2hmRDJxZXR4d0hsR0s5VFE?oc=5",
-      "published": "2026-12-29T09:29:36+00:00",
+      "id": "f876b0b34c30",
+      "title": "Cancer du pancréas : ce que l’appel de Valérie Paecht entendu par Emmanuel Macron va changer pour les patients - Nice-Matin",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQU2puN2FCQXpjSDdSMzlhdXFTOEZJTnVCYlpuNkxUcUJtdFllVjVoSG5tYkZSZ29CdmlXY1N1WmtyQnBpWW1jOE4xMDRKa2RqSFU1bjN2UEFmelRyZ1JkNXdOZXl3MXFvVTBITzFqeU5NT2NUZ0hzaVBIeE96OE9HVnBtQTNWOUpiQWlIUGUyMVlLR2NoZEpfZExRb0dyT1VFYnNrZFZDNE9tRkY3b0dzV256ZWJEekpMa1lTLXJibXc5ZlJDT1dZaHFqbnNqN0RkRmpqTWhJQ05jaTMtZTJqbjZRaw?oc=5",
+      "published": "2026-12-29T19:36:21+00:00",
       "source": {
-        "name": "InfOccitanie",
-        "url": "https://infoccitanie.fr"
+        "name": "Nice-Matin",
+        "url": "https://www.nicematin.com"
       }
     },
     {
@@ -464,23 +434,23 @@
       }
     },
     {
-      "id": "ba05aaf2df9b",
-      "title": "Paracétamol, antibiotiques, anesthésiques : la France tente de reconquérir sa souveraineté pharmaceutique - Whatsupdoc",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWkg2TGxtRWVVMjM0R3RpRWo3Y0VXbkdFVjFUNFBZb0ZGSEhkbTZFd3FCSng4ZXY3VllvWVVibHBaeEpGR0ktNVBKMFdHUmY4N2ttQ1l3RllzYVUyTm9GbGozM2l3NHhTc2NsYm94bG1VSm9nODRiUXE3U2taTVhHRkY3U0xkZEJuU2lkdTd2UkgxUnhkTG94YllHSTJqR1NUQnhDM3loX0x0Y0R5cE42b3lEbmJ3WTZOUUVzV2tFTHlmdnVn?oc=5",
-      "published": "2026-12-28T11:09:00+00:00",
-      "source": {
-        "name": "Whatsupdoc",
-        "url": "https://www.whatsupdoc-lemag.fr"
-      }
-    },
-    {
-      "id": "f1d059708566",
-      "title": "Médicaments : alerte sur les dangers liés à l'achat en ligne - Agence Régionale de Santé (ARS) Auvergne-Rhône-Alpes",
+      "id": "57bda9fccdcf",
+      "title": "Médicaments : alerte sur les dangers liés à l'achat en ligne - Agence régionale de santé (ARS) Auvergne-Rhône-Alpes",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdFk3MHFKZXVxWjRnS2JCMnd6Z2NPdWN1LWxTaEFVQUhDVktpSUpESmRmb1VfZmxzdmhZMUNCUW9EZnVXTXd6bHRWaTZWVWgzV2J1bG5FWHNadkptc2VJbHNSMG1XYktCTVlHRmlKZ3hEdWxqckRCOTBPd0Ezbnc0c2tPT0plcEIwOTNzSFEzOXl4ZEx5cE5FZEEtUHdQSmdRQnhv?oc=5",
       "published": "2026-11-27T08:00:00+00:00",
       "source": {
-        "name": "Agence Régionale de Santé (ARS) Auvergne-Rhône-Alpes",
+        "name": "Agence régionale de santé (ARS) Auvergne-Rhône-Alpes",
         "url": "https://www.auvergne-rhone-alpes.ars.sante.fr"
+      }
+    },
+    {
+      "id": "a802a613d37d",
+      "title": "Remises sur les génériques : 1,12 milliard d’euros versés aux officines - Le Moniteur des pharmacies",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdkl3RllZb0t2NUZ3TnlRQkRxa2ttTjk5eWZveDZDZGsxanI2cVFCelR2MUQyem5UQ25JQ3J6WmczdmY2Q0JKdjc1Zl8zTVJjTUFqV2hPVGhXRlNwcTRaaFNfUlVrWU45bUpPeWFNN0c0TEEyOWV1QXZlRzBUekVqRkw4RXVxOWR1YnNLWUk0UWZGWU1UVmd1d3owb1NBT3YyMGgwMDJvVXFRZ2ZnWTNaV09DR0sxSGhQRlJCOUp5ZXFfSHcxckJydmx3?oc=5",
+      "published": "2026-12-29T11:01:46+00:00",
+      "source": {
+        "name": "Le Moniteur des pharmacies",
+        "url": "https://www.lemoniteurdespharmacies.fr"
       }
     },
     {
@@ -494,6 +464,26 @@
       }
     },
     {
+      "id": "b2b7513c8037",
+      "title": "Cancer du pancréas : de 6,7 à 13,2 mois de survie médiane avec le nouveau comprimé attendu en France dès janvier - JeChange",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcXhXY2hJU0RoRVNTMDk4ZXkydHFacjRnNGdhUV9aeVNlSUpJYXQ4UzVyZWxQbjlocVBSeWlHMDVtaXpDbjZXb0lfOWJKWXpkUEhMT25MSS0xWlFIUlBkUUxvMDZsZXJxMHFvZmNaZ3NZa2pyQ0pnaVROZnFVcGxwVU5sSFVFaElWWld0YkwtNGNpRmpjWjB0dTZJYS0zOUNBVEwxV3d1T3FWeERITGZyWVk5anZ1NjZhajBLVVA3X2FBQQ?oc=5",
+      "published": "2026-12-29T13:38:00+00:00",
+      "source": {
+        "name": "JeChange",
+        "url": "https://www.jechange.fr"
+      }
+    },
+    {
+      "id": "c890d4ed9ee7",
+      "title": "Réduire les ruptures de médicaments à moins de 5% en 2027 - www.horizons.dz",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdmRhUHRNT2hzdjRuWTM5MVZ1ZnlwRTJSTGQxUXNpZXBhbE15aWRQNGRSTlZ1QXpQWUtieHRLZENEVDV3a2hiRUdqLUpRUHdTVmswaFJtXzhNQzF1eGFMZDJxeDZCSFhLOUlIdnJyYTJNanhFcFJhTXZleWVudzRtdEFJWTQ1dkpHZExrU3hZaEtFV2c?oc=5",
+      "published": "2026-12-29T19:03:59+00:00",
+      "source": {
+        "name": "www.horizons.dz",
+        "url": "https://www.horizons.dz"
+      }
+    },
+    {
       "id": "6b93244714fa",
       "title": "Du paracétamol 100% français bientôt disponible - franceinfo",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNT1NvcS1XZE1PR2JNMkVIRmN4LVJPWjRNQ0ZzQUxud0R4ZzkxUzZPN29pZzVmYlcxMWpIQWxDa3I5ekF2ZEdxS1c4TEU0b1paMUlGdk9MS1dMYXBGak9INzdBX1dmRXF4MmNUNGxybnZ4ZHZJTmVSNF92RnJmMWEzamZQbGhSaW1EN1pmeEhlbXp6eUNmbWc?oc=5",
@@ -501,16 +491,6 @@
       "source": {
         "name": "franceinfo",
         "url": "https://www.franceinfo.fr"
-      }
-    },
-    {
-      "id": "a1861a395590",
-      "title": "Relocalisation du Doliprane : l'arbre qui cache la forêt du décrochage pharmaceutique français - Atlantico",
-      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxORDVfenJrOTZzZ2tHc2FTOFB5M3NpRndBeURGSGhCY2MyRnRWTHd6NG13RnAwYk1MWmpWUmFsYmZRclljMlVCaHYxdmxuUE84UWRzUEQzTzRBNWFsVEozQm85TW9FdFdWNFBzaWxGZEpkclhlWkNRYU1oQ2pnd1E4S0dXLVF6clpCQVBIT0ZEXzFFREY0WVBrQ0o1WFRoVlJDRVlXRWIzQ0oydnpBVzFhb19fQ2RJdHVSeFpHNElCemVKbjg4NG9sc3E0OHlDX3ZySzFOd2ZhUkJYTDEwZXdZYnRlZFpXTzNuaExUa21BSGVKeDA3eVp4c3NkeFpmWjFpZVRHekFwRE5lbGpfblYydFZYaU1WeTVQR3JLcw?oc=5",
-      "published": "2026-12-29T07:32:54+00:00",
-      "source": {
-        "name": "Atlantico",
-        "url": "https://atlantico.fr"
       }
     },
     {
@@ -534,13 +514,43 @@
       }
     },
     {
-      "id": "4a9776b25b77",
-      "title": "Lunettes, dentiste, médicaments : quels remboursements allez-vous perdre en 2027 ? - Pleine Vie",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQN0lINmdDVXR6LXJ6VVkwbENIX1lYeUdfQUk1TVBtZVJQSVF1N3pJNG9oTjYtQ1dnbXA3ajVCemo0M1FjLXBIRC1FTUd0c0dFMzNLd0JRamo5UDdwdGdPVnlraEg5Z1pXSy1zUWhyb3ZIalVLTW53NjNnTE5acFM0cUI4TFc0Y2RZNFpISF9ybkdXd2xKQm1ySzBFR3Nod01Qc0RIQ2NfcWh6a3BCakIxSzRpMG52Q1hXMkgxLVZEMk9EQ0xK?oc=5",
-      "published": "2026-12-29T06:30:12+00:00",
+      "id": "22f72fec29ac",
+      "title": "Le paracétamol français arrive bientôt : allez-vous payer plus cher votre boîte de médicament - Capital.fr",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdWhab19rejcyT1pSTUw0TnJQVHpQalNzaldqRG1BVWpoWXpybXhUdS1fQzU2Rk1VMWhEUzhJUHhYWWRvX3g3bmtLcl9lTkVHNy1ETGphZ0hRV2V2MXpkaXRNS1AxOE9Jb3RzS0pveVVCdGVuX01pamxyOEpBMUR2RVpIdEpsQ1lsX0hRd19BdmZJSFA3cVYzNF9MX09VZ2JIQWZjaUxqOC10bDI0Sm5WTlhzdmdBSE1kZVZYcXkxN2dYNUhoOENZ?oc=5",
+      "published": "2026-12-29T06:28:13+00:00",
       "source": {
-        "name": "Pleine Vie",
-        "url": "https://www.pleinevie.fr"
+        "name": "Capital.fr",
+        "url": "https://www.capital.fr"
+      }
+    },
+    {
+      "id": "6219e1c96cda",
+      "title": "Smecta, Spasfon, Vogalène... bientôt moins remboursés - TF1 Info",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdjFCay0yY0piY3llNGh6X1ktT21FZmVTZnhZem0zYnJCTWdHRm5XMEdFSWRPRHI0N2M2c213b1l1ZFdaRGd2aDV1TG8zWEthMjl5ejRaUDdSNWVtZXM2VUNkLVRpaWdEcXlpNGFYQ1RFM0tJa3pPLUdxQklKT09pb3NrQlB4dWJDMGFnRmZvUUpRTkdQa0xnZ2lOTW4wLXRnakV6c3VveTVKTmtQdkE?oc=5",
+      "published": "2026-12-29T13:00:15+00:00",
+      "source": {
+        "name": "TF1 Info",
+        "url": "https://www.tf1info.fr"
+      }
+    },
+    {
+      "id": "e9b7c0440f7c",
+      "title": "Santé. Du paracétamol 100 % français dans les pharmacies en juillet : ce que ça va changer pour les patients - Le Dauphiné Libéré",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOS2tQczJaR0hQYzRHbVlhYlZVdXBselpMTXFRYWhyQThJQjdfNmZ1bHk4TDhsRVMwcGVMckRKU2JGaWQyZU1LdUFlN1FnbEVKMW42ZndVSVZlaGxqZHh4bW4zTmE0VEVrazQ2eXZnNEZza0ZQdmxfb1lyZVJZeXphdVZJT2p3RHNsSzNyVl9OeTRmbFJnZXJtYlMyY3lTSTZlUnBTcVhzZ01McHVwcGpablRPYURHMjM1SEhJWmFJQzhaQy1Mbkk5S0ZGMFFlR0VLbE43dTFVWFZmNUpl?oc=5",
+      "published": "2026-12-29T07:01:17+00:00",
+      "source": {
+        "name": "Le Dauphiné Libéré",
+        "url": "https://www.ledauphine.com"
+      }
+    },
+    {
+      "id": "60a0ed71fb95",
+      "title": "Une étude appelle à surveiller la prise de médicaments psychotropes pendant la grossesse - Hospimedia",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcDBpS0I0YzNyY01XRmRRRkFCZ2VaRG5JMGRoQ2NVc0RVOHQzM3FMdzhMY3NiVHlYcWJaSkk4MmdVVFBtbTV3ZlZ3cTVxNWVPTGFGWHppd0hmRFMtbTJ5eVBMcVBHcGU5ZUI2T1JIUG5LWFNET21aREdwN19PdWdjSzdpNXRuWFBWM3U5Q2ZSX1JxNHhwV29lU0VlTDhTdjdYSU1n?oc=5",
+      "published": "2026-12-29T16:39:06+00:00",
+      "source": {
+        "name": "Hospimedia",
+        "url": "https://www.hospimedia.fr"
       }
     },
     {
@@ -554,13 +564,13 @@
       }
     },
     {
-      "id": "c57d35adf488",
-      "title": "Le ministère de la Santé alerte contre le rétatrutide après l’hospitalisation de deux femmes - The Times of Israël",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOT29lZHdfNTZuSEoxVmhXY1Y1djRsOEN1QWVUSkQ1RE1Mc2dJekFESDRoTXZobVlJd254T29VSDcweHhsdk9KZEJLZWo0MnhoSC11ZzNvOEtxRzNJbjVVN0tpSjhEWEFPX2llLTNIeC1yeVZRcjUtNW5PSXFLLXEzRzM1dHNIOU90LVVkVDhRVGNESUVuWHpiVHBvZXh1TjhjNDhTZG1ZY01VYmxtXzBFREVobEJwckVXT1JSeVBn0gHDAUFVX3lxTE9XWWNFUklldml0ZFpHLXVCcVJZa1hjbTNmNmZ0bTc2ZXlxaUtwQmRVTlU2RWIwaHRiVzlsZ2N5QlVYOEhmM1Y0ZDZyVV9ITnlvZXd4T2dTTVI1cVFrWlVlM2VLblNBUWNLSkZBbHVuUWJWQkhHWngxV2JLYTVNT2xQemlwVkxCSkZZMTJDckhfYjBrMERpOVYzWG1OZ1N5YW8wazNqMktXdWNjYm1kR1VEbXZmVFRXb0JzakhnY0ZMUXZENA?oc=5",
-      "published": "2026-12-29T12:01:50+00:00",
+      "id": "101f2137e398",
+      "title": "Produits de santé, soins dentaires, transport : baisse des taux de remboursement en 2027 - VIDAL",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdWc1ZUhWc084cEswNXFoUzBCbVg0dlg4UHdFMC1waUF6UFBqVDVVSE9nemRGeTdHa2dBRFJCaWx2QWs3Wm9xYUh2ZjZtR0pFSE5CS3lTd1hHM1UycS02YU8yNFBQMXNrMmRsSXRqUlh1OEhzZ3NiZjB6Z0pkTGQ4NG9XWGI2NVlUZWc3SllGQXg2Um5QdTk0UjJfa1NMek9teF8zM0pBSmcwX0FwSkpVRVhRZjdQb3hPMWt3ak1ORmJSQTNsYUE?oc=5",
+      "published": "2026-12-08T08:00:00+00:00",
       "source": {
-        "name": "The Times of Israël",
-        "url": "https://fr.timesofisrael.com"
+        "name": "VIDAL",
+        "url": "https://www.vidal.fr"
       }
     },
     {
@@ -571,6 +581,16 @@
       "source": {
         "name": "Futura, le média qui explore le monde",
         "url": "https://www.futura-sciences.com"
+      }
+    },
+    {
+      "id": "f728327929da",
+      "title": "Moins de 20 % des médicaments développés avec l'IA réussissent les essais cliniques - Head Topics",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZmM3WVZOYlNMRDJhVHJIVng0TGFSZGQ2NHppLXVsS2FkRHloa0FCZnFacExvR0stb2RaR2MxVlo1TDdNcmZjUEFhbEg1RTZ3OHhSOFpuaGRNeG5CelBuVFJCUmpLNUtJOGJoMjFFYW9QQWZJZndOang0Z09VTVJkaEI0OFh6cEI0MndEckRRcHprUQ?oc=5",
+      "published": "2026-12-30T06:39:00+00:00",
+      "source": {
+        "name": "Head Topics",
+        "url": "https://fr.headtopics.com"
       }
     },
     {
@@ -594,43 +614,13 @@
       }
     },
     {
-      "id": "101f2137e398",
-      "title": "Produits de santé, soins dentaires, transport : baisse des taux de remboursement en 2027 - VIDAL",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdWc1ZUhWc084cEswNXFoUzBCbVg0dlg4UHdFMC1waUF6UFBqVDVVSE9nemRGeTdHa2dBRFJCaWx2QWs3Wm9xYUh2ZjZtR0pFSE5CS3lTd1hHM1UycS02YU8yNFBQMXNrMmRsSXRqUlh1OEhzZ3NiZjB6Z0pkTGQ4NG9XWGI2NVlUZWc3SllGQXg2Um5QdTk0UjJfa1NMek9teF8zM0pBSmcwX0FwSkpVRVhRZjdQb3hPMWt3ak1ORmJSQTNsYUE?oc=5",
-      "published": "2026-12-08T08:00:00+00:00",
+      "id": "1dfc64ef5c59",
+      "title": "Alexandru Rogobete annonce un accès simplifié au traitement pour les patients atteints de sclérose en plaques à partir du 1er janvier 2027 - Informat.ro",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYktOcjlqcmgtdXN2d3dPZEUxUTN4eEsxMkJxOExXcXJmYlR1M2hpNjgyXy15VERhalJQYk8xVk1kay1GTmZhTDlTMVdYelpHTWZtREhoMU5SR2tROE5tdkpJQnVKVlpoRVRMRDY1d3FtaVQ3cWQ2N3RpUEJnUWZ1d01ybHpnQjgyczkwRjFoV2FYSy1KY1V6LXJtUG8zb3lhS3pTQnpOTm9SeFU2dEdqakxhT0pjSDVoNEJhMG5MYw?oc=5",
+      "published": "2026-12-30T07:22:17+00:00",
       "source": {
-        "name": "VIDAL",
-        "url": "https://www.vidal.fr"
-      }
-    },
-    {
-      "id": "458d196d076c",
-      "title": "Médicaments : l'italien Chiesi critique la Haute Autorité de santé - Boursorama",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQWDR0YjRuWDdpdWVBRnQtOHJoWEZSZm42RzFTVjhmVkRJUUstSUwteDVUNWFDU3NSM3U4Z2c5d1prY0tHVGhIN1JFcUY2Q2o0VGJZTWxzWkJGb3Y2UFcxOE1NaV9sTVAybWtNNHFzMHBWN1VzT2F4eENpbTRobzVQTC15Xzk1dlBMa1FWeF9oVkpoa1Flc0t1ZDlBeUZHZGhFSGV0ckdsZS1zaVZVREd5NnhYbVRXZW1sZHFDaDdjeXA0anlTcWxHNExaQ3F3MHR0dDU1REg5a3NyUVV4c2dEZ3BUSmQ2VVBVeGJJN9IB8gFBVV95cUxPUXlQZ2k5V2NJZmU0NmNoVkNZaU5LODZ5czVSVVlhaExnNzk2U3NvUEFQTkF5X3U5WWUwSjJ6RVI2Ymo0b0pzRjBBN3M4Y0d0VkczRmdRZTFsVDd0WHNZY3lRSGFIRTlEanpTeVotZ3VvcXFWOVY2X1dYLVE3S05VWEFCeEpmZnBveDVuVk9EOHhBZkt4Z0tVNVlyOGxlU0l6RExnTVdlZUp2eGhOd1hnTTVaNzc4V2pJTVMtYzFMdUtXWEx0Y3lqRUZLd2otZ1NjQTJRRTkyVERhYzdrOU0zUEt0UV9LU2EzTnlTeHBLM0ZnQQ?oc=5",
-      "published": "2026-12-23T07:11:47+00:00",
-      "source": {
-        "name": "Boursorama",
-        "url": "https://www.boursorama.com"
-      }
-    },
-    {
-      "id": "1a324136306d",
-      "title": "12,4 mois contre 6,7 : Rasonque, le comprimé qui change la donne face au cancer du pancréas - Aladom",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPX293YS0yY3VsOEU3Q2xUN1lSOW9vSlFVQmhFQ1NtNE56UWNCODRjRTNJWUwySzhhemNhVDR2WVQyaHRQaGxacFh4ZnBIc1NIbUctQjR3NGJucUJVLXFoRzd5b3JIMUxWeDhBVzRpQnZveTcxVWhpLUtwTXZvTnZ0U3NkbHhqYzVGQkwyWlI3REMzaVRWMnc5NXhxanRkUHF0VWtHMnFfRzJDaThLaERXdkdCbWpqbVB4a3FYbDN5QTAwbG94ckFLbTFsc2djWWgyNVE5Ul9yQ2FPQQ?oc=5",
-      "published": "2026-12-28T08:34:20+00:00",
-      "source": {
-        "name": "Aladom",
-        "url": "https://www.aladom.fr"
-      }
-    },
-    {
-      "id": "e5e3c8462a7c",
-      "title": "TÉMOIGNAGE. « Ça ouvre un horizon » : son fils malade, ce Manchois réagit après la validation d’un médicament contre le cancer du pancréas - Ouest-France",
-      "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQUy1YRjZqUGMycWMtWElBcTlsYWhwaF9XQjVCQWxoRzg5eDUzVGwyYVJMcXJVRFprN3R3U1pISkctclZyalltNmdJZnFFdWxkLTBoa0RBTkVRczRnMDJycThqS0o0U2JOVzhnbnpEaUYwcGtVVzdHa0VKSGNhMmZKN25GUDEyanFnX3VLb2RyNllMeEUzUTEwem9UZnpJT3BuX1ZoZEtpZ1NaUHJMd3hERFNkSUNpUkxhREk4WWZkMDZuTnFnSzZzdFMtR203WlU2S3Ntd3BsaGttSHA5aGNPVW5UN01MODN3eUpMMFE4U2ZlS3NyYlo0QU5IaGJkclVPeUdmS1FzcVI3VkJkOWljZkp2MHJPQTFnX0hxeXJkeFBrS0J1WmRB?oc=5",
-      "published": "2026-12-27T16:32:03+00:00",
-      "source": {
-        "name": "Ouest-France",
-        "url": "https://www.ouest-france.fr"
+        "name": "Informat.ro",
+        "url": "https://informat.ro"
       }
     },
     {
@@ -644,13 +634,33 @@
       }
     },
     {
-      "id": "3104ddcebc54",
-      "title": "Doliprane, Dafalgan, Efferalgan : devrez-vous payer 6 centimes de plus par boîte en 2027 ? - E-Sante.fr",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSXZKNnk1Y2NleHRtczdLclIteEhGRHhzdGZLLWZxVFB2QUNpS3FaU3podjRyMDZyXzhEVlI0aE11VEhVZUh5X0NrUnFDMUV3U3BIV0ZKQTFNZmcxOVJ5MVFNQ1hDaloydFU3VXZIUXdVRWUwY0VwSzhodC1XeklUdWRfRjNoMUNlOGM4RmRJbk43a1VLWUx5SE1KMDRNNjFWc1hpcXoyYWZkV0dId05CcXlBWWZCaTFtalpmaFpiLXpIZw?oc=5",
-      "published": "2026-12-29T18:33:04+00:00",
+      "id": "1a324136306d",
+      "title": "12,4 mois contre 6,7 : Rasonque, le comprimé qui change la donne face au cancer du pancréas - Aladom",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPX293YS0yY3VsOEU3Q2xUN1lSOW9vSlFVQmhFQ1NtNE56UWNCODRjRTNJWUwySzhhemNhVDR2WVQyaHRQaGxacFh4ZnBIc1NIbUctQjR3NGJucUJVLXFoRzd5b3JIMUxWeDhBVzRpQnZveTcxVWhpLUtwTXZvTnZ0U3NkbHhqYzVGQkwyWlI3REMzaVRWMnc5NXhxanRkUHF0VWtHMnFfRzJDaThLaERXdkdCbWpqbVB4a3FYbDN5QTAwbG94ckFLbTFsc2djWWgyNVE5Ul9yQ2FPQQ?oc=5",
+      "published": "2026-12-28T08:34:20+00:00",
       "source": {
-        "name": "E-Sante.fr",
-        "url": "https://www.e-sante.fr"
+        "name": "Aladom",
+        "url": "https://www.aladom.fr"
+      }
+    },
+    {
+      "id": "c48abb988a46",
+      "title": "Stéphane Demorand – Les 8 découvertes médicales qui ont fait 2026 - Le Point",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPemV0ak9zMVh1NUM4SUhtYU1KSWNBaHJ3bl9JcG1DYk4tU0pWSE9HQmVSemEwUThrU2JuSHR1aUpBTEZrcUlaZ2JtSTJjaUZuVEx4ZEp6cEJoaUUzS3V6QU5pdEtzdDVGb0VLVFdKQnpobDhtdUlGTmktTm9sU2I3dEwxRGRqT0RTMFoyT3FnQlpCNWVtWjNCX0RucE45ZnFIT2lEdXRjVEFhU2tqcVkzTi02bzE4dFc3VjlrZQ?oc=5",
+      "published": "2026-12-29T13:59:02+00:00",
+      "source": {
+        "name": "Le Point",
+        "url": "https://www.lepoint.fr"
+      }
+    },
+    {
+      "id": "e5e3c8462a7c",
+      "title": "TÉMOIGNAGE. « Ça ouvre un horizon » : son fils malade, ce Manchois réagit après la validation d’un médicament contre le cancer du pancréas - Ouest-France",
+      "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQUy1YRjZqUGMycWMtWElBcTlsYWhwaF9XQjVCQWxoRzg5eDUzVGwyYVJMcXJVRFprN3R3U1pISkctclZyalltNmdJZnFFdWxkLTBoa0RBTkVRczRnMDJycThqS0o0U2JOVzhnbnpEaUYwcGtVVzdHa0VKSGNhMmZKN25GUDEyanFnX3VLb2RyNllMeEUzUTEwem9UZnpJT3BuX1ZoZEtpZ1NaUHJMd3hERFNkSUNpUkxhREk4WWZkMDZuTnFnSzZzdFMtR203WlU2S3Ntd3BsaGttSHA5aGNPVW5UN01MODN3eUpMMFE4U2ZlS3NyYlo0QU5IaGJkclVPeUdmS1FzcVI3VkJkOWljZkp2MHJPQTFnX0hxeXJkeFBrS0J1WmRB?oc=5",
+      "published": "2026-12-27T16:32:03+00:00",
+      "source": {
+        "name": "Ouest-France",
+        "url": "https://www.ouest-france.fr"
       }
     },
     {
@@ -664,13 +674,13 @@
       }
     },
     {
-      "id": "843cec607246",
-      "title": "Soins dentaires, Spasfon, Vogalène : une nouvelle baisse des remboursements médicaux en 2027 - Cosmopolitan.fr",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeFJlYUFNLWY3VGoyamdBcE85UjZlbGNtYk1HdGxORThpcTVkR254NWF2Njk2WmJSNDVJbU1PQkt2Y1k0NUdBY2g3WVFSWGNYVHB0MEZuUXJUbEpFbV9zbEVuMzR0em9DYXY3a0JpSmVNamFlU2NGM0QtNnVlMlZHZFFHU0V3TzdsS2M4LS1fZURDTmxkbmJ4QVV4bExJT3FzSk5rcndsMzczUzM0VGVTMVp0QUVLYzVYMzhuQnFJVXBPZWRwUGEw?oc=5",
-      "published": "2026-12-28T18:00:00+00:00",
+      "id": "0af52a1c2b37",
+      "title": "Médicaments : l'italien Chiesi critique la Haute Autorité de santé - Boursorama",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUTRsQnc4X0pxeGZZQkR6VlZWb1J4NUIwMFpBN3Y4Ul9EX0RNVFlYT0dYNEUxVTJHbGhpQ2hmdlJrNGlqTnNlTFp3c3lLbFlrOWc5bl9MR3FwSU1RLWdHOWpsYUNBOVZTWDkyNWRNeUgxS3paZHJETkM2YU13a3BVZ0RKelBuRW42Z1lqS2RvcGRJRHpkZEJxaEtGRzJEZFdwemJRZk1NVkM4RmNkSzBJcUJXeHpFVkZrME4xdjlWcjdlZmUyWGxvdW1kSzJIRXkzcC1qLXQ4bGJRUlpkaFRKbXhLWHNFWFB4UmNWb9IB8gFBVV95cUxOUV8yNmxfWG9DQi1TVmVUQTRlMGZJOUtoY2VkZjlJOXlkdzVGNnhwWDAxcmxSRjM3bXd3a0N2UmkwVktqeEJKRGhnR0ozbm5DM3NGaTM4WXVfVUpkYXJYQkZ0MkJpdVRrbDRlajdLSVRITEF6WjZ0OHJwSGhkMFpNd3MxRi1uVUl1SXNLaTAtZ2VOckxya3pGSzNmY3Y0cUNoMkF3QUxWNlZEU2lQRFlGYl9lWGc0cUdEZXEyWXoyaXZNSFE0dzVIMjU3YmlkQkNzRG1lZXZUaWlyTzJZcU5lZmsyT1hqTVZaVHdyOC1JWkhHdw?oc=5",
+      "published": "2026-12-22T19:40:13+00:00",
       "source": {
-        "name": "Cosmopolitan.fr",
-        "url": "https://www.cosmopolitan.fr"
+        "name": "Boursorama",
+        "url": "https://www.boursorama.com"
       }
     },
     {
@@ -684,6 +694,16 @@
       }
     },
     {
+      "id": "843cec607246",
+      "title": "Soins dentaires, Spasfon, Vogalène : une nouvelle baisse des remboursements médicaux en 2027 - Cosmopolitan.fr",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeFJlYUFNLWY3VGoyamdBcE85UjZlbGNtYk1HdGxORThpcTVkR254NWF2Njk2WmJSNDVJbU1PQkt2Y1k0NUdBY2g3WVFSWGNYVHB0MEZuUXJUbEpFbV9zbEVuMzR0em9DYXY3a0JpSmVNamFlU2NGM0QtNnVlMlZHZFFHU0V3TzdsS2M4LS1fZURDTmxkbmJ4QVV4bExJT3FzSk5rcndsMzczUzM0VGVTMVp0QUVLYzVYMzhuQnFJVXBPZWRwUGEw?oc=5",
+      "published": "2026-12-28T18:00:00+00:00",
+      "source": {
+        "name": "Cosmopolitan.fr",
+        "url": "https://www.cosmopolitan.fr"
+      }
+    },
+    {
       "id": "df83b5c0fca5",
       "title": "Prix des médicaments : France Assos Santé salue le vote du Sénat et appelle le gouvernement à préserver cette avancée - France Assos Santé",
       "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNQkxRMkZHSno5ajg5S1NaNFN2WXRBeUxMSzY4X2prQ2txM2s4VHlCb2lFLWRfUUN2TXZoS3ZxaWZpS2RFVmRHZlhycTZVUEFNMkcwUVNDNEx5VXRtUjBYMEZoRU1fN3NQZVJ3Qk1RVWNDWkc4TnN0am5zdXpzenlWYnBzNV9kZTBmUGJNY1ZBcnNackNReFg5ZzZJLUY4WGpSWFRUc0JrMTNmNlJMd2taY21WajhHU0JXaW90ejMzSHJkYmVhSHZXaHJ3SGhCal9kX3RaS0NXV0M2RGg3d3VUd3BNdldHUnlCVXV2dQ?oc=5",
@@ -694,13 +714,23 @@
       }
     },
     {
-      "id": "8d186164ec36",
-      "title": "Fibrillation atriale : les médicaments anticholinergiques pointés du doigt. Le risque cardiaque est-il sous-estimé ? - Futura, le média qui explore le monde",
-      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPbFAyR2N3Njl5a1JuVTZCcGE1bkh2RFVCbFZIYnBNQjlaZThHbUg1ZXBldERRWmpwVkdGRWdDR1VTRmNaRURkLW9LOFFRampCaHpVY2cybkpSMDkxZ2UwMTZoeVpnbFVRUWw2NEdib0MxU0ZVVnlfRFN0djA4ZG55T2VBNmRLakZRcDZudVdPS2NlN0F4RzVQaVVBaVQyMTIwS2lpemJTdlBzWFVQa0FoUUlzLUZGZkVJSV8zOEVIOG1keXJtdWZMUTFZWjJXMWQ2RnF0ZUFwUHZQeFZLamxIeThTOWxqMEhSbUtkUTI3dDh6NEdxVWFuNWRQNlEwRDBkMUFHcTRBalN2U3gxc2dZQjBZLWhnR0E?oc=5",
-      "published": "2026-12-27T09:00:00+00:00",
+      "id": "4a9776b25b77",
+      "title": "Lunettes, dentiste, médicaments : quels remboursements allez-vous perdre en 2027 ? - Pleine Vie",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQN0lINmdDVXR6LXJ6VVkwbENIX1lYeUdfQUk1TVBtZVJQSVF1N3pJNG9oTjYtQ1dnbXA3ajVCemo0M1FjLXBIRC1FTUd0c0dFMzNLd0JRamo5UDdwdGdPVnlraEg5Z1pXSy1zUWhyb3ZIalVLTW53NjNnTE5acFM0cUI4TFc0Y2RZNFpISF9ybkdXd2xKQm1ySzBFR3Nod01Qc0RIQ2NfcWh6a3BCakIxSzRpMG52Q1hXMkgxLVZEMk9EQ0xK?oc=5",
+      "published": "2026-12-29T06:30:12+00:00",
       "source": {
-        "name": "Futura, le média qui explore le monde",
-        "url": "https://www.futura-sciences.com"
+        "name": "Pleine Vie",
+        "url": "https://www.pleinevie.fr"
+      }
+    },
+    {
+      "id": "73b7336cf01d",
+      "title": "médicaments — Toute l'actualité - InfOccitanie",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9OVWNfeXJTWWo2WlQzdDgwNzlzTUtZZFFyMFB0amt5em9lWG5IXy1kVWIwR2Z3OUhXOVhhMVF6cDZld2hmRDJxZXR4d0hsR0s5VFE?oc=5",
+      "published": "2026-12-29T09:29:36+00:00",
+      "source": {
+        "name": "InfOccitanie",
+        "url": "https://infoccitanie.fr"
       }
     },
     {
@@ -714,6 +744,26 @@
       }
     },
     {
+      "id": "a1861a395590",
+      "title": "Relocalisation du Doliprane : l'arbre qui cache la forêt du décrochage pharmaceutique français - Atlantico",
+      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxORDVfenJrOTZzZ2tHc2FTOFB5M3NpRndBeURGSGhCY2MyRnRWTHd6NG13RnAwYk1MWmpWUmFsYmZRclljMlVCaHYxdmxuUE84UWRzUEQzTzRBNWFsVEozQm85TW9FdFdWNFBzaWxGZEpkclhlWkNRYU1oQ2pnd1E4S0dXLVF6clpCQVBIT0ZEXzFFREY0WVBrQ0o1WFRoVlJDRVlXRWIzQ0oydnpBVzFhb19fQ2RJdHVSeFpHNElCemVKbjg4NG9sc3E0OHlDX3ZySzFOd2ZhUkJYTDEwZXdZYnRlZFpXTzNuaExUa21BSGVKeDA3eVp4c3NkeFpmWjFpZVRHekFwRE5lbGpfblYydFZYaU1WeTVQR3JLcw?oc=5",
+      "published": "2026-12-29T07:32:54+00:00",
+      "source": {
+        "name": "Atlantico",
+        "url": "https://atlantico.fr"
+      }
+    },
+    {
+      "id": "8d186164ec36",
+      "title": "Fibrillation atriale : les médicaments anticholinergiques pointés du doigt. Le risque cardiaque est-il sous-estimé ? - Futura, le média qui explore le monde",
+      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPbFAyR2N3Njl5a1JuVTZCcGE1bkh2RFVCbFZIYnBNQjlaZThHbUg1ZXBldERRWmpwVkdGRWdDR1VTRmNaRURkLW9LOFFRampCaHpVY2cybkpSMDkxZ2UwMTZoeVpnbFVRUWw2NEdib0MxU0ZVVnlfRFN0djA4ZG55T2VBNmRLakZRcDZudVdPS2NlN0F4RzVQaVVBaVQyMTIwS2lpemJTdlBzWFVQa0FoUUlzLUZGZkVJSV8zOEVIOG1keXJtdWZMUTFZWjJXMWQ2RnF0ZUFwUHZQeFZLamxIeThTOWxqMEhSbUtkUTI3dDh6NEdxVWFuNWRQNlEwRDBkMUFHcTRBalN2U3gxc2dZQjBZLWhnR0E?oc=5",
+      "published": "2026-12-27T09:00:00+00:00",
+      "source": {
+        "name": "Futura, le média qui explore le monde",
+        "url": "https://www.futura-sciences.com"
+      }
+    },
+    {
       "id": "ee028aa3280c",
       "title": "C’est la concrétisation d’un projet de relocalisation à 100 millions d’euros : le paracétamol «made in France» arrivera en pharmacie en juillet 2027 - L'Usine Nouvelle",
       "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxOQXQ2b0psLWM0YlZXWkh1MmJBWGZPUFM5S2hPOURSV3MyZEVmWEFWcHljbmV2VjdYOXV1QklyeFowSTVZVGNwMF9XMGxwcGFSSU1WOU5QMWViMl93UnRXSVFzWjh5U2QzeFhTbXdxejh3LVU0a2JRVUpjUGJZeTRkR2M0MDhyY1BQa0xkU3F6akNOQkFHd1FQMkdEaTFZSExHQlN4SGl6WlZxTVFCN1U4Q0o3ZkE0OXVqYzNVQUtleVRFYU1POTNtektubnJ5dlh2eXJOUTF1ekY1SDNkQmhaeTE3cWU3M09pZ3FzWDNZU29YaS1mNFpibU1PSTVvekM1WkFmekZsZDUwM0s5LVNkWXh5UGQ5YmhkcEFJS2ttVW1zTHZxSEVlMjlTeDB6MnRMSW00bkd0c3FWZkxOWDdxb040cXNqcHB5VVViWHExaXpGUDVpTUE?oc=5",
@@ -724,16 +774,6 @@
       }
     },
     {
-      "id": "f31a1aee0a35",
-      "title": "L'efficacité des antidépresseurs se devine à la façon dont le cerveau trie les souvenirs négatifs - Science et vie",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOOVAzUG4wdjFHVTRuOG0tYnk5X0R5Y3VDdEdHZUhBTzA1RGtuV0lTU1I2VlFJZUJPRGI0RjBHYjZ0Z0luYUtxMjRxbEpKSTltRDlHUG44MGFUa2xia3VTX3ZFQ1VrYWJKelJ5ZUtkdWVoejVqX0M2WDR6ZWk4Tkl2VlY2V053S0UwczFObnM5M1J4YTJnMnl3RTlaenJrMUI2RUl3S2NESlBONjlxaFF2VllrbEZfcnVzWGpmWEFUTWVGckc5aW5zVFR0NGtJVC14T1QyTTR3S1pqMDVsRUtkZGllZ0ZrOTRFelE?oc=5",
-      "published": "2026-12-28T21:00:35+00:00",
-      "source": {
-        "name": "Science et vie",
-        "url": "https://www.science-et-vie.com"
-      }
-    },
-    {
       "id": "df84d8e9108a",
       "title": "Les déserts médicaux ne se soignent pas avec davantage de médicaments sans ordonnance - France Assos Santé",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTFRzNVI3YmpIUkFlS0xxOU1GRWpmVGJ2VzdLRXExT2tPSk9wRWxRMnhJNktDRDM2WGFFeVdudUFJY1ZwdjVlOXY5TlVQZ3M2QnJKVDg2M0NtSktXZTh0bTVzWVpYWHEwVy1KakVUNHM1T01ucXFuRHpZZENWSUpYMWNQVzZaN2NWdXR0OG1iNElGQWFIajltNVFlVzFVUnFuVFlIY0xjX2FqV3RyQS14d0llbkM3WHZnV05JWkRwNGk2LUhV?oc=5",
@@ -741,16 +781,6 @@
       "source": {
         "name": "France Assos Santé",
         "url": "https://france-assos-sante.org"
-      }
-    },
-    {
-      "id": "9849c3673b76",
-      "title": "[Vidéo] Prévenir les pénuries de médicaments et les hausses de prix abusives pendant le Nouvel An lunaire 2027 - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRDhkMklaRjZlX1E0VFRrRVM2WWJxUFFMRFVTTHFnS2Q2dTN1azB3Z3JFUFhFVDJOYXR6cFZLNFVGcFhvZUhvc1dkaDhMNlgxejB0dHB5NzJWUWVWRk9rbHk2Z1RvRjIzUXVGOEtMVjNRaTZLQ2daTUFqcVVIYkRDZndkVFRqX1VCNWlITUpaV0MyN3NBT1pBXzk2TW9CbURLMWpEVg?oc=5",
-      "published": "2026-12-30T00:58:28+00:00",
-      "source": {
-        "name": "Vietnam.vn",
-        "url": "https://www.vietnam.vn"
       }
     },
     {
@@ -784,36 +814,6 @@
       }
     },
     {
-      "id": "b418b390fa86",
-      "title": "Que doivent faire les patients s'ils n'ont plus de médicaments couverts par leur assurance maladie juste avant les fêtes du Têt 2027 ? - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYXhIVkVoOThjWU03NHlqMVJuMkp1WDZHYWdIVHlWdnEyaUNsSjNKUENWQ2hTYTIyOEpockx2SXVkTHJXVFpEYVRDQzhqWXZzczZxYk9WbGdWSGJsTkt6bjJsdjUzRzI2LUN3YldPNXFnRkJSNmRnTS03X1ZGVkR6RGNBT0xUaTJYZWVpbXp3?oc=5",
-      "published": "2026-12-30T00:18:59+00:00",
-      "source": {
-        "name": "Vietnam.vn",
-        "url": "https://www.vietnam.vn"
-      }
-    },
-    {
-      "id": "463bf0bf8efa",
-      "title": "Épilepsie et résistance aux médicaments : une piste encourageante testée sur des souris - Entrevue.fr",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcXAzNkxud0VYN0ZrSEJXdFM3VzNMQXZZRHlQS3BfeGJwd2tPdkJiQmNacWFaWlpNNTlpUTUxM1NzY2pXNUxfaTlhOGhCWkE1V25OaFB5eUtJS09OeHJ2SHpCNEZSMUw1TDZIUEZsM3picjI4WUJBYmdsT3E3YS1ZeVMxS1dUMDV1LW13cm9SVkE?oc=5",
-      "published": "2026-12-29T03:37:00+00:00",
-      "source": {
-        "name": "Entrevue.fr",
-        "url": "https://entrevue.fr"
-      }
-    },
-    {
-      "id": "2ecf50f6fb4f",
-      "title": "Médicaments à l’unité, suppression des CPTS : ce que le RN veut changer pour les pharmaciens - Le Moniteur des pharmacies",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNdkRNcllxUUk3X19QcUZUS0xrTUVBZEJLV1dKVHI1eGJwNFZ4bmZpQklLeXhpSkZ6eFlPZmc5MkN1OWhaeTR3YjExeGJJT1p0NjRRb0FmUW5vekswX0l0WU5raFFBeXRNeGRZSkE3Tm9FaWEyY1dIVTBCc2VVWlpLajZTanZXMm54SmZNS04tZWdGZ2hvS1FWaUE0VzJBWmhJcEpiVUo3WHk5VTNfc01HZUcxUmpFTHp0WUJ0WXp0R3lfLVlsT3dfdncwVEpRbi1FQ2dxelR6SVJPVmVlM3praWJ3YWd3cGRvSFhuWWtPQQ?oc=5",
-      "published": "2026-12-09T08:00:00+00:00",
-      "source": {
-        "name": "Le Moniteur des pharmacies",
-        "url": "https://www.lemoniteurdespharmacies.fr"
-      }
-    },
-    {
       "id": "f977e394d056",
       "title": "La liste des médicaments stratégiques d'un point de vue industriel et sanitaire (MSIS) vient d'être actualisée - Direction générale des Entreprises",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNb1JlZ0hLSGVqQ1d3UDh3RUtUZEZNX3hDLUdmUFU1dUZIN0NNZHhiaUJaV20weGk4dHpJX2hPQ3pMV1hWWXQyNUdFbWRyalhycmtxNEp4Y2pIYkdiTDJzb0JneXQzZ3Q0dWhiM1RNOG5YSmtjb29YODF2WDRhR0hodG1mYlBueElOM0t6bS14NHpFejRNUHNVQ2MtZ09YOWFQM3JLQ0k1eE1IVVZhSTN4a3R3QmZhQmQ5R1EwcURwZ2M2SzhtNWsw?oc=5",
@@ -821,6 +821,26 @@
       "source": {
         "name": "Direction générale des Entreprises",
         "url": "https://www.entreprises.gouv.fr"
+      }
+    },
+    {
+      "id": "f31a1aee0a35",
+      "title": "L'efficacité des antidépresseurs se devine à la façon dont le cerveau trie les souvenirs négatifs - Science et vie",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOOVAzUG4wdjFHVTRuOG0tYnk5X0R5Y3VDdEdHZUhBTzA1RGtuV0lTU1I2VlFJZUJPRGI0RjBHYjZ0Z0luYUtxMjRxbEpKSTltRDlHUG44MGFUa2xia3VTX3ZFQ1VrYWJKelJ5ZUtkdWVoejVqX0M2WDR6ZWk4Tkl2VlY2V053S0UwczFObnM5M1J4YTJnMnl3RTlaenJrMUI2RUl3S2NESlBONjlxaFF2VllrbEZfcnVzWGpmWEFUTWVGckc5aW5zVFR0NGtJVC14T1QyTTR3S1pqMDVsRUtkZGllZ0ZrOTRFelE?oc=5",
+      "published": "2026-12-28T21:00:35+00:00",
+      "source": {
+        "name": "Science et vie",
+        "url": "https://www.science-et-vie.com"
+      }
+    },
+    {
+      "id": "dd47be288e48",
+      "title": "Le découplage de la myogenèse et de l’angiogenèse améliore les plateformes tissulaires de dépistage des médicaments - Ma Clinique",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbUZITEw3aG52T0s2QzNXY1NvT1pDQXh2UmkteW1zcjJDQ2tmcHpqc19jWFBVQlo4MHd6b2lGdU1VekZhSElCQnI0UzJxWmlOSHBFWEJkWkNCX29MRHk3UTUxVklqYU11S2ZnQ1RaM3l5MjFoYmFmeUYxck10QkEtTDg2bVk3T3ZlOWhiS0YzZHA1cHlJWVlqYzJzd1pTZU5QeG1wa1BoZnB1bGFCWG03cTNxdHA1TE1ta2IyaW4teF9TYzZsampsdFV2N1g3eUhNUVdv?oc=5",
+      "published": "2026-12-29T16:20:22+00:00",
+      "source": {
+        "name": "Ma Clinique",
+        "url": "https://ma-clinique.fr"
       }
     },
     {
@@ -834,6 +854,16 @@
       }
     },
     {
+      "id": "2ecf50f6fb4f",
+      "title": "Médicaments à l’unité, suppression des CPTS : ce que le RN veut changer pour les pharmaciens - Le Moniteur des pharmacies",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNdkRNcllxUUk3X19QcUZUS0xrTUVBZEJLV1dKVHI1eGJwNFZ4bmZpQklLeXhpSkZ6eFlPZmc5MkN1OWhaeTR3YjExeGJJT1p0NjRRb0FmUW5vekswX0l0WU5raFFBeXRNeGRZSkE3Tm9FaWEyY1dIVTBCc2VVWlpLajZTanZXMm54SmZNS04tZWdGZ2hvS1FWaUE0VzJBWmhJcEpiVUo3WHk5VTNfc01HZUcxUmpFTHp0WUJ0WXp0R3lfLVlsT3dfdncwVEpRbi1FQ2dxelR6SVJPVmVlM3praWJ3YWd3cGRvSFhuWWtPQQ?oc=5",
+      "published": "2026-12-09T08:00:00+00:00",
+      "source": {
+        "name": "Le Moniteur des pharmacies",
+        "url": "https://www.lemoniteurdespharmacies.fr"
+      }
+    },
+    {
       "id": "b364df24be2b",
       "title": "Risque cardiovasculaire - Des recommandations pour redonner leur juste place aux médicaments - Que Choisir",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSHZ1N2dXb1YycTk3ZG1NNFFiemxzaW5DcWNYanpRSUROY0FjeVY1TXJ5WEJ5OVdMSGNob2tRN2VvTGtyamtWT29UUXJyb21rMHMtbHA0aFA5U0lnRzE4SVVRSUpUX1dqWS1Xb09oWE9DZjI2T1hvcWpIbkYwWlRFN3dsVWphdFR4SWdnMGpqbXRHV2FaTEp3Q2VkUWNaSld3Rms2V2QwQzFsVll6dEhZNVBpaldrMFRJbjlJbUFYQUYxWlprS09XaWpIaEMzbHBGN1E?oc=5",
@@ -844,23 +874,13 @@
       }
     },
     {
-      "id": "320e9fc7990e",
-      "title": "Ni régime ni médicament : changer simplement de sel a réduit de 14 % le risque d'AVC chez 21 000 personnes suivies cinq ans - Futura, le média qui explore le monde",
-      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOMzJwOFV0cVVjcEdXWHJDdDljSmJmV1d5ZHpzMzFQTzd1VG1zTWJMSVZXZzk2TlBYZkQxMHlDOEdqTkwzQ2Q1MG1vVGt0dzNfS0M5R3lWMDA3dVE5QzJPTkFnVHU1MzVCZUQ5bUF5by1laXAydjB6djY2ZUhzaEc4ZV9QaFRzaUhma1N4a0l4Rm5PZ1N2MllZMDZFMU1WazZpbVNMTF8xR3JTN0VIR0o4MjBZUjJpMW0wZ29PNE41RXVGSFRja2ZoU3hMLURpYTIzdHhUak40cXNLd1lmeFNxd2FtcUZjNENmRFpvS1ZleGc1dmRtR256MUE5bXdFWDY2YlhGSzNFR2dFR1FfQU9F?oc=5",
-      "published": "2026-12-27T06:04:00+00:00",
+      "id": "463bf0bf8efa",
+      "title": "Épilepsie et résistance aux médicaments : une piste encourageante testée sur des souris - Entrevue.fr",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcXAzNkxud0VYN0ZrSEJXdFM3VzNMQXZZRHlQS3BfeGJwd2tPdkJiQmNacWFaWlpNNTlpUTUxM1NzY2pXNUxfaTlhOGhCWkE1V25OaFB5eUtJS09OeHJ2SHpCNEZSMUw1TDZIUEZsM3picjI4WUJBYmdsT3E3YS1ZeVMxS1dUMDV1LW13cm9SVkE?oc=5",
+      "published": "2026-12-29T03:37:00+00:00",
       "source": {
-        "name": "Futura, le média qui explore le monde",
-        "url": "https://www.futura-sciences.com"
-      }
-    },
-    {
-      "id": "636ee125f2f4",
-      "title": "Santé : plus de 78 MDH de médicaments et de dispositifs médicaux distribués en douze jours - EcoActu",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTWxwdlZsdHFHZVBHcG9vUGgzUEg3U1dHWWtGRDBzdndtRS1aeUtjSEhrdHZYM1ZRNml1aVUtenlaZG90N0loV0w3RlZfWk1BbWV0STlmOHlHc0YtVnJzNEFuakhPLWplcHpVV3ZWbG56NWtHQnJVYU92YlhvZTNPMQ?oc=5",
-      "published": "2026-12-29T09:34:48+00:00",
-      "source": {
-        "name": "EcoActu",
-        "url": "https://ecoactu.ma"
+        "name": "Entrevue.fr",
+        "url": "https://entrevue.fr"
       }
     },
     {
@@ -874,6 +894,16 @@
       }
     },
     {
+      "id": "320e9fc7990e",
+      "title": "Ni régime ni médicament : changer simplement de sel a réduit de 14 % le risque d'AVC chez 21 000 personnes suivies cinq ans - Futura, le média qui explore le monde",
+      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOMzJwOFV0cVVjcEdXWHJDdDljSmJmV1d5ZHpzMzFQTzd1VG1zTWJMSVZXZzk2TlBYZkQxMHlDOEdqTkwzQ2Q1MG1vVGt0dzNfS0M5R3lWMDA3dVE5QzJPTkFnVHU1MzVCZUQ5bUF5by1laXAydjB6djY2ZUhzaEc4ZV9QaFRzaUhma1N4a0l4Rm5PZ1N2MllZMDZFMU1WazZpbVNMTF8xR3JTN0VIR0o4MjBZUjJpMW0wZ29PNE41RXVGSFRja2ZoU3hMLURpYTIzdHhUak40cXNLd1lmeFNxd2FtcUZjNENmRFpvS1ZleGc1dmRtR256MUE5bXdFWDY2YlhGSzNFR2dFR1FfQU9F?oc=5",
+      "published": "2026-12-27T06:04:00+00:00",
+      "source": {
+        "name": "Futura, le média qui explore le monde",
+        "url": "https://www.futura-sciences.com"
+      }
+    },
+    {
       "id": "a3746a025421",
       "title": "Actualité - Furosémide 20 mg et 40 mg : nouveau point de situation - ANSM",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRXlXVExDRG9ucFhQbjc5WmR1ckt3NzNhWEh2aUlPUDBmUUdVT0tLemNPU0xtNWFHSFYtc1FJNkd5WV9kUzZrZ2lFUHRuVThvTnp6Mm5udVdFdDRsUGQ4NEo3T2k1OXhXTDAxT0xSZ3pNRDZya0dJaXZhTE04d2p2dHpSUmdkMHdCdE5pUm53?oc=5",
@@ -881,6 +911,16 @@
       "source": {
         "name": "ANSM",
         "url": "https://ansm.sante.fr"
+      }
+    },
+    {
+      "id": "3104ddcebc54",
+      "title": "Doliprane, Dafalgan, Efferalgan : devrez-vous payer 6 centimes de plus par boîte en 2027 ? - E-Sante.fr",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSXZKNnk1Y2NleHRtczdLclIteEhGRHhzdGZLLWZxVFB2QUNpS3FaU3podjRyMDZyXzhEVlI0aE11VEhVZUh5X0NrUnFDMUV3U3BIV0ZKQTFNZmcxOVJ5MVFNQ1hDaloydFU3VXZIUXdVRWUwY0VwSzhodC1XeklUdWRfRjNoMUNlOGM4RmRJbk43a1VLWUx5SE1KMDRNNjFWc1hpcXoyYWZkV0dId05CcXlBWWZCaTFtalpmaFpiLXpIZw?oc=5",
+      "published": "2026-12-29T18:33:04+00:00",
+      "source": {
+        "name": "E-Sante.fr",
+        "url": "https://www.e-sante.fr"
       }
     },
     {
@@ -894,26 +934,6 @@
       }
     },
     {
-      "id": "195df0cd9823",
-      "title": "« Une excellente nouvelle » : le paracétamol 100 % « made in France » bientôt disponible - Le Figaro",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVU5yS3pUZmxjM1dRV3RwR2dPTDFzbVZwWlNlQk05aGxzZnp1am03eTEzVzhYWGt3RXo0Y242M1lIWlJBdVFmYlZYclFSMUdhcGZ6S2JCNWdoQTN5b2VwcGJFVm5wMmxOMzloMDk4OUVpN3BabmRLRFpMRkRkWGVzOVNhUVFiWWxCX0pmTWp5ZEJyODFGcUtrcnZ5b2tpbktYb3FVZjIyY0tXdk95a3VPdDlvRUpLYnZ3S1E?oc=5",
-      "published": "2026-12-28T18:30:00+00:00",
-      "source": {
-        "name": "Le Figaro",
-        "url": "https://www.lefigaro.fr"
-      }
-    },
-    {
-      "id": "7ae25eb4d851",
-      "title": "Medisafe lance un agent vocal pour suivre les traitements - Brief IA",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQzNaUUJBZDNpZ3kzV0ZBcEM2bmR2T1RCWm12MmpVQzQ1TXR4SEVjOEFucndJQ3ZsZEp3S3RKWWZKMUliU0g3WDlJVzI0VnNkMF9yWEM1Ri1pVkhXbng0RlVnSEFvejI1RHBfbzJlM0NZY1paSzltTHdrOUJ6ZVUzMEJmTWxEY1RUN0FSZURzdlF4dw?oc=5",
-      "published": "2026-12-29T17:13:07+00:00",
-      "source": {
-        "name": "Brief IA",
-        "url": "https://www.briefia.fr"
-      }
-    },
-    {
       "id": "9e630c1e2c6a",
       "title": "Médicaments à éviter - Quatre nouveaux traitements dans la liste noire de Prescrire pour 2027 - Que Choisir",
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMFBSaW8wZ3REREU5OGF1RTJCX2FFWDBoUUdkS2hrNkU1TnFQVlpEZUhKQkVaQkxhTzdsODc2eGpNbjNlaU1KaXhtWHFpLTJ3N2g1Z3EtNHEzM05vLVk3TTZVMUhOWHF2cWxLTXpjWjFzNjZ5LWVsZU1vT2JqVnZxc0MtS3pQaTFfNTJUWHJNaVVlTG5ZWndQakozU0oxOFlwa3ZwREoxZUhLYUxVaTJGSk13MDVIb0g3T1ZyYkNpSlE4bGJTanBPcV9GYUFjQnVvdUhz?oc=5",
@@ -921,16 +941,6 @@
       "source": {
         "name": "Que Choisir",
         "url": "https://www.quechoisir.org"
-      }
-    },
-    {
-      "id": "a0e8b6cec5b6",
-      "title": "Cancer : des fragments de tumeur maintenus en vie par un robot pour trouver le bon médicament - Breizh-info.com",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPY2RMcGtoTVBoaVVFR1NvS0NUdGpUNzVuLWp4ekZGVk1xMU1ncjVpaHVXVGN6MkhDX0ZnajBWMHltTV9SMndNNlRMTkU2UjhybTlRWXRsSEpWVkVOaDNfSmU4cFFwWEtFYWVOVGVvTmVBVUZhSkZWWjVrR2RqUFhtcmVqQzREVkp5NEpkR3ZTNmxmSVFLMFJHNmdsSjNjZHlkbHJPWW5xUzMwUldIbzk5VVVBVURiVEVxblk0WVNBWlhERTJGdDM1VDNxTjhJekcyeDhWcQ?oc=5",
-      "published": "2026-12-28T08:10:35+00:00",
-      "source": {
-        "name": "Breizh-info.com",
-        "url": "https://www.breizh-info.com"
       }
     },
     {
@@ -944,23 +954,13 @@
       }
     },
     {
-      "id": "04c2c62ab3c4",
-      "title": "Hôpitaux : 78 MDH de médicaments distribués en douze jours, annonce Bjijou - Le Desk",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUE5YZm14aXdFOUtFWHFOWEdGV2tGMEV3ZEpySHdJMUphbTlFZ3NjanZiUWk0NGZ3LXBrQW93Z2hUcUZqTk51OWhwSnc4ZnptWmcyTEFQYmprc3ZIdU1kcGNSMWVlZ3lnTUI2cUpQaVRiNWxMTkhKX3EzLS1kYmNFNjFKOWVSdkxyMTQ4Z1BHUFNtZk81VGxzSFk3a29sRktyaWRJ?oc=5",
-      "published": "2026-12-29T09:56:00+00:00",
+      "id": "a0e8b6cec5b6",
+      "title": "Cancer : des fragments de tumeur maintenus en vie par un robot pour trouver le bon médicament - Breizh-info.com",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPY2RMcGtoTVBoaVVFR1NvS0NUdGpUNzVuLWp4ekZGVk1xMU1ncjVpaHVXVGN6MkhDX0ZnajBWMHltTV9SMndNNlRMTkU2UjhybTlRWXRsSEpWVkVOaDNfSmU4cFFwWEtFYWVOVGVvTmVBVUZhSkZWWjVrR2RqUFhtcmVqQzREVkp5NEpkR3ZTNmxmSVFLMFJHNmdsSjNjZHlkbHJPWW5xUzMwUldIbzk5VVVBVURiVEVxblk0WVNBWlhERTJGdDM1VDNxTjhJekcyeDhWcQ?oc=5",
+      "published": "2026-12-28T08:10:35+00:00",
       "source": {
-        "name": "Le Desk",
-        "url": "https://ledesk.ma"
-      }
-    },
-    {
-      "id": "e1f3149b8511",
-      "title": "Santé : ces quatre médicaments sont inscrits dans la nouvelle liste noire de la revue médicale Prescrire qui les juge plus dangereux qu'utiles - ladepeche.fr",
-      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNWVBWZ19UY1JQRGVqYWJHNmVFQ0VFSk5IR1FITDVqSWFtMU5iRWhZLWJPaERqTHlMTFRXY05BbFhkb0I3c3pFQ0xjc2VQUmdhVXdYcVVCVjVMNVQ5S3laZ2pkbTZwVlN5MWpFWWFQS0Y4SGprV0ZxanJ4ajc2b01sb1hvcmdrSXlCUEhZY3pDMy01ejFZbGpmMDBNM1hJSWxFVDBDdDFacDk3bGdFZEN4dVZsMkhnNkU2QzdOeGlHejlIR09scmI3SFFlRnBCNWNkRkc0Y3dRTF9VM09hOWprXzdsa2pPWG1TX1Q5T1BtbGE5ZnFESWRBTU5HekVtYVdpZmR6dWE2TkNlRHhZMnJTSS1vbTBQZTQ?oc=5",
-      "published": "2026-12-03T08:00:00+00:00",
-      "source": {
-        "name": "ladepeche.fr",
-        "url": "https://www.ladepeche.fr"
+        "name": "Breizh-info.com",
+        "url": "https://www.breizh-info.com"
       }
     },
     {
@@ -971,16 +971,6 @@
       "source": {
         "name": "France Assos Santé",
         "url": "https://france-assos-sante.org"
-      }
-    },
-    {
-      "id": "9cded39d3165",
-      "title": "Trafic de médicaments anticancéreux : derrière les profits, un risque sanitaire majeur - Ministère de l'Intérieur",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTk10V3Y1SlZRbkJ0T1FBZ21ia3JCdlhtUHpBblFUSmg0VzQ3bFVKX0Frc0hXdUl3bjVqb1JqRzYydW5PaGhGaVpoc3Y4MFNVa3o0R1RpY3dYVXhrQUxGVUFSVlpCSXBBaU15cnRDalBNd3U5ajU2SmczWTZMQ2F0alZRYU55QlZwdXRnS1Qyd2ZuTWtxYnByYUZPaGtVU1BNakdnOG9pckpfLWdEX1hMR2tSVG1XRDBGNnRMRndReTBGcUNXSU4yQXdneWFtdDZyNUM5YUwwZEM?oc=5",
-      "published": "2026-11-10T08:00:00+00:00",
-      "source": {
-        "name": "Ministère de l'Intérieur",
-        "url": "https://www.gendarmerie.interieur.gouv.fr"
       }
     }
   ]

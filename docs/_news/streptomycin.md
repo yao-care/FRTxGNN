@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Streptomycin. 10 indications prédites."
 permalink: /news/streptomycin/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-30
 ---
 
 # Actualités sur Streptomycin
@@ -44,6 +44,16 @@ Cette page associe les indications prédites par l’IA pour Streptomycin aux de
 
 ## Actualités associées (4)
 
+### [Le médecin, le prenant pour une conjonctivite ordinaire, a mis en garde contre le risque d'ulcère cornéen.](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcXFyR29HZjVXazBadXdJNjhHakp3dzFpVzZycGgwOFg3bXhrYXhKdnBoT00xTEh5a2RIbFBWT21ib21pQWFObFUwd2lnWjJ5eVFqWlJfcDZjMjgxSEFJX2hDbzlpMlJENFc2NElZSlpjTlJkX1VYY2xmNUVYU01FS1FaTlJwSUVIQUhVSlM4dy1Bc00tdFZKaA?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Conjonctivite</span>
+
+<span class="news-basis">Lien: “Conjonctivite” → indication prédite «&nbsp;Conjonctivite (conjunctivitis)&nbsp;» (L4)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcXFyR29HZjVXazBadXdJNjhHakp3dzFpVzZycGgwOFg3bXhrYXhKdnBoT00xTEh5a2RIbFBWT21ib21pQWFObFUwd2lnWjJ5eVFqWlJfcDZjMjgxSEFJX2hDbzlpMlJENFc2NElZSlpjTlJkX1VYY2xmNUVYU01FS1FaTlJwSUVIQUhVSlM4dy1Bc00tdFZKaA?oc=5)
+
+---
+
 ### [Video: Dr. Bush Talks About Lyme Disease-Manuels MSD pour le grand public - MSD Manuals](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbi0wSDhZenNCWmExVjlJWWZEaUtuMUtOU1N6QTZ0cUg5V1ZuN2VhZkNzZ0pnXzB0Si1NNG1YMmFHRjdicnNVWHpmY1p5R0o2cUFicHk2bE9tRTdaMVpSY2FsQmV5MmhaaV84QllPWXdReVk2NDlyUG9EXzZqazZTUWg0MEt2eUpvOGo4RnltMDhJSS04SFZjM0ZNX05XZ2VyTnAzbkFxbG9KQQ?oc=5)
 
 2026-12-17 <span class="news-indication-tag">lyme disease</span>
@@ -71,16 +81,6 @@ Source: [107.7 Estrie](https://news.google.com/rss/articles/CBMihgFBVV95cUxQVWRG
 <span class="news-basis">Lien: “Conjonctivite” → indication prédite «&nbsp;Conjonctivite (conjunctivitis)&nbsp;» (L4)</span>
 
 Source: [Petit Petit Gamin](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZ2k0MnNtem9fSHJDZmNRSm0xRTZ5Y3FMUVRraG92b1luWk5kTnNQQV90XzNSdE43V1piMk8zcWhCQjJnY2ZXNGhTaFIxMmlVZU14UHZZUDdGRFo5VTJyOXhCbUZZTUVna1R1UnpXYnU0SjB1TzhvYXY4bXR0WnE1LUltT0xBRHlRWjA2eTZxVEFqWjZLR3pBVjZZdXVqQ05qNmZEVnZvR3hna2xGTlEwWm9jQTNNaGpySGs1a2pQR2otb2ZaOF9hVGZfSUtSaXNDYi1hLTlSY3dTUzZmV290ZkZVQ3c4SFE?oc=5)
-
----
-
-### [Vaccin contre la maladie de Lyme : 73 % d'efficacité sur 9 437 volontaires, l'Europe examine le dossier](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZ3l0QWNfR0xCTXk0aENPTjNGUXd0d1dCaWhTbUlTNHU2Z2NMcExMZm91dk1SRzJ5Vm5TYXhRSGlLc1N4SXRPYW1TOGkxMFl2SDBHUlM4aUU1MlFvMlZDUExmYTlsSDUwN3ppNXpLNXo4Y0VGUXRXRkJzSTN6MDJCejM4UlNGcTVpNjVJbE1jM0Nad0Z2b09ZTWRHYVFlZlNNRUNaVjJWWFVhdlhJSmxQd0c5enV4a3NZNXVOM2N6bWx5dTFEMFlUcmE1SDdpZTZ5MWc?oc=5)
-
-2026-11-30 <span class="news-indication-tag">maladie de Lyme</span>
-
-<span class="news-basis">Lien: “maladie de Lyme” → indication prédite «&nbsp;Lyme disease&nbsp;» (L5)</span>
-
-Source: [JeChange](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZ3l0QWNfR0xCTXk0aENPTjNGUXd0d1dCaWhTbUlTNHU2Z2NMcExMZm91dk1SRzJ5Vm5TYXhRSGlLc1N4SXRPYW1TOGkxMFl2SDBHUlM4aUU1MlFvMlZDUExmYTlsSDUwN3ppNXpLNXo4Y0VGUXRXRkJzSTN6MDJCejM4UlNGcTVpNjVJbE1jM0Nad0Z2b09ZTWRHYVFlZlNNRUNaVjJWWFVhdlhJSmxQd0c5enV4a3NZNXVOM2N6bWx5dTFEMFlUcmE1SDdpZTZ5MWc?oc=5)
 
 ---
 

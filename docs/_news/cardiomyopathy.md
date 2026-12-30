@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur cardiomyopathie (cardiomyopathy)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur cardiomyopathie (cardiomyopathy). 6 articles, 1 médicaments associés."
+description: "Actualités santé sur cardiomyopathie (cardiomyopathy). 5 articles, 1 médicaments associés."
 permalink: /news/cardiomyopathy/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-30
 ---
 
 # Actualités sur cardiomyopathie (cardiomyopathy)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent cardiomyopathie (cardiomyopathy) ?">
-<strong>cardiomyopathie (cardiomyopathy)</strong> compte actuellement <strong>6 articles d’actualité</strong> et 1 médicaments associés.
+<strong>cardiomyopathie (cardiomyopathy)</strong> compte actuellement <strong>5 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;cardiomyopath
 </ul>
 </div>
 
-## Actualités associées (6)
+## Actualités associées (5)
 
 ### [Aidons Pasha à se rétablir de sa cardiomyopathie hypertrophique !](https://news.google.com/rss/articles/CBMiowFBVV95cUxNaGc5UUpUcFVYOVBFLW5hbDFGMTZ2c1ZxREwtOUVwOGZRWjRHRkJxblhPcjU4YkctQXBQWU1FV3QtTzk5WUwwdF9LTVNNX2g1RDlXeWtxQVNNd1o0cms4bVFVSEFvWE9jUTZfRGJHWjZaUnFrVFprT1hRa0w5UXpQZ05vU3RpRS1RelRjZkczS2NEQndOYWJoZzhITEVmU1lpaGRV?oc=5)
 
@@ -69,14 +69,6 @@ Source: [Business Wire](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5nSGl
 2026-12-07
 
 Source: [Bristol Myers Squibb](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc29zSjJaZW1wS0ROWGIyMDlscFZJQkNzWVJzNEVkR05UMlRfMnRlNG52OVZXQlpGYVNqOFhGRXc0cmljOVBBSlNFVGxFcDZBd3pqb1ZXWGJMUFJLN2VjSzVxTEFlMzF5aTF5RFNnekVqck0wT2hJcVdfR3lHRXk2S2pWOF9fUmY5dUp0d0NKaUQ1a2J3b3JTUndQQzd5SXZadWMyUWowanVGVG1fZXp3ZnVVNHdBV3VsVTlubkJwM2E?oc=5)
-
----
-
-### [Signes d’alerte, hérédité : ce qu’il faut savoir sur la cardiomyopathie hypertrophique - Yahoo Life France](https://news.google.com/rss/articles/CBMijAFBVV95cUxPcVF5RVZMVHdrTnFvYndQVWxVVkE5UFg2T1RSYUFpWnNFY0pvS2FrWUNzemR6a0k2Q3FLdm44OGdjMVpEWXV0YWNXdWRESm9qUTRrMHEzZTFXVVVNVjF0REtJaG0xQnh0b1ZQR0ZQbGwySDBEOFlSdzk0MmYzV1ZMcGZuak93LVVSelJUUg?oc=5)
-
-2026-11-30
-
-Source: [Yahoo Life France](https://news.google.com/rss/articles/CBMijAFBVV95cUxPcVF5RVZMVHdrTnFvYndQVWxVVkE5UFg2T1RSYUFpWnNFY0pvS2FrWUNzemR6a0k2Q3FLdm44OGdjMVpEWXV0YWNXdWRESm9qUTRrMHEzZTFXVVVNVjF0REtJaG0xQnh0b1ZQR0ZQbGwySDBEOFlSdzk0MmYzV1ZMcGZuak93LVVSelJUUg?oc=5)
 
 ---
 

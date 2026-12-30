@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Natalizumab. 5 indications prédites."
 permalink: /news/natalizumab/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-30
 ---
 
 # Actualités sur Natalizumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Natalizumab ?">
-<strong>Natalizumab</strong> compte actuellement <strong>4 articles d’actualité</strong> et 5 indications prédites.
+<strong>Natalizumab</strong> compte actuellement <strong>6 articles d’actualité</strong> et 5 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ Cette page associe les indications prédites par l’IA pour Natalizumab aux der
 <p><a href="{{ '/drugs/natalizumab/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (4)
+## Actualités associées (6)
+
+### [L’IA pourrait identifier le psoriasis et évaluer sa gravité à partir d’une simple photo](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOTh2T1FHQjdsU3RPX2ZKaVM3cEZvREtwdHBmdHFOSHViV3o2MHF5ak9aWm82RWZrSTVEZ1RJN0NNUUtSeXRaTUVQQ1VTeGpSN2xqTDVSbmhDQy1UVWZiYnBFdVBlN1FudzdEWm1RUXU3QzRua3VITHkxaFhtb05qMXlyOVA0V1B4N2doczBIUjRQTXhKVlF3Nl9hVWlOdzBRbVpnMzVIZUhobDVDMlRMQ2ZWZWRwcnNmdnRJbFRSMF9idnc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Lien: “psoriasis” → indication prédite «&nbsp;psoriasis&nbsp;» (L5)</span>
+
+Source: [Enerzine](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOTh2T1FHQjdsU3RPX2ZKaVM3cEZvREtwdHBmdHFOSHViV3o2MHF5ak9aWm82RWZrSTVEZ1RJN0NNUUtSeXRaTUVQQ1VTeGpSN2xqTDVSbmhDQy1UVWZiYnBFdVBlN1FudzdEWm1RUXU3QzRua3VITHkxaFhtb05qMXlyOVA0V1B4N2doczBIUjRQTXhKVlF3Nl9hVWlOdzBRbVpnMzVIZUhobDVDMlRMQ2ZWZWRwcnNmdnRJbFRSMF9idnc?oc=5)
+
+---
+
+### [La trompe d'éléphant pour traiter le psoriasis et les notes sur la sécurité](https://news.google.com/rss/articles/CBMimAFBVV95cUxNQWxXTlZ4am0zSG1KV1U1QkpfV2huMllzTmVrTENpQS1GTW9VbWtQRE5odFNEVm5JR0V4Q0lfNEhoQ084di03cnlKOGF4OU9TTS1abUlsTDFlN0NlZHRyTXozbjYyXzFnRFYyQjZhUkdjWGREZjBZeWIwb2RSOEJJNHFQWUpKbFRiTklzdnZ4ZDByOFRRcjRuNA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Lien: “psoriasis” → indication prédite «&nbsp;psoriasis&nbsp;» (L5)</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxNQWxXTlZ4am0zSG1KV1U1QkpfV2huMllzTmVrTENpQS1GTW9VbWtQRE5odFNEVm5JR0V4Q0lfNEhoQ084di03cnlKOGF4OU9TTS1abUlsTDFlN0NlZHRyTXozbjYyXzFnRFYyQjZhUkdjWGREZjBZeWIwb2RSOEJJNHFQWUpKbFRiTklzdnZ4ZDByOFRRcjRuNA?oc=5)
+
+---
 
 ### [Bronchite hivernale : pourquoi les antibiotiques restent rares - Dosya Haber](https://news.google.com/rss/articles/CBMipgFBVV95cUxPd2ppTWpDSlZxZkpWVUVZRENGX1VkcFRBWmNneDVWZElEQ1pWZ3llTVdBdVVKMnd0THhUNkZhcVp0Y3ZKb1YwMVdFYmotUkN1SzZDb2FrdkRpUTk2TjJpWkE1d0NkNXFxN1RLOXBrUElIQm11LWwxdkRDX3lucDZsWnA2eDJUSEJaanNObm9SMTdMdmdsX3VnSlhkZ2RFSkhjOEdvN0d3?oc=5)
 

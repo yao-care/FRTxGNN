@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Epinephrine. 3 indications prédites."
 permalink: /news/epinephrine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Actualités sur Epinephrine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Epinephrine ?">
-<strong>Epinephrine</strong> compte actuellement <strong>22 articles d’actualité</strong> et 3 indications prédites.
+<strong>Epinephrine</strong> compte actuellement <strong>23 articles d’actualité</strong> et 3 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,27 @@ Cette page associe les indications prédites par l’IA pour Epinephrine aux der
 <p><a href="{{ '/drugs/epinephrine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (22)
+## Actualités associées (23)
+
+### [La bronchopneumopathie chronique obstructive (BPCO) engendre un fardeau économique de 2,6 billions de VND par an.](https://news.google.com/rss/articles/CBMinwFBVV95cUxNYnFUYmFCLU9OX04xY0xwMWozdWV1SWFHUnNfeUtCTkN4bWZ6R05xWEMtS0R0ZzVEM1NDWkQwWFBFRjZCX3RIMGRJWVZEQmN2QmZpMkx1YWpLcE5vako2SVN5dHhENml5SnFTdEpuX3p5Uy1Xa2JFN1Nna3RrNUF6MUxYQXdkQXBNdEVFc2EzemlPOTA4N2pnTDRHT0VaSzA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">bronchopneumopathie chronique obstructive</span>
+
+<span class="news-basis">Lien: “bronchopneumopathie chronique obstructive” → indication prédite «&nbsp;Maladie pulmonaire obstructive (obstructive lung disease)&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNYnFUYmFCLU9OX04xY0xwMWozdWV1SWFHUnNfeUtCTkN4bWZ6R05xWEMtS0R0ZzVEM1NDWkQwWFBFRjZCX3RIMGRJWVZEQmN2QmZpMkx1YWpLcE5vako2SVN5dHhENml5SnFTdEpuX3p5Uy1Xa2JFN1Nna3RrNUF6MUxYQXdkQXBNdEVFc2EzemlPOTA4N2pnTDRHT0VaSzA?oc=5)
+
+---
+
+### [BPCO ou insuffisance respiratoire mal soignée à l’hôpital, état aggravé ou décès : prouver la faute et obtenir réparation - Hassan KOHEN](https://news.google.com/rss/articles/CBMivAFBVV95cUxNSUpEUFZOQUtGQmpTeUhEOUdnTzhXNm1ReFFXUDduUjlSaXRfNXZLbFd6bEhJd0FJX0t4UWVRNnpxS19LU0VBZEtNWjg5SWN4QXVrYzdKekxFQ2xHWUZ0ZnpZR3lrRmRUSF9uNjVBaHd5YTl6S184ZFhocS0zQlhKMTNRWG9iZG93N0JGTi1vZWY3M0FBa1RycWdDd0QwWTFYZU9BVHRDSzAyVHV5ckhJVkNhbXc0ai1qYTMtag?oc=5)
+
+2026-12-29 <span class="news-indication-tag">BPCO</span>
+
+<span class="news-basis">Lien: “BPCO” → indication prédite «&nbsp;Maladie pulmonaire obstructive (obstructive lung disease)&nbsp;» (L5)</span>
+
+Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMivAFBVV95cUxNSUpEUFZOQUtGQmpTeUhEOUdnTzhXNm1ReFFXUDduUjlSaXRfNXZLbFd6bEhJd0FJX0t4UWVRNnpxS19LU0VBZEtNWjg5SWN4QXVrYzdKekxFQ2xHWUZ0ZnpZR3lrRmRUSF9uNjVBaHd5YTl6S184ZFhocS0zQlhKMTNRWG9iZG93N0JGTi1vZWY3M0FBa1RycWdDd0QwWTFYZU9BVHRDSzAyVHV5ckhJVkNhbXc0ai1qYTMtag?oc=5)
+
+---
 
 ### [AAH, carte ou pension d'invalidité refusée malgré une BPCO ou un emphysème : contester le taux et obtenir vos droits - Hassan KOHEN](https://news.google.com/rss/articles/CBMingFBVV95cUxNNE0tRnNkZUtGVndUNF9zWWp1SE1TUlo3eXVTd19Hdm5IYVA0eWdVRFNRelhfUXhXVExVXzJSOVRUR2pTRDFPRXI2WmJhNnJ6WW5TazhwRWJpS3ZadExsMzJiR3o5WFhmZF9vY25fckNWTFlKby1EWXVobDZoT1U3aFljWDlHOXZULWZjd2dWRGoyYjRCQUtHOWs4LWJlQQ?oc=5)
 
@@ -244,16 +264,6 @@ Source: [Nessma TV](https://news.google.com/rss/articles/CBMisgFBVV95cUxPSkx4d1Y
 <span class="news-basis">Lien: “BPCO” → indication prédite «&nbsp;Maladie pulmonaire obstructive (obstructive lung disease)&nbsp;» (L5)</span>
 
 Source: [Informat.ro](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbEh1cE9VNXc1cE83OVVtSjZWRVFsY21ESGF3S1hJUEZyTzhIOVA1QVhvWHl4UlNXSHJ5ZUFfMkh5dld1R2NKWXl6ZnRMOE1La3NFdzJyUnpZd3ZDaVZ4QXZHdllPdmlWYThiVERKZ0M3M1NvLWlfVkttU3VTcGJjcXlIUzRRcTRfUmIwcDM2WjItRFQxZ1o4UGk3U1pZZDVkYjkyZVF1M3ZLV29TSEwtSlNRV3JVb3d1WGNZQ3Ywek00QzM0THVMNlBhdjhvbVVrTXc?oc=5)
-
----
-
-### [Des étudiants de l'UIT publient dans une revue SCIE Q1 un modèle d'IA soutenant le dépistage de la bronchopneumopathie chronique obstructive (BPCO) avec une précision de 92,2 %.](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPWFBqT0dWNC03a3luaHRndXRoUU9yaC1ub1ZnR243NXBkajNzeDdHWkpTNTBieUFHbF9tVjNPUnh3YWh4a2ZIQTBEWHVfMUl4R1BWMXE3R3Uza3YySFU0eWxtZTlJZm0tblRaYUVZSWY4M2J3azYyRkh3bzlfbFZ5Y29TTmtRZHlxU0VIZHd5YVp0dWhsUFdCNGVNODg5VEtzUU83NVdhdEZ2S2dEX2d2SEFaTFZnWVdmSi1sRFFSLTZaaEVLaHZJbE5zT0YtenNmdXNnQXFCcjV0VHYzZlVn?oc=5)
-
-2026-11-30 <span class="news-indication-tag">bronchopneumopathie chronique obstructive</span>
-
-<span class="news-basis">Lien: “bronchopneumopathie chronique obstructive” → indication prédite «&nbsp;Maladie pulmonaire obstructive (obstructive lung disease)&nbsp;» (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPWFBqT0dWNC03a3luaHRndXRoUU9yaC1ub1ZnR243NXBkajNzeDdHWkpTNTBieUFHbF9tVjNPUnh3YWh4a2ZIQTBEWHVfMUl4R1BWMXE3R3Uza3YySFU0eWxtZTlJZm0tblRaYUVZSWY4M2J3azYyRkh3bzlfbFZ5Y29TTmtRZHlxU0VIZHd5YVp0dWhsUFdCNGVNODg5VEtzUU83NVdhdEZ2S2dEX2d2SEFaTFZnWVdmSi1sRFFSLTZaaEVLaHZJbE5zT0YtenNmdXNnQXFCcjV0VHYzZlVn?oc=5)
 
 ---
 

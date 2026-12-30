@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Clobazam. 10 indications prédites."
 permalink: /news/clobazam/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # Actualités sur Clobazam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Clobazam ?">
-<strong>Clobazam</strong> compte actuellement <strong>25 articles d’actualité</strong> et 10 indications prédites.
+<strong>Clobazam</strong> compte actuellement <strong>26 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Cette page associe les indications prédites par l’IA pour Clobazam aux derni�
 <p><a href="{{ '/drugs/clobazam/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (25)
+## Actualités associées (26)
+
+### [‘Bitcoin Has No Future’: Peter Schiff Fires Back at Crypto Bulls, Asks If ‘Confirmation Bias’ Prevents Them From Understanding Gold](https://news.google.com/rss/articles/CBMikAJBVV95cUxONHdyd0xvcmdmX3llVGhKVC14VU1wcUNBSkNGZnp3NFVqSXJZajMwVFNtUnZKNjllbzJ6Zl9ucUVfQWFXVU5pSktDdmtJRnJwcmhFSTdjU05ZODBfVGVYQnNLUzNyVzl5QmxYX1ltd3JoNU5jRzB2WWJid2VCd0ZsZzNHeTgxVExZMVRMYTBxVXlHcEdxVm5SRTlIaUc0TER4cG5sMWRXY3lqMEVQOEh2XzlNQ2FfZlBIRHphYWQ2NDZJWlIxNXkzRjlxaTVqTWpBb29rd1k4ZEV5ZU93ZkE2bXBoZG1XYmhNcU5SRUd6ZWFPN1BQLW8xRWtDZDRpLUl5Y2MxRlBGMFUzb3BCeUgxdA?oc=5)
+
+2026-12-27 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Lien: “FIRES” → indication prédite «&nbsp;Syndrome d'épilepsie lié à une infection fébrile (FIRES) (febrile infection-related epilepsy syndrome)&nbsp;» (L5)</span>
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMikAJBVV95cUxONHdyd0xvcmdmX3llVGhKVC14VU1wcUNBSkNGZnp3NFVqSXJZajMwVFNtUnZKNjllbzJ6Zl9ucUVfQWFXVU5pSktDdmtJRnJwcmhFSTdjU05ZODBfVGVYQnNLUzNyVzl5QmxYX1ltd3JoNU5jRzB2WWJid2VCd0ZsZzNHeTgxVExZMVRMYTBxVXlHcEdxVm5SRTlIaUc0TER4cG5sMWRXY3lqMEVQOEh2XzlNQ2FfZlBIRHphYWQ2NDZJWlIxNXkzRjlxaTVqTWpBb29rd1k4ZEV5ZU93ZkE2bXBoZG1XYmhNcU5SRUd6ZWFPN1BQLW8xRWtDZDRpLUl5Y2MxRlBGMFUzb3BCeUgxdA?oc=5)
+
+---
 
 ### [Emmanuel Macron au Liban : des "impatiences" mais pas de "regret"…. Ce qu’il faut retenir de ce déplacement hautement symbolique du Président - Midi Libre](https://news.google.com/rss/articles/CBMijgJBVV95cUxNMjc5dkQxeHJJUV9MUDI2MGRERnNZNmhKOEdqNzh6U0NsazRLMW9EbHdfTXp0YnZPVkJILVM0X1BUNjJ6S1dCU29oNnVsTl9mRVYwUEJqbFFTLTFpMmtYVFR3THYwYV9MZ3pxdmZBT1hEVW9LX0JTY19zYVp5ZVlGVEUxR0ZwR1ozOUwzSzZpWnYyejRNcVVtUlpta2FpOWh6SkE3TFBUVGVDSVBMSkVvbGpJZnAzNHpFTlE3LWhkTGlLZ3pURVJIMjVTNkMtZ2RsdHRRUGlMeWFzX2Y2WV9OYUQ2UW1uS2Vad3FRQ3hNdURmcnRkLVlEUHMycVRSdTBIYWFPd285a0dBSzZSUXc?oc=5)
 
