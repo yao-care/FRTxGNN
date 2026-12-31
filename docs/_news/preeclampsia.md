@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé sur prééclampsie (preeclampsia). 5 articles, 2 médicaments associés."
 permalink: /news/preeclampsia/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-31
 ---
 
 # Actualités sur prééclampsie (preeclampsia)
@@ -33,11 +33,11 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;prééclampsi
 
 ## Actualités associées (5)
 
-### [Grossesse et prééclampsie : pourquoi il faut faire attention à la glycémie - Pourquoi Docteur](https://news.google.com/rss/articles/CBMitAFBVV95cUxNSFJLS0xMbkFyVVRhcHBPMzFyNzlQSjZfLVlrT1hVbEtPbkxKOTM0S3lvSV8tQjBicmd6ekdlZjg1aXdiV3F6d210aGE2TDBqMW5ZSmo4ZDNBYVRuQzRESURhU3I2eXpibVh5ZG1lZ3ZncmdXZlJkT0g5MlNvSEJVOVUxWFNrVUphZFNlRE9ELW14YWVJMzN4N3lfbHJULTJCejVrd05kRmZaYXBjOVlYcEJ1cHQ?oc=5)
+### [Grossesse et prééclampsie : pourquoi il faut faire attention à la glycémie - Yahoo Actualités](https://news.google.com/rss/articles/CBMimAFBVV95cUxPV1kwQ0xMN2FkVXBKb0J6X09JbkxSY25iUjd0RGpZQVN5cjBXZXlsV2dzaHBLcU9PQXQ5eUpDT29nUUoyWXpCX3d2Znpob0xpWDNueGN5QVBkQjNsLWszdWVXdkVzM3RPcjZhQUtzeV9KZDNRZ2pmbEJBWDZtTTJUWC1oOEFqZlBaVjJJWi1xYUZnOHo1RHpHaA?oc=5)
 
 2026-12-24
 
-Source: [Pourquoi Docteur](https://news.google.com/rss/articles/CBMitAFBVV95cUxNSFJLS0xMbkFyVVRhcHBPMzFyNzlQSjZfLVlrT1hVbEtPbkxKOTM0S3lvSV8tQjBicmd6ekdlZjg1aXdiV3F6d210aGE2TDBqMW5ZSmo4ZDNBYVRuQzRESURhU3I2eXpibVh5ZG1lZ3ZncmdXZlJkT0g5MlNvSEJVOVUxWFNrVUphZFNlRE9ELW14YWVJMzN4N3lfbHJULTJCejVrd05kRmZaYXBjOVlYcEJ1cHQ?oc=5) · [Yahoo Actualités](https://news.google.com/rss/articles/CBMimAFBVV95cUxPV1kwQ0xMN2FkVXBKb0J6X09JbkxSY25iUjd0RGpZQVN5cjBXZXlsV2dzaHBLcU9PQXQ5eUpDT29nUUoyWXpCX3d2Znpob0xpWDNueGN5QVBkQjNsLWszdWVXdkVzM3RPcjZhQUtzeV9KZDNRZ2pmbEJBWDZtTTJUWC1oOEFqZlBaVjJJWi1xYUZnOHo1RHpHaA?oc=5)
+Source: [Yahoo Actualités](https://news.google.com/rss/articles/CBMimAFBVV95cUxPV1kwQ0xMN2FkVXBKb0J6X09JbkxSY25iUjd0RGpZQVN5cjBXZXlsV2dzaHBLcU9PQXQ5eUpDT29nUUoyWXpCX3d2Znpob0xpWDNueGN5QVBkQjNsLWszdWVXdkVzM3RPcjZhQUtzeV9KZDNRZ2pmbEJBWDZtTTJUWC1oOEFqZlBaVjJJWi1xYUZnOHo1RHpHaA?oc=5)
 
 ---
 

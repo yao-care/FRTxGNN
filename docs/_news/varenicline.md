@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Varenicline. 10 indications prédites."
 permalink: /news/varenicline/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Actualités sur Varenicline
@@ -43,6 +43,16 @@ Cette page associe les indications prédites par l’IA pour Varenicline aux der
 </div>
 
 ## Actualités associées (50)
+
+### [En cas de céphalée, le scanner cérébral prolonge le séjour de trois heures - Docteur Imago](https://news.google.com/rss/articles/CBMixAFBVV95cUxPQ1ZGUlp5Nk9xc1loWnB0SDFXLW8yZjVYay1lZ2xRR1RhTFVHZEIzMjVJaXlNdmVkcHp4ZFg1dXJ4bkFtS0ZxT2Z5RFpPTlQ0MnAxVDZZUmlIbVZNLWttbVVrakZ4SFM1d3dQLTU4cmFxaUlrSXhlYk1YWF9DR0dpZG1LZ3lnX1ExY3pCT0IweVpXdnlPVy1hM3JhMmZBcjhPQUF2Q21kWXFoTGEzQ0JaX1k0YzMxNGlHZDdRWU44UkV1U3Jk?oc=5)
+
+2026-12-31 <span class="news-indication-tag">Céphalée</span>
+
+<span class="news-basis">Lien: “Céphalée” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L5)</span>
+
+Source: [Docteur Imago](https://news.google.com/rss/articles/CBMixAFBVV95cUxPQ1ZGUlp5Nk9xc1loWnB0SDFXLW8yZjVYay1lZ2xRR1RhTFVHZEIzMjVJaXlNdmVkcHp4ZFg1dXJ4bkFtS0ZxT2Z5RFpPTlQ0MnAxVDZZUmlIbVZNLWttbVVrakZ4SFM1d3dQLTU4cmFxaUlrSXhlYk1YWF9DR0dpZG1LZ3lnX1ExY3pCT0IweVpXdnlPVy1hM3JhMmZBcjhPQUF2Q21kWXFoTGEzQ0JaX1k0YzMxNGlHZDdRWU44UkV1U3Jk?oc=5)
+
+---
 
 ### [De plus en plus de jeunes consultent un médecin pour des problèmes de chute de cheveux et de calvitie.](https://news.google.com/rss/articles/CBMihgFBVV95cUxNTDVFREZXbGtSbFNMNnhUTmhoZUJjNzh1a0drTVdxQ24xUExaSzA4dnJlcUx4RXJ2SXRYQWxWN2RMbUV3VWVRY0F6R2NWS2ZLaG9YcDBoSFN0Wjl4dHBScHhRZkY3bE1uQmJfRTliSW5jODRvTTFSVkdEM1ZTTExScVhud1UwQQ?oc=5)
 
@@ -531,16 +541,6 @@ Source: [Femmes du Maroc](https://news.google.com/rss/articles/CBMipgFBVV95cUxNN
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [Doctissimo](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNYnA5ZjB4aTVqTGROWUxJaThDbHpWcXNRTFZ3M1o1YXZfVmVCSERYd2l5bVNKSjVEWEtDM1NFWDZPSUl1Nm1VVTVDRF9fcGtwMGtJVGhleGtmOVZqQW9xcHVfS1E0cUJyUjNoZWZQZmNYWVhURUxMOUYzcUVTTGpiRVNlVVBWMnhaUmVEZVNhVUF1QVowd2g2SlJQZFpQaTV0T2V5MTlUWE5oQWV4V25OQzF0V29yUG83NWxscmFQUFVCa2c5UHpZZVlQUGtOamdkYTFuRWp6ZTc1QQ?oc=5)
-
----
-
-### [Ce qu'il faut savoir sur ce traitement expérimental contre la migraine - Santé Magazine](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdW5qazRvb0pta3JJRWhucDljNERvUnVvX3B6ZU41eTN2N3hkVS00S1NORzhRdDNPOHN5ZjJZazZvamFmQTBpQ3ZXTmFWQ0pJa3cxNTlLdVU2OVZVcVl6SU5GTUV1UTRCb3hPdmduTERZb1U2YTg5TnVEaVJfUWNSYTZOMWRSbXo0NVJsS3FINHhVaEVMNEZ1ZVhUZmR0SGQzU3N2a1VfMUpLUnJPRm9xLW9zWm03QUdTSGt4dFB4ZngtZGpCZlpkcmVNeEZmbHJFMWhYbjJn?oc=5)
-
-2026-12-09 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Santé Magazine](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdW5qazRvb0pta3JJRWhucDljNERvUnVvX3B6ZU41eTN2N3hkVS00S1NORzhRdDNPOHN5ZjJZazZvamFmQTBpQ3ZXTmFWQ0pJa3cxNTlLdVU2OVZVcVl6SU5GTUV1UTRCb3hPdmduTERZb1U2YTg5TnVEaVJfUWNSYTZOMWRSbXo0NVJsS3FINHhVaEVMNEZ1ZVhUZmR0SGQzU3N2a1VfMUpLUnJPRm9xLW9zWm03QUdTSGt4dFB4ZngtZGpCZlpkcmVNeEZmbHJFMWhYbjJn?oc=5)
 
 ---
 

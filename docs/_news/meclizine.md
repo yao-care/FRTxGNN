@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Meclizine ?">
-<strong>Meclizine</strong> compte actuellement <strong>27 articles d’actualité</strong> et 6 indications prédites.
+<strong>Meclizine</strong> compte actuellement <strong>29 articles d’actualité</strong> et 6 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,27 @@ Cette page associe les indications prédites par l’IA pour Meclizine aux derni
 <p><a href="{{ '/drugs/meclizine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (27)
+## Actualités associées (29)
+
+### [E=M6, Rhume, polaire, verglas : comment affronter l'hiver ! samedi 09 janvier 2027 sur 6ter : résumé et diffusions - Programme TV Ouest](https://news.google.com/rss/articles/CBMizgFBVV95cUxNTlg5Rkg5bDdEUHZYbm1EV0lPdnNpLV9jNF9Wc0FhME5SdWVfajRDQWllaGdtUmk3Ri0yd29zSjNpTUFkMnRDRHBaV2FNV3dlOXFNOVFnT3VCWl9iYS1iZEdsTzZiM2R0QmJadWNRNTI5Uld1eGsyUW9QNlg1N1JHYnh0S1ZVd0I2V0R1UjBkVTA1LWNlbXlkNDU1YnQxZFVlNEhyMXZBMDNTeGV4X1gwS0d2SjBfanVWVVJ4YkJfSTI2LTdJaDg2VnA4Y21MQQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">rhume</span>
+
+<span class="news-basis">Lien: “rhume” → indication prédite «&nbsp;common cold&nbsp;» (L5)</span>
+
+Source: [Programme TV Ouest-France](https://news.google.com/rss/articles/CBMizgFBVV95cUxNTlg5Rkg5bDdEUHZYbm1EV0lPdnNpLV9jNF9Wc0FhME5SdWVfajRDQWllaGdtUmk3Ri0yd29zSjNpTUFkMnRDRHBaV2FNV3dlOXFNOVFnT3VCWl9iYS1iZEdsTzZiM2R0QmJadWNRNTI5Uld1eGsyUW9QNlg1N1JHYnh0S1ZVd0I2V0R1UjBkVTA1LWNlbXlkNDU1YnQxZFVlNEhyMXZBMDNTeGV4X1gwS0d2SjBfanVWVVJ4YkJfSTI2LTdJaDg2VnA4Y21MQQ?oc=5)
+
+---
+
+### [Rhume et automédication : les précautions clés à connaître - Dosya Haber](https://news.google.com/rss/articles/CBMioAFBVV95cUxPeVZJR2dVUWZfemV5R3F5V3U1RjBwdXZaT1AxeDg0ZW9IMXdJc1BHRGYxdm5Ga0dPemEtRk0taTQtR29ScGFzSkwtR1pLTC1jMEVnY1ZubnRJcmJpNnlTbEFoSlVqQXUzbEZHbllqckdzY2lscUZGZzBWeFVlUHBMVFU3WGtiWDZRR3FQWTJXc0hkVXJUZ1NCUmpSb3FlUXhx?oc=5)
+
+2026-12-30 <span class="news-indication-tag">rhume</span>
+
+<span class="news-basis">Lien: “rhume” → indication prédite «&nbsp;common cold&nbsp;» (L5)</span>
+
+Source: [Dosya Haber](https://news.google.com/rss/articles/CBMioAFBVV95cUxPeVZJR2dVUWZfemV5R3F5V3U1RjBwdXZaT1AxeDg0ZW9IMXdJc1BHRGYxdm5Ga0dPemEtRk0taTQtR29ScGFzSkwtR1pLTC1jMEVnY1ZubnRJcmJpNnlTbEFoSlVqQXUzbEZHbllqckdzY2lscUZGZzBWeFVlUHBMVFU3WGtiWDZRR3FQWTJXc0hkVXJUZ1NCUmpSb3FlUXhx?oc=5)
+
+---
 
 ### [Toux, nez qui coule : pourquoi certains symptômes s’attardent‑ils après un rhume ? - Harmonie Santé](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPejhnN1ZrSUhxN3daWDVxeG8wdThlcE4yWkdCLXN0LWd5MWlYN09sekpmNUozRTRfZ2FjNVBzLURfQ2diSU10WlU4TUw3Q2pLeVVIN1h1Smp3cXlTNmhLcHBzOUU0bEtJWFF4YVhnVUhnTndHREpzODJfZEY5U0ppUExOX1JGbzZvQlJoQUx3ZUVhalJmU0RyRUdDX3lIMVdjaFhEbGRCa2RqaU14bHh0alVxWmdHR0RrczZXZWloVXVyT3RkdmRJZUxScUx0RjEzRUx0S013?oc=5)
 

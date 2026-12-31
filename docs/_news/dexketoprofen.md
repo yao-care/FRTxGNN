@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Dexketoprofen. 10 indications prédites."
 permalink: /news/dexketoprofen/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Actualités sur Dexketoprofen
@@ -43,6 +43,16 @@ Cette page associe les indications prédites par l’IA pour Dexketoprofen aux d
 </div>
 
 ## Actualités associées (50)
+
+### [En cas de céphalée, le scanner cérébral prolonge le séjour de trois heures - Docteur Imago](https://news.google.com/rss/articles/CBMixAFBVV95cUxPQ1ZGUlp5Nk9xc1loWnB0SDFXLW8yZjVYay1lZ2xRR1RhTFVHZEIzMjVJaXlNdmVkcHp4ZFg1dXJ4bkFtS0ZxT2Z5RFpPTlQ0MnAxVDZZUmlIbVZNLWttbVVrakZ4SFM1d3dQLTU4cmFxaUlrSXhlYk1YWF9DR0dpZG1LZ3lnX1ExY3pCT0IweVpXdnlPVy1hM3JhMmZBcjhPQUF2Q21kWXFoTGEzQ0JaX1k0YzMxNGlHZDdRWU44UkV1U3Jk?oc=5)
+
+2026-12-31 <span class="news-indication-tag">Céphalée</span>
+
+<span class="news-basis">Lien: “Céphalée” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L5)</span>
+
+Source: [Docteur Imago](https://news.google.com/rss/articles/CBMixAFBVV95cUxPQ1ZGUlp5Nk9xc1loWnB0SDFXLW8yZjVYay1lZ2xRR1RhTFVHZEIzMjVJaXlNdmVkcHp4ZFg1dXJ4bkFtS0ZxT2Z5RFpPTlQ0MnAxVDZZUmlIbVZNLWttbVVrakZ4SFM1d3dQLTU4cmFxaUlrSXhlYk1YWF9DR0dpZG1LZ3lnX1ExY3pCT0IweVpXdnlPVy1hM3JhMmZBcjhPQUF2Q21kWXFoTGEzQ0JaX1k0YzMxNGlHZDdRWU44UkV1U3Jk?oc=5)
+
+---
 
 ### [La tension artérielle monte encore par temps glacial, même sans mal de tête.](https://news.google.com/rss/articles/CBMihwFBVV95cUxNQk5jNWZENjU5RWNJYlB5VU9LdnRYTWl2a0lYV2g5T0FjVU5IZkFqY0FBUjlDeDJ2b3dQUndjeTljRGZrbHZyazRrZk5wek1qbHg3LXJGS1BaaXdLdlRiYURfMkRsYmxyM3J4TGw4WnNaT1hXSVk4MC1CNHhQdDh5MkU1Tl9SX3M?oc=5)
 
@@ -531,16 +541,6 @@ Source: [BFM](https://news.google.com/rss/articles/CBMi4AJBVV95cUxPQzdjVXRJSUpGV
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [Frandroid](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbVhmbFdXZjVWc1ZoM3h6Wjh2THBBRDFHcHdNX0M2Z0NtWE10Mld1ZEJha18tRGVFTGZHUTdXbThWV3JxT0R2R0tTQm5wVHVyWWRFMnBqeS14NVJaNktFZTBram1sTjZwLU5OeDMzYV9NMGhZT1Q4Nkx4ZTlBRFJ1V09KZHVmUlZQdEEweEpQN0N5Qk9FQTgxVjRXZlV4dWxhU0tXcWQ3UmF3X2xMZzNxUkNoUlRhdlR6amIyWVBvYnJsbXZMTk5GVEhJTm8xMFVDU0ZrVE51WjhsUWh1QkE?oc=5)
-
----
-
-### [Maux de tête, vertiges, fatigue visuelle : Apple se pencherait sur les plaintes de propriétaires du MacBook Pro tactile](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOdE51V013aWxIeTdNQlFtaEp2SkF0UkswU2Q1d3ZLRFVRVi1tNFFVVkZhVEh6V1NOVUVlRHVWZUhjdWpmTVEwdmYyZnRDMmhFdGtIeVNWOEIwWU1uT0llQjJCMURJd0l0b0tZOXJ1ajRWRGFaVTI0SUtfa1BzMjVYNGg4NkMzOEktN1JaUGl4cVMxT29KUGdIU09ua3ZBbnFQbjcwX09BX1JQa1dqNkNuWUZRbm5OSVVuNXZyMFJSU0JjbjV2ZXFjU3U2RkhOckpCaWo2aGIyRUVpaUlOMXZ5LVVSaTlmdm5PYXpZckZmOHB1dw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">maux de tête</span>
-
-<span class="news-basis">Lien: “maux de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L5)</span>
-
-Source: [Clubic.com](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOdE51V013aWxIeTdNQlFtaEp2SkF0UkswU2Q1d3ZLRFVRVi1tNFFVVkZhVEh6V1NOVUVlRHVWZUhjdWpmTVEwdmYyZnRDMmhFdGtIeVNWOEIwWU1uT0llQjJCMURJd0l0b0tZOXJ1ajRWRGFaVTI0SUtfa1BzMjVYNGg4NkMzOEktN1JaUGl4cVMxT29KUGdIU09ua3ZBbnFQbjcwX09BX1JQa1dqNkNuWUZRbm5OSVVuNXZyMFJSU0JjbjV2ZXFjU3U2RkhOckpCaWo2aGIyRUVpaUlOMXZ5LVVSaTlmdm5PYXpZckZmOHB1dw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Cyclosporine. 7 indications prédites."
 permalink: /news/cyclosporine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-31
 ---
 
 # Actualités sur Cyclosporine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Cyclosporine ?">
-<strong>Cyclosporine</strong> compte actuellement <strong>5 articles d’actualité</strong> et 7 indications prédites.
+<strong>Cyclosporine</strong> compte actuellement <strong>6 articles d’actualité</strong> et 7 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Cette page associe les indications prédites par l’IA pour Cyclosporine aux de
 <p><a href="{{ '/drugs/cyclosporine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (5)
+## Actualités associées (6)
+
+### [Embolie pulmonaire, phlébite ou rupture d'anévrisme, l'assurance refuse de payer : contester le refus et obtenir la garantie - Hassan KOHEN](https://news.google.com/rss/articles/CBMiswFBVV95cUxNd2E0SHhSMVg3SXJSMVBoR1YwdjlXdnUyUEZkYkt5Qm0yNl9ldk5qdEhTRWhnSVlXb2lBdmVpbGpzSWtFTUlmV2Z4MjJtNnlYa1hoMDV5VHM3cHBZQjFtM0ZlN3Q3UEhzY2oxZFlUenU5WV9sRmdJOHBGTnRGckM2SDlHRkluMmRvREUtemJ6OUdfTkhJUkJVWXhhcnBPNU5LV210QVVITXduNm84OEg2OXRrVQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">rupture d'anévrisme</span>
+
+<span class="news-basis">Lien: “rupture d'anévrisme” → indication prédite «&nbsp;brain aneurysm&nbsp;» (L5)</span>
+
+Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMiswFBVV95cUxNd2E0SHhSMVg3SXJSMVBoR1YwdjlXdnUyUEZkYkt5Qm0yNl9ldk5qdEhTRWhnSVlXb2lBdmVpbGpzSWtFTUlmV2Z4MjJtNnlYa1hoMDV5VHM3cHBZQjFtM0ZlN3Q3UEhzY2oxZFlUenU5WV9sRmdJOHBGTnRGckM2SDlHRkluMmRvREUtemJ6OUdfTkhJUkJVWXhhcnBPNU5LV210QVVITXduNm84OEg2OXRrVQ?oc=5)
+
+---
 
 ### [Il était en parfaite santé lorsqu'il a soudainement ressenti un mal de tête, des vomissements, puis s'est effondré suite à la rupture d'un anévrisme cérébral.](https://news.google.com/rss/articles/CBMingFBVV95cUxNMjdZeGtvY19hUVZDOEdMTVUwQkphY3ZfZkpvWW1TX2dPNzJhZ1htUVk3UFFudzdhRlg1VHVkOVdoZlg0aEg4Wk1XUDBWZHNXOXlmNmItQmxhX0tiOVdiWFBHNzIwSFBmbUJBYWo0dmRiUDFTNEhMZEtOazBmV0RkMjhVTllpWTU4dVYyRWVUSGJLaW5sTkp3ZUhUY3RHUQ?oc=5)
 

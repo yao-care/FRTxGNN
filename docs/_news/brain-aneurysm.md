@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Actualités sur anévrisme cérébral (brain aneurysm)"
+title: "Actualités sur rupture d'anévrisme (brain aneurysm)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur anévrisme cérébral (brain aneurysm). 5 articles, 1 médicaments associés."
+description: "Actualités santé sur rupture d'anévrisme (brain aneurysm). 6 articles, 1 médicaments associés."
 permalink: /news/brain-aneurysm/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-31
 ---
 
-# Actualités sur anévrisme cérébral (brain aneurysm)
+# Actualités sur rupture d'anévrisme (brain aneurysm)
 
 [← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Quelles actualités concernent anévrisme cérébral (brain aneurysm) ?">
-<strong>anévrisme cérébral (brain aneurysm)</strong> compte actuellement <strong>5 articles d’actualité</strong> et 1 médicaments associés.
+<p class="key-answer" data-question="Quelles actualités concernent rupture d'anévrisme (brain aneurysm) ?">
+<strong>rupture d'anévrisme (brain aneurysm)</strong> compte actuellement <strong>6 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
-Cette page rassemble les dernières actualités santé sur «&nbsp;anévrisme cérébral&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
+Cette page rassemble les dernières actualités santé sur «&nbsp;rupture d'anévrisme&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;anévrisme c�
 </ul>
 </div>
 
-## Actualités associées (5)
+## Actualités associées (6)
+
+### [Embolie pulmonaire, phlébite ou rupture d'anévrisme, l'assurance refuse de payer : contester le refus et obtenir la garantie - Hassan KOHEN](https://news.google.com/rss/articles/CBMiswFBVV95cUxNd2E0SHhSMVg3SXJSMVBoR1YwdjlXdnUyUEZkYkt5Qm0yNl9ldk5qdEhTRWhnSVlXb2lBdmVpbGpzSWtFTUlmV2Z4MjJtNnlYa1hoMDV5VHM3cHBZQjFtM0ZlN3Q3UEhzY2oxZFlUenU5WV9sRmdJOHBGTnRGckM2SDlHRkluMmRvREUtemJ6OUdfTkhJUkJVWXhhcnBPNU5LV210QVVITXduNm84OEg2OXRrVQ?oc=5)
+
+2026-12-31
+
+Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMiswFBVV95cUxNd2E0SHhSMVg3SXJSMVBoR1YwdjlXdnUyUEZkYkt5Qm0yNl9ldk5qdEhTRWhnSVlXb2lBdmVpbGpzSWtFTUlmV2Z4MjJtNnlYa1hoMDV5VHM3cHBZQjFtM0ZlN3Q3UEhzY2oxZFlUenU5WV9sRmdJOHBGTnRGckM2SDlHRkluMmRvREUtemJ6OUdfTkhJUkJVWXhhcnBPNU5LV210QVVITXduNm84OEg2OXRrVQ?oc=5)
+
+---
 
 ### [Il était en parfaite santé lorsqu'il a soudainement ressenti un mal de tête, des vomissements, puis s'est effondré suite à la rupture d'un anévrisme cérébral.](https://news.google.com/rss/articles/CBMingFBVV95cUxNMjdZeGtvY19hUVZDOEdMTVUwQkphY3ZfZkpvWW1TX2dPNzJhZ1htUVk3UFFudzdhRlg1VHVkOVdoZlg0aEg4Wk1XUDBWZHNXOXlmNmItQmxhX0tiOVdiWFBHNzIwSFBmbUJBYWo0dmRiUDFTNEhMZEtOazBmV0RkMjhVTllpWTU4dVYyRWVUSGJLaW5sTkp3ZUhUY3RHUQ?oc=5)
 

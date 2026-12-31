@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Ketamine. 1 indications prédites."
 permalink: /news/ketamine/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Actualités sur Ketamine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Ketamine ?">
-<strong>Ketamine</strong> compte actuellement <strong>15 articles d’actualité</strong> et 1 indications prédites.
+<strong>Ketamine</strong> compte actuellement <strong>16 articles d’actualité</strong> et 1 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Cette page associe les indications prédites par l’IA pour Ketamine aux derni�
 <p><a href="{{ '/drugs/ketamine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (15)
+## Actualités associées (16)
+
+### [En cas de céphalée, le scanner cérébral prolonge le séjour de trois heures - Docteur Imago](https://news.google.com/rss/articles/CBMixAFBVV95cUxPQ1ZGUlp5Nk9xc1loWnB0SDFXLW8yZjVYay1lZ2xRR1RhTFVHZEIzMjVJaXlNdmVkcHp4ZFg1dXJ4bkFtS0ZxT2Z5RFpPTlQ0MnAxVDZZUmlIbVZNLWttbVVrakZ4SFM1d3dQLTU4cmFxaUlrSXhlYk1YWF9DR0dpZG1LZ3lnX1ExY3pCT0IweVpXdnlPVy1hM3JhMmZBcjhPQUF2Q21kWXFoTGEzQ0JaX1k0YzMxNGlHZDdRWU44UkV1U3Jk?oc=5)
+
+2026-12-31 <span class="news-indication-tag">Céphalée</span>
+
+<span class="news-basis">Lien: “Céphalée” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L1)</span>
+
+Source: [Docteur Imago](https://news.google.com/rss/articles/CBMixAFBVV95cUxPQ1ZGUlp5Nk9xc1loWnB0SDFXLW8yZjVYay1lZ2xRR1RhTFVHZEIzMjVJaXlNdmVkcHp4ZFg1dXJ4bkFtS0ZxT2Z5RFpPTlQ0MnAxVDZZUmlIbVZNLWttbVVrakZ4SFM1d3dQLTU4cmFxaUlrSXhlYk1YWF9DR0dpZG1LZ3lnX1ExY3pCT0IweVpXdnlPVy1hM3JhMmZBcjhPQUF2Q21kWXFoTGEzQ0JaX1k0YzMxNGlHZDdRWU44UkV1U3Jk?oc=5)
+
+---
 
 ### [La tension artérielle monte encore par temps glacial, même sans mal de tête.](https://news.google.com/rss/articles/CBMihwFBVV95cUxNQk5jNWZENjU5RWNJYlB5VU9LdnRYTWl2a0lYV2g5T0FjVU5IZkFqY0FBUjlDeDJ2b3dQUndjeTljRGZrbHZyazRrZk5wek1qbHg3LXJGS1BaaXdLdlRiYURfMkRsYmxyM3J4TGw4WnNaT1hXSVk4MC1CNHhQdDh5MkU1Tl9SX3M?oc=5)
 

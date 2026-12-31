@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Chloroquine. 4 indications prédites."
 permalink: /news/chloroquine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-31
 ---
 
 # Actualités sur Chloroquine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Chloroquine ?">
-<strong>Chloroquine</strong> compte actuellement <strong>4 articles d’actualité</strong> et 4 indications prédites.
+<strong>Chloroquine</strong> compte actuellement <strong>5 articles d’actualité</strong> et 4 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ Cette page associe les indications prédites par l’IA pour Chloroquine aux der
 <p><a href="{{ '/drugs/chloroquine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (4)
+## Actualités associées (5)
+
+### [Arthrose : ce nouveau gel injectable promet de stopper la douleur durant un mois, selon l'université de Yale - Science et vie](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOa1J2aU5vNWdxYjF1bHBmRGFUaGFwaTZWMTJGOVFBaHZVREplRVI5NVB5bmJDblpab2xUZE5iMEVIYkhya2lOaEx3NXdhb2FIWXAwSFR0UlpkU2gwUjdtb0NQVEE5ZkhJUV9LWTVrNGtVWTNtWV9pcDVBc2xiUXdiSk82c3hKN2NveTFVNktHc25QTTVkSVQyZ3cyLWFMSVpqUGI0NkU1ekY0c18wOUNRa0w0MjNHN1BQRmxKT1FqanZYR0FQVmgxeEtIUThOWUhFeEhMc3gySjVtWFc1U3Vkdi03UldLdw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">arthrose</span>
+
+<span class="news-basis">Lien: “arthrose” → indication d'origine</span>
+
+Source: [Science et vie](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOa1J2aU5vNWdxYjF1bHBmRGFUaGFwaTZWMTJGOVFBaHZVREplRVI5NVB5bmJDblpab2xUZE5iMEVIYkhya2lOaEx3NXdhb2FIWXAwSFR0UlpkU2gwUjdtb0NQVEE5ZkhJUV9LWTVrNGtVWTNtWV9pcDVBc2xiUXdiSk82c3hKN2NveTFVNktHc25QTTVkSVQyZ3cyLWFMSVpqUGI0NkU1ekY0c18wOUNRa0w0MjNHN1BQRmxKT1FqanZYR0FQVmgxeEtIUThOWUhFeEhMc3gySjVtWFc1U3Vkdi03UldLdw?oc=5)
+
+---
 
 ### [Tendinite de l'épaule ou arthrose, l'assurance de prêt refuse de payer l'arrêt de travail : contester l'exclusion et obtenir les mensualités - Hassan KOHEN](https://news.google.com/rss/articles/CBMinAFBVV95cUxPQXdnSkdwbHR3SWVrZ0VSeDhYaW9NRW0wbUpLSXpwWUZFQThWbkhHQmtEXzdDYWhHM2hoVVhkN2xpQWJ3MDVKYTJPZV9Fdmhwd3FHNjNRdzZuemtQckVhRlJhVTFyMHhPV1lPRFdSVlRNT1pGS2xIRlZsTGhFT3BERjdPQlhpRE15aHpuWTVEbURSRjJTRS1ILUhLcE0?oc=5)
 

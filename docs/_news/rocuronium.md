@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Rocuronium. 9 indications prédites."
 permalink: /news/rocuronium/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Actualités sur Rocuronium
@@ -42,6 +42,16 @@ Cette page associe les indications prédites par l’IA pour Rocuronium aux dern
 </div>
 
 ## Actualités associées (50)
+
+### [En cas de céphalée, le scanner cérébral prolonge le séjour de trois heures - Docteur Imago](https://news.google.com/rss/articles/CBMixAFBVV95cUxPQ1ZGUlp5Nk9xc1loWnB0SDFXLW8yZjVYay1lZ2xRR1RhTFVHZEIzMjVJaXlNdmVkcHp4ZFg1dXJ4bkFtS0ZxT2Z5RFpPTlQ0MnAxVDZZUmlIbVZNLWttbVVrakZ4SFM1d3dQLTU4cmFxaUlrSXhlYk1YWF9DR0dpZG1LZ3lnX1ExY3pCT0IweVpXdnlPVy1hM3JhMmZBcjhPQUF2Q21kWXFoTGEzQ0JaX1k0YzMxNGlHZDdRWU44UkV1U3Jk?oc=5)
+
+2026-12-31 <span class="news-indication-tag">Céphalée</span>
+
+<span class="news-basis">Lien: “Céphalée” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L5)</span>
+
+Source: [Docteur Imago](https://news.google.com/rss/articles/CBMixAFBVV95cUxPQ1ZGUlp5Nk9xc1loWnB0SDFXLW8yZjVYay1lZ2xRR1RhTFVHZEIzMjVJaXlNdmVkcHp4ZFg1dXJ4bkFtS0ZxT2Z5RFpPTlQ0MnAxVDZZUmlIbVZNLWttbVVrakZ4SFM1d3dQLTU4cmFxaUlrSXhlYk1YWF9DR0dpZG1LZ3lnX1ExY3pCT0IweVpXdnlPVy1hM3JhMmZBcjhPQUF2Q21kWXFoTGEzQ0JaX1k0YzMxNGlHZDdRWU44UkV1U3Jk?oc=5)
+
+---
 
 ### [La tension artérielle monte encore par temps glacial, même sans mal de tête.](https://news.google.com/rss/articles/CBMihwFBVV95cUxNQk5jNWZENjU5RWNJYlB5VU9LdnRYTWl2a0lYV2g5T0FjVU5IZkFqY0FBUjlDeDJ2b3dQUndjeTljRGZrbHZyazRrZk5wek1qbHg3LXJGS1BaaXdLdlRiYURfMkRsYmxyM3J4TGw4WnNaT1hXSVk4MC1CNHhQdDh5MkU1Tl9SX3M?oc=5)
 
@@ -530,16 +540,6 @@ Source: [Boursier.com](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQc0Qy
 <span class="news-basis">Lien: “maux de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxOVG5QQjFQSXhDODdHODNKNVNMZThMLWVsTjloZ2Z0RnZad0FlRFM4RjRzUi1QT2RNUU91Q2JlbEgyY0RsOHVfbkRQMHYteDBYRXl4OWdhaG9nX2dGUzBaYU43VlpxUVNPcURrTzNDZU55d01tckx1ZUdwWnY3Y0tqZTRkOW12d1ZGd3Y0ZnFTa0c?oc=5)
-
----
-
-### [Clinique sur la nourriture et la digestion | Le syndrome du côlon irritable plus répandu qu’on ne le pense - 98.5 Montréal](https://news.google.com/rss/articles/CBMimwFBVV95cUxNWTZEWDdPVDM2aU9Dcklhd2lyUmtSYmVuT2MxOGduUElXM0lrQ0FiWG02NUZlQUg3bUlCTWNHcEtfWW9UWXpGTkdKVnVDTTR6M2xmS08zT0RLUFp4dy02dDB1ZnRFblpiRmNqLUdWRkZZNHY2c1ZoWXdGdWZXZ2tSc2dIS2RXY3FsZHhhbmR6bEJYTUJEaUVhTElDYw?oc=5)
-
-2026-12-07 <span class="news-indication-tag">syndrome du côlon irritable</span>
-
-<span class="news-basis">Lien: “syndrome du côlon irritable” → indication prédite «&nbsp;Syndrome de l'intestin irritable (irritable bowel syndrome)&nbsp;» (L5)</span>
-
-Source: [98.5 Montréal](https://news.google.com/rss/articles/CBMimwFBVV95cUxNWTZEWDdPVDM2aU9Dcklhd2lyUmtSYmVuT2MxOGduUElXM0lrQ0FiWG02NUZlQUg3bUlCTWNHcEtfWW9UWXpGTkdKVnVDTTR6M2xmS08zT0RLUFp4dy02dDB1ZnRFblpiRmNqLUdWRkZZNHY2c1ZoWXdGdWZXZ2tSc2dIS2RXY3FsZHhhbmR6bEJYTUJEaUVhTElDYw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Ipratropium. 9 indications prédites."
 permalink: /news/ipratropium/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Actualités sur Ipratropium
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Ipratropium ?">
-<strong>Ipratropium</strong> compte actuellement <strong>7 articles d’actualité</strong> et 9 indications prédites.
+<strong>Ipratropium</strong> compte actuellement <strong>6 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Cette page associe les indications prédites par l’IA pour Ipratropium aux der
 <p><a href="{{ '/drugs/ipratropium/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (7)
+## Actualités associées (6)
 
 ### [Avertissement concernant le risque d'anaphylaxie lié à un plat spécial.](https://news.google.com/rss/articles/CBMid0FVX3lxTE5FVTVoS2R6c1NObGpENUtSbUhlcTlDN2huTktCVEoyU2N1bmpzUVQ2VVBzMU1qYkR6YVFjSkhxUU9KTWt6TFlCdmMtRkhzbWtwSk0zaThPa0dPZWM4cnlrVWh2c19ubkVDbGRiMjZaelFSQlh5Y213?oc=5)
 
@@ -100,16 +100,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE1VWHFJX1
 <span class="news-basis">Lien: “choc anaphylactique” → indication prédite «&nbsp;Anaphylaxie (anaphylaxis)&nbsp;» (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE00MlpZRGJobnloSWdrQWk5dzExYlVpQlR0WGQ5Q0pIWlBQWlZ0SkVhMFQ5U3JjT1M5TllCU09rOEU5Q3NSbngxeFRBNEJmemhoMGtHVDJzeWdpemVnaVRIYmVFa3RFTHVzeG1qZ3d0LTdSaXlfWk1Z?oc=5)
-
----
-
-### [Se sachant allergique, une adolescente de 14 ans se laisse tout de même tenter par une part de pizza et succombe à un choc anaphylactique](https://news.google.com/rss/articles/CBMixAJBVV95cUxOdjlvczZxZ1lCa3ZSeFV5VHJWdlZNWW1WSWJ2MndSekJ1SlN1ampuVUxCS1pZYm50UFllUFRHTDAyRXJsN1JYQ1Q0MTNsRUdIV1oxTVNZT2U5NEMwU0JqdTNxYVJmNTVfRWZTTDduUmlBYkFGc1owS0xLamk2ZEhwS0M5RURLQXNIYjl5bXRhdDBkVHR0SWhBSWRYaW5XOExPQjY2X0p6S3NSRnZrRXFlSVVkVnZjQUZSWkJEX0lVQXkxSjFaaW9BYlo3ci1uQldHNDA1ZmFWQnRtN2hvMUh0bXhCRUZnSHRyVng4U0h4RnZEbzBrRjMxUEtydmEwVmZHZk1fUm5nMXZhYnJBZl9wYk5ubnpzTlpFWllOWTBMWVhzN3BsUnBVc2Nsd1RvZ0R0d1FUb2lXbVJJbmN4c05pWEdGU0Y?oc=5)
-
-2026-12-01 <span class="news-indication-tag">choc anaphylactique</span>
-
-<span class="news-basis">Lien: “choc anaphylactique” → indication prédite «&nbsp;Anaphylaxie (anaphylaxis)&nbsp;» (L5)</span>
-
-Source: [Ouest-France](https://news.google.com/rss/articles/CBMixAJBVV95cUxOdjlvczZxZ1lCa3ZSeFV5VHJWdlZNWW1WSWJ2MndSekJ1SlN1ampuVUxCS1pZYm50UFllUFRHTDAyRXJsN1JYQ1Q0MTNsRUdIV1oxTVNZT2U5NEMwU0JqdTNxYVJmNTVfRWZTTDduUmlBYkFGc1owS0xLamk2ZEhwS0M5RURLQXNIYjl5bXRhdDBkVHR0SWhBSWRYaW5XOExPQjY2X0p6S3NSRnZrRXFlSVVkVnZjQUZSWkJEX0lVQXkxSjFaaW9BYlo3ci1uQldHNDA1ZmFWQnRtN2hvMUh0bXhCRUZnSHRyVng4U0h4RnZEbzBrRjMxUEtydmEwVmZHZk1fUm5nMXZhYnJBZl9wYk5ubnpzTlpFWllOWTBMWVhzN3BsUnBVc2Nsd1RvZ0R0d1FUb2lXbVJJbmN4c05pWEdGU0Y?oc=5)
 
 ---
 
