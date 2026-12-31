@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Droperidol. 10 indications prédites."
 permalink: /news/droperidol/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Actualités sur Droperidol
@@ -43,6 +43,36 @@ Cette page associe les indications prédites par l’IA pour Droperidol aux dern
 </div>
 
 ## Actualités associées (50)
+
+### [Toux, nez qui coule : pourquoi certains symptômes s’attardent‑ils après un rhume ? - Harmonie Santé](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPejhnN1ZrSUhxN3daWDVxeG8wdThlcE4yWkdCLXN0LWd5MWlYN09sekpmNUozRTRfZ2FjNVBzLURfQ2diSU10WlU4TUw3Q2pLeVVIN1h1Smp3cXlTNmhLcHBzOUU0bEtJWFF4YVhnVUhnTndHREpzODJfZEY5U0ppUExOX1JGbzZvQlJoQUx3ZUVhalJmU0RyRUdDX3lIMVdjaFhEbGRCa2RqaU14bHh0alVxWmdHR0RrczZXZWloVXVyT3RkdmRJZUxScUx0RjEzRUx0S013?oc=5)
+
+2026-12-30 <span class="news-indication-tag">rhume</span>
+
+<span class="news-basis">Lien: “rhume” → indication prédite «&nbsp;common cold&nbsp;» (L5)</span>
+
+Source: [Harmonie Santé](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPejhnN1ZrSUhxN3daWDVxeG8wdThlcE4yWkdCLXN0LWd5MWlYN09sekpmNUozRTRfZ2FjNVBzLURfQ2diSU10WlU4TUw3Q2pLeVVIN1h1Smp3cXlTNmhLcHBzOUU0bEtJWFF4YVhnVUhnTndHREpzODJfZEY5U0ppUExOX1JGbzZvQlJoQUx3ZUVhalJmU0RyRUdDX3lIMVdjaFhEbGRCa2RqaU14bHh0alVxWmdHR0RrczZXZWloVXVyT3RkdmRJZUxScUx0RjEzRUx0S013?oc=5)
+
+---
+
+### [Milena Duro partage des recettes de boissons naturelles pour combattre le rhume et la grippe - Head Topics](https://news.google.com/rss/articles/CBMimwFBVV95cUxPclJ0eUdpRTNfcFU0QWhfRzhHOUl1YkdBbTNDRl96cmtPVi02SlRhTTFEa1pabmRpV0wwcnl0MHlPVERPR05HWFJXZGw0S0szbXNXYUFUcGJnY1Z3bmVKcm9nczkxeGRMMEJGQzE2b25vb1hidEZIbGFNVXlOTTd5SUVIdUNDT0xqSk9HTHRkM2trQ19LblRXVzF3Zw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">rhume</span>
+
+<span class="news-basis">Lien: “rhume” → indication prédite «&nbsp;common cold&nbsp;» (L5)</span>
+
+Source: [Head Topics](https://news.google.com/rss/articles/CBMimwFBVV95cUxPclJ0eUdpRTNfcFU0QWhfRzhHOUl1YkdBbTNDRl96cmtPVi02SlRhTTFEa1pabmRpV0wwcnl0MHlPVERPR05HWFJXZGw0S0szbXNXYUFUcGJnY1Z3bmVKcm9nczkxeGRMMEJGQzE2b25vb1hidEZIbGFNVXlOTTd5SUVIdUNDT0xqSk9HTHRkM2trQ19LblRXVzF3Zw?oc=5)
+
+---
+
+### [Rhume : du premier éternuement à la guérison, voici ce qui se passe jour après jour - La République des Pyrénées](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNdFBLaUZTeWZmOGZOSzJFaGh3d2JKMTJMOXUxZzZ3UFZjTVhEMlFpOHRYVmxrRnRiYXVnVHBHanBOQ184Z04xYjZ0TExMbHlfdGlqTlhucVhhYUlOa0txOEwtQzJEdWd2UmZBQmxlTFlObUEzMmJqOUtpcmRBb3E5d3VVUXFWSmNMWk9fRU9hV0tsN1ZUZ21GbEFvc0RZdXVBczR3b1lsVlJSM0FqOS04LU1oWkwtWmFaYWM5U281d3U2dlplU1MzMWJvdHZIRTd6SHExN2lnZ0JCWWtwUWtlOXVxZV84NGo0WE9vYQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">rhume</span>
+
+<span class="news-basis">Lien: “rhume” → indication prédite «&nbsp;common cold&nbsp;» (L5)</span>
+
+Source: [La République des Pyrénées](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNdFBLaUZTeWZmOGZOSzJFaGh3d2JKMTJMOXUxZzZ3UFZjTVhEMlFpOHRYVmxrRnRiYXVnVHBHanBOQ184Z04xYjZ0TExMbHlfdGlqTlhucVhhYUlOa0txOEwtQzJEdWd2UmZBQmxlTFlObUEzMmJqOUtpcmRBb3E5d3VVUXFWSmNMWk9fRU9hV0tsN1ZUZ21GbEFvc0RZdXVBczR3b1lsVlJSM0FqOS04LU1oWkwtWmFaYWM5U281d3U2dlplU1MzMWJvdHZIRTd6SHExN2lnZ0JCWWtwUWtlOXVxZV84NGo0WE9vYQ?oc=5)
+
+---
 
 ### [Territoire de Belfort. Avorter à 21 ans : « Une IVG ça ne s’efface pas comme un rhume » - L'Est Républicain](https://news.google.com/rss/articles/CBMitAFBVV95cUxQcUlKbjB2aks4dmEtRFd5WXgzSDk3RE9KWXNoSU5rejFtR3FuT01jYUV2T1dQVUxYV2l2TmJVeklTYkRCN01XUUF0MTFWLVJackxWUFViOTBkZVpScUFoWVdHaHV3UUk0d090WVNzNUlGN2lfZFFvRC1FVnBTSTRUX29qLXhfbE96SHg1YWZwelBuSTM0aWFKd21jcTVWWUZYbTJQam5BT28ya3RUZkRHdEVJUDM?oc=5)
 
@@ -511,36 +541,6 @@ Source: [Clubic.com](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOdE51V0
 <span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
 
 Source: [E-Sante.fr](https://news.google.com/rss/articles/CBMivwFBVV95cUxQaEwwdGRFYW5YdXVkMVIyWGl6M0loMkQzTExqQ1NQV19saDBQTHF2MW45ZlpEOFRBUzdxVGJ3eUEzWHhVbFRaaUxFMGRjYXk5WFFFTkp4ZW1MdzE1czVMcjhCQXNabFNhVnlvVjBuYUw5Z2tQLWJkYzA0TkphQ0QwV0ZsTGRSckpwWG1FMXhmOGY3eHlJMVBFUEhkS1VMekVaU0dqWlB3N2xfVHZwVmdnNG93ajdJRVU3NnBkQWV3VQ?oc=5)
-
----
-
-### [Les médecins de l'hôpital Bach Mai mettent en garde contre des symptômes de maux de tête dangereux.](https://news.google.com/rss/articles/CBMikAFBVV95cUxOVG5QQjFQSXhDODdHODNKNVNMZThMLWVsTjloZ2Z0RnZad0FlRFM4RjRzUi1QT2RNUU91Q2JlbEgyY0RsOHVfbkRQMHYteDBYRXl4OWdhaG9nX2dGUzBaYU43VlpxUVNPcURrTzNDZU55d01tckx1ZUdwWnY3Y0tqZTRkOW12d1ZGd3Y0ZnFTa0c?oc=5)
-
-2026-12-07 <span class="news-indication-tag">maux de tête</span>
-
-<span class="news-basis">Lien: “maux de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L3)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxOVG5QQjFQSXhDODdHODNKNVNMZThMLWVsTjloZ2Z0RnZad0FlRFM4RjRzUi1QT2RNUU91Q2JlbEgyY0RsOHVfbkRQMHYteDBYRXl4OWdhaG9nX2dGUzBaYU43VlpxUVNPcURrTzNDZU55d01tckx1ZUdwWnY3Y0tqZTRkOW12d1ZGd3Y0ZnFTa0c?oc=5)
-
----
-
-### [Hyloris bondit après le feu vert américain à son traitement contre le TDAH](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQUpZWHBULWQ5UGVIckczMVFJeFRqQ3o0YXVWYkxTYVlIcGRMTlV0ckg1MERZb3NnNktZVExmc0ZDZ2RvdjRSVXAyZ2RCUnVaX3l1UGV3MXRBTmUxWmtIU0tSRERCX0xPdW9vNTZsaS10VjIzeG5ucmFkWldVN3hXbXlzc3EySlJPRm9wQWw5V0xDb1RYZHBYM3QwRTd3REk4M2U3VVlmOVA5SERLWTJqZmx5MDVWNUhQRnZwc1p4LWxyc1JLREVKbTh3dUpRbGxMR0VrSnVsNjRPaDYz?oc=5)
-
-2026-12-07 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
-
-Source: [L'Echo](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQUpZWHBULWQ5UGVIckczMVFJeFRqQ3o0YXVWYkxTYVlIcGRMTlV0ckg1MERZb3NnNktZVExmc0ZDZ2RvdjRSVXAyZ2RCUnVaX3l1UGV3MXRBTmUxWmtIU0tSRERCX0xPdW9vNTZsaS10VjIzeG5ucmFkWldVN3hXbXlzc3EySlJPRm9wQWw5V0xDb1RYZHBYM3QwRTd3REk4M2U3VVlmOVA5SERLWTJqZmx5MDVWNUhQRnZwc1p4LWxyc1JLREVKbTh3dUpRbGxMR0VrSnVsNjRPaDYz?oc=5)
-
----
-
-### [TDAH, quand la performance au travail conduit à l'épuisement](https://news.google.com/rss/articles/CBMipwFBVV95cUxOQWRCR2pMbUM1QXRpM2l0TE9qWVRCYmVHdGxBbDFhUlNVQmJNMnd3cEFQMURPMHF3V3dSYnpnYjVUWFZPZ25tUmlhNldEcEhGOWVyOExTVDNKNy1rdHJjVmlpZDZaUERSaHdkdGprdGRVSTVjSkpJb1c1TlJWR0lIcVNONjBxYkY2RGtBNTVWdlZBQ2syWGk0d1BJWEdmVzdELWI0TmdEYw?oc=5)
-
-2026-12-07 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Lien: “TDAH” → indication prédite «&nbsp;trouble déficitaire de l'attention avec hyperactivité (attention deficit-hyperactivity disorder)&nbsp;» (L5)</span>
-
-Source: [Handicap.fr](https://news.google.com/rss/articles/CBMipwFBVV95cUxOQWRCR2pMbUM1QXRpM2l0TE9qWVRCYmVHdGxBbDFhUlNVQmJNMnd3cEFQMURPMHF3V3dSYnpnYjVUWFZPZ25tUmlhNldEcEhGOWVyOExTVDNKNy1rdHJjVmlpZDZaUERSaHdkdGprdGRVSTVjSkpJb1c1TlJWR0lIcVNONjBxYkY2RGtBNTVWdlZBQ2syWGk0d1BJWEdmVzdELWI0TmdEYw?oc=5)
 
 ---
 

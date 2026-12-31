@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Sulprostone. 10 indications prédites."
 permalink: /news/sulprostone/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-31
 ---
 
 # Actualités sur Sulprostone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Sulprostone ?">
-<strong>Sulprostone</strong> compte actuellement <strong>5 articles d’actualité</strong> et 10 indications prédites.
+<strong>Sulprostone</strong> compte actuellement <strong>7 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Cette page associe les indications prédites par l’IA pour Sulprostone aux der
 <p><a href="{{ '/drugs/sulprostone/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (5)
+## Actualités associées (7)
+
+### [Dépistage de la rétinopathie diabétique à Gérardmer avec RETINOEST](https://news.google.com/rss/articles/CBMivAFBVV95cUxORHZWbTN1NkRtQlhLSHpHZFU3bGQ0N2FSMFotdEJQRTBxcndkeVZnTlR1U3d6a202aWJFWUJ4UFk1djBHMjhLcmdLVlA5Q2RBTmFGWWVNT2pIX2lIWWRnMkNWU25hRWJ6RmhrMktkUVVYVDdYNjBGVC1sb2w0TkFpSFZ2b1MxYW80Um1fY0NnMmNTTlJIdHdTWUljZ3NlNXpCcHNVSHpkNEpEQVFHdWZWM2JDRmdPdFVYS0tlRw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">rétinopathie diabétique</span>
+
+<span class="news-basis">Lien: “rétinopathie diabétique” → indication prédite «&nbsp;diabetic retinopathy&nbsp;» (L5)</span>
+
+Source: [jds.fr](https://news.google.com/rss/articles/CBMivAFBVV95cUxORHZWbTN1NkRtQlhLSHpHZFU3bGQ0N2FSMFotdEJQRTBxcndkeVZnTlR1U3d6a202aWJFWUJ4UFk1djBHMjhLcmdLVlA5Q2RBTmFGWWVNT2pIX2lIWWRnMkNWU25hRWJ6RmhrMktkUVVYVDdYNjBGVC1sb2w0TkFpSFZ2b1MxYW80Um1fY0NnMmNTTlJIdHdTWUljZ3NlNXpCcHNVSHpkNEpEQVFHdWZWM2JDRmdPdFVYS0tlRw?oc=5)
+
+---
+
+### [RETINO’EST : un dépistage gratuit de la rétinopathie diabétique à Cornimont, Remiremont, Gérardmer et Le Val-d’Ajol - Remiremont Vallées](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPd0M3X0tfMEY0X3BSZEMzWkZsYWo2NnB5NzF6bDlMbzJ2ZFpvblNLaTg2UTZRajBodmdEbzBfLW9qanV2N1ctcDZMcEdKb0ViRFlibld1NWM1ZGVoOTZSMEFSZ3BpMEFJWUlHQmVyam1FbUNvQWh2YWhBU2VRTmQ1Q2FjLUFDTEVPUnkzR3hPWVpJNmdhUWdNOS1Kb1RpR0JJM3NVc1AyYjJzZjZpUklEcWRxcWtHYzVGQ3JIVDBXZi11aFg1d2p1UFRsekZ6S0duWEN0T0NMVUt2LTZaZEJfZ0c0S3pqQQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">rétinopathie diabétique</span>
+
+<span class="news-basis">Lien: “rétinopathie diabétique” → indication prédite «&nbsp;diabetic retinopathy&nbsp;» (L5)</span>
+
+Source: [Remiremont Vallées](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPd0M3X0tfMEY0X3BSZEMzWkZsYWo2NnB5NzF6bDlMbzJ2ZFpvblNLaTg2UTZRajBodmdEbzBfLW9qanV2N1ctcDZMcEdKb0ViRFlibld1NWM1ZGVoOTZSMEFSZ3BpMEFJWUlHQmVyam1FbUNvQWh2YWhBU2VRTmQ1Q2FjLUFDTEVPUnkzR3hPWVpJNmdhUWdNOS1Kb1RpR0JJM3NVc1AyYjJzZjZpUklEcWRxcWtHYzVGQ3JIVDBXZi11aFg1d2p1UFRsekZ6S0duWEN0T0NMVUt2LTZaZEJfZ0c0S3pqQQ?oc=5)
+
+---
 
 ### [Diapo. Opérations de rétinopathie diabétique retransmises en direct au congrès FLORetina ICOOR - Le360 - Le média des actualités du Maroc](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTnNEdlVvRU0tZ2kwQVhWM0tNMGxtWGo5NERkNy1lOEJhWDk5T01pQXJjUkpFNjFadlBZQkNNS2pkWG1qRXBmNmljdUE0ZEtrRGd1Q0xwU3QzQVNGbWVnWmcxUkhRdFN2TlNocl9hSzZmMGgxcW5wdUk3Vi0tOXVzdmdrMXVtUHoxWnh6MjV0TFhOMGdmdW9VbEdORXd6M1pqZUpXTTh1TTRMcTUzNFEzSDZtQ2RMUHRBRnpXczVsYlVkTFhhYTF0dV9ucVZsXy1Od1U5NkJmZkx2NFV6VUNrbkpkaw?oc=5)
 

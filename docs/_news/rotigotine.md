@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Rotigotine. 10 indications prédites."
 permalink: /news/rotigotine/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Actualités sur Rotigotine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Rotigotine ?">
-<strong>Rotigotine</strong> compte actuellement <strong>42 articles d’actualité</strong> et 10 indications prédites.
+<strong>Rotigotine</strong> compte actuellement <strong>46 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Cette page associe les indications prédites par l’IA pour Rotigotine aux dern
 <p><a href="{{ '/drugs/rotigotine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (42)
+## Actualités associées (46)
+
+### [Boulogne-sur-Mer : des rendez-vous pour les familles confrontées à la schizophrénie - Nord Littoral](https://news.google.com/rss/articles/CBMizgFBVV95cUxNaVN2WlVIWF9zbzhqR3Y1VVRLMWQxU0l0ck80LUpVSTFUWkUyT2VFRlluLUtTSU1XdWV2eVFtcnB6ZVR0UTU5SUV6V3RjeVVIWXpxaXlmcXE1MTJ0M2MxdUR6dDJlRDhVbFFZME1sbnRYZHZwdWwtUWxlekY5Y0JFcTV6T3YzeVlaQy1zWkx4QlZQNmhPc2hyUXl6UWRINWZYc2RtWFNZWDZOVGphUDEwOWp1ODlFRzhFRzhhN2FqdDlRbjVyd1VzdGRCWTRjQQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">schizophrénie</span>
+
+<span class="news-basis">Lien: “schizophrénie” → indication prédite «&nbsp;schizophrenia&nbsp;» (L5)</span>
+
+Source: [Nord Littoral](https://news.google.com/rss/articles/CBMizgFBVV95cUxNaVN2WlVIWF9zbzhqR3Y1VVRLMWQxU0l0ck80LUpVSTFUWkUyT2VFRlluLUtTSU1XdWV2eVFtcnB6ZVR0UTU5SUV6V3RjeVVIWXpxaXlmcXE1MTJ0M2MxdUR6dDJlRDhVbFFZME1sbnRYZHZwdWwtUWxlekY5Y0JFcTV6T3YzeVlaQy1zWkx4QlZQNmhPc2hyUXl6UWRINWZYc2RtWFNZWDZOVGphUDEwOWp1ODlFRzhFRzhhN2FqdDlRbjVyd1VzdGRCWTRjQQ?oc=5)
+
+---
 
 ### [Trouble bipolaire ou schizophrénie, l'assurance de prêt refuse de payer ou annule le contrat : contester le refus et faire prendre en charge le crédit - Hassan KOHEN](https://news.google.com/rss/articles/CBMizgFBVV95cUxOUXpZMm9DcHF5TnM5WE12bEd4RVI5WXdtaHdNMTRfS29wS2w4Z1FWMy1OT2Jxc19HU2NSTGFDVXV2aDBxYTZrbGctY0hJWkV6TngzV3J1VHg0OThLRzVRU3NqVllmZkdLSHl2YVZodnR3U3lTMlhzazAyV2R1d0hzRS02V1pkMjB1Tkd3LV9IbkZBbDI4MUdSSkN4OVpkOThGVnFKd0FuSmNjbWRKYVoyRDR3UWs3dG4wNGFfZWNxaU0yT1ppb1ZyejRhdkVQdw?oc=5)
 
@@ -54,6 +64,26 @@ Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMizgFBVV95cUxOUXpZ
 
 ---
 
+### [Étude : une baisse de l’odorat pourrait être un signe précoce de schizophrénie](https://news.google.com/rss/articles/CBMiU0FVX3lxTFAwUVZQU2xhYTVXWEstUVkybU9mcnRGWDl1WTlOb0NVZ1lsRFRVaXRIZGsweGhjWEUwNUMzYlI5NWZwYUFNcmp4dnFIRVlrMFJCVmcw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">schizophrénie</span>
+
+<span class="news-basis">Lien: “schizophrénie” → indication prédite «&nbsp;schizophrenia&nbsp;» (L5)</span>
+
+Source: [سانا](https://news.google.com/rss/articles/CBMiU0FVX3lxTFAwUVZQU2xhYTVXWEstUVkybU9mcnRGWDl1WTlOb0NVZ1lsRFRVaXRIZGsweGhjWEUwNUMzYlI5NWZwYUFNcmp4dnFIRVlrMFJCVmcw?oc=5)
+
+---
+
+### [Meuse. Schizophrénie : 7 ans après le décès de Valérie, sa compagne, alors qu’il avait appelé le 15, Claude Dupont poursuit le combat - L'Est Républicain](https://news.google.com/rss/articles/CBMikAJBVV95cUxQZnRyWG41OWxzNld3dWdNd3k3d1ZVNGFXdjdmSUtXdkFJUmVWNzItYTR3bFBrYUF3WkFSdzJqNkE0cmRta0poSjNUeFpWWDJnUzBma2ZhWFkzUFpmTlBHaW9hdDVkZDJJMmJBR2JfUzdoVE9YTy02NmhiZXFrUmhiVGh6bFNxTWJfS0VuOUxPZnNmVmJFbDltbGVNSGwwNmttT2FtMlBuaHJ3eXBiV3VSNkF5WTBxVDc2Ql9KMC1iend6X18tWXFXZkswS3MwZjdya1BQMndobVRmUlRUSjJwUVp6UkpmcGktdTdCSTVtcnJXUjBfTW1DcjZSMnhGdmczQjRZZFlCdFZNQWpCd1lpdA?oc=5)
+
+2026-12-27 <span class="news-indication-tag">schizophrénie</span>
+
+<span class="news-basis">Lien: “schizophrénie” → indication prédite «&nbsp;schizophrenia&nbsp;» (L5)</span>
+
+Source: [L'Est Républicain](https://news.google.com/rss/articles/CBMikAJBVV95cUxQZnRyWG41OWxzNld3dWdNd3k3d1ZVNGFXdjdmSUtXdkFJUmVWNzItYTR3bFBrYUF3WkFSdzJqNkE0cmRta0poSjNUeFpWWDJnUzBma2ZhWFkzUFpmTlBHaW9hdDVkZDJJMmJBR2JfUzdoVE9YTy02NmhiZXFrUmhiVGh6bFNxTWJfS0VuOUxPZnNmVmJFbDltbGVNSGwwNmttT2FtMlBuaHJ3eXBiV3VSNkF5WTBxVDc2Ql9KMC1iend6X18tWXFXZkswS3MwZjdya1BQMndobVRmUlRUSjJwUVp6UkpmcGktdTdCSTVtcnJXUjBfTW1DcjZSMnhGdmczQjRZZFlCdFZNQWpCd1lpdA?oc=5)
+
+---
+
 ### [Schizophrénie, bouffée délirante ou trouble bipolaire après un accident, l'assureur refuse tout lien : contester l'expertise psychiatrique et être indemnisé - Hassan KOHEN](https://news.google.com/rss/articles/CBMivgFBVV95cUxNUDh5c19NclhTQnVIOWk2b0NBZTE2QVNUM1E3M01VUEZJZzJDMl9VVlNqaDR0TXNfYzNaUFg3cXlNUFQyY0RvZ1JrNDhxRmxzTThmMExOajlHb3cyQ3NkQjJzaEpBWlJEWWhHUjNua1p0LTFtLVdkLVZnTTVxQkpuZW5KVE1CeWl3TTVJV0NtdGZTZnRLY19qWUZzaHc0QVNMcHl3LWdlTEpiZWJVTElUd0o2MGpjWno1MkxIbTdn?oc=5)
 
 2026-12-27 <span class="news-indication-tag">schizophrénie</span> <span class="news-indication-tag">trouble bipolaire</span>
@@ -61,6 +91,16 @@ Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMizgFBVV95cUxOUXpZ
 <span class="news-basis">Lien: “schizophrénie” → indication prédite «&nbsp;schizophrenia&nbsp;» (L5)</span>
 
 Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMivgFBVV95cUxNUDh5c19NclhTQnVIOWk2b0NBZTE2QVNUM1E3M01VUEZJZzJDMl9VVlNqaDR0TXNfYzNaUFg3cXlNUFQyY0RvZ1JrNDhxRmxzTThmMExOajlHb3cyQ3NkQjJzaEpBWlJEWWhHUjNua1p0LTFtLVdkLVZnTTVxQkpuZW5KVE1CeWl3TTVJV0NtdGZTZnRLY19qWUZzaHc0QVNMcHl3LWdlTEpiZWJVTElUd0o2MGpjWno1MkxIbTdn?oc=5)
+
+---
+
+### [Une perte d’odorat pourrait révéler de la schizophrénie dans le cerveau](https://news.google.com/rss/articles/CBMinAFBVV95cUxQR091MTJjRmkwWnF2d2I1UldYeXJaTlVxV3ZVMExqLVZJeW8tQzFxNzJCelR2T1RmanhpREo3c01oWmxiejdZVkpRbWw2akl4dWlkaVlqblhBZXZhUVh2UkNJQnhXb01Yai1vc09xN3BhTnEyTnFFdC1YSzl4SHhMdlB6d3czMmR6R2VZYVpNb3gwa1BjTlp3bEZZRTE?oc=5)
+
+2026-12-26 <span class="news-indication-tag">schizophrénie</span>
+
+<span class="news-basis">Lien: “schizophrénie” → indication prédite «&nbsp;schizophrenia&nbsp;» (L5)</span>
+
+Source: [Fredzone](https://news.google.com/rss/articles/CBMinAFBVV95cUxQR091MTJjRmkwWnF2d2I1UldYeXJaTlVxV3ZVMExqLVZJeW8tQzFxNzJCelR2T1RmanhpREo3c01oWmxiejdZVkpRbWw2akl4dWlkaVlqblhBZXZhUVh2UkNJQnhXb01Yai1vc09xN3BhTnEyTnFFdC1YSzl4SHhMdlB6d3czMmR6R2VZYVpNb3gwa1BjTlp3bEZZRTE?oc=5)
 
 ---
 

@@ -194,12 +194,12 @@
     {
       "url": "/news/amikacin/",
       "title": "Actualités sur Amikacin",
-      "count": 29
+      "count": 31
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Actualités sur salmonelle (salmonellosis)",
-      "count": 27
+      "count": 29
     },
     {
       "url": "/news/typhoid-fever/",
@@ -551,12 +551,12 @@
     {
       "url": "/news/bromocriptine/",
       "title": "Actualités sur Bromocriptine",
-      "count": 15
+      "count": 19
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Actualités sur schizophrénie (schizophrenia)",
-      "count": 15
+      "count": 19
     }
   ],
   "/drugs/budesonide/": [
@@ -749,12 +749,17 @@
     {
       "url": "/news/cilastatin/",
       "title": "Actualités sur Cilastatin",
-      "count": 33
+      "count": 37
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Actualités sur salmonelle (salmonellosis)",
-      "count": 27
+      "count": 29
+    },
+    {
+      "url": "/news/staphylococcus-aureus-infection/",
+      "title": "Actualités sur staphylocoque doré (staphylococcus aureus infection)",
+      "count": 3
     },
     {
       "url": "/news/bronchitis/",
@@ -765,11 +770,6 @@
       "url": "/news/sinusitis/",
       "title": "Actualités sur sinusite (sinusitis)",
       "count": 2
-    },
-    {
-      "url": "/news/staphylococcus-aureus-infection/",
-      "title": "Actualités sur Staphylococcus aureus (staphylococcus aureus infection)",
-      "count": 1
     }
   ],
   "/drugs/cimetidine/": [
@@ -1123,12 +1123,12 @@
     {
       "url": "/news/denosumab/",
       "title": "Actualités sur Denosumab",
-      "count": 6
+      "count": 8
     },
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "Actualités sur rétinopathie diabétique (diabetic retinopathy)",
-      "count": 5
+      "count": 7
     }
   ],
   "/drugs/desogestrel/": [
@@ -1372,7 +1372,7 @@
     {
       "url": "/news/common-cold/",
       "title": "Actualités sur rhume (common cold)",
-      "count": 23
+      "count": 26
     },
     {
       "url": "/news/headache-disorder/",
@@ -1876,7 +1876,7 @@
     {
       "url": "/news/ginseng/",
       "title": "Actualités sur Ginseng",
-      "count": 25
+      "count": 27
     },
     {
       "url": "/news/acne/",
@@ -1886,7 +1886,7 @@
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "Actualités sur rétinopathie diabétique (diabetic retinopathy)",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/amenorrhea/",
@@ -1934,12 +1934,12 @@
     {
       "url": "/news/glucarpidase/",
       "title": "Actualités sur Glucarpidase",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "Actualités sur rétinopathie diabétique (diabetic retinopathy)",
-      "count": 5
+      "count": 7
     }
   ],
   "/drugs/glycerin/": [
@@ -2004,12 +2004,12 @@
     {
       "url": "/news/guselkumab/",
       "title": "Actualités sur Guselkumab",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "Actualités sur rétinopathie diabétique (diabetic retinopathy)",
-      "count": 5
+      "count": 7
     }
   ],
   "/drugs/hemin/": [
@@ -2096,12 +2096,12 @@
     {
       "url": "/news/imipenem/",
       "title": "Actualités sur Imipenem",
-      "count": 31
+      "count": 33
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Actualités sur salmonelle (salmonellosis)",
-      "count": 27
+      "count": 29
     },
     {
       "url": "/news/sinusitis/",
@@ -2157,7 +2157,7 @@
     {
       "url": "/news/inotersen/",
       "title": "Actualités sur Inotersen",
-      "count": 43
+      "count": 44
     },
     {
       "url": "/news/infectious-meningitis/",
@@ -2168,6 +2168,11 @@
       "url": "/news/appendicitis/",
       "title": "Actualités sur appendicite (appendicitis)",
       "count": 8
+    },
+    {
+      "url": "/news/peritonitis/",
+      "title": "Actualités sur péritonite (peritonitis)",
+      "count": 1
     }
   ],
   "/drugs/iobenguane/": [
@@ -2427,12 +2432,12 @@
     {
       "url": "/news/lipegfilgrastim/",
       "title": "Actualités sur Lipegfilgrastim",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "Actualités sur rétinopathie diabétique (diabetic retinopathy)",
-      "count": 5
+      "count": 7
     }
   ],
   "/drugs/lomitapide/": [
@@ -2550,12 +2555,12 @@
     {
       "url": "/news/meclizine/",
       "title": "Actualités sur Meclizine",
-      "count": 24
+      "count": 27
     },
     {
       "url": "/news/common-cold/",
       "title": "Actualités sur rhume (common cold)",
-      "count": 23
+      "count": 26
     },
     {
       "url": "/news/cold-urticaria/",
@@ -2596,12 +2601,12 @@
     {
       "url": "/news/methadone/",
       "title": "Actualités sur Methadone",
-      "count": 38
+      "count": 41
     },
     {
       "url": "/news/common-cold/",
       "title": "Actualités sur rhume (common cold)",
-      "count": 23
+      "count": 26
     },
     {
       "url": "/news/headache-disorder/",
@@ -3166,12 +3171,12 @@
     {
       "url": "/news/pegfilgrastim/",
       "title": "Actualités sur Pegfilgrastim",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "Actualités sur rétinopathie diabétique (diabetic retinopathy)",
-      "count": 5
+      "count": 7
     }
   ],
   "/drugs/pemigatinib/": [
@@ -3303,7 +3308,7 @@
     {
       "url": "/news/pramipexole/",
       "title": "Actualités sur Pramipexole",
-      "count": 42
+      "count": 46
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -3313,7 +3318,7 @@
     {
       "url": "/news/schizophrenia/",
       "title": "Actualités sur schizophrénie (schizophrenia)",
-      "count": 15
+      "count": 19
     }
   ],
   "/drugs/prasugrel/": [
@@ -3702,7 +3707,7 @@
     {
       "url": "/news/ropinirole/",
       "title": "Actualités sur Ropinirole",
-      "count": 42
+      "count": 46
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -3712,7 +3717,7 @@
     {
       "url": "/news/schizophrenia/",
       "title": "Actualités sur schizophrénie (schizophrenia)",
-      "count": 15
+      "count": 19
     }
   ],
   "/drugs/ropivacaine/": [
@@ -3731,7 +3736,7 @@
     {
       "url": "/news/rotigotine/",
       "title": "Actualités sur Rotigotine",
-      "count": 42
+      "count": 46
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -3741,7 +3746,7 @@
     {
       "url": "/news/schizophrenia/",
       "title": "Actualités sur schizophrénie (schizophrenia)",
-      "count": 15
+      "count": 19
     }
   ],
   "/drugs/roxadustat/": [
@@ -3777,12 +3782,12 @@
     {
       "url": "/news/salbutamol/",
       "title": "Actualités sur Salbutamol",
-      "count": 31
+      "count": 34
     },
     {
       "url": "/news/common-cold/",
       "title": "Actualités sur rhume (common cold)",
-      "count": 23
+      "count": 26
     },
     {
       "url": "/news/anaphylaxis/",
@@ -3913,12 +3918,12 @@
     {
       "url": "/news/sotatercept/",
       "title": "Actualités sur Sotatercept",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "Actualités sur rétinopathie diabétique (diabetic retinopathy)",
-      "count": 5
+      "count": 7
     }
   ],
   "/drugs/spironolactone/": [
@@ -3949,12 +3954,12 @@
     {
       "url": "/news/sulprostone/",
       "title": "Actualités sur Sulprostone",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "Actualités sur rétinopathie diabétique (diabetic retinopathy)",
-      "count": 5
+      "count": 7
     }
   ],
   "/drugs/sunitinib/": [
@@ -4176,12 +4181,12 @@
     {
       "url": "/news/tildrakizumab/",
       "title": "Actualités sur Tildrakizumab",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "Actualités sur rétinopathie diabétique (diabetic retinopathy)",
-      "count": 5
+      "count": 7
     }
   ],
   "/drugs/tocilizumab/": [
@@ -4378,12 +4383,12 @@
     {
       "url": "/news/vancomycin/",
       "title": "Actualités sur Vancomycin",
-      "count": 29
+      "count": 31
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Actualités sur salmonelle (salmonellosis)",
-      "count": 27
+      "count": 29
     },
     {
       "url": "/news/typhoid-fever/",
@@ -4568,7 +4573,7 @@
     {
       "url": "/news/common-cold/",
       "title": "Actualités sur rhume (common cold)",
-      "count": 23
+      "count": 26
     },
     {
       "url": "/news/headache-disorder/",

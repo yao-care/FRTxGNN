@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur rhume (common cold)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur rhume (common cold). 23 articles, 6 médicaments associés."
+description: "Actualités santé sur rhume (common cold). 26 articles, 6 médicaments associés."
 permalink: /news/common-cold/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Actualités sur rhume (common cold)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent rhume (common cold) ?">
-<strong>rhume (common cold)</strong> compte actuellement <strong>23 articles d’actualité</strong> et 6 médicaments associés.
+<strong>rhume (common cold)</strong> compte actuellement <strong>26 articles d’actualité</strong> et 6 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,31 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;rhume&nbsp;»
 </ul>
 </div>
 
-## Actualités associées (23)
+## Actualités associées (26)
+
+### [Toux, nez qui coule : pourquoi certains symptômes s’attardent‑ils après un rhume ? - Harmonie Santé](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPejhnN1ZrSUhxN3daWDVxeG8wdThlcE4yWkdCLXN0LWd5MWlYN09sekpmNUozRTRfZ2FjNVBzLURfQ2diSU10WlU4TUw3Q2pLeVVIN1h1Smp3cXlTNmhLcHBzOUU0bEtJWFF4YVhnVUhnTndHREpzODJfZEY5U0ppUExOX1JGbzZvQlJoQUx3ZUVhalJmU0RyRUdDX3lIMVdjaFhEbGRCa2RqaU14bHh0alVxWmdHR0RrczZXZWloVXVyT3RkdmRJZUxScUx0RjEzRUx0S013?oc=5)
+
+2026-12-30
+
+Source: [Harmonie Santé](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPejhnN1ZrSUhxN3daWDVxeG8wdThlcE4yWkdCLXN0LWd5MWlYN09sekpmNUozRTRfZ2FjNVBzLURfQ2diSU10WlU4TUw3Q2pLeVVIN1h1Smp3cXlTNmhLcHBzOUU0bEtJWFF4YVhnVUhnTndHREpzODJfZEY5U0ppUExOX1JGbzZvQlJoQUx3ZUVhalJmU0RyRUdDX3lIMVdjaFhEbGRCa2RqaU14bHh0alVxWmdHR0RrczZXZWloVXVyT3RkdmRJZUxScUx0RjEzRUx0S013?oc=5)
+
+---
+
+### [Milena Duro partage des recettes de boissons naturelles pour combattre le rhume et la grippe - Head Topics](https://news.google.com/rss/articles/CBMimwFBVV95cUxPclJ0eUdpRTNfcFU0QWhfRzhHOUl1YkdBbTNDRl96cmtPVi02SlRhTTFEa1pabmRpV0wwcnl0MHlPVERPR05HWFJXZGw0S0szbXNXYUFUcGJnY1Z3bmVKcm9nczkxeGRMMEJGQzE2b25vb1hidEZIbGFNVXlOTTd5SUVIdUNDT0xqSk9HTHRkM2trQ19LblRXVzF3Zw?oc=5)
+
+2026-12-30
+
+Source: [Head Topics](https://news.google.com/rss/articles/CBMimwFBVV95cUxPclJ0eUdpRTNfcFU0QWhfRzhHOUl1YkdBbTNDRl96cmtPVi02SlRhTTFEa1pabmRpV0wwcnl0MHlPVERPR05HWFJXZGw0S0szbXNXYUFUcGJnY1Z3bmVKcm9nczkxeGRMMEJGQzE2b25vb1hidEZIbGFNVXlOTTd5SUVIdUNDT0xqSk9HTHRkM2trQ19LblRXVzF3Zw?oc=5)
+
+---
+
+### [Rhume : du premier éternuement à la guérison, voici ce qui se passe jour après jour - La République des Pyrénées](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNdFBLaUZTeWZmOGZOSzJFaGh3d2JKMTJMOXUxZzZ3UFZjTVhEMlFpOHRYVmxrRnRiYXVnVHBHanBOQ184Z04xYjZ0TExMbHlfdGlqTlhucVhhYUlOa0txOEwtQzJEdWd2UmZBQmxlTFlObUEzMmJqOUtpcmRBb3E5d3VVUXFWSmNMWk9fRU9hV0tsN1ZUZ21GbEFvc0RZdXVBczR3b1lsVlJSM0FqOS04LU1oWkwtWmFaYWM5U281d3U2dlplU1MzMWJvdHZIRTd6SHExN2lnZ0JCWWtwUWtlOXVxZV84NGo0WE9vYQ?oc=5)
+
+2026-12-30
+
+Source: [La République des Pyrénées](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNdFBLaUZTeWZmOGZOSzJFaGh3d2JKMTJMOXUxZzZ3UFZjTVhEMlFpOHRYVmxrRnRiYXVnVHBHanBOQ184Z04xYjZ0TExMbHlfdGlqTlhucVhhYUlOa0txOEwtQzJEdWd2UmZBQmxlTFlObUEzMmJqOUtpcmRBb3E5d3VVUXFWSmNMWk9fRU9hV0tsN1ZUZ21GbEFvc0RZdXVBczR3b1lsVlJSM0FqOS04LU1oWkwtWmFaYWM5U281d3U2dlplU1MzMWJvdHZIRTd6SHExN2lnZ0JCWWtwUWtlOXVxZV84NGo0WE9vYQ?oc=5)
+
+---
 
 ### [Territoire de Belfort. Avorter à 21 ans : « Une IVG ça ne s’efface pas comme un rhume » - L'Est Républicain](https://news.google.com/rss/articles/CBMitAFBVV95cUxQcUlKbjB2aks4dmEtRFd5WXgzSDk3RE9KWXNoSU5rejFtR3FuT01jYUV2T1dQVUxYV2l2TmJVeklTYkRCN01XUUF0MTFWLVJackxWUFViOTBkZVpScUFoWVdHaHV3UUk0d090WVNzNUlGN2lfZFFvRC1FVnBTSTRUX29qLXhfbE96SHg1YWZwelBuSTM0aWFKd21jcTVWWUZYbTJQam5BT28ya3RUZkRHdEVJUDM?oc=5)
 

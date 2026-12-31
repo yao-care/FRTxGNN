@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Venetoclax. 6 indications prédites."
 permalink: /news/venetoclax/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Actualités sur Venetoclax
@@ -40,6 +40,26 @@ Cette page associe les indications prédites par l’IA pour Venetoclax aux dern
 
 ## Actualités associées (50)
 
+### [Le Rasonque, espoir coûteux pour les patients atteints de cancer du pancréas en France](https://news.google.com/rss/articles/CBMimAFBVV95cUxOZUdYSWlpT3BJWnBZQXVxRzY5THBsVVBBMnQxMHFrY3JBQ1ZWUzcwYTZnREhQV1hSQ25TNzYxbGR0UkZaaU14VUJMMzc0NmM4Mm9RQWxmQ1lpcjlBSi1YdVhnbE5uWndYYlBFejg0VXRqcDg2dFpVdE90eldPdndkQUlYTVh1ZzVnLVRKYXhsYXItVGFYcXdOTA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
+
+Source: [Entrevue.fr](https://news.google.com/rss/articles/CBMimAFBVV95cUxOZUdYSWlpT3BJWnBZQXVxRzY5THBsVVBBMnQxMHFrY3JBQ1ZWUzcwYTZnREhQV1hSQ25TNzYxbGR0UkZaaU14VUJMMzc0NmM4Mm9RQWxmQ1lpcjlBSi1YdVhnbE5uWndYYlBFejg0VXRqcDg2dFpVdE90eldPdndkQUlYTVh1ZzVnLVRKYXhsYXItVGFYcXdOTA?oc=5)
+
+---
+
+### [Le remboursement du Rasonque, médicament contre le cancer du pancréas, est "une nouvelle très importante dans notre discipline", salue l'oncologue Pascal Hammel](https://news.google.com/rss/articles/CBMisAJBVV95cUxQb1ZMeHBKcW54Y3dWdnRWZ2hHLWR0VGRacG1iZFFLZFZPWXZfbHh3THBNQkdiWlN4emw2b3FKRE9CV1FHR0tZOHNvVXBsaGtxWnVXUGYyUlA5bFA5X0kwX045eFkwOUlXX3FUY3JBZDZoWUM5RUlCSzJpa2JkWGFUTHFCd0RQTVhvSTdOOVNSRGc2V1lYS283c1A2cVBCSjVqVGY0eDY4LXhtZzlCLXRIMGNnVnNOdV9oN1VmejRTR2toelBKamFpMTR6SDJqbVZIMVAwX3gxMWgzcHZxb3BZbDdpcWxnb2hmTTNLNk5FRVMtcHlNOEltdzNwUDZkRVFtbnN3eWNweXlRaFFzYWJYT0tzQmMwZ1BUNUd1YVJJMnhETnJIMjIyekJvdHg4MTVo?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
+
+Source: [franceinfo](https://news.google.com/rss/articles/CBMisAJBVV95cUxQb1ZMeHBKcW54Y3dWdnRWZ2hHLWR0VGRacG1iZFFLZFZPWXZfbHh3THBNQkdiWlN4emw2b3FKRE9CV1FHR0tZOHNvVXBsaGtxWnVXUGYyUlA5bFA5X0kwX045eFkwOUlXX3FUY3JBZDZoWUM5RUlCSzJpa2JkWGFUTHFCd0RQTVhvSTdOOVNSRGc2V1lYS283c1A2cVBCSjVqVGY0eDY4LXhtZzlCLXRIMGNnVnNOdV9oN1VmejRTR2toelBKamFpMTR6SDJqbVZIMVAwX3gxMWgzcHZxb3BZbDdpcWxnb2hmTTNLNk5FRVMtcHlNOEltdzNwUDZkRVFtbnN3eWNweXlRaFFzYWJYT0tzQmMwZ1BUNUd1YVJJMnhETnJIMjIyekJvdHg4MTVo?oc=5)
+
+---
+
 ### [Cancer du pancréas : « Une nouvelle sensationnelle » pour les malades, ce traitement qui a presque doublé leur survie sera remboursé - Le Point](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNWFNqTGZEb3VXNHdyTWNMR0l5Z2l1ZWlQSVNtM3FCUHFTVGpyV0tPQ19ZdlI2aU1fQ3B0S2JOdkNIcWFYUFVEeGhtMTNsNFloSlUzZUpVelBFbHJLbGIxYk1MNFNudV9pWGt6dmJnWjVXSENySV9TVHNBbjlEdUw1X3JzVGdaeW9pQkF2NEFFSC1XcTNrYVV2alBiNkNCZmVUWXhxb0JQbmdRMTlVQU5oc2E1NnotcGZxVDZEaDIyT002UVd0OUttOGF2OFNGck1LcmlXbGhpX3N3akdaWGc0WXJqRmFaNDE0RjZv?oc=5)
 
 2026-12-30 <span class="news-indication-tag">cancer</span>
@@ -60,6 +80,16 @@ Source: [L'Indépendant](https://news.google.com/rss/articles/CBMilAJBVV95cUxOYV
 
 ---
 
+### [Cancer du pancréas : la Haute Autorité de santé donne son feu vert au remboursement du Rasonque, un médicament prometteur](https://news.google.com/rss/articles/CBMioAJBVV95cUxNOHB3SjNvdGl0N3VPbC1TWWlHVnNCVTlhQWY0WGxSRW5rci1DS2tQYTgwVE96cG5nTVl0bDY4OWtoT3VTNzBxelVGc0ZGdmNVU1luV1lONk1sQ19HaE5ZUk94YTV6WWtNZWtoNmlCR3A2cF9OQTlCRkVJeGRhSEM2SDVNWHZqcXpNTnR0THFaSnk1Y3Y1d0JlbWFTcXRWYUpwbl9aY2FoWF9yWEs5VG5KWHhaNW5fZ0dmQmhHQVM3dnpISU5VUjBiUWJUcnB6QVFpU2FJMF9SY0RabzNtc3kyZTRjT2VjbWpRUVAyaFF3bmxCM1BHa3VDNE4xeUJzTTQya3NEdHJ6NXN0NG5MRllTR21UMGhwellBcFlJdFBoNkk?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
+
+Source: [Libération](https://news.google.com/rss/articles/CBMioAJBVV95cUxNOHB3SjNvdGl0N3VPbC1TWWlHVnNCVTlhQWY0WGxSRW5rci1DS2tQYTgwVE96cG5nTVl0bDY4OWtoT3VTNzBxelVGc0ZGdmNVU1luV1lONk1sQ19HaE5ZUk94YTV6WWtNZWtoNmlCR3A2cF9OQTlCRkVJeGRhSEM2SDVNWHZqcXpNTnR0THFaSnk1Y3Y1d0JlbWFTcXRWYUpwbl9aY2FoWF9yWEs5VG5KWHhaNW5fZ0dmQmhHQVM3dnpISU5VUjBiUWJUcnB6QVFpU2FJMF9SY0RabzNtc3kyZTRjT2VjbWpRUVAyaFF3bmxCM1BHa3VDNE4xeUJzTTQya3NEdHJ6NXN0NG5MRllTR21UMGhwellBcFlJdFBoNkk?oc=5)
+
+---
+
 ### [La HAS favorable au remboursement du Rasonque contre le cancer du pancréas](https://news.google.com/rss/articles/CBMivAFBVV95cUxOODlvTi1aM1RZd25NOVZvYW5tUEtTTk4zVGxyZUI0cFBrMmswRWtiM1I2Q2tSNndaVlJhNGIweGdnNVNUTDFXRXhpeURhS204Vk5pS21QdlBVb211VkxYUUJpbnpxMWd0dHlzWTJYSmtWUzNORERPWDdBZGpIT1E0V0M4YnBJV1JHTl9udXp0dExxdjFsVUtVUGVEMkplQWUwUWpFbGlDUm9BTlFBdDRBLTk1Tml6REJpNGRqOQ?oc=5)
 
 2026-12-30 <span class="news-indication-tag">cancer</span>
@@ -67,6 +97,16 @@ Source: [L'Indépendant](https://news.google.com/rss/articles/CBMilAJBVV95cUxOYV
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
 
 Source: [www.prudencia.media](https://news.google.com/rss/articles/CBMivAFBVV95cUxOODlvTi1aM1RZd25NOVZvYW5tUEtTTk4zVGxyZUI0cFBrMmswRWtiM1I2Q2tSNndaVlJhNGIweGdnNVNUTDFXRXhpeURhS204Vk5pS21QdlBVb211VkxYUUJpbnpxMWd0dHlzWTJYSmtWUzNORERPWDdBZGpIT1E0V0M4YnBJV1JHTl9udXp0dExxdjFsVUtVUGVEMkplQWUwUWpFbGlDUm9BTlFBdDRBLTk1Tml6REJpNGRqOQ?oc=5)
+
+---
+
+### [Cancer du pancréas : Feu vert de la HAS pour la mise sur le marché du Rasonque - Le Quotidien du Médecin](https://news.google.com/rss/articles/CBMixAFBVV95cUxOSE4yQnZXYkx6UDY5ZzJ1ZGkxVlROZ29KQW9qTFB4OFlzWm5ZNTBwVnNtd3g1SFM5dEVlWlBPNVc1cVlxSTAtb2NhNENhTkRiRW9jRGdkQmhvZVFpbk1HS3V2d29zbGd2a0NFMVNITEJzNWJ1UkRVT2YzTEpsaVlVRGVDcUpoVUhIVzE4RXdWSGR3d25QdW1JMldTOVhZYmlpOHk5MU9TUVptNmVMQVBvanZKanBCck9sbmZMN0lnWWkxVXVf?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
+
+Source: [Le Quotidien du Médecin](https://news.google.com/rss/articles/CBMixAFBVV95cUxOSE4yQnZXYkx6UDY5ZzJ1ZGkxVlROZ29KQW9qTFB4OFlzWm5ZNTBwVnNtd3g1SFM5dEVlWlBPNVc1cVlxSTAtb2NhNENhTkRiRW9jRGdkQmhvZVFpbk1HS3V2d29zbGd2a0NFMVNITEJzNWJ1UkRVT2YzTEpsaVlVRGVDcUpoVUhIVzE4RXdWSGR3d25QdW1JMldTOVhZYmlpOHk5MU9TUVptNmVMQVBvanZKanBCck9sbmZMN0lnWWkxVXVf?oc=5)
 
 ---
 
@@ -87,6 +127,16 @@ Source: [ladepeche.fr](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQXZ4
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
 
 Source: [l'Opinion](https://news.google.com/rss/articles/CBMitwFBVV95cUxNeU1sUk50TUhBQXZtNGdydktSSDhVMmc0TzBjbTc1Nms1amVGZWlQdzhLNlVHTGQwU19RS3FmdWdRemNoWGZaNDdiQ1k3SzNUM2hTRzEyV2trYVJ2ZXRGQVhKdXZYY3AtdTZIMzVfNWJqcjlaMDFUMHVsLXZaSjk5T09Hb2VTRWhrYmVlOWNqYS1Ic1p0T3R1MVpqODU3ZEs2b0JFSXVxU3hSOHlYeGZQcENhOVFTdlE?oc=5)
+
+---
+
+### [Cancer du pancréas : la Haute autorité de santé favorable au remboursement d'un médicament très attendu](https://news.google.com/rss/articles/CBMitAFBVV95cUxPclN2NmV5T2FtUWxBWGtWQkxYMW44ZkFZcVFjdDVHdTBZZmM3bkRNLTFkM0RpY0FZZEs0MlpESDlMdlpNR2NRT0pCcU5qMGdCTkRlUUUxRGVjbVdyOVhxci1UQW1pY0dYWlFKdHAybEtDZjA5dGR0MG1CMGFxUEdscmJheW1DemJIV1ZXY1BXejBnV0Q4aFRuS3h6YnExVFVuZXVVSlB4cWQ1MXo5emg4N0JwS1E?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
+
+Source: [CNews](https://news.google.com/rss/articles/CBMitAFBVV95cUxPclN2NmV5T2FtUWxBWGtWQkxYMW44ZkFZcVFjdDVHdTBZZmM3bkRNLTFkM0RpY0FZZEs0MlpESDlMdlpNR2NRT0pCcU5qMGdCTkRlUUUxRGVjbVdyOVhxci1UQW1pY0dYWlFKdHAybEtDZjA5dGR0MG1CMGFxUEdscmJheW1DemJIV1ZXY1BXejBnV0Q4aFRuS3h6YnExVFVuZXVVSlB4cWQ1MXo5emg4N0JwS1E?oc=5)
 
 ---
 
@@ -186,17 +236,7 @@ Source: [Courrier picard](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNb
 
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
 
-Source: [Franceinfo](https://news.google.com/rss/articles/CBMiyAJBVV95cUxONUlwdTBHTENTd05JczBsSHJuNWJVZkRxTFNocDV6V1oxU01CNkZNZDNiNEhmWEVBeDFsaXZYdlVDaDN5dlYzOTl5dEZFVGphWmF1QjRJYzJnbzgyWnM3dmR4RWpkUll5Q0ZwaFJtelBLN1RmTHVWQmtLOEN2RWlLZ05Jc1h1UUFmZjZVSG90dGgyQzQwLUt2WW1GSFgxOFMwT1dsRW5CS2NZYlhJVFZMS0NVVUlJbEs1WjJsd2pfd0NwbWYxMVJtYm02WnZqVUl3ZVE1OVRSRGV4VWRLeFk0QlVENjZ0RmppcDhBSTRLMWJKZDlXV0V3UGxJVkVCZnRraXFqVVh5OEN1M3Y5aEF2eGhRcEdQYjVYcnh4Wmg2MlJFSHV0RThwNnNQUzl2em5FYndFUzdzV1M1TkhmWFphNVdiUmVkU1Bt?oc=5)
-
----
-
-### [Médicament contre le cancer du pancréas : feu vert de la Haute autorité de santé au remboursement du Rasonque - Le Dauphiné Libéré](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPR3FrcUFRNTNlYXQ1bUxpanJTMHhSZEZfc09INFlldVJERnRrbFk0ZVphcDFYYlliazNmZWVkOXJjZm52WWs5M0FqaUQ5blZpcncyU09UZmpIUERkcUlDSno4TVhvYk05Tmw3SWRyUW1hMDRmZU9wQUtvY282NGZpWnEzTXlXX1l0Slk0QS1yUHpQOUViSXBLeW1IcndTY01nOWY0RTJIaE1KOWlUV1A4c0hYTUZpQ0VVSHFHVHBZbzNwLTIyUmxxdnBPUVBWS2JPNHR1Y09OeWllTFpTVlFLeHhwMXk3UQ?oc=5)
-
-2026-12-30 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
-
-Source: [Le Dauphiné Libéré](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPR3FrcUFRNTNlYXQ1bUxpanJTMHhSZEZfc09INFlldVJERnRrbFk0ZVphcDFYYlliazNmZWVkOXJjZm52WWs5M0FqaUQ5blZpcncyU09UZmpIUERkcUlDSno4TVhvYk05Tmw3SWRyUW1hMDRmZU9wQUtvY282NGZpWnEzTXlXX1l0Slk0QS1yUHpQOUViSXBLeW1IcndTY01nOWY0RTJIaE1KOWlUV1A4c0hYTUZpQ0VVSHFHVHBZbzNwLTIyUmxxdnBPUVBWS2JPNHR1Y09OeWllTFpTVlFLeHhwMXk3UQ?oc=5)
+Source: [franceinfo](https://news.google.com/rss/articles/CBMiyAJBVV95cUxONUlwdTBHTENTd05JczBsSHJuNWJVZkRxTFNocDV6V1oxU01CNkZNZDNiNEhmWEVBeDFsaXZYdlVDaDN5dlYzOTl5dEZFVGphWmF1QjRJYzJnbzgyWnM3dmR4RWpkUll5Q0ZwaFJtelBLN1RmTHVWQmtLOEN2RWlLZ05Jc1h1UUFmZjZVSG90dGgyQzQwLUt2WW1GSFgxOFMwT1dsRW5CS2NZYlhJVFZMS0NVVUlJbEs1WjJsd2pfd0NwbWYxMVJtYm02WnZqVUl3ZVE1OVRSRGV4VWRLeFk0QlVENjZ0RmppcDhBSTRLMWJKZDlXV0V3UGxJVkVCZnRraXFqVVh5OEN1M3Y5aEF2eGhRcEdQYjVYcnh4Wmg2MlJFSHV0RThwNnNQUzl2em5FYndFUzdzV1M1TkhmWFphNVdiUmVkU1Bt?oc=5)
 
 ---
 
@@ -207,16 +247,6 @@ Source: [Le Dauphiné Libéré](https://news.google.com/rss/articles/CBMi5gFBVV9
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
 
 Source: [Actu.fr](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSHFwOHpsLW5WQ0JSNHFjM0ZVR0pSdHB1aEhuV0hMSGVncDBzWUNmWVF2M3dFTWhod1BfazU5MmY0QkFWYnFSYi1zLVdoU1hkdWU1dEdJOTFUWUJiN0I0dFdLM0Z3THVlR3NiTUxySnY5ejlXTjlwMEE0cDFabGQtc1JPMTROMUF1cWlpZVYtbTcwMnVpSHNrb01lQU83WnJQVTZDaHBIUGlpbmFmc3l1aDNwRjF4NWZydVpzYWVJV3g5dXFKU1I2aF9YUWdibTdoYlE?oc=5)
-
----
-
-### [Médicament contre le cancer du pancréas : la Haute autorité de santé favorable au remboursement par l’Assurance maladie - Le Télégramme](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOWEd5dE1ZUEdINVRGOFFnUTZGTldpbGRkSW1yLXYxNUFsUkdXM3JMMnR6M3doUjEzRGFMbEZWcFY5SDRJODBwcl9HQjZSMlYzYmdHSVFhNzVheU5Eb0ljOUNtTjBRbEpLLUdueV9SWFF2YTFXN0lnZXJiVWl5dVY0V1NFS2R3ODVuek5MZUpjdEhISVBuN1E1dUVBYkFkeW1wZTlVMjJMcWpuNHJ2NnVxVzRTLVV1ZW5jQXVYeW10dVVlSWU2SjBld2ZpQUNvc0lJbTVweGVMRGZBWE45S2lTRFhOQkhHWFRPYmJUQkN0Ml9EdEpF?oc=5)
-
-2026-12-30 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
-
-Source: [Le Télégramme](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOWEd5dE1ZUEdINVRGOFFnUTZGTldpbGRkSW1yLXYxNUFsUkdXM3JMMnR6M3doUjEzRGFMbEZWcFY5SDRJODBwcl9HQjZSMlYzYmdHSVFhNzVheU5Eb0ljOUNtTjBRbEpLLUdueV9SWFF2YTFXN0lnZXJiVWl5dVY0V1NFS2R3ODVuek5MZUpjdEhISVBuN1E1dUVBYkFkeW1wZTlVMjJMcWpuNHJ2NnVxVzRTLVV1ZW5jQXVYeW10dVVlSWU2SjBld2ZpQUNvc0lJbTVweGVMRGZBWE45S2lTRFhOQkhHWFRPYmJUQkN0Ml9EdEpF?oc=5) · [Sud Ouest](https://news.google.com/rss/articles/CBMiggJBVV95cUxNSGQ4bFZMWmVrZEsySzlLN29qUmU5WnljVWI3VVVVWDhwN29ZdzRPcXRNYTR5Qi1QWUFXYjBWMjZrUEt4d2R3ZEhRSm5MWlpQUjRISkJ5SUhVaE10M052dm5lNUEtTzZBR1pweEFzSlZzTnBHc3dfWGpkZDVYdHVFcmdrRXEyaTVUeHhBQ2tsbDBNbTBiWGtXQ0RySHM5eTlnRW9mU2k2T0haaWlpdGIzTjJQLUk1engyaTc3dWdGa1pma3lwTUdVa0p1aEZuSkVLTHRwZXpKTVFyNmFQeUFGMjJPVkE5YVo2QWw0V2MxWUgxQTZwVUEzUDBwUUxuSUxtWkE?oc=5) · [Le Monde.fr](https://news.google.com/rss/articles/CBMilAJBVV95cUxNR3ViRzUtLV96c2dLU0ZLV0w2My03RjhoTUx5R2tqdEkzYUN6YXBsellNMmxGT2tQNUlYa25Qam9hNk1vNDNrbzZweG10Mm11alNvUlJoZV82MVdKek5JSW9rSl9SZ2hwaUZHZU80MHlXRjhIcGdTOG54ZC1MUmJXWHVYdFpmQTF1bjhNT2t4VzR1c0UwVFk0RmwwUmRJX041TklQWjRkMUxBOF9hYlo4Snhzb0R4bEYyR2xzaWUtTGdQUXpOQ1pSMkMzVDlvLVotYV8xelBtNWNwNE01RmVPTmplNXhjXzV4Uk44NzdsQlMzQUh1VVhkMHdaMmlwc3Zqajk4ZDJFV1hMaGw5Z1FxdmdIXy0?oc=5) · [RTL](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNSmRwY0xQeUQ5R3pxbENDdklWdjZVUnJkUkhMdXhlUHJULVdwYUt1VnBjekx0RVgxUG1YNFAzaTNXRURmbGN0Sl95NzdQUEZSYkRvRndlYlBKTU1ycXAxbFNRRG5kSXMxUWtRS1BOSEg0NVlpeHJPaEZpcllnM29vYWdtLUM5SlREVE82QWIxcjhKSU1wdFVDa2Q2R243bm8yTF9QZXhZOGNyQzh0ejFkLUxKMUpjMlZxdF9YR0FEOUFNVUo1RlJ5ZDFqNTNoU3hRVnRxZzNPQ0ZlZ2FIeWJ5YzVjY0FnM3YtMFFkZEVrc0FYQTRndFp1LXpkeExnaDQ?oc=5) · [Europe 1](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNeVgwYjdPckVDN1RGY1BfTEFGd21fMGRvcWVvTFllSC1XNm1VSldUWllMSFJUSWwxb1Rwa0pXSVdTYmtyczRKQ0pkUV9SeVJsT2txdHp3M1hpN3lSSzNaYWZmZEg2cDFzZGE5ZnFNalVjbkRfSlZQMzJybVZ2eG42VzVSRkFjSTB0amVreW1wdS1uSE9EeWNYck5QZWh3YUg5NmZkdGhlejZ5MHRKaDExaHZtSzZkaEp1alpOZjM0RnB0b1Zsb1BuWXpMSDc1QXEwZXNwVk8tMjhETVFoNktELTBRampzdTR0?oc=5)
 
 ---
 
@@ -250,6 +280,36 @@ Source: [Le Figaro Santé](https://news.google.com/rss/articles/CBMi5AFBVV95cUxN
 
 ---
 
+### [Médicament contre le cancer du pancréas : la Haute autorité de santé favorable au remboursement par l’Assurance maladie - Le Télégramme](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOWEd5dE1ZUEdINVRGOFFnUTZGTldpbGRkSW1yLXYxNUFsUkdXM3JMMnR6M3doUjEzRGFMbEZWcFY5SDRJODBwcl9HQjZSMlYzYmdHSVFhNzVheU5Eb0ljOUNtTjBRbEpLLUdueV9SWFF2YTFXN0lnZXJiVWl5dVY0V1NFS2R3ODVuek5MZUpjdEhISVBuN1E1dUVBYkFkeW1wZTlVMjJMcWpuNHJ2NnVxVzRTLVV1ZW5jQXVYeW10dVVlSWU2SjBld2ZpQUNvc0lJbTVweGVMRGZBWE45S2lTRFhOQkhHWFRPYmJUQkN0Ml9EdEpF?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
+
+Source: [Le Télégramme](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOWEd5dE1ZUEdINVRGOFFnUTZGTldpbGRkSW1yLXYxNUFsUkdXM3JMMnR6M3doUjEzRGFMbEZWcFY5SDRJODBwcl9HQjZSMlYzYmdHSVFhNzVheU5Eb0ljOUNtTjBRbEpLLUdueV9SWFF2YTFXN0lnZXJiVWl5dVY0V1NFS2R3ODVuek5MZUpjdEhISVBuN1E1dUVBYkFkeW1wZTlVMjJMcWpuNHJ2NnVxVzRTLVV1ZW5jQXVYeW10dVVlSWU2SjBld2ZpQUNvc0lJbTVweGVMRGZBWE45S2lTRFhOQkhHWFRPYmJUQkN0Ml9EdEpF?oc=5) · [RTL](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNSmRwY0xQeUQ5R3pxbENDdklWdjZVUnJkUkhMdXhlUHJULVdwYUt1VnBjekx0RVgxUG1YNFAzaTNXRURmbGN0Sl95NzdQUEZSYkRvRndlYlBKTU1ycXAxbFNRRG5kSXMxUWtRS1BOSEg0NVlpeHJPaEZpcllnM29vYWdtLUM5SlREVE82QWIxcjhKSU1wdFVDa2Q2R243bm8yTF9QZXhZOGNyQzh0ejFkLUxKMUpjMlZxdF9YR0FEOUFNVUo1RlJ5ZDFqNTNoU3hRVnRxZzNPQ0ZlZ2FIeWJ5YzVjY0FnM3YtMFFkZEVrc0FYQTRndFp1LXpkeExnaDQ?oc=5) · [Europe 1](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNeVgwYjdPckVDN1RGY1BfTEFGd21fMGRvcWVvTFllSC1XNm1VSldUWllMSFJUSWwxb1Rwa0pXSVdTYmtyczRKQ0pkUV9SeVJsT2txdHp3M1hpN3lSSzNaYWZmZEg2cDFzZGE5ZnFNalVjbkRfSlZQMzJybVZ2eG42VzVSRkFjSTB0amVreW1wdS1uSE9EeWNYck5QZWh3YUg5NmZkdGhlejZ5MHRKaDExaHZtSzZkaEp1alpOZjM0RnB0b1Zsb1BuWXpMSDc1QXEwZXNwVk8tMjhETVFoNktELTBRampzdTR0?oc=5) · [Le Monde.fr](https://news.google.com/rss/articles/CBMilAJBVV95cUxNR3ViRzUtLV96c2dLU0ZLV0w2My03RjhoTUx5R2tqdEkzYUN6YXBsellNMmxGT2tQNUlYa25Qam9hNk1vNDNrbzZweG10Mm11alNvUlJoZV82MVdKek5JSW9rSl9SZ2hwaUZHZU80MHlXRjhIcGdTOG54ZC1MUmJXWHVYdFpmQTF1bjhNT2t4VzR1c0UwVFk0RmwwUmRJX041TklQWjRkMUxBOF9hYlo4Snhzb0R4bEYyR2xzaWUtTGdQUXpOQ1pSMkMzVDlvLVotYV8xelBtNWNwNE01RmVPTmplNXhjXzV4Uk44NzdsQlMzQUh1VVhkMHdaMmlwc3Zqajk4ZDJFV1hMaGw5Z1FxdmdIXy0?oc=5)
+
+---
+
+### [Cancer du pancréas : la HAS favorable au remboursement du Rasonque dès janvier - TF1 Info](https://news.google.com/rss/articles/CBMiywJBVV95cUxNUm10SWZ4VE1hSmhkeGk4QXdwVzBfdGRoV2NfVFlCZFc2MmgzQ2prUnlnbURXekxaTENONlViM2tzcWNSeXVrYlBsX0dkc3RLTjh0YlduTU9xU2dzRGdQeE44NTN2TnAweThoOUhIYlNUQlBJbEZ2akJObDVfdTJfaTFURlduR19ibjZpUlFPblJ1ZFhQVnI5b2dGUzRFMHZZMzd1OVp3MWhJRjk4VFdqaVlTcFdxRnlRcDZ0NmtKRXh1ZnpBemIxbVExbE9MVFI0Y2lHSkVuX1Zxa21WRjRxUjJ0MFZSU1g5dzJnWGNmLV9rNGVnQm9VMXYzWllyTnhBWjFERXRZMlRoMUdReTZYVUNNdkl0RkpSMEhaWXdBV010VFNFVUUxeW9ONjJ5SVlHZ0ZpZW1jbjZOWGs4Q2N1UzRWc1REbG00ZlVr?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
+
+Source: [TF1 Info](https://news.google.com/rss/articles/CBMiywJBVV95cUxNUm10SWZ4VE1hSmhkeGk4QXdwVzBfdGRoV2NfVFlCZFc2MmgzQ2prUnlnbURXekxaTENONlViM2tzcWNSeXVrYlBsX0dkc3RLTjh0YlduTU9xU2dzRGdQeE44NTN2TnAweThoOUhIYlNUQlBJbEZ2akJObDVfdTJfaTFURlduR19ibjZpUlFPblJ1ZFhQVnI5b2dGUzRFMHZZMzd1OVp3MWhJRjk4VFdqaVlTcFdxRnlRcDZ0NmtKRXh1ZnpBemIxbVExbE9MVFI0Y2lHSkVuX1Zxa21WRjRxUjJ0MFZSU1g5dzJnWGNmLV9rNGVnQm9VMXYzWllyTnhBWjFERXRZMlRoMUdReTZYVUNNdkl0RkpSMEhaWXdBV010VFNFVUUxeW9ONjJ5SVlHZ0ZpZW1jbjZOWGs4Q2N1UzRWc1REbG00ZlVr?oc=5)
+
+---
+
+### [Médicament contre le cancer du pancréas : feu vert de la Haute autorité de santé au remboursement du Rasonque - Le Dauphiné Libéré](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPR3FrcUFRNTNlYXQ1bUxpanJTMHhSZEZfc09INFlldVJERnRrbFk0ZVphcDFYYlliazNmZWVkOXJjZm52WWs5M0FqaUQ5blZpcncyU09UZmpIUERkcUlDSno4TVhvYk05Tmw3SWRyUW1hMDRmZU9wQUtvY282NGZpWnEzTXlXX1l0Slk0QS1yUHpQOUViSXBLeW1IcndTY01nOWY0RTJIaE1KOWlUV1A4c0hYTUZpQ0VVSHFHVHBZbzNwLTIyUmxxdnBPUVBWS2JPNHR1Y09OeWllTFpTVlFLeHhwMXk3UQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
+
+Source: [Le Dauphiné Libéré](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPR3FrcUFRNTNlYXQ1bUxpanJTMHhSZEZfc09INFlldVJERnRrbFk0ZVphcDFYYlliazNmZWVkOXJjZm52WWs5M0FqaUQ5blZpcncyU09UZmpIUERkcUlDSno4TVhvYk05Tmw3SWRyUW1hMDRmZU9wQUtvY282NGZpWnEzTXlXX1l0Slk0QS1yUHpQOUViSXBLeW1IcndTY01nOWY0RTJIaE1KOWlUV1A4c0hYTUZpQ0VVSHFHVHBZbzNwLTIyUmxxdnBPUVBWS2JPNHR1Y09OeWllTFpTVlFLeHhwMXk3UQ?oc=5)
+
+---
+
 ### [Cancer du pancréas : ce que l’appel de Valérie Paecht entendu par Emmanuel Macron va changer pour les patients](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQU2puN2FCQXpjSDdSMzlhdXFTOEZJTnVCYlpuNkxUcUJtdFllVjVoSG5tYkZSZ29CdmlXY1N1WmtyQnBpWW1jOE4xMDRKa2RqSFU1bjN2UEFmelRyZ1JkNXdOZXl3MXFvVTBITzFqeU5NT2NUZ0hzaVBIeE96OE9HVnBtQTNWOUpiQWlIUGUyMVlLR2NoZEpfZExRb0dyT1VFYnNrZFZDNE9tRkY3b0dzV256ZWJEekpMa1lTLXJibXc5ZlJDT1dZaHFqbnNqN0RkRmpqTWhJQ05jaTMtZTJqbjZRaw?oc=5)
 
 2026-12-29 <span class="news-indication-tag">cancer</span>
@@ -257,16 +317,6 @@ Source: [Le Figaro Santé](https://news.google.com/rss/articles/CBMi5AFBVV95cUxN
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
 
 Source: [Nice-Matin](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQU2puN2FCQXpjSDdSMzlhdXFTOEZJTnVCYlpuNkxUcUJtdFllVjVoSG5tYkZSZ29CdmlXY1N1WmtyQnBpWW1jOE4xMDRKa2RqSFU1bjN2UEFmelRyZ1JkNXdOZXl3MXFvVTBITzFqeU5NT2NUZ0hzaVBIeE96OE9HVnBtQTNWOUpiQWlIUGUyMVlLR2NoZEpfZExRb0dyT1VFYnNrZFZDNE9tRkY3b0dzV256ZWJEekpMa1lTLXJibXc5ZlJDT1dZaHFqbnNqN0RkRmpqTWhJQ05jaTMtZTJqbjZRaw?oc=5)
-
----
-
-### [Cancer du pancréas : la HAS favorable au remboursement du Rasonque dès janvier - TF1 Info](https://news.google.com/rss/articles/CBMiywJBVV95cUxNUm10SWZ4VE1hSmhkeGk4QXdwVzBfdGRoV2NfVFlCZFc2MmgzQ2prUnlnbURXekxaTENONlViM2tzcWNSeXVrYlBsX0dkc3RLTjh0YlduTU9xU2dzRGdQeE44NTN2TnAweThoOUhIYlNUQlBJbEZ2akJObDVfdTJfaTFURlduR19ibjZpUlFPblJ1ZFhQVnI5b2dGUzRFMHZZMzd1OVp3MWhJRjk4VFdqaVlTcFdxRnlRcDZ0NmtKRXh1ZnpBemIxbVExbE9MVFI0Y2lHSkVuX1Zxa21WRjRxUjJ0MFZSU1g5dzJnWGNmLV9rNGVnQm9VMXYzWllyTnhBWjFERXRZMlRoMUdReTZYVUNNdkl0RkpSMEhaWXdBV010VFNFVUUxeW9ONjJ5SVlHZ0ZpZW1jbjZOWGs4Q2N1UzRWc1REbG00ZlVr?oc=5)
-
-2026-12-29 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
-
-Source: [TF1 Info](https://news.google.com/rss/articles/CBMiywJBVV95cUxNUm10SWZ4VE1hSmhkeGk4QXdwVzBfdGRoV2NfVFlCZFc2MmgzQ2prUnlnbURXekxaTENONlViM2tzcWNSeXVrYlBsX0dkc3RLTjh0YlduTU9xU2dzRGdQeE44NTN2TnAweThoOUhIYlNUQlBJbEZ2akJObDVfdTJfaTFURlduR19ibjZpUlFPblJ1ZFhQVnI5b2dGUzRFMHZZMzd1OVp3MWhJRjk4VFdqaVlTcFdxRnlRcDZ0NmtKRXh1ZnpBemIxbVExbE9MVFI0Y2lHSkVuX1Zxa21WRjRxUjJ0MFZSU1g5dzJnWGNmLV9rNGVnQm9VMXYzWllyTnhBWjFERXRZMlRoMUdReTZYVUNNdkl0RkpSMEhaWXdBV010VFNFVUUxeW9ONjJ5SVlHZ0ZpZW1jbjZOWGs4Q2N1UzRWc1REbG00ZlVr?oc=5)
 
 ---
 
@@ -487,56 +537,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxOTHA1Ql
 <span class="news-basis">Lien: “tumeur” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
 
 Source: [وكالة الأنباء السعودية](https://news.google.com/rss/articles/CBMiSkFVX3lxTE4zNnd2bGo4dVpXSkk4ZFNwYWZWd3hSRV9QbW4wTjVhOUhENVNURDM2TnFhdEF0UGJJVENDMC00d2tvcG1CRHhyWkhn?oc=5)
-
----
-
-### [Cancer du pancréas : vers un accès au Rasonque en janvier ? Les conditions pour bénéficier de ce traitement](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNWm1YcXdycFZjbUY5VFpMQWJOZ3FSV2hfZjJjYVFYTTZxTkpxaUxXQ2RrUHVVMkZXQllEVVVrUnVyMlpaTHNKTVh6TTVpNXpDMXliZnVWblRXMnlSZUlQQVFRb1o2WVM0RVVuZGtQd1J5b1NDSTFSWlJhak1jYkJjV0NvYjBKNl8yUWVhSjQzZEpfOVUzNUpoOUcyeTF4OEtmSzVvVmlsOWVvcGRkYXExODlHZzgxWElubEN5S1MyVnNUanpibUU1SWQzRGo4LW5SRFIxSVBieE5sUXg4Q29wdElISFI3Nks2dWsxaFBR?oc=5)
-
-2026-12-28 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
-
-Source: [Doctissimo](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNWm1YcXdycFZjbUY5VFpMQWJOZ3FSV2hfZjJjYVFYTTZxTkpxaUxXQ2RrUHVVMkZXQllEVVVrUnVyMlpaTHNKTVh6TTVpNXpDMXliZnVWblRXMnlSZUlQQVFRb1o2WVM0RVVuZGtQd1J5b1NDSTFSWlJhak1jYkJjV0NvYjBKNl8yUWVhSjQzZEpfOVUzNUpoOUcyeTF4OEtmSzVvVmlsOWVvcGRkYXExODlHZzgxWElubEN5S1MyVnNUanpibUU1SWQzRGo4LW5SRFIxSVBieE5sUXg4Q29wdElISFI3Nks2dWsxaFBR?oc=5)
-
----
-
-### [Le HPV provoque le cancer chez les hommes et les femmes, de nombreux parents restent négligents](https://news.google.com/rss/articles/CBMioAFBVV95cUxOWDdvRWZvRmZFSTVUVmJOcktoMF91eS02M01DRmR6WUozY05XckhQOWxOdWlSUTduZ0dFVENBQVd5SGNQT2NXMnRXcEpIMUY4bzkxbE9rZEFRZGVMcGtEMFI4STN0RE44YkpDNndQeS1oLU53bDR1VWxWdDZJV1RxZUdrNTkwVlpudGlTaUdjbHlOaWdhdmY2WkVzU3BoUUxF?oc=5)
-
-2026-12-28 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
-
-Source: [Laodong.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxOWDdvRWZvRmZFSTVUVmJOcktoMF91eS02M01DRmR6WUozY05XckhQOWxOdWlSUTduZ0dFVENBQVd5SGNQT2NXMnRXcEpIMUY4bzkxbE9rZEFRZGVMcGtEMFI4STN0RE44YkpDNndQeS1oLU53bDR1VWxWdDZJV1RxZUdrNTkwVlpudGlTaUdjbHlOaWdhdmY2WkVzU3BoUUxF?oc=5)
-
----
-
-### [12,4 mois contre 6,7 : Rasonque, le comprimé qui change la donne face au cancer du pancréas](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPX293YS0yY3VsOEU3Q2xUN1lSOW9vSlFVQmhFQ1NtNE56UWNCODRjRTNJWUwySzhhemNhVDR2WVQyaHRQaGxacFh4ZnBIc1NIbUctQjR3NGJucUJVLXFoRzd5b3JIMUxWeDhBVzRpQnZveTcxVWhpLUtwTXZvTnZ0U3NkbHhqYzVGQkwyWlI3REMzaVRWMnc5NXhxanRkUHF0VWtHMnFfRzJDaThLaERXdkdCbWpqbVB4a3FYbDN5QTAwbG94ckFLbTFsc2djWWgyNVE5Ul9yQ2FPQQ?oc=5)
-
-2026-12-28 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
-
-Source: [Aladom](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPX293YS0yY3VsOEU3Q2xUN1lSOW9vSlFVQmhFQ1NtNE56UWNCODRjRTNJWUwySzhhemNhVDR2WVQyaHRQaGxacFh4ZnBIc1NIbUctQjR3NGJucUJVLXFoRzd5b3JIMUxWeDhBVzRpQnZveTcxVWhpLUtwTXZvTnZ0U3NkbHhqYzVGQkwyWlI3REMzaVRWMnc5NXhxanRkUHF0VWtHMnFfRzJDaThLaERXdkdCbWpqbVB4a3FYbDN5QTAwbG94ckFLbTFsc2djWWgyNVE5Ul9yQ2FPQQ?oc=5)
-
----
-
-### [Cancer : des fragments de tumeur maintenus en vie par un robot pour trouver le bon médicament](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPY2RMcGtoTVBoaVVFR1NvS0NUdGpUNzVuLWp4ekZGVk1xMU1ncjVpaHVXVGN6MkhDX0ZnajBWMHltTV9SMndNNlRMTkU2UjhybTlRWXRsSEpWVkVOaDNfSmU4cFFwWEtFYWVOVGVvTmVBVUZhSkZWWjVrR2RqUFhtcmVqQzREVkp5NEpkR3ZTNmxmSVFLMFJHNmdsSjNjZHlkbHJPWW5xUzMwUldIbzk5VVVBVURiVEVxblk0WVNBWlhERTJGdDM1VDNxTjhJekcyeDhWcQ?oc=5)
-
-2026-12-28 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
-
-Source: [Breizh-info.com](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPY2RMcGtoTVBoaVVFR1NvS0NUdGpUNzVuLWp4ekZGVk1xMU1ncjVpaHVXVGN6MkhDX0ZnajBWMHltTV9SMndNNlRMTkU2UjhybTlRWXRsSEpWVkVOaDNfSmU4cFFwWEtFYWVOVGVvTmVBVUZhSkZWWjVrR2RqUFhtcmVqQzREVkp5NEpkR3ZTNmxmSVFLMFJHNmdsSjNjZHlkbHJPWW5xUzMwUldIbzk5VVVBVURiVEVxblk0WVNBWlhERTJGdDM1VDNxTjhJekcyeDhWcQ?oc=5)
-
----
-
-### [Le CHU de Besançon rejoint le programme IMPULSION pour démontrer le besoin d'un parcours dépistage de cancer du poumon](https://news.google.com/rss/articles/CBMijgJBVV95cUxQeFN3RE90Y3RRU3VPMFNjN1ROaHZiN2w1cEpuazNfYlVwR2RTOERvWEZqZzlCNGdhUjJvRjJjT2dTTHpSNGdwZW5WdThxdEQ0VHV2d3ZTNms2YjFya3hKdTRyMF9mRmtFWDhNaGlyOGUwSk96b1otSXZrM0plSVJtYnhFbzkxNnZhUnk5OTNYU3ZYRWtPQ2dLVlRDaVZRMlctVXc0eUlPWDBJR1IxWGRuU2syeU5XWTRUZWd0T1cyTk5pYlhxc3Y4TUR1WU5xM1p0d3RtcGNvQlFuOXF5bFNGSzRSYm9fUkNaLVc5ZFFsQ3MtMm56S0Uza09GcnhNTjIzNVpQNHVGWE8wUVVPanc?oc=5)
-
-2026-12-28 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Sarcome d'Ewing (Ewing sarcoma)&nbsp;» (L4), indication prédite «&nbsp;Lymphome folliculaire (follicular lymphoma)&nbsp;» (L2)</span>
-
-Source: [ici.fr](https://news.google.com/rss/articles/CBMijgJBVV95cUxQeFN3RE90Y3RRU3VPMFNjN1ROaHZiN2w1cEpuazNfYlVwR2RTOERvWEZqZzlCNGdhUjJvRjJjT2dTTHpSNGdwZW5WdThxdEQ0VHV2d3ZTNms2YjFya3hKdTRyMF9mRmtFWDhNaGlyOGUwSk96b1otSXZrM0plSVJtYnhFbzkxNnZhUnk5OTNYU3ZYRWtPQ2dLVlRDaVZRMlctVXc0eUlPWDBJR1IxWGRuU2syeU5XWTRUZWd0T1cyTk5pYlhxc3Y4TUR1WU5xM1p0d3RtcGNvQlFuOXF5bFNGSzRSYm9fUkNaLVc5ZFFsQ3MtMm56S0Uza09GcnhNTjIzNVpQNHVGWE8wUVVPanc?oc=5)
 
 ---
 

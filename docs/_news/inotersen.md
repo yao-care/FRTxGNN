@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Inotersen. 10 indications prédites."
 permalink: /news/inotersen/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-31
 ---
 
 # Actualités sur Inotersen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Inotersen ?">
-<strong>Inotersen</strong> compte actuellement <strong>43 articles d’actualité</strong> et 10 indications prédites.
+<strong>Inotersen</strong> compte actuellement <strong>44 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Cette page associe les indications prédites par l’IA pour Inotersen aux derni
 <li>IgG4-related pachymeningitis</li>
 <li>IgG4-related retroperitoneal fibrosis</li>
 <li>non-infectious meningitis</li>
-<li>peritonitis</li>
+<li class="indication-matched">peritonitis<span class="indication-tag">📰 péritonite</span></li>
 <li class="indication-matched">infectious meningitis<span class="indication-tag">📰 méningite</span></li>
 <li>IgG4-related mesenteritis</li>
 <li>IgG4-related mediastinitis</li>
@@ -42,7 +42,17 @@ Cette page associe les indications prédites par l’IA pour Inotersen aux derni
 <p><a href="{{ '/drugs/inotersen/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (43)
+## Actualités associées (44)
+
+### [Sonde gastrique mal placée, arrachée ou jamais posée à l'hôpital, étouffement, péritonite ou décès : prouver la faute et être indemnisé - Hassan KOHEN](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPR3Q5c0xaYmg3TmF5eWJja1Z3dUxfVGNGZmVsbW5GUEZnM1NDZllSZ0tJbHFxTkVIcmdjdzBOM1ZWS0paSFEzLVVzSTdYcFJ1WHk0NTA0a3F6RUduVy1jbWY0R2hKdjUtaVhqMktreWhRX0VESk9yeVFWeXVhME5KMUFBYzIwQThHekFSYkNSU1dzQ0loOHNZdnRMRi1OQlA3Z3p1R3BaMFdWcWRFWGs2TlJ5Q1cxSHE0QTZMd2ZPNmRacjNhNGlSXzFHMFEwNDNC?oc=5)
+
+2026-12-30 <span class="news-indication-tag">péritonite</span>
+
+<span class="news-basis">Lien: “péritonite” → indication prédite «&nbsp;peritonitis&nbsp;» (L5)</span>
+
+Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPR3Q5c0xaYmg3TmF5eWJja1Z3dUxfVGNGZmVsbW5GUEZnM1NDZllSZ0tJbHFxTkVIcmdjdzBOM1ZWS0paSFEzLVVzSTdYcFJ1WHk0NTA0a3F6RUduVy1jbWY0R2hKdjUtaVhqMktreWhRX0VESk9yeVFWeXVhME5KMUFBYzIwQThHekFSYkNSU1dzQ0loOHNZdnRMRi1OQlA3Z3p1R3BaMFdWcWRFWGs2TlJ5Q1cxSHE0QTZMd2ZPNmRacjNhNGlSXzFHMFEwNDNC?oc=5)
+
+---
 
 ### [Saudi Pro League - L'entraîneur d'Al Hilal Simone Inzaghi opéré en urgence d'une appendicite - La Libre.be](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQRTdBWFk1TUl3SGU5SGJsOFNkMG5CU1FseVZYTjVOd0hMdWo5Rk9yczQwdzhrcEhmVHJYTkxZTGxJRnJOVVlkcFp4eE8tQ2VISzRvS3NucGJMZmJfX1RPb1diR1M0NzliSjNZalNBOExzM0xGaGZ4T29jOFRSRm5DQnF3OFY2N2d6dVktZWlsMnNfTzQxOHZIRnlNTW51THFmWjdsVjZYUUdBLWZvY3VNU3Z2UC1fc3F2akp5WkhUZVMyLXM5ZTNGRW0yT2tnWnJUT1NQZEl1dWluVDgtYklMc2lwNVdCM2dvMm10X2pGcDAxVWJiSTg3X3kxZHU?oc=5)
 

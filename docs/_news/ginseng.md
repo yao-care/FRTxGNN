@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Ginseng. 10 indications prédites."
 permalink: /news/ginseng/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Actualités sur Ginseng
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Ginseng ?">
-<strong>Ginseng</strong> compte actuellement <strong>25 articles d’actualité</strong> et 10 indications prédites.
+<strong>Ginseng</strong> compte actuellement <strong>27 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Cette page associe les indications prédites par l’IA pour Ginseng aux derniè
 <p><a href="{{ '/drugs/ginseng/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (25)
+## Actualités associées (27)
 
 ### [Acide hypochloreux : voici le secret de Zendaya pour se débarrasser de son acné - Vogue France](https://news.google.com/rss/articles/CBMidkFVX3lxTE1aVm9Jb2pSS1FvR1NpMTVXT0swNGQzcUN5WGRNbFZ0VVJSbHRZTGRLV2RnS2ZkNVZvb1NiUFhUdWxVRXpyVUhvT3pHWWNST3d2by0xRTJDN1hENWVjNXBMS0ZXZlFBVUxxSkdNUkZvbnlQeHhfd2c?oc=5)
 
@@ -54,6 +54,16 @@ Source: [Vogue France](https://news.google.com/rss/articles/CBMidkFVX3lxTE1aVm9J
 
 ---
 
+### [Dépistage de la rétinopathie diabétique à Gérardmer avec RETINOEST](https://news.google.com/rss/articles/CBMivAFBVV95cUxORHZWbTN1NkRtQlhLSHpHZFU3bGQ0N2FSMFotdEJQRTBxcndkeVZnTlR1U3d6a202aWJFWUJ4UFk1djBHMjhLcmdLVlA5Q2RBTmFGWWVNT2pIX2lIWWRnMkNWU25hRWJ6RmhrMktkUVVYVDdYNjBGVC1sb2w0TkFpSFZ2b1MxYW80Um1fY0NnMmNTTlJIdHdTWUljZ3NlNXpCcHNVSHpkNEpEQVFHdWZWM2JDRmdPdFVYS0tlRw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">rétinopathie diabétique</span>
+
+<span class="news-basis">Lien: “rétinopathie diabétique” → indication prédite «&nbsp;diabetic retinopathy&nbsp;» (L5)</span>
+
+Source: [jds.fr](https://news.google.com/rss/articles/CBMivAFBVV95cUxORHZWbTN1NkRtQlhLSHpHZFU3bGQ0N2FSMFotdEJQRTBxcndkeVZnTlR1U3d6a202aWJFWUJ4UFk1djBHMjhLcmdLVlA5Q2RBTmFGWWVNT2pIX2lIWWRnMkNWU25hRWJ6RmhrMktkUVVYVDdYNjBGVC1sb2w0TkFpSFZ2b1MxYW80Um1fY0NnMmNTTlJIdHdTWUljZ3NlNXpCcHNVSHpkNEpEQVFHdWZWM2JDRmdPdFVYS0tlRw?oc=5)
+
+---
+
 ### [Une femme achète une crème anti-acné dans un salon de coiffure et son visage se couvre d'acné.](https://news.google.com/rss/articles/CBMihwFBVV95cUxOUlkteG1wOHZid241THlsNHl1U1ExWmpYMzh0dW5HZmE2bnJXNzJKNngtRGFDQW5yTzRqNWgwa1d0bUlSTUNjcDBkdGo0SExkUU9ZOW8zV0tJT3FVU1ZYb19heDJ3cFRUejlNczlfV0ZNRTM0UmZJTk1iNlFONDRZMHZOTTltbEE?oc=5)
 
 2026-12-28 <span class="news-indication-tag">Acné</span>
@@ -61,6 +71,16 @@ Source: [Vogue France](https://news.google.com/rss/articles/CBMidkFVX3lxTE1aVm9J
 <span class="news-basis">Lien: “Acné” → indication prédite «&nbsp;Acné (acne (disease))&nbsp;» (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxOUlkteG1wOHZid241THlsNHl1U1ExWmpYMzh0dW5HZmE2bnJXNzJKNngtRGFDQW5yTzRqNWgwa1d0bUlSTUNjcDBkdGo0SExkUU9ZOW8zV0tJT3FVU1ZYb19heDJ3cFRUejlNczlfV0ZNRTM0UmZJTk1iNlFONDRZMHZOTTltbEE?oc=5)
+
+---
+
+### [RETINO’EST : un dépistage gratuit de la rétinopathie diabétique à Cornimont, Remiremont, Gérardmer et Le Val-d’Ajol - Remiremont Vallées](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPd0M3X0tfMEY0X3BSZEMzWkZsYWo2NnB5NzF6bDlMbzJ2ZFpvblNLaTg2UTZRajBodmdEbzBfLW9qanV2N1ctcDZMcEdKb0ViRFlibld1NWM1ZGVoOTZSMEFSZ3BpMEFJWUlHQmVyam1FbUNvQWh2YWhBU2VRTmQ1Q2FjLUFDTEVPUnkzR3hPWVpJNmdhUWdNOS1Kb1RpR0JJM3NVc1AyYjJzZjZpUklEcWRxcWtHYzVGQ3JIVDBXZi11aFg1d2p1UFRsekZ6S0duWEN0T0NMVUt2LTZaZEJfZ0c0S3pqQQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">rétinopathie diabétique</span>
+
+<span class="news-basis">Lien: “rétinopathie diabétique” → indication prédite «&nbsp;diabetic retinopathy&nbsp;» (L5)</span>
+
+Source: [Remiremont Vallées](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPd0M3X0tfMEY0X3BSZEMzWkZsYWo2NnB5NzF6bDlMbzJ2ZFpvblNLaTg2UTZRajBodmdEbzBfLW9qanV2N1ctcDZMcEdKb0ViRFlibld1NWM1ZGVoOTZSMEFSZ3BpMEFJWUlHQmVyam1FbUNvQWh2YWhBU2VRTmQ1Q2FjLUFDTEVPUnkzR3hPWVpJNmdhUWdNOS1Kb1RpR0JJM3NVc1AyYjJzZjZpUklEcWRxcWtHYzVGQ3JIVDBXZi11aFg1d2p1UFRsekZ6S0duWEN0T0NMVUt2LTZaZEJfZ0c0S3pqQQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Cilastatin. 9 indications prédites."
 permalink: /news/cilastatin/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Actualités sur Cilastatin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Cilastatin ?">
-<strong>Cilastatin</strong> compte actuellement <strong>33 articles d’actualité</strong> et 9 indications prédites.
+<strong>Cilastatin</strong> compte actuellement <strong>37 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,47 @@ Cette page associe les indications prédites par l’IA pour Cilastatin aux dern
 <p><a href="{{ '/drugs/cilastatin/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (33)
+## Actualités associées (37)
+
+### [Staphylocoque doré : des lingettes pour bébé rappelées dans toute la France, vigilance aux Antilles](https://news.google.com/rss/articles/CBMiywFBVV95cUxOc2NiWVdWbjk4bllreXpfNEljR1BCMk9QQnBVaGZxbDdXRl9MQlc1TU53Rm92ZXh0Yk1NM1RTSVAtbmNNOXhwalloaFNtYm1aVTl2aHYzTnBRRXdrcVhHVTBTYXNyZHA4OEYtOEFoNUhpX3JPd3M5cTdhUEYtUXpJejJBamREV0xPeHE1bE9acXFlZnhWRzZaakNwYm9MZ1lFNGNJNFhwZGdWdzZIR3dZNTdRYXNFSXgxNHJnYXRhMlFmVTJGUFJpcm4wYw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">staphylocoque doré</span>
+
+<span class="news-basis">Lien: “staphylocoque doré” → indication prédite «&nbsp;Infection à Staphylococcus aureus (staphylococcus aureus infection)&nbsp;» (L3)</span>
+
+Source: [ZayActu](https://news.google.com/rss/articles/CBMiywFBVV95cUxOc2NiWVdWbjk4bllreXpfNEljR1BCMk9QQnBVaGZxbDdXRl9MQlc1TU53Rm92ZXh0Yk1NM1RTSVAtbmNNOXhwalloaFNtYm1aVTl2aHYzTnBRRXdrcVhHVTBTYXNyZHA4OEYtOEFoNUhpX3JPd3M5cTdhUEYtUXpJejJBamREV0xPeHE1bE9acXFlZnhWRzZaakNwYm9MZ1lFNGNJNFhwZGdWdzZIR3dZNTdRYXNFSXgxNHJnYXRhMlFmVTJGUFJpcm4wYw?oc=5)
+
+---
+
+### [Des lingettes pour bébé, vendues depuis août, rappelées dans toute la France : le staphylocoque doré repéré](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeGJ4TlJxWDNKcDhLVTRUZ3doNi1MNWJmZjBxd1NneTJadUI2UUdRTlM3R2JTbndxUWd4MXpyeTd3eURyQ2lPMjZJbUQtOGFjcWd3Um1Zeks4Q2ZOZEVGclV3Z3BjREkwNVRCUVpyZ2czOC1hRHRDc3hRRVpIQjFscHIxa3hiMGV1VjhWVldQZzRtYnR0enZCN1NYVm1mR3prWDlsQlpiTTBuRWZnSnhKbUtGZjJYYkN2QU1qeE1UZ0FhRXlEX3piSm5sVUVZamlLd20yNDdqNmZzUQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">staphylocoque doré</span>
+
+<span class="news-basis">Lien: “staphylocoque doré” → indication prédite «&nbsp;Infection à Staphylococcus aureus (staphylococcus aureus infection)&nbsp;» (L3)</span>
+
+Source: [Actu.fr](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeGJ4TlJxWDNKcDhLVTRUZ3doNi1MNWJmZjBxd1NneTJadUI2UUdRTlM3R2JTbndxUWd4MXpyeTd3eURyQ2lPMjZJbUQtOGFjcWd3Um1Zeks4Q2ZOZEVGclV3Z3BjREkwNVRCUVpyZ2czOC1hRHRDc3hRRVpIQjFscHIxa3hiMGV1VjhWVldQZzRtYnR0enZCN1NYVm1mR3prWDlsQlpiTTBuRWZnSnhKbUtGZjJYYkN2QU1qeE1UZ0FhRXlEX3piSm5sVUVZamlLd20yNDdqNmZzUQ?oc=5)
+
+---
+
+### [Un troupeau de poulets de chair à Sada suspecté d'être infecté à la salmonelle, l'élevage placé sous surveillance - Outre-mer La 1ère](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQMWpjOE5tWGJ5VjhJa2tzYWZsalg5eTlkNktMV1BtR09PUnJtSHdfNEx0TFE2NS1fUEN1WEJjSEJZLVNPel80MXByb0ZuclI3YnlNSlUxZ1l0N3J2cE83RmM4TTZzbmx3dnA3eXNqb2JldmhFLUZrSUgxR1ctSEhxNDRZVGFOc1U2cW5kYlNXQlk1TXZRVVFwd3ZoUkltVmRBOXkzR0lwdi1DRVVOYWZWRV9tNXRJN2U4cTM2cDFrSkxzYnBoRTNlWDRsb2dzZTRiZS1WNHUxNDdnMVc5VmtuYnlxRElWb3NSbVBJZkxjVTE2R2pTVHc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">salmonelle</span>
+
+<span class="news-basis">Lien: “salmonelle” → indication prédite «&nbsp;salmonellosis&nbsp;» (L5)</span>
+
+Source: [Outre-mer La 1ère](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQMWpjOE5tWGJ5VjhJa2tzYWZsalg5eTlkNktMV1BtR09PUnJtSHdfNEx0TFE2NS1fUEN1WEJjSEJZLVNPel80MXByb0ZuclI3YnlNSlUxZ1l0N3J2cE83RmM4TTZzbmx3dnA3eXNqb2JldmhFLUZrSUgxR1ctSEhxNDRZVGFOc1U2cW5kYlNXQlk1TXZRVVFwd3ZoUkltVmRBOXkzR0lwdi1DRVVOYWZWRV9tNXRJN2U4cTM2cDFrSkxzYnBoRTNlWDRsb2dzZTRiZS1WNHUxNDdnMVc5VmtuYnlxRElWb3NSbVBJZkxjVTE2R2pTVHc?oc=5)
+
+---
+
+### [Grand Frais, Fresh, Mon Marché : un seul lot de ce fromage de brebis contient de la salmonelle - Le Tribunal du Net](https://news.google.com/rss/articles/CBMijwFBVV95cUxPb3Z3djRfWWlQbzJKZV9DcDdjODhuaE5YcjVxeE5mS01YeUZlTjJLWFVrVmE5aFpHNjN5Z0VCU3FKRUotSFRPRU9NUnljbmRDdWdnc21vNGVGNHBzaUt0a2xfdVNNRE9xYk1yclRoaE54dHFud19LWU16cDlxVDIzT1RTUURtSGppMFo0bnhVZw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">salmonelle</span>
+
+<span class="news-basis">Lien: “salmonelle” → indication prédite «&nbsp;salmonellosis&nbsp;» (L5)</span>
+
+Source: [Le Tribunal du Net](https://news.google.com/rss/articles/CBMijwFBVV95cUxPb3Z3djRfWWlQbzJKZV9DcDdjODhuaE5YcjVxeE5mS01YeUZlTjJLWFVrVmE5aFpHNjN5Z0VCU3FKRUotSFRPRU9NUnljbmRDdWdnc21vNGVGNHBzaUt0a2xfdVNNRE9xYk1yclRoaE54dHFud19LWU16cDlxVDIzT1RTUURtSGppMFo0bnhVZw?oc=5)
+
+---
 
 ### [Salmonelle : des rôtis de volaille rappelés dans toute la France - Orange Actualités](https://news.google.com/rss/articles/CBMizwFBVV95cUxNdjFJOGhPZ1BRU1hUcDFHcmVUZU5jb25jY3NUdDJNOERPejhVVzBla2R3MklOYzctZzh5VDZIYVlUMUowY0JNUHV1Tl81WXBMTnlyLTVnUXZWTVFPT24wSWZ2cEp3MlFDU2FST0IzMDc1bjZZdUQ5UmdyS3RYaVd1Q01kSUhheERpbWtjakZ5aGVYTTdEUjZ3Y3kzUDFmUEhySjN2NGJZREo3bnBRSG5oSHpBNG95b2t3TUp4MG9kVXlpdC1BTHd5YW1XMWFqRnM?oc=5)
 
