@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Bromazepam. 1 indications prédites."
 permalink: /news/bromazepam/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-31
 ---
 
 # Actualités sur Bromazepam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Bromazepam ?">
-<strong>Bromazepam</strong> compte actuellement <strong>47 articles d’actualité</strong> et 1 indications prédites.
+<strong>Bromazepam</strong> compte actuellement <strong>46 articles d’actualité</strong> et 1 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ Cette page associe les indications prédites par l’IA pour Bromazepam aux dern
 <p><a href="{{ '/drugs/bromazepam/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (47)
+## Actualités associées (46)
 
 ### [Une canette de Coca-Cola pour calmer une migraine ? Ce que dit la science sur cette étonnante astuce - Passeport Santé](https://news.google.com/rss/articles/CBMihwFBVV95cUxNVXZjUWQ1bzZPSzVDWkFFYnFGWHpvMEtqWGZXU1FOMVhiUkRxeldsSWVHV2d3b0FReElTNElKelI1S0RQMDEta0Q1WmZIVGNhQ0t5WlAybm9aU3pYaEFLMGE0SzZ6eEhmY1RTeURUZzFfNWJfdl9pRG5CNEpYWjhLaU5nT2VUSkE?oc=5)
 
@@ -492,16 +492,6 @@ Source: [IMDb](https://news.google.com/rss/articles/CBMidEFVX3lxTE51ZlNmTE1iYW5N
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [Demócrata](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNZzdGSEtqajRXanZkTktheFMzUGl0ckNfNmsyV2V2U0RLSlEwV3BCOEM5QllLa2hRXzFpUVhmZk1FRlp2dlNueklUV1FXUTB2SWtWWFhxUXp6LUtlM0ZSTDRnWktjcnZIRXJIRW41b25oWE1wc05MU0g1NHNVSnJTXzBIS2Zkb1JST24wa1FmaDBlOG5yUGpDUm0zZm9IRThpdUo2SVYzdE82T05kR21fWW5nWjhhREdvTVUwa0lFaWlWVVl1RmVrZ0Z6d05ENlZXZFRfdlZDRXA4UWJnLVJuSVRzT2NINVFKdG50UEF6YWZjWldYV2kw0gH3AUFVX3lxTE1nN0ZIS2pqNFdqdmROS2F4UzNQaXRyQ182azJXZXZTREtKUTBXcEI4QzlCWUtraFFfMWlRWGZmTUVGWnZ2U256SVRXUVdRMHZJa1ZYWHFRenotS2UzRlJMNGdaS2NydkhFckhFbjVvbmhYTXBzTkxTSDU0c1VKclNfMEhLZmRvUlJPbjBrUWZoMGU4bnJQakNSbTNmb0hFOGl1SjZJVjN0TzZPTmRHbV9ZbmdaOGFER29NVTBrSUVpaVZVWXVGZWtnRnp3TkQ2VldkVF92VkNFcDhRYmctUm5JVHNPY0g1UUp0bnRQQXphZmNaV1hXaTA?oc=5)
-
----
-
-### [AbbVie Reports Rapid Symptom Relief For Depression Candidate Bretisilocin And Positive Migraine Data](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNTk5tVUZ0ek16eERfTjNIZUFiNF84ZjhXc3RfOWtWNUp2alp4SV9JZEg0cWtDcG5mNnBGYkwzT3ZUNTJmS0NuLUFPSThRd2d2UmRKSWI4RUstc2NheGphYnZtTkI4WU0zR1dCM00zcmtVWk5aM1Q2MXFCeUh6OVJYbDJQd2tyQk9UbGFfTGtSTkhraUw3N2ttX01RMFUtdklFNzFTVUtjYzdMNmpIUUJGMGdrdXBfTTZCaUZGZ1lHak9pQnI5MG1NQ1ZtRm9WVW5xajJxQUhQU3dCMllPamFwa1l0aS1kOXpWN0hZZmdMUQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [TradingView](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNTk5tVUZ0ek16eERfTjNIZUFiNF84ZjhXc3RfOWtWNUp2alp4SV9JZEg0cWtDcG5mNnBGYkwzT3ZUNTJmS0NuLUFPSThRd2d2UmRKSWI4RUstc2NheGphYnZtTkI4WU0zR1dCM00zcmtVWk5aM1Q2MXFCeUh6OVJYbDJQd2tyQk9UbGFfTGtSTkhraUw3N2ttX01RMFUtdklFNzFTVUtjYzdMNmpIUUJGMGdrdXBfTTZCaUZGZ1lHak9pQnI5MG1NQ1ZtRm9WVW5xajJxQUhQU3dCMllPamFwa1l0aS1kOXpWN0hZZmdMUQ?oc=5)
 
 ---
 

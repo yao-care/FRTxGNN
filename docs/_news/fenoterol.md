@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Fenoterol. 8 indications prédites."
 permalink: /news/fenoterol/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Actualités sur Fenoterol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Fenoterol ?">
-<strong>Fenoterol</strong> compte actuellement <strong>28 articles d’actualité</strong> et 8 indications prédites.
+<strong>Fenoterol</strong> compte actuellement <strong>32 articles d’actualité</strong> et 8 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,47 @@ Cette page associe les indications prédites par l’IA pour Fenoterol aux derni
 <p><a href="{{ '/drugs/fenoterol/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (28)
+## Actualités associées (32)
+
+### [Nuisances sonores : les pots d’échappement « R-ONE » désormais interdits à Ziguinchor](https://news.google.com/rss/articles/CBMirwFBVV95cUxOVGhjTEdIVjE4cnFUT2VTeUYydU9DY3ZkQ282c2MyZmc1RHdzMWJ2X1QwS0NOTUV4WGhpaGdYSkFmdHZLOUJSSzFhVEVrand3NGdMZlpqNTlvb3BaSGZ5X2lLNURMYkFrZHV1bzZSYUNuWGVrYjFnMHhHWkFLTi1qRmhTWEJTYWlEQmdIZUpkQnpoNEFRTFhaODFTM09TcmRWTW5IS3NhTWNMdlk2YTlV?oc=5)
+
+2026-12-31 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
+
+Source: [Senego.com](https://news.google.com/rss/articles/CBMirwFBVV95cUxOVGhjTEdIVjE4cnFUT2VTeUYydU9DY3ZkQ282c2MyZmc1RHdzMWJ2X1QwS0NOTUV4WGhpaGdYSkFmdHZLOUJSSzFhVEVrand3NGdMZlpqNTlvb3BaSGZ5X2lLNURMYkFrZHV1bzZSYUNuWGVrYjFnMHhHWkFLTi1qRmhTWEJTYWlEQmdIZUpkQnpoNEFRTFhaODFTM09TcmRWTW5IS3NhTWNMdlk2YTlV?oc=5)
+
+---
+
+### [Tempête Eric ce 1er janvier : le réflexe de dix minutes pour protéger le mobilier de jardin et les pots des rafales à 130 km/h](https://news.google.com/rss/articles/CBMihAJBVV95cUxPbE5TbDZJZkRLbXZ2ZHVwS0t4bUlyQlM2QTJ3SnJPNzNZelFNUlM3c2RTUmNocXRlbmRwUlhQLUR1NUlPYXFyenBRTDBkeWFMd0JGMnkwcWZHLWt3dFdnVElYaHZ4ZWtFdFJLUEwyaFRORk5PVV9YcWlGN1Z4U2Q4VFhtWUQwUlVRRVRSTDM4UFQ3RDlVdGNPcUxaUXNINjNJWjJvTlgtN0dpLS1YdDhWOHk0WHZuUTl2ZkVKQmNYRnlsYU5GZ3Z2OTdIRTNZajdfdjZmaVdBMVhVNjZ1VFQ5b2laS1oxVGQ3TFhCdGhmZGZxS1dqVVlqTmY2TFFmSzRQQkVCMw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
+
+Source: [Peaches](https://news.google.com/rss/articles/CBMihAJBVV95cUxPbE5TbDZJZkRLbXZ2ZHVwS0t4bUlyQlM2QTJ3SnJPNzNZelFNUlM3c2RTUmNocXRlbmRwUlhQLUR1NUlPYXFyenBRTDBkeWFMd0JGMnkwcWZHLWt3dFdnVElYaHZ4ZWtFdFJLUEwyaFRORk5PVV9YcWlGN1Z4U2Q4VFhtWUQwUlVRRVRSTDM4UFQ3RDlVdGNPcUxaUXNINjNJWjJvTlgtN0dpLS1YdDhWOHk0WHZuUTl2ZkVKQmNYRnlsYU5GZ3Z2OTdIRTNZajdfdjZmaVdBMVhVNjZ1VFQ5b2laS1oxVGQ3TFhCdGhmZGZxS1dqVVlqTmY2TFFmSzRQQkVCMw?oc=5)
+
+---
+
+### [Un lanceur d’alerte affirme que le PDG de Supermicro était au courant des pots-de-vin versés à un inspecteur de Nvidia](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOXzdMSDJXVVVZbVgwQml2SVVrdlFoZ1hQWElZN0ZsYllYOFBBLWNkb21iZ0k0SFB0YVEwRVNibVJlYnd4LVdaZVJWUTNabG1EblhwVktKNUhYWHVoNzFwRE1Nd3piYkZDMjlENkM3ZlkwcDRVWGtpSjU2cEZiSkNEQ3BGYU1CUk5YYmM3ZnJWTXJqcXhXcXMtYTVGVFRpLTg2QUxJTnJrMmpneVJZMTFIdE5DemxTUTBhWmlILVRfSXpJbTQ0VmdfVXRIN2RMdkxjRnV3VWJSX3kwNDlOalBZZTFGUy0?oc=5)
+
+2026-12-31 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
+
+Source: [news.lavx.hu](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOXzdMSDJXVVVZbVgwQml2SVVrdlFoZ1hQWElZN0ZsYllYOFBBLWNkb21iZ0k0SFB0YVEwRVNibVJlYnd4LVdaZVJWUTNabG1EblhwVktKNUhYWHVoNzFwRE1Nd3piYkZDMjlENkM3ZlkwcDRVWGtpSjU2cEZiSkNEQ3BGYU1CUk5YYmM3ZnJWTXJqcXhXcXMtYTVGVFRpLTg2QUxJTnJrMmpneVJZMTFIdE5DemxTUTBhWmlILVRfSXpJbTQ0VmdfVXRIN2RMdkxjRnV3VWJSX3kwNDlOalBZZTFGUy0?oc=5)
+
+---
+
+### [Ziguinchor : interdiction des pots d’échappement « R-ONE » pour contrer le bruit des motos](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSjRCRmpPazhiTGk5c3pUUkQ2QjN0dkdtaWY2WktCY2VIdDVSaC1ZbHdaN09vaTNNa09JSWxfVTFzZExsWEhYelhZUDBfaGVfR1hIYm5jZm42MjZNaDNoMXZpczEzVXR0YWZKQTJNTTFrTmxNVDhnTjZmUFk2eDl1UnNTNmFkRHdEY3IzNTVPNHY2b0pQZXBjYk5IMm5rcE1qSVdjSkR4dkZSLU9hNkZqd2Vxd21BdU1O?oc=5)
+
+2026-12-31 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
+
+Source: [SeneNews](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSjRCRmpPazhiTGk5c3pUUkQ2QjN0dkdtaWY2WktCY2VIdDVSaC1ZbHdaN09vaTNNa09JSWxfVTFzZExsWEhYelhZUDBfaGVfR1hIYm5jZm42MjZNaDNoMXZpczEzVXR0YWZKQTJNTTFrTmxNVDhnTjZmUFk2eDl1UnNTNmFkRHdEY3IzNTVPNHY2b0pQZXBjYk5IMm5rcE1qSVdjSkR4dkZSLU9hNkZqd2Vxd21BdU1O?oc=5)
+
+---
 
 ### [Soyez vigilant face aux maladies auto-immunes, notamment au syndrome de Raynaud, qui peut provoquer une gangrène par temps extrêmement froid.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQcEFYOEZlUnpXNEFXOG1pN1EtaXFFNWV5TjR1OHl5Q0p3ZDlTSnFncUNWcjdqYkJiaW00OG1nQzd1aDB3V2JGWTRTUDlWS1ZNX181WThUS2VwMHdkbkJrNTJTdlhTSXlhalQ0NnBYSG1yQ2FvbU5HRUY3R1JYbFVBeU5JalpQRGp4TEJGQ0x6Q3BVc0ZZNjBlSUF3OA?oc=5)
 

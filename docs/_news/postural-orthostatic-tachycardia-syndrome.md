@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur POTS (postural orthostatic tachycardia syndrome)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur POTS (postural orthostatic tachycardia syndrome). 25 articles, 5 médicaments associés."
+description: "Actualités santé sur POTS (postural orthostatic tachycardia syndrome). 29 articles, 5 médicaments associés."
 permalink: /news/postural-orthostatic-tachycardia-syndrome/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Actualités sur POTS (postural orthostatic tachycardia syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent POTS (postural orthostatic tachycardia syndrome) ?">
-<strong>POTS (postural orthostatic tachycardia syndrome)</strong> compte actuellement <strong>25 articles d’actualité</strong> et 5 médicaments associés.
+<strong>POTS (postural orthostatic tachycardia syndrome)</strong> compte actuellement <strong>29 articles d’actualité</strong> et 5 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,39 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;POTS&nbsp;» 
 </ul>
 </div>
 
-## Actualités associées (25)
+## Actualités associées (29)
+
+### [Nuisances sonores : les pots d’échappement « R-ONE » désormais interdits à Ziguinchor](https://news.google.com/rss/articles/CBMirwFBVV95cUxOVGhjTEdIVjE4cnFUT2VTeUYydU9DY3ZkQ282c2MyZmc1RHdzMWJ2X1QwS0NOTUV4WGhpaGdYSkFmdHZLOUJSSzFhVEVrand3NGdMZlpqNTlvb3BaSGZ5X2lLNURMYkFrZHV1bzZSYUNuWGVrYjFnMHhHWkFLTi1qRmhTWEJTYWlEQmdIZUpkQnpoNEFRTFhaODFTM09TcmRWTW5IS3NhTWNMdlk2YTlV?oc=5)
+
+2026-12-31
+
+Source: [Senego.com](https://news.google.com/rss/articles/CBMirwFBVV95cUxOVGhjTEdIVjE4cnFUT2VTeUYydU9DY3ZkQ282c2MyZmc1RHdzMWJ2X1QwS0NOTUV4WGhpaGdYSkFmdHZLOUJSSzFhVEVrand3NGdMZlpqNTlvb3BaSGZ5X2lLNURMYkFrZHV1bzZSYUNuWGVrYjFnMHhHWkFLTi1qRmhTWEJTYWlEQmdIZUpkQnpoNEFRTFhaODFTM09TcmRWTW5IS3NhTWNMdlk2YTlV?oc=5)
+
+---
+
+### [Tempête Eric ce 1er janvier : le réflexe de dix minutes pour protéger le mobilier de jardin et les pots des rafales à 130 km/h](https://news.google.com/rss/articles/CBMihAJBVV95cUxPbE5TbDZJZkRLbXZ2ZHVwS0t4bUlyQlM2QTJ3SnJPNzNZelFNUlM3c2RTUmNocXRlbmRwUlhQLUR1NUlPYXFyenBRTDBkeWFMd0JGMnkwcWZHLWt3dFdnVElYaHZ4ZWtFdFJLUEwyaFRORk5PVV9YcWlGN1Z4U2Q4VFhtWUQwUlVRRVRSTDM4UFQ3RDlVdGNPcUxaUXNINjNJWjJvTlgtN0dpLS1YdDhWOHk0WHZuUTl2ZkVKQmNYRnlsYU5GZ3Z2OTdIRTNZajdfdjZmaVdBMVhVNjZ1VFQ5b2laS1oxVGQ3TFhCdGhmZGZxS1dqVVlqTmY2TFFmSzRQQkVCMw?oc=5)
+
+2026-12-31
+
+Source: [Peaches](https://news.google.com/rss/articles/CBMihAJBVV95cUxPbE5TbDZJZkRLbXZ2ZHVwS0t4bUlyQlM2QTJ3SnJPNzNZelFNUlM3c2RTUmNocXRlbmRwUlhQLUR1NUlPYXFyenBRTDBkeWFMd0JGMnkwcWZHLWt3dFdnVElYaHZ4ZWtFdFJLUEwyaFRORk5PVV9YcWlGN1Z4U2Q4VFhtWUQwUlVRRVRSTDM4UFQ3RDlVdGNPcUxaUXNINjNJWjJvTlgtN0dpLS1YdDhWOHk0WHZuUTl2ZkVKQmNYRnlsYU5GZ3Z2OTdIRTNZajdfdjZmaVdBMVhVNjZ1VFQ5b2laS1oxVGQ3TFhCdGhmZGZxS1dqVVlqTmY2TFFmSzRQQkVCMw?oc=5)
+
+---
+
+### [Un lanceur d’alerte affirme que le PDG de Supermicro était au courant des pots-de-vin versés à un inspecteur de Nvidia](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOXzdMSDJXVVVZbVgwQml2SVVrdlFoZ1hQWElZN0ZsYllYOFBBLWNkb21iZ0k0SFB0YVEwRVNibVJlYnd4LVdaZVJWUTNabG1EblhwVktKNUhYWHVoNzFwRE1Nd3piYkZDMjlENkM3ZlkwcDRVWGtpSjU2cEZiSkNEQ3BGYU1CUk5YYmM3ZnJWTXJqcXhXcXMtYTVGVFRpLTg2QUxJTnJrMmpneVJZMTFIdE5DemxTUTBhWmlILVRfSXpJbTQ0VmdfVXRIN2RMdkxjRnV3VWJSX3kwNDlOalBZZTFGUy0?oc=5)
+
+2026-12-31
+
+Source: [news.lavx.hu](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOXzdMSDJXVVVZbVgwQml2SVVrdlFoZ1hQWElZN0ZsYllYOFBBLWNkb21iZ0k0SFB0YVEwRVNibVJlYnd4LVdaZVJWUTNabG1EblhwVktKNUhYWHVoNzFwRE1Nd3piYkZDMjlENkM3ZlkwcDRVWGtpSjU2cEZiSkNEQ3BGYU1CUk5YYmM3ZnJWTXJqcXhXcXMtYTVGVFRpLTg2QUxJTnJrMmpneVJZMTFIdE5DemxTUTBhWmlILVRfSXpJbTQ0VmdfVXRIN2RMdkxjRnV3VWJSX3kwNDlOalBZZTFGUy0?oc=5)
+
+---
+
+### [Ziguinchor : interdiction des pots d’échappement « R-ONE » pour contrer le bruit des motos](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSjRCRmpPazhiTGk5c3pUUkQ2QjN0dkdtaWY2WktCY2VIdDVSaC1ZbHdaN09vaTNNa09JSWxfVTFzZExsWEhYelhZUDBfaGVfR1hIYm5jZm42MjZNaDNoMXZpczEzVXR0YWZKQTJNTTFrTmxNVDhnTjZmUFk2eDl1UnNTNmFkRHdEY3IzNTVPNHY2b0pQZXBjYk5IMm5rcE1qSVdjSkR4dkZSLU9hNkZqd2Vxd21BdU1O?oc=5)
+
+2026-12-31
+
+Source: [SeneNews](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSjRCRmpPazhiTGk5c3pUUkQ2QjN0dkdtaWY2WktCY2VIdDVSaC1ZbHdaN09vaTNNa09JSWxfVTFzZExsWEhYelhZUDBfaGVfR1hIYm5jZm42MjZNaDNoMXZpczEzVXR0YWZKQTJNTTFrTmxNVDhnTjZmUFk2eDl1UnNTNmFkRHdEY3IzNTVPNHY2b0pQZXBjYk5IMm5rcE1qSVdjSkR4dkZSLU9hNkZqd2Vxd21BdU1O?oc=5)
+
+---
 
 ### [Des pots d’accueils pour souhaiter la bienvenue aux vacanciers du Haut-Doubs](https://news.google.com/rss/articles/CBMipgFBVV95cUxQSHJVZlFXd2c0YWt3ek05RGFPaTRQYXg2NmJ0ckVneHlzNG9wN2swMy1rblpLMVFURW1ub3IxMEs3Z0ttemdvM0RfZkhyTVppX2FtRklfRmsxdTNvcnNaLWI2aS1KOFVZalF1R2NfemVWRllqNUI4Y3Z5T1oxdm5KX1NjNEFWTjE5QUgzLU11TVJhSTIxZVJIRjJ3UE5JM1BGSGgxb2tn?oc=5)
 

@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Amsacrine. 5 indications prédites."
 permalink: /news/amsacrine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-31
 ---
 
 # Actualités sur Amsacrine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Amsacrine ?">
-<strong>Amsacrine</strong> compte actuellement <strong>7 articles d’actualité</strong> et 5 indications prédites.
+<strong>Amsacrine</strong> compte actuellement <strong>9 articles d’actualité</strong> et 5 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ Cette page associe les indications prédites par l’IA pour Amsacrine aux derni
 <p><a href="{{ '/drugs/amsacrine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (7)
+## Actualités associées (9)
+
+### [Elle planche sur le cancer du myélome multiple, il bosse sur la fertilité... Qui sont ces deux professeurs du CHU de Toulouse récompensés par l'Académie nationale de médecine - Head Topics](https://news.google.com/rss/articles/CBMimwFBVV95cUxQSklXLW1VODZQaXF6cGtBb0tUQW1renBmWVN6Zng1UV9SdThhNkQ5YjFMRXo1SGJxcV9mYzA3Z3lGLWpTVUZrZ3Jpakc2MWZGb0VYeFR3TmJzYXYyMXluakxsQXFHblNCb05RYVg4eVpoMFdKWW1IblFxS0xTbGtiTTRXRDFuSTlKWXNTR3plMEZTaWphWWFjclVPTQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">Myélome multiple</span>
+
+<span class="news-basis">Lien: “Myélome multiple” → indication prédite «&nbsp;Myélome multiple (plasmocytome) (plasma cell myeloma)&nbsp;» (L5)</span>
+
+Source: [Head Topics](https://news.google.com/rss/articles/CBMimwFBVV95cUxQSklXLW1VODZQaXF6cGtBb0tUQW1renBmWVN6Zng1UV9SdThhNkQ5YjFMRXo1SGJxcV9mYzA3Z3lGLWpTVUZrZ3Jpakc2MWZGb0VYeFR3TmJzYXYyMXluakxsQXFHblNCb05RYVg4eVpoMFdKWW1IblFxS0xTbGtiTTRXRDFuSTlKWXNTR3plMEZTaWphWWFjclVPTQ?oc=5) · [ladepeche.fr](https://news.google.com/rss/articles/CBMiogJBVV95cUxQSWJBalhwZl9GRnNPQ29Yd3I5S3JIRmJvaVNrcFJMamtnSlNnRExxVmhJT1RYZVhKMFZaM0stSzRHSVFPc2x6amNEUjFzeUlYc3UwdGd3VHRaTjIzbXJMR3RPOEg5dzg3WWh0TzVQNXRIQ25RVW94S3VvQjlqQURtekwzWG05S28wUE5HZVRjb0JmMDJ1c2FFeUYwSVYtYXJXelNkNm9nWlNEYTJfdy12a2wzbzhYUEVPd1Vvamc1MGFqQm1ZZzRSRnBqOXVhanpsV09TWmI3LUNzaFJYQ1FEZW1FS3BFQ3hpVGU3SnNxZWpvTVVlTkQxSXVnZnluZWJzYUEtcEl0Zjh0TkFYUXRNZG5GaTF4NjEwM3Z6NF9nT2JMUQ?oc=5)
+
+---
+
+### [L’Arabie saoudite autorise le FUCASO d’IASO Bio contre le myélome multiple](https://news.google.com/rss/articles/CBMikwFBVV95cUxObDBmRGsxVDhkT0NObi1TUl9iVlF2YzVmQlBjT1BTUEpsRlJyQ2R1RXJ4M1E5ZkRSSDhaRktUSG9jY0NOUkxoT2k5eWZvdEw3eFJkUnFMTHphYWtMMlh5elczU1A2WjFrMi1WUWtZZmpjdWQzX2gxYm52c2FzNjlIZEhtUEZ0OVdQV2hUdXVQb202MWM?oc=5)
+
+2026-12-29 <span class="news-indication-tag">Myélome multiple</span>
+
+<span class="news-basis">Lien: “Myélome multiple” → indication prédite «&nbsp;Myélome multiple (plasmocytome) (plasma cell myeloma)&nbsp;» (L5)</span>
+
+Source: [Securities.io](https://news.google.com/rss/articles/CBMikwFBVV95cUxObDBmRGsxVDhkT0NObi1TUl9iVlF2YzVmQlBjT1BTUEpsRlJyQ2R1RXJ4M1E5ZkRSSDhaRktUSG9jY0NOUkxoT2k5eWZvdEw3eFJkUnFMTHphYWtMMlh5elczU1A2WjFrMi1WUWtZZmpjdWQzX2gxYm52c2FzNjlIZEhtUEZ0OVdQV2hUdXVQb202MWM?oc=5)
+
+---
 
 ### [Bronchite hivernale : pourquoi les antibiotiques restent rares - Dosya Haber](https://news.google.com/rss/articles/CBMipgFBVV95cUxPd2ppTWpDSlZxZkpWVUVZRENGX1VkcFRBWmNneDVWZElEQ1pWZ3llTVdBdVVKMnd0THhUNkZhcVp0Y3ZKb1YwMVdFYmotUkN1SzZDb2FrdkRpUTk2TjJpWkE1d0NkNXFxN1RLOXBrUElIQm11LWwxdkRDX3lucDZsWnA2eDJUSEJaanNObm9SMTdMdmdsX3VnSlhkZ2RFSkhjOEdvN0d3?oc=5)
 

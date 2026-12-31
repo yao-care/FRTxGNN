@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Prasugrel. 9 indications prédites."
 permalink: /news/prasugrel/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-31
 ---
 
 # Actualités sur Prasugrel
@@ -42,6 +42,16 @@ Cette page associe les indications prédites par l’IA pour Prasugrel aux derni
 </div>
 
 ## Actualités associées (50)
+
+### [Le village de la lèpre – Un lieu où les souvenirs persistent.](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QUUdnZ2ctaFFBYlhnTW54QmxRbDcxT09FV1JkWEYyWkR1N0lpV0llend1d2o1RG1WRkFOWlowTXduV2lKUUV1c185QVFmbGNDRmR1aEdDLUNmZklzTmNNNE90ajRHbHo5?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Lèpre</span>
+
+<span class="news-basis">Lien: “Lèpre” → indication prédite «&nbsp;Lèpre (leprosy)&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QUUdnZ2ctaFFBYlhnTW54QmxRbDcxT09FV1JkWEYyWkR1N0lpV0llend1d2o1RG1WRkFOWlowTXduV2lKUUV1c185QVFmbGNDRmR1aEdDLUNmZklzTmNNNE90ajRHbHo5?oc=5)
+
+---
 
 ### [Une canette de Coca-Cola pour calmer une migraine ? Ce que dit la science sur cette étonnante astuce - Passeport Santé](https://news.google.com/rss/articles/CBMihwFBVV95cUxNVXZjUWQ1bzZPSzVDWkFFYnFGWHpvMEtqWGZXU1FOMVhiUkRxeldsSWVHV2d3b0FReElTNElKelI1S0RQMDEta0Q1WmZIVGNhQ0t5WlAybm9aU3pYaEFLMGE0SzZ6eEhmY1RTeURUZzFfNWJfdl9pRG5CNEpYWjhLaU5nT2VUSkE?oc=5)
 
@@ -530,16 +540,6 @@ Source: [franceinfo](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVUZWOX
 <span class="news-basis">Lien: “migraines” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [Mutualité Française Occitanie](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRk1mNU9KVXlOQURsOWNjX2d0X0ZVS3IzWTd1WHQtZ2gtZEcwZjBhdDlqWHdzV0xnNmo0OENGc2ZrUmFTWVl6Q3Z1X29QV2wtYXF4X2FTc3FOcDgta01feEhYM0EzMTBwU2NHWTZqRkVQcHY2YXQzMXR0Y1VxRFNVMmkzTzd4YUxqZnVyMC01UG9QMkplMHJwRUp4ZmJnQlZVWWJkRVpBNkVUa0Z0WDl1RFNCVmlRSnBMTHJjeXVTNWhPcEFKamR2ZWNDTXhaR2JNYXg4Qk1EdmRlcEFPekE?oc=5)
-
----
-
-### [Ocular Migraine (2023)](https://news.google.com/rss/articles/CBMidEFVX3lxTE51ZlNmTE1iYW5NYVJudDI5MTAzaW9QQmpjRkpZZ2dMQ25qQWhLYWFMVm9ERkF3VjFoUjlaWWUxeDF6anA5cFY2SGhSOTBXaTdvUHhSUklNdlZpZV8wU0pUQkU3dGFtN25zRG1tYS1XN3R3QWhS?oc=5)
-
-2026-12-04 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [IMDb](https://news.google.com/rss/articles/CBMidEFVX3lxTE51ZlNmTE1iYW5NYVJudDI5MTAzaW9QQmpjRkpZZ2dMQ25qQWhLYWFMVm9ERkF3VjFoUjlaWWUxeDF6anA5cFY2SGhSOTBXaTdvUHhSUklNdlZpZV8wU0pUQkU3dGFtN25zRG1tYS1XN3R3QWhS?oc=5)
 
 ---
 

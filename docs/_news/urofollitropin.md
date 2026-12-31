@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Urofollitropin. 9 indications prédites."
 permalink: /news/urofollitropin/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
 # Actualités sur Urofollitropin
@@ -42,6 +42,46 @@ Cette page associe les indications prédites par l’IA pour Urofollitropin aux 
 </div>
 
 ## Actualités associées (50)
+
+### [Nuisances sonores : les pots d’échappement « R-ONE » désormais interdits à Ziguinchor](https://news.google.com/rss/articles/CBMirwFBVV95cUxOVGhjTEdIVjE4cnFUT2VTeUYydU9DY3ZkQ282c2MyZmc1RHdzMWJ2X1QwS0NOTUV4WGhpaGdYSkFmdHZLOUJSSzFhVEVrand3NGdMZlpqNTlvb3BaSGZ5X2lLNURMYkFrZHV1bzZSYUNuWGVrYjFnMHhHWkFLTi1qRmhTWEJTYWlEQmdIZUpkQnpoNEFRTFhaODFTM09TcmRWTW5IS3NhTWNMdlk2YTlV?oc=5)
+
+2026-12-31 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
+
+Source: [Senego.com](https://news.google.com/rss/articles/CBMirwFBVV95cUxOVGhjTEdIVjE4cnFUT2VTeUYydU9DY3ZkQ282c2MyZmc1RHdzMWJ2X1QwS0NOTUV4WGhpaGdYSkFmdHZLOUJSSzFhVEVrand3NGdMZlpqNTlvb3BaSGZ5X2lLNURMYkFrZHV1bzZSYUNuWGVrYjFnMHhHWkFLTi1qRmhTWEJTYWlEQmdIZUpkQnpoNEFRTFhaODFTM09TcmRWTW5IS3NhTWNMdlk2YTlV?oc=5)
+
+---
+
+### [Tempête Eric ce 1er janvier : le réflexe de dix minutes pour protéger le mobilier de jardin et les pots des rafales à 130 km/h](https://news.google.com/rss/articles/CBMihAJBVV95cUxPbE5TbDZJZkRLbXZ2ZHVwS0t4bUlyQlM2QTJ3SnJPNzNZelFNUlM3c2RTUmNocXRlbmRwUlhQLUR1NUlPYXFyenBRTDBkeWFMd0JGMnkwcWZHLWt3dFdnVElYaHZ4ZWtFdFJLUEwyaFRORk5PVV9YcWlGN1Z4U2Q4VFhtWUQwUlVRRVRSTDM4UFQ3RDlVdGNPcUxaUXNINjNJWjJvTlgtN0dpLS1YdDhWOHk0WHZuUTl2ZkVKQmNYRnlsYU5GZ3Z2OTdIRTNZajdfdjZmaVdBMVhVNjZ1VFQ5b2laS1oxVGQ3TFhCdGhmZGZxS1dqVVlqTmY2TFFmSzRQQkVCMw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
+
+Source: [Peaches](https://news.google.com/rss/articles/CBMihAJBVV95cUxPbE5TbDZJZkRLbXZ2ZHVwS0t4bUlyQlM2QTJ3SnJPNzNZelFNUlM3c2RTUmNocXRlbmRwUlhQLUR1NUlPYXFyenBRTDBkeWFMd0JGMnkwcWZHLWt3dFdnVElYaHZ4ZWtFdFJLUEwyaFRORk5PVV9YcWlGN1Z4U2Q4VFhtWUQwUlVRRVRSTDM4UFQ3RDlVdGNPcUxaUXNINjNJWjJvTlgtN0dpLS1YdDhWOHk0WHZuUTl2ZkVKQmNYRnlsYU5GZ3Z2OTdIRTNZajdfdjZmaVdBMVhVNjZ1VFQ5b2laS1oxVGQ3TFhCdGhmZGZxS1dqVVlqTmY2TFFmSzRQQkVCMw?oc=5)
+
+---
+
+### [Un lanceur d’alerte affirme que le PDG de Supermicro était au courant des pots-de-vin versés à un inspecteur de Nvidia](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOXzdMSDJXVVVZbVgwQml2SVVrdlFoZ1hQWElZN0ZsYllYOFBBLWNkb21iZ0k0SFB0YVEwRVNibVJlYnd4LVdaZVJWUTNabG1EblhwVktKNUhYWHVoNzFwRE1Nd3piYkZDMjlENkM3ZlkwcDRVWGtpSjU2cEZiSkNEQ3BGYU1CUk5YYmM3ZnJWTXJqcXhXcXMtYTVGVFRpLTg2QUxJTnJrMmpneVJZMTFIdE5DemxTUTBhWmlILVRfSXpJbTQ0VmdfVXRIN2RMdkxjRnV3VWJSX3kwNDlOalBZZTFGUy0?oc=5)
+
+2026-12-31 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
+
+Source: [news.lavx.hu](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOXzdMSDJXVVVZbVgwQml2SVVrdlFoZ1hQWElZN0ZsYllYOFBBLWNkb21iZ0k0SFB0YVEwRVNibVJlYnd4LVdaZVJWUTNabG1EblhwVktKNUhYWHVoNzFwRE1Nd3piYkZDMjlENkM3ZlkwcDRVWGtpSjU2cEZiSkNEQ3BGYU1CUk5YYmM3ZnJWTXJqcXhXcXMtYTVGVFRpLTg2QUxJTnJrMmpneVJZMTFIdE5DemxTUTBhWmlILVRfSXpJbTQ0VmdfVXRIN2RMdkxjRnV3VWJSX3kwNDlOalBZZTFGUy0?oc=5)
+
+---
+
+### [Ziguinchor : interdiction des pots d’échappement « R-ONE » pour contrer le bruit des motos](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSjRCRmpPazhiTGk5c3pUUkQ2QjN0dkdtaWY2WktCY2VIdDVSaC1ZbHdaN09vaTNNa09JSWxfVTFzZExsWEhYelhZUDBfaGVfR1hIYm5jZm42MjZNaDNoMXZpczEzVXR0YWZKQTJNTTFrTmxNVDhnTjZmUFk2eDl1UnNTNmFkRHdEY3IzNTVPNHY2b0pQZXBjYk5IMm5rcE1qSVdjSkR4dkZSLU9hNkZqd2Vxd21BdU1O?oc=5)
+
+2026-12-31 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
+
+Source: [SeneNews](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSjRCRmpPazhiTGk5c3pUUkQ2QjN0dkdtaWY2WktCY2VIdDVSaC1ZbHdaN09vaTNNa09JSWxfVTFzZExsWEhYelhZUDBfaGVfR1hIYm5jZm42MjZNaDNoMXZpczEzVXR0YWZKQTJNTTFrTmxNVDhnTjZmUFk2eDl1UnNTNmFkRHdEY3IzNTVPNHY2b0pQZXBjYk5IMm5rcE1qSVdjSkR4dkZSLU9hNkZqd2Vxd21BdU1O?oc=5)
+
+---
 
 ### [Une canette de Coca-Cola pour calmer une migraine ? Ce que dit la science sur cette étonnante astuce - Passeport Santé](https://news.google.com/rss/articles/CBMihwFBVV95cUxNVXZjUWQ1bzZPSzVDWkFFYnFGWHpvMEtqWGZXU1FOMVhiUkRxeldsSWVHV2d3b0FReElTNElKelI1S0RQMDEta0Q1WmZIVGNhQ0t5WlAybm9aU3pYaEFLMGE0SzZ6eEhmY1RTeURUZzFfNWJfdl9pRG5CNEpYWjhLaU5nT2VUSkE?oc=5)
 
@@ -500,46 +540,6 @@ Source: [Frandroid](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbVhmbFd
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [Zonebourse Suisse](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQTmU5NlVRakFxZW03UXJEaF9qa0pGUVcyUWwxaVYzZXNCSWJGTWIzaXh1QnU0Xy1uWGxkeGwtM0V6QjdhX2NjZzc2OXZYMlVSWnFqemQ3TDJzdWlMQU45WTNHV25oRGhEWHRjbmxfXzU4YmNIWkNURGJwT1NueTJQUWs5ZXluQW85V1J4bE8xY0I0ZGptSTY5MXdzQWNQTW5Jd2ZaRVp0djVpR0t0VEpXSjlwWlU3YlJCYXVlZVE5Rzh4TXFkai1JdVJVY1JLT1h1ZldHN2tKTG1qeXVpek10aHJXdVZGZi1zN0VMT0U5WE9EUQ?oc=5)
-
----
-
-### [Migraine : une nouvelle toxine botulique aux portes de l'autorisation de mise sur le marché](https://news.google.com/rss/articles/CBMixwFBVV95cUxQNFZIMVVRTnctZVljcDRWelUtaWRVREUzblJwcmlFYzhFanNmTF9PSmJjUWp5SlAtM3FFRl9hR0h5OG9TS0xyN0Q4YWFldzZTd0FMR3RLbVk0Tk1yYXNaZVVzbDZCTEZ5ekFCc1RlajNnR1VYU2ZpMS1vdWtaa3ByLUtrdWo3TkJnd2F5OHI2c1dyb3h0dE04NVRVdnRTNTV5WG5nU1lIRWsyVEJKT3ZrZDcwUl8zdUpXTi1Pek1ieGRKV0ZpTC1B?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Whatsupdoc](https://news.google.com/rss/articles/CBMixwFBVV95cUxQNFZIMVVRTnctZVljcDRWelUtaWRVREUzblJwcmlFYzhFanNmTF9PSmJjUWp5SlAtM3FFRl9hR0h5OG9TS0xyN0Q4YWFldzZTd0FMR3RLbVk0Tk1yYXNaZVVzbDZCTEZ5ekFCc1RlajNnR1VYU2ZpMS1vdWtaa3ByLUtrdWo3TkJnd2F5OHI2c1dyb3h0dE04NVRVdnRTNTV5WG5nU1lIRWsyVEJKT3ZrZDcwUl8zdUpXTi1Pek1ieGRKV0ZpTC1B?oc=5)
-
----
-
-### [AbbVie publie des résultats complets positifs de phase 3 pour Aquipta dans la prévention de la migraine menstruelle - Zonebourse Suisse](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQdjhTWVR5TG9MMVFHMnN1NG9OSE9INU9oeDVwcUU5dVZXRHdmOEhPTHZkUXRNQ01rUWViUFVfaFB1eWZ2ejBsVHdSSFhsQ3dxVFJGMHJIc2JPZEp6OU1OYkxTMTF4M3dyQUFBV0Z6aWpUeFQ2TDdOR1g4UkhGaTJMcHNzZm9ycFBHUWJHbVIzM0h3U2o3dV90cXpURGZRMFZ5Wm1IU2gteV90SW1LNWdzUGt0clJ3Q3lkeEF0dGxrUmpOUWpTb1hYd0N4cWFyVURQdWFadldXR2ZNcW0zbGlBbFRRNW0zU0ZMNFJYUTRPam5qQQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Zonebourse Suisse](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQdjhTWVR5TG9MMVFHMnN1NG9OSE9INU9oeDVwcUU5dVZXRHdmOEhPTHZkUXRNQ01rUWViUFVfaFB1eWZ2ejBsVHdSSFhsQ3dxVFJGMHJIc2JPZEp6OU1OYkxTMTF4M3dyQUFBV0Z6aWpUeFQ2TDdOR1g4UkhGaTJMcHNzZm9ycFBHUWJHbVIzM0h3U2o3dV90cXpURGZRMFZ5Wm1IU2gteV90SW1LNWdzUGt0clJ3Q3lkeEF0dGxrUmpOUWpTb1hYd0N4cWFyVURQdWFadldXR2ZNcW0zbGlBbFRRNW0zU0ZMNFJYUTRPam5qQQ?oc=5)
-
----
-
-### [Avec sa toxine botulique, Ipsen démontre l'efficacité de son traitement contre les migraines - Les Echos](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPQkoyNkd4Z0k5RlNHX0NWSDJ5c0txRndxS3NqTEJ5dlBfNzJ0bm5xS00wQ2JsbTBqeVFwNlhEZ1dRcTV3bVFKWTdfc3pEa0pzQUJpaHYtSjI0czB0VHliYUkwMzVkQkx3c1FOOFg4UV80TE9wQXJxVVBFS3M3S29SODdFXzdvOHBzYjI0Z1liVVVSTjJOam5GbkhCdHlhVXdYOXJwR2xBRkJZM2tkMHR1YklVNWJOOEVSV3p0ZHJXSHVucXc1NXk5NVc0bVcyaF9tV1QxMFlLNUtqR0FndC1uaUxpUERKOHNJRnpZcURB?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraines</span>
-
-<span class="news-basis">Lien: “migraines” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Les Echos](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPQkoyNkd4Z0k5RlNHX0NWSDJ5c0txRndxS3NqTEJ5dlBfNzJ0bm5xS00wQ2JsbTBqeVFwNlhEZ1dRcTV3bVFKWTdfc3pEa0pzQUJpaHYtSjI0czB0VHliYUkwMzVkQkx3c1FOOFg4UV80TE9wQXJxVVBFS3M3S29SODdFXzdvOHBzYjI0Z1liVVVSTjJOam5GbkhCdHlhVXdYOXJwR2xBRkJZM2tkMHR1YklVNWJOOEVSV3p0ZHJXSHVucXc1NXk5NVc0bVcyaF9tV1QxMFlLNUtqR0FndC1uaUxpUERKOHNJRnpZcURB?oc=5)
-
----
-
-### [Ipsen : Dysport réussit sa phase III dans la migraine chronique, résultat partiel en épisodique - Idéal Investisseur](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcG13UGh4T2VJbWlXdnc2RHo2Tno1MnY4dy16cG1rclk0TDU2YWtZdWtpVU1qZUpuZnN4WWI5S1g3dmNDVVlnaURTYkNFeXhFeXlPM1FEQ3g1Rm5uejFsQTBXcnRLd2hEcVhNVnRPNUpVaWc3OEpnbDdMdkZrb2t1aXFSU21LemFKUEktcl96aVNKOFF5VEplbU42YlQ1aF82bnlnQ2RaQVMyNG93LWJLRTZpWnFNS3UzUU1ZS2c2Nl9qbkN4Xzk5Wm5uWXZlTlRVczJpRHB4RGE3TnZZZjRWTw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Idéal Investisseur](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcG13UGh4T2VJbWlXdnc2RHo2Tno1MnY4dy16cG1rclk0TDU2YWtZdWtpVU1qZUpuZnN4WWI5S1g3dmNDVVlnaURTYkNFeXhFeXlPM1FEQ3g1Rm5uejFsQTBXcnRLd2hEcVhNVnRPNUpVaWc3OEpnbDdMdkZrb2t1aXFSU21LemFKUEktcl96aVNKOFF5VEplbU42YlQ1aF82bnlnQ2RaQVMyNG93LWJLRTZpWnFNS3UzUU1ZS2c2Nl9qbkN4Xzk5Wm5uWXZlTlRVczJpRHB4RGE3TnZZZjRWTw?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Actualités sur bipolarité (bipolar disorder)"
+title: "Actualités sur trouble bipolaire (bipolar disorder)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur bipolarité (bipolar disorder). 7 articles, 1 médicaments associés."
+description: "Actualités santé sur trouble bipolaire (bipolar disorder). 8 articles, 1 médicaments associés."
 permalink: /news/bipolar-disorder/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
-# Actualités sur bipolarité (bipolar disorder)
+# Actualités sur trouble bipolaire (bipolar disorder)
 
 [← Retour à l’aperçu des actualités]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Quelles actualités concernent bipolarité (bipolar disorder) ?">
-<strong>bipolarité (bipolar disorder)</strong> compte actuellement <strong>7 articles d’actualité</strong> et 1 médicaments associés.
+<p class="key-answer" data-question="Quelles actualités concernent trouble bipolaire (bipolar disorder) ?">
+<strong>trouble bipolaire (bipolar disorder)</strong> compte actuellement <strong>8 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
-Cette page rassemble les dernières actualités santé sur «&nbsp;bipolarité&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
+Cette page rassemble les dernières actualités santé sur «&nbsp;trouble bipolaire&nbsp;» et répertorie séparément les médicaments de la base FRTxGNN dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;bipolarité&n
 </ul>
 </div>
 
-## Actualités associées (7)
+## Actualités associées (8)
+
+### [Erreur de diagnostic, traité à tort pour Alzheimer, Parkinson ou un trouble bipolaire : prouver la faute et être indemnisé - Hassan KOHEN](https://news.google.com/rss/articles/CBMixgFBVV95cUxPT0U4c0p5V2YzMThKQXNobDNCRWpRZFVpdm13dGVaaThIcE5ReHJyVW92SUJjSFFvOU1BdVhJTV96WFQyYnFOUDV3UlBKMzAwMWpsYm9EOVFYMERGLVpaQUpoei1JakFDVXNsTDRoY3FKWmR6OUQ5bE01TldQdG5wYnJjN0Rpc3JzWjRvUk9xckx5NFRqUFQ5b0ZLWTVZVndIdlFQTGhNa20zTlVwYm9wNkIyRS05dmdvYXlrRXZZT0ctZlozTEE?oc=5)
+
+2026-12-29
+
+Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMixgFBVV95cUxPT0U4c0p5V2YzMThKQXNobDNCRWpRZFVpdm13dGVaaThIcE5ReHJyVW92SUJjSFFvOU1BdVhJTV96WFQyYnFOUDV3UlBKMzAwMWpsYm9EOVFYMERGLVpaQUpoei1JakFDVXNsTDRoY3FKWmR6OUQ5bE01TldQdG5wYnJjN0Rpc3JzWjRvUk9xckx5NFRqUFQ5b0ZLWTVZVndIdlFQTGhNa20zTlVwYm9wNkIyRS05dmdvYXlrRXZZT0ctZlozTEE?oc=5)
+
+---
 
 ### [« Je les lis tous » : ces centaines de messages reçus par Nicolas Demorand après avoir révélé sa bipolarité](https://news.google.com/rss/articles/CBMiogFBVV95cUxOZnpZMVNVZzhNLVRxWFBlY3V3dEk5U19MbXNhZTBwSXF2WThkR3hvZVdkX3RHcldPbEVPaXQ1M0ptajYyWlNDaUg1ZFVUZUlvNXd4OVZoY1lhZGhyeERHUjc4ay12WVNWSDNXOGZGUTFLd0ZtUXJrYi1fR0dseUY3Nkc4blBtbDNQWURoSDR4bXNCTUtqRWhianFUeGd6UkNaeGc?oc=5)
 

@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Rifabutin. 10 indications prédites."
 permalink: /news/rifabutin/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Actualités sur Rifabutin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Rifabutin ?">
-<strong>Rifabutin</strong> compte actuellement <strong>11 articles d’actualité</strong> et 10 indications prédites.
+<strong>Rifabutin</strong> compte actuellement <strong>12 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Cette page associe les indications prédites par l’IA pour Rifabutin aux derni
 <p><a href="{{ '/drugs/rifabutin/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (11)
+## Actualités associées (12)
+
+### [Le village de la lèpre – Un lieu où les souvenirs persistent.](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QUUdnZ2ctaFFBYlhnTW54QmxRbDcxT09FV1JkWEYyWkR1N0lpV0llend1d2o1RG1WRkFOWlowTXduV2lKUUV1c185QVFmbGNDRmR1aEdDLUNmZklzTmNNNE90ajRHbHo5?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Lèpre</span>
+
+<span class="news-basis">Lien: “Lèpre” → indication prédite «&nbsp;Lèpre (leprosy)&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QUUdnZ2ctaFFBYlhnTW54QmxRbDcxT09FV1JkWEYyWkR1N0lpV0llend1d2o1RG1WRkFOWlowTXduV2lKUUV1c185QVFmbGNDRmR1aEdDLUNmZklzTmNNNE90ajRHbHo5?oc=5)
+
+---
 
 ### [Le médecin, le prenant pour une conjonctivite ordinaire, a mis en garde contre le risque d'ulcère cornéen.](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcXFyR29HZjVXazBadXdJNjhHakp3dzFpVzZycGgwOFg3bXhrYXhKdnBoT00xTEh5a2RIbFBWT21ib21pQWFObFUwd2lnWjJ5eVFqWlJfcDZjMjgxSEFJX2hDbzlpMlJENFc2NElZSlpjTlJkX1VYY2xmNUVYU01FS1FaTlJwSUVIQUhVSlM4dy1Bc00tdFZKaA?oc=5)
 

@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Aprepitant. 10 indications prédites."
 permalink: /news/aprepitant/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-31
 ---
 
 # Actualités sur Aprepitant
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Aprepitant ?">
-<strong>Aprepitant</strong> compte actuellement <strong>9 articles d’actualité</strong> et 10 indications prédites.
+<strong>Aprepitant</strong> compte actuellement <strong>10 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Cette page associe les indications prédites par l’IA pour Aprepitant aux dern
 <p><a href="{{ '/drugs/aprepitant/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (9)
+## Actualités associées (10)
+
+### [Le village de la lèpre – Un lieu où les souvenirs persistent.](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QUUdnZ2ctaFFBYlhnTW54QmxRbDcxT09FV1JkWEYyWkR1N0lpV0llend1d2o1RG1WRkFOWlowTXduV2lKUUV1c185QVFmbGNDRmR1aEdDLUNmZklzTmNNNE90ajRHbHo5?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Lèpre</span>
+
+<span class="news-basis">Lien: “Lèpre” → indication prédite «&nbsp;Lèpre (leprosy)&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QUUdnZ2ctaFFBYlhnTW54QmxRbDcxT09FV1JkWEYyWkR1N0lpV0llend1d2o1RG1WRkFOWlowTXduV2lKUUV1c185QVFmbGNDRmR1aEdDLUNmZklzTmNNNE90ajRHbHo5?oc=5)
+
+---
 
 ### [Son cimetière a disparu : à Montbron, cette chapelle est le dernier vestige de la lèpre et de la peste - Charente Libre](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOeUNvbEF2aEdSTEJKNm95c0tpQVpJeFRabkxPWmJER2RMZmJ0WTZ0bUpxemlpcUdlc1ZMNk14a21IMl9yemNHZVhwUmczTUhrdkgwQUt0dTltUjZMRW4zLWJtOTJXZ01idURPOHZpdWRUZVZHSjV4SldVdEo1akNFRUhTZVN4YkZxV0sxRUpXTHMtbXdod2l3eU1GWHU2ZTNkTWtCV283bFdKeTVEVURTRVJxTUx5VTdvOWlPS0VIWTRYOWRKcHozT2M3SndILTl0VUM5RmxqcWZlVjk4Unh1WExGUk1mbWpMNWEzZWw4MS0?oc=5)
 

@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Carfilzomib. 5 indications prédites."
 permalink: /news/carfilzomib/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Actualités sur Carfilzomib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Carfilzomib ?">
-<strong>Carfilzomib</strong> compte actuellement <strong>16 articles d’actualité</strong> et 5 indications prédites.
+<strong>Carfilzomib</strong> compte actuellement <strong>14 articles d’actualité</strong> et 5 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ Cette page associe les indications prédites par l’IA pour Carfilzomib aux der
 <p><a href="{{ '/drugs/carfilzomib/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (16)
+## Actualités associées (14)
 
 ### [Cancer du pancréas, mélanome et hépatite B marquent les avancées sanitaires de 2026](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdTVTRFVMODRQVHZjdFd6ancyUDFFd1VvUnNLdGZDRlE0RVNTMDUzM1pwQjZDdVFTOHlkeWxIMDJuUHRrdDMyS3BIUE0wMmE5dTVDWEo3a1pwTUp2U1NydmFkRjhlTkctM21KWlJjTHQtZXFmaUZucDFrVnRfcG9QWWxQck5DZnVEZzhCQnpqN095ckdvSU9JVmV6LTU2QnR5VGY5MlNfRllDYVVUZjY5NmdXU0NvZFQw0gG-AUFVX3lxTE1MbmUtVFdnTXRodG5jODJ3M3REX3B2cVhBbEg4RGZWUmEtZlQ1NlpvSGNjQTQ3T0JNWVNnYnhTajcwLWw3LVpTSk80TDdMRjRSQWxHU0tYS0lmVXUwWk1XcW81NXJRaGZvck5rblpESlZ5X0pqMV9CdnRCTHFoLXo1d2tMRzN3VGxpbGY4dzVNTy0wUC00V1BvTFQ4Q0FQOHZ4T2FuRnZGUTRtS1lpUkx3VHZUTW5ZTDI4S0hFVWc?oc=5)
 
@@ -176,26 +176,6 @@ Source: [Le Tribunal du Net](https://news.google.com/rss/articles/CBMijwFBVV95cU
 <span class="news-basis">Lien: “mélanome” → indication prédite «&nbsp;melanoma&nbsp;» (L5)</span>
 
 Source: [Le Temps](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNek5CNFR2TVBCWTNCNkpITUNtOWxyc2g3N2tna1FEbFVVcVNlQTVUblVtaGFQVWJtRWlKYi1tV1d5NFZVdjNQUmoyN0RqU2JlODl2WFFCODd5TEM2UGktRlcwaUxrOEZmZ2hxc0dVQ251djQ2UnFlOF9yc2tnblRLVlh1Y1NfY2tUT25WaWlvRGNIamdwZmJSZzV6VlZYREZYaEVyajhkTXgySkhWYm5GTjkyc1ZPOTRKREVZeUYzaXNQejJFNmNBUGV6WkZ3OWtZTk9zVTZ3?oc=5)
-
----
-
-### [MDNA11 : Un espoir renouvelé contre le mélanome réfractaire - Il Mattino](https://news.google.com/rss/articles/CBMinwFBVV95cUxPZVdyWW5sX0tTY2syQy1ybFhkd2U3a0tLWTUzMl9ydkYwNm1QTzQ5RV9DQm9mNlJqZVpLeVlqeE0yY3kyb2RBWTZHZlZyUmdQdV9mOGlqcW5wZDBEa2dURnZPamZQM0wtUHlYdE9nU1pQT2hDaXVkSHRzZ3hneWkxcnZBbDZwTEpKV1FjSGF5YlZ4Q05YbGthTXN4ejlWRFnSAaQBQVVfeXFMUGhEVTBtZzlOeWoza0IxOEFUVVp2OGhZbEV5a2YyU0gxYThYSF9CeWNjbTBFa2d1eXJGbHlFYjk3TWpXNXFkUWZWa0lyTGZZWlJXdE1pemhENWd2VV8tR3Q0am1pRURTTmhvdHB2dnowZmd0Z0xDQmowVWZROENoazdtNXhaa1dpYXJjdkVpd1FfTkk3b1dxUFc5VGxWVGFMMTJ0dUM?oc=5)
-
-2026-12-01 <span class="news-indication-tag">mélanome</span>
-
-<span class="news-basis">Lien: “mélanome” → indication prédite «&nbsp;melanoma&nbsp;» (L5)</span>
-
-Source: [Il Mattino](https://news.google.com/rss/articles/CBMinwFBVV95cUxPZVdyWW5sX0tTY2syQy1ybFhkd2U3a0tLWTUzMl9ydkYwNm1QTzQ5RV9DQm9mNlJqZVpLeVlqeE0yY3kyb2RBWTZHZlZyUmdQdV9mOGlqcW5wZDBEa2dURnZPamZQM0wtUHlYdE9nU1pQT2hDaXVkSHRzZ3hneWkxcnZBbDZwTEpKV1FjSGF5YlZ4Q05YbGthTXN4ejlWRFnSAaQBQVVfeXFMUGhEVTBtZzlOeWoza0IxOEFUVVp2OGhZbEV5a2YyU0gxYThYSF9CeWNjbTBFa2d1eXJGbHlFYjk3TWpXNXFkUWZWa0lyTGZZWlJXdE1pemhENWd2VV8tR3Q0am1pRURTTmhvdHB2dnowZmd0Z0xDQmowVWZROENoazdtNXhaa1dpYXJjdkVpd1FfTkk3b1dxUFc5VGxWVGFMMTJ0dUM?oc=5)
-
----
-
-### [Mélanome : peut-on faire confiance au dépistage en pharmacie ? - Pourquoi Docteur](https://news.google.com/rss/articles/CBMitAFBVV95cUxQOUIzemxYRWxlYjhGVjZncW4wMzlPVjN3dW8xSGxVRVVNS0tQVXNRSkhuSnVEaVZnSVRQa2JZNWF0aHFoRzRQX3NmM2tEVFFlWFFuVkZ1cy1mN1NEUk9EWmJ0c2F3T3lBVjJvMFRFZi11a0hVWXcxNm4wR2lpY2VvX1dBV2IyMjNoMFhpVU1hYTlKUG9jb2d3S2pmQnBnQzVnRG1UaklTaUpJNm1nS3RRMEx5bDI?oc=5)
-
-2026-12-01 <span class="news-indication-tag">mélanome</span>
-
-<span class="news-basis">Lien: “mélanome” → indication prédite «&nbsp;melanoma&nbsp;» (L5)</span>
-
-Source: [Pourquoi Docteur](https://news.google.com/rss/articles/CBMitAFBVV95cUxQOUIzemxYRWxlYjhGVjZncW4wMzlPVjN3dW8xSGxVRVVNS0tQVXNRSkhuSnVEaVZnSVRQa2JZNWF0aHFoRzRQX3NmM2tEVFFlWFFuVkZ1cy1mN1NEUk9EWmJ0c2F3T3lBVjJvMFRFZi11a0hVWXcxNm4wR2lpY2VvX1dBV2IyMjNoMFhpVU1hYTlKUG9jb2d3S2pmQnBnQzVnRG1UaklTaUpJNm1nS3RRMEx5bDI?oc=5)
 
 ---
 

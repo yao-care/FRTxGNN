@@ -3,7 +3,7 @@ layout: default
 title: "Actualités sur drépanocytose (sickle cell disease and related diseases)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur drépanocytose (sickle cell disease and related diseases). 4 articles, 1 médicaments associés."
+description: "Actualités santé sur drépanocytose (sickle cell disease and related diseases). 3 articles, 1 médicaments associés."
 permalink: /news/sickle-cell-disease-and-related-diseases/
 last_modified_at: 2026-12-31
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent drépanocytose (sickle cell disease and related diseases) ?">
-<strong>drépanocytose (sickle cell disease and related diseases)</strong> compte actuellement <strong>4 articles d’actualité</strong> et 1 médicaments associés.
+<strong>drépanocytose (sickle cell disease and related diseases)</strong> compte actuellement <strong>3 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;drépanocytos
 </ul>
 </div>
 
-## Actualités associées (4)
+## Actualités associées (3)
 
 ### [Kinshasa : les élèves d’une école sensibilisés à la prévention de la drépanocytose - ACP | Agence Congolaise de Presse](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcUZ4MWpzY1VCRzdRRjFLdC1Gc3NhcjZGUlYxc0ctVXZxc0VoOG9YcjY5SWp3OTVpdDEtbWIzYnNUdnpXOWhnQm9ITHlQd2xNQm1VUUxwZUNLVTdJa3owTTFDMnBQQm4wT1JFdzVJZGdDakw5RnNma25hNGd5T2IxMXVOU0pKWk5rX1lNcjRCbThrODNrUm1lZ09NNkEwZzROR0xEVUdTRnM3ZlRmdVlGdzVqSEtZa3VtLXVoYjNHY3U?oc=5)
 
@@ -53,14 +53,6 @@ Source: [AIP - Agence Ivoirienne de Presse](https://news.google.com/rss/articles
 2026-12-03
 
 Source: [Africaguinee.com](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOck84a2VYWjFhTkNQQ0VIN1VzNkpxVkptbTlEMjZRbjMxZHJMSFVSSXZWOEEyME5McHJ1OEF2ZWVwTWRzcWhQalN0LVFLX29fVHluLUZndG9MakxoQWpwTEdnME5OS3JxLVc0bklmNzhxT1NUczExZ0RaYVMtcWhFZC03d1BmUnZJOGhCakhhMkNwUWRiZGM4ZHZqMVI0dVRKQ1JqQ2xYTDZwZnhCWGdoMDNpLVhKVVA2VXY3eGhBLTRNSHRZUFdvYkNHeERGYzMyT3l0cDBKNTZfR1JpRXhDRkJVZ3NOS3B0enRPTzNR?oc=5)
-
----
-
-### [Côte d’Ivoire : Le député Mamadou Toungara plaide pour une loi contre la drépanocytose - afrik soir](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQXzNaWENndnR4Vk1nNW1zQUlpYmRGbVIyTWJZZk5zSzEzM2hrUHhBeDZPM3lvOHExcVpUWFctS0xva3dUU3EwSEh5TFZSQlJnVVVHMVRaRUZzem9LejJjTUhFWEtVbW8wSG5vWFBRN2Y4TjFiX1NBZ3lWVTVSelRIMzh6MGswZXI3S3V1LUg2RUwwRW9WV0xYZWRGYWFCaFd6ZXhlWDA1Ri01QQ?oc=5)
-
-2026-12-01
-
-Source: [afrik soir](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQXzNaWENndnR4Vk1nNW1zQUlpYmRGbVIyTWJZZk5zSzEzM2hrUHhBeDZPM3lvOHExcVpUWFctS0xva3dUU3EwSEh5TFZSQlJnVVVHMVRaRUZzem9LejJjTUhFWEtVbW8wSG5vWFBRN2Y4TjFiX1NBZ3lWVTVSelRIMzh6MGswZXI3S3V1LUg2RUwwRW9WV0xYZWRGYWFCaFd6ZXhlWDA1Ri01QQ?oc=5)
 
 ---
 

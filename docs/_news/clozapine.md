@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Clozapine. 9 indications prédites."
 permalink: /news/clozapine/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Actualités sur Clozapine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Clozapine ?">
-<strong>Clozapine</strong> compte actuellement <strong>34 articles d’actualité</strong> et 9 indications prédites.
+<strong>Clozapine</strong> compte actuellement <strong>35 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Cette page associe les indications prédites par l’IA pour Clozapine aux derni
 <p><a href="{{ '/drugs/clozapine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (34)
+## Actualités associées (35)
+
+### [Erreur de diagnostic, traité à tort pour Alzheimer, Parkinson ou un trouble bipolaire : prouver la faute et être indemnisé - Hassan KOHEN](https://news.google.com/rss/articles/CBMixgFBVV95cUxPT0U4c0p5V2YzMThKQXNobDNCRWpRZFVpdm13dGVaaThIcE5ReHJyVW92SUJjSFFvOU1BdVhJTV96WFQyYnFOUDV3UlBKMzAwMWpsYm9EOVFYMERGLVpaQUpoei1JakFDVXNsTDRoY3FKWmR6OUQ5bE01TldQdG5wYnJjN0Rpc3JzWjRvUk9xckx5NFRqUFQ5b0ZLWTVZVndIdlFQTGhNa20zTlVwYm9wNkIyRS05dmdvYXlrRXZZT0ctZlozTEE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">trouble bipolaire</span>
+
+<span class="news-basis">Lien: “trouble bipolaire” → indication prédite «&nbsp;bipolar disorder&nbsp;» (L5)</span>
+
+Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMixgFBVV95cUxPT0U4c0p5V2YzMThKQXNobDNCRWpRZFVpdm13dGVaaThIcE5ReHJyVW92SUJjSFFvOU1BdVhJTV96WFQyYnFOUDV3UlBKMzAwMWpsYm9EOVFYMERGLVpaQUpoei1JakFDVXNsTDRoY3FKWmR6OUQ5bE01TldQdG5wYnJjN0Rpc3JzWjRvUk9xckx5NFRqUFQ5b0ZLWTVZVndIdlFQTGhNa20zTlVwYm9wNkIyRS05dmdvYXlrRXZZT0ctZlozTEE?oc=5)
+
+---
 
 ### [« Je les lis tous » : ces centaines de messages reçus par Nicolas Demorand après avoir révélé sa bipolarité](https://news.google.com/rss/articles/CBMiogFBVV95cUxOZnpZMVNVZzhNLVRxWFBlY3V3dEk5U19MbXNhZTBwSXF2WThkR3hvZVdkX3RHcldPbEVPaXQ1M0ptajYyWlNDaUg1ZFVUZUlvNXd4OVZoY1lhZGhyeERHUjc4ay12WVNWSDNXOGZGUTFLd0ZtUXJrYi1fR0dseUY3Nkc4blBtbDNQWURoSDR4bXNCTUtqRWhianFUeGd6UkNaeGc?oc=5)
 

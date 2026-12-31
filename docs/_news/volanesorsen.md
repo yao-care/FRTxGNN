@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Volanesorsen ?">
-<strong>Volanesorsen</strong> compte actuellement <strong>26 articles d’actualité</strong> et 10 indications prédites.
+<strong>Volanesorsen</strong> compte actuellement <strong>25 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Cette page associe les indications prédites par l’IA pour Volanesorsen aux de
 <p><a href="{{ '/drugs/volanesorsen/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (26)
+## Actualités associées (25)
 
 ### [Regeneron indique que l’association de cemdisiran et de pozelimab atteint les principaux objectifs d’un essai de phase avancée dans l’hémoglobinurie paroxystique nocturne](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOLXJibFR2aUZnbG5yMUJKX1l4ZUd2S3pUT3dXYUZoa3BLYlFjVlQ2cXVaSXBweW9CQmJKX1Y1OXBjeUtPWkstTWg4aUdsMmVPSkpMMDNUdTlXZXFsTG5sdmVlVzVzMGtUYmM3emVtZkVncUVNLTJiS3Fndi1fbG4zdFF5b2NZMUY2ckZYanZTWEJQbF95S01HVHpBb2VPaGt0LVBGeTR0d3IyeXlyc2lONjFJcENrSWhFdXk4d0ZPYllKeEdNUWFmWTN5SXJ2RS0xTkRKcWR3RGtITFprYWZoODlBaUtiRFM4dFozWmxUNjQzQQ?oc=5)
 
@@ -291,16 +291,6 @@ Source: [AIP - Agence Ivoirienne de Presse](https://news.google.com/rss/articles
 <span class="news-basis">Lien: “drépanocytose” → indication prédite «&nbsp;sickle cell disease and related diseases&nbsp;» (L5)</span>
 
 Source: [Africaguinee.com](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOck84a2VYWjFhTkNQQ0VIN1VzNkpxVkptbTlEMjZRbjMxZHJMSFVSSXZWOEEyME5McHJ1OEF2ZWVwTWRzcWhQalN0LVFLX29fVHluLUZndG9MakxoQWpwTEdnME5OS3JxLVc0bklmNzhxT1NUczExZ0RaYVMtcWhFZC03d1BmUnZJOGhCakhhMkNwUWRiZGM4ZHZqMVI0dVRKQ1JqQ2xYTDZwZnhCWGdoMDNpLVhKVVA2VXY3eGhBLTRNSHRZUFdvYkNHeERGYzMyT3l0cDBKNTZfR1JpRXhDRkJVZ3NOS3B0enRPTzNR?oc=5)
-
----
-
-### [Côte d’Ivoire : Le député Mamadou Toungara plaide pour une loi contre la drépanocytose - afrik soir](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQXzNaWENndnR4Vk1nNW1zQUlpYmRGbVIyTWJZZk5zSzEzM2hrUHhBeDZPM3lvOHExcVpUWFctS0xva3dUU3EwSEh5TFZSQlJnVVVHMVRaRUZzem9LejJjTUhFWEtVbW8wSG5vWFBRN2Y4TjFiX1NBZ3lWVTVSelRIMzh6MGswZXI3S3V1LUg2RUwwRW9WV0xYZWRGYWFCaFd6ZXhlWDA1Ri01QQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">drépanocytose</span>
-
-<span class="news-basis">Lien: “drépanocytose” → indication prédite «&nbsp;sickle cell disease and related diseases&nbsp;» (L5)</span>
-
-Source: [afrik soir](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQXzNaWENndnR4Vk1nNW1zQUlpYmRGbVIyTWJZZk5zSzEzM2hrUHhBeDZPM3lvOHExcVpUWFctS0xva3dUU3EwSEh5TFZSQlJnVVVHMVRaRUZzem9LejJjTUhFWEtVbW8wSG5vWFBRN2Y4TjFiX1NBZ3lWVTVSelRIMzh6MGswZXI3S3V1LUg2RUwwRW9WV0xYZWRGYWFCaFd6ZXhlWDA1Ri01QQ?oc=5)
 
 ---
 
