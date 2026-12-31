@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur addiction aux drogues (substance abuse/dependence)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur addiction aux drogues (substance abuse/dependence). 14 articles, 1 médicaments associés."
+description: "Actualités santé sur addiction aux drogues (substance abuse/dependence). 15 articles, 1 médicaments associés."
 permalink: /news/substance-abusedependence/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-31
 ---
 
 # Actualités sur addiction aux drogues (substance abuse/dependence)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent addiction aux drogues (substance abuse/dependence) ?">
-<strong>addiction aux drogues (substance abuse/dependence)</strong> compte actuellement <strong>14 articles d’actualité</strong> et 1 médicaments associés.
+<strong>addiction aux drogues (substance abuse/dependence)</strong> compte actuellement <strong>15 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;addiction aux
 </ul>
 </div>
 
-## Actualités associées (14)
+## Actualités associées (15)
 
-### [Mareva Georges souhaite la création d'un centre de réhabilitation contre les addiction aux drogues - Outre-mer La 1ère](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQMkQ4XzhtUzVjNlBNSkNFNnc4Z2toNGY5NnRYbGZSQ2Y1dU03RnlUTlRwYm10V0Vkb3lBYXVWRzh5bUZuM2pjYUNFVXRFdDZHZXFwaWp3UnlqNGFHcVhqXzdwSDBaaFdsVzNtU1NTLTdBUDUteVI1NUtCa25FdXgyd2tkd0YtLWU4aXVRTVY5YWRsenlVSG1OcF8yZ2g2Ym9meTZFRFZ2UzBDLTRBVnNjY1RNLTVuT0NrX0xXTEdjTnRtZWd2VzNTcmlGd2twYkQ4R05wbnhZSEQ4S3d4emtoY3RTRjFfczNvRnczNVlmME5DMXZTS0tz?oc=5)
+### [Addiction aux drogues en Tunisie : le phénomène a triplé entre 2013 et 2021](https://news.google.com/rss/articles/CBMikgFBVV95cUxNd3B5eGt6QXJNR1NzemFoQV9rTHE2V2xSNEo2SllCc2hKWUVUMlh2QXU3R0tQeTJZeHRDS21RWTVWeHJLNU0xZDZWNkQ2ZFMteUpmRGhKLUYzcXg2RHhmYi1EWDQ3ZEZ6ZFR6ZmdJUmtxOXhkd21TZFduUllxR050aW04OVJjT0NtQldENmxMZ2k3dw?oc=5)
 
-2026-12-26
+2026-12-29
 
-Source: [Outre-mer La 1ère](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQMkQ4XzhtUzVjNlBNSkNFNnc4Z2toNGY5NnRYbGZSQ2Y1dU03RnlUTlRwYm10V0Vkb3lBYXVWRzh5bUZuM2pjYUNFVXRFdDZHZXFwaWp3UnlqNGFHcVhqXzdwSDBaaFdsVzNtU1NTLTdBUDUteVI1NUtCa25FdXgyd2tkd0YtLWU4aXVRTVY5YWRsenlVSG1OcF8yZ2g2Ym9meTZFRFZ2UzBDLTRBVnNjY1RNLTVuT0NrX0xXTEdjTnRtZWd2VzNTcmlGd2twYkQ4R05wbnhZSEQ4S3d4emtoY3RTRjFfczNvRnczNVlmME5DMXZTS0tz?oc=5)
+Source: [Tuniscope](https://news.google.com/rss/articles/CBMikgFBVV95cUxNd3B5eGt6QXJNR1NzemFoQV9rTHE2V2xSNEo2SllCc2hKWUVUMlh2QXU3R0tQeTJZeHRDS21RWTVWeHJLNU0xZDZWNkQ2ZFMteUpmRGhKLUYzcXg2RHhmYi1EWDQ3ZEZ6ZFR6ZmdJUmtxOXhkd21TZFduUllxR050aW04OVJjT0NtQldENmxMZ2k3dw?oc=5)
+
+---
+
+### [Addiction aux drogues en Tunisie : un phénomène qui a triplé en huit ans - Business News](https://news.google.com/rss/articles/CBMiugFBVV95cUxPck92bFU2ZnZxcjI1WkVqSkNocGc5eFYxcmJISWlJejZPM2lua293Z0lidlh5WmluY085TGRXNXlmdDR1NlJmT0ZjLXN5WnNmMEdaN3JzV0Q5YWhCRXY1dlBiM3dkTG5PNEpDQndOZTFfcWZVYVl4cFQ0Z0cyd3BacHlWUldLTmk5cmFIX3hNMzdTUTE0TTYwc1Z3U0xCVklpRXRFUEZfOFd1VDBQV3VsTEFVYnM1eElKTWc?oc=5)
+
+2026-12-29
+
+Source: [Business News](https://news.google.com/rss/articles/CBMiugFBVV95cUxPck92bFU2ZnZxcjI1WkVqSkNocGc5eFYxcmJISWlJejZPM2lua293Z0lidlh5WmluY085TGRXNXlmdDR1NlJmT0ZjLXN5WnNmMEdaN3JzV0Q5YWhCRXY1dlBiM3dkTG5PNEpDQndOZTFfcWZVYVl4cFQ0Z0cyd3BacHlWUldLTmk5cmFIX3hNMzdTUTE0TTYwc1Z3U0xCVklpRXRFUEZfOFd1VDBQV3VsTEFVYnM1eElKTWc?oc=5)
 
 ---
 

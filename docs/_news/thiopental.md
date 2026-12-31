@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Thiopental. 8 indications prédites."
 permalink: /news/thiopental/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-31
 ---
 
 # Actualités sur Thiopental
@@ -42,13 +42,23 @@ Cette page associe les indications prédites par l’IA pour Thiopental aux dern
 
 ## Actualités associées (50)
 
-### [Mareva Georges souhaite la création d'un centre de réhabilitation contre les addiction aux drogues - Outre-mer La 1ère](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQMkQ4XzhtUzVjNlBNSkNFNnc4Z2toNGY5NnRYbGZSQ2Y1dU03RnlUTlRwYm10V0Vkb3lBYXVWRzh5bUZuM2pjYUNFVXRFdDZHZXFwaWp3UnlqNGFHcVhqXzdwSDBaaFdsVzNtU1NTLTdBUDUteVI1NUtCa25FdXgyd2tkd0YtLWU4aXVRTVY5YWRsenlVSG1OcF8yZ2g2Ym9meTZFRFZ2UzBDLTRBVnNjY1RNLTVuT0NrX0xXTEdjTnRtZWd2VzNTcmlGd2twYkQ4R05wbnhZSEQ4S3d4emtoY3RTRjFfczNvRnczNVlmME5DMXZTS0tz?oc=5)
+### [Addiction aux drogues en Tunisie : le phénomène a triplé entre 2013 et 2021](https://news.google.com/rss/articles/CBMikgFBVV95cUxNd3B5eGt6QXJNR1NzemFoQV9rTHE2V2xSNEo2SllCc2hKWUVUMlh2QXU3R0tQeTJZeHRDS21RWTVWeHJLNU0xZDZWNkQ2ZFMteUpmRGhKLUYzcXg2RHhmYi1EWDQ3ZEZ6ZFR6ZmdJUmtxOXhkd21TZFduUllxR050aW04OVJjT0NtQldENmxMZ2k3dw?oc=5)
 
-2026-12-26 <span class="news-indication-tag">addiction aux drogues</span>
+2026-12-29 <span class="news-indication-tag">addiction aux drogues</span>
 
 <span class="news-basis">Lien: “addiction aux drogues” → indication prédite «&nbsp;substance abuse/dependence&nbsp;» (L5)</span>
 
-Source: [Outre-mer La 1ère](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQMkQ4XzhtUzVjNlBNSkNFNnc4Z2toNGY5NnRYbGZSQ2Y1dU03RnlUTlRwYm10V0Vkb3lBYXVWRzh5bUZuM2pjYUNFVXRFdDZHZXFwaWp3UnlqNGFHcVhqXzdwSDBaaFdsVzNtU1NTLTdBUDUteVI1NUtCa25FdXgyd2tkd0YtLWU4aXVRTVY5YWRsenlVSG1OcF8yZ2g2Ym9meTZFRFZ2UzBDLTRBVnNjY1RNLTVuT0NrX0xXTEdjTnRtZWd2VzNTcmlGd2twYkQ4R05wbnhZSEQ4S3d4emtoY3RTRjFfczNvRnczNVlmME5DMXZTS0tz?oc=5)
+Source: [Tuniscope](https://news.google.com/rss/articles/CBMikgFBVV95cUxNd3B5eGt6QXJNR1NzemFoQV9rTHE2V2xSNEo2SllCc2hKWUVUMlh2QXU3R0tQeTJZeHRDS21RWTVWeHJLNU0xZDZWNkQ2ZFMteUpmRGhKLUYzcXg2RHhmYi1EWDQ3ZEZ6ZFR6ZmdJUmtxOXhkd21TZFduUllxR050aW04OVJjT0NtQldENmxMZ2k3dw?oc=5)
+
+---
+
+### [Addiction aux drogues en Tunisie : un phénomène qui a triplé en huit ans - Business News](https://news.google.com/rss/articles/CBMiugFBVV95cUxPck92bFU2ZnZxcjI1WkVqSkNocGc5eFYxcmJISWlJejZPM2lua293Z0lidlh5WmluY085TGRXNXlmdDR1NlJmT0ZjLXN5WnNmMEdaN3JzV0Q5YWhCRXY1dlBiM3dkTG5PNEpDQndOZTFfcWZVYVl4cFQ0Z0cyd3BacHlWUldLTmk5cmFIX3hNMzdTUTE0TTYwc1Z3U0xCVklpRXRFUEZfOFd1VDBQV3VsTEFVYnM1eElKTWc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">addiction aux drogues</span>
+
+<span class="news-basis">Lien: “addiction aux drogues” → indication prédite «&nbsp;substance abuse/dependence&nbsp;» (L5)</span>
+
+Source: [Business News](https://news.google.com/rss/articles/CBMiugFBVV95cUxPck92bFU2ZnZxcjI1WkVqSkNocGc5eFYxcmJISWlJejZPM2lua293Z0lidlh5WmluY085TGRXNXlmdDR1NlJmT0ZjLXN5WnNmMEdaN3JzV0Q5YWhCRXY1dlBiM3dkTG5PNEpDQndOZTFfcWZVYVl4cFQ0Z0cyd3BacHlWUldLTmk5cmFIX3hNMzdTUTE0TTYwc1Z3U0xCVklpRXRFUEZfOFd1VDBQV3VsTEFVYnM1eElKTWc?oc=5)
 
 ---
 
@@ -529,16 +539,6 @@ Source: [Zonebourse Suisse](https://news.google.com/rss/articles/CBMivwFBVV95cUx
 <span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [Bourse Direct](https://news.google.com/rss/articles/CBMikAJBVV95cUxOXzdaYnJZNEd4ejBiUWdjMGd2bjd4MC1XQTViaTN2dUpBdzFsdTlKNkhScGZqWkVwS3BoTWw0SEZuV1pFa3NRRTgtVVNzYmg5bW1JRmFlZWE2bGplTjItWVpiUWVuNE5nRVZyckVfTFNTWHRkd2NXV2Q3OFhSUDBaUGgxWktDU1kzMm9HYWpkTUZ0UkM4Nlp5aENrbWl1YXBVVlZXNEpJbG9iaVNoQWo4OXctTzFlb3hFcVBnX0loR0s0cVdDWWtNU1F6eEpTU1BiNUh1OEJnNmplQi1Za0N1RGF6T0xoNW9hUlVNMWVQaXcxeERkZkFTdndqN1llWDVxQ21xQlBUdEQzN1ZwVU1tcg?oc=5)
-
----
-
-### [Ipsen : Dysport a réduit le nombre de jours de migraine par rapport au placebo](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQc0QyLTBHaTJidGxfdDgyNWxQLXBLdWxGVEJyMjlMWWNyblRUclRtYVQzOEFZOHUyWWRrVm5EYm9DNVpNRkpBdUxYZldzUE5FS2x0VmEtaml3aXRoVV9sbUEtbzlydDRFRk9GUDltNFFpcElRalVvU1BtRE9OazV2cmhFZ0JPckJIOUZXX0VRUlhtZmNCYUJJdGJtUXQ0aGRmcFhTSks5X1NsX2NPTHBFSHRtUzlKMEhOV1RrYjVjbU1tWXlDU3AwWld1LTFFNE1NaGxv?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Boursier.com](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQc0QyLTBHaTJidGxfdDgyNWxQLXBLdWxGVEJyMjlMWWNyblRUclRtYVQzOEFZOHUyWWRrVm5EYm9DNVpNRkpBdUxYZldzUE5FS2x0VmEtaml3aXRoVV9sbUEtbzlydDRFRk9GUDltNFFpcElRalVvU1BtRE9OazV2cmhFZ0JPckJIOUZXX0VRUlhtZmNCYUJJdGJtUXQ0aGRmcFhTSks5X1NsX2NPTHBFSHRtUzlKMEhOV1RrYjVjbU1tWXlDU3AwWld1LTFFNE1NaGxv?oc=5)
 
 ---
 

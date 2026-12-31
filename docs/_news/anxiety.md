@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur anxiété (anxiety)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur anxiété (anxiety). 21 articles, 5 médicaments associés."
+description: "Actualités santé sur anxiété (anxiety). 22 articles, 5 médicaments associés."
 permalink: /news/anxiety/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Actualités sur anxiété (anxiety)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent anxiété (anxiety) ?">
-<strong>anxiété (anxiety)</strong> compte actuellement <strong>21 articles d’actualité</strong> et 5 médicaments associés.
+<strong>anxiété (anxiety)</strong> compte actuellement <strong>22 articles d’actualité</strong> et 5 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,23 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;anxiété&nbs
 </ul>
 </div>
 
-## Actualités associées (21)
+## Actualités associées (22)
+
+### [Anxiété et ménopause : l'alerte des experts sur ce bouleversement identitaire et psychique souvent négligé](https://news.google.com/rss/articles/CBMirAJBVV95cUxPMmozZXoyckZ3dV95cFFiUzRDT3VuQnlybWFsUWxKZ2poelhjVTJkWUxuT21xRFI1MU1jS3NDWU0xVklCXzBSRWVlTjF3MWNsWER0WDhMc01Gbmp3Y3JOYW1UR0diVFUxbE9LXy1xNWFSeWJBRkZFbnVTbVVNcmVPRHhMT25KSXhwVUFLZmFlNlJWLVNxYURmbjJQM1dkaVZfbFBrV2xGenhiSTY0dGE0elF6al9YbDRuWmZHdFNNNVZTRGF2QlJMVGZ4TmJqN05UUUJkWTNERVdpRFk2QWNoYk90UmpUYmhnbk0xUWs4QlNqUzhsb2lJSkZvVXc2NFpPVFhndE5PV1ZPWDcwUTZubkFQYjhzc2VQa2NCT09IQ1VnQVdZdVpvMHc3TWg?oc=5)
+
+2026-12-30
+
+Source: [Doctissimo](https://news.google.com/rss/articles/CBMirAJBVV95cUxPMmozZXoyckZ3dV95cFFiUzRDT3VuQnlybWFsUWxKZ2poelhjVTJkWUxuT21xRFI1MU1jS3NDWU0xVklCXzBSRWVlTjF3MWNsWER0WDhMc01Gbmp3Y3JOYW1UR0diVFUxbE9LXy1xNWFSeWJBRkZFbnVTbVVNcmVPRHhMT25KSXhwVUFLZmFlNlJWLVNxYURmbjJQM1dkaVZfbFBrV2xGenhiSTY0dGE0elF6al9YbDRuWmZHdFNNNVZTRGF2QlJMVGZ4TmJqN05UUUJkWTNERVdpRFk2QWNoYk90UmpUYmhnbk0xUWs4QlNqUzhsb2lJSkZvVXc2NFpPVFhndE5PV1ZPWDcwUTZubkFQYjhzc2VQa2NCT09IQ1VnQVdZdVpvMHc3TWg?oc=5)
+
+---
+
+### [COVID-19 : Une hausse de 25% de l'anxiété en raison de la pandémie](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPS3pEN2tUZTNXenNxMXhITU4tMENzcV9KRlBNRkJRd2hDTTUyUTdxb3hFeWRoU2V3cTBFU1c4UDljQ3R4UEtRdHBSZWM4WnJzMVF0YXlQQThnaVJWbmxhaWkzME42aGtKYjJvVkI1RzJfR2RGOVhhWjJETEFTVzdyV1ZZR3JWYVNoNHNidmxNamdfUi1VNW1INWllQzNOR2hxeS1hTUpLQUY4TUM2MFJrWUQzSERKbXR4UjhiRHA5eVVpYS1zbWkzRUw5UXoyRTNlSjBhX1M4UjhDc0hwN1dYTDhIOA?oc=5)
+
+2026-12-29
+
+Source: [Sudinfo](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPS3pEN2tUZTNXenNxMXhITU4tMENzcV9KRlBNRkJRd2hDTTUyUTdxb3hFeWRoU2V3cTBFU1c4UDljQ3R4UEtRdHBSZWM4WnJzMVF0YXlQQThnaVJWbmxhaWkzME42aGtKYjJvVkI1RzJfR2RGOVhhWjJETEFTVzdyV1ZZR3JWYVNoNHNidmxNamdfUi1VNW1INWllQzNOR2hxeS1hTUpLQUY4TUM2MFJrWUQzSERKbXR4UjhiRHA5eVVpYS1zbWkzRUw5UXoyRTNlSjBhX1M4UjhDc0hwN1dYTDhIOA?oc=5)
+
+---
 
 ### [Le soutien des familles à leurs adolescents trans réduit les risques d'anxiété et de dépression sévères et persistantes](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPR0o0V18tdHRScEJOQ0FyczVzcGdIMVFTTWJRZnYtNWk3TWVUZTZQa1gzcXN2RW55MEQ3RWNiT2JhdW55RzdyN3VqS1BxaW9yZmVOMUF4SEUyRUxFb3RjeW0zNzVXeXd6WllSdXVySTd1N3B2ME9OcHlUQjR4RDJWRDFYb2JRZTlTVFpVendlbDNBNm9oZ3B2dDh2ZEstLW9QeGx0MGRfQVE5WjNTMlNpZWNUNld2N3dOeG9qdVcwWF9BWnd0U2k4SS1IM01NY09MWlpDMm5xUQ?oc=5)
 
@@ -200,14 +216,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxPM293b3
 2026-12-02
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxPZXhIZmpPa3lLajUzNmhxVXpaR1E5QU1FSU9LSUdGX210TG5VWC1oRWFaSEdSQ2sxd0dfV09kYllwamxaOTAySlliNkVjWnJBMkN0SmJnNzlzX2FtYW43UFJHYTc0UEJIM3kwYVB5a3ZHRV9kSU92SlJZTE90MnYzM0E5MDhfQ0NfYjNfRm5ydEM?oc=5)
-
----
-
-### [Plus un ado fait de l’activité physique moins il souffre d’anxiété sociale - Presse Santé](https://news.google.com/rss/articles/CBMiowFBVV95cUxQREd4QW1uRVhwQlJGQVdtZHpESUFMQ0NHRTMta296aUpQLTB4T1RhRGtyUnAzNXJJMDV4Q1ZyWWVCcnRVRVU5aXlOWElSenFPa2ZjSWxWVy1ZYnp2WGR6dG9vck5yMnNRZlVmSzBKVUhLSTlBMGtpUDdST0psbi1LU0ZjYXlsVUpjWGdVa3FQLVVQMTY3Y2xUSVZrcTNHRE5XRDNZ?oc=5)
-
-2026-12-01
-
-Source: [Presse Santé](https://news.google.com/rss/articles/CBMiowFBVV95cUxQREd4QW1uRVhwQlJGQVdtZHpESUFMQ0NHRTMta296aUpQLTB4T1RhRGtyUnAzNXJJMDV4Q1ZyWWVCcnRVRVU5aXlOWElSenFPa2ZjSWxWVy1ZYnp2WGR6dG9vck5yMnNRZlVmSzBKVUhLSTlBMGtpUDdST0psbi1LU0ZjYXlsVUpjWGdVa3FQLVVQMTY3Y2xUSVZrcTNHRE5XRDNZ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Serotonin. 9 indications prédites."
 permalink: /news/serotonin/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Actualités sur Serotonin
@@ -42,6 +42,26 @@ Cette page associe les indications prédites par l’IA pour Serotonin aux derni
 </div>
 
 ## Actualités associées (50)
+
+### [Anxiété et ménopause : l'alerte des experts sur ce bouleversement identitaire et psychique souvent négligé](https://news.google.com/rss/articles/CBMirAJBVV95cUxPMmozZXoyckZ3dV95cFFiUzRDT3VuQnlybWFsUWxKZ2poelhjVTJkWUxuT21xRFI1MU1jS3NDWU0xVklCXzBSRWVlTjF3MWNsWER0WDhMc01Gbmp3Y3JOYW1UR0diVFUxbE9LXy1xNWFSeWJBRkZFbnVTbVVNcmVPRHhMT25KSXhwVUFLZmFlNlJWLVNxYURmbjJQM1dkaVZfbFBrV2xGenhiSTY0dGE0elF6al9YbDRuWmZHdFNNNVZTRGF2QlJMVGZ4TmJqN05UUUJkWTNERVdpRFk2QWNoYk90UmpUYmhnbk0xUWs4QlNqUzhsb2lJSkZvVXc2NFpPVFhndE5PV1ZPWDcwUTZubkFQYjhzc2VQa2NCT09IQ1VnQVdZdVpvMHc3TWg?oc=5)
+
+2026-12-30 <span class="news-indication-tag">anxiété</span>
+
+<span class="news-basis">Lien: “anxiété” → indication prédite «&nbsp;anxiety&nbsp;» (L5)</span>
+
+Source: [Doctissimo](https://news.google.com/rss/articles/CBMirAJBVV95cUxPMmozZXoyckZ3dV95cFFiUzRDT3VuQnlybWFsUWxKZ2poelhjVTJkWUxuT21xRFI1MU1jS3NDWU0xVklCXzBSRWVlTjF3MWNsWER0WDhMc01Gbmp3Y3JOYW1UR0diVFUxbE9LXy1xNWFSeWJBRkZFbnVTbVVNcmVPRHhMT25KSXhwVUFLZmFlNlJWLVNxYURmbjJQM1dkaVZfbFBrV2xGenhiSTY0dGE0elF6al9YbDRuWmZHdFNNNVZTRGF2QlJMVGZ4TmJqN05UUUJkWTNERVdpRFk2QWNoYk90UmpUYmhnbk0xUWs4QlNqUzhsb2lJSkZvVXc2NFpPVFhndE5PV1ZPWDcwUTZubkFQYjhzc2VQa2NCT09IQ1VnQVdZdVpvMHc3TWg?oc=5)
+
+---
+
+### [COVID-19 : Une hausse de 25% de l'anxiété en raison de la pandémie](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPS3pEN2tUZTNXenNxMXhITU4tMENzcV9KRlBNRkJRd2hDTTUyUTdxb3hFeWRoU2V3cTBFU1c4UDljQ3R4UEtRdHBSZWM4WnJzMVF0YXlQQThnaVJWbmxhaWkzME42aGtKYjJvVkI1RzJfR2RGOVhhWjJETEFTVzdyV1ZZR3JWYVNoNHNidmxNamdfUi1VNW1INWllQzNOR2hxeS1hTUpLQUY4TUM2MFJrWUQzSERKbXR4UjhiRHA5eVVpYS1zbWkzRUw5UXoyRTNlSjBhX1M4UjhDc0hwN1dYTDhIOA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">anxiété</span>
+
+<span class="news-basis">Lien: “anxiété” → indication prédite «&nbsp;anxiety&nbsp;» (L5)</span>
+
+Source: [Sudinfo](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPS3pEN2tUZTNXenNxMXhITU4tMENzcV9KRlBNRkJRd2hDTTUyUTdxb3hFeWRoU2V3cTBFU1c4UDljQ3R4UEtRdHBSZWM4WnJzMVF0YXlQQThnaVJWbmxhaWkzME42aGtKYjJvVkI1RzJfR2RGOVhhWjJETEFTVzdyV1ZZR3JWYVNoNHNidmxNamdfUi1VNW1INWllQzNOR2hxeS1hTUpLQUY4TUM2MFJrWUQzSERKbXR4UjhiRHA5eVVpYS1zbWkzRUw5UXoyRTNlSjBhX1M4UjhDc0hwN1dYTDhIOA?oc=5)
+
+---
 
 ### [Le soutien des familles à leurs adolescents trans réduit les risques d'anxiété et de dépression sévères et persistantes](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPR0o0V18tdHRScEJOQ0FyczVzcGdIMVFTTWJRZnYtNWk3TWVUZTZQa1gzcXN2RW55MEQ3RWNiT2JhdW55RzdyN3VqS1BxaW9yZmVOMUF4SEUyRUxFb3RjeW0zNzVXeXd6WllSdXVySTd1N3B2ME9OcHlUQjR4RDJWRDFYb2JRZTlTVFpVendlbDNBNm9oZ3B2dDh2ZEstLW9QeGx0MGRfQVE5WjNTMlNpZWNUNld2N3dOeG9qdVcwWF9BWnd0U2k4SS1IM01NY09MWlpDMm5xUQ?oc=5)
 
@@ -521,26 +541,6 @@ Source: [Actu.fr](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPa0ppTHBSa
 <span class="news-basis">Lien: “migraines” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
 
 Source: [BFM Bourse](https://news.google.com/rss/articles/CBMi3wJBVV95cUxOOHpOYWJqNUQxLTRmQWFXMU5lR01CWnFWQVk1a3VHSko4VXJKRzAyWXZHZWxVbm8yVVN1UTRRZGRUQW9sWjZuS3ZOMW1YWTJ5WTJkU1dHVjRYXzA2WWN4OTIyWmZiVWR2OHFleHl6NlN3d01Rc3VEOEhJWHplZ0tFcDA3ZERjNGdJWXplaXVuV2o0NHNRN3RIT0FDdHJxcUw3LXN0aWZvQjlNNTVkSVpvcy1LcVRXWmN0ZmpRek01cGM5cW9OdFRqS0czd2E0aTNsMktDcWtIbmM3NWVMdWVLMkhxVEZVRnVKTloxOFc3MUFPZVpyOV9uWmR3bWNGLUdoYTJnUE9GVlFDVUo5Z0tIbFhjLWg4aU5rcml3U3dVMXgyck9MX0NSbU9HR0Y4VWxrdWNYV1g4c0REY2t4SlJRcmhiUTBaclRLWEJlNjdPYmoyQUxibWEtR0ZtSGxlMzg?oc=5)
-
----
-
-### [L'espoir d'une révolution pour les millions de Français souffrant de migraines? Un laboratoire publie les résultats encourageants d'un traitement préventif, qui semble diviser le nombre d'épisodes](https://news.google.com/rss/articles/CBMi4AJBVV95cUxPQzdjVXRJSUpGVTk2X2xsMUlkZXhkQll1QTFIZGRFc3R6ZVAyNGExZ19DVzY0U0JFRTJCRXdHamZrN1ZhQnFuOG1rUnhlVV9HRndBQ0lEaDVIVzB0aUd2SHVYbUhqdEdiTS0yd3E5R3NqMHZQdGxOOWtYOXJtS1dndF96WWV0N3dOZDNUeWZkRTdWdDZWc0FRRUdNdUx1b1dqTU5UYU5pUVhQUkU2d2swLW80eHEtakFlaVlUeUpIZi0tbFd5WFcxQU9WcnVRRVlwaDZvNTZYbTRkekp3VTN5MkxaVVNvV2lnY21QSUZzS05nSmk0SWdBMEtFZGM0WHViV3dxWHFtNWFzNVRCMXl6YTJxVFVGbFF4TzJ3MjZhZ0JEZDZ2b3QyVEVpa1h3ejlGNzRGd0dqbERvdG5mR3YyZG40TUwyY2V4UXhzaFlXNmo3WEZ2ZVhmVERTcHFRWDdI?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraines</span>
-
-<span class="news-basis">Lien: “migraines” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [BFM](https://news.google.com/rss/articles/CBMi4AJBVV95cUxPQzdjVXRJSUpGVTk2X2xsMUlkZXhkQll1QTFIZGRFc3R6ZVAyNGExZ19DVzY0U0JFRTJCRXdHamZrN1ZhQnFuOG1rUnhlVV9HRndBQ0lEaDVIVzB0aUd2SHVYbUhqdEdiTS0yd3E5R3NqMHZQdGxOOWtYOXJtS1dndF96WWV0N3dOZDNUeWZkRTdWdDZWc0FRRUdNdUx1b1dqTU5UYU5pUVhQUkU2d2swLW80eHEtakFlaVlUeUpIZi0tbFd5WFcxQU9WcnVRRVlwaDZvNTZYbTRkekp3VTN5MkxaVVNvV2lnY21QSUZzS05nSmk0SWdBMEtFZGM0WHViV3dxWHFtNWFzNVRCMXl6YTJxVFVGbFF4TzJ3MjZhZ0JEZDZ2b3QyVEVpa1h3ejlGNzRGd0dqbERvdG5mR3YyZG40TUwyY2V4UXhzaFlXNmo3WEZ2ZVhmVERTcHFRWDdI?oc=5)
-
----
-
-### [MacBook Pro PROLED : le meilleur écran du marché donne la migraine à certains clients, Apple enquête](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbVhmbFdXZjVWc1ZoM3h6Wjh2THBBRDFHcHdNX0M2Z0NtWE10Mld1ZEJha18tRGVFTGZHUTdXbThWV3JxT0R2R0tTQm5wVHVyWWRFMnBqeS14NVJaNktFZTBram1sTjZwLU5OeDMzYV9NMGhZT1Q4Nkx4ZTlBRFJ1V09KZHVmUlZQdEEweEpQN0N5Qk9FQTgxVjRXZlV4dWxhU0tXcWQ3UmF3X2xMZzNxUkNoUlRhdlR6amIyWVBvYnJsbXZMTk5GVEhJTm8xMFVDU0ZrVE51WjhsUWh1QkE?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Lien: “migraine” → indication prédite «&nbsp;migraine (migraine disorder)&nbsp;» (L5)</span>
-
-Source: [Frandroid](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbVhmbFdXZjVWc1ZoM3h6Wjh2THBBRDFHcHdNX0M2Z0NtWE10Mld1ZEJha18tRGVFTGZHUTdXbThWV3JxT0R2R0tTQm5wVHVyWWRFMnBqeS14NVJaNktFZTBram1sTjZwLU5OeDMzYV9NMGhZT1Q4Nkx4ZTlBRFJ1V09KZHVmUlZQdEEweEpQN0N5Qk9FQTgxVjRXZlV4dWxhU0tXcWQ3UmF3X2xMZzNxUkNoUlRhdlR6amIyWVBvYnJsbXZMTk5GVEhJTm8xMFVDU0ZrVE51WjhsUWh1QkE?oc=5)
 
 ---
 
