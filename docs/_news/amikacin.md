@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Amikacin. 10 indications prédites."
 permalink: /news/amikacin/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Actualités sur Amikacin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Amikacin ?">
-<strong>Amikacin</strong> compte actuellement <strong>31 articles d’actualité</strong> et 10 indications prédites.
+<strong>Amikacin</strong> compte actuellement <strong>30 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Cette page associe les indications prédites par l’IA pour Amikacin aux derni�
 <p><a href="{{ '/drugs/amikacin/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (31)
+## Actualités associées (30)
 
 ### [Un troupeau de poulets de chair à Sada suspecté d'être infecté à la salmonelle, l'élevage placé sous surveillance - Outre-mer La 1ère](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQMWpjOE5tWGJ5VjhJa2tzYWZsalg5eTlkNktMV1BtR09PUnJtSHdfNEx0TFE2NS1fUEN1WEJjSEJZLVNPel80MXByb0ZuclI3YnlNSlUxZ1l0N3J2cE83RmM4TTZzbmx3dnA3eXNqb2JldmhFLUZrSUgxR1ctSEhxNDRZVGFOc1U2cW5kYlNXQlk1TXZRVVFwd3ZoUkltVmRBOXkzR0lwdi1DRVVOYWZWRV9tNXRJN2U4cTM2cDFrSkxzYnBoRTNlWDRsb2dzZTRiZS1WNHUxNDdnMVc5VmtuYnlxRElWb3NSbVBJZkxjVTE2R2pTVHc?oc=5)
 
@@ -341,16 +341,6 @@ Source: [Mali Actu](https://news.google.com/rss/articles/CBMixwFBVV95cUxNdzNSNEl
 <span class="news-basis">Lien: “salmonellose” → indication prédite «&nbsp;salmonellosis&nbsp;» (L5)</span>
 
 Source: [www.reussir.fr](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQVBUSURhSjhoaE9kRXc1ZDNHUEptYzA1bV9KN2hfUmlsNDQ0ZU5YNzNJY2wzdTJVb1VWelhKZEVmc2NxR1BpQVVFMkhPbVJxQ2FlcEVqbTNOQUU2TmVybV9oYmFLeTdNQWt0QVRzcHh1VWdJd2wxWDBKWG5rZTFoZWdGWGZkcm5ZTS1sVHpTQUE3b3V1ZTk5aHFQZ2FaX25fQlhWMWJ6Ulk?oc=5)
-
----
-
-### [Rappel de steaks hachés Auchan pour salmonellose dans le Haut-Rhin - Passeport Santé](https://news.google.com/rss/articles/CBMitAFBVV95cUxNbU1jLVBEV19ETFctWmRqNllxOVJiMG9ubjB4aXhaQV8zYm13Tkc5QkdBRUhIa0ViUVZsaTliVUlOWFg5cU1vOWhWamIwa2hiTTNvUFFhR0J6UjhpSU5MdmRETXVRUVVULXQ2UE9md2lLRHZ4bEN4V3pmOTJmSkdpcUU2VlhER1QzNlVyaU4xYWc0c0dqSE5pMTlxSTU1amtneFJnclR2TEdlUVlBQ0gxdmVWV2Y?oc=5)
-
-2026-12-01 <span class="news-indication-tag">salmonellose</span>
-
-<span class="news-basis">Lien: “salmonellose” → indication prédite «&nbsp;salmonellosis&nbsp;» (L5)</span>
-
-Source: [Passeport Santé](https://news.google.com/rss/articles/CBMitAFBVV95cUxNbU1jLVBEV19ETFctWmRqNllxOVJiMG9ubjB4aXhaQV8zYm13Tkc5QkdBRUhIa0ViUVZsaTliVUlOWFg5cU1vOWhWamIwa2hiTTNvUFFhR0J6UjhpSU5MdmRETXVRUVVULXQ2UE9md2lLRHZ4bEN4V3pmOTJmSkdpcUU2VlhER1QzNlVyaU4xYWc0c0dqSE5pMTlxSTU1amtneFJnclR2TEdlUVlBQ0gxdmVWV2Y?oc=5)
 
 ---
 

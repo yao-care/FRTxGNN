@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Cytarabine. 9 indications prédites."
 permalink: /news/cytarabine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Actualités sur Cytarabine
@@ -140,6 +140,16 @@ Source: [www.prudencia.media](https://news.google.com/rss/articles/CBMivAFBVV95c
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;small cell lung carcinoma&nbsp;» (L4)</span>
 
 Source: [Le Quotidien du Médecin](https://news.google.com/rss/articles/CBMixAFBVV95cUxOSE4yQnZXYkx6UDY5ZzJ1ZGkxVlROZ29KQW9qTFB4OFlzWm5ZNTBwVnNtd3g1SFM5dEVlWlBPNVc1cVlxSTAtb2NhNENhTkRiRW9jRGdkQmhvZVFpbk1HS3V2d29zbGd2a0NFMVNITEJzNWJ1UkRVT2YzTEpsaVlVRGVDcUpoVUhIVzE4RXdWSGR3d25QdW1JMldTOVhZYmlpOHk5MU9TUVptNmVMQVBvanZKanBCck9sbmZMN0lnWWkxVXVf?oc=5)
+
+---
+
+### [Le Rasonque, médicament contre le cancer du pancréas qui prolonge la durée de vie des malades disponible en janvier 2027 - Radio France](https://news.google.com/rss/articles/CBMi-AFBVV95cUxON1lCdzhqbF9zUjZ3RDBoeEtSZ1Y4YkhBNUl2ZE9qN3FTSHRIUlhfOFhRLW9LR3JMSE92alVUX2FxVkdBVGNwV1FOb3Awd09kcXoxelFLQlhXZ0k5R0xwZUd3aTNva0JXZUVfZXM3bnNITWx4cGFBYWRoNWNwZ2NTM1BaczMyNzByekc4OXoyUVdERDJUaUxDWTBBX3JkVlJodGJKTVRIZHctVzRNSHVldF9BOGotYVZVbnM2U21rckZYbnROOE9DYXdwTnVUN1Zqd3huWTJJcnZsT1ZlWU9Od0hPWTVkZUs0SFc1UHFoSVJmNXp4b1VPNA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;small cell lung carcinoma&nbsp;» (L4)</span>
+
+Source: [Radio France](https://news.google.com/rss/articles/CBMi-AFBVV95cUxON1lCdzhqbF9zUjZ3RDBoeEtSZ1Y4YkhBNUl2ZE9qN3FTSHRIUlhfOFhRLW9LR3JMSE92alVUX2FxVkdBVGNwV1FOb3Awd09kcXoxelFLQlhXZ0k5R0xwZUd3aTNva0JXZUVfZXM3bnNITWx4cGFBYWRoNWNwZ2NTM1BaczMyNzByekc4OXoyUVdERDJUaUxDWTBBX3JkVlJodGJKTVRIZHctVzRNSHVldF9BOGotYVZVbnM2U21rckZYbnROOE9DYXdwTnVUN1Zqd3huWTJJcnZsT1ZlWU9Od0hPWTVkZUs0SFc1UHFoSVJmNXp4b1VPNA?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [Science et vie](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPdX
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;small cell lung carcinoma&nbsp;» (L4)</span>
 
 Source: [Journal des Femmes](https://news.google.com/rss/articles/CBMigwFBVV95cUxOT2t4V1pTbmxnZ3FoX3BXVHFFZlBPVUxVQXZkd3ZTbnZfdTRjaUNnem9SeF9fekhuaktCRmJDVGlqNE5XNEdpNUdLSFFIZ1U0djZwbHRyZWNfX1ZRMl9rbVVnZnVrT0lsTng2QmJWMDNZNlVIaHkzZ2pmYlBSVUx5VFFrTQ?oc=5)
-
----
-
-### [Cancer du pancréas : après l'annonce d'un accès au daraxonrasib dès janvier, Valérie Paecht retire sa plainte - Santé Magazine](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOd0Y1b2MzUlB0WXp0VXNyNWFRNGE3WWo1c1pqQkxXU0JyQWU0cGtVSWEzbUxVX2tNdk9LUTJMQURaaXVHSjNubTJiX1BaX1FBTGpobWNOem01VU02TUYwM2FrRlVRZzVNTllBQmFuTkx3a1FjUVcteUVjOElXX21BX2RaZTZZems4THFYSkxYLXlLSUtvZ2NMNlpEZ0VWN3RfM2JncW80amRKa2NiQV9zOWNVZWY2R01VYl9aaUNlWlI4OTlwNGdLcjFydWVKRk9XeEVQUVhKSG1qaVl5U01kRFBRMlJhUmVxaERIXw?oc=5)
-
-2026-12-28 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;small cell lung carcinoma&nbsp;» (L4)</span>
-
-Source: [Santé Magazine](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOd0Y1b2MzUlB0WXp0VXNyNWFRNGE3WWo1c1pqQkxXU0JyQWU0cGtVSWEzbUxVX2tNdk9LUTJMQURaaXVHSjNubTJiX1BaX1FBTGpobWNOem01VU02TUYwM2FrRlVRZzVNTllBQmFuTkx3a1FjUVcteUVjOElXX21BX2RaZTZZems4THFYSkxYLXlLSUtvZ2NMNlpEZ0VWN3RfM2JncW80amRKa2NiQV9zOWNVZWY2R01VYl9aaUNlWlI4OTlwNGdLcjFydWVKRk9XeEVQUVhKSG1qaVl5U01kRFBRMlJhUmVxaERIXw?oc=5)
 
 ---
 

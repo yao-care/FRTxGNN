@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Cilastatin. 9 indications prédites."
 permalink: /news/cilastatin/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Actualités sur Cilastatin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Cilastatin ?">
-<strong>Cilastatin</strong> compte actuellement <strong>37 articles d’actualité</strong> et 9 indications prédites.
+<strong>Cilastatin</strong> compte actuellement <strong>36 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Cette page associe les indications prédites par l’IA pour Cilastatin aux dern
 <p><a href="{{ '/drugs/cilastatin/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (37)
+## Actualités associées (36)
 
 ### [Staphylocoque doré : des lingettes pour bébé rappelées dans toute la France, vigilance aux Antilles](https://news.google.com/rss/articles/CBMiywFBVV95cUxOc2NiWVdWbjk4bllreXpfNEljR1BCMk9QQnBVaGZxbDdXRl9MQlc1TU53Rm92ZXh0Yk1NM1RTSVAtbmNNOXhwalloaFNtYm1aVTl2aHYzTnBRRXdrcVhHVTBTYXNyZHA4OEYtOEFoNUhpX3JPd3M5cTdhUEYtUXpJejJBamREV0xPeHE1bE9acXFlZnhWRzZaakNwYm9MZ1lFNGNJNFhwZGdWdzZIR3dZNTdRYXNFSXgxNHJnYXRhMlFmVTJGUFJpcm4wYw?oc=5)
 
@@ -400,16 +400,6 @@ Source: [Gouvernement du Québec](https://news.google.com/rss/articles/CBMixgJBV
 <span class="news-basis">Lien: “sinusite” → indication prédite «&nbsp;sinusitis&nbsp;» (L5)</span>
 
 Source: [Laodong.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxOREQ3bUxfZzF0aWlIZENfRE5GMXhESERyYi1aZkgxOVV6OHoyVUlUbS1UaTd3VFVuc25td2g3dXY4Z0RKLVlJOU5MQ0RfRERJb1UyS1BUYnNFcVdDUlVUalVpWWpVLTRmcWFQS0tCQllGN2pOZjNPT3AwY1JBS3FJQmtpYlJ0RGVGcGdGZDV0NkVycERpZVNaQXRfVUs?oc=5)
-
----
-
-### [Rappel de steaks hachés Auchan pour salmonellose dans le Haut-Rhin - Passeport Santé](https://news.google.com/rss/articles/CBMitAFBVV95cUxNbU1jLVBEV19ETFctWmRqNllxOVJiMG9ubjB4aXhaQV8zYm13Tkc5QkdBRUhIa0ViUVZsaTliVUlOWFg5cU1vOWhWamIwa2hiTTNvUFFhR0J6UjhpSU5MdmRETXVRUVVULXQ2UE9md2lLRHZ4bEN4V3pmOTJmSkdpcUU2VlhER1QzNlVyaU4xYWc0c0dqSE5pMTlxSTU1amtneFJnclR2TEdlUVlBQ0gxdmVWV2Y?oc=5)
-
-2026-12-01 <span class="news-indication-tag">salmonellose</span>
-
-<span class="news-basis">Lien: “salmonellose” → indication prédite «&nbsp;salmonellosis&nbsp;» (L5)</span>
-
-Source: [Passeport Santé](https://news.google.com/rss/articles/CBMitAFBVV95cUxNbU1jLVBEV19ETFctWmRqNllxOVJiMG9ubjB4aXhaQV8zYm13Tkc5QkdBRUhIa0ViUVZsaTliVUlOWFg5cU1vOWhWamIwa2hiTTNvUFFhR0J6UjhpSU5MdmRETXVRUVVULXQ2UE9md2lLRHZ4bEN4V3pmOTJmSkdpcUU2VlhER1QzNlVyaU4xYWc0c0dqSE5pMTlxSTU1amtneFJnclR2TEdlUVlBQ0gxdmVWV2Y?oc=5)
 
 ---
 

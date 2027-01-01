@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Talc. 10 indications prédites."
 permalink: /news/talc/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-01
 ---
 
 # Actualités sur Talc
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Talc ?">
-<strong>Talc</strong> compte actuellement <strong>14 articles d’actualité</strong> et 10 indications prédites.
+<strong>Talc</strong> compte actuellement <strong>15 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Cette page associe les indications prédites par l’IA pour Talc aux dernières
 <p><a href="{{ '/drugs/talc/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (14)
+## Actualités associées (15)
+
+### [Fibromyalgie non reconnue maladie professionnelle ou suite d'un accident du travail : contester la CPAM et obtenir une rente - Hassan KOHEN](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNR1FRU3preGF2Q2VvOG9TZ3BSZEhVNDZFbmEyUzlfVjlZUmNCLVA3c09paFA2MHlYaG9abzZTUXVpSy1CT21uczBpVXJwSjhkck5Mc2JVZTdmNFljZ3l4ZnJSb3ZLdkF2OXpONk5GTnN6UVhTVE5Xa09iWVo1YnlJRFQta3FSdEs3bUhERDlQNFU5TVdOb1laWEVPNUxrR1ljUWlIclctWFZBbzJtdDNRZEE1NTVCRjFubHgw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">fibromyalgie</span>
+
+<span class="news-basis">Lien: “fibromyalgie” → indication prédite «&nbsp;fibromyalgia&nbsp;» (L5)</span>
+
+Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNR1FRU3preGF2Q2VvOG9TZ3BSZEhVNDZFbmEyUzlfVjlZUmNCLVA3c09paFA2MHlYaG9abzZTUXVpSy1CT21uczBpVXJwSjhkck5Mc2JVZTdmNFljZ3l4ZnJSb3ZLdkF2OXpONk5GTnN6UVhTVE5Xa09iWVo1YnlJRFQta3FSdEs3bUhERDlQNFU5TVdOb1laWEVPNUxrR1ljUWlIclctWFZBbzJtdDNRZEE1NTVCRjFubHgw?oc=5)
+
+---
 
 ### [Fibromyalgie dans la fonction publique, congé de longue maladie ou imputabilité au service refusés : contester et récupérer son traitement - Hassan KOHEN](https://news.google.com/rss/articles/CBMirAFBVV95cUxOMnlpVmJrcXR3aUxYajBPNzFlMDJBMGRmZGFXSTBWV2x3VlJKd1VFZXYwWkY3WXhubDVjTVlfY1FnaHp4NWhnMWs4SEFYUGloTFFlTXYwNk5FeUdJSUY1YlNIaUh4Q3JVM3cwMlVXOVZrd3daaGdsX2FRcm14ZG5SMVl4YTNfT240T3YxbzlEcGNval9mTU5vaXVaa3lzNllhTmVtV29mZmIwamFC?oc=5)
 

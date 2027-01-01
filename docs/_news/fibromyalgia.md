@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur fibromyalgie (fibromyalgia)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur fibromyalgie (fibromyalgia). 11 articles, 4 médicaments associés."
+description: "Actualités santé sur fibromyalgie (fibromyalgia). 12 articles, 4 médicaments associés."
 permalink: /news/fibromyalgia/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-01
 ---
 
 # Actualités sur fibromyalgie (fibromyalgia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent fibromyalgie (fibromyalgia) ?">
-<strong>fibromyalgie (fibromyalgia)</strong> compte actuellement <strong>11 articles d’actualité</strong> et 4 médicaments associés.
+<strong>fibromyalgie (fibromyalgia)</strong> compte actuellement <strong>12 articles d’actualité</strong> et 4 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;fibromyalgie&
 </ul>
 </div>
 
-## Actualités associées (11)
+## Actualités associées (12)
+
+### [Fibromyalgie non reconnue maladie professionnelle ou suite d'un accident du travail : contester la CPAM et obtenir une rente - Hassan KOHEN](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNR1FRU3preGF2Q2VvOG9TZ3BSZEhVNDZFbmEyUzlfVjlZUmNCLVA3c09paFA2MHlYaG9abzZTUXVpSy1CT21uczBpVXJwSjhkck5Mc2JVZTdmNFljZ3l4ZnJSb3ZLdkF2OXpONk5GTnN6UVhTVE5Xa09iWVo1YnlJRFQta3FSdEs3bUhERDlQNFU5TVdOb1laWEVPNUxrR1ljUWlIclctWFZBbzJtdDNRZEE1NTVCRjFubHgw?oc=5)
+
+2026-12-30
+
+Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNR1FRU3preGF2Q2VvOG9TZ3BSZEhVNDZFbmEyUzlfVjlZUmNCLVA3c09paFA2MHlYaG9abzZTUXVpSy1CT21uczBpVXJwSjhkck5Mc2JVZTdmNFljZ3l4ZnJSb3ZLdkF2OXpONk5GTnN6UVhTVE5Xa09iWVo1YnlJRFQta3FSdEs3bUhERDlQNFU5TVdOb1laWEVPNUxrR1ljUWlIclctWFZBbzJtdDNRZEE1NTVCRjFubHgw?oc=5)
+
+---
 
 ### [Fibromyalgie dans la fonction publique, congé de longue maladie ou imputabilité au service refusés : contester et récupérer son traitement - Hassan KOHEN](https://news.google.com/rss/articles/CBMirAFBVV95cUxOMnlpVmJrcXR3aUxYajBPNzFlMDJBMGRmZGFXSTBWV2x3VlJKd1VFZXYwWkY3WXhubDVjTVlfY1FnaHp4NWhnMWs4SEFYUGloTFFlTXYwNk5FeUdJSUY1YlNIaUh4Q3JVM3cwMlVXOVZrd3daaGdsX2FRcm14ZG5SMVl4YTNfT240T3YxbzlEcGNval9mTU5vaXVaa3lzNllhTmVtV29mZmIwamFC?oc=5)
 

@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Zonisamide. 9 indications prédites."
 permalink: /news/zonisamide/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Actualités sur Zonisamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Zonisamide ?">
-<strong>Zonisamide</strong> compte actuellement <strong>14 articles d’actualité</strong> et 9 indications prédites.
+<strong>Zonisamide</strong> compte actuellement <strong>15 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Cette page associe les indications prédites par l’IA pour Zonisamide aux dern
 <p><a href="{{ '/drugs/zonisamide/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (14)
+## Actualités associées (15)
+
+### [Fibromyalgie non reconnue maladie professionnelle ou suite d'un accident du travail : contester la CPAM et obtenir une rente - Hassan KOHEN](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNR1FRU3preGF2Q2VvOG9TZ3BSZEhVNDZFbmEyUzlfVjlZUmNCLVA3c09paFA2MHlYaG9abzZTUXVpSy1CT21uczBpVXJwSjhkck5Mc2JVZTdmNFljZ3l4ZnJSb3ZLdkF2OXpONk5GTnN6UVhTVE5Xa09iWVo1YnlJRFQta3FSdEs3bUhERDlQNFU5TVdOb1laWEVPNUxrR1ljUWlIclctWFZBbzJtdDNRZEE1NTVCRjFubHgw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">fibromyalgie</span>
+
+<span class="news-basis">Lien: “fibromyalgie” → indication prédite «&nbsp;fibromyalgia&nbsp;» (L5)</span>
+
+Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNR1FRU3preGF2Q2VvOG9TZ3BSZEhVNDZFbmEyUzlfVjlZUmNCLVA3c09paFA2MHlYaG9abzZTUXVpSy1CT21uczBpVXJwSjhkck5Mc2JVZTdmNFljZ3l4ZnJSb3ZLdkF2OXpONk5GTnN6UVhTVE5Xa09iWVo1YnlJRFQta3FSdEs3bUhERDlQNFU5TVdOb1laWEVPNUxrR1ljUWlIclctWFZBbzJtdDNRZEE1NTVCRjFubHgw?oc=5)
+
+---
 
 ### [Le médecin, le prenant pour une conjonctivite ordinaire, a mis en garde contre le risque d'ulcère cornéen.](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcXFyR29HZjVXazBadXdJNjhHakp3dzFpVzZycGgwOFg3bXhrYXhKdnBoT00xTEh5a2RIbFBWT21ib21pQWFObFUwd2lnWjJ5eVFqWlJfcDZjMjgxSEFJX2hDbzlpMlJENFc2NElZSlpjTlJkX1VYY2xmNUVYU01FS1FaTlJwSUVIQUhVSlM4dy1Bc00tdFZKaA?oc=5)
 

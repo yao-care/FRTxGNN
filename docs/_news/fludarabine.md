@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Fludarabine. 10 indications prédites."
 permalink: /news/fludarabine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Actualités sur Fludarabine
@@ -141,6 +141,16 @@ Source: [www.prudencia.media](https://news.google.com/rss/articles/CBMivAFBVV95c
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Myélome multiple (plasmocytome) (plasma cell myeloma)&nbsp;» (L2)</span>
 
 Source: [Le Quotidien du Médecin](https://news.google.com/rss/articles/CBMixAFBVV95cUxOSE4yQnZXYkx6UDY5ZzJ1ZGkxVlROZ29KQW9qTFB4OFlzWm5ZNTBwVnNtd3g1SFM5dEVlWlBPNVc1cVlxSTAtb2NhNENhTkRiRW9jRGdkQmhvZVFpbk1HS3V2d29zbGd2a0NFMVNITEJzNWJ1UkRVT2YzTEpsaVlVRGVDcUpoVUhIVzE4RXdWSGR3d25QdW1JMldTOVhZYmlpOHk5MU9TUVptNmVMQVBvanZKanBCck9sbmZMN0lnWWkxVXVf?oc=5)
+
+---
+
+### [Le Rasonque, médicament contre le cancer du pancréas qui prolonge la durée de vie des malades disponible en janvier 2027 - Radio France](https://news.google.com/rss/articles/CBMi-AFBVV95cUxON1lCdzhqbF9zUjZ3RDBoeEtSZ1Y4YkhBNUl2ZE9qN3FTSHRIUlhfOFhRLW9LR3JMSE92alVUX2FxVkdBVGNwV1FOb3Awd09kcXoxelFLQlhXZ0k5R0xwZUd3aTNva0JXZUVfZXM3bnNITWx4cGFBYWRoNWNwZ2NTM1BaczMyNzByekc4OXoyUVdERDJUaUxDWTBBX3JkVlJodGJKTVRIZHctVzRNSHVldF9BOGotYVZVbnM2U21rckZYbnROOE9DYXdwTnVUN1Zqd3huWTJJcnZsT1ZlWU9Od0hPWTVkZUs0SFc1UHFoSVJmNXp4b1VPNA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Myélome multiple (plasmocytome) (plasma cell myeloma)&nbsp;» (L2)</span>
+
+Source: [Radio France](https://news.google.com/rss/articles/CBMi-AFBVV95cUxON1lCdzhqbF9zUjZ3RDBoeEtSZ1Y4YkhBNUl2ZE9qN3FTSHRIUlhfOFhRLW9LR3JMSE92alVUX2FxVkdBVGNwV1FOb3Awd09kcXoxelFLQlhXZ0k5R0xwZUd3aTNva0JXZUVfZXM3bnNITWx4cGFBYWRoNWNwZ2NTM1BaczMyNzByekc4OXoyUVdERDJUaUxDWTBBX3JkVlJodGJKTVRIZHctVzRNSHVldF9BOGotYVZVbnM2U21rckZYbnROOE9DYXdwTnVUN1Zqd3huWTJJcnZsT1ZlWU9Od0hPWTVkZUs0SFc1UHFoSVJmNXp4b1VPNA?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [Science et vie](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPdX
 <span class="news-basis">Lien: “Myélome multiple” → indication prédite «&nbsp;Myélome multiple (plasmocytome) (plasma cell myeloma)&nbsp;» (L2)</span>
 
 Source: [Securities.io](https://news.google.com/rss/articles/CBMikwFBVV95cUxObDBmRGsxVDhkT0NObi1TUl9iVlF2YzVmQlBjT1BTUEpsRlJyQ2R1RXJ4M1E5ZkRSSDhaRktUSG9jY0NOUkxoT2k5eWZvdEw3eFJkUnFMTHphYWtMMlh5elczU1A2WjFrMi1WUWtZZmpjdWQzX2gxYm52c2FzNjlIZEhtUEZ0OVdQV2hUdXVQb202MWM?oc=5)
-
----
-
-### [Horoscope Cancer 2027 : amoureux ou célibataire, vous sortirez transformé de cette année - Journal des Femmes](https://news.google.com/rss/articles/CBMigwFBVV95cUxOT2t4V1pTbmxnZ3FoX3BXVHFFZlBPVUxVQXZkd3ZTbnZfdTRjaUNnem9SeF9fekhuaktCRmJDVGlqNE5XNEdpNUdLSFFIZ1U0djZwbHRyZWNfX1ZRMl9rbVVnZnVrT0lsTng2QmJWMDNZNlVIaHkzZ2pmYlBSVUx5VFFrTQ?oc=5)
-
-2026-12-28 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Myélome multiple (plasmocytome) (plasma cell myeloma)&nbsp;» (L2)</span>
-
-Source: [Journal des Femmes](https://news.google.com/rss/articles/CBMigwFBVV95cUxOT2t4V1pTbmxnZ3FoX3BXVHFFZlBPVUxVQXZkd3ZTbnZfdTRjaUNnem9SeF9fekhuaktCRmJDVGlqNE5XNEdpNUdLSFFIZ1U0djZwbHRyZWNfX1ZRMl9rbVVnZnVrT0lsTng2QmJWMDNZNlVIaHkzZ2pmYlBSVUx5VFFrTQ?oc=5)
 
 ---
 

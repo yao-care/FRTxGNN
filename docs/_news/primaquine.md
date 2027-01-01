@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Primaquine. 7 indications prédites."
 permalink: /news/primaquine/
-last_modified_at: 2026-12-24
+last_modified_at: 2027-01-01
 ---
 
 # Actualités sur Primaquine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Primaquine ?">
-<strong>Primaquine</strong> compte actuellement <strong>35 articles d’actualité</strong> et 7 indications prédites.
+<strong>Primaquine</strong> compte actuellement <strong>34 articles d’actualité</strong> et 7 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ Cette page associe les indications prédites par l’IA pour Primaquine aux dern
 <p><a href="{{ '/drugs/primaquine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (35)
+## Actualités associées (34)
 
 ### [Élimination du paludisme : Un nouveau succès reconnu par l’Oms - Matin Libre](https://news.google.com/rss/articles/CBMimgFBVV95cUxQR1MtY3JkeGp6MUVDLU5jVEs5Z0ZOSjg4cWNjckRxb29hX2s3cmpob1p0SGJtWW1xNUVjRGE1SVh1VnFIOWlnbjZtOWJBUHVzUUoxckNwZEhORS1PbUNXeDMyWmFFS2QyLUJRQTlNVWtZeWJWTnFKX191LTZxNGdQVGxuWGxmbS0zbW5pTzBndnJkaE9JcHFEOTdB?oc=5)
 
@@ -378,16 +378,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxOZXNHMz
 <span class="news-basis">Lien: “paludisme” → indication d'origine</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxPZlAwRXdXYnNJS1FkSzlTakdRRlBsX2ZJUlZ3OEZQV0NVREhZRzNTMHFZYWtoUTcxakZwaGRuWVpVcEl4LVlmeVFaM0Q4d1dDUDZXSUhxRDhiaFpfRjg2QW92ZGJUZ0RlbGpxQnJFLWZqT08wXzB4QmQ3TEpVek5fX05yWnc1VjFuOXpkb05CakNNN0RMTEowZGhXWnFGRVd6Zm8w?oc=5)
-
----
-
-### [Mali : le paludisme peut atteindre les reins, surtout chez les enfants de 0 à 5 ans - Mali Actu](https://news.google.com/rss/articles/CBMihwFBVV95cUxQVDVkZVNuYUZYQVVHQWY4SG1pMWFPM2RIOWFXTGlHbDk2Yy1jNGpqLVNfSHk4bXgyQVo4UUg2bVdHQXMzeUgzWVJleTkydExwTnJ5dFlwVEV4N1FUOE1GbG1odEx0MnJram9rczc3NTIxcGd2dzNnWXNUU2FSb05kdVpMczQ5dFXSAY8BQVVfeXFMT0tqeTlYNmo0WGhkWWZrY2NtbzZKLU9YSWw5YWllX2FZVjQ1OVV3aFB3Z1BPX0VXd3JBNTVrVHp5bVpmZjRmc0RwR3pHcTB5WG9YbTZjVE5mQU1vNFM3RDFZNks0S0RDVGxhbkFEckNtSHpUSVYzNFFncnVVTHYySDIybGJFOUNYOUg5cnFKSGs?oc=5)
-
-2026-12-02 <span class="news-indication-tag">paludisme</span>
-
-<span class="news-basis">Lien: “paludisme” → indication d'origine</span>
-
-Source: [Mali Actu](https://news.google.com/rss/articles/CBMihwFBVV95cUxQVDVkZVNuYUZYQVVHQWY4SG1pMWFPM2RIOWFXTGlHbDk2Yy1jNGpqLVNfSHk4bXgyQVo4UUg2bVdHQXMzeUgzWVJleTkydExwTnJ5dFlwVEV4N1FUOE1GbG1odEx0MnJram9rczc3NTIxcGd2dzNnWXNUU2FSb05kdVpMczQ5dFXSAY8BQVVfeXFMT0tqeTlYNmo0WGhkWWZrY2NtbzZKLU9YSWw5YWllX2FZVjQ1OVV3aFB3Z1BPX0VXd3JBNTVrVHp5bVpmZjRmc0RwR3pHcTB5WG9YbTZjVE5mQU1vNFM3RDFZNks0S0RDVGxhbkFEckNtSHpUSVYzNFFncnVVTHYySDIybGJFOUNYOUg5cnFKSGs?oc=5)
 
 ---
 
