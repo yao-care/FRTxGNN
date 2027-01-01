@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Fluvoxamine. 9 indications prédites."
 permalink: /news/fluvoxamine/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # Actualités sur Fluvoxamine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Fluvoxamine ?">
-<strong>Fluvoxamine</strong> compte actuellement <strong>6 articles d’actualité</strong> et 9 indications prédites.
+<strong>Fluvoxamine</strong> compte actuellement <strong>7 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -35,13 +35,23 @@ Cette page associe les indications prédites par l’IA pour Fluvoxamine aux der
 <li>Agoraphobie (agoraphobia)</li>
 <li>torticolis paroxystique bénin du nourrisson (benign paroxysmal torticollis of infancy)</li>
 <li>dependent personality disorder</li>
-<li>narcissistic personality disorder</li>
+<li class="indication-matched">narcissistic personality disorder<span class="indication-tag">📰 pervers narcissique</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/fluvoxamine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (6)
+## Actualités associées (7)
+
+### [Caricature du pervers narcissique - La Liberté](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQTU3bHZtWTg4b2UtS1dTYmN3bmg1bnRpLTh1MmlwakpxaDdkSnB6c2JMT284ZzFaLTB1R1FqTllGTmRETTFlTEZMX25iSVhMZVlRdnQ4cHVyRnF5MG1RbzlWSzF1S1FidTVRcWFTYjl4NjRSeHhaZElPQ1lrN2FIZVctem9vcENoOWtoOGcxZmM1dDUtQmFoQlV4NnRWQjBlbjIybEM3NXhGUQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">pervers narcissique</span>
+
+<span class="news-basis">Lien: “pervers narcissique” → indication prédite «&nbsp;narcissistic personality disorder&nbsp;» (L5)</span>
+
+Source: [La Liberté](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQTU3bHZtWTg4b2UtS1dTYmN3bmg1bnRpLTh1MmlwakpxaDdkSnB6c2JMT284ZzFaLTB1R1FqTllGTmRETTFlTEZMX25iSVhMZVlRdnQ4cHVyRnF5MG1RbzlWSzF1S1FidTVRcWFTYjl4NjRSeHhaZElPQ1lrN2FIZVctem9vcENoOWtoOGcxZmM1dDUtQmFoQlV4NnRWQjBlbjIybEM3NXhGUQ?oc=5)
+
+---
 
 ### [AAH refusée pour phobie sociale, agoraphobie, TOC ou trouble anxieux : contester la MDPH et obtenir l'allocation - Hassan KOHEN](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQmpxc0M3NzRTLVFzTlJJQTh2bFVzVERCOFNzNGRMc0s5Vmd6Z29JOFlDVWFub0dFeEpDakE5ekdiakQyNHVDRVhSWDRuYzRUZEt1bzNzNTAwS09mdnpZOWxVa2JPaFlObFhXa2RHbU9PdjVFeXU3cFN4TVRaSzlkZ2pVa2NFR0FxVVZweVRDYlZBdUVpZktNTkdDUExVdHpO?oc=5)
 

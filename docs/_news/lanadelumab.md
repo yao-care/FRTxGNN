@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Lanadelumab. 9 indications prédites."
 permalink: /news/lanadelumab/
-last_modified_at: 2026-12-19
+last_modified_at: 2027-01-01
 ---
 
 # Actualités sur Lanadelumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Lanadelumab ?">
-<strong>Lanadelumab</strong> compte actuellement <strong>2 articles d’actualité</strong> et 9 indications prédites.
+<strong>Lanadelumab</strong> compte actuellement <strong>3 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Cette page associe les indications prédites par l’IA pour Lanadelumab aux der
 <p><a href="{{ '/drugs/lanadelumab/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (2)
+## Actualités associées (3)
+
+### [Hernie, diverticulite, ulcère ou pancréatite, l’assurance refuse de payer l’arrêt de travail ou le prêt : contester et obtenir les indemnités - Hassan KOHEN](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPck9ZWjNNeGp2bnhVNUYxLWY4bHJpbDJYbWtlUlp0VWVfS0JucG1OdGNHMG1fdGp2Y2h5LUxZT21sa1BoRjZKemcyT0FkQUlKdm5zVWpFaEsxaWNIS0M1MENBbFhCRFkxb3JfVUxkOElrNlBNdGwxYjN6Snd6aHZJNlBZTFlfLUg5ZTVZcGI5M281dmZHTE1ydGIxR2trZnJPYi02Sl8wVGdzcXFmV09rZ1JNd2F0bGpzQURTWUtFUmw1dnUycGJ2SkpBUDhBUHY3RUE?oc=5)
+
+2026-12-31 <span class="news-indication-tag">pancréatite</span>
+
+<span class="news-basis">Lien: “pancréatite” → indication prédite «&nbsp;pancreatitis&nbsp;» (L5)</span>
+
+Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPck9ZWjNNeGp2bnhVNUYxLWY4bHJpbDJYbWtlUlp0VWVfS0JucG1OdGNHMG1fdGp2Y2h5LUxZT21sa1BoRjZKemcyT0FkQUlKdm5zVWpFaEsxaWNIS0M1MENBbFhCRFkxb3JfVUxkOElrNlBNdGwxYjN6Snd6aHZJNlBZTFlfLUg5ZTVZcGI5M281dmZHTE1ydGIxR2trZnJPYi02Sl8wVGdzcXFmV09rZ1JNd2F0bGpzQURTWUtFUmw1dnUycGJ2SkpBUDhBUHY3RUE?oc=5)
+
+---
 
 ### [Pancréatite : faits sur la maladie qui a emporté la légende de la musique ougandaise Chameleone - TRT Afrika](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTVMteVFiT3dJQUx5UWhteGduemxXV3hQTS0wZjZyMXhsRmNyMU5YejZ0SnVXSkUwNFBJM1RfbGdoNEx5V2FTOHJzNFdrekFxa0s1Q21aMWZybkhzRmxuMlp3ODNPNlBWOUNqcWNSR2xXVm80RWRyZjlQV2MxWlo5RUN1dnFMSHhDaG00Ul96WHA1S2pwTzZ1Zl9Wam5zYkE1Tmd0eEdmNFZHdDhrN1ZrTTVNVnRHTG1YeXVNZFVQVnd1T1R1RFl2b3EwZ04yRmgxMjZTOTFoR0lnRkE?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur cancer du rein (renal carcinoma)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur cancer du rein (renal carcinoma). 8 articles, 2 médicaments associés."
+description: "Actualités santé sur cancer du rein (renal carcinoma). 9 articles, 2 médicaments associés."
 permalink: /news/renal-carcinoma/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # Actualités sur cancer du rein (renal carcinoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent cancer du rein (renal carcinoma) ?">
-<strong>cancer du rein (renal carcinoma)</strong> compte actuellement <strong>8 articles d’actualité</strong> et 2 médicaments associés.
+<strong>cancer du rein (renal carcinoma)</strong> compte actuellement <strong>9 articles d’actualité</strong> et 2 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;cancer du rei
 </ul>
 </div>
 
-## Actualités associées (8)
+## Actualités associées (9)
+
+### [Cancer du rein découvert trop tard, tumeur vue au scanner mais jamais signalée ou rein retiré pour rien : prouver la faute et être indemnisé - Hassan KOHEN](https://news.google.com/rss/articles/CBMiywFBVV95cUxQOWUycHNXY2VfSlRoVlRUM055OFg4cktldDBQNW9hbXpzRmNmRUlMeXBOZXdObWFRbmtKejZSU0JKb2N2TFk1UUswTmpBV0ZDTWluWENlQkdfaGJrektHcmZyU0NvTnhTMkkzUE8xVnNPY3FwYVNES3BlUk1LR1NOVXJhZlVTSndibkVPMTNzanQwOHFURXA2ejJmaWdFRjNDZVVMb2RUcFM0M0JBU05mNXRMRjNieDkzZ2pnUGdUQ2dHVXgxS013VlFLSQ?oc=5)
+
+2027-01-01
+
+Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMiywFBVV95cUxQOWUycHNXY2VfSlRoVlRUM055OFg4cktldDBQNW9hbXpzRmNmRUlMeXBOZXdObWFRbmtKejZSU0JKb2N2TFk1UUswTmpBV0ZDTWluWENlQkdfaGJrektHcmZyU0NvTnhTMkkzUE8xVnNPY3FwYVNES3BlUk1LR1NOVXJhZlVTSndibkVPMTNzanQwOHFURXA2ejJmaWdFRjNDZVVMb2RUcFM0M0JBU05mNXRMRjNieDkzZ2pnUGdUQ2dHVXgxS013VlFLSQ?oc=5)
+
+---
 
 ### [Cancer du rein : l'hôpital de Roanne opère avec l'aide d'un robot](https://news.google.com/rss/articles/CBMilwFBVV95cUxOaXl3QXVjdjVpbGs3WnlHQlgwQldIdFhILXlfdndhMll1YWRBaGt4V1k5czgwenpkd1ZpUzZ4VnFSMEVWTkdBTVYyTGl6WFR5dGc1QjVwaUxGbllsU0dBZnV3Sm1tS2ZDQWduY3JhdE5MUFFMb094VG5VYTdqMlVYOW1aVGZ0OXNRUnJ5bWllRUR3Mk9vVWtV?oc=5)
 

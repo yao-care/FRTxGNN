@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Voxelotor. 7 indications prédites."
 permalink: /news/voxelotor/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Actualités sur Voxelotor
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Voxelotor ?">
-<strong>Voxelotor</strong> compte actuellement <strong>5 articles d’actualité</strong> et 7 indications prédites.
+<strong>Voxelotor</strong> compte actuellement <strong>4 articles d’actualité</strong> et 7 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ Cette page associe les indications prédites par l’IA pour Voxelotor aux derni
 <p><a href="{{ '/drugs/voxelotor/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (5)
+## Actualités associées (4)
 
 ### [Plaquettes basses non surveillées à l'hôpital (thrombopénie, héparine), amputation, AVC ou hémorragie : prouver la faute et obtenir réparation - Hassan KOHEN](https://news.google.com/rss/articles/CBMirAFBVV95cUxPRmUwdzBreS14TklVVGZoUzFKNUNCNGFYU0lpOGtEZzlBWXlwUXFEQXJDQTZCSmJmZmFycGJqSUFjQlFsYVBLaXB1LWtjSm1BUmplMGswZjJTQlNzbDh2Q0c0bmpKVG5BQWxMSnUySDRaRGNxM1dOVXRQc0dvemJCVnNIYl9JeXpRRzVNTGY5bGJjalNlQkhES3oxbnRvWklQSTgyLUh2NmtjMno2?oc=5)
 
@@ -78,16 +78,6 @@ Source: [Zonebourse Suisse](https://news.google.com/rss/articles/CBMi8AFBVV95cUx
 <span class="news-basis">Lien: “thrombopénie” → indication prédite «&nbsp;thrombocytopenia&nbsp;» (L5)</span>
 
 Source: [Idéal Investisseur](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNWWozd2w3ajYtWmg0RDN4YVNtUzlQcThJZGx1Y1ZMbE9neXVqQVdSWTVoWnk0OFlLVFd5cWtkbi1sdUtuOXhzRVNxUHFfY2hzVndWd2ZvVC03cGF6Zy1UT1MtQ2pTSDd5cTBSNWVaZWlDUWdhSVVqa29qY19UZGVoUzlMZDVZUnI5a1psZ3hFUFAwQ1pGRnl2clM1SDA0OThxQU5UWWNSMFA3SWcwc2Q0eFF2SFdGQ2dnamlTTEVKSFc1X0NQOG4yeF9CT002Y2IxS25GdTFGMFI4UHpSV0FKRW1RZW4xS3dYd0VRMFpR?oc=5)
-
----
-
-### [Thrombopénie induite par la chimiothérapie : pertinence de rafutrombopag, un agoniste oral du récepteur de la thrombopoïétine. - Fréquence médicale](https://news.google.com/rss/articles/CBMikAJBVV95cUxNTTZtZUljM0h1ZVQ2ak5pNlJZTWFCcldVbjU5U19kQzVlNVZVMHRvTVp6OVZjWVdnbHl4YXdTOUszZFc2WEx3R01YanBWQld4eWM4S2hOSTZOS2l3RlN6eUVKT2g3NVdTRW1YOFowQW5UVXUzSUc1X245Vi1FZGVxeVdpOGJkVmNEZUJsMnk2NWRJV2pmWFdpbDVkQl9GeVI0MXA5Sm0xNlVMRmRyOUFFdVN6Rm5aWlZXSVZ1QURBR2cwMmJUTXNPWVJqd0Y5ci1kUktCQ2N1VXVwLXFiN2NPNXRSajI3OVRueXl4N19zRGZ2N3hwbDA0SlV1NlpfNGhPS0tTcFVUc3I5RnpfSVdOUg?oc=5)
-
-2026-12-02 <span class="news-indication-tag">thrombopénie</span>
-
-<span class="news-basis">Lien: “thrombopénie” → indication prédite «&nbsp;thrombocytopenia&nbsp;» (L5)</span>
-
-Source: [Fréquence médicale](https://news.google.com/rss/articles/CBMikAJBVV95cUxNTTZtZUljM0h1ZVQ2ak5pNlJZTWFCcldVbjU5U19kQzVlNVZVMHRvTVp6OVZjWVdnbHl4YXdTOUszZFc2WEx3R01YanBWQld4eWM4S2hOSTZOS2l3RlN6eUVKT2g3NVdTRW1YOFowQW5UVXUzSUc1X245Vi1FZGVxeVdpOGJkVmNEZUJsMnk2NWRJV2pmWFdpbDVkQl9GeVI0MXA5Sm0xNlVMRmRyOUFFdVN6Rm5aWlZXSVZ1QURBR2cwMmJUTXNPWVJqd0Y5ci1kUktCQ2N1VXVwLXFiN2NPNXRSajI3OVRueXl4N19zRGZ2N3hwbDA0SlV1NlpfNGhPS0tTcFVUc3I5RnpfSVdOUg?oc=5)
 
 ---
 

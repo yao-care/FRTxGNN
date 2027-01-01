@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur anxiété (anxiety)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur anxiété (anxiety). 22 articles, 5 médicaments associés."
+description: "Actualités santé sur anxiété (anxiety). 21 articles, 5 médicaments associés."
 permalink: /news/anxiety/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Actualités sur anxiété (anxiety)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent anxiété (anxiety) ?">
-<strong>anxiété (anxiety)</strong> compte actuellement <strong>22 articles d’actualité</strong> et 5 médicaments associés.
+<strong>anxiété (anxiety)</strong> compte actuellement <strong>21 articles d’actualité</strong> et 5 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;anxiété&nbs
 </ul>
 </div>
 
-## Actualités associées (22)
+## Actualités associées (21)
 
 ### [Anxiété et ménopause : l'alerte des experts sur ce bouleversement identitaire et psychique souvent négligé](https://news.google.com/rss/articles/CBMirAJBVV95cUxPMmozZXoyckZ3dV95cFFiUzRDT3VuQnlybWFsUWxKZ2poelhjVTJkWUxuT21xRFI1MU1jS3NDWU0xVklCXzBSRWVlTjF3MWNsWER0WDhMc01Gbmp3Y3JOYW1UR0diVFUxbE9LXy1xNWFSeWJBRkZFbnVTbVVNcmVPRHhMT25KSXhwVUFLZmFlNlJWLVNxYURmbjJQM1dkaVZfbFBrV2xGenhiSTY0dGE0elF6al9YbDRuWmZHdFNNNVZTRGF2QlJMVGZ4TmJqN05UUUJkWTNERVdpRFk2QWNoYk90UmpUYmhnbk0xUWs4QlNqUzhsb2lJSkZvVXc2NFpPVFhndE5PV1ZPWDcwUTZubkFQYjhzc2VQa2NCT09IQ1VnQVdZdVpvMHc3TWg?oc=5)
 
@@ -208,14 +208,6 @@ Source: [Doctissimo](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQnluOD
 2026-12-04
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxPM293b3ZSQXVYMk5PbHNqMHRDbnAwTXRmYkRHcHU1aWw3SkJ5UklYelFST2VVLUdyZ0gwRTNtRVUxak9MV1dfaDgzQ0Ria21GbTFZZkFULWVCNktuUEsyaVc1dTB0cU1Cb2VnYkd3TmZuUjVJeU1jNzBhSGJWd0FHSg?oc=5)
-
----
-
-### [L’anxiété augmente le risque d’AVC de 71 % : les patients cardiaques ne doivent pas se montrer négligents.](https://news.google.com/rss/articles/CBMikAFBVV95cUxPZXhIZmpPa3lLajUzNmhxVXpaR1E5QU1FSU9LSUdGX210TG5VWC1oRWFaSEdSQ2sxd0dfV09kYllwamxaOTAySlliNkVjWnJBMkN0SmJnNzlzX2FtYW43UFJHYTc0UEJIM3kwYVB5a3ZHRV9kSU92SlJZTE90MnYzM0E5MDhfQ0NfYjNfRm5ydEM?oc=5)
-
-2026-12-02
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxPZXhIZmpPa3lLajUzNmhxVXpaR1E5QU1FSU9LSUdGX210TG5VWC1oRWFaSEdSQ2sxd0dfV09kYllwamxaOTAySlliNkVjWnJBMkN0SmJnNzlzX2FtYW43UFJHYTc0UEJIM3kwYVB5a3ZHRV9kSU92SlJZTE90MnYzM0E5MDhfQ0NfYjNfRm5ydEM?oc=5)
 
 ---
 

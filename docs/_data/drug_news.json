@@ -138,12 +138,12 @@
     {
       "url": "/news/alprazolam/",
       "title": "Actualités sur Alprazolam",
-      "count": 27
+      "count": 26
     },
     {
       "url": "/news/anxiety/",
       "title": "Actualités sur anxiété (anxiety)",
-      "count": 22
+      "count": 21
     },
     {
       "url": "/news/anxiety-disorder/",
@@ -363,7 +363,7 @@
     {
       "url": "/news/atropine/",
       "title": "Actualités sur Atropine",
-      "count": 47
+      "count": 48
     },
     {
       "url": "/news/migraine-disorder/",
@@ -387,12 +387,12 @@
     {
       "url": "/news/avibactam/",
       "title": "Actualités sur Avibactam",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/pyelonephritis/",
       "title": "Actualités sur Pyélonéphrite (pyelonephritis)",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/baclofen/": [
@@ -1642,7 +1642,7 @@
     {
       "url": "/news/famciclovir/",
       "title": "Actualités sur Famciclovir",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/sequela-of-covid-19/",
@@ -1652,7 +1652,7 @@
     {
       "url": "/news/chickenpox/",
       "title": "Actualités sur varicelle (chickenpox)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/famotidine/": [
@@ -1777,7 +1777,7 @@
     {
       "url": "/news/fluvoxamine/",
       "title": "Actualités sur Fluvoxamine",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/anxiety-disorder/",
@@ -1788,6 +1788,11 @@
       "url": "/news/agoraphobia/",
       "title": "Actualités sur Agoraphobie (agoraphobia)",
       "count": 2
+    },
+    {
+      "url": "/news/narcissistic-personality-disorder/",
+      "title": "Actualités sur pervers narcissique (narcissistic personality disorder)",
+      "count": 1
     }
   ],
   "/drugs/fomepizole/": [
@@ -2191,12 +2196,12 @@
     {
       "url": "/news/iohexol/",
       "title": "Actualités sur Iohexol",
-      "count": 22
+      "count": 21
     },
     {
       "url": "/news/anxiety/",
       "title": "Actualités sur anxiété (anxiety)",
-      "count": 22
+      "count": 21
     }
   ],
   "/drugs/iopromide/": [
@@ -2345,12 +2350,12 @@
     {
       "url": "/news/lanadelumab/",
       "title": "Actualités sur Lanadelumab",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/pancreatitis/",
       "title": "Actualités sur pancréatite (pancreatitis)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/ledipasvir/": [
@@ -2444,12 +2449,12 @@
     {
       "url": "/news/lomitapide/",
       "title": "Actualités sur Lomitapide",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/thrombocytopenia/",
       "title": "Actualités sur thrombopénie (thrombocytopenia)",
-      "count": 5
+      "count": 4
     }
   ],
   "/drugs/lomustine/": [
@@ -2492,12 +2497,12 @@
     {
       "url": "/news/lormetazepam/",
       "title": "Actualités sur Lormetazepam",
-      "count": 27
+      "count": 26
     },
     {
       "url": "/news/anxiety/",
       "title": "Actualités sur anxiété (anxiety)",
-      "count": 22
+      "count": 21
     },
     {
       "url": "/news/anxiety-disorder/",
@@ -2967,11 +2972,6 @@
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
       "count": 50
-    },
-    {
-      "url": "/news/follicular-lymphoma/",
-      "title": "Actualités sur Lymphome folliculaire (follicular lymphoma)",
-      "count": 1
     }
   ],
   "/drugs/olanzapine/": [
@@ -3065,12 +3065,12 @@
     {
       "url": "/news/oxazepam/",
       "title": "Actualités sur Oxazepam",
-      "count": 22
+      "count": 21
     },
     {
       "url": "/news/anxiety/",
       "title": "Actualités sur anxiété (anxiety)",
-      "count": 22
+      "count": 21
     }
   ],
   "/drugs/oxcarbazepine/": [
@@ -3153,18 +3153,6 @@
       "url": "/news/cancer/",
       "title": "Actualités sur tumeur (cancer)",
       "count": 50
-    }
-  ],
-  "/drugs/pegaspargase/": [
-    {
-      "url": "/news/pegaspargase/",
-      "title": "Actualités sur Pegaspargase",
-      "count": 1
-    },
-    {
-      "url": "/news/follicular-lymphoma/",
-      "title": "Actualités sur Lymphome folliculaire (follicular lymphoma)",
-      "count": 1
     }
   ],
   "/drugs/pegfilgrastim/": [
@@ -3574,7 +3562,7 @@
     {
       "url": "/news/thrombocytopenia/",
       "title": "Actualités sur thrombopénie (thrombocytopenia)",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/myeloid-leukemia/",
@@ -3838,7 +3826,7 @@
     {
       "url": "/news/anxiety/",
       "title": "Actualités sur anxiété (anxiety)",
-      "count": 22
+      "count": 21
     },
     {
       "url": "/news/anxiety-disorder/",
@@ -4014,12 +4002,12 @@
     {
       "url": "/news/temsirolimus/",
       "title": "Actualités sur Temsirolimus",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/renal-carcinoma/",
       "title": "Actualités sur cancer du rein (renal carcinoma)",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/tenoxicam/": [
@@ -4070,7 +4058,7 @@
     {
       "url": "/news/hypertension/",
       "title": "Actualités sur hypertension",
-      "count": 16
+      "count": 14
     },
     {
       "url": "/news/raynaud-disease/",
@@ -4410,7 +4398,7 @@
     {
       "url": "/news/renal-carcinoma/",
       "title": "Actualités sur cancer du rein (renal carcinoma)",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/varenicline/": [
@@ -4466,11 +4454,6 @@
     {
       "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
       "title": "Actualités sur leucémie myéloïde chronique (chronic myelogenous leukemia, bcr-abl1 positive)",
-      "count": 1
-    },
-    {
-      "url": "/news/follicular-lymphoma/",
-      "title": "Actualités sur Lymphome folliculaire (follicular lymphoma)",
       "count": 1
     }
   ],
@@ -4529,12 +4512,12 @@
     {
       "url": "/news/voxelotor/",
       "title": "Actualités sur Voxelotor",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/thrombocytopenia/",
       "title": "Actualités sur thrombopénie (thrombocytopenia)",
-      "count": 5
+      "count": 4
     }
   ],
   "/drugs/voxilaprevir/": [
@@ -4585,12 +4568,12 @@
     {
       "url": "/news/zanamivir/",
       "title": "Actualités sur Zanamivir",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/pyelonephritis/",
       "title": "Actualités sur Pyélonéphrite (pyelonephritis)",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/zanubrutinib/": [

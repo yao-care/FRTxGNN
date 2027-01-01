@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Atropine. 2 indications prédites."
 permalink: /news/atropine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Actualités sur Atropine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Atropine ?">
-<strong>Atropine</strong> compte actuellement <strong>47 articles d’actualité</strong> et 2 indications prédites.
+<strong>Atropine</strong> compte actuellement <strong>48 articles d’actualité</strong> et 2 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Cette page associe les indications prédites par l’IA pour Atropine aux derni�
 <p><a href="{{ '/drugs/atropine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (47)
+## Actualités associées (48)
+
+### [Maroc : retrait de lots d’Atropine utilisé en urgence et en réanimation - Hespress Français - Actualités du Maroc](https://news.google.com/rss/articles/CBMipwFBVV95cUxPclYtald0b19lMFJmbGQwRUJ3RnFKZGRtckVKU2tSV2VXY0FCRUdpUGpxTnRMcXlXUk45enFuWU13alU4REpnZWZvZzgyVDl0ME5QT2FhUmJ3YUtQSTVYWEl2dTJtQUZyd3VNeElLVWhGaDhuNlMzR3k0eHF1YWJLM1lvVmNIc3U1ZkdLSm8wTTJaTmJlREZpVkRUZzlGVk1uVmdwcS1fQQ?oc=5)
+
+2027-01-01 <span class="news-drug-tag">Atropine</span>
+
+<span class="news-basis">Lien: “atropine” → l'article mentionne ce médicament</span>
+
+Source: [Hespress Français - Actualités du Maroc](https://news.google.com/rss/articles/CBMipwFBVV95cUxPclYtald0b19lMFJmbGQwRUJ3RnFKZGRtckVKU2tSV2VXY0FCRUdpUGpxTnRMcXlXUk45enFuWU13alU4REpnZWZvZzgyVDl0ME5QT2FhUmJ3YUtQSTVYWEl2dTJtQUZyd3VNeElLVWhGaDhuNlMzR3k0eHF1YWJLM1lvVmNIc3U1ZkdLSm8wTTJaTmJlREZpVkRUZzlGVk1uVmdwcS1fQQ?oc=5)
+
+---
 
 ### [L’AMMPS rappelle plusieurs lots d’Atropine Promopharm](https://news.google.com/rss/articles/CBMilAFBVV95cUxPS29RNDB5dlRnWlB0cVAwakR5MFVkaEFCTEtUM0gwSnM5NjJtak9XRlEtbUxScEMzTDVjTW1abnNIT0xLYWVuYWVHaFJCd1B1UVlXdEx1dUp4cmlEdXhoTzc3N0o0RUk4UGFsd09lY3NzTnNUYlhTSlZrNDRNTVEwWHpFOUlwRG52cEltb0FjZzExWjlC?oc=5)
 

@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Temsirolimus. 3 indications prédites."
 permalink: /news/temsirolimus/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # Actualités sur Temsirolimus
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Temsirolimus ?">
-<strong>Temsirolimus</strong> compte actuellement <strong>8 articles d’actualité</strong> et 3 indications prédites.
+<strong>Temsirolimus</strong> compte actuellement <strong>9 articles d’actualité</strong> et 3 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ Cette page associe les indications prédites par l’IA pour Temsirolimus aux de
 <p><a href="{{ '/drugs/temsirolimus/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (8)
+## Actualités associées (9)
+
+### [Cancer du rein découvert trop tard, tumeur vue au scanner mais jamais signalée ou rein retiré pour rien : prouver la faute et être indemnisé - Hassan KOHEN](https://news.google.com/rss/articles/CBMiywFBVV95cUxQOWUycHNXY2VfSlRoVlRUM055OFg4cktldDBQNW9hbXpzRmNmRUlMeXBOZXdObWFRbmtKejZSU0JKb2N2TFk1UUswTmpBV0ZDTWluWENlQkdfaGJrektHcmZyU0NvTnhTMkkzUE8xVnNPY3FwYVNES3BlUk1LR1NOVXJhZlVTSndibkVPMTNzanQwOHFURXA2ejJmaWdFRjNDZVVMb2RUcFM0M0JBU05mNXRMRjNieDkzZ2pnUGdUQ2dHVXgxS013VlFLSQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">cancer du rein</span>
+
+<span class="news-basis">Lien: “cancer du rein” → indication d'origine</span>
+
+Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMiywFBVV95cUxQOWUycHNXY2VfSlRoVlRUM055OFg4cktldDBQNW9hbXpzRmNmRUlMeXBOZXdObWFRbmtKejZSU0JKb2N2TFk1UUswTmpBV0ZDTWluWENlQkdfaGJrektHcmZyU0NvTnhTMkkzUE8xVnNPY3FwYVNES3BlUk1LR1NOVXJhZlVTSndibkVPMTNzanQwOHFURXA2ejJmaWdFRjNDZVVMb2RUcFM0M0JBU05mNXRMRjNieDkzZ2pnUGdUQ2dHVXgxS013VlFLSQ?oc=5)
+
+---
 
 ### [Cancer du rein : l'hôpital de Roanne opère avec l'aide d'un robot](https://news.google.com/rss/articles/CBMilwFBVV95cUxOaXl3QXVjdjVpbGs3WnlHQlgwQldIdFhILXlfdndhMll1YWRBaGt4V1k5czgwenpkd1ZpUzZ4VnFSMEVWTkdBTVYyTGl6WFR5dGc1QjVwaUxGbllsU0dBZnV3Sm1tS2ZDQWduY3JhdE5MUFFMb094VG5VYTdqMlVYOW1aVGZ0OXNRUnJ5bWllRUR3Mk9vVWtV?oc=5)
 

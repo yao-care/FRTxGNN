@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur Pyélonéphrite (pyelonephritis)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur Pyélonéphrite (pyelonephritis). 2 articles, 2 médicaments associés."
+description: "Actualités santé sur Pyélonéphrite (pyelonephritis). 1 articles, 2 médicaments associés."
 permalink: /news/pyelonephritis/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Actualités sur Pyélonéphrite (pyelonephritis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Pyélonéphrite (pyelonephritis) ?">
-<strong>Pyélonéphrite (pyelonephritis)</strong> compte actuellement <strong>2 articles d’actualité</strong> et 2 médicaments associés.
+<strong>Pyélonéphrite (pyelonephritis)</strong> compte actuellement <strong>1 articles d’actualité</strong> et 2 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -38,21 +38,13 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;Pyélonéphri
 </ul>
 </div>
 
-## Actualités associées (2)
+## Actualités associées (1)
 
 ### [Infection urinaire ou pyélonéphrite mal soignée (septicémie, rein perdu, amputation) : prouver la faute et obtenir réparation - Hassan KOHEN](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUlRuT0pDWDItRENJQUZzWVZPb3RraUlSM3ZMTTd5WkxYN2xGMW1aNWtrdWxMU2RKSENoZXBLek42N25lYWczbEhYck5Xc0dJUnFrcGJ4Wm5nYmJ3M0JaanI2RTUwYUVaQjFETnFTN2pqc3JVajJZR3B3Um4wNkJ4VnBZbmJ5bVowVTJZcHFBT2FFem04eEJQOVpvZzR5eGJ0aFlkTFIwRWFLbjltYTJ4d1JGQTRuekVXV1ZVeFZ4dHRhLXM?oc=5)
 
 2026-12-27
 
 Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUlRuT0pDWDItRENJQUZzWVZPb3RraUlSM3ZMTTd5WkxYN2xGMW1aNWtrdWxMU2RKSENoZXBLek42N25lYWczbEhYck5Xc0dJUnFrcGJ4Wm5nYmJ3M0JaanI2RTUwYUVaQjFETnFTN2pqc3JVajJZR3B3Um4wNkJ4VnBZbmJ5bVowVTJZcHFBT2FFem04eEJQOVpvZzR5eGJ0aFlkTFIwRWFLbjltYTJ4d1JGQTRuekVXV1ZVeFZ4dHRhLXM?oc=5)
-
----
-
-### [Pyélonéphrite sévère : un nouvel antibiotique performant - Fréquence médicale](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPc3JMUEczOVBUNlVfQV9vSzZLX1Z5TlJORjB2RUIyTDl2dnF2aWoyTnFnbFlMT2tjaEdvV0ZXelNrMHhPUmd4WmhaN25iZEQ5TFZ1bW5wTEtXNGhKc2FQU3RCQVJoazF5bjRfdGNiOU5wMVhHcG9ZSjhGY1poWW1kUXJiekJKWjBBU05ubnViVXlfV21EV3dKd1BDTVVlb1o1YkNRbHR1VzVnZmdKalF0dEozN2JYQ0RLTnVSS0RhV3c?oc=5)
-
-2026-12-02
-
-Source: [Fréquence médicale](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPc3JMUEczOVBUNlVfQV9vSzZLX1Z5TlJORjB2RUIyTDl2dnF2aWoyTnFnbFlMT2tjaEdvV0ZXelNrMHhPUmd4WmhaN25iZEQ5TFZ1bW5wTEtXNGhKc2FQU3RCQVJoazF5bjRfdGNiOU5wMVhHcG9ZSjhGY1poWW1kUXJiekJKWjBBU05ubnViVXlfV21EV3dKd1BDTVVlb1o1YkNRbHR1VzVnZmdKalF0dEozN2JYQ0RLTnVSS0RhV3c?oc=5)
 
 ---
 

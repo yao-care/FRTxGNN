@@ -35,6 +35,46 @@ Cette page associe les indications prédites par l’IA pour Clobetasol aux dern
 
 ## Actualités associées (50)
 
+### [Cancer du rein découvert trop tard, tumeur vue au scanner mais jamais signalée ou rein retiré pour rien : prouver la faute et être indemnisé - Hassan KOHEN](https://news.google.com/rss/articles/CBMiywFBVV95cUxQOWUycHNXY2VfSlRoVlRUM055OFg4cktldDBQNW9hbXpzRmNmRUlMeXBOZXdObWFRbmtKejZSU0JKb2N2TFk1UUswTmpBV0ZDTWluWENlQkdfaGJrektHcmZyU0NvTnhTMkkzUE8xVnNPY3FwYVNES3BlUk1LR1NOVXJhZlVTSndibkVPMTNzanQwOHFURXA2ejJmaWdFRjNDZVVMb2RUcFM0M0JBU05mNXRMRjNieDkzZ2pnUGdUQ2dHVXgxS013VlFLSQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">cancer du rein</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Lymphome T cutané primitif (primary cutaneous T-cell lymphoma)&nbsp;» (L3)</span>
+
+Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMiywFBVV95cUxQOWUycHNXY2VfSlRoVlRUM055OFg4cktldDBQNW9hbXpzRmNmRUlMeXBOZXdObWFRbmtKejZSU0JKb2N2TFk1UUswTmpBV0ZDTWluWENlQkdfaGJrektHcmZyU0NvTnhTMkkzUE8xVnNPY3FwYVNES3BlUk1LR1NOVXJhZlVTSndibkVPMTNzanQwOHFURXA2ejJmaWdFRjNDZVVMb2RUcFM0M0JBU05mNXRMRjNieDkzZ2pnUGdUQ2dHVXgxS013VlFLSQ?oc=5)
+
+---
+
+### [Ablation chirurgicale d'une tumeur du sein de 9 kg chez la patiente.](https://news.google.com/rss/articles/CBMiggFBVV95cUxQb2tkdy1kTDFnQ0hHTUpoWHptMnhyRWMzeHNORXB3M3ZIQ0RaX2hzWXNva2dkWHZfRTFTc3FmdjU1QkJyOGxjbW5CMEpqWW5RYUdnRXBrS2VOWDVKekZYVW4wVjU4czNsM2ljUExRRHdMUkFjLU1uRXd0bmw5UlNHcjlB?oc=5)
+
+2027-01-01 <span class="news-indication-tag">tumeur</span>
+
+<span class="news-basis">Lien: “tumeur” → indication prédite «&nbsp;Lymphome T cutané primitif (primary cutaneous T-cell lymphoma)&nbsp;» (L3)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiggFBVV95cUxQb2tkdy1kTDFnQ0hHTUpoWHptMnhyRWMzeHNORXB3M3ZIQ0RaX2hzWXNva2dkWHZfRTFTc3FmdjU1QkJyOGxjbW5CMEpqWW5RYUdnRXBrS2VOWDVKekZYVW4wVjU4czNsM2ljUExRRHdMUkFjLU1uRXd0bmw5UlNHcjlB?oc=5)
+
+---
+
+### [En soignant mes tumeurs mammaires à domicile avec la médecine traditionnelle, la tumeur a « gonflé » jusqu'à 9 kg.](https://news.google.com/rss/articles/CBMihAFBVV95cUxQdzZPbjlLcUhjaEFyZEhPRFltaDJRVjVaNWNlZkp3enZMZ09Xb1pNN1NFRVBnVGpzSjQzcjlfc2lGazdQckNINzRlMWNzUkRtQVVVemMzLVEwYmxLR1dRb0E2RHRBX1Jvb0t5Rm9wMm55aGJvc3k1bjF2YnE2VFA3YzVsQk8?oc=5)
+
+2027-01-01 <span class="news-indication-tag">tumeur</span>
+
+<span class="news-basis">Lien: “tumeur” → indication prédite «&nbsp;Lymphome T cutané primitif (primary cutaneous T-cell lymphoma)&nbsp;» (L3)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxQdzZPbjlLcUhjaEFyZEhPRFltaDJRVjVaNWNlZkp3enZMZ09Xb1pNN1NFRVBnVGpzSjQzcjlfc2lGazdQckNINzRlMWNzUkRtQVVVemMzLVEwYmxLR1dRb0E2RHRBX1Jvb0t5Rm9wMm55aGJvc3k1bjF2YnE2VFA3YzVsQk8?oc=5)
+
+---
+
+### [Une tumeur mammaire géante de 9 kg a été retirée à une patiente, Gia Rai.](https://news.google.com/rss/articles/CBMilwFBVV95cUxNVnVOSXlyUHBGYmZoN3hJT0ZFMVZham9YREk2SllXd3hUYmxYZVN6dFJUMWlBTjBIYzU2TGJjWkNKczAxWnRvMWlndmVEcFNtMmdEZzJVVm9JUDFZN0FUWjAtS0RvdEZVODNJYVowdlRsLUtjbzNfN2w2T2RkWWlsM2NGamJDQmdRQk9XWTkwYmI3RUczX1dF?oc=5)
+
+2026-12-31 <span class="news-indication-tag">tumeur</span>
+
+<span class="news-basis">Lien: “tumeur” → indication prédite «&nbsp;Lymphome T cutané primitif (primary cutaneous T-cell lymphoma)&nbsp;» (L3)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxNVnVOSXlyUHBGYmZoN3hJT0ZFMVZham9YREk2SllXd3hUYmxYZVN6dFJUMWlBTjBIYzU2TGJjWkNKczAxWnRvMWlndmVEcFNtMmdEZzJVVm9JUDFZN0FUWjAtS0RvdEZVODNJYVowdlRsLUtjbzNfN2w2T2RkWWlsM2NGamJDQmdRQk9XWTkwYmI3RUczX1dF?oc=5)
+
+---
+
 ### ["C'est une immense victoire" : la Haute Autorité de Santé se dit favorable au remboursement d'un traitement innovant contre le cancer du pancréas - France 3 Régions](https://news.google.com/rss/articles/CBMizwJBVV95cUxNbkRTeFhtRWc0ODhHa0tnLWhJcjhmV0pkaTF1cU4welJvY3lKZlpIWTY0Y3BaRzhjTzA0TDNOR0ZsVlJjZ2pEM1RYRFgxcVhUMVFzdkhNVnQzNXhQZHJpRWNNcUlhVzVGaXBOLUpDY1B2NTczZmtzZkxJRVU4bjBOd2hkQnF2UG9rR0dFOFBKSXpTd0hROG5Rd3ZVN1dIZjJ2emZzOHEzWmtQQko4UlJIdWhYeTNvNTBXU2lHYWFxcW45Sk9XTlJzSFN2WmlDcGpHSk1vQWlkS2pCeDhmMEMxOHc0ZXV1TGRJNDVqWEJWUUI3TEQ1Tzl0SVZJMmEzeUxudHpkTmpQTTFWckl3UElWRTlmdVJ1TzBadmFjYU1sbzVWbUJ4cFlfbklqWjlSTl8tMFhBY2RCWFNseWIzaFN2dVpOTEdMLUVuMWNOcENkVQ?oc=5)
 
 2026-12-31 <span class="news-indication-tag">cancer</span>
@@ -55,6 +95,46 @@ Source: [Passeport Santé](https://news.google.com/rss/articles/CBMiowFBVV95cUxQ
 
 ---
 
+### [Sauver la vie d'une jeune mère souffrant d'une grave hémorragie due à une tumeur métastatique.](https://news.google.com/rss/articles/CBMimgFBVV95cUxPdWZUaEdGa09XbnRtVXFrMWtWQ2RtRnZJVDVGcG5oRU5sYk5XcWV3QjdPeTE4ZEhlODZiTTJlYW1rR3FzV1dSUVF5V0IzWkdzaDY5S0xwVzdBM1BPblFFRFVKa21iZkNLam9IVDBWNmpjUWRCQllFZ1o0VXNNQzhncm5yVy1HZDJjTlViNktHcUllZU5QNUhqVEhR?oc=5)
+
+2026-12-31 <span class="news-indication-tag">tumeur</span>
+
+<span class="news-basis">Lien: “tumeur” → indication prédite «&nbsp;Lymphome T cutané primitif (primary cutaneous T-cell lymphoma)&nbsp;» (L3)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxPdWZUaEdGa09XbnRtVXFrMWtWQ2RtRnZJVDVGcG5oRU5sYk5XcWV3QjdPeTE4ZEhlODZiTTJlYW1rR3FzV1dSUVF5V0IzWkdzaDY5S0xwVzdBM1BPblFFRFVKa21iZkNLam9IVDBWNmpjUWRCQllFZ1o0VXNNQzhncm5yVy1HZDJjTlViNktHcUllZU5QNUhqVEhR?oc=5)
+
+---
+
+### [Une tumeur pesant plus de la moitié du poids corporel d'un nourrisson de 4 jours a été retirée chirurgicalement.](https://news.google.com/rss/articles/CBMingFBVV95cUxQWW5zbHVqbkJfWi13Z01TVEVMZDhOUW9XMHVpTFUxc05ndUdGSkNGQWlhUlhieXowSGdwYjY5YzlpcEFBOTlpdzh1aklxNXNuOGdFR2Y4dzI2ZHpLMXllQUZHcmkyS2p0aFNuRUthQmRxZENzWGtJU245d0d0azRrT1hWNnloZ3Y1Q2hGSzFrWFI3R3hBTTVIS2xIV1lGdw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">tumeur</span>
+
+<span class="news-basis">Lien: “tumeur” → indication prédite «&nbsp;Lymphome T cutané primitif (primary cutaneous T-cell lymphoma)&nbsp;» (L3)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQWW5zbHVqbkJfWi13Z01TVEVMZDhOUW9XMHVpTFUxc05ndUdGSkNGQWlhUlhieXowSGdwYjY5YzlpcEFBOTlpdzh1aklxNXNuOGdFR2Y4dzI2ZHpLMXllQUZHcmkyS2p0aFNuRUthQmRxZENzWGtJU245d0d0azRrT1hWNnloZ3Y1Q2hGSzFrWFI3R3hBTTVIS2xIV1lGdw?oc=5)
+
+---
+
+### [Intervention chirurgicale réussie pour retirer une tumeur du sein de 9 kg à une femme de Gia Rai souffrant d'anémie sévère.](https://news.google.com/rss/articles/CBMioAFBVV95cUxOWDlKNl9JQnN5N19GVUJOYkhOdU1hcDQ0Y2FpRkp0ZkNEYXFMX1FxLWYwTEFsMXlJbHJCTmdGSGtnMi1CR0J3cUllcE5TSDdIdkJHWmZRbFNGVTBIcUlVeGYyRzdIeUkySm9jN3lwMllYSGJzVk12TGhWeWpMM0djcGxPSmpYanBLd1R0bHFpNDVZWGRwR0x4U2FQQWNObEhk?oc=5)
+
+2026-12-31 <span class="news-indication-tag">tumeur</span>
+
+<span class="news-basis">Lien: “tumeur” → indication prédite «&nbsp;Lymphome T cutané primitif (primary cutaneous T-cell lymphoma)&nbsp;» (L3)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxOWDlKNl9JQnN5N19GVUJOYkhOdU1hcDQ0Y2FpRkp0ZkNEYXFMX1FxLWYwTEFsMXlJbHJCTmdGSGtnMi1CR0J3cUllcE5TSDdIdkJHWmZRbFNGVTBIcUlVeGYyRzdIeUkySm9jN3lwMllYSGJzVk12TGhWeWpMM0djcGxPSmpYanBLd1R0bHFpNDVZWGRwR0x4U2FQQWNObEhk?oc=5)
+
+---
+
+### [Da Nang : Une patiente subit une intervention chirurgicale pour l'ablation d'une tumeur du sein de 9 kg.](https://news.google.com/rss/articles/CBMikgFBVV95cUxOQUwzYXEyejNLVUJ1cmM0T1lpZ1RIU2UxNzlKekd1NVRxRGdhQXBzNS1PSGkwRkViOXhscnJFa3JaWEg0dEpEaVEzYUZKTFNnLWFnLUI2UHQxdmZCckZybmNPR2cxTzQ5cFlXczR2WnRCVHVDbHA0NHBrNzdlVHl6U09qS0NJdlN3RG9aSGRkNFhXUQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">tumeur</span>
+
+<span class="news-basis">Lien: “tumeur” → indication prédite «&nbsp;Lymphome T cutané primitif (primary cutaneous T-cell lymphoma)&nbsp;» (L3)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxOQUwzYXEyejNLVUJ1cmM0T1lpZ1RIU2UxNzlKekd1NVRxRGdhQXBzNS1PSGkwRkViOXhscnJFa3JaWEg0dEpEaVEzYUZKTFNnLWFnLUI2UHQxdmZCckZybmNPR2cxTzQ5cFlXczR2WnRCVHVDbHA0NHBrNzdlVHl6U09qS0NJdlN3RG9aSGRkNFhXUQ?oc=5)
+
+---
+
 ### [Les équations PREVENT sous-estiment le risque CV en post cancer du sein](https://news.google.com/rss/articles/CBMiuAFBVV95cUxObndIa1dEYjVUalpXWUtjOVNEOTBoM2l3TWVFVGRQR2NCNWJhVUE5amUtMU91SnB0cGVRSWdVREppM2dZR1FXY2Z5aWRybnF5NFdRSWx1dmxzai1mNHdLSFc0QjZFT1k5SDdHcFpBRHZTTE9GTXUzZE5WTWtMTDlMLUY5ZGpGLVRMYnZ3aWFtUUwtWWREb2U1bW1WU2dyQTdqYVJ2OHRTVlM3bk44Rjg4cFI1Tzh3VTda?oc=5)
 
 2026-12-31 <span class="news-indication-tag">cancer</span>
@@ -62,6 +142,16 @@ Source: [Passeport Santé](https://news.google.com/rss/articles/CBMiowFBVV95cUxQ
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Lymphome T cutané primitif (primary cutaneous T-cell lymphoma)&nbsp;» (L3)</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMiuAFBVV95cUxObndIa1dEYjVUalpXWUtjOVNEOTBoM2l3TWVFVGRQR2NCNWJhVUE5amUtMU91SnB0cGVRSWdVREppM2dZR1FXY2Z5aWRybnF5NFdRSWx1dmxzai1mNHdLSFc0QjZFT1k5SDdHcFpBRHZTTE9GTXUzZE5WTWtMTDlMLUY5ZGpGLVRMYnZ3aWFtUUwtWWREb2U1bW1WU2dyQTdqYVJ2OHRTVlM3bk44Rjg4cFI1Tzh3VTda?oc=5)
+
+---
+
+### ["J'ai fondu en larmes" : Raymond Domenech brise le silence sur le cancer de son fils Merlin qu'il a eu avec Estelle Denis - Marie France, magazine féminin](https://news.google.com/rss/articles/CBMiywFBVV95cUxNZ3NkNUdTaTA5T1R4SFNvaW11dFR3OVZTc3RDUC1FZVNJbXFnUno2VkFXQ0l3Y092VnhiYnMwc2ZXUkI4bXBhZGRyQ25BbktkSFlxcEREYkNyb29TOU5WbDRjcUVzY05XQk00VnV3Qm9FQzRGdHAtNGtRVXgyVzRwck5TT0Mxby1vbDZNVTZGdW8ybkxyNFZ0YWFnVE9WWFdJY2RPZHJJRl9iZTBDYU9NcDF0cl8wZURsZTFOZlRuazRPckJ0d0FLbDlPNA?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Lymphome T cutané primitif (primary cutaneous T-cell lymphoma)&nbsp;» (L3)</span>
+
+Source: [Marie France, magazine féminin](https://news.google.com/rss/articles/CBMiywFBVV95cUxNZ3NkNUdTaTA5T1R4SFNvaW11dFR3OVZTc3RDUC1FZVNJbXFnUno2VkFXQ0l3Y092VnhiYnMwc2ZXUkI4bXBhZGRyQ25BbktkSFlxcEREYkNyb29TOU5WbDRjcUVzY05XQk00VnV3Qm9FQzRGdHAtNGtRVXgyVzRwck5TT0Mxby1vbDZNVTZGdW8ybkxyNFZ0YWFnVE9WWFdJY2RPZHJJRl9iZTBDYU9NcDF0cl8wZURsZTFOZlRuazRPckJ0d0FLbDlPNA?oc=5)
 
 ---
 
@@ -315,13 +405,13 @@ Source: [Actu.fr](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSHFwOHpsL
 
 ---
 
-### [Médicament contre le cancer du pancréas : la Haute autorité de santé favorable au remboursement par l’Assurance maladie - Le Télégramme](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOWEd5dE1ZUEdINVRGOFFnUTZGTldpbGRkSW1yLXYxNUFsUkdXM3JMMnR6M3doUjEzRGFMbEZWcFY5SDRJODBwcl9HQjZSMlYzYmdHSVFhNzVheU5Eb0ljOUNtTjBRbEpLLUdueV9SWFF2YTFXN0lnZXJiVWl5dVY0V1NFS2R3ODVuek5MZUpjdEhISVBuN1E1dUVBYkFkeW1wZTlVMjJMcWpuNHJ2NnVxVzRTLVV1ZW5jQXVYeW10dVVlSWU2SjBld2ZpQUNvc0lJbTVweGVMRGZBWE45S2lTRFhOQkhHWFRPYmJUQkN0Ml9EdEpF?oc=5)
+### [Médicament contre le cancer du pancréas : la Haute autorité de santé favorable au remboursement par l'Assurance maladie - Sud Ouest](https://news.google.com/rss/articles/CBMiggJBVV95cUxNSGQ4bFZMWmVrZEsySzlLN29qUmU5WnljVWI3VVVVWDhwN29ZdzRPcXRNYTR5Qi1QWUFXYjBWMjZrUEt4d2R3ZEhRSm5MWlpQUjRISkJ5SUhVaE10M052dm5lNUEtTzZBR1pweEFzSlZzTnBHc3dfWGpkZDVYdHVFcmdrRXEyaTVUeHhBQ2tsbDBNbTBiWGtXQ0RySHM5eTlnRW9mU2k2T0haaWlpdGIzTjJQLUk1engyaTc3dWdGa1pma3lwTUdVa0p1aEZuSkVLTHRwZXpKTVFyNmFQeUFGMjJPVkE5YVo2QWw0V2MxWUgxQTZwVUEzUDBwUUxuSUxtWkE?oc=5)
 
 2026-12-30 <span class="news-indication-tag">cancer</span>
 
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Lymphome T cutané primitif (primary cutaneous T-cell lymphoma)&nbsp;» (L3)</span>
 
-Source: [Le Télégramme](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOWEd5dE1ZUEdINVRGOFFnUTZGTldpbGRkSW1yLXYxNUFsUkdXM3JMMnR6M3doUjEzRGFMbEZWcFY5SDRJODBwcl9HQjZSMlYzYmdHSVFhNzVheU5Eb0ljOUNtTjBRbEpLLUdueV9SWFF2YTFXN0lnZXJiVWl5dVY0V1NFS2R3ODVuek5MZUpjdEhISVBuN1E1dUVBYkFkeW1wZTlVMjJMcWpuNHJ2NnVxVzRTLVV1ZW5jQXVYeW10dVVlSWU2SjBld2ZpQUNvc0lJbTVweGVMRGZBWE45S2lTRFhOQkhHWFRPYmJUQkN0Ml9EdEpF?oc=5) · [Le Monde.fr](https://news.google.com/rss/articles/CBMilAJBVV95cUxNR3ViRzUtLV96c2dLU0ZLV0w2My03RjhoTUx5R2tqdEkzYUN6YXBsellNMmxGT2tQNUlYa25Qam9hNk1vNDNrbzZweG10Mm11alNvUlJoZV82MVdKek5JSW9rSl9SZ2hwaUZHZU80MHlXRjhIcGdTOG54ZC1MUmJXWHVYdFpmQTF1bjhNT2t4VzR1c0UwVFk0RmwwUmRJX041TklQWjRkMUxBOF9hYlo4Snhzb0R4bEYyR2xzaWUtTGdQUXpOQ1pSMkMzVDlvLVotYV8xelBtNWNwNE01RmVPTmplNXhjXzV4Uk44NzdsQlMzQUh1VVhkMHdaMmlwc3Zqajk4ZDJFV1hMaGw5Z1FxdmdIXy0?oc=5) · [RTL](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNSmRwY0xQeUQ5R3pxbENDdklWdjZVUnJkUkhMdXhlUHJULVdwYUt1VnBjekx0RVgxUG1YNFAzaTNXRURmbGN0Sl95NzdQUEZSYkRvRndlYlBKTU1ycXAxbFNRRG5kSXMxUWtRS1BOSEg0NVlpeHJPaEZpcllnM29vYWdtLUM5SlREVE82QWIxcjhKSU1wdFVDa2Q2R243bm8yTF9QZXhZOGNyQzh0ejFkLUxKMUpjMlZxdF9YR0FEOUFNVUo1RlJ5ZDFqNTNoU3hRVnRxZzNPQ0ZlZ2FIeWJ5YzVjY0FnM3YtMFFkZEVrc0FYQTRndFp1LXpkeExnaDQ?oc=5) · [Europe 1](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNeVgwYjdPckVDN1RGY1BfTEFGd21fMGRvcWVvTFllSC1XNm1VSldUWllMSFJUSWwxb1Rwa0pXSVdTYmtyczRKQ0pkUV9SeVJsT2txdHp3M1hpN3lSSzNaYWZmZEg2cDFzZGE5ZnFNalVjbkRfSlZQMzJybVZ2eG42VzVSRkFjSTB0amVreW1wdS1uSE9EeWNYck5QZWh3YUg5NmZkdGhlejZ5MHRKaDExaHZtSzZkaEp1alpOZjM0RnB0b1Zsb1BuWXpMSDc1QXEwZXNwVk8tMjhETVFoNktELTBRampzdTR0?oc=5)
+Source: [Sud Ouest](https://news.google.com/rss/articles/CBMiggJBVV95cUxNSGQ4bFZMWmVrZEsySzlLN29qUmU5WnljVWI3VVVVWDhwN29ZdzRPcXRNYTR5Qi1QWUFXYjBWMjZrUEt4d2R3ZEhRSm5MWlpQUjRISkJ5SUhVaE10M052dm5lNUEtTzZBR1pweEFzSlZzTnBHc3dfWGpkZDVYdHVFcmdrRXEyaTVUeHhBQ2tsbDBNbTBiWGtXQ0RySHM5eTlnRW9mU2k2T0haaWlpdGIzTjJQLUk1engyaTc3dWdGa1pma3lwTUdVa0p1aEZuSkVLTHRwZXpKTVFyNmFQeUFGMjJPVkE5YVo2QWw0V2MxWUgxQTZwVUEzUDBwUUxuSUxtWkE?oc=5) · [Le Télégramme](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOWEd5dE1ZUEdINVRGOFFnUTZGTldpbGRkSW1yLXYxNUFsUkdXM3JMMnR6M3doUjEzRGFMbEZWcFY5SDRJODBwcl9HQjZSMlYzYmdHSVFhNzVheU5Eb0ljOUNtTjBRbEpLLUdueV9SWFF2YTFXN0lnZXJiVWl5dVY0V1NFS2R3ODVuek5MZUpjdEhISVBuN1E1dUVBYkFkeW1wZTlVMjJMcWpuNHJ2NnVxVzRTLVV1ZW5jQXVYeW10dVVlSWU2SjBld2ZpQUNvc0lJbTVweGVMRGZBWE45S2lTRFhOQkhHWFRPYmJUQkN0Ml9EdEpF?oc=5) · [Le Monde.fr](https://news.google.com/rss/articles/CBMilAJBVV95cUxNR3ViRzUtLV96c2dLU0ZLV0w2My03RjhoTUx5R2tqdEkzYUN6YXBsellNMmxGT2tQNUlYa25Qam9hNk1vNDNrbzZweG10Mm11alNvUlJoZV82MVdKek5JSW9rSl9SZ2hwaUZHZU80MHlXRjhIcGdTOG54ZC1MUmJXWHVYdFpmQTF1bjhNT2t4VzR1c0UwVFk0RmwwUmRJX041TklQWjRkMUxBOF9hYlo4Snhzb0R4bEYyR2xzaWUtTGdQUXpOQ1pSMkMzVDlvLVotYV8xelBtNWNwNE01RmVPTmplNXhjXzV4Uk44NzdsQlMzQUh1VVhkMHdaMmlwc3Zqajk4ZDJFV1hMaGw5Z1FxdmdIXy0?oc=5) · [RTL](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNSmRwY0xQeUQ5R3pxbENDdklWdjZVUnJkUkhMdXhlUHJULVdwYUt1VnBjekx0RVgxUG1YNFAzaTNXRURmbGN0Sl95NzdQUEZSYkRvRndlYlBKTU1ycXAxbFNRRG5kSXMxUWtRS1BOSEg0NVlpeHJPaEZpcllnM29vYWdtLUM5SlREVE82QWIxcjhKSU1wdFVDa2Q2R243bm8yTF9QZXhZOGNyQzh0ejFkLUxKMUpjMlZxdF9YR0FEOUFNVUo1RlJ5ZDFqNTNoU3hRVnRxZzNPQ0ZlZ2FIeWJ5YzVjY0FnM3YtMFFkZEVrc0FYQTRndFp1LXpkeExnaDQ?oc=5) · [Europe 1](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNeVgwYjdPckVDN1RGY1BfTEFGd21fMGRvcWVvTFllSC1XNm1VSldUWllMSFJUSWwxb1Rwa0pXSVdTYmtyczRKQ0pkUV9SeVJsT2txdHp3M1hpN3lSSzNaYWZmZEg2cDFzZGE5ZnFNalVjbkRfSlZQMzJybVZ2eG42VzVSRkFjSTB0amVreW1wdS1uSE9EeWNYck5QZWh3YUg5NmZkdGhlejZ5MHRKaDExaHZtSzZkaEp1alpOZjM0RnB0b1Zsb1BuWXpMSDc1QXEwZXNwVk8tMjhETVFoNktELTBRampzdTR0?oc=5)
 
 ---
 
@@ -442,96 +532,6 @@ Source: [Head Topics](https://news.google.com/rss/articles/CBMimwFBVV95cUxQSklXL
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Lymphome T cutané primitif (primary cutaneous T-cell lymphoma)&nbsp;» (L3)</span>
 
 Source: [JeChange](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcXhXY2hJU0RoRVNTMDk4ZXkydHFacjRnNGdhUV9aeVNlSUpJYXQ4UzVyZWxQbjlocVBSeWlHMDVtaXpDbjZXb0lfOWJKWXpkUEhMT25MSS0xWlFIUlBkUUxvMDZsZXJxMHFvZmNaZ3NZa2pyQ0pnaVROZnFVcGxwVU5sSFVFaElWWld0YkwtNGNpRmpjWjB0dTZJYS0zOUNBVEwxV3d1T3FWeERITGZyWVk5anZ1NjZhajBLVVA3X2FBQQ?oc=5)
-
----
-
-### [Cancer de l’estomac : un vaccin expérimental pourra bientôt empêcher la maladie de se développer - Journal du Geek](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMWdRV0MxczY5Z2xReUNEM1NuZVlNMHVEYnU1cUVaU1U0WFdTcDNVT19TNE95WWtXTnlxVjR2MHprMVBEVDhfcWhWQ2NlSHVVc1VwZ3o4Rmx0aGxmdXZsd3BIa002dUFHc25jZDY5eHVHNC1LQkRKajFPdEExQnl1N3RWUHlkTV9Ib3Y2aFVEOTR5X0wxZ1Z6UWs3d3pQVF9qLTZXZG41MjE3YVFtUHFUN2UzU1FKQi02S25vOFM4cC1Ya0dibC1ZdnJfUVNCUjFq?oc=5)
-
-2026-12-29 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Lymphome T cutané primitif (primary cutaneous T-cell lymphoma)&nbsp;» (L3)</span>
-
-Source: [Journal du Geek](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMWdRV0MxczY5Z2xReUNEM1NuZVlNMHVEYnU1cUVaU1U0WFdTcDNVT19TNE95WWtXTnlxVjR2MHprMVBEVDhfcWhWQ2NlSHVVc1VwZ3o4Rmx0aGxmdXZsd3BIa002dUFHc25jZDY5eHVHNC1LQkRKajFPdEExQnl1N3RWUHlkTV9Ib3Y2aFVEOTR5X0wxZ1Z6UWs3d3pQVF9qLTZXZG41MjE3YVFtUHFUN2UzU1FKQi02S25vOFM4cC1Ya0dibC1ZdnJfUVNCUjFq?oc=5)
-
----
-
-### [Cancer du rein : l'hôpital de Roanne opère avec l'aide d'un robot](https://news.google.com/rss/articles/CBMilwFBVV95cUxOaXl3QXVjdjVpbGs3WnlHQlgwQldIdFhILXlfdndhMll1YWRBaGt4V1k5czgwenpkd1ZpUzZ4VnFSMEVWTkdBTVYyTGl6WFR5dGc1QjVwaUxGbllsU0dBZnV3Sm1tS2ZDQWduY3JhdE5MUFFMb094VG5VYTdqMlVYOW1aVGZ0OXNRUnJ5bWllRUR3Mk9vVWtV?oc=5)
-
-2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">cancer du rein</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Lymphome T cutané primitif (primary cutaneous T-cell lymphoma)&nbsp;» (L3)</span>
-
-Source: [TL7](https://news.google.com/rss/articles/CBMilwFBVV95cUxOaXl3QXVjdjVpbGs3WnlHQlgwQldIdFhILXlfdndhMll1YWRBaGt4V1k5czgwenpkd1ZpUzZ4VnFSMEVWTkdBTVYyTGl6WFR5dGc1QjVwaUxGbllsU0dBZnV3Sm1tS2ZDQWduY3JhdE5MUFFMb094VG5VYTdqMlVYOW1aVGZ0OXNRUnJ5bWllRUR3Mk9vVWtV?oc=5)
-
----
-
-### [Cancer du col de l’utérus : l’IPC accrédité par l’ESGO à Marseille](https://news.google.com/rss/articles/CBMikwFBVV95cUxQR3dJS182NFdGMmdhNGI2T2dQTFQ3NjhhX2JBdTN0cTF5NWd1Y3pTcnFFS3JfU0U4S1E0ZHhhbmhEQzRmR3oxdlpERWJLVFRUTU5ja1JCQ0V0Z2wweFMyMk9RLUd4akJOMVFDTDY1Um1RaXZteWpvX2gxU2FDSW1hd193NzJuZnRhczZIVllZODc1bm8?oc=5)
-
-2026-12-29 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Lymphome T cutané primitif (primary cutaneous T-cell lymphoma)&nbsp;» (L3)</span>
-
-Source: [laclepublique.fr](https://news.google.com/rss/articles/CBMikwFBVV95cUxQR3dJS182NFdGMmdhNGI2T2dQTFQ3NjhhX2JBdTN0cTF5NWd1Y3pTcnFFS3JfU0U4S1E0ZHhhbmhEQzRmR3oxdlpERWJLVFRUTU5ja1JCQ0V0Z2wweFMyMk9RLUd4akJOMVFDTDY1Um1RaXZteWpvX2gxU2FDSW1hd193NzJuZnRhczZIVllZODc1bm8?oc=5)
-
----
-
-### [Cancer du pancréas : pourquoi ces signes trompeurs retardent souvent le diagnostic en France - Head Topics](https://news.google.com/rss/articles/CBMikgFBVV95cUxPcENKbzZrM2lPeEp6d3FzcFNPdW9WeHcxUkdwcUJiRFBLdmI4Y2JKb0pZVHIzRHQ5LWw4cGo3UmUtRWxUYlc2NWNZaGJIdDVaTFlmcFRIdE9KbDgzYjVDMEMyNHpYUUdCWEJHZmZvdU9mRkRQV1FidzBlS0VPX1p4YWxXZWR5VE42Y2dRUTVkWEh3UQ?oc=5)
-
-2026-12-29 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Lymphome T cutané primitif (primary cutaneous T-cell lymphoma)&nbsp;» (L3)</span>
-
-Source: [Head Topics](https://news.google.com/rss/articles/CBMikgFBVV95cUxPcENKbzZrM2lPeEp6d3FzcFNPdW9WeHcxUkdwcUJiRFBLdmI4Y2JKb0pZVHIzRHQ5LWw4cGo3UmUtRWxUYlc2NWNZaGJIdDVaTFlmcFRIdE9KbDgzYjVDMEMyNHpYUUdCWEJHZmZvdU9mRkRQV1FidzBlS0VPX1p4YWxXZWR5VE42Y2dRUTVkWEh3UQ?oc=5)
-
----
-
-### [On le croyait chaotique : ce cancer du cerveau suit en fait des trajectoires prévisibles, montrent des chercheurs - Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi_wFBVV95cUxOVzc5TC0yX3Y5WWltaGJjaWQ2QTdpYU40NXh2R2diY0x2VW5KNmpMRS10MGgzRnpsZTRKaEhMWVVyYTNNcjVwZElvekVESGxlM2tucGNSNzgtclhLZ0tPNFVUTDNuUV9vdTFwaGcwbmpYNEZabGlfV1dTSV9xSTJTSUhVODB4VE01WlZqQlc2Szd6WUlSTS1BZ0U0YUVhOW5BcmtXUVJLay1RSTlaVVB1M0tPRXZYXzJucjJZcGdUMVdkV3Q2OVlJNVZkTVl4SXR1U0ktakpZNEpPcFdMVjNQN3RLclpRd1BETDZTLTdQUkRudmR0UDhkUDBkcDd0WUU?oc=5)
-
-2026-12-29 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Lymphome T cutané primitif (primary cutaneous T-cell lymphoma)&nbsp;» (L3)</span>
-
-Source: [Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi_wFBVV95cUxOVzc5TC0yX3Y5WWltaGJjaWQ2QTdpYU40NXh2R2diY0x2VW5KNmpMRS10MGgzRnpsZTRKaEhMWVVyYTNNcjVwZElvekVESGxlM2tucGNSNzgtclhLZ0tPNFVUTDNuUV9vdTFwaGcwbmpYNEZabGlfV1dTSV9xSTJTSUhVODB4VE01WlZqQlc2Szd6WUlSTS1BZ0U0YUVhOW5BcmtXUVJLay1RSTlaVVB1M0tPRXZYXzJucjJZcGdUMVdkV3Q2OVlJNVZkTVl4SXR1U0ktakpZNEpPcFdMVjNQN3RLclpRd1BETDZTLTdQUkRudmR0UDhkUDBkcDd0WUU?oc=5)
-
----
-
-### [Santé. Médicament-espoir contre le cancer du pancréas](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUFpQZi1ubzZ2V09xbWthOWw0cWZ5RmRRc0Q3OHJ0bVV3dWNqRGNENlZVRlpWQ0I0NjFqa1daUjBLM0EzRE96LTc0RUxJOHNPUXowRHJZbDBaZGUzZllRT09EMDlpX1FWUmVjNGd5VXBkMk9WaGFRVTA1UDZ1Nzk4LWdVNVpCanBidUxlYVdJSUhVMUVUTE5QdklaSHo1SVl3?oc=5)
-
-2026-12-29 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Lymphome T cutané primitif (primary cutaneous T-cell lymphoma)&nbsp;» (L3)</span>
-
-Source: [lamanchelibre.fr](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUFpQZi1ubzZ2V09xbWthOWw0cWZ5RmRRc0Q3OHJ0bVV3dWNqRGNENlZVRlpWQ0I0NjFqa1daUjBLM0EzRE96LTc0RUxJOHNPUXowRHJZbDBaZGUzZllRT09EMDlpX1FWUmVjNGd5VXBkMk9WaGFRVTA1UDZ1Nzk4LWdVNVpCanBidUxlYVdJSUhVMUVUTE5QdklaSHo1SVl3?oc=5)
-
----
-
-### [Cancer, maladies rares : comment l'intelligence artificielle accélère la recherche de nouveaux traitements](https://news.google.com/rss/articles/CBMiggJBVV95cUxOMjhSa3VYNzVWWFNYVkwxZXljNWsyQ2k1aEJ4X3ZELWZ2QzBRZlp0S0k5M3Z5a1hIVDFEWk9PMnBDeFNwODZmX0xjYnhycV96Mmh5cWlCTjN3c3RkT0dXdjNUNTdHenZvNzNoaXhUQjgwRUVWUEl4MGYyVi0wcHg3S3pjcDhvZkVvWDRBaG81c1dTMENkcDJVN2dKbmZaOG4ybDdEOFlhaVJrNlRTY0xtelEybGR6d2pzeXNFNkNFbUpSQmRDbzFJX3VMZ1phYTlabEYyQXJXZDJOd3lfWnloZzJJcWtpNzRXTWhMVWVWd05SVzRJWkhaOFZ4eXNMRXNOeHc?oc=5)
-
-2026-12-29 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Lymphome T cutané primitif (primary cutaneous T-cell lymphoma)&nbsp;» (L3)</span>
-
-Source: [franceinfo](https://news.google.com/rss/articles/CBMiggJBVV95cUxOMjhSa3VYNzVWWFNYVkwxZXljNWsyQ2k1aEJ4X3ZELWZ2QzBRZlp0S0k5M3Z5a1hIVDFEWk9PMnBDeFNwODZmX0xjYnhycV96Mmh5cWlCTjN3c3RkT0dXdjNUNTdHenZvNzNoaXhUQjgwRUVWUEl4MGYyVi0wcHg3S3pjcDhvZkVvWDRBaG81c1dTMENkcDJVN2dKbmZaOG4ybDdEOFlhaVJrNlRTY0xtelEybGR6d2pzeXNFNkNFbUpSQmRDbzFJX3VMZ1phYTlabEYyQXJXZDJOd3lfWnloZzJJcWtpNzRXTWhMVWVWd05SVzRJWkhaOFZ4eXNMRXNOeHc?oc=5)
-
----
-
-### [En 2017, des médecins soupçonnaient un cancer du poumon : ils ont trouvé un jouet inhalé 40 ans plus tôt - Science et vie](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPdXJ6eTRLZ0F1OVlMYmFEVzNKYmZYNjEyVTZxNllWcVJkZkxzNjZaN0gya1VXTDM5X0NtLTJ6OUEzLVh3SUFoejhSR0FjSGhGM0VTNktQbmlSRE9hczRJZFVneTNoY0gwNjFEUkw0LW14SGM5WW51N1BXOXVhVjZfRW1iVm5FRXNBLVp4cnAycExJOXlCcFlQdXE0TXRsT0l3TWcxcVBKeVpac0FPWTM5ZDloS254Q3RpNXdXSjdkbk9sZXFSYU92RTJHUVU3VTNOUS1heTNWN3F1c0tWVnVMakJOOUI4c0k?oc=5)
-
-2026-12-29 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Lymphome T cutané primitif (primary cutaneous T-cell lymphoma)&nbsp;» (L3)</span>
-
-Source: [Science et vie](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPdXJ6eTRLZ0F1OVlMYmFEVzNKYmZYNjEyVTZxNllWcVJkZkxzNjZaN0gya1VXTDM5X0NtLTJ6OUEzLVh3SUFoejhSR0FjSGhGM0VTNktQbmlSRE9hczRJZFVneTNoY0gwNjFEUkw0LW14SGM5WW51N1BXOXVhVjZfRW1iVm5FRXNBLVp4cnAycExJOXlCcFlQdXE0TXRsT0l3TWcxcVBKeVpac0FPWTM5ZDloS254Q3RpNXdXSjdkbk9sZXFSYU92RTJHUVU3VTNOUS1heTNWN3F1c0tWVnVMakJOOUI4c0k?oc=5)
-
----
-
-### [Horoscope Cancer 2027 : amoureux ou célibataire, vous sortirez transformé de cette année - Journal des Femmes](https://news.google.com/rss/articles/CBMigwFBVV95cUxOT2t4V1pTbmxnZ3FoX3BXVHFFZlBPVUxVQXZkd3ZTbnZfdTRjaUNnem9SeF9fekhuaktCRmJDVGlqNE5XNEdpNUdLSFFIZ1U0djZwbHRyZWNfX1ZRMl9rbVVnZnVrT0lsTng2QmJWMDNZNlVIaHkzZ2pmYlBSVUx5VFFrTQ?oc=5)
-
-2026-12-28 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;Lymphome T cutané primitif (primary cutaneous T-cell lymphoma)&nbsp;» (L3)</span>
-
-Source: [Journal des Femmes](https://news.google.com/rss/articles/CBMigwFBVV95cUxOT2t4V1pTbmxnZ3FoX3BXVHFFZlBPVUxVQXZkd3ZTbnZfdTRjaUNnem9SeF9fekhuaktCRmJDVGlqNE5XNEdpNUdLSFFIZ1U0djZwbHRyZWNfX1ZRMl9rbVVnZnVrT0lsTng2QmJWMDNZNlVIaHkzZ2pmYlBSVUx5VFFrTQ?oc=5)
 
 ---
 

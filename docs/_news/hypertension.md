@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur hypertension"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur hypertension. 16 articles, 1 médicaments associés."
+description: "Actualités santé sur hypertension. 14 articles, 1 médicaments associés."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-01
 ---
 
 # Actualités sur hypertension
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent hypertension ?">
-<strong>hypertension</strong> compte actuellement <strong>16 articles d’actualité</strong> et 1 médicaments associés.
+<strong>hypertension</strong> compte actuellement <strong>14 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;hypertension&
 </ul>
 </div>
 
-## Actualités associées (16)
+## Actualités associées (14)
 
 ### [Afrique du Sud : un médicament contre l'hypertension rappelé en urgence après des falsifications](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPalNoZEp6MjJrM3V1QjcxOVY0THozanBwM1ljS2c5VDZCLTZaMi1ESVVmWmpDVlhJUktVUER3czBWek4tWm9McWgycEZjQWU0ZldxeVhtY1drNUItT3lXT0JwOXN1dHNmM1lXblk3cWZ0dW91Tk1Pd1ZLNVFOeXpydkIwNWVlNjNwcG5uMk9wMzZzRU5yb18wUjdWdG8wSFVEdHJvMG1jZWRJdWllVTRIWDIyREdqdzRqNXpjLVo0clJfSHI2YmNxY3dURlpPT1RydzlBWjBJNU9QNmx0UDNNbmotNk1EcWFOOFZ5VmZ6cEdYQ2E5OS1MdkR6cw?oc=5)
 
@@ -141,22 +141,6 @@ Source: [maville.com](https://news.google.com/rss/articles/CBMimAJBVV95cUxPNEpSZ
 2026-12-04
 
 Source: [Actusante.net](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPU3AtZWNCb0JoSThlaURnRmRlbjFKRk9VZWhSeVh2MXE2eE1RLUYxQkhFd1ptcTZrX29TTFRGYzBZMDJvU2c5Q2lMbWFuaHJQV0pCaUdrd3Q0a3JpaUJJM0paYi0wZTU2RTVxU1lEM0k2ZEdYSmJOaGtleVNpUkNYbE5tRWkwWk1iNHozLVdkLVdrMGd6NHRnZnc1TWNJbHZVUzlfNV9QMjRYSWc?oc=5)
-
----
-
-### [Hypertension pendant la grossesse : un signal d'alerte pour infarctus et AVC futurs](https://news.google.com/rss/articles/CBMitgFBVV95cUxQYXVndm1HMVBvTkc5N1VIcGZDYkU0bFNzWThLY09sN1c4TmpJS1c3Z1lIVnQ1ZW42RGp3UVlHdWdVYVROSE9uSzdPV1p1UFpic1I0QkJFX2ZDdV81QzkyMjZlSXl2TG1rNTJrYTFwRWg1UDYzVS04c2tCOGswWi1qcVZGSHdvR1RUWU1XUENBTE82SGxJV05GZHY5ZUVvcHlWTkgydTB5anFYdjlHMGI5M3llbVdLQQ?oc=5)
-
-2026-12-02
-
-Source: [Euronews.com](https://news.google.com/rss/articles/CBMitgFBVV95cUxQYXVndm1HMVBvTkc5N1VIcGZDYkU0bFNzWThLY09sN1c4TmpJS1c3Z1lIVnQ1ZW42RGp3UVlHdWdVYVROSE9uSzdPV1p1UFpic1I0QkJFX2ZDdV81QzkyMjZlSXl2TG1rNTJrYTFwRWg1UDYzVS04c2tCOGswWi1qcVZGSHdvR1RUWU1XUENBTE82SGxJV05GZHY5ZUVvcHlWTkgydTB5anFYdjlHMGI5M3llbVdLQQ?oc=5)
-
----
-
-### [Hypertension pendant la grossesse : 2 fois plus d'accidents cardiovasculaires dans les 10 ans, sur 3,7 millions de mères](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYVBlLVN4STc3QWRJVlhtalFHMGpaa3NBdC1MdVBtU1NZRVByMTJDM2ZGdXBWYXZoQm1ZMU1ZOFc2RzNfaHc1elJvU3lhZ1JpUzA3c01WRHdSajBHSmpMenJVWkl3Q0U5SUFtUU5qVUxOejBibkJFbHBzVjlXSGVKVUZpWXVoLUNCdGU3YjRpUUM5elEyQWhlUHJUQ2RlWlBZZDgzU19LdTI0RFhMU0Y3RE1EbUpNRjRYNWJFdlgzdWFyYWZ0LVhOd0xUM3hvdW5GeHFkVmpOZ3N3Zw?oc=5)
-
-2026-12-02
-
-Source: [JeChange](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYVBlLVN4STc3QWRJVlhtalFHMGpaa3NBdC1MdVBtU1NZRVByMTJDM2ZGdXBWYXZoQm1ZMU1ZOFc2RzNfaHc1elJvU3lhZ1JpUzA3c01WRHdSajBHSmpMenJVWkl3Q0U5SUFtUU5qVUxOejBibkJFbHBzVjlXSGVKVUZpWXVoLUNCdGU3YjRpUUM5elEyQWhlUHJUQ2RlWlBZZDgzU19LdTI0RFhMU0Y3RE1EbUpNRjRYNWJFdlgzdWFyYWZ0LVhOd0xUM3hvdW5GeHFkVmpOZ3N3Zw?oc=5)
 
 ---
 

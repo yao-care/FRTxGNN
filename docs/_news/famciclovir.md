@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Famciclovir. 9 indications prédites."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Actualités sur Famciclovir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Famciclovir ?">
-<strong>Famciclovir</strong> compte actuellement <strong>19 articles d’actualité</strong> et 9 indications prédites.
+<strong>Famciclovir</strong> compte actuellement <strong>20 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Cette page associe les indications prédites par l’IA pour Famciclovir aux der
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (19)
+## Actualités associées (20)
+
+### [REPORTAGE. À Montauban, varicelle, grippe et troubles digestifs : les naufragés du Nouvel An se pressent à la pharmacie de garde](https://news.google.com/rss/articles/CBMiggJBVV95cUxOZjFuc29GcVNoMUM4R2M1UUw4Mkg0Q1M0RlFEUGVQT1FqcVJiQURHWDQtYzJVaVdTY3RtdkNPLTNzYko0QTMzb3ZBUHd3a0MzWTZndjRyamljSmRzQmdHZFVKMlowTkxfSXdEUFV4bnpFTDdRTFMxT0VIOXI4c1NUYllQQms1QkZyR1owMnl1b3lfT1c3Ul94RGpkUEZ4dWNWa3BpbkcwZkFrdnB0SHk3Y0x0U1pMWWktUUF5Vk9hWlhVUjZiNy1WemxOdS1jZjkwS3pyM2xXX1pub0V1SXAyOXlQX3dXc3daLXByV1htSjVjMWw5cEFUNEh5SEhTRVo0NGc?oc=5)
+
+2027-01-01 <span class="news-indication-tag">varicelle</span>
+
+<span class="news-basis">Lien: “varicelle” → indication prédite «&nbsp;chickenpox&nbsp;» (L5)</span>
+
+Source: [ladepeche.fr](https://news.google.com/rss/articles/CBMiggJBVV95cUxOZjFuc29GcVNoMUM4R2M1UUw4Mkg0Q1M0RlFEUGVQT1FqcVJiQURHWDQtYzJVaVdTY3RtdkNPLTNzYko0QTMzb3ZBUHd3a0MzWTZndjRyamljSmRzQmdHZFVKMlowTkxfSXdEUFV4bnpFTDdRTFMxT0VIOXI4c1NUYllQQms1QkZyR1owMnl1b3lfT1c3Ul94RGpkUEZ4dWNWa3BpbkcwZkFrdnB0SHk3Y0x0U1pMWWktUUF5Vk9hWlhVUjZiNy1WemxOdS1jZjkwS3pyM2xXX1pub0V1SXAyOXlQX3dXc3daLXByV1htSjVjMWw5cEFUNEh5SEhTRVo0NGc?oc=5)
+
+---
 
 ### [Réactivation du virus de la varicelle | Vaccination contre le zona: faut-il élargir la gratuité dès 50 ans? - 98.5 Montréal](https://news.google.com/rss/articles/CBMioAFBVV95cUxNQ2swNmJTZmw3ZG1SU1cySU9zUm9uTFJILTlFM0NBSjlia3hITHRZbk0tSlNhLTh4ZlFIRFpNSWdiek1CMnpMVFAzMDctS3V2MDRSWkxZWkJadjlaTGNXX0kyZ3dHR29PNUpJcjBvaS1jc0JBbHhrdlBZZTFROHdfOUh4ZTZGcFp0MFBTX1NPa1FlYS0tUXJubUhTbmtPNzRX?oc=5)
 
