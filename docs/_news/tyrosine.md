@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Tyrosine. 10 indications prédites."
 permalink: /news/tyrosine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Actualités sur Tyrosine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Tyrosine ?">
-<strong>Tyrosine</strong> compte actuellement <strong>29 articles d’actualité</strong> et 10 indications prédites.
+<strong>Tyrosine</strong> compte actuellement <strong>27 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Cette page associe les indications prédites par l’IA pour Tyrosine aux derni�
 <p><a href="{{ '/drugs/tyrosine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (29)
+## Actualités associées (27)
 
 ### [Nuisances sonores : les pots d’échappement « R-ONE » désormais interdits à Ziguinchor](https://news.google.com/rss/articles/CBMirwFBVV95cUxOVGhjTEdIVjE4cnFUT2VTeUYydU9DY3ZkQ282c2MyZmc1RHdzMWJ2X1QwS0NOTUV4WGhpaGdYSkFmdHZLOUJSSzFhVEVrand3NGdMZlpqNTlvb3BaSGZ5X2lLNURMYkFrZHV1bzZSYUNuWGVrYjFnMHhHWkFLTi1qRmhTWEJTYWlEQmdIZUpkQnpoNEFRTFhaODFTM09TcmRWTW5IS3NhTWNMdlk2YTlV?oc=5)
 
@@ -311,26 +311,6 @@ Source: [재경일보](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1oSDdM
 <span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
 
 Source: [dna.fr](https://news.google.com/rss/articles/CBMingFBVV95cUxOdzZYcUNfdmROdzRnMFZ2UVFQcGY2QWtkRThNZmdBT25MaXhBSDRCZnNsOFBseHM0ZGNWSU9BdzVGUjhOR3FzVW1fTUhGcy0zWGxHdTRGQ3lFeWhCS2RCWkZuN0RyV3lLbHJQaE56eS1iTS0yZXlZZlYtT180c0tWOFEyVjBrZHhtc0xqOFdsejJ6LVJkRUZRbnhqMkVvUQ?oc=5)
-
----
-
-### [À 84 ans, Philippe est passionné par la confiture, « j’en consomme deux pots par semaine », et y ajoute parfois du camembert](https://news.google.com/rss/articles/CBMiqAJBVV95cUxNREtjT0Z3Nmx4Z1BjbmNSa0RlMVBPeGFBdV9nbmV3ZjBHeFY2dkdRRjBOY1U2TGFub2ktLU9zS0pwb2VqWlQyOVlHbnA4dVd2b1dDUEg3MTZzblBxd1FNcnNTSW1sOVo0akkyN3c2cl9ZaWhOUG1NSFJtT0RiRm5GZ2J5VDBrb2VwQ25yOHNHLUZVai1paFNPd1pCdjZkTG93amU2TVF6Zjl2NjNWZ2k5a09wVE1TYWhnLU93YThuQWI3ZEQyd1RESnU4M0RLQnQ2UXhxZUtlUlhQR3hMbWFHRUpxZ2ZLR0ROUXVJSE5UbWh6SDUwV28xamxTV3cyaHcwazFfamp1YmFBanVMLWJhUEtCcG9EM1JWMEQyakxPZWphcTN2TEloYQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">POTS</span>
-
-<span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
-
-Source: [Ouest-France](https://news.google.com/rss/articles/CBMiqAJBVV95cUxNREtjT0Z3Nmx4Z1BjbmNSa0RlMVBPeGFBdV9nbmV3ZjBHeFY2dkdRRjBOY1U2TGFub2ktLU9zS0pwb2VqWlQyOVlHbnA4dVd2b1dDUEg3MTZzblBxd1FNcnNTSW1sOVo0akkyN3c2cl9ZaWhOUG1NSFJtT0RiRm5GZ2J5VDBrb2VwQ25yOHNHLUZVai1paFNPd1pCdjZkTG93amU2TVF6Zjl2NjNWZ2k5a09wVE1TYWhnLU93YThuQWI3ZEQyd1RESnU4M0RLQnQ2UXhxZUtlUlhQR3hMbWFHRUpxZ2ZLR0ROUXVJSE5UbWh6SDUwV28xamxTV3cyaHcwazFfamp1YmFBanVMLWJhUEtCcG9EM1JWMEQyakxPZWphcTN2TEloYQ?oc=5)
-
----
-
-### [Les élèves de 5e primaire à l'école communale de Tihange lancent leur micro-entreprise autour du miel: "Nous avons déjà vendu 200 pots"](https://news.google.com/rss/articles/CBMivwJBVV95cUxORGxFR0NCdlpIRVFEZlkwdUZPUUhkeC1WeEdKZXhsNDc0cDl4U0ZHSDVpTDRKV09Cd0t3UmRhRDdzYUR3NHExQWpSVl9vVjNZanR1MHkwTTcxWkVwVXROMmFsYmJKRGJzOWQwWF9LanNuVVJuay14enp6RnBwZGZJX0w5TE1wUGcxWlNtWDJxYkFKRFpFdDRPMGZRblBhZ2pDTnRBZVNZM2tGUVN2YnYyNF9UTGNmdkFTekhLTHpGM3l1RjU2N1haZ2t4ZjZERERqa21CNWlkWDdHcjctMWtwNUhxbUM0X3k4UTVwSzZpOVRRZ1h1VUp4cGNLXzNjdGEwamFYZzUwaC1tWFN2QjB2TFlrTUMtbE14YWZJYlFEUzBvR1ZwakdHY21GdWgxY2xiT2JNbFhUcGtma0tieXJz?oc=5)
-
-2026-12-02 <span class="news-indication-tag">POTS</span>
-
-<span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
-
-Source: [L'Avenir](https://news.google.com/rss/articles/CBMivwJBVV95cUxORGxFR0NCdlpIRVFEZlkwdUZPUUhkeC1WeEdKZXhsNDc0cDl4U0ZHSDVpTDRKV09Cd0t3UmRhRDdzYUR3NHExQWpSVl9vVjNZanR1MHkwTTcxWkVwVXROMmFsYmJKRGJzOWQwWF9LanNuVVJuay14enp6RnBwZGZJX0w5TE1wUGcxWlNtWDJxYkFKRFpFdDRPMGZRblBhZ2pDTnRBZVNZM2tGUVN2YnYyNF9UTGNmdkFTekhLTHpGM3l1RjU2N1haZ2t4ZjZERERqa21CNWlkWDdHcjctMWtwNUhxbUM0X3k4UTVwSzZpOVRRZ1h1VUp4cGNLXzNjdGEwamFYZzUwaC1tWFN2QjB2TFlrTUMtbE14YWZJYlFEUzBvR1ZwakdHY21GdWgxY2xiT2JNbFhUcGtma0tieXJz?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Erdafitinib. 6 indications prédites."
 permalink: /news/erdafitinib/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Actualités sur Erdafitinib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Erdafitinib ?">
-<strong>Erdafitinib</strong> compte actuellement <strong>25 articles d’actualité</strong> et 6 indications prédites.
+<strong>Erdafitinib</strong> compte actuellement <strong>26 articles d’actualité</strong> et 6 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ Cette page associe les indications prédites par l’IA pour Erdafitinib aux der
 <p><a href="{{ '/drugs/erdafitinib/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (25)
+## Actualités associées (26)
+
+### [Cancer, maladie de Charcot, démence, vieillesse... De quoi sont mortes les personnalités en 2026](https://news.google.com/rss/articles/CBMizAFBVV95cUxORDFfa21hODlIMTI2aDAweTBNZ0xtV3lmejExTHVVTkU5LUlycllCRlhuQ2djTjVtSWk4LTBHQ1VKUG1IbWd6UjJZMWNLRHczd09iNWdHWm1tZVNDRmVwQ2toNXQzYjZiUEpMZU95SGZoaGR0Q1dqN1ZGUDZxNXpyMlpYdmVncEJsQVR4aWZnOW95QUZLNG82VzZRYjByTTlscko3cWdwU0ZWMGVMQWh0YTY1VkpVWWwxZGo0V2RzRlNlRVlKS0paV1RNMms?oc=5)
+
+2027-01-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">maladie de Charcot</span>
+
+<span class="news-basis">Lien: “maladie de Charcot” → indication prédite «&nbsp;Sclérose latérale amyotrophique (amyotrophic lateral sclerosis)&nbsp;» (L5)</span>
+
+Source: [Medisite.fr](https://news.google.com/rss/articles/CBMizAFBVV95cUxORDFfa21hODlIMTI2aDAweTBNZ0xtV3lmejExTHVVTkU5LUlycllCRlhuQ2djTjVtSWk4LTBHQ1VKUG1IbWd6UjJZMWNLRHczd09iNWdHWm1tZVNDRmVwQ2toNXQzYjZiUEpMZU95SGZoaGR0Q1dqN1ZGUDZxNXpyMlpYdmVncEJsQVR4aWZnOW95QUZLNG82VzZRYjByTTlscko3cWdwU0ZWMGVMQWh0YTY1VkpVWWwxZGo0V2RzRlNlRVlKS0paV1RNMms?oc=5)
+
+---
 
 ### [Une raclette géante organisée à l’hippodrome de Caen au profit de la lutte contre la maladie de Charcot](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNUEZrYUpZQWk3MlJtYVF1MXd1d05vWHpaYmlRcjQ2NlZFd0hSRGZ5bHJTT0N2TmVLandnUEJIVl9qQk9aaERfbzd1ZEhFQkVEMkZJNDNhVDJrQmo0RU5nVTV0LUpfUmw5S1c5djFxR2xZdTZmdlVnZC1zanlhOTZzSnhpY3lIWVJzaVUtTU5SU2x5STZYcF9iU05LeDZwcW41VnZLUDY3eFlxdVFCUzhOU1RMS2h5MVJEVkNULVZqanFsR1FkQkNTelMzS0Jhd08tSTZIVGZLYTl2b1JWNTVlV3FGOXZISF9hRUFEZVpXT1pYbW5sT1E?oc=5)
 

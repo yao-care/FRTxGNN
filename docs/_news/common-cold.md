@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur rhume (common cold)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur rhume (common cold). 28 articles, 6 médicaments associés."
+description: "Actualités santé sur rhume (common cold). 27 articles, 6 médicaments associés."
 permalink: /news/common-cold/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Actualités sur rhume (common cold)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent rhume (common cold) ?">
-<strong>rhume (common cold)</strong> compte actuellement <strong>28 articles d’actualité</strong> et 6 médicaments associés.
+<strong>rhume (common cold)</strong> compte actuellement <strong>27 articles d’actualité</strong> et 6 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;rhume&nbsp;»
 </ul>
 </div>
 
-## Actualités associées (28)
+## Actualités associées (27)
 
 ### [E=M6, Rhume, polaire, verglas : comment affronter l'hiver ! samedi 09 janvier 2027 sur 6ter : résumé et diffusions - Programme TV Ouest](https://news.google.com/rss/articles/CBMizgFBVV95cUxNTlg5Rkg5bDdEUHZYbm1EV0lPdnNpLV9jNF9Wc0FhME5SdWVfajRDQWllaGdtUmk3Ri0yd29zSjNpTUFkMnRDRHBaV2FNV3dlOXFNOVFnT3VCWl9iYS1iZEdsTzZiM2R0QmJadWNRNTI5Uld1eGsyUW9QNlg1N1JHYnh0S1ZVd0I2V0R1UjBkVTA1LWNlbXlkNDU1YnQxZFVlNEhyMXZBMDNTeGV4X1gwS0d2SjBfanVWVVJ4YkJfSTI2LTdJaDg2VnA4Y21MQQ?oc=5)
 
@@ -249,14 +249,6 @@ Source: [Laodong.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxNMlZ4dz
 2026-12-03
 
 Source: [Top Santé](https://news.google.com/rss/articles/CBMinAFBVV95cUxOVnFDRDNScWVFcGZYbHc2RlFDXy1RZVJSUkk1WkIzUlNMdkZ2cW9VZVp6VjdWWmxqSkxvQWRYZmktRU5iMGFaMDVYdk9QcTM0R21YUmYySXRYSm9LNlpOSFdjTmZweWFob2hZSVFsdW12TU1VT09VRkJaRWdrQ0s5ai1Vb29HME80cGNnNTl5MXQzcURhaHpiMElCTzY?oc=5)
-
----
-
-### [Rhume, reflux, douleurs : la revue Prescrire alerte sur des médicaments du quotidien à éviter en 2027 - Sud Ouest](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNOGJpTEZ6SkZ3ejN5S1BSQ0RhbjQ4d0hBSk1zdi10MVFJcTdTRXgxZ21xSXE0ZmRtcEFPc2NRNmJ0UG9vWUhobDNsOFUxeXJOUkRRcE4zVjVwejJuNHIzUGNWMGpkSDBsWGMwYW5sMXlyckdrRWpiTTRaSFdvMFRkZUNpYm16X2s1V2xIZjhiZ0dhUU4tYTRybkxyRTl5a1FCWktLVC1IeEtVRG5JaXFyc0ZWM3pQNUs4ZGtvTnU4OU1Mb19kYm9MVTZwVnlMZWc4M2hJWl9ZSW5DcjRKQll3YVFnNnlCbjJpbG5PY19MNA?oc=5)
-
-2026-12-02
-
-Source: [Sud Ouest](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNOGJpTEZ6SkZ3ejN5S1BSQ0RhbjQ4d0hBSk1zdi10MVFJcTdTRXgxZ21xSXE0ZmRtcEFPc2NRNmJ0UG9vWUhobDNsOFUxeXJOUkRRcE4zVjVwejJuNHIzUGNWMGpkSDBsWGMwYW5sMXlyckdrRWpiTTRaSFdvMFRkZUNpYm16X2s1V2xIZjhiZ0dhUU4tYTRybkxyRTl5a1FCWktLVC1IeEtVRG5JaXFyc0ZWM3pQNUs4ZGtvTnU4OU1Mb19kYm9MVTZwVnlMZWc4M2hJWl9ZSW5DcjRKQll3YVFnNnlCbjJpbG5PY19MNA?oc=5) · [ladepeche.fr](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPeElJUUxncVhnWXpPV19MRDNHejB2RnVUdloydVZQcEFzODdyNl9PRVdtSjF6VEJnWlh2TV9JTVRDcVA4MmY2V0NVUVhqM2pzeWdDN1o4X2ppaS1OU1Zvckd1dEVaMlpCSTNuTnBITmFrYVJ1cUo3T2pLZHhxdWlQVjJZeUVsbXI2M2dPR1FtWmRTNWZkWHl3dzhwZnhIYTBzWVZmSzRMTElweS04VDVLOHVsLTBEYkxxUnJCVGIyaXNPcFdCeVd2S3BadXExV2dySlpJd1lPT19SRHZFNWVv?oc=5)
 
 ---
 

@@ -61,12 +61,12 @@
     {
       "url": "/news/acyclovir/",
       "title": "Actualités sur Acyclovir",
-      "count": 15
+      "count": 12
     },
     {
       "url": "/news/sequela-of-covid-19/",
       "title": "Actualités sur covid long (sequela of covid-19)",
-      "count": 15
+      "count": 12
     }
   ],
   "/drugs/agomelatine/": [
@@ -363,7 +363,7 @@
     {
       "url": "/news/atropine/",
       "title": "Actualités sur Atropine",
-      "count": 48
+      "count": 49
     },
     {
       "url": "/news/migraine-disorder/",
@@ -375,12 +375,12 @@
     {
       "url": "/news/avapritinib/",
       "title": "Actualités sur Avapritinib",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/amyotrophic-lateral-sclerosis/",
       "title": "Actualités sur maladie de Charcot (amyotrophic lateral sclerosis)",
-      "count": 22
+      "count": 23
     }
   ],
   "/drugs/avibactam/": [
@@ -984,12 +984,12 @@
     {
       "url": "/news/cobimetinib/",
       "title": "Actualités sur Cobimetinib",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/amyotrophic-lateral-sclerosis/",
       "title": "Actualités sur maladie de Charcot (amyotrophic lateral sclerosis)",
-      "count": 22
+      "count": 23
     }
   ],
   "/drugs/colchicine/": [
@@ -1027,12 +1027,12 @@
     {
       "url": "/news/cyclosporine/",
       "title": "Actualités sur Cyclosporine",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/brain-aneurysm/",
       "title": "Actualités sur rupture d'anévrisme (brain aneurysm)",
-      "count": 6
+      "count": 5
     }
   ],
   "/drugs/cysteine/": [
@@ -1367,7 +1367,7 @@
     {
       "url": "/news/common-cold/",
       "title": "Actualités sur rhume (common cold)",
-      "count": 28
+      "count": 27
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -1516,12 +1516,12 @@
     {
       "url": "/news/erdafitinib/",
       "title": "Actualités sur Erdafitinib",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/amyotrophic-lateral-sclerosis/",
       "title": "Actualités sur maladie de Charcot (amyotrophic lateral sclerosis)",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -1642,12 +1642,12 @@
     {
       "url": "/news/famciclovir/",
       "title": "Actualités sur Famciclovir",
-      "count": 20
+      "count": 17
     },
     {
       "url": "/news/sequela-of-covid-19/",
       "title": "Actualités sur covid long (sequela of covid-19)",
-      "count": 15
+      "count": 12
     },
     {
       "url": "/news/chickenpox/",
@@ -1683,12 +1683,12 @@
     {
       "url": "/news/fenoterol/",
       "title": "Actualités sur Fenoterol",
-      "count": 32
+      "count": 30
     },
     {
       "url": "/news/postural-orthostatic-tachycardia-syndrome/",
       "title": "Actualités sur POTS (postural orthostatic tachycardia syndrome)",
-      "count": 29
+      "count": 27
     },
     {
       "url": "/news/raynaud-disease/",
@@ -2184,12 +2184,12 @@
     {
       "url": "/news/iobenguane/",
       "title": "Actualités sur Iobenguane",
-      "count": 29
+      "count": 27
     },
     {
       "url": "/news/postural-orthostatic-tachycardia-syndrome/",
       "title": "Actualités sur POTS (postural orthostatic tachycardia syndrome)",
-      "count": 29
+      "count": 27
     }
   ],
   "/drugs/iohexol/": [
@@ -2560,12 +2560,12 @@
     {
       "url": "/news/meclizine/",
       "title": "Actualités sur Meclizine",
-      "count": 29
+      "count": 28
     },
     {
       "url": "/news/common-cold/",
       "title": "Actualités sur rhume (common cold)",
-      "count": 28
+      "count": 27
     },
     {
       "url": "/news/cold-urticaria/",
@@ -2606,12 +2606,12 @@
     {
       "url": "/news/methadone/",
       "title": "Actualités sur Methadone",
-      "count": 44
+      "count": 43
     },
     {
       "url": "/news/common-cold/",
       "title": "Actualités sur rhume (common cold)",
-      "count": 28
+      "count": 27
     },
     {
       "url": "/news/headache-disorder/",
@@ -2862,17 +2862,17 @@
     {
       "url": "/news/natalizumab/",
       "title": "Actualités sur Natalizumab",
-      "count": 6
-    },
-    {
-      "url": "/news/psoriasis/",
-      "title": "Actualités sur psoriasis",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/bronchitis/",
       "title": "Actualités sur bronchite (bronchitis)",
       "count": 3
+    },
+    {
+      "url": "/news/psoriasis/",
+      "title": "Actualités sur psoriasis",
+      "count": 2
     }
   ],
   "/drugs/neostigmine/": [
@@ -2901,6 +2901,23 @@
     {
       "url": "/news/benign-prostatic-hyperplasia/",
       "title": "Actualités sur adénome de la prostate (benign prostatic hyperplasia)",
+      "count": 1
+    }
+  ],
+  "/drugs/nitisinone/": [
+    {
+      "url": "/news/nitisinone/",
+      "title": "Actualités sur Nitisinone",
+      "count": 3
+    },
+    {
+      "url": "/news/galactosemia/",
+      "title": "Actualités sur galactosémie (galactosemia)",
+      "count": 2
+    },
+    {
+      "url": "/news/glycogen-storage-disease/",
+      "title": "Actualités sur glycogénose (glycogen storage disease)",
       "count": 1
     }
   ],
@@ -3171,12 +3188,12 @@
     {
       "url": "/news/pemigatinib/",
       "title": "Actualités sur Pemigatinib",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/amyotrophic-lateral-sclerosis/",
       "title": "Actualités sur maladie de Charcot (amyotrophic lateral sclerosis)",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/amenorrhea/",
@@ -3408,7 +3425,7 @@
     {
       "url": "/news/neuralgia/",
       "title": "Actualités sur névralgie (neuralgia)",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/rhinitis/",
@@ -3426,18 +3443,6 @@
       "url": "/news/malaria/",
       "title": "Actualités sur paludisme (malaria)",
       "count": 34
-    }
-  ],
-  "/drugs/pristinamycin/": [
-    {
-      "url": "/news/pristinamycin/",
-      "title": "Actualités sur Pristinamycin",
-      "count": 1
-    },
-    {
-      "url": "/news/pudendal-neuralgia/",
-      "title": "Actualités sur névralgie pudendale (pudendal neuralgia)",
-      "count": 1
     }
   ],
   "/drugs/propafenone/": [
@@ -3770,12 +3775,12 @@
     {
       "url": "/news/salbutamol/",
       "title": "Actualités sur Salbutamol",
-      "count": 35
+      "count": 34
     },
     {
       "url": "/news/common-cold/",
       "title": "Actualités sur rhume (common cold)",
-      "count": 28
+      "count": 27
     },
     {
       "url": "/news/anaphylaxis/",
@@ -4308,12 +4313,12 @@
     {
       "url": "/news/tyrosine/",
       "title": "Actualités sur Tyrosine",
-      "count": 29
+      "count": 27
     },
     {
       "url": "/news/postural-orthostatic-tachycardia-syndrome/",
       "title": "Actualités sur POTS (postural orthostatic tachycardia syndrome)",
-      "count": 29
+      "count": 27
     }
   ],
   "/drugs/urofollitropin/": [
@@ -4330,7 +4335,7 @@
     {
       "url": "/news/postural-orthostatic-tachycardia-syndrome/",
       "title": "Actualités sur POTS (postural orthostatic tachycardia syndrome)",
-      "count": 29
+      "count": 27
     },
     {
       "url": "/news/restless-legs-syndrome/",
@@ -4551,7 +4556,7 @@
     {
       "url": "/news/common-cold/",
       "title": "Actualités sur rhume (common cold)",
-      "count": 28
+      "count": 27
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",

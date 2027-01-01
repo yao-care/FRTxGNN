@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Acyclovir. 10 indications prédites."
 permalink: /news/acyclovir/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Actualités sur Acyclovir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Acyclovir ?">
-<strong>Acyclovir</strong> compte actuellement <strong>15 articles d’actualité</strong> et 10 indications prédites.
+<strong>Acyclovir</strong> compte actuellement <strong>12 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Cette page associe les indications prédites par l’IA pour Acyclovir aux derni
 <p><a href="{{ '/drugs/acyclovir/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (15)
+## Actualités associées (12)
 
 ### [Vaccination, covid long, variants… l’OMS fait le point sur la lutte contre le covid - Le Soir](https://news.google.com/rss/articles/CBMixgFBVV95cUxQd0QxdFk5d2JxTkF4cjVUS0toZ2tDV1dudlBGXzVicUVGRWdrZG84MU5mTDIzejQtVTJIb09mbzhDYUM1SXR2TWlndm45SHdNbEtxY05fcmNtWmg2a1Nuclh4dHQ2UUhBNzRZZGctSGlMR2RfbXBCWTlDTHowSzNDVFl4OUo5eWVxLVJuVTI1WE5MZVNQMWFMaGtJWkQ0Ml84R0k1b1VxWEFIUXV2ZGR3cEdYWEJqeEJwODc1X3dadGhOT0I3b3c?oc=5)
 
@@ -161,36 +161,6 @@ Source: [Doctissimo](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQnluOD
 <span class="news-basis">Lien: “covid long” → indication prédite «&nbsp;sequela of COVID-19&nbsp;» (L5)</span>
 
 Source: [Nexus – Magazine d’information indépendant](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WYlIwanlJTTJuN3Nfam13N2pZUFFkWXBHWENWOFJpVzhObTRxQWFHdWpQeXo2dHBnTmlkbDFVZ3J1aW5KREh5Wkl2aVBTWkRZR2pzZVN4Tl9Bdw?oc=5)
-
----
-
-### [Covid long : quand l'infection devient chronique](https://news.google.com/rss/articles/CBMigwFBVV95cUxQcGZsSy1uZUVsMEJ0ZkhWcFMtUHp1b194ZldoV21EcUx0bTI0b3NvUEl0UG1uYjFGYVB6d2JuWXh1REs4cmM4RGoyMmxMMVVQbVQzSDBEYWVid0pKcDZUaEV2cWI4bmxlR3dSSUNDRnhpdk1FSENVYnlUdmV1OVpGWDFyQQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">covid long</span>
-
-<span class="news-basis">Lien: “covid long” → indication prédite «&nbsp;sequela of COVID-19&nbsp;» (L5)</span>
-
-Source: [Politis.fr](https://news.google.com/rss/articles/CBMigwFBVV95cUxQcGZsSy1uZUVsMEJ0ZkhWcFMtUHp1b194ZldoV21EcUx0bTI0b3NvUEl0UG1uYjFGYVB6d2JuWXh1REs4cmM4RGoyMmxMMVVQbVQzSDBEYWVid0pKcDZUaEV2cWI4bmxlR3dSSUNDRnhpdk1FSENVYnlUdmV1OVpGWDFyQQ?oc=5)
-
----
-
-### [Covid long : l'IRM révèle des pistes cérébrales au brouillard mental - Dosya Haber](https://news.google.com/rss/articles/CBMirgFBVV95cUxQR29OS3BVbnJWSnVjQkstZzA1TTdzc2ZFeFFMOHlpeTdtaXJxeFE2QW5iR1RSY0pjcmJxUVU1RjkwUmhXUTRyaE9zYlNReEh1aEpkNUJRQzVyZjZVdGpZM2piRUdEaWtjSDhLWl9yXzFCMmJDakFlWm90bG9JMzhZZHp5QTk0VEt0MVJyZWEtT3k0U1VvN3hyQ1pRWkR1ZmRZLVo2ZnBhS3BINmR6ZFE?oc=5)
-
-2026-12-02 <span class="news-indication-tag">covid long</span>
-
-<span class="news-basis">Lien: “covid long” → indication prédite «&nbsp;sequela of COVID-19&nbsp;» (L5)</span>
-
-Source: [Dosya Haber](https://news.google.com/rss/articles/CBMirgFBVV95cUxQR29OS3BVbnJWSnVjQkstZzA1TTdzc2ZFeFFMOHlpeTdtaXJxeFE2QW5iR1RSY0pjcmJxUVU1RjkwUmhXUTRyaE9zYlNReEh1aEpkNUJRQzVyZjZVdGpZM2piRUdEaWtjSDhLWl9yXzFCMmJDakFlWm90bG9JMzhZZHp5QTk0VEt0MVJyZWEtT3k0U1VvN3hyQ1pRWkR1ZmRZLVo2ZnBhS3BINmR6ZFE?oc=5)
-
----
-
-### [Covid long : ce qui se passe vraiment dans le cerveau , selon une nouvelle étude - Santé Magazine](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaWZIcEt4MlNQZU5QcWFUdi05VTdfMVBZS2xHVnRTc0pCMTFFTzdSYzFRUUtJb3pudFg3M1F1ZXFmRFBmZ2laaGJwbHA2NDl2NEFkeVYzaXRuWXlKOUV5NG91YlRlMVRSZWptcmRNWWwwTjhfQ3B0eTNIYmcwaEN4QzlHdWFVaVhyVTRRbDdORDFZbnRUS3huamltQ0dLc3l1ekxLOFZiN3hMdFZkZXZWYjdyOGlHWkc3X1JrNGNTb1FqQWxxY284VXZKNE1MdzlqNVdNclZFMA?oc=5)
-
-2026-12-02 <span class="news-indication-tag">covid long</span>
-
-<span class="news-basis">Lien: “covid long” → indication prédite «&nbsp;sequela of COVID-19&nbsp;» (L5)</span>
-
-Source: [Santé Magazine](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaWZIcEt4MlNQZU5QcWFUdi05VTdfMVBZS2xHVnRTc0pCMTFFTzdSYzFRUUtJb3pudFg3M1F1ZXFmRFBmZ2laaGJwbHA2NDl2NEFkeVYzaXRuWXlKOUV5NG91YlRlMVRSZWptcmRNWWwwTjhfQ3B0eTNIYmcwaEN4QzlHdWFVaVhyVTRRbDdORDFZbnRUS3huamltQ0dLc3l1ekxLOFZiN3hMdFZkZXZWYjdyOGlHWkc3X1JrNGNTb1FqQWxxY284VXZKNE1MdzlqNVdNclZFMA?oc=5)
 
 ---
 

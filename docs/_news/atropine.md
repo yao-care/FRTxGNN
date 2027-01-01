@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Atropine ?">
-<strong>Atropine</strong> compte actuellement <strong>48 articles d’actualité</strong> et 2 indications prédites.
+<strong>Atropine</strong> compte actuellement <strong>49 articles d’actualité</strong> et 2 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Cette page associe les indications prédites par l’IA pour Atropine aux derni�
 <p><a href="{{ '/drugs/atropine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (48)
+## Actualités associées (49)
+
+### [Médicaments : l’AMMPS ordonne le retrait de plusieurs lots d’Atropine Promopharm pour non-conformité - La Releve.ma](https://news.google.com/rss/articles/CBMiQEFVX3lxTE1HakN4STE0b0N6bUY0aGdFRlkydlFtLVh1RzhIRTJWajMwd0lPclhUY1hSaTN4WGZFWmVMZFhFYk0?oc=5)
+
+2027-01-01 <span class="news-drug-tag">Atropine</span>
+
+<span class="news-basis">Lien: “atropine” → l'article mentionne ce médicament</span>
+
+Source: [La Releve.ma](https://news.google.com/rss/articles/CBMiQEFVX3lxTE1HakN4STE0b0N6bUY0aGdFRlkydlFtLVh1RzhIRTJWajMwd0lPclhUY1hSaTN4WGZFWmVMZFhFYk0?oc=5)
+
+---
 
 ### [Maroc : retrait de lots d’Atropine utilisé en urgence et en réanimation - Hespress Français - Actualités du Maroc](https://news.google.com/rss/articles/CBMipwFBVV95cUxPclYtald0b19lMFJmbGQwRUJ3RnFKZGRtckVKU2tSV2VXY0FCRUdpUGpxTnRMcXlXUk45enFuWU13alU4REpnZWZvZzgyVDl0ME5QT2FhUmJ3YUtQSTVYWEl2dTJtQUZyd3VNeElLVWhGaDhuNlMzR3k0eHF1YWJLM1lvVmNIc3U1ZkdLSm8wTTJaTmJlREZpVkRUZzlGVk1uVmdwcS1fQQ?oc=5)
 

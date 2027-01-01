@@ -42,6 +42,16 @@ Cette page associe les indications prédites par l’IA pour Everolimus aux dern
 
 ## Actualités associées (50)
 
+### [Cancer : ce composé végétal aiderait à surmonter la résistance aux médicaments - Pourquoi Docteur](https://news.google.com/rss/articles/CBMixAFBVV95cUxNUTJwNVZZUWU5ZnhQZEJTVzJmdUt5b29zVzFrYVRyZktSZzdyODVhYXFtTTRGZGlPVWltZ3NiVWljbU54eVlGRVJxYmllbjlsc0Y0QTNLVjZqMDV5aTdFcGVCbFc2aVRNZlV1dC1uaVVyb1pMeDNDSlh1ZXRBaEhyVVhYWFBFYkdrbzk5UHdoOE50eFM4UUtOcGxEbGVUdUFQUElPOHFFY1I4emR4cnJZeUl6a05GQ0hvTUFmaGZDZjY2QmpF?oc=5)
+
+2027-01-01 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;liposarcome (liposarcoma)&nbsp;» (L2)</span>
+
+Source: [Pourquoi Docteur](https://news.google.com/rss/articles/CBMixAFBVV95cUxNUTJwNVZZUWU5ZnhQZEJTVzJmdUt5b29zVzFrYVRyZktSZzdyODVhYXFtTTRGZGlPVWltZ3NiVWljbU54eVlGRVJxYmllbjlsc0Y0QTNLVjZqMDV5aTdFcGVCbFc2aVRNZlV1dC1uaVVyb1pMeDNDSlh1ZXRBaEhyVVhYWFBFYkdrbzk5UHdoOE50eFM4UUtOcGxEbGVUdUFQUElPOHFFY1I4emR4cnJZeUl6a05GQ0hvTUFmaGZDZjY2QmpF?oc=5)
+
+---
+
 ### [Cancer du rein découvert trop tard, tumeur vue au scanner mais jamais signalée ou rein retiré pour rien : prouver la faute et être indemnisé - Hassan KOHEN](https://news.google.com/rss/articles/CBMiywFBVV95cUxQOWUycHNXY2VfSlRoVlRUM055OFg4cktldDBQNW9hbXpzRmNmRUlMeXBOZXdObWFRbmtKejZSU0JKb2N2TFk1UUswTmpBV0ZDTWluWENlQkdfaGJrektHcmZyU0NvTnhTMkkzUE8xVnNPY3FwYVNES3BlUk1LR1NOVXJhZlVTSndibkVPMTNzanQwOHFURXA2ejJmaWdFRjNDZVVMb2RUcFM0M0JBU05mNXRMRjNieDkzZ2pnUGdUQ2dHVXgxS013VlFLSQ?oc=5)
 
 2027-01-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">cancer du rein</span>
@@ -59,6 +69,16 @@ Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMiywFBVV95cUxQOWUy
 <span class="news-basis">Lien: “tumeur” → indication prédite «&nbsp;liposarcome (liposarcoma)&nbsp;» (L2)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiggFBVV95cUxQb2tkdy1kTDFnQ0hHTUpoWHptMnhyRWMzeHNORXB3M3ZIQ0RaX2hzWXNva2dkWHZfRTFTc3FmdjU1QkJyOGxjbW5CMEpqWW5RYUdnRXBrS2VOWDVKekZYVW4wVjU4czNsM2ljUExRRHdMUkFjLU1uRXd0bmw5UlNHcjlB?oc=5)
+
+---
+
+### [Cancer, maladie de Charcot, démence, vieillesse... De quoi sont mortes les personnalités en 2026](https://news.google.com/rss/articles/CBMizAFBVV95cUxORDFfa21hODlIMTI2aDAweTBNZ0xtV3lmejExTHVVTkU5LUlycllCRlhuQ2djTjVtSWk4LTBHQ1VKUG1IbWd6UjJZMWNLRHczd09iNWdHWm1tZVNDRmVwQ2toNXQzYjZiUEpMZU95SGZoaGR0Q1dqN1ZGUDZxNXpyMlpYdmVncEJsQVR4aWZnOW95QUZLNG82VzZRYjByTTlscko3cWdwU0ZWMGVMQWh0YTY1VkpVWWwxZGo0V2RzRlNlRVlKS0paV1RNMms?oc=5)
+
+2027-01-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">maladie de Charcot</span>
+
+<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;liposarcome (liposarcoma)&nbsp;» (L2)</span>
+
+Source: [Medisite.fr](https://news.google.com/rss/articles/CBMizAFBVV95cUxORDFfa21hODlIMTI2aDAweTBNZ0xtV3lmejExTHVVTkU5LUlycllCRlhuQ2djTjVtSWk4LTBHQ1VKUG1IbWd6UjJZMWNLRHczd09iNWdHWm1tZVNDRmVwQ2toNXQzYjZiUEpMZU95SGZoaGR0Q1dqN1ZGUDZxNXpyMlpYdmVncEJsQVR4aWZnOW95QUZLNG82VzZRYjByTTlscko3cWdwU0ZWMGVMQWh0YTY1VkpVWWwxZGo0V2RzRlNlRVlKS0paV1RNMms?oc=5)
 
 ---
 
@@ -352,13 +372,13 @@ Source: [La Montagne](https://news.google.com/rss/articles/CBMikAJBVV95cUxNOURaU
 
 ---
 
-### [Cancer du pancréas : la Haute autorité de santé s’est prononcée en faveur de remboursement du Rasonque, un traitement très attendu](https://news.google.com/rss/articles/CBMipwJBVV95cUxNN1kwanRqM0dkU1lMWURwb0l5QnFSdk5ZX3RySnVTd01ZbVlGYnJJaWY3X21uTWpaR005X1Nrdy14dElHSHREcHFqcEFJQ29raTNzVUEyb2lpNG50dTNxRjR2RnJEbDl0VmVCZE9nNVpUZUk0RWppZXZKdWdLMWhrVGVNbHdRUXp4eU0tSkUtaTlaSVVLLTlia0hJVllaMTVFVkdwQlhZR2paWnNHWkRLNmdwU0tjbWE0UE1VZmQ0ZEd2VTJDQ2hSbTh5ZG43Nm1QaWVnYW5oVDZTOHYxdFp0ZXJneVpDOGRCY3duRE10ZTRVbHJmZmUzeXhuaHhrQlJ2aUdCdWN1enVZWDJXdnpyLURBSHFUUWVNblpVX3JvZ0hvTWFQXy1z?oc=5)
+### [Cancer du pancréas : la Haute Autorité de santé donne son feu vert au remboursement du Rasonque, un médicament prometteur](https://news.google.com/rss/articles/CBMioAJBVV95cUxNOHB3SjNvdGl0N3VPbC1TWWlHVnNCVTlhQWY0WGxSRW5rci1DS2tQYTgwVE96cG5nTVl0bDY4OWtoT3VTNzBxelVGc0ZGdmNVU1luV1lONk1sQ19HaE5ZUk94YTV6WWtNZWtoNmlCR3A2cF9OQTlCRkVJeGRhSEM2SDVNWHZqcXpNTnR0THFaSnk1Y3Y1d0JlbWFTcXRWYUpwbl9aY2FoWF9yWEs5VG5KWHhaNW5fZ0dmQmhHQVM3dnpISU5VUjBiUWJUcnB6QVFpU2FJMF9SY0RabzNtc3kyZTRjT2VjbWpRUVAyaFF3bmxCM1BHa3VDNE4xeUJzTTQya3NEdHJ6NXN0NG5MRllTR21UMGhwellBcFlJdFBoNkk?oc=5)
 
 2026-12-30 <span class="news-indication-tag">cancer</span>
 
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;liposarcome (liposarcoma)&nbsp;» (L2)</span>
 
-Source: [Ouest-France](https://news.google.com/rss/articles/CBMipwJBVV95cUxNN1kwanRqM0dkU1lMWURwb0l5QnFSdk5ZX3RySnVTd01ZbVlGYnJJaWY3X21uTWpaR005X1Nrdy14dElHSHREcHFqcEFJQ29raTNzVUEyb2lpNG50dTNxRjR2RnJEbDl0VmVCZE9nNVpUZUk0RWppZXZKdWdLMWhrVGVNbHdRUXp4eU0tSkUtaTlaSVVLLTlia0hJVllaMTVFVkdwQlhZR2paWnNHWkRLNmdwU0tjbWE0UE1VZmQ0ZEd2VTJDQ2hSbTh5ZG43Nm1QaWVnYW5oVDZTOHYxdFp0ZXJneVpDOGRCY3duRE10ZTRVbHJmZmUzeXhuaHhrQlJ2aUdCdWN1enVZWDJXdnpyLURBSHFUUWVNblpVX3JvZ0hvTWFQXy1z?oc=5)
+Source: [Libération](https://news.google.com/rss/articles/CBMioAJBVV95cUxNOHB3SjNvdGl0N3VPbC1TWWlHVnNCVTlhQWY0WGxSRW5rci1DS2tQYTgwVE96cG5nTVl0bDY4OWtoT3VTNzBxelVGc0ZGdmNVU1luV1lONk1sQ19HaE5ZUk94YTV6WWtNZWtoNmlCR3A2cF9OQTlCRkVJeGRhSEM2SDVNWHZqcXpNTnR0THFaSnk1Y3Y1d0JlbWFTcXRWYUpwbl9aY2FoWF9yWEs5VG5KWHhaNW5fZ0dmQmhHQVM3dnpISU5VUjBiUWJUcnB6QVFpU2FJMF9SY0RabzNtc3kyZTRjT2VjbWpRUVAyaFF3bmxCM1BHa3VDNE4xeUJzTTQya3NEdHJ6NXN0NG5MRllTR21UMGhwellBcFlJdFBoNkk?oc=5) · [Ouest-France](https://news.google.com/rss/articles/CBMipwJBVV95cUxNN1kwanRqM0dkU1lMWURwb0l5QnFSdk5ZX3RySnVTd01ZbVlGYnJJaWY3X21uTWpaR005X1Nrdy14dElHSHREcHFqcEFJQ29raTNzVUEyb2lpNG50dTNxRjR2RnJEbDl0VmVCZE9nNVpUZUk0RWppZXZKdWdLMWhrVGVNbHdRUXp4eU0tSkUtaTlaSVVLLTlia0hJVllaMTVFVkdwQlhZR2paWnNHWkRLNmdwU0tjbWE0UE1VZmQ0ZEd2VTJDQ2hSbTh5ZG43Nm1QaWVnYW5oVDZTOHYxdFp0ZXJneVpDOGRCY3duRE10ZTRVbHJmZmUzeXhuaHhrQlJ2aUdCdWN1enVZWDJXdnpyLURBSHFUUWVNblpVX3JvZ0hvTWFQXy1z?oc=5)
 
 ---
 
@@ -519,26 +539,6 @@ Source: [lanouvellerepublique.fr](https://news.google.com/rss/articles/CBMi1wFBV
 <span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;liposarcome (liposarcoma)&nbsp;» (L2)</span>
 
 Source: [Le Monde.fr](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNWE5Gc004bVFZYXVsNXRBMWJLS2RUM0k1OWMtQURwNUxzazl2WmJBOEx4NTZwYUR4eHIzTDQ1TWRkSDlVMWlMdXlWLUZKaEJuT0lWQWdOZHhSZUU3bTdWTWVjT0JXQUJQSVRaQUJnWVVGQldZOERna2cxYW1tYWNPLVBuNldiWWx6SFZITi1IWjhDT1ZKdmYxVWk0cDJPLVB2SmwtZldUTzdjV0ZpMnM2eHpWMnNqalVEb1o4anRlcUFBUWktSjNwWUhEamFRNDNBcjFJQ3U3S1U0SUdxdzJ5NjFBYURab0FBQ1piTVRwX3VmMndJeXJHWXNB?oc=5)
-
----
-
-### [Elle planche sur le cancer du myélome multiple, il bosse sur la fertilité... Qui sont ces deux professeurs du CHU de Toulouse récompensés par l'Académie nationale de médecine - Head Topics](https://news.google.com/rss/articles/CBMimwFBVV95cUxQSklXLW1VODZQaXF6cGtBb0tUQW1renBmWVN6Zng1UV9SdThhNkQ5YjFMRXo1SGJxcV9mYzA3Z3lGLWpTVUZrZ3Jpakc2MWZGb0VYeFR3TmJzYXYyMXluakxsQXFHblNCb05RYVg4eVpoMFdKWW1IblFxS0xTbGtiTTRXRDFuSTlKWXNTR3plMEZTaWphWWFjclVPTQ?oc=5)
-
-2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">Myélome multiple</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;liposarcome (liposarcoma)&nbsp;» (L2)</span>
-
-Source: [Head Topics](https://news.google.com/rss/articles/CBMimwFBVV95cUxQSklXLW1VODZQaXF6cGtBb0tUQW1renBmWVN6Zng1UV9SdThhNkQ5YjFMRXo1SGJxcV9mYzA3Z3lGLWpTVUZrZ3Jpakc2MWZGb0VYeFR3TmJzYXYyMXluakxsQXFHblNCb05RYVg4eVpoMFdKWW1IblFxS0xTbGtiTTRXRDFuSTlKWXNTR3plMEZTaWphWWFjclVPTQ?oc=5) · [ladepeche.fr](https://news.google.com/rss/articles/CBMiogJBVV95cUxQSWJBalhwZl9GRnNPQ29Yd3I5S3JIRmJvaVNrcFJMamtnSlNnRExxVmhJT1RYZVhKMFZaM0stSzRHSVFPc2x6amNEUjFzeUlYc3UwdGd3VHRaTjIzbXJMR3RPOEg5dzg3WWh0TzVQNXRIQ25RVW94S3VvQjlqQURtekwzWG05S28wUE5HZVRjb0JmMDJ1c2FFeUYwSVYtYXJXelNkNm9nWlNEYTJfdy12a2wzbzhYUEVPd1Vvamc1MGFqQm1ZZzRSRnBqOXVhanpsV09TWmI3LUNzaFJYQ1FEZW1FS3BFQ3hpVGU3SnNxZWpvTVVlTkQxSXVnZnluZWJzYUEtcEl0Zjh0TkFYUXRNZG5GaTF4NjEwM3Z6NF9nT2JMUQ?oc=5)
-
----
-
-### [Cancer du pancréas : de 6,7 à 13,2 mois de survie médiane avec le nouveau comprimé attendu en France dès janvier](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcXhXY2hJU0RoRVNTMDk4ZXkydHFacjRnNGdhUV9aeVNlSUpJYXQ4UzVyZWxQbjlocVBSeWlHMDVtaXpDbjZXb0lfOWJKWXpkUEhMT25MSS0xWlFIUlBkUUxvMDZsZXJxMHFvZmNaZ3NZa2pyQ0pnaVROZnFVcGxwVU5sSFVFaElWWld0YkwtNGNpRmpjWjB0dTZJYS0zOUNBVEwxV3d1T3FWeERITGZyWVk5anZ1NjZhajBLVVA3X2FBQQ?oc=5)
-
-2026-12-29 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Lien: “cancer” → indication prédite «&nbsp;liposarcome (liposarcoma)&nbsp;» (L2)</span>
-
-Source: [JeChange](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcXhXY2hJU0RoRVNTMDk4ZXkydHFacjRnNGdhUV9aeVNlSUpJYXQ4UzVyZWxQbjlocVBSeWlHMDVtaXpDbjZXb0lfOWJKWXpkUEhMT25MSS0xWlFIUlBkUUxvMDZsZXJxMHFvZmNaZ3NZa2pyQ0pnaVROZnFVcGxwVU5sSFVFaElWWld0YkwtNGNpRmpjWjB0dTZJYS0zOUNBVEwxV3d1T3FWeERITGZyWVk5anZ1NjZhajBLVVA3X2FBQQ?oc=5)
 
 ---
 

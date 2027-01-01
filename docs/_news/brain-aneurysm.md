@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur rupture d'anévrisme (brain aneurysm)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur rupture d'anévrisme (brain aneurysm). 6 articles, 1 médicaments associés."
+description: "Actualités santé sur rupture d'anévrisme (brain aneurysm). 5 articles, 1 médicaments associés."
 permalink: /news/brain-aneurysm/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Actualités sur rupture d'anévrisme (brain aneurysm)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent rupture d'anévrisme (brain aneurysm) ?">
-<strong>rupture d'anévrisme (brain aneurysm)</strong> compte actuellement <strong>6 articles d’actualité</strong> et 1 médicaments associés.
+<strong>rupture d'anévrisme (brain aneurysm)</strong> compte actuellement <strong>5 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;rupture d'an�
 </ul>
 </div>
 
-## Actualités associées (6)
+## Actualités associées (5)
 
 ### [Embolie pulmonaire, phlébite ou rupture d'anévrisme, l'assurance refuse de payer : contester le refus et obtenir la garantie - Hassan KOHEN](https://news.google.com/rss/articles/CBMiswFBVV95cUxNd2E0SHhSMVg3SXJSMVBoR1YwdjlXdnUyUEZkYkt5Qm0yNl9ldk5qdEhTRWhnSVlXb2lBdmVpbGpzSWtFTUlmV2Z4MjJtNnlYa1hoMDV5VHM3cHBZQjFtM0ZlN3Q3UEhzY2oxZFlUenU5WV9sRmdJOHBGTnRGckM2SDlHRkluMmRvREUtemJ6OUdfTkhJUkJVWXhhcnBPNU5LV210QVVITXduNm84OEg2OXRrVQ?oc=5)
 
@@ -69,14 +69,6 @@ Source: [Télé Star](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZmd1b
 2026-12-03
 
 Source: [DHnet](https://news.google.com/rss/articles/CBMivAJBVV95cUxPcEdjQmstRUNMeHdWMFpoZkpNLWZkeDNnMVJZRGFZQWhlcUw1eVk5bHdUUTJrS0c5cHkwYzQzMWt2Y0t5NUoxOE83bERVaEd1ZzRTRnlCeUxRdE4wa2NEUWFsN0lMUjhrWXZMMUF1djdrMU9xSHZod1NXTlhlb0hGNUdHTU9QZmtBMFVvVnpaQ0FlbkNMc2dTUlRrVmJvQWZrWFVyUHBEUDNUVlNsOGo4c2MxUHdsbFluUXlxb3dBeEUya2RPNGllSG4zel9zbnhqVjBwVTVuV3pLQVpjRXFYRFFFTURmNGYwVEg4Rnk5aS1oRFJKOHpvSmNQRkF5WVdwYWpaM0RVY05iSXhvbkQ3OTNnYjgtUXZYTUlLZVh2c2Q1dGtmLVlrS0ZaeTNkaUtTWi02YXlGZl9KYVVs?oc=5)
-
----
-
-### [En 2003, elle a été foudroyée par une rupture d'anévrisme à 27 ans seulement. Aujourd'hui, Christelle Morançais est la numéro deux d'Edouard Philippe et son parti Horizons](https://news.google.com/rss/articles/CBMirwJBVV95cUxOemhIRUZZblZUQ1R0a3BHSzlYN19RcjYzSG1vbnRfTnpGdmVvSjE4cDBRVXZ5aWNUOUJmVk04cW1DMFZEZUxaVzZrSUk2VmhUZ05famdHMmN1amdNWXh3YjA2RS10ajgwdU1HZ3VGdnRJVFlMdXJZTFgyRF9fT2RuOUlpVklqTUV4dHdQdmdVVlFva1Y2dHJZbGhLbTZoa0Y4OFFUSC1TYjdWRTRtSlEzWWN6bXFuVDFOY2dOdnBvV2hzOS1GbllUbjl5QjRVS1A2Tk9MTWxVOTRLTUxuTlhYNjB1Z1pvVzAtMFJaYzVaVUp3eDBab0lVVE83NWNxMlJDTWtDMUE1ZDhwR2V1M2wzeWU4NkYyQ0E2dFp4M013R25WeVNYWmVYaVktdU1SSWc?oc=5)
-
-2026-12-02
-
-Source: [melty.fr](https://news.google.com/rss/articles/CBMirwJBVV95cUxOemhIRUZZblZUQ1R0a3BHSzlYN19RcjYzSG1vbnRfTnpGdmVvSjE4cDBRVXZ5aWNUOUJmVk04cW1DMFZEZUxaVzZrSUk2VmhUZ05famdHMmN1amdNWXh3YjA2RS10ajgwdU1HZ3VGdnRJVFlMdXJZTFgyRF9fT2RuOUlpVklqTUV4dHdQdmdVVlFva1Y2dHJZbGhLbTZoa0Y4OFFUSC1TYjdWRTRtSlEzWWN6bXFuVDFOY2dOdnBvV2hzOS1GbllUbjl5QjRVS1A2Tk9MTWxVOTRLTUxuTlhYNjB1Z1pvVzAtMFJaYzVaVUp3eDBab0lVVE83NWNxMlJDTWtDMUE1ZDhwR2V1M2wzeWU4NkYyQ0E2dFp4M013R25WeVNYWmVYaVktdU1SSWc?oc=5)
 
 ---
 
