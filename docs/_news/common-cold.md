@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur rhume (common cold)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur rhume (common cold). 27 articles, 6 médicaments associés."
+description: "Actualités santé sur rhume (common cold). 28 articles, 6 médicaments associés."
 permalink: /news/common-cold/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Actualités sur rhume (common cold)
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent rhume (common cold) ?">
-<strong>rhume (common cold)</strong> compte actuellement <strong>27 articles d’actualité</strong> et 6 médicaments associés.
+<strong>rhume (common cold)</strong> compte actuellement <strong>28 articles d’actualité</strong> et 6 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;rhume&nbsp;»
 </ul>
 </div>
 
-## Actualités associées (27)
+## Actualités associées (28)
 
 ### [E=M6, Rhume, polaire, verglas : comment affronter l'hiver ! samedi 09 janvier 2027 sur 6ter : résumé et diffusions - Programme TV Ouest](https://news.google.com/rss/articles/CBMizgFBVV95cUxNTlg5Rkg5bDdEUHZYbm1EV0lPdnNpLV9jNF9Wc0FhME5SdWVfajRDQWllaGdtUmk3Ri0yd29zSjNpTUFkMnRDRHBaV2FNV3dlOXFNOVFnT3VCWl9iYS1iZEdsTzZiM2R0QmJadWNRNTI5Uld1eGsyUW9QNlg1N1JHYnh0S1ZVd0I2V0R1UjBkVTA1LWNlbXlkNDU1YnQxZFVlNEhyMXZBMDNTeGV4X1gwS0d2SjBfanVWVVJ4YkJfSTI2LTdJaDg2VnA4Y21MQQ?oc=5)
 
@@ -81,6 +81,14 @@ Source: [La République des Pyrénées](https://news.google.com/rss/articles/CBM
 2026-12-29
 
 Source: [L'Est Républicain](https://news.google.com/rss/articles/CBMitAFBVV95cUxQcUlKbjB2aks4dmEtRFd5WXgzSDk3RE9KWXNoSU5rejFtR3FuT01jYUV2T1dQVUxYV2l2TmJVeklTYkRCN01XUUF0MTFWLVJackxWUFViOTBkZVpScUFoWVdHaHV3UUk0d090WVNzNUlGN2lfZFFvRC1FVnBTSTRUX29qLXhfbE96SHg1YWZwelBuSTM0aWFKd21jcTVWWUZYbTJQam5BT28ya3RUZkRHdEVJUDM?oc=5)
+
+---
+
+### [Allô le doc : Rhume, les inhalations efficaces ? - Les écouteurs abîment les oreilles ? Vincent vous répond - TF1 Info](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNT1YzVW56X0dKcUc3Sy1qbnZPRDFKSURGRnBqYmRlYVJQSTM1c3ZQYkc3VzRQTkdMR1dqTFdjNFNWd3Mwc2I1Z1RYclBLRUFSLTBwcGxXQlJhZk9uTXJGY28tVFdwanotc1UyaXgxTlNEQmcxdmJKX19BRG82cXhPcU51eEpnYlNzY0RzT1BVcUtiTEY1VjdSekZYTE1yeTI1dGhCTUZhMzBVY18xZ2ZubnR3ejhLZDRXcjFGbzV6RElxRWxYMmhldWlsSW5VVjlhWW5wQXVKaDZPd1R3ZzR6LUN3eDNGREo1bVdnQTFFLVA?oc=5)
+
+2026-12-28
+
+Source: [TF1 Info](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNT1YzVW56X0dKcUc3Sy1qbnZPRDFKSURGRnBqYmRlYVJQSTM1c3ZQYkc3VzRQTkdMR1dqTFdjNFNWd3Mwc2I1Z1RYclBLRUFSLTBwcGxXQlJhZk9uTXJGY28tVFdwanotc1UyaXgxTlNEQmcxdmJKX19BRG82cXhPcU51eEpnYlNzY0RzT1BVcUtiTEY1VjdSekZYTE1yeTI1dGhCTUZhMzBVY18xZ2ZubnR3ejhLZDRXcjFGbzV6RElxRWxYMmhldWlsSW5VVjlhWW5wQXVKaDZPd1R3ZzR6LUN3eDNGREo1bVdnQTFFLVA?oc=5)
 
 ---
 

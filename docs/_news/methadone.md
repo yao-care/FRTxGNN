@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Methadone. 7 indications prédites."
 permalink: /news/methadone/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Actualités sur Methadone
@@ -108,6 +108,16 @@ Source: [La République des Pyrénées](https://news.google.com/rss/articles/CBM
 <span class="news-basis">Lien: “rhume” → indication prédite «&nbsp;common cold&nbsp;» (L5)</span>
 
 Source: [L'Est Républicain](https://news.google.com/rss/articles/CBMitAFBVV95cUxQcUlKbjB2aks4dmEtRFd5WXgzSDk3RE9KWXNoSU5rejFtR3FuT01jYUV2T1dQVUxYV2l2TmJVeklTYkRCN01XUUF0MTFWLVJackxWUFViOTBkZVpScUFoWVdHaHV3UUk0d090WVNzNUlGN2lfZFFvRC1FVnBTSTRUX29qLXhfbE96SHg1YWZwelBuSTM0aWFKd21jcTVWWUZYbTJQam5BT28ya3RUZkRHdEVJUDM?oc=5)
+
+---
+
+### [Allô le doc : Rhume, les inhalations efficaces ? - Les écouteurs abîment les oreilles ? Vincent vous répond - TF1 Info](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNT1YzVW56X0dKcUc3Sy1qbnZPRDFKSURGRnBqYmRlYVJQSTM1c3ZQYkc3VzRQTkdMR1dqTFdjNFNWd3Mwc2I1Z1RYclBLRUFSLTBwcGxXQlJhZk9uTXJGY28tVFdwanotc1UyaXgxTlNEQmcxdmJKX19BRG82cXhPcU51eEpnYlNzY0RzT1BVcUtiTEY1VjdSekZYTE1yeTI1dGhCTUZhMzBVY18xZ2ZubnR3ejhLZDRXcjFGbzV6RElxRWxYMmhldWlsSW5VVjlhWW5wQXVKaDZPd1R3ZzR6LUN3eDNGREo1bVdnQTFFLVA?oc=5)
+
+2026-12-28 <span class="news-indication-tag">rhume</span>
+
+<span class="news-basis">Lien: “rhume” → indication prédite «&nbsp;common cold&nbsp;» (L5)</span>
+
+Source: [TF1 Info](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNT1YzVW56X0dKcUc3Sy1qbnZPRDFKSURGRnBqYmRlYVJQSTM1c3ZQYkc3VzRQTkdMR1dqTFdjNFNWd3Mwc2I1Z1RYclBLRUFSLTBwcGxXQlJhZk9uTXJGY28tVFdwanotc1UyaXgxTlNEQmcxdmJKX19BRG82cXhPcU51eEpnYlNzY0RzT1BVcUtiTEY1VjdSekZYTE1yeTI1dGhCTUZhMzBVY18xZ2ZubnR3ejhLZDRXcjFGbzV6RElxRWxYMmhldWlsSW5VVjlhWW5wQXVKaDZPd1R3ZzR6LUN3eDNGREo1bVdnQTFFLVA?oc=5)
 
 ---
 
@@ -458,16 +468,6 @@ Source: [Laodong.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxNMlZ4dz
 <span class="news-basis">Lien: “rhume” → indication prédite «&nbsp;common cold&nbsp;» (L5)</span>
 
 Source: [Top Santé](https://news.google.com/rss/articles/CBMinAFBVV95cUxOVnFDRDNScWVFcGZYbHc2RlFDXy1RZVJSUkk1WkIzUlNMdkZ2cW9VZVp6VjdWWmxqSkxvQWRYZmktRU5iMGFaMDVYdk9QcTM0R21YUmYySXRYSm9LNlpOSFdjTmZweWFob2hZSVFsdW12TU1VT09VRkJaRWdrQ0s5ai1Vb29HME80cGNnNTl5MXQzcURhaHpiMElCTzY?oc=5)
-
----
-
-### [Comment réduire la congestion nasale et les maux de tête en cas de sinusite aiguë](https://news.google.com/rss/articles/CBMinAFBVV95cUxOREQ3bUxfZzF0aWlIZENfRE5GMXhESERyYi1aZkgxOVV6OHoyVUlUbS1UaTd3VFVuc25td2g3dXY4Z0RKLVlJOU5MQ0RfRERJb1UyS1BUYnNFcVdDUlVUalVpWWpVLTRmcWFQS0tCQllGN2pOZjNPT3AwY1JBS3FJQmtpYlJ0RGVGcGdGZDV0NkVycERpZVNaQXRfVUs?oc=5)
-
-2026-12-03 <span class="news-indication-tag">sinusite</span> <span class="news-indication-tag">maux de tête</span>
-
-<span class="news-basis">Lien: “maux de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L5)</span>
-
-Source: [Laodong.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxOREQ3bUxfZzF0aWlIZENfRE5GMXhESERyYi1aZkgxOVV6OHoyVUlUbS1UaTd3VFVuc25td2g3dXY4Z0RKLVlJOU5MQ0RfRERJb1UyS1BUYnNFcVdDUlVUalVpWWpVLTRmcWFQS0tCQllGN2pOZjNPT3AwY1JBS3FJQmtpYlJ0RGVGcGdGZDV0NkVycERpZVNaQXRfVUs?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Yohimbine. 9 indications prédites."
 permalink: /news/yohimbine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Actualités sur Yohimbine
@@ -110,6 +110,16 @@ Source: [La République des Pyrénées](https://news.google.com/rss/articles/CBM
 <span class="news-basis">Lien: “rhume” → indication prédite «&nbsp;common cold&nbsp;» (L5)</span>
 
 Source: [L'Est Républicain](https://news.google.com/rss/articles/CBMitAFBVV95cUxQcUlKbjB2aks4dmEtRFd5WXgzSDk3RE9KWXNoSU5rejFtR3FuT01jYUV2T1dQVUxYV2l2TmJVeklTYkRCN01XUUF0MTFWLVJackxWUFViOTBkZVpScUFoWVdHaHV3UUk0d090WVNzNUlGN2lfZFFvRC1FVnBTSTRUX29qLXhfbE96SHg1YWZwelBuSTM0aWFKd21jcTVWWUZYbTJQam5BT28ya3RUZkRHdEVJUDM?oc=5)
+
+---
+
+### [Allô le doc : Rhume, les inhalations efficaces ? - Les écouteurs abîment les oreilles ? Vincent vous répond - TF1 Info](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNT1YzVW56X0dKcUc3Sy1qbnZPRDFKSURGRnBqYmRlYVJQSTM1c3ZQYkc3VzRQTkdMR1dqTFdjNFNWd3Mwc2I1Z1RYclBLRUFSLTBwcGxXQlJhZk9uTXJGY28tVFdwanotc1UyaXgxTlNEQmcxdmJKX19BRG82cXhPcU51eEpnYlNzY0RzT1BVcUtiTEY1VjdSekZYTE1yeTI1dGhCTUZhMzBVY18xZ2ZubnR3ejhLZDRXcjFGbzV6RElxRWxYMmhldWlsSW5VVjlhWW5wQXVKaDZPd1R3ZzR6LUN3eDNGREo1bVdnQTFFLVA?oc=5)
+
+2026-12-28 <span class="news-indication-tag">rhume</span>
+
+<span class="news-basis">Lien: “rhume” → indication prédite «&nbsp;common cold&nbsp;» (L5)</span>
+
+Source: [TF1 Info](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNT1YzVW56X0dKcUc3Sy1qbnZPRDFKSURGRnBqYmRlYVJQSTM1c3ZQYkc3VzRQTkdMR1dqTFdjNFNWd3Mwc2I1Z1RYclBLRUFSLTBwcGxXQlJhZk9uTXJGY28tVFdwanotc1UyaXgxTlNEQmcxdmJKX19BRG82cXhPcU51eEpnYlNzY0RzT1BVcUtiTEY1VjdSekZYTE1yeTI1dGhCTUZhMzBVY18xZ2ZubnR3ejhLZDRXcjFGbzV6RElxRWxYMmhldWlsSW5VVjlhWW5wQXVKaDZPd1R3ZzR6LUN3eDNGREo1bVdnQTFFLVA?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [Marie Claire](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZ2NN
 <span class="news-basis">Lien: “maux de tête” → indication prédite «&nbsp;Céphalée (headache disorder)&nbsp;» (L5)</span>
 
 Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMinwFBVV95cUxQQjVmWUxIek1ZSm0tSlJWa3Q2Ui1sWkVIWnBZYmZxZldGeGppaEJxVU52NTdzYzY3bWZBbzgwV3dib0pDUDJtWTdZV1U5YkdyX1ZtWVp6STVVTXlMRmlSQ1BXenc1VmdfNS1TYktFdnhfNkZSTHRFN3JHaHBZeXBVU2VJOGtyTlA5anZxVXAyZUhSdG5tcDktMl84Q1VoMDg?oc=5)
-
----
-
-### [Rhume ou grippe : pourquoi réclamer un antibiotique est une erreur selon le Dr Gérald Kierzek](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVFdUc1kxdEpEbzNVV05XR1hlWERLTTlfRFE0cFp0Q0JPNElnTTFBa1BEcGhnWm1zSkpqUWlYYUVvdE9NcDJfbVZ5d2hRXzdreXptVExVa0JSN2JBbkQ4UnZ0bkg3Y0xhLWY5VWY1LW1yNFZIV1FNek9TNmxyUWpSWXpGX1hQaVNvUHg2alpKSG9FRVkyY1otTjVCSU4zS0FMVzJzVFRYUUYtN2pPVzZUZVBialdZRV82Um1YdHNrTmxSYnV5YUxqODFjVF9OclFMLTduMGFOcWQxeHdzd3c?oc=5)
-
-2026-12-15 <span class="news-indication-tag">rhume</span>
-
-<span class="news-basis">Lien: “rhume” → indication prédite «&nbsp;common cold&nbsp;» (L5)</span>
-
-Source: [Doctissimo](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVFdUc1kxdEpEbzNVV05XR1hlWERLTTlfRFE0cFp0Q0JPNElnTTFBa1BEcGhnWm1zSkpqUWlYYUVvdE9NcDJfbVZ5d2hRXzdreXptVExVa0JSN2JBbkQ4UnZ0bkg3Y0xhLWY5VWY1LW1yNFZIV1FNek9TNmxyUWpSWXpGX1hQaVNvUHg2alpKSG9FRVkyY1otTjVCSU4zS0FMVzJzVFRYUUYtN2pPVzZUZVBialdZRV82Um1YdHNrTmxSYnV5YUxqODFjVF9OclFMLTduMGFOcWQxeHdzd3c?oc=5)
 
 ---
 

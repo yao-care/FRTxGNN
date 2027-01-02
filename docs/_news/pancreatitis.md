@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur pancréatite (pancreatitis)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur pancréatite (pancreatitis). 3 articles, 1 médicaments associés."
+description: "Actualités santé sur pancréatite (pancreatitis). 4 articles, 1 médicaments associés."
 permalink: /news/pancreatitis/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Actualités sur pancréatite (pancreatitis)
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent pancréatite (pancreatitis) ?">
-<strong>pancréatite (pancreatitis)</strong> compte actuellement <strong>3 articles d’actualité</strong> et 1 médicaments associés.
+<strong>pancréatite (pancreatitis)</strong> compte actuellement <strong>4 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;pancréatite&
 </ul>
 </div>
 
-## Actualités associées (3)
+## Actualités associées (4)
 
 ### [Hernie, diverticulite, ulcère ou pancréatite, l’assurance refuse de payer l’arrêt de travail ou le prêt : contester et obtenir les indemnités - Hassan KOHEN](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPck9ZWjNNeGp2bnhVNUYxLWY4bHJpbDJYbWtlUlp0VWVfS0JucG1OdGNHMG1fdGp2Y2h5LUxZT21sa1BoRjZKemcyT0FkQUlKdm5zVWpFaEsxaWNIS0M1MENBbFhCRFkxb3JfVUxkOElrNlBNdGwxYjN6Snd6aHZJNlBZTFlfLUg5ZTVZcGI5M281dmZHTE1ydGIxR2trZnJPYi02Sl8wVGdzcXFmV09rZ1JNd2F0bGpzQURTWUtFUmw1dnUycGJ2SkpBUDhBUHY3RUE?oc=5)
 
 2026-12-31
 
 Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPck9ZWjNNeGp2bnhVNUYxLWY4bHJpbDJYbWtlUlp0VWVfS0JucG1OdGNHMG1fdGp2Y2h5LUxZT21sa1BoRjZKemcyT0FkQUlKdm5zVWpFaEsxaWNIS0M1MENBbFhCRFkxb3JfVUxkOElrNlBNdGwxYjN6Snd6aHZJNlBZTFlfLUg5ZTVZcGI5M281dmZHTE1ydGIxR2trZnJPYi02Sl8wVGdzcXFmV09rZ1JNd2F0bGpzQURTWUtFUmw1dnUycGJ2SkpBUDhBUHY3RUE?oc=5)
+
+---
+
+### [Invalidité, AAH ou arrêt de travail refusés pour une pancréatite chronique : contester et obtenir vos droits - Hassan KOHEN](https://news.google.com/rss/articles/CBMimgFBVV95cUxPTzd1OHk0VUJVRzF2MXBvNW44V3ZOa25TZjVhbGROMUtMa3gzZ3A3VVdYck85UkVTYUR5dFh2SVdXWGdVSjBRckhyMzU1ODBBejY3Y0x2SGJmYkNwTkhkQnNFTE1LT0ZWVWhaX0p2YlZrU1pVT2o0T3BUTDdfMkFzMHJ2ZVFJRFRwLUJyWmV0YlRmWjZSQnRFRzNR?oc=5)
+
+2026-12-29
+
+Source: [Hassan KOHEN](https://news.google.com/rss/articles/CBMimgFBVV95cUxPTzd1OHk0VUJVRzF2MXBvNW44V3ZOa25TZjVhbGROMUtMa3gzZ3A3VVdYck85UkVTYUR5dFh2SVdXWGdVSjBRckhyMzU1ODBBejY3Y0x2SGJmYkNwTkhkQnNFTE1LT0ZWVWhaX0p2YlZrU1pVT2o0T3BUTDdfMkFzMHJ2ZVFJRFRwLUJyWmV0YlRmWjZSQnRFRzNR?oc=5)
 
 ---
 

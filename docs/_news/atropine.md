@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Atropine. 2 indications prédites."
 permalink: /news/atropine/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Actualités sur Atropine
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Atropine ?">
-<strong>Atropine</strong> compte actuellement <strong>49 articles d’actualité</strong> et 2 indications prédites.
+<strong>Atropine</strong> compte actuellement <strong>50 articles d’actualité</strong> et 2 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Cette page associe les indications prédites par l’IA pour Atropine aux derni�
 <p><a href="{{ '/drugs/atropine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (49)
+## Actualités associées (50)
 
 ### [Médicaments : l’AMMPS ordonne le retrait de plusieurs lots d’Atropine Promopharm pour non-conformité - La Releve.ma](https://news.google.com/rss/articles/CBMiQEFVX3lxTE1HakN4STE0b0N6bUY0aGdFRlkydlFtLVh1RzhIRTJWajMwd0lPclhUY1hSaTN4WGZFWmVMZFhFYk0?oc=5)
 
@@ -53,6 +53,16 @@ Source: [La Releve.ma](https://news.google.com/rss/articles/CBMiQEFVX3lxTE1HakN4
 <span class="news-basis">Lien: “atropine” → l'article mentionne ce médicament</span>
 
 Source: [Hespress Français - Actualités du Maroc](https://news.google.com/rss/articles/CBMipwFBVV95cUxPclYtald0b19lMFJmbGQwRUJ3RnFKZGRtckVKU2tSV2VXY0FCRUdpUGpxTnRMcXlXUk45enFuWU13alU4REpnZWZvZzgyVDl0ME5QT2FhUmJ3YUtQSTVYWEl2dTJtQUZyd3VNeElLVWhGaDhuNlMzR3k0eHF1YWJLM1lvVmNIc3U1ZkdLSm8wTTJaTmJlREZpVkRUZzlGVk1uVmdwcS1fQQ?oc=5)
+
+---
+
+### [Médicaments: 23 lots d’atropine injectable de Promopharm rappelés au Maroc pour non-conformité - Le360 - Le média des actualités du Maroc](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUlRhMTR5aE41RUlzVExSblRQNWFQeHJod0NzeWJnN3dncnJnRmhPWVpMRkNzQkRiZHF0ZTRHMWNVb3o3b05IZk40X01HY0dRWlRvREVJd193cTFQSUpXRVdGNHdic0IzbXAzaXZNV3RhMHpiQ1VQV1djQWR4OVJvMWU0SjNYZjFkQXVHZTFnV3NQTzliVzcwcHlQckFqQmV0M00zWEROWG54bGFYWXZtXzA2cndWNk9fZjVoMFNWV0RJaURYRVVlNm5Hb1ZPWlNkVEdWRTh6OUdXX1o0Ulc2WWV3?oc=5)
+
+2026-12-31 <span class="news-drug-tag">Atropine</span>
+
+<span class="news-basis">Lien: “atropine” → l'article mentionne ce médicament</span>
+
+Source: [Le360 - Le média des actualités du Maroc](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUlRhMTR5aE41RUlzVExSblRQNWFQeHJod0NzeWJnN3dncnJnRmhPWVpMRkNzQkRiZHF0ZTRHMWNVb3o3b05IZk40X01HY0dRWlRvREVJd193cTFQSUpXRVdGNHdic0IzbXAzaXZNV3RhMHpiQ1VQV1djQWR4OVJvMWU0SjNYZjFkQXVHZTFnV3NQTzliVzcwcHlQckFqQmV0M00zWEROWG54bGFYWXZtXzA2cndWNk9fZjVoMFNWV0RJaURYRVVlNm5Hb1ZPWlNkVEdWRTh6OUdXX1o0Ulc2WWV3?oc=5)
 
 ---
 

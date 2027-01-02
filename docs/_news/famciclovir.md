@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Famciclovir. 9 indications prédites."
 permalink: /news/famciclovir/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Actualités sur Famciclovir
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Famciclovir ?">
-<strong>Famciclovir</strong> compte actuellement <strong>17 articles d’actualité</strong> et 9 indications prédites.
+<strong>Famciclovir</strong> compte actuellement <strong>16 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Cette page associe les indications prédites par l’IA pour Famciclovir aux der
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (17)
+## Actualités associées (16)
 
 ### [REPORTAGE. À Montauban, varicelle, grippe et troubles digestifs : les naufragés du Nouvel An se pressent à la pharmacie de garde](https://news.google.com/rss/articles/CBMiggJBVV95cUxOZjFuc29GcVNoMUM4R2M1UUw4Mkg0Q1M0RlFEUGVQT1FqcVJiQURHWDQtYzJVaVdTY3RtdkNPLTNzYko0QTMzb3ZBUHd3a0MzWTZndjRyamljSmRzQmdHZFVKMlowTkxfSXdEUFV4bnpFTDdRTFMxT0VIOXI4c1NUYllQQms1QkZyR1owMnl1b3lfT1c3Ul94RGpkUEZ4dWNWa3BpbkcwZkFrdnB0SHk3Y0x0U1pMWWktUUF5Vk9hWlhVUjZiNy1WemxOdS1jZjkwS3pyM2xXX1pub0V1SXAyOXlQX3dXc3daLXByV1htSjVjMWw5cEFUNEh5SEhTRVo0NGc?oc=5)
 
@@ -200,16 +200,6 @@ Source: [Doctissimo](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQnluOD
 <span class="news-basis">Lien: “varicelle” → indication prédite «&nbsp;chickenpox&nbsp;» (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxNanBpTVNhZGt0MG1MeFdfeXRJeUhicENwcnVfWm1yY3lLWkNYcnZOUExpcUg5UGRrYkF4ZE82N2d1ck9xOWhDZ1djTDRBVDk4RUtFb1Z5X2RvTFp2OU90NC1lWEF6dWxjNW03REtjV1BrMkJTUlBiaWpEUE5MNHk4TU01S3BldkNJbjBSRTlTZzlDTGRoN1lz?oc=5)
-
----
-
-### [Le Déj #12 : Covid long, troubles attribués à la vaccination, association AAVIC, guérison et pardon - Nexus – Magazine d’information indépendant](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WYlIwanlJTTJuN3Nfam13N2pZUFFkWXBHWENWOFJpVzhObTRxQWFHdWpQeXo2dHBnTmlkbDFVZ3J1aW5KREh5Wkl2aVBTWkRZR2pzZVN4Tl9Bdw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">covid long</span>
-
-<span class="news-basis">Lien: “covid long” → indication prédite «&nbsp;sequela of COVID-19&nbsp;» (L5)</span>
-
-Source: [Nexus – Magazine d’information indépendant](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WYlIwanlJTTJuN3Nfam13N2pZUFFkWXBHWENWOFJpVzhObTRxQWFHdWpQeXo2dHBnTmlkbDFVZ3J1aW5KREh5Wkl2aVBTWkRZR2pzZVN4Tl9Bdw?oc=5)
 
 ---
 

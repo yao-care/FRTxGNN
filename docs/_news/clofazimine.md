@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Clofazimine. 3 indications prédites."
 permalink: /news/clofazimine/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Actualités sur Clofazimine
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Clofazimine ?">
-<strong>Clofazimine</strong> compte actuellement <strong>34 articles d’actualité</strong> et 3 indications prédites.
+<strong>Clofazimine</strong> compte actuellement <strong>43 articles d’actualité</strong> et 3 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,97 @@ Cette page associe les indications prédites par l’IA pour Clofazimine aux der
 <p><a href="{{ '/drugs/clofazimine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (34)
+## Actualités associées (43)
+
+### [Lutte contre le paludisme au Sénégal : les décès chutent de plus de 51 % en 2025](https://news.google.com/rss/articles/CBMitwFBVV95cUxPaDR3WXQzWHp1aDgwTTFYUkZUZDBCSGVoRkp3SWpRMVloU1NmXzJYcUpEaGFyY2pFUEpydHJTelkyQ3dQN2l5ZWdTU2M2bzlBUmlpdWVPUE1YU3FTTUNfUFdXYmU5cGVfLXVUSDRtd3dUckNPS0FvZEhxazA4UjUwWGJaOWJtUWVNUmk3MDlEc3JmMEttZmV1amV5NHpDQVJiWW5nNDZhTS1rbE9weGRZQWxFaU10TUk?oc=5)
+
+2026-12-30 <span class="news-indication-tag">paludisme</span>
+
+<span class="news-basis">Lien: “paludisme” → indication prédite «&nbsp;malaria&nbsp;» (L5)</span>
+
+Source: [Pressafrik](https://news.google.com/rss/articles/CBMitwFBVV95cUxPaDR3WXQzWHp1aDgwTTFYUkZUZDBCSGVoRkp3SWpRMVloU1NmXzJYcUpEaGFyY2pFUEpydHJTelkyQ3dQN2l5ZWdTU2M2bzlBUmlpdWVPUE1YU3FTTUNfUFdXYmU5cGVfLXVUSDRtd3dUckNPS0FvZEhxazA4UjUwWGJaOWJtUWVNUmk3MDlEc3JmMEttZmV1amV5NHpDQVJiWW5nNDZhTS1rbE9weGRZQWxFaU10TUk?oc=5)
+
+---
+
+### [Sénégal : quatre districts visés dès 2027 pour la vaccination contre le paludisme - BENIN WEB TV](https://news.google.com/rss/articles/CBMigAFBVV95cUxOSExWb3VZR0J2R2poaU4tSlVOU2kxMzRnS21iOUhTYXV0bXR3b0NNRm1RZFhWSmlueVc3NXhPYVhCd0o0WDREQ0ZPQjVMOUtSeVF5MC1UM3NCZ2lyTGM1OFM5NFk2d2hMSFZEOWRjUjh1azBMbUxWaUdWeENQbUo0MA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">paludisme</span>
+
+<span class="news-basis">Lien: “paludisme” → indication prédite «&nbsp;malaria&nbsp;» (L5)</span>
+
+Source: [BENIN WEB TV](https://news.google.com/rss/articles/CBMigAFBVV95cUxOSExWb3VZR0J2R2poaU4tSlVOU2kxMzRnS21iOUhTYXV0bXR3b0NNRm1RZFhWSmlueVc3NXhPYVhCd0o0WDREQ0ZPQjVMOUtSeVF5MC1UM3NCZ2lyTGM1OFM5NFk2d2hMSFZEOWRjUjh1azBMbUxWaUdWeENQbUo0MA?oc=5)
+
+---
+
+### [Paludisme : les décès chutent de 52 %, mais l’objectif d’élimination en 2030 reste un défi](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWE0tdnNiNVZKa0hKYU9tMk5FcmFLQWdsR3RqZ0JaVFprWU4yU244MjNmVGZRT2Fxa0xkTGlNRlNITkp4UG5FLWp5Zy1wWGIyOTR3VXpqX0xOOHRUSXMwaVJQb1BfUlY5aUJlR3BWd1BGZGJwM2RlbjBWSHB6c2VZVlNBeHgzYkhSTTU5bkFoamszdnJtZkVPd29yUHc0dUFIcW85a29uM3FGLVl5NXRlVkV4V2kyVDRMX1kwMjFuSEU3NFVGWV9jdXI2d3JXWWpTVE9IbA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">paludisme</span>
+
+<span class="news-basis">Lien: “paludisme” → indication prédite «&nbsp;malaria&nbsp;» (L5)</span>
+
+Source: [Seneweb](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWE0tdnNiNVZKa0hKYU9tMk5FcmFLQWdsR3RqZ0JaVFprWU4yU244MjNmVGZRT2Fxa0xkTGlNRlNITkp4UG5FLWp5Zy1wWGIyOTR3VXpqX0xOOHRUSXMwaVJQb1BfUlY5aUJlR3BWd1BGZGJwM2RlbjBWSHB6c2VZVlNBeHgzYkhSTTU5bkFoamszdnJtZkVPd29yUHc0dUFIcW85a29uM3FGLVl5NXRlVkV4V2kyVDRMX1kwMjFuSEU3NFVGWV9jdXI2d3JXWWpTVE9IbA?oc=5)
+
+---
+
+### [PALUDISME AU SÉNÉGAL : LES DÉCÈS EN BAISSE DE 52 % EN UN AN, CAP SUR L’ÉLIMINATION EN 2030 - RADIO TELEVISION SENEGALAISE](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdGF3VmZneEgwck8xMEdPSUYxdU11a01PN3h3ZTZpNFdKeG9fUGI1Qms0TEVCZ1BHdzBwYlVZMnY2c3N0aEVqX1hBWWlEcXUxVkJMYkEzS1lraEN5bE5hWjJmWm9EdkplaDVad3RtU3lSSHRFRGQ1M1pYTV9IbVJJY0ItcUg4NXZGSE1OcE04VG8tSjZhTXA1dERYb09na3o4NlZudi1TSU1UOWd0REYtTlFCSW4ycVBHS09INEo4dF9yZG9iOXRTOQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">paludisme</span>
+
+<span class="news-basis">Lien: “paludisme” → indication prédite «&nbsp;malaria&nbsp;» (L5)</span>
+
+Source: [RADIO TELEVISION SENEGALAISE](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdGF3VmZneEgwck8xMEdPSUYxdU11a01PN3h3ZTZpNFdKeG9fUGI1Qms0TEVCZ1BHdzBwYlVZMnY2c3N0aEVqX1hBWWlEcXUxVkJMYkEzS1lraEN5bE5hWjJmWm9EdkplaDVad3RtU3lSSHRFRGQ1M1pYTV9IbVJJY0ItcUg4NXZGSE1OcE04VG8tSjZhTXA1dERYb09na3o4NlZudi1TSU1UOWd0REYtTlFCSW4ycVBHS09INEo4dF9yZG9iOXRTOQ?oc=5)
+
+---
+
+### [Paludisme : le MSHP outille les journalistes pour mieux informer les populations. - Leral.net](https://news.google.com/rss/articles/CBMiswFBVV95cUxOdmoyQnBrdHZER05wWUt4S2daTnFiRHdHZ3MxbDhFcFB4bnpFb2R6aWVybzY3YWw5bUxJUGYzQ0wxcno5UVdtUFE5SERURzJrWGVLendlQWV2d1c5MEd6Q2JycV9iZjlmSi1oQmtkWVQwa0RUWHFGR05SUGFyNmJ3Rjh3N0RjbXJmX0JpRy1fNGFrU08tUDNuUGI3eG9CaTZGeVdQNFVQNFVXbkhCN0dEQ01VTQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">paludisme</span>
+
+<span class="news-basis">Lien: “paludisme” → indication prédite «&nbsp;malaria&nbsp;» (L5)</span>
+
+Source: [Leral.net - Sénégal](https://news.google.com/rss/articles/CBMiswFBVV95cUxOdmoyQnBrdHZER05wWUt4S2daTnFiRHdHZ3MxbDhFcFB4bnpFb2R6aWVybzY3YWw5bUxJUGYzQ0wxcno5UVdtUFE5SERURzJrWGVLendlQWV2d1c5MEd6Q2JycV9iZjlmSi1oQmtkWVQwa0RUWHFGR05SUGFyNmJ3Rjh3N0RjbXJmX0JpRy1fNGFrU08tUDNuUGI3eG9CaTZGeVdQNFVQNFVXbkhCN0dEQ01VTQ?oc=5)
+
+---
+
+### [Paludisme: l’introduction prévue du vaccin en 2027 conditionnée à la mobilisation des financements - APS - Agence de Presse Sénégalaise](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZER3b3pfQTN0VWRkck9DODVpVkYtM0lmV3JIZkJWamtqSHVwaC1ld2luVUl3ci1lN0JFaEFYRmQ5WUh5ZkNKMTVlZHFSV2dDRHJOVWJZT3Z5eXVsVmQzLTN2Y2FtSmxya21ZaGg0c2tINFpWSUFoUWJYQ1dDVllCb0ZBV3hhMUVTMF9XZG9xLXFzVnZMdjVCa28xWVNtM0N2NnluSDBtZTI?oc=5)
+
+2026-12-30 <span class="news-indication-tag">paludisme</span>
+
+<span class="news-basis">Lien: “paludisme” → indication prédite «&nbsp;malaria&nbsp;» (L5)</span>
+
+Source: [APS - Agence de Presse Sénégalaise](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZER3b3pfQTN0VWRkck9DODVpVkYtM0lmV3JIZkJWamtqSHVwaC1ld2luVUl3ci1lN0JFaEFYRmQ5WUh5ZkNKMTVlZHFSV2dDRHJOVWJZT3Z5eXVsVmQzLTN2Y2FtSmxya21ZaGg0c2tINFpWSUFoUWJYQ1dDVllCb0ZBV3hhMUVTMF9XZG9xLXFzVnZMdjVCa28xWVNtM0N2NnluSDBtZTI?oc=5)
+
+---
+
+### [Rutshuru : à Kibirizi, MSF déploie un programme de chimioprévention contre le paludisme en faveur des enfants](https://news.google.com/rss/articles/CBMixgFBVV95cUxOOWhNbGFnN2hKaFV5TG4tQUxuQkJCajB6M1dvQnhYNXhkTFNEc3FQZU1vTHBKTTdZM3BiRUpURFdaX3k2VFh6aVd2M3FkUlA2b2k4TTFpOUU0Rlk4TG5tQ09nYUZrNmUtT2poSlYzNEJuaFJJazNxbEF6dFp1anI2NGZkbHMwVzEyMWROM19LaWRzUGlXaUpMVGlzX3BrTkdWNEhTMUNNWVpqX05ZRUthc3lCUTFzSzQ4LXpIRUthX19vMlpqVHc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">paludisme</span>
+
+<span class="news-basis">Lien: “paludisme” → indication prédite «&nbsp;malaria&nbsp;» (L5)</span>
+
+Source: [Actualite.cd](https://news.google.com/rss/articles/CBMixgFBVV95cUxOOWhNbGFnN2hKaFV5TG4tQUxuQkJCajB6M1dvQnhYNXhkTFNEc3FQZU1vTHBKTTdZM3BiRUpURFdaX3k2VFh6aVd2M3FkUlA2b2k4TTFpOUU0Rlk4TG5tQ09nYUZrNmUtT2poSlYzNEJuaFJJazNxbEF6dFp1anI2NGZkbHMwVzEyMWROM19LaWRzUGlXaUpMVGlzX3BrTkdWNEhTMUNNWVpqX05ZRUthc3lCUTFzSzQ4LXpIRUthX19vMlpqVHc?oc=5)
+
+---
+
+### [Sénégal : le nombre de décès dus au paludisme a diminué de moitié en 2025 - Bénin Web TV](https://news.google.com/rss/articles/CBMimgFBVV95cUxNUEphck1UbXFHaDNablpHcDk4V3MtS042T0MzZGJScndhdU50blF4R3hIWWI3ZGtSaHJWeW1XTUt5YmprX2xHaUxNSjFnZjQ0SmNhUHZHVG1EUk5jUXN3NXViYnlibXd4SEZVV3dPX3dNbGNTMUc2aHJ3bGV2SXJHYUw2VlM1bGs5NDhfUnZFb2ZuVFZtOWIxZUV3?oc=5)
+
+2026-12-30 <span class="news-indication-tag">paludisme</span>
+
+<span class="news-basis">Lien: “paludisme” → indication prédite «&nbsp;malaria&nbsp;» (L5)</span>
+
+Source: [Bénin Web TV](https://news.google.com/rss/articles/CBMimgFBVV95cUxNUEphck1UbXFHaDNablpHcDk4V3MtS042T0MzZGJScndhdU50blF4R3hIWWI3ZGtSaHJWeW1XTUt5YmprX2xHaUxNSjFnZjQ0SmNhUHZHVG1EUk5jUXN3NXViYnlibXd4SEZVV3dPX3dNbGNTMUc2aHJ3bGV2SXJHYUw2VlM1bGs5NDhfUnZFb2ZuVFZtOWIxZUV3?oc=5)
+
+---
+
+### [Sénégal : les décès du paludisme ont chuté de 314 à 151, l’objectif 2030 reste face aux défis financiers](https://news.google.com/rss/articles/CBMizAFBVV95cUxNb2IyMEpKY1NxaWZrQ0VIb2pEZVJ0RlhMamZ4RGpheDI0Si12cF9Kc0ZiSmNXdnF6YXdVTjlMVGg0U25wWVRHam1acllTY3g5bFRMUEdKeVBiOFE3SzNIeWZjWWVTaTZXalVxMDNDS2FtZ1NiT1F4UXJNbF9YN0V1Wlhrcm9IZENFUXZMeVA0b2Z1RGFtZ1lWTlVFTjJ5YXhqNk9lU3hEdVllLTA0SktOODBvSE5FQ3FleVlOZEdQSXZKNHFuZDUyV2FObjU?oc=5)
+
+2026-12-29 <span class="news-indication-tag">paludisme</span>
+
+<span class="news-basis">Lien: “paludisme” → indication prédite «&nbsp;malaria&nbsp;» (L5)</span>
+
+Source: [Senego.com](https://news.google.com/rss/articles/CBMizAFBVV95cUxNb2IyMEpKY1NxaWZrQ0VIb2pEZVJ0RlhMamZ4RGpheDI0Si12cF9Kc0ZiSmNXdnF6YXdVTjlMVGg0U25wWVRHam1acllTY3g5bFRMUEdKeVBiOFE3SzNIeWZjWWVTaTZXalVxMDNDS2FtZ1NiT1F4UXJNbF9YN0V1Wlhrcm9IZENFUXZMeVA0b2Z1RGFtZ1lWTlVFTjJ5YXhqNk9lU3hEdVllLTA0SktOODBvSE5FQ3FleVlOZEdQSXZKNHFuZDUyV2FObjU?oc=5)
+
+---
 
 ### [Élimination du paludisme : Un nouveau succès reconnu par l’Oms - Matin Libre](https://news.google.com/rss/articles/CBMimgFBVV95cUxQR1MtY3JkeGp6MUVDLU5jVEs5Z0ZOSjg4cWNjckRxb29hX2s3cmpob1p0SGJtWW1xNUVjRGE1SVh1VnFIOWlnbjZtOWJBUHVzUUoxckNwZEhORS1PbUNXeDMyWmFFS2QyLUJRQTlNVWtZeWJWTnFKX191LTZxNGdQVGxuWGxmbS0zbW5pTzBndnJkaE9JcHFEOTdB?oc=5)
 

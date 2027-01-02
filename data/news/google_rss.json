@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2027-01-01T20:49:43.618655+00:00",
+  "fetched_at": "2027-01-02T01:56:54.228435+00:00",
   "source": "Google News Health RSS",
-  "count": 98,
+  "count": 97,
   "articles": [
     {
       "id": "d9cd7ad9e052",
@@ -14,13 +14,13 @@
       }
     },
     {
-      "id": "1099dec478e7",
-      "title": "1800 médicaments moins remboursés en pharmacie à partir de janvier : liste et prix - Journal des Femmes Santé",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNb0FoNEVXcVpsMFc0dlQtQjl1aFpIOGhVd2Z6Q0ktelV4TWdjSDQwWlR6dl9FTFh5Nmw1ZzFaN1FQdjBNNVVuc0xmRy12YkNQZjlBRzFHN1A3c2RFQWlfb2ZUNmM1N1lVMHgtQTFRcDdtLVRBZU9yR2ppbm1oMnIzNEYydE4teG9xYWpLcE9OaGE2VGZ0RnRHdDhsbnZWS2h5S2UwQnZGWTFBVHZNRkJLZFROb1dtaG1RRzRQOHYzYWRsMVAtY3hqVlNlWEMtcHpp?oc=5",
-      "published": "2026-12-30T11:45:00+00:00",
+      "id": "dab44663ff7b",
+      "title": "Spasfon, Gaviscon, Ozempic… Des centaines de médicaments seront moins bien remboursés à partir du 1er janvier - Libération",
+      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNOTRNakFBYmZFeWM5aHhqMUZrOGd2MkFGcVZpaTFoUmtubmtDV3c4UmtsQU9Kbll3T2I3V3o1NEhsaml0cDhFb0xnaVo3SVc2VU5CRy02N0k1cVp6NmVfanA1TGxRaUhNcjNGaHZyUXFOWVN5NHVHRWVaSWsxN0ZWZVExZEJ1bG5Ta2tvTHhSQ1hRQ2V5a3FxejZVbnEwYm85aXlvX2FSZzh4dFJHZ0h1c1JlbGViYzlaSHdpNlROeWk1YUdRZXd4UHJsUG9VUlJ0TGI4cS02b2lKZENrb0NnNUh1MXlLcFlWeTF2QXh4LUpVd0xRU2lCdk5SeHpqWUxnWXRXdXZncW1OelVpYzNqZQ?oc=5",
+      "published": "2026-12-30T05:44:00+00:00",
       "source": {
-        "name": "Journal des Femmes Santé",
-        "url": "https://sante.journaldesfemmes.fr"
+        "name": "Libération",
+        "url": "https://www.liberation.fr"
       }
     },
     {
@@ -44,33 +44,13 @@
       }
     },
     {
-      "id": "cd89ea4bcd8f",
-      "title": "LFSS 2027 : les mesures qui concernent les pharmaciens - Ordre National des Pharmaciens",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdm5CNmJDQTd6eUpmVHh2VlpEeVI3dDVvNzVmYUVtMDd3bDM5QmpjU1M0U3g0RlZuNHpWczUxdXV3T2hza0o4ZHpXMzhQSEZCMTlUaC1xZ01ubEdoMi1iQW90NnNTbTV2d2xEekFybzlBNkNvUHpBdERFSS1XSjd6d3BkSU4tbjU1SURVR0tTQWNNOUVtamhpRlF0R3NyYWlGTGhOQUpsZWZrSkFLYmlFUXZoaWxEakNZVW1qeU1ZS1V3QzNrT2Nr?oc=5",
-      "published": "2026-12-31T12:43:00+00:00",
+      "id": "d5f5f10cecb5",
+      "title": "Cancer du pancréas : la Haute Autorité de Santé approuve en accéléré le Rasonque - Les Echos",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNWNsblowdk45R0IxcTZlN09VaXg2MENCZjhxVnhVOFB4b1gtM0VfM2l4QlJYalQ3NFVyOTFFcGJrcVBMOGxLaF9lWjczRXo4Q3hHclBfLXUxUjlLdGNBanVoYUNzdlYtV3FhMm5EVnVyM2gzUGdzWTRyVjlvRG9xc285eGRLNVBnamhJRzRybm5xNWFXMHJXTXNoQjBpTHBRa3VieVVQOWx2S0psczI3MklDRDQzc2JwRXdWcGtPcjFVd09BLUpCNWUwUldubFIzdGNTbEtpelNiZjhNd2c?oc=5",
+      "published": "2026-12-30T16:10:34+00:00",
       "source": {
-        "name": "Ordre National des Pharmaciens",
-        "url": "https://www.ordre.pharmacien.fr"
-      }
-    },
-    {
-      "id": "28d540c832d5",
-      "title": "Médicament contre le cancer du pancréas : la Haute Autorité de santé favorable au remboursement du Rasonque par l’Assurance-maladie - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNR3ViRzUtLV96c2dLU0ZLV0w2My03RjhoTUx5R2tqdEkzYUN6YXBsellNMmxGT2tQNUlYa25Qam9hNk1vNDNrbzZweG10Mm11alNvUlJoZV82MVdKek5JSW9rSl9SZ2hwaUZHZU80MHlXRjhIcGdTOG54ZC1MUmJXWHVYdFpmQTF1bjhNT2t4VzR1c0UwVFk0RmwwUmRJX041TklQWjRkMUxBOF9hYlo4Snhzb0R4bEYyR2xzaWUtTGdQUXpOQ1pSMkMzVDlvLVotYV8xelBtNWNwNE01RmVPTmplNXhjXzV4Uk44NzdsQlMzQUh1VVhkMHdaMmlwc3Zqajk4ZDJFV1hMaGw5Z1FxdmdIXy0?oc=5",
-      "published": "2026-12-30T15:07:24+00:00",
-      "source": {
-        "name": "Le Monde.fr",
-        "url": "https://www.lemonde.fr"
-      }
-    },
-    {
-      "id": "de607ba29764",
-      "title": "Santé. Médicaments, radios, kiné… Ce qui change au 1er janvier pour les patients des médecins non conventionnés - Le Dauphiné Libéré",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPYWsyRWRZT3pfeTJHd2FaYmNYMlJTNS1CeklMVER6THZpWWtOUEFjalA4dWZWc0M3c2hrRVN6YS05SlcwYUQtMjNETm9UNmZER21oQVZScFdUYjUzUFVrTnIxcGNCNl9xcVpVWi1xZWNNLXRRbFd1RHpsQ0JxTHRleDk1YWRUS19SVzdLSWgzY1NDZnF3S296R01QNm5sek9jY2FjUWszMDFQRDcyYU9PNXdiV2xjMGRXSEFyeE9MWTZNa00zOVRFcEhnZ0JkWTl5QXYwZjJWVk9uVmVpWFE?oc=5",
-      "published": "2026-12-29T13:15:00+00:00",
-      "source": {
-        "name": "Le Dauphiné Libéré",
-        "url": "https://www.ledauphine.com"
+        "name": "Les Echos",
+        "url": "https://www.lesechos.fr"
       }
     },
     {
@@ -84,16 +64,6 @@
       }
     },
     {
-      "id": "52b2216402e9",
-      "title": "« On pourrait réduire le nombre de médicaments » - Le Populaire du Centre",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaW9VSFhaSnJJNmFpazk0aWxQb2JsYXBVdUZDVl9SUFZoZzJYLW9yN0F2TGk3Zk1LaVZTQkRycjJmVDYwdDRhd0kyNUNIYTZrdkRCTEdqMVQ2ZFc2Ym5sZlpvai1RUS1sV0drcTY2VkU3ajBhQV9QQlR2bDFBTS1EV1ZRUUhhSnYyRUhzSllJNGhaSXE0b3JGQ0l3bVlkV3JvLUFxV21n?oc=5",
-      "published": "2026-12-29T12:07:00+00:00",
-      "source": {
-        "name": "Le Populaire du Centre",
-        "url": "https://www.lepopulaire.fr"
-      }
-    },
-    {
       "id": "bf93083166d8",
       "title": "Médicaments : le paracétamol fabriqué en France de retour dans les pharmacies dès juillet 2027, voici ce que l’on sait - Santé Magazine",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNX3FtemMyaDJVckRYZE83cklsbGxmWkhTelRmVDlzTy1CRUxodlJTc0JnazJOcFVXODRUc2FPdmRBR0tTbzU0M09vM2NocUZLVlF2ejdhMDAyRU5GdnJSV1NvQktQS0p4anI2LXJRbWZONUdvTUhadUZkWG12bmlHVHBJRl9QQnhYREs3TF85Njcyekd3S3VmQ3FXNXRrSE91Qy12UmdNc01LV3RKc0dSbXI1UEw5UkxlLUQyMmln?oc=5",
@@ -101,6 +71,36 @@
       "source": {
         "name": "Santé Magazine",
         "url": "https://www.santemagazine.fr"
+      }
+    },
+    {
+      "id": "18b2479d9f0b",
+      "title": "Fertilité, maladie, médicaments… Vous envisagez d’avoir un bébé ? Il faut faire une CPC avant, et voici pourquoi - Yahoo Actualités",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTHc3RUtTVVdZbXFKdEtqN1BtZTRKaW1wRndmYXF3Mm51dWFGcWJLTEluWVNOY0ljTmp2NlY1eXlKcHVZcTVsb2QzU2RleDVLSkFpSTlsZjQ1MnRWQk1WTEZwYTZVeVZybmE0WUxNWWlRNzNuQnpET05JLV95Z0kyUnB0MC1GelZkTU5jVHRlUFpWVUkzZ01B?oc=5",
+      "published": "2027-01-01T09:07:38+00:00",
+      "source": {
+        "name": "Yahoo Actualités",
+        "url": "https://fr.news.yahoo.com"
+      }
+    },
+    {
+      "id": "63d321f0bea1",
+      "title": "16.000 malades par an, double l’espérance de vie : la France va rembourser le Rasonque, un traitement contre le cancer du pancréas - La Montagne",
+      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNOURaUG0yMGVrNGNXLWRwUHRLVDJpTXZQOGpPTms1SGM0YTJpMzNFVHpabm1oamhFeXR5YWIzUVJaLVF6LThKT1hxSWhfOGp6NnRoNlNfbmRjaTJBWlhWbkgzeWM0eDA3RU5haWpDdy1rbFJMSm5fZmVJVDVndmFvTXV0aS1uOWE3bjBjRFVvTGlVMmNNQkxqMldQSGlMd2ktNFNIbXJQQWtSVG84ZXZQemFqaWdGN3A2NzgzeFE3MXhEdTdiLWxjNHJGTjVFenJHa3ZLblFtUUVWd2tNUWkyM0t5azRVb3FibDFjbHFZOGNoa2ZLY1lBVEZlS2w1MXVwY3VNeHB6enRwMFZhUnFTTA?oc=5",
+      "published": "2026-12-30T15:03:00+00:00",
+      "source": {
+        "name": "La Montagne",
+        "url": "https://www.lamontagne.fr"
+      }
+    },
+    {
+      "id": "bce85f1f611e",
+      "title": "Médicaments à base d'analogue du GLP-1 indiqués dans le contrôle du poids - Ministère de la Santé",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONVA0RW94RGxhVkpzQ2o3ZHozWkw3OEVhM0hDaUoxNWd2WFpDa0dmRHVRVnVrZ0ZCQTR6cUtfYzk2VDFhYUgwN2IwU0ZxWjZIckhjQm9RZnRyOUdqQjBNbEw0ZHFKMk5qNTVaSEJ1S2QwaDRhUlZ0SmZIUW1BTlduU195NjFNbEE0Y1RiTmVoYVJZN3ZhSkpN?oc=5",
+      "published": "2026-06-12T07:00:00+00:00",
+      "source": {
+        "name": "Ministère de la Santé",
+        "url": "https://sante.gouv.fr"
       }
     },
     {
@@ -124,6 +124,26 @@
       }
     },
     {
+      "id": "32818e9ae2cb",
+      "title": "Médicament contre le cancer du pancréas : la Haute autorité de santé favorable au remboursement par l'Assurance maladie - Sud Ouest",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNSGQ4bFZMWmVrZEsySzlLN29qUmU5WnljVWI3VVVVWDhwN29ZdzRPcXRNYTR5Qi1QWUFXYjBWMjZrUEt4d2R3ZEhRSm5MWlpQUjRISkJ5SUhVaE10M052dm5lNUEtTzZBR1pweEFzSlZzTnBHc3dfWGpkZDVYdHVFcmdrRXEyaTVUeHhBQ2tsbDBNbTBiWGtXQ0RySHM5eTlnRW9mU2k2T0haaWlpdGIzTjJQLUk1engyaTc3dWdGa1pma3lwTUdVa0p1aEZuSkVLTHRwZXpKTVFyNmFQeUFGMjJPVkE5YVo2QWw0V2MxWUgxQTZwVUEzUDBwUUxuSUxtWkE?oc=5",
+      "published": "2026-12-30T19:47:17+00:00",
+      "source": {
+        "name": "Sud Ouest",
+        "url": "https://www.sudouest.fr"
+      }
+    },
+    {
+      "id": "1099dec478e7",
+      "title": "1800 médicaments moins remboursés en pharmacie à partir de janvier : liste et prix - Journal des Femmes Santé",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNb0FoNEVXcVpsMFc0dlQtQjl1aFpIOGhVd2Z6Q0ktelV4TWdjSDQwWlR6dl9FTFh5Nmw1ZzFaN1FQdjBNNVVuc0xmRy12YkNQZjlBRzFHN1A3c2RFQWlfb2ZUNmM1N1lVMHgtQTFRcDdtLVRBZU9yR2ppbm1oMnIzNEYydE4teG9xYWpLcE9OaGE2VGZ0RnRHdDhsbnZWS2h5S2UwQnZGWTFBVHZNRkJLZFROb1dtaG1RRzRQOHYzYWRsMVAtY3hqVlNlWEMtcHpp?oc=5",
+      "published": "2026-12-30T11:45:00+00:00",
+      "source": {
+        "name": "Journal des Femmes Santé",
+        "url": "https://sante.journaldesfemmes.fr"
+      }
+    },
+    {
       "id": "8aa50256f675",
       "title": "Actualité - Tensions en bosentan : amélioration de la disponibilité du 125 mg - ANSM",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZWVDOVBpZFN1cVExZV9xZm1XYk52clBaSnBfMnhFVXZJei01a2VuS2JWR2J6T3dMaWthUzhVeDhuMTZzT0hjN1BTUzBfQlVMeFBLQk1zN0E4NkRNcGE0QTlFR0M1QU5LYkJjZXRVZUhUNU8wMi1CTHFZZkVUb0JWeHJXOXlneWdQUkxOVEp5SzU0Z0J6eDY3VXozWEY?oc=5",
@@ -131,16 +151,6 @@
       "source": {
         "name": "ANSM",
         "url": "https://ansm.sante.fr"
-      }
-    },
-    {
-      "id": "e85409a56e88",
-      "title": "Remboursements santé 2027 : dentiste à 50 %, médicaments à 15 % ou 5 %, ce qui change - Bulletin des Communes",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBamtGajZqTzJWZm92WXZlTnhncWhPTUZiTGNPOWQta2lkamlQODhvZkk1MlJ6M25ZVWF1ZENMT3NqQmJOUjZOeWVwVjNDQjVJRFd6S21CSFdGUHdjWDkybHhzeGpuc1JNWkE?oc=5",
-      "published": "2027-01-01T06:53:20+00:00",
-      "source": {
-        "name": "Bulletin des Communes",
-        "url": "https://bulletindescommunes.net"
       }
     },
     {
@@ -154,36 +164,6 @@
       }
     },
     {
-      "id": "18b2479d9f0b",
-      "title": "Fertilité, maladie, médicaments… Vous envisagez d’avoir un bébé ? Il faut faire une CPC avant, et voici pourquoi - Yahoo Actualités",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTHc3RUtTVVdZbXFKdEtqN1BtZTRKaW1wRndmYXF3Mm51dWFGcWJLTEluWVNOY0ljTmp2NlY1eXlKcHVZcTVsb2QzU2RleDVLSkFpSTlsZjQ1MnRWQk1WTEZwYTZVeVZybmE0WUxNWWlRNzNuQnpET05JLV95Z0kyUnB0MC1GelZkTU5jVHRlUFpWVUkzZ01B?oc=5",
-      "published": "2027-01-01T09:07:38+00:00",
-      "source": {
-        "name": "Yahoo Actualités",
-        "url": "https://fr.news.yahoo.com"
-      }
-    },
-    {
-      "id": "b0b867a5f375",
-      "title": "Gaviscon, Spasfon, Bétadine, certains anti-inflammatoires ou contre les troubles digestifs : quels médicaments sont moins bien remboursés par l'Assurance maladie dès le 1er janvier - L'Indépendant",
-      "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNM2VCT0pvTUxQam1Gc2NPT0dHNVZJZUNaS3I1SUt5eHJjSHRUV3daa21rS3pLWXQ1NHZQZm11ekswSGRFYTA4RW9Wams2QjBfYUlqeWwtbzViRW1Td3JKZk92clVpb3Q2Nmw2WUY5TUJnWHIwVmJodXhtYnc3NlJ3dl8yMHhaTDcyWFBiWEJYbVp3LTFqQVIzMmMycXFJV3hGeDVNdVM4M2IwM0NhS19FSGRFWkF5U2N2eEJsZzJTVXB2Rm8xaU8xeFJiZTQ1ZmFMY3VPUDdoNXBlUVJnVDNmdDlVdEF1RUhGcFVYVEJtS1Zoc1RhYlJQUXE4Vkk4RWxoLXFwTjUyNWtFMzR4a1ZaVlRXbkY0MEFMVEl3REVnZVczR0FKVnc?oc=5",
-      "published": "2027-01-01T05:03:00+00:00",
-      "source": {
-        "name": "L'Indépendant",
-        "url": "https://www.lindependant.fr"
-      }
-    },
-    {
-      "id": "32818e9ae2cb",
-      "title": "Médicament contre le cancer du pancréas : la Haute autorité de santé favorable au remboursement par l'Assurance maladie - Sud Ouest",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNSGQ4bFZMWmVrZEsySzlLN29qUmU5WnljVWI3VVVVWDhwN29ZdzRPcXRNYTR5Qi1QWUFXYjBWMjZrUEt4d2R3ZEhRSm5MWlpQUjRISkJ5SUhVaE10M052dm5lNUEtTzZBR1pweEFzSlZzTnBHc3dfWGpkZDVYdHVFcmdrRXEyaTVUeHhBQ2tsbDBNbTBiWGtXQ0RySHM5eTlnRW9mU2k2T0haaWlpdGIzTjJQLUk1engyaTc3dWdGa1pma3lwTUdVa0p1aEZuSkVLTHRwZXpKTVFyNmFQeUFGMjJPVkE5YVo2QWw0V2MxWUgxQTZwVUEzUDBwUUxuSUxtWkE?oc=5",
-      "published": "2026-12-30T19:47:17+00:00",
-      "source": {
-        "name": "Sud Ouest",
-        "url": "https://www.sudouest.fr"
-      }
-    },
-    {
       "id": "e8f9d3ee27dd",
       "title": "Cancer du pancréas : la Haute autorité de santé favorable au remboursement d'un médicament très attendu - CNews",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPclN2NmV5T2FtUWxBWGtWQkxYMW44ZkFZcVFjdDVHdTBZZmM3bkRNLTFkM0RpY0FZZEs0MlpESDlMdlpNR2NRT0pCcU5qMGdCTkRlUUUxRGVjbVdyOVhxci1UQW1pY0dYWlFKdHAybEtDZjA5dGR0MG1CMGFxUEdscmJheW1DemJIV1ZXY1BXejBnV0Q4aFRuS3h6YnExVFVuZXVVSlB4cWQ1MXo5emg4N0JwS1E?oc=5",
@@ -191,6 +171,16 @@
       "source": {
         "name": "CNews",
         "url": "https://www.cnews.fr"
+      }
+    },
+    {
+      "id": "e85409a56e88",
+      "title": "Remboursements santé 2027 : dentiste à 50 %, médicaments à 15 % ou 5 %, ce qui change - Bulletin des Communes",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBamtGajZqTzJWZm92WXZlTnhncWhPTUZiTGNPOWQta2lkamlQODhvZkk1MlJ6M25ZVWF1ZENMT3NqQmJOUjZOeWVwVjNDQjVJRFd6S21CSFdGUHdjWDkybHhzeGpuc1JNWkE?oc=5",
+      "published": "2027-01-01T06:53:20+00:00",
+      "source": {
+        "name": "Bulletin des Communes",
+        "url": "https://bulletindescommunes.net"
       }
     },
     {
@@ -214,13 +204,13 @@
       }
     },
     {
-      "id": "dab44663ff7b",
-      "title": "Spasfon, Gaviscon, Ozempic… Des centaines de médicaments seront moins bien remboursés à partir du 1er janvier - Libération",
-      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNOTRNakFBYmZFeWM5aHhqMUZrOGd2MkFGcVZpaTFoUmtubmtDV3c4UmtsQU9Kbll3T2I3V3o1NEhsaml0cDhFb0xnaVo3SVc2VU5CRy02N0k1cVp6NmVfanA1TGxRaUhNcjNGaHZyUXFOWVN5NHVHRWVaSWsxN0ZWZVExZEJ1bG5Ta2tvTHhSQ1hRQ2V5a3FxejZVbnEwYm85aXlvX2FSZzh4dFJHZ0h1c1JlbGViYzlaSHdpNlROeWk1YUdRZXd4UHJsUG9VUlJ0TGI4cS02b2lKZENrb0NnNUh1MXlLcFlWeTF2QXh4LUpVd0xRU2lCdk5SeHpqWUxnWXRXdXZncW1OelVpYzNqZQ?oc=5",
-      "published": "2026-12-30T05:44:00+00:00",
+      "id": "b0b867a5f375",
+      "title": "Gaviscon, Spasfon, Bétadine, certains anti-inflammatoires ou contre les troubles digestifs : quels médicaments sont moins bien remboursés par l'Assurance maladie dès le 1er janvier - L'Indépendant",
+      "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNM2VCT0pvTUxQam1Gc2NPT0dHNVZJZUNaS3I1SUt5eHJjSHRUV3daa21rS3pLWXQ1NHZQZm11ekswSGRFYTA4RW9Wams2QjBfYUlqeWwtbzViRW1Td3JKZk92clVpb3Q2Nmw2WUY5TUJnWHIwVmJodXhtYnc3NlJ3dl8yMHhaTDcyWFBiWEJYbVp3LTFqQVIzMmMycXFJV3hGeDVNdVM4M2IwM0NhS19FSGRFWkF5U2N2eEJsZzJTVXB2Rm8xaU8xeFJiZTQ1ZmFMY3VPUDdoNXBlUVJnVDNmdDlVdEF1RUhGcFVYVEJtS1Zoc1RhYlJQUXE4Vkk4RWxoLXFwTjUyNWtFMzR4a1ZaVlRXbkY0MEFMVEl3REVnZVczR0FKVnc?oc=5",
+      "published": "2027-01-01T05:03:00+00:00",
       "source": {
-        "name": "Libération",
-        "url": "https://www.liberation.fr"
+        "name": "L'Indépendant",
+        "url": "https://www.lindependant.fr"
       }
     },
     {
@@ -234,16 +224,6 @@
       }
     },
     {
-      "id": "be5642ad3f55",
-      "title": "Cancer : ce composé végétal aiderait à surmonter la résistance aux médicaments - Pourquoi Docteur",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUTJwNVZZUWU5ZnhQZEJTVzJmdUt5b29zVzFrYVRyZktSZzdyODVhYXFtTTRGZGlPVWltZ3NiVWljbU54eVlGRVJxYmllbjlsc0Y0QTNLVjZqMDV5aTdFcGVCbFc2aVRNZlV1dC1uaVVyb1pMeDNDSlh1ZXRBaEhyVVhYWFBFYkdrbzk5UHdoOE50eFM4UUtOcGxEbGVUdUFQUElPOHFFY1I4emR4cnJZeUl6a05GQ0hvTUFmaGZDZjY2QmpF?oc=5",
-      "published": "2027-01-01T16:25:00+00:00",
-      "source": {
-        "name": "Pourquoi Docteur",
-        "url": "https://www.pourquoidocteur.fr"
-      }
-    },
-    {
       "id": "23540960f756",
       "title": "Santé : plusieurs catégories de soins moins bien remboursées par l'Assurance maladie à partir du 1er janvier - Sud Ouest",
       "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNUncyWnlIdFpSQ2lOX2IxNU1MZURjQUx0QllWTVFCcklRNGtBLW5yLTZUYTJjZnRSbEVad3hwX0tqeGQ2a05sbVJiQWhtTml1VEVWVnY1Um9CV1BGUldlcjRPeExUN2l0dExLMnY3WmRxNWlYbzNVVFlFRXhNa050WURiUDBFX2R4TlJ1alZVRGFtUXVYZmZrYklVLTRUNzZ6Szh2WEh2aTFIYnZHbjA1Y2dkVG5fQk9TWk9FaGJFWjRjSGl4dDY1WnZmdU9NcUc3NG5MV0VfZ2xJeXlUTzZhaWJsdw?oc=5",
@@ -254,23 +234,13 @@
       }
     },
     {
-      "id": "ce1a132b490d",
-      "title": "Les ordonnances des médecins non conventionnés ne sont plus remboursées par la Sécu depuis le 1er janvier 2027 - JeChange",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWXBLQ0ZmOEtJNmNWRFhTMHAyM2FKUDVmVFhMdWRSSmhzMDZkRXl5Q3p4dVhkLWptQVVRLTZMWERYQ1loWlFuZG4wemlKa1o1djdqU0JrenVQM2V6THI0am85N2ZDZWVXejhUYmpmdmszLTBhdERSMGNVZ3ZGNm8wYk5GNDIwZUFqYUE1TU9LYjFQRGtWaEVBYzUtYzBRY2xIUURoMFZIaTZWSGdKZFJFdHFqbHFjOGwzNHdBT0J0OVpLNndPbnV2S1RLQ05jYlhJVjJ4TW4wQ28?oc=5",
-      "published": "2027-01-01T06:11:00+00:00",
+      "id": "e835e80e13e7",
+      "title": "Médicaments, analyses : dès vendredi, la Sécu ne remboursera plus les ordonnances des médecins non conventionnés - Capital.fr",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOX0JBN1l0bWQ5S0lnN1lLSC0zVmRjS01sdzZIVnlWZ0lQMmtUOGFidzNKQ3A2RWlGbUo5c1FvVFU4aWpFbS1SUVV4MFdlZWdaemxSMFlCaEhuVm9iVWxwUUR6cGN2ZDMwQ3ZUNWNqUU1ycHUwYVlkWkNvQzV6U19xMmI2SENwdUI1NjdaLUJ2ZVJnc3M2TldZZm43eEFnWi1sNU4xQW8zUmEtNFRuYVlTQUs2M3ozQWJRbEVqOUNweExDQ1ZtcUJHQ29kVnJkVzdDRURxTjNHM3N5eTB2QTJJaEUzWnRWRm5KdHF1Y0tEdw?oc=5",
+      "published": "2026-12-30T18:20:00+00:00",
       "source": {
-        "name": "JeChange",
-        "url": "https://www.jechange.fr"
-      }
-    },
-    {
-      "id": "f014298446b1",
-      "title": "“La prise de médicaments est l’une des principales causes de décès” - we demain",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPanlpT21oUnV0NXZFeFdxOHFMbDBiVTJmR2RXZnd5N2h6Tl9CMmdKOUdkcXVUUEx3bEJ3cUR6MXl4MDhUZXpzRkRWSTFOMzhxNEJTUF9KbVFtS3owemhsYTl3ZFZnLTZwekpDZG1pZV9yZXRSMmlicURudVI4YjZNbnJoZUd3a2d3MW1aVk9ybjhvU1ZYNE14eC1HRlJpUkFobVE?oc=5",
-      "published": "2026-12-30T17:32:42+00:00",
-      "source": {
-        "name": "we demain",
-        "url": "https://www.wedemain.fr"
+        "name": "Capital.fr",
+        "url": "https://www.capital.fr"
       }
     },
     {
@@ -294,16 +264,6 @@
       }
     },
     {
-      "id": "b211b8150e91",
-      "title": "Cancer du pancréas : la Haute autorité de santé s’est prononcée en faveur de remboursement du Rasonque, un traitement très attendu - Ouest-France",
-      "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNN1kwanRqM0dkU1lMWURwb0l5QnFSdk5ZX3RySnVTd01ZbVlGYnJJaWY3X21uTWpaR005X1Nrdy14dElHSHREcHFqcEFJQ29raTNzVUEyb2lpNG50dTNxRjR2RnJEbDl0VmVCZE9nNVpUZUk0RWppZXZKdWdLMWhrVGVNbHdRUXp4eU0tSkUtaTlaSVVLLTlia0hJVllaMTVFVkdwQlhZR2paWnNHWkRLNmdwU0tjbWE0UE1VZmQ0ZEd2VTJDQ2hSbTh5ZG43Nm1QaWVnYW5oVDZTOHYxdFp0ZXJneVpDOGRCY3duRE10ZTRVbHJmZmUzeXhuaHhrQlJ2aUdCdWN1enVZWDJXdnpyLURBSHFUUWVNblpVX3JvZ0hvTWFQXy1z?oc=5",
-      "published": "2026-12-30T15:00:08+00:00",
-      "source": {
-        "name": "Ouest-France",
-        "url": "https://sante.ouest-france.fr"
-      }
-    },
-    {
       "id": "1a17d0d7bd92",
       "title": "Actualité - Tensions en clomipramine : évitez les initiations de traitement - ANSM",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYmR1SVlUalpxNXoyUndKYXlQLUhfMG9yN04ydk1XUnBmLWc2T2hleGYtOV9rVEw1MlA2OTRnaXYtNjVELUc1MzlYd1BhcVQyQ0hjcDRNVWJFRV9ZMEhEUDdYWVktNFpXZkdBdllNNzRDV3o4MGRlZ3lFS1NVSXBRSV9TTFdKUXVNdWt2ZjF3RFplTHRzdUJFdmFB?oc=5",
@@ -314,13 +274,13 @@
       }
     },
     {
-      "id": "5102d9301e21",
-      "title": "Médicaments : du paracétamol français bientôt en pharmacie - Franceinfo",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQM0paSGhRZ01qM3BrYjlTYUNCbnNlSmkzSjNmTzdXU3lBZENrTERyaDg1bzZYdldwNVByQ1czLS11UG9TNkk1Vkl4LTJnbkxLMjJQeWVYZzZqTmJYSXpMd2ZTTTM1b0dVX2tOSnh2MXZNQU5TMElYQkk0OEVRQzYxRzNiSV9QLVFkM0ZLVDNId0tFOHN4SGZqeW0zMlpYOEV3NFJn?oc=5",
-      "published": "2026-12-28T15:32:29+00:00",
+      "id": "b211b8150e91",
+      "title": "Cancer du pancréas : la Haute autorité de santé s’est prononcée en faveur de remboursement du Rasonque, un traitement très attendu - Ouest-France",
+      "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNN1kwanRqM0dkU1lMWURwb0l5QnFSdk5ZX3RySnVTd01ZbVlGYnJJaWY3X21uTWpaR005X1Nrdy14dElHSHREcHFqcEFJQ29raTNzVUEyb2lpNG50dTNxRjR2RnJEbDl0VmVCZE9nNVpUZUk0RWppZXZKdWdLMWhrVGVNbHdRUXp4eU0tSkUtaTlaSVVLLTlia0hJVllaMTVFVkdwQlhZR2paWnNHWkRLNmdwU0tjbWE0UE1VZmQ0ZEd2VTJDQ2hSbTh5ZG43Nm1QaWVnYW5oVDZTOHYxdFp0ZXJneVpDOGRCY3duRE10ZTRVbHJmZmUzeXhuaHhrQlJ2aUdCdWN1enVZWDJXdnpyLURBSHFUUWVNblpVX3JvZ0hvTWFQXy1z?oc=5",
+      "published": "2026-12-30T15:00:08+00:00",
       "source": {
-        "name": "Franceinfo",
-        "url": "https://www.franceinfo.fr"
+        "name": "Ouest-France",
+        "url": "https://sante.ouest-france.fr"
       }
     },
     {
@@ -354,23 +314,13 @@
       }
     },
     {
-      "id": "f5cd45cba35b",
-      "title": "Déremboursement des médicaments en secteur 3 : une généraliste de Chartres songe à fermer son cabinet et dénonce cette évolution - L’Écho Républicain",
-      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNOVVuSlVkYWJFU0MyVXNzWGlfemtoNVJiWXFubmtYYlh1QTdnQkRwSEN6b2NpR0l0QVpWeXdCa1QweXFnRUJHMUMzbXI3UkN1VllRNzJsYXpsSHMxc3BfMmVZSldSdTZmMVFPR3E3am9Pam53TUd4S0dGSzZKa3haelZqVG1jYXpJWTJDRFBwRHp5ZXN3aVNMS2ZwZzVrN2FjUXBZVng0U1Nqbl8tU2JJbVpnVGNlMk45UDV2ZXZSSzc4NkVPUE1QV1NpUDVZNjNNZTJUU3hhRW1iVmptbkViajNmcUJtbE9RZnpsMXJqRGpDUEpucnRDQzZGUEdBT08wMlB1Z1dSZWRYZzZtSk1La2tZdW9hM002VEJSV2ROYw?oc=5",
-      "published": "2026-12-31T12:36:51+00:00",
+      "id": "20647c58378c",
+      "title": "Prix, disponibilité, espérance de vie... Quatre questions sur le Rasonque, ce traitement contre le cancer du pancréas qui vient d'obtenir le feu vert de la Haute Autorité de santé - Franceinfo",
+      "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxONUlwdTBHTENTd05JczBsSHJuNWJVZkRxTFNocDV6V1oxU01CNkZNZDNiNEhmWEVBeDFsaXZYdlVDaDN5dlYzOTl5dEZFVGphWmF1QjRJYzJnbzgyWnM3dmR4RWpkUll5Q0ZwaFJtelBLN1RmTHVWQmtLOEN2RWlLZ05Jc1h1UUFmZjZVSG90dGgyQzQwLUt2WW1GSFgxOFMwT1dsRW5CS2NZYlhJVFZMS0NVVUlJbEs1WjJsd2pfd0NwbWYxMVJtYm02WnZqVUl3ZVE1OVRSRGV4VWRLeFk0QlVENjZ0RmppcDhBSTRLMWJKZDlXV0V3UGxJVkVCZnRraXFqVVh5OEN1M3Y5aEF2eGhRcEdQYjVYcnh4Wmg2MlJFSHV0RThwNnNQUzl2em5FYndFUzdzV1M1TkhmWFphNVdiUmVkU1Bt?oc=5",
+      "published": "2026-12-30T14:35:18+00:00",
       "source": {
-        "name": "L’Écho Républicain",
-        "url": "https://www.lechorepublicain.fr"
-      }
-    },
-    {
-      "id": "db6209090d79",
-      "title": "L'antibiorésistance : pourquoi est-ce si grave ? - Ministère de la Santé",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE50dDdFTWNmeVdtWXlxTkhXMmhKWVlWNXFteEs1cnFlTTBCenFYa0xnR2J6UlB1anVZU21pNzJzTjlld2cxZWRrSERZVFdCS3pGUjJuWkNoMzB3dkNOcWNkaHI2aGJJeTdCaHFKTmNpMGVnSkU?oc=5",
-      "published": "2026-12-17T08:00:00+00:00",
-      "source": {
-        "name": "Ministère de la Santé",
-        "url": "https://sante.gouv.fr"
+        "name": "Franceinfo",
+        "url": "https://www.franceinfo.fr"
       }
     },
     {
@@ -384,23 +334,23 @@
       }
     },
     {
-      "id": "ddd39bd794e8",
-      "title": "Prix, disponibilité, espérance de vie... Quatre questions sur le Rasonque, ce traitement contre le cancer du pancréas qui vient d'obtenir le feu vert de la Haute Autorité de santé - franceinfo",
-      "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxONUlwdTBHTENTd05JczBsSHJuNWJVZkRxTFNocDV6V1oxU01CNkZNZDNiNEhmWEVBeDFsaXZYdlVDaDN5dlYzOTl5dEZFVGphWmF1QjRJYzJnbzgyWnM3dmR4RWpkUll5Q0ZwaFJtelBLN1RmTHVWQmtLOEN2RWlLZ05Jc1h1UUFmZjZVSG90dGgyQzQwLUt2WW1GSFgxOFMwT1dsRW5CS2NZYlhJVFZMS0NVVUlJbEs1WjJsd2pfd0NwbWYxMVJtYm02WnZqVUl3ZVE1OVRSRGV4VWRLeFk0QlVENjZ0RmppcDhBSTRLMWJKZDlXV0V3UGxJVkVCZnRraXFqVVh5OEN1M3Y5aEF2eGhRcEdQYjVYcnh4Wmg2MlJFSHV0RThwNnNQUzl2em5FYndFUzdzV1M1TkhmWFphNVdiUmVkU1Bt?oc=5",
-      "published": "2026-12-30T14:35:18+00:00",
+      "id": "be5642ad3f55",
+      "title": "Cancer : ce composé végétal aiderait à surmonter la résistance aux médicaments - Pourquoi Docteur",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUTJwNVZZUWU5ZnhQZEJTVzJmdUt5b29zVzFrYVRyZktSZzdyODVhYXFtTTRGZGlPVWltZ3NiVWljbU54eVlGRVJxYmllbjlsc0Y0QTNLVjZqMDV5aTdFcGVCbFc2aVRNZlV1dC1uaVVyb1pMeDNDSlh1ZXRBaEhyVVhYWFBFYkdrbzk5UHdoOE50eFM4UUtOcGxEbGVUdUFQUElPOHFFY1I4emR4cnJZeUl6a05GQ0hvTUFmaGZDZjY2QmpF?oc=5",
+      "published": "2027-01-01T16:25:00+00:00",
       "source": {
-        "name": "franceinfo",
-        "url": "https://www.franceinfo.fr"
+        "name": "Pourquoi Docteur",
+        "url": "https://www.pourquoidocteur.fr"
       }
     },
     {
-      "id": "4dcaea987d24",
-      "title": "Actualité - Tensions en furosémide : nouveau point sur la situation - ANSM",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMnVDeWNZZ29aZTZDckhBaFNQTFR3cmZSbmhENmFoek1tTFQtc2Yyc0NXRl9QQkt5cEhrN3UzdzZ2VUFsdlJGMWlIYlE4eUdSUFRMY3I4dEd2b0JMQUpEeWNGVFdMZy1uRHRIWFNRUFRGTF9tWFZPY0oxNUllc2FGbi1OZ1BGc2lPc0RsTXFEWQ?oc=5",
-      "published": "2026-12-17T08:00:00+00:00",
+      "id": "6b6320f64b8a",
+      "title": "Médicaments : du paracétamol français bientôt en pharmacie - franceinfo",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQM0paSGhRZ01qM3BrYjlTYUNCbnNlSmkzSjNmTzdXU3lBZENrTERyaDg1bzZYdldwNVByQ1czLS11UG9TNkk1Vkl4LTJnbkxLMjJQeWVYZzZqTmJYSXpMd2ZTTTM1b0dVX2tOSnh2MXZNQU5TMElYQkk0OEVRQzYxRzNiSV9QLVFkM0ZLVDNId0tFOHN4SGZqeW0zMlpYOEV3NFJn?oc=5",
+      "published": "2026-12-28T15:32:29+00:00",
       "source": {
-        "name": "ANSM",
-        "url": "https://ansm.sante.fr"
+        "name": "franceinfo",
+        "url": "https://www.franceinfo.fr"
       }
     },
     {
@@ -414,6 +364,26 @@
       }
     },
     {
+      "id": "db6209090d79",
+      "title": "L'antibiorésistance : pourquoi est-ce si grave ? - Ministère de la Santé",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE50dDdFTWNmeVdtWXlxTkhXMmhKWVlWNXFteEs1cnFlTTBCenFYa0xnR2J6UlB1anVZU21pNzJzTjlld2cxZWRrSERZVFdCS3pGUjJuWkNoMzB3dkNOcWNkaHI2aGJJeTdCaHFKTmNpMGVnSkU?oc=5",
+      "published": "2026-12-17T08:00:00+00:00",
+      "source": {
+        "name": "Ministère de la Santé",
+        "url": "https://sante.gouv.fr"
+      }
+    },
+    {
+      "id": "4dcaea987d24",
+      "title": "Actualité - Tensions en furosémide : nouveau point sur la situation - ANSM",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMnVDeWNZZ29aZTZDckhBaFNQTFR3cmZSbmhENmFoek1tTFQtc2Yyc0NXRl9QQkt5cEhrN3UzdzZ2VUFsdlJGMWlIYlE4eUdSUFRMY3I4dEd2b0JMQUpEeWNGVFdMZy1uRHRIWFNRUFRGTF9tWFZPY0oxNUllc2FGbi1OZ1BGc2lPc0RsTXFEWQ?oc=5",
+      "published": "2026-12-17T08:00:00+00:00",
+      "source": {
+        "name": "ANSM",
+        "url": "https://ansm.sante.fr"
+      }
+    },
+    {
       "id": "9d6643a67316",
       "title": "La Haute Autorité de santé favorable au remboursement du Rasongue - 20 Minutes",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQLXZIT05ETF9YVkRkc1FYYjd6WUVQNk1BTUFLTXM4UE9meUlfQXZrTGY3dVE0aWZucFpTRlhmTDJsTU55V1B0WDZDVHJRdzNpdEJ2UDRMV3gyZF94MzFpWTczMzF2aXQxWTh5ZThJM1FQMnpPRF9WVVlwZXd0TGRtcmlXLUd1NzBQQ0hiWm9oYUs2VnVMeVlLd28xU0d1VzRxT2ppMzN4WDM4STdOb0c2VW1rckZ3el8xMzZ2NHhUTnM5VDJzSzJV?oc=5",
@@ -424,13 +394,13 @@
       }
     },
     {
-      "id": "63d321f0bea1",
-      "title": "16.000 malades par an, double l’espérance de vie : la France va rembourser le Rasonque, un traitement contre le cancer du pancréas - La Montagne",
-      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNOURaUG0yMGVrNGNXLWRwUHRLVDJpTXZQOGpPTms1SGM0YTJpMzNFVHpabm1oamhFeXR5YWIzUVJaLVF6LThKT1hxSWhfOGp6NnRoNlNfbmRjaTJBWlhWbkgzeWM0eDA3RU5haWpDdy1rbFJMSm5fZmVJVDVndmFvTXV0aS1uOWE3bjBjRFVvTGlVMmNNQkxqMldQSGlMd2ktNFNIbXJQQWtSVG84ZXZQemFqaWdGN3A2NzgzeFE3MXhEdTdiLWxjNHJGTjVFenJHa3ZLblFtUUVWd2tNUWkyM0t5azRVb3FibDFjbHFZOGNoa2ZLY1lBVEZlS2w1MXVwY3VNeHB6enRwMFZhUnFTTA?oc=5",
-      "published": "2026-12-30T15:03:00+00:00",
+      "id": "ce1a132b490d",
+      "title": "Les ordonnances des médecins non conventionnés ne sont plus remboursées par la Sécu depuis le 1er janvier 2027 - JeChange",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWXBLQ0ZmOEtJNmNWRFhTMHAyM2FKUDVmVFhMdWRSSmhzMDZkRXl5Q3p4dVhkLWptQVVRLTZMWERYQ1loWlFuZG4wemlKa1o1djdqU0JrenVQM2V6THI0am85N2ZDZWVXejhUYmpmdmszLTBhdERSMGNVZ3ZGNm8wYk5GNDIwZUFqYUE1TU9LYjFQRGtWaEVBYzUtYzBRY2xIUURoMFZIaTZWSGdKZFJFdHFqbHFjOGwzNHdBT0J0OVpLNndPbnV2S1RLQ05jYlhJVjJ4TW4wQ28?oc=5",
+      "published": "2027-01-01T06:11:00+00:00",
       "source": {
-        "name": "La Montagne",
-        "url": "https://www.lamontagne.fr"
+        "name": "JeChange",
+        "url": "https://www.jechange.fr"
       }
     },
     {
@@ -464,13 +434,23 @@
       }
     },
     {
-      "id": "4c5f3758a8ce",
-      "title": "Accès aux médicaments innovants : l’angle mort des comparaisons internationales - France Assos Santé",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOWU4X2VCZzhaY1U5OFJoNmc1aVNiMGxieUxGcFJaekhFaEViMXA1LVV5ZG9LN1p0TDVlY3pSbjR4TjljV2J1NUtJaDNfVXpoRkJ2dnVoLXFDTmVralA3ME1ESnJiSmN4WnBZQTZRaHNlZUx1SzVDMnZaSnBxYzN0MVlvZjBIYlotQVowWUsybHR3cksxLUNZWnV5R3FzbThMY1BKdi0zTEpuZk5CN2ZlMlpuS2tsems0?oc=5",
-      "published": "2026-12-15T08:00:00+00:00",
+      "id": "f5cd45cba35b",
+      "title": "Déremboursement des médicaments en secteur 3 : une généraliste de Chartres songe à fermer son cabinet et dénonce cette évolution - L’Écho Républicain",
+      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNOVVuSlVkYWJFU0MyVXNzWGlfemtoNVJiWXFubmtYYlh1QTdnQkRwSEN6b2NpR0l0QVpWeXdCa1QweXFnRUJHMUMzbXI3UkN1VllRNzJsYXpsSHMxc3BfMmVZSldSdTZmMVFPR3E3am9Pam53TUd4S0dGSzZKa3haelZqVG1jYXpJWTJDRFBwRHp5ZXN3aVNMS2ZwZzVrN2FjUXBZVng0U1Nqbl8tU2JJbVpnVGNlMk45UDV2ZXZSSzc4NkVPUE1QV1NpUDVZNjNNZTJUU3hhRW1iVmptbkViajNmcUJtbE9RZnpsMXJqRGpDUEpucnRDQzZGUEdBT08wMlB1Z1dSZWRYZzZtSk1La2tZdW9hM002VEJSV2ROYw?oc=5",
+      "published": "2026-12-31T12:36:51+00:00",
       "source": {
-        "name": "France Assos Santé",
-        "url": "https://france-assos-sante.org"
+        "name": "L’Écho Républicain",
+        "url": "https://www.lechorepublicain.fr"
+      }
+    },
+    {
+      "id": "3e2820f09623",
+      "title": "Médecins de secteur 3 : les médicaments et soins prescrits ne seront plus remboursés, le gouvernement veut réduire les dépenses de l'Assurance maladie - ladepeche.fr",
+      "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNdXBhSUZFbjJnVml1eExCNXFlbkppRE81TEMzb0FuWno5ZWp5OEk5emJBZHBkeXBfLXFxdTh1Tk5QdzlHWkdYTDBZajVNNGQ1aGJTNmh5TjI4bHpNZXB3Ul9hMlkxNmVtM0VKYVU3TUVKSy1HUEphcmpZZ0NlRU9sMDF4M1docXpXajRsQ1ZMNWZJaGdhSnBucXowaHZjTXhSWXotUEZOSEZyTjVRUVRGRHpzUnQ2eENFX0ROUGZDUy1PQTNNUUhYOXdmczNFVUZLdjBoWlp4Y0tHZ0JqbHZaZF9tOEVlVlduc1dTd1RKbXR0MG5ySnFkd20wZVZSMlFPZHNrSUhLRDVSWHk5Y3Q3ZnVBWFE3b2dHcHA4eHEyUnk?oc=5",
+      "published": "2026-12-30T12:46:00+00:00",
+      "source": {
+        "name": "ladepeche.fr",
+        "url": "https://www.ladepeche.fr"
       }
     },
     {
@@ -494,13 +474,13 @@
       }
     },
     {
-      "id": "3e2820f09623",
-      "title": "Médecins de secteur 3 : les médicaments et soins prescrits ne seront plus remboursés, le gouvernement veut réduire les dépenses de l'Assurance maladie - ladepeche.fr",
-      "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNdXBhSUZFbjJnVml1eExCNXFlbkppRE81TEMzb0FuWno5ZWp5OEk5emJBZHBkeXBfLXFxdTh1Tk5QdzlHWkdYTDBZajVNNGQ1aGJTNmh5TjI4bHpNZXB3Ul9hMlkxNmVtM0VKYVU3TUVKSy1HUEphcmpZZ0NlRU9sMDF4M1docXpXajRsQ1ZMNWZJaGdhSnBucXowaHZjTXhSWXotUEZOSEZyTjVRUVRGRHpzUnQ2eENFX0ROUGZDUy1PQTNNUUhYOXdmczNFVUZLdjBoWlp4Y0tHZ0JqbHZaZF9tOEVlVlduc1dTd1RKbXR0MG5ySnFkd20wZVZSMlFPZHNrSUhLRDVSWHk5Y3Q3ZnVBWFE3b2dHcHA4eHEyUnk?oc=5",
-      "published": "2026-12-30T12:46:00+00:00",
+      "id": "4c5f3758a8ce",
+      "title": "Accès aux médicaments innovants : l’angle mort des comparaisons internationales - France Assos Santé",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOWU4X2VCZzhaY1U5OFJoNmc1aVNiMGxieUxGcFJaekhFaEViMXA1LVV5ZG9LN1p0TDVlY3pSbjR4TjljV2J1NUtJaDNfVXpoRkJ2dnVoLXFDTmVralA3ME1ESnJiSmN4WnBZQTZRaHNlZUx1SzVDMnZaSnBxYzN0MVlvZjBIYlotQVowWUsybHR3cksxLUNZWnV5R3FzbThMY1BKdi0zTEpuZk5CN2ZlMlpuS2tsems0?oc=5",
+      "published": "2026-12-15T08:00:00+00:00",
       "source": {
-        "name": "ladepeche.fr",
-        "url": "https://www.ladepeche.fr"
+        "name": "France Assos Santé",
+        "url": "https://france-assos-sante.org"
       }
     },
     {
@@ -514,13 +494,13 @@
       }
     },
     {
-      "id": "aec13800ec9c",
-      "title": "Du développement à la mise sur le marché des médicaments - Université de Montpellier",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZmxvLUN0eFlQTnE3R3M4VmNhbHEwMFFJSU5hRDZkZXhqeFdVaVdDb0Etb1ZSeDFmbzZTal9NYWxhMC1ZRzVGYjNlVk9xZnRhcnZpUzNuR2dYamJLNmJzWmtobUdpb2Z1azQ3NC1oal9fa0I3VU9vQ2xoZnVhU2F2NEIxVzVadUtNVzZoRl9uc1FRWmFWVGc?oc=5",
-      "published": "2026-12-10T08:00:00+00:00",
+      "id": "dc26a0793db3",
+      "title": "Le Rasonque, médicament contre le cancer du pancréas qui prolonge la durée de vie des malades disponible en janvier 2027 - Radio France",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxON1lCdzhqbF9zUjZ3RDBoeEtSZ1Y4YkhBNUl2ZE9qN3FTSHRIUlhfOFhRLW9LR3JMSE92alVUX2FxVkdBVGNwV1FOb3Awd09kcXoxelFLQlhXZ0k5R0xwZUd3aTNva0JXZUVfZXM3bnNITWx4cGFBYWRoNWNwZ2NTM1BaczMyNzByekc4OXoyUVdERDJUaUxDWTBBX3JkVlJodGJKTVRIZHctVzRNSHVldF9BOGotYVZVbnM2U21rckZYbnROOE9DYXdwTnVUN1Zqd3huWTJJcnZsT1ZlWU9Od0hPWTVkZUs0SFc1UHFoSVJmNXp4b1VPNA?oc=5",
+      "published": "2026-12-30T17:06:00+00:00",
       "source": {
-        "name": "Université de Montpellier",
-        "url": "https://www.umontpellier.fr"
+        "name": "Radio France",
+        "url": "https://www.radiofrance.fr"
       }
     },
     {
@@ -534,26 +514,6 @@
       }
     },
     {
-      "id": "f91aa9088f3c",
-      "title": "Analyse de sang VS, Zoladex, Spasfon en ALD : ce que la Sécu rembourse moins ou ne paie plus - Selectra",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZEhHbTRTZk94LUIwcHI1dXJ6UWtEcGJoa2ttX3RYMEZBRnFXOHo5cUs2emN2cEtLeXNxTHQ5eWY2M3hWdVE2UE1pOTlmLV9BendhWC1tS1QyeWp4QTlKVnR0aExKZ0tqZlB2ZXNJLW90NmhZWW5BQUhmRTJUZy1vVlNwcXRsZUlhZGRXODVZblJuN1dxc0NF?oc=5",
-      "published": "2026-12-30T06:24:02+00:00",
-      "source": {
-        "name": "Selectra",
-        "url": "https://selectra.info"
-      }
-    },
-    {
-      "id": "02d42de5fc2a",
-      "title": "Table ronde : L’Europe est-elle plus que jamais le bon échelon en matière de politique du médicament ? - Sciences Po",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZi1SMW5LdXlveGZHamp2UVVhTEdWYkJHQmM5VHNpX2o4NFB6Ui13RkZzVHRtb0pIMEpYTzBrQTh4aDJMZ0UwMVFBeGswMENVNDY4S2xsSGpPV2N4LVlGcHJubjlIbzFtdURDQVlaMzJWOElaS2N2WDFWMFQ3N1FJVDBNb1hFRGRhd2hJWU1ZeW5Ud1pYVzZMRGdyX3NMeGhwdW53dGJtT1hjUkc3Q3g4OThaRjF5dG9Yb1NnN0Q0Qm9LeS1YSjlBOEJvYTE0cUJER1Nrd1hYamhsVllfNXlYejZ2dw?oc=5",
-      "published": "2026-12-07T08:00:00+00:00",
-      "source": {
-        "name": "Sciences Po",
-        "url": "https://www.sciencespo.fr"
-      }
-    },
-    {
       "id": "c5498b5706bb",
       "title": "Sécurité sociale : fin du remboursement des ordonnances des médecins non conventionnés au 1er janvier - Sud Ouest",
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNd0xwdTFGemJ2VGRnbFV0aGxERFBVaE5LOXlmUllZaG5wdWNvbW5rLUdDY1gtNXVYU3o2c1hKR2g3NEJfNVRfN2FNcGZoaVE3UUc3ZHBBZHA4N012S0tOeTJ1RmdJV2VuYkxpWlp1UDdGX0FlcFdyZk1ETElkak56MVhWazJuYkh4RGZMczNkNlg0V3ptTEtCYnJEOER4azNUaVp1MUZ2TDF3bjZ1cEI2Y29LVGdtMEgwdWllVDRmQTREQ05JUWVBaXRXYlUyMF81dmpVLXNVbTRXUQ?oc=5",
@@ -564,53 +524,13 @@
       }
     },
     {
-      "id": "b1b02621d550",
-      "title": "Médicaments, radios, kiné : dès le 1er janvier, certaines prescriptions ne seront plus remboursées par la Sécurité sociale - Charente Libre",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPZkNGdUFzUDNvMUUtbDVNWW9OSlEwak5QSGRFekFRZjFQRTJRbGw1S2JxTnNaZXdCNUV2dHlsNlBQeXl6X1NoWERWbEhmRjVEQlhwblJ1d1lYT2dFYVJIVU5McWRIN2trdERUa1pMbUtURFFHclhyOVVCMnZJYThxUV9pTDRLb2R2cUdRd3VEdi1nRmhVclVCaUN5bEhTQk1pSk9MNUxpRnBkWTE0MGtGcFVybkQtNTVtZ3gtUGhyWmg5Y3ZqcEhfRVR4ak1UcXIzWVkwWWRZbmNSSncza1dfT0lDbDFYcWFuaVlUcnZjUDBZQlRFZ3NQSQ?oc=5",
-      "published": "2026-12-29T16:00:00+00:00",
+      "id": "aec13800ec9c",
+      "title": "Du développement à la mise sur le marché des médicaments - Université de Montpellier",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZmxvLUN0eFlQTnE3R3M4VmNhbHEwMFFJSU5hRDZkZXhqeFdVaVdDb0Etb1ZSeDFmbzZTal9NYWxhMC1ZRzVGYjNlVk9xZnRhcnZpUzNuR2dYamJLNmJzWmtobUdpb2Z1azQ3NC1oal9fa0I3VU9vQ2xoZnVhU2F2NEIxVzVadUtNVzZoRl9uc1FRWmFWVGc?oc=5",
+      "published": "2026-12-10T08:00:00+00:00",
       "source": {
-        "name": "Charente Libre",
-        "url": "https://www.charentelibre.fr"
-      }
-    },
-    {
-      "id": "f1d059708566",
-      "title": "Médicaments : alerte sur les dangers liés à l'achat en ligne - Agence Régionale de Santé (ARS) Auvergne-Rhône-Alpes",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdFk3MHFKZXVxWjRnS2JCMnd6Z2NPdWN1LWxTaEFVQUhDVktpSUpESmRmb1VfZmxzdmhZMUNCUW9EZnVXTXd6bHRWaTZWVWgzV2J1bG5FWHNadkptc2VJbHNSMG1XYktCTVlHRmlKZ3hEdWxqckRCOTBPd0Ezbnc0c2tPT0plcEIwOTNzSFEzOXl4ZEx5cE5FZEEtUHdQSmdRQnhv?oc=5",
-      "published": "2026-11-27T08:00:00+00:00",
-      "source": {
-        "name": "Agence Régionale de Santé (ARS) Auvergne-Rhône-Alpes",
-        "url": "https://www.auvergne-rhone-alpes.ars.sante.fr"
-      }
-    },
-    {
-      "id": "cc4a585e3d02",
-      "title": "Médicament contre le cancer du pancréas : la Haute autorité de santé favorable au remboursement par l’Assurance maladie - Le Télégramme",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOWEd5dE1ZUEdINVRGOFFnUTZGTldpbGRkSW1yLXYxNUFsUkdXM3JMMnR6M3doUjEzRGFMbEZWcFY5SDRJODBwcl9HQjZSMlYzYmdHSVFhNzVheU5Eb0ljOUNtTjBRbEpLLUdueV9SWFF2YTFXN0lnZXJiVWl5dVY0V1NFS2R3ODVuek5MZUpjdEhISVBuN1E1dUVBYkFkeW1wZTlVMjJMcWpuNHJ2NnVxVzRTLVV1ZW5jQXVYeW10dVVlSWU2SjBld2ZpQUNvc0lJbTVweGVMRGZBWE45S2lTRFhOQkhHWFRPYmJUQkN0Ml9EdEpF?oc=5",
-      "published": "2026-12-30T16:42:43+00:00",
-      "source": {
-        "name": "Le Télégramme",
-        "url": "https://www.letelegramme.fr"
-      }
-    },
-    {
-      "id": "1a961259d27c",
-      "title": "Paracétamol « made in France » : « L’Europe doit traiter le médicament comme l’armement » - Le Point",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxON21IY3dTNy1oUXE0cl8wWXZqVVMzR3F1U2ZhVFpwT2k4c0x5aEtMbUNMbGhmU2tHODBYQzUzNEFhNWFobl94T3NFcjdmbElkblotdTctYkNuaDhkQmoxSW5aYjJ6aWlRWnN3Rlp2VDFoYTRuR18zeTl2eEEwb28yTXBieUd0a3RGT3lvT2hVNFZndlhyMFAtV1VGd3V4a19ZaUNveWpCZXV5dVZ6NVJabWsxSVhRWERISm1hM0YtWXJRTGRrZWFNandhbk1Na0s3UlZJUg?oc=5",
-      "published": "2026-12-29T09:30:00+00:00",
-      "source": {
-        "name": "Le Point",
-        "url": "https://www.lepoint.fr"
-      }
-    },
-    {
-      "id": "dfee17d3cf08",
-      "title": "Médicaments, dentiste, transports : ces soins seront moins remboursés par la Sécurité sociale dès le 1er janvier 2027 - E-Sante.fr",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMnRXRWphSlZMMG55amZ2RW54emlLTTZubENLbHE4dm5VREQwZ1ZSbWU5cjJLcWRTdlV5LWFSdWtyMmFaLXJNanNkajlqY2o2eFRjelBhd1Y0cGhrMDZQREI1UTdldDBwTDNjeTN4b0lONVNFbGhsYngyN0VLc2g4dUNTMm9YYkh0U2w1UndPY0xVdXplQThwWTdfR0k4WlZRbUpGc0wtRTNuSVRLdjA5MXRoNWZ3aTI4LVQ3dGQ3ZDV5ZDJHdjNTeE9xTHEyNlRRcG9LbC1LWEV4T3dWcW1mQzc2aFBMRWMw?oc=5",
-      "published": "2026-12-29T18:49:24+00:00",
-      "source": {
-        "name": "E-Sante.fr",
-        "url": "https://www.e-sante.fr"
+        "name": "Université de Montpellier",
+        "url": "https://www.umontpellier.fr"
       }
     },
     {
@@ -624,23 +544,23 @@
       }
     },
     {
-      "id": "fe4b02f3a5e7",
-      "title": "Obésité : un nouveau traitement encore plus efficace autorisé aux États-Unis ? - Santé Magazine",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQM2JNUDF0WTdmdVp4LXpaRkltTTVhNHc2TjNaTGgySXl1MUtadkszeVdNWEZwcF9kNDh5TWg1WlI5MjlIaXNEVVg2VVpXZ0dTY2ZIWEVaclZvSmdseEdaNm1mV1VIai1jS1BGaUI2a1ZITFFMTGY0amttTm9aMUJ0YklkVFVKT2FIeERZLWV3X2Frd2hKd1RRbWNmX3U2R3JiMGVIX3o4RnprY3ZwNl84cUx2UVNtREllQXprX3NzazZGUmktc1FWWURpX0RwcEo3QVUtMWJ5TENkT2lMX1lFUnRuaDNzdVZLUWt3bW81X1FPWEJVblFKRkNqaTU?oc=5",
-      "published": "2026-12-29T18:17:14+00:00",
+      "id": "cc4a585e3d02",
+      "title": "Médicament contre le cancer du pancréas : la Haute autorité de santé favorable au remboursement par l’Assurance maladie - Le Télégramme",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOWEd5dE1ZUEdINVRGOFFnUTZGTldpbGRkSW1yLXYxNUFsUkdXM3JMMnR6M3doUjEzRGFMbEZWcFY5SDRJODBwcl9HQjZSMlYzYmdHSVFhNzVheU5Eb0ljOUNtTjBRbEpLLUdueV9SWFF2YTFXN0lnZXJiVWl5dVY0V1NFS2R3ODVuek5MZUpjdEhISVBuN1E1dUVBYkFkeW1wZTlVMjJMcWpuNHJ2NnVxVzRTLVV1ZW5jQXVYeW10dVVlSWU2SjBld2ZpQUNvc0lJbTVweGVMRGZBWE45S2lTRFhOQkhHWFRPYmJUQkN0Ml9EdEpF?oc=5",
+      "published": "2026-12-30T16:42:43+00:00",
       "source": {
-        "name": "Santé Magazine",
-        "url": "https://www.santemagazine.fr"
+        "name": "Le Télégramme",
+        "url": "https://www.letelegramme.fr"
       }
     },
     {
-      "id": "dd601a5673d0",
-      "title": "Santé : quelles sont les missions de l'Agence européenne des médicaments ? - Touteleurope.eu",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS0dxeU5SQmN4ZEhzbkRrMENOeUI2a2E4ekxBSlFuUnZIdzE4R09CbWduNXYwV00tYk5PQ3pfNkNnWUY4UHM4aWZmNU1jazc0NEZVNXQwaEozRDhiQ01EWDdlYzFTMURyRjRMaXM2emtMaUpfOFNXblQtZHdQNnMzUzM0OVhzNUN0dmJRdjlzWVdxOGJ3NVRQM1Nva2p0TWNfN3JiM0I0aVZMNFE?oc=5",
-      "published": "2026-12-02T08:00:00+00:00",
+      "id": "f91aa9088f3c",
+      "title": "Analyse de sang VS, Zoladex, Spasfon en ALD : ce que la Sécu rembourse moins ou ne paie plus - Selectra",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZEhHbTRTZk94LUIwcHI1dXJ6UWtEcGJoa2ttX3RYMEZBRnFXOHo5cUs2emN2cEtLeXNxTHQ5eWY2M3hWdVE2UE1pOTlmLV9BendhWC1tS1QyeWp4QTlKVnR0aExKZ0tqZlB2ZXNJLW90NmhZWW5BQUhmRTJUZy1vVlNwcXRsZUlhZGRXODVZblJuN1dxc0NF?oc=5",
+      "published": "2026-12-30T06:24:02+00:00",
       "source": {
-        "name": "Touteleurope.eu",
-        "url": "https://www.touteleurope.eu"
+        "name": "Selectra",
+        "url": "https://selectra.info"
       }
     },
     {
@@ -654,16 +574,6 @@
       }
     },
     {
-      "id": "f7ed598413fb",
-      "title": "Médecins non conventionnés : ordonnances non remboursées en janvier - Nice-Matin",
-      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQM2JqSktMYmc0UThzUUJDNC15SUR0NFQyc0NiRURVM3IyNmVGamNVa2c3SzNuOUJfcjRGNVMyWFF6TkNiZXIyV25QYWJldHRXbGV3RU5uYk5TdFJRRzNHLVUzaVh3WTcyXzVfaG41RmVGNTdxd1A5b1lfLWREcTZzaFRkM0xoV3puazQzenpxMGdvbnVzaHFqVUphSzU2cmR5OEN4eEhDMDNvU05tMlBIRWExZEc2VW9Sb0pFODlxcTRzWm5xd2hpcndhS3d5STRVek9wd0NXME53a2ZKTUFPcVFPbXNQOGtQeGdLbFZpTkh3bHhuakY4S3pOcWVzbnBFMkNFNWpydHExeldnMkpxY2hzeUVEdFJmN2EydA?oc=5",
-      "published": "2026-12-29T12:00:06+00:00",
-      "source": {
-        "name": "Nice-Matin",
-        "url": "https://www.nicematin.com"
-      }
-    },
-    {
       "id": "3c452cfadfe4",
       "title": "Cancer du pancréas : quel est ce médicament qui devrait prolonger la survie des milliers de malades français - ladepeche.fr",
       "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQXZ4NjZGTnMwRDd5amttUld0RUhrUkt1UmY3REZ0S0cySXZvUEZiWmVNYkJzX3FWR1lxQktRRjV2OHVkRFk2aFYtRnlLcE9xb1h5cFB3c2hlQkphMDd5VEJ6ZVBEM3Q0dGsyQzVPdWNqTWlOUE1IZnVGU3M0Y2lheWgzR3FCQVJqQUhXak5wUE5zVXVVYVhVVlZCZUszTEFaSWRDVXh1dGFJd24yZ0sycWJ0T0MweHRrWHpQYU9zRnlfQzR4bG9TZVlpX1BsalkwSjAtSWRJTXBMSUZoV0szYnliLTZ4ZzEtUmo0?oc=5",
@@ -671,6 +581,16 @@
       "source": {
         "name": "ladepeche.fr",
         "url": "https://www.ladepeche.fr"
+      }
+    },
+    {
+      "id": "f7ed598413fb",
+      "title": "Médecins non conventionnés : ordonnances non remboursées en janvier - Nice-Matin",
+      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQM2JqSktMYmc0UThzUUJDNC15SUR0NFQyc0NiRURVM3IyNmVGamNVa2c3SzNuOUJfcjRGNVMyWFF6TkNiZXIyV25QYWJldHRXbGV3RU5uYk5TdFJRRzNHLVUzaVh3WTcyXzVfaG41RmVGNTdxd1A5b1lfLWREcTZzaFRkM0xoV3puazQzenpxMGdvbnVzaHFqVUphSzU2cmR5OEN4eEhDMDNvU05tMlBIRWExZEc2VW9Sb0pFODlxcTRzWm5xd2hpcndhS3d5STRVek9wd0NXME53a2ZKTUFPcVFPbXNQOGtQeGdLbFZpTkh3bHhuakY4S3pOcWVzbnBFMkNFNWpydHExeldnMkpxY2hzeUVEdFJmN2EydA?oc=5",
+      "published": "2026-12-29T12:00:06+00:00",
+      "source": {
+        "name": "Nice-Matin",
+        "url": "https://www.nicematin.com"
       }
     },
     {
@@ -684,23 +604,13 @@
       }
     },
     {
-      "id": "7bd907618224",
-      "title": "Ozempic, Wegovy, Mounjaro : de potentiels nouveaux effets secondaires relevés via la plateforme Reddit - ici.fr",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOTXYzOXZpcFJGZHdoQ2dSLTlkQW13SmFuZ1JwNzhITEc4ZzZVSi1kVWVzWGVjYUtMb0owcGdITXBvQzBTbnd0MHpkV0lMMkhibThFMkp0RDh1NEI1MFdXdHdwaFVJdGw4LWVmZlVic3A5ci03Z3pxdDVRb2hTd0FpOU5pdFdkZWloaWxjcEUxMmdOTmdSOUNPWVhSdzBmQm9OcDZRLWNOLTJMQWo0cTR4U2RwNTg0OElGWi1lek1Ra1ZzQWtnOVVkSnphOExzY0w1OG9nU0pQUy1DdDNFenVZdWduck4tZWl2NVVOYndnRUZaS0p6T0xkQmRXVQ?oc=5",
-      "published": "2026-12-31T05:14:00+00:00",
+      "id": "02d42de5fc2a",
+      "title": "Table ronde : L’Europe est-elle plus que jamais le bon échelon en matière de politique du médicament ? - Sciences Po",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZi1SMW5LdXlveGZHamp2UVVhTEdWYkJHQmM5VHNpX2o4NFB6Ui13RkZzVHRtb0pIMEpYTzBrQTh4aDJMZ0UwMVFBeGswMENVNDY4S2xsSGpPV2N4LVlGcHJubjlIbzFtdURDQVlaMzJWOElaS2N2WDFWMFQ3N1FJVDBNb1hFRGRhd2hJWU1ZeW5Ud1pYVzZMRGdyX3NMeGhwdW53dGJtT1hjUkc3Q3g4OThaRjF5dG9Yb1NnN0Q0Qm9LeS1YSjlBOEJvYTE0cUJER1Nrd1hYamhsVllfNXlYejZ2dw?oc=5",
+      "published": "2026-12-07T08:00:00+00:00",
       "source": {
-        "name": "ici.fr",
-        "url": "https://www.ici.fr"
-      }
-    },
-    {
-      "id": "e8e60d10349b",
-      "title": "Vous avez trop bu au réveillon ? Pourquoi prendre du paracétamol peut vous faire plus de mal que de bien - Midi Libre",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZnFiZm9xUmNYTnljcm4yN2I4aUZzSVZrS0pPUVE3M0g5cVFmeXZvZU1Rc3hRVjRjNEZ5UzExVmxDOGxoTG5idExoYklZM2FhLWIxZlFHSUxVb1IwaTRiUFVPWkFLVEFQSGNZSnhsWnFCMlF6VHdxdXUyV1c3bXB6ZlhXR2s0U01yLWNpeWhTbnhSQnNmNFkxMVdDc3NhTE1GR002RU9yclV6dWJnbVBPOWRaWS0xNGhVNmt4NGFZMC1GcjRvNHRuenY2c0tVcmM2NjJUTEpPcmN2VlFHcVU0bHNXSGRSQQ?oc=5",
-      "published": "2027-01-01T13:42:00+00:00",
-      "source": {
-        "name": "Midi Libre",
-        "url": "https://www.midilibre.fr"
+        "name": "Sciences Po",
+        "url": "https://www.sciencespo.fr"
       }
     },
     {
@@ -724,26 +634,6 @@
       }
     },
     {
-      "id": "a4bdde23ee6e",
-      "title": "Médecin non conventionné : ses ordonnances ne sont plus remboursées depuis le 1er janvier 2027 - Bulletin des Communes",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9NRHlIQlItLTFLNDUzeVdYc1pYZkN6aEt3aHh4TTZvTHgzdTdiUEZKczU5akhwQUthMzBGbWhxc29FY3JqRkd4aEE0YXEzTmFhT2VzRTRFUG5FTk5rbzFrVmlORkxSLVRpVjNKZzJjMGZaalJuQkZEWg?oc=5",
-      "published": "2027-01-01T06:53:06+00:00",
-      "source": {
-        "name": "Bulletin des Communes",
-        "url": "https://bulletindescommunes.net"
-      }
-    },
-    {
-      "id": "1d63a24cc421",
-      "title": "Médicaments innovants : pourquoi les laboratoires snobent les malades français - Les Echos",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPci0wdTRXU09ySXMyOGt4R05SRFVxRE9SQ0V1WUdoS0NWMXlpdktyMmtvUjFvSkVoRHF5NFJLYWt3WWZPRUVQZFFHZGlacEdSaHhuV3RoZEFjblN1NlVCSU8zc2p6Q0xSX2tIU2xMdHM0dVc1UVFFZ3dCRFhuLXlZd3p1MTlXN2ZLajZqbVl2bHY2MmE5UE5lcDIwV2FIWFNoV3ZIZGNiZDJUcE9lbFRFSDh6Uzd6VzlIdHhySmVKdUgyVktWNlpkWFBQOFlMX0Q5ZUg5MG1QdkdicGd5MjBYWDhodnNJRzhjdzIxVlhKQTZrTy11YklLVA?oc=5",
-      "published": "2026-10-13T07:00:00+00:00",
-      "source": {
-        "name": "Les Echos",
-        "url": "https://www.lesechos.fr"
-      }
-    },
-    {
       "id": "02e82df93af2",
       "title": "Cancer du pancréas : la HAS favorable au remboursement du Rasonque dès janvier - TF1 Info",
       "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNUm10SWZ4VE1hSmhkeGk4QXdwVzBfdGRoV2NfVFlCZFc2MmgzQ2prUnlnbURXekxaTENONlViM2tzcWNSeXVrYlBsX0dkc3RLTjh0YlduTU9xU2dzRGdQeE44NTN2TnAweThoOUhIYlNUQlBJbEZ2akJObDVfdTJfaTFURlduR19ibjZpUlFPblJ1ZFhQVnI5b2dGUzRFMHZZMzd1OVp3MWhJRjk4VFdqaVlTcFdxRnlRcDZ0NmtKRXh1ZnpBemIxbVExbE9MVFI0Y2lHSkVuX1Zxa21WRjRxUjJ0MFZSU1g5dzJnWGNmLV9rNGVnQm9VMXYzWllyTnhBWjFERXRZMlRoMUdReTZYVUNNdkl0RkpSMEhaWXdBV010VFNFVUUxeW9ONjJ5SVlHZ0ZpZW1jbjZOWGs4Q2N1UzRWc1REbG00ZlVr?oc=5",
@@ -751,26 +641,6 @@
       "source": {
         "name": "TF1 Info",
         "url": "https://www.tf1info.fr"
-      }
-    },
-    {
-      "id": "cad41d32e21a",
-      "title": "Les laboratoires pharmaceutiques perdent une sacrée source de revenu: les brevets de plus de 400 médicaments prennent fin d'ici quatre ans, ce qui déclenche une frénésie d'acquisitions - BFM",
-      "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxPWDg2MVNFM3ljUVQzcnM0NExMbzlhTzdRSmFuby0tNXh4Y2NQMm5xb3JucGdjenVpbHJhbTFJSDVoa3ctMEZid1dCeFgzZGJlWkprNFZNMEMwSDFGZnRGMkVWbUVkcUJmOUs3Zl91aGtmcmMyWWZxN0VIaUlCR2p4aEticnA4UnpTVFk5ODNhQlBjenRWNlRfbktETGJaejNCZkpVX3lvVm0tLXV2bXFGY0lnc3MwNG9MNHE5alRDYjgxUTkxMUtnemNBX3ozU3g5NTN5a1lGMF9NWDEtc0x4M1Rmd2kyU1RmZUtCdVIySXV0VG9UUjlQVTJNNWwzNTZSSWVLVDB6TUVBSGJUcEQ1UGVvQkQ3Tk45UXhnaW1YSGFQZ0c5dzRCUVVCSzZxZVhrekFhazNDbE9XYzZJbVVLZGRSY2pqUDFhRy1id09jVWVSb0RGdEV5OVJzXzJSUDhRekc4RHVOMUNBRmFBaGxWRnJ4TQ?oc=5",
-      "published": "2026-12-31T04:57:42+00:00",
-      "source": {
-        "name": "BFM",
-        "url": "https://www.bfmtv.com"
-      }
-    },
-    {
-      "id": "8ee9a5585f74",
-      "title": "\"C’est une avancée historique pour le médicament le plus utilisé par les Français\" : le paracétamol \"Made in France\" arrivera en pharmacie dès juillet 2027, sans augmentation pour le patient - Centre Presse Aveyron",
-      "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNVG5OX1QwNXJBUEluUTU3clduWWhzYklESm5uSms2aGFfR1dOVGllbEZmYUZXLU9TY0U2SjliLTd2OGlWbDNKeV9SSER5U0lHMG0wdnFtM294djdPOVdPRkpYblNHb2x3ZFFVai1UZms5ckRXNTZUMFpKUkRKcXhtNGtWNlhRWTF6dkdWTnlETUhEZ09ZM3FhUURmSWVPbWp3cDJTVEl2RmVfQ29ZbEJEVlFaVmdVUlBOUWpIc3BTaEs5ZEtOZWsyRnpuTlBfQ0VOYU5BVTdldjdaRWgwQW8wUmotQTFiQ1pxQV82cGhuN2VRcDFpVDM0eFNyYmlMMnYzdmFQWnNuNW9hckZzZjdtZ00xT3BsdnE0SEdXZFFxb1dCOHpCWTh1ZUpvUmRWWG12?oc=5",
-      "published": "2026-12-29T09:30:00+00:00",
-      "source": {
-        "name": "Centre Presse Aveyron",
-        "url": "https://www.centrepresseaveyron.fr"
       }
     },
     {
@@ -784,13 +654,13 @@
       }
     },
     {
-      "id": "4780d8d05627",
-      "title": "Actualité - Rappel de deux lots de médicaments à base d’aflibercept destinés à l’injection dans l’œil en ophtalmologie - ANSM",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNU9vTTdUWlFoXzExVGhrdi00WEczUzRZNkdXVEZiUDNpd3pqZTU5MTJBQ3ZCY19aWHl5bUpDd280bFAySmptMDR2c3ZyejBDTzF0U184MkducVpMUk16dVp2dGF2VzM3R2gzMFVxSHFkLUVPV3MwdWRhM1F4c25hSFJ5U0IxQlhfWWRfZ1JTV0pLYXlkNGplcEFBTFF3NkwxaFd0ZWhiX24zdnNxcGdPU2xMd09KQ25BY0pkaGxra1ZqRkFCNE1IWFZoelhCaTJwS0lF?oc=5",
-      "published": "2026-10-29T07:00:00+00:00",
+      "id": "cad41d32e21a",
+      "title": "Les laboratoires pharmaceutiques perdent une sacrée source de revenu: les brevets de plus de 400 médicaments prennent fin d'ici quatre ans, ce qui déclenche une frénésie d'acquisitions - BFM",
+      "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxPWDg2MVNFM3ljUVQzcnM0NExMbzlhTzdRSmFuby0tNXh4Y2NQMm5xb3JucGdjenVpbHJhbTFJSDVoa3ctMEZid1dCeFgzZGJlWkprNFZNMEMwSDFGZnRGMkVWbUVkcUJmOUs3Zl91aGtmcmMyWWZxN0VIaUlCR2p4aEticnA4UnpTVFk5ODNhQlBjenRWNlRfbktETGJaejNCZkpVX3lvVm0tLXV2bXFGY0lnc3MwNG9MNHE5alRDYjgxUTkxMUtnemNBX3ozU3g5NTN5a1lGMF9NWDEtc0x4M1Rmd2kyU1RmZUtCdVIySXV0VG9UUjlQVTJNNWwzNTZSSWVLVDB6TUVBSGJUcEQ1UGVvQkQ3Tk45UXhnaW1YSGFQZ0c5dzRCUVVCSzZxZVhrekFhazNDbE9XYzZJbVVLZGRSY2pqUDFhRy1id09jVWVSb0RGdEV5OVJzXzJSUDhRekc4RHVOMUNBRmFBaGxWRnJ4TQ?oc=5",
+      "published": "2026-12-31T04:57:42+00:00",
       "source": {
-        "name": "ANSM",
-        "url": "https://ansm.sante.fr"
+        "name": "BFM",
+        "url": "https://www.bfmtv.com"
       }
     },
     {
@@ -804,23 +674,13 @@
       }
     },
     {
-      "id": "ef4bcb11a2de",
-      "title": "Médicaments : l’AMMPS ordonne le retrait de plusieurs lots d’Atropine Promopharm pour non-conformité - La Releve.ma",
-      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1HakN4STE0b0N6bUY0aGdFRlkydlFtLVh1RzhIRTJWajMwd0lPclhUY1hSaTN4WGZFWmVMZFhFYk0?oc=5",
-      "published": "2027-01-01T14:31:15+00:00",
+      "id": "e8e60d10349b",
+      "title": "Vous avez trop bu au réveillon ? Pourquoi prendre du paracétamol peut vous faire plus de mal que de bien - Midi Libre",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZnFiZm9xUmNYTnljcm4yN2I4aUZzSVZrS0pPUVE3M0g5cVFmeXZvZU1Rc3hRVjRjNEZ5UzExVmxDOGxoTG5idExoYklZM2FhLWIxZlFHSUxVb1IwaTRiUFVPWkFLVEFQSGNZSnhsWnFCMlF6VHdxdXUyV1c3bXB6ZlhXR2s0U01yLWNpeWhTbnhSQnNmNFkxMVdDc3NhTE1GR002RU9yclV6dWJnbVBPOWRaWS0xNGhVNmt4NGFZMC1GcjRvNHRuenY2c0tVcmM2NjJUTEpPcmN2VlFHcVU0bHNXSGRSQQ?oc=5",
+      "published": "2027-01-01T13:42:00+00:00",
       "source": {
-        "name": "La Releve.ma",
-        "url": "https://lareleve.ma"
-      }
-    },
-    {
-      "id": "101f2137e398",
-      "title": "Produits de santé, soins dentaires, transport : baisse des taux de remboursement en 2027 - VIDAL",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdWc1ZUhWc084cEswNXFoUzBCbVg0dlg4UHdFMC1waUF6UFBqVDVVSE9nemRGeTdHa2dBRFJCaWx2QWs3Wm9xYUh2ZjZtR0pFSE5CS3lTd1hHM1UycS02YU8yNFBQMXNrMmRsSXRqUlh1OEhzZ3NiZjB6Z0pkTGQ4NG9XWGI2NVlUZWc3SllGQXg2Um5QdTk0UjJfa1NMek9teF8zM0pBSmcwX0FwSkpVRVhRZjdQb3hPMWt3ak1ORmJSQTNsYUE?oc=5",
-      "published": "2026-12-08T08:00:00+00:00",
-      "source": {
-        "name": "VIDAL",
-        "url": "https://www.vidal.fr"
+        "name": "Midi Libre",
+        "url": "https://www.midilibre.fr"
       }
     },
     {
@@ -831,26 +691,6 @@
       "source": {
         "name": "Imaz Press",
         "url": "https://imazpress.com"
-      }
-    },
-    {
-      "id": "8d51740aa241",
-      "title": "Pénuries de médicaments : le Sénat choisit d’affaiblir les stocks de sécurité - France Assos Santé",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNb3gxRVZCRm5aaHBxd1plUzBSUnBxMGxnaEZxRldFbmhOMUI4SElVY2trNTdJdVJtUVFWTmFTUDZFMThVcGhVQ3NNd0JEVHBWcFVjSERWX1ZGb0oxOElYNE8zeGxza0dIQXlCckpnbVZhMHJyQm0zZzZxNzc0MHVmbEV5RzM4LVFJZEJkRlgtRWRicnJhbXJGb0VPNVRjd2ZJYkp5NGlEdGJfZnh5MHZ4ZmdpNEprQQ?oc=5",
-      "published": "2026-10-16T07:00:00+00:00",
-      "source": {
-        "name": "France Assos Santé",
-        "url": "https://france-assos-sante.org"
-      }
-    },
-    {
-      "id": "df83b5c0fca5",
-      "title": "Prix des médicaments : France Assos Santé salue le vote du Sénat et appelle le gouvernement à préserver cette avancée - France Assos Santé",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNQkxRMkZHSno5ajg5S1NaNFN2WXRBeUxMSzY4X2prQ2txM2s4VHlCb2lFLWRfUUN2TXZoS3ZxaWZpS2RFVmRHZlhycTZVUEFNMkcwUVNDNEx5VXRtUjBYMEZoRU1fN3NQZVJ3Qk1RVWNDWkc4TnN0am5zdXpzenlWYnBzNV9kZTBmUGJNY1ZBcnNackNReFg5ZzZJLUY4WGpSWFRUc0JrMTNmNlJMd2taY21WajhHU0JXaW90ejMzSHJkYmVhSHZXaHJ3SGhCal9kX3RaS0NXV0M2RGg3d3VUd3BNdldHUnlCVXV2dQ?oc=5",
-      "published": "2026-11-17T08:00:00+00:00",
-      "source": {
-        "name": "France Assos Santé",
-        "url": "https://france-assos-sante.org"
       }
     },
     {
@@ -874,33 +714,13 @@
       }
     },
     {
-      "id": "3c6667d0ee68",
-      "title": "Médecin non conventionné : vérifiez votre ordonnance avant la pharmacie ou le kiné - Stéphane Larue News",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWklQZ3NFeU5adFFPbEY2MDF6dF8tckV3UVFNS0llOTV0RHVoeDMxZGxhMk5HQXF0ZGxfZktiVEE4b3ZaWlJJZE9JTzg2blktbnowV0s1YWNlVGJtRXd1S3NtTkpRREtQU0c3a0hHcllyYXdwaGYzd01sZ2pxb3J5UWtGeE4zTUFtUXg3SS1rckdVeXpDVi13cHlQUXVFazBqRnViMmluakVteTQ?oc=5",
-      "published": "2027-01-01T08:58:59+00:00",
+      "id": "a4bdde23ee6e",
+      "title": "Médecin non conventionné : ses ordonnances ne sont plus remboursées depuis le 1er janvier 2027 - Bulletin des Communes",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9NRHlIQlItLTFLNDUzeVdYc1pYZkN6aEt3aHh4TTZvTHgzdTdiUEZKczU5akhwQUthMzBGbWhxc29FY3JqRkd4aEE0YXEzTmFhT2VzRTRFUG5FTk5rbzFrVmlORkxSLVRpVjNKZzJjMGZaalJuQkZEWg?oc=5",
+      "published": "2027-01-01T06:53:06+00:00",
       "source": {
-        "name": "Stéphane Larue News",
-        "url": "https://stephanelarue.com"
-      }
-    },
-    {
-      "id": "694d046c8409",
-      "title": "Actualité - Tensions en furosémide 20 et 40 mg : l’ANSM met en place de nouvelles mesures pour permettre la continuité de traitement des patients - ANSM",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOT2d4LUMxdjY0ZFBHd3FsNnNneFd6UkxwWjdDR1I5Smk5V1llNEhFelJwTzNVOGNtdDl6MGdxd3hDVGM4WEoyX1IwY0J5Mkxfb1VxTGZMMUFvbHIwVVpIbnhNYjVIb1RRci1BV2tURmpFZVVGQVF0WVl3amxNR1VzdE5iRUNhNHJpSG90SFplbEhGRXpXTTNkZzNteFFFVWkybEwwaVdGSkdDSEVxZVJYMGkwLVhVdjBUc1BtZFhVdG5Sdi1Sc2hvVW1WVGRtRlFnT0NsT3JObFM3aXdhQ2ExWW92WWdfY2NSVXp6VFpKMXJ6OGtTX2c?oc=5",
-      "published": "2026-11-18T08:00:00+00:00",
-      "source": {
-        "name": "ANSM",
-        "url": "https://ansm.sante.fr"
-      }
-    },
-    {
-      "id": "d2f3602a3a98",
-      "title": "Assurance médicaments | Des experts jugent nécessaire de revoir le régime québécois - La Presse",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMW9oRlp0elZ4ZkxyT2plQXVXMXJvLXo0ZEQ5WnhaUnVJaGgyZ0paT0gxbDNDMzdZbkRDT2lIWGhLeVgzTjFKZTNheWJ1bHFDdEFXaFY4anR6R1Z4THdvNlRJWW04U29EV2tEUmRrWHBYeUIyZWFjT1pha1hSWjVYZ3RhSXpEaE1MMWsxTFBuNVQxejdDTEI4MWVRLWlWYVhrLURSZGxmXzZpSFYzTDFVVHdObXZJbGZYTi1ZUWE1aW1MM09QdHZnNVVlWUR2LVZndldR?oc=5",
-      "published": "2027-01-01T00:08:13+00:00",
-      "source": {
-        "name": "La Presse",
-        "url": "https://www.lapresse.ca"
+        "name": "Bulletin des Communes",
+        "url": "https://bulletindescommunes.net"
       }
     },
     {
@@ -914,73 +734,243 @@
       }
     },
     {
-      "id": "df84d8e9108a",
-      "title": "Les déserts médicaux ne se soignent pas avec davantage de médicaments sans ordonnance - France Assos Santé",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTFRzNVI3YmpIUkFlS0xxOU1GRWpmVGJ2VzdLRXExT2tPSk9wRWxRMnhJNktDRDM2WGFFeVdudUFJY1ZwdjVlOXY5TlVQZ3M2QnJKVDg2M0NtSktXZTh0bTVzWVpYWHEwVy1KakVUNHM1T01ucXFuRHpZZENWSUpYMWNQVzZaN2NWdXR0OG1iNElGQWFIajltNVFlVzFVUnFuVFlIY0xjX2FqV3RyQS14d0llbkM3WHZnV05JWkRwNGk2LUhV?oc=5",
-      "published": "2026-09-24T07:00:00+00:00",
+      "id": "101f2137e398",
+      "title": "Produits de santé, soins dentaires, transport : baisse des taux de remboursement en 2027 - VIDAL",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdWc1ZUhWc084cEswNXFoUzBCbVg0dlg4UHdFMC1waUF6UFBqVDVVSE9nemRGeTdHa2dBRFJCaWx2QWs3Wm9xYUh2ZjZtR0pFSE5CS3lTd1hHM1UycS02YU8yNFBQMXNrMmRsSXRqUlh1OEhzZ3NiZjB6Z0pkTGQ4NG9XWGI2NVlUZWc3SllGQXg2Um5QdTk0UjJfa1NMek9teF8zM0pBSmcwX0FwSkpVRVhRZjdQb3hPMWt3ak1ORmJSQTNsYUE?oc=5",
+      "published": "2026-12-08T08:00:00+00:00",
       "source": {
-        "name": "France Assos Santé",
-        "url": "https://france-assos-sante.org"
+        "name": "VIDAL",
+        "url": "https://www.vidal.fr"
       }
     },
     {
-      "id": "087b847f8271",
-      "title": "Rétrocession (vente de médicaments au public) - Agence régionale de santé Nouvelle-Aquitaine",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVXpXQTZPWndKeUZUVENzczcyWHpqTGFPYi1oRmFQU3RVQWxvVGdGeC00b2lWblVpM0gxZjk1aDlYamFTLW9jNlZCZUluWW9EOVBnWl93S3pfb21yRDNXZnVvOGN0aUVwY2g2QzQwV1pRbmxsdFB3eHlUM09pZU5EdFVDQ3dIdDlpLU4zT2xJZEM?oc=5",
-      "published": "2026-11-18T08:00:00+00:00",
+      "id": "ef4bcb11a2de",
+      "title": "Médicaments : l’AMMPS ordonne le retrait de plusieurs lots d’Atropine Promopharm pour non-conformité - La Releve.ma",
+      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1HakN4STE0b0N6bUY0aGdFRlkydlFtLVh1RzhIRTJWajMwd0lPclhUY1hSaTN4WGZFWmVMZFhFYk0?oc=5",
+      "published": "2027-01-01T14:31:15+00:00",
       "source": {
-        "name": "Agence régionale de santé Nouvelle-Aquitaine",
-        "url": "https://www.nouvelle-aquitaine.ars.sante.fr"
+        "name": "La Releve.ma",
+        "url": "https://lareleve.ma"
       }
     },
     {
-      "id": "450201936530",
-      "title": "Actualité - Médicaments non utilisés : l’ANSM et l’Assurance Maladie publient les résultats de l’étude Perimed et identifient des leviers pour agir contre le gaspillage - ANSM",
-      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQcWdQZmpSZmRVNU1aSmFCWVg3eFRCQnR0QzhBU01IRzc5WGlrVWZsT0FfN1pQdGlCTTBSRjJkOTMxNUVsMi1pMDNxdnlFTGpYUS1QMDRqeC1MSUhOQUVVWlNKVXJiOUtMRmY3NHVVbVRXUWRHQWlBTlk4TUhQZXozRjdqdkdVU1NueUxIVEs3MEhuckNONXBFa2ZGRzVSaTJQNS1kQnZMMlJ0bE1DU1NoQV83bWpqS1NXMEViLWdxN0I3eXo2X0tMclNoZE5BY3g5VHdfcHptSjhkcDhMdmVjY3NrM1lzby1hS1AxSXgwRm1Rd3lBUTY5cU8xazQ2S25HUVA1blYxSGRrajNtM3ZQaExn?oc=5",
-      "published": "2026-06-24T07:00:00+00:00",
+      "id": "3c6667d0ee68",
+      "title": "Médecin non conventionné : vérifiez votre ordonnance avant la pharmacie ou le kiné - Stéphane Larue News",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWklQZ3NFeU5adFFPbEY2MDF6dF8tckV3UVFNS0llOTV0RHVoeDMxZGxhMk5HQXF0ZGxfZktiVEE4b3ZaWlJJZE9JTzg2blktbnowV0s1YWNlVGJtRXd1S3NtTkpRREtQU0c3a0hHcllyYXdwaGYzd01sZ2pxb3J5UWtGeE4zTUFtUXg3SS1rckdVeXpDVi13cHlQUXVFazBqRnViMmluakVteTQ?oc=5",
+      "published": "2027-01-01T08:58:59+00:00",
+      "source": {
+        "name": "Stéphane Larue News",
+        "url": "https://stephanelarue.com"
+      }
+    },
+    {
+      "id": "0192e21c4b4d",
+      "title": "Hiberner comme un écureuil, survivre deux jours sans poumons… Retour sur les 13 histoires médicales les plus étonnantes de 2026 - Le Figaro Santé",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTm1mVjRXSVRHSXl6blFJb2RvX0ZGZmxhc0VJcnBqTXJKQmNBNVhrOFBCWkFpc1BXZnVRaU1UdW52eUFLdnZLSGRDSlpJQlRQTnVQZmFMY3RpTThFdTZPRTdSelZuaW5TUGVrMUplUVZWTTNfRHNNSGNhbldGU0QyNTVVUUVHcDlXYllJbEo4OXIwdDhwTi1WN1dqODl0REd3RzNYd1F3LWJlVTRLbDQtcmdOZ0V5Z3FRRWNYZA?oc=5",
+      "published": "2026-12-30T16:00:04+00:00",
+      "source": {
+        "name": "Le Figaro Santé",
+        "url": "https://sante.lefigaro.fr"
+      }
+    },
+    {
+      "id": "3f89cc954e1d",
+      "title": "Prix des médicaments : l’Europe s’attaque au « chantage à l’accès » des laboratoires - Le Moniteur des pharmacies",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMndQVUd0OUdDUFVMcGpWZ2FjUXN5MC0zTGMzR2cxekg3aWQwQlZvbFplVElZNFZzRU5vZi1laGpnQVlkSFZqeFJ6VW9ERTFBeU1CZ2Z2aEdpVmtDMmVtZTFYSE9mcW9JSERrWmtZa3hqc3FvX0d1eXZEenNpcGc2bDVoRHplZXhTamh3LXJoUTZkUlAxek9UWDV0TVZfNzl3X0ttc29iNUJQeTBVNTE3ME9BQVJ0WkJ3ZFhhVTJ3SVFBQW1zZEgxUjdQWlZKUUtVbVZSVTZQRWZUSi1XcWc?oc=5",
+      "published": "2026-12-14T08:00:00+00:00",
+      "source": {
+        "name": "Le Moniteur des pharmacies",
+        "url": "https://www.lemoniteurdespharmacies.fr"
+      }
+    },
+    {
+      "id": "cba40464af50",
+      "title": "Cancer du pancréas : ce nouveau médicament suscite un véritable espoir face à l’un des cancers les plus redoutés - Passeport Santé",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMGdzODFGU3BYR1dkT2xNenRhYVpCaVd4ZEt5dkxoYzRuSnNSWlBJMUZZNkR4THJNYnFFR2dvREdCV3NGSWVzVnR5QTBrOVZRMFJnSll6Rjc0aFZvNXRJWkFxbTJjdEdPV19idzFXNkVWbTNpT3FGS0xXNzRma3hUX0p4OUluYmRIRHlONTFJOXpQTGJUSlR2R3o5VTNwUW5GR2Nr?oc=5",
+      "published": "2026-12-31T11:34:06+00:00",
+      "source": {
+        "name": "Passeport Santé",
+        "url": "https://www.passeportsante.net"
+      }
+    },
+    {
+      "id": "dd601a5673d0",
+      "title": "Santé : quelles sont les missions de l'Agence européenne des médicaments ? - Touteleurope.eu",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS0dxeU5SQmN4ZEhzbkRrMENOeUI2a2E4ekxBSlFuUnZIdzE4R09CbWduNXYwV00tYk5PQ3pfNkNnWUY4UHM4aWZmNU1jazc0NEZVNXQwaEozRDhiQ01EWDdlYzFTMURyRjRMaXM2emtMaUpfOFNXblQtZHdQNnMzUzM0OVhzNUN0dmJRdjlzWVdxOGJ3NVRQM1Nva2p0TWNfN3JiM0I0aVZMNFE?oc=5",
+      "published": "2026-12-02T08:00:00+00:00",
+      "source": {
+        "name": "Touteleurope.eu",
+        "url": "https://www.touteleurope.eu"
+      }
+    },
+    {
+      "id": "57bda9fccdcf",
+      "title": "Médicaments : alerte sur les dangers liés à l'achat en ligne - Agence régionale de santé (ARS) Auvergne-Rhône-Alpes",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdFk3MHFKZXVxWjRnS2JCMnd6Z2NPdWN1LWxTaEFVQUhDVktpSUpESmRmb1VfZmxzdmhZMUNCUW9EZnVXTXd6bHRWaTZWVWgzV2J1bG5FWHNadkptc2VJbHNSMG1XYktCTVlHRmlKZ3hEdWxqckRCOTBPd0Ezbnc0c2tPT0plcEIwOTNzSFEzOXl4ZEx5cE5FZEEtUHdQSmdRQnhv?oc=5",
+      "published": "2026-11-27T08:00:00+00:00",
+      "source": {
+        "name": "Agence régionale de santé (ARS) Auvergne-Rhône-Alpes",
+        "url": "https://www.auvergne-rhone-alpes.ars.sante.fr"
+      }
+    },
+    {
+      "id": "49b58fc677d0",
+      "title": "IA et santé en 2027, 12 prévisions à l'épreuve des chiffres - Pasquale Pillitteri",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTFRMSE5nUUgxbEt1VUFTV0tteG5SMFlKMXlGWmpFOTBoaWZaNmNHTGZuTTZwMUtoclNjSFdYY1AzSHFMUlFQbU5ET0I4a2tRaEZNb1FmRG8zZTJQeERLQ19Qd3lLQzlPTEExMExFbVlLVDRjNG1qTzJnM2UyUTQ5aFFfSXRCMUhv?oc=5",
+      "published": "2027-01-01T10:35:26+00:00",
+      "source": {
+        "name": "Pasquale Pillitteri",
+        "url": "https://pasqualepillitteri.it"
+      }
+    },
+    {
+      "id": "90cd4c0ac8c2",
+      "title": "Soumission chimique : des recommandations pour repérer un médicament dans une boisson - VIDAL",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaGpDQ3hsbUxoMEp4cEJDLXNNeF9Pd2Z5SFIzaEJTZTc5RENIUktVNkpXb01lX2d1YnZLVXB5QXd6YmZhVER1dmRkekZnVmIxTlNnSVc5bXJvN0QzOWgyU1FCd09nY01HNFFzdUp6cEVBTzZWSjdIM0JvMENscXpFaGZKNExid0FxQTNGcEtxWmlCZzg4dFhBblVpUmxQQ2duZFRFSU9OcDZKbmREVVdST1RfQ09LWTEwUXNTOWc5eGVGR2hh?oc=5",
+      "published": "2026-12-10T08:00:00+00:00",
+      "source": {
+        "name": "VIDAL",
+        "url": "https://www.vidal.fr"
+      }
+    },
+    {
+      "id": "914c29a35069",
+      "title": "Arthrose : ce nouveau gel injectable promet de stopper la douleur durant un mois, selon l'université de Yale - Science et vie",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOa1J2aU5vNWdxYjF1bHBmRGFUaGFwaTZWMTJGOVFBaHZVREplRVI5NVB5bmJDblpab2xUZE5iMEVIYkhya2lOaEx3NXdhb2FIWXAwSFR0UlpkU2gwUjdtb0NQVEE5ZkhJUV9LWTVrNGtVWTNtWV9pcDVBc2xiUXdiSk82c3hKN2NveTFVNktHc25QTTVkSVQyZ3cyLWFMSVpqUGI0NkU1ekY0c18wOUNRa0w0MjNHN1BQRmxKT1FqanZYR0FQVmgxeEtIUThOWUhFeEhMc3gySjVtWFc1U3Vkdi03UldLdw?oc=5",
+      "published": "2026-12-31T14:40:07+00:00",
+      "source": {
+        "name": "Science et vie",
+        "url": "https://www.science-et-vie.com"
+      }
+    },
+    {
+      "id": "d2f3602a3a98",
+      "title": "Assurance médicaments | Des experts jugent nécessaire de revoir le régime québécois - La Presse",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMW9oRlp0elZ4ZkxyT2plQXVXMXJvLXo0ZEQ5WnhaUnVJaGgyZ0paT0gxbDNDMzdZbkRDT2lIWGhLeVgzTjFKZTNheWJ1bHFDdEFXaFY4anR6R1Z4THdvNlRJWW04U29EV2tEUmRrWHBYeUIyZWFjT1pha1hSWjVYZ3RhSXpEaE1MMWsxTFBuNVQxejdDTEI4MWVRLWlWYVhrLURSZGxmXzZpSFYzTDFVVHdObXZJbGZYTi1ZUWE1aW1MM09QdHZnNVVlWUR2LVZndldR?oc=5",
+      "published": "2027-01-01T00:08:13+00:00",
+      "source": {
+        "name": "La Presse",
+        "url": "https://www.lapresse.ca"
+      }
+    },
+    {
+      "id": "2ecf50f6fb4f",
+      "title": "Médicaments à l’unité, suppression des CPTS : ce que le RN veut changer pour les pharmaciens - Le Moniteur des pharmacies",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNdkRNcllxUUk3X19QcUZUS0xrTUVBZEJLV1dKVHI1eGJwNFZ4bmZpQklLeXhpSkZ6eFlPZmc5MkN1OWhaeTR3YjExeGJJT1p0NjRRb0FmUW5vekswX0l0WU5raFFBeXRNeGRZSkE3Tm9FaWEyY1dIVTBCc2VVWlpLajZTanZXMm54SmZNS04tZWdGZ2hvS1FWaUE0VzJBWmhJcEpiVUo3WHk5VTNfc01HZUcxUmpFTHp0WUJ0WXp0R3lfLVlsT3dfdncwVEpRbi1FQ2dxelR6SVJPVmVlM3praWJ3YWd3cGRvSFhuWWtPQQ?oc=5",
+      "published": "2026-12-09T08:00:00+00:00",
+      "source": {
+        "name": "Le Moniteur des pharmacies",
+        "url": "https://www.lemoniteurdespharmacies.fr"
+      }
+    },
+    {
+      "id": "541f6a7252ef",
+      "title": "Médecins : dès le 1er janvier 2027, ces ordonnances ne seront plus remboursées - Radio SCOOP",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRjE3dDFnQjRsMXRyaVFxTXg5SVphYXRlem5tYnNZOGhvR1NYZFUtZHhIZ1MyQ1F6dXl5SFhnWVZ3OFZXZDN3T1NBWTN6MlhMd29oYVBmVmFVVEdzdEdwYS1fTXJxNS1ZcTl6dFhHNnZnTUg4TWdidVc4QXBkNXJfT29lOWlMUldBYmF5dS16TmpuSENmYVA4UUc0cnlwdklVOEVzaTVSRXFaREdJV0lBZ1duaXJDdw?oc=5",
+      "published": "2026-12-29T11:45:00+00:00",
+      "source": {
+        "name": "Radio SCOOP",
+        "url": "https://www.radioscoop.com"
+      }
+    },
+    {
+      "id": "62d2869c864c",
+      "title": "Médicaments: 23 lots d’atropine injectable de Promopharm rappelés au Maroc pour non-conformité - Le360 - Le média des actualités du Maroc",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUlRhMTR5aE41RUlzVExSblRQNWFQeHJod0NzeWJnN3dncnJnRmhPWVpMRkNzQkRiZHF0ZTRHMWNVb3o3b05IZk40X01HY0dRWlRvREVJd193cTFQSUpXRVdGNHdic0IzbXAzaXZNV3RhMHpiQ1VQV1djQWR4OVJvMWU0SjNYZjFkQXVHZTFnV3NQTzliVzcwcHlQckFqQmV0M00zWEROWG54bGFYWXZtXzA2cndWNk9fZjVoMFNWV0RJaURYRVVlNm5Hb1ZPWlNkVEdWRTh6OUdXX1o0Ulc2WWV3?oc=5",
+      "published": "2026-12-31T21:22:56+00:00",
+      "source": {
+        "name": "Le360 - Le média des actualités du Maroc",
+        "url": "https://fr.le360.ma"
+      }
+    },
+    {
+      "id": "f063a95fce5a",
+      "title": "Cancer du pancréas : feu vert de la HAS pour la mise sur le marché du Rasonque - Le Quotidien du Médecin",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSE4yQnZXYkx6UDY5ZzJ1ZGkxVlROZ29KQW9qTFB4OFlzWm5ZNTBwVnNtd3g1SFM5dEVlWlBPNVc1cVlxSTAtb2NhNENhTkRiRW9jRGdkQmhvZVFpbk1HS3V2d29zbGd2a0NFMVNITEJzNWJ1UkRVT2YzTEpsaVlVRGVDcUpoVUhIVzE4RXdWSGR3d25QdW1JMldTOVhZYmlpOHk5MU9TUVptNmVMQVBvanZKanBCck9sbmZMN0lnWWkxVXVf?oc=5",
+      "published": "2026-12-30T17:29:12+00:00",
+      "source": {
+        "name": "Le Quotidien du Médecin",
+        "url": "https://www.lequotidiendumedecin.fr"
+      }
+    },
+    {
+      "id": "b364df24be2b",
+      "title": "Risque cardiovasculaire - Des recommandations pour redonner leur juste place aux médicaments - Que Choisir",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSHZ1N2dXb1YycTk3ZG1NNFFiemxzaW5DcWNYanpRSUROY0FjeVY1TXJ5WEJ5OVdMSGNob2tRN2VvTGtyamtWT29UUXJyb21rMHMtbHA0aFA5U0lnRzE4SVVRSUpUX1dqWS1Xb09oWE9DZjI2T1hvcWpIbkYwWlRFN3dsVWphdFR4SWdnMGpqbXRHV2FaTEp3Q2VkUWNaSld3Rms2V2QwQzFsVll6dEhZNVBpaldrMFRJbjlJbUFYQUYxWlprS09XaWpIaEMzbHBGN1E?oc=5",
+      "published": "2026-12-08T08:00:00+00:00",
+      "source": {
+        "name": "Que Choisir",
+        "url": "https://www.quechoisir.org"
+      }
+    },
+    {
+      "id": "debde6b38df9",
+      "title": "AMMPS:huit nouveaux postes pour renforcer la régulation pharmaceutique - La Releve.ma",
+      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9LU1QzZlNXN0lHSW81U09aQktEdmN5eGhDQlE1MHJJdmVMSkdkTHRTZzhNZjZHZ2ZMMTJ1Wlk4RGE?oc=5",
+      "published": "2027-01-02T01:00:00+00:00",
+      "source": {
+        "name": "La Releve.ma",
+        "url": "https://lareleve.ma"
+      }
+    },
+    {
+      "id": "721afe952c17",
+      "title": "Aziz Mrabti prend ses fonctions à la tête de l’Agence marocaine du médicament et des produits de santé - Le Desk",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMEROc0dtZUNFUEI5LWpDZzljLTlWajM2YW1ONUhHLWFEeGZIdGhJM1poZzF0WjBLcGFqa2VMSFpNUW0za1BDN0VNd3dFSXBwdTd1d1BUT3BQNUNlQ2xjcGJZTFRlZU9yektldS1LZkJxTmdIVVVEMjVaQ1RjaVU3Ym1LVmxDTVdRQTAzUS1IV1BsdExaeWpnSlNpTTRTcEk2bDVyajVBVUk0czkyUnVhbk1xMUpBR0I3UjhnVw?oc=5",
+      "published": "2026-12-31T16:46:00+00:00",
+      "source": {
+        "name": "Le Desk",
+        "url": "https://ledesk.ma"
+      }
+    },
+    {
+      "id": "26881a460dce",
+      "title": "Les magnétoliposomes biomimétiques délivrent des médicaments et génèrent une hyperthermie - Ma Clinique",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNk5ZWWV2Zi1ZUnNaWE1zazVVYThOZW9UanNOYVQwMXZiRXVFMEJxQVlXemhfaXRKRGp2Y2xHcWxsS1Y1ak5aN2ZDRlQ3TEJDRXh4bDh3a2czNnBIVmEyNF9rSTZ0U0dkWVhIakNXTE83dnJ1dlBLQXl1b18yLTEtZXVsczJzYWRRWEp2VHZ3Q1lDSXZhbzBub3NhRkNPWXRZVy00TE4xVm9PRnZEb182aVB3?oc=5",
+      "published": "2026-12-31T22:20:22+00:00",
+      "source": {
+        "name": "Ma Clinique",
+        "url": "https://ma-clinique.fr"
+      }
+    },
+    {
+      "id": "a4ad29bbf5bf",
+      "title": "Maroc : retrait de lots d’Atropine utilisé en urgence et en réanimation - Hespress Français - Actualités du Maroc",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPclYtald0b19lMFJmbGQwRUJ3RnFKZGRtckVKU2tSV2VXY0FCRUdpUGpxTnRMcXlXUk45enFuWU13alU4REpnZWZvZzgyVDl0ME5QT2FhUmJ3YUtQSTVYWEl2dTJtQUZyd3VNeElLVWhGaDhuNlMzR3k0eHF1YWJLM1lvVmNIc3U1ZkdLSm8wTTJaTmJlREZpVkRUZzlGVk1uVmdwcS1fQQ?oc=5",
+      "published": "2027-01-01T11:10:00+00:00",
+      "source": {
+        "name": "Hespress Français - Actualités du Maroc",
+        "url": "https://fr.hespress.com"
+      }
+    },
+    {
+      "id": "1d63a24cc421",
+      "title": "Médicaments innovants : pourquoi les laboratoires snobent les malades français - Les Echos",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPci0wdTRXU09ySXMyOGt4R05SRFVxRE9SQ0V1WUdoS0NWMXlpdktyMmtvUjFvSkVoRHF5NFJLYWt3WWZPRUVQZFFHZGlacEdSaHhuV3RoZEFjblN1NlVCSU8zc2p6Q0xSX2tIU2xMdHM0dVc1UVFFZ3dCRFhuLXlZd3p1MTlXN2ZLajZqbVl2bHY2MmE5UE5lcDIwV2FIWFNoV3ZIZGNiZDJUcE9lbFRFSDh6Uzd6VzlIdHhySmVKdUgyVktWNlpkWFBQOFlMX0Q5ZUg5MG1QdkdicGd5MjBYWDhodnNJRzhjdzIxVlhKQTZrTy11YklLVA?oc=5",
+      "published": "2026-10-13T07:00:00+00:00",
+      "source": {
+        "name": "Les Echos",
+        "url": "https://www.lesechos.fr"
+      }
+    },
+    {
+      "id": "781d60c35b7b",
+      "title": "Le Rasonque, espoir coûteux pour les patients atteints de cancer du pancréas en France - Entrevue.fr",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZUdYSWlpT3BJWnBZQXVxRzY5THBsVVBBMnQxMHFrY3JBQ1ZWUzcwYTZnREhQV1hSQ25TNzYxbGR0UkZaaU14VUJMMzc0NmM4Mm9RQWxmQ1lpcjlBSi1YdVhnbE5uWndYYlBFejg0VXRqcDg2dFpVdE90eldPdndkQUlYTVh1ZzVnLVRKYXhsYXItVGFYcXdOTA?oc=5",
+      "published": "2026-12-30T20:00:00+00:00",
+      "source": {
+        "name": "Entrevue.fr",
+        "url": "https://entrevue.fr"
+      }
+    },
+    {
+      "id": "4780d8d05627",
+      "title": "Actualité - Rappel de deux lots de médicaments à base d’aflibercept destinés à l’injection dans l’œil en ophtalmologie - ANSM",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNU9vTTdUWlFoXzExVGhrdi00WEczUzRZNkdXVEZiUDNpd3pqZTU5MTJBQ3ZCY19aWHl5bUpDd280bFAySmptMDR2c3ZyejBDTzF0U184MkducVpMUk16dVp2dGF2VzM3R2gzMFVxSHFkLUVPV3MwdWRhM1F4c25hSFJ5U0IxQlhfWWRfZ1JTV0pLYXlkNGplcEFBTFF3NkwxaFd0ZWhiX24zdnNxcGdPU2xMd09KQ25BY0pkaGxra1ZqRkFCNE1IWFZoelhCaTJwS0lF?oc=5",
+      "published": "2026-10-29T07:00:00+00:00",
       "source": {
         "name": "ANSM",
         "url": "https://ansm.sante.fr"
-      }
-    },
-    {
-      "id": "bce85f1f611e",
-      "title": "Médicaments à base d'analogue du GLP-1 indiqués dans le contrôle du poids - Ministère de la Santé",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONVA0RW94RGxhVkpzQ2o3ZHozWkw3OEVhM0hDaUoxNWd2WFpDa0dmRHVRVnVrZ0ZCQTR6cUtfYzk2VDFhYUgwN2IwU0ZxWjZIckhjQm9RZnRyOUdqQjBNbEw0ZHFKMk5qNTVaSEJ1S2QwaDRhUlZ0SmZIUW1BTlduU195NjFNbEE0Y1RiTmVoYVJZN3ZhSkpN?oc=5",
-      "published": "2026-06-12T07:00:00+00:00",
-      "source": {
-        "name": "Ministère de la Santé",
-        "url": "https://sante.gouv.fr"
-      }
-    },
-    {
-      "id": "f977e394d056",
-      "title": "La liste des médicaments stratégiques d'un point de vue industriel et sanitaire (MSIS) vient d'être actualisée - Direction générale des Entreprises",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNb1JlZ0hLSGVqQ1d3UDh3RUtUZEZNX3hDLUdmUFU1dUZIN0NNZHhiaUJaV20weGk4dHpJX2hPQ3pMV1hWWXQyNUdFbWRyalhycmtxNEp4Y2pIYkdiTDJzb0JneXQzZ3Q0dWhiM1RNOG5YSmtjb29YODF2WDRhR0hodG1mYlBueElOM0t6bS14NHpFejRNUHNVQ2MtZ09YOWFQM3JLQ0k1eE1IVVZhSTN4a3R3QmZhQmQ5R1EwcURwZ2M2SzhtNWsw?oc=5",
-      "published": "2026-09-21T07:00:00+00:00",
-      "source": {
-        "name": "Direction générale des Entreprises",
-        "url": "https://www.entreprises.gouv.fr"
-      }
-    },
-    {
-      "id": "85235cc36a74",
-      "title": "Assurance maladie : ces soins et médicaments courants dont le remboursement va nettement baisser dès le 1er janvier 2027 - Bourse Inside",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQeTIwRUhEUmtmT2djVVFlNU8zc1VLSDhhcFptc2JReTgxenpvUWhKbk81X3BMOFh6SEtCdDNuLWQwRUhwZkxqazFSVk9WSVNWbHhIajBLWmNRZDc0QVo1ckp4bzhES19PbEV1bWs3ejVraV9iYzBTeERwemZ6dUJSdG5hWlpTZjl3aTNYdmE0aWRsa25uSzFDcTllclZzOGwySVUzeHB0WlRWZ2ZwZzVBNUhLSks5TGR1Tk9qWHpGS3hSVkxudi1xb2x1V2JPUkhFdDNoTGtsR0VIVENMalZFYm9DSjQ?oc=5",
-      "published": "2026-12-31T14:11:29+00:00",
-      "source": {
-        "name": "Bourse Inside",
-        "url": "https://bourseinside.fr"
-      }
-    },
-    {
-      "id": "696d3729e5d9",
-      "title": "MOOC « aide à la prise des médicaments en EHPAD » - ARS Pays de la Loire",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVDRtNjhzdFBVZjEzMVpnVWRTd0tpaFYxREtKTlE2MTJWYmN2dlBZTkJzV19pT0dTeEpDTkFkaGF2U3JSSm1IMUFHUW5rNGZXWkZ1SUNXRUhRSXBMRm5ueEw0akZ4dXZWRW1Ddk9tamRsNWhkUjk3X1NmT054M002TFdVWVl2eTRSdHY0dW5iOXdXZVdtcWVKVEFhcw?oc=5",
-      "published": "2026-09-07T07:00:00+00:00",
-      "source": {
-        "name": "ARS Pays de la Loire",
-        "url": "https://www.pays-de-la-loire.ars.sante.fr"
       }
     }
   ]

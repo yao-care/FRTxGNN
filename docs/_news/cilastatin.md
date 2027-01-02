@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Cilastatin. 9 indications prédites."
 permalink: /news/cilastatin/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Actualités sur Cilastatin
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Cilastatin ?">
-<strong>Cilastatin</strong> compte actuellement <strong>36 articles d’actualité</strong> et 9 indications prédites.
+<strong>Cilastatin</strong> compte actuellement <strong>35 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Cette page associe les indications prédites par l’IA pour Cilastatin aux dern
 <p><a href="{{ '/drugs/cilastatin/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (36)
+## Actualités associées (35)
 
 ### [Staphylocoque doré : des lingettes pour bébé rappelées dans toute la France, vigilance aux Antilles](https://news.google.com/rss/articles/CBMiywFBVV95cUxOc2NiWVdWbjk4bllreXpfNEljR1BCMk9QQnBVaGZxbDdXRl9MQlc1TU53Rm92ZXh0Yk1NM1RTSVAtbmNNOXhwalloaFNtYm1aVTl2aHYzTnBRRXdrcVhHVTBTYXNyZHA4OEYtOEFoNUhpX3JPd3M5cTdhUEYtUXpJejJBamREV0xPeHE1bE9acXFlZnhWRzZaakNwYm9MZ1lFNGNJNFhwZGdWdzZIR3dZNTdRYXNFSXgxNHJnYXRhMlFmVTJGUFJpcm4wYw?oc=5)
 
@@ -390,16 +390,6 @@ Source: [Qare](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1jNGVRYXJFWWNS
 <span class="news-basis">Lien: “Staphylococcus aureus” → indication prédite «&nbsp;Infection à Staphylococcus aureus (staphylococcus aureus infection)&nbsp;» (L3)</span>
 
 Source: [Gouvernement du Québec](https://news.google.com/rss/articles/CBMixgJBVV95cUxNTEI3Ql9BejBxSkJpTm9zc1Fic3EyYzRlejJtZnZXQzA1XzJhWUJCcktxQ0llWFU5cW12X1Z4d19kUjI5S09iOWZZeFZmZkFWelVoZE9faG1ITEphRWlsa1JxWktfOHd5c0VnN1c4VjBSaWVfZE5zMmQ0dEJOdXpiNVB2M0d2bUh3Sm43NkQ5S2ZqLWRZY1dFSmtUYzM0blh1RDhLa3hlVnpGcmN2clRmejNVb3lCZUZrQzA5TkkyanpmTFVQNU1CMTFFMkxxZ3hxZTduX3JDRTJMcElZSlBCbnE2VG13NHI5cnBPZzQ4NVg5aFhWOEZkRVhyaTRaaWMzY0lRcFdXTVlzZ0tmTmFVMURFTk45ZGh1dTJ5S2E3V0ZnanlHbXAtZHcweExONXdIMi03V3pnelE1X0ZqYkhaYkpoa3F3UQ?oc=5)
-
----
-
-### [Comment réduire la congestion nasale et les maux de tête en cas de sinusite aiguë](https://news.google.com/rss/articles/CBMinAFBVV95cUxOREQ3bUxfZzF0aWlIZENfRE5GMXhESERyYi1aZkgxOVV6OHoyVUlUbS1UaTd3VFVuc25td2g3dXY4Z0RKLVlJOU5MQ0RfRERJb1UyS1BUYnNFcVdDUlVUalVpWWpVLTRmcWFQS0tCQllGN2pOZjNPT3AwY1JBS3FJQmtpYlJ0RGVGcGdGZDV0NkVycERpZVNaQXRfVUs?oc=5)
-
-2026-12-03 <span class="news-indication-tag">sinusite</span> <span class="news-indication-tag">maux de tête</span>
-
-<span class="news-basis">Lien: “sinusite” → indication prédite «&nbsp;sinusitis&nbsp;» (L5)</span>
-
-Source: [Laodong.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxOREQ3bUxfZzF0aWlIZENfRE5GMXhESERyYi1aZkgxOVV6OHoyVUlUbS1UaTd3VFVuc25td2g3dXY4Z0RKLVlJOU5MQ0RfRERJb1UyS1BUYnNFcVdDUlVUalVpWWpVLTRmcWFQS0tCQllGN2pOZjNPT3AwY1JBS3FJQmtpYlJ0RGVGcGdGZDV0NkVycERpZVNaQXRfVUs?oc=5)
 
 ---
 

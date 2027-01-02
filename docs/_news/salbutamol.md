@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Salbutamol. 8 indications prédites."
 permalink: /news/salbutamol/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Actualités sur Salbutamol
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Salbutamol ?">
-<strong>Salbutamol</strong> compte actuellement <strong>34 articles d’actualité</strong> et 8 indications prédites.
+<strong>Salbutamol</strong> compte actuellement <strong>35 articles d’actualité</strong> et 8 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Cette page associe les indications prédites par l’IA pour Salbutamol aux dern
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (34)
+## Actualités associées (35)
 
 ### [E=M6, Rhume, polaire, verglas : comment affronter l'hiver ! samedi 09 janvier 2027 sur 6ter : résumé et diffusions - Programme TV Ouest](https://news.google.com/rss/articles/CBMizgFBVV95cUxNTlg5Rkg5bDdEUHZYbm1EV0lPdnNpLV9jNF9Wc0FhME5SdWVfajRDQWllaGdtUmk3Ri0yd29zSjNpTUFkMnRDRHBaV2FNV3dlOXFNOVFnT3VCWl9iYS1iZEdsTzZiM2R0QmJadWNRNTI5Uld1eGsyUW9QNlg1N1JHYnh0S1ZVd0I2V0R1UjBkVTA1LWNlbXlkNDU1YnQxZFVlNEhyMXZBMDNTeGV4X1gwS0d2SjBfanVWVVJ4YkJfSTI2LTdJaDg2VnA4Y21MQQ?oc=5)
 
@@ -109,6 +109,16 @@ Source: [L'Est Républicain](https://news.google.com/rss/articles/CBMitAFBVV95cU
 <span class="news-basis">Lien: “Anaphylaxie” → indication prédite «&nbsp;Anaphylaxie (anaphylaxis)&nbsp;» (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE5FVTVoS2R6c1NObGpENUtSbUhlcTlDN2huTktCVEoyU2N1bmpzUVQ2VVBzMU1qYkR6YVFjSkhxUU9KTWt6TFlCdmMtRkhzbWtwSk0zaThPa0dPZWM4cnlrVWh2c19ubkVDbGRiMjZaelFSQlh5Y213?oc=5)
+
+---
+
+### [Allô le doc : Rhume, les inhalations efficaces ? - Les écouteurs abîment les oreilles ? Vincent vous répond - TF1 Info](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNT1YzVW56X0dKcUc3Sy1qbnZPRDFKSURGRnBqYmRlYVJQSTM1c3ZQYkc3VzRQTkdMR1dqTFdjNFNWd3Mwc2I1Z1RYclBLRUFSLTBwcGxXQlJhZk9uTXJGY28tVFdwanotc1UyaXgxTlNEQmcxdmJKX19BRG82cXhPcU51eEpnYlNzY0RzT1BVcUtiTEY1VjdSekZYTE1yeTI1dGhCTUZhMzBVY18xZ2ZubnR3ejhLZDRXcjFGbzV6RElxRWxYMmhldWlsSW5VVjlhWW5wQXVKaDZPd1R3ZzR6LUN3eDNGREo1bVdnQTFFLVA?oc=5)
+
+2026-12-28 <span class="news-indication-tag">rhume</span>
+
+<span class="news-basis">Lien: “rhume” → indication prédite «&nbsp;common cold&nbsp;» (L5)</span>
+
+Source: [TF1 Info](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNT1YzVW56X0dKcUc3Sy1qbnZPRDFKSURGRnBqYmRlYVJQSTM1c3ZQYkc3VzRQTkdMR1dqTFdjNFNWd3Mwc2I1Z1RYclBLRUFSLTBwcGxXQlJhZk9uTXJGY28tVFdwanotc1UyaXgxTlNEQmcxdmJKX19BRG82cXhPcU51eEpnYlNzY0RzT1BVcUtiTEY1VjdSekZYTE1yeTI1dGhCTUZhMzBVY18xZ2ZubnR3ejhLZDRXcjFGbzV6RElxRWxYMmhldWlsSW5VVjlhWW5wQXVKaDZPd1R3ZzR6LUN3eDNGREo1bVdnQTFFLVA?oc=5)
 
 ---
 
