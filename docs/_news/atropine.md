@@ -58,7 +58,7 @@ Source: [Hespress Français - Actualités du Maroc](https://news.google.com/rss/
 
 ### [Médicaments: 23 lots d’atropine injectable de Promopharm rappelés au Maroc pour non-conformité - Le360 - Le média des actualités du Maroc](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUlRhMTR5aE41RUlzVExSblRQNWFQeHJod0NzeWJnN3dncnJnRmhPWVpMRkNzQkRiZHF0ZTRHMWNVb3o3b05IZk40X01HY0dRWlRvREVJd193cTFQSUpXRVdGNHdic0IzbXAzaXZNV3RhMHpiQ1VQV1djQWR4OVJvMWU0SjNYZjFkQXVHZTFnV3NQTzliVzcwcHlQckFqQmV0M00zWEROWG54bGFYWXZtXzA2cndWNk9fZjVoMFNWV0RJaURYRVVlNm5Hb1ZPWlNkVEdWRTh6OUdXX1o0Ulc2WWV3?oc=5)
 
-2026-12-31 <span class="news-drug-tag">Atropine</span>
+2027-01-01 <span class="news-drug-tag">Atropine</span>
 
 <span class="news-basis">Lien: “atropine” → l'article mentionne ce médicament</span>
 

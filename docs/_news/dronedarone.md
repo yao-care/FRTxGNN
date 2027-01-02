@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Dronedarone. 9 indications prédites."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-02
 ---
 
 # Actualités sur Dronedarone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Dronedarone ?">
-<strong>Dronedarone</strong> compte actuellement <strong>22 articles d’actualité</strong> et 9 indications prédites.
+<strong>Dronedarone</strong> compte actuellement <strong>23 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Cette page associe les indications prédites par l’IA pour Dronedarone aux der
 <p><a href="{{ '/drugs/dronedarone/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (22)
+## Actualités associées (23)
+
+### [Occlusion de l'artère basilaire : un type d'accident vasculaire cérébral dangereux pouvant endommager le tronc cérébral.](https://news.google.com/rss/articles/CBMipAFBVV95cUxPZjBlN2VkQVdRU3NFSlU2QXJqaUhUd01TWEVENW5ObG5oSzc2Ul9PRVo4Z2U0Ukc3QjlVQUxNZ01xWWptRThvVlROZ1NZVlFsdjVqd0FJWldqWEFWZzc5akU0OVROYktNNmlEbFFTTmdLcmYzcHhwYV9URGRWM0F4VVJUQkl3Ry1OOXZodFhVM2RqUGRwRXJOTzB4UXU0NzNFMWdjTQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">accident vasculaire cérébral</span>
+
+<span class="news-basis">Lien: “accident vasculaire cérébral” → indication prédite «&nbsp;Accident vasculaire cérébral (stroke disorder)&nbsp;» (L4)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxPZjBlN2VkQVdRU3NFSlU2QXJqaUhUd01TWEVENW5ObG5oSzc2Ul9PRVo4Z2U0Ukc3QjlVQUxNZ01xWWptRThvVlROZ1NZVlFsdjVqd0FJWldqWEFWZzc5akU0OVROYktNNmlEbFFTTmdLcmYzcHhwYV9URGRWM0F4VVJUQkl3Ry1OOXZodFhVM2RqUGRwRXJOTzB4UXU0NzNFMWdjTQ?oc=5)
+
+---
 
 ### [Signes avant-coureurs d'un accident vasculaire cérébral chez les femmes à ne pas négliger](https://news.google.com/rss/articles/CBMioAFBVV95cUxNTXJWYzdrWS1iTHhmeDlrMjRuSXNzWl9EcVpLMFBKVUtKbXlWVWdIU2l5eHZJQnFBRDU3OXQwdTlOclpQejhCeWRFODhBV21za0EtUV9reUJFbXRJTVdLbWJYMFdNWl9ua1pvNWlaeEtmdjFoT0xBVHNIS0F3Z01qVjVrZ2U5SlBRa2VYOU9INUQ3UGNqUlNzLTBPR1U4TnBJ?oc=5)
 

@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Prucalopride. 10 indications prédites."
 permalink: /news/prucalopride/
-last_modified_at: 2026-12-18
+last_modified_at: 2027-01-02
 ---
 
 # Actualités sur Prucalopride
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Prucalopride ?">
-<strong>Prucalopride</strong> compte actuellement <strong>7 articles d’actualité</strong> et 10 indications prédites.
+<strong>Prucalopride</strong> compte actuellement <strong>8 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Cette page associe les indications prédites par l’IA pour Prucalopride aux de
 <p><a href="{{ '/drugs/prucalopride/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (7)
+## Actualités associées (8)
+
+### [La jeune fille a souffert d'hémorragie gastro-intestinale due à un ulcère duodénal causé par la bactérie H. pylori.](https://news.google.com/rss/articles/CBMijwFBVV95cUxNUmpjcndfZjlWNDhtT1BCdzlQSlpZTm1JUGNYRkY4VzBpMVhDV1FJMG5fdHFhMUl4ZUxUQWRfMUg2SEY2STZOaVc0R0U5bDNlaUM4bXp0VHNkMEZBR3R3QnFxblJBMDJjNUlkV1VkakVFYzBlZGdlMTZnNTRIUDZsYnhtVFNFY1ZQOERlNWU5WQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">Ulcère duodénal</span>
+
+<span class="news-basis">Lien: “Ulcère duodénal” → indication prédite «&nbsp;Ulcère duodénal (duodenal ulcer (disease))&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxNUmpjcndfZjlWNDhtT1BCdzlQSlpZTm1JUGNYRkY4VzBpMVhDV1FJMG5fdHFhMUl4ZUxUQWRfMUg2SEY2STZOaVc0R0U5bDNlaUM4bXp0VHNkMEZBR3R3QnFxblJBMDJjNUlkV1VkakVFYzBlZGdlMTZnNTRIUDZsYnhtVFNFY1ZQOERlNWU5WQ?oc=5)
+
+---
 
 ### [Crimes of passion : Le roi muguet du petit bois en streaming](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBoaWVyWWRMTGVTMDdFSHU5NlNDZTBwY0s1WTF1TUtuVjB0eFZJdElQV3VWSHJBbXk1aEx1d3J0S254X1FFT2p6YkVPdHBvendtNWwzTHB4QUppQWgxd3hENzJMR3V1ajA?oc=5)
 

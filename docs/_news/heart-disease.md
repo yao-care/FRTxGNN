@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur insuffisance cardiaque (heart disease)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur insuffisance cardiaque (heart disease). 38 articles, 3 médicaments associés."
+description: "Actualités santé sur insuffisance cardiaque (heart disease). 37 articles, 3 médicaments associés."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-02
 ---
 
 # Actualités sur insuffisance cardiaque (heart disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent insuffisance cardiaque (heart disease) ?">
-<strong>insuffisance cardiaque (heart disease)</strong> compte actuellement <strong>38 articles d’actualité</strong> et 3 médicaments associés.
+<strong>insuffisance cardiaque (heart disease)</strong> compte actuellement <strong>37 articles d’actualité</strong> et 3 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;insuffisance 
 </ul>
 </div>
 
-## Actualités associées (38)
+## Actualités associées (37)
 
 ### [La graisse abdominale augmente directement le risque de maladies cardiovasculaires et d'insuffisance cardiaque - Presse Santé](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNGNjalZVUGFqb1lxMjF0RFhJc1hyc1ZabjJrTU1KWE9pN0VwNGxJLXB5cDRKSm1oQ2R1UkFzN2p4LTBpcjI3N3NyQXhMUUlXZmR4UUZqMWtHR1RDaFRmUDFwOVBHbGVwbTh3dFU4LW5CQ29LWVcxMm0xX3M3anRtank3Y3djTlMwaTVINHhTY2d2Ty0xTVhwTmJaQ2c5MVdEbTZaT3BLWWlxZ1dxd0s4elE1UDVwX0pjWHViUnIwWTRxem9mOWp6ZjhMMDdxWDBqRlpfaA?oc=5)
 
@@ -327,14 +327,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxOOVU4Tn
 2026-12-05
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxPR0pKYzhqTTlNb3ZIcW9MdF9oT2dHQ091Nk9hZm9oUWp6cVJ1RVdnbUJUWlh6Y3JxOFFObG5oVkRNcHFCdXVpQ2t0S01BWml2eEZYai1kbTU1ZXExZWdiZVNCaFBFTHpVOFNkNGwxbWdnNlJ1R3A5YmVWODVma3BuSnloQWlKUXZyVTl6YlRPckRvbmtEdk9TbzZZX2JUNEdIRXp5bw?oc=5)
-
----
-
-### [Le professeur Alain Carpentier, qui a sauvé la vie de nombreux enfants vietnamiens atteints de cardiopathie congénitale, est décédé à l'âge de 93 ans.](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRlpzZzhnVVNMYlhqTEpDNGhMdEhkcl8zYVlFNmpoT0pzMndRVERQaHhVRkVqS1RMQlppdDY1VEZ3WGZNaEhzdGVsV2ZGMjdJRUQ4NzA0cWlxcS1wa3I0YlZYbWJ6T2lReE83UGs1VnloV0VOTTd2c2N2eXZKa3dSV3V0N2ltYk12U1dFenVWeWU5ZkNESUlkMzdVSF9KTUJwbzdLWjRJR2pHREhuWWJDZzJpYnZzSkdpekljQ3FYWGxHZw?oc=5)
-
-2026-12-03
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRlpzZzhnVVNMYlhqTEpDNGhMdEhkcl8zYVlFNmpoT0pzMndRVERQaHhVRkVqS1RMQlppdDY1VEZ3WGZNaEhzdGVsV2ZGMjdJRUQ4NzA0cWlxcS1wa3I0YlZYbWJ6T2lReE83UGs1VnloV0VOTTd2c2N2eXZKa3dSV3V0N2ltYk12U1dFenVWeWU5ZkNESUlkMzdVSF9KTUJwbzdLWjRJR2pHREhuWWJDZzJpYnZzSkdpekljQ3FYWGxHZw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Pretomanid. 5 indications prédites."
 permalink: /news/pretomanid/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Actualités sur Pretomanid
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Pretomanid ?">
-<strong>Pretomanid</strong> compte actuellement <strong>9 articles d’actualité</strong> et 5 indications prédites.
+<strong>Pretomanid</strong> compte actuellement <strong>7 articles d’actualité</strong> et 5 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ Cette page associe les indications prédites par l’IA pour Pretomanid aux dern
 <p><a href="{{ '/drugs/pretomanid/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (9)
+## Actualités associées (7)
 
 ### [Des douleurs thoraciques et un essoufflement doivent être observés chez les patients souffrant d'insuffisance cardiaque ou d'ischémie myocardique, ce qui fait suspecter un choc cardiogénique.](https://news.google.com/rss/articles/CBMimAFBVV95cUxPcXF1cHRZSkV1VW9HbXNqNVJ5M1I5ZmJtT1lKdkdIYmtOOEZjOTVzZWlONHF3MWEtTFg4NFotNVRkclNCZ3FRczlCakIzQWY3NldxcmVmdWI5clJyVHBQT3hmY1RnREV1Z1VEdENXeHlxdXp4NHRQdEIxa2hKMmZ6dkVYRUF4T3VmMFFXR1hlRWhmdk10dTN4Mw?oc=5)
 
@@ -106,26 +106,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxOSFpBNz
 <span class="news-basis">Lien: “Lèpre” → indication prédite «&nbsp;Lèpre (leprosy)&nbsp;» (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxNVGVjdi1vdVZVZG1hOFBTUjFhSGlTVzhYbmNjZDlJUUlhMDRvR0JwaGNpZjhOZk56eWFrNFp4VTRLVTBvZFVsQllaV1VlV3lacGp0d3JmQ2NKMHRPWWZyRFptUVlObDdMd3U1WG5jUEFJR2hZWExoSWt3dXRHa2JTaGdUMHVONmg1bDdwdkEwODl3X1FRRlBvNk5vZmhiQkQz?oc=5)
-
----
-
-### [Enseigner l’inclusion, construire l’appartenance : l’éducation inclusive pour lutter contre la stigmatisation liée à la lèpre (maladie de Hansen) - Education International](https://news.google.com/rss/articles/CBMigwJBVV95cUxOaWk4VVdNaFpMZDZETmN6SWs4Q3FjS1VHdmtQZUkwNmFjMk9WdTE5ZnNoQXlqQUxyVGtOVTg3NmVEek1LQk54ZC1VdEFoMVRSY09LUERLalZ4Y21hSHY1R1p3NGRKWmE0U3g1Q25DN1ItaXhJUzR0TG9jMERBVF8xN3pKSnBERFp6R0pReHlITXBmNU1nZEhjV3dhaG1jbnVTcm9Fd25xeHNXS2RQeE9CemlsRzVfNmxDenZrYThabnlQbmdwZDhZRFowRU1KYlFybjNkRG1uS1h4UDM1aXg0RWMyT21iSXBTMHdzdEZfWU0yWjNJdmRiTk8yOTRyanJfZGtv?oc=5)
-
-2026-12-03 <span class="news-indication-tag">Lèpre</span>
-
-<span class="news-basis">Lien: “Lèpre” → indication prédite «&nbsp;Lèpre (leprosy)&nbsp;» (L5)</span>
-
-Source: [Education International](https://news.google.com/rss/articles/CBMigwJBVV95cUxOaWk4VVdNaFpMZDZETmN6SWs4Q3FjS1VHdmtQZUkwNmFjMk9WdTE5ZnNoQXlqQUxyVGtOVTg3NmVEek1LQk54ZC1VdEFoMVRSY09LUERLalZ4Y21hSHY1R1p3NGRKWmE0U3g1Q25DN1ItaXhJUzR0TG9jMERBVF8xN3pKSnBERFp6R0pReHlITXBmNU1nZEhjV3dhaG1jbnVTcm9Fd25xeHNXS2RQeE9CemlsRzVfNmxDenZrYThabnlQbmdwZDhZRFowRU1KYlFybjNkRG1uS1h4UDM1aXg0RWMyT21iSXBTMHdzdEZfWU0yWjNJdmRiTk8yOTRyanJfZGtv?oc=5)
-
----
-
-### [La lèpre a été diagnostiquée deux ans après l'apparition de plaques rouges sur la peau.](https://news.google.com/rss/articles/CBMijAFBVV95cUxPaXFLVkx1dDdIcDVWTEJaOXkxTnRZSmN1SWR6S2FuNE91cHZnSHZ2SmhSMkVxQ0NzZ3pKZWtSYy1lSzBoTTE0NnA3NjZhV2dILU9fME4waXp6VkhZSzVEN2tlcGdKb2FYNFd3eGRBUlI0V2t1SjJkdnQ5R3ZObmhCcTR5RG5yamtXQ21sSQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">Lèpre</span>
-
-<span class="news-basis">Lien: “Lèpre” → indication prédite «&nbsp;Lèpre (leprosy)&nbsp;» (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxPaXFLVkx1dDdIcDVWTEJaOXkxTnRZSmN1SWR6S2FuNE91cHZnSHZ2SmhSMkVxQ0NzZ3pKZWtSYy1lSzBoTTE0NnA3NjZhV2dILU9fME4waXp6VkhZSzVEN2tlcGdKb2FYNFd3eGRBUlI0V2t1SjJkdnQ5R3ZObmhCcTR5RG5yamtXQ21sSQ?oc=5)
 
 ---
 

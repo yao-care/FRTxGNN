@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Famciclovir ?">
-<strong>Famciclovir</strong> compte actuellement <strong>16 articles d’actualité</strong> et 9 indications prédites.
+<strong>Famciclovir</strong> compte actuellement <strong>15 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Cette page associe les indications prédites par l’IA pour Famciclovir aux der
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (16)
+## Actualités associées (15)
 
 ### [REPORTAGE. À Montauban, varicelle, grippe et troubles digestifs : les naufragés du Nouvel An se pressent à la pharmacie de garde](https://news.google.com/rss/articles/CBMiggJBVV95cUxOZjFuc29GcVNoMUM4R2M1UUw4Mkg0Q1M0RlFEUGVQT1FqcVJiQURHWDQtYzJVaVdTY3RtdkNPLTNzYko0QTMzb3ZBUHd3a0MzWTZndjRyamljSmRzQmdHZFVKMlowTkxfSXdEUFV4bnpFTDdRTFMxT0VIOXI4c1NUYllQQms1QkZyR1owMnl1b3lfT1c3Ul94RGpkUEZ4dWNWa3BpbkcwZkFrdnB0SHk3Y0x0U1pMWWktUUF5Vk9hWlhVUjZiNy1WemxOdS1jZjkwS3pyM2xXX1pub0V1SXAyOXlQX3dXc3daLXByV1htSjVjMWw5cEFUNEh5SEhTRVo0NGc?oc=5)
 
@@ -190,16 +190,6 @@ Source: [La Montagne](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNVFcwY
 <span class="news-basis">Lien: “covid long” → indication prédite «&nbsp;sequela of COVID-19&nbsp;» (L5)</span>
 
 Source: [Doctissimo](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQnluODJpNFVjUVNJWTN1a0RxRW5KQ1Y3eFFPY3ZtR1laa3hKcFBTaUJCNlRTVk5NeTZHU2xmMFdkUE03VDF3aE9LbVJaM0pZYUtpZTYzNGN0WmlKV2ItT1pZUkREOWN6N3RUaDg5bHZzc0J2RmVCLVlsNkZVSzVBY3RsZUVHNFZYWWNLZjVnbWRfYzFqem1zR0hLMnNGdHBWNWVBSWJVRTduSTNhUjIwaHItM2g5UWlhSm1UQ3dYdWFiWnZzZFRvVDRrNUlsMW02Q0kydUd4bWZ3eE1FaE9zZ2s0NlI?oc=5)
-
----
-
-### [Les boutons ressemblant à la varicelle ou à l'herpès pourraient être un signe de variole du singe.](https://news.google.com/rss/articles/CBMilwFBVV95cUxNanBpTVNhZGt0MG1MeFdfeXRJeUhicENwcnVfWm1yY3lLWkNYcnZOUExpcUg5UGRrYkF4ZE82N2d1ck9xOWhDZ1djTDRBVDk4RUtFb1Z5X2RvTFp2OU90NC1lWEF6dWxjNW03REtjV1BrMkJTUlBiaWpEUE5MNHk4TU01S3BldkNJbjBSRTlTZzlDTGRoN1lz?oc=5)
-
-2026-12-03 <span class="news-indication-tag">varicelle</span>
-
-<span class="news-basis">Lien: “varicelle” → indication prédite «&nbsp;chickenpox&nbsp;» (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxNanBpTVNhZGt0MG1MeFdfeXRJeUhicENwcnVfWm1yY3lLWkNYcnZOUExpcUg5UGRrYkF4ZE82N2d1ck9xOWhDZ1djTDRBVDk4RUtFb1Z5X2RvTFp2OU90NC1lWEF6dWxjNW03REtjV1BrMkJTUlBiaWpEUE5MNHk4TU01S3BldkNJbjBSRTlTZzlDTGRoN1lz?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur addiction aux drogues (substance abuse/dependence)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur addiction aux drogues (substance abuse/dependence). 15 articles, 1 médicaments associés."
+description: "Actualités santé sur addiction aux drogues (substance abuse/dependence). 14 articles, 1 médicaments associés."
 permalink: /news/substance-abusedependence/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Actualités sur addiction aux drogues (substance abuse/dependence)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent addiction aux drogues (substance abuse/dependence) ?">
-<strong>addiction aux drogues (substance abuse/dependence)</strong> compte actuellement <strong>15 articles d’actualité</strong> et 1 médicaments associés.
+<strong>addiction aux drogues (substance abuse/dependence)</strong> compte actuellement <strong>14 articles d’actualité</strong> et 1 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;addiction aux
 </ul>
 </div>
 
-## Actualités associées (15)
+## Actualités associées (14)
 
 ### [Addiction aux drogues en Tunisie : le phénomène a triplé entre 2013 et 2021](https://news.google.com/rss/articles/CBMikgFBVV95cUxNd3B5eGt6QXJNR1NzemFoQV9rTHE2V2xSNEo2SllCc2hKWUVUMlh2QXU3R0tQeTJZeHRDS21RWTVWeHJLNU0xZDZWNkQ2ZFMteUpmRGhKLUYzcXg2RHhmYi1EWDQ3ZEZ6ZFR6ZmdJUmtxOXhkd21TZFduUllxR050aW04OVJjT0NtQldENmxMZ2k3dw?oc=5)
 
@@ -141,14 +141,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTzJxST
 2026-12-03
 
 Source: [재경일보](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1WZ0NDeWozNTZxcWstMTQtb2ctcXBfY21Fb3J3X2NjSHBKTF9XQmlkcEUwVTAyb2VVbHdHN1FTLVU3SGVpc2R2REtlRF9PekJ3ck8tNlo1ZE03YV81VmN0cg?oc=5)
-
----
-
-### [Toxicomanie : Un jeune homme contrôlé par la police à Fushë Kosovë, de la marijuana est trouvée dans sa voiture - Bota Sot](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPYldIZlFud0FTN1dmOUpwSV9YbjJocWFJT1dZNDRPQlpxSXotcjVDYzFJbmw2aUhRb3oxS1pOZTMzelpTQUszNUFNZW1yR3BnbmdGR05JdnFESG9BWWZkRlM3eGthd3lSa0h4OVFyRzFPQ1BWTFlyTEVjSDk0b3pRWktrTVRYajVHSWV6VDVPV01URExSUmMzalJMek5uQTJnVy1tVmZTVldvdnRCTzl3dS0wcGNScmpQTUVEYkxKU25ueU4tdTI5VmgtbGxFcmdSam9ZTEpDQXgxLW5xUTByWkxmYWVENDA?oc=5)
-
-2026-12-03
-
-Source: [Bota Sot](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPYldIZlFud0FTN1dmOUpwSV9YbjJocWFJT1dZNDRPQlpxSXotcjVDYzFJbmw2aUhRb3oxS1pOZTMzelpTQUszNUFNZW1yR3BnbmdGR05JdnFESG9BWWZkRlM3eGthd3lSa0h4OVFyRzFPQ1BWTFlyTEVjSDk0b3pRWktrTVRYajVHSWV6VDVPV01URExSUmMzalJMek5uQTJnVy1tVmZTVldvdnRCTzl3dS0wcGNScmpQTUVEYkxKU25ueU4tdTI5VmgtbGxFcmdSam9ZTEpDQXgxLW5xUTByWkxmYWVENDA?oc=5)
 
 ---
 

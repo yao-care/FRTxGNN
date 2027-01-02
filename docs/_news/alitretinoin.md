@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Alitretinoin. 10 indications prédites."
 permalink: /news/alitretinoin/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-02
 ---
 
 # Actualités sur Alitretinoin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Alitretinoin ?">
-<strong>Alitretinoin</strong> compte actuellement <strong>20 articles d’actualité</strong> et 10 indications prédites.
+<strong>Alitretinoin</strong> compte actuellement <strong>19 articles d’actualité</strong> et 10 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Cette page associe les indications prédites par l’IA pour Alitretinoin aux de
 <p><a href="{{ '/drugs/alitretinoin/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (20)
+## Actualités associées (19)
 
 ### [Acide hypochloreux : voici le secret de Zendaya pour se débarrasser de son acné - Vogue France](https://news.google.com/rss/articles/CBMidkFVX3lxTE1aVm9Jb2pSS1FvR1NpMTVXT0swNGQzcUN5WGRNbFZ0VVJSbHRZTGRLV2RnS2ZkNVZvb1NiUFhUdWxVRXpyVUhvT3pHWWNST3d2by0xRTJDN1hENWVjNXBMS0ZXZlFBVUxxSkdNUkZvbnlQeHhfd2c?oc=5)
 
@@ -233,16 +233,6 @@ Source: [Libération](https://news.google.com/rss/articles/CBMijAJBVV95cUxQRHpad
 <span class="news-basis">Lien: “Acné” → indication prédite «&nbsp;Acné (acne (disease))&nbsp;» (L5)</span>
 
 Source: [VIDAL](https://news.google.com/rss/articles/CBMiowFBVV95cUxPQjZsSXB0TV85X05kem5JYjFwc3pNeFcxbWxLcXVkSTdhRHA0bV9ubnc3RjF0eVlXbk4wam1Ia2lsa1dibmtCREozSnlUMXk0V3M4YWc0MW53cHdSSGJDXzhiWkRPZlN6blpJT0lNMnE4THJqWWQ1VFgwX0ZBNC1qNjZjUHAyU0RyN1FZT3dlZktzTVdOd3lMZUlvMkNxZDRER1Fj?oc=5)
-
----
-
-### [L'aménorrhée, la fatigue prolongée à la puberté peuvent alerter contre le cancer du sang](https://news.google.com/rss/articles/CBMisAFBVV95cUxPT3ZzT0hFMGJ1UWs5aXRtQ2drTDBDcndCbEhYZFVmSTVUOW9CbThvZWxFblRVQ2ZNNUtMOU1sbXh4VWR0X01kTWJNcWl3N2lxQlBhM1FDUU1IbG1CRlBBbFhhR0dvM0dGQmZQTlhWd3J5RU55UnRDWGJSOXBkNFBMZHk5dmFrTDVDZWtNckVoVDJzQmpGUzBnUWNyUDFDNUhkNktldWpwYmlzMjR5NldYWg?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">aménorrhée</span>
-
-<span class="news-basis">Lien: “aménorrhée” → indication prédite «&nbsp;Aménorrhée (amenorrhea (disease))&nbsp;» (L5)</span>
-
-Source: [Laodong.vn](https://news.google.com/rss/articles/CBMisAFBVV95cUxPT3ZzT0hFMGJ1UWs5aXRtQ2drTDBDcndCbEhYZFVmSTVUOW9CbThvZWxFblRVQ2ZNNUtMOU1sbXh4VWR0X01kTWJNcWl3N2lxQlBhM1FDUU1IbG1CRlBBbFhhR0dvM0dGQmZQTlhWd3J5RU55UnRDWGJSOXBkNFBMZHk5dmFrTDVDZWtNckVoVDJzQmpGUzBnUWNyUDFDNUhkNktldWpwYmlzMjR5NldYWg?oc=5)
 
 ---
 

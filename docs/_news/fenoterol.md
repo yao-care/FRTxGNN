@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Fenoterol ?">
-<strong>Fenoterol</strong> compte actuellement <strong>29 articles d’actualité</strong> et 8 indications prédites.
+<strong>Fenoterol</strong> compte actuellement <strong>24 articles d’actualité</strong> et 8 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Cette page associe les indications prédites par l’IA pour Fenoterol aux derni
 <p><a href="{{ '/drugs/fenoterol/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (29)
+## Actualités associées (24)
 
 ### [Nuisances sonores : les pots d’échappement « R-ONE » désormais interdits à Ziguinchor](https://news.google.com/rss/articles/CBMirwFBVV95cUxOVGhjTEdIVjE4cnFUT2VTeUYydU9DY3ZkQ282c2MyZmc1RHdzMWJ2X1QwS0NOTUV4WGhpaGdYSkFmdHZLOUJSSzFhVEVrand3NGdMZlpqNTlvb3BaSGZ5X2lLNURMYkFrZHV1bzZSYUNuWGVrYjFnMHhHWkFLTi1qRmhTWEJTYWlEQmdIZUpkQnpoNEFRTFhaODFTM09TcmRWTW5IS3NhTWNMdlk2YTlV?oc=5)
 
@@ -279,56 +279,6 @@ Source: [Midi Libre](https://news.google.com/rss/articles/CBMimgJBVV95cUxOSHdGQz
 <span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
 
 Source: [Le Quotidien Jurassien](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNNFI0LTZtVVhtZ2dCYUJ5NlhBMnp0YWN2TExjWk5ReFVfQkFQZlJCWmNBYy1DUDlkWjJyc3NadUVvdnJmNU43ckl1N04tRHBiTmlZLVdMMmtlMTVBeTJOcjI5TDl0QVRJcmQ1d21yeTlaMjZfWTBRdE1vSjNkSk56WFRUcmFLRWJhVFVIT2xpSzFrTDZMc2hmVzB0MGowYVhDbDVLTEdlRGUteEplZE9HNlNYVjRvNGFIZEJ6ckJBbEVLdmZHQTBVT09UVjhLYXhMUDE2VXJzRjNpd3I2NXFGY0tPSHZoc3AwazJKQUZiMnU0Zw?oc=5)
-
----
-
-### [Les policiers de Saint-Omer saisissent 450 pots de tabac et près de 3 000 euros - Nord Littoral](https://news.google.com/rss/articles/CBMizgFBVV95cUxOZ0ZGaVdoMzFqc054cjZDdFpSQmNpN3ZyWUw0Y3FqdUpLNGszbElfblJ5RjRMNXNXaDRXcXV0VVNReS1EUmJIeUZqWERmdmNJUzhEaU8wbmhXalM2d0NOZ2RzTXhvZGlQZEJ5S1djVE5rQUxid3E4S0Fic19ISGtFQnpWZXRZVVVkTFhJamdYWEMxMDYxR0pYcDhocFRqMDJRRUt4SkJ4dk1IVmZjc1lqbmV0ZWhxaFBtaWRRS08zQTNVYklXRi1rOTYxMWw0UQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">POTS</span>
-
-<span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
-
-Source: [Nord Littoral](https://news.google.com/rss/articles/CBMizgFBVV95cUxOZ0ZGaVdoMzFqc054cjZDdFpSQmNpN3ZyWUw0Y3FqdUpLNGszbElfblJ5RjRMNXNXaDRXcXV0VVNReS1EUmJIeUZqWERmdmNJUzhEaU8wbmhXalM2d0NOZ2RzTXhvZGlQZEJ5S1djVE5rQUxid3E4S0Fic19ISGtFQnpWZXRZVVVkTFhJamdYWEMxMDYxR0pYcDhocFRqMDJRRUt4SkJ4dk1IVmZjc1lqbmV0ZWhxaFBtaWRRS08zQTNVYklXRi1rOTYxMWw0UQ?oc=5)
-
----
-
-### [En décembre, ces 7 gestes rapides au jardin protègent vos plantes, vos pots et la petite faune… mais peu les font - Mon Jardin ma maison](https://news.google.com/rss/articles/CBMirwJBVV95cUxQeE5IbzNIclF5cFRFakkySmRhZ3ZYSjRjcV8wUWMtaWxSaGtMQkZmOEptaEh0RFJkUDA1blJvdDRBZXRaQmdlcjI2R3d6M1pvS1JrN09oZUktLWtycVhrSFBheVF2emJpYWNrY3l4TE5wZG5fSURGOUpoLW5yOU1CQUpMZkRQejh2WF93RTV5RXd2UU9OT3pmcnJrQ2xDWk5GeXV4elc1bm9lM212a3RhR2hpa3dsUXR5VnU3T3BvUDBjbnJMTkhWaVRjWkRDUC1YMmZPbTZaZGkzclhTZlVGMFdDcVhBR3YwVkczQlRYS1lYYUVFbzhiMkdLY1lFQ2tSUnlaWF82cWVIeU5zc1d5Yzltb20yYllCMHdYUjlsaHJpRlBnYWdVNldhYVcyRDA?oc=5)
-
-2026-12-03 <span class="news-indication-tag">POTS</span>
-
-<span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
-
-Source: [Mon Jardin ma maison](https://news.google.com/rss/articles/CBMirwJBVV95cUxQeE5IbzNIclF5cFRFakkySmRhZ3ZYSjRjcV8wUWMtaWxSaGtMQkZmOEptaEh0RFJkUDA1blJvdDRBZXRaQmdlcjI2R3d6M1pvS1JrN09oZUktLWtycVhrSFBheVF2emJpYWNrY3l4TE5wZG5fSURGOUpoLW5yOU1CQUpMZkRQejh2WF93RTV5RXd2UU9OT3pmcnJrQ2xDWk5GeXV4elc1bm9lM212a3RhR2hpa3dsUXR5VnU3T3BvUDBjbnJMTkhWaVRjWkRDUC1YMmZPbTZaZGkzclhTZlVGMFdDcVhBR3YwVkczQlRYS1lYYUVFbzhiMkdLY1lFQ2tSUnlaWF82cWVIeU5zc1d5Yzltb20yYllCMHdYUjlsaHJpRlBnYWdVNldhYVcyRDA?oc=5)
-
----
-
-### [Un automobiliste contrôlé avec 480 pots de tabac dans son véhicule à Arques - La Voix du Nord](https://news.google.com/rss/articles/CBMixwFBVV95cUxPZGZiMTZxSkhZMmxOZUtLUElsejJWbWhNdlo4MUE5LTlBamRUQTdFdkJLbzRnRXFTX0MtcWZWQjlWb2M2TU9kcE9ONGlyVzFQNlJGX1NDOEhyUlpwaHRiemdMX2M0VkVJTDNLYjNSYU5UcDBZeVlPMmpsdWxEaFJBZDh6Y0NMZ2F3c2wzZXl5QklrNGJPM0JXUmlUemo4VEtmQWNyR1lRbE1zc2FiVkk3a1owbmdSbE9neVNyMTJid0xKVmVjV0lV?oc=5)
-
-2026-12-03 <span class="news-indication-tag">POTS</span>
-
-<span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
-
-Source: [La Voix du Nord](https://news.google.com/rss/articles/CBMixwFBVV95cUxPZGZiMTZxSkhZMmxOZUtLUElsejJWbWhNdlo4MUE5LTlBamRUQTdFdkJLbzRnRXFTX0MtcWZWQjlWb2M2TU9kcE9ONGlyVzFQNlJGX1NDOEhyUlpwaHRiemdMX2M0VkVJTDNLYjNSYU5UcDBZeVlPMmpsdWxEaFJBZDh6Y0NMZ2F3c2wzZXl5QklrNGJPM0JXUmlUemo4VEtmQWNyR1lRbE1zc2FiVkk3a1owbmdSbE9neVNyMTJid0xKVmVjV0lV?oc=5)
-
----
-
-### [Corée du Sud : l’ex-première dame définitivement condamnée à cinq ans de prison pour des pots-de-vin luxueux - Le Figaro](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbVk4Z19YcTZNNHkyT29xMUtXcEFpQ1hrUlJ4LUFWSW1VaU44MnoxVDE5cXR3T29JQWZYNmhvNUU5OEZTQjB0Wl9Gd3hzWkJwR0JIUlVQOU41U05lM2J0SFZNMHhzZThVN2RpQUVCb3M2Y1ZjcGhPcWdkZmlqWDZuR2pMdVVPeXN6a1NSWlgzRzJWTTA1R2wwVTBhRXI4d096MDVVbXJyTkhYSWhiRkFkNmhrT3lkRHVTS09ISTk4NmtPbVB4N3o5YTRKZzFuWmNEX2dGQjVKMEcydmxi?oc=5)
-
-2026-12-03 <span class="news-indication-tag">POTS</span>
-
-<span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
-
-Source: [Le Figaro](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbVk4Z19YcTZNNHkyT29xMUtXcEFpQ1hrUlJ4LUFWSW1VaU44MnoxVDE5cXR3T29JQWZYNmhvNUU5OEZTQjB0Wl9Gd3hzWkJwR0JIUlVQOU41U05lM2J0SFZNMHhzZThVN2RpQUVCb3M2Y1ZjcGhPcWdkZmlqWDZuR2pMdVVPeXN6a1NSWlgzRzJWTTA1R2wwVTBhRXI4d096MDVVbXJyTkhYSWhiRkFkNmhrT3lkRHVTS09ISTk4NmtPbVB4N3o5YTRKZzFuWmNEX2dGQjVKMEcydmxi?oc=5)
-
----
-
-### [Kim Keon-hee reconnue coupable de "sollicitation de nominations officielles" contre pots-de-vin : la Cour suprême confirme une peine de 5 ans de prison](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1oSDdMQm1lSDdTMk9nbXNpTXE0V253bl9TQzdGazRrU2NjUVFHcW1HWE1rZkc3b2hydU9oMFVoZGVjVWpiYTAzTWJaVDVCQ2RVNjg4dnM0eDZYWlJTcG5ScQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">POTS</span>
-
-<span class="news-basis">Lien: “POTS” → indication prédite «&nbsp;postural orthostatic tachycardia syndrome&nbsp;» (L5)</span>
-
-Source: [재경일보](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1oSDdMQm1lSDdTMk9nbXNpTXE0V253bl9TQzdGazRrU2NjUVFHcW1HWE1rZkc3b2hydU9oMFVoZGVjVWpiYTAzTWJaVDVCQ2RVNjg4dnM0eDZYWlJTcG5ScQ?oc=5)
 
 ---
 

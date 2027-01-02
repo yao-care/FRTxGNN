@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Teriparatide. 9 indications prédites."
 permalink: /news/teriparatide/
-last_modified_at: 2026-12-07
+last_modified_at: 2027-01-02
 ---
 
 # Actualités sur Teriparatide
@@ -43,13 +43,13 @@ Cette page associe les indications prédites par l’IA pour Teriparatide aux de
 
 ## Actualités associées (1)
 
-### [L'aménorrhée, la fatigue prolongée à la puberté peuvent alerter contre le cancer du sang](https://news.google.com/rss/articles/CBMisAFBVV95cUxPT3ZzT0hFMGJ1UWs5aXRtQ2drTDBDcndCbEhYZFVmSTVUOW9CbThvZWxFblRVQ2ZNNUtMOU1sbXh4VWR0X01kTWJNcWl3N2lxQlBhM1FDUU1IbG1CRlBBbFhhR0dvM0dGQmZQTlhWd3J5RU55UnRDWGJSOXBkNFBMZHk5dmFrTDVDZWtNckVoVDJzQmpGUzBnUWNyUDFDNUhkNktldWpwYmlzMjR5NldYWg?oc=5)
+### [La jeune fille a souffert d'hémorragie gastro-intestinale due à un ulcère duodénal causé par la bactérie H. pylori.](https://news.google.com/rss/articles/CBMijwFBVV95cUxNUmpjcndfZjlWNDhtT1BCdzlQSlpZTm1JUGNYRkY4VzBpMVhDV1FJMG5fdHFhMUl4ZUxUQWRfMUg2SEY2STZOaVc0R0U5bDNlaUM4bXp0VHNkMEZBR3R3QnFxblJBMDJjNUlkV1VkakVFYzBlZGdlMTZnNTRIUDZsYnhtVFNFY1ZQOERlNWU5WQ?oc=5)
 
-2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">aménorrhée</span>
+2026-12-31 <span class="news-indication-tag">Ulcère duodénal</span>
 
-<span class="news-basis">Lien: “aménorrhée” → indication prédite «&nbsp;Aménorrhée (amenorrhea (disease))&nbsp;» (L5)</span>
+<span class="news-basis">Lien: “Ulcère duodénal” → indication prédite «&nbsp;Ulcère duodénal (duodenal ulcer (disease))&nbsp;» (L5)</span>
 
-Source: [Laodong.vn](https://news.google.com/rss/articles/CBMisAFBVV95cUxPT3ZzT0hFMGJ1UWs5aXRtQ2drTDBDcndCbEhYZFVmSTVUOW9CbThvZWxFblRVQ2ZNNUtMOU1sbXh4VWR0X01kTWJNcWl3N2lxQlBhM1FDUU1IbG1CRlBBbFhhR0dvM0dGQmZQTlhWd3J5RU55UnRDWGJSOXBkNFBMZHk5dmFrTDVDZWtNckVoVDJzQmpGUzBnUWNyUDFDNUhkNktldWpwYmlzMjR5NldYWg?oc=5)
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxNUmpjcndfZjlWNDhtT1BCdzlQSlpZTm1JUGNYRkY4VzBpMVhDV1FJMG5fdHFhMUl4ZUxUQWRfMUg2SEY2STZOaVc0R0U5bDNlaUM4bXp0VHNkMEZBR3R3QnFxblJBMDJjNUlkV1VkakVFYzBlZGdlMTZnNTRIUDZsYnhtVFNFY1ZQOERlNWU5WQ?oc=5)
 
 ---
 

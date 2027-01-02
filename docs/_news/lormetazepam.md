@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Lormetazepam. 8 indications prédites."
 permalink: /news/lormetazepam/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Actualités sur Lormetazepam
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Lormetazepam ?">
-<strong>Lormetazepam</strong> compte actuellement <strong>26 articles d’actualité</strong> et 8 indications prédites.
+<strong>Lormetazepam</strong> compte actuellement <strong>30 articles d’actualité</strong> et 8 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,47 @@ Cette page associe les indications prédites par l’IA pour Lormetazepam aux de
 <p><a href="{{ '/drugs/lormetazepam/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (26)
+## Actualités associées (30)
+
+### [Sous-estimée pendant des années, l'inflammation chronique serait un facteur important dans la dépression et l'anxiété, révèle une étude - Science et vie](https://news.google.com/rss/articles/CBMiiAJBVV95cUxNQ1dYdG5kZW0xT2RTQXdoMkdoSWQyRy1SZUY1NmFJMFptb000aUE3TGJyeG1uVmVsa2lFcDZMSFlfdlNlcFpyeEdTMlN1ZzJndTcyeGswRWkxZU5uZzZ3UVFTcnlnRktPTHlkMDlIWlQwWFVINEExVmlnRmtIWFBLRGFCcjdyaS1kZlRtNmN2SnlGQlJwVEtxa014MnlYN095bGFxdVlScG9zbWxZQ09PdS1Yb0xRMnZuTXlQbExBQTVkSlV3SGFBWHB3VHFkeEJnQ1JFTGZsOHFwall6MC1Oa1l6TFZEQ1JHd2JIZThPVWRuMFUyQnlPdnQwVEUxMHN1X2Z6MjhuZlo?oc=5)
+
+2027-01-01 <span class="news-indication-tag">anxiété</span>
+
+<span class="news-basis">Lien: “anxiété” → indication prédite «&nbsp;anxiety&nbsp;» (L5)</span>
+
+Source: [Science et vie](https://news.google.com/rss/articles/CBMiiAJBVV95cUxNQ1dYdG5kZW0xT2RTQXdoMkdoSWQyRy1SZUY1NmFJMFptb000aUE3TGJyeG1uVmVsa2lFcDZMSFlfdlNlcFpyeEdTMlN1ZzJndTcyeGswRWkxZU5uZzZ3UVFTcnlnRktPTHlkMDlIWlQwWFVINEExVmlnRmtIWFBLRGFCcjdyaS1kZlRtNmN2SnlGQlJwVEtxa014MnlYN095bGFxdVlScG9zbWxZQ09PdS1Yb0xRMnZuTXlQbExBQTVkSlV3SGFBWHB3VHFkeEJnQ1JFTGZsOHFwall6MC1Oa1l6TFZEQ1JHd2JIZThPVWRuMFUyQnlPdnQwVEUxMHN1X2Z6MjhuZlo?oc=5)
+
+---
+
+### [Sport intense : comment 10 semaines de HIIT peuvent transformer votre moral et réduire l'anxiété au quotidien](https://news.google.com/rss/articles/CBMiggJBVV95cUxNMVNZOFRZNk03ZzZxZkx2SHlzbVZrOWVvaUhxbFJwSjlMNEZQWEVrREJSR1lCczktWEFBTldQc3phbW1NNXBETFNGTVl3SUZhQ19pUkxUc0JwMlJzVFZLV0UtRGUzRkJYWVEyejJpLXZKQ0VpdVhlU3ZHXzZncE1jY1J4QUd1bmlNWDFUNzFLdmtsRkJzTWcxUWx2cGM2WlZDa3BsaHFfOEx5eDlmRlFEWEJ6RUpzX2xuZ19qcm9ZUmtJZDM2Sno1T0EybFJOQzAtZDU1am05eVo3LV94YzRqd1N3OVFNdzJ3MTAtMkwxVWpfZHdDWm1rcHd4U0hsbWl1THc?oc=5)
+
+2027-01-01 <span class="news-indication-tag">anxiété</span>
+
+<span class="news-basis">Lien: “anxiété” → indication prédite «&nbsp;anxiety&nbsp;» (L5)</span>
+
+Source: [Doctissimo](https://news.google.com/rss/articles/CBMiggJBVV95cUxNMVNZOFRZNk03ZzZxZkx2SHlzbVZrOWVvaUhxbFJwSjlMNEZQWEVrREJSR1lCczktWEFBTldQc3phbW1NNXBETFNGTVl3SUZhQ19pUkxUc0JwMlJzVFZLV0UtRGUzRkJYWVEyejJpLXZKQ0VpdVhlU3ZHXzZncE1jY1J4QUd1bmlNWDFUNzFLdmtsRkJzTWcxUWx2cGM2WlZDa3BsaHFfOEx5eDlmRlFEWEJ6RUpzX2xuZ19qcm9ZUmtJZDM2Sno1T0EybFJOQzAtZDU1am05eVo3LV94YzRqd1N3OVFNdzJ3MTAtMkwxVWpfZHdDWm1rcHd4U0hsbWl1THc?oc=5)
+
+---
+
+### [Les sciences au service de l’idéologie chargées d’anxiété](https://news.google.com/rss/articles/CBMiigFBVV95cUxNVnB6Qm44SjZsNDQydEExaWRGSk14TDZrR0E4R1ZBQlNWYlhLeExBa1NlRElGQ28tM2ttWlI4bHJTMDlDd0l0NVduaU9fYkk5VUxyX2FSUVNDalVodW5xRmlNcW1uUEdRZkltTS0wb01YX1lTQXhHemdNaERtYjh5MDJMVW00RWF4X2c?oc=5)
+
+2026-12-31 <span class="news-indication-tag">anxiété</span>
+
+<span class="news-basis">Lien: “anxiété” → indication prédite «&nbsp;anxiety&nbsp;» (L5)</span>
+
+Source: [JForum](https://news.google.com/rss/articles/CBMiigFBVV95cUxNVnB6Qm44SjZsNDQydEExaWRGSk14TDZrR0E4R1ZBQlNWYlhLeExBa1NlRElGQ28tM2ttWlI4bHJTMDlDd0l0NVduaU9fYkk5VUxyX2FSUVNDalVodW5xRmlNcW1uUEdRZkltTS0wb01YX1lTQXhHemdNaERtYjh5MDJMVW00RWF4X2c?oc=5)
+
+---
+
+### [« Elles jouent sur l’anxiété générée par Parcoursup » : cette journaliste révèle l’envers des écoles privées qui se multiplient à Rennes - Le Télégramme](https://news.google.com/rss/articles/CBMiowJBVV95cUxOTGlTYlVpdXQ2UDRaYkFKVmtZbnBEcnk2WEhrZWRSSHItZC1PRkpMelZKQUY2NmlYajY0WG1pcnJ4TWwzRTA3b1NOM252b0dQdmVzdWQtWnlPSU50X1BpWWo1d2dtQ0RLZkFObDVjWUxSZnROMjJCbVc0X1Z0bV9tc25DVlpJcFVSYkhVM0pVNkl5Q0VCRWpoQWFJZ1FwY2xPQmRWUG10UkRsdUlCci12dVdnZjVkVHEzTWFLamVvZ3JiOElod19TbTl4aTVaci1yY3E3TUNnNElIb09BQjEwSTNyajhMY1ZwdUxZaThDbTA4V3FSbjRNaTQ0T2Y3M2dzcmFaYlJCeTBuYjhNczktZDRnSXBSNC04Nm9tMDZYQTd2V0E?oc=5)
+
+2026-12-31 <span class="news-indication-tag">anxiété</span>
+
+<span class="news-basis">Lien: “anxiété” → indication prédite «&nbsp;anxiety&nbsp;» (L5)</span>
+
+Source: [Le Télégramme](https://news.google.com/rss/articles/CBMiowJBVV95cUxOTGlTYlVpdXQ2UDRaYkFKVmtZbnBEcnk2WEhrZWRSSHItZC1PRkpMelZKQUY2NmlYajY0WG1pcnJ4TWwzRTA3b1NOM252b0dQdmVzdWQtWnlPSU50X1BpWWo1d2dtQ0RLZkFObDVjWUxSZnROMjJCbVc0X1Z0bV9tc25DVlpJcFVSYkhVM0pVNkl5Q0VCRWpoQWFJZ1FwY2xPQmRWUG10UkRsdUlCci12dVdnZjVkVHEzTWFLamVvZ3JiOElod19TbTl4aTVaci1yY3E3TUNnNElIb09BQjEwSTNyajhMY1ZwdUxZaThDbTA4V3FSbjRNaTQ0T2Y3M2dzcmFaYlJCeTBuYjhNczktZDRnSXBSNC04Nm9tMDZYQTd2V0E?oc=5)
+
+---
 
 ### [Anxiété et ménopause : l'alerte des experts sur ce bouleversement identitaire et psychique souvent négligé](https://news.google.com/rss/articles/CBMirAJBVV95cUxPMmozZXoyckZ3dV95cFFiUzRDT3VuQnlybWFsUWxKZ2poelhjVTJkWUxuT21xRFI1MU1jS3NDWU0xVklCXzBSRWVlTjF3MWNsWER0WDhMc01Gbmp3Y3JOYW1UR0diVFUxbE9LXy1xNWFSeWJBRkZFbnVTbVVNcmVPRHhMT25KSXhwVUFLZmFlNlJWLVNxYURmbjJQM1dkaVZfbFBrV2xGenhiSTY0dGE0elF6al9YbDRuWmZHdFNNNVZTRGF2QlJMVGZ4TmJqN05UUUJkWTNERVdpRFk2QWNoYk90UmpUYmhnbk0xUWs4QlNqUzhsb2lJSkZvVXc2NFpPVFhndE5PV1ZPWDcwUTZubkFQYjhzc2VQa2NCT09IQ1VnQVdZdVpvMHc3TWg?oc=5)
 

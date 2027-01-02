@@ -85,17 +85,12 @@
     {
       "url": "/news/alitretinoin/",
       "title": "Actualités sur Alitretinoin",
-      "count": 20
+      "count": 19
     },
     {
       "url": "/news/acne/",
       "title": "Actualités sur Acné (acne)",
       "count": 19
-    },
-    {
-      "url": "/news/amenorrhea/",
-      "title": "Actualités sur aménorrhée (amenorrhea)",
-      "count": 1
     }
   ],
   "/drugs/almitrine/": [
@@ -138,12 +133,12 @@
     {
       "url": "/news/alprazolam/",
       "title": "Actualités sur Alprazolam",
-      "count": 26
+      "count": 30
     },
     {
       "url": "/news/anxiety/",
       "title": "Actualités sur anxiété (anxiety)",
-      "count": 21
+      "count": 25
     },
     {
       "url": "/news/anxiety-disorder/",
@@ -240,12 +235,12 @@
     {
       "url": "/news/amlodipine/",
       "title": "Actualités sur Amlodipine",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "Actualités sur hémorragie cérébrale (intracerebral hemorrhage)",
-      "count": 4
+      "count": 6
     }
   ],
   "/drugs/ampicillin/": [
@@ -310,12 +305,12 @@
     {
       "url": "/news/aprepitant/",
       "title": "Actualités sur Aprepitant",
-      "count": 10
+      "count": 8
     },
     {
       "url": "/news/leprosy/",
       "title": "Actualités sur Lèpre (leprosy)",
-      "count": 8
+      "count": 6
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -399,7 +394,7 @@
     {
       "url": "/news/baclofen/",
       "title": "Actualités sur Baclofen",
-      "count": 44
+      "count": 42
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -409,7 +404,7 @@
     {
       "url": "/news/nicotine-dependence/",
       "title": "Actualités sur tabagisme (nicotine dependence)",
-      "count": 17
+      "count": 15
     }
   ],
   "/drugs/bendamustine/": [
@@ -474,12 +469,12 @@
     {
       "url": "/news/bicalutamide/",
       "title": "Actualités sur Bicalutamide",
-      "count": 10
+      "count": 8
     },
     {
       "url": "/news/leprosy/",
       "title": "Actualités sur Lèpre (leprosy)",
-      "count": 8
+      "count": 6
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -1071,18 +1066,6 @@
       "count": 2
     }
   ],
-  "/drugs/danazol/": [
-    {
-      "url": "/news/danazol/",
-      "title": "Actualités sur Danazol",
-      "count": 1
-    },
-    {
-      "url": "/news/amenorrhea/",
-      "title": "Actualités sur aménorrhée (amenorrhea)",
-      "count": 1
-    }
-  ],
   "/drugs/dantrolene/": [
     {
       "url": "/news/dantrolene/",
@@ -1135,7 +1118,7 @@
     {
       "url": "/news/desogestrel/",
       "title": "Actualités sur Desogestrel",
-      "count": 21
+      "count": 20
     },
     {
       "url": "/news/acne/",
@@ -1145,11 +1128,6 @@
     {
       "url": "/news/primary-ovarian-failure/",
       "title": "Actualités sur ménopause précoce (primary ovarian failure)",
-      "count": 1
-    },
-    {
-      "url": "/news/amenorrhea/",
-      "title": "Actualités sur aménorrhée (amenorrhea)",
       "count": 1
     }
   ],
@@ -1208,16 +1186,11 @@
     {
       "url": "/news/dienogest/",
       "title": "Actualités sur Dienogest",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/primary-ovarian-failure/",
       "title": "Actualités sur ménopause précoce (primary ovarian failure)",
-      "count": 1
-    },
-    {
-      "url": "/news/amenorrhea/",
-      "title": "Actualités sur aménorrhée (amenorrhea)",
       "count": 1
     }
   ],
@@ -1233,16 +1206,28 @@
       "count": 5
     }
   ],
+  "/drugs/digoxin/": [
+    {
+      "url": "/news/digoxin/",
+      "title": "Actualités sur Digoxin",
+      "count": 1
+    },
+    {
+      "url": "/news/duodenal-ulcer/",
+      "title": "Actualités sur Ulcère duodénal (duodenal ulcer)",
+      "count": 1
+    }
+  ],
   "/drugs/dihydralazine/": [
     {
       "url": "/news/dihydralazine/",
       "title": "Actualités sur Dihydralazine",
-      "count": 38
+      "count": 37
     },
     {
       "url": "/news/heart-disease/",
       "title": "Actualités sur insuffisance cardiaque (heart disease)",
-      "count": 38
+      "count": 37
     }
   ],
   "/drugs/dihydrocodeine/": [
@@ -1284,18 +1269,6 @@
       "url": "/news/bronchitis/",
       "title": "Actualités sur bronchite (bronchitis)",
       "count": 3
-    }
-  ],
-  "/drugs/diosmin/": [
-    {
-      "url": "/news/diosmin/",
-      "title": "Actualités sur Diosmin",
-      "count": 1
-    },
-    {
-      "url": "/news/amenorrhea/",
-      "title": "Actualités sur aménorrhée (amenorrhea)",
-      "count": 1
     }
   ],
   "/drugs/disopyramide/": [
@@ -1350,12 +1323,12 @@
     {
       "url": "/news/dronedarone/",
       "title": "Actualités sur Dronedarone",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/stroke/",
       "title": "Actualités sur accident vasculaire cérébral (stroke)",
-      "count": 22
+      "count": 23
     }
   ],
   "/drugs/droperidol/": [
@@ -1440,18 +1413,6 @@
       "count": 1
     }
   ],
-  "/drugs/elafibranor/": [
-    {
-      "url": "/news/elafibranor/",
-      "title": "Actualités sur Elafibranor",
-      "count": 1
-    },
-    {
-      "url": "/news/amenorrhea/",
-      "title": "Actualités sur aménorrhée (amenorrhea)",
-      "count": 1
-    }
-  ],
   "/drugs/elbasvir/": [
     {
       "url": "/news/elbasvir/",
@@ -1516,7 +1477,7 @@
     {
       "url": "/news/erdafitinib/",
       "title": "Actualités sur Erdafitinib",
-      "count": 26
+      "count": 25
     },
     {
       "url": "/news/amyotrophic-lateral-sclerosis/",
@@ -1527,11 +1488,6 @@
       "url": "/news/pulmonary-hypertension/",
       "title": "Actualités sur Hypertension pulmonaire (pulmonary hypertension)",
       "count": 2
-    },
-    {
-      "url": "/news/amenorrhea/",
-      "title": "Actualités sur aménorrhée (amenorrhea)",
-      "count": 1
     }
   ],
   "/drugs/eslicarbazepine/": [
@@ -1556,30 +1512,6 @@
       "url": "/news/restless-legs-syndrome/",
       "title": "Actualités sur impatiences (restless legs syndrome)",
       "count": 5
-    }
-  ],
-  "/drugs/estriol/": [
-    {
-      "url": "/news/estriol/",
-      "title": "Actualités sur Estriol",
-      "count": 1
-    },
-    {
-      "url": "/news/amenorrhea/",
-      "title": "Actualités sur aménorrhée (amenorrhea)",
-      "count": 1
-    }
-  ],
-  "/drugs/etonogestrel/": [
-    {
-      "url": "/news/etonogestrel/",
-      "title": "Actualités sur Etonogestrel",
-      "count": 1
-    },
-    {
-      "url": "/news/amenorrhea/",
-      "title": "Actualités sur aménorrhée (amenorrhea)",
-      "count": 1
     }
   ],
   "/drugs/etoricoxib/": [
@@ -1625,24 +1557,19 @@
     {
       "url": "/news/exemestane/",
       "title": "Actualités sur Exemestane",
-      "count": 47
+      "count": 46
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Actualités sur migraine (migraine disorder)",
       "count": 46
-    },
-    {
-      "url": "/news/amenorrhea/",
-      "title": "Actualités sur aménorrhée (amenorrhea)",
-      "count": 1
     }
   ],
   "/drugs/famciclovir/": [
     {
       "url": "/news/famciclovir/",
       "title": "Actualités sur Famciclovir",
-      "count": 16
+      "count": 15
     },
     {
       "url": "/news/sequela-of-covid-19/",
@@ -1652,7 +1579,7 @@
     {
       "url": "/news/chickenpox/",
       "title": "Actualités sur varicelle (chickenpox)",
-      "count": 5
+      "count": 4
     }
   ],
   "/drugs/famotidine/": [
@@ -1683,12 +1610,12 @@
     {
       "url": "/news/fenoterol/",
       "title": "Actualités sur Fenoterol",
-      "count": 29
+      "count": 24
     },
     {
       "url": "/news/postural-orthostatic-tachycardia-syndrome/",
       "title": "Actualités sur POTS (postural orthostatic tachycardia syndrome)",
-      "count": 26
+      "count": 21
     },
     {
       "url": "/news/raynaud-disease/",
@@ -1729,12 +1656,12 @@
     {
       "url": "/news/flecainide/",
       "title": "Actualités sur Flecainide",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/stroke/",
       "title": "Actualités sur accident vasculaire cérébral (stroke)",
-      "count": 22
+      "count": 23
     }
   ],
   "/drugs/fludarabine/": [
@@ -1852,17 +1779,12 @@
     {
       "url": "/news/gemeprost/",
       "title": "Actualités sur Gemeprost",
-      "count": 3
+      "count": 2
     },
     {
       "url": "/news/pulmonary-hypertension/",
       "title": "Actualités sur Hypertension pulmonaire (pulmonary hypertension)",
       "count": 2
-    },
-    {
-      "url": "/news/amenorrhea/",
-      "title": "Actualités sur aménorrhée (amenorrhea)",
-      "count": 1
     }
   ],
   "/drugs/gemfibrozil/": [
@@ -1881,7 +1803,7 @@
     {
       "url": "/news/ginseng/",
       "title": "Actualités sur Ginseng",
-      "count": 27
+      "count": 26
     },
     {
       "url": "/news/acne/",
@@ -1892,11 +1814,6 @@
       "url": "/news/diabetic-retinopathy/",
       "title": "Actualités sur rétinopathie diabétique (diabetic retinopathy)",
       "count": 7
-    },
-    {
-      "url": "/news/amenorrhea/",
-      "title": "Actualités sur aménorrhée (amenorrhea)",
-      "count": 1
     }
   ],
   "/drugs/givosiran/": [
@@ -1978,18 +1895,6 @@
     {
       "url": "/news/rhinitis/",
       "title": "Actualités sur rhinite (rhinitis)",
-      "count": 1
-    }
-  ],
-  "/drugs/goserelin/": [
-    {
-      "url": "/news/goserelin/",
-      "title": "Actualités sur Goserelin",
-      "count": 1
-    },
-    {
-      "url": "/news/amenorrhea/",
-      "title": "Actualités sur aménorrhée (amenorrhea)",
       "count": 1
     }
   ],
@@ -2184,24 +2089,24 @@
     {
       "url": "/news/iobenguane/",
       "title": "Actualités sur Iobenguane",
-      "count": 26
+      "count": 21
     },
     {
       "url": "/news/postural-orthostatic-tachycardia-syndrome/",
       "title": "Actualités sur POTS (postural orthostatic tachycardia syndrome)",
-      "count": 26
+      "count": 21
     }
   ],
   "/drugs/iohexol/": [
     {
       "url": "/news/iohexol/",
       "title": "Actualités sur Iohexol",
-      "count": 21
+      "count": 25
     },
     {
       "url": "/news/anxiety/",
       "title": "Actualités sur anxiété (anxiety)",
-      "count": 21
+      "count": 25
     }
   ],
   "/drugs/iopromide/": [
@@ -2473,12 +2378,12 @@
     {
       "url": "/news/lonafarnib/",
       "title": "Actualités sur Lonafarnib",
-      "count": 8
+      "count": 6
     },
     {
       "url": "/news/leprosy/",
       "title": "Actualités sur Lèpre (leprosy)",
-      "count": 8
+      "count": 6
     }
   ],
   "/drugs/loperamide/": [
@@ -2497,12 +2402,12 @@
     {
       "url": "/news/lormetazepam/",
       "title": "Actualités sur Lormetazepam",
-      "count": 26
+      "count": 30
     },
     {
       "url": "/news/anxiety/",
       "title": "Actualités sur anxiété (anxiety)",
-      "count": 21
+      "count": 25
     },
     {
       "url": "/news/anxiety-disorder/",
@@ -2514,12 +2419,12 @@
     {
       "url": "/news/lumacaftor/",
       "title": "Actualités sur Lumacaftor",
-      "count": 8
+      "count": 6
     },
     {
       "url": "/news/leprosy/",
       "title": "Actualités sur Lèpre (leprosy)",
-      "count": 8
+      "count": 6
     }
   ],
   "/drugs/manidipine/": [
@@ -2757,18 +2662,6 @@
       "count": 1
     }
   ],
-  "/drugs/misoprostol/": [
-    {
-      "url": "/news/misoprostol/",
-      "title": "Actualités sur Misoprostol",
-      "count": 1
-    },
-    {
-      "url": "/news/amenorrhea/",
-      "title": "Actualités sur aménorrhée (amenorrhea)",
-      "count": 1
-    }
-  ],
   "/drugs/moclobemide/": [
     {
       "url": "/news/moclobemide/",
@@ -2838,12 +2731,12 @@
     {
       "url": "/news/naftidrofuryl/",
       "title": "Actualités sur Naftidrofuryl",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/stroke/",
       "title": "Actualités sur accident vasculaire cérébral (stroke)",
-      "count": 22
+      "count": 23
     }
   ],
   "/drugs/naphazoline/": [
@@ -2952,18 +2845,6 @@
     {
       "url": "/news/sclerosing-cholangitis/",
       "title": "Actualités sur Cholangite sclérosante (sclerosing cholangitis)",
-      "count": 1
-    }
-  ],
-  "/drugs/norelgestromin/": [
-    {
-      "url": "/news/norelgestromin/",
-      "title": "Actualités sur Norelgestromin",
-      "count": 1
-    },
-    {
-      "url": "/news/amenorrhea/",
-      "title": "Actualités sur aménorrhée (amenorrhea)",
       "count": 1
     }
   ],
@@ -3082,12 +2963,12 @@
     {
       "url": "/news/oxazepam/",
       "title": "Actualités sur Oxazepam",
-      "count": 21
+      "count": 25
     },
     {
       "url": "/news/anxiety/",
       "title": "Actualités sur anxiété (anxiety)",
-      "count": 21
+      "count": 25
     }
   ],
   "/drugs/oxcarbazepine/": [
@@ -3188,17 +3069,12 @@
     {
       "url": "/news/pemigatinib/",
       "title": "Actualités sur Pemigatinib",
-      "count": 24
+      "count": 23
     },
     {
       "url": "/news/amyotrophic-lateral-sclerosis/",
       "title": "Actualités sur maladie de Charcot (amyotrophic lateral sclerosis)",
       "count": 23
-    },
-    {
-      "url": "/news/amenorrhea/",
-      "title": "Actualités sur aménorrhée (amenorrhea)",
-      "count": 1
     }
   ],
   "/drugs/pertuzumab/": [
@@ -3340,7 +3216,7 @@
     {
       "url": "/news/leprosy/",
       "title": "Actualités sur Lèpre (leprosy)",
-      "count": 8
+      "count": 6
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -3393,12 +3269,12 @@
     {
       "url": "/news/pretomanid/",
       "title": "Actualités sur Pretomanid",
-      "count": 9
+      "count": 7
     },
     {
       "url": "/news/leprosy/",
       "title": "Actualités sur Lèpre (leprosy)",
-      "count": 8
+      "count": 6
     },
     {
       "url": "/news/myocardial-ischemia/",
@@ -3449,12 +3325,12 @@
     {
       "url": "/news/propafenone/",
       "title": "Actualités sur Propafenone",
-      "count": 38
+      "count": 37
     },
     {
       "url": "/news/heart-disease/",
       "title": "Actualités sur insuffisance cardiaque (heart disease)",
-      "count": 38
+      "count": 37
     }
   ],
   "/drugs/propofol/": [
@@ -3473,12 +3349,17 @@
     {
       "url": "/news/prucalopride/",
       "title": "Actualités sur Prucalopride",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/oral-candidiasis/",
       "title": "Actualités sur muguet (oral candidiasis)",
       "count": 7
+    },
+    {
+      "url": "/news/duodenal-ulcer/",
+      "title": "Actualités sur Ulcère duodénal (duodenal ulcer)",
+      "count": 1
     }
   ],
   "/drugs/pyrazinamide/": [
@@ -3490,6 +3371,18 @@
     {
       "url": "/news/lyme-disease/",
       "title": "Actualités sur lyme disease",
+      "count": 1
+    }
+  ],
+  "/drugs/raloxifene/": [
+    {
+      "url": "/news/raloxifene/",
+      "title": "Actualités sur Raloxifene",
+      "count": 1
+    },
+    {
+      "url": "/news/duodenal-ulcer/",
+      "title": "Actualités sur Ulcère duodénal (duodenal ulcer)",
       "count": 1
     }
   ],
@@ -3509,12 +3402,12 @@
     {
       "url": "/news/ramipril/",
       "title": "Actualités sur Ramipril",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "Actualités sur hémorragie cérébrale (intracerebral hemorrhage)",
-      "count": 4
+      "count": 6
     }
   ],
   "/drugs/regadenoson/": [
@@ -3579,12 +3472,12 @@
     {
       "url": "/news/rifabutin/",
       "title": "Actualités sur Rifabutin",
-      "count": 12
+      "count": 10
     },
     {
       "url": "/news/leprosy/",
       "title": "Actualités sur Lèpre (leprosy)",
-      "count": 8
+      "count": 6
     },
     {
       "url": "/news/conjunctivitis/",
@@ -3758,12 +3651,12 @@
     {
       "url": "/news/roxithromycin/",
       "title": "Actualités sur Roxithromycin",
-      "count": 10
+      "count": 8
     },
     {
       "url": "/news/leprosy/",
       "title": "Actualités sur Lèpre (leprosy)",
-      "count": 8
+      "count": 6
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -3831,7 +3724,7 @@
     {
       "url": "/news/anxiety/",
       "title": "Actualités sur anxiété (anxiety)",
-      "count": 21
+      "count": 25
     },
     {
       "url": "/news/anxiety-disorder/",
@@ -3995,12 +3888,12 @@
     {
       "url": "/news/telmisartan/",
       "title": "Actualités sur Telmisartan",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "Actualités sur hémorragie cérébrale (intracerebral hemorrhage)",
-      "count": 4
+      "count": 6
     }
   ],
   "/drugs/temsirolimus/": [
@@ -4078,8 +3971,8 @@
       "count": 1
     },
     {
-      "url": "/news/amenorrhea/",
-      "title": "Actualités sur aménorrhée (amenorrhea)",
+      "url": "/news/duodenal-ulcer/",
+      "title": "Actualités sur Ulcère duodénal (duodenal ulcer)",
       "count": 1
     }
   ],
@@ -4121,12 +4014,12 @@
     {
       "url": "/news/tezacaftor/",
       "title": "Actualités sur Tezacaftor",
-      "count": 8
+      "count": 6
     },
     {
       "url": "/news/leprosy/",
       "title": "Actualités sur Lèpre (leprosy)",
-      "count": 8
+      "count": 6
     }
   ],
   "/drugs/theophylline/": [
@@ -4155,7 +4048,7 @@
     {
       "url": "/news/substance-abusedependence/",
       "title": "Actualités sur addiction aux drogues (substance abuse/dependence)",
-      "count": 15
+      "count": 14
     }
   ],
   "/drugs/tiapride/": [
@@ -4198,17 +4091,12 @@
     {
       "url": "/news/tocofersolan/",
       "title": "Actualités sur Tocofersolan",
-      "count": 20
+      "count": 19
     },
     {
       "url": "/news/acne/",
       "title": "Actualités sur Acné (acne)",
       "count": 19
-    },
-    {
-      "url": "/news/amenorrhea/",
-      "title": "Actualités sur aménorrhée (amenorrhea)",
-      "count": 1
     }
   ],
   "/drugs/tolcapone/": [
@@ -4241,12 +4129,12 @@
     {
       "url": "/news/triamterene/",
       "title": "Actualités sur Triamterene",
-      "count": 38
+      "count": 37
     },
     {
       "url": "/news/heart-disease/",
       "title": "Actualités sur insuffisance cardiaque (heart disease)",
-      "count": 38
+      "count": 37
     }
   ],
   "/drugs/trifarotene/": [
@@ -4313,12 +4201,12 @@
     {
       "url": "/news/tyrosine/",
       "title": "Actualités sur Tyrosine",
-      "count": 26
+      "count": 21
     },
     {
       "url": "/news/postural-orthostatic-tachycardia-syndrome/",
       "title": "Actualités sur POTS (postural orthostatic tachycardia syndrome)",
-      "count": 26
+      "count": 21
     }
   ],
   "/drugs/urofollitropin/": [
@@ -4335,7 +4223,7 @@
     {
       "url": "/news/postural-orthostatic-tachycardia-syndrome/",
       "title": "Actualités sur POTS (postural orthostatic tachycardia syndrome)",
-      "count": 26
+      "count": 21
     },
     {
       "url": "/news/restless-legs-syndrome/",

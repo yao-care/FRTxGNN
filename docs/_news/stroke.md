@@ -3,9 +3,9 @@ layout: default
 title: "Actualités sur accident vasculaire cérébral (stroke)"
 parent: Actualités santé
 nav_exclude: true
-description: "Actualités santé sur accident vasculaire cérébral (stroke). 22 articles, 3 médicaments associés."
+description: "Actualités santé sur accident vasculaire cérébral (stroke). 23 articles, 3 médicaments associés."
 permalink: /news/stroke/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-02
 ---
 
 # Actualités sur accident vasculaire cérébral (stroke)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent accident vasculaire cérébral (stroke) ?">
-<strong>accident vasculaire cérébral (stroke)</strong> compte actuellement <strong>22 articles d’actualité</strong> et 3 médicaments associés.
+<strong>accident vasculaire cérébral (stroke)</strong> compte actuellement <strong>23 articles d’actualité</strong> et 3 médicaments associés.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ Cette page rassemble les dernières actualités santé sur «&nbsp;accident vasc
 </ul>
 </div>
 
-## Actualités associées (22)
+## Actualités associées (23)
+
+### [Occlusion de l'artère basilaire : un type d'accident vasculaire cérébral dangereux pouvant endommager le tronc cérébral.](https://news.google.com/rss/articles/CBMipAFBVV95cUxPZjBlN2VkQVdRU3NFSlU2QXJqaUhUd01TWEVENW5ObG5oSzc2Ul9PRVo4Z2U0Ukc3QjlVQUxNZ01xWWptRThvVlROZ1NZVlFsdjVqd0FJWldqWEFWZzc5akU0OVROYktNNmlEbFFTTmdLcmYzcHhwYV9URGRWM0F4VVJUQkl3Ry1OOXZodFhVM2RqUGRwRXJOTzB4UXU0NzNFMWdjTQ?oc=5)
+
+2026-12-31
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxPZjBlN2VkQVdRU3NFSlU2QXJqaUhUd01TWEVENW5ObG5oSzc2Ul9PRVo4Z2U0Ukc3QjlVQUxNZ01xWWptRThvVlROZ1NZVlFsdjVqd0FJWldqWEFWZzc5akU0OVROYktNNmlEbFFTTmdLcmYzcHhwYV9URGRWM0F4VVJUQkl3Ry1OOXZodFhVM2RqUGRwRXJOTzB4UXU0NzNFMWdjTQ?oc=5)
+
+---
 
 ### [Signes avant-coureurs d'un accident vasculaire cérébral chez les femmes à ne pas négliger](https://news.google.com/rss/articles/CBMioAFBVV95cUxNTXJWYzdrWS1iTHhmeDlrMjRuSXNzWl9EcVpLMFBKVUtKbXlWVWdIU2l5eHZJQnFBRDU3OXQwdTlOclpQejhCeWRFODhBV21za0EtUV9reUJFbXRJTVdLbWJYMFdNWl9ua1pvNWlaeEtmdjFoT0xBVHNIS0F3Z01qVjVrZ2U5SlBRa2VYOU9INUQ3UGNqUlNzLTBPR1U4TnBJ?oc=5)
 

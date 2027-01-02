@@ -5,7 +5,7 @@ parent: Actualités santé
 nav_exclude: true
 description: "Actualités santé concernant Amlodipine. 9 indications prédites."
 permalink: /news/amlodipine/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-02
 ---
 
 # Actualités sur Amlodipine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Quelles actualités concernent Amlodipine ?">
-<strong>Amlodipine</strong> compte actuellement <strong>4 articles d’actualité</strong> et 9 indications prédites.
+<strong>Amlodipine</strong> compte actuellement <strong>6 articles d’actualité</strong> et 9 indications prédites.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Cette page associe les indications prédites par l’IA pour Amlodipine aux dern
 <p><a href="{{ '/drugs/amlodipine/' | relative_url }}">Voir le rapport complet du médicament →</a></p>
 </div>
 
-## Actualités associées (4)
+## Actualités associées (6)
+
+### [Un homme de 27 ans a subi une hémorragie cérébrale, sa tension artérielle atteignant 200/120 mmHg.](https://news.google.com/rss/articles/CBMimAFBVV95cUxNaXNuOHVyX0VuNGRoUVlNNE1jWC13Tm5oZ1paYzBrTmpPRjZoanhKd0d0aEVVYlgxbTJfcEpGc3c0LTloZE5jVWtLNDdzOGN2NW1tczQ4XzQ3WWtNLTU3bncxQ2Nrb1F1azRvR0EzZ3dSdkQzUUlJbl9OZXdyUDRZcmlRc0hzTUFxclBXMkQ5SndZZWh6VjNVNg?oc=5)
+
+2027-01-01 <span class="news-indication-tag">hémorragie cérébrale</span>
+
+<span class="news-basis">Lien: “hémorragie cérébrale” → indication prédite «&nbsp;intracerebral hemorrhage&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxNaXNuOHVyX0VuNGRoUVlNNE1jWC13Tm5oZ1paYzBrTmpPRjZoanhKd0d0aEVVYlgxbTJfcEpGc3c0LTloZE5jVWtLNDdzOGN2NW1tczQ4XzQ3WWtNLTU3bncxQ2Nrb1F1azRvR0EzZ3dSdkQzUUlJbl9OZXdyUDRZcmlRc0hzTUFxclBXMkQ5SndZZWh6VjNVNg?oc=5)
+
+---
+
+### [Un homme de 27 ans a subi une hémorragie cérébrale due à une cause souvent négligée par les jeunes.](https://news.google.com/rss/articles/CBMingFBVV95cUxQODd1Vmh6Y3cyOERfZVNnTW1BcF9kdElNRHVISlRSWW9kbXlLRG1BNmNJVUlQdi1lbW1EdW9JNEhQQTFVRGhkUklEREU2TkRiRjVRcU1TN2ctMlhydkdEbDA5N3FReTIyNUF1ZHN3WUh2cGUwOFlVNVBBcWpfQVdJR2lYQWtsdk8xakVTRlBPdVVqS2F5MkR3bFBpN2x4QQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">hémorragie cérébrale</span>
+
+<span class="news-basis">Lien: “hémorragie cérébrale” → indication prédite «&nbsp;intracerebral hemorrhage&nbsp;» (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQODd1Vmh6Y3cyOERfZVNnTW1BcF9kdElNRHVISlRSWW9kbXlLRG1BNmNJVUlQdi1lbW1EdW9JNEhQQTFVRGhkUklEREU2TkRiRjVRcU1TN2ctMlhydkdEbDA5N3FReTIyNUF1ZHN3WUh2cGUwOFlVNVBBcWpfQVdJR2lYQWtsdk8xakVTRlBPdVVqS2F5MkR3bFBpN2x4QQ?oc=5)
+
+---
 
 ### [Un séminariste victime d’une hémorragie cérébrale quelques jours après une audience avec le pape Léon XIV](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbF9uNVlFUXY5LTdsWjJCWTNoeVFORWhIbjRDNGhGSGNMZnBTN0dqdTU3elJld0lRc256X0NjRzJoQi1FNnpsN21ueVc2Y0ZfWE5SRW4zZXNuQ1RaT19oLW13NHRpTUx0WkxTTVRqWGh1aDRseG94dUo5RU5KYXMzeHl0QUxVelRpa2d5U2JtZGhqZHJnWE5Ja3lBdXkzSTh5VmI2cFROVUN4R3M?oc=5)
 
